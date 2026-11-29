@@ -51,3 +51,14 @@ export function formatShortDate(iso: string, locale: AppLocale): string {
     if (Number.isNaN(date.getTime())) return '—';
     return new Intl.DateTimeFormat(locale, { day: '2-digit', month: '2-digit', year: 'numeric' }).format(date);
 }
+
+export function formatDecorationHeading(count: number, locale: AppLocale): string {
+    const t = copyFor(locale);
+    // O Hermes do piloto iOS tem NumberFormat, mas pode não ter PluralRules.
+    // Para a contagem inteira de decorações, singular é 1 nos dois idiomas.
+    const singular = count > 0 && (typeof Intl.PluralRules === 'function'
+        ? new Intl.PluralRules(locale).select(count) === 'one'
+        : count === 1);
+    const number = new Intl.NumberFormat(locale).format(count);
+    return t(singular ? 'subscriptionDecorationOne' : 'subscriptionDecorations', { count: number });
+}

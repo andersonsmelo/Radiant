@@ -11,7 +11,7 @@ import { layout, radius, space, typography } from '../../../ui/styles';
 import { CloseIcon } from '../../../ui/components/VerdictIcons';
 import { useLargeTextLayout } from '../../../ui/accessibility/useLargeTextLayout';
 import { PlanCard } from '../components/PlanCard';
-import { copyFor, formatShortDate, type AppLocale } from '../../../localization/catalog';
+import { copyFor, formatDecorationHeading, formatShortDate, type AppLocale } from '../../../localization/catalog';
 import { useLocale } from '../../../localization/localization';
 import { subscriptionDecorationLabels } from '../../../localization/subscriptionCopy';
 import { MAX_HEARTS } from '../../hearts/HeartsService';
@@ -215,14 +215,11 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
         : undefined;
 
     const decorationLabels = Object.values(subscriptionDecorationLabels);
-    const count = new Intl.NumberFormat(locale).format(decorationLabels.length);
-    const decorationHeading = new Intl.PluralRules(locale).select(decorationLabels.length) === 'one'
-        ? 'subscriptionDecorationOne' : 'subscriptionDecorations';
     const benefits = (
         <View style={styles.card} testID="subscription-benefits">
             <Text style={styles.cardTitle} accessibilityRole="header">{t('subscriptionBenefits')}</Text>
             <Text style={styles.benefit}>{t('subscriptionUnlimitedLives')}</Text>
-            <Text style={styles.benefit}>{t(decorationHeading, { count })}</Text>
+            <Text style={styles.benefit}>{formatDecorationHeading(decorationLabels.length, locale)}</Text>
             <View style={styles.decorationList}>
                 {decorationLabels.map(key => <Text key={key} style={styles.body}>{t(key)}</Text>)}
             </View>

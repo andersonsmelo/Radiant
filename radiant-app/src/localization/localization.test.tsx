@@ -2,7 +2,7 @@ import React from 'react';
 import { Text } from 'react-native';
 import { render, screen } from '@testing-library/react-native';
 import { useLocales } from 'expo-localization';
-import { catalogs, copyFor, formatShortDate, resolveLocale } from './catalog';
+import { catalogs, copyFor, formatDecorationHeading, formatShortDate, resolveLocale } from './catalog';
 import { LocalizationProvider, useCopy } from './localization';
 import { subscriptionDecorationLabels } from './subscriptionCopy';
 import { DECORATIONS } from '../features/decorations/catalog';
@@ -78,4 +78,17 @@ test('formata a mesma data nos dois idiomas e preserva a ordem brasileira', () =
     const date = new Date(2026, 0, 13, 12).toISOString();
     expect(formatShortDate(date, 'pt-BR')).toBe('13/01/2026');
     expect(formatShortDate(date, 'en-US')).toBe('01/13/2026');
+});
+
+test('o plural das decorações funciona no Hermes sem Intl.PluralRules', () => {
+    const descriptor = Object.getOwnPropertyDescriptor(Intl, 'PluralRules')!;
+    Object.defineProperty(Intl, 'PluralRules', { ...descriptor, value: undefined });
+    try {
+        expect(formatDecorationHeading(1, 'en-US')).toBe('1 exclusive profile decoration');
+        expect(formatDecorationHeading(3, 'en-US')).toBe('3 exclusive profile decorations');
+        expect(formatDecorationHeading(1, 'pt-BR')).toBe('1 decoração exclusiva para o perfil');
+        expect(formatDecorationHeading(3, 'pt-BR')).toBe('3 decorações exclusivas para o perfil');
+    } finally {
+        Object.defineProperty(Intl, 'PluralRules', descriptor);
+    }
 });
