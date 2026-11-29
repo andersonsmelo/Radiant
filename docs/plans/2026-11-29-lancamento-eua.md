@@ -30,17 +30,16 @@ o dono confirma ou troca até a porta indicada.
 
 | # | Decisão | Recomendação | Trava |
 | --- | --- | --- | --- |
-| D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | **Decidido em 2026-11-29:** traduzir e adaptar a terminologia, sem prometer preparo para o ARRT e sem as marcas ARRT e ASRT | EUA-B2, EUA-B4 |
-| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | **Decidido em 2026-11-29:** outro nome nos EUA. O nome em si está aberto: a EUA-B2 entrega candidatos com checagem de colisão e o dono escolhe na P2. Até lá o nome é um texto localizável, nunca fixo no código | EUA-B4, EUA-A3 |
-| D3 | Quem vende nos EUA: pessoa física ou empresa | **Decidido em 2026-11-29:** pessoa física agora; a conversão para a empresa fica para depois do lançamento. Formulário W-8BEN e controlador pessoa física nos documentos | EUA-B3, EUA-B10 |
+| D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | Traduzir e adaptar a terminologia. Não prometer preparo para o ARRT nem usar a marca ARRT na 1ª versão | EUA-B2, EUA-B4 |
+| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | Esperar a checagem da EUA-B1 e decidir entre manter o nome com subtítulo distintivo ou consultar advogado de marcas | Porta P1 |
+| D3 | Quem vende nos EUA: pessoa física ou empresa | Converter as contas antes (item 9 da FILA), porque o nome do vendedor aparece na loja e nos documentos legais | EUA-B3, EUA-B7 |
 | D4 | Revisão jurídica por advogado dos EUA para Política e Termos | Contratar revisão pontual. IA redige; não substitui advogado | Porta P3 |
 | D5 | Revisão do conteúdo por tecnólogo registrado nos EUA | Revisão por amostra (piloto m01 e mais 10%) antes do volume; hoje o conteúdo foi revisado só por IA | Porta P2 |
 | D6 | Preço em dólar do mensal e do anual | Decidir depois da pesquisa de concorrentes da EUA-B4 | EUA-B7 |
-| D7 | Plataformas da 1ª onda | **Assumido em 2026-11-29, sem objeção do dono:** iOS primeiro, porque o Android segue sem acesso de produção | EUA-B10 |
+| D7 | Plataformas da 1ª onda | iOS primeiro. Android entra quando houver acesso de produção | EUA-B7 |
 | D8 | Unidades e convenções: SI, convencionais (rad, rem, R) ou as duas; centímetro ou polegada na distância | Seguir o que a EUA-B2 medir nas referências dos EUA e registrar no glossário | EUA-A4 |
 | D9 | E-mail de contato público em inglês | Endereço próprio do produto, no lugar do pessoal | EUA-B3 |
-| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A10 |
-| D11 | Texas SB 2420 está exigível (suspensão da liminar pelo 5º Circuito em 2026-06-04; Suprema Corte negou o pedido em 2026-07-06): integrar a API de faixa etária da Apple? | Esperar o adendo da EUA-B2 com o que a Apple exige do desenvolvedor e levar ao advogado (D4) | Porta P2 |
+| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A8 |
 
 ## 3. Como as duas IAs trabalham
 
@@ -236,10 +235,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 
 | Task | Faixa | Depende de | Estado |
 | --- | --- | --- | --- |
-| EUA-A1 | A | — | **aceita** em 2026-11-29 (PR #101); ADR de idiomas aprovada pelo dono |
-| EUA-B1 | B | — | **aceita com ressalvas** em 2026-11-29 (PR #102); adendo na EUA-B2 |
-| EUA-A2 | A | A1, P1 | prompt enviado em 2026-11-29 |
-| EUA-B2 | B | P1 (D1) | prompt enviado em 2026-11-29 |
+| EUA-A1 | A | — | prompt enviado em 2026-11-29 |
+| EUA-B1 | B | — | prompt enviado em 2026-11-29 |
+| EUA-A2 | A | A1, P1 | não iniciada |
+| EUA-B2 | B | P1 (D1) | não iniciada |
 | EUA-A3 | A | A2, B2 | não iniciada |
 | EUA-B3 | B | B1, D3, D9 | não iniciada |
 | EUA-A4 | A | A2, B2 | não iniciada |
@@ -249,19 +248,6 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
 | EUA-A11, EUA-B11 | A e B | rodada 10 | não iniciadas |
-
-### Achados da rodada 1 e onde cada um entra
-
-| Achado | Origem | Destino |
-| --- | --- | --- |
-| A tela de planos cita só vidas ilimitadas; a assinatura também libera três decorações | EUA-B1 | EUA-A2 |
-| A fonte Sora (SIL OFL 1.1) pede aviso de copyright e texto da licença no app | EUA-B1 | EUA-A3 |
-| Contrato de telemetria sem Game Center nem convites; política cita trilhas antigas | EUA-B1 | EUA-B3 |
-| Oito imagens têm inscrição dentro do pixel | EUA-A1 | EUA-A7 |
-| O Maestro tem 3.023 seletores por texto, não 351 | EUA-A1 | EUA-A3 |
-| Identificadores derivados de posição e `contentVersion` na troca de idioma | EUA-A1 | EUA-A4 |
-| A linha do Texas na matriz cita a página do projeto de lei, não a decisão judicial | controlador | EUA-B2 (adendo) |
-| Retenção de imposto nos EUA sem tratado Brasil–EUA: alíquota não verificada | EUA-B1 | contador, antes da D6 |
 
 ## 6. O que o pedido não citava e entrou no plano
 
