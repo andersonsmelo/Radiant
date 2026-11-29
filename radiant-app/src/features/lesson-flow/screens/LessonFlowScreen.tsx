@@ -71,7 +71,7 @@ import { LessonCatalogService } from '../../content/services/LessonCatalogServic
 import { JourneyDefinitionService } from '../../journey/services/JourneyDefinitionService';
 import { isBenchLessonId } from '../../bench/lessons/BenchLessonCatalog';
 import { labGoalText } from '../../parameter-lab/labModels';
-import { useLocale } from '../../../localization/localization';
+import { useCopy, useLocale } from '../../../localization/localization';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import { useUnlimitedExpiry } from '../../conversion/useConversionInvite';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
@@ -172,6 +172,7 @@ export default function LessonFlowScreen(props: LessonFlowScreenProps) {
 }
 
 function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId, onRetry }: LessonFlowScreenProps & { onRetry: () => void }) {
+    const t = useCopy();
     const heartLocale = useLocale();
     const [block, setBlock] = useState<LessonBlock | null>(null);
     const [activity, setActivity] = useState<LearningActivityV2 | null>(null);
@@ -338,7 +339,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                 }
 
                 if (!nextActivity) {
-                    setError('Atividade de aprendizagem não encontrada.');
+                    setError(t('lessonNotFoundError'));
                     return;
                 }
 
@@ -354,7 +355,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
             } catch (cause) {
                 console.error('[LessonFlowScreen] Failed to bootstrap block:', cause);
                 if (alive) {
-                    setError('Não foi possível carregar esta etapa.');
+                    setError(t('lessonLoadStepError'));
                 }
             } finally {
                 if (alive) {
@@ -368,7 +369,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
         return () => {
             alive = false;
         };
-    }, [blockId, nodeId, tracksJourney]);
+    }, [blockId, nodeId, t, tracksJourney]);
 
     const { stepIndex, totalSteps, isLastStep, progress } = player;
     useEffect(() => {
@@ -405,11 +406,11 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
     });
     const handleRestoreFallback = useCallback(() => {
         Alert.alert(
-            'Vamos continuar pela jornada',
-            'Não foi possível retomar esse ponto com segurança. Seu progresso confirmado foi preservado.',
+            t('lessonRestoreFallbackTitle'),
+            t('lessonRestoreFallbackBody'),
         );
         router.dismissTo('/(tabs)');
-    }, []);
+    }, [t]);
     const activeCheckpoint = useActiveCheckpoint({
         surface: 'lesson',
         flowId: `lesson:${blockId}`,
@@ -473,22 +474,22 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
         const visit = `${stepIndex}:${currentInteraction.id}`;
         if (announcedReady.current.has(visit)) return;
         announcedReady.current.add(visit);
-        AccessibilityInfo.announceForAccessibility('Alvo alcançado. Você já pode conferir a resposta.');
-    }, [canContinue, currentInteraction, player.showingFeedback, stepIndex]);
+        AccessibilityInfo.announceForAccessibility(t('lessonBenchGoalReachedAnnounce'));
+    }, [canContinue, currentInteraction, player.showingFeedback, stepIndex, t]);
 
     const confirmationLabel = dialoguePending
-        ? 'Continuar'
+        ? t('lessonContinue')
         : player.showingFeedback
-        ? isLastStep ? 'Concluir e voltar' : 'Continuar'
+        ? isLastStep ? t('lessonFinishAndBack') : t('lessonContinue')
         : currentInteraction && CHECKED_FAMILIES.has(currentInteraction.type)
-        ? 'Conferir resposta'
-        : isLastStep ? 'Concluir e voltar' : 'Continuar';
+        ? t('lessonCheckAnswer')
+        : isLastStep ? t('lessonFinishAndBack') : t('lessonContinue');
 
     // Em classificar o botão diz quantas fichas faltam; o rótulo de confirmação, que os
     // renderizadores citam nas dicas, continua sendo "Conferir resposta".
     const pendingTokens = !player.showingFeedback && !dialoguePending && currentInteraction?.type === 'categorize'
         ? categorizePendingCount(currentInteraction.payload, player.value) : 0;
-    const actionLabel = pendingTokens === 1 ? 'Falta 1 ficha' : pendingTokens > 1 ? `Faltam ${pendingTokens} fichas` : confirmationLabel;
+    const actionLabel = pendingTokens === 1 ? t('lessonMissingTokenOne') : pendingTokens > 1 ? t('lessonMissingTokenMany', { count: pendingTokens }) : confirmationLabel;
 
     const handleContinue = async () => {
         const key = JSON.stringify([blockId, nodeId]);
@@ -586,9 +587,9 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
             setComboMilestone(comboNow.milestone);
             if (comboNow.milestone) comboTimer.current = setTimeout(() => setComboMilestone(null), TOP_NOTICE_MS);
             // Com o retorno rico, o incentivo diz o marco: a contagem não se repete no anúncio.
-            const comboCopy = comboNow.milestone && !(rich && encouragement) ? `${comboNow.milestone} respostas certas seguidas. ` : '';
+            const comboCopy = comboNow.milestone && !(rich && encouragement) ? t('lessonComboAnnounce', { count: comboNow.milestone }) : '';
 
-            const result = correct ? 'Resposta correta.' : 'Resposta incorreta.';
+            const result = correct ? t('lessonCorrectAnnounce') : t('lessonIncorrectAnnounce');
             // Com retorno por item, a folha recebe o foco e o leitor lê o título, a
             // explicação e a vida perdida nela: o anúncio diz só o resultado. O
             // marco da sequência fica, porque o selo do topo não recebe o foco.
@@ -832,7 +833,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                             }}
                             onContinue={exitLesson}
                             onRetry={onRetry}
-                            continueHint="Volta para Estude"
+                            continueHint={t('lessonSummaryBackHint')}
                             celebrate
                         />
                     ) : (
@@ -852,9 +853,9 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                 <SafeAreaView style={styles.safe}>
                     <View style={styles.centered}>
                         <View style={styles.errorCard}>
-                            <Text style={styles.errorText}>{error ?? 'Bloco inválido.'}</Text>
+                            <Text style={styles.errorText}>{error ?? t('lessonInvalidBlock')}</Text>
                         </View>
-                        <AppButton onPress={exitLesson}>Voltar para a trilha</AppButton>
+                        <AppButton onPress={exitLesson}>{t('lessonBackToTrail')}</AppButton>
                     </View>
                 </SafeAreaView>
             </View>
@@ -884,7 +885,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                         />
                         <View style={styles.statusRow}>
                             <Text style={styles.stepCount}>
-                                Passo {stepIndex + 1} de {totalSteps}
+                                {t('lessonStepCounter', { current: stepIndex + 1, total: totalSteps })}
                             </Text>
                             {comboMilestone ? <ComboBadge milestone={comboMilestone} /> : null}
                             {heartLossVisible ? <HeartLossNotice testID="lesson-heart-loss" /> : null}
@@ -905,7 +906,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                             <View style={styles.openingMedal}>
                                 <JourneyMedal node={{ id: nodeId || activity.id, type: 'lesson' }}
                                     theme={lessonTheme} state="done" pulsing={false} size={68}
-                                    accessibilityLabel="Medalha do tema da aula" />
+                                    accessibilityLabel={t('lessonOpeningMedalA11y')} />
                             </View>
                         ) : null}
                         {legacyStep?.step.type === 'context' ? (
@@ -942,7 +943,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                             </>
                         ) : null}
 
-                        {player.isRetry ? <Text style={styles.retryLabel}>Vamos tentar novamente</Text> : null}
+                        {player.isRetry ? <Text style={styles.retryLabel}>{t('lessonRetryLabel')}</Text> : null}
                         {currentInteraction ? (
                             // O tremor leve no erro é da área de resposta, não do cartão de retorno.
                             <Animated.View style={answerShake.style}
@@ -1020,8 +1021,8 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                         />
                     ) : (
                         <View testID="lesson-footer" style={[styles.footer, { paddingBottom: space.s3 + bottomInset }]}>
-                            <AppButton onPress={() => void handleContinue()} disabled={!canContinue} style={styles.primaryAction}
-                                accessibilityHint={benchWaitsForGoal ? 'Alcance o alvo indicado na atividade para conferir a resposta.' : undefined}>
+                            <AppButton testID="lesson-primary-action" onPress={() => void handleContinue()} disabled={!canContinue} style={styles.primaryAction}
+                                accessibilityHint={benchWaitsForGoal ? t('lessonBenchGoalPendingHint') : undefined}>
                                 {actionLabel}
                             </AppButton>
                         </View>

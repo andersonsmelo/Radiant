@@ -5,6 +5,7 @@ import { DecorativeIcon } from '../../../components/ui/DecorativeIcon';
 import { HeartsCountPill } from '../../../ui/components/HUD';
 import { galaxyColors } from '../../../ui/theme';
 import { radius, space, typography } from '../../../ui/styles';
+import { useCopy } from '../../../localization/localization';
 
 type QuizTopBarProps = {
   questionIndex: number;
@@ -37,9 +38,10 @@ export function QuizTopBar({
   unlimited = false,
   onClose,
 }: QuizTopBarProps) {
+  const t = useCopy();
   return (
     <View style={styles.row}>
-      <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel="Fechar quiz" style={styles.iconButton}>
+      <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel={t('quizTopBarCloseA11y')} style={styles.iconButton}>
         <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
       </Pressable>
       <View style={styles.barSlot}>
@@ -48,7 +50,7 @@ export function QuizTopBar({
       {/* Assinante não vê corações: a spec troca as vidas por ∞, e mostrar os
           dois juntos sugeriria que ainda há o que perder. */}
       {unlimited ? (
-        <Text style={styles.infinity} accessibilityRole="text" accessibilityLabel="Vidas ilimitadas">
+        <Text style={styles.infinity} accessibilityRole="text" accessibilityLabel={t('quizTopBarUnlimitedLivesA11y')}>
           ∞
         </Text>
       ) : (

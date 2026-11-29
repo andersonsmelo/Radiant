@@ -66,6 +66,12 @@ const productionExclusions = [
     { pattern: /^localization\//, reason: 'This directory owns the bilingual copy and the original license text.' },
     { pattern: /^features\/student-checkpoints\/batches\//, reason: 'Generated lesson payload and source credit data. Lesson language is EUA-A4 and later.' },
     { pattern: /^data\/(?:lessons\.ts|ai-lessons\.ts|journey\/defaultBlocks\.ts)$/, reason: 'Authored teaching content, not interface chrome.' },
+    { pattern: /^app\/(?:dev-console|telemetry)\.tsx$/, reason: 'Dev/homologation routes gated off in production (SHOW_DEV_TOOLS and ENABLE_TELEMETRY_DEBUG_SCREEN are false).' },
+    { pattern: /^features\/dev-console\//, reason: 'Developer console UI is unreachable in production (SHOW_DEV_TOOLS is false).' },
+    { pattern: /^features\/telemetry\/screens\/TelemetryDebugScreen\.tsx$/, reason: 'Telemetry debug screen is unreachable in production (ENABLE_TELEMETRY_DEBUG_SCREEN is false).' },
+    { pattern: /^features\/editorial-preview\//, reason: 'Local editorial preview lab is gated by __DEV__ and EXPO_PUBLIC_RADIANT_EDITORIAL_PREVIEW=1, unreachable in production.' },
+    { pattern: /^features\/curriculum-v3\/(?:hybrid-l1|l1-body-reference|l2-slicing-space)\//, reason: 'Unshipped V3 pilot previews/screens (app/licao-hibrida.tsx returns ContentUpdatedScreen), unreachable in production.' },
+    { pattern: /^features\/progress\/services\/IosHomologationService\.ts$/, reason: 'Homologation local-state reset helper imported only by DevConsoleScreen, unreachable in production.' },
 ];
 
 const copyPositions = new Set([
@@ -84,6 +90,17 @@ const nonCopyValues = [
     { file: 'features/settings/screens/ImageCreditsScreen.tsx', values: ['Domínio público', 'illustration', 'radiograph'], reason: 'Source-license discriminator and credit kinds. UI output comes from creditsCopy.' },
     { file: 'features/decorations/components/DecorationArt.tsx', values: ['cometa'], reason: 'Shape ID in the SVG renderer.' },
     { file: 'features/journey/components/JourneyMedal.tsx', values: ['checkpoint', 'lesson', 'review', 'reward'], reason: 'Node types used to choose icons and styles, not labels.' },
+    { file: 'features/progress/components/AccountSyncCard.tsx', values: ['error', 'success', 'warning'], reason: 'Visual status tones for styling; displayed copy comes from useCopy().' },
+    { file: 'features/lesson-flow/renderers/MultipleChoiceStepRenderer.tsx', values: ['correct', 'dimmed', 'idle', 'incorrect', 'selected'], reason: 'ChoiceOptionState visual discriminators, not displayed text.' },
+    { file: 'features/checkpoint/screens/CheckpointScreen.tsx', values: ['attempt:assessment:', 'operation:assessment:'], reason: 'Internal idempotency and attempt ID prefixes, not displayed text.' },
+    { file: 'features/student-checkpoints/EditorialWideContract.ts', values: ['imageRef', 'labels', 'points', 'prompt'], reason: 'Schema field names used in structural validation.' },
+    { file: 'features/subscription/StoreKit2Adapter.ts', values: ['unrecoverable'], reason: 'Internal StoreKit error code.' },
+    { file: 'features/bench/BenchControlRow.tsx', values: ['decrement', 'increment'], reason: 'React Native accessibilityAction names, not displayed text.' },
+    { file: 'features/bench/ExposureImage.tsx', values: ['o Skia não compilou o SkSL ( )', 'o Skia não compilou o SkSL (Make devolveu null)'], reason: 'Internal Skia shader diagnostic strings.' },
+    { file: 'ui/illustrations/ThemeIllustration.tsx', values: ['nenhum Lottie registrado em illustrationAssets', 'o Skottie não montou o JSON', 'o Skottie não montou o JSON ( )'], reason: 'Internal Skottie runtime diagnostic strings.' },
+    { file: 'ui/characters/PixelBody.tsx', values: ['L , Q , , Z', 'M , Q , ,'], reason: 'SVG path data.' },
+    { file: 'ui/characters/PixelFace.tsx', values: ['M Q'], reason: 'SVG path data.' },
+    { file: 'ui/components/MissionIcons.tsx', values: ['M24 12.5 A11.5 11.5 0 1 0 24 35.5 A11.5 11.5 0 1 0 24 12.5 Z M24 19 A5 5 0 1 0 24 29 A5 5 0 1 0 24 19 Z', 'M24 17 C20 14.5 16 14 12.5 14.5 V31 C16 30.5 20 31 24 33.5 C28 31 32 30.5 35.5 31 V14.5 C32 14 28 14.5 24 17 Z M24 17 V33.5'], reason: 'SVG path data.' },
 ];
 
 function filesIn(folder: string): string[] {
