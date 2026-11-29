@@ -1,0 +1,181 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A4: M01 lesson 01 in en-US by IDs'
+tags:
+  - explicit
+  - localization
+  - eua-a4
+---
+# Roteiro por IDs (zero seletores por texto) percorrendo a aula 01 da m01 em en-US do começo ao fim.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+    clearState: true
+    permissions:
+      all: deny
+- runFlow: subflows/dismiss-dev-client.yaml
+- runFlow: subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- takeScreenshot: m01-trilha
+- tapOn:
+    id: 'journey-action-node:activity:rtg-2026:m01:aula-01'
+- assertVisible:
+    id: lesson-primary-action
+- takeScreenshot: m01-aula
+# Step 1: hook (3 dialogue lines)
+- tapOn:
+    id: lesson-primary-action
+- tapOn:
+    id: lesson-primary-action
+- tapOn:
+    id: lesson-primary-action
+# Step 2: concept
+- tapOn:
+    id: lesson-primary-action
+# Step 3: i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+    direction: DOWN
+    centerElement: true
+- takeScreenshot: m01-quiz
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+- tapOn:
+    id: lesson-primary-action
+- assertVisible:
+    id: lesson-item-feedback
+- tapOn:
+    id: app-button-face
+# Step 4: i2 categorize (5 items)
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Position the patient and check framing'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Position the patient and check framing'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Choose which exam answers the complaint'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Choose which exam answers the complaint'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-The order does not match the patient''s story'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-The order does not match the patient''s story'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Ask for support'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Ask for support'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-State what the image shows'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-State what the image shows'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Guide the patient during the exam'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Guide the patient during the exam'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- tapOn:
+    id: lesson-primary-action
+- assertVisible:
+    id: lesson-item-feedback
+- tapOn:
+    id: app-button-face
+# Step 5: i3 true-false (false, true, false, false)
+- tapOn:
+    id: true-false-errado
+- tapOn:
+    id: true-false-certo
+- tapOn:
+    id: true-false-errado
+- tapOn:
+    id: true-false-errado
+- tapOn:
+    id: lesson-primary-action
+- assertVisible:
+    id: lesson-item-feedback
+- tapOn:
+    id: app-button-face
+# Step 6: i4 case-decision
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+- tapOn:
+    id: lesson-primary-action
+- assertVisible:
+    id: lesson-item-feedback
+- tapOn:
+    id: app-button-face
+# Step 7: i5 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+- tapOn:
+    id: lesson-primary-action
+- assertVisible:
+    id: lesson-item-feedback
+- tapOn:
+    id: app-button-face
+# Step 8: closing
+- tapOn:
+    id: lesson-primary-action
+# Summary
+- assertVisible:
+    id: lesson-summary-footer
+- takeScreenshot: m01-resultado
+- tapOn:
+    id: lesson-summary-continue
+- assertVisible:
+    id: journey-trail

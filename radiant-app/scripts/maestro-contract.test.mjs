@@ -437,7 +437,7 @@ test('keeps one visibility bar per selector across every flow', async () => {
 // These static checks and the empty-shell smoke cannot prove lesson behavior.
 test('retired catalog exposes only the empty-shell smoke to Maestro discovery', async () => {
   assert.equal(JSON.parse(await readAppFile('src/data/curriculum-state.json')).state, 'retired');
-  assert.deepEqual(await listMaestroFlows(), ['boot-to-home.yaml', 'eua-a3-localized-navigation.yaml']);
+  assert.deepEqual(await listMaestroFlows(), ['boot-to-home.yaml', 'eua-a3-localized-navigation.yaml', 'eua-a4-m01-en-us.yaml']);
   const config = parseAllDocuments(await readAppFile('.maestro/config.yaml'))[0].toJS();
   assert.deepEqual(config.flows, ['boot-to-home.yaml']);
   assert.equal(config.testOutputDir, '.maestro/artifacts');
@@ -450,7 +450,7 @@ test('retired catalog exposes only the empty-shell smoke to Maestro discovery', 
 });
 
 test('localized navigation and onboarding select app controls by ID', async () => {
-  for (const name of ['eua-a3-localized-navigation.yaml', 'subflows/dismiss-first-run.yaml']) {
+  for (const name of ['eua-a3-localized-navigation.yaml', 'eua-a4-m01-en-us.yaml', 'subflows/dismiss-first-run.yaml']) {
     const queue = [...await flowCommands(name)];
     while (queue.length) {
       const item = queue.shift();

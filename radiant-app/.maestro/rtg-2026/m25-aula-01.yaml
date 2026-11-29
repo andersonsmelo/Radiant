@@ -10,6 +10,7 @@ tags:
 - launchApp:
     arguments:
       radiantReduceMotion: '1'
+      radiantLocale: 'pt-BR'
     clearState: true
     permissions:
       all: deny
