@@ -1,15 +1,12 @@
 import React from 'react';
 import { Text } from 'react-native';
 import { render, screen } from '@testing-library/react-native';
-import { useLocales } from 'expo-localization';
 import { catalogs, copyFor, formatDecorationHeading, formatShortDate, resolveLocale } from './catalog';
 import { LocalizationProvider, useCopy } from './localization';
 import { subscriptionDecorationLabels } from './subscriptionCopy';
 import { DECORATIONS } from '../features/decorations/catalog';
 import ptNative from './native/pt-BR.json';
 import enNative from './native/en-US.json';
-
-jest.mock('expo-localization', () => ({ useLocales: jest.fn() }));
 
 const tokens = (message: string) =>
     [...new Set(Array.from(message.matchAll(/\{(\w+)\}/g), match => match[1]))].sort();
@@ -37,13 +34,9 @@ test('o idioma do aparelho vale já na primeira renderização e acompanha a atu
     function Welcome() {
         return <Text>{useCopy()('welcomeContinue')}</Text>;
     }
-    const mockedLocales = jest.mocked(useLocales);
-    mockedLocales.mockReturnValue([{ languageTag: 'en-US' }] as ReturnType<typeof useLocales>);
-    const tree = <LocalizationProvider><Welcome /></LocalizationProvider>;
-    const view = render(tree);
+    const view = render(<LocalizationProvider locales={[{ languageTag: 'en-US' }]}><Welcome /></LocalizationProvider>);
     expect(screen.getByText('Continue')).toBeTruthy();
-    mockedLocales.mockReturnValue([{ languageTag: 'pt-BR' }] as ReturnType<typeof useLocales>);
-    view.rerender(<LocalizationProvider><Welcome /></LocalizationProvider>);
+    view.rerender(<LocalizationProvider locales={[{ languageTag: 'pt-BR' }]}><Welcome /></LocalizationProvider>);
     expect(screen.getByText('Continuar')).toBeTruthy();
 });
 

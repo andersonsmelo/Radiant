@@ -4,10 +4,10 @@
  * Por isso quem some recebe no máximo um retorno: nada se reagenda sem o app aberto.
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getLocales } from 'expo-localization';
 import type * as ExpoNotifications from 'expo-notifications';
 import { Platform } from 'react-native';
-import { copyFor } from '../../../localization/catalog';
-import { readSystemLocale } from '../../../localization/localization';
+import { copyFor, resolveLocale } from '../../../localization/catalog';
 import { planReminder, type ReminderContext } from './composeReminder';
 import { LAST_SCHEDULED_KEY, gatherReminderContext } from './reminderContext';
 
@@ -18,7 +18,7 @@ const STUDY_CHANNEL_ID = 'study-reminders';
 export async function prepareStudyChannel(notifications: Pick<typeof ExpoNotifications, 'setNotificationChannelAsync' | 'AndroidImportance'>) {
     if (Platform.OS !== 'android') return undefined;
     await notifications.setNotificationChannelAsync(STUDY_CHANNEL_ID, {
-        name: copyFor(readSystemLocale())('studyChannelName'),
+        name: copyFor(resolveLocale(getLocales()))('studyChannelName'),
         importance: notifications.AndroidImportance.DEFAULT,
     });
     return STUDY_CHANNEL_ID;
