@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { StyleSheet, Switch, Text, View, useWindowDimensions } from 'react-native';
+import { useCopy } from '../../../localization/localization';
 import { DEFAULT_FEEDBACK_PREFERENCES, type FeedbackPreferences } from '../../../ui/feedback/feedbackPreferences';
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
@@ -17,6 +18,7 @@ function Row({ label, hint, value, onValueChange, loading }: Readonly<{ label: s
   </View>;
 }
 export function FeedbackPreferencesCard({ preferences, onChange }: Props) {
+  const t = useCopy();
   const latest = useRef(preferences ?? DEFAULT_FEEDBACK_PREFERENCES);
   latest.current = preferences ?? DEFAULT_FEEDBACK_PREFERENCES;
   const change = (patch: Partial<FeedbackPreferences>) => {
@@ -24,9 +26,9 @@ export function FeedbackPreferencesCard({ preferences, onChange }: Props) {
     latest.current = { ...latest.current, ...patch };
     onChange(latest.current);
   };
-  return <GroupedList header="Durante a aula" footer="O modo silencioso do iPhone também desliga os sons.">
-    <Row loading={preferences === null} label="Sons" hint="Acerto, erro e fim de lição. O modo silencioso do iPhone também desliga." value={latest.current.sounds} onValueChange={sounds => change({ sounds })} />
-    <Row loading={preferences === null} label="Vibração" hint="Vibra ao responder e ao concluir a lição, no iPhone." value={latest.current.haptics} onValueChange={haptics => change({ haptics })} />
+  return <GroupedList header={t('settingsDuringLesson')} footer={t('settingsSoundFooter')}>
+    <Row loading={preferences === null} label={t('settingsSounds')} hint={t('settingsSoundsHint')} value={latest.current.sounds} onValueChange={sounds => change({ sounds })} />
+    <Row loading={preferences === null} label={t('settingsHaptics')} hint={t('settingsHapticsHint')} value={latest.current.haptics} onValueChange={haptics => change({ haptics })} />
   </GroupedList>;
 }
 const styles = StyleSheet.create({

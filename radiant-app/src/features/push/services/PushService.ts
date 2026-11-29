@@ -3,9 +3,10 @@
  */
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { copyFor } from '../../../localization/catalog';
 import { PushConfig } from '../../../config/push';
 import { AppConfig } from '../../../config';
-import { prepareStudyChannel, schedulePersonalizedReminder } from '../personalized/scheduleReminder';
+import { prepareStudyChannel, readNotificationLocale, schedulePersonalizedReminder } from '../personalized/scheduleReminder';
 import { TelemetryService } from '../../telemetry/TelemetryService';
 import { SpacedRepetitionService } from '../../spaced-repetition/services/SpacedRepetitionService';
 import { DailyGoalService } from '../../daily-goal/services/DailyGoalService';
@@ -288,21 +289,16 @@ class PushServiceImpl {
         // Copy Rotation Logic (Day of month modulo 3)
         const variantIndex = new Date().getDate() % 3;
 
-        const REVIEW_VARIANTS = [
-            { title: "Revisões pendentes", body: "Você tem algumas revisões pendentes. Quando fizer sentido, elas estão te esperando." }, // Variant A (Neutral)
-            { title: "Um lembrete tranquilo", body: "Algumas revisões ficaram para hoje. Sem pressa." }, // Variant B (Human)
-            { title: "Suas revisões", body: "Há revisões pendentes para hoje. Se quiser, é só abrir." } // Variant C (Objective)
-        ];
-
-        const GOAL_VARIANTS = [
-            { title: "Meta do dia", body: "Se quiser, hoje ainda dá tempo de fechar sua meta." }, // Variant A (Standard)
-            { title: "Só um lembrete", body: "Caso queira estudar hoje, sua meta ainda está aberta." }, // Variant B (Lighter)
-            { title: "Quando fizer sentido", body: "Sua meta do dia segue disponível. Sem obrigação." } // Variant C (Human)
-        ];
-
-        const copy = type === 'review'
-            ? REVIEW_VARIANTS[variantIndex]
-            : GOAL_VARIANTS[variantIndex];
+        const t = copyFor(readNotificationLocale());
+        const copy = (type === 'review' ? [
+            { title: t('pushLegacyReviewTitle'), body: t('pushLegacyReviewBody') },
+            { title: t('pushLegacyReviewTitleTwo'), body: t('pushLegacyReviewBodyTwo') },
+            { title: t('pushLegacyReviewTitleThree'), body: t('pushLegacyReviewBodyThree') },
+        ] : [
+            { title: t('pushTopicGoal'), body: t('pushLegacyGoalBody') },
+            { title: t('pushLegacyGoalTitleTwo'), body: t('pushLegacyGoalBodyTwo') },
+            { title: t('pushLegacyGoalTitleThree'), body: t('pushLegacyGoalBodyThree') },
+        ])[variantIndex];
 
         if (PushConfig.PUSH_SHADOW_MODE) {
             console.log(`[PushService] Shadow Mode: Would schedule ${type} at ${targetTime.toLocaleTimeString()}`);

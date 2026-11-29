@@ -30,6 +30,7 @@ import { checkpointIntroCopy, checkpointRequirementCopy, requiredCorrectItems } 
 import { checkpointChargeLedger } from '../checkpointChargeLedger';
 import type { ItemOutcomeV1 } from '../../student-checkpoints/contracts';
 import { heartsRepository } from '../../hearts/HeartsRepository';
+import { useLocale } from '../../../localization/localization';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
 import { HeartsSheet } from '../../hearts/components/HeartsSheet';
@@ -97,6 +98,7 @@ function resolveNextAction(snapshot: JourneySnapshot | null) {
 }
 
 export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCursorId }: CheckpointScreenProps) {
+    const heartLocale = useLocale();
   const [snapshot, setSnapshot] = useState<JourneySnapshot | null>(null);
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -445,7 +447,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
         // FILA, 35: quem enxerga vê o coração cair no HUD; o leitor de tela
         // ouve a mesma frase da lição. A avaliação não diz se a resposta estava
         // certa, então o anúncio é só o da vida.
-        const heartLoss = heartLossAnnouncement(hearts, nextHearts);
+        const heartLoss = heartLossAnnouncement(hearts, nextHearts, heartLocale);
         if (heartLoss) {
           AccessibilityInfo.announceForAccessibility(heartLoss);
           // O som da vida só toca junto do aviso visível (FILA, 26). Aqui não há

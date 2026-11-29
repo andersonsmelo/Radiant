@@ -14,7 +14,9 @@ import { MotionView, useTrailMomentStyles, type TrailMomentRoute } from '../../.
 import { JourneyLevelBand } from './JourneyLevelBand';
 import { JourneyMedal, medalStateFor } from './JourneyMedal';
 import { JourneyPathSegment } from './JourneyPathSegment';
-import { getRecommendationCopy, getScheduledReviewCopy, getStatusCopy } from './nodeCopy';
+import { copyFor, formatShortDate, type AppLocale } from '../../../localization/catalog';
+import { formatCount, isSingularCount } from '../../../localization/formats';
+import { useCopy, useLocale } from '../../../localization/localization';
 import { trailColumnText } from './trailTextPresentation';
 import {
   TRAIL_CORNER,
@@ -355,6 +357,8 @@ export function JourneyTrail({
   recommendedAction,
   moment,
 }: JourneyTrailProps) {
+  const t = useCopy();
+  const locale = useLocale();
   // Com texto grande o zigue-zague partia as palavras (achado 2 do gate H4): a
   // trilha vira uma coluna centrada, sem deslocamento.
   const largeText = useLargeTextLayout();
@@ -558,17 +562,20 @@ export function JourneyTrail({
         if (item.kind === 'unit') {
           const progress = computeUnitPrimaryProgress(item.unit);
           const finished = progress.total > 0 && progress.completed === progress.total;
-          const state = finished ? 'Concluída' : item.unit.nodes.every(node => node.status === 'locked') ? 'Bloqueada'
-            : item.unit.nodes.some(node => ['completed', 'active', 'resumable'].includes(node.status)) ? 'Em andamento' : 'Disponível';
+          const locked = item.unit.nodes.every(node => node.status === 'locked');
+          const state = t(finished ? 'journeyCompleteUnit' : locked ? 'journeyLockedUnit'
+            : item.unit.nodes.some(node => ['completed', 'active', 'resumable'].includes(node.status)) ? 'journeyInProgress' : 'journeyAvailable');
+          const captions = { number: formatCount(item.unitNumber, locale), units: formatCount(item.unitCount, locale), state };
+          const steps = t('journeyStepCount', { completed: formatCount(progress.completed, locale), total: formatCount(progress.total, locale) });
           const optionalReward = item.unit.nodes.some(node => node.type === 'reward' && node.optionalForProgression && node.status === 'available');
           return <View accessible accessibilityRole="header"
-            accessibilityLabel={`Unidade ${item.unitNumber} de ${item.unitCount}: ${item.unit.title}. ${state}. ${progress.completed} de ${progress.total} etapas.${optionalReward ? ' Conquista opcional disponível.' : ''}`}
+            accessibilityLabel={t('journeyUnitLabel', { ...captions, title: item.unit.title, steps, reward: optionalReward ? t('journeyOptionalRewardSentence') : '' })}
             style={styles.unit}>
             <Text style={styles.unitTitle}>{item.unit.title}</Text>
-            <Text style={styles.unitCaption}>Unidade {item.unitNumber} de {item.unitCount} · {state}</Text>
-            <Text style={styles.unitCaption}>{progress.completed} de {progress.total} etapas</Text>
-            {optionalReward ? <Text style={styles.unitCaption}>Conquista opcional disponível</Text> : null}
-            {state === 'Bloqueada' ? <Text style={styles.unitCaption}>Conclua as etapas anteriores para estudar esta unidade.</Text> : null}
+            <Text style={styles.unitCaption}>{t('journeyUnitCaption', captions)}</Text>
+            <Text style={styles.unitCaption}>{steps}</Text>
+            {optionalReward ? <Text style={styles.unitCaption}>{t('journeyOptionalReward')}</Text> : null}
+            {locked ? <Text style={styles.unitCaption}>{t('journeyUnlockUnit')}</Text> : null}
           </View>;
         }
 
@@ -591,7 +598,7 @@ export function JourneyTrail({
             holding={momentStyles.holding}
             onHeight={handleRowHeight}
             onSlotLayout={isRecommended ? handleSlotLayout : undefined}
-            status={getRecommendationCopy(isRecommended, recommendationReason, dueReviewCount) ?? getStatusCopy(item.node)}
+            status={trailRecommendation(locale, isRecommended, recommendationReason, dueReviewCount) ?? trailNodeStatus(item.node, locale)}
             halfWidth={halfWidth}
             column={largeText}
             stars={item.node.type === 'lesson' && item.node.status === 'completed' && item.node.lessonId
@@ -672,7 +679,7 @@ function TrailNodeRow({
   onSlotLayout,
 }: TrailNodeRowProps) {
   const { node } = item;
-  const scheduledReview = getScheduledReviewCopy(node);
+  const scheduledReview = scheduledReviewLabel(node, useLocale());
   const [rowHeight, setRowHeight] = useState<number | undefined>(undefined);
   const handleLayout = useCallback((event: LayoutChangeEvent) => {
     const { height } = event.nativeEvent.layout;
@@ -862,3 +869,34 @@ const styles = StyleSheet.create({
   unitTitle: { ...typography.label, color: galaxyColors.textPrimary },
   unitCaption: { ...typography.micro, color: galaxyColors.textSecondary },
 });
+
+const statusKeys = {
+    completed: 'journeyCompleted',
+    active: 'journeyInProgress',
+    resumable: 'journeyResume',
+    'due-review': 'journeyReview',
+    available: 'journeyAvailable',
+    locked: 'journeyLocked',
+} as const;
+
+export function scheduledReviewLabel(node: JourneyNode, locale: AppLocale): string | null {
+    if (node.type !== 'review' || !Number.isFinite(node.reviewAvailableAtMs) || node.reviewAvailableAtMs! <= Date.now()) return null;
+    const date = new Date(node.reviewAvailableAtMs!);
+    const t = copyFor(locale);
+    return t('journeyScheduled', {
+        date: formatShortDate(date.toISOString(), locale),
+        time: new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit' }).format(date),
+    });
+}
+
+export function trailNodeStatus(node: JourneyNode, locale: AppLocale) {
+    return scheduledReviewLabel(node, locale) ?? copyFor(locale)(statusKeys[node.status] ?? 'journeyLocked');
+}
+
+export function trailRecommendation(locale: AppLocale, recommended: boolean, reason: NextNodeDecision['reason'] | undefined, count: number) {
+    if (!recommended) return null;
+    const t = copyFor(locale);
+    if (reason === 'paused-lesson') return t('journeyPaused');
+    if (reason === 'due-review') return t(isSingularCount(count, locale) ? 'journeyDueOne' : 'journeyDueMany', { count: formatCount(count, locale) });
+    return t('journeyNext');
+}

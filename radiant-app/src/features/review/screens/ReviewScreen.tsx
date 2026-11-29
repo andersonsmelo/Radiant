@@ -19,6 +19,9 @@ import { shownStreakDays, type GamificationSnapshot } from '../../../types/gamif
 import { duration, useFadeInUp } from '../../../ui/motion';
 import { galaxyColors } from '../../../ui/theme';
 import { layout, radius, space, typography } from '../../../ui/styles';
+import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount, isSingularCount } from '../../../localization/formats';
 import { PushOptInCard } from '../../push/components/PushOptInCard';
 import { PushService } from '../../push/services/PushService';
 import { ReviewCard } from '../components/ReviewCard';
@@ -49,22 +52,24 @@ type ReviewScreenProps = {
   resumeCursorId?: string;
 };
 
-function reviewHistory(item: ReviewItem, now: number): string {
+function reviewHistory(item: ReviewItem, now: number, locale: AppLocale): string {
+  const t = copyFor(locale);
   const reviewedAt = item.card?.lastReviewedAt ? Date.parse(item.card.lastReviewedAt) : NaN;
   if (!item.card?.lastAttemptId || !Number.isFinite(reviewedAt) || reviewedAt > now) {
-    return 'Última revisão sem registro';
+    return t('reviewHistoryMissing');
   }
   const reviewedDate = new Date(reviewedAt);
   const currentDate = new Date(now);
   const sameLocalDay = reviewedDate.getFullYear() === currentDate.getFullYear()
     && reviewedDate.getMonth() === currentDate.getMonth()
     && reviewedDate.getDate() === currentDate.getDate();
-  if (sameLocalDay) return 'Revisado hoje';
+  if (sameLocalDay) return t('reviewToday');
   const days = Math.floor((now - reviewedAt) / 86400000);
-  return days === 0 ? 'Revisado há menos de 1 dia' : `Revisado há ${days} ${days === 1 ? 'dia' : 'dias'}`;
+  return days === 0 ? t('reviewUnderOneDay') : t(isSingularCount(days, locale) ? 'reviewDaysOne' : 'reviewDaysMany', { days: formatCount(days, locale) });
 }
 
-function reviewRows(queue: ReviewItem[]) {
+function reviewRows(queue: ReviewItem[], locale: AppLocale) {
+  const t = copyFor(locale);
   const origins = LessonCatalogService.listTracks().flatMap(track =>
     JourneyDefinitionService.getTrackDefinition(track.id).units.flatMap(unit =>
       unit.nodes.filter(node => node.type === 'lesson' || node.type === 'checkpoint')
@@ -76,31 +81,41 @@ function reviewRows(queue: ReviewItem[]) {
     return {
       key: item.card ? itemKey(item.card.item) : JSON.stringify([item.lessonId, item.question.id]),
       origin,
-      title: origin?.node.title ?? 'Origem desconhecida',
-      detail: [origin?.unit.title, reviewHistory(item, now)].filter(Boolean).join(' · '),
+      title: origin?.node.title ?? t('reviewUnknownOriginTitle'),
+      detail: [origin?.unit.title, reviewHistory(item, now, locale)].filter(Boolean).join(' · '),
     };
   });
 }
 
 export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: ReviewScreenProps) {
+  const t = useCopy();
+  const locale = useLocale();
   const { fontScale } = useWindowDimensions();
   const { state, queue, currentItem, currentIndex, totalItems, sessionXp, loading, hasUnavailableReviews, startReview, submitAnswer, continueReview, answerFeedback, saving, persistenceError, retrySubmission } = useReview({
     resumeCursorId: resumeCheckpointId ? resumeCursorId : undefined,
   });
-  const rows = useMemo(() => reviewRows(queue), [queue]);
-  const originSummary = rows.every(row => !row.origin) ? 'origem desconhecida'
+  const rows = useMemo(() => reviewRows(queue, locale), [queue, locale]);
+  const originSummary = rows.every(row => !row.origin) ? t('reviewUnknownOrigin')
     : rows.every(row => row.origin?.unitKey === rows[0].origin?.unitKey) ? rows[0].origin!.unit.title
-    : 'diferentes origens';
+    : t('reviewMixedOrigins');
   const minutes = Math.round(queue.length * 40 / 60);
-  const queueDescription = `${queue.length} ${queue.length === 1 ? 'item' : 'itens'} de ${originSummary}. Leva uns ${minutes} ${minutes === 1 ? 'minuto' : 'minutos'}.`;
+  const queueDescription = t('reviewQueueDescription', {
+    items: t(isSingularCount(queue.length, locale) ? 'reviewItemOne' : 'reviewItemMany', { count: formatCount(queue.length, locale) }),
+    origin: originSummary,
+    time: t(isSingularCount(minutes, locale) ? 'reviewMinuteOne' : 'reviewMinuteMany', { count: formatCount(minutes, locale) }),
+  });
+  const pt = copyFor(defaultLocale);
+  const localizedError = !persistenceError || locale === defaultLocale ? persistenceError
+    : t(persistenceError === pt('reviewLoadFailure') ? 'reviewLoadFailure'
+      : persistenceError === pt('reviewFinishFailure') ? 'reviewFinishFailure' : 'reviewSaveFailure');
   const retryRef = useRef(retrySubmission);
   retryRef.current = retrySubmission;
   useEffect(() => {
-    if (persistenceError) Alert.alert('Revisão preservada', persistenceError, [
-      { text: 'Tentar novamente', onPress: () => { void retryRef.current(); } },
-      { text: 'Voltar à trilha', onPress: () => router.dismissTo('/(tabs)') },
+    if (persistenceError) Alert.alert(t('reviewPreserved'), localizedError ?? undefined, [
+      { text: t('appTryAgain'), onPress: () => { void retryRef.current(); } },
+      { text: t('reviewBackToPathAlert'), onPress: () => router.dismissTo('/(tabs)') },
     ]);
-  }, [persistenceError]);
+  }, [localizedError, persistenceError, t]);
   const fadeAnim = useFadeInUp(duration.ui);
   const [showPushOptIn, setShowPushOptIn] = useState(false);
   const [gamification, setGamification] = useState<GamificationSnapshot | null>(null);
@@ -190,11 +205,11 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
   });
   const handleRestoreFallback = React.useCallback(() => {
     Alert.alert(
-      'Vamos continuar pela jornada',
-      'Não foi possível retomar esse ponto com segurança. Seu progresso confirmado foi preservado.',
+      t('appResumeAtPath'),
+      t('appResumeFallback'),
     );
     router.dismissTo('/(tabs)');
-  }, []);
+  }, [t]);
   const activeCheckpoint = useActiveCheckpoint({
     surface: 'review',
     flowId: 'review-session-v1',
@@ -250,19 +265,19 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
               <Pressable
                 onPress={() => router.dismissTo('/(tabs)')}
                 accessibilityRole="button"
-                accessibilityLabel="Fechar revisão"
+                accessibilityLabel={t('reviewClose')}
                 style={styles.iconButton}
               >
                 <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
               </Pressable>
-              <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header">Revisão</Text>
+              <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header" testID="review-title">{t('reviewTitle')}</Text>
               <View style={styles.iconSpacer} />
             </View>
 
             {persistenceError ? (
               <View style={styles.message}>
-                <Text key={`error-title-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">Revisão indisponível</Text>
-                <Text key={`error-body-${fontScale}`} style={styles.actionBody}>{persistenceError}</Text>
+                <Text key={`error-title-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t('reviewUnavailable')}</Text>
+                <Text key={`error-body-${fontScale}`} style={styles.actionBody}>{localizedError}</Text>
               </View>
             ) : hasItems ? (
               <>
@@ -284,20 +299,20 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
                   />)}
                 </View>
                 <Text key={`instructions-${fontScale}`} style={styles.actionBody}>
-                  Escolha uma alternativa e confirme, ou consulte a resposta com ajuda
+                  {t('reviewStartHelp')}
                 </Text>
               </>
             ) : (
               <View style={styles.message}>
-                <Text key={`empty-title-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">Nenhuma revisão pendente</Text>
-                <Text key={`empty-body-${fontScale}`} style={styles.actionBody}>Sua fila está em dia. Continue sua jornada.</Text>
+                <Text key={`empty-title-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header" testID="review-empty">{t('reviewEmpty')}</Text>
+                <Text key={`empty-body-${fontScale}`} style={styles.actionBody}>{t('reviewEmptyBody')}</Text>
               </View>
             )}
           </ScrollView>
           <View style={styles.footer}>
-            {persistenceError ? <AppButton onPress={() => { void retrySubmission(); }} style={styles.fullWidthButton}>Tentar novamente</AppButton>
-              : hasItems ? <AppButton onPress={startReview} style={styles.fullWidthButton}>Começar</AppButton>
-                : <AppButton onPress={() => router.dismissTo('/(tabs)')} style={styles.fullWidthButton}>Voltar para jornada</AppButton>}
+            {persistenceError ? <AppButton onPress={() => { void retrySubmission(); }} style={styles.fullWidthButton}>{t('appTryAgain')}</AppButton>
+              : hasItems ? <AppButton onPress={startReview} style={styles.fullWidthButton}>{t('reviewStart')}</AppButton>
+                : <AppButton onPress={() => router.dismissTo('/(tabs)')} style={styles.fullWidthButton}>{t('reviewBackToPath')}</AppButton>}
           </View>
         </SafeAreaView>
       </View>
@@ -321,21 +336,21 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
               <Pressable
                 onPress={() => router.dismissTo('/(tabs)')}
                 accessibilityRole="button"
-                accessibilityLabel="Fechar revisão"
+                accessibilityLabel={t('reviewClose')}
                 style={styles.iconButton}
               >
                 <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
               </Pressable>
-              <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header">Revisão</Text>
+              <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header" testID="review-title">{t('reviewTitle')}</Text>
               <View style={styles.iconSpacer} />
             </View>
 
             <View style={styles.sectionCard}>
-              <Text key={`section-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">Resultado da sessão</Text>
+              <Text key={`section-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t('reviewSessionResult')}</Text>
               <View style={styles.statsList}>
-                <ListRow title="Itens" detail={`${totalItems} ${totalItems === 1 ? 'concluído' : 'concluídos'} nesta rodada`} />
-                <ListRow title="XP" detail={`+${sessionXp} XP confirmado`} />
-                <ListRow title="Estado" detail="Revisão salva neste aparelho" />
+                <ListRow title={t('reviewItemLabel')} detail={t(isSingularCount(totalItems, locale) ? 'reviewResultOne' : 'reviewResultMany', { count: formatCount(totalItems, locale) })} />
+                <ListRow title="XP" detail={t('reviewXpConfirmed', { xp: formatCount(sessionXp, locale) })} />
+                <ListRow title={t('reviewStatus')} detail={t('reviewSaved')} />
               </View>
             </View>
 
@@ -346,12 +361,12 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
             ) : null}
 
             <View style={styles.actionCard}>
-              <Text key={`action-title-${fontScale}`} style={styles.actionTitle}>Fila limpa</Text>
+              <Text key={`action-title-${fontScale}`} style={styles.actionTitle}>{t('reviewQueueCleared')}</Text>
               <Text key={`action-body-${fontScale}`} style={styles.actionBody}>
-                A próxima decisão agora volta para a jornada principal. Revise só quando realmente estiver devido.
+                {t('reviewQueueClearedBody')}
               </Text>
               <AppButton onPress={() => router.dismissTo('/(tabs)')} style={styles.fullWidthButton}>
-                Voltar para jornada
+                {t('reviewBackToPath')}
               </AppButton>
             </View>
           </ScrollView>
@@ -382,17 +397,17 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
             <Pressable
               onPress={() => router.dismissTo('/(tabs)')}
               accessibilityRole="button"
-              accessibilityLabel="Fechar revisão"
+              accessibilityLabel={t('reviewClose')}
               style={styles.iconButton}
             >
               <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
             </Pressable>
-            <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header">Revisão</Text>
+            <Text key={`header-${fontScale}`} style={styles.headerLabel} accessibilityRole="header" testID="review-title">{t('reviewTitle')}</Text>
             <Text key={`progress-${fontScale}`} style={styles.headerProgressText}>{progressValue}/{Math.max(totalItems, 1)}</Text>
           </View>
 
           <Text key={`active-body-${fontScale}`} style={styles.activeBody}>
-            Escolha uma alternativa e confirme. Depois, confira a explicação no seu ritmo. Se precisar, consulte a resposta com ajuda.
+            {t('reviewActiveHelp')}
           </Text>
 
           <View style={styles.focusArea}>

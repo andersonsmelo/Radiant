@@ -3,6 +3,7 @@ import { Text } from 'react-native';
 import { render, screen } from '@testing-library/react-native';
 import { catalogs, copyFor, formatDecorationHeading, formatShortDate, resolveLocale } from './catalog';
 import { LocalizationProvider, useCopy } from './localization';
+import { isSingularCount } from './formats';
 import { subscriptionDecorationLabels } from './subscriptionCopy';
 import { DECORATIONS } from '../features/decorations/catalog';
 import ptNative from './native/pt-BR.json';
@@ -81,6 +82,20 @@ test('o plural das decorações funciona no Hermes sem Intl.PluralRules', () => 
         expect(formatDecorationHeading(3, 'en-US')).toBe('3 exclusive profile decorations');
         expect(formatDecorationHeading(1, 'pt-BR')).toBe('1 decoração exclusiva para o perfil');
         expect(formatDecorationHeading(3, 'pt-BR')).toBe('3 decorações exclusivas para o perfil');
+    } finally {
+        Object.defineProperty(Intl, 'PluralRules', descriptor);
+    }
+});
+
+test.each([0, 1, 2, 1000])('a reserva de plural mantém contagens inteiras comuns em pt-BR e en-US (%i)', (count) => {
+    const descriptor = Object.getOwnPropertyDescriptor(Intl, 'PluralRules')!;
+    const expected = count === 1;
+    expect(isSingularCount(count, 'pt-BR')).toBe(expected);
+    expect(isSingularCount(count, 'en-US')).toBe(expected);
+    Object.defineProperty(Intl, 'PluralRules', { ...descriptor, value: undefined });
+    try {
+        expect(isSingularCount(count, 'pt-BR')).toBe(expected);
+        expect(isSingularCount(count, 'en-US')).toBe(expected);
     } finally {
         Object.defineProperty(Intl, 'PluralRules', descriptor);
     }

@@ -1,7 +1,7 @@
 # Character Copy & Voice
 
 ## Voice Persona
-*   **Name**: Lux
+*   **Name**: Pixel
 *   **Tone**: Calm, confident, mentor-like, encouraging.
 *   **Style**: Short, punchy phrases. No paragraphs.
 *   **Language**: PT-BR (Brazilian Portuguese).
@@ -10,7 +10,7 @@
 ## Phrase Bank (PT-BR)
 
 ### 1. Idle (Neutral)
-*   "Olá, doutor(a)."
+*   "Oi, vamos estudar?"
 *   "Pronto para aprender?"
 *   "O conhecimento ilumina."
 *   "Vamos revisar hoje?"

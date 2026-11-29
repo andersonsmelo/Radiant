@@ -3,6 +3,8 @@
  * Exibe XP, streak e corações nas telas da galáxia.
  */
 
+import { useCopy, useLocale } from '../../localization/localization';
+import { formatCount, isSingularCount } from '../../localization/formats';
 import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { HeartsSnapshot } from '../../features/hearts/hearts.types';
@@ -68,6 +70,7 @@ export function HeartsDisplay({
   maxHearts: number;
   hiddenFromAccessibility?: boolean;
 }) {
+  const t = useCopy();
   const previousHearts = useRef(hearts);
   // Índice do coração que acabou de esvaziar. `hearts` já é o valor NOVO, então
   // ele aponta para a posição perdida. Precisa ser state, e não ref: quem decide
@@ -105,7 +108,7 @@ export function HeartsDisplay({
       style={styles.heartsRow}
       accessible={!hiddenFromAccessibility}
       accessibilityRole="text"
-      accessibilityLabel={`${hearts} de ${maxHearts} vidas`}
+      accessibilityLabel={t('widgetHeadsUpHearts', { count: hearts, max: maxHearts })}
       importantForAccessibility={hiddenFromAccessibility ? 'no-hide-descendants' : 'auto'}
     >
       {Array.from({ length: maxHearts }, (_, i) => (
@@ -136,12 +139,13 @@ export function UnlimitedHeartsDisplay({
 }: {
   hiddenFromAccessibility?: boolean;
 }) {
+  const t = useCopy();
   return (
     <Text
       style={styles.infinity}
       accessible={!hiddenFromAccessibility}
       accessibilityRole="text"
-      accessibilityLabel="Vidas ilimitadas"
+      accessibilityLabel={t('subscriptionUnlimitedLives')}
       importantForAccessibility={hiddenFromAccessibility ? 'no-hide-descendants' : 'auto'}
     >
       ∞
@@ -154,7 +158,7 @@ export function UnlimitedHeartsDisplay({
 export function HeartsCountPill({
   hearts,
   maxHearts = 5,
-  accessibilityLabel = `${hearts} de ${maxHearts} vidas`,
+  accessibilityLabel,
   hiddenFromAccessibility = false,
 }: {
   hearts: number;
@@ -162,6 +166,7 @@ export function HeartsCountPill({
   accessibilityLabel?: string;
   hiddenFromAccessibility?: boolean;
 }) {
+  const t = useCopy();
   const previousHearts = useRef(hearts);
   const [lostCount, setLostCount] = useState<number | null>(null);
   const reducedMotion = useReducedMotionPreference();
@@ -182,7 +187,7 @@ export function HeartsCountPill({
       style={styles.pill}
       accessible={!hiddenFromAccessibility}
       accessibilityRole="text"
-      accessibilityLabel={accessibilityLabel}
+      accessibilityLabel={accessibilityLabel ?? t('widgetHeadsUpHearts', { count: hearts, max: maxHearts })}
       importantForAccessibility={hiddenFromAccessibility ? 'no-hide-descendants' : 'auto'}
     >
       <View testID="hud-heart-0" importantForAccessibility="no">
@@ -214,15 +219,19 @@ export function HUD({
   onHeartsPress,
   nowMs,
 }: HUDProps) {
+  const locale = useLocale();
+  const t = useCopy();
   const now = useNow(nowMs === undefined && Boolean(heartsSnapshot?.nextRefillAt));
   const visibleHearts = heartsSnapshot?.count ?? hearts;
   const minutes = remainingMinutes(heartsSnapshot?.nextRefillAt ?? null, nowMs ?? now);
   // Decide pelo status, nunca pelo número: o assinante que zerou chega com
   // `count: 0` e `status: 'unlimited'`.
   const unlimited = heartsSnapshot?.status === 'unlimited';
-  const accessibilityLabel = unlimited
-    ? 'Vidas ilimitadas'
-    : `${visibleHearts} de ${maxHearts} vidas${minutes === null ? '' : `; próxima em ${minutes} minutos`}`;
+  const heartCount = t('widgetHeadsUpHearts', { count: visibleHearts, max: maxHearts });
+  const accessibilityLabel = unlimited ? t('subscriptionUnlimitedLives')
+    : minutes === null ? heartCount : t('widgetHeadsUpRefill', { hearts: heartCount, minutes });
+  const xp = new Intl.NumberFormat(locale).format(totalXp);
+  const streak = formatCount(streakDays, locale);
   const heartsContent = unlimited ? (
     <UnlimitedHeartsDisplay hiddenFromAccessibility={Boolean(onHeartsPress)} />
   ) : (
@@ -256,15 +265,15 @@ export function HUD({
       <View style={styles.leftGroup}>
         <HUDPill
           icon={<XpIcon value={totalXp} />}
-          value={totalXp.toLocaleString()}
+          value={xp}
           color={hudLabelTones.xp}
-          accessibilityLabel={`${totalXp.toLocaleString()} XP`}
+          accessibilityLabel={t('leagueXp', { xp })}
         />
         <HUDPill
           icon={<StreakIcon />}
-          value={`${streakDays}d`}
+          value={t('widgetHeadsUpShortStreak', { days: streak })}
           color={hudLabelTones.streak}
-          accessibilityLabel={`${streakDays} ${streakDays === 1 ? 'dia' : 'dias'} de sequência`}
+          accessibilityLabel={t(isSingularCount(streakDays, locale) ? 'widgetHeadsUpStreakOne' : 'widgetHeadsUpStreakMany', { days: streak })}
         />
       </View>
       {heartsControl}

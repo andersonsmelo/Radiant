@@ -71,6 +71,7 @@ import { LessonCatalogService } from '../../content/services/LessonCatalogServic
 import { JourneyDefinitionService } from '../../journey/services/JourneyDefinitionService';
 import { isBenchLessonId } from '../../bench/lessons/BenchLessonCatalog';
 import { labGoalText } from '../../parameter-lab/labModels';
+import { useLocale } from '../../../localization/localization';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import { useUnlimitedExpiry } from '../../conversion/useConversionInvite';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
@@ -171,6 +172,7 @@ export default function LessonFlowScreen(props: LessonFlowScreenProps) {
 }
 
 function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId, onRetry }: LessonFlowScreenProps & { onRetry: () => void }) {
+    const heartLocale = useLocale();
     const [block, setBlock] = useState<LessonBlock | null>(null);
     const [activity, setActivity] = useState<LearningActivityV2 | null>(null);
     const [loading, setLoading] = useState(true);
@@ -547,7 +549,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                 // Quem enxerga vê o coração mudar no HUD; o leitor de tela
                 // precisa ouvir (`heartLossAnnouncement`, a mesma frase das
                 // avaliações da V2).
-                const heartLoss = heartLossAnnouncement(hearts, nextHearts);
+                const heartLoss = heartLossAnnouncement(hearts, nextHearts, heartLocale);
                 if (heartLoss) {
                     heartLossCopy = ` ${heartLoss}`;
                     // Em 2026-09-28 o dono tirou o som da vida: saía 2 ms depois

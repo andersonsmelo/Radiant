@@ -1,3 +1,5 @@
+import { copyFor, defaultLocale, type AppLocale } from '../../localization/catalog';
+import { formatCount } from '../../localization/formats';
 import type { HeartsSnapshot } from './hearts.types';
 
 /**
@@ -11,12 +13,13 @@ import type { HeartsSnapshot } from './hearts.types';
  * (FILA, 35) dizem a mesma frase, aprovada pelo dono em 2026-09-28. Duas cópias
  * voltariam a divergir.
  */
-export function heartLossAnnouncement(before: HeartsSnapshot, after: HeartsSnapshot): string | null {
+export function heartLossAnnouncement(before: HeartsSnapshot, after: HeartsSnapshot, locale: AppLocale = defaultLocale): string | null {
     if (after.status === 'unlimited' || after.count >= before.count) {
         return null;
     }
 
+    const t = copyFor(locale);
     return after.count === 0
-        ? 'Você perdeu sua última vida.'
-        : `Você perdeu uma vida; restam ${after.count}.`;
+        ? t('heartsLostLast')
+        : t('heartsLostRemaining', { count: formatCount(after.count, locale) });
 }

@@ -61,7 +61,7 @@ export default function WelcomeFlowScreen({
 
     const footer = (
         <View style={styles.footer}>
-            <AppButton label={t('welcomeContinue')} onPress={() => finish('completed')} variant="galaxy" />
+            <AppButton testID="welcome-continue" label={t('welcomeContinue')} onPress={() => finish('completed')} variant="galaxy" />
             <Text style={[styles.privacy, largeText && styles.naturalText]}>
                 {t(Platform.OS === 'ios' ? 'welcomePrivacyIOS' : 'welcomePrivacyOther')}
             </Text>
@@ -79,6 +79,7 @@ export default function WelcomeFlowScreen({
                         onPress={() => finish('skipped')}
                         accessibilityRole="button"
                         accessibilityLabel={t('welcomeSkipLabel')}
+                        testID="welcome-skip"
                         hitSlop={{ top: 12, bottom: 12, left: 16, right: 16 }}
                         style={styles.skip}
                     >

@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import React, { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -9,7 +11,7 @@ import { AppButton } from '../../../components/ui/AppButton';
 import { MissionIcon, missionKind } from '../../../ui/components/MissionIcons';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors, hudLabelTones } from '../../../ui/theme';
-import { DailyMissionsService, MISSION_BONUS_XP, type DailyMission } from '../services/DailyMissionsService';
+import { missionTitle, DailyMissionsService, MISSION_BONUS_XP, type DailyMission } from '../services/DailyMissionsService';
 import { STUDENT_CHECKPOINT_SHADOW_CONTENT_VERSION, useShadowCheckpoint } from '../../student-checkpoints/useShadowCheckpoint';
 
 type Reading = { state: 'loading' } | { state: 'ready'; missions: DailyMission[] } | { state: 'unavailable' };
@@ -23,6 +25,9 @@ type Reading = { state: 'loading' } | { state: 'ready'; missions: DailyMission[]
  * Abrir a tela também paga o bônus das missões que acabaram de ser concluídas.
  */
 export default function MissionsScreen() {
+  const t = useCopy();
+  const locale = useLocale();
+  const xp = formatCount(MISSION_BONUS_XP, locale);
   const [reading, setReading] = useState<Reading>({ state: 'loading' });
 
   // Observação inerte da superfície, como nas outras telas de aluno (`screen-integrations.test.ts`).
@@ -51,34 +56,34 @@ export default function MissionsScreen() {
       <StarfieldBackground backgroundColor={galaxyColors.background} starCount={120} />
       <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
         <View style={styles.header}>
-          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Voltar" hitSlop={space.s1}
+          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('heartsBack')} testID="missions-back" hitSlop={space.s1}
             style={({ pressed }) => [styles.back, pressed && styles.pressed]}>
             <IconSymbol name="chevron.left" size={20} color={galaxyColors.navBlue} />
-            <Text style={styles.backLabel}>Voltar</Text>
+            <Text style={styles.backLabel}>{t('heartsBack')}</Text>
           </Pressable>
-          <Text style={styles.title} accessibilityRole="header">Missões de hoje</Text>
-          <Text style={styles.detail}>Cada missão concluída rende {MISSION_BONUS_XP} XP de bônus, uma vez. Amanhã chegam outras três.</Text>
+          <Text style={styles.title} accessibilityRole="header" testID="missions-title">{t('missionTitle')}</Text>
+          <Text style={styles.detail}>{t('missionBonusInfo', { xp })}</Text>
         </View>
         <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
-          {reading.state === 'loading' ? <Text style={styles.detail}>Carregando missões…</Text>
-            : reading.state === 'unavailable' ? <Text style={styles.detail} accessibilityRole="alert">Não foi possível ler as missões agora. Tente de novo em instantes.</Text>
+          {reading.state === 'loading' ? <Text style={styles.detail}>{t('missionLoading')}</Text>
+            : reading.state === 'unavailable' ? <Text style={styles.detail} accessibilityRole="alert">{t('missionUnavailable')}</Text>
               : reading.missions.map(mission => {
                 // O bônus acende e é lido na mesma condição: só depois de creditado.
                 const bonusLit = mission.done && mission.rewarded;
-                const status = mission.done
-                  ? bonusLit ? `Concluída, +${MISSION_BONUS_XP} XP` : 'Concluída'
-                  : `${mission.progress} de ${mission.goal}`;
+                const title = missionTitle(mission.id, locale);
+                const progress = t('missionProgress', { progress: formatCount(mission.progress, locale), goal: formatCount(mission.goal, locale) });
+                const status = mission.done ? bonusLit ? t('missionDoneBonus', { xp }) : t('missionDone') : progress;
                 return (
                   <View key={mission.id} style={styles.mission} accessible accessibilityRole="progressbar"
-                    accessibilityLabel={`${mission.title}. ${status}.`}
+                    accessibilityLabel={t('missionProgressLabel', { title, status })}
                     accessibilityValue={{ min: 0, max: mission.goal, now: mission.progress }}>
                     <MissionIcon kind={missionKind(mission.id)} done={mission.done} />
                     <View style={styles.missionBody}>
                       <View style={styles.missionLine}>
-                        <Text style={styles.missionTitle}>{mission.title}</Text>
-                        <Text style={[styles.reward, bonusLit && styles.rewardDone]}>+{MISSION_BONUS_XP} XP</Text>
+                        <Text style={styles.missionTitle}>{title}</Text>
+                        <Text style={[styles.reward, bonusLit && styles.rewardDone]}>{t('missionBonus', { xp })}</Text>
                       </View>
-                      <Text style={styles.detail}>{mission.done ? 'Concluída' : `${mission.progress} de ${mission.goal}`}</Text>
+                      <Text style={styles.detail}>{mission.done ? t('missionDone') : progress}</Text>
                       <View style={styles.track}>
                         <View testID={`mission-fill-${mission.id}`}
                           style={[styles.fill, mission.done && styles.fillDone, { width: `${(mission.progress / mission.goal) * 100}%` }]} />
@@ -89,7 +94,7 @@ export default function MissionsScreen() {
               })}
         </ScrollView>
         <View style={styles.footer}>
-          <AppButton label="Continuar a trilha" variant="galaxy" onPress={() => router.dismissTo('/(tabs)')} />
+          <AppButton label={t('missionContinue')} variant="galaxy" onPress={() => router.dismissTo('/(tabs)')} />
         </View>
       </SafeAreaView>
     </View>

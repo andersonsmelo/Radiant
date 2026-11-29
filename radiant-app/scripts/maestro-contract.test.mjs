@@ -437,7 +437,7 @@ test('keeps one visibility bar per selector across every flow', async () => {
 // These static checks and the empty-shell smoke cannot prove lesson behavior.
 test('retired catalog exposes only the empty-shell smoke to Maestro discovery', async () => {
   assert.equal(JSON.parse(await readAppFile('src/data/curriculum-state.json')).state, 'retired');
-  assert.deepEqual(await listMaestroFlows(), ['boot-to-home.yaml']);
+  assert.deepEqual(await listMaestroFlows(), ['boot-to-home.yaml', 'eua-a3-localized-navigation.yaml']);
   const config = parseAllDocuments(await readAppFile('.maestro/config.yaml'))[0].toJS();
   assert.deepEqual(config.flows, ['boot-to-home.yaml']);
   assert.equal(config.testOutputDir, '.maestro/artifacts');
@@ -447,6 +447,25 @@ test('retired catalog exposes only the empty-shell smoke to Maestro discovery', 
   assert.deepEqual(commands[0].launchApp.arguments, { radiantReduceMotion: '1' });
   assert.ok(commands.some(command => command.assertVisible?.id === 'journey-trail'));
   assert.ok(!commands.some(command => command.openLink || command.tapOn));
+});
+
+test('localized navigation and onboarding select app controls by ID', async () => {
+  for (const name of ['eua-a3-localized-navigation.yaml', 'subflows/dismiss-first-run.yaml']) {
+    const queue = [...await flowCommands(name)];
+    while (queue.length) {
+      const item = queue.shift();
+      if (Array.isArray(item)) { queue.push(...item); continue; }
+      if (item === null || typeof item !== 'object') continue;
+      for (const [key, value] of Object.entries(item)) {
+        if (['tapOn', 'assertVisible', 'visible', 'element'].includes(key)) {
+          assert.equal(typeof value?.id, 'string', `${name}: ${key} must target an ID`);
+          assert.equal(value.text, undefined);
+        } else {
+          queue.push(value);
+        }
+      }
+    }
+  }
 });
 
 // Os roteiros de prova das figuras (scripts/qa/figuras-no-simulador.mjs) vivem em .maestro/figuras/, que o

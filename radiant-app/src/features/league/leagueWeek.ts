@@ -1,3 +1,6 @@
+import { copyFor, defaultLocale, type AppLocale } from '../../localization/catalog';
+import { formatCount, isSingularCount } from '../../localization/formats';
+
 /**
  * A semana da liga é a ocorrência do placar recorrente do Game Center
  * `radiant.liga.semanal.xp`: começa segunda 00:00 UTC e dura 7 dias (ADR
@@ -15,14 +18,16 @@ export function weekStartUtc(at: Date): string {
 }
 
 /** "Termina em …" a partir do fim que o Game Center informou; `null` sem fim válido. */
-export function formatTimeLeft(endsAt: string | null, now: Date): string | null {
+export function formatTimeLeft(endsAt: string | null, now: Date, locale: AppLocale = defaultLocale): string | null {
     const end = endsAt === null ? NaN : Date.parse(endsAt);
     const left = end - now.getTime();
     if (!Number.isFinite(left) || left <= 0) return null;
-    if (left < HOUR_MS) return 'Termina em menos de 1 h';
+    const t = copyFor(locale);
+    if (left < HOUR_MS) return t('leagueEndsSoon');
     const days = Math.floor(left / DAY_MS);
     const hours = Math.floor((left % DAY_MS) / HOUR_MS);
-    if (days === 0) return `Termina em ${hours} h`;
-    const dayText = days === 1 ? '1 dia' : `${days} dias`;
-    return hours === 0 ? `Termina em ${dayText}` : `Termina em ${dayText} e ${hours} h`;
+    const formattedHours = formatCount(hours, locale);
+    if (days === 0) return t('leagueEndsHours', { hours: formattedHours });
+    const dayText = t(isSingularCount(days, locale) ? 'leagueDayOne' : 'leagueDays', { days: formatCount(days, locale) });
+    return hours === 0 ? t('leagueEndsDays', { days: dayText }) : t('leagueEndsDaysHours', { days: dayText, hours: formattedHours });
 }
