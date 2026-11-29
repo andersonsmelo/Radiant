@@ -2,7 +2,8 @@
 
 > Aberto em 2026-11-29, a pedido do dono. **Plano, não estado:** o estado vivo
 > continua em [`STATUS.md`](../STATUS.md). Este plano é executado por **duas IAs
-> em paralelo** (faixas A e B). O controlador (Claude, na conversa com o dono)
+> em paralelo**: o **Codex** na faixa A e o **Antigravity** na faixa B, nomeados
+> pelo dono em 2026-11-29. O controlador (Claude, na conversa com o dono)
 > não executa: escreve os prompts, lê os retornos e decide se a rodada seguinte
 > pode sair.
 
