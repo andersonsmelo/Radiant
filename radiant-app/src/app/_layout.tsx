@@ -1,5 +1,6 @@
 import { ThemeProvider } from '@react-navigation/native';
 import { useFonts, Sora_400Regular, Sora_500Medium, Sora_600SemiBold, Sora_700Bold, Sora_800ExtraBold } from '@expo-google-fonts/sora';
+import { useLocales } from 'expo-localization';
 import { router, Stack, type Href } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -34,6 +35,7 @@ import {
   wrapRootWithObservability,
 } from '../features/telemetry/bootstrap';
 import { AppConfig } from '../config';
+import { LocalizationProvider } from '../localization/localization';
 import { AppButton } from '../components/ui/AppButton';
 import { SurfaceCard } from '../components/ui/SurfaceCard';
 import { galaxyColors, navigationTheme } from '../ui/theme';
@@ -538,7 +540,12 @@ function RootLayout() {
   );
 }
 
-export default wrapRootWithObservability(RootLayout);
+function LocalizedRootLayout() {
+  const locales = useLocales();
+  return <LocalizationProvider locales={locales}><RootLayout /></LocalizationProvider>;
+}
+
+export default wrapRootWithObservability(LocalizedRootLayout);
 
 interface StartupScreenProps {
   title: string;

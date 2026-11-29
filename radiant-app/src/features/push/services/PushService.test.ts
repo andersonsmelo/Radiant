@@ -1,3 +1,5 @@
+import { Platform } from 'react-native';
+import { getLocales } from 'expo-localization';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as Notifications from 'expo-notifications';
 import { PushService } from './PushService';
@@ -10,6 +12,8 @@ jest.mock('@react-native-async-storage/async-storage', () =>
 jest.mock('expo-notifications', () => ({
   SchedulableTriggerInputTypes: { DATE: 'date' },
   setNotificationHandler: jest.fn(),
+  setNotificationChannelAsync: jest.fn().mockResolvedValue(null),
+  AndroidImportance: { DEFAULT: 3 },
   getPermissionsAsync: jest.fn().mockResolvedValue({ status: 'granted' }),
   requestPermissionsAsync: jest.fn().mockResolvedValue({ status: 'granted' }),
   scheduleNotificationAsync: jest.fn().mockResolvedValue('id-1'),
@@ -27,6 +31,8 @@ jest.mock('../../spaced-repetition/services/SpacedRepetitionService', () => ({
 jest.mock('../../daily-goal/services/DailyGoalService', () => ({
   DailyGoalService: { getSnapshot: jest.fn().mockResolvedValue({ isCompleted: false }) },
 }));
+
+jest.mock('expo-localization', () => ({ getLocales: jest.fn() }));
 
 const notifications = Notifications as jest.Mocked<typeof Notifications>;
 const dailyGoal = DailyGoalService as jest.Mocked<typeof DailyGoalService>;
@@ -48,6 +54,24 @@ describe('PushService — lembrete diário de verdade', () => {
 
   afterEach(() => {
     jest.useRealTimers();
+  });
+
+  it('no Android cria o canal no idioma do aparelho e agenda no mesmo canal', async () => {
+    const originalOS = Platform.OS;
+    Object.defineProperty(Platform, 'OS', { value: 'android', configurable: true });
+    jest.mocked(getLocales).mockReturnValue([{ languageTag: 'en-US' }] as ReturnType<typeof getLocales>);
+    try {
+      await PushService.setOptIn(true);
+      await PushService.scheduleDailyIfEligible({ reason: 'teste' });
+      expect(notifications.setNotificationChannelAsync).toHaveBeenCalledWith('study-reminders', {
+        name: 'Study reminders', importance: 3,
+      });
+      expect(notifications.scheduleNotificationAsync).toHaveBeenCalledWith(expect.objectContaining({
+        trigger: expect.objectContaining({ channelId: 'study-reminders' }),
+      }));
+    } finally {
+      Object.defineProperty(Platform, 'OS', { value: originalOS, configurable: true });
+    }
   });
 
   it('com aceite e permissão, agenda um lembrete de verdade para a noite', async () => {

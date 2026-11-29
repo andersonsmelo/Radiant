@@ -5,7 +5,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { PushConfig } from '../../../config/push';
 import { AppConfig } from '../../../config';
-import { schedulePersonalizedReminder } from '../personalized/scheduleReminder';
+import { prepareStudyChannel, schedulePersonalizedReminder } from '../personalized/scheduleReminder';
 import { TelemetryService } from '../../telemetry/TelemetryService';
 import { SpacedRepetitionService } from '../../spaced-repetition/services/SpacedRepetitionService';
 import { DailyGoalService } from '../../daily-goal/services/DailyGoalService';
@@ -139,6 +139,7 @@ class PushServiceImpl {
 
         try {
             const Notifications = await getNotifications();
+            await prepareStudyChannel(Notifications);
             const { status: existingStatus } = await Notifications.getPermissionsAsync();
             status = existingStatus;
 
@@ -193,7 +194,10 @@ class PushServiceImpl {
         // F6 (ADR 2026-11-15): com a flag, o conteúdo e o horário vêm do contexto do
         // aluno, e aceite ou permissão ausentes cancelam o pendente. Desligada, nada muda.
         if (AppConfig.ENABLE_PERSONALIZED_NOTIFICATIONS) {
-            const outcome = await schedulePersonalizedReminder(await getNotifications(), { optedIn: (await this.getOptInUnlocked()) === true });
+            const notifications = await getNotifications();
+            const optedIn = (await this.getOptInUnlocked()) === true;
+            const channelId = optedIn ? await prepareStudyChannel(notifications) : undefined;
+            const outcome = await schedulePersonalizedReminder(notifications, { optedIn, channelId });
             await this.logDecision(context.reason, `personalized_${outcome}`);
             return;
         }
@@ -309,7 +313,12 @@ class PushServiceImpl {
             // Formato de 0.32: um `Date` cru é recusado em tempo de execução
             // ("needs to contain a `type` or `channelId` entry"). Este ramo
             // nunca tinha rodado até sair do modo sombra, em 2026-10-16.
-            const trigger = { type: Notifications.SchedulableTriggerInputTypes.DATE, date: targetTime } as const;
+            const channelId = await prepareStudyChannel(Notifications);
+            const trigger = {
+                type: Notifications.SchedulableTriggerInputTypes.DATE,
+                date: targetTime,
+                ...(channelId ? { channelId } : {}),
+            } as const;
             // Real Schedule
             await Notifications.cancelAllScheduledNotificationsAsync(); // Enforce 1 pending max
             await Notifications.scheduleNotificationAsync({

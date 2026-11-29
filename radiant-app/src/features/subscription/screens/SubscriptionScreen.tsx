@@ -1,9 +1,9 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { router } from 'expo-router';
+import { Link, router } from 'expo-router';
 
-import { ExternalLink } from '../../../../components/external-link';
+import { openBrowserAsync, WebBrowserPresentationStyle } from 'expo-web-browser';
 import { AppButton } from '../../../components/ui/AppButton';
 import { LEGAL_LINKS } from '../../../config/legal';
 import { galaxyColors } from '../../../ui/theme';
@@ -11,7 +11,10 @@ import { layout, radius, space, typography } from '../../../ui/styles';
 import { CloseIcon } from '../../../ui/components/VerdictIcons';
 import { useLargeTextLayout } from '../../../ui/accessibility/useLargeTextLayout';
 import { PlanCard } from '../components/PlanCard';
-import { formatShortDate } from '../components/SubscriptionCard';
+import { copyFor, formatDecorationHeading, formatShortDate, type AppLocale } from '../../../localization/catalog';
+import { useLocale } from '../../../localization/localization';
+import { subscriptionDecorationLabels } from '../../../localization/subscriptionCopy';
+import { MAX_HEARTS } from '../../hearts/HeartsService';
 import { conversionService, type ConversionService } from '../../conversion/ConversionService';
 import { PlanComparison } from '../../conversion/components/PlanComparison';
 import { SubscriptionService, subscriptionService } from '../SubscriptionService';
@@ -28,30 +31,24 @@ type Notice =
     | { kind: 'restored' }
     | { kind: 'nothing-to-restore' }
     | { kind: 'cancelled' }
-    | { kind: 'failed'; message: string }
+    | { kind: 'failed' }
     | { kind: 'store-unavailable' }
     | { kind: 'manage-failed' }
     | null;
 
-const CANCEL_COPY = 'Para gerenciar ou cancelar: Ajustes do iOS → seu nome → Assinaturas.';
-
 /** Nunca interpreta displayPrice: o binário antigo simplesmente não mostra esta linha. */
-function monthlyEquivalent(product: StoreProduct): string | null {
+function monthlyEquivalent(product: StoreProduct, locale: AppLocale): string | null {
     if (product.period !== 'annual' || typeof product.price !== 'number'
         || !Number.isFinite(product.price) || product.price < 0
         || typeof product.currencyCode !== 'string' || !/^[A-Z]{3}$/.test(product.currencyCode)) return null;
     try {
-        return `${new Intl.NumberFormat(undefined, { style: 'currency', currency: product.currencyCode }).format(product.price / 12)} por mês`;
+        const price = new Intl.NumberFormat(locale, { style: 'currency', currency: product.currencyCode }).format(product.price / 12);
+        // O prefixo de moeda padrão do Intl em pt-BR usa um espaço inquebrável.
+        return copyFor(locale)('subscriptionEquivalent', { price: locale === 'pt-BR' ? price.replace(/ /g, ' ') : price });
     } catch {
         return null;
     }
 }
-
-function periodCopy(product: StoreProduct): string {
-    return product.period === 'monthly' ? 'por mês' : 'por ano';
-}
-
-const LOADING_LABEL = 'Carregando os planos';
 
 /**
  * Tela da assinatura "Radiant Ilimitado" (spec §6). Preço e período vêm da
@@ -72,6 +69,10 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
     const ultimaCargaDeOfertas = useRef(0);
     const comparing = conversion.enabled();
     const largeText = useLargeTextLayout();
+    const locale = useLocale();
+    const t = copyFor(locale);
+    const appName = t('appName');
+    const lifeCount = new Intl.NumberFormat(locale).format(MAX_HEARTS);
 
     // Funil local da F8: só conta, nunca envia. Desligada, `record` não escreve.
     useEffect(() => {
@@ -149,7 +150,7 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
                     setNotice({ kind: 'cancelled' });
                     break;
                 case 'failed':
-                    setNotice({ kind: 'failed', message: result.message });
+                    setNotice({ kind: 'failed' });
                     break;
                 case 'store-unavailable':
                     setNotice({ kind: 'store-unavailable' });
@@ -201,9 +202,9 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
     // mão; o aviso some sozinho quando o pedido passa de 24 h, no serviço.
     const pendingNote = status?.kind === 'pending' ? (
         <View style={styles.card}>
-            <Text style={styles.cardTitle} accessibilityRole="header">Pedido enviado para aprovação</Text>
+            <Text style={styles.cardTitle} accessibilityRole="header">{t('subscriptionApprovalTitle')}</Text>
             <Text style={styles.body}>
-                Quando for aprovado, suas vidas ficam ilimitadas. Até lá, tudo continua funcionando como hoje.
+                {t('subscriptionApprovalBody')}
             </Text>
         </View>
     ) : null;
@@ -212,6 +213,18 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
         ? offers.products.find(product => product.id === selectedProductId)
             ?? offers.products.find(product => product.period === 'annual') ?? offers.products[0]
         : undefined;
+
+    const decorationLabels = Object.values(subscriptionDecorationLabels);
+    const benefits = (
+        <View style={styles.card} testID="subscription-benefits">
+            <Text style={styles.cardTitle} accessibilityRole="header">{t('subscriptionBenefits')}</Text>
+            <Text style={styles.benefit}>{t('subscriptionUnlimitedLives')}</Text>
+            <Text style={styles.benefit}>{formatDecorationHeading(decorationLabels.length, locale)}</Text>
+            <View style={styles.decorationList}>
+                {decorationLabels.map(key => <Text key={key} style={styles.body}>{t(key)}</Text>)}
+            </View>
+        </View>
+    );
 
     let body: React.ReactNode;
     if (status === null || offers === null) {
@@ -223,33 +236,34 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
                     <View style={[styles.skeletonLine, styles.skeletonShort]} />
                     <View style={styles.skeletonLine} />
                 </View>
-                <AppButton label={LOADING_LABEL} variant="gold" disabled />
+                <AppButton label={t('subscriptionLoading')} variant="gold" disabled />
             </>
         );
     } else if (status.kind === 'unlimited') {
+        const date = formatShortDate(status.expiresAt, locale);
         body = (
             <View style={styles.card}>
                 <Text style={styles.cardTitle} accessibilityRole="header">
-                    {notice?.kind === 'restored' ? 'Compra restaurada' : 'Você é assinante'}
+                    {t(notice?.kind === 'restored' ? 'subscriptionRestored' : 'subscriptionSubscriber')}
                 </Text>
                 <Text style={styles.body}>
                     {status.willRenew === null
-                        ? `Ativa — acesso até ${formatShortDate(status.expiresAt)}. Suas vidas são ilimitadas até lá.`
+                        ? t('subscriptionActive', { date })
                         : status.willRenew
-                            ? `Renova em ${formatShortDate(status.expiresAt)}. Suas vidas são ilimitadas até lá — e continuam, enquanto a assinatura renovar.`
-                            : `Cancelada — válida até ${formatShortDate(status.expiresAt)}. Depois disso, suas vidas voltam a 5 e continuam se recuperando.`}
+                            ? t('subscriptionRenewing', { date })
+                            : t('subscriptionCancelled', { date, count: lifeCount })}
                 </Text>
                 <AppButton
-                    label="Gerenciar assinatura"
+                    label={t('subscriptionManage')}
                     variant="secondary"
                     disabled={busy}
                     onPress={() => void manage()}
-                    accessibilityHint="Abre a folha da Apple para trocar de plano ou cancelar."
+                    accessibilityHint={t('subscriptionManageHint')}
                 />
                 {notice?.kind === 'manage-failed' ? (
-                    <Text style={styles.notice}>O gerenciamento da Apple não abriu agora. Tente de novo mais tarde.</Text>
+                    <Text style={styles.notice}>{t('subscriptionManageFailed')}</Text>
                 ) : null}
-                <Text style={styles.body}>{CANCEL_COPY}</Text>
+                <Text style={styles.body}>{t('subscriptionCancelInstructions')}</Text>
             </View>
         );
     } else if (offers.status === 'store-unavailable') {
@@ -257,12 +271,13 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
             <>
                 {pendingNote}
                 <View style={styles.card}>
-                    <Text style={styles.cardTitle} accessibilityRole="header">A loja não respondeu agora</Text>
+                    <Text style={styles.cardTitle} accessibilityRole="header">{t('subscriptionUnavailableTitle')}</Text>
                     <Text style={styles.body}>
-                        Suas vidas continuam funcionando normalmente — tente de novo mais tarde.
+                        {t('subscriptionUnavailableBody')}
                     </Text>
-                    <AppButton label="Tentar de novo" variant="secondary" onPress={() => setAttempt((n) => n + 1)} />
+                    <AppButton label={t('subscriptionRetry')} variant="secondary" onPress={() => setAttempt((n) => n + 1)} />
                 </View>
+                {benefits}
             </>
         );
     } else {
@@ -272,29 +287,30 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
                 {status.kind === 'expired' ? (
                     <View style={styles.card}>
                         <Text style={styles.body}>
-                            {`Sua assinatura expirou em ${formatShortDate(status.expiredAt)}. Suas vidas voltaram a 5 e continuam se recuperando.`}
+                            {t('subscriptionExpired', { date: formatShortDate(status.expiredAt, locale), count: lifeCount })}
                         </Text>
                     </View>
                 ) : null}
 
                 <View style={styles.introduction}>
-                    <Text style={styles.cardTitle}>Errar não custa vida.</Text>
+                    <Text style={styles.cardTitle}>{t('subscriptionIntro')}</Text>
                     <Text style={styles.body}>
-                        {comparing ? 'Aulas, revisões e avaliações continuam gratuitas.' : 'As aulas são as mesmas para todo mundo.'}
+                        {t(comparing ? 'subscriptionFreeWithComparison' : 'subscriptionFree')}
                     </Text>
                 </View>
+                {benefits}
                 {comparing ? <PlanComparison /> : null}
 
-                <View style={[styles.plans, largeText && styles.plansStacked]} accessibilityRole="radiogroup" accessibilityLabel="Escolha seu plano">
+                <View style={[styles.plans, largeText && styles.plansStacked]} accessibilityRole="radiogroup" accessibilityLabel={t('subscriptionChoose')}>
                     {offers.products.map((product) => {
                         const annual = product.period === 'annual';
-                        const monthly = monthlyEquivalent(product);
+                        const monthly = monthlyEquivalent(product, locale);
                         return (
                             <View key={product.id} style={largeText ? undefined : styles.planSlot}>
                                 <PlanCard
-                                    title={annual ? 'Anual' : 'Mensal'}
+                                    title={t(annual ? 'subscriptionAnnual' : 'subscriptionMonthly')}
                                     price={product.displayPrice}
-                                    period={periodCopy(product)}
+                                    period={t(annual ? 'subscriptionAnnualPeriod' : 'subscriptionMonthlyPeriod')}
                                     detail={monthly ?? undefined}
                                     selected={selectedProduct?.id === product.id}
                                     tone={annual ? 'gold' : 'neutral'}
@@ -306,40 +322,49 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
                     })}
                 </View>
                 {selectedProduct ? (
-                    <AppButton
-                        label={selectedProduct.period === 'annual' ? 'Assinar o anual' : 'Assinar o mensal'}
-                        variant={selectedProduct.period === 'annual' ? 'gold' : 'galaxy'}
-                        loading={busy}
-                        onPress={() => void purchase(selectedProduct)}
-                    />
+                    <View style={styles.purchase} testID="subscription-purchase">
+                        <AppButton
+                            label={t(selectedProduct.period === 'annual' ? 'subscriptionBuyAnnual' : 'subscriptionBuyMonthly')}
+                            variant={selectedProduct.period === 'annual' ? 'gold' : 'galaxy'}
+                            loading={busy}
+                            onPress={() => void purchase(selectedProduct)}
+                        />
+                        <Text style={styles.legal}>{t('subscriptionRenewalDisclosure')}</Text>
+                        <Text style={styles.legal}>{t('subscriptionCancelInstructions')}</Text>
+                    </View>
                 ) : null}
 
-                {notice?.kind === 'cancelled' ? <Text style={styles.notice}>Tudo bem — nada foi cobrado.</Text> : null}
+                {notice?.kind === 'cancelled' ? <Text style={styles.notice}>{t('subscriptionPurchaseCancelled')}</Text> : null}
                 {notice?.kind === 'nothing-to-restore' ? (
-                    <Text style={styles.notice}>Não encontramos uma assinatura para restaurar nesta conta da Apple.</Text>
+                    <Text style={styles.notice}>{t('subscriptionNothingToRestore')}</Text>
                 ) : null}
                 {notice?.kind === 'failed' ? (
-                    <Text style={styles.notice}>A compra não foi concluída. Nada foi cobrado; tente de novo mais tarde.</Text>
+                    <Text style={styles.notice}>{t('subscriptionPurchaseFailed')}</Text>
                 ) : null}
                 {notice?.kind === 'store-unavailable' ? (
-                    <Text style={styles.notice}>A loja não respondeu agora. Nada foi cobrado; tente de novo mais tarde.</Text>
+                    <Text style={styles.notice}>{t('subscriptionPurchaseUnavailable')}</Text>
                 ) : null}
 
                 <View style={styles.card}>
-                    <Text style={styles.legal}>
-                        A assinatura renova automaticamente pelo mesmo valor e período até ser cancelada. A cobrança
-                        acontece na sua conta da Apple ao confirmar a compra e a cada renovação, até 24 horas antes
-                        do fim do período atual.
-                    </Text>
-                    <Text style={styles.legal}>{CANCEL_COPY}</Text>
-                    <AppButton label="Restaurar compras" variant="ghost" disabled={busy} onPress={() => void restore()} />
+                    <AppButton label={t('subscriptionRestore')} variant="ghost" disabled={busy} onPress={() => void restore()} />
                     <View style={styles.links}>
-                        {[LEGAL_LINKS.terms, LEGAL_LINKS.privacy].map((link) => (
-                            <ExternalLink key={link.href} href={link.href} asChild>
-                                <Pressable accessibilityRole="link" accessibilityLabel={link.label} accessibilityHint={link.accessibilityHint}>
-                                    <Text style={styles.link}>{link.label}</Text>
+                        {[
+                            { href: LEGAL_LINKS.terms.href, label: t('subscriptionTerms'), hint: t('subscriptionTermsHint') },
+                            { href: LEGAL_LINKS.privacy.href, label: t('subscriptionPrivacy'), hint: t('subscriptionPrivacyHint') },
+                        ].map(({ href, label, hint }) => (
+                            <Link key={href} href={href} target="_blank" asChild onPress={async event => {
+                                if (process.env.EXPO_OS === 'web') return;
+                                event.preventDefault();
+                                try {
+                                    await openBrowserAsync(href, { presentationStyle: WebBrowserPresentationStyle.AUTOMATIC });
+                                } catch {
+                                    Alert.alert(t('subscriptionLinkError'), t('subscriptionLinkRetry'));
+                                }
+                            }}>
+                                <Pressable accessibilityRole="link" accessibilityLabel={label} accessibilityHint={hint}>
+                                    <Text style={styles.link}>{label}</Text>
                                 </Pressable>
-                            </ExternalLink>
+                            </Link>
                         ))}
                     </View>
                 </View>
@@ -350,11 +375,11 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
     return (
         <SafeAreaView style={[layout.screen, styles.root, styles.noPadding]}>
             <View style={styles.header}>
-                <Text style={styles.title} accessibilityRole="header">Radiant Ilimitado</Text>
+                <Text style={styles.title} accessibilityRole="header">{t('subscriptionName', { appName })}</Text>
                 <Pressable
                     onPress={close}
                     accessibilityRole="button"
-                    accessibilityLabel="Fechar"
+                    accessibilityLabel={t('subscriptionClose')}
                     hitSlop={12}
                     style={styles.close}
                 >
@@ -417,6 +442,18 @@ const styles = StyleSheet.create({
     body: {
         ...typography.bodyRegular,
         color: galaxyColors.textSecondary,
+    },
+    benefit: {
+        ...typography.bodyStrong,
+        color: galaxyColors.textPrimary,
+    },
+    decorationList: {
+        flexDirection: 'row',
+        flexWrap: 'wrap',
+        gap: space.s2,
+    },
+    purchase: {
+        gap: space.s2,
     },
     introduction: {
         gap: space.s1,

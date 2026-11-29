@@ -6,6 +6,9 @@ import { IconSymbol } from '../../../../components/ui/icon-symbol';
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
 import type { SubscriptionStatus } from '../subscription.types';
+import { copyFor, formatShortDate, type AppLocale } from '../../../localization/catalog';
+import { useLocale } from '../../../localization/localization';
+import { MAX_HEARTS } from '../../hearts/HeartsService';
 
 type SubscriptionCardProps = {
     /** `null` enquanto o cache ainda não foi lido: esqueleto, nunca branco. */
@@ -13,35 +16,27 @@ type SubscriptionCardProps = {
     onOpen: () => void;
 };
 
-export function formatShortDate(iso: string): string {
-    const date = new Date(iso);
-    const dd = String(date.getDate()).padStart(2, '0');
-    const mm = String(date.getMonth() + 1).padStart(2, '0');
-    return `${dd}/${mm}/${date.getFullYear()}`;
-}
-
-function describe(status: SubscriptionStatus): { headline: string; detail: string; action: string | null } {
+function describe(status: SubscriptionStatus, locale: AppLocale): { headline: string; detail: string; action: string } {
+    const t = copyFor(locale);
+    const name = t('subscriptionName', { appName: t('appName') });
     switch (status.kind) {
         case 'none':
-            return { headline: 'Radiant Ilimitado', detail: 'Errar não custa vida.', action: 'Conhecer' };
+            return { headline: name, detail: t('subscriptionIntro'), action: t('subscriptionCardKnow') };
         case 'pending':
-            // Nunca sem botão: a Apple não avisa a recusa, então a tela precisa
-            // continuar alcançável para comprar de novo ou restaurar.
-            return { headline: 'Radiant Ilimitado', detail: 'Pedido aguardando aprovação', action: 'Ver' };
-        case 'unlimited':
-            return {
-                headline: 'Assinante · vidas ilimitadas',
-                detail: status.willRenew === null
-                    // Desconhecida: ativa, sem prometer renovação nem afirmar
-                    // cancelamento (ADR de 2026-09-25, 2A).
-                    ? `Ativa · acesso até ${formatShortDate(status.expiresAt)}`
-                    : status.willRenew
-                        ? `Renova em ${formatShortDate(status.expiresAt)}`
-                        : `Cancelada · válida até ${formatShortDate(status.expiresAt)}`,
-                action: 'Gerenciar',
-            };
+            // O sistema não avisa a recusa. A tela precisa continuar acessível.
+            return { headline: name, detail: t('subscriptionCardPending'), action: t('subscriptionCardView') };
+        case 'unlimited': {
+            const date = formatShortDate(status.expiresAt, locale);
+            const key = status.willRenew === null ? 'subscriptionCardActive'
+                : status.willRenew ? 'subscriptionCardRenewing' : 'subscriptionCardCancelled';
+            return { headline: t('subscriptionCardActiveTitle'), detail: t(key, { date }), action: t('subscriptionCardManage') };
+        }
         case 'expired':
-            return { headline: 'Assinatura expirada', detail: 'Suas vidas voltaram a 5 e continuam se recuperando.', action: 'Renovar' };
+            return {
+                headline: t('subscriptionCardExpired'),
+                detail: t('subscriptionCardRefill', { count: new Intl.NumberFormat(locale).format(MAX_HEARTS) }),
+                action: t('subscriptionCardRenew'),
+            };
     }
 }
 
@@ -52,12 +47,14 @@ function describe(status: SubscriptionStatus): { headline: string; detail: strin
  */
 export function SubscriptionCard({ status, onOpen }: SubscriptionCardProps) {
     const { fontScale } = useWindowDimensions();
-    if (status === null) return <GroupedList><View style={styles.row} accessibilityRole="progressbar" accessibilityLabel="Carregando a assinatura">
-        <Text key={`loading-${fontScale}`} style={styles.detail}>Carregando assinatura…</Text>
+    const locale = useLocale();
+    const t = copyFor(locale);
+    if (status === null) return <GroupedList><View style={styles.row} accessibilityRole="progressbar" accessibilityLabel={t('subscriptionCardLoadingLabel')}>
+        <Text key={`loading-${fontScale}`} style={styles.detail}>{t('subscriptionCardLoading')}</Text>
     </View></GroupedList>;
-    const { headline, detail, action } = describe(status);
-    return <GroupedList><Pressable onPress={onOpen} accessibilityRole="button" accessibilityLabel={action ?? 'Radiant Ilimitado'}
-        accessibilityHint={`${headline}. ${detail} Abre a tela da assinatura.`} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
+    const { headline, detail, action } = describe(status, locale);
+    return <GroupedList><Pressable onPress={onOpen} accessibilityRole="button" accessibilityLabel={action}
+        accessibilityHint={t('subscriptionCardHint', { headline, detail })} style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
         <View style={styles.copy}>
             <Text key={`title-${fontScale}`} style={styles.headline}>{headline}</Text>
             <Text key={`detail-${fontScale}`} style={styles.detail}>{detail}</Text>

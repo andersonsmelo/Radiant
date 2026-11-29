@@ -4,6 +4,8 @@ import { StyleSheet, Text, View } from 'react-native';
 import { galaxyColors, medalColors } from '../../../ui/theme';
 import { radius, space, typography } from '../../../ui/styles';
 import { planComparison } from '../planComparison';
+import { copyFor } from '../../../localization/catalog';
+import { useLocale } from '../../../localization/localization';
 
 /**
  * Comparação gratuito × assinante (F8), só com a linha em que os planos
@@ -12,17 +14,19 @@ import { planComparison } from '../planComparison';
  * leitura por si.
  */
 export function PlanComparison() {
+    const locale = useLocale();
+    const t = copyFor(locale);
     return (
         <View style={styles.card}>
-            {planComparison().map(row => (
+            {planComparison(locale).map(row => (
                 <View key={row.label} style={styles.row} accessible
-                    accessibilityLabel={`${row.label}: ${row.free}. Com o Ilimitado: ${row.plus}.`}>
+                    accessibilityLabel={t('comparisonRowLabel', row)}>
                     <View style={styles.column}>
                         <Text style={styles.columnTitle}>{row.label}</Text>
                         <Text style={styles.cell}>{row.free}</Text>
                     </View>
                     <View style={styles.column}>
-                        <Text style={[styles.columnTitle, styles.plus]}>Com o Ilimitado</Text>
+                        <Text style={[styles.columnTitle, styles.plus]}>{t('comparisonWithUnlimited')}</Text>
                         <Text style={[styles.cell, styles.plusCell]}>{row.plus}</Text>
                     </View>
                 </View>

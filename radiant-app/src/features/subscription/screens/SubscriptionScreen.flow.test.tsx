@@ -14,6 +14,8 @@ import {
     type SubscriptionEntitlement,
 } from '../subscription.types';
 import SubscriptionScreen from './SubscriptionScreen';
+import { AppLocaleContext } from '../../../localization/localization';
+import type { AppLocale } from '../../../localization/catalog';
 
 jest.mock('@react-native-async-storage/async-storage', () =>
     require('@react-native-async-storage/async-storage/jest/async-storage-mock'));
@@ -67,8 +69,10 @@ function servico(store: StoreKitPort) {
     return new SubscriptionService({ store, storage: memoria(), hearts: { setUnlimited: jest.fn(async () => undefined) } });
 }
 
-function abrir(store: StoreKitPort) {
-    return renderWithProviders(<SubscriptionScreen service={servico(store)} nowMs={() => AGORA} />);
+function abrir(store: StoreKitPort, locale: AppLocale = 'pt-BR') {
+    return renderWithProviders(<AppLocaleContext.Provider value={locale}>
+        <SubscriptionScreen service={servico(store)} nowMs={() => AGORA} />
+    </AppLocaleContext.Provider>);
 }
 
 beforeEach(() => {
@@ -76,6 +80,25 @@ beforeEach(() => {
 });
 
 describe('SubscriptionScreen — estados', () => {
+    it('exibe cada benefício, total da loja e condições junto à compra em inglês', async () => {
+        abrir(loja({ loadProducts: jest.fn(async () => [
+            { ...produtos[0], displayPrice: '$2.99', price: 2.99, currencyCode: 'USD' },
+            { ...produtos[1], displayPrice: '$22.99', price: 22.99, currencyCode: 'USD' },
+        ]) }), 'en-US');
+
+        const annual = await screen.findByRole('radio', { name: 'Annual, $22.99, per year, $1.92 per month' });
+        expect(annual.props.accessibilityState.selected).toBe(true);
+        const benefits = within(screen.getByTestId('subscription-benefits'));
+        for (const label of ['Unlimited lives', '3 exclusive profile decorations', 'Gold Frame', 'Comet Badge', 'Gold Card']) {
+            expect(benefits.getByText(label)).toBeTruthy();
+        }
+        const purchase = within(screen.getByTestId('subscription-purchase'));
+        expect(purchase.getByRole('button', { name: 'Subscribe annually' })).toBeTruthy();
+        expect(purchase.getByText(/renews automatically/)).toBeTruthy();
+        expect(purchase.getByText(/To manage or cancel/)).toBeTruthy();
+        expect(screen.getByRole('link', { name: 'Privacy Policy' })).toBeTruthy();
+    });
+
     it('mostra esqueleto enquanto carrega, nunca branco', async () => {
         let liberar: ((value: StoreProduct[]) => void) | undefined;
         abrir(loja({ loadProducts: jest.fn(() => new Promise<StoreProduct[]>(resolve => { liberar = resolve; })) }));
@@ -351,7 +374,7 @@ describe('SubscriptionScreen — T11 seleção e preço real', () => {
 
     it('divide o número explícito pela duração anual e formata a moeda, sem ler displayPrice', async () => {
         abrir(loja({ loadProducts: jest.fn(async () => [produtos[0], { ...produtos[1], displayPrice: 'Preço localizado da Apple', price: 22.99, currencyCode: 'USD' }]) }));
-        expect(await screen.findByText('$1.92 por mês')).toBeTruthy();
+        expect(await screen.findByText('US$ 1,92 por mês')).toBeTruthy();
         expect(screen.getByText('Preço localizado da Apple')).toBeTruthy();
     });
 
@@ -403,10 +426,10 @@ describe('SubscriptionScreen — T11 atualização e espera', () => {
             .mockResolvedValueOnce([{ ...produtos[1], price: 22.99, currencyCode: 'USD' }])
             .mockResolvedValue([{ ...produtos[1], displayPrice: '€36.00', price: 36, currencyCode: 'EUR' }]);
         abrir(loja({ loadProducts, onStorefrontChanged: jest.fn(listener => { avisar = listener; return () => undefined; }) }));
-        expect(await screen.findByText('$1.92 por mês')).toBeTruthy();
+        expect(await screen.findByText('US$ 1,92 por mês')).toBeTruthy();
         await act(async () => avisar());
-        expect(await screen.findByText('€3.00 por mês')).toBeTruthy();
-        expect(screen.queryByText('$1.92 por mês')).toBeNull();
+        expect(await screen.findByText('€ 3,00 por mês')).toBeTruthy();
+        expect(screen.queryByText('US$ 1,92 por mês')).toBeNull();
     });
 
     it('bloqueia seleção e nova compra enquanto aguarda a loja', async () => {
@@ -479,9 +502,9 @@ describe('SubscriptionScreen — T11 fix1 rótulo acessível do equivalente mens
             { ...produtos[0], price: 2.99, currencyCode: 'USD', displayPrice: '$2.99' },
             { ...produtos[1], price: 22.99, currencyCode: 'USD', displayPrice: '$22.99' },
         ]) }));
-        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, $1.92 por mês' })).toBeTruthy();
+        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, US$ 1,92 por mês' })).toBeTruthy();
         expect(screen.getByRole('radio', { name: 'Mensal, $2.99, por mês' })).toBeTruthy();
-        expect(screen.getByText('$1.92 por mês')).toBeTruthy();
+        expect(screen.getByText('US$ 1,92 por mês')).toBeTruthy();
     });
 
     it.each([
@@ -566,8 +589,8 @@ describe('SubscriptionScreen — Tarefa 10 cartões de plano', () => {
             { ...produtos[0], displayPrice: '$2.99', price: 2.99, currencyCode: 'USD' },
             { ...produtos[1], displayPrice: '$22.99', price: 22.99, currencyCode: 'USD' },
         ]) }));
-        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, $1.92 por mês' })).toBeTruthy();
-        expect(screen.getByText('$1.92 por mês')).toBeTruthy();
+        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, US$ 1,92 por mês' })).toBeTruthy();
+        expect(screen.getByText('US$ 1,92 por mês')).toBeTruthy();
         expect(screen.getByRole('radio', { name: 'Mensal, $2.99, por mês' })).toBeTruthy();
     });
 });

@@ -1,0 +1,87 @@
+import React from 'react';
+import { Text } from 'react-native';
+import { render, screen } from '@testing-library/react-native';
+import { catalogs, copyFor, formatDecorationHeading, formatShortDate, resolveLocale } from './catalog';
+import { LocalizationProvider, useCopy } from './localization';
+import { subscriptionDecorationLabels } from './subscriptionCopy';
+import { DECORATIONS } from '../features/decorations/catalog';
+import ptNative from './native/pt-BR.json';
+import enNative from './native/en-US.json';
+
+const tokens = (message: string) =>
+    [...new Set(Array.from(message.matchAll(/\{(\w+)\}/g), match => match[1]))].sort();
+
+function catalogIssues(reference: Record<string, string>, locale: Record<string, string>): string[] {
+    const keys = new Set([...Object.keys(reference), ...Object.keys(locale)]);
+    return [...keys].filter(key =>
+        !reference[key]?.trim() || !locale[key]?.trim()
+        || tokens(reference[key]).join(',') !== tokens(locale[key]).join(','));
+}
+
+test.each([
+    [['fr-CA', 'en-GB', 'pt-BR'], 'en-US'],
+    [['pt-PT', 'en-US'], 'pt-BR'],
+    [['es-MX', 'pt-Latn-BR'], 'pt-BR'],
+    [['en'], 'en-US'],
+    [['EN_us'], 'en-US'],
+    [['fr-CA', 'ja-JP'], 'pt-BR'],
+    [[], 'pt-BR'],
+])('resolve a lista de preferências %j para %s', (tags, expected) => {
+    expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
+});
+
+test('o idioma do aparelho vale já na primeira renderização e acompanha a atualização da lista', () => {
+    function Welcome() {
+        return <Text>{useCopy()('welcomeContinue')}</Text>;
+    }
+    const view = render(<LocalizationProvider locales={[{ languageTag: 'en-US' }]}><Welcome /></LocalizationProvider>);
+    expect(screen.getByText('Continue')).toBeTruthy();
+    view.rerender(<LocalizationProvider locales={[{ languageTag: 'pt-BR' }]}><Welcome /></LocalizationProvider>);
+    expect(screen.getByText('Continuar')).toBeTruthy();
+});
+
+test('os catálogos dos dois idiomas têm as mesmas chaves e argumentos nomeados', () => {
+    expect(catalogIssues(catalogs['pt-BR'], catalogs['en-US'])).toEqual([]);
+    expect(copyFor('en-US')('welcomeGreeting', { appName: 'Example' })).toContain('Example');
+});
+
+test('a guarda detecta chave ausente, mensagem vazia e argumento perdido em qualquer idioma', () => {
+    const reference = { first: 'Hi {name}', second: 'Continue', third: 'At {date}' };
+    const incomplete = { first: 'Hello', third: ' ', extra: 'Exit' };
+    expect(catalogIssues(reference, incomplete)).toEqual(['first', 'second', 'third', 'extra']);
+    expect(catalogIssues(incomplete, reference)).toEqual(['first', 'third', 'extra', 'second']);
+});
+
+test('o nome e o canal configurados são iguais no catálogo e nos recursos nativos', () => {
+    for (const [locale, resources] of [['pt-BR', ptNative], ['en-US', enNative]] as const) {
+        const t = copyFor(locale);
+        expect(resources.ios.CFBundleDisplayName).toBe(t('appName'));
+        expect(resources.android.app_name).toBe(t('appName'));
+        expect(resources.android.study_reminders_channel_name).toBe(t('studyChannelName'));
+    }
+});
+
+test('a tela de assinatura lista cada decoração que o catálogo libera para assinantes', () => {
+    expect(Object.keys(subscriptionDecorationLabels).sort()).toEqual(
+        DECORATIONS.filter(decoration => decoration.rule.kind === 'assinante').map(decoration => decoration.id).sort(),
+    );
+});
+
+test('formata a mesma data nos dois idiomas e preserva a ordem brasileira', () => {
+    const date = new Date(2026, 0, 13, 12).toISOString();
+    expect(formatShortDate(date, 'pt-BR')).toBe('13/01/2026');
+    expect(formatShortDate(date, 'en-US')).toBe('01/13/2026');
+});
+
+test('o plural das decorações funciona no Hermes sem Intl.PluralRules', () => {
+    const descriptor = Object.getOwnPropertyDescriptor(Intl, 'PluralRules')!;
+    Object.defineProperty(Intl, 'PluralRules', { ...descriptor, value: undefined });
+    try {
+        expect(formatDecorationHeading(1, 'en-US')).toBe('1 exclusive profile decoration');
+        expect(formatDecorationHeading(3, 'en-US')).toBe('3 exclusive profile decorations');
+        expect(formatDecorationHeading(1, 'pt-BR')).toBe('1 decoração exclusiva para o perfil');
+        expect(formatDecorationHeading(3, 'pt-BR')).toBe('3 decorações exclusivas para o perfil');
+    } finally {
+        Object.defineProperty(Intl, 'PluralRules', descriptor);
+    }
+});
