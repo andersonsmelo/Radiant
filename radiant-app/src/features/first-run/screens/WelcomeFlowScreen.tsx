@@ -3,6 +3,7 @@ import { Platform, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimen
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { WelcomeSlide } from '../components/WelcomeSlide';
 import type { FirstRunExitReason } from '../first-run.types';
+import { useCopy } from '../../../localization/localization';
 import { AppButton } from '../../../components/ui/AppButton';
 import { layout, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
@@ -15,7 +16,6 @@ import { useActiveCheckpoint } from '../../student-checkpoints/useActiveCheckpoi
 
 // IDs já persistidos continuam restauráveis; todos levam à apresentação única.
 const FIRST_RUN_CURSOR_IDS = ['slide-1', 'slide-2', 'slide-3'];
-const EDUCATIONAL_NOTICE = 'Radiant é um app educacional. Não substitui avaliação, diagnóstico ou conduta médica profissional.';
 
 interface WelcomeFlowScreenProps {
     onFinish: (reason: FirstRunExitReason, step: number) => void;
@@ -32,6 +32,7 @@ export default function WelcomeFlowScreen({
     onResumeFallback,
 }: WelcomeFlowScreenProps) {
     const finished = useRef(false);
+    const t = useCopy();
     const { fontScale } = useWindowDimensions();
     const largeText = isLargeTextScale(fontScale);
 
@@ -60,9 +61,9 @@ export default function WelcomeFlowScreen({
 
     const footer = (
         <View style={styles.footer}>
-            <AppButton label="Continuar" onPress={() => finish('completed')} variant="galaxy" />
+            <AppButton label={t('welcomeContinue')} onPress={() => finish('completed')} variant="galaxy" />
             <Text style={[styles.privacy, largeText && styles.naturalText]}>
-                {Platform.OS === 'ios' ? 'Sem conta. Seu progresso fica neste iPhone.' : 'Sem conta. Seu progresso fica neste aparelho.'}
+                {t(Platform.OS === 'ios' ? 'welcomePrivacyIOS' : 'welcomePrivacyOther')}
             </Text>
         </View>
     );
@@ -77,17 +78,17 @@ export default function WelcomeFlowScreen({
                     <Pressable
                         onPress={() => finish('skipped')}
                         accessibilityRole="button"
-                        accessibilityLabel="Pular apresentação"
+                        accessibilityLabel={t('welcomeSkipLabel')}
                         hitSlop={{ top: 12, bottom: 12, left: 16, right: 16 }}
                         style={styles.skip}
                     >
-                        <Text style={[styles.skipLabel, largeText && styles.naturalText]}>Pular</Text>
+                        <Text style={[styles.skipLabel, largeText && styles.naturalText]}>{t('welcomeSkip')}</Text>
                     </Pressable>
                 </View>
                 <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
                     <WelcomeSlide />
-                    <Text style={[styles.message, largeText && styles.naturalText]}>Aqui você treina o dia a dia do tecnólogo em radiologia: aulas curtas, situações de sala e revisão no tempo certo.</Text>
-                    <Text style={[styles.notice, largeText && styles.naturalText]}>{EDUCATIONAL_NOTICE}</Text>
+                    <Text style={[styles.message, largeText && styles.naturalText]}>{t('welcomeMessage')}</Text>
+                    <Text style={[styles.notice, largeText && styles.naturalText]}>{t('welcomeNotice', { appName: t('appName') })}</Text>
                     {largeText ? footer : null}
                 </ScrollView>
                 {largeText ? null : footer}

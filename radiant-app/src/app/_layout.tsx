@@ -34,6 +34,7 @@ import {
   wrapRootWithObservability,
 } from '../features/telemetry/bootstrap';
 import { AppConfig } from '../config';
+import { LocalizationProvider } from '../localization/localization';
 import { AppButton } from '../components/ui/AppButton';
 import { SurfaceCard } from '../components/ui/SurfaceCard';
 import { galaxyColors, navigationTheme } from '../ui/theme';
@@ -538,7 +539,11 @@ function RootLayout() {
   );
 }
 
-export default wrapRootWithObservability(RootLayout);
+function LocalizedRootLayout() {
+  return <LocalizationProvider><RootLayout /></LocalizationProvider>;
+}
+
+export default wrapRootWithObservability(LocalizedRootLayout);
 
 interface StartupScreenProps {
   title: string;

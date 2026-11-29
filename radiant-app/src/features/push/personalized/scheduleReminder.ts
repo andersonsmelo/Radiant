@@ -5,10 +5,24 @@
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type * as ExpoNotifications from 'expo-notifications';
+import { Platform } from 'react-native';
+import { copyFor } from '../../../localization/catalog';
+import { readSystemLocale } from '../../../localization/localization';
 import { planReminder, type ReminderContext } from './composeReminder';
 import { LAST_SCHEDULED_KEY, gatherReminderContext } from './reminderContext';
 
 export const PERSONALIZED_REMINDER_ID = 'radiant.lembrete.personalizado';
+
+const STUDY_CHANNEL_ID = 'study-reminders';
+
+export async function prepareStudyChannel(notifications: Pick<typeof ExpoNotifications, 'setNotificationChannelAsync' | 'AndroidImportance'>) {
+    if (Platform.OS !== 'android') return undefined;
+    await notifications.setNotificationChannelAsync(STUDY_CHANNEL_ID, {
+        name: copyFor(readSystemLocale())('studyChannelName'),
+        importance: notifications.AndroidImportance.DEFAULT,
+    });
+    return STUDY_CHANNEL_ID;
+}
 
 export type ReminderNotifications = Pick<typeof ExpoNotifications,
     'SchedulableTriggerInputTypes' | 'getPermissionsAsync' | 'cancelAllScheduledNotificationsAsync' | 'scheduleNotificationAsync'>;
@@ -17,7 +31,7 @@ export type ScheduleOutcome = 'scheduled' | 'cancelled_not_opted_in' | 'cancelle
 
 export async function schedulePersonalizedReminder(
     notifications: ReminderNotifications,
-    opts: { optedIn: boolean },
+    opts: { optedIn: boolean; channelId?: string },
     deps: { gather?: (now: Date) => Promise<ReminderContext>; now?: () => Date } = {},
 ): Promise<ScheduleOutcome> {
     const cancel = async (outcome: ScheduleOutcome) => {
@@ -38,7 +52,11 @@ export async function schedulePersonalizedReminder(
     await notifications.scheduleNotificationAsync({
         identifier: PERSONALIZED_REMINDER_ID,
         content: { title: decision.title, body: decision.body, data: { url: decision.route, kind: decision.kind } },
-        trigger: { type: notifications.SchedulableTriggerInputTypes.DATE, date: decision.fireAt },
+        trigger: {
+            type: notifications.SchedulableTriggerInputTypes.DATE,
+            date: decision.fireAt,
+            ...(opts.channelId ? { channelId: opts.channelId } : {}),
+        },
     });
     await AsyncStorage.setItem(LAST_SCHEDULED_KEY, decision.fireAt.toISOString());
     return 'scheduled';

@@ -43,8 +43,13 @@
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
+    "locales": {
+      "pt-BR": "./src/localization/native/pt-BR.json",
+      "en-US": "./src/localization/native/en-US.json"
+    },
     "plugins": [
       "expo-router",
+      ["expo-localization", { "supportedLocales": ["pt-BR", "en-US"] }],
       [
         "expo-notifications",
         {
