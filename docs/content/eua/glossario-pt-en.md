@@ -68,11 +68,22 @@ Onde livros-texto, normas técnicas e prática clínica nos EUA adotam termos co
 
 ---
 
-## 4. Medição de cobertura no corpus (`content-manifest/rtg-2026/aulas/*.json`)
+## 4. Medição de cobertura derivada do corpus (`content-manifest/rtg-2026/aulas/*.json`)
 
-A cobertura deste glossário foi medida automaticamente contra as **40 unidades** (`m01`–`m32` e `s-ir`, `s-md`, `s-mn`, `s-od`, `s-rm`, `s-rt`, `s-tc`, `s-us`), extraindo todos os campos textuais de ensino (excluindo IDs internos e metadados de citação).
+> **Adendo EUA-B3 (`2026-11-29`):** a medição inicial da EUA-B2 verificava uma lista escrita à mão. Ela foi substituída abaixo por uma medição **derivada diretamente do corpus**: extração das **300 palavras** e dos **150 pares de palavras (bigramas)** mais frequentes nas **40 unidades** (`m01`–`m32` e `s-*`), removendo apenas palavras vazias (stopwords funcionais do português), classificando **cada um** dos 300 unigramas e 150 bigramas como **técnico** ou **não técnico**, e conferindo a cobertura **exclusivamente na Coluna 1 (`Termo (pt-BR)`) das tabelas da Seção 5** (para que o script nunca case com ele mesmo nem com notas laterais).
 
-### Comando reprodutível de frequência e verificação de cobertura
+### Resumo medido (antes e depois do adendo EUA-B3)
+
+| Conjunto derivado do corpus (40 unidades, 29.546 fragmentos) | Classificados como técnicos | Classificados como não técnicos | Cobertos na Coluna 1 **antes** do adendo B3 | **Faltavam antes** do adendo B3 | Cobertos na Coluna 1 **após** o adendo B3 |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| **Top 300 palavras** (sem palavras vazias) | **121** | 179 | 74 / 121 | **47** | **121 / 121** (`0` ausentes) |
+| **Top 150 pares de palavras (bigramas)** (sem palavras vazias) | **64** | 86 | 27 / 64 | **37** | **64 / 64** (`0` ausentes) |
+
+- **47 palavras técnicas que faltavam na Coluna 1 antes do adendo B3 (todas acrescentadas na Seção 5 abaixo):** `paciente`, `sala`, `corpo`, `pedido`, `região`, `frente`, `protocolo`, `equipamento`, `registro`, `série`, `faixa`, `simulação`, `aparelho`, `cabeça`, `conferência`, `direita`, `direito`, `movimento`, `material`, `luz`, `esquerda`, `esquerdo`, `fonte`, `leitura`, `técnica`, `critério`, `risco`, `borda`, `líquido`, `pele`, `supervisão`, `metal`, `monitor`, `preparo`, `dor`, `vista`, `elétrons`, `sangue`, `identificação`, `painel`, `cobertura`, `centro`, `divergência`, `alvo`, `espalhamento`, `estrutura`, `arquivo`.
+- **37 pares técnicos que faltavam na Coluna 1 antes do adendo B3 (todos acrescentados na Seção 5 abaixo):** `lado direito`, `lado esquerdo`, `linha média`, `direita esquerda`, `coluna lombar`, `abdome superior`, `luz visível`, `energia máxima`, `feixe ligado`, `tubo digestivo`, `tubo digestório`, `corpo inteiro`, `equipe forense`, `campo aberto`, `caixa craniana`, `exame anterior`, `veia cava`, `incisura jugular`, `esqueleto axial`, `sulco inframamário`, `decisão clínica`, `medula espinal`, `corrente tempo`, `imagem digital`, `física médica`, `material radioativo`, `área isolada`, `tensão alternada`, `radio oncologista`, `ação corretiva`, `processo xifoide`, `dose área`, `possível gravidez`, `sistema nervoso`, `número atômico`, `fêmur proximal`, `magnetização longitudinal`.
+- **Critério de classificação:** considerados **não técnicos** verbos de instrução/interação das aulas (`retome`, `confira`, `complete`, `releia`, `decidir`, `avisar`, `chamar`), nomes do elenco (`pixel`, `duda`, `caio`, `lia`, `dona marta`, `jorge`), conectores/quantificadores (`qualquer`, `nada`, `tudo`, `hoje`) e construções pedagógicas (`complete frase`, `vai conseguir`, `retome conceito`, `nesta aula`, `ordem ensinada`, `pedir apoio`, `conta própria`).
+
+### Comando reprodutível (top 300 palavras + top 150 bigramas, Coluna 1 da Seção 5)
 
 ```bash
 python3 - <<'PY'
@@ -81,7 +92,7 @@ from collections import Counter
 
 files = sorted(glob.glob("content-manifest/rtg-2026/aulas/*.json"))
 texts = []
-skip_keys = {"id", "unitId", "lessonId", "sourceId", "imageId", "figureId", "kind", "type", "slug", "url", "href", "path"}
+skip_keys = {"id", "unitId", "lessonId", "sourceId", "imageId", "figureId", "kind", "type", "slug", "url", "href", "path", "stage", "format", "interaction", "role"}
 skip_blocks = {"sources", "sourceIds", "citations", "meta", "metadata"}
 
 def walk(obj, key=None):
@@ -100,107 +111,97 @@ def walk(obj, key=None):
 for f in files:
     walk(json.load(open(f)))
 
-corpus = "\n".join(texts)
-corpus_low = corpus.lower()
-glossary_low = open("docs/content/eua/glossario-pt-en.md").read().lower()
+stopwords = set("""
+a o e de do da dos das em no na nos nas um uma uns umas por pelo pela pelos pelas para com sem sob sobre entre ate até apos após contra desde durante perante que se nao não mais menos muito muita muitos muitas pouco pouca poucos poucas todo toda todos todas outro outra outros outras mesmo mesma mesmos mesmas cada qual quais quem cujo cuja cujos cujas onde quando como quanto quanta porque pois mas porem porém contudo todavia embora caso seja sejam ser estar ter haver fazer dar ver ir vir poder dever saber querer usar manter gerar causar levar deixar ficar tornar passar seguir voltar chegar sair entrar abrir fechar mudar criar evitar reduzir aumentar melhorar ajudar indicar mostrar revelar exigir permitir garantir impedir bloquear alterar definir representar corresponder diferenciar comparar identificar reconhecer escolher selecionar marcar aplicar realizar executar avaliar verificar confirmar observar analisar interpretar explicar descrever considerar incluir conter apresentar formar compor produzir obter receber enviar transmitir emitir absorver refletir atravessar atingir alcancar alcançar cobrir proteger controlar regular ajustar alinhar posicionar girar inclinar mover deslocar torna fica esta está sao são foi foram era eram sera será serao serão seria seriam tem têm tinha tinham teve tivera pode podem pôde podia deve devem devia precisa precisam ocorre ocorrem acontece acontecem existe existem aparece aparecem ha há este esta estes estas esse essa esses essas aquele aquela aqueles aquelas isto isso aquilo ele ela eles elas voce você voces vocês nos nós meu minha meus minhas seu sua seus suas nosso nossa nossos nossas ja já ainda sempre nunca agora depois antes logo apenas somente tambem também alem além disso assim entao então aqui ali la lá bem mal so só nem ou ao aos a à as às num numa nuns numas dum duma duns dumas dele dela deles delas nele nela neles nelas dois duas tres três quatro cinco seis sete oito nove dez primeiro primeira segundo segunda terceiro terceira maior menor melhor pior grande pequeno alta alto baixa baixo novo nova bom boa longo longa curto curta forte fraco leve pesado claro escuro branco preto cinza
+""".split())
 
-# Termos técnicos recorrentes do domínio (mínimo de 5 ocorrências com fronteira de palavra)
-domain_terms = [
-    "feixe", "exposição", "dose", "tubo", "osso", "detector", "posição", "radiação",
-    "contraste", "mesa", "coluna", "energia", "simulação", "plano", "tecido", "corte",
-    "proteção", "tensão", "tórax", "anterior", "perfil", "raios x", "fêmur", "ruído",
-    "aquisição", "distância", "janela", "frequência", "pulso", "abdome", "diafragma",
-    "axial", "lateral", "quadril", "mão", "gordura", "bobina", "pelve", "mama",
-    "brilho", "pulmões", "rotação", "corrente", "triagem", "joelho", "coração",
-    "bário", "bexiga", "sagital", "fóton", "estômago", "dosímetro", "vértebra",
-    "filamento", "crânio", "fígado", "rins", "posicionamento", "célula", "tíbia",
-    "incidência", "sacro", "punho", "ombro", "inspiração", "densitometria", "coronal",
-    "aorta", "esterno", "implante", "articulação", "patela", "contaminação", "leito",
-    "tireoide", "ânodo", "fluoroscopia", "transformador", "colimador", "tornozelo",
-    "púbis", "ponderação", "mamografia", "repetição", "mandíbula", "fíbula",
-    "esqueleto", "traqueia", "radiação espalhada", "radiofármaco", "esôfago",
-    "radioterapia", "artefato", "gerador", "reconstrução", "cátodo", "úmero",
-    "projeção", "sínfise púbica", "filtração", "pitch", "medicina nuclear",
-    "tecido mole", "ultrassom", "proteção radiológica", "radiação ionizante",
-    "transdutor", "ponto focal", "distorção", "ampliação", "meia-vida", "gantry",
-    "câmara gama", "colimação", "plano sagital mediano", "atenuação", "blindagem",
-    "ímã principal", "cateter", "borramento", "marcador de lado", "fantoma",
-    "dose absorvida", "supressão de gordura", "índice de exposição", "doppler",
-    "braquiterapia", "teleterapia", "efeito fotoelétrico", "avental plumbífero",
-    "quench", "controle de qualidade", "efeito estocástico", "tomossíntese",
-    "grade", "receptor de imagem", "efeito compton", "kerma no ar", "alara",
-    "camada semirredutora", "spin-eco", "feixe cônico", "caixa torácica",
-    "intestino delgado", "processo espinhoso", "crista ilíaca", "coluna lombar",
-    "coluna cervical", "coluna torácica", "membro superior", "membro inferior",
-    "clavícula", "escápula", "rádio", "ulna", "carpo", "metacarpo", "falange",
-    "calcâneo", "tarso", "metatarso", "cotovelo", "antebraço", "braço", "perna",
-    "coxa", "pé", "face", "seios da face", "seios paranasais", "costela",
-    "mediastino", "pleura", "brônquio", "alvéolo", "baço", "pâncreas",
-    "vesícula biliar", "cólon", "reto", "útero", "ovário", "próstata", "encéfalo",
-    "cérebro", "cerebelo", "tronco encefálico", "medula espinhal", "seio",
-    "iodo", "gadolínio", "contraste iodado", "meio de contraste", "reação adversa",
-    "gravidez", "gestante", "pediátrico", "criança", "idoso", "trauma", "fratura",
-    "luxação", "derrame pleural", "pneumotórax", "atelectasia", "nódulo", "massa",
-    "calcificação", "osteoporose", "tumor", "metástase", "isquemia", "hemorragia",
-    "angiotomografia", "angiografia", "radiologia intervencionista", "stent",
-    "biópsia", "drenagem", "ecogenicidade", "hipoecoico", "hiperecoico", "anecoico",
-    "sombra acústica", "reforço acústico", "impedância acústica", "piezoelétrico",
-    "tempo de eco", "tempo de repetição", "campo magnético", "radiofrequência",
-    "gradiente", "ressonância magnética", "tomografia computadorizada",
-    "radiografia", "densidade óptica", "resolução espacial", "resolução de contraste",
-    "relação sinal-ruído", "fator de exposição", "miliamperagem", "quilovoltagem",
-    "efeito determinístico", "dose equivalente", "dose efetiva", "limite de dose",
-    "área controlada", "área supervisionada", "biombo", "protetor de tireoide",
-    "protetor gonadal", "acelerador linear", "planejamento", "isocentro",
-    "simulador", "fracionamento", "órgão de risco", "volume alvo",
-    "radiologia odontológica", "panorâmica", "periapical", "interproximal",
-    "oclusal", "cefalometria", "decúbito", "oblíqua", "ortostática", "raio central",
-    "cassete", "chassi", "bucky", "radiologista", "físico médico", "serviço-escola"
-]
+tokens = re.findall(r"[a-zà-öø-ÿ]{3,}", "\n".join(texts).lower())
+top300_words = Counter(t for t in tokens if t not in stopwords).most_common(300)
 
-acronyms = [
-    "TE", "TR", "DNA", "MLO", "AP", "PA", "CC", "RF", "DLP", "TC", "IV", "PET",
-    "PACS", "SPECT", "MR", "CR", "DICOM", "RM", "MN", "RT", "PTV", "HU", "IR",
-    "FDG", "GTV", "CTV", "VMAT", "US", "PET-CT", "IMRT", "FLAIR", "DR",
-    "SPECT-CT", "CTDIvol", "DAP", "KAP", "SID", "OID", "AEC", "EI", "DI", "SNR",
-    "SAR", "STIR", "DWI", "DXA", "DEXA", "LINAC", "CBCT", "BI-RADS"
-]
+bg_counter = Counter()
+for txt in texts:
+    toks = re.findall(r"[a-zà-öø-ÿ]{2,}", txt.lower())
+    for i in range(len(toks) - 1):
+        a, b = toks[i], toks[i+1]
+        if len(a) >= 3 and len(b) >= 3 and a not in stopwords and b not in stopwords:
+            bg_counter[f"{a} {b}"] += 1
+top150_bigrams = bg_counter.most_common(150)
 
-present, missing = [], []
-for t in domain_terms:
-    pat = r"\b" + re.escape(t) + r"\b"
-    c = len(re.findall(pat, corpus_low))
-    if c >= 5:
-        if t in glossary_low:
-            present.append((t, c))
-        else:
-            missing.append((t, c))
+tech_words = {
+    "paciente", "imagem", "imagens", "lado", "lados", "sala", "campo", "exame", "feixe",
+    "corpo", "exposição", "sinal", "dose", "tubo", "pedido", "osso", "ossos", "região",
+    "detector", "tempo", "frente", "posição", "protocolo", "radiação", "equipamento",
+    "contraste", "mesa", "coluna", "energia", "registro", "série", "faixa", "simulação",
+    "aparelho", "cabeça", "plano", "tecido", "corte", "proteção", "tensão", "tórax",
+    "anterior", "perfil", "direita", "direito", "raios", "movimento", "fêmur", "ruído",
+    "aquisição", "material", "luz", "esquerda", "esquerdo", "fonte", "distância",
+    "janela", "frequência", "leitura", "pulso", "efeito", "abdome", "técnica",
+    "diafragma", "critério", "risco", "axial", "lateral", "quadril", "borda", "líquido",
+    "pele", "mão", "mãos", "braço", "radiografia", "supervisão", "metal", "monitor",
+    "gordura", "preparo", "avental", "dor", "receptor", "bobina", "nível", "médico",
+    "pelve", "eco", "técnico", "vista", "limite", "elétrons", "pulmões", "mama",
+    "brilho", "sangue", "rotação", "membro", "superior", "criança", "identificação",
+    "corrente", "joelho", "tomografia", "painel", "triagem", "cobertura", "centro",
+    "divergência", "fótons", "coração", "alvo", "espalhamento", "estrutura", "arquivo",
+    "bexiga", "lombar", "sagital", "bário", "conferência"
+}
 
-acr_present, acr_missing = [], []
-for a in acronyms:
-    pat = r"\b" + re.escape(a) + r"\b"
-    c = len(re.findall(pat, corpus))
-    if c >= 1:
-        if a.lower() in glossary_low:
-            acr_present.append((a, c))
-        else:
-            acr_missing.append((a, c))
+tech_bigrams = {
+    "lado direito", "lado esquerdo", "linha média", "corte axial", "sínfise púbica",
+    "plano sagital", "radiação espalhada", "tecido mole", "medicina nuclear",
+    "proteção radiológica", "radiação ionizante", "direita esquerda", "coluna lombar",
+    "sagital mediano", "ponto focal", "crista ilíaca", "cristas ilíacas",
+    "abdome superior", "luz visível", "câmara gama", "meia vida", "processo espinhoso",
+    "energia máxima", "serviço escola", "ímã principal", "feixe ligado",
+    "plano coronal", "tubo digestivo", "tubo digestório", "feixe cônico",
+    "corpo inteiro", "spin eco", "intestino delgado", "caixa torácica",
+    "equipe forense", "laboratório didático", "membro superior", "campo aberto",
+    "caixa craniana", "exame anterior", "veia cava", "incisura jugular",
+    "esqueleto axial", "sulco inframamário", "dose absorvida", "decisão clínica",
+    "medula espinal", "corrente tempo", "imagem digital", "física médica",
+    "material radioativo", "área isolada", "tensão alternada", "radio oncologista",
+    "ação corretiva", "processo xifoide", "dose área", "membro inferior",
+    "área controlada", "possível gravidez", "sistema nervoso", "número atômico",
+    "fêmur proximal", "magnetização longitudinal"
+}
 
-print(f"Unidades analisadas: {len(files)}")
-print(f"Termos técnicos recorrentes (>=5 ocorrencias): {len(present)}/{len(present)+len(missing)} cobertos")
-print(f"Siglas técnicas presentes (>=1 ocorrencia): {len(acr_present)}/{len(acr_present)+len(acr_missing)} cobertas")
-print("MISSING TERMS:", missing)
-print("MISSING ACRONYMS:", acr_missing)
+raw = open("docs/content/eua/glossario-pt-en.md").read()
+sec5 = raw.split("## 5. Glossário por domínio", 1)[1]
+col1 = "\n".join(
+    line.split("|")[1]
+    for line in sec5.splitlines()
+    if line.startswith("|") and "---" not in line and "Termo (pt-BR)" not in line
+).lower().replace("-", " ")
+
+singular_map = {
+    "ossos": "osso", "mãos": "mão", "imagens": "imagem", "lados": "lado",
+    "fótons": "fóton", "elétrons": "elétron", "cristas ilíacas": "crista ilíaca",
+    "raios": "raios x", "direito": "direita", "esquerdo": "esquerda"
+}
+
+def in_col1(term):
+    t = term.replace("-", " ")
+    if re.search(r"\b" + re.escape(t) + r"\b", col1):
+        return True
+    s = singular_map.get(term)
+    return bool(s and re.search(r"\b" + re.escape(s.replace("-", " ")) + r"\b", col1))
+
+w_tech = [(w, c) for w, c in top300_words if w in tech_words]
+w_missing = [(w, c) for w, c in w_tech if not in_col1(w)]
+b_tech = [(b, c) for b, c in top150_bigrams if b in tech_bigrams]
+b_missing = [(b, c) for b, c in b_tech if not in_col1(b)]
+
+print(f"Unidades: {len(files)} | Fragmentos: {len(texts)}")
+print(f"Top 300 palavras: {len(w_tech)} tecnicos, {300-len(w_tech)} nao tecnicos | Cobertos Col-1: {len(w_tech)-len(w_missing)}/{len(w_tech)} | Missing: {w_missing}")
+print(f"Top 150 bigramas: {len(b_tech)} tecnicos, {150-len(b_tech)} nao tecnicos | Cobertos Col-1: {len(b_tech)-len(b_missing)}/{len(b_tech)} | Missing: {b_missing}")
 PY
 ```
 
-> **Resultado medido em 2026-11-29 (saída exata do comando acima):**
+> **Resultado medido em 2026-11-29 (após o adendo EUA-B3):**
 > ```text
-> Unidades analisadas: 40
-> Termos técnicos recorrentes (>=5 ocorrencias): 218/218 cobertos
-> Siglas técnicas presentes (>=1 ocorrencia): 35/35 cobertas
-> MISSING TERMS: []
-> MISSING ACRONYMS: []
+> Unidades: 40 | Fragmentos: 29546
+> Top 300 palavras: 121 tecnicos, 179 nao tecnicos | Cobertos Col-1: 121/121 | Missing: []
+> Top 150 bigramas: 64 tecnicos, 86 nao tecnicos | Cobertos Col-1: 64/64 | Missing: []
 > ```
 
 ---
@@ -237,6 +238,14 @@ PY
 | CC (craniocaudal) | CC (craniocaudal) view | **FDA-MQSA** (2026-11-29); **ACR-PPTS** (2026-11-29) | Manter sigla `CC`. |
 | Leito / Radiografia no leito | Bedside / Portable (mobile) radiography | **ASRT-PS** (2026-11-29); **Bontrager** (10th ed.) | Nos EUA usa-se tanto `portable` quanto `mobile` / `bedside radiography`. |
 | Repetição (de exame/imagem) | Repeat / Repeat exposure | **Fauber** (6th ed.); **AAPM** (`https://www.aapm.org/pubs/reports/`, 2026-11-29) | Em controle de qualidade: `reject/repeat analysis`. |
+| Frente / Vista | Frontal projection (`AP`/`PA`) / View | **Bontrager** (10th ed.); **Merrill's** (15th ed.) | Usar `frontal` ou a sigla exata (`AP`/`PA`); reservar `view` para contextos consagrados (mamografia, `Y view`). |
+| Direita / Esquerda (`lado direito` / `lado esquerdo` / `direita esquerda`) | Right (`R`) / Left (`L`) / Laterality (`right and left`) | **Bontrager** (10th ed.); **ASRT-PS** (2026-11-29) | Sempre checar lateralidade anatômica (`right side` / `left side`) antes de expor. |
+| Linha média / Centro | Midline (median plane) / Center (centering) | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | **Ortografia EUA:** `center` / `centering` (nunca *"centre"*). |
+| Borda / Cobertura / Estrutura | Border (margin) / Anatomical coverage / Anatomical structure | **Bontrager** (10th ed.); **ACR-PPTS** (2026-11-29) | Critérios de avaliação de imagem (incluir todas as bordas e cobertura anatômica). |
+| Movimento | Motion (`patient motion` / `respiratory motion`) | **Fauber** (6th ed.); **Bontrager** (10th ed.) | Principal causa de borramento (`motion blur`). |
+| Região / Corpo / Corpo inteiro | Anatomical region (body part) / Body / Whole-body | **OpenStax** (2026-11-29); **RadInfo** (2026-11-29) | Em PET/medicina nuclear/dosimetria: `whole-body scan` / `whole-body dose`. |
+| Campo aberto | Open field (uncollimated / wide field) | **FDA-Rad** (2026-11-29); **Fauber** (6th ed.) | Campo sem colimação adequada eleva dose e espalhamento. |
+| Critério (de avaliação) | Evaluation criterion (pl. evaluation criteria) | **Bontrager** (10th ed.) | Critérios objetivos de posicionamento e qualidade da imagem. |
 
 ### 5.2 Física das radiações e qualidade de imagem
 
@@ -287,6 +296,19 @@ PY
 | Impedância acústica / Piezoelétrico | Acoustic impedance / Piezoelectric | **FDA-US** (2026-11-29); **Bushong** (12th ed.) | Base física da formação de eco no transdutor. |
 | Doppler | Doppler (`color Doppler`, `spectral Doppler`) | **FDA-US** (2026-11-29); **RadInfo** (2026-11-29) | Sempre com `D` maiúsculo. |
 | Meia-vida | Half-life (`physical` / `biological` / `effective half-life`) | **Bushong** (12th ed.); **NCRP** (2026-11-29) | Hifenizado em en-US. |
+| Elétron (`elétrons`) / Alvo | Electron (`electrons`) / Target (`anode target`) | **Bushong** (12th ed.) | Elétrons acelerados do cátodo atingem o alvo de tungstênio no ânodo. |
+| Espalhamento / Divergência (do feixe) | Scatter (scattering) / Beam divergence | **Bushong** (12th ed.); **Fauber** (6th ed.) | Em fluxo clínico, `divergência` também significa `discrepancy` (no pedido/identificação). |
+| Energia máxima | Maximum photon energy (`peak energy`) | **Bushong** (12th ed.) | Determinada diretamente pelo valor de `kVp`. |
+| Corrente-tempo (`corrente tempo`, `mAs`) | Tube current-time product (`mAs`) | **Bushong** (12th ed.); **Fauber** (6th ed.) | Produto da corrente (`mA`) pelo tempo de exposição (`s`). |
+| Tensão alternada | Alternating current (`AC`) / Alternating voltage | **Bushong** (12th ed.) | Alimentação elétrica antes da retificação no gerador. |
+| Luz / Luz visível | Light (`collimator light`) / Visible light | **Bushong** (12th ed.); **FDA-Rad** (2026-11-29) | Campo luminoso do colimador e espectro eletromagnético. |
+| Número atômico (`Z`) | Atomic number (`Z`) | **Bushong** (12th ed.) | Determina fortemente a probabilidade do efeito fotoelétrico. |
+| Magnetização longitudinal (`Mz`) | Longitudinal magnetization (`Mz`) | **Bushong** (12th ed.); **RadInfo** (2026-11-29) | Recuperação `T1` ao longo do eixo principal `B0` em RM. |
+| Imagem digital / Série / Faixa | Digital image / Image series / Range (`dynamic range`, `kVp range`) | **Fauber** (6th ed.); **ACR-PPTS** (2026-11-29) | `series` em TC/RM designa cada conjunto de cortes de uma aquisição. |
+| Técnica (radiográfica) | Radiographic technique (`technical factors`) | **Fauber** (6th ed.); **Bontrager** (10th ed.) | Conjunto de parâmetros (`kVp`, `mAs`, `SID`, grade). |
+| Fonte (de radiação) | Radiation source (`x-ray source` / `radioactive source`) | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Em medicina nuclear e braquiterapia: `sealed` / `unsealed source`. |
+| Líquido / Metal / Material | Fluid (liquid) / Metal (`metallic object`) / Material | **ACR-PPTS** (2026-11-29); **RadInfo** (2026-11-29) | Em TC/RM, metal causa artefato de endurecimento ou suscetibilidade (`metal artifact`). |
+| Física médica | Medical physics | **AAPM** (`https://www.aapm.org/pubs/reports/`, 2026-11-29) | Disciplina responsável por dosimetria, blindagem e CQ. |
 
 ### 5.3 Proteção radiológica, radiobiologia e dosimetria
 
@@ -316,6 +338,13 @@ PY
 | Taxa de absorção específica (`SAR`) | Specific absorption rate (`SAR`) | **ACR-PPTS** (2026-11-29); **Bushong** (12th ed.) | Medida de aquecimento por RF em RM (`W/kg`). |
 | Controle de qualidade (CQ) | Quality control (QC) / Quality assurance (QA) | **FDA-MQSA** (2026-11-29); **ACR-PPTS** (2026-11-29) | **Converter sigla:** `CQ` → `QC`. |
 | Fantoma | Phantom | **AAPM** (2026-11-29); **FDA-MQSA** (2026-11-29) | Objeto de teste para calibração e CQ. |
+| Produto dose-área (`dose área` / `DAP`) | Dose-area product (`DAP`) / Kerma-area product (`KAP`) | **FDA-Fluoro** (2026-11-29); **AAPM** (2026-11-29) | Forma por extenso de `DAP`; ver § 3. |
+| Material radioativo | Radioactive material | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Manipulação e descarte em medicina nuclear e braquiterapia. |
+| Área isolada | Restricted area / Isolation area | **NCRP** (2026-11-29) | Controle de acesso em radioterapia, braquiterapia e medicina nuclear. |
+| Feixe ligado | Beam-on (`beam-on time` / `x-ray beam on`) | **FDA-Fluoro** (2026-11-29); **NCRP** (2026-11-29) | Indica emissão ativa de radiação ionizante na sala. |
+| Risco / Possível gravidez | Risk (`radiation risk`) / Possible pregnancy (`pregnancy screening`) | **NCRP** (2026-11-29); **ACR-PPTS** (2026-11-29) | Sempre confirmar possibilidade de gravidez antes de exames com radiação ionizante. |
+| Ação corretiva | Corrective action | **FDA-MQSA** (2026-11-29); **ACR-PPTS** (2026-11-29) | Procedimento formal de CQ quando um teste sai da tolerância. |
+| Pele | Skin (`skin dose` / `entrance skin exposure`) | **FDA-Fluoro** (2026-11-29); **NCRP** (2026-11-29) | Órgão crítico para reações teciduais em fluoroscopia prolongada. |
 
 ### 5.4 Equipamentos, modalidades e informática em imagem
 
@@ -348,6 +377,10 @@ PY
 | Radiologia intervencionista (`IR`) / Angiografia | Interventional radiology (`IR`) / Angiography | **RadInfo** (2026-11-29); **ACR-PPTS** (2026-11-29) | Incluir `catheter`, `stent`, `biopsy`, `drainage`, `CT angiography (CTA)` (angiotomografia). |
 | Radiologia odontológica (`CBCT`) | Dental radiography / Cone-beam CT (`CBCT`) | **RadInfo** (2026-11-29); **FDA-CT** (2026-11-29) | Modalidades: `panoramic` (panorâmica), `periapical`, `bitewing` (interproximal), `occlusal` (oclusal), `cephalometric` (cefalometria). |
 | `PACS` / `DICOM` | `PACS` (*Picture Archiving and Communication System*) / `DICOM` | **ACR-PPTS** (2026-11-29); **RadInfo** (2026-11-29) | Siglas universais; não traduzir. |
+| Equipamento / Aparelho | Imaging equipment / Unit (`x-ray unit`, `scanner`, `machine`) | **ASRT-PS** (2026-11-29); **FDA-Rad** (2026-11-29) | Usar `scanner` para TC/RM e `x-ray unit` para radiografia. |
+| Painel / Monitor | Control panel (`flat-panel detector`) / Monitor (`display monitor`) | **Fauber** (6th ed.); **ACR-PPTS** (2026-11-29) | Distinguir `control panel` (console), `flat-panel detector` (DR) e `display monitor`. |
+| Simulação | Simulation (`CT simulation` / `clinical simulation`) | **RadInfo** (2026-11-29); **ASRT-PS** (2026-11-29) | Usado em radioterapia (`CT simulation`) e no laboratório didático. |
+| Arquivo / Registro | Archive (`PACS archive`, `image file`) / Record (`medical record`, `chart`) | **ACR-PPTS** (2026-11-29); **ASRT-PS** (2026-11-29) | Em radiologia clínica nos EUA: `patient chart` / `electronic health record (EHR)`. |
 
 ### 5.5 Anatomia e marcos anatômicos
 
@@ -378,6 +411,16 @@ PY
 | Membro inferior / Quadril / Coxa / Fêmur | Lower extremity (lower limb) / Hip / Thigh / Femur | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Em pedidos nos EUA, "radiografia de coxa" = `femur`. |
 | Joelho / Patela / Perna / Tíbia / Fíbula | Knee / Patella / Lower leg (tibia-fibula) / Tibia / Fibula | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Usar `lower leg` ou `tibia and fibula` para evitar ambiguidade de "leg". |
 | Tornozelo / Pé / Calcâneo / Tarso / Metatarso | Ankle / Foot / Calcaneus / Tarsus (tarsal bones) / Metatarsal | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Termos padrão. |
+| Cabeça / Caixa craniana | Head / Cranium (cranial vault) | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Em TC: `head CT`. |
+| Esqueleto axial | Axial skeleton | **OpenStax** (2026-11-29) | Crânio, coluna vertebral e caixa torácica. |
+| Medula espinal / Sistema nervoso | Spinal cord / Nervous system (`central nervous system, CNS`) | **OpenStax** (2026-11-29) | Variante ortográfica de `medula espinhal` recorrente no corpus. |
+| Coluna lombar | Lumbar spine (`L-spine`) | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Segmento mais frequente de coluna nas aulas. |
+| Incisura jugular / Processo xifoide | Jugular notch (`suprasternal notch`) / Xiphoid process | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Marcos anatômicos centrais de tórax e abdome superior. |
+| Veia cava / Sangue | Vena cava (`SVC` / `IVC`) / Blood | **OpenStax** (2026-11-29); **RadInfo** (2026-11-29) | `superior vena cava (SVC)` e `inferior vena cava (IVC)`. |
+| Sulco inframamário | Inframammary fold (`IMF`) | **ACR-PPTS** (2026-11-29); **Bontrager** (10th ed.) | Critério obrigatório de posicionamento em mamografia (`MLO`). |
+| Abdome superior | Upper abdomen | **Bontrager** (10th ed.); **RadInfo** (2026-11-29) | Região anatômica frequente em TC, RM e ultrassom. |
+| Tubo digestivo / Tubo digestório | Digestive tract / Gastrointestinal (`GI`) tract | **OpenStax** (2026-11-29); **RadInfo** (2026-11-29) | Ambas as formas portuguesas ocorrem no corpus; padronizar como `GI tract` ou `digestive tract`. |
+| Fêmur proximal | Proximal femur | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Região-chave em radiografia de quadril e densitometria (`DXA`). |
 
 ### 5.6 Fluxo clínico, meios de contraste, patologias e papéis da equipe
 
@@ -396,6 +439,12 @@ PY
 | Radiologista / Médico solicitante | Radiologist / Ordering physician (referring provider) | **ACR-PPTS** (2026-11-29); **ASRT-PS** (2026-11-29) | `ordering provider` também é amplamente aceito nos EUA (inclui NP/PA). |
 | Físico médico | Medical physicist | **AAPM** (`https://www.aapm.org/pubs/reports/`, 2026-11-29); **ACR-PPTS** (2026-11-29) | Responsável por calibração, blindagem e CQ avançado. |
 | Serviço-escola / Laboratório didático | Clinical training site / Teaching lab (simulation lab) | **ASRT-PS** (2026-11-29) | Adaptação natural do cenário didático das 40 unidades. |
+| Paciente / Sala (de exame) | Patient / Exam room (`imaging room`) | **ASRT-PS** (2026-11-29); **Bontrager** (10th ed.) | Alinhado ao uso de `exam room` na EUA-A2 (`firstRunCopy.ts`). |
+| Pedido (de exame) / Protocolo | Imaging order (`requisition`) / Protocol (`imaging protocol`) | **ASRT-PS** (2026-11-29); **ACR-PPTS** (2026-11-29) | Conferir o pedido antes de posicionar ou administrar contraste. |
+| Identificação / Conferência | Patient identification (`two patient identifiers`) / Verification (`time-out` / `safety check`) | **ASRT-PS** (2026-11-29); **ACR-PPTS** (2026-11-29) | Padrão de segurança nos EUA: confirmar dois identificadores do paciente. |
+| Preparo / Exame anterior | Patient preparation (`exam prep`) / Prior exam (`prior study` / `comparison exam`) | **RadInfo** (2026-11-29); **ACR-PPTS** (2026-11-29) | Jejum, retirada de metais e revisão de exames prévios. |
+| Leitura / Decisão clínica / Dor | Reading (`interpretation`, `dosimeter reading`) / Clinical decision / Pain | **ACR-PPTS** (2026-11-29); **ASRT-PS** (2026-11-29) | Lembrar que o tecnólogo não emite laudo nem decide conduta clínica sozinho. |
+| Supervisão / Radio-oncologista (`radio oncologista`) / Equipe forense | Supervision (`direct supervision`) / Radiation oncologist / Forensic team (`forensic radiology team`) | **ASRT-PS** (2026-11-29); **ACR-PPTS** (2026-11-29) | Papéis de supervisão docente, radioterapia e radiologia forense. |
 
 ### 5.7 Termos de interface, navegação e gamificação (`radiant-app/src/`)
 
@@ -427,3 +476,11 @@ PY
 | Créditos de imagens | Image Credits | **UI-App** (`ImageCreditsScreen.tsx`, 2026-11-29) | Manter link visível nos Ajustes junto a `Open-Source & Font Licenses` (SIL OFL 1.1). |
 | Dica / Explicação | Hint / Explanation | **UI-App** (2026-11-29) | Usado no fluxo de questão e revisão. |
 | Continuar / Pular / Avançar | Continue / Skip / Next | **UI-App** (2026-11-29) | Botões curtos com alto contraste. |
+| Recuperação de vidas (`volta a cada X min` / `se recuperando`) | Refill (`refills every {minutes} min` / `keep refilling`) | **UI-App** (`origin/eua/a2-camada-de-idiomas:subscriptionCopy.ts`, 2026-11-29) | Verbo idiomático adotado na EUA-A2 para regeneração de `Hearts`. |
+| Sala de exame (`situações de sala`) | Exam room (`scenarios from the exam room`) | **UI-App** (`firstRunCopy.ts`, 2026-11-29) | Termo curto e natural para o ambiente de prática clínica do aluno. |
+| Avaliação / Avaliações | Assessment / Assessments | **UI-App** (`subscriptionCopy.ts`, 2026-11-29) | Usado na comparação de planos e nos blocos avaliativos da trilha. |
+| Moldura Ouro (`moldura-ouro`) | Gold Frame | **UI-App** (`subscriptionCopy.ts`, 2026-11-29) | Uma das 3 decorações exclusivas de perfil liberadas pela assinatura. |
+| Selo Cometa (`selo-cometa`) | Comet Badge | **UI-App** (`subscriptionCopy.ts`, 2026-11-29) | Uma das 3 decorações exclusivas de perfil liberadas pela assinatura. |
+| Cartão Dourado (`cartao-dourado`) | Gold Card | **UI-App** (`subscriptionCopy.ts`, 2026-11-29) | Uma das 3 decorações exclusivas de perfil liberadas pela assinatura. |
+| Lembretes de estudo (canal de notificação) | Study reminders | **UI-App** (`catalog.ts` `studyChannelName`, 2026-11-29) | Nome do canal local de notificações de estudo em `en-US`. |
+| Conta da Apple | Apple Account | **UI-App** (`subscriptionCopy.ts`, 2026-11-29); **Apple** (`https://developer.apple.com/`, 2026-11-29) | Termo oficial atual da Apple (substituiu "Apple ID" a partir do iOS 18). |
