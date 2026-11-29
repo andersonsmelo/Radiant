@@ -4,6 +4,7 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 
 import { galaxyColors, hudLabelTones, medalColors } from '../../../ui/theme';
 
+import { AppLocaleContext } from '../../../localization/localization';
 import MissionsScreen from './MissionsScreen';
 import { DailyMissionsService } from '../services/DailyMissionsService';
 
@@ -23,8 +24,9 @@ jest.mock('../../student-checkpoints/useShadowCheckpoint', () => ({
   STUDENT_CHECKPOINT_SHADOW_CONTENT_VERSION: 'test',
   useShadowCheckpoint: () => undefined,
 }));
+jest.mock('@react-native-async-storage/async-storage', () => require('@react-native-async-storage/async-storage/jest/async-storage-mock'));
 jest.mock('../services/DailyMissionsService', () => ({
-  MISSION_BONUS_XP: 5,
+  ...jest.requireActual('../services/DailyMissionsService'),
   DailyMissionsService: { sync: jest.fn() },
 }));
 
@@ -48,6 +50,16 @@ describe('MissionsScreen na rota /missions', () => {
     expect(screen.getByLabelText('Acerte 5 seguidas. Concluída, +5 XP.')).toBeTruthy();
     // Concluída sem bônus creditado não promete XP.
     expect(screen.getByLabelText('Bata a meta diária. Concluída.')).toBeTruthy();
+  });
+
+  it('localiza em en-US o título e o progresso da mesma missão', async () => {
+    sync.mockResolvedValue({ bonusXp: 0, missions: [
+      { id: 'aula-2', title: 'Conclua 2 aulas', progress: 1, goal: 2, done: false, rewarded: false },
+    ] });
+    render(<AppLocaleContext.Provider value="en-US"><MissionsScreen /></AppLocaleContext.Provider>);
+    expect(screen.getByRole('header', { name: 'Daily Missions' })).toBeTruthy();
+    expect(await screen.findByLabelText('Complete 2 Lessons. 1 of 2.')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Continue Study Path' })).toBeTruthy();
   });
 
   it('diz que não leu quando a leitura falha, sem inventar missão', async () => {

@@ -870,7 +870,7 @@ const styles = StyleSheet.create({
   unitCaption: { ...typography.micro, color: galaxyColors.textSecondary },
 });
 
-const statusKeys = {
+const statusMessages = {
     completed: 'journeyCompleted',
     active: 'journeyInProgress',
     resumable: 'journeyResume',
@@ -890,7 +890,7 @@ export function scheduledReviewLabel(node: JourneyNode, locale: AppLocale): stri
 }
 
 export function trailNodeStatus(node: JourneyNode, locale: AppLocale) {
-    return scheduledReviewLabel(node, locale) ?? copyFor(locale)(statusKeys[node.status] ?? 'journeyLocked');
+    return scheduledReviewLabel(node, locale) ?? copyFor(locale)(statusMessages[node.status] ?? 'journeyLocked');
 }
 
 export function trailRecommendation(locale: AppLocale, recommended: boolean, reason: NextNodeDecision['reason'] | undefined, count: number) {

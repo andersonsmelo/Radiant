@@ -15,7 +15,7 @@ import { DecorationBadge, cardStyle, frameStyles } from '../components/Decoratio
 
 type Reading = { state: 'loading' } | { state: 'ready'; data: DecorationsState } | { state: 'unavailable' };
 
-const slotKeys = { moldura: 'decorationFrameSlot', selo: 'decorationBadgeSlot', cartao: 'decorationCardSlot' } as const;
+const slotMessages = { moldura: 'decorationFrameSlot', selo: 'decorationBadgeSlot', cartao: 'decorationCardSlot' } as const;
 
 function Preview({ item }: { item: Decoration }) {
   if (item.art.type === 'selo') return <DecorationBadge item={item} size={28} />;
@@ -77,7 +77,7 @@ export default function DecorationsScreen() {
           {reading.state === 'loading' ? <Text key={`t4-${fontScale}`} style={styles.detail}>{t('decorationLoading')}</Text>
             : reading.state === 'unavailable' ? <Text key={`t5-${fontScale}`} style={styles.detail} accessibilityRole="alert">{t('decorationUnavailable')}</Text>
               : DECORATION_SLOTS.map(({ slot }) => <View key={slot} style={styles.section}>
-                <Text key={`t6-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t(slotKeys[slot])}</Text>
+                <Text key={`t6-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t(slotMessages[slot])}</Text>
                 {DECORATIONS.filter(d => d.slot === slot).map(item => {
                   const feminine = item.slot === 'moldura';
                   const { name, description } = decorationText(item, locale);

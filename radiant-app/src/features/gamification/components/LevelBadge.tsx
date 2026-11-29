@@ -8,7 +8,7 @@ import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
 import { levelFromXp } from '../services/levelFromXp';
 
-const levelKeys = ['profileLevelOne', 'profileLevelTwo', 'profileLevelThree', 'profileLevelFour', 'profileLevelFive', 'profileLevelSix', 'profileLevelSeven', 'profileLevelEight', 'profileLevelNine', 'profileLevelTen', 'profileLevelEleven', 'profileLevelTwelve'] as const;
+const levelTitles = ['profileLevelOne', 'profileLevelTwo', 'profileLevelThree', 'profileLevelFour', 'profileLevelFive', 'profileLevelSix', 'profileLevelSeven', 'profileLevelEight', 'profileLevelNine', 'profileLevelTen', 'profileLevelEleven', 'profileLevelTwelve'] as const;
 
 type LevelBadgeProps = {
   /** XP total; `null` enquanto não foi lido. Sem leitura não há nível nem subida. */
@@ -45,7 +45,7 @@ export function LevelBadge({ xp, feedback }: LevelBadgeProps): React.ReactElemen
 
   if (!known) return null;
   const level = t('profileLevel', { level: formatCount(info.level, locale) });
-  const title = t(levelKeys[Math.min(info.level, levelKeys.length) - 1]);
+  const title = t(levelTitles[Math.min(info.level, levelTitles.length) - 1]);
   const progress = t('profileLevelProgress', { xp: formatCount(info.xpIntoLevel, locale), total: formatCount(info.xpForNext, locale) });
 
   return (

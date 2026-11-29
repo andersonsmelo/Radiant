@@ -62,7 +62,7 @@ export const DECORATION_SLOTS: readonly { slot: DecorationSlot; title: string }[
     { slot: 'cartao', title: t('decorationCardSlot') },
 ];
 
-const decorationCopyKeys = {
+const decorationMessages = {
     'moldura-aurora': ['decorationMolduraAurora', 'decorationMolduraAuroraDescription'],
     'moldura-orbita': ['decorationMolduraOrbita', 'decorationMolduraOrbitaDescription'],
     'moldura-nebulosa': ['decorationMolduraNebulosa', 'decorationMolduraNebulosaDescription'],
@@ -77,7 +77,7 @@ const decorationCopyKeys = {
 } as const;
 
 export function decorationText(item: Decoration, locale: AppLocale) {
-    const keys = decorationCopyKeys[item.id as keyof typeof decorationCopyKeys];
+    const keys = decorationMessages[item.id as keyof typeof decorationMessages];
     if (!keys) return { name: item.name, description: item.description };
     const t = copyFor(locale);
     const [name, description] = keys;
