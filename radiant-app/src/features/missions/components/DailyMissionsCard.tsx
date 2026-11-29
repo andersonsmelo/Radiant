@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import React from 'react';
 import { Pressable, StyleSheet, Text } from 'react-native';
 
@@ -14,15 +16,17 @@ type DailyMissionsCardProps = {
 
 /** Entrada das missões do dia: uma linha que se toca, como a de revisão da trilha. */
 export function DailyMissionsCard({ missions, onPress }: DailyMissionsCardProps): React.ReactElement | null {
+  const t = useCopy();
+  const locale = useLocale();
   if (!missions || missions.length === 0) return null;
   const done = missions.filter(mission => mission.done).length;
-  const status = done === missions.length ? 'Todas concluídas' : `${done} de ${missions.length} concluídas`;
+  const status = done === missions.length ? t('missionAllDone') : t('missionCount', { done: formatCount(done, locale), total: formatCount(missions.length, locale) });
 
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`Missões de hoje. ${status}. Ver.`} onPress={onPress} style={styles.row}>
-      <Text style={styles.text} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>Missões de hoje</Text>
+    <Pressable accessibilityRole="button" accessibilityLabel={t('missionCardLabel', { status })} testID="daily-missions-row" onPress={onPress} style={styles.row}>
+      <Text style={styles.text} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{t('missionTitle')}</Text>
       <Text style={styles.status} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{status}</Text>
-      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>Ver</Text>
+      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{t('profileDecorationsView')}</Text>
     </Pressable>
   );
 }

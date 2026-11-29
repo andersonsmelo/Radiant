@@ -5,7 +5,7 @@ import { Link, router } from 'expo-router';
 
 import { openBrowserAsync, WebBrowserPresentationStyle } from 'expo-web-browser';
 import { AppButton } from '../../../components/ui/AppButton';
-import { LEGAL_LINKS } from '../../../config/legal';
+import { legalLinksFor } from '../../../config/legal';
 import { galaxyColors } from '../../../ui/theme';
 import { layout, radius, space, typography } from '../../../ui/styles';
 import { CloseIcon } from '../../../ui/components/VerdictIcons';
@@ -72,6 +72,7 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
     const locale = useLocale();
     const t = copyFor(locale);
     const appName = t('appName');
+    const legalLinks = legalLinksFor(locale);
     const lifeCount = new Intl.NumberFormat(locale).format(MAX_HEARTS);
 
     // Funil local da F8: só conta, nunca envia. Desligada, `record` não escreve.
@@ -349,8 +350,8 @@ export default function SubscriptionScreen({ service = subscriptionService, nowM
                     <AppButton label={t('subscriptionRestore')} variant="ghost" disabled={busy} onPress={() => void restore()} />
                     <View style={styles.links}>
                         {[
-                            { href: LEGAL_LINKS.terms.href, label: t('subscriptionTerms'), hint: t('subscriptionTermsHint') },
-                            { href: LEGAL_LINKS.privacy.href, label: t('subscriptionPrivacy'), hint: t('subscriptionPrivacyHint') },
+                            { href: legalLinks.terms.href, label: t('subscriptionTerms'), hint: t('subscriptionTermsHint') },
+                            { href: legalLinks.privacy.href, label: t('subscriptionPrivacy'), hint: t('subscriptionPrivacyHint') },
                         ].map(({ href, label, hint }) => (
                             <Link key={href} href={href} target="_blank" asChild onPress={async event => {
                                 if (process.env.EXPO_OS === 'web') return;

@@ -2,6 +2,8 @@ import React, { useCallback, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router, useFocusEffect } from 'expo-router';
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import { GamificationService } from '../../gamification/services/GamificationService';
 import { MAX_STREAK_FREEZES, STREAK_DAYS_PER_FREEZE, StreakFreezeService } from '../../gamification/services/StreakFreezeService';
 import { DailyMissionsService } from '../../missions/services/DailyMissionsService';
@@ -36,6 +38,8 @@ export function currentUnit(trail: CurriculumTrail): JourneyUnit | null {
 
 /** Identidade e evidência local. Contador, última data, currículo e metas mantêm suas fontes. */
 export default function ProfileScreen() {
+  const t = useCopy();
+  const locale = useLocale();
   const { fontScale } = useWindowDimensions();
   const [gamification, setGamification] = useState<Reading<GamificationSnapshot>>({ state: 'loading' });
   const [curriculum, setCurriculum] = useState<Reading<CurriculumTrail>>({ state: 'loading' });
@@ -70,7 +74,7 @@ export default function ProfileScreen() {
   const snapshot = gamification.state === 'ready' ? gamification.data : null;
   const totalXp = snapshot?.totalXp;
   const validXp = typeof totalXp === 'number' && Number.isFinite(totalXp) && totalXp >= 0;
-  return <View style={styles.root}>
+  return <View style={styles.root} testID="profile-screen">
     <StarfieldBackground backgroundColor={galaxyColors.background} />
     <SafeAreaView style={styles.safe} edges={['top']}>
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
@@ -85,7 +89,7 @@ export default function ProfileScreen() {
           <DecorationsProfileRow state={decorations} />
         </View>
         {gamification.state !== 'loading' ? <Text key={`total-${fontScale}`} style={styles.total}>
-          {validXp ? `${totalXp} XP no total` : 'XP total indisponível'}
+          {validXp ? t('profileTotalXp', { xp: formatCount(totalXp, locale) }) : t('profileXpUnavailable')}
         </Text> : null}
       </ScrollView>
     </SafeAreaView>

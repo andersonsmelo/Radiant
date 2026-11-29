@@ -1,3 +1,4 @@
+import { useCopy } from '../../../localization/localization';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -34,14 +35,15 @@ type JourneyLevelBandProps = {
  * palavra. Cor sozinha nunca carrega informação neste projeto.
  */
 export function JourneyLevelBand({ trackId, trackTitle, unlocked, previousTrackTitle, behindRecommended = false }: JourneyLevelBandProps) {
-  const eyebrow = !unlocked ? 'Bloqueado' : behindRecommended ? 'Disponível' : 'Próximo nível';
-  const unlockHint = !unlocked && previousTrackTitle ? `Abre ao concluir ${previousTrackTitle}` : null;
+  const t = useCopy();
+  const eyebrow = t(!unlocked ? 'journeyLocked' : behindRecommended ? 'journeyAvailable' : 'journeyNextLevel');
+  const unlockHint = !unlocked && previousTrackTitle ? t('journeyLevelUnlock', { track: previousTrackTitle }) : null;
 
   return (
     <View
       testID={`journey-level-band-${trackId}`}
       accessibilityRole="header"
-      accessibilityLabel={`${eyebrow}: ${trackTitle}.${unlockHint ? ` ${unlockHint}.` : ''}`}
+      accessibilityLabel={t('journeyLevelLabel', { state: eyebrow, title: trackTitle, hint: unlockHint ? ` ${unlockHint}.` : '' })}
       style={styles.band}
     >
       <View style={styles.rule} />

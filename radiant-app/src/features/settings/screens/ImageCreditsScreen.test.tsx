@@ -1,6 +1,8 @@
 import React from 'react';
 import { Linking } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
+import { creditsMetadataEnUS } from '../../../localization/creditsMetadata';
+import { AppLocaleContext } from '../../../localization/localization';
 import ImageCreditsScreen from './ImageCreditsScreen';
 import { RTG_FIGURE_CREDITS, RTG_IMAGES } from '../../student-checkpoints/batches/rtgImages';
 
@@ -8,6 +10,17 @@ jest.mock('expo-router', () => ({ router: { back: jest.fn() } }));
 jest.mock('react-native-safe-area-context', () => {
     const { View } = jest.requireActual('react-native');
     return { SafeAreaView: View };
+});
+
+test('covers every generated credit in en-US and keeps its source and license', () => {
+    const credits = [...RTG_IMAGES, ...RTG_FIGURE_CREDITS];
+    expect(Object.keys(creditsMetadataEnUS).sort()).toEqual(credits.map(credit => credit.id).sort());
+    render(<AppLocaleContext.Provider value="en-US"><ImageCreditsScreen /></AppLocaleContext.Provider>);
+    expect(screen.getByRole('header', { name: 'Image Credits' })).toBeTruthy();
+    expect(screen.getAllByRole('link')).toHaveLength(credits.length * 2);
+    expect(screen.getAllByText('License: Public Domain').length).toBeGreaterThan(0);
+    expect(screen.getAllByText(`Author: ${credits[0].author}`).length).toBeGreaterThan(0);
+    expect(screen.getByText(creditsMetadataEnUS[credits[0].id].alt)).toBeTruthy();
 });
 
 describe('ImageCreditsScreen', () => {

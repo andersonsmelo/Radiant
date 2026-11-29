@@ -1,4 +1,4 @@
-import React, { createContext, useContext } from 'react';
+import React, { createContext, useContext, useMemo } from 'react';
 import { copyFor, defaultLocale, resolveLocale } from './catalog';
 
 export const AppLocaleContext = createContext(defaultLocale);
@@ -15,5 +15,6 @@ export function useLocale() {
 }
 
 export function useCopy() {
-    return copyFor(useLocale());
+    const locale = useLocale();
+    return useMemo(() => copyFor(locale), [locale]);
 }

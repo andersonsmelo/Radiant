@@ -4,6 +4,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { router, useFocusEffect } from 'expo-router';
 
 import { IconSymbol } from '../../../../components/ui/icon-symbol';
+import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
+import { formatCount, formatRank, isSingularCount } from '../../../localization/formats';
+import { useLocale } from '../../../localization/localization';
 import { AppButton } from '../../../components/ui/AppButton';
 import { StarfieldBackground } from '../../../ui/components/StarfieldBackground';
 import { space, typography } from '../../../ui/styles';
@@ -15,20 +18,27 @@ import type { LeagueEntry, LeagueScope } from '../league.types';
 type Reading = { state: 'loading' } | { state: 'ready'; board: LeagueBoard };
 
 /** Um rótulo só por linha: posição, apelido e XP, e "você" no do aluno (não só a cor). */
-export function entryLabel(entry: LeagueEntry): string {
-    return `${entry.rank}º lugar, ${entry.isLocalPlayer ? 'você' : entry.alias}, ${entry.xp} XP`;
+export function entryLabel(entry: LeagueEntry, locale: AppLocale = defaultLocale): string {
+    const t = copyFor(locale);
+    return t('leagueLabelRank', {
+        rank: formatRank(entry.rank, locale),
+        name: entry.isLocalPlayer ? t('leagueLocalPlayerSpoken') : entry.alias,
+        xp: formatCount(entry.xp, locale),
+    });
 }
 
 function EntryRow({ entry }: { entry: LeagueEntry }) {
+    const locale = useLocale();
+    const t = copyFor(locale);
     const mine = entry.isLocalPlayer;
     return (
-        <View testID={mine ? 'league-row-local' : `league-row-${entry.rank}`} accessible accessibilityLabel={entryLabel(entry)}
+        <View testID={mine ? 'league-row-local' : `league-row-${entry.rank}`} accessible accessibilityLabel={entryLabel(entry, locale)}
             style={[styles.row, mine && styles.rowMine]}>
-            <Text style={[styles.rank, mine && styles.strong]}>{entry.rank}º</Text>
+            <Text style={[styles.rank, mine && styles.strong]}>{formatRank(entry.rank, locale)}</Text>
             <Text style={[styles.alias, mine && styles.strong]} numberOfLines={2}>
-                {mine ? `Você (${entry.alias})` : entry.alias}
+                {mine ? t('leagueLocalPlayer', { alias: entry.alias }) : entry.alias}
             </Text>
-            <Text style={[styles.xp, mine && styles.strong]}>{entry.xp} XP</Text>
+            <Text style={[styles.xp, mine && styles.strong]}>{t('leagueXp', { xp: formatCount(entry.xp, locale) })}</Text>
         </View>
     );
 }
@@ -49,6 +59,8 @@ function Message({ title, body, children }: { title: string; body: string; child
  * então não há movimento a reduzir.
  */
 export default function LeagueScreen() {
+    const locale = useLocale();
+    const t = copyFor(locale);
     const [scope, setScope] = useState<LeagueScope>('global');
     const [reading, setReading] = useState<Reading>({ state: 'loading' });
     const [signInMissing, setSignInMissing] = useState(false);
@@ -77,90 +89,90 @@ export default function LeagueScreen() {
 
     const board = reading.state === 'ready' ? reading.board : null;
     const endsAt = board && (board.kind === 'ready' || board.kind === 'empty') ? board.endsAt : null;
-    const timeLeft = formatTimeLeft(endsAt, new Date());
+    const timeLeft = formatTimeLeft(endsAt, new Date(), locale);
 
     let body: React.ReactNode;
     if (!board) {
         body = (
             <View style={styles.message}>
-                <ActivityIndicator color={galaxyColors.navBlue} accessibilityRole="progressbar" accessibilityLabel="Carregando a liga" />
-                <Text style={styles.detail}>Carregando a liga…</Text>
+                <ActivityIndicator color={galaxyColors.navBlue} accessibilityRole="progressbar" accessibilityLabel={t('leagueLoadingLabel')} />
+                <Text style={styles.detail}>{t('leagueLoading')}</Text>
             </View>
         );
     } else if (board.kind === 'needsSignIn' || (board.kind === 'unavailable' && board.reason === 'not-authenticated')) {
         body = (
-            <Message title="Entre no Game Center para participar"
-                body="A liga compara o XP que você ganha na semana com o de outros alunos, pelo Game Center da Apple. Aparece só o seu apelido. Sem ele, seu estudo continua igual.">
+            <Message title={t('leagueJoinTitle')}
+                body={t('leagueJoinBody')}>
                 {board.kind === 'needsSignIn' && !signInMissing
-                    ? <AppButton label="Entrar no Game Center" variant="galaxy" onPress={() => { void signIn(); }}
-                        accessibilityLabel="Entrar no Game Center" />
+                    ? <AppButton label={t('leagueSignIn')} variant="galaxy" onPress={() => { void signIn(); }}
+                        accessibilityLabel={t('leagueSignIn')} />
                     : <>
-                        <Text style={styles.detail}>Para entrar, abra Ajustes, toque em Game Center e use sua conta Apple. Depois volte aqui.</Text>
-                        <AppButton label="Tentar de novo" variant="galaxy" onPress={load} accessibilityLabel="Tentar de novo" />
+                        <Text style={styles.detail}>{t('leagueSignInHelp')}</Text>
+                        <AppButton label={t('leagueRetry')} variant="galaxy" onPress={load} accessibilityLabel={t('leagueRetry')} />
                     </>}
             </Message>
         );
     } else if (board.kind === 'unavailable' && board.reason === 'friends-unavailable') {
-        body = <Message title="Sem acesso aos amigos do Game Center"
-            body="Para ver seus amigos, permita o acesso à lista de amigos em Ajustes, Game Center. A aba Todos continua disponível." />;
+        body = <Message title={t('leagueFriendsUnavailable')}
+            body={t('leagueFriendsHelp')} />;
     } else if (board.kind === 'unavailable' && board.reason === 'leaderboard-not-found') {
-        body = <Message title="A liga ainda não abriu" body="O placar da semana ainda não está disponível. Seu XP continua contando no seu nível." />;
+        body = <Message title={t('leagueNotOpen')} body={t('leagueNotOpenBody')} />;
     } else if (board.kind === 'unavailable') {
         body = (
-            <Message title="Game Center indisponível"
-                body="A liga usa o Game Center da Apple, que não está disponível neste aparelho agora. Seu estudo continua igual.">
-                <AppButton label="Tentar de novo" variant="galaxy" onPress={load} accessibilityLabel="Tentar de novo" />
+            <Message title={t('leagueUnavailable')}
+                body={t('leagueUnavailableBody')}>
+                <AppButton label={t('leagueRetry')} variant="galaxy" onPress={load} accessibilityLabel={t('leagueRetry')} />
             </Message>
         );
     } else if (board.kind === 'offline') {
         body = (
-            <Message title="Sem conexão"
-                body="A liga precisa de internet para mostrar as posições. O XP da semana fica guardado e é enviado quando a conexão voltar.">
-                <AppButton label="Tentar de novo" variant="galaxy" onPress={load} accessibilityLabel="Tentar de novo" />
+            <Message title={t('leagueOffline')}
+                body={t('leagueOfflineBody')}>
+                <AppButton label={t('leagueRetry')} variant="galaxy" onPress={load} accessibilityLabel={t('leagueRetry')} />
             </Message>
         );
     } else if (board.kind === 'empty') {
         body = scope === 'friends'
-            ? <Message title="Nenhum amigo pontuou nesta semana" body="Quando amigos seus do Game Center ganharem XP no Radiant, eles aparecem aqui." />
-            : <Message title="Ninguém pontuou nesta semana ainda" body="Conclua uma aula para entrar na liga da semana." />;
+            ? <Message title={t('leagueFriendsEmpty')} body={t('leagueFriendsEmptyBody', { appName: t('appName') })} />
+            : <Message title={t('leagueEmpty')} body={t('leagueEmptyBody')} />;
     } else {
         body = (
             <View accessibilityRole="list">
                 {board.top.map(entry => <EntryRow key={`top-${entry.rank}-${entry.alias}`} entry={entry} />)}
                 {board.neighbors.length > 0 ? <>
-                    <Text style={styles.gap} accessibilityLabel="Posições intermediárias omitidas">⋯</Text>
+                    <Text style={styles.gap} accessibilityLabel={t('leagueOmittedRanks')}>⋯</Text>
                     {board.neighbors.map(entry => <EntryRow key={`near-${entry.rank}-${entry.alias}`} entry={entry} />)}
                 </> : null}
                 {board.local === null
-                    ? <Text style={styles.detail}>Você ainda não pontuou nesta semana. Uma aula concluída coloca você na lista.</Text>
+                    ? <Text style={styles.detail}>{t('leagueNoLocalScore')}</Text>
                     : null}
-                <Text style={styles.footnote}>{board.totalPlayers === 1 ? '1 participante' : `${board.totalPlayers} participantes`} nesta semana.</Text>
+                <Text style={styles.footnote}>{t(isSingularCount(board.totalPlayers, locale) ? 'leagueParticipantOne' : 'leagueParticipants', { count: formatCount(board.totalPlayers, locale) })}</Text>
             </View>
         );
     }
 
-    const scopes: [LeagueScope, string][] = [['global', 'Todos'], ['friends', 'Amigos']];
+    const scopes: [LeagueScope, string][] = [['global', t('leagueEveryone')], ['friends', t('leagueFriends')]];
 
     return (
         <View style={styles.root} testID="league-screen">
             <StarfieldBackground backgroundColor={galaxyColors.background} starCount={120} />
             <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
                 <View style={styles.header}>
-                    <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Voltar" hitSlop={space.s1}
+                    <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('heartsBack')} testID="league-back" hitSlop={space.s1}
                         style={({ pressed }) => [styles.back, pressed && styles.pressed]}>
                         <IconSymbol name="chevron.left" size={20} color={galaxyColors.navBlue} />
-                        <Text style={styles.backLabel}>Voltar</Text>
+                        <Text style={styles.backLabel}>{t('heartsBack')}</Text>
                     </Pressable>
-                    <Text style={styles.title} accessibilityRole="header">Liga da semana</Text>
+                    <Text style={styles.title} accessibilityRole="header" testID="league-title">{t('leagueTitle')}</Text>
                     <Text style={styles.detail}>
-                        {timeLeft ? `${timeLeft}. ` : ''}Quem ganha mais XP na semana sobe. Toda segunda a liga recomeça.
+                        {timeLeft ? `${timeLeft}. ` : ''}{t('leagueRules')}
                     </Text>
                     <View style={styles.scopes} accessibilityRole="tablist">
                         {scopes.map(([value, label]) => {
                             const selected = scope === value;
                             return (
                                 <Pressable key={value} onPress={() => setScope(value)} accessibilityRole="tab"
-                                    accessibilityState={{ selected }} accessibilityLabel={label}
+                                    accessibilityState={{ selected }} accessibilityLabel={label} testID={`league-scope-${value}`}
                                     style={[styles.scope, selected && styles.scopeSelected]}>
                                     <Text style={[styles.scopeLabel, selected && styles.strong]}>{label}</Text>
                                 </Pressable>

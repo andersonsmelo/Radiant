@@ -7,17 +7,15 @@ import { IconSymbol } from '../../../../components/ui/icon-symbol';
 import { StarfieldBackground } from '../../../ui/components/StarfieldBackground';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
-import { DECORATIONS, DECORATION_SLOTS, type Decoration } from '../catalog';
+import { useCopy, useLocale } from '../../../localization/localization';
+import { DECORATIONS, DECORATION_SLOTS, decorationText, type Decoration } from '../catalog';
 import { DecorationsService, type DecorationsState } from '../DecorationsService';
 import { availableIds, howToEarn } from '../unlocks';
 import { DecorationBadge, cardStyle, frameStyles } from '../components/DecorationArt';
 
 type Reading = { state: 'loading' } | { state: 'ready'; data: DecorationsState } | { state: 'unavailable' };
 
-// Moldura é feminina; selo e cartão, masculinos. O estado é escrito, não só cor.
-const words = (item: Decoration) => item.slot === 'moldura'
-    ? { earned: 'Ganha', equipped: 'Equipada', locked: 'Bloqueada', exclusive: 'Exclusiva' }
-    : { earned: 'Ganho', equipped: 'Equipado', locked: 'Bloqueado', exclusive: 'Exclusivo' };
+const slotMessages = { moldura: 'decorationFrameSlot', selo: 'decorationBadgeSlot', cartao: 'decorationCardSlot' } as const;
 
 function Preview({ item }: { item: Decoration }) {
   if (item.art.type === 'selo') return <DecorationBadge item={item} size={28} />;
@@ -28,6 +26,9 @@ function Preview({ item }: { item: Decoration }) {
 
 /** Escolher e equipar decorações, na rota `/decoracoes` (F6). Nada aqui muda o estudo. */
 export default function DecorationsScreen() {
+  const t = useCopy();
+  const locale = useLocale();
+  const subscriptionName = t('subscriptionName', { appName: t('appName') });
   // Padrão da casa: o texto refaz o layout quando o tamanho de fonte muda com a tela aberta.
   const { fontScale } = useWindowDimensions();
   const [reading, setReading] = useState<Reading>({ state: 'loading' });
@@ -64,43 +65,46 @@ export default function DecorationsScreen() {
       <StarfieldBackground backgroundColor={galaxyColors.background} starCount={120} />
       <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
         <View style={styles.header}>
-          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Voltar" hitSlop={space.s1}
+          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('heartsBack')} hitSlop={space.s1}
             style={({ pressed }) => [styles.back, pressed && styles.pressed]}>
             <IconSymbol name="chevron.left" size={20} color={galaxyColors.navBlue} />
-            <Text key={`t1-${fontScale}`} style={styles.backLabel}>Voltar</Text>
+            <Text key={`t1-${fontScale}`} style={styles.backLabel}>{t('heartsBack')}</Text>
           </Pressable>
-          <Text key={`t2-${fontScale}`} style={styles.title} accessibilityRole="header">Decorações</Text>
-          <Text key={`t3-${fontScale}`} style={styles.detail}>Enfeites do seu perfil, ganhos pelo estudo. Não mudam XP, vidas nem aulas.</Text>
+          <Text key={`t2-${fontScale}`} style={styles.title} accessibilityRole="header">{t('profileDecorationsTitle')}</Text>
+          <Text key={`t3-${fontScale}`} style={styles.detail}>{t('decorationDescription')}</Text>
         </View>
         <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
-          {reading.state === 'loading' ? <Text key={`t4-${fontScale}`} style={styles.detail}>Carregando decorações…</Text>
-            : reading.state === 'unavailable' ? <Text key={`t5-${fontScale}`} style={styles.detail} accessibilityRole="alert">Não foi possível ler as decorações agora. Tente de novo em instantes.</Text>
-              : DECORATION_SLOTS.map(({ slot, title }) => <View key={slot} style={styles.section}>
-                <Text key={`t6-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{title}</Text>
+          {reading.state === 'loading' ? <Text key={`t4-${fontScale}`} style={styles.detail}>{t('decorationLoading')}</Text>
+            : reading.state === 'unavailable' ? <Text key={`t5-${fontScale}`} style={styles.detail} accessibilityRole="alert">{t('decorationUnavailable')}</Text>
+              : DECORATION_SLOTS.map(({ slot }) => <View key={slot} style={styles.section}>
+                <Text key={`t6-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t(slotMessages[slot])}</Text>
                 {DECORATIONS.filter(d => d.slot === slot).map(item => {
-                  const w = words(item);
+                  const feminine = item.slot === 'moldura';
+                  const { name, description } = decorationText(item, locale);
                   const isEquipped = equippedIds[slot] === item.id && available.has(item.id);
                   const exclusiveLocked = !available.has(item.id) && item.rule.kind === 'assinante';
+                  const locked = !available.has(item.id) && !exclusiveLocked;
+                  const state = t(feminine ? 'decorationLockedFemale' : 'decorationLocked');
+                  const requirement = locked ? howToEarn(item.rule, locale) : '';
+                  const status = isEquipped ? t(feminine ? 'decorationEquippedFemale' : 'decorationEquipped')
+                    : exclusiveLocked ? t(feminine ? 'decorationExclusiveFemale' : 'decorationExclusive', { name: subscriptionName })
+                      : locked ? t('decorationLockedStatus', { state, requirement })
+                        : t(feminine ? 'decorationEarnedFemale' : 'decorationEarned');
                   const body = <>
                     <View style={styles.preview}><Preview item={item} /></View>
                     <View style={styles.itemText}>
-                      <Text key={`t7-${fontScale}`} style={styles.itemName}>{item.name}</Text>
-                      <Text key={`t8-${fontScale}`} style={styles.detail}>{item.description}</Text>
+                      <Text key={`t7-${fontScale}`} style={styles.itemName}>{name}</Text>
+                      <Text key={`t8-${fontScale}`} style={styles.detail}>{description}</Text>
                       <Text key={`t9-${fontScale}`} style={[styles.status, isEquipped && styles.statusOn]}>
-                        {isEquipped ? `${w.equipped}. Toque para tirar.`
-                          : available.has(item.id) ? `${w.earned}. Toque para equipar.`
-                            : exclusiveLocked ? `${w.exclusive} do Radiant Ilimitado. Toque para conhecer.`
-                              : `${w.locked}: ${howToEarn(item.rule)}`}
+                        {status}
                       </Text>
                     </View>
                   </>;
-                  if (!available.has(item.id) && !exclusiveLocked) {
+                  if (locked) {
                     return <View key={item.id} style={[styles.item, styles.itemLocked]} accessible
-                      accessibilityLabel={`${item.name}. ${w.locked}. ${howToEarn(item.rule)}.`}>{body}</View>;
+                      accessibilityLabel={t('decorationLockedLabel', { name, state, requirement })}>{body}</View>;
                   }
-                  const label = isEquipped ? `${item.name}. ${w.equipped}. Toque para tirar.`
-                    : exclusiveLocked ? `${item.name}. ${w.exclusive} do Radiant Ilimitado. Toque para conhecer.`
-                      : `${item.name}. ${w.earned}. Toque para equipar.`;
+                  const label = t('decorationActionLabel', { name, status });
                   return <Pressable key={item.id} accessibilityRole="button" accessibilityLabel={label}
                     accessibilityState={{ selected: isEquipped }}
                     onPress={() => exclusiveLocked ? router.push('/subscription') : void toggle(item, isEquipped)}

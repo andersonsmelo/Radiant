@@ -44,6 +44,7 @@ const spacedRepetition = SpacedRepetitionService as jest.Mocked<typeof SpacedRep
 describe('PushService — lembrete diário de verdade', () => {
   beforeEach(async () => {
     jest.clearAllMocks();
+    jest.mocked(getLocales).mockReturnValue([] as unknown as ReturnType<typeof getLocales>);
     await AsyncStorage.clear();
     jest.useFakeTimers({ doNotFake: ['nextTick', 'setImmediate', 'queueMicrotask'] });
     // 10:00 local: a janela de 18 h a 21 h ainda está no futuro.
@@ -212,6 +213,7 @@ describe('PushService — lembrete personalizado atrás de ENABLE_PERSONALIZED_N
 
   beforeEach(async () => {
     jest.clearAllMocks();
+    jest.mocked(getLocales).mockReturnValue([] as unknown as ReturnType<typeof getLocales>);
     storage.getItem.mockImplementation(originalRead); storage.setItem.mockImplementation(originalWrite);
     await AsyncStorage.clear();
     await AsyncStorage.setItem('push.optin.v1', 'true');

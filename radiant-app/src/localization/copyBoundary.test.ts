@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import pendingMigration from './copyBoundaryPending.json';
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import ts from 'typescript';
@@ -55,4 +57,112 @@ test('reprova texto em JSX, labels, variáveis e templates no piloto', () => {
 
 test('primeiro uso e assinatura obtêm a copy de interface do catálogo', () => {
     expect(uiFiles.flatMap(file => violations(file, readFileSync(file, 'utf8')))).toEqual([]);
+});
+
+// The partial A3 migration freezes outstanding literals by file and by
+// content. A new literal cannot hide behind a legacy count or a shifted line.
+const productionExclusions = [
+    { pattern: /(?:^|\/)(?:__tests__|__mocks__|fixtures|test-utils|test)(?:\/|$)|\.(?:test|spec|stories|bench)\.[cm]?tsx?$|\.d\.ts$/, reason: 'Test, benchmark, and Storybook support is not app interface.' },
+    { pattern: /^localization\//, reason: 'This directory owns the bilingual copy and the original license text.' },
+    { pattern: /^features\/student-checkpoints\/batches\//, reason: 'Generated lesson payload and source credit data. Lesson language is EUA-A4 and later.' },
+    { pattern: /^data\/(?:lessons\.ts|ai-lessons\.ts|journey\/defaultBlocks\.ts)$/, reason: 'Authored teaching content, not interface chrome.' },
+];
+
+const copyPositions = new Set([
+    'accessibilityLabel', 'accessibilityHint', 'accessibilityValue', 'accessibilityActions',
+    'title', 'tabBarLabel', 'label', 'body', 'caption', 'subtitle', 'eyebrow', 'placeholder',
+    'message', 'description', 'detail', 'heading', 'hint', 'alt', 'buttonText',
+]);
+
+const technicalCopy = [
+    { pattern: /^(?:XP|iCloud|Game Center|Sentry|ID|URL|JSON|OK|mAs|kVp|mA|mm|cm|ms|s|h|min|d)$/u, reason: 'Product names, units, and invariant abbreviations.' },
+    { pattern: /^(?:[a-z]+:)?\/\/|^\/?[\w.]+(?:[/_.-][\w.]+)+$|^\/\([^/]+\)(?:\/|$)/u, reason: 'URLs, route names, and internal identifiers are language-independent.' },
+];
+
+const nonCopyValues = [
+    { file: 'features/push/personalized/composeReminder.ts', values: ['Profa. Lia', 'revisao'], reason: 'Stable voice and preference IDs. The displayed name comes from pushVoiceLia.' },
+    { file: 'features/settings/screens/ImageCreditsScreen.tsx', values: ['Domínio público', 'illustration', 'radiograph'], reason: 'Source-license discriminator and credit kinds. UI output comes from creditsCopy.' },
+    { file: 'features/decorations/components/DecorationArt.tsx', values: ['cometa'], reason: 'Shape ID in the SVG renderer.' },
+    { file: 'features/journey/components/JourneyMedal.tsx', values: ['checkpoint', 'lesson', 'review', 'reward'], reason: 'Node types used to choose icons and styles, not labels.' },
+];
+
+function filesIn(folder: string): string[] {
+    return readdirSync(folder, { withFileTypes: true }).flatMap(entry => {
+        const file = path.join(folder, entry.name);
+        if (entry.isDirectory()) return filesIn(file);
+        return /\.tsx?$/.test(file) ? [file] : [];
+    });
+}
+
+function visibleLiterals(file: string, contents: string): string[] {
+    const ast = ts.createSourceFile(file, contents, ts.ScriptTarget.Latest, true);
+    const literals: string[] = [];
+    function visit(node: ts.Node) {
+        if (ts.isImportDeclaration(node) || ts.isExportDeclaration(node) || ts.isTypeNode(node)) return;
+        if (ts.isCallExpression(node) && /^(?:StyleSheet\.create|console\.\w+|new Error)$/.test(node.expression.getText(ast))) return;
+        if (ts.isJsxAttribute(node) && !copyPositions.has(node.name.getText(ast))) return;
+        if (ts.isPropertyAssignment(node.parent) && node.parent.name === node) return;
+        if (ts.isLiteralExpression(node) || ts.isJsxText(node) || ts.isTemplateExpression(node)) {
+            const text = (ts.isTemplateExpression(node)
+                ? [node.head.text, ...node.templateSpans.map(span => span.literal.text)].join(' ')
+                : node.text).replace(/\s+/g, ' ').trim();
+            const parent = node.parent;
+            const under = (candidate: ts.Node, predicate: (value: ts.Node) => boolean): boolean => {
+                for (let current: ts.Node | undefined = candidate; current && current !== ast; current = current.parent) {
+                    if (predicate(current)) return true;
+                }
+                return false;
+            };
+            const discriminator = ts.isBinaryExpression(parent)
+                && [ts.SyntaxKind.EqualsEqualsToken, ts.SyntaxKind.EqualsEqualsEqualsToken,
+                    ts.SyntaxKind.ExclamationEqualsToken, ts.SyntaxKind.ExclamationEqualsEqualsToken].includes(parent.operatorToken.kind);
+            const nonCopy = nonCopyValues.some(entry => entry.file === file && entry.values.includes(text));
+            const visible = ts.isJsxText(node)
+                || under(parent, value => ts.isJsxExpression(value) || ts.isJsxAttribute(value))
+                || under(parent, value => ts.isPropertyAssignment(value) && copyPositions.has(value.name.getText(ast).replace(/^['"]|['"]$/g, '')))
+                || under(parent, value => ts.isCallExpression(value)
+                    && /^(?:Alert\.alert|AccessibilityInfo\.announceForAccessibility|setFeedback|setPersistenceError)$/.test(value.expression.getText(ast)));
+            const localProse = /[\p{L}][\s.,!?;:]+[\p{L}]|[áéíóúãõçâêôà]/iu.test(text)
+                && (/\.tsx$/.test(file)
+                    || /(?:copy|messages|unlocks|reminder|state|titles|week)\.ts$/i.test(file));
+            const machineValue = ts.isTemplateExpression(node)
+                && /^(?:[a-z0-9.-]+-|\+[0-9]*|\(.*?)$/u.test(node.head.text)
+                && !/[\p{L}][\s.,!?;:]+[\p{L}]/u.test(text);
+            if (/\p{L}/u.test(text) && (visible || localProse) && !machineValue && !discriminator && !nonCopy
+                && !catalogKeys.has(text) && !technicalCopy.some(entry => entry.pattern.test(text))) {
+                literals.push(text);
+            }
+        }
+        ts.forEachChild(node, visit);
+    }
+    ts.forEachChild(ast, visit);
+    return literals.sort();
+}
+
+test('finds literal copy in JSX, objects, alerts, and accessibility without counting test identifiers', () => {
+    const text = `const card = { title: 'My card' };
+      Alert.alert('Try again');
+      const view = <Text testID="internal-copy" accessibilityLabel="Read the card">Open card</Text>;`;
+    expect(visibleLiterals('features/example/Example.tsx', text))
+        .toEqual(['My card', 'Open card', 'Read the card', 'Try again']);
+});
+
+test('scans production src and rejects literal copy outside the recorded pending migration', () => {
+    const findings = Object.fromEntries(filesIn(source).sort().flatMap(file => {
+        const relative = path.relative(source, file).split(path.sep).join('/');
+        if (productionExclusions.some(entry => entry.pattern.test(relative))) return [];
+        const matches = visibleLiterals(relative, readFileSync(file, 'utf8'));
+        if (matches.length && process.env.EUA_A3_COPY_DETAILS === '1') {
+            process.stdout.write(`EUA_A3_COPY_DETAIL ${JSON.stringify([relative, matches])}\n`);
+        }
+        return matches.length === 0 ? [] : [[relative, {
+            count: matches.length,
+            sha256: createHash('sha256').update(JSON.stringify(matches)).digest('hex'),
+        }] as const];
+    }));
+    if (process.env.EUA_A3_PRINT_COPY === '1') {
+        process.stdout.write(`EUA_A3_COPY_START\n${JSON.stringify(findings, null, 2)}\nEUA_A3_COPY_END\n`);
+        return;
+    }
+    expect(findings).toEqual(pendingMigration);
 });

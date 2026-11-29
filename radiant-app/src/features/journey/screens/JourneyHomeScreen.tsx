@@ -3,7 +3,7 @@ import { ActivityIndicator, Alert, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router, useFocusEffect } from 'expo-router';
 import { JourneyProgressService } from '../services/JourneyProgressService';
-import type { JourneyNode, JourneySnapshot } from '../../../types/journey';
+import type { JourneyNode, JourneySnapshot, NextNodeDecision } from '../../../types/journey';
 import { canOpenJourneyNode, getJourneyNodeHref, getNextNodeHref } from '../services/JourneyNodeRouting';
 import { AppButton } from '../../../components/ui/AppButton';
 import { StarfieldBackground } from '../../../ui/components/StarfieldBackground';
@@ -25,7 +25,8 @@ import { HeartsSheet } from '../../hearts/components/HeartsSheet';
 import { useUnlimitedExpiry } from '../../conversion/useConversionInvite';
 import { subscriptionService } from '../../subscription/SubscriptionService';
 import { PixelIllustration } from '../../../ui/characters/PixelIllustration';
-import { getRecommendationActionCopy } from '../components/nodeCopy';
+import { copyFor, type AppLocale } from '../../../localization/catalog';
+import { useCopy, useLocale } from '../../../localization/localization';
 import { useTrailMoment } from '../hooks/useTrailMoment';
 import { PushService } from '../../push/services/PushService';
 import { ReminderRow } from '../../push/components/ReminderRow';
@@ -45,6 +46,8 @@ import { ContentUpdatedScreen } from '../../content/components/ContentUpdatedScr
 import { isLearningContentMissing } from '../../content/services/ContentAvailability';
 
 export default function JourneyHomeScreen() {
+  const t = useCopy();
+  const locale = useLocale();
   // A home oficial é quem responde pela abertura do app. Enquanto isso vivia só
   // na `HomeScreen` legada — inalcançável com `ENABLE_LEARNING_ROAD=true` —,
   // `app_open` nunca era emitido e `cohort.installDate` nunca nascia.
@@ -53,7 +56,7 @@ export default function JourneyHomeScreen() {
   const [snapshot, setSnapshot] = useState<JourneySnapshot | null>(null);
   const [loading, setLoading] = useState(true);
   const [contentUpdated, setContentUpdated] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<'journeyUnavailable' | null>(null);
   const [gamification, setGamification] = useState<GamificationSnapshot | null>(null);
   const [trail, setTrail] = useState<CurriculumTrail | null>(null);
   const [hearts, setHearts] = useState<HeartsSnapshot | null>(null);
@@ -120,7 +123,7 @@ export default function JourneyHomeScreen() {
       hasLoadedRef.current = true;
     } catch (cause) {
       console.error('[JourneyHomeScreen] Failed to load journey snapshot:', cause);
-      setError('Não foi possível carregar a trilha.');
+      setError('journeyUnavailable');
     } finally {
       setLoading(false);
     }
@@ -166,7 +169,7 @@ export default function JourneyHomeScreen() {
     const segment = withRecommended ?? lastTouched ?? segments[0];
 
     if (!segment) {
-      return { title: snapshot?.track.title ?? 'Sua trilha', completed: 0, total: 0 };
+      return { title: snapshot?.track.title ?? t('journeyYourPath'), completed: 0, total: 0 };
     }
 
     // A contagem NÃO é feita aqui. `computeSegmentPrimaryProgress` é a mesma
@@ -175,7 +178,7 @@ export default function JourneyHomeScreen() {
     // o topo anunciava "2 de 21" e a conclusão anunciava "3 de 14" para o mesmo
     // currículo, minutos depois.
     return { title: segment.trackTitle, ...computeSegmentPrimaryProgress(segment.units) };
-  }, [trail, snapshot?.nextRecommendedNode?.id, snapshot?.track.title]);
+  }, [trail, snapshot?.nextRecommendedNode?.id, snapshot?.track.title, t]);
 
   const canOpenNode = useCallback((node: JourneyNode) => {
     // A data futura permanece informativa, mesmo se um snapshot estiver stale.
@@ -198,7 +201,7 @@ export default function JourneyHomeScreen() {
       : getJourneyNodeHref(node);
 
     if (!canOpenNode(node) || !href) {
-      Alert.alert('Ainda não disponível', 'Esse nó ainda não está elegível na jornada.');
+      Alert.alert(t('journeyNotYet'), t('journeyNotYetBody'));
       return;
     }
 
@@ -208,7 +211,7 @@ export default function JourneyHomeScreen() {
     }
     await JourneyProgressService.setCurrentNode(node.id);
     router.push(href);
-  }, [canOpenNode, snapshot?.nextDecision]);
+  }, [canOpenNode, snapshot?.nextDecision, t]);
 
   const dueReviewNode = useMemo(
     () => snapshot?.track.units.flatMap(unit => unit.nodes).find(node =>
@@ -244,7 +247,7 @@ export default function JourneyHomeScreen() {
   // nó que a medalha, e só existe quando esse nó abre agora. A revisão que
   // ainda não abriu diz quando abre no rótulo da própria medalha.
   const actionNode = homeNextNode && canOpenNode(homeNextNode) ? homeNextNode : null;
-  const actionLabel = actionNode ? getRecommendationActionCopy(actionNode, snapshot?.nextDecision?.reason) : null;
+  const actionLabel = actionNode ? trailAction(locale, actionNode, snapshot?.nextDecision?.reason) : null;
   const recommendedAction = actionNode && actionLabel ? (
     <View testID="journey-recommendation-action" collapsable={false}>
       <AppButton
@@ -253,7 +256,7 @@ export default function JourneyHomeScreen() {
         fullWidth={false}
         onPress={() => { void openNode(actionNode); }}
         accessibilityLabel={actionLabel}
-        accessibilityHint="Abre o próximo passo elegível da trilha ativa."
+        accessibilityHint={t('journeyOpenNextHint')} testID="journey-next-step"
       />
     </View>
   ) : null;
@@ -281,28 +284,28 @@ export default function JourneyHomeScreen() {
               size="large"
               color={galaxyColors.ctaGradientEnd}
               accessibilityRole="progressbar"
-              accessibilityLabel="Carregando jornada"
+              accessibilityLabel={t('journeyLoadingLabel')}
             />
-            <Text style={styles.loadingText}>Preparando sua trilha…</Text>
+            <Text style={styles.loadingText}>{t('journeyLoading')}</Text>
           </View>
         ) : error ? (
           <View style={styles.centered}>
             <View style={styles.errorCard} accessibilityRole="alert">
-              <Text style={styles.errorText}>{error}</Text>
+              <Text style={styles.errorText}>{t(error)}</Text>
             </View>
-            <AppButton onPress={() => void loadSnapshot()} style={styles.retry}>Tentar novamente</AppButton>
+            <AppButton onPress={() => void loadSnapshot()} style={styles.retry}>{t('appTryAgain')}</AppButton>
           </View>
         ) : (
           <View style={styles.content}>
             {!(trail?.segments ?? []).some(segment => segment.units.some(unit => unit.nodes.length > 0)) ? (
               <View style={styles.centered}>
-                <Text style={styles.loadingText} accessibilityRole="header">Nova trilha em preparação</Text>
-                <Text style={styles.loadingText}>Seus dados e conquistas foram preservados. As novas aulas aparecerão aqui quando estiverem disponíveis.</Text>
+                <Text style={styles.loadingText} accessibilityRole="header">{t('journeyEmpty')}</Text>
+                <Text style={styles.loadingText}>{t('journeyEmptyBody')}</Text>
               </View>
             ) : null}
             {snapshot?.progress?.resumableNodeId
               && !snapshot.track.units.some(unit => unit.nodes.some(node => node.id === snapshot.progress.resumableNodeId)) ? (
-              <Text style={styles.loadingText} accessibilityRole="alert">Seu ponto salvo pertence a um conteúdo atualizado. Seus dados e conquistas foram preservados. Escolha por onde começar na trilha atual.</Text>
+              <Text style={styles.loadingText} accessibilityRole="alert">{t('journeyOutdatedResume')}</Text>
             ) : null}
             <JourneyTrail
               header={trailHeader}
@@ -371,3 +374,14 @@ const styles = StyleSheet.create({
   errorText: { ...typography.bodyRegular, color: galaxyColors.critical },
   retry: { marginTop: space.s1 },
 });
+
+function trailAction(locale: AppLocale, node: JourneyNode, reason: NextNodeDecision['reason'] | undefined) {
+    const t = copyFor(locale);
+    const resuming = node.status === 'resumable' || reason === 'paused-lesson';
+    switch (node.type) {
+        case 'review': return t(resuming ? 'journeyActionResumeReview' : 'journeyActionReview');
+        case 'checkpoint': return t(resuming ? 'journeyActionResumeAssessment' : 'journeyActionAssessment');
+        case 'reward': return t('journeyActionClaim');
+        default: return t(resuming ? 'journeyActionResumeLesson' : 'journeyActionNext');
+    }
+}

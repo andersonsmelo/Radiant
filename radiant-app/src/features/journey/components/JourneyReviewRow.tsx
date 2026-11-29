@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount, isSingularCount } from '../../../localization/formats';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
@@ -21,14 +23,16 @@ type JourneyReviewRowProps = {
  * "2 itens" e "Revisar".
  */
 export function JourneyReviewRow({ dueCount, onPress }: JourneyReviewRowProps): React.ReactElement | null {
+  const t = useCopy();
+  const locale = useLocale();
   if (dueCount <= 0) return null;
 
-  const text = dueCount === 1 ? '1 item para revisar' : `${dueCount} itens para revisar`;
+  const text = isSingularCount(dueCount, locale) ? t('journeyReviewAlertOne') : t('journeyReviewAlertMany', { count: formatCount(dueCount, locale) });
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${text}. Revisar.`}
+      accessibilityLabel={t('journeyReviewAlertLabel', { count: text })} testID="journey-review"
       onPress={onPress}
       style={styles.row}
     >
@@ -39,7 +43,7 @@ export function JourneyReviewRow({ dueCount, onPress }: JourneyReviewRowProps): 
         </Svg>
       </View>
       <Text style={styles.text} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{text}</Text>
-      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>Revisar</Text>
+      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{t('journeyReview')}</Text>
     </Pressable>
   );
 }
