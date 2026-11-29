@@ -263,10 +263,6 @@
     "count": 4,
     "sha256": "3a6deb94efd0b470d941c335f4bdffba70e37a81bdeeff4e49a27376f58abe5f"
   },
-  "features/student-checkpoints/createProductionCurriculumCatalog.ts": {
-    "count": 2,
-    "sha256": "1599b6cdf23bac1d14541a6acd2e2c7606696ac5534e3adcd3b8f3e6e773803e"
-  },
   "features/subscription/StoreKit2Adapter.ts": {
     "count": 2,
     "sha256": "17beddeb992a8a2a8ba3d00e9f0346f3013b578d56a462e87d00996f190d4529"

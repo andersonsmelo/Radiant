@@ -1,0 +1,2035 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m01",
+    "code": "M01",
+    "title": "Entering the Profession and Patient Care",
+    "summary": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, pause signals, privacy, and communication."
+  },
+  "sources": [
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Safety guide for radiology, nuclear medicine, and radiation therapy: roles, caregivers, PPE, monitoring, signage, quality, waste; factual reference, no text reproduction."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology and European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-05",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Attribution: ESR and EFRS (2019). Original synthesis and activities adapted into English; not a direct copy; no endorsement by the authors."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Two patient identifiers without room number; factual reference, no text reproduction."
+    },
+    {
+      "id": "who-higiene-maos-2009",
+      "title": "WHO Guidelines on Hand Hygiene in Health Care (First Global Patient Safety Challenge)",
+      "publisher": "World Health Organization (WHO)",
+      "url": "https://iris.who.int/server/api/core/bitstreams/b7cdc469-d662-4958-adfd-949a750e5ad9/content",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Five moments for hand hygiene; factual reference, no text reproduction."
+    },
+    {
+      "id": "oms-higiene-maos-2025",
+      "title": "World Hand Hygiene Day 2025",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/campaigns/world-hand-hygiene-day/2025",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Institutional page consulted for the relationship between gloves and hand hygiene; no text reproduction."
+    },
+    {
+      "id": "radiologyinfo-seguranca-radiacao",
+      "title": "Safety in X-ray, Interventional Radiology and Nuclear Medicine Procedures",
+      "publisher": "RadiologyInfo.org (RSNA and ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-radiation",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Patient guidance page consulted for facts on pregnancy and radiation exams; no text reproduction."
+    },
+    {
+      "id": "radiologyinfo-seguranca-rm",
+      "title": "Magnetic Resonance Imaging (MRI) Safety",
+      "publisher": "RadiologyInfo.org (RSNA and ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-mr",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Patient guidance page consulted for facts on screening, implants, and metallic objects; no text reproduction."
+    },
+    {
+      "id": "wma-declaracao-lisboa",
+      "title": "WMA Declaration of Lisbon on the Rights of the Patient",
+      "publisher": "World Medical Association (WMA)",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-lisbon-on-the-rights-of-the-patient/",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Rights to information, consent, confidentiality, and dignity; factual reference, no text reproduction."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m01-01",
+      "code": "M01.01",
+      "title": "The Technologist's Role",
+      "objective": "Today you will learn to separate technical tasks from clinical decisions and recognize when to ask the team for support.",
+      "competency": "Distinguish technical tasks, clinical decisions, and support requests.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab, first day of simulation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "First day. The simulated patient asked me if her exam will show anything wrong. What do I even say?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Great question to start with. In the exam room, half the job is knowing what belongs to you and what belongs to someone else on the team."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So let's sort it out: what you do, what you don't decide, and what you bring to someone else?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three kinds of situations",
+        "body": "In medical imaging, the radiologic technologist performs image acquisition: operating equipment, positioning, checking technical quality, and guiding patients and companions. Ordering an exam, interpreting the image, and issuing the report are clinical decisions. Interpretation belongs to the provider authorized by the facility, and students never interpret or give results. Local teams define exact duties. There is also a third situation: uncertainty. When instructions are unclear or something does not match, describe what you saw and ask for support before continuing. In this path, you practice as a student in supervised simulation.",
+        "keyPoints": [
+          "Technical task: acquire a quality image and guide the patient.",
+          "Clinical decision: ordering, interpreting, and reporting are outside acquisition.",
+          "Uncertainty: describe what does not match and ask for support first."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In a restaurant, a server notices the dish coming from the kitchen does not match the written order. Before serving it, what makes the most sense?",
+          "options": [
+            {
+              "label": "Serve it anyway and wait for a complaint.",
+              "correct": false,
+              "feedback": "Serving it passes the problem along. Revisit the situation: the mismatch was spotted before serving, and that is when to resolve it."
+            },
+            {
+              "label": "Change the written ticket on your own.",
+              "correct": false,
+              "feedback": "Changing the ticket alone erases what was actually ordered. Check again who can clarify the mismatch."
+            },
+            {
+              "label": "Alert the kitchen and verify the order.",
+              "correct": true,
+              "feedback": "You brought the discrepancy to the people who can clarify it before moving on. That is the habit this unit builds."
+            },
+            {
+              "label": "Ask the diner at the next table who watched.",
+              "correct": false,
+              "feedback": "The next table is not responsible for the order. Revisit who took the order and who prepared the dish."
+            }
+          ],
+          "help": "Think about who can clear up the mismatch before the plate reaches the table.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each simulation room situation into the group it belongs to.",
+          "categories": [
+            "Technical task",
+            "Clinical decision",
+            "Ask for support"
+          ],
+          "items": [
+            {
+              "label": "Position the patient and check framing",
+              "category": "Technical task"
+            },
+            {
+              "label": "State what the image shows",
+              "category": "Clinical decision"
+            },
+            {
+              "label": "Guide the patient during the exam",
+              "category": "Technical task"
+            },
+            {
+              "label": "Choose which exam answers the complaint",
+              "category": "Clinical decision"
+            },
+            {
+              "label": "The order does not match the patient's story",
+              "category": "Ask for support"
+            }
+          ],
+          "feedbackCorrect": "You separated them cleanly: acquiring and guiding are technical tasks, interpreting and ordering are clinical decisions, and mismatches call for team support.",
+          "feedbackIncorrect": "Check again: for each card, ask whether the action produces the image, draws a conclusion about it, chooses the exam, or spots a mismatch.",
+          "help": "For each item, ask: does this produce the image, interpret it, or reveal a mismatch?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Ms. Marta asks if you can tell whether her bone is broken. Judge each response against your role in this simulation.",
+          "statements": [
+            {
+              "text": "Saying \"from the image, nothing looks broken\" fits within your role.",
+              "correct": false,
+              "feedback": "False: stating what the image shows is interpretation, which belongs to whoever the facility authorizes to issue reports."
+            },
+            {
+              "text": "Saying the facility assigns a reviewer and results come in the report guides her.",
+              "correct": true,
+              "feedback": "True: you guided the patient without interpreting, explaining who reviews the image and where the result appears."
+            },
+            {
+              "text": "Offering to repeat the exam right now so she feels sure fits within your role.",
+              "correct": false,
+              "feedback": "False: repeating to settle a doubt would mean ordering a new exposure, and that decision is outside acquisition."
+            },
+            {
+              "text": "Replying \"I can't say anything, ask later\" fulfills your task of guiding the patient.",
+              "correct": false,
+              "feedback": "False: that reply avoids interpreting, but it leaves the patient without guidance, and guiding her is part of your task."
+            }
+          ],
+          "feedbackCorrect": "You evaluated all four replies: only the one explaining who reviews the image and where the report comes from guides without interpreting.",
+          "feedbackIncorrect": "Reread each reply and ask: does it interpret the image, order a new exam, leave the patient without guidance, or explain the path to results?",
+          "help": "Look for the response that guides the patient without saying what the image shows.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, the mock imaging order says \"right wrist radiograph.\" When he enters the room, the simulated patient, Mr. Jorge, holds up his left wrist and says that is the one he injured. Prof. Lia is in the next room.",
+          "prompt": "What do you do now, before any image acquisition?",
+          "options": [
+            {
+              "label": "X-ray the right wrist, just as the order states.",
+              "correct": false,
+              "feedback": "Following the order ignores what the patient reported. While the discrepancy is open, acquisition does not start."
+            },
+            {
+              "label": "X-ray the left wrist, as the patient described.",
+              "correct": false,
+              "feedback": "Switching the anatomy on your own changes the ordered exam. Revisit your role: that decision is outside acquisition."
+            },
+            {
+              "label": "X-ray both wrists, just to be safe.",
+              "correct": false,
+              "feedback": "Imaging both adds an exposure nobody ordered. Check again what a discrepancy requires."
+            },
+            {
+              "label": "Pause, describe the discrepancy, and call Lia.",
+              "correct": true,
+              "feedback": "You paused before acquisition and brought the mismatch to the person who can clarify the imaging order."
+            }
+          ],
+          "help": "The order and the patient's story disagree. Who can clarify which one applies?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "At the simulated CT reception desk, a companion asks you to \"give a heads-up\" on whether his father's scan was normal. You saw the image during acquisition. What is your role?",
+          "options": [
+            {
+              "label": "Say it looked normal to reassure the family.",
+              "correct": false,
+              "feedback": "Saying it looked normal is interpreting the image. Revisit the rule: seeing the image does not change your role."
+            },
+            {
+              "label": "Explain that results come in the report.",
+              "correct": true,
+              "feedback": "You acknowledged the request and explained the path to the results without interpreting the image."
+            },
+            {
+              "label": "Show the image on screen so he can decide.",
+              "correct": false,
+              "feedback": "Showing the screen exposes the exam and hands interpretation to someone who cannot do it. Recheck your role."
+            },
+            {
+              "label": "Tell him to come back another day without explanation.",
+              "correct": false,
+              "feedback": "Sending him away without explaining leaves him without guidance. Revisit what you can share."
+            }
+          ],
+          "help": "Ask yourself: is this acquiring, interpreting, or guiding someone on how results arrive?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Knowing what is yours",
+        "body": "You can now separate technical tasks from clinical decisions and spot the moment to bring a doubt to the team. In the next lessons, this boundary shows up at every step of the patient workflow.",
+        "line": {
+          "speaker": "caio",
+          "text": "When in doubt, nobody here minds being called in. What hurts is finding out later."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the lab, Lia hands you a practice image and asks: \"check whether the ordered region is fully included and the side is marked.\" What kind of task is this?",
+          "options": [
+            {
+              "label": "An interpretation of what the image shows.",
+              "correct": false,
+              "feedback": "Interpreting would mean drawing a conclusion about health. The request is about full coverage and side marking."
+            },
+            {
+              "label": "A technical check of the acquisition.",
+              "correct": true,
+              "feedback": "You recognized the task: comparing the image against established technical evaluation criteria."
+            },
+            {
+              "label": "A choice of the most appropriate exam.",
+              "correct": false,
+              "feedback": "The exam was already chosen earlier. Lia asked you to verify the image that was acquired."
+            },
+            {
+              "label": "A decision about how to treat the case.",
+              "correct": false,
+              "feedback": "No treatment is being discussed. Revisit what Lia actually asked you to verify."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "During simulation, the instructor gives a direction you only half understood. The equipment is already ready. Which action counts as asking for support?",
+          "options": [
+            {
+              "label": "Go ahead and see if the result looks acceptable.",
+              "correct": false,
+              "feedback": "Proceeding without understanding trades a question for an uncertain outcome. Revisit: the instruction is still unclear."
+            },
+            {
+              "label": "Copy what the pair next to you is doing.",
+              "correct": false,
+              "feedback": "The pair next to you may be on a different step. Your question remains unanswered."
+            },
+            {
+              "label": "Wait quietly until someone notices.",
+              "correct": false,
+              "feedback": "Waiting silently keeps your uncertainty invisible. Check again what asking for support looks like."
+            },
+            {
+              "label": "State what was unclear before continuing.",
+              "correct": true,
+              "feedback": "You made the uncertainty explicit and aligned with the instructor before touching the equipment."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: I understood the goal, but I need to clarify...",
+          "item": {
+            "prompt": "The simulation sheet states the goal, but uses a term you do not recognize. Before touching the controls, what helps define your task?",
+            "options": [
+              {
+                "label": "Repeat what a classmate did without checking first.",
+                "correct": false,
+                "feedback": "Your classmate may be on a different step. The question about the term stays unresolved."
+              },
+              {
+                "label": "Adjust the controls by trial until the screen changes.",
+                "correct": false,
+                "feedback": "Changing controls does not clarify the term in the instructions. Revisit the sentence you completed."
+              },
+              {
+                "label": "Treat the instructor's silence as approval.",
+                "correct": false,
+                "feedback": "Silence is not confirmation. Without clarifying the term, the task remains undefined."
+              },
+              {
+                "label": "Name the unclear term and ask for guidance.",
+                "correct": true,
+                "feedback": "Describing the exact doubt lets you receive specific guidance before taking action."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another simulation, the team has already chosen the exam and set the criteria. You compare the framing you obtained against those criteria. What does this check verify?",
+            "options": [
+              {
+                "label": "Whether the acquisition meets the given criteria.",
+                "correct": true,
+                "feedback": "The comparison verifies the acquisition: what was obtained against what was defined."
+              },
+              {
+                "label": "Whether the clinical hypothesis is confirmed.",
+                "correct": false,
+                "feedback": "Confirming a clinical hypothesis is interpretation. Here you are checking technical criteria."
+              },
+              {
+                "label": "Whether the current treatment should change.",
+                "correct": false,
+                "feedback": "This scenario does not involve any treatment decision. Revisit what is being compared."
+              },
+              {
+                "label": "Whether another exam should replace this one.",
+                "correct": false,
+                "feedback": "The team already chose the exam in this scenario. Check again what you are comparing."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m01-02",
+      "code": "M01.02",
+      "title": "Patient ID and Communication",
+      "objective": "Today you will learn to verify a person's identity without leading the answer and explain a step in plain language.",
+      "competency": "Verify patient identity and explain a step without jargon.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated imaging department hallway",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "I once called \"Maria\" in the hallway and three people stood up. Since that day, I never rely on a called name alone."
+          },
+          {
+            "speaker": "duda",
+            "text": "But what if the person is already in the right room at the right time?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Room and schedule tell you where someone is. What tells you who they are?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Ask, compare, explain",
+        "body": "Before any step, confirm who you are speaking with. Ask the person to state their own details and compare them with the wristband or chart. The WHO recommends two identifiers, such as full name and date of birth, never a room number. Saying a name and waiting for a yes leads the answer: someone who misheard may agree. Queue order, room, or bed never identify anyone. If anything does not match, pause and ask for support. Once identity is confirmed, explain the step in everyday words and ask the person to describe or show what they will do. Here, charts and wristbands are always mock.",
+        "keyPoints": [
+          "The person states their details; you compare them with the record.",
+          "At least two identifiers, never the room or queue order.",
+          "Explain without jargon and check understanding."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson you separated three kinds of situations. In simulation, the name the person states differs from the chart. Which category does that fit?",
+          "options": [
+            {
+              "label": "Technical task: just adjust the equipment.",
+              "correct": false,
+              "feedback": "Adjusting the equipment does not resolve a name mismatch. Revisit the three kinds of situations."
+            },
+            {
+              "label": "Clinical decision: interpret and resolve it.",
+              "correct": false,
+              "feedback": "There is no image to interpret here. What you have is a record that does not match."
+            },
+            {
+              "label": "Uncertainty: describe it and ask the team.",
+              "correct": true,
+              "feedback": "Something does not match, so this is uncertainty: describe what you found and ask for support before continuing."
+            },
+            {
+              "label": "Routine: proceed with the name on the chart.",
+              "correct": false,
+              "feedback": "Picking the chart name closes the doubt without resolving it. Check the third category again."
+            }
+          ],
+          "help": "Recall the third situation from the previous lesson: what do you do when something does not match?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Before practicing, predict and complete the sentence about verifying identity using the word bank.",
+          "text": "When verifying identity, ask the person to {{1}} their name and date of birth, not just answer {{2}} to a name you already said.",
+          "answers": [
+            "state",
+            "yes"
+          ],
+          "distractors": [
+            "no",
+            "write",
+            "hide"
+          ],
+          "feedbackCorrect": "When the person states their details, they supply the information themselves. A yes to a name you said can just be someone who misheard.",
+          "feedbackIncorrect": "Reread the prompt: if the name is already inside the question, the person only has to agree. Ask them to state their full name and date of birth.",
+          "help": "Look for the difference between stating details and agreeing with a single word.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the four cards in the order they happen in this simulation.",
+          "items": [
+            "Ask the person to state their full name and date of birth",
+            "Compare the answer with the mock wristband and chart",
+            "Once details match, explain the step in plain language",
+            "Check that the person understood before continuing"
+          ],
+          "feedbackCorrect": "Verification comes before explanation, and understanding comes before moving on. This applies to this script; each facility sets its own procedure.",
+          "feedbackIncorrect": "Rebuild the sequence: each card depends on what was confirmed before it. Without verified identity, the explanation has not started yet.",
+          "help": "For each card, ask: what must already be confirmed before this step?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In simulation, Mr. Jorge states his full name, and it matches the mock chart. When giving his date of birth, he says March 12, 1960. The mock wristband shows March 21, 1960. He remarks that \"it must have been a typo.\"",
+          "prompt": "What do you do in this scenario before explaining the step?",
+          "options": [
+            {
+              "label": "Continue, since his full name already matched.",
+              "correct": false,
+              "feedback": "One matching identifier does not cancel out the other. With a mismatched birth date, identity is still unconfirmed."
+            },
+            {
+              "label": "Write the date he stated onto the wristband.",
+              "correct": false,
+              "feedback": "Editing the record is not your task in this exercise. Revisit the rule: discrepancies go to the team."
+            },
+            {
+              "label": "Go with the wristband date and continue.",
+              "correct": false,
+              "feedback": "Picking one of the two dates does not establish which is right. Check again what a mismatch requires."
+            },
+            {
+              "label": "Pause and ask the team for support.",
+              "correct": true,
+              "feedback": "A discrepancy stops the workflow: you paused and called for support instead of choosing between dates."
+            }
+          ],
+          "help": "Two records disagree. Is it your job to decide which one is right?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Ms. Marta is having her first chest x-ray and her identity is already verified. Judge each statement about explaining the step.",
+          "statements": [
+            {
+              "text": "\"Stand here, take a deep breath in, and hold it\" uses everyday words.",
+              "correct": true,
+              "feedback": "True: the sentence describes the step in plain words without terms the patient does not know."
+            },
+            {
+              "text": "Terms like orthostasis and maximal inspiratory apnea work well to explain the step.",
+              "correct": false,
+              "feedback": "False: those terms are accurate for the team, but the patient does not know them. Explanations call for plain language."
+            },
+            {
+              "text": "Asking the person to show how they will stand checks understanding.",
+              "correct": true,
+              "feedback": "True: showing what they will do makes their understanding visible so you can adjust before continuing."
+            },
+            {
+              "text": "Saying \"no need to understand, just follow my orders\" checks understanding.",
+              "correct": false,
+              "feedback": "False: that statement skips understanding instead of verifying it, leaving the patient unsure of what will happen."
+            }
+          ],
+          "feedbackCorrect": "You separated plain-language explanations that verify understanding from jargon or commands that skip it.",
+          "feedbackIncorrect": "Reread each statement and ask: does the patient know these words, and does the phrase check understanding or just demand compliance?",
+          "help": "Read each line as if you had never stepped into an exam room before.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Verify before moving on",
+        "body": "You can now ask for identifiers without leading the answer, compare with the record, pause on a discrepancy, and explain a step in plain language. Each facility sets its own procedure; here, a mismatch means pause and support.",
+        "line": {
+          "speaker": "lia",
+          "text": "Good questions mean you never have to guess. In the next lesson, care continues with your hands."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The mock chart shows the name Rui Prado. He is already seated in the simulated exam room. Which question verifies identity without suggesting the answer?",
+          "options": [
+            {
+              "label": "\"You're Rui Prado, right?\"",
+              "correct": false,
+              "feedback": "That question supplies the name and invites a yes. Revisit: who should state the detail?"
+            },
+            {
+              "label": "\"You came for room 2, correct?\"",
+              "correct": false,
+              "feedback": "The room tells you the location, not the person's identity. Check again what identifies a patient."
+            },
+            {
+              "label": "\"Were you the one just called?\"",
+              "correct": false,
+              "feedback": "Having been called does not confirm who the person is. Ask them to state their details."
+            },
+            {
+              "label": "\"Could you state your full name?\"",
+              "correct": true,
+              "feedback": "You asked the person to provide the identifier without suggesting the answer."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "The date of birth matches, but the person states a different last name than the mock wristband shows. What should you do in this scenario?",
+          "options": [
+            {
+              "label": "Continue, since the date matched.",
+              "correct": false,
+              "feedback": "One mismatched identifier leaves identity unconfirmed, even when the other matches."
+            },
+            {
+              "label": "Use the wristband last name and continue.",
+              "correct": false,
+              "feedback": "Picking one record does not resolve the discrepancy. Revisit what to do when details do not match."
+            },
+            {
+              "label": "Pause and call the team for support.",
+              "correct": true,
+              "feedback": "A discrepancy stops the workflow: you paused and asked the team for support."
+            },
+            {
+              "label": "Explain the step and verify afterward.",
+              "correct": false,
+              "feedback": "Explanation comes after identity is confirmed, never before."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Before answering, finish this line: I only continue after I confirm...",
+          "item": {
+            "prompt": "The simulated patient is in the first waiting chair, and a classmate says they are next. Identity has not been checked yet. What is the next step?",
+            "options": [
+              {
+                "label": "Ask for their details and compare.",
+                "correct": true,
+                "feedback": "Asking for and comparing two identifiers confirms identity without relying on queue order."
+              },
+              {
+                "label": "Call the chart name and continue.",
+                "correct": false,
+                "feedback": "Saying the name leads confirmation. Ask the person to state their details."
+              },
+              {
+                "label": "Rely on the waiting queue order.",
+                "correct": false,
+                "feedback": "The queue shows who is next in line, not who the person is."
+              },
+              {
+                "label": "Explain the step and check at the end.",
+                "correct": false,
+                "feedback": "Explanation only starts once identity is confirmed. Revisit the sentence you completed."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "who-identificacao-paciente-2007"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another simulation, you explain the step and the person replies \"uh-huh\" while looking at the floor. What helps check whether they understood?",
+            "options": [
+              {
+                "label": "Ask \"got it?\" and accept another \"uh-huh.\"",
+                "correct": false,
+                "feedback": "Another \"uh-huh\" repeats agreement without showing what they understood. Revisit: who should state the step?"
+              },
+              {
+                "label": "Ask them to tell you what they will do next.",
+                "correct": true,
+                "feedback": "When the person describes the step in their own words, you see what is clear and what needs another pass."
+              },
+              {
+                "label": "Repeat the exact sentence louder and slower.",
+                "correct": false,
+                "feedback": "Volume does not replace words they did not understand. Check again how to verify understanding."
+              },
+              {
+                "label": "Continue, since they asked no questions.",
+                "correct": false,
+                "feedback": "Silence is not understanding. Without checking, the person moves into the step in the dark."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m01-03",
+      "code": "M01.03",
+      "title": "Infection Control in the Workflow",
+      "objective": "Today you will learn to spot where hand hygiene, barriers, and cleaning between patients belong in a simulated workflow.",
+      "competency": "Recognize barriers and infection risks in a simulated workflow.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated x-ray room, between two exams",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I didn't even touch the patient, only the detector and the table. Do I still need to sanitize my hands?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The table touched him, and you touched the table. And where is the next patient going to lie down?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "What path could a germ take from here to the next person?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Breaking the chain",
+        "body": "Microorganisms move from one person to another on hands and surfaces. Hand hygiene breaks that chain at five moments: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings. Gloves, masks, and gowns are used when exposure is possible. Gloves never replace hand hygiene: sanitize your hands as soon as you remove them. The table, chin rest, detector holder, and side markers can become contaminated, so surfaces are cleaned between patients according to facility routine.",
+        "keyPoints": [
+          "Five moments: two before, three after.",
+          "Gloves are an extra barrier; they never replace hand hygiene.",
+          "Touched surfaces are cleaned between patients."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Before looking at barriers, revisit the previous lesson. In simulation, what is the first step when greeting a patient in the room?",
+          "options": [
+            {
+              "label": "Explain the step in plain language.",
+              "correct": false,
+              "feedback": "The explanation comes later. Revisit: before explaining, you must confirm who you are speaking with."
+            },
+            {
+              "label": "Ask them to state their own identifiers.",
+              "correct": true,
+              "feedback": "Identification opens the workflow: the person states their details and you compare them with the record."
+            },
+            {
+              "label": "Position the patient and adjust the unit.",
+              "correct": false,
+              "feedback": "Positioning before verifying identity skips a safety step. Recheck the sequence from the last lesson."
+            },
+            {
+              "label": "Check the scheduled room and appointment time.",
+              "correct": false,
+              "feedback": "Room and time tell you where someone is scheduled, not who they are."
+            }
+          ],
+          "help": "Recall the sequence from the previous lesson: what comes before explaining the step?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each simulated room situation by whether hand hygiene comes before or after contact.",
+          "categories": [
+            "Before contact",
+            "After contact"
+          ],
+          "items": [
+            {
+              "label": "You are about to help Ms. Marta onto the table",
+              "category": "Before contact"
+            },
+            {
+              "label": "You just finished positioning Mr. Jorge's shoulder",
+              "category": "After contact"
+            },
+            {
+              "label": "You are preparing a clean or aseptic procedure",
+              "category": "Before contact"
+            },
+            {
+              "label": "You only adjusted the table Mr. Jorge lay on",
+              "category": "After contact"
+            },
+            {
+              "label": "You picked up a sheet with mock body fluid",
+              "category": "After contact"
+            }
+          ],
+          "feedbackCorrect": "Two moments come before contact and three come after: after touching the patient, after touching nearby surfaces, and after body fluid risk.",
+          "feedbackIncorrect": "Check again: for each item, ask whether contact is about to happen or already happened, and with what: person, surface, or fluid.",
+          "help": "In each case, is contact about to happen or already done? With a person, surface, or fluid?",
+          "sourceIds": [
+            "who-higiene-maos-2009",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put this simulation script in order, from the first patient until the room is ready for the next.",
+          "items": [
+            "Sanitize your hands before touching the patient",
+            "Help the patient into position and acquire the image",
+            "Sanitize your hands right after the last touch",
+            "Clean the table and supports once the patient leaves",
+            "Sanitize your hands after cleaning, before the next patient"
+          ],
+          "feedbackCorrect": "Hand hygiene frames every contact, and surfaces are cleaned before the next patient. This applies here; each facility sets its own cleaning routine.",
+          "feedbackIncorrect": "Rebuild the path: every contact with the patient or surface pairs with hand hygiene. Check the time cues on each card.",
+          "help": "Follow the time cues on each card: before touching, right after, once they leave, after cleaning.",
+          "sourceIds": [
+            "who-higiene-maos-2009",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In simulation, you put on gloves to collect a sheet with mock body fluid. You discarded the sheet and the gloves. The next patient, Ms. Marta, is already at the door, and the room is running behind. Your hands look clean.",
+          "prompt": "What is the next step before welcoming Ms. Marta?",
+          "options": [
+            {
+              "label": "Welcome her: the gloves already protected your hands.",
+              "correct": false,
+              "feedback": "Gloves get contaminated just like hands, and removing them is a contact too. Revisit what follows glove removal."
+            },
+            {
+              "label": "Put on a fresh pair of gloves and welcome her.",
+              "correct": false,
+              "feedback": "Fresh gloves over uncleaned hands leave the chain open. Check the role of gloves again."
+            },
+            {
+              "label": "Perform hand hygiene before any contact.",
+              "correct": true,
+              "feedback": "You performed hand hygiene right after removing gloves, before touching the next person or the room."
+            },
+            {
+              "label": "Wipe your hands on your gown and continue.",
+              "correct": false,
+              "feedback": "Wiping on a gown does not remove germs and contaminates the gown. Revisit the five moments."
+            }
+          ],
+          "help": "Are hands that look clean actually clean? Think about what gloves do and do not do.",
+          "sourceIds": [
+            "oms-higiene-maos-2025",
+            "who-higiene-maos-2009"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "The patient rested her chin and hands on the detector stand and left; the next patient has been called. Select all actions needed before she enters.",
+          "options": [
+            {
+              "label": "Wait for visible signs of infection on the patient.",
+              "correct": false,
+              "feedback": "Cleaning between patients never depends on visible signs. Revisit: the surface was touched."
+            },
+            {
+              "label": "Clean the supports she touched.",
+              "correct": true,
+              "feedback": "Chin rests and detector stands can become contaminated and are cleaned between patients."
+            },
+            {
+              "label": "Cover the supports with a lead apron.",
+              "correct": false,
+              "feedback": "A lead apron shields against radiation, not microorganisms. Recheck which hazard is in play."
+            },
+            {
+              "label": "Perform hand hygiene before the next patient.",
+              "correct": true,
+              "feedback": "Hand hygiene breaks the transmission chain between people, and gloves never replace it."
+            },
+            {
+              "label": "Only swap out the gloves used during the exam.",
+              "correct": false,
+              "feedback": "Swapping gloves neither cleans the stand nor replaces hand hygiene."
+            }
+          ],
+          "feedbackCorrect": "You broke both paths: the surface she touched and the hands that will touch the next person.",
+          "feedbackIncorrect": "Review both sources of risk: the touched stand and your hands. Visible signs do not decide cleaning, and gloves or lead aprons do not replace it.",
+          "help": "List what the patient touched and what you will touch next.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-higiene-maos-2009"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Hands and surfaces in the script",
+        "body": "You can now locate the moments for hand hygiene, the role of gloves, and surface cleaning between patients in a simulated workflow. Each facility defines its exact cleaning routine.",
+        "line": {
+          "speaker": "caio",
+          "text": "A delayed schedule we can make up. An open path for germs, we cannot."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You adjusted the height of the table the simulated patient was lying on, without touching him, and are about to leave the room. Which hand hygiene moment applies?",
+          "options": [
+            {
+              "label": "None, because you did not touch the patient.",
+              "correct": false,
+              "feedback": "The table was in contact with him. Revisit: the fifth moment exists for this exact case."
+            },
+            {
+              "label": "Before a clean or aseptic procedure.",
+              "correct": false,
+              "feedback": "You are not starting a procedure; you are leaving the room. Recheck what your hands touched."
+            },
+            {
+              "label": "After body fluid exposure risk.",
+              "correct": false,
+              "feedback": "The scenario describes no fluid contact. What you touched was a surface."
+            },
+            {
+              "label": "After touching patient surroundings.",
+              "correct": true,
+              "feedback": "The table is part of the patient's surroundings: touching it calls for hand hygiene even without touching the patient."
+            }
+          ],
+          "sourceIds": [
+            "who-higiene-maos-2009"
+          ]
+        },
+        {
+          "prompt": "A classmate says: \"I wore gloves the whole exam, so I don't need to sanitize my hands.\" What best answers that idea?",
+          "options": [
+            {
+              "label": "Gloves get contaminated; sanitize hands after removal.",
+              "correct": true,
+              "feedback": "Gloves are an extra barrier, not a substitute: hand hygiene comes right after removal."
+            },
+            {
+              "label": "Right: gloves replace hygiene as long as they don't tear.",
+              "correct": false,
+              "feedback": "Intact gloves still get contaminated, and hands can be contaminated during removal. Revisit the glove rule."
+            },
+            {
+              "label": "Just rub alcohol on the gloves and reuse them.",
+              "correct": false,
+              "feedback": "Reusing gloves carries whatever is on them to the next contact. Check again what follows removal."
+            },
+            {
+              "label": "Hygiene is only needed if the gloves look visibly soiled.",
+              "correct": false,
+              "feedback": "Contamination does not have to be visible. Hand hygiene after removal never depends on how gloves look."
+            }
+          ],
+          "sourceIds": [
+            "oms-higiene-maos-2025"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: after touching the patient or nearby surfaces, I...",
+          "item": {
+            "prompt": "You helped Mr. Jorge off the table and he left the simulated room. Before typing on the control panel, what belongs here?",
+            "options": [
+              {
+                "label": "Perform hand hygiene: you touched the patient.",
+                "correct": true,
+                "feedback": "After touching the patient, hand hygiene comes before the next contact, including the control panel."
+              },
+              {
+                "label": "Put on gloves so the control panel stays clean.",
+                "correct": false,
+                "feedback": "Gloves over uncleaned hands do not break the chain. Revisit the sentence you completed."
+              },
+              {
+                "label": "Nothing yet: hand hygiene waits until shift end.",
+                "correct": false,
+                "feedback": "Waiting leaves everything you touch in between in the chain. Review the five moments."
+              },
+              {
+                "label": "Clean only the panel after entering the data.",
+                "correct": false,
+                "feedback": "Cleaning the panel afterward does not undo touching it with uncleaned hands."
+              }
+            ],
+            "sourceIds": [
+              "who-higiene-maos-2009"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated portable exam, the detector rested on the bed next to the patient. You did not touch the patient and are moving the unit to the next bed. What must happen in between?",
+            "options": [
+              {
+                "label": "Move straight on, since you did not touch the patient.",
+                "correct": false,
+                "feedback": "Both the detector and your hands were in the patient's surroundings. Revisit the fifth moment."
+              },
+              {
+                "label": "Only replace the mattress cover on the first bed.",
+                "correct": false,
+                "feedback": "Changing the cover does not clean the detector going to the next bed. Recheck what travels between beds."
+              },
+              {
+                "label": "Pull fresh gloves over the pair you are wearing.",
+                "correct": false,
+                "feedback": "Double-gloving neither cleans the detector nor replaces hand hygiene."
+              },
+              {
+                "label": "Clean the detector and sanitize your hands.",
+                "correct": true,
+                "feedback": "You broke both paths between beds: the equipment that touched the bed and the hands carrying it."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "who-higiene-maos-2009"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m01-04",
+      "code": "M01.04",
+      "title": "Safety Before the Image",
+      "objective": "Today you will learn to recognize a condition before acquisition that calls for a pause and team verification.",
+      "competency": "Identify a condition that requires pausing and team verification.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated exam room, before acquisition",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Excuse me, one quick thing: my period is late. Is it okay to have the x-ray today?"
+          },
+          {
+            "speaker": "duda",
+            "text": "The order looks right, the room is ready... and now I don't know if I should go ahead."
+          },
+          {
+            "speaker": "lia",
+            "text": "What changed between the order you read and what she just told you?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "When to pause before moving on",
+        "body": "Before acquisition, the team verifies the right person, right exam, right side, and whether the history matches the order. Certain details call for a pause: a mismatch between order and history, possible pregnancy before an ionizing radiation exam, or an implant or metallic object on the patient or companion before entering the MRI room. Pausing is not canceling. Possible pregnancy does not automatically forbid an exam: the physician weighs benefit and risk. In MRI, some implants are conditional, and the team needs the exact model. Your role is to notice, pause, report what you heard, and call for support.",
+        "keyPoints": [
+          "Do person, exam, side, and history match the order?",
+          "Possible pregnancy or implant: pause and verify.",
+          "Pausing is not canceling: the responsible team decides."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit the previous lesson: you wore gloves for a simulation step and just took them off. What comes next?",
+          "options": [
+            {
+              "label": "Perform hand hygiene before any next contact.",
+              "correct": true,
+              "feedback": "Hand hygiene comes right after removing gloves: gloves never replace it."
+            },
+            {
+              "label": "Continue, since gloves kept your hands clean.",
+              "correct": false,
+              "feedback": "Gloves get contaminated, and hands can too when removing them. Revisit the rule from the last lesson."
+            },
+            {
+              "label": "Save the gloves for the next step.",
+              "correct": false,
+              "feedback": "Used gloves carry contamination to the next contact. Check again what comes after removal."
+            },
+            {
+              "label": "Wash hands only if there is visible dirt.",
+              "correct": false,
+              "feedback": "Contamination does not have to be visible. Hygiene after gloves never depends on appearance."
+            }
+          ],
+          "help": "Remember the last lesson: gloves are an extra barrier. Do they replace anything?",
+          "sourceIds": [
+            "oms-higiene-maos-2025"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "prediction",
+          "prompt": "Ms. Marta said her period is late, and the order is for an abdomen radiograph. Judge each statement about what happens next.",
+          "statements": [
+            {
+              "text": "Possible pregnancy automatically forbids the exam, so it is canceled on the spot.",
+              "correct": false,
+              "feedback": "False: possible pregnancy does not automatically forbid an exam. The physician weighs benefit and risk."
+            },
+            {
+              "text": "The team pauses, and the physician evaluates the case.",
+              "correct": true,
+              "feedback": "True: the new information reaches the decision-maker, and what happens with the exam is a medical evaluation."
+            },
+            {
+              "text": "Since the order was already placed, the exam proceeds with no further discussion.",
+              "correct": false,
+              "feedback": "False: the order was written without this information. Something changed, and the team must know first."
+            },
+            {
+              "text": "Pausing an exam is not the same as canceling it.",
+              "correct": true,
+              "feedback": "True: pausing means stopping to verify, and the next decision belongs to whoever is responsible for the exam."
+            }
+          ],
+          "feedbackCorrect": "You saw that new information calls for a pause and medical evaluation, and pausing is neither canceling nor proceeding blindly.",
+          "feedbackIncorrect": "Revisit the rule: possible pregnancy does not forbid an exam on its own, and the order lacked this detail. The team pauses and the physician weighs benefit and risk.",
+          "help": "Are pausing and canceling the same thing? Who weighs benefit and risk?",
+          "sourceIds": [
+            "radiologyinfo-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each detail that comes up before simulated acquisition with what it requires from you.",
+          "pairs": [
+            {
+              "left": "\"I think I might be pregnant.\"",
+              "right": "Pause the radiation exam and alert the team"
+            },
+            {
+              "left": "\"I have a pacemaker.\" (before MRI)",
+              "right": "Stay outside the room; the team checks the device type"
+            },
+            {
+              "left": "Order: right knee. Pain: left knee.",
+              "right": "Pause and clarify the side with the ordering team"
+            },
+            {
+              "left": "Stated name differs from the chart",
+              "right": "Stop until patient identity is confirmed"
+            }
+          ],
+          "feedbackCorrect": "In every case you paused and brought the detail to the decision-maker. Only what needs clarifying changes: pregnancy, device, side, or identity.",
+          "feedbackIncorrect": "Check again: for each detail, ask what remains unconfirmed, whether pregnancy, an implanted device, laterality, or identity.",
+          "help": "For each detail, name in one word what is still unconfirmed.",
+          "sourceIds": [
+            "radiologyinfo-seguranca-radiacao",
+            "radiologyinfo-seguranca-rm",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Simulation in the MRI screening area. Mr. Jorge's mock safety form has \"no\" checked on every line. Walking toward the door, he mentions: \"Oh, I had a clip placed in my head during surgery about twenty years ago. Does that count?\" The schedule is behind.",
+          "prompt": "What do you do before any other step?",
+          "options": [
+            {
+              "label": "Continue: the signed form is what counts.",
+              "correct": false,
+              "feedback": "His statement contradicts the form. With that discrepancy open, nobody enters the MRI room."
+            },
+            {
+              "label": "Bring him in and watch if he feels anything.",
+              "correct": false,
+              "feedback": "Inside the room, the magnetic field can act on the implant. Revisit: screening happens outside."
+            },
+            {
+              "label": "Tell him old clips do not pose a risk.",
+              "correct": false,
+              "feedback": "Clearing an implant is not your role, and the team needs the exact type. Recheck your scope."
+            },
+            {
+              "label": "Pause outside the room and alert the team.",
+              "correct": true,
+              "feedback": "You kept the patient outside the room and passed the new detail to the team that verifies implant safety."
+            }
+          ],
+          "help": "New information came up after the form. Where must the patient stay while it is verified?",
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the sentence that resolves a mismatch between order and history using the word bank.",
+          "text": "The order is for a chest CT, but the patient talks about her spine: you {{1}} and clarify with the {{2}}.",
+          "answers": [
+            "pause",
+            "team"
+          ],
+          "distractors": [
+            "swap",
+            "proceed",
+            "scanner"
+          ],
+          "feedbackCorrect": "Order and history do not match, so you pause and bring the discrepancy to the responsible team instead of changing the region yourself.",
+          "feedbackIncorrect": "Revisit pre-acquisition checks: if the history does not match the order, the exam does not start. The team clarifies it, not you alone.",
+          "help": "Compare what is written on the order with what the patient says.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Notice, pause, report",
+        "body": "You can now recognize details that call for a pause before acquisition and report them to the team in the patient's own words. The decision about the exam stays with the responsible team.",
+        "line": {
+          "speaker": "lia",
+          "text": "You didn't need to know the answer. You needed to catch the question, and you did."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a radiography simulation, the mock order is for the lumbar spine. Already in the room, the patient asks: \"if I'm pregnant, is that a problem?\" What is your action?",
+          "options": [
+            {
+              "label": "Pause and report the detail to the team.",
+              "correct": true,
+              "feedback": "The possibility of pregnancy reached the provider who weighs benefit and risk before any exposure."
+            },
+            {
+              "label": "Reassure her: the dose is low, proceed.",
+              "correct": false,
+              "feedback": "Weighing pregnancy risk is not an acquisition task. Revisit what new information requires."
+            },
+            {
+              "label": "Cancel the exam and send her home.",
+              "correct": false,
+              "feedback": "Canceling decides for the physician. Pausing is not canceling: the team evaluates what to do."
+            },
+            {
+              "label": "Have her sign a waiver and proceed.",
+              "correct": false,
+              "feedback": "A signature does not replace evaluation by the responsible provider. Recheck your role."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-seguranca-radiacao"
+          ]
+        },
+        {
+          "prompt": "Before entering the simulated MRI room, the companion staying beside a child mentions having an implanted ear device. What does this require?",
+          "options": [
+            {
+              "label": "Nothing, since the exam is not for him.",
+              "correct": false,
+              "feedback": "The magnetic field acts on everyone in the room, not only the patient. Revisit who undergoes screening."
+            },
+            {
+              "label": "Having him stand far from the scanner center.",
+              "correct": false,
+              "feedback": "Setting a safe distance is not your task. Check again who must receive this information."
+            },
+            {
+              "label": "Team screening for him before entering.",
+              "correct": true,
+              "feedback": "Everyone entering the MRI room goes through screening, and the team needs to verify the exact device."
+            },
+            {
+              "label": "Having him remove only his watch and keys.",
+              "correct": false,
+              "feedback": "Removing loose metal is part of prep, but it does not address an implanted device."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the order says one thing, the patient says another, so I...",
+          "item": {
+            "prompt": "The mock order says \"left shoulder.\" The simulated patient points to his right shoulder and says that is where it hurts. What is the next step?",
+            "options": [
+              {
+                "label": "Pause and clarify the side with the team.",
+                "correct": true,
+                "feedback": "With order and history in conflict, you paused and reached out to who can clarify the side."
+              },
+              {
+                "label": "Follow the order, since it is the official document.",
+                "correct": false,
+                "feedback": "The document may contain an error, and the patient's report flags it. Revisit the sentence you completed."
+              },
+              {
+                "label": "Follow the patient, since he knows where it hurts.",
+                "correct": false,
+                "feedback": "Switching sides on your own alters the ordered exam. Check again where to take the discrepancy."
+              },
+              {
+                "label": "Cross out the order and write \"right.\"",
+                "correct": false,
+                "feedback": "Altering the order is not your task here. Discrepancies are reported, not erased."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the simulated CT reception desk, while putting away her bag, a patient mentions she had a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
+            "options": [
+              {
+                "label": "Proceed, since she made no complaint.",
+                "correct": false,
+                "feedback": "She did not complain, yet she shared a detail missing from the order. Revisit what new information requires."
+              },
+              {
+                "label": "Place a lead apron on her and run the scan.",
+                "correct": false,
+                "feedback": "Choosing shielding and proceeding is deciding alone. Check again who weighs benefit and risk."
+              },
+              {
+                "label": "Reschedule her yourself for another month.",
+                "correct": false,
+                "feedback": "Rescheduling decides the fate of the exam, which is outside acquisition."
+              },
+              {
+                "label": "Alert the team before any step begins.",
+                "correct": true,
+                "feedback": "The detail missing from the order reached the decision-makers before any radiation exposure."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-seguranca-radiacao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m01-05",
+      "code": "M01.05",
+      "title": "Consent, Privacy, and Respect",
+      "objective": "Today you will learn to choose respectful communication and protect the personal information of people in your care.",
+      "competency": "Choose respectful communication and protect patient information.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Department hallway, next to the waiting room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, did you see Mr. Jorge's exam? The one from room 3 who came in with his daughter..."
+          },
+          {
+            "speaker": "caio",
+            "text": "What I see is that you're talking about him in the hallway with the whole waiting room listening."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If that were your exam, who would you want knowing about it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Respect in three habits",
+        "body": "Welcoming care means greeting people by name, explaining what will happen, and listening. The World Medical Association's Declaration of Lisbon affirms dignity, clear information, and self-determination. In practice, call patients using your facility's method without announcing the exam. Consent must be free and informed: patients may ask questions, decline, or change their mind. If someone declines, pause and call the team. Information identifying a patient is confidential: it is shared only with explicit consent or when local rules require it, and among staff only with those involved in care. Never discuss cases in hallways or photograph screens or charts.",
+        "keyPoints": [
+          "Greet by name, explain clearly, and listen.",
+          "Consent includes the right to refuse: refusal means pause and support.",
+          "Health data is sensitive: only what is needed, only for those involved."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit the previous lesson. Before a simulated MRI, a person mentions an implant that is not listed on the screening form. What does this detail require?",
+          "options": [
+            {
+              "label": "Continue if the form is already signed.",
+              "correct": false,
+              "feedback": "Their statement contradicts the form. Revisit: new details require verification before entering."
+            },
+            {
+              "label": "Pause outside the room and alert the team.",
+              "correct": true,
+              "feedback": "The person stays outside the room while the team verifies the exact implant type."
+            },
+            {
+              "label": "Permanently cancel the entire exam.",
+              "correct": false,
+              "feedback": "Pausing is not canceling: some implants are conditional, and the team evaluates them."
+            },
+            {
+              "label": "Give a quick notice once inside the room.",
+              "correct": false,
+              "feedback": "Inside the room, the magnetic field can act on the implant. Check again where verification happens."
+            }
+          ],
+          "help": "Remember where the person must wait while new MRI safety details are checked.",
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "The simulated waiting room is full. Judge each way of calling the next person for respect and confidentiality.",
+          "statements": [
+            {
+              "text": "Calling \"Who is here for the head CT?\" respects the person's privacy.",
+              "correct": false,
+              "feedback": "False: calling out the exam tells everyone which procedure the person is having. Revisit respectful ways to call someone."
+            },
+            {
+              "text": "Calling the facility's way without naming exam or reason protects privacy.",
+              "correct": true,
+              "feedback": "True: it identifies the person without revealing care details, and identifiers are verified privately in the room."
+            },
+            {
+              "text": "Calling \"the gentleman on crutches in the back\" is a respectful way to call him.",
+              "correct": false,
+              "feedback": "False: pointing out a physical trait singles the person out instead of addressing them by name."
+            },
+            {
+              "text": "Calling someone by the reason for their visit is a respectful approach.",
+              "correct": false,
+              "feedback": "False: the reason reveals health information to the whole room. Share only what is strictly needed."
+            }
+          ],
+          "feedbackCorrect": "You saw that calling the facility's way without naming exam or reason protects privacy, while exam, appearance, or reason exposes care.",
+          "feedbackIncorrect": "Revisit privacy: the call should not reveal exam or reason, and identifiers are verified privately with the person in the room.",
+          "help": "Which call could a stranger in the waiting room overhear without learning anything about the person's health?",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each simulation situation to the respectful habit it calls for.",
+          "pairs": [
+            {
+              "left": "Patient asks for her daughter to come along",
+              "right": "Support helps; the team guides whether and where she stays"
+            },
+            {
+              "left": "Patient asks what will happen in the room",
+              "right": "Explain the step in plain language and listen"
+            },
+            {
+              "left": "Classmate asks for a screen photo \"to study\"",
+              "right": "Protect the data: no photos and no personal sharing"
+            },
+            {
+              "left": "Patient says he no longer wants the exam",
+              "right": "Respect the refusal: pause and call the team"
+            }
+          ],
+          "feedbackCorrect": "You matched each situation to its safeguard: companion guidance, clear information, confidentiality, and consent including refusal.",
+          "feedbackIncorrect": "Check again: for each situation, ask which safeguard is at stake: companion, information, confidentiality, or the right to refuse.",
+          "help": "In each case, what is the person asking for: company, information, privacy, or the right to say no?",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "A classmate asks for a photo of Ms. Marta's image for a project. Complete the sentence with what protects the data.",
+          "text": "Use only what is needed for the {{1}}; study material is requested from the {{2}}, not by photographing the screen.",
+          "answers": [
+            "task",
+            "instructor"
+          ],
+          "distractors": [
+            "curiosity",
+            "classmate",
+            "hurry"
+          ],
+          "feedbackCorrect": "You kept the data where it belongs and pointed to the right path: study material is requested from whoever can authorize it.",
+          "feedbackIncorrect": "Reread the rule: the image was made for care, and health data is sensitive. Use only what the task needs and never photograph screens.",
+          "help": "Why was this image acquired? Does a classmate's project fit that purpose?",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "CT simulation. Mr. Jorge is already lying on the table. When you explain he needs to stay still, he says: \"Look, I don't want to do this anymore. I'm scared.\" The schedule is full, and the team is in the next room.",
+          "prompt": "Which response respects his decision and your role in the simulation?",
+          "options": [
+            {
+              "label": "\"It's quick, we already started, we can't stop now.\"",
+              "correct": false,
+              "feedback": "That denies his right to change his mind. Revisit what free and informed consent includes."
+            },
+            {
+              "label": "\"That's okay. I'll pause here and call the team.\"",
+              "correct": true,
+              "feedback": "You acknowledged his fear, stopped the step, and brought his refusal to the team who can discuss options."
+            },
+            {
+              "label": "\"If you leave, you'll lose your slot and can't rebook.\"",
+              "correct": false,
+              "feedback": "Threatening a lost slot pressures instead of informing. Consent under pressure is not free."
+            },
+            {
+              "label": "\"Let's just do this part, and then you can decide.\"",
+              "correct": false,
+              "feedback": "Going just a little further still ignores his no. Check again what to do when someone declines."
+            }
+          ],
+          "help": "Reread what he said. Does a full schedule change what the patient decided?",
+          "sourceIds": [
+            "wma-declaracao-lisboa",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Caring also means protecting",
+        "body": "You can now call and guide people with respect, recognize refusal as a reason to pause, and keep care information limited to those who need it.",
+        "line": {
+          "speaker": "duda",
+          "text": "Got it. About Mr. Jorge, I speak with the team, in the room, and only what the task needs."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A neighbor of Ms. Marta works at the simulated hospital and asks you in the cafeteria what she was doing in the imaging department. Which reply protects her privacy?",
+          "options": [
+            {
+              "label": "Share only the exam type, not the result.",
+              "correct": false,
+              "feedback": "The exam type is already her health information. Revisit: what does the neighbor need for his job?"
+            },
+            {
+              "label": "Tell him he can check the system himself.",
+              "correct": false,
+              "feedback": "Pointing to the system invites access without a care purpose. Recheck the need-to-know rule."
+            },
+            {
+              "label": "Say that you do not discuss patient visits.",
+              "correct": true,
+              "feedback": "You kept the information within the care team without confirming or denying her visit."
+            },
+            {
+              "label": "Tell him, since he also works at the hospital.",
+              "correct": false,
+              "feedback": "Working at the same hospital is not the same as being part of her care."
+            }
+          ],
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "prompt": "A simulated patient asks you to explain the step again because she did not understand, and the line is long. Which approach is welcoming and keeps consent informed?",
+          "options": [
+            {
+              "label": "Explain it again using different words.",
+              "correct": true,
+              "feedback": "You treated her question as part of care: without understanding, she cannot give informed consent."
+            },
+            {
+              "label": "Say the physician already explained everything.",
+              "correct": false,
+              "feedback": "Referring back to an earlier talk leaves her doubt unresolved. Revisit what welcoming care means."
+            },
+            {
+              "label": "Ask her to sign first and ask questions later.",
+              "correct": false,
+              "feedback": "Signing before understanding reverses the order: clear information comes before consent."
+            },
+            {
+              "label": "Continue, since she already agreed to come.",
+              "correct": false,
+              "feedback": "Showing up does not mean she understood the step. Check again what makes consent informed."
+            }
+          ],
+          "sourceIds": [
+            "wma-declaracao-lisboa",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: I only share patient information with...",
+          "item": {
+            "prompt": "In the simulation elevator, a classmate starts sharing the full name and details of the case she just finished. Other people are riding too. What do you do?",
+            "options": [
+              {
+                "label": "Finish the story while speaking more quietly.",
+                "correct": false,
+                "feedback": "Speaking quietly still exposes the case to everyone in the elevator. Revisit the sentence you completed."
+              },
+              {
+                "label": "Listen silently, since you did not start it.",
+                "correct": false,
+                "feedback": "Staying silent lets the exposure continue. Check again what protects privacy here."
+              },
+              {
+                "label": "Suggest continuing in a private area.",
+                "correct": true,
+                "feedback": "You stopped the exposure without embarrassing your classmate and moved the conversation where it belongs."
+              },
+              {
+                "label": "Swap the patient's name for a nickname.",
+                "correct": false,
+                "feedback": "A nickname does not hide details that identify the person to someone who knows them."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another simulation, a teenager arrives for an x-ray and quietly states the name they prefer to be called, which is also listed on the mock chart along with their identifiers. How do you address them?",
+            "options": [
+              {
+                "label": "By the name their companion uses in the room.",
+                "correct": false,
+                "feedback": "They told you how they want to be addressed. Revisit dignity: that choice belongs to the patient."
+              },
+              {
+                "label": "By the name they asked you to use.",
+                "correct": true,
+                "feedback": "You respected the name they requested, while identity stays verified through the chart identifiers."
+              },
+              {
+                "label": "By the imaging order number.",
+                "correct": false,
+                "feedback": "Calling a number replaces a person with a code. Remember: a patient is not a code."
+              },
+              {
+                "label": "As \"patient\" to avoid making any mistake.",
+                "correct": false,
+                "feedback": "Avoiding a name is not neutral: they asked to be called a specific name, and the chart lists it."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m01-06",
+      "code": "M01.06",
+      "title": "A Safe Workflow",
+      "objective": "Today you will bring together identification, preparation, and communication in a case you have not seen before.",
+      "competency": "Integrate identification, preparation, and communication in a new case.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated imaging department reception",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today no one is going to prompt the next step. The simulated patient arrives, and the workflow is yours."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Good afternoon. They sent me over here, but I'm not really sure what you're going to do."
+          },
+          {
+            "speaker": "duda",
+            "text": "Where do I even start? There is so much to remember..."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What if each step answers one question: who is it, what is ordered, what changed, did he understand?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "One question per step",
+        "body": "A safe workflow pulls together everything you practiced in this unit. First, who is it: the person states their details and you compare them with the record. Next, what is ordered: do exam, region, and side match what they describe? Then, what might have changed: is there possible pregnancy, an implant, or another new detail? After that, the explanation: plain words, with room for questions and refusal. Hands are sanitized before and after contact, and surfaces are cleaned for the next person. At any point, if something does not match, the workflow pauses and the team is called.",
+        "keyPoints": [
+          "Who is it, what is ordered, what changed, did they understand?",
+          "Hand hygiene before and after contact; clean surfaces.",
+          "Any discrepancy pauses the workflow."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit the previous lesson. A classmate asks for a screen photo showing a simulated patient's image and mock name. What protects the information?",
+          "options": [
+            {
+              "label": "Decline and refer them to the instructor.",
+              "correct": true,
+              "feedback": "The image stays where it was made, and the request goes to who can authorize study material."
+            },
+            {
+              "label": "Send it as long as it is only for studying.",
+              "correct": false,
+              "feedback": "A classmate's study project is not the care purpose. Revisit the need-to-know rule."
+            },
+            {
+              "label": "Send it after cropping out the last name.",
+              "correct": false,
+              "feedback": "Cropping part of a name does not change who may take images out of the system. Recheck the last lesson."
+            },
+            {
+              "label": "Send it and ask the classmate to keep it quiet.",
+              "correct": false,
+              "feedback": "Asking for secrecy after sending means the information is already outside your control."
+            }
+          ],
+          "help": "Remember why the image was acquired and who can authorize another use.",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of this simulation workflow in order, from the person's arrival until the room is ready again.",
+          "items": [
+            "Sanitize your hands and greet the person by name",
+            "Ask for their details and compare with the mock chart",
+            "Check that exam, region, and side match their story",
+            "Explain the step in plain words and hear questions",
+            "Complete the mock acquisition and clean touched areas"
+          ],
+          "feedbackCorrect": "Each step rests on the one before it: identity, order, explanation, and only then acquisition. This fits our script; each facility sets its own procedure.",
+          "feedbackIncorrect": "Rebuild the workflow with the four questions: who is it, what is ordered, did they understand, and only then acquisition. Recheck what each card assumes.",
+          "help": "For each card, ask: what must be confirmed before this step?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-higiene-maos-2009",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each workflow signal into the stage where it appears.",
+          "categories": [
+            "Who it is and what is ordered",
+            "What changed and if they agree"
+          ],
+          "items": [
+            {
+              "label": "Stated birth date differs from the wristband",
+              "category": "Who it is and what is ordered"
+            },
+            {
+              "label": "Patient mentions her period is late",
+              "category": "What changed and if they agree"
+            },
+            {
+              "label": "Order says right knee; pain is in the left",
+              "category": "Who it is and what is ordered"
+            },
+            {
+              "label": "Patient says they no longer want the exam",
+              "category": "What changed and if they agree"
+            }
+          ],
+          "feedbackCorrect": "You placed each signal in its stage. In every case the response is the same: pause, describe, and ask for support.",
+          "feedbackIncorrect": "Check again: two signals come from comparing what the patient says against the record and order, and two come from what changed or their choice.",
+          "help": "Read each signal and name what it puts in doubt: identity, order, patient status, or consent.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiologyinfo-seguranca-radiacao",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Radiography simulation. Ms. Marta states her name and date of birth, and both match. The mock order is for the pelvis, and she confirms the region. While you explain the step, she adds: \"I've been trying to get pregnant, and I haven't tested this month.\" The room is ready, and Lia is in the hall.",
+          "prompt": "What is your next action in this workflow?",
+          "options": [
+            {
+              "label": "Proceed: identity and order already matched.",
+              "correct": false,
+              "feedback": "Two stages matched, yet the third question brought new information. Revisit: what might have changed?"
+            },
+            {
+              "label": "Proceed with a lead apron over her abdomen.",
+              "correct": false,
+              "feedback": "Choosing shielding and proceeding decides on the exam alone. Check again who weighs benefit and risk."
+            },
+            {
+              "label": "Pause and tell Lia what she said.",
+              "correct": true,
+              "feedback": "You caught the new detail, paused before exposure, and reported it to supervision in the patient's own words."
+            },
+            {
+              "label": "Ask whether she wants to go ahead anyway.",
+              "correct": false,
+              "feedback": "Handing the decision back without medical evaluation leaves the patient deciding without information."
+            }
+          ],
+          "help": "Walk through the four questions. At which one did a detail missing from the order appear?",
+          "sourceIds": [
+            "radiologyinfo-seguranca-radiacao",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In a simulated knee MRI, identity, order, screening, and understanding all checked out with no open signals. Judge each statement about the next step.",
+          "statements": [
+            {
+              "text": "With every check confirmed, the workflow moves on to the next step.",
+              "correct": true,
+              "feedback": "True: identity, order, screening, and understanding all checked out, so proceeding follows naturally."
+            },
+            {
+              "text": "With no discrepancy at all, there is no reason to pause or call the team.",
+              "correct": true,
+              "feedback": "True: a pause responds to a signal, and here no stage showed any discrepancy."
+            },
+            {
+              "text": "Repeating the entire ID check from scratch adds safety even after data matched.",
+              "correct": false,
+              "feedback": "False: the details were already stated and compared, so repeating without cause adds no extra verification."
+            },
+            {
+              "text": "Any discrepancy at any point pauses the workflow and calls the team.",
+              "correct": true,
+              "feedback": "True: that rule holds across the entire workflow, from identity and order to screening and consent."
+            }
+          ],
+          "feedbackCorrect": "You recognized that pausing responds to a signal: with no discrepancy the workflow proceeds, and any discrepancy pauses it.",
+          "feedbackIncorrect": "Revisit the four workflow questions: when all check out, there is no reason to pause or repeat steps. Only a discrepancy pauses the flow.",
+          "help": "Walk through the four workflow questions and see if any remained unanswered.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiologyinfo-seguranca-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The workflow is yours",
+        "body": "You can now guide a simulated workflow from start to finish: identify, check the order, notice what changed, explain, care for hands and surfaces, and pause when something does not match. In the next unit, the body gains directions and names.",
+        "line": {
+          "speaker": "lia",
+          "text": "Moving forward when everything checks out is a safe decision too. You showed you know when to pause and when to go."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In an MRI simulation, the patient confirms her details, the order matches her story, and she understands the explanation. At the room door, she mentions wearing a medication pump attached to her body. What should you do?",
+          "options": [
+            {
+              "label": "Proceed, since earlier steps all checked out.",
+              "correct": false,
+              "feedback": "Earlier steps did not cover this detail. Revisit the question: what might have changed?"
+            },
+            {
+              "label": "Ask her to detach the pump herself and proceed.",
+              "correct": false,
+              "feedback": "Removing a medication device is neither your decision nor hers alone. Check again who must evaluate it."
+            },
+            {
+              "label": "Pause and alert the team.",
+              "correct": true,
+              "feedback": "The new detail came up before the door: you kept her outside the room and called who evaluates the device."
+            },
+            {
+              "label": "Note it on the chart and check after the exam.",
+              "correct": false,
+              "feedback": "Checking afterward lets the device enter the MRI room without evaluation."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm"
+          ]
+        },
+        {
+          "prompt": "You finished the simulated acquisition and the patient left the room. The next patient has already been called. What closes the workflow before welcoming them?",
+          "options": [
+            {
+              "label": "Clean touched surfaces and sanitize your hands.",
+              "correct": true,
+              "feedback": "Clean surfaces and sanitized hands close one workflow and open the next."
+            },
+            {
+              "label": "Verify the identity of the person who just left.",
+              "correct": false,
+              "feedback": "Identity is verified before the step, not after. Revisit what remains in the room once someone leaves."
+            },
+            {
+              "label": "Leave room cleaning until the end of the shift.",
+              "correct": false,
+              "feedback": "Delaying cleaning passes the surfaces touched by the previous patient to the next one."
+            },
+            {
+              "label": "Explain the step to the next patient in the hall.",
+              "correct": false,
+              "feedback": "Explaining in the hallway compromises privacy and skips identification. Recheck the workflow order."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-higiene-maos-2009"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: before explaining the step, I need to know...",
+          "item": {
+            "prompt": "The simulated patient walks into the room, and you already know which exam is scheduled for this slot. Which question comes first in the workflow?",
+            "options": [
+              {
+                "label": "\"Have you ever had this exam before in your life?\"",
+                "correct": false,
+                "feedback": "Prior experience helps during the explanation, which comes later. Revisit the sentence you completed."
+              },
+              {
+                "label": "\"Could you state your name and date of birth?\"",
+                "correct": true,
+                "feedback": "The workflow starts with who it is: the person states their details and you compare with the record."
+              },
+              {
+                "label": "\"Did you clearly understand what we are doing now?\"",
+                "correct": false,
+                "feedback": "There has been no explanation yet for her to understand. Recheck the first of the four questions."
+              },
+              {
+                "label": "\"You're here for the 2:00 PM x-ray, right?\"",
+                "correct": false,
+                "feedback": "That question supplies the answer and invites a yes. Besides, appointment time does not identify anyone."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "who-identificacao-paciente-2007"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulated mammography room, the patient confirms her details and order. After hearing your explanation, she says: \"I don't understand why I need to remove my shirt.\" What comes next?",
+            "options": [
+              {
+                "label": "Proceed, since her details and order matched.",
+                "correct": false,
+                "feedback": "Two questions checked out, but understanding stayed open. Revisit the workflow."
+              },
+              {
+                "label": "Call the next patient and let her think it over.",
+                "correct": false,
+                "feedback": "Leaving her waiting does not answer the question she raised. Recheck what the explanation stage calls for."
+              },
+              {
+                "label": "Say it is policy and not up for discussion.",
+                "correct": false,
+                "feedback": "Shutting down the conversation takes away her chance to understand before consenting."
+              },
+              {
+                "label": "Explain again using different words.",
+                "correct": true,
+                "feedback": "You returned to the open step: without understanding, she cannot give informed consent."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa",
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

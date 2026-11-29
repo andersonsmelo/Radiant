@@ -7,7 +7,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import appContract from './load-app-contract.cjs';
-import { renderRtgBatches, readRtgImages, readRtgSources, staleRtgFiles } from './build-rtg-batches.mjs';
+import { renderRtgBatches, readRtgImages, readRtgLocaleSources, readRtgSources, staleRtgFiles } from './build-rtg-batches.mjs';
 import { readFiguras } from './rtg-figuras.mjs';
 
 const script = fileURLToPath(new URL('./build-rtg-batches.mjs', import.meta.url));
@@ -129,8 +129,37 @@ test('--check passa logo após gerar e falha quando a aula-fonte muda, um arquiv
 });
 
 test('os lotes versionados no app estão em dia com as aulas-fonte do repositório', async () => {
-  const { files } = renderRtgBatches(await readRtgSources(), await readRtgImages(), await readFiguras());
+  const { files } = renderRtgBatches(await readRtgSources(), await readRtgImages(), await readFiguras(), await readRtgLocaleSources());
   assert.deepEqual(await staleRtgFiles(files), []);
+});
+
+test('gera overlays en-US, valida paridade e recusa divergência de gabarito', () => {
+  const ptDoc = fixture();
+  const enDoc = fixture();
+  enDoc.unit.title = 'Entering the Profession';
+  enDoc.lessons[0].title = 'The Technologist Role';
+
+  const built = renderRtgBatches(
+    [{ file: 'm01.json', doc: ptDoc }],
+    [],
+    [],
+    { 'en-US': { units: [{ file: 'm01.json', doc: enDoc }], presentations: {} } },
+  );
+  assert.ok(built.files.has('locales/en-US/rtg-2026-m01.ts'));
+  assert.ok(built.files.has('locales/en-US/presentations.ts'));
+  assert.ok(built.files.has('locales/en-US/index.ts'));
+
+  // Quebrar o gabarito em en-US precisa falhar na paridade
+  const broken = fixture();
+  const opts = broken.lessons[0].interactions[0].options;
+  const cIdx = opts.findIndex(o => o.correct);
+  const wIdx = opts.findIndex(o => !o.correct);
+  opts[cIdx].correct = false;
+  opts[wIdx].correct = true;
+  assert.throws(
+    () => renderRtgBatches([{ file: 'm01.json', doc: ptDoc }], [], [], { 'en-US': { units: [{ file: 'm01.json', doc: broken }], presentations: {} } }),
+    /rtg-parity-source:en-US:m01\.json/,
+  );
 });
 
 const imageEntry = over => ({ id: 'image:rtg-2026:m01:a', file: 'radiant-app/assets/content/rtg-2026/imagens/m01/a.jpg',
