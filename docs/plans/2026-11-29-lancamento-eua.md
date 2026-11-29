@@ -1,0 +1,275 @@
+# Lançamento do Radiant nos Estados Unidos (en-US) — plano por tasks
+
+> Aberto em 2026-11-29, a pedido do dono. **Plano, não estado:** o estado vivo
+> continua em [`STATUS.md`](../STATUS.md). Este plano é executado por **duas IAs
+> em paralelo** (faixas A e B). O controlador (Claude, na conversa com o dono)
+> não executa: escreve os prompts, lê os retornos e decide se a rodada seguinte
+> pode sair.
+
+## 1. Ponto de partida, medido em 2026-11-29
+
+| Fato | Medição |
+| --- | --- |
+| Idiomas do app | Só pt-BR. Não há biblioteca nem camada de tradução: `expo-localization`, `i18next` e afins não estão no `radiant-app/package.json`; o texto da interface está escrito direto nos componentes (733 arquivos em `radiant-app/src`). |
+| Conteúdo | 40 unidades em `content-manifest/rtg-2026/aulas/*.json` (m01 a m32 e oito `s-*`), cerca de 468 mil palavras contando as chaves do JSON. O gerador `scripts/content/build-rtg-batches.mjs` produz `radiant-app/src/features/student-checkpoints/batches/rtg-2026-*.ts`. |
+| Lei brasileira no conteúdo | Zero ocorrência de LGPD, CNEN, ANVISA, CONTER, RDC ou Portaria nas aulas-fonte (`grep` em 2026-11-29). A base já é internacional. |
+| Figuras com texto | Quatro arquivos com `<text` em `radiant-app/src` e `assets`; a contagem real de rótulos em diagramas é tarefa da EUA-A1. |
+| Fluxos Maestro | 351 seletores por texto em `radiant-app/.maestro`, todos em português. |
+| Preço na tela | Vem da loja já localizado (`subscription.types.ts`); `R$` fixo só aparece em histórias do Storybook. |
+| Loja Apple | App só na loja brasileira, textos só em pt-BR ([`textos-loja-pt-BR.md`](../store/textos-loja-pt-BR.md)). Segundo a PR #99, ainda aberta, a 1.7.0 aguardava revisão em 2026-11-25. **Não remedido aqui.** |
+| Google Play | Sem acesso de produção: teste fechado com 5 dos 12 testadores exigidos da conta pessoal ([`STATUS.md`](../STATUS.md)). |
+| Vendedor | Pessoa física nas duas lojas. A conversão para a empresa está decidida e não feita ([ADR](../adr/ADR-2026-11-18-contas-de-loja-da-empresa.md), PR #92 aberta). |
+| Documentos legais | Política de privacidade e página de suporte só em português, com base na LGPD e controlador pessoa física ([`legal/`](../legal/)). Não existem Termos de Uso. |
+| Dados | Local-first, "Dados não coletados" nas duas lojas, sem analytics remoto ([contrato](../legal/CONTRATO_TELEMETRIA.md)). |
+
+## 2. Decisões do dono
+
+Nenhuma bloqueia a rodada 1. A recomendação do controlador vem em cada linha;
+o dono confirma ou troca até a porta indicada.
+
+| # | Decisão | Recomendação | Trava |
+| --- | --- | --- | --- |
+| D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | Traduzir e adaptar a terminologia. Não prometer preparo para o ARRT nem usar a marca ARRT na 1ª versão | EUA-B2, EUA-B4 |
+| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | Esperar a checagem da EUA-B1 e decidir entre manter o nome com subtítulo distintivo ou consultar advogado de marcas | Porta P1 |
+| D3 | Quem vende nos EUA: pessoa física ou empresa | Converter as contas antes (item 9 da FILA), porque o nome do vendedor aparece na loja e nos documentos legais | EUA-B3, EUA-B7 |
+| D4 | Revisão jurídica por advogado dos EUA para Política e Termos | Contratar revisão pontual. IA redige; não substitui advogado | Porta P3 |
+| D5 | Revisão do conteúdo por tecnólogo registrado nos EUA | Revisão por amostra (piloto m01 e mais 10%) antes do volume; hoje o conteúdo foi revisado só por IA | Porta P2 |
+| D6 | Preço em dólar do mensal e do anual | Decidir depois da pesquisa de concorrentes da EUA-B4 | EUA-B7 |
+| D7 | Plataformas da 1ª onda | iOS primeiro. Android entra quando houver acesso de produção | EUA-B7 |
+| D8 | Unidades e convenções: SI, convencionais (rad, rem, R) ou as duas; centímetro ou polegada na distância | Seguir o que a EUA-B2 medir nas referências dos EUA e registrar no glossário | EUA-A4 |
+| D9 | E-mail de contato público em inglês | Endereço próprio do produto, no lugar do pessoal | EUA-B3 |
+| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A8 |
+
+## 3. Como as duas IAs trabalham
+
+1. **Leia antes:** [`AGENTS.md`](../../AGENTS.md) inteiro, [`STATUS.md`](../STATUS.md) e este plano. As regras do Loop valem para as duas faixas.
+2. **Um escritor por raiz.** O Loop aceita um run de escrita por projeto. A faixa A trabalha no checkout principal; a faixa B trabalha em uma worktree própria (`git worktree add ../Radiant-eua-b -b <branch> origin/main`). Diante de `PROJECT_BUSY`, pare e relate; não contorne.
+3. **Uma branch e uma PR por task**, saindo da `main` atualizada: `eua/<id>-<slug>`. Push e PR liberados; **merge é do dono**. Uma task que depende de outra ainda não mesclada sai da branch dela e diz isso na PR.
+4. **Arquivo compartilhado tem dono.** Só a faixa A mexe em índices gerados, baselines de contrato (`copy-style-baseline.json` e afins), `package.json`, `app.json` e `eas.json`. A faixa B entrega o arquivo-fonte e pede a regeneração no retorno.
+5. **Nada para fora sem ordem do dono:** build no EAS, envio à loja, mudança no App Store Connect ou no Play Console, gasto, publicação de página, e-mail. A task prepara e para.
+6. **Fato jurídico e fato de loja pedem fonte primária com data de acesso** (texto da lei, página da FTC, da Apple, do Google). Sem fonte, a afirmação entra como "não verificado".
+7. **Não toque em `docs/STATUS.md` nem em `docs/FILA.md`** antes da rodada 11: a PR #99 mexe neles.
+
+### Retorno obrigatório ao fim de cada task
+
+A IA cria `docs/handoff/lancamento-eua/<ID>-retorno.md`, inclui o arquivo na PR
+e cola o mesmo texto na resposta ao dono, que o traz ao controlador.
+
+```markdown
+# <ID> — retorno
+- **Estado:** CONCLUÍDA | PARCIAL | BLOQUEADA
+- **Pode prosseguir?** SIM | COM RESSALVAS | NÃO — motivo em uma frase
+- **Branch e PR:** …
+- **Run do Loop:** id e estado final
+## Feito
+## Arquivos alterados
+## Documentação atualizada
+## Verificação (comando e resultado, com números)
+## Problemas encontrados
+## Desvios do pedido e por quê
+## Não feito ou não verificado
+## Decisões que esperam o dono
+## O que a próxima task precisa saber
+```
+
+### Como o controlador avalia
+
+Critérios de pronto da task cumpridos com evidência; diff dentro do escopo
+declarado; verificação refeita por amostra; afirmações jurídicas com fonte;
+nenhuma ação externa sem ordem. O resultado é **aceita**, **devolvida** (com
+prompt de correção) ou **bloqueada à espera do dono**. A tabela da seção 5 é
+atualizada só pelo controlador.
+
+## 4. Rodadas
+
+Cada rodada tem uma task por faixa, sem arquivo em comum. Portas (P) são pontos
+em que o dono decide antes de a rodada seguinte sair.
+
+### Rodada 1 — levantar
+
+**EUA-A1 · Inventário de localização e proposta de arquitetura.** Só leitura do
+código, escrita em `docs/`. Medir: onde mora cada texto visível (componentes,
+serviços, notificações, widgets em Swift, módulos nativos, `app.json`, Game
+Center), quantos são, formatos de data, número e moeda, rótulos de
+acessibilidade, figuras e imagens com texto, testes e fluxos Maestro que
+dependem de texto, contratos de texto que vão reagir (estilo, tamanho máximo),
+peso do bundle com o conteúdo em dois idiomas. Entregar
+`docs/evidence/2026-11-29-lancamento-eua/a1-inventario.md` e um rascunho de ADR
+com a arquitetura: idioma pelo aparelho, pt-BR como padrão, identificadores de
+conteúdo e progresso iguais nos dois idiomas, menor dependência possível.
+*Pronto:* todo número tem o comando que o remede; a ADR lista alternativas e o
+custo de cada uma; nenhuma linha de código de produto mudou.
+
+**EUA-B1 · Matriz de conformidade dos EUA e checagem de marca.** Entregar
+`docs/legal/eua/matriz-de-conformidade.md`: uma linha por norma, com "aplica-se
+ao Radiant?", fonte primária, data, ação e dono da ação. Cobrir no mínimo:
+
+- crianças e idade: COPPA; leis estaduais de verificação de idade em loja de aplicativos (Texas, Utah, Louisiana, Califórnia) e o que Apple e Google exigem do desenvolvedor por causa delas; classificação etária nas duas lojas;
+- privacidade: CCPA/CPRA e limiares, CalOPPA, demais leis estaduais abrangentes, leis de dados de saúde do consumidor (Washington MHMDA, Nevada), seção 5 da Lei da FTC; conferir se "Dados não coletados" continua verdadeiro;
+- assinatura: ROSCA, situação atual da regra de opção negativa da FTC, leis estaduais de renovação automática (Califórnia em primeiro lugar), diretriz 3.1.2 da Apple e política de assinaturas do Google;
+- saúde: critério da FDA para software educacional; HIPAA e o padrão de desidentificação aplicado às imagens reais do acervo (as ADRs de figuras de novembro de 2026 em `docs/adr/` registram a anonimização feita);
+- publicidade e alegações: guias da FTC sobre endossos e avaliações; uso de marcas de terceiros (ARRT, ASRT);
+- acessibilidade: ADA e a referência WCAG já adotada;
+- propriedade intelectual: licenças das fontes, imagens, sons e fontes tipográficas valem para distribuição nos EUA? DMCA;
+- marca: busca no USPTO e nas duas lojas dos EUA por "Radiant" e "RadiAnt" nas classes de software e educação;
+- impostos e cadastro: formulários fiscais nas duas lojas, imposto sobre vendas recolhido pela loja, exportação e criptografia.
+
+*Pronto:* cada linha tem fonte e data ou está marcada "não verificado"; há uma
+lista curta do que exige advogado; a matriz diz o que muda no app, nos
+documentos e nas lojas. **Não é parecer jurídico** e o documento diz isso.
+
+**Porta P1:** o dono lê a matriz e a ADR, e fecha D1, D2, D3 e D7.
+
+### Rodada 2 — fundação
+
+**EUA-A2 · Camada de idiomas e piloto.** Implementar a arquitetura aceita na P1
+e converter duas áreas completas (primeiro uso e assinatura) com pt-BR e en-US.
+Teste automático que reprova chave faltando em qualquer idioma. Textos nativos:
+permissão de notificação, nome de canal, `CFBundleLocalizations`.
+*Pronto:* o app em pt-BR fica idêntico (testes existentes verdes); em en-US as
+duas áreas aparecem em inglês; `loop validate` verde.
+
+**EUA-B2 · Glossário e guia de estilo en-US.** `docs/content/eua/glossario-pt-en.md`
+(termo, tradução, fonte dos EUA, observação) cobrindo posicionamento, física,
+proteção radiológica, equipamento e anatomia usados nas 40 unidades; guia de
+estilo: ortografia americana, separador decimal, unidades (D8), nomes de
+incidências, voz do Pixel e do elenco em inglês a partir de
+`radiant-app/docs/CHARACTER_COPY_VOICE.md`, o que não se traduz.
+*Pronto:* todo termo técnico recorrente das aulas está no glossário (medido por
+script de frequência); divergências entre referências estão registradas, não
+escondidas.
+
+### Rodada 3 — interface e documentos
+
+**EUA-A3 · Toda a interface em dois idiomas.** Extrair o restante dos textos,
+traduzir com o glossário, rótulos de acessibilidade, notificações locais,
+widgets do iOS, placar do Game Center. Fluxos Maestro passam a usar `testID`.
+*Pronto:* varredura automática sem texto visível fora do dicionário; contratos
+de texto verdes nos dois idiomas; fluxos Maestro verdes em pt-BR.
+
+**EUA-B3 · Documentos legais em inglês.** Política de privacidade en-US, Termos
+de Uso (ou decisão documentada pelo EULA padrão da Apple), página de suporte,
+texto de divulgação da assinatura para a tela de planos, aviso educacional
+("não é orientação médica"). Atualizar o pt-BR onde a matriz mandar.
+Rotas novas em `radiant-app/src/config/legal.ts` ficam descritas para a faixa A.
+*Pronto:* cada cláusula aponta para a linha da matriz que a exige; pendências
+para o advogado estão listadas; nada publicado.
+
+**Porta P3 (corre em paralelo):** revisão jurídica (D4) dos textos da EUA-B3.
+
+### Rodada 4 — conteúdo: canal e amostra
+
+**EUA-A4 · Conteúdo por idioma e piloto da m01.** Estender esquema, gerador,
+validadores e seleção em tempo de execução para aulas por idioma, com os mesmos
+identificadores. Traduzir a m01 inteira pelo glossário e levá-la até o
+simulador. Medir o peso do bundle.
+*Pronto:* validadores de conteúdo verdes nos dois idiomas; progresso feito em
+um idioma aparece no outro; capturas da m01 em inglês na evidência.
+
+**EUA-B4 · Textos de loja en-US.** `docs/store/textos-loja-en-US.md`: nome,
+subtítulo, palavras-chave, descrição, texto promocional, novidades, nomes e
+descrições das assinaturas e do grupo, placar, notas ao revisor, ficha do Play
+(título, descrição curta e longa). Pesquisa de concorrentes e de preço nos EUA
+para a D6. Cada alegação conferida contra a matriz.
+*Pronto:* limites de caracteres conferidos por script; nenhuma marca de
+terceiro; tabela de preços dos concorrentes com fonte.
+
+**Porta P2:** o dono (e o revisor da D5) aprova a m01 em inglês antes do
+volume. Fecha D5, D6 e D8.
+
+### Rodadas 5 a 7 — tradução em volume
+
+Um arquivo-fonte por unidade, então as faixas não se cruzam. Cada unidade
+passa por: tradução pelo glossário, validadores, conferência de que nenhum
+identificador mudou, lista de dúvidas terminológicas.
+
+| Rodada | Faixa A | Faixa B |
+| --- | --- | --- |
+| 5 | **EUA-A5** · m02 a m09 | **EUA-B5** · m17 a m24 |
+| 6 | **EUA-A6** · m10 a m16 | **EUA-B6** · m25 a m32 |
+| 7 | **EUA-A7** · `s-ir`, `s-md`, `s-mn`, `s-od` e todo texto dentro de figura | **EUA-B7a** · `s-rm`, `s-rt`, `s-tc`, `s-us` e créditos e licenças das imagens em inglês |
+
+*Pronto, por lote:* 100% das unidades do lote com os validadores verdes;
+contagem de itens igual à do português; glossário atualizado com o que surgiu.
+
+### Rodada 8 — revisão cruzada
+
+**EUA-A8r** revisa as unidades traduzidas pela faixa B e **EUA-B8r** revisa as
+da faixa A, sem editar: relatório por unidade com erro de fato, termo fora do
+glossário, inglês não americano, item que mudou de resposta. Quem traduziu
+corrige na rodada seguinte, antes da própria task.
+
+### Rodada 9 — qualidade e vitrine
+
+**EUA-A9 · QA do app em inglês.** Simulador com o aparelho em inglês dos EUA:
+fluxos Maestro, VoiceOver, texto cortado, chave faltando, datas e números,
+tela de planos com preço em dólar em sandbox, troca de idioma com progresso.
+*Pronto:* relatório com captura por tela e lista de defeitos por gravidade.
+
+**EUA-B9 · Capturas e recursos de loja em inglês.** Capturas nos tamanhos
+exigidos, a partir do build da EUA-A9, seguindo
+[`ASSETS_DE_LOJA.md`](../store/ASSETS_DE_LOJA.md); imagem de destaque do Play.
+
+### Rodada 10 — versão e consoles (cada passo externo pede ordem do dono)
+
+**EUA-A10 · Versão candidata.** Número da versão (D10), notas, build de
+produção e TestFlight **só com ordem do dono**; roteiro de teste no aparelho.
+
+**EUA-B10 · Roteiro dos consoles.** Passo a passo, pronto para executar com
+ordem: localização en-US no App Store Connect, disponibilidade nos EUA, preço
+em dólar, localização das assinaturas e do placar, URL de privacidade e de
+suporte em inglês, classificação etária; no Play, ficha en-US, país, preço,
+formulários. Atualiza [`DATA_SAFETY_E_CLASSIFICACAO.md`](../store/DATA_SAFETY_E_CLASSIFICACAO.md).
+
+### Rodada 11 — porta de lançamento
+
+**EUA-A11 · Lista final de lançamento** (cada item com evidência) e plano de
+reversão. **EUA-B11 · Documentação final:** `STATUS.md`, `FILA.md`, roadmap,
+ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
+(avaliações, reembolsos, falhas, suporte em inglês).
+
+**Porta P4:** o dono manda lançar.
+
+## 5. Quadro das tasks (só o controlador edita)
+
+| Task | Faixa | Depende de | Estado |
+| --- | --- | --- | --- |
+| EUA-A1 | A | — | prompt enviado em 2026-11-29 |
+| EUA-B1 | B | — | prompt enviado em 2026-11-29 |
+| EUA-A2 | A | A1, P1 | não iniciada |
+| EUA-B2 | B | P1 (D1) | não iniciada |
+| EUA-A3 | A | A2, B2 | não iniciada |
+| EUA-B3 | B | B1, D3, D9 | não iniciada |
+| EUA-A4 | A | A2, B2 | não iniciada |
+| EUA-B4 | B | B1, B2 | não iniciada |
+| EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
+| EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
+| EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
+| EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
+| EUA-A11, EUA-B11 | A e B | rodada 10 | não iniciadas |
+
+## 6. O que o pedido não citava e entrou no plano
+
+- **Marca.** "RadiAnt" já existe em radiologia; a checagem está na EUA-B1 (D2).
+- **Vendedor e impostos.** Conta da empresa e formulários fiscais das lojas (D3).
+- **Android.** Sem acesso de produção, o lançamento nos EUA é só iOS (D7).
+- **Revisão humana.** Advogado dos EUA (D4) e tecnólogo dos EUA (D5).
+- **Unidades e termos de lá**, que tradução literal não resolve (EUA-B2, D8).
+- **Texto dentro de figuras**, rótulos de acessibilidade, widgets e notificações.
+- **Fluxos de teste presos ao texto em português** (EUA-A3).
+- **Termos de Uso**, que hoje não existem, e contato público em inglês (D9).
+- **Leis estaduais** de idade em loja e de renovação automática (EUA-B1).
+- **Preço em dólar** com pesquisa de concorrentes (D6).
+- **Suporte e acompanhamento em inglês** depois do lançamento (EUA-B11).
+
+Fora do escopo desta onda: outros países de língua inglesa, analytics remoto
+(mudaria a ficha de privacidade), anúncios pagos e a API pública.
+
+## 7. Skills externas vistas em 2026-11-29 (nenhuma instalada)
+
+Busca com `npx skills find`. Só entram se uma task precisar, com aprovação do
+dono: `rorkai/app-store-connect-cli-skills@asc-metadata-sync` (8,4 mil
+instalações) e `@asc-subscription-localization` (7,3 mil), para a EUA-B10;
+`coreyhaines31/marketingskills@aso-audit` (17,8 mil) e
+`appeeky/aso-skills@localization` (3,8 mil), para a EUA-B4. Para conformidade
+jurídica não apareceu nada com mais de 4 instalações.
