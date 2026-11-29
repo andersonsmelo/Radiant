@@ -164,7 +164,8 @@ para o advogado estão listadas; nada publicado.
 **EUA-A4 · Conteúdo por idioma e piloto da m01.** Estender esquema, gerador,
 validadores e seleção em tempo de execução para aulas por idioma, com os mesmos
 identificadores. Traduzir a m01 inteira pelo glossário e levá-la até o
-simulador. Medir o peso do bundle.
+simulador. Medir o peso do bundle. Leva também a interface do fluxo de aula
+que a EUA-A3 deixou e os nomes das 40 unidades.
 *Pronto:* validadores de conteúdo verdes nos dois idiomas; progresso feito em
 um idioma aparece no outro; capturas da m01 em inglês na evidência.
 
@@ -240,10 +241,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B1 | B | — | **aceita com ressalvas** em 2026-11-29 (PR #102); adendo na EUA-B2 |
 | EUA-A2 | A | A1, P1 | **aceita com ressalvas** em 2026-11-29 (PR #103, rascunho); copy pt-BR da tela de planos espera o dono |
 | EUA-B2 | B | P1 (D1) | **aceita com ressalvas** em 2026-11-29 (PR #104); adendo na EUA-B3 |
-| EUA-A3 | A | A2, B2 | prompt enviado em 2026-11-29 |
-| EUA-B3 | B | B1, D3, D9 | prompt enviado em 2026-11-29; D9 aberta, e-mail entra como marcador |
-| EUA-A4 | A | A2, B2 | não iniciada |
-| EUA-B4 | B | B1, B2 | não iniciada |
+| EUA-A3 | A | A2, B2 | **aceita como parcial** em 2026-11-29 (PR #106, rascunho); o saldo de textos segue na EUA-A4 e na EUA-A9 |
+| EUA-B3 | B | B1, D3, D9 | **aceita com ressalvas** em 2026-11-29 (PR #105); rascunhos esperam o advogado (P3) e as mudanças em pt-BR esperam o dono |
+| EUA-A4 | A | A3, B3 | prompt enviado em 2026-11-29; inclui a interface do fluxo de aula que a EUA-A3 deixou |
+| EUA-B4 | B | B1, B3 | prompt enviado em 2026-11-29; nome entra como marcador (D2 aberta) |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
@@ -275,6 +276,21 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | A cobertura "218 de 218" do glossário mede uma lista escolhida pelo autor, não o corpus | controlador | EUA-B3 (adendo) |
 | `resultCount: 0` da App Store não se repete (refiz três nomes: 2, 1 e 5 resultados, nenhum título igual) | controlador | EUA-B3 (adendo) |
 | Compilação local do iOS pediu `IPHONEOS_DEPLOYMENT_TARGET=17.0` por causa de Pods | EUA-A2 | EUA-A10 |
+
+### Achados da rodada 3 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Sobram 965 ocorrências candidatas de texto em 165 arquivos, congeladas em `copyBoundaryPending.json` | EUA-A3 | fluxo de aula (aula, quiz, checkpoint, Home, recompensas, progresso) na EUA-A4; rótulos do currículo no canal de conteúdo da EUA-A4; o resto na EUA-A9 |
+| Console de desenvolvimento, rotas de desenvolvimento, prévia editorial e telemetria entram na contagem sem serem texto de usuário | controlador | EUA-A4 classifica: o que não chega ao usuário vira exceção com motivo na guarda |
+| Migrar 2.680 seletores do Maestro para `testID` não é necessário: os fluxos em pt-BR seguem por texto com o idioma fixado, e o inglês usa roteiros por ID | controlador | decisão do controlador em 2026-11-29; a EUA-A4 fixa o idioma nos fluxos |
+| Títulos do currículo aparecem em pt-BR ao lado de controles em inglês | EUA-A3 | EUA-A4 |
+| Aula, sessão de revisão ativa, placar autenticado e widget instalado sem prova nativa em inglês | EUA-A3 | EUA-A4 (aula) e EUA-A9 (os demais) |
+| Texto novo em pt-BR na tela de licença ("Licenças de código aberto e fontes", "Fonte Sora", "A licença original está em inglês.") | EUA-A3 | dono |
+| Os rascunhos legais trazem anotações "(Matriz: …)" no corpo; a versão publicada sai sem elas | controlador | EUA-B10 |
+| A classificação "técnico ou não" das 300 palavras do corpus é julgamento do executor (121 técnicas) | controlador | revisão cruzada da rodada 8 |
+| Termos próprios recomendados no lugar do EULA padrão da Apple; lei aplicável e foro ficam para o advogado | EUA-B3 | P3 (D4) |
+| Textos do placar em inglês para cadastro no App Store Connect | EUA-A3 | EUA-B4 |
 
 ## 6. O que o pedido não citava e entrou no plano
 
