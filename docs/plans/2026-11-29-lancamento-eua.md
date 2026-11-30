@@ -245,9 +245,9 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B3 | B | B1, D3, D9 | **aceita com ressalvas** em 2026-11-29 (PR #105); rascunhos esperam o advogado (P3) e as mudanças em pt-BR esperam o dono |
 | EUA-A4 | A | A3, B3 | **aceita como parcial** em 2026-11-29 (PR #108, rascunho); faltam só as capturas da m01 em inglês, por disco cheio |
 | EUA-A4b | A | A4 | **aceita como parcial** em 2026-11-30 (PR 108, commit `08fbbdf4`): seis capturas, dois fluxos pt-BR ao vivo, troca de idioma com progresso preservado e caderno `m01-lado-a-lado.md` (6 aulas, 630 linhas); o resultado em inglês ainda mostra uma frase em português |
-| EUA-A4c | A | A4b | prompt enviado em 2026-11-30; localizar as 12 frases do resumo, fechar o ponto cego da guarda, conferir a tela de revisão vazia e refazer a captura do resultado |
+| EUA-A4c | A | A4b | **aceita** em 2026-11-30 (PR 108, commit `12348f3e`): 12 frases do resumo no catálogo nos dois idiomas, guarda ampliada (saldo 141 → 173 em 104 arquivos), captura do resultado toda em inglês; a tela de revisão vazia é igual nos dois idiomas |
 | EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
-| EUA-B4b | B | B3, B4 | prompt enviado em 2026-11-29; pacotes para advogado, advogado de marcas, contador e tecnólogo, enquanto a EUA-A4 corre |
+| EUA-B4b | B | B3, B4 | **aceita** em 2026-11-30 (PR 109, commit `15d2e16d`): quatro pacotes em inglês para advogado, advogado de marcas, contador e tecnólogo, quatro versões limpas dos documentos legais e guia do dono; nada enviado |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
@@ -313,6 +313,11 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Com a m01-01 recém-concluída, `/review` mostra "Content Updated… Explore the new Study Path", texto de catálogo trocado, e não um estado vazio de revisão | controlador, na captura | EUA-A4c confere se o pt-BR faz o mesmo; se for só no inglês, é defeito do canal por idioma |
 | Nove frases da m01 que o próprio Codex considera literais, com alternativa | EUA-A4b | porta P2: dono e tecnólogo decidem no caderno; nada aplicado |
 | `loop validate` estourou o teto de 180 s em `app-quality` e `app-test` com as duas IAs na mesma máquina (EUA-A4b e EUA-B4b) | as duas | não validar em paralelo; o teto de 300 s da PR 92 resolve após o merge |
+| A guarda ampliada achou 32 textos novos: 20 falas do Pixel em `pixelPhrases.ts` e 12 incentivos em `encouragement.ts` | EUA-A4c | EUA-A9 |
+| Depois da primeira aula, `/review` mostra o aviso "Conteúdo atualizado" em vez de "nada para revisar hoje", em pt-BR e en-US | EUA-A4c | comportamento anterior ao lançamento nos EUA; dono decide se vira item da fila |
+| O disco caiu a 2,0 GiB no meio da EUA-A4c e o Codex limpou o cache do npm para seguir (122 GiB depois) | EUA-A4c | cache se refaz sozinho; os prompts voltam a proibir limpeza fora de pastas próprias sem ordem do dono |
+| O pacote do tecnólogo tem o lugar da m01 marcado, mas o caderno está em outra branch (PR 108) | EUA-B4b | dono anexa `m01-lado-a-lado.md` ao e-mail; nada a mesclar |
+| A ficha de loja e o pacote do advogado dizem 40 unidades; só vale com a tradução completa | EUA-B4b | conferir na EUA-B9 |
 
 ## 6. O que o pedido não citava e entrou no plano
 
