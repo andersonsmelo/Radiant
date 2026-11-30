@@ -47,7 +47,7 @@ import {
     resolveLessonStars,
     type LessonStars,
 } from '../../quiz/services/resolveLessonStars';
-import { pickSummaryPhrase } from '../../quiz/constants/lessonSummaryPhrases';
+import { pickSummaryPhraseKey, type LessonSummaryPhraseKey } from '../../quiz/constants/lessonSummaryPhrases';
 import { LessonRatingService } from '../../quiz/services/LessonRatingService';
 import { LearningAttemptsRepository } from '../../progress/services/LearningAttemptsRepository';
 import { computeUnitPrimaryProgress } from '../../journey/services/JourneyUnitProgress';
@@ -269,7 +269,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
         stars: LessonStars;
         recordStars: LessonStars;
         improved: boolean;
-        phrase: string;
+        phraseKey: LessonSummaryPhraseKey;
         rating: number | null;
         nextReviewInDays: number | null;
     } | null>(null);
@@ -735,7 +735,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                     return;
                 }
 
-                setSummary({ stars, recordStars, improved, phrase: pickSummaryPhrase(stars, null), rating, nextReviewInDays });
+                setSummary({ stars, recordStars, improved, phraseKey: pickSummaryPhraseKey(stars, null), rating, nextReviewInDays });
             } catch (cause) {
                 console.error('[LessonFlowScreen] Falha ao resolver o resumo da lição:', cause);
 
@@ -748,7 +748,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                     stars,
                     recordStars: stars,
                     improved: false,
-                    phrase: pickSummaryPhrase(stars, null),
+                    phraseKey: pickSummaryPhraseKey(stars, null),
                     rating: null,
                     nextReviewInDays: null,
                 });
@@ -817,7 +817,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                             recordStars={summary.recordStars}
                             kind={isReview ? 'review' : 'lesson'}
                             starsImproved={summary.improved}
-                            phrase={summary.phrase}
+                            phrase={t(summary.phraseKey)}
                             xpAwarded={outcome.award?.totalXpAwarded ?? null}
                             correctAnswers={outcome.result.correctAnswers}
                             totalQuestions={outcome.result.totalQuestions}

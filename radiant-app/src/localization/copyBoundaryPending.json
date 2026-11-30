@@ -35,6 +35,10 @@
     "count": 2,
     "sha256": "c11b1ae837f60ed1b95e19c171af56dd75ab9cac1d18694958ded3e824e84cec"
   },
+  "features/pixel-mood/pixelPhrases.ts": {
+    "count": 20,
+    "sha256": "0f296fbd16a2af41ec61daf855264fb9cd5aa7e4a982d2055de664e977798f11"
+  },
   "features/review/hooks/useReview.ts": {
     "count": 4,
     "sha256": "96250956e0d6148ce3f8571cfc20b72d8e75120416e461284967084a683290fc"
@@ -406,5 +410,9 @@
   "ui/diagrams/specs/vertebra-tipica.ts": {
     "count": 1,
     "sha256": "9869880b24d34dab9ecef38d0d7483fdbc3cd5555da315b2a1756ef2f7aae016"
+  },
+  "ui/feedback/encouragement.ts": {
+    "count": 12,
+    "sha256": "f6f63444744428c2c8536e4bc3564a5d00f57171898a5441427d7e323fdc098c"
   }
 }

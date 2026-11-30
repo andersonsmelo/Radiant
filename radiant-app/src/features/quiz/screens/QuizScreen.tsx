@@ -24,7 +24,7 @@ import {
 } from '../../student-checkpoints/useShadowCheckpoint';
 import { LessonSummary } from '../components/LessonSummary';
 import { resolveAttemptStars, resolveLessonStars, type LessonStars } from '../services/resolveLessonStars';
-import { pickSummaryPhrase } from '../constants/lessonSummaryPhrases';
+import { pickSummaryPhraseKey, type LessonSummaryPhraseKey } from '../constants/lessonSummaryPhrases';
 import { LessonRatingService } from '../services/LessonRatingService';
 import { LearningAttemptsRepository } from '../../progress/services/LearningAttemptsRepository';
 import { LearningAttemptRecorder } from '../../progress/services/LearningAttemptRecorder';
@@ -202,7 +202,7 @@ function QuizSession({
     stars: LessonStars;
     recordStars: LessonStars;
     improved: boolean;
-    phrase: string;
+    phraseKey: LessonSummaryPhraseKey;
     rating: number | null;
   } | null>(null);
   const [unitProgress, setUnitProgress] = useState<{ completed: number; total: number }>({ completed: 0, total: 0 });
@@ -297,14 +297,14 @@ function QuizSession({
         if (cancelado) {
           return;
         }
-        setSummary({ stars, recordStars, improved, phrase: pickSummaryPhrase(stars, null), rating });
+        setSummary({ stars, recordStars, improved, phraseKey: pickSummaryPhraseKey(stars, null), rating });
       } catch (cause) {
         console.error('[QuizScreen] Falha ao resolver o resumo da lição:', cause);
         if (cancelado) {
           return;
         }
         const stars = resolveLessonStars(result.correctAnswers, result.totalQuestions);
-        setSummary({ stars, recordStars: stars, improved: false, phrase: pickSummaryPhrase(stars, null), rating: null });
+        setSummary({ stars, recordStars: stars, improved: false, phraseKey: pickSummaryPhraseKey(stars, null), rating: null });
       }
     })();
 
@@ -386,7 +386,7 @@ function QuizSession({
               stars={summary.stars}
               recordStars={summary.recordStars}
               starsImproved={summary.improved}
-              phrase={summary.phrase}
+              phrase={t(summary.phraseKey)}
               xpAwarded={xpAward?.totalXpAwarded ?? null}
               correctAnswers={result.correctAnswers}
               totalQuestions={result.totalQuestions}
