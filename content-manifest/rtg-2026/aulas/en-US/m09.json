@@ -1,0 +1,2103 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m09",
+    "code": "M09",
+    "title": "Exam Prep, Contrast, and Patient Support",
+    "summary": "Check exam prep against the facility protocol, report risks, and recognize a possible contrast reaction. Prescribing, selecting, and administering contrast stay with the team."
+  },
+  "sources": [
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina de orienta\u00e7\u00e3o ao paciente; consultada para tipos, vias, finalidade, sensa\u00e7\u00f5es esperadas, sinais de rea\u00e7\u00e3o e o que informar antes do exame, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "radiologyinfo-tc",
+      "title": "Body CT (Computed Tomography)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/bodyct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina de orienta\u00e7\u00e3o ao paciente; consultada para itens de preparo (jejum quando orientado, joias, medicamentos, alergias, poss\u00edvel gravidez), sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "acr-manual-contraste-2026",
+      "title": "ACR Manual on Contrast Media (2026)",
+      "publisher": "American College of Radiology, Committee on Drugs and Contrast Media",
+      "url": "https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Manual com direitos reservados ao ACR; consultado para fatos (sele\u00e7\u00e3o de pacientes, jejum, inje\u00e7\u00e3o segura, extravasamento, rea\u00e7\u00f5es agudas e Tabela 1), sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "esur-extravasamento-2022",
+      "title": "Intravenous contrast medium extravasation: systematic review and updated ESUR Contrast Media Safety Committee Guidelines",
+      "publisher": "European Radiology (ESUR Contrast Media Safety Committee)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038843",
+      "accessedAt": "2026-11-06",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribui\u00e7\u00e3o: Roditi, Khan e colaboradores, ESUR Contrast Media Safety Committee (2022). S\u00edntese e atividades originais em portugu\u00eas; n\u00e3o \u00e9 tradu\u00e7\u00e3o; sem endosso dos autores."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Responsabilidade do m\u00e9dico radiologista pela justifica\u00e7\u00e3o e pela prote\u00e7\u00e3o do paciente no exame (par\u00e1grafos 3.154 a 3.157); consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology e European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-05",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribui\u00e7\u00e3o: ESR e EFRS (2019). S\u00edntese e atividades originais em portugu\u00eas; n\u00e3o \u00e9 tradu\u00e7\u00e3o; sem endosso dos autores."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dois identificadores sem o n\u00famero do quarto; consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "onu-crpd-2006",
+      "title": "Convention on the Rights of Persons with Disabilities",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/disabilities/documents/convention/convoptprot-e.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Artigos 9, 21 e 25 (acessibilidade, informa\u00e7\u00e3o em formatos acess\u00edveis, sa\u00fade); consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "wma-declaracao-lisboa",
+      "title": "WMA Declaration of Lisbon on the Rights of the Patient",
+      "publisher": "World Medical Association (WMA)",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-lisbon-on-the-rights-of-the-patient/",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Direitos \u00e0 informa\u00e7\u00e3o e ao consentimento; consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m09-01",
+      "code": "M09.01",
+      "title": "Checking Exam Prep Against the Protocol",
+      "objective": "Compare a patient's preparation with the facility protocol and ask the team to verify missing information.",
+      "competency": "Identificar informa\u00e7\u00e3o faltante no preparo e solicitar confer\u00eancia \u00e0 equipe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "CT prep room at the clinical training site",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The order says abdominal CT with contrast. The fasting field is blank. Does that mean the patient can eat?"
+          },
+          {
+            "speaker": "caio",
+            "text": "A blank field leaves us with a question. We check the facility protocol to see what prep is required."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before we position the patient, what do we need to compare?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Protocol, preparation, and missing information",
+        "body": "A facility's approved protocol specifies contrast use, route, and prep for each exam. It says when fasting is needed, what to remove, and what information to collect. Instructions vary by facility. Some require a few hours of fasting. The ACR manual does not require fasting for routine IV contrast. Read the local protocol, ask what the patient did, and compare the two. If a field is blank or something doesn't match, report what you found and ask the team to verify it. The team decides whether to proceed or hold the exam.",
+        "keyPoints": [
+          "Follow the facility's approved protocol for exam prep.",
+          "A blank field means the information is missing.",
+          "Report discrepancies and ask the team to verify. The team decides whether the exam goes ahead."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Before checking Mr. Jorge's prep, you verify his identity. How did you learn to do that in the first unit?",
+          "options": [
+            {
+              "label": "Call him by name and wait for him to confirm.",
+              "correct": false,
+              "feedback": "Hearing his name can prompt a yes. Ask him to state his information and compare it with the record."
+            },
+            {
+              "label": "Check the room and time reserved for him.",
+              "correct": false,
+              "feedback": "A room and a time don't identify the person. Which details belong to Mr. Jorge himself?"
+            },
+            {
+              "label": "Ask him for two identifiers and check the record.",
+              "correct": true,
+              "feedback": "Have the patient state at least two identifiers and compare both with the record before any care."
+            },
+            {
+              "label": "See whether he looks like an older photo of him.",
+              "correct": false,
+              "feedback": "Recognizing a face doesn't verify identity. Check two patient identifiers against the record."
+            }
+          ],
+          "help": "Who states the information, and how many identifiers do you compare?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each item in the simulated contrast-enhanced CT protocol to what you would check with the patient.",
+          "pairs": [
+            {
+              "left": "Fasting, when indicated",
+              "right": "Ask when the patient last ate and record the answer"
+            },
+            {
+              "left": "Metal objects in the area to be imaged",
+              "right": "Check that jewelry and accessories were removed"
+            },
+            {
+              "left": "Current medications",
+              "right": "Record what the patient reports and leave medication instructions to the team"
+            },
+            {
+              "left": "Contrast planned for the exam",
+              "right": "Check whether the screening questionnaire is complete"
+            }
+          ],
+          "feedbackCorrect": "Each line calls for something you can ask, check, or document. The team makes decisions about the exam.",
+          "feedbackIncorrect": "For each line, think about what you can see or ask before positioning.",
+          "help": "Each step asks you to look or listen. The team will decide how to proceed.",
+          "sourceIds": [
+            "radiologyinfo-tc",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Ms. Marta's simulated form says \"contrast: yes.\" The route field is blank, and the screening questionnaire is missing from the folder. The room is free, and Duda suggests positioning her to get started.",
+          "prompt": "What do you do about the form?",
+          "options": [
+            {
+              "label": "Report both missing items and ask the team to verify.",
+              "correct": true,
+              "feedback": "You identified the missing information and brought it to the people who can complete the record before the exam proceeds."
+            },
+            {
+              "label": "Fill in the route the facility usually uses.",
+              "correct": false,
+              "feedback": "Entering the usual route would guess at a detail that comes from the order. Ask the team to verify it."
+            },
+            {
+              "label": "Position the patient and deal with the form later.",
+              "correct": false,
+              "feedback": "That puts off a check that needs to happen before the exam. Which information do you still need?"
+            },
+            {
+              "label": "Ask the patient which route she prefers.",
+              "correct": false,
+              "feedback": "The route comes from the order. Think about who can complete the form."
+            }
+          ],
+          "help": "Is the form complete enough to begin? Who can fill in the missing information?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "The simulated protocol calls for fasting before this contrast-enhanced CT. Mr. Jorge says he had coffee with milk and some bread half an hour ago because no one told him about fasting. A colleague in a hurry says, \"It'll be fine. Go ahead.\"",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Go ahead because the colleague is more experienced.",
+              "correct": false,
+              "feedback": "Experience doesn't replace the facility's protocol. What Mr. Jorge reported differs from the requested prep."
+            },
+            {
+              "label": "Reschedule his exam for another day.",
+              "correct": false,
+              "feedback": "Rescheduling would put the exam on hold. Check who makes that decision."
+            },
+            {
+              "label": "Mark \"fasting\" to keep the schedule moving.",
+              "correct": false,
+              "feedback": "That entry would hide the information the team needs. Record what the patient actually said."
+            },
+            {
+              "label": "Report the meal to the team and wait.",
+              "correct": true,
+              "feedback": "You recorded what he said and reported the mismatch. The team decides whether the exam proceeds, waits, or changes."
+            }
+          ],
+          "help": "The patient and the protocol tell you different things. Who decides what to do about that difference?",
+          "sourceIds": [
+            "radiologyinfo-tc",
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "At the training site, Ms. Marta's order says \"MRI with contrast,\" but the scanner schedule says \"without contrast.\" She's already in a gown. What do you do?",
+          "options": [
+            {
+              "label": "Follow the schedule, since it's more recent.",
+              "correct": false,
+              "feedback": "Choosing the schedule would mean deciding whether to use contrast. Ask the team to resolve the conflict."
+            },
+            {
+              "label": "Pause and report the discrepancy to the team.",
+              "correct": true,
+              "feedback": "You described the mismatch and asked the team to verify it before proceeding."
+            },
+            {
+              "label": "Follow the order because it came from the physician.",
+              "correct": false,
+              "feedback": "Following one entry would leave the discrepancy unresolved. Who can check which entry applies?"
+            },
+            {
+              "label": "Ask Ms. Marta which one she prefers.",
+              "correct": false,
+              "feedback": "Contrast use comes from the order. Check who can clarify that order."
+            }
+          ],
+          "help": "Two records disagree. What would you do if a field were blank?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Read, ask, and compare",
+        "body": "You can now read the facility's protocol, ask what the patient did, and compare their answer with the instructions. If something is missing or inconsistent, report it and ask the team to verify. Next, you'll learn why contrast is used.",
+        "line": {
+          "speaker": "caio",
+          "text": "Checking the form now keeps the exam moving. It's harder to find missing information once the patient is on the table."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Mr. Jorge's prep form has a blank allergy field. He's already in the room. What can you conclude from the blank field?",
+          "options": [
+            {
+              "label": "He has no drug allergies.",
+              "correct": false,
+              "feedback": "A blank field leaves the answer unknown. Ask for the missing information."
+            },
+            {
+              "label": "Information is missing and needs to be checked.",
+              "correct": true,
+              "feedback": "Point out the missing information and ask the team to verify it before proceeding."
+            },
+            {
+              "label": "The question doesn't apply to this exam.",
+              "correct": false,
+              "feedback": "The question is on the protocol form for a reason. Think about how to check an unanswered item."
+            },
+            {
+              "label": "Reception already checked it and cleared him.",
+              "correct": false,
+              "feedback": "The form doesn't document a check. What does a blank field actually tell you?"
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "prompt": "Duda remembers this exam being done without fasting at another hospital. Where should she check the prep required at this training site?",
+          "options": [
+            {
+              "label": "What she remembers from the other hospital.",
+              "correct": false,
+              "feedback": "That hospital had its own protocol. Instructions can vary by facility."
+            },
+            {
+              "label": "What the patient did before a previous exam.",
+              "correct": false,
+              "feedback": "The previous exam could have been different or done elsewhere. Where are the current instructions written?"
+            },
+            {
+              "label": "What the night shift usually does.",
+              "correct": false,
+              "feedback": "A routine practice doesn't replace an approved document. Think back to the source named in the lesson."
+            },
+            {
+              "label": "This facility's approved protocol.",
+              "correct": true,
+              "feedback": "Compare the patient's account with the prep described in the local protocol."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "radiologyinfo-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. The protocol asks for ... The patient did ... So I'll ...",
+          "item": {
+            "prompt": "The simulated protocol requires fasting. Mr. Jorge says he hasn't eaten since last night. What do you do with his answer?",
+            "options": [
+              {
+                "label": "Record his answer and move to the next item.",
+                "correct": true,
+                "feedback": "His answer matches the protocol. Document it and continue the prep checks."
+              },
+              {
+                "label": "Ask the team to assess how long he fasted.",
+                "correct": false,
+                "feedback": "His account matches the protocol in this case. Compare the two before escalating a discrepancy."
+              },
+              {
+                "label": "Ask him to eat something before the exam.",
+                "correct": false,
+                "feedback": "That would conflict with the prep instructions. Read what the protocol calls for."
+              },
+              {
+                "label": "Leave the field blank because everything is fine.",
+                "correct": false,
+                "feedback": "Without an entry, the next person won't know you checked. Document the patient's answer."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "For a bowel exam with contrast, the simulated protocol calls for a special diet the day before. Mr. Jorge says he was never told about it and ate as usual. What do you do?",
+            "options": [
+              {
+                "label": "Do the exam and tell the physician afterward.",
+                "correct": false,
+                "feedback": "That would bring an unresolved prep issue into the exam. Report it before proceeding."
+              },
+              {
+                "label": "Give him the diet instructions and reschedule for tomorrow.",
+                "correct": false,
+                "feedback": "The team decides how to address the prep, including any new instructions or rescheduling."
+              },
+              {
+                "label": "Document his answer and ask the team to verify.",
+                "correct": true,
+                "feedback": "You recorded what he said and brought the incomplete prep to the team that decides what happens next."
+              },
+              {
+                "label": "Tell him the diet doesn't make much difference.",
+                "correct": false,
+                "feedback": "That would make an assumption about the exam. Compare the protocol with what the patient said."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Ficha de protocolo com tr\u00eas colunas: o que o protocolo pede, o que a pessoa relatou, combina ou n\u00e3o.",
+        "Fluxo curto: ler, perguntar, comparar; da compara\u00e7\u00e3o saem duas setas, “combina: registrar” e “falta ou diverge: pedir confer\u00eancia”."
+      ]
+    },
+    {
+      "id": "m09-02",
+      "code": "M09.02",
+      "title": "What Contrast Does",
+      "objective": "Explain what contrast does and distinguish your role from the responsibilities of the physician and imaging team.",
+      "competency": "Distinguir a finalidade do contraste e as responsabilidades de cada um, sem prescrever.",
+      "minutes": 5,
+      "scene": {
+        "setting": "CT control room at the clinical training site",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "What's the contrast for? Can't the scanner see without it?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I know it makes something stand out. I'm still not sure who decides whether she gets it or how it's given."
+          },
+          {
+            "speaker": "caio",
+            "text": "Good questions. One is about the image. The other is about who does what."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's take them in order. What does contrast change, and who makes each decision?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What contrast changes and who decides",
+        "body": "Contrast media temporarily change how structures appear on an exam. Barium and iodine attenuate x-rays more than surrounding tissue. Barium highlights the digestive tract, and iodinated contrast helps show vessels and organs. Gadolinium-based contrast is used in MRI, and microbubbles are used in ultrasound. Contrast media do not emit radiation or permanently stain tissue. They can be given by mouth, rectally, or IV. The responsible physician justifies the exam. The facility protocol and local practice govern who orders and administers contrast. In this course, you leave prescribing, selection, and administration to the team.",
+        "keyPoints": [
+          "Contrast makes structures stand out temporarily. It does not emit radiation.",
+          "The radiology physician is responsible for the indication, dose, route, and order.",
+          "Prescribing, selecting, and administering contrast are outside your role in this course."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "A material with higher attenuation lets fewer x-rays reach the detector. What happens when a vessel fills with a fluid that attenuates more than blood?",
+          "options": [
+            {
+              "label": "The fluid hides the vessel from view.",
+              "correct": false,
+              "feedback": "Higher attenuation can make the vessel more visible. Look at how differently it attenuates the beam compared with surrounding tissue."
+            },
+            {
+              "label": "The vessel stands out from its surroundings.",
+              "correct": true,
+              "feedback": "A larger difference in attenuation helps the vessel stand out from nearby structures. That's the principle behind contrast."
+            },
+            {
+              "label": "The whole image becomes equally sharper.",
+              "correct": false,
+              "feedback": "The appearance changes where the fluid is. Think about the vessel and the tissue next to it."
+            },
+            {
+              "label": "The detector receives more radiation in that area.",
+              "correct": false,
+              "feedback": "Where attenuation is greater, less radiation reaches the detector."
+            }
+          ],
+          "help": "Does the difference between the vessel and nearby tissue increase or decrease?",
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each contrast agent to its use in this lesson.",
+          "pairs": [
+            {
+              "left": "Barium sulfate",
+              "right": "Digestive tract, by mouth or rectally"
+            },
+            {
+              "left": "Iodinated contrast",
+              "right": "Radiography and CT, usually IV"
+            },
+            {
+              "left": "Gadolinium-based contrast",
+              "right": "MRI, given IV"
+            },
+            {
+              "left": "Microbubbles",
+              "right": "Ultrasound, given IV"
+            }
+          ],
+          "feedbackCorrect": "Knowing where each contrast agent is used helps you read the protocol. Selection stays with the team.",
+          "feedbackIncorrect": "Two agents affect x-rays. One is used for MRI and one for ultrasound.",
+          "help": "Start with the agents that attenuate x-rays. Which one goes into the digestive tract?",
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Mr. Jorge's order says \"CT with contrast.\" Who is responsible for justifying the exam?",
+          "options": [
+            {
+              "label": "The technologist who operates the scanner.",
+              "correct": false,
+              "feedback": "Operating the scanner is a technical task. The responsible physician justifies the exam."
+            },
+            {
+              "label": "The receptionist who schedules the exam.",
+              "correct": false,
+              "feedback": "Scheduling records a plan that's already been made. Who is responsible for justifying that plan?"
+            },
+            {
+              "label": "The student, if they think contrast would help.",
+              "correct": false,
+              "feedback": "Students leave prescribing and selection to the medical team. Think about whose role includes justifying the exam."
+            },
+            {
+              "label": "The physician responsible for the exam.",
+              "correct": true,
+              "feedback": "The responsible physician justifies the exam. The facility protocol and local practice govern who selects, prescribes, and administers contrast."
+            }
+          ],
+          "help": "Separate the roles of the scheduler, technologist, student, and physician.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Caio is called to another room. A colleague says, \"Draw up the contrast and connect the syringe to the patient's IV. I'll be right back to inject it.\" The contrast order is in the folder.",
+          "prompt": "What do you say and do?",
+          "options": [
+            {
+              "label": "Explain that it's outside your role and tell Caio.",
+              "correct": true,
+              "feedback": "Preparing and connecting the syringe are part of administration. You stated the limit of your role and told your supervisor."
+            },
+            {
+              "label": "Draw up the dose without connecting the syringe.",
+              "correct": false,
+              "feedback": "Drawing up the dose is part of preparing the medication. In this course, you leave contrast preparation and administration to the authorized team."
+            },
+            {
+              "label": "Connect the syringe and wait for the colleague.",
+              "correct": false,
+              "feedback": "Connecting a syringe to the IV is part of administration. Think about where your role ends."
+            },
+            {
+              "label": "Do what they asked because there's an order.",
+              "correct": false,
+              "feedback": "An order authorizes the qualified, assigned team under supervision. It doesn't transfer the task to a student."
+            }
+          ],
+          "help": "Does administering contrast include preparing and connecting the syringe?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In the waiting room, Ms. Marta asks, \"Is the contrast radioactive? Will it stay in my body forever?\" Which answer fits your role and what you learned?",
+          "options": [
+            {
+              "label": "\"You can relax. There's no risk at all.\"",
+              "correct": false,
+              "feedback": "You can't guarantee zero risk. Think about what the lesson says contrast does."
+            },
+            {
+              "label": "\"It's a little radioactive, but that goes away fast.\"",
+              "correct": false,
+              "feedback": "The contrast media in this lesson don't emit radiation. Think about how they change the image."
+            },
+            {
+              "label": "\"It doesn't emit radiation or permanently stain your body.\"",
+              "correct": true,
+              "feedback": "You gave general information about contrast. Bring questions specific to her case to the team."
+            },
+            {
+              "label": "\"You'll have to ask the doctor. I can't tell you.\"",
+              "correct": false,
+              "feedback": "You can answer a general question about how contrast works and bring questions about her case to the team."
+            }
+          ],
+          "help": "Which parts can you explain in general, and which need a decision about her case?",
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Purpose and responsibilities",
+        "body": "You can now explain why contrast is used and who is responsible for each step. The radiology physician determines the indication and prescribes it. Qualified staff administer it under supervision. Your role is to check, communicate, and observe.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing what contrast does helps you notice when something doesn't match the plan. Bring that to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Before an exam of the esophagus, Mr. Jorge gets a cup of barium to swallow. What does it do?",
+          "options": [
+            {
+              "label": "It makes the digestive tract stand out.",
+              "correct": true,
+              "feedback": "Barium increases x-ray attenuation and makes the digestive tract stand out on the image."
+            },
+            {
+              "label": "It shields the stomach from radiation.",
+              "correct": false,
+              "feedback": "Barium's role here is to change how the digestive tract appears on the image."
+            },
+            {
+              "label": "It replaces the fasting required for prep.",
+              "correct": false,
+              "feedback": "Prep and contrast have separate purposes. Think about what changes on the image."
+            },
+            {
+              "label": "It calms the patient before the exam.",
+              "correct": false,
+              "feedback": "Barium has no calming effect. It changes how a structure appears on the image."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "prompt": "A classmate in the simulation asks how much contrast goes in the syringe for the next patient. What can you say?",
+          "options": [
+            {
+              "label": "Use the same amount as for the previous patient.",
+              "correct": false,
+              "feedback": "Reusing another patient's volume would mean deciding the dose. Check where that decision is documented."
+            },
+            {
+              "label": "Use a smaller amount to be safe.",
+              "correct": false,
+              "feedback": "Choosing a smaller amount would also mean deciding the dose. Check where the dose is specified."
+            },
+            {
+              "label": "Check the order or protocol for the volume.",
+              "correct": true,
+              "feedback": "The order or facility protocol specifies dose and route. You can point the classmate to the source."
+            },
+            {
+              "label": "Use the amount listed on the vial label.",
+              "correct": false,
+              "feedback": "The label describes the product. The patient's dose belongs in the order or protocol."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. Contrast is used to ... and it's prescribed by ...",
+          "item": {
+            "prompt": "Mr. Jorge will have a CT with IV iodinated contrast. What does the contrast do on the exam?",
+            "options": [
+              {
+                "label": "Lowers the radiation dose of the exam.",
+                "correct": false,
+                "feedback": "Its role is to change how a structure appears on the image. It doesn't lower the radiation dose."
+              },
+              {
+                "label": "Makes the exam faster for the patient.",
+                "correct": false,
+                "feedback": "The contrast changes what you can see. Think about which structures it highlights."
+              },
+              {
+                "label": "Treats the disease while images are taken.",
+                "correct": false,
+                "feedback": "The lesson describes contrast as a way to make structures stand out on the image."
+              },
+              {
+                "label": "Briefly highlights vessels and organs.",
+                "correct": true,
+                "feedback": "Iodinated contrast attenuates x-rays more, so blood vessels and organs that receive it stand out for a while."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A simulated MRI protocol calls for IV gadolinium-based contrast. The patient's companion asks if the team can use \"half the dose, just to be safe.\" How do you respond?",
+            "options": [
+              {
+                "label": "\"Half the dose usually works.\"",
+                "correct": false,
+                "feedback": "Offering a dose would mean giving prescribing advice. Think about who makes that decision."
+              },
+              {
+                "label": "\"The radiology physician decides the dose.\"",
+                "correct": true,
+                "feedback": "You explained who decides and can relay the question to the team."
+              },
+              {
+                "label": "\"I'll ask my colleague to inject less.\"",
+                "correct": false,
+                "feedback": "Arranging a different dose would change the order. Bring the question to the team."
+              },
+              {
+                "label": "\"The dose doesn't matter in MRI.\"",
+                "correct": false,
+                "feedback": "Dose matters in every modality. Think about who is responsible for deciding it."
+              }
+            ],
+            "sourceIds": [
+              "iaea-gsr-part3-2014",
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quadro de quatro linhas: b\u00e1rio, iodo, gadol\u00ednio e microbolhas, cada um com a modalidade e a via usual.",
+        "Tr\u00eas raias de responsabilidade: m\u00e9dico do servi\u00e7o (indica e prescreve), equipe habilitada (administra sob supervis\u00e3o), estudante (confere, comunica, observa)."
+      ]
+    },
+    {
+      "id": "m09-03",
+      "code": "M09.03",
+      "title": "Screening and Communicating Risk",
+      "objective": "Recognize which screening information the imaging team needs before a contrast exam.",
+      "competency": "Reconhecer e registrar informa\u00e7\u00e3o de triagem que exige avalia\u00e7\u00e3o da equipe.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Screening room at the clinical training site",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I'm allergic to shrimp. And the last time I had contrast, I itched like crazy."
+          },
+          {
+            "speaker": "duda",
+            "text": "Shrimp has iodine, doesn't it? I guess he can't get contrast."
+          },
+          {
+            "speaker": "lia",
+            "text": "Duda, you just made a decision. Is that what you were asked to do during screening?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "What's your part in screening? Think about what the team needs to hear from you."
+          }
+        ]
+      },
+      "concept": {
+        "title": "What the team needs to know",
+        "body": "Facilities screen patients before a contrast exam. Report prior contrast reactions, allergies, asthma, kidney disease, diabetes, current medications, heart or thyroid problems, possible pregnancy, and breastfeeding. The ACR manual identifies a prior reaction to the same class of contrast as the strongest risk factor. A seafood allergy carries no greater risk than other allergies. The team evaluates the information and decides whether and how the exam can proceed. Ask the questions on the form, record the patient's own words, and report the answers before proceeding. Include \"I don't know\" when that's what the patient says.",
+        "keyPoints": [
+          "Report prior reactions, allergies, asthma, kidney disease, diabetes, heart or thyroid problems, and possible pregnancy.",
+          "Record what you hear and report it to the team for review.",
+          "If the patient says \"I don't know,\" record that answer."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the first unit, a patient said her period was late before a radiograph. What did you need to do?",
+          "options": [
+            {
+              "label": "Pause and check with the team.",
+              "correct": true,
+              "feedback": "Possible pregnancy calls for pausing and checking with the team. The same approach applies during contrast screening."
+            },
+            {
+              "label": "Cancel the exam immediately.",
+              "correct": false,
+              "feedback": "Pausing gives the team time to review the information and decide what to do."
+            },
+            {
+              "label": "Add a lead apron and go ahead.",
+              "correct": false,
+              "feedback": "Adding shielding and proceeding would make the decision without the team. Think about what you need to report."
+            },
+            {
+              "label": "Say nothing so the patient doesn't worry.",
+              "correct": false,
+              "feedback": "Keeping it to yourself would leave the team without information they need. Remember the safety check from the first unit."
+            }
+          ],
+          "help": "What does pausing give the team time to do?",
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "radiologyinfo-tc"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each patient statement to the appropriate field on the screening questionnaire.",
+          "pairs": [
+            {
+              "left": "\"I itched all over the last time.\"",
+              "right": "Prior contrast reaction"
+            },
+            {
+              "left": "\"I have hemodialysis three times a week.\"",
+              "right": "Kidney disease"
+            },
+            {
+              "left": "\"I use an inhaler when I start wheezing.\"",
+              "right": "Asthma"
+            },
+            {
+              "left": "\"My period is late.\"",
+              "right": "Possible pregnancy"
+            }
+          ],
+          "feedbackCorrect": "You matched each patient's words to the field the team needs to review.",
+          "feedbackIncorrect": "Listen for the clue in each statement: a prior exam, kidney function, breathing, or possible pregnancy.",
+          "help": "Patients use their own words. What are they describing?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge reports a shrimp allergy. Duda says aloud that the iodine means he can't receive iodinated contrast. He gets worried and asks if he came for nothing. You still have the questionnaire.",
+          "prompt": "What do you do with this information?",
+          "options": [
+            {
+              "label": "Tell him the exam is canceled.",
+              "correct": false,
+              "feedback": "Canceling would make the decision on the physician's behalf. The ACR manual says seafood allergies carry no more weight than other allergies. Think about your role."
+            },
+            {
+              "label": "Leave it off the form because shrimp doesn't count.",
+              "correct": false,
+              "feedback": "Leaving it off would make a judgment for the team. Document the allergy so the team can evaluate it."
+            },
+            {
+              "label": "Record the allergy and report it to the team.",
+              "correct": true,
+              "feedback": "You recorded his answer and let the team decide whether and how to proceed."
+            },
+            {
+              "label": "Assure him there's no risk from the contrast.",
+              "correct": false,
+              "feedback": "You can't guarantee zero risk. What can you do with the information he gave you?"
+            }
+          ],
+          "help": "The team needs the information to decide what matters.",
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Ms. Marta's screening form from reception says she has never had a contrast reaction. In the exam room, she says she had trouble breathing after an injection at another hospital. Her IV is ready, and the schedule is running late.",
+          "prompt": "What do you do after hearing this?",
+          "options": [
+            {
+              "label": "Proceed because the form was already signed.",
+              "correct": false,
+              "feedback": "What she said conflicts with the form. Report new risk information before the exam continues."
+            },
+            {
+              "label": "Pause, report what she said, and wait for the team.",
+              "correct": true,
+              "feedback": "A previous reaction is a major risk factor. You paused and got the information to the people who make the decision."
+            },
+            {
+              "label": "Correct the questionnaire and go ahead with the exam.",
+              "correct": false,
+              "feedback": "Changing the form alone leaves the team unaware of the new information. The team needs to assess it."
+            },
+            {
+              "label": "Ask if she'd rather skip today's exam.",
+              "correct": false,
+              "feedback": "That would leave the patient to make a decision that requires the team's assessment. Think about what to do with the new information."
+            }
+          ],
+          "help": "Her account changes what the team knows. Who needs to hear it before the injection?",
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Before a simulated MRI with gadolinium-based contrast, Mr. Jorge says, \"My kidneys don't work very well. I see someone for it.\" Duda says that only matters for CT. What do you do?",
+          "options": [
+            {
+              "label": "Agree with Duda and continue preparing.",
+              "correct": false,
+              "feedback": "Kidney disease is also relevant to evaluating gadolinium-based contrast. Make sure the team hears what he said."
+            },
+            {
+              "label": "Tell him he can't have the exam today.",
+              "correct": false,
+              "feedback": "The team decides whether to hold the exam. Think about your part in screening."
+            },
+            {
+              "label": "Write it down and tell the team afterward.",
+              "correct": false,
+              "feedback": "The team needs that information before they decide how to proceed."
+            },
+            {
+              "label": "Record it and tell the team before proceeding.",
+              "correct": true,
+              "feedback": "You documented the information and reported it in time. The team assesses kidney function in relation to the contrast plan."
+            }
+          ],
+          "help": "Does screening apply to only one kind of contrast?",
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "acr-manual-contraste-2026"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Give the team the full account",
+        "body": "You can now recognize what the team needs to assess before a contrast exam. Record what the patient says and report it promptly. Leave clearance, risk assessment, and case-specific advice to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "A good screening check gives the team the same information you heard."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "After reporting asthma, Ms. Marta asks, \"Is that dangerous?\" How can you respond during screening?",
+          "options": [
+            {
+              "label": "\"It's nothing. You don't need to worry.\"",
+              "correct": false,
+              "feedback": "That reassurance would make a judgment before the team has evaluated her answer."
+            },
+            {
+              "label": "\"It's serious. You should have mentioned it earlier.\"",
+              "correct": false,
+              "feedback": "That could alarm or blame her before any assessment. Think about what you can tell her for sure."
+            },
+            {
+              "label": "\"Someone will go over it with you after the exam.\"",
+              "correct": false,
+              "feedback": "Screening happens before contrast because the team needs the information before making a decision."
+            },
+            {
+              "label": "\"I'll let the team know so they can check before we go ahead.\"",
+              "correct": true,
+              "feedback": "You explained what happens next without raising alarm or making a promise."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "prompt": "When asked about kidney disease, Mr. Jorge says, \"I don't know. I've never been tested.\" How do you document that?",
+          "options": [
+            {
+              "label": "Record \"doesn't know\" and tell the team.",
+              "correct": true,
+              "feedback": "Document his answer as given. The team decides how to handle the uncertainty."
+            },
+            {
+              "label": "Mark \"no\" because he didn't confirm kidney disease.",
+              "correct": false,
+              "feedback": "\"I don't know\" belongs in the record as its own answer."
+            },
+            {
+              "label": "Mark \"yes\" to be on the safe side.",
+              "correct": false,
+              "feedback": "Marking yes would add information he didn't provide. Record what he actually said."
+            },
+            {
+              "label": "Leave the field blank until he brings in a test result.",
+              "correct": false,
+              "feedback": "A blank field hides the fact that you asked the question. Record that he doesn't know."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. During screening, I ask, record the patient's words, and...",
+          "item": {
+            "prompt": "Ms. Marta says she takes diabetes medication every day. What do you do with that information?",
+            "options": [
+              {
+                "label": "Tell her to stop taking it today.",
+                "correct": false,
+                "feedback": "A clinician decides whether to stop medication. Your role is to document it and tell the team."
+              },
+              {
+                "label": "Ignore it because this isn't a blood test.",
+                "correct": false,
+                "feedback": "The team needs this information to assess the contrast plan. Think back to the screening list."
+              },
+              {
+                "label": "Record the medication and tell the team.",
+                "correct": true,
+                "feedback": "Diabetes and current medications are part of the team's assessment before contrast."
+              },
+              {
+                "label": "Ask her to return another day with her prescription.",
+                "correct": false,
+                "feedback": "Sending her home would hold the exam without a team decision. Report what she said."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-contraste-2026",
+              "radiologyinfo-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During screening for an exam with oral barium, Mr. Jorge says his belly is very swollen and he hasn't had a bowel movement in days. The form doesn't ask about this. What do you do?",
+            "options": [
+              {
+                "label": "Document what he said and inform the team.",
+                "correct": true,
+                "feedback": "Information outside the form can still matter. You recorded it and made sure the team heard it."
+              },
+              {
+                "label": "Leave it out because the form doesn't ask.",
+                "correct": false,
+                "feedback": "The form doesn't cover every possible concern. The team decides how to weigh what he reported."
+              },
+              {
+                "label": "Tell him the barium will get his bowels moving.",
+                "correct": false,
+                "feedback": "That would make a clinical judgment about his symptoms. Think about what you can report to the team."
+              },
+              {
+                "label": "Suggest he take a laxative first.",
+                "correct": false,
+                "feedback": "Recommending medication is outside your role. Document the information and bring it to the team."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Funil invertido: muitas falas do paciente entram, todas saem para a equipe; um carimbo “sem filtro” no caminho do estudante.",
+        "Cart\u00f5es de fala simples ligados aos campos do question\u00e1rio (rea\u00e7\u00e3o anterior, rins, asma, gravidez)."
+      ]
+    },
+    {
+      "id": "m09-04",
+      "code": "M09.04",
+      "title": "Before, During, and After Contrast",
+      "objective": "Put the steps for care before, during, and after contrast in the order given by an approved protocol.",
+      "competency": "Ordenar os cuidados de antes, durante e depois segundo um protocolo validado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "CT room at the clinical training site",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "With IV contrast, think before, during, and after. Missing a check at the start can make the rest harder."
+          },
+          {
+            "speaker": "duda",
+            "text": "What happens afterward? Doesn't the patient leave when we're done taking images?"
+          },
+          {
+            "speaker": "caio",
+            "text": "There's still time for observation before the patient leaves, as this site's protocol requires."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If you made a checklist, what would go in each of the three stages?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three stages of the protocol",
+        "body": "In this simulation, first confirm the patient's identity and whether the team reviewed screening. Explain what to expect. IV iodinated contrast can cause warmth and a metallic taste for a few minutes. Ask the patient to report arm pain or swelling. During the injection, watch the patient and the IV site while the authorized staff member administers contrast. Afterward, observe for the time required by the protocol. The ACR manual notes that nearly all life-threatening reactions occur within the first 20 minutes. Finish with discharge instructions and documentation.",
+        "keyPoints": [
+          "Before: Verify identity and screening review. Explain what to expect and what to report.",
+          "During: Observe the patient and the IV site.",
+          "After: Observe for the protocol's required time, give instructions, and document."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the screening lesson, you documented the patient's answers. What must happen to those answers before contrast is given?",
+          "options": [
+            {
+              "label": "File them with the exam paperwork.",
+              "correct": false,
+              "feedback": "Filing them makes them available. Think about who needs to review the answers."
+            },
+            {
+              "label": "Read them out loud to the patient.",
+              "correct": false,
+              "feedback": "Reading them back can confirm the answers. Who evaluates their significance?"
+            },
+            {
+              "label": "Summarize the answers in your own assessment.",
+              "correct": false,
+              "feedback": "Risk assessment is a team responsibility. Think about who needs the patient's answers."
+            },
+            {
+              "label": "Have the responsible team review them.",
+              "correct": true,
+              "feedback": "The team receives and reviews the answers before contrast is administered. This is one of the checks before injection."
+            }
+          ],
+          "help": "Who needs the screening information to make a decision?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the care steps in order from first to last.",
+          "items": [
+            "Verify identity using two identifiers",
+            "Check that the team reviewed screening",
+            "Explain what to expect and what to report",
+            "Observe the patient and IV site during injection",
+            "Observe, give discharge instructions, and document"
+          ],
+          "feedbackCorrect": "Beforehand, confirm identity and screening and explain what to expect. Observe during injection. Afterward, continue observation, give instructions, and document.",
+          "feedbackIncorrect": "Group the steps by what happens before the injection, during it, and afterward.",
+          "help": "Sort the steps into before, during, and after. Which check must come first?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "acr-manual-contraste-2026",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each stage to the care step in this lesson's protocol.",
+          "pairs": [
+            {
+              "left": "Before injection",
+              "right": "Ask the patient to report arm pain or swelling"
+            },
+            {
+              "left": "During injection",
+              "right": "Observe the patient and the IV site"
+            },
+            {
+              "left": "Right after imaging",
+              "right": "Continue observation for the time required by the protocol"
+            },
+            {
+              "left": "At discharge",
+              "right": "Review the instructions and document the visit"
+            }
+          ],
+          "feedbackCorrect": "You explained what to report before injection, observed during and after it, then gave instructions and documented the visit at discharge.",
+          "feedbackIncorrect": "Explain what to report before the injection. Continue observing after imaging ends.",
+          "help": "When will the patient need to know what symptoms to report?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esur-extravasamento-2022",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge's contrast-enhanced CT is finished. He feels fine and says his bus leaves in ten minutes. The simulation protocol requires observation before discharge, and his IV is still in place. Caio is in the next room.",
+          "prompt": "How do you respond to his request to leave?",
+          "options": [
+            {
+              "label": "Explain the observation period and tell Caio.",
+              "correct": true,
+              "feedback": "Nearly all life-threatening reactions occur within the first 20 minutes. You followed the protocol and brought his request to the person who can decide."
+            },
+            {
+              "label": "Let him leave because he feels well.",
+              "correct": false,
+              "feedback": "Feeling well now doesn't predict what happens in the next few minutes. Think about why the protocol requires observation."
+            },
+            {
+              "label": "Remove his IV so he can catch the bus.",
+              "correct": false,
+              "feedback": "An authorized staff member removes the IV at the end of observation. Think about who needs to hear his request."
+            },
+            {
+              "label": "Ask him to wait without explaining why.",
+              "correct": false,
+              "feedback": "Explaining the wait is part of care. The team decides when he can leave."
+            }
+          ],
+          "help": "The protocol calls for an observation period. Who can decide whether to make an exception?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Before a simulated MRI with gadolinium-based contrast, Duda says screening and explaining the exam are only for CT. Which step still applies beforehand?",
+          "options": [
+            {
+              "label": "None, because MRI uses a different contrast agent.",
+              "correct": false,
+              "feedback": "The contrast agent changes. The stages of care still apply."
+            },
+            {
+              "label": "Just verify the appointment time.",
+              "correct": false,
+              "feedback": "Think about the steps that help prepare the patient safely before the injection."
+            },
+            {
+              "label": "Check screening review and explain the exam.",
+              "correct": true,
+              "feedback": "Verify identity, check that the team reviewed screening, and explain what to expect before IV contrast, including for MRI."
+            },
+            {
+              "label": "Just check the arm after injection.",
+              "correct": false,
+              "feedback": "Observation happens during and after the injection. Think about what needs to happen beforehand."
+            }
+          ],
+          "help": "Do the three stages change when you use a different scanner?",
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "acr-manual-contraste-2026"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Before, during, and after",
+        "body": "You can now order the care steps for a contrast exam. Check and explain beforehand, observe during the injection, and follow the observation period afterward. Next, you'll practice responding when something unexpected happens.",
+        "line": {
+          "speaker": "caio",
+          "text": "Take a moment to tell the patient what to report. It gives them a clear way to speak up."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "During injection, Ms. Marta reports warmth and a metallic taste, as explained before the exam. What do you do?",
+          "options": [
+            {
+              "label": "Ask her to stay quiet until the exam is over.",
+              "correct": false,
+              "feedback": "She needs to be able to speak up. Keep observing and listening during the injection."
+            },
+            {
+              "label": "Disconnect her IV immediately.",
+              "correct": false,
+              "feedback": "IV handling is outside your role in this simulation. Think about what you should do during the injection."
+            },
+            {
+              "label": "Tell Caio what she said and keep observing.",
+              "correct": true,
+              "feedback": "You reported the sensations to the person administering contrast and kept observing. The team confirms whether the sensations are expected."
+            },
+            {
+              "label": "Leave the room to bring her some water.",
+              "correct": false,
+              "feedback": "Leaving would interrupt observation during the injection. Stay where you can see and hear her."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "prompt": "When do you ask the patient to report pain or swelling in the arm with the IV?",
+          "options": [
+            {
+              "label": "After the image is ready.",
+              "correct": false,
+              "feedback": "The patient needs to know what to report while the injection is happening."
+            },
+            {
+              "label": "Before the injection starts.",
+              "correct": true,
+              "feedback": "Give the instruction before injection so the patient knows what to report as the contrast goes in."
+            },
+            {
+              "label": "Only if the patient asks about their arm.",
+              "correct": false,
+              "feedback": "Give this instruction during prep even if the patient doesn't ask."
+            },
+            {
+              "label": "At discharge, along with the other instructions.",
+              "correct": false,
+              "feedback": "Discharge instructions cover care after the exam. Think about when arm pain may first appear."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esur-extravasamento-2022"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. Before injection I check and explain. During injection I ... After injection I ...",
+          "item": {
+            "prompt": "The authorized staff member starts injecting contrast for Mr. Jorge. What is your task at that point?",
+            "options": [
+              {
+                "label": "Fill in the visit record.",
+                "correct": false,
+                "feedback": "Documentation completes the visit. Think about what you need to do while contrast is going in."
+              },
+              {
+                "label": "Observe the patient and the IV site.",
+                "correct": true,
+                "feedback": "During injection, watch the patient and their arm, and listen to what they say."
+              },
+              {
+                "label": "Verify his identity again.",
+                "correct": false,
+                "feedback": "Identity was checked before injection. What needs your attention while it happens?"
+              },
+              {
+                "label": "Give him his discharge instructions.",
+                "correct": false,
+                "feedback": "Discharge instructions come after the exam. Think about the order of the three stages."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-contraste-2026"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta finishes imaging after an oral barium exam and asks what to do at home. The simulated protocol includes an instruction sheet. What should you do?",
+            "options": [
+              {
+                "label": "Tell her there are no instructions for this exam.",
+                "correct": false,
+                "feedback": "Discharge instructions are part of the protocol for oral contrast, too."
+              },
+              {
+                "label": "Give her your own advice about what to do.",
+                "correct": false,
+                "feedback": "Use the facility's approved instructions. Think about where they are documented."
+              },
+              {
+                "label": "Tell her to look online when she gets home.",
+                "correct": false,
+                "feedback": "That would leave her without the facility's instructions. Use the sheet the protocol provides."
+              },
+              {
+                "label": "Give her the sheet and check her understanding.",
+                "correct": true,
+                "feedback": "You used the facility's approved instructions and checked that she understood before she left."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Linha do tempo em tr\u00eas blocos (antes, durante, depois) com os cuidados de cada um e um rel\u00f3gio marcando a observa\u00e7\u00e3o.",
+        "Bra\u00e7o com acesso venoso e dois bal\u00f5es: “avise se doer ou inchar” antes, “estou olhando” durante."
+      ]
+    },
+    {
+      "id": "m09-05",
+      "code": "M09.05",
+      "title": "Recognizing a Possible Reaction and Calling for Help",
+      "objective": "Recognize a new symptom after contrast, pause, and give the team a clear account.",
+      "competency": "Reconhecer poss\u00edvel intercorr\u00eancia, interromper e comunicar, sem conduta m\u00e9dica independente.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Observation room at the clinical training site",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "My neck just started itching. And my voice sounds funny."
+          },
+          {
+            "speaker": "duda",
+            "text": "Maybe she's nervous. Should I get her some water?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Duda, tell me what you see and hear right now. Use what you can observe."
+          },
+          {
+            "speaker": "pixel",
+            "text": "A new symptom appeared after contrast. What do you do first?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Stop, call, stay, and report",
+        "body": "Report new symptoms after contrast right away. Watch for raised skin patches, itching, facial swelling, sneezing, stuffy nose, hoarseness, throat tightness, wheezing, shortness of breath, dizziness, a cold sweat, persistent vomiting, or pain or swelling at the IV site. A symptom can worsen. Pause and alert the person administering the contrast. Call the team through the facility's designated channel, stay with the patient, and report what you saw and when it started. The team assesses the patient and decides about medication. Document the event afterward using the facility's patient safety reporting process.",
+        "keyPoints": [
+          "Report any new symptom after contrast immediately, even if it seems mild.",
+          "Stop, call, stay, and report, in that order.",
+          "Describe what you observe. Leave diagnosis and medication to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, you learned the three stages of care. What was your job during IV contrast injection?",
+          "options": [
+            {
+              "label": "Finish the documentation to speed up discharge.",
+              "correct": false,
+              "feedback": "Documentation comes afterward. Think about what you do during injection."
+            },
+            {
+              "label": "Verify the order with the radiology physician.",
+              "correct": false,
+              "feedback": "The order is verified before the injection. What do you check while contrast is going in?"
+            },
+            {
+              "label": "Observe the patient and the IV site.",
+              "correct": true,
+              "feedback": "Staying attentive helps you notice the signs you'll practice responding to in this lesson."
+            },
+            {
+              "label": "Adjust the injector flow on the monitor.",
+              "correct": false,
+              "feedback": "The authorized team member controls the injection. Think about what you're responsible for during injection."
+            }
+          ],
+          "help": "What should you be watching at that point?",
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ms. Marta develops raised red patches on her neck just after receiving contrast. Put your actions in the order taught in this lesson.",
+          "items": [
+            "Stop what you're doing and alert the person injecting",
+            "Call the team through the facility's designated channel",
+            "Stay with the patient, observing and speaking with her",
+            "Report what you noticed and when it started",
+            "Document the event through the facility's reporting process"
+          ],
+          "feedbackCorrect": "Stop, call, stay, and report. Document afterward. Calling promptly gets the team there early.",
+          "feedbackIncorrect": "First pause and alert the person administering contrast. Call for help next. Documentation comes last.",
+          "help": "Which can wait until the team arrives: paperwork or calling for help?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each patient statement with the observations you report to the team.",
+          "pairs": [
+            {
+              "left": "\"My arm hurts and it's swelling right here.\"",
+              "right": "Pain and swelling at the IV site"
+            },
+            {
+              "left": "\"I'm all itchy. Look at these bumps.\"",
+              "right": "Raised, itchy patches on the skin"
+            },
+            {
+              "left": "\"My throat feels tight.\"",
+              "right": "Throat tightness and hoarseness"
+            },
+            {
+              "left": "\"I'm getting dizzy. Everything's going dark.\"",
+              "right": "Dizziness, cold sweat, and feeling faint"
+            }
+          ],
+          "feedbackCorrect": "You put each report into observable terms. That's the information the team needs.",
+          "feedbackIncorrect": "Look for the description that captures what you see or hear in each example.",
+          "help": "Imagine the team is on the phone. Tell them what you see, where it is, and when it started.",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "radiologyinfo-contraste",
+            "esur-extravasamento-2022"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge is receiving contrast. He says his arm hurts, and you notice swelling near the IV. Caio is administering contrast and has turned to look at the monitor. The scan is seconds away.",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Wait for the scan so the exam isn't wasted.",
+              "correct": false,
+              "feedback": "Waiting could let more contrast leak outside the vein. Pain or swelling at the site calls for stopping the injection."
+            },
+            {
+              "label": "Alert Caio to stop the injection.",
+              "correct": true,
+              "feedback": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV in place."
+            },
+            {
+              "label": "Massage his arm to spread the fluid out.",
+              "correct": false,
+              "feedback": "Massaging the site would be treating it on your own. Think back to the first step."
+            },
+            {
+              "label": "Remove the IV from his arm yourself.",
+              "correct": false,
+              "feedback": "The team decides how to manage the IV. Who needs to hear what you saw first?"
+            }
+          ],
+          "help": "The person controlling the injection hasn't seen what you saw.",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esur-extravasamento-2022"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the waiting area during observation, Ms. Marta becomes hoarse and says her throat feels scratchy. No one else from the team is nearby. Her daughter offers an allergy pill she brought from home.",
+          "prompt": "How do you respond to the hoarseness and the daughter's offer?",
+          "options": [
+            {
+              "label": "Call the team immediately and stay with Ms. Marta.",
+              "correct": true,
+              "feedback": "You called for help through the facility's designated channel and stayed with her. The team decides whether to give medication."
+            },
+            {
+              "label": "Accept the pill because it probably won't hurt.",
+              "correct": false,
+              "feedback": "Giving or approving medication is a clinical decision. Your role is to call, stay, and report."
+            },
+            {
+              "label": "Take them outside to get some fresh air.",
+              "correct": false,
+              "feedback": "Going outside would move the patient away from the team coming to help."
+            },
+            {
+              "label": "Write down the time and report it at the end of the shift.",
+              "correct": false,
+              "feedback": "Reporting later could let the symptom progress without assessment. Report it now."
+            }
+          ],
+          "help": "What does the lesson say to do when someone becomes hoarse after contrast?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "radiologyinfo-contraste",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Respond early and involve the team",
+        "body": "You can now recognize an unexpected sign after contrast, pause, call the team, and stay with the patient. Describe what you saw and when it started. The team determines the cause and whether medication is needed.",
+        "line": {
+          "speaker": "lia",
+          "text": "The team needs a clear account right away. That's what you can give them."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Minutes after the injection, Mr. Jorge sneezes several times and says his nose suddenly feels stuffy. He thinks it's nothing. What do you do?",
+          "options": [
+            {
+              "label": "Wait to see whether a more serious symptom develops.",
+              "correct": false,
+              "feedback": "Waiting assumes the symptoms won't progress. Report them even if they seem mild."
+            },
+            {
+              "label": "Tell the team and keep observing.",
+              "correct": true,
+              "feedback": "Sneezing and a stuffy nose are on the list of signs to report after contrast. You alerted the team promptly and kept watching."
+            },
+            {
+              "label": "Tell him it's just the air conditioning.",
+              "correct": false,
+              "feedback": "That would assume what caused the symptom. Think about how to report a new sign."
+            },
+            {
+              "label": "Give him a tissue and end observation.",
+              "correct": false,
+              "feedback": "Ending observation would move him away from the people who can assess him. Think about the protocol's observation period."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "prompt": "You've called the team for Ms. Marta. What would be most helpful to tell them on the phone?",
+          "options": [
+            {
+              "label": "\"I think she's in anaphylactic shock.\"",
+              "correct": false,
+              "feedback": "That names a diagnosis. Describe what you can see and hear."
+            },
+            {
+              "label": "\"Come to the observation room. Something's wrong.\"",
+              "correct": false,
+              "feedback": "The call is urgent, but it gives no description or timing. What does the team need to hear?"
+            },
+            {
+              "label": "\"There must be something wrong with this batch of contrast.\"",
+              "correct": false,
+              "feedback": "That's a guess about the cause. The team needs observations they can act on now."
+            },
+            {
+              "label": "\"Raised patches on her neck and wheezing for two minutes.\"",
+              "correct": true,
+              "feedback": "You told the team what you saw, where it was, and when it started."
+            }
+          ],
+          "sourceIds": [
+            "acr-manual-contraste-2026"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. I see a new symptom after contrast, so I stop, call, and...",
+          "item": {
+            "prompt": "You've alerted the person who was injecting and called the team for Mr. Jorge. What do you do until help arrives?",
+            "options": [
+              {
+                "label": "Wait for the team in the hallway.",
+                "correct": false,
+                "feedback": "From the hallway, you couldn't see changes in Mr. Jorge. Think about where you need to be."
+              },
+              {
+                "label": "Start filling out the written event report.",
+                "correct": false,
+                "feedback": "Documentation comes after the response. Check the order of the steps again."
+              },
+              {
+                "label": "Look for medication on the cart in the room.",
+                "correct": false,
+                "feedback": "The team handles medication. Stop, call, stay, and report."
+              },
+              {
+                "label": "Stay beside him, watching and talking with him.",
+                "correct": true,
+                "feedback": "Staying nearby lets you notice changes and tell the team what happened while they were on their way."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-contraste-2026"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The team helps Ms. Marta, and she's doing well. At another facility, a colleague says, \"It's over. There's nothing to write down.\" What does the lesson say to do after the patient has been cared for?",
+            "options": [
+              {
+                "label": "Discuss the event only with the people who were there.",
+                "correct": false,
+                "feedback": "An informal conversation leaves no record for the facility to learn from. Where should the report go?"
+              },
+              {
+                "label": "Let the patient decide whether the event goes in the chart.",
+                "correct": false,
+                "feedback": "The facility documents the event regardless of whether the patient asks. Follow the reporting process."
+              },
+              {
+                "label": "Document the event and follow the facility's reporting process.",
+                "correct": true,
+                "feedback": "The facility's patient safety system reviews the event so the team can learn from it. The facility reports to the relevant authority as local rules require."
+              },
+              {
+                "label": "Record only events that result in admission.",
+                "correct": false,
+                "feedback": "The lesson calls for documenting the event and following the facility's process."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "esur-extravasamento-2022"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quatro passos em sequ\u00eancia (parar, chamar, ficar, relatar) com um quinto, registrar, separado por uma linha pontilhada.",
+        "Silhueta com tr\u00eas zonas de sinais: pele, respira\u00e7\u00e3o e voz, local do acesso, cada uma com exemplos na fala do paciente."
+      ]
+    },
+    {
+      "id": "m09-06",
+      "code": "M09.06",
+      "title": "Working Through Access Barriers",
+      "objective": "Keep the required checks in a contrast exam when the patient faces a communication or access barrier.",
+      "competency": "Integrar acessibilidade, identifica\u00e7\u00e3o e escalonamento num atendimento com barreiras.",
+      "minutes": 6,
+      "scene": {
+        "setting": "CT reception at the clinical training site",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Ms. Marta is deaf. Her daughter is fourteen and came with her. Should I ask her daughter the screening questions?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Her daughter can help. Who should answer questions about Ms. Marta's health history?"
+          },
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "I wrote it down. I want to know what you're going to do."
+          },
+          {
+            "speaker": "pixel",
+            "text": "We still need to do every check. How can we make them work for her?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Make each check accessible",
+        "body": "Physical, communication, and attitudinal barriers can limit a patient's participation. The UN Convention on the Rights of Persons with Disabilities calls for formats people use, such as sign language, braille, or large print. The World Medical Association's Declaration of Lisbon calls for freely given informed consent. Address the patient directly. Use an interpreter, read the information aloud, or communicate in writing as appropriate. Identity, screening, explanation, and a way to report symptoms still need to be checked. If you can't complete a check, pause and ask the team for help. A contrast exam can proceed only after the screening is understood.",
+        "keyPoints": [
+          "Speak to the patient and use their preferred way of communicating.",
+          "Verify identity, complete screening, explain the exam, and agree on a way to report symptoms.",
+          "If a barrier prevents a required check, pause and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Mr. Jorge arrives wearing an identification wristband. What do you compare to verify his identity?",
+          "options": [
+            {
+              "label": "The room number and the day's schedule.",
+              "correct": false,
+              "feedback": "The room and schedule tell you where and when. Which details identify Mr. Jorge?"
+            },
+            {
+              "label": "Two patient identifiers against the record.",
+              "correct": true,
+              "feedback": "Compare at least two patient identifiers with the record before any care."
+            },
+            {
+              "label": "The name his companion gave at reception.",
+              "correct": false,
+              "feedback": "A companion can help. You still need to compare identifiers with the record."
+            },
+            {
+              "label": "The wristband color and the form color.",
+              "correct": false,
+              "feedback": "A color can't identify the patient. Think about which two identifiers you would check."
+            }
+          ],
+          "help": "How many identifiers do you check, and what do you compare them with?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to a way to keep the patient informed and involved.",
+          "pairs": [
+            {
+              "left": "A deaf patient who uses sign language",
+              "right": "A sign language interpreter"
+            },
+            {
+              "left": "A patient with low vision",
+              "right": "Large print or reading the form aloud"
+            },
+            {
+              "left": "A patient who uses a wheelchair",
+              "right": "A clear path and help from the team with transfers"
+            },
+            {
+              "left": "A patient who has difficulty reading",
+              "right": "An explanation in plain language with a check for understanding"
+            }
+          ],
+          "feedbackCorrect": "Each support lets the patient get the information and stay involved in decisions.",
+          "feedbackIncorrect": "Identify the barrier in each situation: hearing, vision, mobility, or reading. Which support addresses it?",
+          "help": "Where does communication or access become difficult?",
+          "sourceIds": [
+            "onu-crpd-2006"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Ms. Marta is deaf and uses sign language. Her teenage daughter answers the contrast screening questions on her own: \"She doesn't have any of that. You can mark no for everything.\" Ms. Marta is watching without knowing what you're asking.",
+          "prompt": "What do you do with her daughter's answers?",
+          "options": [
+            {
+              "label": "Accept the answers because her daughter knows her well.",
+              "correct": false,
+              "feedback": "Her daughter may not know every detail, and Ms. Marta hasn't been asked. Direct the questions to the patient."
+            },
+            {
+              "label": "Mark everything \"no\" to avoid a delay.",
+              "correct": false,
+              "feedback": "Those answers weren't provided by the patient. Think about what you need to complete screening."
+            },
+            {
+              "label": "Speak louder and slower while looking at Ms. Marta.",
+              "correct": false,
+              "feedback": "Changing the volume won't give her access to questions in sign language. Use a way she can understand."
+            },
+            {
+              "label": "Address Ms. Marta and request a sign language interpreter.",
+              "correct": true,
+              "feedback": "You directed the questions to the patient and arranged communication support before proceeding."
+            }
+          ],
+          "help": "Who knows Ms. Marta's own health history? How can you get the questions to her?",
+          "sourceIds": [
+            "onu-crpd-2006",
+            "acr-manual-contraste-2026"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge has difficulty speaking after a stroke and has an order for IV contrast. Contrast guidelines note that extravasation is more common when patients have trouble communicating. The team is nearly ready to start, and no one has agreed with him on how he will report arm pain.",
+          "prompt": "What do you do before injection?",
+          "options": [
+            {
+              "label": "Proceed because the injector has a pressure alarm.",
+              "correct": false,
+              "feedback": "An alarm can't take the place of a patient's report. Agree on a way to signal pain before the injection."
+            },
+            {
+              "label": "Have his wife speak for him from the waiting room.",
+              "correct": false,
+              "feedback": "She can't see his arm from the waiting room. Think about how he can report pain as it happens."
+            },
+            {
+              "label": "Tell the team and agree on a signal with him.",
+              "correct": true,
+              "feedback": "You pointed out the missing step and helped the team agree on a signal he could use. Raising his other hand is one example from this lesson."
+            },
+            {
+              "label": "Skip the explanation because he can't speak easily.",
+              "correct": false,
+              "feedback": "Difficulty speaking tells you little about comprehension. The patient still needs an explanation he can understand."
+            }
+          ],
+          "help": "Can he report pain without speaking? What signal could he use?",
+          "sourceIds": [
+            "acr-manual-contraste-2026",
+            "esur-extravasamento-2022",
+            "onu-crpd-2006"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Mr. Jorge has low vision. His contrast consent form is signed, but he says he couldn't read any of it. What do you do?",
+          "options": [
+            {
+              "label": "Tell the team so the form can be read with him.",
+              "correct": true,
+              "feedback": "Consent requires understanding. You brought the problem to the people who can go over the information with him."
+            },
+            {
+              "label": "Proceed because he already signed the form.",
+              "correct": false,
+              "feedback": "A signature alone doesn't show that he understood. Think about what makes consent informed."
+            },
+            {
+              "label": "Summarize the form from memory and proceed.",
+              "correct": false,
+              "feedback": "A summary from memory could leave out important information. Ask the team to go over the form with him."
+            },
+            {
+              "label": "Ask his companion to read and sign it for him.",
+              "correct": false,
+              "feedback": "Having someone else sign takes the decision away from him. He needs the information in a format he can use."
+            }
+          ],
+          "help": "What makes consent informed?",
+          "sourceIds": [
+            "wma-declaracao-lisboa",
+            "onu-crpd-2006"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The same checks, made accessible",
+        "body": "You can now verify identity, complete screening, explain the exam, and agree on a way to report symptoms when a barrier is present. Find communication support and ask for help if you can't complete a check. That wraps up the unit on preparation and contrast.",
+        "line": {
+          "speaker": "lia",
+          "text": "An accessible check lets the patient participate. That's what makes the check count."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A deaf patient writes her date of birth on paper. It doesn't match the wristband, and contrast is already ordered. What do you do?",
+          "options": [
+            {
+              "label": "Pause and bring the discrepancy to the team.",
+              "correct": true,
+              "feedback": "A mismatch in an identifier means you pause and ask for help. That applies even when you use a different way to communicate."
+            },
+            {
+              "label": "Use the wristband because it's the official record.",
+              "correct": false,
+              "feedback": "Choosing the wristband would resolve the mismatch on your own. Think about who needs to review it."
+            },
+            {
+              "label": "Change the wristband to match the date on the paper.",
+              "correct": false,
+              "feedback": "Changing the record yourself hides the discrepancy. Report what you saw to the team."
+            },
+            {
+              "label": "Ask the patient's companion which date is right.",
+              "correct": false,
+              "feedback": "A companion can help the team. Their answer alone doesn't resolve the mismatch."
+            }
+          ],
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "onu-crpd-2006"
+          ]
+        },
+        {
+          "prompt": "Ms. Marta has low vision and can't read the discharge instructions. How can you make sure she gets the information?",
+          "options": [
+            {
+              "label": "Give her the sheet you give every patient.",
+              "correct": false,
+              "feedback": "The sheet alone doesn't help her access the information. Find a format she can use."
+            },
+            {
+              "label": "Say that someone at home can read it to her later.",
+              "correct": false,
+              "feedback": "That passes the responsibility to someone else, and she may never get the information. Think about what the facility can do now."
+            },
+            {
+              "label": "Read it with her and check her understanding.",
+              "correct": true,
+              "feedback": "You made the instructions accessible and checked her understanding before she left."
+            },
+            {
+              "label": "Skip the instructions this one time.",
+              "correct": false,
+              "feedback": "Discharge instructions still apply. Change how you give them so the patient can use them."
+            }
+          ],
+          "sourceIds": [
+            "onu-crpd-2006"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. When access is difficult, I can change how I communicate. I still need to verify...",
+          "item": {
+            "prompt": "Mr. Jorge uses a wheelchair and arrived with his son. Who should you address when you ask the contrast screening questions?",
+            "options": [
+              {
+                "label": "His son, who answers more quickly.",
+                "correct": false,
+                "feedback": "Speed isn't the goal. Ask the patient about their own health history."
+              },
+              {
+                "label": "Mr. Jorge, the patient.",
+                "correct": true,
+                "feedback": "His barrier is mobility. Address the questions to him directly."
+              },
+              {
+                "label": "Reception, since they already have his registration.",
+                "correct": false,
+                "feedback": "The registration record doesn't contain his current screening answers. Who can provide them?"
+              },
+              {
+                "label": "No one. Use the answers from his last exam.",
+                "correct": false,
+                "feedback": "Prior answers may no longer apply. Ask the patient what is true now."
+              }
+            ],
+            "sourceIds": [
+              "onu-crpd-2006"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A patient arrives alone for a contrast exam and speaks a different language from the staff. You can't communicate the screening questions, and the schedule is full. What do you do?",
+            "options": [
+              {
+                "label": "Mark the answers that seem most likely.",
+                "correct": false,
+                "feedback": "Guessing would leave screening incomplete. What support would let you complete the check?"
+              },
+              {
+                "label": "Do the exam without contrast to be safe.",
+                "correct": false,
+                "feedback": "Changing the exam is a clinical decision. Think about your role when a check can't be completed."
+              },
+              {
+                "label": "Use gestures and proceed even if you're unsure.",
+                "correct": false,
+                "feedback": "Proceeding without knowing whether the patient understood leaves screening incomplete."
+              },
+              {
+                "label": "Pause and ask the team for communication support.",
+                "correct": true,
+                "feedback": "The exam can proceed only after the patient understands the screening questions. You paused and sought support."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-contraste-2026",
+              "esur-extravasamento-2022"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois caminhos at\u00e9 o mesmo ponto de confer\u00eancia: um reto, outro com desvio por um recurso (int\u00e9rprete, leitura em voz alta, escrita).",
+        "Lista fixa de quatro confer\u00eancias (identidade, triagem, explica\u00e7\u00e3o, combinado de avisar) com um cadeado: nenhuma \u00e9 dispensada."
+      ]
+    }
+  ]
+}

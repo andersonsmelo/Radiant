@@ -166,12 +166,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m09": {
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "description": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
-    "unitTitle": "Exam Prep, Contrast Media, and Extended Care",
+    "title": "Exam Prep, Contrast, and Patient Support",
+    "description": "Check exam prep against the facility protocol, report risks, and recognize a possible contrast reaction. Prescribing, selecting, and administering contrast stay with the team.",
+    "unitTitle": "Exam Prep, Contrast, and Patient Support",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Exam Prep, Contrast Media, and Extended Care."
+      "description": "You completed the unit Exam Prep, Contrast, and Patient Support."
     }
   },
   "batch:rtg-2026:m26": {
