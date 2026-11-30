@@ -244,7 +244,8 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A3 | A | A2, B2 | **aceita como parcial** em 2026-11-29 (PR #106, rascunho); o saldo de textos segue na EUA-A4 e na EUA-A9 |
 | EUA-B3 | B | B1, D3, D9 | **aceita com ressalvas** em 2026-11-29 (PR #105); rascunhos esperam o advogado (P3) e as mudanças em pt-BR esperam o dono |
 | EUA-A4 | A | A3, B3 | **aceita como parcial** em 2026-11-29 (PR #108, rascunho); faltam só as capturas da m01 em inglês, por disco cheio |
-| EUA-A4b | A | A4 | prompt enviado em 2026-11-29; capturas, fluxos pt-BR ao vivo e caderno lado a lado da m01 para a porta P2 |
+| EUA-A4b | A | A4 | **aceita como parcial** em 2026-11-30 (PR 108, commit `08fbbdf4`): seis capturas, dois fluxos pt-BR ao vivo, troca de idioma com progresso preservado e caderno `m01-lado-a-lado.md` (6 aulas, 630 linhas); o resultado em inglês ainda mostra uma frase em português |
+| EUA-A4c | A | A4b | prompt enviado em 2026-11-30; localizar as 12 frases do resumo, fechar o ponto cego da guarda, conferir a tela de revisão vazia e refazer a captura do resultado |
 | EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
 | EUA-B4b | B | B3, B4 | prompt enviado em 2026-11-29; pacotes para advogado, advogado de marcas, contador e tecnólogo, enquanto a EUA-A4 corre |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
@@ -308,6 +309,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Sobram 141 textos alcançáveis em produção, 90 deles descrições de diagramas | EUA-A4 | EUA-A7 (diagramas) e EUA-A9 (o resto) |
 | A faixa B entrega só o JSON traduzido; quem regenera `locales/en-US/` é a faixa A | EUA-A4 | regra das rodadas 5 a 7 |
 | Seis dúvidas de termo da m01 (exam order, radiology report, medical record, companion e outras) | EUA-A4 | glossário, na EUA-B5, e tecnólogo (D5) |
+| As 12 frases de `lessonSummaryPhrases.ts` aparecem em português no resultado em inglês e não estavam no saldo da guarda: ela não enxerga constantes de texto fora de JSX | EUA-A4b | EUA-A4c corrige as frases e a guarda; o saldo de 141 pode subir |
+| Com a m01-01 recém-concluída, `/review` mostra "Content Updated… Explore the new Study Path", texto de catálogo trocado, e não um estado vazio de revisão | controlador, na captura | EUA-A4c confere se o pt-BR faz o mesmo; se for só no inglês, é defeito do canal por idioma |
+| Nove frases da m01 que o próprio Codex considera literais, com alternativa | EUA-A4b | porta P2: dono e tecnólogo decidem no caderno; nada aplicado |
+| `loop validate` estourou o teto de 180 s em `app-quality` e `app-test` com as duas IAs na mesma máquina (EUA-A4b e EUA-B4b) | as duas | não validar em paralelo; o teto de 300 s da PR 92 resolve após o merge |
 
 ## 6. O que o pedido não citava e entrou no plano
 
