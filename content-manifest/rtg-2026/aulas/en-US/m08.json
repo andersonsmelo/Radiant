@@ -1,0 +1,2142 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m08",
+    "code": "M08",
+    "title": "Chest, Abdomen, and Head",
+    "summary": "Connect anatomy to basic chest, abdominal, and skull projections. Check breathing, rotation, and coverage, and learn to adapt safely from the order through image review."
+  },
+  "sources": [
+    {
+      "id": "radiopaedia-torax-pa",
+      "title": "Chest (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-pa-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-torax-ap",
+      "title": "Chest (AP erect view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-ap-erect-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-torax-perfil",
+      "title": "Chest (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-lateral-view-1",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "esr-casebook-101-cap8",
+      "title": "Dr. Pepe's Diploma Casebook, Case 101: A painless approach to interpretation (Chapter 8)",
+      "publisher": "European Society of Radiology",
+      "url": "https://blog.myesr.org/dr-pepes-diploma-casebook-case-101-a-painless-approach-to-interpretation-chapter-8/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional; consultada para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "commons-torax-pa-01",
+      "title": "Normal posteroanterior (PA) chest radiograph (X-ray)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Imagem de Mikael H\u00e4ggstr\u00f6m em CC0 1.0, usada como ilustra\u00e7\u00e3o; o item s\u00f3 afirma a proje\u00e7\u00e3o que a descri\u00e7\u00e3o do acervo declara."
+    },
+    {
+      "id": "commons-torax-perfil-01",
+      "title": "Normal lateral chest radiograph (X-ray)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Imagem de Mikael H\u00e4ggstr\u00f6m em CC0 1.0, usada como ilustra\u00e7\u00e3o; o item s\u00f3 afirma a proje\u00e7\u00e3o que a descri\u00e7\u00e3o do acervo declara."
+    },
+    {
+      "id": "radiopaedia-abdome-ap",
+      "title": "Abdomen (AP supine view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/abdomen-ap-supine-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-cranio-pa",
+      "title": "Skull (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/skull-pa-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-cranio-perfil",
+      "title": "Skull (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/skull-lateral-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-nasio",
+      "title": "Nasion",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/nasion",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "openstax-ap2e-terminologia",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 1.6: Anatomical Terminology",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-cranio",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 7.2: The Skull",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-coracao",
+      "title": "Heart Anatomy (Anatomy and Physiology 2e, 19.1)",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos de anatomia, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-respiracao",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 22.3: The Process of Breathing",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos de fisiologia, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-figado",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 23.6: Accessory Organs in Digestion",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-rins",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 25.3: Gross Anatomy of the Kidney",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto (CC BY-NC-SA 4.0); consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "radiologyinfo-torax",
+      "title": "Chest X-ray (Radiography)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/chestrad",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional de orienta\u00e7\u00e3o a pacientes; consultada para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "rcr-criterios-torax-pa",
+      "title": "Adapted anatomical image criteria for PA chest radiography (modelo de auditoria)",
+      "publisher": "The Royal College of Radiologists",
+      "url": "https://www.rcr.ac.uk/career-development/audit-quality-improvement/auditlive-radiology-templates/adapted-anatomical-image-criteria-for-pa-chest-radiography/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional que adapta os crit\u00e9rios europeus (EUR 16260) e do ACR; consultada para a lista de crit\u00e9rios, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS (Insights into Imaging, 2019)",
+      "publisher": "European Society of Radiology e EFRS, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto (CC BY 4.0); consultado para fatos de identifica\u00e7\u00e3o, confer\u00eancia do pedido e comunica\u00e7\u00e3o, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "ce-eur-16260-1996",
+      "title": "European Guidelines on Quality Criteria for Diagnostic Radiographic Images (documento EUR 16260, 1996)",
+      "publisher": "Comiss\u00e3o Europeia, em c\u00f3pia hospedada pela Sociedad Espa\u00f1ola de Radiolog\u00eda M\u00e9dica",
+      "url": "https://static.seram.es/wp-content/uploads/2021/09/129_eur16260.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Publica\u00e7\u00e3o institucional da Comiss\u00e3o Europeia; consultada para os crit\u00e9rios de inspira\u00e7\u00e3o e de simetria do t\u00f3rax em PA, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dois identificadores sem o n\u00famero do quarto; consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m08-01",
+      "code": "M08.01",
+      "title": "The Chest and Breathing",
+      "objective": "Distinguish a PA chest radiograph from a lateral and explain how anatomy and breathing affect PA image quality.",
+      "competency": "Distinguir o t\u00f3rax em PA do perfil num par de imagens e relacionar estruturas e crit\u00e9rios t\u00e9cnicos do exame em descri\u00e7\u00f5es por texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "X-ray room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "For a PA chest image, we always say, \"Take a deep breath and hold it.\" Does that really change the image?"
+          },
+          {
+            "speaker": "caio",
+            "text": "It does. A deep breath brings the diaphragm down and opens up the lung fields. Poor inspiration can fool even an experienced eye."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before you give that cue, think about what's in the chest and what moves when you breathe."
+          }
+        ]
+      },
+      "concept": {
+        "title": "What inspiration reveals",
+        "body": "The mediastinum lies between the lungs and contains the heart. On inspiration, the diaphragm contracts and descends, and the lungs expand. For the reference PA projection, the patient stands with their chest against the receptor and chin up. Rolling the shoulders forward clears the scapulae from the lung fields. The patient holds their breath after inhaling. Coverage extends from the lung apices to the costophrenic angles at the lower outer corners. For a lateral projection, the patient stands sideways with their arms raised. The beam crosses side to side, and the thoracic spine is visible. These are study examples.",
+        "keyPoints": [
+          "The diaphragm descends and the lungs expand on inspiration.",
+          "Rolling the shoulders forward clears the scapulae from the lung fields.",
+          "PA coverage runs from the apices to the costophrenic angles. A lateral beam crosses side to side."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You're setting up a PA chest projection on a mannequin. Where does the beam enter and exit?",
+          "options": [
+            {
+              "label": "It enters the front and exits the back",
+              "correct": false,
+              "feedback": "That path describes an AP projection. Read the letters in PA in order."
+            },
+            {
+              "label": "It enters the back and exits the front",
+              "correct": true,
+              "feedback": "PA stands for posteroanterior. The beam enters the back and exits through the front, where the chest rests against the receptor."
+            },
+            {
+              "label": "It enters one side and exits the other",
+              "correct": false,
+              "feedback": "A side-to-side beam gives a lateral projection. Check what each letter in PA stands for."
+            },
+            {
+              "label": "It enters from above and exits at the feet",
+              "correct": false,
+              "feedback": "Neither chest projection in this lesson uses a top-to-bottom beam. Think about the direction indicated by PA."
+            }
+          ],
+          "help": "Read the letters in order. The first tells you where the beam enters.",
+          "sourceIds": [
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "You're given two chest radiographs. Which one is the lateral projection?",
+          "help": "Recall the beam path and patient position for each projection. Compare how the chest looks in the two images.",
+          "sourceIds": [
+            "commons-torax-pa-01",
+            "commons-torax-perfil-01",
+            "radiopaedia-torax-pa",
+            "radiopaedia-torax-perfil",
+            "esr-casebook-101-cap8"
+          ],
+          "options": [
+            {
+              "label": "Radiograph A",
+              "imageId": "image:rtg-2026:m08:torax-pa-adulto-01",
+              "correct": false,
+              "feedback": "The collection identifies this as posteroanterior. The patient faces the receptor and the beam enters through the back. Think about what changes with a side-to-side beam."
+            },
+            {
+              "label": "Radiograph B",
+              "imageId": "image:rtg-2026:m08:torax-perfil-adulto-01",
+              "correct": true,
+              "feedback": "The collection identifies this as a lateral chest radiograph. The beam crosses the chest from side to side, the arms are raised, and the thoracic spine is visible."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the events following the breathing cue for a PA chest projection in order.",
+          "items": [
+            "The patient hears the cue and takes a deep breath",
+            "The diaphragm contracts and descends",
+            "The lungs expand and take up more room",
+            "The patient holds their breath during exposure"
+          ],
+          "feedbackCorrect": "The cue comes first. The diaphragm descends and the lungs expand, then the patient holds their breath for the exposure.",
+          "feedbackIncorrect": "Start with what the patient hears and finish with the breath-hold.",
+          "help": "What has to happen inside the chest for air to flow in?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao",
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the lab, Prof. Lia describes a PA chest image of a jointed mannequin. The apices and costophrenic angles are visible, but both scapulae overlap the outer lung fields.",
+          "prompt": "Which positioning step from the reference was missed?",
+          "options": [
+            {
+              "label": "Raise the chin out of the field",
+              "correct": false,
+              "feedback": "Raising the chin prevents overlap at the top of the image. Which step moves the scapulae?"
+            },
+            {
+              "label": "Have the patient hold a deep breath",
+              "correct": false,
+              "feedback": "Inspiration changes the height of the diaphragm. Think about how the shoulders affect the scapulae."
+            },
+            {
+              "label": "Bring the chest against the image receptor",
+              "correct": false,
+              "feedback": "Chest against the receptor is part of the PA setup, and the description is consistent with it. Which step clears the scapulae?"
+            },
+            {
+              "label": "Roll the shoulders forward",
+              "correct": true,
+              "feedback": "Rolling the shoulders forward clears the scapulae from the lung fields in the reference setup. Report what you saw to your supervisor."
+            }
+          ],
+          "help": "Which positioning step moves the structure named in the description?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A PA chest image was taken just after the simulated patient breathed all the way out. What would it show compared with an inspiratory image?",
+          "options": [
+            {
+              "label": "A higher diaphragm and less of the lung fields",
+              "correct": true,
+              "feedback": "During expiration, the diaphragm relaxes and rises. Chest volume decreases, leaving less of the lung fields visible."
+            },
+            {
+              "label": "A lower diaphragm and more of the lung fields",
+              "correct": false,
+              "feedback": "That's what happens during inspiration, when the diaphragm contracts and descends. Think about what happens when air flows out."
+            },
+            {
+              "label": "Scapulae overlapping the lung fields",
+              "correct": false,
+              "feedback": "Scapular overlap depends on shoulder position. Check how expiration affects the diaphragm."
+            },
+            {
+              "label": "Lung apices cut off at the top of the image",
+              "correct": false,
+              "feedback": "Clipped apices indicate a coverage issue. Think about where the diaphragm moves on expiration."
+            }
+          ],
+          "help": "Where does the diaphragm move when it relaxes? How does that change chest volume?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao",
+            "radiopaedia-torax-pa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From breathing cue to image",
+        "body": "You can now tell a PA chest image from a lateral, locate the apices and costophrenic angles, and explain the shoulder position and breath-hold in PA. If a criterion is missing, describe what you see and tell your supervisor.",
+        "line": {
+          "speaker": "caio",
+          "text": "The breathing cue is part of the exam. Say it calmly and check that the patient understands."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does the diaphragm do during the deep breath requested for a PA chest image?",
+          "options": [
+            {
+              "label": "It relaxes and rises toward the chest",
+              "correct": false,
+              "feedback": "The diaphragm relaxes and rises during expiration as air flows out."
+            },
+            {
+              "label": "It stays still while only the ribs move",
+              "correct": false,
+              "feedback": "The diaphragm moves as part of inspiration, along with the ribs."
+            },
+            {
+              "label": "It contracts and descends toward the abdomen",
+              "correct": true,
+              "feedback": "On inspiration, the diaphragm contracts and descends. The chest gains volume and the lungs expand."
+            },
+            {
+              "label": "It contracts and rises toward the apices",
+              "correct": false,
+              "feedback": "Contraction makes the diaphragm descend. If it rose, chest volume would decrease."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-respiracao"
+          ]
+        },
+        {
+          "prompt": "Which landmarks mark the upper and lower limits of lung coverage on a PA chest image?",
+          "options": [
+            {
+              "label": "From the apices to the costophrenic angles",
+              "correct": true,
+              "feedback": "The reference calls for the full lung fields, from the apices at the top to the costophrenic angles at the lower outer corners."
+            },
+            {
+              "label": "From the clavicles to the mediastinum",
+              "correct": false,
+              "feedback": "The clavicles are near the apices. The mediastinum lies in the middle of the chest."
+            },
+            {
+              "label": "From the chin to the iliac crests",
+              "correct": false,
+              "feedback": "That would cover the face through the pelvis, far more than a chest image needs."
+            },
+            {
+              "label": "From the scapulae to the middle of the heart",
+              "correct": false,
+              "feedback": "The scapulae should clear the lung fields. The heart lies centrally, well above the lower lung margins."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "openstax-ap2e-coracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. For a PA chest projection, rolling the shoulders forward clears the lung fields of the...",
+          "item": {
+            "prompt": "Which structures clear the lung fields when the shoulders roll forward for a PA chest projection?",
+            "options": [
+              {
+                "label": "The clavicles",
+                "correct": false,
+                "feedback": "The clavicles stay at the top of the chest through that motion."
+              },
+              {
+                "label": "The ribs",
+                "correct": false,
+                "feedback": "The ribs form the chest wall and appear regardless of shoulder position."
+              },
+              {
+                "label": "The vertebrae",
+                "correct": false,
+                "feedback": "The vertebrae are in the midline and stay in place as the shoulders move."
+              },
+              {
+                "label": "The scapulae",
+                "correct": true,
+                "feedback": "Rolling the shoulders forward moves the scapulae out of the lung fields."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta asks why she has to hold her breath for the simulated chest exam. Which explanation fits what you learned?",
+            "options": [
+              {
+                "label": "Holding your breath reduces the amount of radiation the exam needs",
+                "correct": false,
+                "feedback": "The breath-hold affects lung expansion and motion. Think about why we ask the patient to inhale first."
+              },
+              {
+                "label": "Holding your breath keeps your lungs expanded and still",
+                "correct": true,
+                "feedback": "After a deep breath, holding it keeps the lungs expanded and limits motion blur."
+              },
+              {
+                "label": "Holding your breath moves your heart farther from the receptor",
+                "correct": false,
+                "feedback": "The projection determines how far the heart is from the receptor."
+              },
+              {
+                "label": "Holding your breath moves your shoulder blades out of the field",
+                "correct": false,
+                "feedback": "Rolling the shoulders forward clears the scapulae whether or not the patient is holding their breath."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "openstax-ap2e-respiracao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Silhueta do t\u00f3rax de frente com \u00e1pices, bases, mediastino, diafragma e seios costofr\u00eanicos rotulados.",
+        "Par de esquemas lado a lado: diafragma baixo na inspira\u00e7\u00e3o e alto na expira\u00e7\u00e3o, com o campo pulmonar destacado."
+      ]
+    },
+    {
+      "id": "m08-02",
+      "code": "M08.02",
+      "title": "Chest Rotation and Coverage",
+      "objective": "Compare descriptions of PA chest images to tell whether the issue is rotation, inspiration, or coverage.",
+      "competency": "Comparar descri\u00e7\u00f5es de imagens de t\u00f3rax para identificar o problema t\u00e9cnico.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Image review station in the lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "I have two chest images of the mannequin. In one, the clavicles look uneven relative to the spine. The other cuts off a corner of the lung."
+          },
+          {
+            "speaker": "duda",
+            "text": "I'd call them both \"bad images,\" but that doesn't tell anyone what went wrong."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's name each issue. What do you look at to check rotation, inspiration, and coverage?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three checks for a PA chest image",
+        "body": "Check a PA chest image in three ways. For rotation, the medial ends of the clavicles should be the same distance from the spinous processes and at the same height. For inspiration, count the posterior ribs above the diaphragm. The study references use ten as a sign of full inspiration. For coverage, look from the lung apices to the costophrenic angles. The chin and arms should stay clear of the lung fields. Poor inspiration changes how the heart and mediastinum look. Describe the technical issue to your supervisor. Image interpretation is a separate task.",
+        "keyPoints": [
+          "Rotation: Compare the clavicles' distance from the spinal midline.",
+          "Inspiration: Count the posterior ribs above the diaphragm.",
+          "Coverage: Check the apices through the costophrenic angles."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "How does a deep breath change the lung fields on a chest image?",
+          "options": [
+            {
+              "label": "It makes the lung fields smaller and raises the diaphragm",
+              "correct": false,
+              "feedback": "Smaller lung fields and a higher diaphragm describe expiration. Think about what happens when air flows in."
+            },
+            {
+              "label": "The fields stay the same, but the scapulae move out of them",
+              "correct": false,
+              "feedback": "Rolling the shoulders moves the scapulae. Inspiration affects the size of the lung fields."
+            },
+            {
+              "label": "It makes the lung fields larger and lowers the diaphragm",
+              "correct": true,
+              "feedback": "On inspiration, the diaphragm descends and the lungs expand, so the lung fields look larger."
+            },
+            {
+              "label": "It moves the lung fields to one side of the chest",
+              "correct": false,
+              "feedback": "Breathing changes the height of the diaphragm. The fields stay on their respective sides."
+            }
+          ],
+          "help": "Where does the diaphragm move when the patient takes a deep breath?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "prediction",
+          "context": "Prof. Lia prepares to show a PA chest image of a mannequin. The torso was rotated, with its right side farther from the receptor than its left.",
+          "prompt": "Before seeing the image, what do you expect to find at the clavicles?",
+          "options": [
+            {
+              "label": "Unequal distances from the spinal midline",
+              "correct": true,
+              "feedback": "With the torso rotated, one clavicle moves farther from the spinous processes and the other moves closer. The reference uses this asymmetry to check rotation."
+            },
+            {
+              "label": "Equal distances from the spinal midline",
+              "correct": false,
+              "feedback": "Equal distances are expected when the torso is straight. Think back to how the mannequin was positioned."
+            },
+            {
+              "label": "Both clavicles above the lung apices",
+              "correct": false,
+              "feedback": "Shoulder position affects clavicle height relative to the apices. Check the symmetry criterion for rotation."
+            },
+            {
+              "label": "Both clavicles outside the image",
+              "correct": false,
+              "feedback": "Rotation changes how symmetric the clavicles look relative to the spine. They remain in the image."
+            }
+          ],
+          "help": "Imagine the two symmetric marks on the front of the torso and a line down the back. What happens when the torso turns?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each PA chest image description to the technical issue it indicates.",
+          "pairs": [
+            {
+              "left": "Clavicles at unequal distances from the spine",
+              "right": "Torso rotation"
+            },
+            {
+              "left": "Few posterior ribs above the diaphragm",
+              "right": "Insufficient inspiration"
+            },
+            {
+              "left": "One costophrenic angle cut off",
+              "right": "Incomplete coverage at the bottom"
+            },
+            {
+              "left": "Scapulae over the lung fields",
+              "right": "Shoulders not rolled forward"
+            }
+          ],
+          "feedbackCorrect": "You've named each issue: rotation, inspiration, coverage, or shoulder position. That gives your supervisor a clear place to start.",
+          "feedbackIncorrect": "Check each match. Is the clue about symmetry, how much lung is visible, or the edge of the field?",
+          "help": "Sort the clues by symmetry, how much air is in the lungs, or the edge of the field.",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Two PA chest images of the same mannequin sit side by side. In A, the clavicles are level and equally distant from the spine, but the apices are cut off. B includes the apices and costophrenic angles, but one clavicle is farther from the spine than the other.",
+          "prompt": "How would you describe each technical problem?",
+          "options": [
+            {
+              "label": "A shows rotation, and B has incomplete coverage",
+              "correct": false,
+              "feedback": "The issues are reversed. The clavicles are symmetric in A and asymmetric in B."
+            },
+            {
+              "label": "A has incomplete coverage, and B shows rotation",
+              "correct": true,
+              "feedback": "The missing apices in A indicate a coverage problem. In B, the unequal clavicle distances indicate rotation."
+            },
+            {
+              "label": "Both A and B show insufficient inspiration",
+              "correct": false,
+              "feedback": "Neither description mentions the posterior ribs above the diaphragm. That is what you would check for inspiration."
+            },
+            {
+              "label": "A shows rotation, and B meets the criteria",
+              "correct": false,
+              "feedback": "The symmetric clavicles in A indicate no rotation. Check the clavicle distances in B again."
+            }
+          ],
+          "help": "Read each description twice. First check symmetry, then the limits of the field.",
+          "sourceIds": [
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Caio describes a PA chest image from the simulator. The clavicles are symmetric, both apices and costophrenic angles are included, and the scapulae are clear. He counts only seven posterior ribs above the diaphragm. The heart shadow also looks wider than on the previous simulator image.",
+          "prompt": "Which technical description should you report to your supervisor?",
+          "options": [
+            {
+              "label": "Rotation, because the heart appears wider",
+              "correct": false,
+              "feedback": "The clavicles are symmetric, so there's no sign of rotation. Think about what the rib count tells you."
+            },
+            {
+              "label": "Incomplete coverage, because some ribs are missing",
+              "correct": false,
+              "feedback": "The apices and costophrenic angles are included. Check which criterion the rib count measures."
+            },
+            {
+              "label": "Adequate image with nothing to report",
+              "correct": false,
+              "feedback": "Seven posterior ribs falls short of the reference for full inspiration. That's worth reporting."
+            },
+            {
+              "label": "Insufficient inspiration, based on the rib count",
+              "correct": true,
+              "feedback": "Fewer posterior ribs above the diaphragm indicate poor inspiration, which can change how the heart looks. Report the technical finding to your supervisor."
+            }
+          ],
+          "help": "Work through the three checks one at a time. Which one falls short?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Name the problem you see",
+        "body": "You can now tell rotation, inspiration, and coverage apart in a PA chest description. Say which criterion fell short and report it to your supervisor. Leave interpretation and the decision to repeat the image to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "\"The image looks bad\" gives us little to go on. Name the criterion, the patient's side, and what you see."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Where are the medial ends of the clavicles relative to the spinous processes on a PA chest image without rotation?",
+          "options": [
+            {
+              "label": "Overlapping them at the midline",
+              "correct": false,
+              "feedback": "Clavicles overlapping the midline would obscure the landmark needed for comparison."
+            },
+            {
+              "label": "Equally distant on either side",
+              "correct": true,
+              "feedback": "Without rotation, both medial clavicle ends are the same distance from the spinous processes."
+            },
+            {
+              "label": "One much closer to them than the other",
+              "correct": false,
+              "feedback": "One end closer than the other is a sign of torso rotation."
+            },
+            {
+              "label": "Above them, outside the lung fields",
+              "correct": false,
+              "feedback": "Clavicle height reflects shoulder position. Rotation is checked by comparing the distances to the spine."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "prompt": "A PA chest description reads, \"Clavicles symmetric. Ten posterior ribs above the diaphragm. The patient's left costophrenic angle is cut off.\" Which criterion falls short?",
+          "options": [
+            {
+              "label": "Rotation",
+              "correct": false,
+              "feedback": "The symmetric clavicles meet the criterion for no rotation."
+            },
+            {
+              "label": "Inspiration",
+              "correct": false,
+              "feedback": "Ten posterior ribs above the diaphragm meet the reference for full inspiration."
+            },
+            {
+              "label": "Scapular positioning",
+              "correct": false,
+              "feedback": "The description gives no information about where the scapulae are."
+            },
+            {
+              "label": "Coverage",
+              "correct": true,
+              "feedback": "A clipped costophrenic angle means incomplete coverage. The description also gives the patient's side."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. To check rotation on a PA chest image, compare the distance from each clavicle to the...",
+          "item": {
+            "prompt": "Which landmark do you use to compare clavicle distances when checking PA chest rotation?",
+            "options": [
+              {
+                "label": "The spinous processes at the spinal midline",
+                "correct": true,
+                "feedback": "The reference compares the distance from each clavicle to the spinous processes along the spine."
+              },
+              {
+                "label": "The costophrenic angles at the base of the lungs",
+                "correct": false,
+                "feedback": "Use the costophrenic angles to check coverage. For rotation, look toward the midline."
+              },
+              {
+                "label": "The scapulae at the sides of the chest",
+                "correct": false,
+                "feedback": "Scapular overlap tells you whether the shoulders rolled forward. Check the clavicles against a midline landmark for torso rotation."
+              },
+              {
+                "label": "The diaphragm below the lungs",
+                "correct": false,
+                "feedback": "Use the diaphragm and the rib count to check inspiration."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda describes a PA chest image of a mannequin in which both arms overlap the lateral chest walls. Which reference criterion does that description fail?",
+            "options": [
+              {
+                "label": "Rotation, checked with the clavicles",
+                "correct": false,
+                "feedback": "The description gives no information about clavicle symmetry."
+              },
+              {
+                "label": "Inspiration, checked with the ribs",
+                "correct": false,
+                "feedback": "The description gives no rib count above the diaphragm."
+              },
+              {
+                "label": "Coverage, including fields clear of overlap",
+                "correct": true,
+                "feedback": "The reference calls for lung fields free of arm overlap at the lateral chest walls."
+              },
+              {
+                "label": "Breath-hold during exposure",
+                "correct": false,
+                "feedback": "Holding the breath limits motion blur. The description points to overlapping structures."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois esquemas de t\u00f3rax de frente: um com clav\u00edculas sim\u00e9tricas em rela\u00e7\u00e3o \u00e0 linha dos processos espinhosos, outro com o tronco rodado.",
+        "Esquema de t\u00f3rax com as costelas posteriores numeradas at\u00e9 o diafragma e os quatro limites de cobertura destacados."
+      ]
+    },
+    {
+      "id": "m08-03",
+      "code": "M08.03",
+      "title": "The Abdomen and Its Organs",
+      "objective": "Locate abdominal organs by quadrant and recognize the coverage needed for the reference AP abdomen projection.",
+      "competency": "Localizar rela\u00e7\u00f5es anat\u00f4micas do abdome e o campo examinado em descri\u00e7\u00f5es por texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "X-ray room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Are you taking a picture of my whole belly? It's pretty big. Will it all fit in one image?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Good question, Mr. Jorge. The abdomen extends from just below the diaphragm to the pelvis. We check whether the image covers that whole area."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What fits inside that space? Let's locate the organs first, then check the field."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Quadrants, organs, and the field",
+        "body": "Two lines cross at the navel and divide the abdomen into four quadrants named from the patient's perspective. The liver sits below the diaphragm in the right upper quadrant. The pancreas lies behind the stomach. The kidneys lie along the posterior abdominal wall, one on either side of the spine. The liver makes the right kidney sit slightly lower. In the reference AP abdomen projection, the patient lies supine. The beam is centered on the midline at the iliac crests. Coverage extends from the diaphragm to the inferior pubic rami and includes both lateral abdominal walls. With no rotation, the ribs and iliac crests are symmetric.",
+        "keyPoints": [
+          "Use the patient's right and left when naming quadrants.",
+          "The liver is in the right upper quadrant. The kidneys lie on either side of the spine.",
+          "Coverage runs from the diaphragm to the pubis and includes both lateral abdominal walls."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You saw the diaphragm descend during inspiration. Which two cavities in the trunk does it separate?",
+          "options": [
+            {
+              "label": "The cranial and thoracic cavities",
+              "correct": false,
+              "feedback": "The cranial cavity is in the head. Think about where the diaphragm sits in the trunk."
+            },
+            {
+              "label": "The abdominal and pelvic cavities",
+              "correct": false,
+              "feedback": "No muscle separates the abdomen and pelvis the way the diaphragm does. Look just above it."
+            },
+            {
+              "label": "The right and left pleural cavities",
+              "correct": false,
+              "feedback": "The pleural cavities sit side by side with the mediastinum between them."
+            },
+            {
+              "label": "The thoracic and abdominopelvic cavities",
+              "correct": true,
+              "feedback": "The diaphragm forms the floor of the thoracic cavity and separates it from the abdominopelvic cavity."
+            }
+          ],
+          "help": "Picture what lies just above and below the diaphragm.",
+          "sourceIds": [
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each structure to its location in the reference.",
+          "pairs": [
+            {
+              "left": "Liver",
+              "right": "Below the diaphragm in the right upper quadrant"
+            },
+            {
+              "left": "Kidneys",
+              "right": "Along the posterior abdominal wall, one on each side of the spine"
+            },
+            {
+              "left": "Pancreas",
+              "right": "Behind the stomach"
+            },
+            {
+              "left": "Diaphragm",
+              "right": "Above the abdomen, at the boundary with the chest"
+            }
+          ],
+          "feedbackCorrect": "Your anatomy map is complete. The liver is high on the patient's right. The pancreas is behind the stomach, the kidneys are near the posterior wall, and the diaphragm forms the upper boundary.",
+          "feedbackIncorrect": "Start with the structure that marks the boundary with the chest. Then locate the organ in the right upper quadrant.",
+          "help": "One of these structures comes in a pair, with one on each side of the body.",
+          "sourceIds": [
+            "openstax-ap2e-figado",
+            "openstax-ap2e-rins",
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the landmarks covered by the reference AP abdomen projection from top to bottom.",
+          "items": [
+            "Diaphragm",
+            "Liver and kidneys",
+            "Iliac crests",
+            "Inferior pubic rami"
+          ],
+          "feedbackCorrect": "Coverage runs from the diaphragm past the liver and kidneys and the iliac crests to the inferior pubic rami.",
+          "feedbackIncorrect": "Start at the boundary with the chest and finish at the lowest listed pelvic landmark.",
+          "help": "The centering landmark falls between the upper and lower boundaries.",
+          "sourceIds": [
+            "radiopaedia-abdome-ap",
+            "openstax-ap2e-figado",
+            "openstax-ap2e-rins"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the lab, Prof. Lia describes an AP abdomen image of a mannequin. The iliac crests are symmetric, both lateral walls are included, and the diaphragm is visible. The field ends just below the iliac crests and cuts off the pubis.",
+          "prompt": "Which reference criterion does this image fail to meet?",
+          "options": [
+            {
+              "label": "Inferior coverage, including the pubis",
+              "correct": true,
+              "feedback": "The reference calls for coverage through the inferior pubic rami. The image ends just below the iliac crests. Report the missing anatomy to your supervisor."
+            },
+            {
+              "label": "Superior coverage, including the diaphragm",
+              "correct": false,
+              "feedback": "The diaphragm is visible at the top. Check where the field ends at the bottom."
+            },
+            {
+              "label": "Symmetric iliac crests, with no rotation",
+              "correct": false,
+              "feedback": "The iliac crests are symmetric, as expected without rotation. Check the boundaries of the field."
+            },
+            {
+              "label": "Lateral coverage through the abdominal wall",
+              "correct": false,
+              "feedback": "Both lateral walls are in the image. Check which other boundary is missing."
+            }
+          ],
+          "help": "Check all four boundaries: top, bottom, left, and right.",
+          "sourceIds": [
+            "radiopaedia-abdome-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "An AP abdomen image with no rotation shows one kidney slightly lower than the other. Which kidney is lower, and why?",
+          "options": [
+            {
+              "label": "The left, because of the stomach",
+              "correct": false,
+              "feedback": "Think about the large organ above the lower kidney. The stomach doesn't account for this difference."
+            },
+            {
+              "label": "The left, because of the heart",
+              "correct": false,
+              "feedback": "The heart is in the chest above the diaphragm. Think about which side holds the liver."
+            },
+            {
+              "label": "The right, because of the liver",
+              "correct": true,
+              "feedback": "The liver sits above the right kidney, which lies slightly lower. That's expected anatomy."
+            },
+            {
+              "label": "The right, because of the pancreas",
+              "correct": false,
+              "feedback": "The pancreas lies behind the stomach. Check which organ fills much of the right upper quadrant."
+            }
+          ],
+          "help": "Look for the large organ in one of the upper quadrants.",
+          "sourceIds": [
+            "openstax-ap2e-rins",
+            "openstax-ap2e-figado"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From organ location to image coverage",
+        "body": "You can now locate the liver, pancreas, and kidneys using the patient's quadrants. You can also check AP abdomen coverage from the diaphragm to the pubis. If anatomy is cut off, name it and tell your supervisor.",
+        "line": {
+          "speaker": "caio",
+          "text": "For a larger abdomen, take extra care with coverage. Check the top, bottom, and both sides."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which abdominal quadrant contains the liver in the reference?",
+          "options": [
+            {
+              "label": "Right upper quadrant",
+              "correct": true,
+              "feedback": "The liver lies below the diaphragm in the patient's right upper quadrant."
+            },
+            {
+              "label": "Left upper quadrant",
+              "correct": false,
+              "feedback": "The left upper quadrant is on the side opposite the liver."
+            },
+            {
+              "label": "Right lower quadrant",
+              "correct": false,
+              "feedback": "The liver lies just below the diaphragm, above the level of the navel."
+            },
+            {
+              "label": "Left lower quadrant",
+              "correct": false,
+              "feedback": "That quadrant is below the navel and on the side opposite the liver."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-figado"
+          ]
+        },
+        {
+          "prompt": "Where is the centering point in the reference AP abdomen projection?",
+          "options": [
+            {
+              "label": "At the midline, level with the diaphragm",
+              "correct": false,
+              "feedback": "The diaphragm marks the upper boundary of the field. The beam is centered lower."
+            },
+            {
+              "label": "On the patient's right, level with the liver",
+              "correct": false,
+              "feedback": "The beam is centered on the midline."
+            },
+            {
+              "label": "At the midline, level with the iliac crests",
+              "correct": true,
+              "feedback": "The reference centers the AP abdomen projection on the midline at the iliac crests."
+            },
+            {
+              "label": "At the midline, level with the pubis",
+              "correct": false,
+              "feedback": "The pubis is at the bottom of the field, below the centering point."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-abdome-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. The lines that form the four abdominal quadrants cross at the...",
+          "item": {
+            "prompt": "Where do the two lines dividing the abdomen into four quadrants meet?",
+            "options": [
+              {
+                "label": "At the diaphragm",
+                "correct": false,
+                "feedback": "The diaphragm is the upper boundary of the abdomen. Look closer to the center."
+              },
+              {
+                "label": "At the navel",
+                "correct": true,
+                "feedback": "A horizontal and a vertical line cross at the navel to form the four quadrants."
+              },
+              {
+                "label": "At the pubis",
+                "correct": false,
+                "feedback": "The pubis lies at the lower boundary, well below the center of the quadrants."
+              },
+              {
+                "label": "At the sternum",
+                "correct": false,
+                "feedback": "The sternum is in the chest above the diaphragm."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-terminologia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulation, Mr. Jorge points above his navel on the side of his left hand. Which quadrant is he showing you?",
+            "options": [
+              {
+                "label": "Right upper quadrant",
+                "correct": false,
+                "feedback": "You've got the height. Name the side from the patient's perspective. He pointed to his own left."
+              },
+              {
+                "label": "Left lower quadrant",
+                "correct": false,
+                "feedback": "You've got the side. He pointed above his navel."
+              },
+              {
+                "label": "Right lower quadrant",
+                "correct": false,
+                "feedback": "He pointed to his left, above his navel. Check both parts of the quadrant name."
+              },
+              {
+                "label": "Left upper quadrant",
+                "correct": true,
+                "feedback": "Above the navel on the patient's left is the left upper quadrant."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-terminologia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Abdome de frente com as duas linhas cruzando no umbigo, os quatro quadrantes nomeados pelo lado do paciente e f\u00edgado, p\u00e2ncreas e rins posicionados.",
+        "Ret\u00e2ngulo do campo do abdome em AP sobre a silhueta, com diafragma, cristas il\u00edacas, ramos inferiores do p\u00fabis e paredes laterais marcados."
+      ]
+    },
+    {
+      "id": "m08-04",
+      "code": "M08.04",
+      "title": "The Skull and Face",
+      "objective": "Connect skull and facial landmarks to PA and lateral projections, and describe how the head is positioned in each.",
+      "competency": "Relacionar marcos, proje\u00e7\u00f5es e orienta\u00e7\u00e3o do cr\u00e2nio e da face em descri\u00e7\u00f5es por texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Anatomy lab with a teaching skull",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "PA skull, lateral skull. It looks easy on the mannequin, but I can never find the nasion."
+          },
+          {
+            "speaker": "lia",
+            "text": "Pick up the teaching skull. Find the bones and openings first. Once you know them, the centering point is easier to find."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Okay, landmarks first. Then we can see what each projection calls for."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Landmarks for positioning the head",
+        "body": "The adult skull has 22 bones, 8 in the cranial vault and 14 in the face. Of these, only the mandible moves. From front to back, the contour follows the frontal, parietal, and occipital bones. The nasion is a midline depression between the eyes where the frontal and nasal bones meet. The external acoustic meatus, or ear canal opening, is in the temporal bone. In the reference PA projection, the forehead and nose rest against the receptor and the beam exits at the nasion. In the lateral, the midsagittal plane is parallel to the receptor, centering is about 4 cm above the meatus, and the temporomandibular joints are superimposed.",
+        "keyPoints": [
+          "The nasion lies on the midline between the eyes.",
+          "PA: The forehead and nose touch the receptor.",
+          "Lateral: The midsagittal plane is parallel to the receptor."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Which plane divides the body into right and left halves and helps you align the head?",
+          "options": [
+            {
+              "label": "Midsagittal plane",
+              "correct": true,
+              "feedback": "The midsagittal plane runs along the midline and divides the body into right and left halves. Use it to align the head."
+            },
+            {
+              "label": "Coronal or frontal plane",
+              "correct": false,
+              "feedback": "The coronal plane divides the front from the back. Think about which plane runs along the midline."
+            },
+            {
+              "label": "Transverse or axial plane",
+              "correct": false,
+              "feedback": "The transverse plane separates the top from the bottom. Look for the plane that divides right from left."
+            },
+            {
+              "label": "An oblique plane through the trunk",
+              "correct": false,
+              "feedback": "An oblique plane crosses the body at an angle. It doesn't divide the body into equal right and left halves."
+            }
+          ],
+          "help": "Picture a plane through the center of the forehead and nose.",
+          "sourceIds": [
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each landmark to its location in the head.",
+          "pairs": [
+            {
+              "left": "Nasion",
+              "right": "At the midline between the eyes"
+            },
+            {
+              "left": "External acoustic meatus",
+              "right": "The ear canal opening in the temporal bone"
+            },
+            {
+              "left": "Mandible",
+              "right": "The movable facial bone that forms the lower jaw"
+            },
+            {
+              "left": "Nasal bones",
+              "right": "Two small bones at the bridge of the nose"
+            }
+          ],
+          "feedbackCorrect": "The nasion is on the midline. The ear canal opens in the temporal bone. The mandible forms the lower jaw, and the nasal bones form the bridge of the nose.",
+          "feedbackIncorrect": "Start by separating the landmark on the facial midline from the one on the side of the head.",
+          "help": "Only one of these landmarks is an opening, and only one is a movable bone.",
+          "sourceIds": [
+            "openstax-ap2e-cranio",
+            "radiopaedia-nasio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the bones along the lateral skull contour in order from front to back.",
+          "items": [
+            "Nasal bones",
+            "Frontal bone",
+            "Parietal bones",
+            "Occipital bone"
+          ],
+          "feedbackCorrect": "The contour runs from the nasal bones to the frontal, parietal, and occipital bones. Follow that path when checking coverage on a lateral skull image.",
+          "feedbackIncorrect": "Start at the nose, move up to the forehead, and end at the back of the head.",
+          "help": "Start at the face and finish at the back of the head.",
+          "sourceIds": [
+            "openstax-ap2e-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Prof. Lia describes a lateral skull image of a mannequin. The temporomandibular joints are separated, with one in front of the other, instead of being superimposed.",
+          "prompt": "What does this tell you about the position of the head?",
+          "options": [
+            {
+              "label": "The forehead and nose weren't touching the receptor",
+              "correct": false,
+              "feedback": "Forehead and nose contact is part of the PA setup. Think about where the midsagittal plane should be for a lateral."
+            },
+            {
+              "label": "The field cut off the occipital bone",
+              "correct": false,
+              "feedback": "Both joints are in the field. The clue is their separation. Check the alignment criterion."
+            },
+            {
+              "label": "The midsagittal plane wasn't parallel to the receptor",
+              "correct": true,
+              "feedback": "The lateral setup calls for a midsagittal plane parallel to the receptor and superimposed joints. Separation suggests that the head was rotated or tilted."
+            },
+            {
+              "label": "The mandible moved during exposure",
+              "correct": false,
+              "feedback": "Motion would blur the image. Check how the head position could make the two joints appear separated."
+            }
+          ],
+          "help": "Picture two identical structures on opposite sides of the head as seen straight from the side.",
+          "sourceIds": [
+            "radiopaedia-cranio-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "An image description says, \"Forehead and nose against the receptor, beam exiting at the nasion.\" Which projection is it, and where did the beam enter?",
+          "options": [
+            {
+              "label": "Lateral, entering through one side of the head",
+              "correct": false,
+              "feedback": "The side of the head rests against the receptor in a lateral. Compare that with the contact points in the description."
+            },
+            {
+              "label": "PA, entering through the back of the head",
+              "correct": true,
+              "feedback": "Forehead and nose contact and an exit at the nasion describe a PA beam path from back to front."
+            },
+            {
+              "label": "AP, entering through the forehead",
+              "correct": false,
+              "feedback": "With an AP projection, the beam enters at the front. Here it exits at the nasion, at the front."
+            },
+            {
+              "label": "PA, entering through the nasion",
+              "correct": false,
+              "feedback": "PA is right. The beam exits at the nasion in this setup."
+            }
+          ],
+          "help": "Check which part of the head touches the receptor. Where is the receptor relative to the x-ray tube?",
+          "sourceIds": [
+            "radiopaedia-cranio-pa",
+            "radiopaedia-nasio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From landmarks to head position",
+        "body": "You can now locate the nasion, external acoustic meatus, mandible, and bones of the skull contour. You can also describe head alignment for PA and lateral skull projections. Report any technical issue to your supervisor.",
+        "line": {
+          "speaker": "lia",
+          "text": "Find the landmark on the teaching skull before you work with the equipment. It makes the image easier to describe."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What parts of the head touch the receptor in the reference PA skull projection?",
+          "options": [
+            {
+              "label": "The back and top of the head",
+              "correct": false,
+              "feedback": "With the back of the head against the receptor, the face would point toward the tube. Check the direction for PA."
+            },
+            {
+              "label": "An ear and the temple on the same side",
+              "correct": false,
+              "feedback": "Ear and temple contact would turn the head to the side, as for a lateral."
+            },
+            {
+              "label": "The chin and tip of the nose",
+              "correct": false,
+              "feedback": "Resting the chin against the receptor would move the forehead away. Check the contact points in the reference."
+            },
+            {
+              "label": "The forehead and nose",
+              "correct": true,
+              "feedback": "The forehead and nose both touch the receptor in the reference PA projection."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-cranio-pa"
+          ]
+        },
+        {
+          "prompt": "In the reference lateral skull projection, centering is about 4 cm above which landmark?",
+          "options": [
+            {
+              "label": "The nasion",
+              "correct": false,
+              "feedback": "The nasion is the PA beam exit point at the facial midline."
+            },
+            {
+              "label": "The external acoustic meatus",
+              "correct": true,
+              "feedback": "The reference centers about 4 cm above the external acoustic meatus for a lateral."
+            },
+            {
+              "label": "The angle of the mandible",
+              "correct": false,
+              "feedback": "The angle of the mandible lies well below the lateral skull centering point."
+            },
+            {
+              "label": "The outer corner of either eye",
+              "correct": false,
+              "feedback": "The outer corner of the eye is at the front of the face, away from the center of a lateral skull image."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-cranio-perfil"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. In a lateral skull projection, the midsagittal plane is ... to the receptor.",
+          "item": {
+            "prompt": "How is the midsagittal plane aligned with the receptor for a lateral skull projection?",
+            "options": [
+              {
+                "label": "Perpendicular to the receptor",
+                "correct": false,
+                "feedback": "That would put the head facing the receptor. In a lateral the side of the head is against the receptor."
+              },
+              {
+                "label": "At a 45° angle",
+                "correct": false,
+                "feedback": "That angle would produce an oblique position."
+              },
+              {
+                "label": "Parallel to the receptor",
+                "correct": true,
+                "feedback": "The midsagittal plane is parallel to the receptor in the lateral setup."
+              },
+              {
+                "label": "Resting against the receptor",
+                "correct": false,
+                "feedback": "The midsagittal plane is an imaginary plane through the middle of the head."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-cranio-perfil"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulation, Mr. Jorge asks which bone contains the ear opening you used as a landmark. What do you tell him?",
+            "options": [
+              {
+                "label": "The temporal bone",
+                "correct": true,
+                "feedback": "The external acoustic meatus, or ear canal opening, is in the temporal bone on the side of the skull."
+              },
+              {
+                "label": "The frontal bone",
+                "correct": false,
+                "feedback": "The frontal bone forms the forehead at the front of the skull."
+              },
+              {
+                "label": "The occipital bone",
+                "correct": false,
+                "feedback": "The occipital bone forms the back of the skull, behind the ear."
+              },
+              {
+                "label": "The mandible",
+                "correct": false,
+                "feedback": "The mandible is the lower jaw, below the ear."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-cranio"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cr\u00e2nio em vista lateral com ossos nasais, frontal, parietal, occipital, temporal, meato ac\u00fastico externo e mand\u00edbula rotulados, e o ponto 4 cm acima do meato.",
+        "Dois esquemas vistos de cima: cabe\u00e7a em PA (testa e nariz no receptor) e em perfil (plano sagital mediano paralelo ao receptor)."
+      ]
+    },
+    {
+      "id": "m08-05",
+      "code": "M08.05",
+      "title": "Adapting to the Patient and Setting",
+      "objective": "Choose safe ways to adapt positioning and communicate when the usual setup doesn't work for the patient.",
+      "competency": "Escolher comunica\u00e7\u00e3o e adapta\u00e7\u00e3o t\u00e9cnica segura diante de varia\u00e7\u00f5es de contexto e de paciente.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated ward with a bed and portable x-ray unit",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "I can't stand today. And it makes me nervous when someone tells me to hold my breath."
+          },
+          {
+            "speaker": "caio",
+            "text": "That's okay, Ms. Marta. We'll take the image with you sitting up in bed. First, let's practice the breathing cue together."
+          },
+          {
+            "speaker": "pixel",
+            "text": "When the usual setup won't work, what changes about the image and how we explain it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Adapt the setup and keep the criteria",
+        "body": "If the patient can't stand, the reference describes an AP chest projection, seated as upright as possible with their back against the receptor. Pillows can help if needed. The heart is farther from the receptor, so the mediastinal shadow is magnified. The heart looks different in size on AP and PA images. Adapt your wording, too. Use plain language, check understanding, practice the breath-hold, and tell the patient when to breathe again. A larger patient may need two images for full abdominal coverage. If a patient says they might be pregnant, pause and tell the team before exposure.",
+        "keyPoints": [
+          "For a patient who can't stand, the AP chest reference calls for sitting as upright as possible.",
+          "AP geometry magnifies the heart shadow.",
+          "If the patient may be pregnant, pause and tell the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to geometry. What happens to the image of an object moved farther from the receptor if everything else stays the same?",
+          "options": [
+            {
+              "label": "It looks smaller",
+              "correct": false,
+              "feedback": "Think again about what happens as an object moves farther from the receptor."
+            },
+            {
+              "label": "It looks larger",
+              "correct": true,
+              "feedback": "Moving the object farther from the receptor magnifies it. That's what happens to the heart on an AP chest image."
+            },
+            {
+              "label": "It looks the same size",
+              "correct": false,
+              "feedback": "Distance from the receptor changes image size. Think back to the geometry of the beam."
+            },
+            {
+              "label": "It looks upside down",
+              "correct": false,
+              "feedback": "Distance from the receptor affects size. The image stays upright."
+            }
+          ],
+          "help": "The beam spreads out from the tube. Think of a shadow when you move an object away from a wall.",
+          "sourceIds": [
+            "radiopaedia-torax-ap"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the adaptation in the reference.",
+          "pairs": [
+            {
+              "left": "The patient can't stand",
+              "right": "AP chest, seated as upright as possible"
+            },
+            {
+              "left": "The patient can't sit up without support",
+              "right": "Use pillows for support"
+            },
+            {
+              "left": "Abdomen of a larger patient",
+              "right": "Two images to cover the whole abdomen"
+            },
+            {
+              "left": "The breathing cue makes the patient nervous",
+              "right": "Practice the cue first using plain language"
+            }
+          ],
+          "feedbackCorrect": "Each situation has an adaptation in the reference. Tell the team what you observed and what you propose. The team decides how to proceed.",
+          "feedbackIncorrect": "Check which examples are about positioning, field size, or communication.",
+          "help": "One situation can be addressed through conversation alone.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "radiopaedia-abdome-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for giving the breathing cue in the order taught in this lesson.",
+          "items": [
+            "Explain the exam in plain language",
+            "Check that the patient understands",
+            "Ask the patient to breathe in and hold it",
+            "Wait for the exposure during the breath-hold",
+            "Tell the patient they can breathe again"
+          ],
+          "feedbackCorrect": "Explain and check understanding, then ask the patient to hold their breath for the exposure. Tell them when they can breathe again.",
+          "feedbackIncorrect": "Explain and check understanding before giving the cue. The instruction to breathe again comes last.",
+          "help": "Give the patient time to understand the cue before asking them to hold their breath.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Ms. Marta is seated in bed for an AP chest exam. Her chart lists her as 34. As Duda adjusts the pillows, Ms. Marta says, \"My period is late. Is that a problem?\" The equipment is already set up, and the ward is busy.",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Proceed because the chest is far from the abdomen",
+              "correct": false,
+              "feedback": "The team assesses that risk. Proceeding would take away their chance to decide."
+            },
+            {
+              "label": "Tell her there's no risk and ask her to relax",
+              "correct": false,
+              "feedback": "Reassurance here would be a clinical judgment. Who needs to know what she told you?"
+            },
+            {
+              "label": "Cancel the exam and send her home",
+              "correct": false,
+              "feedback": "The team also makes any decision to cancel. Pause, report what she said, and ask for support."
+            },
+            {
+              "label": "Pause and tell the team before any exposure",
+              "correct": true,
+              "feedback": "The team needs to know about possible pregnancy before exposure. Pause, report what the patient said, and wait for guidance under the facility protocol."
+            }
+          ],
+          "help": "Who needs to know what she said before the exam continues?",
+          "sourceIds": [
+            "radiologyinfo-torax"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, Mr. Jorge uses a hearing aid and a wheelchair and can't stand. The order is for a chest exam. Caio asks you to propose a position and a way to give the cue. The team will make the final decision.",
+          "prompt": "Which plan fits what you learned?",
+          "options": [
+            {
+              "label": "Seat him as upright as possible and practice the breathing cue first",
+              "correct": true,
+              "feedback": "An upright seated position is the reference adaptation when the patient can't stand. Practicing the cue gives you time to check understanding. Share the proposal with the team."
+            },
+            {
+              "label": "Have two colleagues hold him upright and give the cue very loudly",
+              "correct": false,
+              "feedback": "Standing with support would put him at risk of falling. Speaking louder alone doesn't ensure understanding. Think about the seated adaptation."
+            },
+            {
+              "label": "Seat him and skip the breathing cue to avoid confusion",
+              "correct": false,
+              "feedback": "The image calls for a breath-hold after inspiration. Adapt how you explain the cue so he can follow it."
+            },
+            {
+              "label": "Position him prone and gesture during exposure",
+              "correct": false,
+              "feedback": "The reference describes a seated position. Giving the cue during exposure leaves no time to check understanding."
+            }
+          ],
+          "help": "Look for two adaptations, one for position and one for communication.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Adapt the plan and keep the patient safe",
+        "body": "You can now recognize when the usual setup won't work, explain why an AP chest projection magnifies the heart shadow, and adapt the breathing cue. If the patient mentions possible pregnancy or you're unsure, pause and tell the team.",
+        "line": {
+          "speaker": "caio",
+          "text": "Adapting to the patient is part of the job. Ask first and keep the team informed."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why does the heart shadow look larger on an AP chest image than on a PA?",
+          "options": [
+            {
+              "label": "Because the patient breathes in less while seated",
+              "correct": false,
+              "feedback": "Inspiration affects the image. The magnification in this example comes from projection geometry."
+            },
+            {
+              "label": "Because the bedside exam uses a higher-energy beam",
+              "correct": false,
+              "feedback": "The reference attributes this magnification to the distance from the receptor."
+            },
+            {
+              "label": "Because the heart is farther from the receptor",
+              "correct": true,
+              "feedback": "In AP, the heart is farther from the receptor, so the mediastinal shadow appears magnified."
+            },
+            {
+              "label": "Because the scapulae overlap the mediastinum",
+              "correct": false,
+              "feedback": "Scapular position doesn't change the size of the heart shadow."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-ap"
+          ]
+        },
+        {
+          "prompt": "In the simulation, Ms. Marta didn't understand \"breathe in and hold it\" the first time. What do you do before exposure?",
+          "options": [
+            {
+              "label": "Rephrase the cue and check understanding",
+              "correct": true,
+              "feedback": "Use plain language and check understanding before giving the cue, so she can hold her breath at full inspiration."
+            },
+            {
+              "label": "Repeat the same cue more loudly",
+              "correct": false,
+              "feedback": "Try different words and check what she understood."
+            },
+            {
+              "label": "Skip the cue and proceed with the exam",
+              "correct": false,
+              "feedback": "Without the cue, the patient may miss the breath-hold needed for this projection."
+            },
+            {
+              "label": "Ask the companion to hold the patient's chest",
+              "correct": false,
+              "feedback": "Holding her chest won't clarify the cue, and it puts someone else near the beam."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiopaedia-torax-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. If the patient can't stand, the reference AP chest position is seated as ... as possible.",
+          "item": {
+            "prompt": "How is the simulated patient positioned for an AP chest projection when they can't stand?",
+            "options": [
+              {
+                "label": "Lying on their side with arms raised",
+                "correct": false,
+                "feedback": "The bedside AP reference describes a seated patient."
+              },
+              {
+                "label": "Sitting as upright as possible",
+                "correct": true,
+                "feedback": "In the reference, the patient sits as upright as possible with their back against the receptor."
+              },
+              {
+                "label": "Standing with their chest against the receptor",
+                "correct": false,
+                "feedback": "Chest against the receptor while standing describes PA. This patient can't stand."
+              },
+              {
+                "label": "Lying prone on the receptor",
+                "correct": false,
+                "feedback": "With a prone position, the chest is against the receptor. The AP reference calls for the back to touch it."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An AP abdomen simulation with a larger patient can't show the diaphragm through the pubis in one image. What adaptation does the reference describe?",
+            "options": [
+              {
+                "label": "Increase the distance until the field fits",
+                "correct": false,
+                "feedback": "The reference describes dividing abdominal coverage across more than one image for this case."
+              },
+              {
+                "label": "Accept the image with the lower portion missing",
+                "correct": false,
+                "feedback": "The missing lower anatomy makes coverage incomplete. Report what's missing to the team."
+              },
+              {
+                "label": "Take two images to cover the whole abdomen",
+                "correct": true,
+                "feedback": "The reference describes two images to cover the whole abdomen for a larger patient. Confirm the plan with the team."
+              },
+              {
+                "label": "Switch from an abdomen exam to an AP chest exam",
+                "correct": false,
+                "feedback": "Switching exams changes the order and leaves abdominal coverage unresolved. The student doesn't make that decision."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-abdome-ap"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois esquemas de perfil do tronco: PA com o cora\u00e7\u00e3o perto do receptor e AP com o cora\u00e7\u00e3o longe, mostrando a sombra maior no AP.",
+        "Linha do tempo da conversa: explicar, checar, pedir o ar preso, exposi\u00e7\u00e3o, avisar que pode respirar."
+      ]
+    },
+    {
+      "id": "m08-06",
+      "code": "M08.06",
+      "title": "From the Order to Image Review",
+      "objective": "Follow a new case from the imaging order through image review, checking identity, body region, and technical adequacy.",
+      "competency": "Integrar identifica\u00e7\u00e3o, regi\u00e3o examinada e adequa\u00e7\u00e3o t\u00e9cnica num caso novo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Reception and the x-ray room in the lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today we'll go through a whole case. A PA chest order came in for Mr. Jorge. Where do you start?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I was about to call out \"Mr. Jorge?\" and take him in. Then I saw two Jorges on the list."
+          },
+          {
+            "speaker": "pixel",
+            "text": "The first check is the patient's identity. Then we verify the order. Let's walk through the whole case."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four checks from start to finish",
+        "body": "Start with the patient. Ask for their full name and date of birth, then compare both with the order and wristband. Have the patient state their information. A yes-or-no question such as \"Are you Mr. Jorge?\" can't verify identity. Next, check that the exam, body region, and side on the order match the person in front of you. Before imaging, confirm the position, side marker, and breathing cue. Finally, check image coverage, rotation, and inspiration. At any step, pause if something doesn't match. Describe the discrepancy and ask the team for help. Leave the record as it is.",
+        "keyPoints": [
+          "Check the patient, the order, the setup, and the image.",
+          "Have the patient state their full name and date of birth.",
+          "If there's a discrepancy, pause, describe it, and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the first unit. How do you verify a patient's identity before the exam?",
+          "options": [
+            {
+              "label": "Call their first name in the waiting room",
+              "correct": false,
+              "feedback": "More than one person can have the same name, and someone may respond by mistake. Ask the patient to state two identifiers."
+            },
+            {
+              "label": "Check their bed or room number",
+              "correct": false,
+              "feedback": "A room or bed number is a location. What information does the patient need to provide?"
+            },
+            {
+              "label": "Ask them to state their full name and date of birth",
+              "correct": true,
+              "feedback": "The patient states both identifiers. Compare them with the order and wristband."
+            },
+            {
+              "label": "Ask \"Are you Mr. Jorge?\" and wait for an answer",
+              "correct": false,
+              "feedback": "A yes-or-no question can prompt someone to agree by mistake. Have them state their information instead."
+            }
+          ],
+          "help": "Let the patient provide the information in their own words.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the four checks in order.",
+          "items": [
+            "Patient: Have them state their identifiers",
+            "Order: Exam, body region, and side",
+            "Setup: Position, side marker, and cue",
+            "Image: Coverage, rotation, and inspiration"
+          ],
+          "feedbackCorrect": "Patient, order, setup, image. Each check helps catch problems before the next step.",
+          "feedbackIncorrect": "Verify identity before checking the order in detail. Review the image last.",
+          "help": "The first check happens before the patient enters the room.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the check that should catch it.",
+          "pairs": [
+            {
+              "left": "Two patients share a first name",
+              "right": "Patient identity check"
+            },
+            {
+              "left": "The order says chest, but the patient says knee",
+              "right": "Order check"
+            },
+            {
+              "left": "The side marker is missing during setup",
+              "right": "Setup check"
+            },
+            {
+              "left": "A costophrenic angle is cut off",
+              "right": "Image review"
+            }
+          ],
+          "feedbackCorrect": "Each situation belongs to a different check. Knowing when you spotted the problem makes it easier to explain to the team.",
+          "feedbackIncorrect": "For each situation, ask whether it concerns identity, the order, setup, or the finished image.",
+          "help": "One problem can only be seen after the image has been taken.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "An AP abdomen order comes in for \"Marta Souza,\" born in 1961 according to the simulated chart. The patient gives the same name and a different date of birth. She's in a hurry. A colleague at reception says, \"Probably a typo. Change it in the system and go ahead.\"",
+          "prompt": "What's the safe next step?",
+          "options": [
+            {
+              "label": "Change the date in the system and go ahead with the exam",
+              "correct": false,
+              "feedback": "Changing the record yourself hides the mismatch and leaves the patient's identity unresolved."
+            },
+            {
+              "label": "Pause, describe the discrepancy, and ask for help",
+              "correct": true,
+              "feedback": "A mismatch in either identifier means the exam can't start. Tell the team what you found so they can clarify the identity and the record."
+            },
+            {
+              "label": "Continue with the exam because the name matches",
+              "correct": false,
+              "feedback": "One identifier isn't enough. Two people can share a name and have different birth dates. What should you do about the discrepancy?"
+            },
+            {
+              "label": "Ask her to confirm the date listed in the chart",
+              "correct": false,
+              "feedback": "Reading out the date turns it into a yes-or-no question. Pause and ask the team to help clarify the discrepancy."
+            }
+          ],
+          "help": "One of the two identifiers doesn't match. Who can help resolve this before the exam starts?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, Mr. Jorge's identity and PA chest order have been verified. The team agreed on setup and side marker. On the simulator image, the clavicles are equally distant from the spine, ten posterior ribs are visible above the diaphragm, and the apices are included. The patient's right costophrenic angle is cut off.",
+          "prompt": "How do you finish reviewing this case?",
+          "options": [
+            {
+              "label": "Record the image as adequate because there's no rotation",
+              "correct": false,
+              "feedback": "The clavicles meet the rotation criterion. Check coverage of the costophrenic angles, too."
+            },
+            {
+              "label": "Repeat the image on your own with a larger field",
+              "correct": false,
+              "feedback": "Your supervisor decides whether to repeat it. Focus on reporting the technical finding."
+            },
+            {
+              "label": "Report insufficient inspiration to your supervisor",
+              "correct": false,
+              "feedback": "The reference uses ten posterior ribs above the diaphragm as a mark of full inspiration. Check which other criterion falls short."
+            },
+            {
+              "label": "Report incomplete coverage to your supervisor",
+              "correct": true,
+              "feedback": "Rotation and inspiration meet the reference criteria. One costophrenic angle is missing. Report the incomplete coverage and the patient's side to your supervisor, who decides how to proceed."
+            }
+          ],
+          "help": "Check rotation, inspiration, and coverage. Which criterion falls short?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The whole case, from start to finish",
+        "body": "You can now work through a new case in four checks: patient, order, setup, and image. Use the chest, abdomen, and skull criteria to describe what an image shows. If anything doesn't match, pause, explain what you found, and ask for help.",
+        "line": {
+          "speaker": "lia",
+          "text": "You finished the unit by checking before acting. Carry that habit into the next unit."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "When checking the imaging order, what needs to match the person in front of you?",
+          "options": [
+            {
+              "label": "Coverage, rotation, and inspiration",
+              "correct": false,
+              "feedback": "Coverage, rotation, and inspiration belong to the last step, image review."
+            },
+            {
+              "label": "Exam, body region, and side",
+              "correct": true,
+              "feedback": "Verify that the ordered exam, body region, and side match the person in front of you."
+            },
+            {
+              "label": "Mother's name and address",
+              "correct": false,
+              "feedback": "Those are identifying details. This step checks the requested exam, body region, and side."
+            },
+            {
+              "label": "Weight, height, and age",
+              "correct": false,
+              "feedback": "None of those details tells you whether the requested exam, body region, or side is right."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "While reviewing an AP abdomen image in the simulator, you notice the diaphragm is missing. What's your next step as a student?",
+          "options": [
+            {
+              "label": "Delete the image and repeat it without telling anyone",
+              "correct": false,
+              "feedback": "Deleting and repeating the image hides the issue and bypasses the supervisor's decision."
+            },
+            {
+              "label": "Release the image because it includes the entire pubis",
+              "correct": false,
+              "feedback": "The lower boundary is included. Report that the upper boundary is missing."
+            },
+            {
+              "label": "Note on the order that the exam was normal",
+              "correct": false,
+              "feedback": "Calling an exam normal is image interpretation, which falls outside the student's role."
+            },
+            {
+              "label": "Tell your supervisor which boundary is missing",
+              "correct": true,
+              "feedback": "Report that the diaphragm was cut off. Your supervisor decides how to proceed."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-abdome-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence. If something doesn't match, pause, describe the discrepancy, and...",
+          "item": {
+            "prompt": "When you spot a discrepancy between the order and what you see, what comes after pausing and describing it?",
+            "options": [
+              {
+                "label": "Ask the team for help",
+                "correct": true,
+                "feedback": "Pause, describe the discrepancy, and ask the team for help."
+              },
+              {
+                "label": "Correct the record",
+                "correct": false,
+                "feedback": "Changing the record yourself hides the discrepancy without resolving it."
+              },
+              {
+                "label": "Go ahead with the exam",
+                "correct": false,
+                "feedback": "Proceeding carries the unresolved mismatch into the image."
+              },
+              {
+                "label": "Dismiss the patient",
+                "correct": false,
+                "feedback": "The team makes that decision."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the lab, the simulated order calls for a lateral skull projection. A classmate positions the mannequin with its forehead and nose against the receptor. When should you catch this, and what do you do?",
+            "options": [
+              {
+                "label": "At image review, after exposure, then repeat it",
+                "correct": false,
+                "feedback": "Checking only after imaging uses an exposure that could have been avoided."
+              },
+              {
+                "label": "At the identity check, then ask for another ID",
+                "correct": false,
+                "feedback": "The issue is the position of the head. The patient's identity isn't in question."
+              },
+              {
+                "label": "At the setup check, then pause before exposure",
+                "correct": true,
+                "feedback": "Forehead and nose against the receptor describe PA positioning. Catch the mismatch at setup and report it before exposure."
+              },
+              {
+                "label": "At the order check, then change the order to PA",
+                "correct": false,
+                "feedback": "Changing the order to match the setup means changing the record on your own."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-cranio-pa",
+              "radiopaedia-cranio-perfil",
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Trilho com quatro esta\u00e7\u00f5es (pessoa, pedido, preparo, imagem), cada uma com o que se compara e uma sa\u00edda lateral 'parar, descrever, pedir apoio'.",
+        "Cart\u00e3o de pedido fict\u00edcio ao lado de uma pulseira fict\u00edcia, com os dois identificadores destacados."
+      ]
+    }
+  ]
+}
