@@ -24,13 +24,14 @@ import {
 } from '../../student-checkpoints/useShadowCheckpoint';
 import { LessonSummary } from '../components/LessonSummary';
 import { resolveAttemptStars, resolveLessonStars, type LessonStars } from '../services/resolveLessonStars';
-import { pickSummaryPhrase } from '../constants/lessonSummaryPhrases';
+import { pickSummaryPhraseKey, type LessonSummaryPhraseKey } from '../constants/lessonSummaryPhrases';
 import { LessonRatingService } from '../services/LessonRatingService';
 import { LearningAttemptsRepository } from '../../progress/services/LearningAttemptsRepository';
 import { LearningAttemptRecorder } from '../../progress/services/LearningAttemptRecorder';
 import { computeUnitPrimaryProgress } from '../../journey/services/JourneyUnitProgress';
 import { JourneyDefinitionService } from '../../journey/services/JourneyDefinitionService';
 import { resolveNodeTheme } from '../../journey/services/resolveNodeTheme';
+import { useCopy } from '../../../localization/localization';
 
 const SCREEN_MAX_WIDTH = 720;
 
@@ -50,6 +51,7 @@ export default function QuizScreen({ mode = 'normal', lessonIds = [], lessonId }
 }
 
 function AvailableQuizScreen({ mode = 'normal', lessonIds = [], lessonId }: QuizScreenProps) {
+  const t = useCopy();
   const [currentLessonIndex, setCurrentLessonIndex] = useState(0);
   const [currentLesson, setCurrentLesson] = useState<QuizLesson | null>(null);
   const [loading, setLoading] = useState(mode === 'review');
@@ -93,7 +95,7 @@ function AvailableQuizScreen({ mode = 'normal', lessonIds = [], lessonId }: Quiz
         <SafeAreaView style={styles.safe}>
           <View style={styles.centered}>
             <ActivityIndicator size="large" color={galaxyColors.ctaGradientEnd} />
-            <Text style={styles.loadingText}>Carregando lição...</Text>
+            <Text style={styles.loadingText}>{t('quizLoadingLesson')}</Text>
           </View>
         </SafeAreaView>
       </View>
@@ -107,10 +109,10 @@ function AvailableQuizScreen({ mode = 'normal', lessonIds = [], lessonId }: Quiz
         <SafeAreaView style={styles.safe}>
           <View style={styles.centered}>
             <View style={styles.emptyCard}>
-              <Text style={styles.emptyTitle}>Nenhuma lição disponível</Text>
-              <Text style={styles.emptyBody}>Não existe conteúdo elegível para este quiz agora.</Text>
+              <Text style={styles.emptyTitle}>{t('quizNoLessonTitle')}</Text>
+              <Text style={styles.emptyBody}>{t('quizNoLessonBody')}</Text>
               <AppButton onPress={() => router.dismissTo('/(tabs)')} style={styles.fullWidthButton}>
-                Voltar para jornada
+                {t('quizBackToJourney')}
               </AppButton>
             </View>
           </View>
@@ -149,6 +151,7 @@ function QuizSession({
   onNextLesson,
   onFinishReview,
 }: QuizSessionProps) {
+  const t = useCopy();
   const {
     currentQuestion,
     progress,
@@ -199,7 +202,7 @@ function QuizSession({
     stars: LessonStars;
     recordStars: LessonStars;
     improved: boolean;
-    phrase: string;
+    phraseKey: LessonSummaryPhraseKey;
     rating: number | null;
   } | null>(null);
   const [unitProgress, setUnitProgress] = useState<{ completed: number; total: number }>({ completed: 0, total: 0 });
@@ -294,14 +297,14 @@ function QuizSession({
         if (cancelado) {
           return;
         }
-        setSummary({ stars, recordStars, improved, phrase: pickSummaryPhrase(stars, null), rating });
+        setSummary({ stars, recordStars, improved, phraseKey: pickSummaryPhraseKey(stars, null), rating });
       } catch (cause) {
         console.error('[QuizScreen] Falha ao resolver o resumo da lição:', cause);
         if (cancelado) {
           return;
         }
         const stars = resolveLessonStars(result.correctAnswers, result.totalQuestions);
-        setSummary({ stars, recordStars: stars, improved: false, phrase: pickSummaryPhrase(stars, null), rating: null });
+        setSummary({ stars, recordStars: stars, improved: false, phraseKey: pickSummaryPhraseKey(stars, null), rating: null });
       }
     })();
 
@@ -344,8 +347,8 @@ function QuizSession({
   // "Leitura do hábito". Sem nenhum dos dois, não há o que dizer.
   const habitLine = dailyGoalJustCompleted
     ? summaryHelper
-      ? `Meta do dia concluída. ${summaryHelper.message}`
-      : 'Esta tentativa fechou sua meta diária de módulos com sucesso.'
+      ? t('quizDailyGoalLineWithHelper', { message: summaryHelper.message })
+      : t('quizDailyGoalCompleted')
     : summaryHelper
       ? summaryHelper.message
       : null;
@@ -383,7 +386,7 @@ function QuizSession({
               stars={summary.stars}
               recordStars={summary.recordStars}
               starsImproved={summary.improved}
-              phrase={summary.phrase}
+              phrase={t(summary.phraseKey)}
               xpAwarded={xpAward?.totalXpAwarded ?? null}
               correctAnswers={result.correctAnswers}
               totalQuestions={result.totalQuestions}
@@ -428,7 +431,7 @@ function QuizSession({
           />
 
           <Text style={styles.questionCounter}>
-            Pergunta {progress.currentQuestionIndex + 1} de {progress.totalQuestions}
+            {t('quizQuestionCounter', { current: progress.currentQuestionIndex + 1, total: progress.totalQuestions })}
           </Text>
 
           <ScrollView style={styles.scrollArea} contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
@@ -454,7 +457,7 @@ function QuizSession({
           {isAnswered ? (
             <View style={styles.footer}>
               <AppButton onPress={handleNextQuestion} style={styles.fullWidthButton}>
-                Próxima
+                {t('quizNext')}
               </AppButton>
             </View>
           ) : null}

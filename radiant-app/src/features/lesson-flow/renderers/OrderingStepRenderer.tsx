@@ -7,6 +7,7 @@ import { pieceRelief, radius, space, typography } from '../../../ui/styles';
 import { AppButton } from '../../../components/ui/AppButton';
 import { CheckIcon } from '../../../ui/components/VerdictIcons';
 import { decodeInteractionIdSequence, encodeInteractionIdSequence } from './InteractionAnswerValue';
+import { useCopy } from '../../../localization/localization';
 
 type OrderingStepRendererProps = {
     payload: OrderingPayload;
@@ -16,7 +17,9 @@ type OrderingStepRendererProps = {
     confirmationLabel?: string;
 };
 
-export function OrderingStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel = 'Continuar' }: OrderingStepRendererProps) {
+export function OrderingStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel }: OrderingStepRendererProps) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonContinue');
     // Arrows beside the label leave a column so narrow that large text breaks words into syllables.
     const stacked = useWindowDimensions().fontScale >= 1.3;
     const decoded = decodeInteractionIdSequence(value);
@@ -55,7 +58,7 @@ export function OrderingStepRenderer({ payload, value, onChange, submitted = fal
                                     onPress={() => move(index, -1)}
                                     disabled={submitted || first}
                                     accessibilityRole="button"
-                                    accessibilityLabel={`Subir ${item.label}`}
+                                    accessibilityLabel={t('lessonOrderingMoveUpA11y', { label: item.label })}
                                     accessibilityState={{ disabled: submitted || first }}
                                     style={[styles.moveButton, (submitted || first) && styles.disabled]}
                                 >
@@ -65,7 +68,7 @@ export function OrderingStepRenderer({ payload, value, onChange, submitted = fal
                                     onPress={() => move(index, 1)}
                                     disabled={submitted || last}
                                     accessibilityRole="button"
-                                    accessibilityLabel={`Descer ${item.label}`}
+                                    accessibilityLabel={t('lessonOrderingMoveDownA11y', { label: item.label })}
                                     accessibilityState={{ disabled: submitted || last }}
                                     style={[styles.moveButton, (submitted || last) && styles.disabled]}
                                 >
@@ -80,7 +83,7 @@ export function OrderingStepRenderer({ payload, value, onChange, submitted = fal
             {/* Botão, e não a peça de alternativa: igual aos itens, ele parecia mais um item da lista. */}
             <AppButton
                 variant="secondary"
-                label={value === undefined ? 'Selecionar esta ordem' : 'Ordem selecionada'}
+                label={value === undefined ? t('lessonOrderingSelectCta') : t('lessonOrderingSelectedCta')}
                 icon={value === undefined ? undefined : (
                     <View testID="ordering-selected-mark" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
                         <CheckIcon size={16} color={galaxy.statusInformation} />
@@ -89,8 +92,8 @@ export function OrderingStepRenderer({ payload, value, onChange, submitted = fal
                 disabled={submitted}
                 onPress={() => { if (!submitted) onChange(encodeInteractionIdSequence(currentOrder)); }}
                 // O rótulo lido não muda (roteiros e leitores o conhecem); a dica diz que já está escolhida.
-                accessibilityLabel="Selecionar esta ordem"
-                accessibilityHint={submitted ? 'Resposta já conferida. Leia o retorno e continue.' : `${value === undefined ? 'Seleciona a sequência atual' : 'Ordem selecionada'}. Você confirma em ${confirmationLabel}.`}
+                accessibilityLabel={t('lessonOrderingSelectCta')}
+                accessibilityHint={submitted ? t('lessonAnswerAlreadyCheckedHint') : value === undefined ? t('lessonOrderingSelectHint', { confirm }) : t('lessonOrderingSelectedHint', { confirm })}
             />
         </View>
     );

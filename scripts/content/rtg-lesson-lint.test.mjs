@@ -1030,3 +1030,16 @@ test('alvos: na M25 real, trocar Occipital e Parietal (ponto) ou Maxila e Tempor
   swap(find(regioes, 'i4').regions, 'Maxila', 'Temporal');
   assert.match(mismatches(regioes).join('\n'), /figure-target-label-mismatch.*"Maxila".*"Temporal"/);
 });
+
+test('en-US: m01 traduzida passa no lint e marcas ARRT/ASRT ou all of the above reprovam', () => {
+  const m01En = JSON.parse(readFileSync(fileURLToPath(new URL('../../content-manifest/rtg-2026/aulas/en-US/m01.json', import.meta.url)), 'utf8'));
+  assert.deepEqual(lintUnit(m01En, { locale: 'en-US' }), []);
+
+  const withArrt = structuredClone(m01En);
+  withArrt.lessons[0].objective = 'Prepare for the ARRT exam with clear technical steps in simulation.';
+  assert.match(lintUnit(withArrt, { locale: 'en-US' }).join('\n'), /ARRT\/ASRT/);
+
+  const withAllOfAbove = structuredClone(m01En);
+  withAllOfAbove.lessons[0].interactions[0].options[0].label = 'All of the above options.';
+  assert.match(lintUnit(withAllOfAbove, { locale: 'en-US' }).join('\n'), /all\/none of the above/);
+});

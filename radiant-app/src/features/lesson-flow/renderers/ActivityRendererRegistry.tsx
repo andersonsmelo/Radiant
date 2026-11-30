@@ -20,6 +20,7 @@ import { LAB_MODELS } from '../../parameter-lab/labModels';
 import { ParameterLabStepRenderer } from './ParameterLabStepRenderer';
 import { MultiSelectStepRenderer } from './MultiSelectStepRenderer';
 import { TrueFalseStepRenderer } from './TrueFalseStepRenderer';
+import { useCopy } from '../../../localization/localization';
 
 /**
  * Registro de renderizadores de interação.
@@ -50,7 +51,8 @@ export type InteractionRendererProps = {
 
 type InteractionRenderer = (props: InteractionRendererProps) => React.ReactElement;
 
-function MultipleChoiceInteraction({ interaction, value, onChange, confirmationLabel = 'Continuar', submitted = false, onChosenLayout }: InteractionRendererProps) {
+function MultipleChoiceInteraction({ interaction, value, onChange, confirmationLabel, submitted = false, onChosenLayout }: InteractionRendererProps) {
+    const t = useCopy();
     if (interaction.type !== 'multiple-choice') {
         return <UnsupportedInteraction interaction={interaction} />;
     }
@@ -67,7 +69,7 @@ function MultipleChoiceInteraction({ interaction, value, onChange, confirmationL
             exposureImage={interaction.payload.exposureImage}
             selectedOptionId={value}
             onSelect={onChange}
-            confirmationLabel={confirmationLabel}
+            confirmationLabel={confirmationLabel ?? t('lessonContinue')}
             submitted={submitted}
             onChosenLayout={onChosenLayout}
         />
@@ -138,23 +140,24 @@ function BenchInteraction(props: InteractionRendererProps) {
  * causa de uma tela; avisar e deixar seguir custa uma interação.
  */
 function UnsupportedInteraction({ interaction }: { interaction: LearningInteractionV2 }) {
+    const t = useCopy();
     return (
         <View style={styles.unsupported} accessibilityRole="alert">
-            <Text style={styles.unsupportedTitle}>Esta atividade não pode ser exibida</Text>
+            <Text style={styles.unsupportedTitle}>{t('lessonUnsupportedTitle')}</Text>
             <Text style={styles.unsupportedBody}>
-                O tipo “{interaction.type}” ainda não tem renderizador nesta versão do app. Atualize o
-                aplicativo para continuar esta prática.
+                {t('lessonUnsupportedBody', { type: interaction.type })}
             </Text>
         </View>
     );
 }
 
-function CaseDecisionInteraction({ interaction, value, onChange, submitted, confirmationLabel = 'Conferir resposta' }: InteractionRendererProps) {
+function CaseDecisionInteraction({ interaction, value, onChange, submitted, confirmationLabel }: InteractionRendererProps) {
+    const t = useCopy();
     if (interaction.type !== 'case-decision' || interaction.payload.options.some(option => option.imageRef !== undefined)) {
         return <UnsupportedInteraction interaction={interaction} />;
     }
     return <CaseDecisionStepRenderer payload={interaction.payload} selectedOptionId={value}
-        onSelect={onChange} submitted={submitted} confirmationLabel={confirmationLabel} />;
+        onSelect={onChange} submitted={submitted} confirmationLabel={confirmationLabel ?? t('lessonCheckAnswer')} />;
 }
 
 /** Famílias da 1.6: o mesmo contrato `interaction / value / onChange`, com o retorno pós-conferência dentro do componente. */

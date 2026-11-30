@@ -2,6 +2,7 @@ import React, { type ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
+import { useCopy } from '../../../localization/localization';
 
 type GroupAreaProps = {
     label: string;
@@ -21,14 +22,15 @@ type GroupAreaProps = {
  * pelo leitor de tela, cada uma com o seu próprio toque.
  */
 export function GroupArea({ label, ready, empty, onPress, accessibilityLabel, accessibilityHint, testID, children }: GroupAreaProps) {
+    const t = useCopy();
     return (
         <View testID={testID ? `${testID}-box` : undefined}
             style={[styles.box, ready ? styles.ready : styles.idle]}>
             <Pressable testID={testID} onPress={onPress} disabled={!onPress} accessibilityRole="button"
                 accessibilityLabel={accessibilityLabel} accessibilityHint={accessibilityHint} accessibilityState={{ disabled: !onPress }} style={styles.header}>
                 <Text style={styles.label}>{label}</Text>
-                {ready ? <Text style={styles.hint}>Toque aqui para colocar a ficha escolhida</Text> : null}
-                {empty ? <Text style={styles.empty}>Vazio</Text> : null}
+                {ready ? <Text style={styles.hint}>{t('lessonGroupTapToPlace')}</Text> : null}
+                {empty ? <Text style={styles.empty}>{t('lessonGroupEmpty')}</Text> : null}
             </Pressable>
             {children ? <View style={styles.items}>{children}</View> : null}
         </View>

@@ -36,6 +36,7 @@ import {
 } from '../features/telemetry/bootstrap';
 import { AppConfig } from '../config';
 import { LocalizationProvider, useCopy, useLocale } from '../localization/localization';
+import { readLocaleLaunchArgument } from '../localization/localeLaunchArgument';
 import { AppButton } from '../components/ui/AppButton';
 import { SurfaceCard } from '../components/ui/SurfaceCard';
 import { galaxyColors, navigationTheme } from '../ui/theme';
@@ -547,7 +548,9 @@ function RootLayout() {
 
 function LocalizedRootLayout() {
   const locales = useLocales();
-  return <LocalizationProvider locales={locales}><RootLayout /></LocalizationProvider>;
+  const launchLocale = readLocaleLaunchArgument();
+  const effectiveLocales = launchLocale ? [{ languageTag: launchLocale }] : locales;
+  return <LocalizationProvider locales={effectiveLocales}><RootLayout /></LocalizationProvider>;
 }
 
 export default wrapRootWithObservability(LocalizedRootLayout);

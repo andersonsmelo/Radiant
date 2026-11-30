@@ -1,12 +1,4 @@
 {
-  "app/dev-console.tsx": {
-    "count": 3,
-    "sha256": "534aae1269b2c85b3e6df7f2851faf129f92cbf6aebd9aba9ad9f04e6cc722c6"
-  },
-  "app/telemetry.tsx": {
-    "count": 3,
-    "sha256": "534aae1269b2c85b3e6df7f2851faf129f92cbf6aebd9aba9ad9f04e6cc722c6"
-  },
   "components/ui/ChoiceOption.tsx": {
     "count": 2,
     "sha256": "8aade1c1ea440bad6555e36551f8c21818ead87dd3b0abd12e613c9282a68651"
@@ -20,96 +12,12 @@
     "sha256": "f510b265a289c0f8ef54470a1553abc54e006a8cb7dcf8b7109b5aeb0a82ebbe"
   },
   "features/bench/BenchControlRow.tsx": {
-    "count": 6,
-    "sha256": "3fe0d77a28367f23e9d415724dee1ea61df541a4443f542f2e97958841fd70cc"
+    "count": 4,
+    "sha256": "fd72533fcf98bdee07c04e750859c940b6f964bde9b4e83fe98d3051b1da5658"
   },
   "features/bench/CollimationImage.tsx": {
     "count": 2,
     "sha256": "81cfe0bb11a37ab3ed156db53d72aaf58b38d9b205c09997e5afd0aba79e62cc"
-  },
-  "features/bench/ExposureImage.tsx": {
-    "count": 2,
-    "sha256": "b4fea8c896768670dd185420c3e4861a29a1418d1dc687b3e5652e8c5ce8cba0"
-  },
-  "features/checkpoint/checkpointRuleCopy.ts": {
-    "count": 6,
-    "sha256": "dcd5c0c7c568fa22edba437d81f52044b51bb0019979fdee7fcd1cd8896fd030"
-  },
-  "features/checkpoint/screens/CheckpointScreen.tsx": {
-    "count": 47,
-    "sha256": "41a998cbd42d52d284954c6b7c3c66b55dd511cfa3f0b38ede2fad0ab8d49d1b"
-  },
-  "features/curriculum-v3/hybrid-l1/HybridLessonCharacter.tsx": {
-    "count": 2,
-    "sha256": "ed8c84a7e1381a33e11763b0c93db2581e6e4c99ef24ac75861d6373ab792fc6"
-  },
-  "features/curriculum-v3/hybrid-l1/HybridLessonScreen.tsx": {
-    "count": 21,
-    "sha256": "56f389943e87448b571af6d4111943c598db47ebeded05432d6b3aab94b03cd6"
-  },
-  "features/curriculum-v3/l1-body-reference/BodyReferenceLessonPreview.tsx": {
-    "count": 23,
-    "sha256": "a6334b94b5b3f894de9d45a4228c7e4dc04f9d34c10f20d38b12fa2e4f673659"
-  },
-  "features/curriculum-v3/l1-body-reference/BodyReferenceMap.tsx": {
-    "count": 40,
-    "sha256": "a2269dd4b1d9e1492170992e8ac47f14952455503fc0c55e9e07ed11df5cd4a5"
-  },
-  "features/curriculum-v3/l2-slicing-space/SlicingSpaceLessonPreview.tsx": {
-    "count": 23,
-    "sha256": "8d98562223467c0dbc05855bd02fcac09af53112f8f7babca5f2a9f6116d7929"
-  },
-  "features/curriculum-v3/l2-slicing-space/SlicingSpaceModel.tsx": {
-    "count": 64,
-    "sha256": "9b33d7f62b227422872051ff38d691225c42d2434eabaa42a5fbbe7f2201a61d"
-  },
-  "features/curriculum-v3/l2-slicing-space/l2SlicingGeometry.ts": {
-    "count": 13,
-    "sha256": "7a0785169be63fc3684f59e0a026af200ceb735887cc298492983f2b74a2b32e"
-  },
-  "features/dev-console/components/ConversionFunnelCard.tsx": {
-    "count": 11,
-    "sha256": "093adbe0746af05bf17d9756c9f10e4f2e543d05cdf464bb8bb4af157c359ccc"
-  },
-  "features/dev-console/components/HybridLessonMetricsCard.tsx": {
-    "count": 6,
-    "sha256": "1ee80b055e529ae8f8cbc3a915a89b071371e518a8eceed6a5b5103bffa5a229"
-  },
-  "features/dev-console/screens/DevConsoleScreen.tsx": {
-    "count": 50,
-    "sha256": "bcdb58d1fe8ef9f69920fbd3b52821e8f388a0b56e85e3a2f30dccd73e1d15ad"
-  },
-  "features/editorial-preview/AbstractCollimationRenderer.tsx": {
-    "count": 3,
-    "sha256": "7e84f2c6deee5eda0de21db2ec8987d3d326f1cfe13bdf1ef2e36d81f679aa79"
-  },
-  "features/editorial-preview/EditorialLessonPreview.tsx": {
-    "count": 11,
-    "sha256": "af0deb3de90723db7376a4cc09b9241dccd48e9dd45cf3488e39530b49158360"
-  },
-  "features/editorial-preview/EditorialPracticePreview.tsx": {
-    "count": 2,
-    "sha256": "2a5fe6ec9af97d6570ca5de437c8c926e28f2b0017ab8a6b3e7dcfcbd376e69d"
-  },
-  "features/editorial-preview/EditorialPreviewMaterial.ts": {
-    "count": 5,
-    "sha256": "27c13410fb3bd79a7a0e85ae2b119bddeb360ce023b82ad8955f48a6a9bdd8cb"
-  },
-  "features/editorial-preview/EditorialPreviewUnavailable.tsx": {
-    "count": 2,
-    "sha256": "9f95251b7cc4e87dbfe9597fd11ea67000cfd0eaf0ef0e975e1f79e3633b0e09"
-  },
-  "features/editorial-preview/dev/EditorialPreviewLab.tsx": {
-    "count": 16,
-    "sha256": "b0bf73a8c7da61cac1c8b4317293310e668f7014504f13dab0cb911a94d293e9"
-  },
-  "features/home/screens/HomeScreen.tsx": {
-    "count": 42,
-    "sha256": "28cea9413d1a549ecd3513f258787c1d7d98ed29b04fb7502ad88bc98d9d8794"
-  },
-  "features/home/services/HomeDashboardService.ts": {
-    "count": 2,
-    "sha256": "58aae4d16d84a771ce9e55a808e37e7fd0c3ca041c29c755db9f0c415ce1a7eb"
   },
   "features/journey/components/nodeCopy.ts": {
     "count": 14,
@@ -119,102 +27,6 @@
     "count": 10,
     "sha256": "e43fb5d6ddf217b870876304f20f2c07b51dd25db41d2032cea0226f38a30a14"
   },
-  "features/lesson-flow/components/AnswerFeedbackSheet.tsx": {
-    "count": 10,
-    "sha256": "e3687c4d7445442bafc3102e7f26f11a332ad6a801141976ea781b236b7c017f"
-  },
-  "features/lesson-flow/components/ComboBadge.tsx": {
-    "count": 1,
-    "sha256": "4a53a961fed831235f95c8f2c1ac4608e6740724823d5b2c6bfe912cbd004543"
-  },
-  "features/lesson-flow/components/DialogueScene.tsx": {
-    "count": 1,
-    "sha256": "bb8e6a7749df559c2c7f51902413bea89ab1e84a51abf892e1f7025da24a6c19"
-  },
-  "features/lesson-flow/components/LessonHelpButton.tsx": {
-    "count": 4,
-    "sha256": "24ece25fd293a8f9d49d3a11556b92f8f149cbf9f8b67568d83d6cec342d6fd8"
-  },
-  "features/lesson-flow/renderers/ActivityRendererRegistry.tsx": {
-    "count": 4,
-    "sha256": "9144c3789b9b2c057287417f66416424855bbdbd2f40b6625fcb26f9f2a05eec"
-  },
-  "features/lesson-flow/renderers/BenchStepRenderer.tsx": {
-    "count": 5,
-    "sha256": "79a986d40e0488783fe52db5690872350ea320c66281590a4f20b39f94fc34e6"
-  },
-  "features/lesson-flow/renderers/BlitzStepRenderer.tsx": {
-    "count": 41,
-    "sha256": "672ce987eb951163031fd34ceec16e28c5b328b79ceda218c85e91a70bc04839"
-  },
-  "features/lesson-flow/renderers/CaseDecisionStepRenderer.tsx": {
-    "count": 3,
-    "sha256": "29d48c8e5cd85d640b8c92b2ba80fbab98abe8065d608cff729d849d7a849761"
-  },
-  "features/lesson-flow/renderers/CategorizeStepRenderer.tsx": {
-    "count": 15,
-    "sha256": "e963b7045d8b47f54af4cbff957b6ff9c3fd3b0ffd62843223c11b46b657abc7"
-  },
-  "features/lesson-flow/renderers/ClozeStepRenderer.tsx": {
-    "count": 14,
-    "sha256": "5ec766219b7ec79648a979da7cb4b3ab3160088b25585665e499178e29c4a97d"
-  },
-  "features/lesson-flow/renderers/ComparisonStepRenderer.tsx": {
-    "count": 3,
-    "sha256": "eecf977742cca31022647dd40b6bf52bb6bf125a5b38c62bedfa0072119a03e1"
-  },
-  "features/lesson-flow/renderers/ConversationStepRenderer.tsx": {
-    "count": 10,
-    "sha256": "0891f396718a25b29497f5563f92d1ec91de59d0718170a8b10e621b421ec9ff"
-  },
-  "features/lesson-flow/renderers/GroupArea.tsx": {
-    "count": 2,
-    "sha256": "ad2bfaa0ba9a4b03e7fef77689238620c749f0b1f2cb96af36e7bc1d3f97b923"
-  },
-  "features/lesson-flow/renderers/HotspotStepRenderer.tsx": {
-    "count": 9,
-    "sha256": "6785ee3314068d665e253a4f8ea46c1b1d8e2ff5b63c2851a7fc46774182c254"
-  },
-  "features/lesson-flow/renderers/InteractionFigure.tsx": {
-    "count": 1,
-    "sha256": "8b2f79bb6a3df31ac8a16f6618c2e8c86dca017b98db57615d361402506b1697"
-  },
-  "features/lesson-flow/renderers/LabelStepRenderer.tsx": {
-    "count": 17,
-    "sha256": "5f9e06ce4e911db6648fa205dc020d4083a3183457bc17b684067226b20d5959"
-  },
-  "features/lesson-flow/renderers/MatchingStepRenderer.tsx": {
-    "count": 7,
-    "sha256": "51f0f74126b4f336c8687754c11d1ae377698988694641d34f2b78fa18aa3317"
-  },
-  "features/lesson-flow/renderers/MultiSelectStepRenderer.tsx": {
-    "count": 9,
-    "sha256": "28816f23b5b0f95c89a9bfa5156fbb866a93b5de169e2ded459d28bb33032336"
-  },
-  "features/lesson-flow/renderers/MultipleChoiceStepRenderer.tsx": {
-    "count": 8,
-    "sha256": "d6a2b8b7f52b3a75365bb29eaf63ef6c399cc07dc20e45165fb8ed617c978e8d"
-  },
-  "features/lesson-flow/renderers/OrderingStepRenderer.tsx": {
-    "count": 9,
-    "sha256": "8874ddacf249e299a7a1cbd92ef4446941e83fc8ac549542c4f3c667f448ec9f"
-  },
-  "features/lesson-flow/renderers/ReinforceStepRenderer.tsx": {
-    "count": 4,
-    "sha256": "4c3c80e74ca289274401e588c8ed751c36a221bedbb20169b42c17d5cf36d6ed"
-  },
-  "features/lesson-flow/renderers/RiskHuntStepRenderer.tsx": {
-    "count": 13,
-    "sha256": "07543044c1716d27e54ab4483c3c0a94bc58a4aebd3027cf16945993efca9358"
-  },
-  "features/lesson-flow/renderers/TrueFalseStepRenderer.tsx": {
-    "count": 21,
-    "sha256": "37e6a58be63a89075a27da75e55727787cf2871db9161ebf91c007b5c0fb91c1"
-  },
-  "features/lesson-flow/screens/LessonFlowScreen.tsx": {
-    "count": 19,
-    "sha256": "3874f9118655402a14c63fe3166b08de2410bcc31815a962670211f00fcd32ad"
-  },
   "features/onboarding/OnboardingService.ts": {
     "count": 2,
     "sha256": "2a182c625264e6f19d565ce14c99da64b053f39deb67f56ffe8bc4ba9d79daf4"
@@ -223,77 +35,21 @@
     "count": 2,
     "sha256": "c11b1ae837f60ed1b95e19c171af56dd75ab9cac1d18694958ded3e824e84cec"
   },
-  "features/progress/components/AccountSyncCard.tsx": {
-    "count": 15,
-    "sha256": "b469a8da21d2331e1a6dc4c92dd0b9a8efd53bd2bf8a4336f08cf5c39737644d"
-  },
-  "features/progress/services/IosHomologationService.ts": {
-    "count": 12,
-    "sha256": "d248a7d8dd23b14acedb9bb9b62980d4523f2d0b564ce0761351baf4f4dcdf74"
-  },
-  "features/quiz/components/LessonSummary.tsx": {
-    "count": 25,
-    "sha256": "4d1eb45f254233deb27f8bb81eddf0d4c02ce76323619568874f905db8351a0c"
-  },
-  "features/quiz/components/QuizFeedback.tsx": {
-    "count": 4,
-    "sha256": "f59cc6e5774c96cf47cc9781a096bd5e7de6b7c8a78a60b554e1e8a0bfef5c01"
-  },
-  "features/quiz/components/QuizQuestion.tsx": {
-    "count": 2,
-    "sha256": "9be1b31d25876d77b31ff9e405514578ddd31fe69a211c99f203ed2bf995deca"
-  },
-  "features/quiz/components/QuizTopBar.tsx": {
-    "count": 2,
-    "sha256": "0c78bf93f429c9fd488e2a17e53e93fea48f257015af55e3e1a8a62d6ed38c5a"
-  },
-  "features/quiz/screens/QuizScreen.tsx": {
-    "count": 9,
-    "sha256": "4bc5a699c4578fc936486f2c744806bc367181f7ffde7e081d395ed5547e1397"
+  "features/pixel-mood/pixelPhrases.ts": {
+    "count": 20,
+    "sha256": "0f296fbd16a2af41ec61daf855264fb9cd5aa7e4a982d2055de664e977798f11"
   },
   "features/review/hooks/useReview.ts": {
     "count": 4,
     "sha256": "96250956e0d6148ce3f8571cfc20b72d8e75120416e461284967084a683290fc"
   },
-  "features/rewards/screens/RewardScreen.tsx": {
-    "count": 38,
-    "sha256": "ca5a708a329dfb0c6d9b012de63c1f57ff81a83ea1135c721ddf4082a8e2523b"
-  },
-  "features/student-checkpoints/EditorialWideContract.ts": {
-    "count": 4,
-    "sha256": "3a6deb94efd0b470d941c335f4bdffba70e37a81bdeeff4e49a27376f58abe5f"
-  },
-  "features/student-checkpoints/createProductionCurriculumCatalog.ts": {
-    "count": 2,
-    "sha256": "1599b6cdf23bac1d14541a6acd2e2c7606696ac5534e3adcd3b8f3e6e773803e"
-  },
-  "features/subscription/StoreKit2Adapter.ts": {
-    "count": 2,
-    "sha256": "17beddeb992a8a2a8ba3d00e9f0346f3013b578d56a462e87d00996f190d4529"
-  },
   "features/telemetry/heuristics/HeuristicsService.ts": {
     "count": 5,
     "sha256": "d35d3f5927da5ddc7b1e7e33b590bf1da7fff39066e0fa4a8fc180e66b086be0"
   },
-  "features/telemetry/screens/TelemetryDebugScreen.tsx": {
-    "count": 70,
-    "sha256": "24723dbde091405858fc2630b0da5146868d5af75d8d03cd2a1880806fe03b5f"
-  },
-  "ui/characters/PixelBody.tsx": {
-    "count": 2,
-    "sha256": "a33b50ec72f0cfecb7ca086b57433b9292fd57c3ea33054a6f06a96f7021d124"
-  },
-  "ui/characters/PixelFace.tsx": {
-    "count": 3,
-    "sha256": "478b739de0503a353cb884a1556d55ef8c9dc0edaeb9df8237a0308a624f97c0"
-  },
   "ui/characters/PixelIllustration.tsx": {
     "count": 1,
     "sha256": "570fd56306cba66e5e4804ad1d1a00dbfb369028b92cc22826b2d36177d0e29d"
-  },
-  "ui/components/MissionIcons.tsx": {
-    "count": 2,
-    "sha256": "f80dd5dac059b37aca808c62629c6707282f91b3a177842d228f0b68ee268229"
   },
   "ui/diagrams/DiagramView.tsx": {
     "count": 1,
@@ -655,8 +411,8 @@
     "count": 1,
     "sha256": "9869880b24d34dab9ecef38d0d7483fdbc3cd5555da315b2a1756ef2f7aae016"
   },
-  "ui/illustrations/ThemeIllustration.tsx": {
-    "count": 3,
-    "sha256": "cfb39ee0ccb87cf9a2621fbad824085f8caa971bbc4f936f1dbdb0529a11a6a4"
+  "ui/feedback/encouragement.ts": {
+    "count": 12,
+    "sha256": "f6f63444744428c2c8536e4bc3564a5d00f57171898a5441427d7e323fdc098c"
   }
 }

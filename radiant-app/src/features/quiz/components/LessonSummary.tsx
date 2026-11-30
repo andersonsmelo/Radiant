@@ -12,6 +12,7 @@ import { space, typography } from '../../../ui/styles';
 import { galaxyColors, medalColors } from '../../../ui/theme';
 import type { LessonStars } from '../services/resolveLessonStars';
 import { SummaryHero, useFixedFooter } from './SummaryHero';
+import { useCopy } from '../../../localization/localization';
 
 export type LessonSummaryProps = {
   /** Título autoral do catálogo/abertura. Ausente apenas se a fonte não o possui. */
@@ -68,12 +69,13 @@ function SummaryStar({ filled, animate, index }: { filled: boolean; animate: boo
 }
 
 function StarRow({ stars, animate }: { stars: LessonStars; animate: boolean }) {
+  const t = useCopy();
   return (
     <View
       style={styles.starRow}
       accessible
       accessibilityRole="text"
-      accessibilityLabel={`${stars} de ${TOTAL_STARS} estrelas`}
+      accessibilityLabel={t('lessonSummaryStarsA11y', { stars, total: TOTAL_STARS })}
     >
       {STAR_SLOTS.map((index) => (
         <SummaryStar key={index} index={index} filled={index < stars} animate={animate} />
@@ -116,10 +118,12 @@ export function LessonSummary({
   onRate,
   onContinue,
   onRetry,
-  continueHint = 'Continua o estudo',
+  continueHint,
   celebrate = false,
   mintOnComplete = false,
 }: LessonSummaryProps) {
+  const t = useCopy();
+  const resolvedContinueHint = continueHint ?? t('lessonSummaryContinueHintDefault');
   const { fontScale } = useWindowDimensions();
   // Rodapé irmão da rolagem (como na recompensa): a rolagem guarda só um respiro.
   const fixedFooter = useFixedFooter();
@@ -130,13 +134,13 @@ export function LessonSummary({
     mintOnComplete ? motionMsFor('lesson_complete') : undefined);
   // A nova régua reconhece acertos parciais sem prometer aprovação ou domínio.
   const resultPhrase = stars > 0 && correctAnswers < totalQuestions
-    ? 'Você avançou. Vale reforçar os pontos que faltaram.'
+    ? t('lessonSummaryPartialPhrase')
     : phrase;
   const xpResult = xpAwarded === null
-    ? 'Sem XP nesta tentativa'
+    ? t('lessonSummaryNoXp')
     : xpAwarded === 0
-      ? 'Progresso registrado'
-      : `+${xpAwarded} XP nesta tentativa`;
+      ? t('lessonSummaryProgressRecorded')
+      : t('lessonSummaryXpGained', { xp: xpAwarded });
 
   return (
     <View style={styles.root}>
@@ -145,7 +149,7 @@ export function LessonSummary({
           pixel={kind === 'lesson' ? {
             state: isZeroStars ? 'guide' : 'celebrate',
             expression: isZeroStars ? 'neutro' : 'orgulhoso',
-            accessibilityLabel: isZeroStars ? 'Pixel incentivando a tentar novamente' : 'Pixel comemorando',
+            accessibilityLabel: isZeroStars ? t('lessonSummaryPixelRetryA11y') : t('lessonSummaryPixelCelebrateA11y'),
           } : undefined}
         >
           <MotionView style={mintStyle}>
@@ -156,7 +160,7 @@ export function LessonSummary({
               appearance={isZeroStars ? 'neutral' : undefined}
               pulsing={false}
               size={68}
-              accessibilityLabel={title ? `${title}. Concluído.` : 'Aula concluída.'}
+              accessibilityLabel={title ? t('lessonSummaryMedalWithTitleA11y', { title }) : t('lessonSummaryMedalDefaultA11y')}
             />
           </MotionView>
         </SummaryHero>
@@ -166,34 +170,34 @@ export function LessonSummary({
             scroll, controles e seus efeitos continuam montados. */}
         {title ? <Text key={`title-${fontScale}`} style={styles.title} accessibilityRole="header">{title}</Text> : null}
         <Text key={`phrase-${fontScale}`} style={styles.phrase}>{resultPhrase}</Text>
-        {/* Literais, com o da lição primeiro: `maestro-contract` extrai daqui a copy
-            que o caminho dourado 1 afirma. */}
         {/* Com 0 estrela a lição também conta como concluída na trilha: o
             subtítulo diz o estado, e a faixa, o Pixel e a frase dizem o resultado. */}
         <React.Fragment key={`subtitle-${fontScale}`}>
           {kind !== 'review' ? (
-            <Text style={styles.subtitle}>A lição foi concluída</Text>
+            <Text style={styles.subtitle}>{t('lessonSummaryLessonCompleted')}</Text>
           ) : (
-            <Text style={styles.subtitle}>Revisão concluída</Text>
+            <Text style={styles.subtitle}>{t('lessonSummaryReviewCompleted')}</Text>
           )}
         </React.Fragment>
         {recordStars !== undefined && recordStars > stars ? (
           <Text key={`record-${fontScale}`} style={styles.record}>
-            {`Seu recorde nesta lição: ${recordStars} ${recordStars === 1 ? 'estrela' : 'estrelas'}`}
+            {recordStars === 1
+              ? t('lessonSummaryRecordOne', { count: recordStars })
+              : t('lessonSummaryRecordMany', { count: recordStars })}
           </Text>
         ) : null}
 
-        <View accessible accessibilityRole="text" accessibilityLabel={`XP: ${xpResult}`} style={styles.xp}>
+        <View accessible accessibilityRole="text" accessibilityLabel={t('lessonSummaryXpA11y', { result: xpResult })} style={styles.xp}>
           <Text key={`xp-${fontScale}`} style={xpAwarded !== null && xpAwarded > 0 ? styles.xpAmount : styles.xpStatus}>
             {xpAwarded !== null && xpAwarded > 0 ? `+${xpAwarded} XP` : xpResult}
           </Text>
         </View>
 
         <View style={styles.results}>
-          <ResultRow label="Respostas corretas" value={`${correctAnswers} de ${totalQuestions} corretas`} stacked={largeText} fontScale={fontScale} />
+          <ResultRow label={t('lessonSummaryCorrectLabel')} value={t('lessonSummaryCorrectValue', { correct: correctAnswers, total: totalQuestions })} stacked={largeText} fontScale={fontScale} />
           {/* O total inclui lições, checkpoints e conquista; o rótulo continua sendo etapas. */}
           {unitTotal > 0 ? (
-            <ResultRow label="Progresso da unidade" value={`${unitCompleted} de ${unitTotal} etapas`} stacked={largeText} fontScale={fontScale} />
+            <ResultRow label={t('lessonSummaryUnitProgressLabel')} value={t('lessonSummaryUnitProgressValue', { completed: unitCompleted, total: unitTotal })} stacked={largeText} fontScale={fontScale} />
           ) : null}
         </View>
 
@@ -201,21 +205,23 @@ export function LessonSummary({
 
         {nextReviewInDays !== null ? (
           <Text key={`schedule-${fontScale}`} style={styles.reviewSchedule}>
-            {`Próxima revisão em ${nextReviewInDays} ${nextReviewInDays === 1 ? 'dia' : 'dias'}`}
+            {nextReviewInDays === 1
+              ? t('lessonSummaryNextReviewOne', { days: nextReviewInDays })
+              : t('lessonSummaryNextReviewMany', { days: nextReviewInDays })}
           </Text>
         ) : null}
 
         {kind === 'review' ? null : currentRating === null ? (
           <View style={styles.ratingSection}>
-            <Text key={`rating-label-${fontScale}`} style={styles.ratingLabel}>Avalie a aula</Text>
-            <Text key={`rating-optional-${fontScale}`} style={styles.ratingOptional}>É opcional</Text>
+            <Text key={`rating-label-${fontScale}`} style={styles.ratingLabel}>{t('lessonSummaryRateTitle')}</Text>
+            <Text key={`rating-optional-${fontScale}`} style={styles.ratingOptional}>{t('lessonSummaryRateOptional')}</Text>
             <View style={styles.ratingRow}>
               {RATING_SLOTS.map((n) => (
                 <Pressable
                   key={n}
                   onPress={() => onRate(n)}
                   accessibilityRole="button"
-                  accessibilityLabel={`Avaliar a aula com ${n} de 5`}
+                  accessibilityLabel={t('lessonSummaryRateButtonA11y', { rating: n })}
                   style={styles.ratingButton}
                 >
                   <DecorativeIcon name="star" size={28} color={galaxyColors.textSecondary} />
@@ -224,15 +230,15 @@ export function LessonSummary({
             </View>
           </View>
         ) : (
-          <Text key={`rating-given-${fontScale}`} style={styles.ratingGiven}>{`Você avaliou esta aula com ${currentRating} de 5`}</Text>
+          <Text key={`rating-given-${fontScale}`} style={styles.ratingGiven}>{t('lessonSummaryRatedGiven', { rating: currentRating })}</Text>
         )}
       </ScrollView>
 
       <View testID="lesson-summary-footer" style={[styles.footer, fixedFooter.footerStyle]}>
-        <AppButton label="Continuar" accessibilityHint={continueHint} onPress={onContinue} variant="galaxy" />
+        <AppButton testID="lesson-summary-continue" label={t('lessonSummaryContinue')} accessibilityHint={resolvedContinueHint} onPress={onContinue} variant="galaxy" />
         {/* Continuar segue como a ação principal; Refazer é a alternativa. */}
         {kind === 'lesson' && correctAnswers < totalQuestions && onRetry ? (
-          <AppButton label="Refazer" onPress={onRetry} variant="secondary" />
+          <AppButton testID="lesson-summary-retry" label={t('lessonSummaryRetry')} onPress={onRetry} variant="secondary" />
         ) : null}
       </View>
       {/* Zero estrela é zero acerto: nada a comemorar, e a frase já diz o resultado. */}

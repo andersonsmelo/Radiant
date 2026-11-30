@@ -3,6 +3,7 @@ import { AccessibilityInfo, Text, View } from 'react-native';
 import type { TrueFalsePayload } from '../../../types/learningActivity';
 import { decodeTrueFalseValue } from './InteractionAnswerValue';
 import { EnterView, TapChip, f2Styles } from './TapChip';
+import { useCopy } from '../../../localization/localization';
 
 type Props = { payload: TrueFalsePayload; value?: string; onChange: (value: string) => void; submitted?: boolean };
 
@@ -16,28 +17,33 @@ type Props = { payload: TrueFalsePayload; value?: string; onChange: (value: stri
 export const statementStem = (text: string): string => text.replace(/[.…\s]+$/u, '');
 
 export function TrueFalseStepRenderer({ payload, value, onChange, submitted = false }: Props) {
+    const t = useCopy();
+    const rightLabel = t('lessonTrueFalseRightLabel');
+    const wrongLabel = t('lessonTrueFalseWrongLabel');
+    const rightLower = t('lessonTrueFalseRightLower');
+    const wrongLower = t('lessonTrueFalseWrongLower');
     const judged = decodeTrueFalseValue(value).slice(0, payload.statements.length);
     const current = payload.statements[judged.length];
     const judge = (verdict: boolean) => {
         if (submitted || !current) return;
         const right = verdict === current.isTrue;
-        AccessibilityInfo.announceForAccessibility(`${right ? 'Acertou.' : 'Não é isso.'} ${current.explanation}`);
+        AccessibilityInfo.announceForAccessibility(`${right ? t('lessonHit') : t('lessonMiss')} ${current.explanation}`);
         onChange(JSON.stringify([...judged, verdict]));
     };
 
     return (
         <EnterView>
             <Text style={f2Styles.prompt}>{payload.prompt}</Text>
-            <Text style={f2Styles.secondary}>{`Afirmação ${Math.min(judged.length + 1, payload.statements.length)} de ${payload.statements.length}`}</Text>
+            <Text style={f2Styles.secondary}>{t('lessonStatementCounter', { current: Math.min(judged.length + 1, payload.statements.length), total: payload.statements.length })}</Text>
             {/* A afirmação da vez vem primeiro, ao alcance sem rolar; abaixo, só o retorno da última julgada. */}
             {current && !submitted ? (
                 <EnterView key={current.id}>
                     <Text style={f2Styles.section}>{current.text}</Text>
                     <View style={f2Styles.wrap}>
-                        <TapChip testID="true-false-certo" label="Certo" accessibilityLabel={`Certo: ${current.text}`}
-                            accessibilityHint="Julga esta afirmação. O julgamento não pode ser trocado." onPress={() => judge(true)} />
-                        <TapChip testID="true-false-errado" label="Errado" accessibilityLabel={`Errado: ${current.text}`}
-                            accessibilityHint="Julga esta afirmação. O julgamento não pode ser trocado." onPress={() => judge(false)} />
+                        <TapChip testID="true-false-certo" label={rightLabel} accessibilityLabel={`${rightLabel}: ${current.text}`}
+                            accessibilityHint={t('lessonTrueFalseJudgeHint')} onPress={() => judge(true)} />
+                        <TapChip testID="true-false-errado" label={wrongLabel} accessibilityLabel={`${wrongLabel}: ${current.text}`}
+                            accessibilityHint={t('lessonTrueFalseJudgeHint')} onPress={() => judge(false)} />
                     </View>
                 </EnterView>
             ) : null}
@@ -45,10 +51,16 @@ export function TrueFalseStepRenderer({ payload, value, onChange, submitted = fa
                 const right = judged[index] === statement.isTrue;
                 return (
                     <View key={statement.id} style={f2Styles.column} accessible accessibilityLabel={
-                        `Afirmação ${index + 1}: ${statementStem(statement.text)}. Você marcou ${judged[index] ? 'certo' : 'errado'}. ${right ? 'Acertou.' : 'Não é isso.'} ${statement.explanation}`}>
+                        t('lessonTrueFalseVerdictA11y', {
+                            index: index + 1,
+                            stem: statementStem(statement.text),
+                            choice: judged[index] ? rightLower : wrongLower,
+                            result: right ? t('lessonHit') : t('lessonMiss'),
+                            explanation: statement.explanation,
+                        })}>
                         <Text style={f2Styles.body}>{statement.text}</Text>
-                        <TapChip label={`${judged[index] ? 'Certo' : 'Errado'}: ${right ? 'acertou' : 'não é isso'}`}
-                            accessibilityLabel={`Você marcou ${judged[index] ? 'certo' : 'errado'}`} disabled selected
+                        <TapChip label={`${judged[index] ? rightLabel : wrongLabel}: ${right ? t('lessonHitShort') : t('lessonMissShort')}`}
+                            accessibilityLabel={t('lessonTrueFalseYouMarkedA11y', { choice: judged[index] ? rightLower : wrongLower })} disabled selected
                             verdict={right ? 'correct' : 'incorrect'} />
                         <Text style={f2Styles.secondary}>{statement.explanation}</Text>
                     </View>

@@ -48,6 +48,8 @@ export const journeyPtBR = {
     journeyCompletionTitle: "Unidade concluída",
     journeyCompletionLabel: "{unit}. Unidade concluída.",
     journeyCompletionBody: "Você fechou {unit}. Cada aula e cada conferência dela contam no seu caminho.",
+    journeyStageAssessmentTitle: "Avaliação {index} de {total}",
+    journeyStageAssessmentDescription: "{count} itens desta competência. A aprovação exige {percent}%.",
 } as const;
 
 export const journeyEnUS = {
@@ -100,4 +102,6 @@ export const journeyEnUS = {
     journeyCompletionTitle: "Unit Complete",
     journeyCompletionLabel: "{unit}. Unit complete.",
     journeyCompletionBody: "You finished {unit}. Each lesson and knowledge check counts toward your Study Path.",
+    journeyStageAssessmentTitle: "Assessment {index} of {total}",
+    journeyStageAssessmentDescription: "{count} items for this competency. Passing requires {percent}%.",
 } satisfies Record<keyof typeof journeyPtBR, string>;
