@@ -30,17 +30,17 @@ Para manter as tabelas legíveis e rastreáveis, cada entrada referencia um cód
 
 ---
 
-## 2. Unidades e convenções nos EUA (subsídio à Decisão D8 — sem decidir)
+## 2. Unidades e convenções nos EUA (Decisão D8 do dono em 2026-11-30)
 
-A decisão **D8** (`docs/plans/2026-11-29-lancamento-eua.md`, § 2) cabe ao dono. O levantamento abaixo compara o que as referências americanas adotam na prática e apresenta uma **recomendação** para facilitar a decisão na Porta P2.
+> **Estado da convenção (atualizado em 2026-11-30):** a convenção abaixo **deixou de ser provisória por decisão do dono em `2026-11-30`** (Decisão **D8**: **SI** como padrão principal, **distância de posicionamento nas duas formas** como `40 in (100 cm)` e **ponto decimal `.`**) e **segue sujeita à revisão do tecnólogo dos EUA (D5)** antes da publicação final.
 
-| Dimensão | O que as referências dos EUA usam | Fontes primárias (URL / referência e data) | Recomendação (aguarda D8 do dono) |
+| Dimensão | O que as referências dos EUA usam | Fontes primárias (URL / referência e data) | Decisão vigente (dono, 2026-11-30; sujeita à revisão do tecnólogo) |
 | --- | --- | --- | --- |
-| **Grandezas de radiação (dose e atividade)** | Padrões técnicos, regulação recente e livros modernos nos EUA adotam **SI como unidade principal**: `mGy` / `Gy` (dose absorvida e kerma no ar), `mSv` / `Sv` (dose equivalente e efetiva), `Bq` / `MBq` (atividade). A prática clínica hospitalar e regulamentos mais antigos (10 CFR Part 20 da NRC) ainda convivem com **unidades convencionais** (`rad`, `rem`, `mrem`, `R`, `mCi`) em dosímetros antigos e medicina nuclear. | **NCRP** (`https://ncrponline.org/`, 2026-11-29); **NIST-SI** (`https://www.nist.gov/pml/owm/metric-si/si-units`, 2026-11-29); **FDA-CT** (`https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct`, 2026-11-29); **Bushong** (12th ed.). | **Recomendar SI como padrão principal** (`mGy`, `mSv`, `MBq`, `Gy`), com menção à equivalência convencional entre parênteses **apenas** quando a lição ensinar conversão de unidades ou limites históricos dos EUA (ex.: `50 mSv (5 rem)`). Mantém paridade total com os 40 JSONs atuais (`mSv`, `mGy`, `keV`, `MHz`, `T`). |
-| **Distâncias de posicionamento (SID / DFRI)** | Em salas de radiografia nos EUA, a rotina fala em **polegadas** (`40 in` para mesa/grade padrão, `72 in` para tórax e coluna cervical lateral). Os dois maiores livros-texto americanos (**Bontrager** e **Merrill's**) imprimem **notação dupla**: polegadas seguidas de centímetros entre parênteses (`40 in (100 cm)`, `72 in (180 cm)`). | **Bontrager** (10th ed.); **Merrill's** (15th ed.); **FDA-Rad** (`https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiography`, 2026-11-29). | **Recomendar notação dupla para SID/DFRI** (`40 in (100 cm)`, `72 in (180 cm)`), porque atende imediatamente estudantes clínicos nos EUA sem perder precisão métrica. |
-| **Espessura de corte, anatomia e blindagem** | TC, RM, ultrassom, anatomia e distâncias de proteção usam **sistema métrico** (`mm`, `cm`, `m`) em toda a literatura americana (ex.: `1.5 T`, `3 T`, `5 mm slice`, `2 m`). | **ACR-PPTS** (`https://www.acr.org/clinical-resources/clinical-tools-and-reference/practice-parameters-and-technical-standards`, 2026-11-29); **RadInfo** (`https://www.radiologyinfo.org/`, 2026-11-29); **FDA-CT** (2026-11-29). | **Recomendar métrico puro (`mm`, `cm`, `m`)** para cortes de TC/RM, anatomia, tamanhos de campo (exceto formatos de receptor tradicionais quando citados em polegadas) e blindagem. |
-| **Separador decimal e de milhar** | Inglês americano e NIST usam **ponto (`.`)** como separador decimal (`1.5 T`, `0.5 mm`, `2.5 mSv`) e **vírgula (`,`)** como separador de milhar (`1,000`, `10,000`). O corpus atual em pt-BR tem 134 ocorrências com vírgula decimal em texto corrido que devem ser convertidas. | **NIST-SI** (`https://www.nist.gov/pml/owm/metric-si/si-units`, 2026-11-29). | **Recomendar ponto decimal (`.`) e vírgula de milhar (`,`)** em 100% do conteúdo e da interface `en-US`, sempre com espaço entre número e unidade (`70 kVp`, `10 mAs`, `1.5 T`), exceto `%` e `°` (`15°`, `90%`). |
-| **Tensão de tubo (`kV` vs `kVp`)** | Em radiografia convencional nos EUA, **Bontrager**, **Bushong** e **Fauber** usam `kVp` (*kilovoltage peak*). Em TC e normas IEC/FDA recentes, usa-se frequentemente `kV` (ou `kVp`). | **Bushong** (12th ed.); **Fauber** (6th ed.); **FDA-CT** (2026-11-29). | **Recomendar `kVp`** em radiografia/fluoroscopia e **`kV`** em TC (aceitando `kVp` quando enfatizar o valor de pico). |
+| **Grandezas de radiação (dose e atividade)** | Padrões técnicos, regulação recente e livros modernos nos EUA adotam **SI como unidade principal**: `mGy` / `Gy` (dose absorvida e kerma no ar), `mSv` / `Sv` (dose equivalente e efetiva), `Bq` / `MBq` (atividade). A prática clínica hospitalar e regulamentos mais antigos (10 CFR Part 20 da NRC) ainda convivem com **unidades convencionais** (`rad`, `rem`, `mrem`, `R`, `mCi`) em dosímetros antigos e medicina nuclear. | **NCRP** (`https://ncrponline.org/`, 2026-11-29); **NIST-SI** (`https://www.nist.gov/pml/owm/metric-si/si-units`, 2026-11-29); **FDA-CT** (`https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct`, 2026-11-29); **Bushong** (12th ed.). | **Adotado SI como padrão principal** (`mGy`, `Gy`, `mSv`, `Sv`, `Bq`, `MBq`), com menção à equivalência convencional entre parênteses **apenas** quando a lição ensinar conversão de unidades ou limites históricos dos EUA (ex.: `50 mSv (5 rem)`). Mantém paridade total com os 40 JSONs atuais (`mSv`, `mGy`, `keV`, `MHz`, `T`). *Sujeito à revisão do tecnólogo (D5).* |
+| **Distâncias de posicionamento (SID / DFRI)** | Em salas de radiografia nos EUA, a rotina fala em **polegadas** (`40 in` para mesa/grade padrão, `72 in` para tórax e coluna cervical lateral). Os dois maiores livros-texto americanos (**Bontrager** e **Merrill's**) imprimem **notação dupla**: polegadas seguidas de centímetros entre parênteses (`40 in (100 cm)`, `72 in (180 cm)`). | **Bontrager** (10th ed.); **Merrill's** (15th ed.); **FDA-Rad** (`https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiography`, 2026-11-29). | **Adotada notação dupla para SID/DFRI** (`40 in (100 cm)`, `72 in (180 cm)`), atendendo estudantes clínicos nos EUA sem perder precisão métrica. *Sujeito à revisão do tecnólogo (D5).* |
+| **Espessura de corte, anatomia e blindagem** | TC, RM, ultrassom, anatomia e distâncias de proteção usam **sistema métrico** (`mm`, `cm`, `m`) em toda a literatura americana (ex.: `1.5 T`, `3 T`, `5 mm slice`, `2 m`). | **ACR-PPTS** (`https://www.acr.org/clinical-resources/clinical-tools-and-reference/practice-parameters-and-technical-standards`, 2026-11-29); **RadInfo** (`https://www.radiologyinfo.org/`, 2026-11-29); **FDA-CT** (2026-11-29). | **Adotado métrico puro (`mm`, `cm`, `m`)** para cortes de TC/RM, anatomia, tamanhos de campo (exceto formatos de receptor tradicionais quando citados em polegadas) e blindagem. *Sujeito à revisão do tecnólogo (D5).* |
+| **Separador decimal e de milhar** | Inglês americano e NIST usam **ponto (`.`)** como separador decimal (`1.5 T`, `0.5 mm`, `2.5 mSv`) e **vírgula (`,`)** como separador de milhar (`1,000`, `10,000`). O corpus atual em pt-BR tem 134 ocorrências com vírgula decimal em texto corrido que devem ser convertidas. | **NIST-SI** (`https://www.nist.gov/pml/owm/metric-si/si-units`, 2026-11-29). | **Adotado ponto decimal (`.`) e vírgula de milhar (`,`)** em 100% do conteúdo e da interface `en-US`, sempre com espaço entre número e unidade (`70 kVp`, `10 mAs`, `1.5 T`), exceto `%` e `°` (`15°`, `90%`). *Sujeito à revisão do tecnólogo (D5).* |
+| **Tensão de tubo (`kV` vs `kVp`)** | Em radiografia convencional nos EUA, **Bontrager**, **Bushong** e **Fauber** usam `kVp` (*kilovoltage peak*). Em TC e normas IEC/FDA recentes, usa-se frequentemente `kV` (ou `kVp`). | **Bushong** (12th ed.); **Fauber** (6th ed.); **FDA-CT** (2026-11-29). | **Adotado `kVp`** em radiografia/fluoroscopia e **`kV`** em TC (aceitando `kVp` quando enfatizar o valor de pico). *Sujeito à revisão do tecnólogo (D5).* |
 
 ---
 
@@ -484,3 +484,160 @@ PY
 | Cartão Dourado (`cartao-dourado`) | Gold Card | **UI-App** (`subscriptionCopy.ts`, 2026-11-29) | Uma das 3 decorações exclusivas de perfil liberadas pela assinatura. |
 | Lembretes de estudo (canal de notificação) | Study reminders | **UI-App** (`catalog.ts` `studyChannelName`, 2026-11-29) | Nome do canal local de notificações de estudo em `en-US`. |
 | Conta da Apple | Apple Account | **UI-App** (`subscriptionCopy.ts`, 2026-11-29); **Apple** (`https://developer.apple.com/`, 2026-11-29) | Termo oficial atual da Apple (substituiu "Apple ID" a partir do iOS 18). |
+
+---
+
+### 5.8 Adendo EUA-B5 — dúvidas da `m01` (EUA-A4) e termos novos de `m17` a `m24` (`2026-11-30`)
+
+> **Escopo do adendo:** registra (a) as **6 dúvidas terminológicas levantadas na tradução piloto da `m01`** (`docs/handoff/lancamento-eua/EUA-A4-retorno.md`) e (b) os **termos técnicos novos encontrados na tradução de `m17` a `m24`**. Cada entrada cita explicitamente a(s) unidade(s) onde apareceu. Termos sem referência terminológica exclusiva dos EUA ou com preferência estilística em aberto estão marcados como **`a confirmar pelo tecnólogo`**.
+
+#### 5.8.1 Seis dúvidas da `m01` (registradas no retorno da EUA-A4)
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Técnico em radiologia / tecnólogo (forma curta em aula) | `radiologic technologist` (forma curta: `technologist`; `radiographer` só no papel geral) | `m01` | **ASRT-PS** (2026-11-29) | Confirmar se a alternância `radiologic technologist` / `technologist` (vs. `radiographer`) soa natural ao estudante dos EUA (**a confirmar pelo tecnólogo**). |
+| Laudo médico / laudar | `radiology report` / `interpret the image` | `m01` | **ACR-PPTS** (2026-11-29); **RadInfo** (2026-11-29) | Evita `diagnosis` quando se refere especificamente ao documento formal do radiologista (**a confirmar pelo tecnólogo**). |
+| Pedido médico / solicitação de exame | `exam order` (também `imaging order`) | `m01` | **ASRT-PS** (2026-11-29) | Padrão clínico nos EUA; evitar `prescription` (reservado a medicamentos). Confirmar preferência entre `exam order` e `imaging order` (**a confirmar pelo tecnólogo**). |
+| Prontuário | `medical record` (ou `patient chart` em fala informal) | `m01` | **ACR-PPTS** (2026-11-29); **ASRT-PS** (2026-11-29) | Confirmar uso alternado `medical record` / `patient chart` nas cenas de sala (**a confirmar pelo tecnólogo**). |
+| Acompanhante | `companion` / `family member` | `m01` | **a confirmar pelo tecnólogo** | Usado conforme contexto de sala de espera/exame; sem termo padronizado único em fonte dos EUA (**a confirmar pelo tecnólogo**). |
+| Unidade (módulo do currículo) e nomes do elenco (`Prof. Lia`, `Dr. Carlos`) | `unit`; nomes próprios `Pixel`, `Prof. Lia`, `Dr. Carlos` | `m01` | **UI-App** (2026-11-29); **a confirmar pelo tecnólogo** | `unit` na UI/títulos; confirmar se `Prof. Lia` (para `clinical instructor` / supervisora) e `Dr. Carlos` soam naturais em ambiente clínico dos EUA (**a confirmar pelo tecnólogo**). |
+
+#### 5.8.2 Termos novos de `m17` — Segurança do paciente na sala
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Pulseira (de identificação) | `ID wristband` / `wristband` | `m17` | OpenStax *Clinical Nursing Skills* (fonte da `m17`) | Conferida com dois identificadores do paciente. |
+| Maca | `stretcher` | `m17` | **Bontrager** (10th ed.); OpenStax *Clinical Nursing Skills* | Termo clínico padrão nos EUA (sinônimo: `gurney`). |
+| Prancha de transferência | `transfer board` | `m17` | OpenStax *Clinical Nursing Skills* | Ponte sobre o vão entre maca e mesa durante transferência lateral (também `slide board`). |
+| Grade lateral (da maca) | `side rail` / `stretcher rail` | `m17` | OpenStax *Clinical Nursing Skills* | Barra lateral de proteção contra quedas. |
+| Soro / Linha de soro / Acesso | `IV line` / `IV tubing` / `IV access` | `m17` | **ACR-PPTS** (2026-11-29); OpenStax *Clinical Nursing Skills* | Manter sigla `IV`; conferir folga antes de mover o paciente. |
+| Sonda / Bolsa de sonda | `catheter` / `catheter bag` | `m17` | OpenStax *Clinical Nursing Skills* | Dispositivo com linha/bolsa conduzido pela equipe clínica na transferência. |
+| Dreno | `drain` / `surgical drain` | `m17` | OpenStax *Clinical Nursing Skills* | Linha cirúrgica que exige cuidado e apoio da equipe. |
+| Cadeira de rodas | `wheelchair` | `m17` | **Bontrager** (10th ed.); OpenStax *Clinical Nursing Skills* | Freios travados antes de qualquer deslocamento de peso. |
+| Apoio de queixo | `chin rest` | `m17` | **Bontrager** (10th ed.) | Superfície de contato direto em estativa vertical/odontologia. |
+| Suporte de tórax / Apoio do receptor vertical | `upright chest board` / `upright receptor handgrip` | `m17` | **Bontrager** (10th ed.); **a confirmar pelo tecnólogo** | Confirmar rótulo mais comum em salas dos EUA (`chest board` vs. `wall Bucky` / `upright receptor`). |
+| Manopla do tubo | `x-ray tube handle` | `m17` | **a confirmar pelo tecnólogo** | Superfície de alto toque do operador higienizada entre pacientes. |
+| Teclado do comando | `control console keyboard` | `m17` | **a confirmar pelo tecnólogo** | Superfície de alto toque do operador sujeita a contaminação cruzada pelas mãos. |
+| Tempo de ação (desinfetante) | `contact time` | `m17` | **a confirmar pelo tecnólogo** | Tempo úmido mínimo de ação do desinfetante (também `dwell time`); confirmar preferência clínica EUA. |
+| Desinfecção | `disinfection` | `m17` | **ACR-PPTS** (2026-11-29) | Higienização entre pacientes (ex.: transdutores e superfícies de sala). |
+| Sala de comando / Interfone | `control room` / `intercom` | `m17` | **Bontrager** (10th ed.); **FDA-CT** (2026-11-29) | Área do operador e comunicação bidirecional com a sala de exame. |
+| Carrinho de emergência | `crash cart` | `m17` | OpenStax *Clinical Nursing Skills* | Termo hospitalar padrão nos EUA (sinônimo: `code cart`); operado pela equipe de emergência. |
+| Saída de oxigênio | `oxygen outlet` | `m17` | **a confirmar pelo tecnólogo** | Ponto de parede de gás medicinal na sala de exame. |
+| Botão de chamada | `call button` | `m17` | **a confirmar pelo tecnólogo** | Acionador de chamada de emergência/enfermagem na parede da sala. |
+| Convulsão / Palidez / Falta de ar | `seizure` / `pallor` / `shortness of breath` | `m17` | **OpenStax** (2026-11-29); *Am J Crit Care* (fonte da `m17`) | Sinais clínicos de alerta que exigem pausa imediata e acionamento da equipe. |
+
+#### 5.8.3 Termos novos de `m18` e `m24` — Esqueleto, articulações, marcos e membro inferior/pelve/coluna
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Esqueleto apendicular | `appendicular skeleton` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Par de `esqueleto axial` (§ 5.5). |
+| Cintura escapular / Cintura pélvica | `pectoral girdle` (`shoulder girdle`) / `pelvic girdle` | `m18` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | `pectoral girdle` alinha ao termo principal do OpenStax 7.1. |
+| Osso do quadril | `hip bone` (`coxal bone`) | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Fusão de ílio, ísquio e púbis. |
+| Cóccix | `coccyx` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Segmento terminal fundido da coluna vertebral. |
+| Medial / Distal | `medial` / `distal` | `m18` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Termos direcionais fundamentais de anatomia e posicionamento. |
+| Osso longo / curto / plano / irregular / sesamoide | `long` / `short` / `flat` / `irregular` / `sesamoid bone` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Classificação morfológica dos ossos (`patella` como maior sesamoide em `m24`). |
+| Diáfise / Epífise (proximal / distal) | `diaphysis` (`shaft`) / `epiphysis` (`proximal` / `distal`) | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Regiões do osso longo (`femoral shaft` em `m24`). |
+| Cavidade medular / Osso esponjoso | `medullary cavity` / `spongy bone` | `m18` | **OpenStax** (2026-11-29) | `spongy bone` é o termo primário no OpenStax (sinônimos: `trabecular` / `cancellous`). |
+| Cartilagem articular | `articular cartilage` | `m18` | **OpenStax** (2026-11-29) | Reveste as epífises nas articulações sinoviais. |
+| Placa de crescimento / Linha epifisial | `growth plate` (`epiphyseal plate`) / `epiphyseal line` | `m18` | **OpenStax** (2026-11-29) | Preserva clareza didática para estudantes iniciantes. |
+| Curva sacrococcígea | `sacrococcygeal curve` | `m18` | **OpenStax** (2026-11-29) | Curvatura primária da coluna vertebral. |
+| Articulação fibrosa / cartilagínea / sinovial | `fibrous` / `cartilaginous` / `synovial joint` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Classificação estrutural das articulações. |
+| Articulação bola e soquete / em dobradiça | `ball-and-socket joint` / `hinge joint` | `m24` | **OpenStax** (2026-11-29) | Tipos funcionais de articulações sinoviais (quadril, joelho). |
+| Sutura (do crânio) | `skull suture` (`cranial suture`) | `m18` | **OpenStax** (2026-11-29) | Exemplo clássico de articulação fibrosa. |
+| Disco intervertebral | `intervertebral disc` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Grafia `disc` (padrão OpenStax e Bontrager em anatomia espinhal). |
+| Cápsula articular / Cavidade articular | `articular capsule` / `joint cavity` | `m18` | **OpenStax** (2026-11-29) | Componentes da articulação sinovial. |
+| Membrana sinovial / Líquido sinovial | `synovial membrane` / `synovial fluid` | `m18` | **OpenStax** (2026-11-29) | Lubrificação intra-articular. |
+| Ligamento / Tendão | `ligament` / `tendon` | `m18`, `m24` | **OpenStax** (2026-11-29) | Osso-osso vs. músculo-osso (`patellar tendon` / `quadriceps tendon` em `m24`). |
+| Flexão / Extensão / Abdução / Adução | `flexion` / `extension` / `abduction` / `adduction` | `m18` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Movimentos articulares básicos. |
+| Marcos de superfície | `surface landmarks` (`topographic landmarks`) | `m18` | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Referências ósseas palpáveis para posicionamento. |
+| Margem costal (inferior) | `costal margin` (`inferior costal margin`) | `m18` | **Bontrager** (10th ed.); **OpenStax** (2026-11-29) | Limite inferior da caixa torácica. |
+| Espinha ilíaca ântero-superior | `anterior superior iliac spine` | `m18` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Escrito por extenso na prosa da aula (evita caixa alta `ASIS` no lint). |
+| Trocânter maior / Trocânter menor | `greater trochanter` / `lesser trochanter` | `m18`, `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Marcos do fêmur proximal. |
+| Tálus / Navicular / Cuboide / Cuneiformes | `talus` / `navicular` / `cuboid` / `cuneiforms` (`cuneiform bones`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Ossos do tarso (além de `calcaneus`, já em § 5.5). |
+| Hálux | `great toe` (`hallux`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Primeiro dedo do pé (duas falanges). |
+| Maléolo (`maléolo medial` / `lateral`) | `malleolus` (`medial` / `lateral malleolus`, pl. `malleoli`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Projeções distais de tíbia e fíbula no tornozelo. |
+| Côndilo (`medial` / `lateral`) / Sulco patelar | `condyle` (`medial` / `lateral condyle`) / `patellar groove` (`patellar surface`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Estruturas articulares do joelho. |
+| Eminência intercondilar / Fossa intercondilar | `intercondylar eminence` / `intercondylar fossa` | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Eminência na tíbia proximal; fossa no fêmur distal posterior. |
+| Tuberosidade da tíbia / Cabeça da fíbula | `tibial tuberosity` / `fibular head` (`head of the fibula`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Marcos da perna proximal/joelho. |
+| Cabeça do fêmur / Colo do fêmur / Acetábulo | `femoral head` / `femoral neck` / `acetabulum` | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Componentes da articulação do quadril. |
+| Ílio / Ísquio / Forame obturado | `ilium` / `ischium` / `obturator foramen` | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Ossos e abertura da pelve (`pubis` já em § 5.5). |
+| Articulação sacroilíaca | `sacroiliac joint` (`SI joint`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Articulação entre sacro e ílio. |
+| Corpo vertebral / Arco vertebral / Pedículo / Lâmina | `vertebral body` / `vertebral arch` / `pedicle` / `lamina` (pl. `laminae`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Partes estruturais da vértebra típica. |
+| Forame vertebral / Forame transverso / Processo transverso / Faceta costal | `vertebral foramen` / `transverse foramen` / `transverse process` / `rib facet` (`costal facet`) | `m24` | **OpenStax** (2026-11-29); **Bontrager** (10th ed.) | Marcos diferenciadores de vértebras cervicais e torácicas. |
+
+#### 5.8.4 Termos novos de `m19` — Eletricidade, tubo de raios X e gerador
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Retificador / Retificação (de onda completa) | `rectifier` / `full-wave rectification` | `m19` | **Bushong** (12th ed.) | Mantém corrente unidirecional no tubo de raios X. |
+| Ponte de diodos | `diode bridge` | `m19` | **Bushong** (12th ed.) | Circuito de quatro diodos da retificação de onda completa. |
+| Ondulação (da tensão) | `voltage ripple` | `m19` | **Bushong** (12th ed.); **Fauber** (6th ed.) | Variação entre pico e vale da tensão durante a exposição. |
+| Gerador de alta frequência | `high-frequency generator` | `m19` | **Bushong** (12th ed.); **Fauber** (6th ed.) | Gerador de baixa ondulação de tensão. |
+| Transformador de alta tensão / do filamento | `high-voltage transformer` (`step-up transformer`) / `filament transformer` | `m19` | **Bushong** (12th ed.) | Elevação de tensão para o tubo e alimentação do filamento. |
+| Espira / Razão de espiras | `winding` (`turn`) / `turns ratio` | `m19` | **Bushong** (12th ed.); OpenStax *University Physics Vol. 2* | Relação entre enrolamentos primário e secundário. |
+| Rede elétrica | `line power` (`incoming line power`) | `m19` | **Bushong** (12th ed.) | Alimentação CA predial na entrada do gerador. |
+| Emissão termiônica / Tungstênio | `thermionic emission` / `tungsten` | `m19` | **Bushong** (12th ed.) | Liberação de elétrons no filamento e metal do alvo. |
+| Ampola de vidro / Janela de saída | `glass envelope` / `exit window` (`tube window`) | `m19` | **Bushong** (12th ed.); **FDA-Rad** (2026-11-29) | Envoltório a vácuo e janela do feixe útil. |
+| Ânodo giratório / Pista (do ânodo) | `rotating anode` / `focal track` (`anode track`) | `m19` | **Bushong** (12th ed.) | Dissipação térmica sobre a pista anular do ânodo. |
+| Espectro (de raios X) / Energia média | `x-ray spectrum` (`beam spectrum`) / `average energy` (`mean beam energy`) | `m19` | **Bushong** (12th ed.); **Fauber** (6th ed.) | Distribuição de fótons por energia e endurecimento por filtração. |
+| Radiação de freamento / Radiação característica | `bremsstrahlung radiation` (`braking radiation`) / `characteristic radiation` | `m19` | **Bushong** (12th ed.); **Fauber** (6th ed.) | Espectro contínuo (com glosa `braking` na 1ª menção) vs. picos discretos do alvo. |
+| Arco (aviso de arco) / Aquecimento do tubo | `arcing` (`arcing alert`) / `tube warm-up` | `m19` | **Bushong** (12th ed.) | Descarga anormal no tubo e rotina de aquecimento conforme protocolo do fabricante/serviço. |
+
+#### 5.8.5 Termos novos de `m20` — Sistemas do corpo em funcionamento
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Expiração / Expiração tranquila | `expiration` / `quiet expiration` | `m20` | **OpenStax** (2026-11-29) | Par de `inspiração` (§ 5.1). |
+| Comando de respiração | `breathing instructions` (`breathing cue`) | `m20` | **Bontrager** (10th ed.) | Orientação respiratória definida pelo protocolo de aquisição. |
+| Oxigênio / Dióxido de carbono | `oxygen` / `carbon dioxide` | `m20` | **OpenStax** (2026-11-29) | Troca gasosa pulmonar. |
+| Sistema respiratório / cardiovascular / digestório / urinário / esquelético | `respiratory` / `cardiovascular` / `digestive` / `urinary` / `skeletal system` | `m20` | **OpenStax** (2026-11-29) | Nomes dos grandes sistemas do corpo. |
+| Átrio / Ventrículo / Artéria pulmonar | `atrium` (pl. `atria`) / `ventricle` / `pulmonary artery` | `m20` | **OpenStax** (2026-11-29) | Câmaras cardíacas e vaso da circulação pulmonar. |
+| Circulação pulmonar / Circulação sistêmica | `pulmonary circulation` (`pulmonary loop`) / `systemic circulation` (`systemic loop`) | `m20` | **OpenStax** (2026-11-29) | Circuitos coração–pulmões e coração–corpo. |
+| Peristaltismo / Alças do intestino | `peristalsis` / `bowel loops` | `m20` | **OpenStax** (2026-11-29); **RadInfo** (2026-11-29); **Bontrager** (10th ed.) | Movimentação involuntária abdominal e termo radiológico consagrado para alças intestinais. |
+| Intestino grosso / Ânus / Fezes / Bile / Enzimas digestivas | `large intestine` / `anus` / `stool` / `bile` / `digestive enzymes` | `m20` | **OpenStax** (2026-11-29) | Termos do trato GI e órgãos acessórios (`cólon`/`reto` já em § 5.5). |
+| Ureter / Uretra / Urina | `ureter` / `urethra` / `urine` | `m20` | **OpenStax** (2026-11-29) | Estruturas e produto do sistema urinário (`rins`/`bexiga` já em § 5.5). |
+| Sistema nervoso central / periférico | `central nervous system` / `peripheral nervous system` | `m20` | **OpenStax** (2026-11-29) | Divisão anatômica do sistema nervoso. |
+| Nervo sensorial / Nervo motor / Sinal nervoso | `sensory nerve` / `motor nerve` / `nerve signal` | `m20` | **OpenStax** (2026-11-29) | Vias aferente e eferente. |
+| Hormônio / Glândula / Célula-alvo | `hormone` / `gland` / `target cell` | `m20` | **OpenStax** (2026-11-29) | Sinalização endócrina em contraste com sinalização nervosa. |
+| Jejum | `fasting` | `m20` | **RadInfo** (2026-11-29) | Parte do preparo de exames abdominais conforme protocolo. |
+
+#### 5.8.6 Termos novos de `m21` — Radiobiologia e dosimetria
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Ação direta / Ação indireta | `direct action` / `indirect action` | `m21` | **Bushong** (12th ed.) | Vias de lesão ao DNA (ionização direta vs. radiólise da água). |
+| Radical livre | `free radical` | `m21` | **Bushong** (12th ed.) | Espécie reativa formada na água celular na ação indireta. |
+| Quebra simples / Quebra dupla (do DNA) / Reparo celular | `single-strand break` / `double-strand break` / `cell repair` (`DNA repair`) | `m21` | **Bushong** (12th ed.) | Lesões e reparo de fitas de DNA. |
+| Efeito hereditário / Dose limiar | `hereditary effect` / `threshold dose` | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Conceitos-chave de efeitos estocásticos e determinísticos. |
+| Gray (`Gy`) / Sievert (`Sv`) / Becquerel (`Bq`) | `gray` (`Gy`) / `sievert` (`Sv`) / `becquerel` (`Bq`) | `m21` | **NIST-SI** (2026-11-29); **NCRP** (2026-11-29) | Unidades SI de dose absorvida, equivalente/efetiva e atividade. |
+| Fator de ponderação da radiação / do tecido | `radiation weighting factor` / `tissue weighting factor` | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Fatores adimensionais que derivam dose equivalente e dose efetiva. |
+| Partícula alfa / Atividade (da fonte) | `alpha particle` / `source activity` | `m21` | **Bushong** (12th ed.); **NIST-SI** (2026-11-29) | Partícula de alto fator de ponderação; taxa de decaimento em `Bq`. |
+| Dosímetro de tronco / de anel / junto ao olho / de referência | `torso dosimeter` / `ring dosimeter` / `eye dosimeter` / `control dosimeter` | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Confirmar `torso dosimeter` vs. `whole-body dosimeter` em clínica EUA (**a confirmar pelo tecnólogo**). |
+| Cristalino | `eye lens` | `m21` | **NCRP** (2026-11-29) | Estrutura ocular radiossensível monitorada em dosimetria. |
+| Radiação de fundo | `background radiation` | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Radiação ambiente subtraída pelo dosímetro de referência (`control dosimeter`). |
+| Lei do inverso do quadrado / Fonte pontual | `inverse-square law` / `point source` | `m21` | **Bushong** (12th ed.); **Fauber** (6th ed.) | Relação entre intensidade do feixe e quadrado da distância. |
+| Responsável pela proteção radiológica | `radiation safety officer` (`RSO`) | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Responsável pela gestão de registros ocupacionais e segurança radiológica. |
+| Registro de dose ocupacional | `occupational dose log` (`dose report`) | `m21` | **NCRP** (2026-11-29); **Bushong** (12th ed.) | Relatório periódico de monitoração individual. |
+
+#### 5.8.7 Termos novos de `m22` e `m23` — Processamento, exibição, informática e leitura crítica/rejeitadas
+
+| Termo (pt-BR) | Termo (en-US) | Unidade(s) | Fonte dos EUA (URL e data) | Observação |
+| --- | --- | --- | --- | --- |
+| Histograma / Valores de interesse (`VOI`) | `histogram` / `values of interest` (`VOI`, `range of interest`) | `m22` | **Fauber** (6th ed.); **AAPM** (Report 116, 2026-11-29) | Análise de distribuição de sinais digitais antes do ajuste de exibição. |
+| Tabela de conversão (`LUT`) / Curva de conversão | `lookup table` (`LUT`) / `conversion curve` (`S-shaped curve`) | `m22` | **Fauber** (6th ed.); **Bushong** (12th ed.) | Mapeamento de valores de pixel para tons de cinza exibidos. |
+| Radiação direta / Área colimada / Placa de imagem | `direct radiation` / `collimated area` / `imaging plate` | `m22` | **Fauber** (6th ed.); **Bushong** (12th ed.) | Regiões excluídas do histograma; `imaging plate` para CR. |
+| Realce de borda / Suavização / Nitidez | `edge enhancement` / `smoothing` / `sharpness` | `m22`, `m23` | **Fauber** (6th ed.); **Bushong** (12th ed.) | Filtros espaciais de pós-processamento e percepção de bordas. |
+| Matriz / Campo de visão (`FOV`) / Profundidade de bits | `matrix` / `field of view` (`FOV`) / `bit depth` | `m22` | **Fauber** (6th ed.); **Bushong** (12th ed.) | Parâmetros de amostragem e tamanho de imagem digital. |
+| Padrão de teste / Degraus de cinza / Luz ambiente / Reflexo / Calibração | `test pattern` / `grayscale steps` / `ambient light` / `glare` / `display calibration` | `m22` | **AAPM** (Report 270 / TG-270, 2026-11-29) | Avaliação visual e condições de iluminação da estação de visualização. |
+| Lista de trabalho (`Modality Worklist`) / Cabeçalho DICOM / Número de acesso | `worklist` (`Modality Worklist`) / `DICOM header` / `accession number` | `m22` | **ACR-PPTS** (2026-11-29); NEMA DICOM (`PS3.4`/`PS3.15`, fonte da `m22`) | Integração `RIS` → equipamento → `PACS` e metadados do exame. |
+| `RIS` / Estação de visualização | `RIS` (`Radiology Information System`) / `viewing workstation` | `m22` | **ACR-PPTS** (2026-11-29); **AAPM** (Report 270, 2026-11-29) | Fluxo de pedidos e leitura de imagens arquivadas. |
+| Compressão sem perda / com perda / Taxa de compressão | `lossless compression` / `lossy compression` / `compression ratio` | `m22` | **ACR-PPTS** (2026-11-29); **Bushong** (12th ed.) | Armazenamento e transmissão de exames no `PACS`. |
+| Texto gravado na imagem | `burned-in text` (`burned-in annotation`) | `m22` | NEMA DICOM (`PS3.15`, fonte da `m22`) | Identificadores gravados nos pixels (risco de privacidade ao exportar/anonimizar). |
+| Parada do sistema / Rotina de contingência | `system downtime` / `written downtime procedure` | `m22` | **ACR-PPTS** (2026-11-29) | Procedimento escrito durante indisponibilidade de `RIS`/`PACS`. |
+| Acertar registros / Unir estudos | `reconcile records` / `merge studies` | `m22` | **a confirmar pelo tecnólogo** | Ações administrativas de `PACS`/`RIS` restritas à equipe designada. |
+| Linha morta / Corte de grade / Imagem residual | `dead pixel line` / `grid cutoff` / `ghost image` (`residual image`) | `m23` | **AAPM** (TG-150, 2026-11-29); **Fauber** (6th ed.); **Bushong** (12th ed.) | Artefatos de detector, grade antidifusora e carga residual. |
+| Granulado | `graininess` (`quantum noise`) | `m23` | **Fauber** (6th ed.); **AAPM** (Report 116, 2026-11-29) | Aparência visual de subexposição / ruído quântico. |
+| Campo pulmonar / Ápice pulmonar / Cúpula do diafragma | `lung field` / `lung apex` (pl. `lung apices`) / `dome of the diaphragm` (`hemidiaphragm`) | `m23` | **Bontrager** (10th ed.); **RadInfo** (2026-11-29) | Critérios de cobertura superior e inferior na radiografia de tórax. |
+| Margem clara (da colimação) / Recorte eletrônico | `bright collimation margin` (`collimation border`) / `electronic cropping` (`electronic collimation`) | `m23` | **Fauber** (6th ed.); **Bontrager** (10th ed.); **ASRT-PS** (2026-11-29) | Diferença entre colimação física do feixe e mascaramento em pós-processamento. |
+| Análise de rejeitadas / Lista de rejeitadas | `reject analysis` / `reject log` | `m23` | **AAPM** (2026-11-29); **Fauber** (6th ed.) | Registro sistemático de causas de imagens rejeitadas para melhoria contínua. |
+| Objeto externo / Eletrodo | `external object` / `electrode` (`with lead wire`) | `m23` | **RadInfo** (2026-11-29); **Bontrager** (10th ed.) | Objetos removíveis vs. dispositivos médicos acoplados ao paciente (não removidos por estudantes). |
