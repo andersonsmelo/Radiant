@@ -1,0 +1,2253 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m18",
+    "code": "M18",
+    "title": "Skeleton, Joints, and Surface Landmarks",
+    "summary": "The skeletal names positioning relies on: axial and appendicular groups, long bones, spine regions, joints, and trunk and pelvis landmarks, announcing before touching."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-1-6",
+      "title": "Anatomy and Physiology 2e, section 1.6 Anatomical Terminology",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on directional terms, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-7-1",
+      "title": "Anatomy and Physiology 2e, section 7.1 Divisions of the Skeletal System",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on axial and appendicular skeletons, functions, and bone counts, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-7-3",
+      "title": "Anatomy and Physiology 2e, section 7.3 The Vertebral Column",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on spine regions, vertebral counts, and curvatures, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-7-4",
+      "title": "Anatomy and Physiology 2e, section 7.4 The Thoracic Cage",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on the sternum, jugular notch, and xiphoid process, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-6-2",
+      "title": "Anatomy and Physiology 2e, section 6.2 Bone Classification",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on bone classification by shape, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-6-3",
+      "title": "Anatomy and Physiology 2e, section 6.3 Bone Structure",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on long bone parts, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-8-3",
+      "title": "Anatomy and Physiology 2e, section 8.3 The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on the hip bone, iliac crest, anterior superior iliac spine, and pubic symphysis, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-8-4",
+      "title": "Anatomy and Physiology 2e, section 8.4 Bones of the Lower Limb",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on the greater trochanter of the femur, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-9-1",
+      "title": "Anatomy and Physiology 2e, section 9.1 Classification of Joints",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on joint types, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-9-4",
+      "title": "Anatomy and Physiology 2e, section 9.4 Synovial Joints",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on synovial joint parts, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "openstax-ap-9-5",
+      "title": "Anatomy and Physiology 2e, section 9.5 Types of Body Movements",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "OpenStax open textbook; consulted for facts on flexion, extension, abduction, adduction, and rotation, original wording, no text or figure reproduction."
+    },
+    {
+      "id": "wikipedia-costal-margin",
+      "title": "Costal margin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Costal_margin",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open page (CC BY-SA); consulted only for the definition of the costal margin, no text reproduction. Anatomical fact, not a safety rule."
+    },
+    {
+      "id": "intechopen-shakwane-2024",
+      "title": "Safeguarding Professional Intimate Care and Touch in Nursing Education: Humanistic Care in a Technological Era",
+      "publisher": "IntechOpen (Shakwane, 2024)",
+      "url": "https://www.intechopen.com/chapters/1173549",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access chapter (CC BY 3.0); consulted for the principle of explaining and asking permission before touching and for care around sensitive areas, original wording."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m18-01",
+      "code": "M18.01",
+      "title": "Axial and Appendicular Skeletons",
+      "objective": "Today you will sort bones into the axial and appendicular skeletons and state what each group does.",
+      "competency": "Classify bones into the axial and appendicular skeletons and link each group to its function.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio brought in a model skeleton. I know plenty of bone names, but I don't know how to organize them all."
+          },
+          {
+            "speaker": "caio",
+            "text": "Today the skeleton comes in two boxes, and every single bone fits into one of them."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What rule decides which box each bone belongs in? Let's find out together."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Axis and limbs",
+        "body": "The skeleton has two divisions. The axial skeleton forms the body's axis: the skull, vertebral column (including sacrum and coccyx), and thoracic cage with the ribs and sternum. It protects the brain, spinal cord, heart, and lungs. The appendicular skeleton groups the limb bones and the girdles that attach each limb to the axial skeleton. In the figure, the axis appears in blue tones, and the limbs and girdles appear in amber.",
+        "keyPoints": [
+          "Axial: skull, spine, and thoracic cage.",
+          "Appendicular: limbs and girdles.",
+          "The sacrum is part of the spine, so it belongs to the axis."
+        ],
+        "visual": "esqueleto-axial-apendicular"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to M02. Which term describes what is closer to the body's midline?",
+          "options": [
+            {
+              "label": "Lateral",
+              "correct": false,
+              "feedback": "Lateral is the opposite: farther from the midline, toward the side of the body."
+            },
+            {
+              "label": "Medial",
+              "correct": true,
+              "feedback": "Medial means closer to the body's midline, and lateral means closer to the side."
+            },
+            {
+              "label": "Distal",
+              "correct": false,
+              "feedback": "Distal refers to distance from the trunk along a limb, not distance from the midline."
+            },
+            {
+              "label": "Posterior",
+              "correct": false,
+              "feedback": "Posterior refers to the back of the body, not proximity to the midline."
+            }
+          ],
+          "help": "Think of the pair of terms that contrasts the center of the body with its side.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each bone into the skeletal division it belongs to.",
+          "categories": [
+            "Axial skeleton",
+            "Appendicular skeleton"
+          ],
+          "items": [
+            {
+              "label": "Skull",
+              "category": "Axial skeleton"
+            },
+            {
+              "label": "Scapula",
+              "category": "Appendicular skeleton"
+            },
+            {
+              "label": "Sternum",
+              "category": "Axial skeleton"
+            },
+            {
+              "label": "Femur",
+              "category": "Appendicular skeleton"
+            },
+            {
+              "label": "Sacrum",
+              "category": "Axial skeleton"
+            },
+            {
+              "label": "Humerus",
+              "category": "Appendicular skeleton"
+            }
+          ],
+          "feedbackCorrect": "Spot on: the skull, sternum, and sacrum form the body's axis; the scapula, humerus, and femur belong to the limbs and girdles.",
+          "feedbackIncorrect": "Ask about each bone: does it form the axis (skull, spine, thoracic cage), or does it belong to a limb or girdle?",
+          "help": "Check where each bone sits: in the body's axis or in a limb?",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the bone that attaches the lower limb to the axial skeleton on the patient's left side.",
+          "diagramId": "esqueleto-axial-apendicular",
+          "regions": [
+            {
+              "label": "Skull",
+              "x": 0.424,
+              "y": 0.046,
+              "width": 0.083,
+              "height": 0.122,
+              "alvo": "Crânio"
+            },
+            {
+              "label": "Thoracic cage",
+              "x": 0.393,
+              "y": 0.285,
+              "width": 0.147,
+              "height": 0.145,
+              "alvo": "Caixa torácica"
+            },
+            {
+              "label": "Hip bone",
+              "x": 0.5,
+              "y": 0.52,
+              "width": 0.08,
+              "height": 0.1,
+              "correct": true,
+              "alvo": "Osso do quadril esquerdo"
+            },
+            {
+              "label": "Left femur",
+              "x": 0.48,
+              "y": 0.74,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Fêmur esquerdo"
+            }
+          ],
+          "feedbackCorrect": "Yes: the hip bone is part of the pelvic girdle and attaches the lower limb to the axial skeleton.",
+          "feedbackIncorrect": "That region is part of the body's axis or the limb itself, not what attaches them. Look for the bone between the spine and thigh on the patient's left side.",
+          "help": "Think about what sits between the spine and the femur.",
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the two skeletal divisions.",
+          "statements": [
+            {
+              "text": "The scapula and clavicle attach the upper limb to the axial skeleton.",
+              "correct": true,
+              "feedback": "True: they form the pectoral girdle, which links the upper limb to the body's axis."
+            },
+            {
+              "text": "The ribs belong to the appendicular skeleton because they extend from the spine.",
+              "correct": false,
+              "feedback": "False: the ribs and sternum form the thoracic cage, which belongs to the axial skeleton."
+            },
+            {
+              "text": "The axial skeleton protects the brain, spinal cord, heart, and lungs.",
+              "correct": true,
+              "feedback": "True: the skull, spine, and thoracic cage enclose and protect those organs."
+            },
+            {
+              "text": "The skull belongs to the appendicular skeleton because it sits at the body's top.",
+              "correct": false,
+              "feedback": "False: the skull is part of the axis. The appendicular division holds the limbs and girdles."
+            }
+          ],
+          "feedbackCorrect": "You separated what attaches the limbs from what forms the axis and confirmed what the axis protects.",
+          "feedbackIncorrect": "Reread the concept: the axis is the skull, spine, and thoracic cage; limbs and girdles form the other division.",
+          "help": "For each statement, ask whether it refers to the axis or the limbs.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "At the lab bench, Caio shows a simulated image displaying only a model's scapula, clavicle, and humerus. Duda asks which skeletal division this group belongs to.",
+          "prompt": "What do you tell Duda?",
+          "options": [
+            {
+              "label": "The appendicular skeleton: they are the pectoral girdle and arm bone.",
+              "correct": true,
+              "feedback": "The pectoral girdle and arm bone connect and form the upper limb: appendicular skeleton."
+            },
+            {
+              "label": "The axial skeleton, because the scapula sits right next to the spine.",
+              "correct": false,
+              "feedback": "Being near the spine is not enough: the scapula is part of a girdle attaching the limb to the axis."
+            },
+            {
+              "label": "Half in each group: the clavicle is axial and the rest are appendicular.",
+              "correct": false,
+              "feedback": "The clavicle is also part of the pectoral girdle. None of these three bones forms the skull, spine, or thoracic cage."
+            },
+            {
+              "label": "The axial skeleton, because all three bones are located near the trunk.",
+              "correct": false,
+              "feedback": "Being near the trunk does not define the group: the axis is the skull, spine, and thoracic cage."
+            }
+          ],
+          "help": "Ask whether any of these bones forms the skull, spine, or thoracic cage.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can sort the skeleton into two divisions",
+        "body": "You can now tell whether a bone belongs to the axial or appendicular skeleton and link each group to its role: the axis protects vital organs, and the girdles attach the limbs to the axis.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next lesson, we'll look inside a long bone."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A lumbar vertebra from a teaching model is set aside for study. Which skeletal division does it belong to?",
+          "options": [
+            {
+              "label": "Appendicular, because the lower back bears weight.",
+              "correct": false,
+              "feedback": "Bearing weight does not define the division: the entire vertebral column belongs to the axis."
+            },
+            {
+              "label": "Appendicular, because it sits close to the hip bone.",
+              "correct": false,
+              "feedback": "Being near the pelvis does not change its group: a vertebra belongs to the spine and the axis."
+            },
+            {
+              "label": "Axial, as part of the vertebral column.",
+              "correct": true,
+              "feedback": "A vertebra is part of the spine, and the spine forms the axial skeleton."
+            },
+            {
+              "label": "Half in each, with the body axial and processes not.",
+              "correct": false,
+              "feedback": "A vertebra is not split between divisions: the entire bone belongs to the spine."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "prompt": "Which pair of bones belongs to the appendicular skeleton?",
+          "options": [
+            {
+              "label": "Humerus and hip bone.",
+              "correct": true,
+              "feedback": "The humerus is a limb bone and the hip bone is part of the pelvic girdle: both are appendicular."
+            },
+            {
+              "label": "Sternum and ribs.",
+              "correct": false,
+              "feedback": "The sternum and ribs form the thoracic cage, which belongs to the axial skeleton."
+            },
+            {
+              "label": "Skull and sacrum.",
+              "correct": false,
+              "feedback": "The skull and sacrum are part of the axis: the sacrum belongs to the spine."
+            },
+            {
+              "label": "Lumbar spine and sternum.",
+              "correct": false,
+              "feedback": "Both sit in the body's axis rather than in the limbs or girdles."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the skull, spine, and thoracic cage form the ... skeleton.",
+          "item": {
+            "prompt": "The skull, spine, and thoracic cage form which skeletal division?",
+            "options": [
+              {
+                "label": "The appendicular division, of the limbs.",
+                "correct": false,
+                "feedback": "The appendicular division groups limbs and girdles, not the skull, spine, and thoracic cage."
+              },
+              {
+                "label": "The axial division, the body's axis.",
+                "correct": true,
+                "feedback": "Those three structures form the central axis of the body."
+              },
+              {
+                "label": "The girdles, which attach the limbs.",
+                "correct": false,
+                "feedback": "The girdles are part of the appendicular skeleton and connect to the axis without forming it."
+              },
+              {
+                "label": "A separate group without a fixed name.",
+                "correct": false,
+                "feedback": "The skeleton divides into two named groups, and this one is the axial skeleton."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-1"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A simulated image shows only a model's femur and tibia. Which division do they belong to?",
+            "options": [
+              {
+                "label": "Axial, because they support body weight.",
+                "correct": false,
+                "feedback": "Supporting weight does not define the division: axial means skull, spine, and thoracic cage."
+              },
+              {
+                "label": "Axial, because they sit near the spine.",
+                "correct": false,
+                "feedback": "The femur and tibia are far from the spine and belong to the lower limb."
+              },
+              {
+                "label": "Appendicular, as limb bones.",
+                "correct": true,
+                "feedback": "The femur and tibia are lower limb bones, so they belong to the appendicular skeleton."
+              },
+              {
+                "label": "Half in each division, depending on the bone.",
+                "correct": false,
+                "feedback": "Both are limb bones, and every limb bone belongs to the appendicular skeleton."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-02",
+      "code": "M18.02",
+      "title": "Bone Types and the Long Bone",
+      "objective": "Today you will classify bones by shape and name the parts of a long bone.",
+      "competency": "Classify bones by shape and name the parts of a long bone.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "I brought this model femur so everyone can see its parts."
+          },
+          {
+            "speaker": "duda",
+            "text": "I used to think bones were solid and uniform all the way through. This one has wide ends and a tube in the middle."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What names would you give each section? Let's organize them."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Shape outside, parts inside",
+        "body": "Bones are grouped by shape. Long bones are longer than they are wide, like the femur, humerus, and finger bones: shape decides, not size. Short bones are cube-shaped, like wrist bones. Flat bones are thin, like ribs, sternum, and scapula. Irregular bones, like vertebrae, fit none of those groups. In a long bone, the diaphysis is the middle shaft containing the medullary cavity. The epiphyses are the wide spongy-bone ends covered with articular cartilage. In children, the growth plate is cartilage between epiphysis and diaphysis; in adults, it becomes bone and leaves the epiphyseal line.",
+        "keyPoints": [
+          "Long, short, flat, irregular: shape decides.",
+          "Diaphysis is the shaft; epiphysis is each wide end.",
+          "Articular cartilage covers the epiphyses at joints."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. Which skeletal division does the femur belong to?",
+          "options": [
+            {
+              "label": "Axial, because it supports body weight.",
+              "correct": false,
+              "feedback": "Supporting weight does not define the group: the axial skeleton is the skull, spine, and thoracic cage."
+            },
+            {
+              "label": "Axial, because it forms part of the pelvis.",
+              "correct": false,
+              "feedback": "The pelvis is formed by the hip bones, while the femur is a lower limb bone."
+            },
+            {
+              "label": "Neither, because long bones are their own division.",
+              "correct": false,
+              "feedback": "Bone shape and skeletal division are separate categories: the femur is both long and appendicular."
+            },
+            {
+              "label": "Appendicular, because it is a limb bone.",
+              "correct": true,
+              "feedback": "The femur is a lower limb bone, and limb bones belong to the appendicular skeleton."
+            }
+          ],
+          "help": "Remember where each division starts: the body's axis or the limbs.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Classify each bone by its shape.",
+          "categories": [
+            "Long bone",
+            "Flat bone",
+            "Irregular bone"
+          ],
+          "items": [
+            {
+              "label": "Humerus",
+              "category": "Long bone"
+            },
+            {
+              "label": "Sternum",
+              "category": "Flat bone"
+            },
+            {
+              "label": "Vertebra",
+              "category": "Irregular bone"
+            },
+            {
+              "label": "Finger bone",
+              "category": "Long bone"
+            },
+            {
+              "label": "Scapula",
+              "category": "Flat bone"
+            }
+          ],
+          "feedbackCorrect": "Nice: the humerus and finger bone are long; the sternum and scapula are flat; the vertebra is irregular.",
+          "feedbackIncorrect": "Compare shapes: longer than wide is long, thin and broad is flat, and anything outside those groups is irregular.",
+          "help": "Ignore size and look only at each bone's shape.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three parts of the long bone by tapping a tag and then its dot. The figure shows a whole femur lying flat, with the head that fits into the hip on the left.",
+          "diagramId": "osso-longo",
+          "points": [
+            {
+              "label": "Proximal epiphysis",
+              "alvo": "Epífise proximal",
+              "x": 0.23,
+              "y": 0.41,
+              "where": "on the left, trochanter area before the shaft"
+            },
+            {
+              "label": "Diaphysis",
+              "alvo": "Diáfise",
+              "x": 0.5,
+              "y": 0.48,
+              "where": "in the middle, the long narrow bone shaft"
+            },
+            {
+              "label": "Distal epiphysis",
+              "alvo": "Epífise distal",
+              "x": 0.85,
+              "y": 0.61,
+              "where": "on the right, wide end before the cyan cap"
+            }
+          ],
+          "distractors": [
+            "Ligament"
+          ],
+          "feedbackCorrect": "Spot on: each label sits on the right part of the long bone.",
+          "feedbackIncorrect": "At least one label is off: the diaphysis is the middle shaft, and the epiphyses are the wide ends, with proximal closest to the hip and trunk.",
+          "help": "Start at the wide ends and move toward the middle shaft between them.",
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of a long bone to its description.",
+          "pairs": [
+            {
+              "left": "Diaphysis",
+              "right": "Central shaft of the long bone"
+            },
+            {
+              "left": "Epiphysis",
+              "right": "Wide end made of spongy bone"
+            },
+            {
+              "left": "Articular cartilage",
+              "right": "Layer covering the epiphysis at a joint"
+            },
+            {
+              "left": "Medullary cavity",
+              "right": "Hollow space inside the diaphysis"
+            }
+          ],
+          "feedbackCorrect": "Yes: the central shaft holds the cavity inside, and the wide ends carry cartilage where they meet a joint.",
+          "feedbackIncorrect": "Reread the concept: the diaphysis is the shaft holding the cavity; the epiphysis is each wide end covered by articular cartilage.",
+          "help": "Separate what sits in the middle of the bone from what sits at its ends.",
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Select all bones that the shape rule classifies as long bones.",
+          "options": [
+            {
+              "label": "Wrist bone, shaped like a cube",
+              "correct": false,
+              "feedback": "A wrist bone is a short bone, shaped like a cube rather than longer than wide."
+            },
+            {
+              "label": "Phalanx, a finger bone",
+              "correct": true,
+              "feedback": "A phalanx is longer than it is wide, so it is a long bone even though it is small."
+            },
+            {
+              "label": "Rib, thin and curved",
+              "correct": false,
+              "feedback": "A rib is thin and curved, which makes it a flat bone rather than a long bone."
+            },
+            {
+              "label": "Radius, in the forearm",
+              "correct": true,
+              "feedback": "The radius is long and slender, making it a long bone."
+            },
+            {
+              "label": "Vertebra, with a complex shape",
+              "correct": false,
+              "feedback": "A vertebra has a complex shape, so it is an irregular bone."
+            },
+            {
+              "label": "Tibia, in the lower leg",
+              "correct": true,
+              "feedback": "The tibia is long and slender, making it a long bone."
+            }
+          ],
+          "feedbackCorrect": "You selected the elongated bones and left out the cube-shaped, thin, and irregular ones.",
+          "feedbackIncorrect": "Reread the concept: a long bone is longer than it is wide, even when small like a finger bone.",
+          "help": "Look at the bone's shape, not its size.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the parts of a long bone",
+        "body": "You can now classify a bone by shape, point out the diaphysis and epiphyses of a long bone, and recognize the medullary cavity, articular cartilage, and growth plate.",
+        "line": {
+          "speaker": "lia",
+          "text": "Next, let's look at a set of bones with a very different shape: the spine."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A rib is thin and curved. Which shape group does it belong to?",
+          "options": [
+            {
+              "label": "Long bones, because it has length.",
+              "correct": false,
+              "feedback": "A long bone is tubular and elongated, while a rib is thin and curved."
+            },
+            {
+              "label": "Flat bones, thin and often curved.",
+              "correct": true,
+              "feedback": "A rib is thin and curved, so it fits in the flat bone group."
+            },
+            {
+              "label": "Short bones, shaped like cubes.",
+              "correct": false,
+              "feedback": "A rib does not have roughly equal length, width, and thickness like a cube."
+            },
+            {
+              "label": "Irregular bones, with complex shapes.",
+              "correct": false,
+              "feedback": "Irregular is for bones that fit no other group, and ribs fit flat bones."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "prompt": "In a growing long bone, which structure is the band of cartilage between the epiphysis and diaphysis?",
+          "options": [
+            {
+              "label": "The articular cartilage.",
+              "correct": false,
+              "feedback": "Articular cartilage covers the end of the epiphysis at a joint, not between epiphysis and diaphysis."
+            },
+            {
+              "label": "The medullary cavity.",
+              "correct": false,
+              "feedback": "The medullary cavity is the hollow space inside the diaphysis, not a cartilage band."
+            },
+            {
+              "label": "The diaphysis itself.",
+              "correct": false,
+              "feedback": "The diaphysis is the middle shaft of the bone, not the cartilage band between regions."
+            },
+            {
+              "label": "The growth plate.",
+              "correct": true,
+              "feedback": "In children, this band of cartilage sits between the epiphysis and diaphysis."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the diaphysis is the middle ... and the epiphyses are the wide ...",
+          "item": {
+            "prompt": "Which part of a long bone is the central shaft holding the medullary cavity?",
+            "options": [
+              {
+                "label": "The diaphysis.",
+                "correct": true,
+                "feedback": "The diaphysis is the central shaft and houses the medullary cavity."
+              },
+              {
+                "label": "The epiphysis.",
+                "correct": false,
+                "feedback": "The epiphysis is the wide spongy-bone end, not the central shaft."
+              },
+              {
+                "label": "The articular cartilage.",
+                "correct": false,
+                "feedback": "Articular cartilage is the layer covering the epiphysis, not the shaft."
+              },
+              {
+                "label": "The growth plate.",
+                "correct": false,
+                "feedback": "The growth plate is a band of cartilage between the epiphysis and diaphysis."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-6-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A small cube-shaped bone helps form the wrist. Which shape group does it belong to?",
+            "options": [
+              {
+                "label": "Long bones.",
+                "correct": false,
+                "feedback": "A long bone is longer than it is wide, whereas a wrist bone is cube-shaped."
+              },
+              {
+                "label": "Flat bones.",
+                "correct": false,
+                "feedback": "A flat bone is thin, while a wrist bone has similar thickness and length."
+              },
+              {
+                "label": "Short bones.",
+                "correct": true,
+                "feedback": "Cube-shaped bones are short bones, like the ones in the wrist."
+              },
+              {
+                "label": "Irregular bones.",
+                "correct": false,
+                "feedback": "Irregular bones fit no other group, while cube-shaped bones belong to short bones."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-6-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-03",
+      "code": "M18.03",
+      "title": "The Spine by Region",
+      "objective": "Today you will name the spine regions, the number of vertebrae in each, and the direction of the curves.",
+      "competency": "Name the regions of the vertebral column, the number of vertebrae in each, and the direction of its curves.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "On a model radiograph, the spine looks like a straight stack of identical blocks."
+          },
+          {
+            "speaker": "lia",
+            "text": "From the side, that stack curves, and each region has its own shape."
+          },
+          {
+            "speaker": "pixel",
+            "text": "How many regions could you name off the top of your head?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four curves, five regions",
+        "body": "The spine has seven cervical, twelve thoracic, and five lumbar vertebrae, plus the fused sacrum and coccyx. Viewed from the side, it forms four curves. Cervical and lumbar concavities face backward; thoracic and sacrococcygeal concavities face forward. The last two are present in the fetus. The cervical curve develops as an infant holds up the head, and the lumbar curve develops when standing. In the figure, the front of the body faces left.",
+        "keyPoints": [
+          "Cervical 7, thoracic 12, lumbar 5.",
+          "Cervical and lumbar: concavity faces backward.",
+          "Thoracic and sacrococcygeal: concavity faces forward."
+        ],
+        "visual": "coluna-regioes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. Which shape group does a vertebra belong to?",
+          "options": [
+            {
+              "label": "Irregular, with a complex shape.",
+              "correct": true,
+              "feedback": "A vertebra has a complex shape and fits no other group, so it is irregular."
+            },
+            {
+              "label": "Long, because it is tall and narrow.",
+              "correct": false,
+              "feedback": "A vertebra is not longer than it is wide like a femur or humerus."
+            },
+            {
+              "label": "Flat, because it is thin and curved.",
+              "correct": false,
+              "feedback": "Flat bones are thin like the sternum and scapula, while a vertebra has a complex shape."
+            },
+            {
+              "label": "Short, because it looks like a cube.",
+              "correct": false,
+              "feedback": "Short bones are cube-shaped like wrist bones, and vertebrae do not have that shape."
+            }
+          ],
+          "help": "Remember where bones go when they do not fit any of the other shape groups.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four parts of the spine by tapping a tag and then its dot. The figure shows a lateral view of the spine with the front of the body facing left.",
+          "diagramId": "coluna-regioes",
+          "points": [
+            {
+              "label": "Cervical region",
+              "x": 0.576,
+              "y": 0.135,
+              "where": "at the top, the shortest and slimmest section",
+              "alvo": "Região cervical"
+            },
+            {
+              "label": "Thoracic region",
+              "x": 0.612,
+              "y": 0.41,
+              "where": "the long middle section bowing backward",
+              "alvo": "Região torácica"
+            },
+            {
+              "label": "Lumbar region",
+              "x": 0.576,
+              "y": 0.665,
+              "where": "larger blocks bowing forward in the lower back",
+              "alvo": "Região lombar"
+            },
+            {
+              "label": "Sacrum and coccyx",
+              "x": 0.598,
+              "y": 0.875,
+              "where": "at the base, the single wedge-shaped block",
+              "alvo": "Sacro e cóccix"
+            }
+          ],
+          "feedbackCorrect": "Spot on: each region is in its right section from the top of the spine down to its base.",
+          "feedbackIncorrect": "At least one label is out of place: follow the spine from top to bottom in regional order.",
+          "help": "Start at the highest section and work your way down.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about curve direction using the word bank.",
+          "text": "The concavity of the cervical and lumbar curves faces {{1}}; the thoracic concavity faces {{2}}.",
+          "answers": [
+            "backward",
+            "forward"
+          ],
+          "distractors": [
+            "to the right",
+            "to the left",
+            "upward"
+          ],
+          "feedbackCorrect": "Yes: the cervical and lumbar concavities face backward, and the thoracic concavity faces forward.",
+          "feedbackIncorrect": "Revisit the concept: cervical and lumbar concavities face backward; thoracic and sacrococcygeal face forward. From the side, only forward and backward apply.",
+          "help": "Viewed from the side, there are only two directions: forward or backward.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each curve by when it appears.",
+          "categories": [
+            "Present in the fetus",
+            "Develops after birth"
+          ],
+          "items": [
+            {
+              "label": "Thoracic curve",
+              "category": "Present in the fetus"
+            },
+            {
+              "label": "Cervical curve",
+              "category": "Develops after birth"
+            },
+            {
+              "label": "Sacrococcygeal curve",
+              "category": "Present in the fetus"
+            },
+            {
+              "label": "Lumbar curve",
+              "category": "Develops after birth"
+            }
+          ],
+          "feedbackCorrect": "Nice: thoracic and sacrococcygeal curves are present in the fetus; cervical and lumbar curves develop with holding up the head and standing.",
+          "feedbackIncorrect": "Remember: the two curves concave forward are present in the fetus, and the other two develop with holding up the head and standing.",
+          "help": "Think about what a baby learns to do: hold up the head and stand upright.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "At the lab bench, Lia asks you to count the vertebrae above the sacrum. How many are there?",
+          "options": [
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "That count is two short: add seven cervical, twelve thoracic, and five lumbar vertebrae."
+            },
+            {
+              "label": "29",
+              "correct": false,
+              "feedback": "That total includes the five fused vertebrae of the sacrum, which sit below the lumbar region."
+            },
+            {
+              "label": "24",
+              "correct": true,
+              "feedback": "Seven cervical, twelve thoracic, and five lumbar vertebrae total 24 above the sacrum."
+            },
+            {
+              "label": "33",
+              "correct": false,
+              "feedback": "That total includes the sacral and coccygeal vertebrae, which sit below the lumbar region."
+            }
+          ],
+          "help": "Add only the three regions above the sacrum.",
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read the spine by region",
+        "body": "You can now name the spine regions, state how many vertebrae sit above the sacrum, and tell which way each curve's concavity faces from the side.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next lesson, we'll look at where bones meet."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A child begins standing upright and walking. Which spinal curve develops as a result?",
+          "options": [
+            {
+              "label": "The lumbar curve.",
+              "correct": true,
+              "feedback": "The lumbar curve develops when a child stands upright and begins walking."
+            },
+            {
+              "label": "The thoracic curve.",
+              "correct": false,
+              "feedback": "The thoracic curve is already present in the fetus rather than forming when standing."
+            },
+            {
+              "label": "The sacrococcygeal curve.",
+              "correct": false,
+              "feedback": "The sacrococcygeal curve is also present in the fetus, long before standing."
+            },
+            {
+              "label": "The cervical curve.",
+              "correct": false,
+              "feedback": "The cervical curve develops earlier, when the infant begins holding up the head."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "prompt": "Viewed from the side with the front of the body facing left, which curve has its concavity facing forward?",
+          "options": [
+            {
+              "label": "The cervical curve.",
+              "correct": false,
+              "feedback": "The cervical curve's concavity faces backward."
+            },
+            {
+              "label": "The lumbar curve.",
+              "correct": false,
+              "feedback": "The lumbar curve's concavity faces backward."
+            },
+            {
+              "label": "The thoracic curve.",
+              "correct": true,
+              "feedback": "The thoracic curve's concavity faces forward."
+            },
+            {
+              "label": "None, because the spine is straight.",
+              "correct": false,
+              "feedback": "From the side, the spine has four alternating curves."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: in the lumbar curve, the concavity faces ...",
+          "item": {
+            "prompt": "Which way does the concavity of the lumbar curve face?",
+            "options": [
+              {
+                "label": "Forward, like the thoracic curve.",
+                "correct": false,
+                "feedback": "Forward-facing concavities belong to the thoracic and sacrococcygeal curves, not the lumbar."
+              },
+              {
+                "label": "Toward the patient's right side.",
+                "correct": false,
+                "feedback": "From the side, spinal curves face forward or backward, not to the right."
+              },
+              {
+                "label": "Toward the patient's left side.",
+                "correct": false,
+                "feedback": "Sideways curves are not among the four normal lateral curves of the spine."
+              },
+              {
+                "label": "Backward.",
+                "correct": true,
+                "feedback": "In the lumbar region, just like the cervical region, the concavity faces backward."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An infant starts holding up their head. Which spinal curve begins to form?",
+            "options": [
+              {
+                "label": "The lumbar curve.",
+                "correct": false,
+                "feedback": "The lumbar curve develops later, when the child stands upright."
+              },
+              {
+                "label": "The cervical curve.",
+                "correct": true,
+                "feedback": "The cervical curve develops when an infant begins holding up the head."
+              },
+              {
+                "label": "The thoracic curve.",
+                "correct": false,
+                "feedback": "The thoracic curve is already present in the fetus."
+              },
+              {
+                "label": "The sacrococcygeal curve.",
+                "correct": false,
+                "feedback": "The sacrococcygeal curve is also present in the fetus."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-04",
+      "code": "M18.04",
+      "title": "Joints and Movements",
+      "objective": "Today you will distinguish joint types and name the main body movements.",
+      "competency": "Distinguish fibrous, cartilaginous, and synovial joints, name synovial joint parts, and identify flexion, extension, abduction, adduction, and rotation.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "I pulled out a model skull and a model hip. One barely moves, and the other turns in all directions."
+          },
+          {
+            "speaker": "duda",
+            "text": "Both have joints, yet they seem worlds apart."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What does one type of joint have that the other doesn't? Let's take a look."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Where bones meet",
+        "body": "In a fibrous joint, fibrous tissue joins the bones, as in skull sutures. In a cartilaginous joint, cartilage binds them, like the pubic symphysis and intervertebral discs. In a synovial joint, like the shoulder and elbow, movement is free: a capsule encloses a fluid-filled cavity, the synovial membrane lines the capsule and produces fluid, and cartilage covers the bone ends. Ligaments connect bone to bone; tendons connect muscle to bone. Flexion decreases the angle; extension increases it. Abduction moves away from the midline; adduction moves closer. Rotation turns around an axis.",
+        "keyPoints": [
+          "Fibrous and cartilaginous move little or none; synovial moves freely.",
+          "Ligaments link bone to bone; tendons link muscle to bone.",
+          "Flexion and extension change the angle; abduction and adduction change midline distance."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. What is different about the vertebrae of the sacrum and coccyx?",
+          "options": [
+            {
+              "label": "They have twice as many vertebrae as the lumbar spine.",
+              "correct": false,
+              "feedback": "The sacrum has five fused vertebrae, the same count as the lumbar region."
+            },
+            {
+              "label": "They stay separate with no fusion between them.",
+              "correct": false,
+              "feedback": "In the sacrum and coccyx, the vertebrae fuse to form single blocks."
+            },
+            {
+              "label": "They are fused together into single blocks.",
+              "correct": true,
+              "feedback": "Five vertebrae fuse in the sacrum, and the coccyx vertebrae also fuse into one block."
+            },
+            {
+              "label": "They belong to the appendicular skeleton instead.",
+              "correct": false,
+              "feedback": "The sacrum and coccyx belong to the vertebral column, which is axial."
+            }
+          ],
+          "help": "Picture the shape of the sacrum and coccyx in the spine diagram.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three parts of the synovial joint by tapping a tag and then its dot. The figure shows the joint in cross-section.",
+          "diagramId": "articulacao-sinovial",
+          "points": [
+            {
+              "label": "Bone",
+              "x": 0.46,
+              "y": 0.16,
+              "where": "at the top, the light porous block widening downward",
+              "alvo": "Osso"
+            },
+            {
+              "label": "Articular capsule",
+              "x": 0.205,
+              "y": 0.52,
+              "where": "on the left, the bright blue band enclosing the space",
+              "alvo": "Cápsula articular"
+            },
+            {
+              "label": "Joint cavity",
+              "x": 0.37,
+              "y": 0.535,
+              "where": "the teal space between the rounded ends",
+              "alvo": "Cavidade articular"
+            }
+          ],
+          "distractors": [
+            "Tendon"
+          ],
+          "feedbackCorrect": "Spot on: each label sits on the right part of the synovial joint.",
+          "feedbackIncorrect": "At least one label is off: the capsule wraps the space on the outside, and the cavity sits between the bone ends.",
+          "help": "Start at the top block and work down toward the rounded ends.",
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each joint into the type it belongs to.",
+          "categories": [
+            "Fibrous",
+            "Cartilaginous",
+            "Synovial"
+          ],
+          "items": [
+            {
+              "label": "Skull sutures",
+              "category": "Fibrous"
+            },
+            {
+              "label": "Shoulder",
+              "category": "Synovial"
+            },
+            {
+              "label": "Pubic symphysis",
+              "category": "Cartilaginous"
+            },
+            {
+              "label": "Elbow",
+              "category": "Synovial"
+            },
+            {
+              "label": "Intervertebral disc",
+              "category": "Cartilaginous"
+            }
+          ],
+          "feedbackCorrect": "Yes: the skull has fibrous joints; the pubic symphysis and discs are cartilaginous; the shoulder and elbow are synovial.",
+          "feedbackIncorrect": "Ask what connects the bones: fibrous tissue, cartilage, or a fluid-filled cavity allowing free movement.",
+          "help": "Look at what holds the bones together at each joint.",
+          "sourceIds": [
+            "openstax-ap-9-1"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each movement to what it does.",
+          "pairs": [
+            {
+              "left": "Flexion",
+              "right": "Decreases the angle between bones"
+            },
+            {
+              "left": "Extension",
+              "right": "Increases the angle between bones"
+            },
+            {
+              "left": "Abduction",
+              "right": "Moves a limb away from the midline"
+            },
+            {
+              "left": "Adduction",
+              "right": "Moves a limb toward the midline"
+            }
+          ],
+          "feedbackCorrect": "Yes: flexion and extension change the angle, while abduction and adduction change distance from the midline.",
+          "feedbackIncorrect": "Separate the pairs: flexion and extension change the angle; abduction and adduction change distance from the midline.",
+          "help": "Two movements deal with angle, and the other two deal with the midline.",
+          "sourceIds": [
+            "openstax-ap-9-5"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "prompt": "Answer true or false for each statement about joints and movements.",
+          "statements": [
+            {
+              "text": "Raising your arm out to the side away from your body is abduction.",
+              "correct": true,
+              "feedback": "Abduction moves a limb away from the midline, like raising an arm out to the side."
+            },
+            {
+              "text": "Bending the knee and narrowing the angle between thigh and leg is extension.",
+              "correct": false,
+              "feedback": "Bending decreases the angle, which is flexion; extension straightens and increases the angle."
+            },
+            {
+              "text": "A skull suture moves freely in every direction, just like the shoulder.",
+              "correct": false,
+              "feedback": "Skull sutures are fibrous joints and barely move; free movement belongs to synovial joints."
+            },
+            {
+              "text": "Turning your head from side to side is a rotation movement.",
+              "correct": true,
+              "feedback": "Rotation turns a part around its own axis, like turning the head side to side."
+            },
+            {
+              "text": "Lowering your arm back down against your side is adduction.",
+              "correct": true,
+              "feedback": "Adduction brings a limb closer to the midline, like lowering an arm to your side."
+            },
+            {
+              "text": "Articular cartilage covers the bone ends inside the joint capsule.",
+              "correct": true,
+              "feedback": "Inside the capsule, cartilage coats the bone ends and keeps movement smooth."
+            },
+            {
+              "text": "A tendon connects one bone to another bone and limits excess motion.",
+              "correct": false,
+              "feedback": "A ligament connects bone to bone; a tendon connects muscle to bone."
+            }
+          ],
+          "feedbackCorrect": "You sorted the movements and joint types right on pace.",
+          "feedbackIncorrect": "Review each statement: the explanation for each one is in the feedback.",
+          "help": "Read each statement carefully before answering.",
+          "sourceIds": [
+            "openstax-ap-9-1",
+            "openstax-ap-9-4",
+            "openstax-ap-9-5"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can distinguish joints and movements",
+        "body": "You can now tell whether a joint is fibrous, cartilaginous, or synovial, name the parts of a synovial joint, and use flexion, extension, abduction, adduction, and rotation to describe motion.",
+        "line": {
+          "speaker": "caio",
+          "text": "With those names down, we're ready to go look for landmarks on the body."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which structure connects one bone to another and limits excessive joint motion?",
+          "options": [
+            {
+              "label": "The tendon.",
+              "correct": false,
+              "feedback": "A tendon connects muscle to bone, not bone to bone."
+            },
+            {
+              "label": "The articular cartilage.",
+              "correct": false,
+              "feedback": "Cartilage covers the bone ends and reduces friction, rather than connecting bones together."
+            },
+            {
+              "label": "The synovial fluid.",
+              "correct": false,
+              "feedback": "Synovial fluid lubricates the joint rather than linking the bones."
+            },
+            {
+              "label": "The ligament.",
+              "correct": true,
+              "feedback": "A ligament connects bone to bone and limits excessive motion."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "prompt": "Which synovial joint structure lines the inside of the capsule and produces lubricating fluid?",
+          "options": [
+            {
+              "label": "The articular cartilage.",
+              "correct": false,
+              "feedback": "Cartilage coats the bone ends; it does not line the capsule or make fluid."
+            },
+            {
+              "label": "The synovial membrane.",
+              "correct": true,
+              "feedback": "The synovial membrane lines the inside of the capsule and produces synovial fluid."
+            },
+            {
+              "label": "The ligament.",
+              "correct": false,
+              "feedback": "A ligament connects bones and does not produce fluid."
+            },
+            {
+              "label": "The tendon.",
+              "correct": false,
+              "feedback": "A tendon connects muscle to bone and does not line the capsule."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: a tendon connects ... to bone, and a ligament connects bone to ...",
+          "item": {
+            "prompt": "What does a tendon connect?",
+            "options": [
+              {
+                "label": "Muscle to bone.",
+                "correct": true,
+                "feedback": "A tendon attaches muscle to bone."
+              },
+              {
+                "label": "Bone to bone.",
+                "correct": false,
+                "feedback": "A ligament is what connects bone to bone."
+              },
+              {
+                "label": "Cartilage to cartilage.",
+                "correct": false,
+                "feedback": "A tendon does not link cartilage: it attaches muscle to bone."
+              },
+              {
+                "label": "Bone to skin.",
+                "correct": false,
+                "feedback": "A tendon does not attach to skin: it links muscle to bone."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-9-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Straightening a bent knee increases the angle between the thigh and lower leg. What movement is that?",
+            "options": [
+              {
+                "label": "Flexion.",
+                "correct": false,
+                "feedback": "Flexion bends the joint and decreases the angle."
+              },
+              {
+                "label": "Abduction.",
+                "correct": false,
+                "feedback": "Abduction moves a limb away from the midline rather than changing the knee angle."
+              },
+              {
+                "label": "Extension.",
+                "correct": true,
+                "feedback": "Extension straightens the joint and increases the angle."
+              },
+              {
+                "label": "Adduction.",
+                "correct": false,
+                "feedback": "Adduction brings a limb toward the midline rather than straightening the knee."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-9-5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-05",
+      "code": "M18.05",
+      "title": "Surface Landmarks",
+      "objective": "Today you will name and locate the surface landmarks of the trunk and pelvis.",
+      "competency": "Name and locate the surface landmarks of the trunk and pelvis on a frontal figure.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "In this figure I only see the bones of the trunk and pelvis, with no labels at all."
+          },
+          {
+            "speaker": "caio",
+            "text": "A surface landmark is a bony feature you can feel through the skin and use as a reference."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which of these landmarks could you already point out? Let's check."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Features you locate through the skin",
+        "body": "A surface landmark is a bony feature located through the skin. On the trunk: the jugular notch at the sternum's top, the xiphoid process at its bottom tip, and the costal margin along the lower chest border. On the pelvis: the iliac crest along the hip bone's upper rim, the anterior superior iliac spine at the crest's front tip, the pubic symphysis where the pubic bones meet, and the femur's greater trochanter on the outer thigh.",
+        "keyPoints": [
+          "Landmark: a bony feature used as a reference.",
+          "Crest, spine, and trochanter exist on both sides of the body.",
+          "Announce and ask permission before touching."
+        ],
+        "visual": "marcos-de-superficie"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. A freely movable joint with a fluid-filled cavity and capsule is what type?",
+          "options": [
+            {
+              "label": "Fibrous.",
+              "correct": false,
+              "feedback": "Fibrous joints bind bones with fibrous tissue and barely move, like skull sutures."
+            },
+            {
+              "label": "Synovial.",
+              "correct": true,
+              "feedback": "A synovial joint has a fluid-filled cavity and capsule and allows free movement."
+            },
+            {
+              "label": "Cartilaginous.",
+              "correct": false,
+              "feedback": "Cartilaginous joints join bones with cartilage and move very little, like the pubic symphysis."
+            },
+            {
+              "label": "None: joints do not have fluid-filled cavities.",
+              "correct": false,
+              "feedback": "Fluid-filled cavities do exist, and they are the defining feature of synovial joints."
+            }
+          ],
+          "help": "Think of the joint type where fluid lubricates the bone ends.",
+          "sourceIds": [
+            "openstax-ap-9-1",
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label five surface landmarks by tapping a tag and then its dot. The figure shows the patient from the front.",
+          "diagramId": "marcos-de-superficie",
+          "points": [
+            {
+              "label": "Jugular notch",
+              "x": 0.5,
+              "y": 0.13,
+              "where": "at the top, the dip at the base of the neck",
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Xiphoid process",
+              "x": 0.5,
+              "y": 0.358,
+              "where": "center of the chest, bottom tip of the flat bone",
+              "alvo": "Processo xifoide"
+            },
+            {
+              "label": "Iliac crest",
+              "x": 0.615,
+              "y": 0.645,
+              "where": "patient's left side, curved upper rim at the waist",
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Pubic symphysis",
+              "x": 0.502,
+              "y": 0.875,
+              "where": "low in the center, where the two hip bones meet",
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Greater trochanter",
+              "x": 0.667,
+              "y": 0.875,
+              "where": "patient's left side, bony bump on the outer thigh",
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Spot on: every landmark is on the right bony feature from neck to thigh.",
+          "feedbackIncorrect": "At least one landmark is in the wrong spot: remember the crest and trochanter are shown on only one side here.",
+          "help": "Start at the top, at the base of the neck, and move downward.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the landmark that forms the lower border of the chest, above the abdomen, on the patient's right side.",
+          "diagramId": "marcos-de-superficie",
+          "regions": [
+            {
+              "label": "Jugular notch",
+              "x": 0.46,
+              "y": 0.08,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Inferior costal margin",
+              "x": 0.34,
+              "y": 0.4,
+              "width": 0.135,
+              "height": 0.17,
+              "correct": true,
+              "alvo": "Margem costal inferior"
+            },
+            {
+              "label": "Iliac crest",
+              "x": 0.575,
+              "y": 0.585,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Pubic symphysis",
+              "x": 0.462,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Greater trochanter",
+              "x": 0.627,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Yes: the inferior costal margin is the lower edge of the chest, just above the abdomen.",
+          "feedbackIncorrect": "That landmark is not the lower chest border. Move up from the pelvis to where the ribs end on the patient's right side.",
+          "help": "Move up from the pelvis until you reach the bottom of the rib cage.",
+          "sourceIds": [
+            "wikipedia-costal-margin"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each landmark to where it is located.",
+          "pairs": [
+            {
+              "left": "Jugular notch",
+              "right": "Top of the sternum, at the base of the neck"
+            },
+            {
+              "left": "Pubic symphysis",
+              "right": "Meeting point of the two hip bones' pubic parts"
+            },
+            {
+              "left": "Greater trochanter",
+              "right": "Prominence of the femur on the outer thigh"
+            },
+            {
+              "left": "Anterior superior iliac spine",
+              "right": "Front tip of the iliac crest"
+            }
+          ],
+          "feedbackCorrect": "Yes: each landmark is matched to the right bone and location.",
+          "feedbackIncorrect": "Reread the concept: think about which bone each feature belongs to and where on the body it sits.",
+          "help": "Think about which bone each bony feature belongs to.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "With the patient standing upright facing you, order these landmarks from highest to lowest.",
+          "items": [
+            "Jugular notch",
+            "Xiphoid process",
+            "Iliac crest",
+            "Pubic symphysis"
+          ],
+          "feedbackCorrect": "Yes: the sternum comes first from notch to xiphoid; on the pelvis, the crest is the upper rim and the symphysis sits below.",
+          "feedbackIncorrect": "Move down from neck to pelvis: the notch is the top of the sternum, the xiphoid is its bottom tip, and the crest sits above the symphysis.",
+          "help": "Move down the body from the neck to the pelvis.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the trunk and pelvis landmarks",
+        "body": "You can now name and locate the jugular notch, xiphoid process, costal margin, iliac crest, pubic symphysis, and greater trochanter on a frontal figure, and link the anterior superior iliac spine to the front tip of the crest.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next lesson, you'll use two landmarks to map out an entire region."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which bone does the anterior superior iliac spine belong to?",
+          "options": [
+            {
+              "label": "The femur, in the thigh.",
+              "correct": false,
+              "feedback": "The femur is a limb bone, and its outer thigh landmark is the greater trochanter."
+            },
+            {
+              "label": "The sternum, in the chest.",
+              "correct": false,
+              "feedback": "The sternum sits in the chest, and its top landmark is the jugular notch."
+            },
+            {
+              "label": "The hip bone.",
+              "correct": true,
+              "feedback": "That spine is the front tip of the iliac crest, the upper border of the hip bone."
+            },
+            {
+              "label": "The sacrum, in the spine.",
+              "correct": false,
+              "feedback": "The sacrum is part of the spine, while the iliac spine is a feature of the hip bone."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "prompt": "The jugular notch sits at the top of which bone?",
+          "options": [
+            {
+              "label": "The sternum.",
+              "correct": true,
+              "feedback": "The jugular notch is the dip at the top of the sternum, at the base of the neck."
+            },
+            {
+              "label": "The femur.",
+              "correct": false,
+              "feedback": "The femur is the thigh bone, far below the base of the neck."
+            },
+            {
+              "label": "The scapula.",
+              "correct": false,
+              "feedback": "The scapula sits on the back and does not form the dip at the base of the neck."
+            },
+            {
+              "label": "The hip bone.",
+              "correct": false,
+              "feedback": "The hip bone sits in the pelvis, far from the base of the neck."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the jugular notch sits at the base of the neck, at the top of the ...",
+          "item": {
+            "prompt": "Which landmark is the dip at the base of the neck, at the top of the sternum?",
+            "options": [
+              {
+                "label": "The xiphoid process.",
+                "correct": false,
+                "feedback": "The xiphoid process is the bottom tip of the sternum."
+              },
+              {
+                "label": "The pubic symphysis.",
+                "correct": false,
+                "feedback": "The pubic symphysis sits in the pelvis, where the two pubic bones meet."
+              },
+              {
+                "label": "The greater trochanter.",
+                "correct": false,
+                "feedback": "The greater trochanter is a prominence of the femur on the outer thigh."
+              },
+              {
+                "label": "The jugular notch.",
+                "correct": true,
+                "feedback": "The jugular notch is the dip at the top of the sternum."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a pelvis model, Duda points to the rounded front tip of the iliac crest. Which landmark is that?",
+            "options": [
+              {
+                "label": "The femur's greater trochanter.",
+                "correct": false,
+                "feedback": "The greater trochanter is on the outer thigh on the femur, not on the iliac crest."
+              },
+              {
+                "label": "The anterior superior iliac spine.",
+                "correct": true,
+                "feedback": "The anterior superior iliac spine is the front tip of the iliac crest."
+              },
+              {
+                "label": "The pubic symphysis in the pelvis.",
+                "correct": false,
+                "feedback": "The pubic symphysis sits lower down, where the two pubic bones meet."
+              },
+              {
+                "label": "The sternum's xiphoid process.",
+                "correct": false,
+                "feedback": "The xiphoid process is the bottom tip of the sternum in the chest."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-8-3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-06",
+      "code": "M18.06",
+      "title": "From Landmark to Region",
+      "objective": "Today you will use landmarks to locate a trunk or pelvic region while announcing before touching the patient.",
+      "competency": "Use surface landmarks to define trunk and pelvic regions while informing the patient and asking permission before touching.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Practice room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today Ms. Marta is our simulated patient. Your task is to locate the sternum region and the hip bone region."
+          },
+          {
+            "speaker": "duda",
+            "text": "I'd start with the hip: just put my hand down and feel for the crest."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Besides knowing the landmark, what else belongs in this task?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From landmark to region",
+        "body": "Two landmarks define a region. The sternum extends from the jugular notch at the top to the xiphoid process at the bottom. The hip bone has the iliac crest at waist level as its upper border and meets the opposite hip bone at the pubic symphysis. Before touching to locate a landmark, inform the patient, explain why, and ask permission; touch only if they agree. In sensitive areas, uncover only what is needed and respect their preferences. If they decline, do not insist: call your supervisor.",
+        "keyPoints": [
+          "Two landmarks define a region.",
+          "Inform, explain, and ask permission before touching.",
+          "Without permission, do not touch: call your supervisor."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. Which landmark sits at the bottom tip of the sternum?",
+          "options": [
+            {
+              "label": "The jugular notch.",
+              "correct": false,
+              "feedback": "The jugular notch sits at the top of the sternum, at the base of the neck."
+            },
+            {
+              "label": "The pubic symphysis.",
+              "correct": false,
+              "feedback": "The pubic symphysis sits in the pelvis, where the two pubic bones meet."
+            },
+            {
+              "label": "The greater trochanter.",
+              "correct": false,
+              "feedback": "The greater trochanter is a prominence of the femur on the outer thigh."
+            },
+            {
+              "label": "The xiphoid process.",
+              "correct": true,
+              "feedback": "The xiphoid process is the bottom tip of the sternum."
+            }
+          ],
+          "help": "Think of the landmark opposite the one at the base of the neck.",
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the two landmarks that define the sternum, at its top and bottom.",
+          "diagramId": "marcos-de-superficie",
+          "regions": [
+            {
+              "label": "Jugular notch",
+              "x": 0.46,
+              "y": 0.08,
+              "width": 0.08,
+              "height": 0.12,
+              "correct": true,
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Xiphoid process",
+              "x": 0.46,
+              "y": 0.298,
+              "width": 0.08,
+              "height": 0.12,
+              "correct": true,
+              "alvo": "Processo xifoide"
+            },
+            {
+              "label": "Iliac crest",
+              "x": 0.575,
+              "y": 0.585,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Pubic symphysis",
+              "x": 0.462,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Greater trochanter",
+              "x": 0.627,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Yes: the sternum extends from the jugular notch at the top to the xiphoid process at the bottom.",
+          "feedbackIncorrect": "Those landmarks do not define the sternum: look for its upper edge at the neck base and its bottom tip on the same bone.",
+          "help": "The sternum is the flat bone down the middle of the chest: where does it start and end?",
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Ms. Marta",
+          "prompt": "Ms. Marta, a simulated patient, is nervous before you locate her iliac crest. Guide the conversation.",
+          "turns": [
+            {
+              "line": "Are you going to touch me? I'd like to know what you're doing first.",
+              "options": [
+                {
+                  "label": "It's quick and painless, you'll barely feel it. Just relax while I press here.",
+                  "correct": false,
+                  "reply": "Okay, but I still don't know what you're looking for. I feel a bit lost."
+                },
+                {
+                  "label": "I need to locate the upper rim of your hip bone. May I touch your waist?",
+                  "correct": true,
+                  "reply": "Oh, a bone at my waist that you feel through the skin. That makes sense."
+                },
+                {
+                  "label": "It's standard procedure here, so I'll start and explain as I go, sound good?",
+                  "correct": false,
+                  "reply": "Explain as you go? I don't know. I'd really rather hear before we start."
+                }
+              ]
+            },
+            {
+              "line": "Go ahead. I just feel self-conscious around my pelvis, it's a sensitive area.",
+              "options": [
+                {
+                  "label": "Thanks for telling me. You'll stay covered, and we'll go only if you're okay.",
+                  "correct": true,
+                  "reply": "That puts me much more at ease. You can go ahead, just take it slow."
+                },
+                {
+                  "label": "No need to feel embarrassed, it's just a bone, and I'm almost done anyway here.",
+                  "correct": false,
+                  "reply": "Even so, I still feel uncomfortable. Keep talking me through it, I'm listening."
+                },
+                {
+                  "label": "Then let your family member press there instead of me, without asking anything.",
+                  "correct": false,
+                  "reply": "My family member? They wouldn't even know what they're feeling for, would they?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Yes: you explained why, asked permission, and respected her discomfort before any touch.",
+          "feedbackIncorrect": "Review the conversation: explaining why, asking permission, and respecting discomfort come before any touch.",
+          "help": "What does the patient need to know and decide before being touched?",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Put the steps for locating a landmark on a simulated patient in the order taught in this lesson.",
+          "items": [
+            "Inform the patient what you will do and explain why",
+            "Ask permission and wait for their response",
+            "Locate the landmark only if they agree",
+            "Call your supervisor if they decline or feel uncomfortable"
+          ],
+          "feedbackCorrect": "Yes: inform, ask permission, locate only with agreement, and call your supervisor if the patient declines or feels uncomfortable.",
+          "feedbackIncorrect": "Reread the concept: informing and asking permission come before touching, and your supervisor steps in if the patient declines or feels uneasy.",
+          "help": "What needs to happen before any physical touch?",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Mr. Jorge, a simulated patient, says he prefers not to be touched on the pelvis. Select all appropriate actions.",
+          "options": [
+            {
+              "label": "Touch lightly anyway so it gets done quickly",
+              "correct": false,
+              "feedback": "Touching without permission violates his refusal, even if light and quick."
+            },
+            {
+              "label": "Respect his refusal and do not insist",
+              "correct": true,
+              "feedback": "Without the patient's agreement, touching does not happen."
+            },
+            {
+              "label": "Keep pushing until he agrees to finish the task",
+              "correct": false,
+              "feedback": "Pushing pressures the patient: a refusal must be respected."
+            },
+            {
+              "label": "Locate the landmark over his clothes without asking",
+              "correct": false,
+              "feedback": "Touching over clothing is still touching: without notice and permission, do not touch."
+            },
+            {
+              "label": "Ask a classmate to hold him still while you feel",
+              "correct": false,
+              "feedback": "Holding a patient against their will is never an acceptable response to refusal."
+            },
+            {
+              "label": "Inform your supervisor about his refusal",
+              "correct": true,
+              "feedback": "Your supervisor decides how to proceed; a student does not handle a refusal alone."
+            }
+          ],
+          "feedbackCorrect": "You respected his refusal, applied no pressure, and brought the situation to your supervisor.",
+          "feedbackIncorrect": "Reread the concept: no touching without permission, and any refusal goes to your supervisor without insisting or pressuring.",
+          "help": "Think about what protects the patient's choice and what falls within a student's role.",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can move from landmark to region",
+        "body": "You can now use two landmarks to define the sternum or hip bone and remember that before any touch come notice, explanation, and patient permission.",
+        "line": {
+          "speaker": "lia",
+          "text": "The landmark shows the way, but the patient's permission always comes before your hand."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Ms. Marta asks why you are going to touch her waist. What is the best response?",
+          "options": [
+            {
+              "label": "Say it is routine and start without explaining more.",
+              "correct": false,
+              "feedback": "Calling it routine neither explains the reason nor asks permission."
+            },
+            {
+              "label": "Explain I will locate a bone and ask permission.",
+              "correct": true,
+              "feedback": "Explaining the reason and asking permission respects the patient before touching."
+            },
+            {
+              "label": "Say it will not hurt and ask her to relax.",
+              "correct": false,
+              "feedback": "Saying it will not hurt neither explains why nor asks permission."
+            },
+            {
+              "label": "Ask her to trust me and explain afterward.",
+              "correct": false,
+              "feedback": "The explanation comes before touching, not afterward."
+            }
+          ],
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "prompt": "Which pair of landmarks marks the upper rim of the hip bone and where it meets the opposite hip bone?",
+          "options": [
+            {
+              "label": "Jugular notch and pubic symphysis.",
+              "correct": false,
+              "feedback": "The jugular notch sits at the top of the sternum, far from the hip bone."
+            },
+            {
+              "label": "Iliac crest and greater trochanter.",
+              "correct": false,
+              "feedback": "The greater trochanter belongs to the femur, not the hip bone."
+            },
+            {
+              "label": "Xiphoid process and iliac crest.",
+              "correct": false,
+              "feedback": "The xiphoid process belongs to the sternum, not the hip bone."
+            },
+            {
+              "label": "Iliac crest and pubic symphysis.",
+              "correct": true,
+              "feedback": "The iliac crest is the upper rim of the hip bone, and the symphysis is where the two meet."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: before touching, I explain the reason and ask ...",
+          "item": {
+            "prompt": "What is the first step before touching a patient to locate a landmark?",
+            "options": [
+              {
+                "label": "Explain what you will do and ask permission.",
+                "correct": true,
+                "feedback": "Explaining and asking permission come before any touch."
+              },
+              {
+                "label": "Locate the landmark quickly to cause less fuss.",
+                "correct": false,
+                "feedback": "Speed never replaces informing the patient and asking permission."
+              },
+              {
+                "label": "Wait for the patient to ask to be touched.",
+                "correct": false,
+                "feedback": "The student explains and asks permission rather than waiting for the patient to ask."
+              },
+              {
+                "label": "Touch lightly so they barely notice it.",
+                "correct": false,
+                "feedback": "Touching without notice disrespects the patient, even if done lightly."
+              }
+            ],
+            "sourceIds": [
+              "intechopen-shakwane-2024"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the bench, Caio points to the curved upper border of one hip bone on a pelvis model. Which landmark is that?",
+            "options": [
+              {
+                "label": "The pubic symphysis.",
+                "correct": false,
+                "feedback": "The symphysis sits low where the two hip bones meet, not along the upper border."
+              },
+              {
+                "label": "The greater trochanter.",
+                "correct": false,
+                "feedback": "The greater trochanter belongs to the femur, not the hip bone."
+              },
+              {
+                "label": "The xiphoid process.",
+                "correct": false,
+                "feedback": "The xiphoid process is the bottom tip of the sternum, far from the pelvis."
+              },
+              {
+                "label": "The iliac crest.",
+                "correct": true,
+                "feedback": "The iliac crest is the curved upper border of the hip bone."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-8-3"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

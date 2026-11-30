@@ -1,0 +1,2302 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m22",
+    "code": "M22",
+    "title": "Image Processing, Display, and Informatics",
+    "summary": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits."
+  },
+  "sources": [
+    {
+      "id": "wikibooks-computer",
+      "title": "Basic Physics of Digital Radiography: The Computer",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Computer",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook consulted for facts (histogram, lookup table, filters, compression, PACS, RIS); no text reproduction."
+    },
+    {
+      "id": "wikibooks-image",
+      "title": "Basic Physics of Digital Radiography: The Image",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Image",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook consulted for facts (display, ambient light, noise); no text reproduction."
+    },
+    {
+      "id": "pmc-exposure-index",
+      "title": "Seibert JA, Morin RL. The standardized exposure index for digital radiography: an opportunity for optimization of radiation dose to the pediatric population",
+      "publisher": "Pediatric Radiology, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3076558/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for facts (histogram analysis, analyzed region, conversion curve); no text reproduction."
+    },
+    {
+      "id": "exam-prep-processing",
+      "title": "Image Processing and Post-processing (digital radiography study guide)",
+      "publisher": "Open Exam Prep",
+      "url": "https://open-exam-prep.com/study-guides/arrt-radiography/digital-imaging/image-processing-post-processing",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open study guide consulted for facts (range of interest, histogram errors, edge enhancement, and smoothing); no text reproduction."
+    },
+    {
+      "id": "dicom-worklist",
+      "title": "DICOM PS3.4, Annex K: Basic Worklist Management Service",
+      "publisher": "NEMA, DICOM Standards Committee",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Free international standard consulted for facts; no text reproduction."
+    },
+    {
+      "id": "dicom-about",
+      "title": "About DICOM: Overview",
+      "publisher": "DICOM Standards Committee (NEMA)",
+      "url": "https://www.dicomstandard.org/about",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Institutional overview page consulted for facts; no text reproduction."
+    },
+    {
+      "id": "dicom-deid",
+      "title": "DICOM PS3.15, Annex E: Attribute Confidentiality Profiles",
+      "publisher": "NEMA, DICOM Standards Committee",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Free international standard consulted for facts (header identifiers and burned-in image annotations); no text reproduction."
+    },
+    {
+      "id": "pmc-radiology-downtime",
+      "title": "Radiology department responses to system downtime and operations during a software transition (open-access article)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7891804",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for facts (written downtime policies, system-specific scenarios, team communication); no text reproduction."
+    },
+    {
+      "id": "pmc-histogram-errors",
+      "title": "Lewis S, Pieterse T, Lawrence H. Retrospective evaluation of exposure indicators: a pilot study of exposure technique in digital radiography",
+      "publisher": "Journal of Medical Radiation Sciences, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6399191/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for facts (causes of histogram analysis errors: collimation, centering, wrong body part, metal); no text reproduction."
+    },
+    {
+      "id": "aapm-tg270",
+      "title": "AAPM Report No. 270: Display Quality Assurance (Task Group 270)",
+      "publisher": "American Association of Physicists in Medicine",
+      "url": "https://www.aapm.org/pubs/reports/RPT_270.pdf",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open technical report consulted for facts (visual test pattern checks, low-contrast dark targets, ambient light, and glare); no text reproduction."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m22-01",
+      "code": "M22.01",
+      "title": "Histogram and Display Curve",
+      "objective": "Today you will learn to explain how the system finds the range of interest and what happens when it misreads the field.",
+      "competency": "Explain how the system finds the range of interest and what happens when it misreads the field.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Digital imaging lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The simulator image came out dark, even though Caio says the exposure was spot on. How can it look dark if enough signal reached the detector?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Because before displaying anything, the system decides which values represent anatomy. If it picks the wrong range, the screen shows it wrong."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's check the graph the system uses to make that choice. What do you think it counts?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The system looks for the anatomy range",
+        "body": "A histogram counts pixels by value: height is pixel count, and the horizontal axis is value. Here, value rises with exposure. On the left is the collimated area peak, with almost no signal. In the middle sits the wide anatomy group: the range of interest. On the right is the direct radiation peak outside the body. An S-shaped curve maps that range to brightness. A wrong field or body part can shift that range.",
+        "keyPoints": [
+          "Range of interest: the anatomy values, excluding the collimated area and direct radiation.",
+          "Value direction depends on the system: where values drop with exposure, the ends flip.",
+          "Odd-looking image: describe the field and appearance, then alert the team."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05.04, a lookup table converts pixel values into screen brightness. What does that table take as its input?",
+          "options": [
+            {
+              "label": "The anatomical protocol name selected",
+              "correct": false,
+              "feedback": "The protocol guides processing, but the lookup table converts pixel values into brightness."
+            },
+            {
+              "label": "The image's pixel values",
+              "correct": true,
+              "feedback": "Right: the lookup table takes each pixel value and outputs a brightness level for the screen."
+            },
+            {
+              "label": "The radiation dose the patient received",
+              "correct": false,
+              "feedback": "The lookup table does not know patient dose; it works directly on the image's pixel values."
+            },
+            {
+              "label": "The field of view size in centimeters",
+              "correct": false,
+              "feedback": "Field of view affects pixel size, not the input values the lookup table converts."
+            }
+          ],
+          "help": "Think about what the image actually stores in each pixel.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "pmc-exposure-index"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the parts of the histogram and curve by tapping a tag and its marker. This diagram shows pixel value rising with exposure.",
+          "diagramId": "histograma-e-lut",
+          "points": [
+            {
+              "label": "Collimated area",
+              "x": 0.131,
+              "y": 0.375,
+              "where": "narrow bar at the far left end of the axis"
+            },
+            {
+              "label": "Anatomy",
+              "x": 0.303,
+              "y": 0.492,
+              "where": "wide group of bars in the middle of the axis"
+            },
+            {
+              "label": "Direct radiation",
+              "x": 0.475,
+              "y": 0.625,
+              "where": "narrow bar at the far right end of the axis"
+            },
+            {
+              "label": "Values of interest",
+              "x": 0.409,
+              "y": 0.2,
+              "where": "right end of the blue bracket near the top"
+            },
+            {
+              "label": "Conversion curve",
+              "x": 0.88,
+              "y": 0.207,
+              "where": "S-shaped line on the right graph, near the upper plateau"
+            }
+          ],
+          "distractors": [
+            "Patient dose"
+          ],
+          "feedbackCorrect": "Spot on: two outer peaks with no anatomy, the middle group, and the curve that maps it to brightness.",
+          "feedbackIncorrect": "At least one tag is misplaced: remember the low-signal end is the collimated area and the high-signal end is direct radiation.",
+          "help": "In this chart, value rises with exposure: little signal at one end, heavy signal at the other.",
+          "sourceIds": [
+            "pmc-exposure-index",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about how the system processes the histogram.",
+          "statements": [
+            {
+              "text": "Poor collimation can cause the system to pick the wrong range of interest.",
+              "correct": true,
+              "feedback": "True: a field that is too tight, too wide, or off-center is a common cause of histogram analysis errors."
+            },
+            {
+              "text": "With the wrong range, an image can look dark or bright despite proper exposure.",
+              "correct": true,
+              "feedback": "True: detector exposure can be fine while brightness mapping turns out wrong."
+            },
+            {
+              "text": "Direct radiation outside the body belongs inside the range of interest.",
+              "correct": false,
+              "feedback": "False: the range of interest covers anatomy only, excluding the collimated area and direct radiation."
+            },
+            {
+              "text": "The body part selected on the unit does not affect the range the system finds.",
+              "correct": false,
+              "feedback": "False: choosing the wrong anatomical region is a well-known cause of range-of-interest errors."
+            }
+          ],
+          "feedbackCorrect": "You connected collimation and body-part selection directly to the range the system finds.",
+          "feedbackIncorrect": "Review the concept: the range depends on the field and selected body part, and keeps anatomy only.",
+          "help": "Ask for each statement: does it change the group of values the system treats as anatomy?",
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-exposure-index",
+            "pmc-histogram-errors"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select every situation that can make the system misread the range of interest.",
+          "options": [
+            {
+              "label": "Collimated field placed off-center from the body part",
+              "correct": true,
+              "feedback": "An off-center collimated field is a classic cause of range-of-interest errors."
+            },
+            {
+              "label": "A narrower display window set on the viewing workstation",
+              "correct": false,
+              "feedback": "Windowing happens later at display; it does not change the range the system selected."
+            },
+            {
+              "label": "Wrong anatomical region selected on the x-ray unit",
+              "correct": true,
+              "feedback": "The system relies on the selected body part to analyze the histogram: wrong region, wrong range."
+            },
+            {
+              "label": "Two exposures recorded on the same imaging plate",
+              "correct": true,
+              "feedback": "A double exposure mixes pixel values on one plate and can mislead histogram analysis."
+            },
+            {
+              "label": "An unusually long patient name entered at registration",
+              "correct": false,
+              "feedback": "Registration text never enters the image's pixel-value histogram."
+            }
+          ],
+          "feedbackCorrect": "You selected what changes the analyzed pixel values and left out what does not.",
+          "feedbackIncorrect": "Review the concept: errors come from what enters the histogram, like field, body part, and exposures, not display settings.",
+          "help": "A valid cause must alter the pixel values the system analyzes, not just how the screen shows them.",
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-histogram-errors"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A system from another manufacturer makes pixel values decrease as exposure increases. Which end of its histogram holds the direct radiation peak?",
+          "options": [
+            {
+              "label": "At the high-value end",
+              "correct": false,
+              "feedback": "In that inverted system, the high-value end corresponds to the collimated area with almost no signal."
+            },
+            {
+              "label": "In the middle, inside the anatomy group",
+              "correct": false,
+              "feedback": "Direct radiation always sits at an outer peak, outside the anatomy group, on any system."
+            },
+            {
+              "label": "Nowhere, because it does not appear on the graph",
+              "correct": false,
+              "feedback": "Direct radiation still hits the detector and shows up on the histogram as a narrow peak."
+            },
+            {
+              "label": "At the low-value end",
+              "correct": true,
+              "feedback": "Right: if pixel value drops as exposure rises, maximum radiation lands at the lowest value."
+            }
+          ],
+          "help": "Flip the direction: what used to be the highest-signal end now gets the smallest numerical value.",
+          "sourceIds": [
+            "pmc-exposure-index"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read what the system picked",
+        "body": "Now you can explain how the system locates the range of interest on a histogram and why a wrong field or body part makes an image look too dark or too bright. When an image looks off, you describe it and call the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describing the field and image appearance clearly gives whoever investigates a huge head start."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does the system look for in an image's histogram?",
+          "options": [
+            {
+              "label": "The range of values that represents anatomy",
+              "correct": true,
+              "feedback": "Right: it locates the anatomy group so the brightness curve maps that range."
+            },
+            {
+              "label": "The single brightest pixel to set screen brightness",
+              "correct": false,
+              "feedback": "The system evaluates a whole range of values, not just one bright pixel."
+            },
+            {
+              "label": "The radiation dose the patient received during the exam",
+              "correct": false,
+              "feedback": "A histogram graphs image pixel values; it does not directly measure patient dose."
+            },
+            {
+              "label": "The darkest pixel value anywhere in the image",
+              "correct": false,
+              "feedback": "The darkest value usually comes from the collimated area, which lies outside the range of interest."
+            }
+          ],
+          "sourceIds": [
+            "pmc-exposure-index",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "prompt": "Detector exposure was appropriate, yet the image came out far too dark. Which explanation fits this lesson?",
+          "options": [
+            {
+              "label": "Exposure was proper, so the image cannot look dark",
+              "correct": false,
+              "feedback": "It can: brightness mapping depends on the chosen range of interest, not exposure alone."
+            },
+            {
+              "label": "The workstation window altered the stored pixel values",
+              "correct": false,
+              "feedback": "Windowing changes display only, not stored values, and does not cause a wrong histogram range."
+            },
+            {
+              "label": "The range of interest was misread due to field or region",
+              "correct": true,
+              "feedback": "Right: a misread range shifts brightness mapping even when detector exposure was appropriate."
+            },
+            {
+              "label": "Histograms only apply to film-screen x-ray systems",
+              "correct": false,
+              "feedback": "Histograms belong to digital radiography systems, which are the focus of this lesson."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-exposure-index",
+            "pmc-histogram-errors"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a histogram counts how many pixels have each ...",
+          "item": {
+            "prompt": "What does a histogram count in a digital image?",
+            "options": [
+              {
+                "label": "How many exposures were taken during the shift",
+                "correct": false,
+                "feedback": "A histogram describes one image, not the shift's total exposure count."
+              },
+              {
+                "label": "How many centimeters the field of view covers",
+                "correct": false,
+                "feedback": "Field of view is a physical dimension, unrelated to what a histogram counts."
+              },
+              {
+                "label": "How many pixels share each value",
+                "correct": true,
+                "feedback": "Right: the chart plots the frequency of each pixel value across the image."
+              },
+              {
+                "label": "How many patients are waiting on the worklist",
+                "correct": false,
+                "feedback": "The worklist belongs to scheduling workflow, not to the image histogram."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In simulation, the phantom image turns out dark and the collimated field was shifted well off-center. What do you do?",
+            "options": [
+              {
+                "label": "Repeat the exposure with higher technique on my own",
+                "correct": false,
+                "feedback": "Repeating on your own adds unnecessary radiation; the issue may be histogram analysis, not technique."
+              },
+              {
+                "label": "Describe the field and appearance, then call the team",
+                "correct": true,
+                "feedback": "Right: describing what happened and asking for support is your role; the team decides next steps."
+              },
+              {
+                "label": "Turn up the monitor brightness until the image looks fine",
+                "correct": false,
+                "feedback": "Adjusting the monitor hides the symptom without fixing the misread range of interest."
+              },
+              {
+                "label": "Send it as is and wait to see if anyone complains",
+                "correct": false,
+                "feedback": "Sending the image without reporting lets the problem carry into downstream steps."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-02",
+      "code": "M22.02",
+      "title": "Edge Enhancement and Smoothing",
+      "objective": "Today you will learn to distinguish edge enhancement from smoothing and state the trade-off of each.",
+      "competency": "Distinguish edge enhancement from smoothing and identify the trade-off of each.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Digital imaging lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I ran a filter on the simulator image and the bone looks super crisp, but the background turned all grainy. Did I break something?"
+          },
+          {
+            "speaker": "caio",
+            "text": "You didn't break it; you made a trade. Every image filter comes with a cost."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the same edge step under three treatments. What changes in each profile?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Every filter comes with a cost",
+        "body": "This figure shows the same edge in three profiles. Horizontal axis: position across the edge; vertical axis: pixel value. Top is the original, with a short transition. Middle is edge enhancement, which exaggerates the jump at the border: contours look sharper, but image noise stands out more. Bottom is smoothing, which widens the transition: graininess drops, but fine adjacent details blend together. Facility protocols set how much of each filter to apply.",
+        "keyPoints": [
+          "Edge enhancement: sharper borders, more visible noise.",
+          "Smoothing: smoother background, fine details blend together.",
+          "Filter strength follows facility protocol."
+        ],
+        "visual": "realce-e-suavizacao"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05.03 you saw that blur reduces sharpness. Along an edge, how does that loss of sharpness appear?",
+          "options": [
+            {
+              "label": "The edge looks brighter than the surrounding background",
+              "correct": false,
+              "feedback": "Higher brightness is not lower sharpness; what changes is the width of the transition."
+            },
+            {
+              "label": "The background around the edge looks noticeably grainier",
+              "correct": false,
+              "feedback": "Graininess is image noise, a different quality factor covered in M05.03."
+            },
+            {
+              "label": "The transition from light to dark spreads out wider",
+              "correct": true,
+              "feedback": "Right: a sharp edge shifts from light to dark in a short span; a blurred edge spreads out."
+            },
+            {
+              "label": "The edge disappears completely because contrast rises",
+              "correct": false,
+              "feedback": "Raising contrast does not erase an edge and does not measure sharpness."
+            }
+          ],
+          "help": "Picture your eye moving across the border from the light side to the dark side.",
+          "sourceIds": [
+            "wikibooks-image",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each visual effect into the filter that causes it.",
+          "categories": [
+            "Edge enhancement",
+            "Smoothing"
+          ],
+          "items": [
+            {
+              "label": "Makes bone outlines look sharper",
+              "category": "Edge enhancement"
+            },
+            {
+              "label": "Reduces grainy texture in the background",
+              "category": "Smoothing"
+            },
+            {
+              "label": "Makes background speckle stand out more",
+              "category": "Edge enhancement"
+            },
+            {
+              "label": "Blends two thin adjacent lines together",
+              "category": "Smoothing"
+            },
+            {
+              "label": "Exaggerates tone jumps right along a border",
+              "category": "Edge enhancement"
+            },
+            {
+              "label": "Widens the transition from light to dark",
+              "category": "Smoothing"
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated what sharpens borders from what softens the image.",
+          "feedbackIncorrect": "Ask about each effect: does it sharpen the border, or widen the transition and soften the background?",
+          "help": "One filter accents borders; the other averages values across neighboring pixels.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each filter or setting to what it produces.",
+          "pairs": [
+            {
+              "left": "Heavy edge enhancement",
+              "right": "Crisp outlines with a grainier background"
+            },
+            {
+              "left": "Heavy smoothing",
+              "right": "Smooth background with blended fine details"
+            },
+            {
+              "left": "Original profile in the figure",
+              "right": "Short transition with no border exaggeration"
+            },
+            {
+              "left": "How much of each filter to apply",
+              "right": "Follows the protocol set by the facility"
+            }
+          ],
+          "feedbackCorrect": "You linked each filter to its trade-off, the original to a short transition, and filter strength to protocol.",
+          "feedbackIncorrect": "Review the concept: each filter trades a gain for a cost, and protocol sets the amount.",
+          "help": "One filter sharpens and the other softens, and each leaves a clear trade-off.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In simulation, Duda applies heavy smoothing to a grainy image of a test object. The background looks clean and smooth, but a thin test wire that was clearly visible before nearly vanishes.",
+          "prompt": "What should Duda do now?",
+          "options": [
+            {
+              "label": "Describe the effect and ask Caio which protocol applies",
+              "correct": true,
+              "feedback": "Right: she reports what happened and leaves filter selection to facility protocol."
+            },
+            {
+              "label": "Crank up edge enhancement until the test wire shows up again",
+              "correct": false,
+              "feedback": "Edge enhancement might bring back the wire, but it boosts noise, and picking filters is not her call."
+            },
+            {
+              "label": "Send the smoothed image since the background looks clean now",
+              "correct": false,
+              "feedback": "Sending the image without reporting lets the loss of a fine detail slip through."
+            },
+            {
+              "label": "Repeat the exposure with higher technique to make up for it",
+              "correct": false,
+              "feedback": "The wire disappeared because of the filter, not exposure; repeating adds radiation for no reason."
+            }
+          ],
+          "help": "The filter hid the fine detail; facility protocol determines the right filter setting.",
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "The same acquisition was processed two ways. Judge each statement.",
+          "statements": [
+            {
+              "text": "With edge enhancement, the wire looks sharper and the background grainier.",
+              "correct": true,
+              "feedback": "True: edge enhancement sharpens borders and also makes background noise stand out more."
+            },
+            {
+              "text": "With smoothing, the background looks cleaner and thin lines can blend.",
+              "correct": true,
+              "feedback": "True: smoothing cuts graininess at the cost of fine-detail sharpness."
+            },
+            {
+              "text": "With heavy smoothing, background grain stands out much more than before.",
+              "correct": false,
+              "feedback": "False: smoothing reduces graininess; edge enhancement is what makes noise stand out."
+            },
+            {
+              "text": "How much of each filter to apply follows the facility's protocol.",
+              "correct": true,
+              "feedback": "True: filter strength comes from protocol, and you report any visual effect you notice."
+            }
+          ],
+          "feedbackCorrect": "You separated what each filter gains, what it costs, and who sets the strength.",
+          "feedbackIncorrect": "Review the concept: edge enhancement accents edges and noise, smoothing softens and blends details, and protocol sets the amount.",
+          "help": "Ask for each line: does it describe edge enhancement, smoothing, or facility policy?",
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can spot a filter's trade-off",
+        "body": "Now you can tell what edge enhancement and smoothing do to an image and what each one costs. You report the visual effect you see, while facility protocol decides how much filter to apply.",
+        "line": {
+          "speaker": "caio",
+          "text": "No filter is free: always check what you gained and what you gave up."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Two thin adjacent lines, clearly separate in the original, merge into one after filtering, and the background looks smooth. Which filter explains this best?",
+          "options": [
+            {
+              "label": "Heavy edge enhancement",
+              "correct": false,
+              "feedback": "Edge enhancement would sharpen contours and make the background grainier, the opposite of this result."
+            },
+            {
+              "label": "Heavy smoothing",
+              "correct": true,
+              "feedback": "Right: smoothing softens the background and blends close fine details together."
+            },
+            {
+              "label": "Higher detector exposure",
+              "correct": false,
+              "feedback": "Changing exposure alters signal reaching the detector; it does not blend adjacent lines."
+            },
+            {
+              "label": "Changing the workstation display window",
+              "correct": false,
+              "feedback": "Windowing changes display brightness and contrast without merging fine details."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "prompt": "What is the most likely cost of pushing edge enhancement too high?",
+          "options": [
+            {
+              "label": "Fine details vanish because the edge transition widens",
+              "correct": false,
+              "feedback": "Widening the edge transition is the effect of smoothing, not edge enhancement."
+            },
+            {
+              "label": "Detector exposure increases along with the filter level",
+              "correct": false,
+              "feedback": "Edge enhancement is post-processing; it never changes the exposure that hit the detector."
+            },
+            {
+              "label": "The image file stops storing the original pixel values",
+              "correct": false,
+              "feedback": "Edge enhancement alters presentation; the acquired data stays stored."
+            },
+            {
+              "label": "Image noise stands out more alongside the sharper edges",
+              "correct": true,
+              "feedback": "Right: edge enhancement accents borders and makes noise more noticeable at the same time."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: edge enhancement sharpens borders, but also makes ... stand out more.",
+          "item": {
+            "prompt": "Besides sharper contours, what else does edge enhancement make more visible?",
+            "options": [
+              {
+                "label": "Image noise",
+                "correct": true,
+                "feedback": "Right: edge enhancement amplifies image noise along with the borders."
+              },
+              {
+                "label": "Pixel size",
+                "correct": false,
+                "feedback": "Pixel size comes from field of view and matrix; filtering does not change it."
+              },
+              {
+                "label": "Patient dose",
+                "correct": false,
+                "feedback": "Patient dose does not show up as a filter effect on the processed image."
+              },
+              {
+                "label": "Protocol name",
+                "correct": false,
+                "feedback": "The protocol name is header metadata, not a visual effect of filtering."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a test image, a thin wire looks sharp, but the background is far grainier than in the original. Which filter was overused?",
+            "options": [
+              {
+                "label": "Smoothing",
+                "correct": false,
+                "feedback": "Smoothing would soften the background and blur the wire, the opposite of what you see."
+              },
+              {
+                "label": "Brightness conversion on screen",
+                "correct": false,
+                "feedback": "Brightness mapping is not one of the two spatial filters covered in this lesson."
+              },
+              {
+                "label": "File compression",
+                "correct": false,
+                "feedback": "Compression changes file size rather than accenting edges and grain."
+              },
+              {
+                "label": "Edge enhancement",
+                "correct": true,
+                "feedback": "Right: edge enhancement sharpens the wire and amplifies background graininess."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-03",
+      "code": "M22.03",
+      "title": "The Display Monitor",
+      "objective": "Today you will learn to inspect a monitor test pattern and recognize ambient light and reflections as viewing problems.",
+      "competency": "Inspect a monitor test pattern and recognize ambient light and reflections as problems.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Viewing room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The image file itself is fine, yet on this workstation it looks washed out and flat. Did the file change?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The file hasn't changed. What changed is what the monitor can show. That's why we inspect the monitor first."
+          },
+          {
+            "speaker": "pixel",
+            "text": "There's a test pattern built just for this. What do you think it needs to show?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Inspect the pattern and report",
+        "body": "Facilities check display monitors using a test pattern. Grayscale steps from black to white should stay distinct from each other, especially near the dark and bright ends. Squares containing a low-contrast inner patch show whether the monitor reveals subtle differences, and fine line pairs check sharpness. Ambient light adds to screen light and washes out dark tones, and reflections do the same. Your role is to look and report. Monitor calibration belongs to whoever the facility designates.",
+        "keyPoints": [
+          "Distinct steps, visible inner patch, and separate line pairs.",
+          "Ambient light and glare hide dark tones.",
+          "Your role is to look and report, not calibrate."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05.04, windowing changes display without altering stored values. If a monitor fails to separate adjacent gray tones, what happens to the saved data?",
+          "options": [
+            {
+              "label": "The stored pixel values change to match the screen tones",
+              "correct": false,
+              "feedback": "A monitor never rewrites the image file; it only displays what it receives."
+            },
+            {
+              "label": "It stays intact in the file; only the display gets worse",
+              "correct": true,
+              "feedback": "Right: the monitor limits what you see, while the file keeps the original values."
+            },
+            {
+              "label": "The image archive deletes tones the monitor cannot display",
+              "correct": false,
+              "feedback": "The archive saves pixel values without checking what a specific monitor can show."
+            },
+            {
+              "label": "Patient dose rises automatically to compensate for the screen",
+              "correct": false,
+              "feedback": "The monitor has nothing to do with dose, which happened during acquisition."
+            }
+          ],
+          "help": "Think about where the pixel values actually live: in the file or on the glass?",
+          "sourceIds": [
+            "wikibooks-image",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the part of the test pattern that checks whether each gray tone looks distinct from its neighbor, from black to white.",
+          "diagramId": "monitor-e-padrao-de-teste",
+          "regions": [
+            {
+              "label": "Grayscale step bar",
+              "x": 0.2625,
+              "y": 0.4958,
+              "width": 0.6,
+              "height": 0.2167,
+              "correct": true
+            },
+            {
+              "label": "Dark square with inner patch",
+              "x": 0.2437,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Light square with inner patch",
+              "x": 0.4188,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Fine line pairs",
+              "x": 0.5875,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Bright glare spot in the corner",
+              "x": 0.7844,
+              "y": 0.0708,
+              "width": 0.1625,
+              "height": 0.2167
+            }
+          ],
+          "feedbackCorrect": "Spot on: every step should stand apart from its neighbor, especially near black and white.",
+          "feedbackIncorrect": "That region tests something else: look for the row of shades running from black to white.",
+          "help": "Look for the sequence of squares stepping from darkest to brightest.",
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select everything you should report when inspecting the test pattern.",
+          "options": [
+            {
+              "label": "Two neighboring grayscale steps that look identical",
+              "correct": true,
+              "feedback": "Each step must look distinct from its neighbor; merged steps need to be reported."
+            },
+            {
+              "label": "The time shown by the workstation clock in the corner",
+              "correct": false,
+              "feedback": "The system clock has nothing to do with the monitor's image display quality."
+            },
+            {
+              "label": "A low-contrast inner patch that fails to appear",
+              "correct": true,
+              "feedback": "If the inner patch disappears, the monitor may hide subtle contrast differences."
+            },
+            {
+              "label": "Fine line pairs that look blurred together",
+              "correct": true,
+              "feedback": "Line pairs should stay distinct; blurred lines signal a loss of display sharpness."
+            },
+            {
+              "label": "The color of the plastic bezel around the screen",
+              "correct": false,
+              "feedback": "Bezel color does not change the diagnostic image shown on the display."
+            },
+            {
+              "label": "Window glare reflecting across the monitor",
+              "correct": true,
+              "feedback": "Reflections wash out dark tones and should always be reported."
+            }
+          ],
+          "feedbackCorrect": "You flagged everything that affects screen viewing and skipped unrelated details.",
+          "feedbackIncorrect": "Review the concept: report merged steps, missing inner patches, blurred lines, and glare, not the bezel or clock.",
+          "help": "Report anything that can hide image detail, not parts outside the displayed image.",
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "Caio is inspecting the workstation monitor with you. Guide him on how to report it.",
+          "turns": [
+            {
+              "line": "The low-contrast inner patch inside the dark square is barely visible on this monitor. What do you do?",
+              "options": [
+                {
+                  "label": "Turn up the brightness until the inner patch shows up.",
+                  "correct": false,
+                  "reply": "Okay, I'll push the brightness up and see if it pops out."
+                },
+                {
+                  "label": "Describe what I saw and alert the display lead.",
+                  "correct": true,
+                  "reply": "Got it. I'll write down what you saw and contact the person in charge."
+                },
+                {
+                  "label": "Leave it alone because the image file is intact and that is all that counts.",
+                  "correct": false,
+                  "reply": "Alright, then we'll keep using this workstation as is."
+                }
+              ]
+            },
+            {
+              "line": "Sunlight from the window hits the screen directly and glares in the corner. Can we view images like this?",
+              "options": [
+                {
+                  "label": "Keep viewing anyway and tilt my head to look from the side.",
+                  "correct": false,
+                  "reply": "I'll just lean to the side and keep reviewing, then."
+                },
+                {
+                  "label": "Spin the monitor around to the other side of the desk immediately.",
+                  "correct": false,
+                  "reply": "Help me drag the desk over to the other corner, then."
+                },
+                {
+                  "label": "Report the glare and ask our supervisor to decide.",
+                  "correct": true,
+                  "reply": "I'll send a message to our supervisor now."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You inspected, reported clearly, and left monitor and room adjustments to designated staff.",
+          "feedbackIncorrect": "Review that turn: your role is to inspect and report, without calibrating monitors or rearranging the room on your own.",
+          "help": "Think about who is authorized to adjust monitors and room lighting.",
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "hotspot",
+          "role": "transfer",
+          "prompt": "In another room, overhead light reflects off the screen and affects dark tones most. Tap the part of the pattern you check first to spot that effect.",
+          "diagramId": "monitor-e-padrao-de-teste",
+          "regions": [
+            {
+              "label": "Dark square with inner patch",
+              "x": 0.2437,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167,
+              "correct": true
+            },
+            {
+              "label": "Light square with inner patch",
+              "x": 0.4188,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Fine line pairs",
+              "x": 0.5875,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Bright glare spot in the corner",
+              "x": 0.7844,
+              "y": 0.0708,
+              "width": 0.1625,
+              "height": 0.2167
+            }
+          ],
+          "feedbackCorrect": "Spot on: the low-contrast inner patch inside the dark square is the first target to vanish under strong room light.",
+          "feedbackIncorrect": "That area does not test subtle dark-tone contrast: look for the low-contrast target on the darkest square.",
+          "help": "Think about which end of the grayscale ambient light washes out first.",
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You inspect and report",
+        "body": "Now you can inspect a display test pattern, recognize ambient light and glare as viewing problems, and report them clearly. Calibration and room changes belong to designated staff.",
+        "line": {
+          "speaker": "lia",
+          "text": "Looking closely and reporting clearly is exactly what the team counts on you for."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Two neighboring grayscale steps on the test pattern look identical. What should you do?",
+          "options": [
+            {
+              "label": "Adjust the monitor brightness until they separate",
+              "correct": false,
+              "feedback": "Monitor adjustments belong to designated staff, and tweaking controls can mask a deeper issue."
+            },
+            {
+              "label": "Treat it as fine because the saved image file is intact",
+              "correct": false,
+              "feedback": "An intact file does not fix viewing: anyone reviewing the exam relies on the screen."
+            },
+            {
+              "label": "Describe what I saw and notify my supervisor",
+              "correct": true,
+              "feedback": "Right: you report the finding so designated staff can decide on calibration."
+            },
+            {
+              "label": "Delete the test pattern file from the workstation",
+              "correct": false,
+              "feedback": "Deleting the pattern solves nothing and removes the inspection tool."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        },
+        {
+          "prompt": "Why does ambient room light make dark tones harder to see?",
+          "options": [
+            {
+              "label": "It adds to screen light and washes dark tones together",
+              "correct": true,
+              "feedback": "Right: room light raises the brightness of black areas, making dark shades look alike."
+            },
+            {
+              "label": "It changes the pixel values stored inside the image file",
+              "correct": false,
+              "feedback": "Room light acts on the display surface and never changes stored pixel values."
+            },
+            {
+              "label": "It lowers the detector exposure of the original exam",
+              "correct": false,
+              "feedback": "Acquisition already happened; viewing-room light cannot change prior exposure."
+            },
+            {
+              "label": "It only affects the brightest white tones on the screen",
+              "correct": false,
+              "feedback": "Ambient light hurts dark tones most by shrinking contrast near black."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the low-contrast inner patch inside each square should be ...",
+          "item": {
+            "prompt": "What does the low-contrast inner patch inside a test-pattern square check?",
+            "options": [
+              {
+                "label": "Whether the image file stores more bits per pixel",
+                "correct": false,
+                "feedback": "Bit depth belongs to the file; the test pattern checks monitor display performance."
+              },
+              {
+                "label": "Whether exposure technique fit the body part",
+                "correct": false,
+                "feedback": "Exposure technique does not appear on a monitor test pattern."
+              },
+              {
+                "label": "Whether the patient's name displays cleanly on screen",
+                "correct": false,
+                "feedback": "The test pattern consists of shades and lines with no patient data."
+              },
+              {
+                "label": "Whether the monitor reveals subtle shade differences",
+                "correct": true,
+                "feedback": "Right: seeing the inner patch confirms the monitor separates small contrast steps."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg270"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the viewing room, a newly installed lamp reflects directly off the monitor. What do you do?",
+            "options": [
+              {
+                "label": "Twist the monitor around on my own to dodge the glare",
+                "correct": false,
+                "feedback": "Moving shared equipment on your own can disrupt the workspace."
+              },
+              {
+                "label": "Report the reflection and let my supervisor decide",
+                "correct": true,
+                "feedback": "Right: you report the glare and let supervision decide how to address room lighting."
+              },
+              {
+                "label": "Ignore it because the image file itself stays unchanged",
+                "correct": false,
+                "feedback": "The file stays intact, but glare degrades what anyone sees on the screen."
+              },
+              {
+                "label": "Boost screen brightness until it overpowers the reflection",
+                "correct": false,
+                "feedback": "Cranking up brightness does not fix glare and steps outside your role to report."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg270",
+              "wikibooks-image"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-04",
+      "code": "M22.04",
+      "title": "How an Order Travels",
+      "objective": "Today you will learn to order the path from registration to archived image and tell where each data handoff begins.",
+      "competency": "Order the path from registration to archived image and identify where each data handoff begins.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Front desk and exam room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "Excuse me, my provider ordered an x-ray and said the results stay in the system. How does that order make it to the machine?",
+            "name": "Ms. Marta"
+          },
+          {
+            "speaker": "duda",
+            "text": "I'm not sure how to explain it clearly, Ms. Marta. Let me ask Caio."
+          },
+          {
+            "speaker": "caio",
+            "text": "There are five stages connected by data handoffs. Knowing where each piece of data starts helps you spot errors fast."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five stages, four handoffs",
+        "body": "Registration and the imaging order record who the patient is and what exam was ordered. The worklist displays that order on the x-ray unit, without retyping. The unit adds acquisition data to the image and sends the DICOM file. The image archive, PACS, stores the study. The viewing workstation retrieves and displays it. Each arrow is a data handoff: the order arrives as registered, and the image carries those details in its DICOM header. That is why verification starts at the source.",
+        "keyPoints": [
+          "Registration, worklist, x-ray unit, archive, workstation.",
+          "The DICOM header carries patient ID and acquisition data.",
+          "The order arrives exactly as it was registered."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05.05, the accession number appears in the DICOM header. What does it identify?",
+          "options": [
+            {
+              "label": "One specific series within an exam",
+              "correct": false,
+              "feedback": "Each series has its own identifiers, separate from the order's accession number."
+            },
+            {
+              "label": "The patient across every exam they ever had",
+              "correct": false,
+              "feedback": "The patient is identified by name and patient ID one level up."
+            },
+            {
+              "label": "The imaging order at the study level",
+              "correct": true,
+              "feedback": "Right: the accession number tracks the imaging order and identifies that study."
+            },
+            {
+              "label": "Each individual image's unique instance",
+              "correct": false,
+              "feedback": "Every single image has its own unique instance identifier at the lowest level."
+            }
+          ],
+          "help": "Recall the four hierarchy levels: patient, study, series, and image.",
+          "sourceIds": [
+            "dicom-about",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the five stages along the imaging order path by tapping a tag and its block.",
+          "diagramId": "fluxo-ris-pacs",
+          "points": [
+            {
+              "label": "Registration and order",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "top left, the page with a pen",
+              "alvo": "Cadastro e pedido"
+            },
+            {
+              "label": "Worklist",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "top center, the checklist with checkmarks",
+              "alvo": "Lista de trabalho"
+            },
+            {
+              "label": "X-ray unit",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "top right, the amber radiation symbol",
+              "alvo": "Equipamento de raios X"
+            },
+            {
+              "label": "Image archive",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "bottom right, two overlapping picture frames",
+              "alvo": "Arquivo de imagens"
+            },
+            {
+              "label": "Viewing workstation",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "bottom center, the laptop with a checkmark on screen",
+              "alvo": "Estação de visualização"
+            }
+          ],
+          "distractors": [
+            "Film printer"
+          ],
+          "feedbackCorrect": "Spot on: the order starts at registration and ends as a viewable study after passing through the unit and archive.",
+          "feedbackIncorrect": "At least one tag is misplaced: follow the arrows from where the order starts to where the study is viewed.",
+          "help": "Start at the block where the order is entered, then follow the arrows.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put what each stage contributes to the exam in the order taught in this lesson.",
+          "items": [
+            "Registration and order record the patient and requested exam",
+            "The worklist displays the order on the x-ray unit",
+            "The x-ray unit adds acquisition data to the image",
+            "The image archive stores the complete study",
+            "The viewing workstation retrieves the study from the archive"
+          ],
+          "feedbackCorrect": "Spot on: each stage adds its part and hands the study along to the next.",
+          "feedbackIncorrect": "Check again: the order starts at registration, and the workstation can only pull a study after it is archived.",
+          "help": "Ask for each step: what already has to exist before this step can happen?",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer",
+            "dicom-about"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about how data moves along the path.",
+          "statements": [
+            {
+              "text": "The x-ray unit receives the order details exactly as entered at registration.",
+              "correct": true,
+              "feedback": "True: the worklist sends the order to the unit without retyping, carrying whatever was registered."
+            },
+            {
+              "text": "The viewing workstation automatically fixes a misspelled name from registration.",
+              "correct": false,
+              "feedback": "False: the workstation displays what it receives; authorized staff must fix registration errors."
+            },
+            {
+              "text": "The worklist adds exposure acquisition data directly to the image.",
+              "correct": false,
+              "feedback": "False: the x-ray unit adds acquisition data; the worklist only displays the scheduled order."
+            },
+            {
+              "text": "The image archive is the stage where the imaging order originates.",
+              "correct": false,
+              "feedback": "False: the order starts at registration; the archive only stores studies after acquisition."
+            }
+          ],
+          "feedbackCorrect": "You traced exactly where each piece of data starts and where it goes.",
+          "feedbackIncorrect": "Review the concept: each detail starts at one stage and travels forward without later stages fixing it.",
+          "help": "Ask for each statement: at which stage does that piece of data originate?",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-worklist",
+            "dicom-about"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "duda",
+          "prompt": "Duda is in the exam room and needs help with a simulated patient who is missing from the worklist.",
+          "turns": [
+            {
+              "line": "The patient is here, but I don't see her name on the unit's worklist. Can I type in a new entry so we don't fall behind?",
+              "options": [
+                {
+                  "label": "Type just her name and let the team fill in the rest later.",
+                  "correct": false,
+                  "reply": "Okay, I'll type just her name and leave the rest blank."
+                },
+                {
+                  "label": "Pick someone on the worklist with a similar-sounding name.",
+                  "correct": false,
+                  "reply": "There's a really similar name here, so I'll pick that one."
+                },
+                {
+                  "label": "Report the missing order and ask the team for support.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll describe what I see and call the team."
+                }
+              ]
+            },
+            {
+              "line": "The team says the order is on the worklist now. What should I check before exposing?",
+              "options": [
+                {
+                  "label": "Verify two patient identifiers against the screen.",
+                  "correct": true,
+                  "reply": "I'll ask her for her full name and date of birth, then."
+                },
+                {
+                  "label": "Start right away since the team already fixed everything.",
+                  "correct": false,
+                  "reply": "If the team already sorted it out, I'll jump straight into the exam."
+                },
+                {
+                  "label": "Trust the name on screen without asking the patient anything.",
+                  "correct": false,
+                  "reply": "Since the name is on the screen, I won't bother asking her again."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You paused, reported the missing order, and still verified two patient identifiers before exposing.",
+          "feedbackIncorrect": "Review that turn: a missing worklist entry goes to the team, and verifying the patient against the screen still applies before exposure.",
+          "help": "Think about who can create or fix registration records, and what you must verify before exposing.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can trace the imaging order",
+        "body": "Now you can order all five stages, say what each adds, and pinpoint where data begins. A missing or wrong registration goes to the team rather than being edited on your own.",
+        "line": {
+          "speaker": "caio",
+          "text": "Checking at the source saves a whole lot of hunting at the end of the line."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "At which stage do the acquisition details carried in the image's DICOM header originate?",
+          "options": [
+            {
+              "label": "At the worklist",
+              "correct": false,
+              "feedback": "The worklist delivers the scheduled order before any acquisition takes place."
+            },
+            {
+              "label": "At registration and order entry",
+              "correct": false,
+              "feedback": "Registration records patient and order details, not acquisition parameters."
+            },
+            {
+              "label": "At the viewing workstation",
+              "correct": false,
+              "feedback": "The workstation pulls and displays completed studies without adding acquisition data."
+            },
+            {
+              "label": "At the x-ray unit",
+              "correct": true,
+              "feedback": "Right: the x-ray unit attaches acquisition data to the image before sending it."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-about"
+          ]
+        },
+        {
+          "prompt": "A patient's name was entered wrong at registration and nobody caught it. Under what name will the image likely reach the archive?",
+          "options": [
+            {
+              "label": "Under a name auto-corrected by the workstation",
+              "correct": false,
+              "feedback": "The workstation only retrieves and displays studies; it does not fix registration."
+            },
+            {
+              "label": "Under the same misspelled name from registration",
+              "correct": true,
+              "feedback": "Right: the order travels as registered and the image carries it forward, so checks start at the source."
+            },
+            {
+              "label": "Under a default name picked by the x-ray unit",
+              "correct": false,
+              "feedback": "The x-ray unit uses the incoming order data and does not invent names."
+            },
+            {
+              "label": "With no name, because the archive rejects typos",
+              "correct": false,
+              "feedback": "The archive stores studies using the header data received without judging spelling."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-worklist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the worklist displays the scheduled order on the ...",
+          "item": {
+            "prompt": "At which stage does the order appear for the operator about to acquire the image?",
+            "options": [
+              {
+                "label": "In the image archive after the exam ends",
+                "correct": false,
+                "feedback": "The archive stores completed studies; it does not feed orders to the operator."
+              },
+              {
+                "label": "On the viewing workstation before the exam",
+                "correct": false,
+                "feedback": "The viewing workstation displays studies only after images exist."
+              },
+              {
+                "label": "Inside the DICOM header of an unacquired image",
+                "correct": false,
+                "feedback": "There is no image, and therefore no DICOM header, before acquisition."
+              },
+              {
+                "label": "On the x-ray unit's worklist",
+                "correct": true,
+                "feedback": "Right: the worklist presents the order so the operator can select the exam."
+              }
+            ],
+            "sourceIds": [
+              "dicom-worklist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Which stage sends the completed image to the image archive?",
+            "options": [
+              {
+                "label": "The worklist",
+                "correct": false,
+                "feedback": "The worklist sends orders to the unit; it does not transmit images."
+              },
+              {
+                "label": "The x-ray unit",
+                "correct": true,
+                "feedback": "Right: the x-ray unit adds acquisition data and transmits the DICOM file."
+              },
+              {
+                "label": "The viewing workstation",
+                "correct": false,
+                "feedback": "The workstation retrieves studies from the archive rather than sending new ones."
+              },
+              {
+                "label": "Registration and order entry",
+                "correct": false,
+                "feedback": "Registration records patient and exam details; it never sends images."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer",
+              "dicom-about"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-05",
+      "code": "M22.05",
+      "title": "Compression and Export",
+      "objective": "Today you will learn to distinguish lossless from lossy compression and check patient identifiers when exporting a copy.",
+      "competency": "Distinguish lossless from lossy compression and check identifiers when exporting.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Department informatics room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I need to share a simulator study with the class, and the file is huge. Can we make it smaller?"
+          },
+          {
+            "speaker": "caio",
+            "text": "We can, but there are two ways to compress, and one throws data away. Plus, the copy still carries the patient's name if we're not careful."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the three copies of the same image and their file-size bars. What does each one trade?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Smaller, without losing what matters",
+        "body": "Compression shrinks file size, as the bars show. With lossless compression, the image returns identical to the original. With lossy compression, the file gets even smaller, but some data never comes back: in the figure, heavy lossy compression turns into blocky areas. The facility decides when and how much lossy compression is allowed. Before exporting, check patient identifiers in the header and also inside the image itself, where burned-in text may appear.",
+        "keyPoints": [
+          "Lossless: identical. Lossy: smaller file, permanent data loss.",
+          "The facility sets when and how much lossy compression is allowed.",
+          "Check both the DICOM header and the image itself."
+        ],
+        "visual": "compressao-de-imagem"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05.02, a matrix has N pixels per side. With no compression and the same bit depth, what happens to file size when the matrix grows from 1,000 to 2,000 pixels per side?",
+          "options": [
+            {
+              "label": "The file takes up twice as much storage space",
+              "correct": false,
+              "feedback": "Each side doubles, and an image has two dimensions, so total pixels quadruple."
+            },
+            {
+              "label": "The file takes up the same storage space",
+              "correct": false,
+              "feedback": "More pixels mean more stored numbers, so an uncompressed file grows."
+            },
+            {
+              "label": "The file takes up half as much storage space",
+              "correct": false,
+              "feedback": "Adding pixels never shrinks an uncompressed image file."
+            },
+            {
+              "label": "The file takes up four times as much space",
+              "correct": true,
+              "feedback": "Right: doubling pixels in both directions gives four times as many pixels."
+            }
+          ],
+          "help": "Count how many total pixels the image contains after both sides double.",
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "With {{1}} compression, the image returns identical; with {{2}} compression, some data never comes back.",
+          "answers": [
+            "lossless",
+            "lossy"
+          ],
+          "distractors": [
+            "irreversible",
+            "double",
+            "automatic"
+          ],
+          "feedbackCorrect": "Right: lossless brings back the exact original, while lossy gives up part of the data.",
+          "feedbackIncorrect": "Look closely at the names: one loses nothing and restores everything; the other discards data.",
+          "help": "Which type of compression restores the image bit for bit?",
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about compression and exported copies.",
+          "statements": [
+            {
+              "text": "Lossless compression restores an image identical to the original.",
+              "correct": true,
+              "feedback": "Lossless preserves every bit, so the restored image matches the original exactly."
+            },
+            {
+              "text": "Lossy compression trades some fidelity for a smaller file size.",
+              "correct": true,
+              "feedback": "Lossy discards part of the data to make storage and transfer smaller."
+            },
+            {
+              "text": "Whoever exports a copy chooses the compression ratio on their own.",
+              "correct": false,
+              "feedback": "The facility sets the compression ratio and when lossy compression is allowed."
+            },
+            {
+              "text": "Lossless compression also makes the file smaller than the original.",
+              "correct": true,
+              "feedback": "Lossless still reduces file size, just less than lossy, while keeping every value intact."
+            },
+            {
+              "text": "When exporting, check for burned-in text inside the image itself.",
+              "correct": true,
+              "feedback": "The header is not the only place: identifiers can be burned right into the image."
+            },
+            {
+              "text": "Once the header is cleared, the exported image needs no visual check.",
+              "correct": false,
+              "feedback": "A visual check is still needed because patient text can remain burned into the pixels."
+            }
+          ],
+          "feedbackCorrect": "You separated how compression works from facility rules and patient-identifier checks.",
+          "feedbackIncorrect": "Review the concept: lossless vs. lossy, who sets the ratio, and where to check for patient ID.",
+          "help": "Read each statement carefully before tapping true or false.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-deid"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Duda is exporting a simulation study for class. The facility instructed her to use the de-identified export workflow. When she opens the copy, she spots the simulated patient's name burned into one corner of the image.",
+          "prompt": "What should Duda do now?",
+          "options": [
+            {
+              "label": "Pause, describe what she saw, and ask for support before sending",
+              "correct": true,
+              "feedback": "Right: burned-in identifiers require a facility decision, and reporting is her role."
+            },
+            {
+              "label": "Send the copy because the workflow already cleared the header",
+              "correct": false,
+              "feedback": "Clearing the DICOM header still leaves the patient's name visible in the image corner."
+            },
+            {
+              "label": "Crop the corner on screen and share a screenshot of the image",
+              "correct": false,
+              "feedback": "Cropping on your own steps outside the workflow and can mask an underlying export issue."
+            },
+            {
+              "label": "Paint over the name in a drawing app and send the edited copy",
+              "correct": false,
+              "feedback": "Editing medical images on your own is not part of the export role."
+            }
+          ],
+          "help": "The name is burned inside the image pixels: who decides how to handle that?",
+          "sourceIds": [
+            "dicom-deid",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Sort each action or rule: is it something you do, or something the facility defines?",
+          "categories": [
+            "You do",
+            "Facility defines"
+          ],
+          "items": [
+            {
+              "label": "Lossy compression ratio",
+              "category": "Facility defines"
+            },
+            {
+              "label": "Check the copy for a name burned into the image",
+              "category": "You do"
+            },
+            {
+              "label": "Which studies allow lossy compression",
+              "category": "Facility defines"
+            },
+            {
+              "label": "Alert the team if patient ID still appears",
+              "category": "You do"
+            },
+            {
+              "label": "Method for removing patient identifiers",
+              "category": "Facility defines"
+            },
+            {
+              "label": "Follow the assigned export workflow",
+              "category": "You do"
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated what the exporter checks from what the facility defines.",
+          "feedbackIncorrect": "Ask about each item: is it a check and alert, or a facility-level rule?",
+          "help": "The person exporting checks and reports; the facility sets policies and methods.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-deid"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You export with care",
+        "body": "Now you can distinguish lossless from lossy compression and check exported copies for identifiers. Ratios, allowed loss, and de-identification methods belong to the facility; you check and report.",
+        "line": {
+          "speaker": "lia",
+          "text": "Copying a study looks simple, yet patient names love to tag along."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Compared pixel by pixel with the original, a compressed copy shows altered values. Which type of compression was used?",
+          "options": [
+            {
+              "label": "Lossy compression",
+              "correct": true,
+              "feedback": "Right: lossy compression discards part of the data, so pixel values do not return identically."
+            },
+            {
+              "label": "Lossless compression",
+              "correct": false,
+              "feedback": "Lossless compression restores the image identically, value for value."
+            },
+            {
+              "label": "Heavy edge enhancement",
+              "correct": false,
+              "feedback": "Edge enhancement is image filtering, not file compression."
+            },
+            {
+              "label": "A narrow display window",
+              "correct": false,
+              "feedback": "Windowing changes display only and never alters stored pixel values."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "prompt": "Before sending an exported copy of a study, what should you inspect in addition to the DICOM header?",
+          "options": [
+            {
+              "label": "Whether the display window is set narrow",
+              "correct": false,
+              "feedback": "Display windowing has nothing to do with patient identifiers on a copy."
+            },
+            {
+              "label": "Whether the monitor shows every grayscale step",
+              "correct": false,
+              "feedback": "Monitor performance does not change what identifiers are saved in the copy."
+            },
+            {
+              "label": "Whether identifiers are burned into the image",
+              "correct": true,
+              "feedback": "Right: copies can carry burned-in text inside the image itself, which must also be checked."
+            },
+            {
+              "label": "Whether the compression ratio is as high as possible",
+              "correct": false,
+              "feedback": "Facility policy sets the ratio, and maximum compression is not always acceptable."
+            }
+          ],
+          "sourceIds": [
+            "dicom-deid"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: with lossless compression, the restored image comes back ...",
+          "item": {
+            "prompt": "What does lossless compression return when the file is opened?",
+            "options": [
+              {
+                "label": "An image with some original data removed",
+                "correct": false,
+                "feedback": "Removing original data defines lossy compression, not lossless."
+              },
+              {
+                "label": "A file always smaller than any other method",
+                "correct": false,
+                "feedback": "Final file size depends on the method, and lossless is not the smallest option."
+              },
+              {
+                "label": "An image identical to the original",
+                "correct": true,
+                "feedback": "Right: lossless compression preserves every pixel value intact."
+              },
+              {
+                "label": "An image with the patient's name removed",
+                "correct": false,
+                "feedback": "Compression does not strip patient identifiers from the header or image."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Who decides how much lossy compression is allowed for a given study?",
+            "options": [
+              {
+                "label": "The facility, through its policies",
+                "correct": true,
+                "feedback": "Right: anyone exporting a study follows the rules set by the facility."
+              },
+              {
+                "label": "Whoever exports the copy, each time",
+                "correct": false,
+                "feedback": "The exporter follows assigned workflow rather than choosing ratios alone."
+              },
+              {
+                "label": "The workstation monitor manufacturer",
+                "correct": false,
+                "feedback": "A monitor manufacturer does not set a department's file compression rules."
+              },
+              {
+                "label": "The image archive on its own",
+                "correct": false,
+                "feedback": "The archive stores what it receives; compression policy comes from the facility."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-06",
+      "code": "M22.06",
+      "title": "When the System Goes Down",
+      "objective": "Today you will learn to follow the facility's downtime procedure without improvising patient identification.",
+      "competency": "Follow the facility's downtime procedure without improvising patient identification.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room, late morning",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The worklist just went down and the simulated patient is already waiting. If I type her info into the unit, we'll be done in a minute."
+          },
+          {
+            "speaker": "caio",
+            "text": "One minute now, and next week someone spends hours hunting for that study. The facility has a written procedure for this."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before doing anything, ask: which stage along the path stopped working?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "System down? Follow facility procedure",
+        "body": "Sometimes a system goes down: the worklist fails to load, the archive stops responding, or the viewing workstation will not open. The facility sets a written downtime procedure, which can vary depending on which system is down. Your role is to alert your supervisor, describe what you see, and follow the assigned procedure. Never improvise patient identification: do not create temporary registrations, borrow another patient's record, or merge studies. Reconciling records later belongs to designated staff.",
+        "keyPoints": [
+          "Downtime procedure: written and set by the facility.",
+          "Alert, describe, and follow the procedure.",
+          "No temporary entries, no borrowed records, no merging studies."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M22.04, the worklist displays the order on the x-ray unit. What does the unit lose if the worklist fails to arrive?",
+          "options": [
+            {
+              "label": "The ability to generate x-rays for the exam",
+              "correct": false,
+              "feedback": "X-ray generation does not depend on the network worklist."
+            },
+            {
+              "label": "The standard DICOM header on any new image",
+              "correct": false,
+              "feedback": "The unit still builds a header with each image; what is missing is the order."
+            },
+            {
+              "label": "The ready-made order with exam details",
+              "correct": true,
+              "feedback": "Right: without the worklist, scheduled order details do not load onto the unit."
+            },
+            {
+              "label": "The display window on the viewing workstation",
+              "correct": false,
+              "feedback": "Display windowing belongs to the workstation, not the x-ray unit."
+            }
+          ],
+          "help": "Think about what the worklist delivers to the x-ray unit.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "The image archive stopped responding. Tap the block on the path that now has nowhere to pull studies from.",
+          "diagramId": "fluxo-ris-pacs",
+          "regions": [
+            {
+              "label": "Registration and order",
+              "x": 0.0563,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Cadastro e pedido"
+            },
+            {
+              "label": "Worklist",
+              "x": 0.3812,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Lista de trabalho"
+            },
+            {
+              "label": "X-ray unit",
+              "x": 0.7063,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Equipamento de raios X"
+            },
+            {
+              "label": "Viewing workstation",
+              "x": 0.3812,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Estação de visualização"
+            }
+          ],
+          "feedbackCorrect": "Spot on: the viewing workstation pulls studies from the archive, so when the archive is down, it cannot retrieve them.",
+          "feedbackIncorrect": "That block does not pull studies from the archive: look for the stage that displays stored images.",
+          "help": "Follow the arrow leaving the image archive.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "lia",
+          "prompt": "Lia is with you during system downtime while a simulated patient is waiting.",
+          "turns": [
+            {
+              "line": "The worklist has been down for ten minutes and the patient is waiting. Duda wants to type her info directly into the unit. What do you say?",
+              "options": [
+                {
+                  "label": "Type it in fast and let someone fix registration later.",
+                  "correct": false,
+                  "reply": "Typing fast moves the exam along, but who fixes the record afterward?"
+                },
+                {
+                  "label": "Alert our supervisor and follow the procedure.",
+                  "correct": true,
+                  "reply": "Sounds like a plan. I'll alert supervision and pull up the procedure."
+                },
+                {
+                  "label": "Reuse the previous patient's entry and just swap the name.",
+                  "correct": false,
+                  "reply": "Reusing the prior record saves time, but whose identifiers would stay attached?"
+                }
+              ]
+            },
+            {
+              "line": "The patient asks how long the delay will take. How do you answer?",
+              "options": [
+                {
+                  "label": "Tell her the exam is canceled because of the outage.",
+                  "correct": false,
+                  "reply": "That'll worry her, though I suppose it's one way to handle it."
+                },
+                {
+                  "label": "Promise her it will be five minutes flat, so just sit tight.",
+                  "correct": false,
+                  "reply": "Five minutes is awfully tight; I hope we can actually keep that."
+                },
+                {
+                  "label": "Explain the system is down and I'll update her soon.",
+                  "correct": true,
+                  "reply": "I'll let her know just like that and come back with an update."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You alerted supervision, followed the downtime procedure, and updated the patient without promising unknowns.",
+          "feedbackIncorrect": "Review that turn: during downtime, alert supervision, follow facility procedure, and never improvise IDs or promise wait times.",
+          "help": "Think about what the facility wrote for downtime and what you can honestly tell a waiting patient.",
+          "sourceIds": [
+            "pmc-radiology-downtime",
+            "dicom-worklist"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select everything you should do when a system along the order path goes down.",
+          "options": [
+            {
+              "label": "Alert your supervisor about which system stopped",
+              "correct": true,
+              "feedback": "Alerting supervision comes first so the team can direct next steps."
+            },
+            {
+              "label": "Type a temporary registration directly into the unit",
+              "correct": false,
+              "feedback": "Creating a temporary registration improvises patient ID and steps outside your role."
+            },
+            {
+              "label": "Follow the facility's written downtime procedure",
+              "correct": true,
+              "feedback": "The written procedure defines the approved path for each system outage."
+            },
+            {
+              "label": "Describe what the screen shows without guessing",
+              "correct": true,
+              "feedback": "Clear, factual descriptions help technical staff troubleshoot the outage."
+            },
+            {
+              "label": "Borrow records from a patient with a similar name",
+              "correct": false,
+              "feedback": "Borrowing another patient's record attaches the image to the wrong identity."
+            }
+          ],
+          "feedbackCorrect": "You chose alerting, describing, and following procedure, while rejecting improvisation.",
+          "feedbackIncorrect": "Review the concept: alert, describe, and follow procedure; temporary entries and borrowed records stay out.",
+          "help": "Select actions that protect patient identity and hand decisions to the facility.",
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "During downtime, sort each item: is it something you do, or something the facility decides?",
+          "categories": [
+            "You do",
+            "Facility decides"
+          ],
+          "items": [
+            {
+              "label": "Alert supervision about the outage",
+              "category": "You do"
+            },
+            {
+              "label": "Which downtime procedure applies",
+              "category": "Facility decides"
+            },
+            {
+              "label": "Describe what the screen displays",
+              "category": "You do"
+            },
+            {
+              "label": "When to return to normal workflow",
+              "category": "Facility decides"
+            },
+            {
+              "label": "Follow the assigned procedure",
+              "category": "You do"
+            },
+            {
+              "label": "Who reconciles records afterward",
+              "category": "Facility decides"
+            }
+          ],
+          "feedbackCorrect": "You separated what room staff handle from what the facility defines.",
+          "feedbackIncorrect": "Ask about each item: is it alerting, describing, and following, or a facility-level decision?",
+          "help": "You act within the procedure; the facility writes and directs it.",
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You follow procedure without improvising",
+        "body": "Now you know how to respond to system downtime: alert supervision, describe what you see, follow the written procedure, and never improvise patient ID. Returning to normal and reconciling records belong to designated staff.",
+        "line": {
+          "speaker": "lia",
+          "text": "On the day a system goes down, the written procedure is your best teammate."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The image archive just went down and a simulated patient is waiting. What do you do first?",
+          "options": [
+            {
+              "label": "Save the exam images on my personal phone until it returns",
+              "correct": false,
+              "feedback": "Storing images on a personal phone exposes patient data and violates facility policy."
+            },
+            {
+              "label": "Type a temporary registration so the exam can go ahead",
+              "correct": false,
+              "feedback": "Temporary manual entries improvise patient identification."
+            },
+            {
+              "label": "Wait quietly until the archive comes back on its own",
+              "correct": false,
+              "feedback": "Waiting in silence keeps the team from knowing the system is down."
+            },
+            {
+              "label": "Alert my supervisor and follow the facility procedure",
+              "correct": true,
+              "feedback": "Right: alerting supervision and following the written procedure is always step one."
+            }
+          ],
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        },
+        {
+          "prompt": "Who defines the downtime procedure that applies during a system outage?",
+          "options": [
+            {
+              "label": "Each student, based on the situation",
+              "correct": false,
+              "feedback": "Students follow the approved procedure rather than inventing one on the spot."
+            },
+            {
+              "label": "The facility, in a written policy",
+              "correct": true,
+              "feedback": "Right: the facility sets the downtime procedure in writing, and you follow it."
+            },
+            {
+              "label": "The workstation monitor manufacturer",
+              "correct": false,
+              "feedback": "A monitor manufacturer does not set department downtime workflows."
+            },
+            {
+              "label": "The DICOM standard, identical at every site",
+              "correct": false,
+              "feedback": "DICOM defines data formats, not each facility's local downtime workflow."
+            }
+          ],
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: during system downtime, I alert, describe, and follow the ...",
+          "item": {
+            "prompt": "What do you follow when a system along the imaging order path goes down?",
+            "options": [
+              {
+                "label": "Whichever workaround feels fastest right now",
+                "correct": false,
+                "feedback": "Speed is not the criterion; safety depends on following facility policy."
+              },
+              {
+                "label": "The facility's written downtime procedure",
+                "correct": true,
+                "feedback": "Right: the facility defines the procedure in writing, and you follow it."
+              },
+              {
+                "label": "Last shift's routine recalled from memory",
+                "correct": false,
+                "feedback": "Follow the current written document rather than relying on memory from another shift."
+              },
+              {
+                "label": "A routine used at a different clinic earlier",
+                "correct": false,
+                "feedback": "Each facility sets its own downtime procedure, and workflows can differ."
+              }
+            ],
+            "sourceIds": [
+              "pmc-radiology-downtime"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The viewing workstation will not open, though the archive is still storing images. What do you do?",
+            "options": [
+              {
+                "label": "Alert my supervisor and describe what stopped",
+                "correct": true,
+                "feedback": "Right: you alert and describe, and the facility's procedure guides the next steps."
+              },
+              {
+                "label": "Repeat the x-ray so we have another copy of the image",
+                "correct": false,
+                "feedback": "Repeating an exam does not fix a frozen workstation and adds unnecessary radiation."
+              },
+              {
+                "label": "Copy the studies onto a personal USB drive",
+                "correct": false,
+                "feedback": "Copying studies to a personal drive compromises privacy and violates procedure."
+              },
+              {
+                "label": "Merge the patient's studies into another file",
+                "correct": false,
+                "feedback": "Merging studies on your own steps outside your role and risks mixing records."
+              }
+            ],
+            "sourceIds": [
+              "pmc-radiology-downtime"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

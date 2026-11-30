@@ -238,10 +238,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | --- | --- | --- | --- |
 | EUA-A1 | A | — | **aceita** em 2026-11-29 (PR #101); ADR de idiomas aprovada pelo dono |
 | EUA-B1 | B | — | **aceita com ressalvas** em 2026-11-29 (PR #102); adendo na EUA-B2 |
-| EUA-A2 | A | A1, P1 | prompt enviado em 2026-11-29 |
-| EUA-B2 | B | P1 (D1) | prompt enviado em 2026-11-29 |
-| EUA-A3 | A | A2, B2 | não iniciada |
-| EUA-B3 | B | B1, D3, D9 | não iniciada |
+| EUA-A2 | A | A1, P1 | **aceita com ressalvas** em 2026-11-29 (PR #103, rascunho); copy pt-BR da tela de planos espera o dono |
+| EUA-B2 | B | P1 (D1) | **aceita com ressalvas** em 2026-11-29 (PR #104); adendo na EUA-B3 |
+| EUA-A3 | A | A2, B2 | prompt enviado em 2026-11-29 |
+| EUA-B3 | B | B1, D3, D9 | prompt enviado em 2026-11-29; D9 aberta, e-mail entra como marcador |
 | EUA-A4 | A | A2, B2 | não iniciada |
 | EUA-B4 | B | B1, B2 | não iniciada |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
@@ -262,6 +262,19 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Identificadores derivados de posição e `contentVersion` na troca de idioma | EUA-A1 | EUA-A4 |
 | A linha do Texas na matriz cita a página do projeto de lei, não a decisão judicial | controlador | EUA-B2 (adendo) |
 | Retenção de imposto nos EUA sem tratado Brasil–EUA: alíquota não verificada | EUA-B1 | contador, antes da D6 |
+
+### Achados da rodada 2 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| O inglês provisório da EUA-A2 diz "lives"; o glossário manda "Hearts" | controlador | EUA-A3 |
+| O Hermes do iOS pode não ter `Intl.PluralRules`; plural precisa de reserva | EUA-A2 | EUA-A3 |
+| Componente não pode importar módulo nativo de idioma (quebra suítes); leitura fica na raiz | EUA-A2 | EUA-A3 |
+| O nome provisório "Radiant" está em três textos de `native/en-US.json` e na chave `appName` | controlador | troca quando a D2 fechar |
+| `CHARACTER_COPY_VOICE.md` ainda cita "Lux" e "Olá, doutor(a)." | EUA-B2 | EUA-A3 |
+| A cobertura "218 de 218" do glossário mede uma lista escolhida pelo autor, não o corpus | controlador | EUA-B3 (adendo) |
+| `resultCount: 0` da App Store não se repete (refiz três nomes: 2, 1 e 5 resultados, nenhum título igual) | controlador | EUA-B3 (adendo) |
+| Compilação local do iOS pediu `IPHONEOS_DEPLOYMENT_TARGET=17.0` por causa de Pods | EUA-A2 | EUA-A10 |
 
 ## 6. O que o pedido não citava e entrou no plano
 
