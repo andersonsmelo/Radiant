@@ -1,0 +1,2124 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m07",
+    "code": "M07",
+    "title": "Musculoskeletal Positioning",
+    "summary": "Connect bony landmarks of the limbs, shoulder and pelvic girdles, and spine to basic projections. Check alignment and coverage, and adapt safely to patient limitations."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap2e-coluna",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 7.3: The Vertebral Column",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto; consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-cintura-escapular",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 8.1: The Pectoral Girdle",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto; consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-membro-superior",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 8.2: Bones of the Upper Limb",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto; consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-pelve",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 8.3: The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto; consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-ap2e-membro-inferior",
+      "title": "Anatomy and Physiology 2e, se\u00e7\u00e3o 8.4: Bones of the Lower Limb",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro did\u00e1tico aberto; consultado apenas para conferir fatos anat\u00f4micos, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "radiopaedia-mao-pa",
+      "title": "Hand (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hand-pa-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-punho-perfil",
+      "title": "Wrist (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/wrist-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-cotovelo-perfil",
+      "title": "Elbow (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/elbow-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-ombro-ap",
+      "title": "Shoulder (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/shoulder-ap-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-escapula-y",
+      "title": "Shoulder (lateral scapula view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/shoulder-lateral-scapula-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-joelho-ap",
+      "title": "Knee (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-ap-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-joelho-perfil",
+      "title": "Knee (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-tornozelo-encaixe",
+      "title": "Ankle (mortise view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ankle-mortise-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-pelve-ap",
+      "title": "Pelvis (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/pelvis-ap-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-quadril-raio-horizontal",
+      "title": "Hip (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hip-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-joelho-raio-horizontal",
+      "title": "Knee (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-tornozelo-raio-horizontal",
+      "title": "Ankle (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ankle-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-coluna-cervical-perfil",
+      "title": "Cervical spine (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/cervical-spine-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-coluna-lombar-perfil",
+      "title": "Lumbar spine (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/lumbar-spine-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-linha-intercristal",
+      "title": "Intercristal line",
+      "publisher": "Radiopaedia.org",
+      "url": "https://www.radiopaedia.org/articles/intercristal-line-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "radiopaedia-projecao-ortogonal",
+      "title": "Orthogonal projection",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/58360",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a restritiva (CC BY-NC-SA 3.0, segundo a p\u00e1gina de licenciamento do site); consultado para fatos, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "bmc-rethnam-2008-perfil-cervical",
+      "title": "The Swimmer's view: does it really show what it is supposed to show? A retrospective study (BMC Medical Imaging, 2008;8:2)",
+      "publisher": "BMC Medical Imaging, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2241593/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto (CC BY 2.0); consultado para o crit\u00e9rio de cobertura do perfil cervical, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m07-01",
+      "code": "M07.01",
+      "title": "Upper Extremity",
+      "objective": "Match bony landmarks of the upper extremity to three introductory projections.",
+      "competency": "Relacionar marcos anat\u00f4micos do membro superior e proje\u00e7\u00f5es introdut\u00f3rias em descri\u00e7\u00f5es por texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "PA hand, lateral wrist, lateral elbow. It all sounds like \"arm on the table\" to me. How can I tell whether each image came out right?"
+          },
+          {
+            "speaker": "caio",
+            "text": "In the exam room, we find the bone before we touch the controls. Each projection shows a landmark a particular way."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's map it out. Which bone is on the thumb side, and what should each projection show?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Landmarks guide the projection",
+        "body": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial. The olecranon, part of the ulna, forms the tip of the elbow. The wrist has eight carpals in two rows. The hand also has five metacarpals and 14 phalanges. In the reference PA hand, the palm rests on the image receptor, the fingers are evenly spaced, and coverage extends from the fingertips through the wrist. The lateral wrist shows superimposed radius and ulna. The lateral elbow shows the olecranon in profile with about 90° of flexion. Use these examples for study and follow local protocols in practice.",
+        "keyPoints": [
+          "The radius is on the thumb side. The ulna is on the little-finger side.",
+          "Each projection has specific image criteria.",
+          "Two projections at 90° can reveal details hidden on one."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You describe a classmate's forearm in anatomic position. Which way do their palms face?",
+          "options": [
+            {
+              "label": "Backward, with the thumbs toward the body",
+              "correct": false,
+              "feedback": "Palms facing backward turn the thumbs inward. Think back to anatomic position."
+            },
+            {
+              "label": "Forward, with the thumbs pointing out",
+              "correct": true,
+              "feedback": "With the palms forward, the thumb is lateral, on the same side as the radius."
+            },
+            {
+              "label": "Toward the thighs, with the thumbs pointing forward",
+              "correct": false,
+              "feedback": "That's an everyday resting position. Think about the reference position anatomists use."
+            },
+            {
+              "label": "Up, with the elbows flexed at 90°",
+              "correct": false,
+              "feedback": "Flexing the elbows changes the position of the whole extremity. Think of the arms extended at the sides."
+            }
+          ],
+          "help": "Picture a person standing in anatomic position before moving their forearms.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each bony landmark to its location in the upper extremity.",
+          "pairs": [
+            {
+              "left": "Olecranon",
+              "right": "Proximal ulna at the tip of the elbow"
+            },
+            {
+              "left": "Radial styloid process",
+              "right": "Distal forearm on the thumb side"
+            },
+            {
+              "left": "Medial epicondyle",
+              "right": "Distal humerus on the medial side"
+            },
+            {
+              "left": "Greater tubercle",
+              "right": "Proximal humerus on the lateral side"
+            }
+          ],
+          "feedbackCorrect": "These four landmarks help you orient yourself from shoulder to wrist before you choose a projection.",
+          "feedbackIncorrect": "Sort the landmarks by humerus or forearm first. Then decide which end is proximal or distal.",
+          "help": "Proximal is closer to the shoulder. Distal is closer to the hand.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the upper extremity bones from proximal to distal.",
+          "items": [
+            "Humerus",
+            "Radius and ulna",
+            "Carpals",
+            "Metacarpals",
+            "Phalanges"
+          ],
+          "feedbackCorrect": "Arm, forearm, wrist, palm, fingers. Follow that same order when you check image coverage.",
+          "feedbackIncorrect": "Start with the bone that articulates with the scapula. Work toward the fingertips.",
+          "help": "The carpals lie between the forearm and the palm.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Prof. Lia describes a PA image of a mannequin's hand. The fingers are evenly spaced with no rotation. The field ends halfway through the metacarpals and leaves out the wrist.",
+          "prompt": "Which criterion from the reference did the image fail to meet?",
+          "options": [
+            {
+              "label": "Evenly spaced fingers with no overlap",
+              "correct": false,
+              "feedback": "The fingers are evenly spaced and show no rotation. Look at where the field ends."
+            },
+            {
+              "label": "Palm against the image receptor",
+              "correct": false,
+              "feedback": "The reference PA position uses the palm against the detector. Look for what's missing from the field."
+            },
+            {
+              "label": "Olecranon visible in profile",
+              "correct": false,
+              "feedback": "The olecranon belongs to the lateral elbow criteria. Think about what the PA hand projection should include."
+            },
+            {
+              "label": "Coverage proximally through the wrist",
+              "correct": true,
+              "feedback": "Coverage should extend from the fingertips through the wrist. This field ends at the metacarpals. Describe what's missing to your supervisor."
+            }
+          ],
+          "help": "Compare the anatomy the projection should include with the edge of the field.",
+          "sourceIds": [
+            "radiopaedia-mao-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A lateral wrist image shows the radius and ulna clearly separated. What does that tell you about positioning?",
+          "options": [
+            {
+              "label": "The forearm wasn't in a true lateral position",
+              "correct": true,
+              "feedback": "The reference lateral wrist shows the radius and ulna superimposed. Seeing them side by side indicates that the forearm wasn't in a true lateral position."
+            },
+            {
+              "label": "Distal coverage left the fingers out",
+              "correct": false,
+              "feedback": "Coverage tells you where the field ends. Check alignment by looking at how the bones overlap."
+            },
+            {
+              "label": "The side marker was placed on the wrong side",
+              "correct": false,
+              "feedback": "The marker identifies the side of the body. It doesn't affect the relationship between the radius and ulna."
+            },
+            {
+              "label": "The elbow was flexed about 90°",
+              "correct": false,
+              "feedback": "About 90° of flexion is part of the described position. Check what the expected overlap should look like."
+            }
+          ],
+          "help": "Picture two parallel bones and think about how they look straight from the side.",
+          "sourceIds": [
+            "radiopaedia-punho-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From landmarks to projections",
+        "body": "Locate the radius, ulna, olecranon, and carpals to describe what the PA hand, lateral wrist, and lateral elbow projections should show. If a criterion fails, describe what you saw to your supervisor.",
+        "line": {
+          "speaker": "lia",
+          "text": "Say what the projection should show before you look. That gives you something specific to check."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which landmark of the ulna forms the tip of the elbow and appears in profile on the reference lateral elbow?",
+          "options": [
+            {
+              "label": "Ulnar styloid process",
+              "correct": false,
+              "feedback": "The styloid process is at the distal end of the ulna by the wrist. The tip of the elbow is proximal."
+            },
+            {
+              "label": "Lateral epicondyle",
+              "correct": false,
+              "feedback": "The lateral epicondyle belongs to the humerus."
+            },
+            {
+              "label": "Olecranon",
+              "correct": true,
+              "feedback": "The olecranon is at the proximal end of the ulna. It forms the tip of the elbow and appears in profile on this projection."
+            },
+            {
+              "label": "Lesser tubercle",
+              "correct": false,
+              "feedback": "The lesser tubercle is on the proximal humerus near the shoulder."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-superior",
+            "radiopaedia-cotovelo-perfil"
+          ]
+        },
+        {
+          "prompt": "An AP image shows the forearm in anatomic position. Which bone is on the thumb side?",
+          "options": [
+            {
+              "label": "Radius",
+              "correct": true,
+              "feedback": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial."
+            },
+            {
+              "label": "Ulna",
+              "correct": false,
+              "feedback": "The ulna is medial, on the little-finger side. Think back to anatomic position."
+            },
+            {
+              "label": "Humerus",
+              "correct": false,
+              "feedback": "The humerus is above the elbow. The question is about a bone in the forearm."
+            },
+            {
+              "label": "Scaphoid",
+              "correct": false,
+              "feedback": "The scaphoid is on the thumb side, but it is a carpal bone in the wrist."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. On the PA hand, the palm rests against the receptor, and the field extends from the fingertips through the …",
+          "item": {
+            "prompt": "How far proximally does the reference PA hand need to cover?",
+            "options": [
+              {
+                "label": "Through the metacarpal heads",
+                "correct": false,
+                "feedback": "That includes the fingers but leaves out the palm and wrist."
+              },
+              {
+                "label": "To the middle of the humerus",
+                "correct": false,
+                "feedback": "That would extend into the upper arm, well beyond the field for a hand projection."
+              },
+              {
+                "label": "Through the olecranon",
+                "correct": false,
+                "feedback": "The olecranon is at the elbow. The PA hand field stops well short of it."
+              },
+              {
+                "label": "Through the wrist",
+                "correct": true,
+                "feedback": "Coverage includes the wrist and the joint between the distal radius and ulna."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-mao-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the lab, Duda feels a bony prominence on the thumb side of the wrist. Which landmark is it?",
+            "options": [
+              {
+                "label": "Olecranon at the tip of the elbow",
+                "correct": false,
+                "feedback": "The olecranon is at the elbow, at the proximal end of the ulna."
+              },
+              {
+                "label": "Radial styloid process",
+                "correct": true,
+                "feedback": "The radial styloid process is at the distal end of the radius, on the lateral side of the wrist."
+              },
+              {
+                "label": "Ulnar styloid process",
+                "correct": false,
+                "feedback": "That landmark is at the distal end of the ulna, on the little-finger side."
+              },
+              {
+                "label": "Medial epicondyle of the humerus",
+                "correct": false,
+                "feedback": "The medial epicondyle is on the inner side of the elbow, far from the wrist."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-superior"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esqueleto do membro superior em vista anterior, com r\u00e1dio, ulna, ol\u00e9crano e processos estiloides rotulados.",
+        "Tr\u00eas silhuetas simples (m\u00e3o em PA, punho em perfil, cotovelo em perfil), cada uma com o crit\u00e9rio-chave destacado."
+      ]
+    },
+    {
+      "id": "m07-02",
+      "code": "M07.02",
+      "title": "Shoulder Girdle and Joints",
+      "objective": "Compare alignment and coverage in two shoulder projections described in words.",
+      "competency": "Comparar alinhamento e cobertura anat\u00f4mica em incid\u00eancias introdut\u00f3rias da cintura escapular.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Classroom next to the imaging department",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "The clavicle and scapula connect the upper extremity to the trunk. How many joints can you count from the sternum to the humerus?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I only remembered the shoulder joint. There's one in the middle of the chest and one out near the shoulder too?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Three, then. Does the AP shoulder need to show them all or just the joint with the humerus?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three joints and two projections",
+        "body": "The shoulder girdle includes the clavicle and scapula. The clavicle meets the manubrium at the sternoclavicular joint and the acromion at the acromioclavicular joint. The humeral head sits in the glenoid cavity at the glenohumeral joint. The reference AP shoulder includes the entire clavicle, scapula, and proximal third of the humerus, with slight overlap of the humeral head and glenoid. The scapular Y shows the scapula in profile. The body forms the stem, and the acromion and coracoid process form the arms. With normal alignment, the humeral head overlies the junction where the arms meet the stem.",
+        "keyPoints": [
+          "The three joints are sternoclavicular, acromioclavicular, and glenohumeral.",
+          "Check coverage on the AP. The scapular Y shows the scapula in profile.",
+          "The two projections complement each other at right angles."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You already have a PA wrist image. Why does the reference ask for a lateral projection too?",
+          "options": [
+            {
+              "label": "To increase contrast between the carpal bones",
+              "correct": false,
+              "feedback": "Technique and processing affect contrast. Think about what a different projection angle shows."
+            },
+            {
+              "label": "To make a side marker unnecessary",
+              "correct": false,
+              "feedback": "A side marker is still needed on each projection. Think about what you gain from another angle."
+            },
+            {
+              "label": "To see the region at 90° to the first projection",
+              "correct": true,
+              "feedback": "Orthogonal projections show the region in two planes. One can reveal structures hidden in the other."
+            },
+            {
+              "label": "To cut the exam time in half",
+              "correct": false,
+              "feedback": "A second projection takes additional time. Its benefit is the information it shows in another plane."
+            }
+          ],
+          "help": "Think about what you miss when you look at an object from only one side.",
+          "sourceIds": [
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the structures from the center of the chest toward the arm.",
+          "items": [
+            "Manubrium of the sternum",
+            "Sternoclavicular joint",
+            "Clavicle",
+            "Acromioclavicular joint",
+            "Acromion of the scapula"
+          ],
+          "feedbackCorrect": "That's the path from medial to lateral. The sternoclavicular joint is the shoulder girdle's only direct bony connection to the axial skeleton.",
+          "feedbackIncorrect": "Begin with the bone in the middle of the chest. The clavicle sits between two joints.",
+          "help": "Each joint's name tells you which structures meet there.",
+          "sourceIds": [
+            "openstax-ap2e-cintura-escapular"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each scapular or clavicular structure to its description.",
+          "pairs": [
+            {
+              "left": "Acromion",
+              "right": "Bony tip of the shoulder that meets the clavicle"
+            },
+            {
+              "left": "Coracoid process",
+              "right": "Hooklike projection from the top of the scapula"
+            },
+            {
+              "left": "Glenoid cavity",
+              "right": "Shallow socket for the humeral head"
+            },
+            {
+              "left": "Sternal end",
+              "right": "Medial tip of the clavicle near the manubrium"
+            }
+          ],
+          "feedbackCorrect": "The acromion and coracoid process form the two arms of the Y when the scapula is seen in profile.",
+          "feedbackIncorrect": "Identify which structure meets the clavicle, which receives the humerus, and which is hook-shaped.",
+          "help": "Think of a socket for glenoid and the sternum for sternal.",
+          "sourceIds": [
+            "openstax-ap2e-cintura-escapular"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Caio describes two simulated AP shoulder images. Image 1 shows the entire clavicle, scapula, and proximal third of the humerus. Image 2 starts at the lateral half of the clavicle and leaves out the sternoclavicular joint.",
+          "prompt": "Compared with the reference, what do you report to your supervisor?",
+          "options": [
+            {
+              "label": "Image 2 has incomplete medial coverage",
+              "correct": true,
+              "feedback": "The reference includes the whole clavicle through the sternoclavicular joint. Describe what's missing and let your supervisor decide what comes next."
+            },
+            {
+              "label": "Image 1 extends too far inferiorly",
+              "correct": false,
+              "feedback": "The proximal third of the humerus is part of the expected field. Compare image 2 with the reference."
+            },
+            {
+              "label": "Both images meet the coverage requirement",
+              "correct": false,
+              "feedback": "Image 2 cuts off the medial clavicle. Check the list of structures the reference AP shoulder includes."
+            },
+            {
+              "label": "Both images are rotated to the wrong side",
+              "correct": false,
+              "feedback": "The descriptions tell you where the fields end. The criterion to check here is coverage."
+            }
+          ],
+          "help": "List what the reference AP shoulder includes and check each structure against the descriptions.",
+          "sourceIds": [
+            "radiopaedia-ombro-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "On a scapular Y described in class, the humeral head appears anterior to the scapular body, away from the base of the Y. What should you do as a student?",
+          "options": [
+            {
+              "label": "Record a diagnosis of dislocation",
+              "correct": false,
+              "feedback": "Naming the injury is diagnosis, which is outside the student's and technologist's roles. Stick to what the image shows."
+            },
+            {
+              "label": "Repeat the projection until the head is centered",
+              "correct": false,
+              "feedback": "A repeat adds exposure. The head's position may have a cause other than positioning, so ask your supervisor first."
+            },
+            {
+              "label": "Ignore it because the Y only assesses the clavicle",
+              "correct": false,
+              "feedback": "The Y shows the scapula in profile and the humeral head's position relative to it."
+            },
+            {
+              "label": "Describe the alignment and tell your supervisor",
+              "correct": true,
+              "feedback": "Report that the humeral head does not overlie the base of the Y. The responsible team handles interpretation and next steps."
+            }
+          ],
+          "help": "Describe what you see before anyone interprets what it means.",
+          "sourceIds": [
+            "radiopaedia-escapula-y"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Compare the projections before drawing conclusions",
+        "body": "Identify the three shoulder girdle joints, check coverage on the AP shoulder, and find where the humeral head overlaps the base of the Y. If the alignment differs, describe it and tell your supervisor.",
+        "line": {
+          "speaker": "caio",
+          "text": "Check whether the projection shows what you expected. The provider interpreting the image decides what it means."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which joint marks the medial coverage limit in the reference AP shoulder?",
+          "options": [
+            {
+              "label": "Glenohumeral",
+              "correct": false,
+              "feedback": "The glenohumeral joint is lateral, near the center of the projection. Look farther medially for the edge of the field."
+            },
+            {
+              "label": "Sternoclavicular",
+              "correct": true,
+              "feedback": "The reference covers the entire clavicle through the sternoclavicular joint."
+            },
+            {
+              "label": "Acromioclavicular",
+              "correct": false,
+              "feedback": "The acromioclavicular joint is at the lateral end of the clavicle. Stopping there would cut off its medial portion."
+            },
+            {
+              "label": "Distal radioulnar",
+              "correct": false,
+              "feedback": "That joint is at the wrist, outside the field of an AP shoulder."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ombro-ap"
+          ]
+        },
+        {
+          "prompt": "Which structures form the upper arms of the scapular Y?",
+          "options": [
+            {
+              "label": "Clavicle and first rib",
+              "correct": false,
+              "feedback": "The Y is formed by the scapula. The clavicle and ribs don't form its arms."
+            },
+            {
+              "label": "Humeral head and glenoid cavity",
+              "correct": false,
+              "feedback": "The humeral head overlies the base of the Y when aligned. It doesn't form the arms."
+            },
+            {
+              "label": "Medial border and inferior angle",
+              "correct": false,
+              "feedback": "These belong to the body of the scapula, which forms the stem of the Y."
+            },
+            {
+              "label": "Acromion and coracoid process",
+              "correct": true,
+              "feedback": "Viewed in profile, the body forms the stem. The acromion and coracoid process form the arms."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-escapula-y"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. The reference AP shoulder includes the whole clavicle, the scapula, and …",
+          "item": {
+            "prompt": "Which part of the humerus does the reference AP shoulder include?",
+            "options": [
+              {
+                "label": "The proximal third",
+                "correct": true,
+                "feedback": "Coverage extends through the proximal third of the humerus and includes the glenohumeral joint."
+              },
+              {
+                "label": "The whole humerus through the elbow",
+                "correct": false,
+                "feedback": "That would be a humerus projection. The AP shoulder doesn't need to extend that far."
+              },
+              {
+                "label": "Only the epicondyles",
+                "correct": false,
+                "feedback": "The epicondyles are distal, next to the elbow and outside the shoulder field."
+              },
+              {
+                "label": "No part of the humerus",
+                "correct": false,
+                "feedback": "The image needs the proximal humerus to show the glenohumeral joint at the center."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-ombro-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta, the simulated patient, points to the bony tip at the top of her shoulder and asks what it is. Which structure forms that tip?",
+            "options": [
+              {
+                "label": "Humeral head",
+                "correct": false,
+                "feedback": "The humeral head fits into the glenoid cavity. It's deeper than the bony tip of the shoulder."
+              },
+              {
+                "label": "Coracoid process",
+                "correct": false,
+                "feedback": "The coracoid is the hooklike projection near the top of the scapula. Look for the landmark that meets the clavicle."
+              },
+              {
+                "label": "Acromion of the scapula",
+                "correct": true,
+                "feedback": "The acromion extends from the scapular spine to form the bony tip of the shoulder and articulates with the clavicle."
+              },
+              {
+                "label": "Manubrium of the sternum",
+                "correct": false,
+                "feedback": "The manubrium is in the middle of the chest, where the medial end of the clavicle meets the sternum."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-cintura-escapular"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Vista anterior da cintura escapular com as tr\u00eas articula\u00e7\u00f5es numeradas do esterno ao \u00famero.",
+        "Esquema do Y da esc\u00e1pula de perfil, com haste, dois bra\u00e7os e a cabe\u00e7a do \u00famero sobre a jun\u00e7\u00e3o."
+      ]
+    },
+    {
+      "id": "m07-03",
+      "code": "M07.03",
+      "title": "Lower Extremity",
+      "objective": "Locate lower extremity landmarks and check orientation in descriptions of knee and ankle projections.",
+      "competency": "Localizar estruturas do membro inferior e conferir orienta\u00e7\u00e3o em incid\u00eancias introdut\u00f3rias.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I twisted my foot getting off the bus. It hurts right here, on the outside of my ankle."
+          },
+          {
+            "speaker": "caio",
+            "text": "That bump has a name. Knowing which bone it belongs to helps you orient the image."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Tibia or fibula? How does that landmark help you tell the medial and lateral sides apart?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Use medial and lateral landmarks",
+        "body": "The femur has a lateral greater trochanter and ends in two condyles. The patella articulates only with the femur. The tibia is medial and bears weight. The fibula is slender and lateral. The tibia forms the medial malleolus and the fibula the lateral malleolus. The talus fits between them. In the reference AP knee, the condyles are symmetric and the patella overlies the distal femur. The lateral knee uses about 30° of flexion and shows superimposed femoral condyles. The AP mortise projection uses 15° to 20° of medial rotation from the hip and shows a uniform joint space.",
+        "keyPoints": [
+          "The tibia and its malleolus are medial. The fibula and its malleolus are lateral.",
+          "The femoral condyles overlap on the lateral knee.",
+          "On the ankle mortise projection, look for even joint space and malleoli in profile."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "The reference uses two projections at 90° to check a joint. Which pair does that for the shoulder?",
+          "options": [
+            {
+              "label": "AP shoulder and scapular Y",
+              "correct": true,
+              "feedback": "The scapular Y shows the scapula in profile. Its angle complements the AP shoulder."
+            },
+            {
+              "label": "AP shoulder and AP clavicle",
+              "correct": false,
+              "feedback": "Both projections are frontal. Think about what a projection at 90° would add."
+            },
+            {
+              "label": "Two consecutive scapular Y projections",
+              "correct": false,
+              "feedback": "Repeating a projection doesn't add a second plane. Compare what the AP and Y show."
+            },
+            {
+              "label": "PA hand and lateral wrist",
+              "correct": false,
+              "feedback": "Those images show the hand and wrist. Look for a pair through the shoulder."
+            }
+          ],
+          "help": "Look for two projections of the same region from the front and side.",
+          "sourceIds": [
+            "radiopaedia-escapula-y",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each projection to the image criterion from the reference.",
+          "pairs": [
+            {
+              "left": "AP knee",
+              "right": "Symmetric condyles and patella over the distal femur"
+            },
+            {
+              "left": "Lateral knee",
+              "right": "Overlapping femoral condyles"
+            },
+            {
+              "left": "AP ankle mortise",
+              "right": "Even joint space and malleoli in profile"
+            },
+            {
+              "left": "PA hand",
+              "right": "Evenly spaced fingers with no rotation"
+            }
+          ],
+          "feedbackCorrect": "Each criterion uses landmarks you've located: condyles, patella, malleoli, and phalanges.",
+          "feedbackIncorrect": "For each criterion, ask whether you're looking from the front or side and which joint you're checking.",
+          "help": "Complete overlap of paired structures often comes from a side-on projection.",
+          "sourceIds": [
+            "radiopaedia-joelho-ap",
+            "radiopaedia-joelho-perfil",
+            "radiopaedia-tornozelo-encaixe",
+            "radiopaedia-mao-pa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the lower extremity landmarks in order from proximal to distal.",
+          "items": [
+            "Greater trochanter of the femur",
+            "Femoral condyles",
+            "Tibial tuberosity",
+            "Medial malleolus",
+            "Metatarsals"
+          ],
+          "feedbackCorrect": "Hip, knee, lower leg, ankle, and foot. Use these landmarks to check coverage.",
+          "feedbackIncorrect": "The tibial tuberosity is near the top of the tibia and the malleolus is at the bottom.",
+          "help": "Proximal is closer to the hip. Distal is closer to the toes.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "The simulated order for Mr. Jorge is for ankle imaging. In Caio's AP image description, one lower leg bone is slender and the other is broad and bears weight. Duda wants to identify the lateral side.",
+          "prompt": "How can you identify the lateral side of the ankle in the description?",
+          "options": [
+            {
+              "label": "The side with the wider bone, the tibia",
+              "correct": false,
+              "feedback": "The tibia is wider and lies on the medial side of the lower leg. Think back to where the bones sit."
+            },
+            {
+              "label": "The side where the collimated field is wider",
+              "correct": false,
+              "feedback": "The width of the field depends on collimation. Use the bones to orient the image."
+            },
+            {
+              "label": "The side with the slender bone, the fibula",
+              "correct": true,
+              "feedback": "The fibula is lateral and ends at the lateral malleolus. If the marker or order conflicts with what you see, pause and ask for help."
+            },
+            {
+              "label": "It's always the left side of the screen",
+              "correct": false,
+              "feedback": "Screen orientation can vary. Use the anatomy together with the side marker."
+            }
+          ],
+          "help": "Which of the two bones is medial, and which is lateral?",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A lateral knee image shows the femoral condyles separated, one in front of the other. What does that suggest?",
+          "options": [
+            {
+              "label": "The upper field edge cuts off the distal femur",
+              "correct": false,
+              "feedback": "Coverage describes where the field ends. The separation of the condyles tells you about alignment."
+            },
+            {
+              "label": "The knee isn't in a true lateral position",
+              "correct": true,
+              "feedback": "The femoral condyles should overlap on the lateral projection. Separation indicates rotation. Describe it to your supervisor."
+            },
+            {
+              "label": "The patella was mistaken for the fibula",
+              "correct": false,
+              "feedback": "The patella is in front of the femur and the fibula sits beside the tibia. These landmarks don't explain the separated condyles."
+            },
+            {
+              "label": "The tibia and fibula switched sides",
+              "correct": false,
+              "feedback": "The tibia remains medial and the fibula remains lateral. Check what the condyles should do in a lateral projection."
+            }
+          ],
+          "help": "Think back to how the radius and ulna look on a true lateral wrist.",
+          "sourceIds": [
+            "radiopaedia-joelho-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Use anatomy to check orientation",
+        "body": "Locate the greater trochanter, condyles, patella, and malleoli. Use the fibula to find the lateral side and the landmarks to check knee and ankle mortise projections. If the marker, order, and anatomy disagree, pause and ask for help.",
+        "line": {
+          "speaker": "pixel",
+          "text": "That bump on the outside of Mr. Jorge's ankle is the lateral malleolus of the fibula."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which bone forms the medial malleolus, the bump on the inside of the ankle?",
+          "options": [
+            {
+              "label": "Fibula",
+              "correct": false,
+              "feedback": "The fibula forms the lateral malleolus on the outside."
+            },
+            {
+              "label": "Talus",
+              "correct": false,
+              "feedback": "The talus sits between the malleoli and forms neither bump."
+            },
+            {
+              "label": "Calcaneus",
+              "correct": false,
+              "feedback": "The calcaneus is the heel bone below the talus."
+            },
+            {
+              "label": "Tibia",
+              "correct": true,
+              "feedback": "The distal end of the tibia forms the medial malleolus."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "In the reference AP ankle mortise, where does the medial rotation start?",
+          "options": [
+            {
+              "label": "At the ankle, by rotating the foot only",
+              "correct": false,
+              "feedback": "Rotating just the ankle doesn't show the mortise as intended. Think about which joint starts the movement."
+            },
+            {
+              "label": "At the hip, by rotating the whole limb",
+              "correct": true,
+              "feedback": "Rotate the whole limb medially from the hip by 15° to 20° until the line between the malleoli is parallel to the image receptor."
+            },
+            {
+              "label": "At the knee, with 90° of flexion",
+              "correct": false,
+              "feedback": "The lower extremity stays extended for the described projection."
+            },
+            {
+              "label": "At the trunk, by turning the patient onto their side",
+              "correct": false,
+              "feedback": "Turning the trunk changes the projection. The described rotation involves only the lower extremity."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-tornozelo-encaixe"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. The tibia is medial and bears weight. The slender bone on the lateral side is the …",
+          "item": {
+            "prompt": "Which bone lies on the lateral side of the lower leg?",
+            "options": [
+              {
+                "label": "Femur",
+                "correct": false,
+                "feedback": "The femur is the thigh bone above the knee."
+              },
+              {
+                "label": "Patella",
+                "correct": false,
+                "feedback": "The patella is in front of the knee and articulates only with the femur."
+              },
+              {
+                "label": "Fibula",
+                "correct": true,
+                "feedback": "The fibula is the slender lateral bone of the lower leg. Its distal end forms the lateral malleolus."
+              },
+              {
+                "label": "Talus",
+                "correct": false,
+                "feedback": "The talus is an ankle bone below the tibia and fibula."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Where should the patella appear on the reference AP knee?",
+            "options": [
+              {
+                "label": "Over the distal femur",
+                "correct": true,
+                "feedback": "The patella overlies the distal femur on the AP projection, and the condyles appear symmetric."
+              },
+              {
+                "label": "Over the fibular head",
+                "correct": false,
+                "feedback": "The fibular head articulates with the lateral tibial condyle. The patella doesn't project there."
+              },
+              {
+                "label": "Below the tibial tuberosity",
+                "correct": false,
+                "feedback": "The tuberosity sits on the proximal tibia. The patella is above it within the quadriceps tendon."
+              },
+              {
+                "label": "Outside the field, so it isn't visible",
+                "correct": false,
+                "feedback": "The patella is part of the knee and should be included in the described AP projection."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-joelho-ap",
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Perna em vista anterior com t\u00edbia, f\u00edbula e os dois mal\u00e9olos rotulados como medial e lateral.",
+        "Par de silhuetas do joelho em perfil: c\u00f4ndilos sobrepostos e c\u00f4ndilos separados por rota\u00e7\u00e3o."
+      ]
+    },
+    {
+      "id": "m07-04",
+      "code": "M07.04",
+      "title": "Pelvis and Hip",
+      "objective": "Assess symmetry, coverage, and lower extremity rotation in a description of an AP pelvis.",
+      "competency": "Avaliar representa\u00e7\u00e3o e crit\u00e9rios t\u00e9cnicos b\u00e1sicos do AP de pelve em descri\u00e7\u00e3o por texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "An AP pelvis sounds simple. The patient lies down and we make one exposure. Three things have to line up. What would you check?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Make sure they're straight, include everything, and … turn their feet inward?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Turning the feet inward helps show the proximal femurs. There's a situation where we don't try that."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Symmetry, coverage, and rotation",
+        "body": "The ilium, ischium, and pubis meet at the acetabulum, the socket for the femoral head. The two pubic bones meet at the pubic symphysis. The reference AP pelvis extends from just above the iliac crests through the proximal third of the femurs. Without pelvic rotation, the obturator foramina and iliac wings appear symmetric. With about 15° to 20° or slightly more medial rotation of the legs, the greater trochanters appear in profile and the lesser trochanters partially overlap the femoral necks. With suspected fracture, leave the limb as positioned and ask the team for help under the facility's protocol.",
+        "keyPoints": [
+          "Check that the obturator foramina and iliac wings are symmetric.",
+          "Check coverage from the iliac crests through the proximal third of both femurs.",
+          "If you suspect a fracture, leave the limb unrotated and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You palpate the greater trochanter on an anatomy model. Where on the femur should you look?",
+          "options": [
+            {
+              "label": "At the distal end near the knee",
+              "correct": false,
+              "feedback": "The condyles and epicondyles are near the knee. The trochanter is proximal."
+            },
+            {
+              "label": "On the medial side just below the neck",
+              "correct": false,
+              "feedback": "That's where the small, medial lesser trochanter sits."
+            },
+            {
+              "label": "In the center of the femoral head",
+              "correct": false,
+              "feedback": "The head fits into the acetabulum. Think about the bony prominences on the proximal femur."
+            },
+            {
+              "label": "On the lateral side of the proximal femur",
+              "correct": true,
+              "feedback": "The greater trochanter is the large lateral prominence you can feel under the skin at the hip."
+            }
+          ],
+          "help": "Which prominence can you feel just under the skin at the level of the hip?",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each AP pelvis criterion to the feature it checks.",
+          "pairs": [
+            {
+              "left": "Symmetric obturator foramina",
+              "right": "No rotation of the pelvis"
+            },
+            {
+              "left": "Greater trochanters in profile",
+              "right": "Medial rotation of the lower extremities"
+            },
+            {
+              "left": "Iliac crests inside the field",
+              "right": "Full superior coverage"
+            },
+            {
+              "left": "Proximal third of both femurs in the field",
+              "right": "Full inferior coverage"
+            }
+          ],
+          "feedbackCorrect": "Two checks are about coverage. One checks pelvic rotation and the other checks lower extremity rotation.",
+          "feedbackIncorrect": "Identify the criteria that tell you where the field ends. Then separate pelvic symmetry from leg position.",
+          "help": "Coverage asks if everything fit. Symmetry asks if the pelvis is straight.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the structures in the AP pelvis field from top to bottom.",
+          "items": [
+            "Iliac crests",
+            "Anterior superior iliac spines",
+            "Pubic symphysis",
+            "Proximal third of the femoral shafts"
+          ],
+          "feedbackCorrect": "The reference places the centering point between the anterior superior iliac spine and the pubic symphysis.",
+          "feedbackIncorrect": "The iliac crests mark the upper limit. The femoral shafts reach the lower limit.",
+          "help": "The anterior superior iliac spine is at the front of the iliac crest.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap",
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Ms. Marta, a 78-year-old simulated patient, arrives on a stretcher after a fall for an AP pelvis. She has severe pain in her right groin, and the order notes a suspected fracture. Duda gets ready to turn both feet inward as usual.",
+          "prompt": "What's the safe next step?",
+          "options": [
+            {
+              "label": "Turn both feet inward slowly, as far as she tolerates",
+              "correct": false,
+              "feedback": "The reference says to avoid rotating a limb with suspected fracture, even slowly. Think about who can help."
+            },
+            {
+              "label": "Leave the limb unrotated and ask the team for help",
+              "correct": true,
+              "feedback": "With a suspected fracture, leave her in the current position. Describe what you found and plan any adaptation with your supervisor."
+            },
+            {
+              "label": "Rotate only the leg without pain and take the image",
+              "correct": false,
+              "feedback": "Moving only the painless leg would still mean deciding alone. Pause and describe the situation to the team first."
+            },
+            {
+              "label": "Ask her to turn her right leg in herself",
+              "correct": false,
+              "feedback": "The painful limb would still move. Check what the reference says about suspected fracture."
+            }
+          ],
+          "help": "Review when the reference says to avoid medial rotation.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "On an AP pelvis, the right obturator foramen appears wide and the left narrow. The iliac wings also differ in width. What do you report?",
+          "options": [
+            {
+              "label": "The upper part of the field is missing",
+              "correct": false,
+              "feedback": "Look at the difference between the two sides. The description is about symmetry."
+            },
+            {
+              "label": "The lower extremities are rotated too far medially",
+              "correct": false,
+              "feedback": "The trochanters indicate leg rotation. Unequal foramina and iliac wings indicate rotation of the pelvis itself."
+            },
+            {
+              "label": "The pelvis appears rotated to one side",
+              "correct": true,
+              "feedback": "Asymmetry of the obturator foramina and iliac wings indicates pelvic rotation. Describe the technical finding to your supervisor before any repeat."
+            },
+            {
+              "label": "The patient has a right ischial injury",
+              "correct": false,
+              "feedback": "The provider interpreting the image can assess injury. As a student, describe the alignment."
+            }
+          ],
+          "help": "When paired structures look different, think about how the patient was positioned.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Three checks on one image",
+        "body": "Check the AP pelvis for symmetry and coverage from the iliac crests through the proximal third of the femurs. Use the trochanters to assess leg rotation. Leave a limb unrotated when fracture is suspected.",
+        "line": {
+          "speaker": "lia",
+          "text": "Technical criteria serve the patient. When positioning and patient safety conflict, prioritize the patient and decide with the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which paired structures do you compare to check pelvic rotation on an AP pelvis?",
+          "options": [
+            {
+              "label": "Obturator foramina and iliac wings",
+              "correct": true,
+              "feedback": "The obturator foramina and iliac wings look symmetric without pelvic rotation."
+            },
+            {
+              "label": "Greater and lesser trochanters",
+              "correct": false,
+              "feedback": "The trochanters show lower extremity rotation. Use other landmarks for pelvic rotation."
+            },
+            {
+              "label": "Iliac crests and proximal femurs",
+              "correct": false,
+              "feedback": "These identify upper and lower field boundaries. They check coverage."
+            },
+            {
+              "label": "Femoral condyles and patellae",
+              "correct": false,
+              "feedback": "These are knee landmarks outside the AP pelvis field."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "prompt": "Where is the superior limit of the reference AP pelvis?",
+          "options": [
+            {
+              "label": "At the pubic symphysis",
+              "correct": false,
+              "feedback": "The symphysis is low in the pelvis. Starting there would cut off most of the pelvis."
+            },
+            {
+              "label": "At the anterior superior iliac spines",
+              "correct": false,
+              "feedback": "Starting at the spines would leave the iliac crests outside the field."
+            },
+            {
+              "label": "Just above the iliac crests",
+              "correct": true,
+              "feedback": "The field starts just above the iliac crests to include the entire bony pelvis."
+            },
+            {
+              "label": "At the middle of the thoracic spine",
+              "correct": false,
+              "feedback": "That would add unnecessary chest anatomy well above the field boundary."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. With a suspected hip fracture, medial rotation of the lower extremities …",
+          "item": {
+            "prompt": "What does the reference say about medial rotation for an AP pelvis when fracture is suspected?",
+            "options": [
+              {
+                "label": "Use greater force",
+                "correct": false,
+                "feedback": "Avoid forcing or rotating the limb."
+              },
+              {
+                "label": "Leave the limb unrotated",
+                "correct": true,
+                "feedback": "Medial rotation helps show the proximal femur, but a suspected fracture changes the plan. Ask for help and follow the facility's protocol."
+              },
+              {
+                "label": "Have only the patient do it",
+                "correct": false,
+                "feedback": "The limb with the suspected injury would still move regardless of who rotates it."
+              },
+              {
+                "label": "Use lateral rotation instead",
+                "correct": false,
+                "feedback": "Turning the other way would still move the limb with the suspected injury."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-pelve-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An AP pelvis of a mannequin shows prominent lesser trochanters and the greater trochanters aren't in profile. What does that indicate about the lower extremities?",
+            "options": [
+              {
+                "label": "They are in marked medial rotation",
+                "correct": false,
+                "feedback": "Medial rotation would partially superimpose the lesser trochanters on the femoral necks."
+              },
+              {
+                "label": "They are outside the collimated field",
+                "correct": false,
+                "feedback": "Visible trochanters mean the proximal femurs are in the field."
+              },
+              {
+                "label": "The side marker is reversed",
+                "correct": false,
+                "feedback": "The marker identifies the side. It doesn't affect how the trochanters appear."
+              },
+              {
+                "label": "They aren't in medial rotation",
+                "correct": true,
+                "feedback": "Medial rotation puts the greater trochanters in profile and partly hides the lesser trochanters. The mannequin shows the opposite pattern."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-pelve-ap"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Contorno da pelve em AP com forames obturados, cristas il\u00edacas e trocanteres destacados como pontos de confer\u00eancia.",
+        "Par de f\u00eamures proximais, com e sem rota\u00e7\u00e3o medial, mostrando a mudan\u00e7a de apar\u00eancia do trocanter menor."
+      ]
+    },
+    {
+      "id": "m07-05",
+      "code": "M07.05",
+      "title": "Spine",
+      "objective": "Relate spinal regions to their landmarks and check coverage on lateral projections.",
+      "competency": "Relacionar regi\u00f5es da coluna e posicionamento dentro do contexto simulado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Classroom next to the imaging department",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cervical, thoracic, lumbar. I know them on a test. On a lateral image, I never know where one ends."
+          },
+          {
+            "speaker": "lia",
+            "text": "Count with me. How many vertebrae do you need to see before calling the cervical coverage complete?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Seven sounds obvious. Does the transition to the thoracic spine count too?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Regions, landmarks, and junctions",
+        "body": "The spine has seven cervical, 12 thoracic, and five lumbar vertebrae, followed by the sacrum and coccyx. The atlas (C1) supports the skull. The axis (C2) has the dens. C7 has a spinous process you can feel at the base of the neck. The thoracic vertebrae articulate with the ribs. The lumbar vertebrae have larger bodies. A lateral cervical projection should show C1 through the C7-T1 junction. The reference lateral lumbar projection centers at the iliac crests and covers T12-L1 through the sacrum. A line across the crests usually crosses near L4-L5, with individual variation.",
+        "keyPoints": [
+          "The spine has 7 cervical, 12 thoracic, and 5 lumbar vertebrae, plus the sacrum and coccyx.",
+          "The lateral cervical projection shows C1 through C7-T1.",
+          "The iliac crests are surface landmarks for the lumbar spine."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You used the iliac crest to check AP pelvis coverage. Where would you palpate it on a classmate?",
+          "options": [
+            {
+              "label": "At the front of the hip near the groin",
+              "correct": false,
+              "feedback": "The pubic region is near the groin. The crest is the top edge of the ilium."
+            },
+            {
+              "label": "At waist level along the top of the ilium",
+              "correct": true,
+              "feedback": "The iliac crest is the curved upper border of the ilium. You can feel it with your hands on your waist."
+            },
+            {
+              "label": "At the bottom where they bear weight while sitting",
+              "correct": false,
+              "feedback": "The ischial tuberosities support the body when sitting. They are at the bottom of the pelvis."
+            },
+            {
+              "label": "On the outer thigh below the hip",
+              "correct": false,
+              "feedback": "At the side of the upper thigh, you feel the greater trochanter of the femur."
+            }
+          ],
+          "help": "Look for the highest part of the bony pelvis you can feel below the skin.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order these spinal landmarks and regions from top to bottom.",
+          "items": [
+            "Atlas (C1)",
+            "Axis (C2)",
+            "C7 with its prominent spinous process",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae"
+          ],
+          "feedbackCorrect": "C1 and C2 are at the top of the cervical spine and C7 ends it. Next come the 12 thoracic and five lumbar vertebrae.",
+          "feedbackIncorrect": "The atlas supports the skull, and C7 is the last cervical vertebra.",
+          "help": "The vertebral numbers increase from top to bottom within each region.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each spinal region to a feature that helps identify it.",
+          "pairs": [
+            {
+              "left": "Cervical",
+              "right": "Seven vertebrae, including the atlas and axis"
+            },
+            {
+              "left": "Thoracic",
+              "right": "Twelve vertebrae that articulate with ribs"
+            },
+            {
+              "left": "Lumbar",
+              "right": "Five vertebrae with larger bodies"
+            },
+            {
+              "left": "Sacral",
+              "right": "Five vertebrae fused into one bone"
+            }
+          ],
+          "feedbackCorrect": "Use rib articulations, vertebral body size, and fusion to tell the regions apart.",
+          "feedbackIncorrect": "Start with the vertebral count for each region and then look for the ribs.",
+          "help": "Only one region articulates with the ribs, and only one of these regions has fused vertebrae.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Caio describes a lateral cervical image of a mannequin. C1 through C6 are clear, but the shoulders obscure the lower levels. Duda suggests accepting it because almost everything is visible.",
+          "prompt": "How does this image compare with the coverage criterion?",
+          "options": [
+            {
+              "label": "Incomplete: it doesn't show the C7-T1 junction",
+              "correct": true,
+              "feedback": "A lateral cervical projection needs to show C1 through C7-T1. Describe what's missing and let your supervisor decide whether an additional projection is needed."
+            },
+            {
+              "label": "Complete: six vertebrae are enough",
+              "correct": false,
+              "feedback": "There are seven cervical vertebrae. The transition to T1 is also part of the criterion."
+            },
+            {
+              "label": "Complete: the shoulders always hide C7",
+              "correct": false,
+              "feedback": "The shoulders can obscure lower levels. You still need to see the junction in the complete study."
+            },
+            {
+              "label": "Incomplete: it leaves out the sacrum and coccyx",
+              "correct": false,
+              "feedback": "The sacrum and coccyx lie at the other end of the spine. Check the lower boundary of cervical coverage."
+            }
+          ],
+          "help": "Count the cervical vertebrae and check where they meet the next region.",
+          "sourceIds": [
+            "bmc-rethnam-2008-perfil-cervical",
+            "radiopaedia-coluna-cervical-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A lateral lumbar image shows L2 through L5. It misses T12-L1 and the sacrum. What do you report?",
+          "options": [
+            {
+              "label": "Complete coverage of most lumbar levels",
+              "correct": false,
+              "feedback": "The criterion calls for the entire region, including the upper and lower boundaries."
+            },
+            {
+              "label": "The pelvis is rotated to one side",
+              "correct": false,
+              "feedback": "Rotation affects the overlap of paired structures. This description gives the field boundaries."
+            },
+            {
+              "label": "The obturator foramina are asymmetric",
+              "correct": false,
+              "feedback": "The obturator foramina are used to check an AP pelvis. Here you're checking lateral lumbar coverage."
+            },
+            {
+              "label": "Coverage is incomplete at both ends",
+              "correct": true,
+              "feedback": "The reference lateral lumbar projection covers T12-L1 through the sacrum. Describe both gaps to your supervisor before considering a repeat."
+            }
+          ],
+          "help": "Compare the first and last visible levels with the expected boundaries.",
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Read the spine by region",
+        "body": "Count the vertebrae in each region. Recognize the atlas, axis, and C7, use the iliac crests as lumbar landmarks, and look for the C7-T1 junction on a lateral cervical projection. Report incomplete coverage to your supervisor.",
+        "line": {
+          "speaker": "duda",
+          "text": "Almost everything isn't a criterion. I'll count the vertebrae before I judge coverage."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A lateral spine description mentions vertebrae that articulate with ribs. Which region is shown?",
+          "options": [
+            {
+              "label": "Lumbar",
+              "correct": false,
+              "feedback": "Lumbar vertebrae have larger bodies and don't articulate with the ribs."
+            },
+            {
+              "label": "Cervical",
+              "correct": false,
+              "feedback": "The cervical vertebrae are in the neck, above the ribs. They include the atlas and axis."
+            },
+            {
+              "label": "Thoracic",
+              "correct": true,
+              "feedback": "The 12 thoracic vertebrae articulate with the ribs."
+            },
+            {
+              "label": "Sacral",
+              "correct": false,
+              "feedback": "The sacrum is a single bone made from fused vertebrae and doesn't articulate with the ribs."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "prompt": "Which surface landmark does the reference use to center the lateral lumbar projection?",
+          "options": [
+            {
+              "label": "The level of the iliac crests",
+              "correct": true,
+              "feedback": "Center at the level of the iliac crests, usually near L4-L5."
+            },
+            {
+              "label": "The long spinous process of C7",
+              "correct": false,
+              "feedback": "C7 is a landmark at the base of the neck for the cervical region."
+            },
+            {
+              "label": "The tip of the acromion",
+              "correct": false,
+              "feedback": "The acromion is a shoulder landmark well above the lumbar region."
+            },
+            {
+              "label": "The greater trochanter of the femur",
+              "correct": false,
+              "feedback": "The greater trochanter is a hip landmark below the lumbar spine."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil",
+            "radiopaedia-linha-intercristal"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. The lateral cervical projection has full coverage when it shows C1 through …",
+          "item": {
+            "prompt": "How far inferiorly must a lateral cervical projection show?",
+            "options": [
+              {
+                "label": "Through the C5-C6 junction",
+                "correct": false,
+                "feedback": "Stopping at C5-C6 leaves out the last cervical vertebra and the cervicothoracic junction."
+              },
+              {
+                "label": "Through the C6-C7 junction",
+                "correct": false,
+                "feedback": "C6-C7 still stops short of where the cervical and thoracic regions meet."
+              },
+              {
+                "label": "Through the T12-L1 junction",
+                "correct": false,
+                "feedback": "T12-L1 is where the thoracic and lumbar regions meet, far below the cervical field."
+              },
+              {
+                "label": "Through the C7-T1 junction",
+                "correct": true,
+                "feedback": "The image needs all seven cervical vertebrae and the junction where C7 meets T1."
+              }
+            ],
+            "sourceIds": [
+              "bmc-rethnam-2008-perfil-cervical",
+              "radiopaedia-coluna-cervical-perfil"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta, the simulated patient, feels a bony bump at the base of her neck when she lowers her head. Which structure usually forms it?",
+            "options": [
+              {
+                "label": "The dens of the axis (C2)",
+                "correct": false,
+                "feedback": "The dens projects upward high in the neck. It does not form a bump that you can feel through the skin."
+              },
+              {
+                "label": "The spinous process of C7",
+                "correct": true,
+                "feedback": "C7 has a long spinous process that can be felt below the skin at the base of the neck."
+              },
+              {
+                "label": "The body of L5",
+                "correct": false,
+                "feedback": "L5 is in the lumbar spine near the pelvis."
+              },
+              {
+                "label": "The bony ring of the atlas (C1)",
+                "correct": false,
+                "feedback": "The atlas supports the skull well above the base of the neck."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-coluna"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Coluna em perfil com as regi\u00f5es coloridas e as transi\u00e7\u00f5es C7-T1 e T12-L1 marcadas.",
+        "Tronco em vista posterior com a linha entre as cristas il\u00edacas cruzando a coluna lombar."
+      ]
+    },
+    {
+      "id": "m07-06",
+      "code": "M07.06",
+      "title": "Positioning With Limited Mobility",
+      "objective": "Choose a safe positioning adaptation and ask for help when the patient can't be moved.",
+      "competency": "Escolher adapta\u00e7\u00e3o de posicionamento e pedir apoio sem movimenta\u00e7\u00e3o insegura.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room in the simulated emergency department",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Please don't ask me to turn onto my side. It hurts a lot even when you touch my leg."
+          },
+          {
+            "speaker": "duda",
+            "text": "The order includes a lateral. How can we get it if he can't turn?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The patient doesn't have to turn. We can reposition the tube and detector too."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What can you move around the patient? Who do you ask to help decide?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Work around the patient",
+        "body": "Severe pain or suspected injury can rule out standard positioning. The reference describes a horizontal-beam lateral with the patient supine. The beam passes from the side with little or no movement. For the hip, leave the affected leg in place and adjust the stretcher or mattress. For suspected spinal injury, keep the patient supine. The team manages any movement under facility protocol. If a 90° projection is impossible, a different angle can still add information. In this exercise, pause, describe the limitation, agree on an adaptation, adjust the equipment, and check the resulting image.",
+        "keyPoints": [
+          "Move the tube, detector, or stretcher as appropriate. Keep the injured limb in place.",
+          "A horizontal beam can produce a lateral projection with the patient supine.",
+          "Pause, describe the limitation, and ask for help before adapting."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "The reference AP pelvis uses medial leg rotation. When should you avoid it?",
+          "options": [
+            {
+              "label": "When the patient is an older adult",
+              "correct": false,
+              "feedback": "Age alone doesn't determine this. Review the condition specified in the reference."
+            },
+            {
+              "label": "When the image is acquired upright",
+              "correct": false,
+              "feedback": "The projection can be performed upright or supine. Check the condition that limits rotation."
+            },
+            {
+              "label": "When a fracture is suspected",
+              "correct": true,
+              "feedback": "Leave the limb in place and call the team when a fracture is suspected."
+            },
+            {
+              "label": "When the field includes the iliac crests",
+              "correct": false,
+              "feedback": "The iliac crests are part of the expected field. Coverage doesn't limit leg rotation."
+            }
+          ],
+          "help": "Think about what might worsen if you rotated the limb.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each simulated situation to an adaptation from the reference.",
+          "pairs": [
+            {
+              "left": "Lateral hip with severe pain",
+              "right": "Horizontal beam with the affected leg left in place"
+            },
+            {
+              "left": "Fine positioning adjustment for the hip",
+              "right": "Adjust the stretcher or mattress and leave the limb in place"
+            },
+            {
+              "left": "Suspected spinal injury",
+              "right": "Keep the patient supine and have the team decide"
+            },
+            {
+              "left": "A projection at 90° is impossible",
+              "right": "Second projection at a different angle"
+            }
+          ],
+          "feedbackCorrect": "Each adaptation protects the patient by changing the equipment or support as appropriate.",
+          "feedbackIncorrect": "For each situation, think about what can move without moving the area in pain.",
+          "help": "Each adaptation keeps you from turning or lifting the injured limb.",
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal",
+            "radiopaedia-coluna-lombar-perfil",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the study steps in order for adapting when the patient can't tolerate standard positioning.",
+          "items": [
+            "Stop the movement that caused pain",
+            "Describe the limitation to the team",
+            "Agree on an adaptation with your supervisor",
+            "Position the tube and detector around the patient",
+            "Check the image against the criteria"
+          ],
+          "feedbackCorrect": "Patient safety comes first. Decide with the team before adjusting the technique and checking the image. In practice, follow local protocol.",
+          "feedbackIncorrect": "Stop and agree on the adaptation with your supervisor before adjusting equipment.",
+          "help": "The first step protects the patient. The last checks the image.",
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "After a fall down stairs, Mr. Jorge arrives supine on a stretcher with a suspected spinal injury. The order includes a lateral lumbar projection. The room is busy. Duda suggests quickly turning him with his companion's help.",
+          "prompt": "What is the safe next step in this situation?",
+          "options": [
+            {
+              "label": "Turn him with his companion's help",
+              "correct": false,
+              "feedback": "A suspected spinal injury calls for avoiding that movement. An extra person doesn't change the restriction."
+            },
+            {
+              "label": "Ask him to turn himself slowly",
+              "correct": false,
+              "feedback": "Turning still moves the spine. Keep him supine and leave any movement to the team."
+            },
+            {
+              "label": "Take only the AP and end the exam",
+              "correct": false,
+              "feedback": "Ending the exam on your own leaves the order incomplete. Pause, describe the limitation, and agree on an adaptation with the team."
+            },
+            {
+              "label": "Keep him supine and call the team",
+              "correct": true,
+              "feedback": "Leave him supine and explain the situation. The team follows facility protocol to choose an adaptation, such as a horizontal-beam lateral."
+            }
+          ],
+          "help": "Review what the reference says about moving a patient with suspected spinal injury.",
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Ms. Marta, a simulated inpatient, is supine and cannot be turned. The order asks for AP and lateral ankle projections. Her leg can rest on the bed without pain.",
+          "prompt": "Which adaptation would you propose to your supervisor?",
+          "options": [
+            {
+              "label": "A horizontal-beam lateral without turning her",
+              "correct": true,
+              "feedback": "A horizontal beam gives the lateral ankle projection with little or no movement while she stays supine. Propose it to your supervisor for confirmation."
+            },
+            {
+              "label": "A standard lateral by turning her slightly",
+              "correct": false,
+              "feedback": "Even a slight turn goes against the restriction. Think about what you can move around the patient."
+            },
+            {
+              "label": "Two AP projections, one after the other",
+              "correct": false,
+              "feedback": "Repeating the same projection gives you no additional plane. The second projection needs a different angle."
+            },
+            {
+              "label": "Skip the lateral and record that it wasn't possible",
+              "correct": false,
+              "feedback": "A student can't decide to omit part of the order. Discuss the available adaptation with your supervisor."
+            }
+          ],
+          "help": "If the patient can't turn, what equipment can change direction?",
+          "sourceIds": [
+            "radiopaedia-tornozelo-raio-horizontal",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Adapt with the team",
+        "body": "Recognize when the standard position is unsuitable. Ask for help before changing the setup, and adjust the tube, detector, or stretcher instead of moving the injured limb. Aim for a second projection even if it requires another angle.",
+        "line": {
+          "speaker": "caio",
+          "text": "Put patient safety first. We can figure out the image together."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "How does the reference make fine position adjustments for a horizontal-beam lateral hip?",
+          "options": [
+            {
+              "label": "Raise and support the affected leg",
+              "correct": false,
+              "feedback": "Keep the affected leg in place. The reference allows the unaffected leg to be elevated and supported briefly."
+            },
+            {
+              "label": "Adjust the stretcher or mattress",
+              "correct": true,
+              "feedback": "Make fine adjustments using the stretcher or mattress while the affected leg stays in place."
+            },
+            {
+              "label": "Rotate the affected leg inward",
+              "correct": false,
+              "feedback": "Avoid rotating the affected leg as directed by the reference."
+            },
+            {
+              "label": "Ask the patient to sit up",
+              "correct": false,
+              "feedback": "Sitting would move the hip and the area with the suspected injury."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal"
+          ]
+        },
+        {
+          "prompt": "After the AP, a projection at exactly 90° is impossible in this simulation. What does the reference say about a projection at another angle?",
+          "options": [
+            {
+              "label": "It isn't useful and should be avoided",
+              "correct": false,
+              "feedback": "A second projection at a different angle can still add information."
+            },
+            {
+              "label": "It replaces the AP, which can be discarded",
+              "correct": false,
+              "feedback": "The second angle gives additional information alongside the AP."
+            },
+            {
+              "label": "It only counts if you repeat it twice",
+              "correct": false,
+              "feedback": "Repeating the same projection adds exposure without giving you a new plane."
+            },
+            {
+              "label": "It can still add useful information",
+              "correct": true,
+              "feedback": "Two orthogonal projections are ideal. If that's not possible, a different second angle can still show something the first projection hides."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-projecao-ortogonal"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. If positioning causes severe pain, first stop and …",
+          "item": {
+            "prompt": "Mr. Jorge has severe pain when you begin positioning his leg. What comes immediately after stopping the movement?",
+            "options": [
+              {
+                "label": "Describe the limitation to the team",
+                "correct": true,
+                "feedback": "Explain what you observed and what the patient can tolerate. Agree on any adaptation with your supervisor."
+              },
+              {
+                "label": "Finish positioning quickly",
+                "correct": false,
+                "feedback": "Continuing the movement would still move the affected leg. The reference calls for stopping."
+              },
+              {
+                "label": "Choose another projection on your own",
+                "correct": false,
+                "feedback": "Changing the projection is a decision for the responsible team."
+              },
+              {
+                "label": "Discharge the patient without the image",
+                "correct": false,
+                "feedback": "Ending the exam is outside a student's role. There may be a safe adaptation."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-quadril-raio-horizontal"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Why does the reference favor a horizontal-beam lateral for a simulated acute knee injury?",
+            "options": [
+              {
+                "label": "It uses a smaller detector",
+                "correct": false,
+                "feedback": "Detector size isn't the reason for the choice."
+              },
+              {
+                "label": "It removes the need for an AP projection",
+                "correct": false,
+                "feedback": "The AP still contributes. The lateral provides the second angle."
+              },
+              {
+                "label": "It requires little or no movement",
+                "correct": true,
+                "feedback": "The patient stays supine while the beam passes from the side. That makes the projection suitable for the acute injury scenario."
+              },
+              {
+                "label": "It removes the need for collimation",
+                "correct": false,
+                "feedback": "Collimate to the region of interest for any projection."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-joelho-raio-horizontal",
+              "radiopaedia-joelho-perfil"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Vista de cima da sala com o paciente em dec\u00fabito dorsal e as posi\u00e7\u00f5es do tubo para o AP e para o perfil com raio horizontal.",
+        "Fluxo de quatro passos: parar, descrever, combinar com a equipe, adaptar o equipamento."
+      ]
+    }
+  ]
+}

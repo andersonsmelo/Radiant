@@ -1,0 +1,2105 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m06",
+    "code": "M06",
+    "title": "Geometry, Technique, and Image Quality",
+    "summary": "Follow the image from setup to review. See how distance, alignment, exposure, field size, and motion affect image quality and when to pause and call the team."
+  },
+  "sources": [
+    {
+      "id": "iaea-rpop-unnecessary-exposure",
+      "title": "Preventing unnecessary exposure in radiography",
+      "publisher": "IAEA, Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/unnecessary-exposure",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da IAEA; consultada para fatos sobre kV, faixa din\u00e2mica digital e indicador de exposi\u00e7\u00e3o, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-rpop-good-practices",
+      "title": "Good practices in radiography",
+      "publisher": "IAEA, Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/good-practices",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da IAEA; consultada para fatos sobre an\u00e1lise de rejei\u00e7\u00e3o e tamanho do campo, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-rpop-digital-radiography",
+      "title": "Digital radiography",
+      "publisher": "IAEA, Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/digital-radiography",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da IAEA; consultada para fatos sobre excesso n\u00e3o percebido, repeti\u00e7\u00f5es sem registro e satura\u00e7\u00e3o, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-rpop-optimization",
+      "title": "Optimization in radiography",
+      "publisher": "IAEA, Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/optimization",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da IAEA; consultada para fatos sobre tabelas de t\u00e9cnica e escolha do kV, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-hhc-handbook-ch06",
+      "title": "Diagnostic Radiology Physics: A Handbook for Teachers and Students, cap\u00edtulo 6, Projection Radiography (slides)",
+      "publisher": "IAEA, Human Health Campus",
+      "url": "https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_06.pdf",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico da IAEA; consultados os slides 18 a 24 para amplia\u00e7\u00e3o, distor\u00e7\u00e3o de forma, lei do inverso do quadrado e ponto focal, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "statpearls-image-production-procedures",
+      "title": "X-ray Image Production Procedures (StatPearls, NBK564352)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK564352/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a CC BY-NC-ND 4.0; consultado apenas para fatos sobre kVp, mAs, ru\u00eddo, distor\u00e7\u00e3o, ponto focal e grade, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "statpearls-image-production-quality",
+      "title": "Radiographic Image Production and Quality (StatPearls, NBK553145)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553145/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a CC BY-NC-ND 4.0; consultado apenas para fatos sobre distor\u00e7\u00e3o de tamanho e forma, marcadores, borramento, ru\u00eddo e artefatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "statpearls-image-acquisition",
+      "title": "X-ray Image Acquisition (StatPearls, NBK563236)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563236/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licen\u00e7a CC BY-NC-ND 4.0; consultado apenas para fatos sobre movimento, colima\u00e7\u00e3o e avalia\u00e7\u00e3o t\u00e9cnica da imagem, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "bomer-2013-electronic-collimation",
+      "title": "Electronic collimation and radiation protection in paediatric digital radiography: revival of the silver lining",
+      "publisher": "Insights into Imaging (Springer), via PubMed Central PMC3781259",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781259/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos sobre colima\u00e7\u00e3o, espalhamento e recorte eletr\u00f4nico, sem reprodu\u00e7\u00e3o de texto ou imagens."
+    },
+    {
+      "id": "ringin-2025-beam-geometry",
+      "title": "Optimising Beam Geometry in Orthopaedic X-Rays: A Phantom Study",
+      "publisher": "Journal of Medical Radiation Sciences (Wiley), via PubMed Central PMC12420662",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12420662/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para a tend\u00eancia de encurtamento e alongamento em estudo com simulador, sem reprodu\u00e7\u00e3o de texto, n\u00fameros ou figuras."
+    },
+    {
+      "id": "jones-2015-paediatric-extremities",
+      "title": "Optimization of image quality and patient dose in radiographs of paediatric extremities using direct digital radiography",
+      "publisher": "British Journal of Radiology, via PubMed Central PMC4628445",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628445/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo dispon\u00edvel no PubMed Central; consultado para a rela\u00e7\u00e3o entre movimento, tempo de exposi\u00e7\u00e3o e nitidez, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "suny-upstate-exposure-issues",
+      "title": "Exposure Issues (digital radiography tutorial)",
+      "publisher": "SUNY Upstate Medical University, Department of Radiology",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/issues.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina educacional universit\u00e1ria; consultada para fatos sobre subexposi\u00e7\u00e3o, ru\u00eddo, excesso n\u00e3o percebido e satura\u00e7\u00e3o, sem reprodu\u00e7\u00e3o de texto ou figuras."
+    },
+    {
+      "id": "openstax-university-physics-v1-16-4",
+      "title": "University Physics Volume 1, se\u00e7\u00e3o 16.4 Energy and Power of a Wave",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto da OpenStax; consultado apenas para a queda da intensidade com o quadrado da dist\u00e2ncia em onda esf\u00e9rica, com reda\u00e7\u00e3o pr\u00f3pria."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m06-01",
+      "code": "M06.01",
+      "title": "Source, Object, and Detector",
+      "objective": "Predict how the distances between the source, object, and detector affect projection size and beam intensity.",
+      "competency": "Relacionar dist\u00e2ncia e geometria em modelo validado.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Esquema lateral com ponto focal, objeto e detector, mostrando o feixe divergente e a proje\u00e7\u00e3o para duas posi\u00e7\u00f5es do objeto.",
+        "Dois quadrados a dist\u00e2ncias d e 2d da fonte, com a mesma radia\u00e7\u00e3o cobrindo uma \u00e1rea quatro vezes maior."
+      ],
+      "scene": {
+        "setting": "Teaching lab, projection geometry station",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I raised the test block farther from the detector, and its shadow got bigger. The block itself didn't grow, did it?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Same block. In the exam room, we keep track of where the tube, the object, and the detector are."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Three positions, two distances. Which one did you change, Duda?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "How the beam spreads",
+        "body": "The x-ray beam spreads from a small area in the tube called the focal spot. This divergence magnifies the object. Increasing the object-to-image-receptor distance (OID) increases magnification. Increasing the source-to-image-receptor distance (SID) reduces magnification if the object stays put. A smaller focal spot helps show fine detail. For a point source, beam intensity falls with the square of the distance. Use this simplified model to compare setups. Follow the exam protocol for technique and patient dose decisions.",
+        "keyPoints": [
+          "Move the object farther from the detector and its image grows.",
+          "Move the source farther from the detector and magnification decreases.",
+          "For a point source, intensity follows the inverse square law."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last unit, you followed an image from detector to archive. At which stage is the geometry of the source, object, and detector set?",
+          "options": [
+            {
+              "label": "During acquisition, before processing",
+              "correct": true,
+              "feedback": "You set each position before exposure. Later stages work with the projection you already made."
+            },
+            {
+              "label": "During processing, when you adjust contrast",
+              "correct": false,
+              "feedback": "Processing changes the image tones. The source, object, and detector stay where they were."
+            },
+            {
+              "label": "At display, when you select a window",
+              "correct": false,
+              "feedback": "Windowing changes what you see on screen. The projection already exists."
+            },
+            {
+              "label": "At archiving, when you send it to PACS",
+              "correct": false,
+              "feedback": "Archiving stores and distributes the image. Think back to where the projection forms."
+            }
+          ],
+          "help": "At which stage are the tube and detector still involved in the exam room?",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "In the model, the source and detector stay put. You move the object away from the detector and toward the source. What happens to the projection?",
+          "options": [
+            {
+              "label": "The projection gets smaller",
+              "correct": false,
+              "feedback": "Moving the object toward the detector would make the projection smaller. Check which way the object moved."
+            },
+            {
+              "label": "The projection gets larger",
+              "correct": true,
+              "feedback": "The beam spreads farther beyond the object before it reaches the detector. That makes the projection larger in this model."
+            },
+            {
+              "label": "The projection stays the same size",
+              "correct": false,
+              "feedback": "That would happen with a parallel beam. Here, the beam spreads from the focal spot."
+            },
+            {
+              "label": "The projection just gets darker",
+              "correct": false,
+              "feedback": "This model is about projection size. Look at how the beam spreads beyond the object."
+            }
+          ],
+          "help": "Trace the two rays that run past the object's edges to the detector.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each change to its effect in this simplified point-source model.",
+          "pairs": [
+            {
+              "left": "Move the object away from the detector",
+              "right": "More magnification"
+            },
+            {
+              "left": "Move the source away from the detector",
+              "right": "Less magnification"
+            },
+            {
+              "left": "Use a smaller focal spot",
+              "right": "Sharper edges"
+            },
+            {
+              "left": "Double the distance from the source",
+              "right": "Intensity falls to one-quarter"
+            }
+          ],
+          "feedbackCorrect": "Distances affect size, the focal spot affects sharpness, and intensity follows the inverse square law.",
+          "feedbackIncorrect": "Check which effects concern size, sharpness, or intensity. Both distances affect magnification.",
+          "help": "Does each change affect size, edge sharpness, or how much radiation arrives?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures",
+            "openstax-university-physics-v1-16-4"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "At the lab station, Caio moves the source farther from the detector to reduce magnification of the test block. The block and detector stay put. The exposure factors stay the same.",
+          "prompt": "In this model, what happens to the radiation reaching the detector?",
+          "options": [
+            {
+              "label": "It increases because the beam is straighter",
+              "correct": false,
+              "feedback": "A beam that appears less spread out doesn't mean more radiation arrives. Think about intensity and distance."
+            },
+            {
+              "label": "It stays the same because the exposure factors stay the same",
+              "correct": false,
+              "feedback": "The exposure factors determine what leaves the tube. How much reaches the detector also depends on distance."
+            },
+            {
+              "label": "It decreases because the source is farther away",
+              "correct": true,
+              "feedback": "The beam spreads over a larger area, so less radiation reaches each point. In practice, follow the facility's protocol for any technique adjustment."
+            },
+            {
+              "label": "It doubles because magnification decreased",
+              "correct": false,
+              "feedback": "Magnification and intensity change in different ways. Check what the inverse square law says about distance."
+            }
+          ],
+          "help": "The tube output is the same. What happens to the area it covers as the detector gets farther away?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two identical objects sit in the same beam, one against the detector and one a few centimeters above it. How do they appear in the projection?",
+          "options": [
+            {
+              "label": "They look the same because they're the same size",
+              "correct": false,
+              "feedback": "The objects are the same size, but their positions in the beam affect the projection."
+            },
+            {
+              "label": "The upper object looks smaller",
+              "correct": false,
+              "feedback": "That would happen with a converging beam. This beam spreads from the focal spot."
+            },
+            {
+              "label": "Only the lower object appears",
+              "correct": false,
+              "feedback": "The beam passes through both objects and projects both. Look for a difference in size."
+            },
+            {
+              "label": "The upper object looks larger",
+              "correct": true,
+              "feedback": "The object farther from the detector projects larger. That's why depth can make size hard to judge on a radiograph."
+            }
+          ],
+          "help": "Think about the distance between each object and the detector.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Check geometry before exposure",
+        "body": "You can now predict how moving the source, object, or detector affects projection size and beam intensity. You can also explain why a smaller focal spot sharpens edges. Use these relationships to compare setups and the facility's protocol to choose technique.",
+        "line": {
+          "speaker": "lia",
+          "text": "Start with the setup before you look at the image. It already tells you half the story."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The source moves farther from the detector. The object stays the same distance from the detector. What happens to magnification?",
+          "options": [
+            {
+              "label": "It decreases as the beam diverges less",
+              "correct": true,
+              "feedback": "With the source farther away, rays passing the object's edges spread less before they reach the detector."
+            },
+            {
+              "label": "It increases because the beam has farther to spread",
+              "correct": false,
+              "feedback": "Increasing the object-to-detector distance increases magnification. That distance stayed the same."
+            },
+            {
+              "label": "It stays the same because only the object matters",
+              "correct": false,
+              "feedback": "Both distances affect magnification. The source distance changed."
+            },
+            {
+              "label": "It doubles as the source moves farther away",
+              "correct": false,
+              "feedback": "Moving the source farther away reduces magnification. Trace the rays in the model again."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "prompt": "In the projection model, what sharpens the edges while the distances stay the same?",
+          "options": [
+            {
+              "label": "Increase the exposure time",
+              "correct": false,
+              "feedback": "A longer exposure doesn't sharpen the edge. It gives motion more time to blur the image."
+            },
+            {
+              "label": "Select a smaller focal spot",
+              "correct": true,
+              "feedback": "A source closer to a point produces less geometric blur at the edge."
+            },
+            {
+              "label": "Open the radiation field",
+              "correct": false,
+              "feedback": "Opening the field changes the irradiated area. The geometry that causes the blur stays the same."
+            },
+            {
+              "label": "Crop the image after acquisition",
+              "correct": false,
+              "feedback": "Cropping changes what is displayed. The edge formed during acquisition."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. The farther the object is from the detector, the … it appears.",
+          "item": {
+            "prompt": "You move the block until it touches the detector. What happens to its projection?",
+            "options": [
+              {
+                "label": "It gets larger because it moved closer to the detector",
+                "correct": false,
+                "feedback": "Near the detector, the beam barely spreads after passing the object. Use the relationship from the opening scene."
+              },
+              {
+                "label": "It doubles because the block touches the detector",
+                "correct": false,
+                "feedback": "Contact with the detector doesn't create another projection. It changes the projected size."
+              },
+              {
+                "label": "It gets closer to the object's actual size",
+                "correct": true,
+                "feedback": "Magnification is minimal when the object sits against the detector in this model."
+              },
+              {
+                "label": "It disappears because the block leaves the beam",
+                "correct": false,
+                "feedback": "The block is still in the beam. Its projected size is what changes."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-procedures",
+              "iaea-hhc-handbook-ch06"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "You move a small lamp farther from the wall without changing its power. What happens to the brightness at each point on the wall?",
+            "options": [
+              {
+                "label": "It gets brighter because the area increases",
+                "correct": false,
+                "feedback": "The same amount of light spreads over a larger area. Each point receives less."
+              },
+              {
+                "label": "It stays the same because the power stayed the same",
+                "correct": false,
+                "feedback": "The lamp puts out the same amount of light, but that light now covers a larger area."
+              },
+              {
+                "label": "It goes dark because the light no longer reaches the wall",
+                "correct": false,
+                "feedback": "Light still reaches the wall. It spreads over a larger area."
+              },
+              {
+                "label": "It gets dimmer because the same light covers more area",
+                "correct": true,
+                "feedback": "The x-ray beam behaves the same way. Greater distance spreads the beam over more area, so intensity at each point falls."
+              }
+            ],
+            "sourceIds": [
+              "openstax-university-physics-v1-16-4",
+              "iaea-hhc-handbook-ch06"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-02",
+      "code": "M06.02",
+      "title": "Projection and Distortion",
+      "objective": "Compare the alignment of the beam, object, and detector to predict whether a projection will lengthen or shorten.",
+      "competency": "Comparar alinhamento e representa\u00e7\u00e3o.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Tr\u00eas montagens lado a lado (refer\u00eancia, objeto inclinado com feixe reto, tubo angulado) com o comprimento projetado de cada uma.",
+        "Feixe divergente sobre esferas iguais no centro e na periferia do campo."
+      ],
+      "scene": {
+        "setting": "Simulation room, exam table",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The same practice bone looks long in one projection and short in the other. Did someone swap it out?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Same bone. We changed its angle and the tube angle relative to the detector."
+          },
+          {
+            "speaker": "lia",
+            "text": "Describe the setup before you look at the result. Which parts were parallel? Which were perpendicular?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Parallel and perpendicular",
+        "body": "Distortion misrepresents an object's size or shape. Magnification is the size distortion from the last lesson. Shape distortion comes from alignment. In the reference setup, the object is parallel to the detector and the central ray is perpendicular to both. Tilt the object while keeping the ray perpendicular to the detector, and the projection foreshortens. Angle the tube so the ray is perpendicular to the tilted object, and the projection tends to elongate. Distortion also increases at the beam edges, where rays arrive at steeper angles. Use these simplified models to compare geometry. Follow the protocol for technique.",
+        "keyPoints": [
+          "Reference setup: object parallel to the detector and central ray perpendicular to both.",
+          "Tilted object and an unangled beam: foreshortening.",
+          "Shape distortion increases away from the center of the beam."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last lesson, what happened to the projection when you moved the object farther from the detector?",
+          "options": [
+            {
+              "label": "It got smaller than the actual object",
+              "correct": false,
+              "feedback": "That would require a converging beam. This beam spreads from the focal spot."
+            },
+            {
+              "label": "It got larger than the actual object",
+              "correct": true,
+              "feedback": "Increasing the object-to-detector distance increases magnification. That's size distortion."
+            },
+            {
+              "label": "It stayed the size of the actual object",
+              "correct": false,
+              "feedback": "The projected size approaches actual size when the object sits against the detector."
+            },
+            {
+              "label": "It moved to the opposite side of the center",
+              "correct": false,
+              "feedback": "That distance doesn't change the side. Think about what it does to size."
+            }
+          ],
+          "help": "Remember how Duda's test block cast a bigger shadow.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "A rod is tilted relative to the detector. The central ray stays perpendicular to the detector. What happens to the projected length?",
+          "options": [
+            {
+              "label": "It is longer than the rod due to elongation",
+              "correct": false,
+              "feedback": "Elongation is the tendency when you angle the tube to match the object. Here the beam stays perpendicular to the detector."
+            },
+            {
+              "label": "It is the same length with no distortion",
+              "correct": false,
+              "feedback": "Preserving the rod's shape would require it to be parallel to the detector."
+            },
+            {
+              "label": "It is shorter than the rod due to foreshortening",
+              "correct": true,
+              "feedback": "With the ray perpendicular to the detector, the tilted rod projects a shorter length in this model."
+            },
+            {
+              "label": "It appears twice in the image",
+              "correct": false,
+              "feedback": "A single exposure projects the rod once. The length changes."
+            }
+          ],
+          "help": "Imagine looking straight down at a ruler with one end raised.",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each setup to its expected projection.",
+          "pairs": [
+            {
+              "left": "Parallel object, perpendicular central ray",
+              "right": "Shape closest to the object"
+            },
+            {
+              "left": "Tilted object, unangled beam",
+              "right": "Foreshortening"
+            },
+            {
+              "left": "Ray perpendicular to the tilted object",
+              "right": "Elongation"
+            },
+            {
+              "left": "Object near the edge of the beam",
+              "right": "More shape distortion than at the center"
+            }
+          ],
+          "feedbackCorrect": "You've matched each setup to its effect. In the reference setup, the object and detector are parallel.",
+          "feedbackIncorrect": "Recheck the angles. An unangled beam foreshortens a tilted object. Angling the tube to follow the object tends to elongate it.",
+          "help": "Think of a ruler's shadow. What changes when you tilt the ruler? What changes when you tilt the flashlight?",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "statpearls-image-production-procedures",
+            "statpearls-image-production-quality"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, the positioning guide calls for the mannequin's forearm to lie parallel to the detector. The elbow is fixed in flexion, so the forearm tilts. Duda suggests angling the tube until the beam is perpendicular to the forearm and taking the exposure.",
+          "prompt": "What do you do before any exposure?",
+          "options": [
+            {
+              "label": "Expose with the tube unangled and tell the team afterward",
+              "correct": false,
+              "feedback": "Exposing first skips the positioning check. An unangled beam tends to foreshorten the tilted forearm."
+            },
+            {
+              "label": "Follow the suggestion and estimate the tube angle",
+              "correct": false,
+              "feedback": "Angling the tube on your own changes the prescribed geometry and tends to elongate the projection."
+            },
+            {
+              "label": "Force the elbow until the forearm lies flat",
+              "correct": false,
+              "feedback": "Forcing a joint is unsafe. Pause and ask for help when you encounter a positioning limitation."
+            },
+            {
+              "label": "Pause, describe the limitation, and call Prof. Lia",
+              "correct": true,
+              "feedback": "The setup differs from the guide. Describe what prevents alignment and ask for help before continuing the simulation."
+            }
+          ],
+          "help": "Does the setup match the guide? Who decides how to proceed if there's a difference?",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two identical spheres are projected, one at the center of the beam and one near the edge of the field. What happens to the sphere at the edge?",
+          "options": [
+            {
+              "label": "Its projected shape tends to distort",
+              "correct": true,
+              "feedback": "Rays near the edge arrive at steeper angles, so they distort the shape more than rays at the center."
+            },
+            {
+              "label": "Nothing changes because the spheres are identical",
+              "correct": false,
+              "feedback": "Identical objects can project differently depending on where they sit in the beam."
+            },
+            {
+              "label": "It appears as a mirror image",
+              "correct": false,
+              "feedback": "Beam divergence changes the projected shape without reversing it left to right."
+            },
+            {
+              "label": "It shows how much dose it received",
+              "correct": false,
+              "feedback": "Projected shape doesn't measure dose. Compare the angles at which the rays arrive."
+            }
+          ],
+          "help": "Compare the direction of a ray through the center with one near the edge.",
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describe the setup first",
+        "body": "Compare alignments to predict whether a projection will foreshorten, elongate, or otherwise distort. If the setup differs from the positioning guide, describe the difference and ask for help before changing the angle.",
+        "line": {
+          "speaker": "caio",
+          "text": "When I'm unsure, I say it out loud. Parallel to what? Perpendicular to what?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A structure appears shorter in the projection than it really is. Which setup explains that in the model?",
+          "options": [
+            {
+              "label": "Structure parallel to the detector, beam perpendicular",
+              "correct": false,
+              "feedback": "That's the reference setup and produces the least shape distortion."
+            },
+            {
+              "label": "Structure tilted, beam perpendicular to the detector",
+              "correct": true,
+              "feedback": "The unangled beam projects a shorter length of the tilted structure."
+            },
+            {
+              "label": "Structure farther from the detector, no tilt",
+              "correct": false,
+              "feedback": "Moving away from the detector magnifies the entire image. It doesn't shorten the structure."
+            },
+            {
+              "label": "Structure touching the detector and parallel to it",
+              "correct": false,
+              "feedback": "A structure parallel to and against the detector projects close to its actual size."
+            }
+          ],
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "prompt": "How does size distortion differ from shape distortion?",
+          "options": [
+            {
+              "label": "Noise causes size distortion, and brightness causes shape distortion",
+              "correct": false,
+              "feedback": "Noise and brightness are separate aspects of image quality. Distortion comes from geometry."
+            },
+            {
+              "label": "Size distortion occurs only on film, and shape distortion only on digital images",
+              "correct": false,
+              "feedback": "Both come from projection geometry and can occur with any image receptor."
+            },
+            {
+              "label": "Distance affects size distortion, and alignment affects shape distortion",
+              "correct": true,
+              "feedback": "Distances change magnification. Tilting the object, tube, or detector changes projected shape."
+            },
+            {
+              "label": "Cropping fixes size distortion, and windowing fixes shape distortion",
+              "correct": false,
+              "feedback": "Cropping and windowing change the display. The geometry is set at acquisition."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. In the reference setup, the object is … to the detector and the central ray is … to both.",
+          "item": {
+            "prompt": "The object is parallel to the detector, and the central ray is perpendicular to both. How will the projected shape look?",
+            "options": [
+              {
+                "label": "The object will appear much longer",
+                "correct": false,
+                "feedback": "Elongation occurs when the tube is angled in this model. Here the beam stays perpendicular to the detector."
+              },
+              {
+                "label": "The object will appear much shorter",
+                "correct": false,
+                "feedback": "Foreshortening occurs with a tilted object. Here the object is parallel to the detector."
+              },
+              {
+                "label": "The object will appear reversed left to right",
+                "correct": false,
+                "feedback": "This alignment doesn't mirror the image. Think about the reference setup from the opening scene."
+              },
+              {
+                "label": "A shape close to the object's",
+                "correct": true,
+                "feedback": "A parallel object and perpendicular beam best preserve the object's shape in this model."
+              }
+            ],
+            "sourceIds": [
+              "ringin-2025-beam-geometry"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Late in the day the sun is low, and your shadow is much longer than you are tall. What explains that?",
+            "options": [
+              {
+                "label": "The light strikes the ground at a shallow angle",
+                "correct": true,
+                "feedback": "Light striking the ground at an angle elongates the shadow. The angled tube produces a similar effect in the model."
+              },
+              {
+                "label": "The sun gets closer to Earth in the afternoon",
+                "correct": false,
+                "feedback": "The distance barely changes over the day. The angle changes."
+              },
+              {
+                "label": "The ground magnifies anything touching it",
+                "correct": false,
+                "feedback": "Objects close to the receiving surface have little magnification. Here the angle explains the long shadow."
+              },
+              {
+                "label": "The shadow grows because the light gets weaker",
+                "correct": false,
+                "feedback": "Weaker light changes brightness. The angle changes shadow length."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhc-handbook-ch06",
+              "ringin-2025-beam-geometry"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-03",
+      "code": "M06.03",
+      "title": "Exposure Factors",
+      "objective": "Predict how kVp and mAs affect the image and recognize the limits of the simulation.",
+      "competency": "Prever efeitos qualitativos com limita\u00e7\u00f5es do simulador.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Tr\u00eas miniaturas esquem\u00e1ticas da mesma cena com mAs baixo, adequado e alto: o ru\u00eddo cai da primeira para a segunda, e as duas \u00faltimas parecem iguais.",
+        "Barra do indicador de exposi\u00e7\u00e3o com a faixa do protocolo destacada."
+      ],
+      "scene": {
+        "setting": "Teaching lab, simulator control panel",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I turned up the mAs in the simulator, and the image looks great. Is more always better?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Digital processing can make the image look good even when the exposure was higher than needed."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If the image doesn't tell you, where can you check?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What the controls change",
+        "body": "Peak tube voltage (kVp) affects beam energy. Higher kVp increases penetration and generally decreases contrast. The tube current-time product (mAs) affects how much radiation is produced. With too little mAs, noise makes the image look grainy. Processing adjusts brightness, so a digital image can look excellent even with excess exposure. Check the equipment's exposure index and follow the facility's technique chart. Lowering kVp can require more mAs to maintain detector signal. The simulator illustrates trends. Use the facility's protocol for technique and dose decisions.",
+        "keyPoints": [
+          "kVp affects beam energy, penetration, and contrast.",
+          "mAs affects the amount of radiation and image noise.",
+          "A good-looking digital image can hide excess exposure."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last unit, you distinguished contrast, noise, and resolution. Which one describes the speckled look of a grainy image?",
+          "options": [
+            {
+              "label": "Contrast, which tells adjacent shades apart",
+              "correct": false,
+              "feedback": "Contrast describes differences between tones. Speckling comes from random variation."
+            },
+            {
+              "label": "Resolution, which separates fine details",
+              "correct": false,
+              "feedback": "Resolution describes small details and edges. Graininess comes from variation in the signal."
+            },
+            {
+              "label": "Noise, which is random variation in the signal",
+              "correct": true,
+              "feedback": "Graininess is noise. This lesson connects it to the amount of radiation."
+            },
+            {
+              "label": "Geometry, which concerns projection alignment",
+              "correct": false,
+              "feedback": "Geometry changes size and shape. Graininess comes from the signal."
+            }
+          ],
+          "help": "Which of these describes light and dark speckles with no pattern?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "In the simulator, you keep kVp fixed and reduce mAs substantially. What do you expect to see?",
+          "options": [
+            {
+              "label": "A much lighter image, as with film",
+              "correct": false,
+              "feedback": "Film looked lighter with too little exposure. Digital processing adjusts brightness, so look for a different clue."
+            },
+            {
+              "label": "Larger structures from magnification",
+              "correct": false,
+              "feedback": "Magnification depends on distances. Changing mAs leaves those distances alone."
+            },
+            {
+              "label": "Longer edges from shape distortion",
+              "correct": false,
+              "feedback": "Shape distortion comes from alignment. Think about what mAs controls."
+            },
+            {
+              "label": "A grainier image with more noise",
+              "correct": true,
+              "feedback": "Fewer photons reach the detector, and random fluctuations become more visible. The simulator shows the trend."
+            }
+          ],
+          "help": "mAs affects the amount of radiation. What does an image look like when the detector gets too little signal?",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each simulator change to its expected effect.",
+          "pairs": [
+            {
+              "left": "Increase the kVp",
+              "right": "Greater penetration and generally lower contrast"
+            },
+            {
+              "left": "Increase the mAs",
+              "right": "More radiation reaches the detector and noise decreases"
+            },
+            {
+              "left": "Reduce the mAs substantially",
+              "right": "Grainier image"
+            },
+            {
+              "left": "Processing adjusts the brightness",
+              "right": "Excess exposure can go unnoticed on the image"
+            }
+          ],
+          "feedbackCorrect": "You distinguished beam energy from the amount of radiation. Digital processing can also hide excess exposure.",
+          "feedbackIncorrect": "Recheck which changes affect energy and which affect quantity. kVp affects penetration. mAs affects how many photons reach the detector.",
+          "help": "For each change, ask whether it affects beam energy or the amount of radiation.",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "iaea-rpop-unnecessary-exposure",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "The simulated image of a mannequin looks excellent. The console's exposure index is well above the range specified in the protocol's technique chart. Duda says there's no need to mention it because the image looks good.",
+          "prompt": "What do you do with that information?",
+          "options": [
+            {
+              "label": "Describe what you found and notify your supervisor",
+              "correct": true,
+              "feedback": "A digital image can hide excess exposure. Describe the out-of-range exposure index and report it to the team."
+            },
+            {
+              "label": "Ignore it because the image looks excellent",
+              "correct": false,
+              "feedback": "A good-looking digital image can't establish that exposure was appropriate."
+            },
+            {
+              "label": "Repeat the exposure at a much lower mAs",
+              "correct": false,
+              "feedback": "Repeating on your own adds an exposure. You already have the image. The team needs to know about the index."
+            },
+            {
+              "label": "Delete the image so the index disappears",
+              "correct": false,
+              "feedback": "Deleting the image hides information the team needs to review the technique."
+            }
+          ],
+          "help": "Which reading can reveal excess exposure when image appearance can't? Who needs to know?",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A classmate suggests lowering kVp substantially in every simulator protocol to reduce exposure. What change would typically be needed to maintain the same detector signal?",
+          "options": [
+            {
+              "label": "Lower mAs because the beam gets stronger",
+              "correct": false,
+              "feedback": "Lower kVp decreases beam intensity and penetration, so less signal reaches the detector."
+            },
+            {
+              "label": "Higher mAs because the beam is less penetrating",
+              "correct": true,
+              "feedback": "With less penetration, you need more photons to maintain detector signal. This tends to increase exposure. Follow the facility's technique chart for kVp."
+            },
+            {
+              "label": "No adjustment because the digital system compensates",
+              "correct": false,
+              "feedback": "Processing can adjust brightness. It can't create signal that never reached the detector."
+            },
+            {
+              "label": "More distance because the beam spreads less",
+              "correct": false,
+              "feedback": "kVp doesn't change how the beam spreads. Consider its effect on penetration."
+            }
+          ],
+          "help": "Does a lower-energy beam pass through the object more or less easily?",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "iaea-rpop-optimization"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Use the trends to read the image",
+        "body": "You can now predict how kVp and mAs affect penetration, contrast, and noise. A good-looking digital image can hide excess exposure. Use the simulator to see trends and the facility's technique chart to select factors for an exam.",
+        "line": {
+          "speaker": "pixel",
+          "text": "The image is a start. Check the exposure index for the rest of the story."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why can excess exposure go unnoticed in digital radiography?",
+          "options": [
+            {
+              "label": "The detector shuts off when it reaches the limit",
+              "correct": false,
+              "feedback": "The detector keeps recording. At very high exposure, the signal can saturate."
+            },
+            {
+              "label": "Excess exposure always darkens the image",
+              "correct": false,
+              "feedback": "Darkening was a clue with film. Digital processing adjusts brightness."
+            },
+            {
+              "label": "Processing adjusts the displayed brightness",
+              "correct": true,
+              "feedback": "Rescaling can make images look good over a wide range of exposures."
+            },
+            {
+              "label": "Noise rises as exposure increases",
+              "correct": false,
+              "feedback": "Increasing exposure tends to reduce noise, which can make the image look better."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "prompt": "Which adjustment mainly changes beam penetration in the simulator?",
+          "options": [
+            {
+              "label": "Exposure time, in seconds",
+              "correct": false,
+              "feedback": "Exposure time and tube current together affect the amount of radiation."
+            },
+            {
+              "label": "Tube current, in mA",
+              "correct": false,
+              "feedback": "Tube current affects how many photons the tube produces. Beam energy is a separate factor."
+            },
+            {
+              "label": "Cropping the displayed image",
+              "correct": false,
+              "feedback": "Cropping happens after acquisition. The beam has already been delivered."
+            },
+            {
+              "label": "Tube voltage, in kVp",
+              "correct": true,
+              "feedback": "Tube voltage affects photon energy and therefore penetration."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. kVp affects beam … and mAs affects the … of radiation.",
+          "item": {
+            "prompt": "The simulated image looks grainy, and kVp is within the range on the technique chart. Which control is most directly related to that graininess?",
+            "options": [
+              {
+                "label": "mAs, which affects the amount of radiation",
+                "correct": true,
+                "feedback": "Too little radiation reaching the detector shows up as image noise."
+              },
+              {
+                "label": "Focal spot size, which affects edge sharpness",
+                "correct": false,
+                "feedback": "The focal spot affects edge sharpness. In this case, graininess comes from noise."
+              },
+              {
+                "label": "Tube angle, which affects distortion",
+                "correct": false,
+                "feedback": "Angulation changes projected shape. Think back to what each exposure factor controls."
+              },
+              {
+                "label": "Windowing, which affects displayed brightness",
+                "correct": false,
+                "feedback": "Windowing changes the display. The noise is already present in the acquired image."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-procedures"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A phone photo taken at night without flash looks speckled. What does it have in common with a digital radiograph made with too little radiation?",
+            "options": [
+              {
+                "label": "Both show magnification from distance",
+                "correct": false,
+                "feedback": "The speckles come from weak signal. Geometry is a separate issue."
+              },
+              {
+                "label": "Both have low signal and high noise",
+                "correct": true,
+                "feedback": "With little light or few x-ray photons reaching the detector, random fluctuations stand out."
+              },
+              {
+                "label": "Both are distorted because of angle",
+                "correct": false,
+                "feedback": "Angle changes shape. Random speckling is noise."
+              },
+              {
+                "label": "Both show too much exposure",
+                "correct": false,
+                "feedback": "More exposure tends to reduce noise. The graininess points to too little signal."
+              }
+            ],
+            "sourceIds": [
+              "suny-upstate-exposure-issues",
+              "statpearls-image-production-procedures"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-04",
+      "code": "M06.04",
+      "title": "Field Size, Collimation, and Scatter",
+      "objective": "Use a model to adjust the field so it includes the entire target with as little extra margin as possible.",
+      "competency": "Avaliar regi\u00e3o \u00fatil e limites do campo em esquema.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Ret\u00e2ngulo do detector com alvo central e campo ajust\u00e1vel em tr\u00eas estados: largo demais, justo e cortando o alvo.",
+        "Par aquisi\u00e7\u00e3o e exibi\u00e7\u00e3o: o campo real exposto e a moldura do recorte por cima."
+      ],
+      "scene": {
+        "setting": "Teaching station, 27 \u00d7 33 cm detector",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "This practice detector measures 27 \u00d7 33 cm. The center rectangle is our target. The field height stays fixed."
+          },
+          {
+            "speaker": "duda",
+            "text": "Could I open the field all the way and crop the image later? Wouldn't that do the same thing?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Before you adjust it, predict what will happen to the area. Then we'll compare."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Narrow the field and keep the whole target",
+        "body": "Collimation limits the area exposed to the beam. Less tissue in the primary beam produces less scatter radiation, which can improve image contrast. A field that's too wide includes unnecessary tissue. A field that's too narrow cuts off part of the target. Cropping after acquisition changes the display. It can't undo the exposure and can hide the original field size. This model shows relative area only. It doesn't calculate dose or scatter or set technique for a patient.",
+        "keyPoints": [
+          "Include the whole target with as little extra margin as possible.",
+          "Collimation reduces the irradiated area and scatter.",
+          "Cropping can't undo an exposure."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last lesson, what did you learn about the appearance of a digital image made with more exposure than needed?",
+          "options": [
+            {
+              "label": "It darkens and reveals excess exposure",
+              "correct": false,
+              "feedback": "Film darkened with excess exposure. Digital processing adjusts brightness."
+            },
+            {
+              "label": "It looks grainy and needs a repeat",
+              "correct": false,
+              "feedback": "Graininess can indicate low signal. That's the opposite of excess exposure."
+            },
+            {
+              "label": "It gets longer and changes shape",
+              "correct": false,
+              "feedback": "Alignment affects shape. The amount of exposure is a separate factor."
+            },
+            {
+              "label": "It can look great with no visible warning",
+              "correct": true,
+              "feedback": "Digital images can hide excess exposure. They can also hide how much area the beam covered."
+            }
+          ],
+          "help": "Think about what Caio said about good-looking digital images.",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "The height stays fixed. The target fits completely inside the field with room on both sides. You narrow the field without cutting off the target. What happens to the field area?",
+          "options": [
+            {
+              "label": "It decreases",
+              "correct": true,
+              "feedback": "With the height fixed, narrowing the field decreases its area. This result applies to this model."
+            },
+            {
+              "label": "It increases",
+              "correct": false,
+              "feedback": "The area would increase if you opened the field wider."
+            },
+            {
+              "label": "It stays the same",
+              "correct": false,
+              "feedback": "The height stays fixed, but the width still affects the area."
+            },
+            {
+              "label": "It tells you the dose",
+              "correct": false,
+              "feedback": "This model shows relative area. It doesn't calculate dose."
+            }
+          ],
+          "help": "A rectangle's area depends on two dimensions. Which one did you change?",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for adjusting the field in this model in order.",
+          "items": [
+            "Locate the target and its edges",
+            "Predict what will happen to the area",
+            "Reduce the width one step at a time",
+            "Check that the whole target is still in the field",
+            "Confirm the adjustment and read the relative area"
+          ],
+          "feedbackCorrect": "You predicted the effect before making an adjustment and checked coverage at each step. That's the habit this exercise builds.",
+          "feedbackIncorrect": "Remember to predict the effect and check the target. Locate, predict, narrow, check, and confirm.",
+          "help": "What do you need to know before changing the opening? What do you check after each step?",
+          "sourceIds": [
+            "iaea-rpop-good-practices",
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "At the lab station, you narrowed the field until the target's right edge was outside it. The model shows the smallest relative area of the session. Duda suggests using the crop tool to recover the missing part.",
+          "prompt": "Which adjustment makes sense in this model?",
+          "options": [
+            {
+              "label": "Narrow the field further to reduce its area",
+              "correct": false,
+              "feedback": "Narrowing it further would leave more of the target outside the field."
+            },
+            {
+              "label": "Widen the field until the whole target fits",
+              "correct": true,
+              "feedback": "Include the whole target and avoid opening the field any farther than necessary."
+            },
+            {
+              "label": "Leave it as is because the area is smallest",
+              "correct": false,
+              "feedback": "A smaller area doesn't help if part of the target is missing."
+            },
+            {
+              "label": "Use the crop tool later to recover the missing part",
+              "correct": false,
+              "feedback": "Cropping can't recover a part of the target that the beam didn't include."
+            }
+          ],
+          "help": "Change the width one step at a time and check whether the complete target fits.",
+          "sourceIds": [
+            "bomer-2013-electronic-collimation",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Another image is acquired with a field much wider than the target. The edges are cropped afterward. What can't someone tell from the cropped image alone?",
+          "options": [
+            {
+              "label": "The brightness setting used for display",
+              "correct": false,
+              "feedback": "Brightness is still visible and adjustable on the display."
+            },
+            {
+              "label": "The name of the protocol",
+              "correct": false,
+              "feedback": "The protocol is recorded in the exam data. The edges don't carry that information."
+            },
+            {
+              "label": "The actual size of the exposed field",
+              "correct": true,
+              "feedback": "Cropping hides the field boundaries. The beam covered a larger area than the cropped image shows."
+            },
+            {
+              "label": "The target's position on the detector",
+              "correct": false,
+              "feedback": "The target is still visible. Cropping removes the edges of the exposed field."
+            }
+          ],
+          "help": "What do the original image edges tell you about acquisition?",
+          "sourceIds": [
+            "bomer-2013-electronic-collimation"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Less area with full target coverage",
+        "body": "You adjusted the field to cover the whole target with less margin and distinguished collimation from cropping. This model shows relative area only. It doesn't calculate dose or scatter or set technique for a patient.",
+        "line": {
+          "speaker": "lia",
+          "text": "You control the beam with collimation before exposure. Afterward, you can only change the display."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An image is acquired with a field wider than needed. The edges are cropped afterward. What does cropping change?",
+          "options": [
+            {
+              "label": "The area the beam reached during acquisition",
+              "correct": false,
+              "feedback": "Acquisition already happened. Cropping comes afterward."
+            },
+            {
+              "label": "The exposure, which decreases too",
+              "correct": false,
+              "feedback": "Cropping leaves the exposure that already occurred unchanged."
+            },
+            {
+              "label": "What the displayed image shows",
+              "correct": true,
+              "feedback": "Cropping changes what's visible on the display. The area exposed stays the same."
+            },
+            {
+              "label": "Nothing, because it's equivalent to collimation",
+              "correct": false,
+              "feedback": "Set field size by collimating before exposure. Cropping afterward can't achieve that."
+            }
+          ],
+          "sourceIds": [
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "prompt": "Why can a smaller field that still covers the target improve image contrast?",
+          "options": [
+            {
+              "label": "It increases beam energy",
+              "correct": false,
+              "feedback": "kVp determines beam energy. Collimation leaves it unchanged."
+            },
+            {
+              "label": "It magnifies the target on the detector",
+              "correct": false,
+              "feedback": "Magnification depends on distances. The field opening doesn't change those distances."
+            },
+            {
+              "label": "It makes checking target coverage unnecessary",
+              "correct": false,
+              "feedback": "Check that the entire target still fits after each adjustment."
+            },
+            {
+              "label": "It produces less scatter",
+              "correct": true,
+              "feedback": "Irradiating less area produces less scatter radiation that can reach the detector."
+            }
+          ],
+          "sourceIds": [
+            "bomer-2013-electronic-collimation",
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Before answering, complete the thought. The target must be … and the extra margin should be …",
+          "item": {
+            "prompt": "With the height fixed, the field is too narrow and cuts off the left edge. What's your first adjustment in this model?",
+            "options": [
+              {
+                "label": "Widen the field until the target fits",
+                "correct": true,
+                "feedback": "Start with the whole target. Then reduce any extra margin."
+              },
+              {
+                "label": "Narrow the field one more step",
+                "correct": false,
+                "feedback": "Narrowing it further cuts off more of the target."
+              },
+              {
+                "label": "Move the crop boundary on screen",
+                "correct": false,
+                "feedback": "Cropping doesn't change what the beam reached."
+              },
+              {
+                "label": "Keep it because the area is small",
+                "correct": false,
+                "feedback": "The exercise requires the full target. A small area with part of the target missing doesn't meet that goal."
+              }
+            ],
+            "sourceIds": [
+              "bomer-2013-electronic-collimation"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another model, the target is smaller and the field starts much wider than it. What happens if you open the field even more just in case?",
+            "options": [
+              {
+                "label": "The relative field area decreases",
+                "correct": false,
+                "feedback": "Opening the field increases its area."
+              },
+              {
+                "label": "It increases area without helping coverage",
+                "correct": true,
+                "feedback": "The wider field adds area that isn't needed for this target."
+              },
+              {
+                "label": "The model measures each organ's dose",
+                "correct": false,
+                "feedback": "This model shows relative area only. It doesn't calculate dose."
+              },
+              {
+                "label": "You no longer need to check the target",
+                "correct": false,
+                "feedback": "You still need to check target coverage."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-good-practices",
+              "bomer-2013-electronic-collimation"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-05",
+      "code": "M06.05",
+      "title": "Motion, Sharpness, and Repeat Exposures",
+      "objective": "Recognize motion blur, identify a likely cause, and work with the team before repeating an exposure.",
+      "competency": "Escolher corre\u00e7\u00e3o t\u00e9cnica e evitar repeti\u00e7\u00e3o autom\u00e1tica.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Par esquem\u00e1tico da mesma borda n\u00edtida e borrada, com seta indicando a dire\u00e7\u00e3o do movimento.",
+        "Linha do tempo com exposi\u00e7\u00e3o curta e exposi\u00e7\u00e3o longa sobre o mesmo deslocamento do objeto."
+      ],
+      "scene": {
+        "setting": "Simulation room, end of the shift",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I coughed right when you took it. Did that ruin the x-ray?"
+          },
+          {
+            "speaker": "duda",
+            "text": "The edges are blurry. I'll take another one real quick."
+          },
+          {
+            "speaker": "caio",
+            "text": "Let's pause. A repeat means another exposure. Figure out what caused the blur first, or it could happen again."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Find the cause before repeating",
+        "body": "Patient motion during exposure blurs edges. Clear instructions, comfortable support, and a short exposure time within protocol can help. If the patient is coughing, wait until it passes. Digital images are easy to delete and repeat, so an unrecorded repeat can go unnoticed. Each repeat adds an exposure. The facility reviews rejected images to find causes and improve technique and training. In this simulation, describe the blur, identify its likely cause, and tell your supervisor. The team decides whether to repeat.",
+        "keyPoints": [
+          "Motion during exposure blurs edges.",
+          "Prevent motion with clear instructions, support, and a short exposure time within protocol.",
+          "A repeat adds an exposure. Find the cause and take it to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the first lesson, what part of the setup helped produce sharper edges?",
+          "options": [
+            {
+              "label": "A smaller focal spot",
+              "correct": true,
+              "feedback": "A source closer to a point produces less geometric blur. Today you'll look at another kind of blur caused by motion."
+            },
+            {
+              "label": "A wider field",
+              "correct": false,
+              "feedback": "Opening the field increases the irradiated area and scatter. It doesn't sharpen edges."
+            },
+            {
+              "label": "The object farther from the detector",
+              "correct": false,
+              "feedback": "Moving the object away from the detector magnifies the projection. It doesn't make it sharper."
+            },
+            {
+              "label": "A tighter crop",
+              "correct": false,
+              "feedback": "Cropping changes the display. The edge has already formed."
+            }
+          ],
+          "help": "What happens to the edge when the source is closer to a point?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the simulation, put the steps for handling an image with blurred edges in order.",
+          "items": [
+            "Pause before making another exposure",
+            "Describe where and how the image blurred",
+            "Identify the likely cause of the blur",
+            "Report what you saw and the likely cause to the supervisor",
+            "Follow the team's decision on whether to repeat"
+          ],
+          "feedbackCorrect": "You considered the cause before deciding. A repeat can reproduce the same defect if you don't address the cause.",
+          "feedbackIncorrect": "A decision about another exposure comes after you identify the cause. Pause, describe the blur, identify the cause, and tell the team.",
+          "help": "What do you need to know before the team can decide about another exposure?",
+          "sourceIds": [
+            "iaea-rpop-good-practices",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each simulation situation to a way to prevent motion discussed in this lesson.",
+          "pairs": [
+            {
+              "left": "The patient didn't know when to hold still",
+              "right": "Give the instruction again in a short, clear sentence"
+            },
+            {
+              "left": "The position is unstable and hard to hold",
+              "right": "Check support and comfort within protocol"
+            },
+            {
+              "left": "The protocol calls for a long exposure time",
+              "right": "Ask your supervisor to review the technique"
+            },
+            {
+              "left": "The patient coughs as you make the exposure",
+              "right": "Wait for the cough to pass and agree on when to start"
+            }
+          ],
+          "feedbackCorrect": "Each cause has its own prevention step. Pause and address the cause before considering a repeat.",
+          "feedbackIncorrect": "Check which action fits each cause. What made it hard for the patient to stay still?",
+          "help": "What would help the patient hold still during exposure in each situation?",
+          "sourceIds": [
+            "jones-2015-paediatric-extremities",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Mr. Jorge coughed and his chest image blurred. Duda has a hand on the exposure switch to repeat it. She says she can delete the first image later so no one needs to know. Mr. Jorge is still coughing.",
+          "prompt": "What do you do before anyone repeats the exposure?",
+          "options": [
+            {
+              "label": "Let her repeat it because she can delete the first image",
+              "correct": false,
+              "feedback": "Deleting the image doesn't undo the exposure. It also hides the repeat from the facility's review."
+            },
+            {
+              "label": "Ask her to pause and call Caio",
+              "correct": true,
+              "feedback": "The blur may happen again while Mr. Jorge is still coughing. Keep the first image in the record and let the team decide whether to repeat."
+            },
+            {
+              "label": "Repeat it myself while Mr. Jorge is still coughing",
+              "correct": false,
+              "feedback": "The cough may blur the image again, adding an exposure without improving the result."
+            },
+            {
+              "label": "Hold his chest so it doesn't move",
+              "correct": false,
+              "feedback": "Holding the patient with your hands puts you in the field and isn't part of the protocol. Pause and ask for help."
+            }
+          ],
+          "help": "Has the cause been resolved? Who decides whether to make another exposure?",
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Your class gets a fictional facility's monthly reject report. Positioning accounts for most rejected images and motion for fewer. A classmate suggests having everyone repeat more quickly.",
+          "prompt": "How should the team use the report?",
+          "options": [
+            {
+              "label": "Hide the rejects so the rate goes down",
+              "correct": false,
+              "feedback": "Hiding rejects takes away information the team needs to improve."
+            },
+            {
+              "label": "Punish whoever had the most rejected images",
+              "correct": false,
+              "feedback": "The review helps the team address causes and improve skills. Blame doesn't help with either."
+            },
+            {
+              "label": "Use the causes to guide training and adjustments",
+              "correct": true,
+              "feedback": "The goal is to reduce repeats by fixing technical problems and improving the team's skills."
+            },
+            {
+              "label": "Make the repeats faster so no one notices",
+              "correct": false,
+              "feedback": "A faster repeat is still a repeat. It just becomes less visible to the team."
+            }
+          ],
+          "help": "Why does a facility record and review the images it rejects?",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Find the cause first",
+        "body": "You can now recognize motion blur, match its cause to a prevention step, and take that information to the team before any repeat. Keeping a record of rejected images helps the team learn from them.",
+        "line": {
+          "speaker": "caio",
+          "text": "Repeating before you know why it blurred is like flipping the same coin again."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why is it a problem to delete a blurry image and repeat the exposure without recording it?",
+          "options": [
+            {
+              "label": "The deleted image returns to PACS",
+              "correct": false,
+              "feedback": "An image deleted before archiving doesn't come back. Think about what information goes missing."
+            },
+            {
+              "label": "The detector needs to cool down first",
+              "correct": false,
+              "feedback": "Waiting between exposures doesn't solve this. Think about what a reject analysis needs to capture."
+            },
+            {
+              "label": "The second image always looks worse",
+              "correct": false,
+              "feedback": "The second image can look good. The extra exposure still went unrecorded."
+            },
+            {
+              "label": "The repeat is missing from the review",
+              "correct": true,
+              "feedback": "An unrecorded exposure stays hidden, and the team loses a chance to fix the cause or train on it."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "prompt": "Which measure directly reduces patient motion blur?",
+          "options": [
+            {
+              "label": "Use clear instructions and a short exposure",
+              "correct": true,
+              "feedback": "Clear instructions help the patient stay still. A shorter exposure gives motion less time to blur the image."
+            },
+            {
+              "label": "Open the field to leave more margin",
+              "correct": false,
+              "feedback": "A wider field exposes more area. It doesn't limit motion."
+            },
+            {
+              "label": "Turn up the brightness at the workstation",
+              "correct": false,
+              "feedback": "Brightness changes the display. The edge was already blurry at acquisition."
+            },
+            {
+              "label": "Move the patient away from the detector",
+              "correct": false,
+              "feedback": "Moving farther from the detector magnifies the image. The patient can still move."
+            }
+          ],
+          "sourceIds": [
+            "jones-2015-paediatric-extremities",
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. Before I consider repeating, I need to know … the image blurred.",
+          "item": {
+            "prompt": "In the simulation, the image is blurry. The patient says they didn't know when to hold their breath. Which likely cause should you report?",
+            "options": [
+              {
+                "label": "The tube's focal spot was too large",
+                "correct": false,
+                "feedback": "What the patient said points to another cause. Recall their explanation."
+              },
+              {
+                "label": "The instructions were unclear",
+                "correct": true,
+                "feedback": "The patient moved after misunderstanding the instruction. That's what to report to the team."
+              },
+              {
+                "label": "The field was collimated too tightly",
+                "correct": false,
+                "feedback": "A field that's too narrow can cut off anatomy. It doesn't blur edges."
+              },
+              {
+                "label": "Too much exposure at the detector",
+                "correct": false,
+                "feedback": "Higher exposure tends to reduce noise. The patient's explanation points to motion blur."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-acquisition"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "You photograph a child running in a dim room. The child appears as a blur. What would help you get a sharper image?",
+            "options": [
+              {
+                "label": "Move the phone closer to the child's face",
+                "correct": false,
+                "feedback": "Getting closer changes the framing. The child moved during the shot."
+              },
+              {
+                "label": "Crop the photo afterward",
+                "correct": false,
+                "feedback": "Cropping can't restore sharpness to a blurry photo."
+              },
+              {
+                "label": "Use a faster shutter speed",
+                "correct": true,
+                "feedback": "A shorter capture time gives motion less time to blur the image. The same idea applies to radiography."
+              },
+              {
+                "label": "Turn up the screen brightness when viewing it",
+                "correct": false,
+                "feedback": "That changes the display. The blur is already in the captured image."
+              }
+            ],
+            "sourceIds": [
+              "jones-2015-paediatric-extremities"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-06",
+      "code": "M06.06",
+      "title": "Technical Image Adequacy",
+      "objective": "Use explicit technical criteria to assess an image and explain whether it can move forward or needs team review.",
+      "competency": "Justificar aceita\u00e7\u00e3o ou escalonamento por crit\u00e9rios expl\u00edcitos.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Cart\u00e3o de confer\u00eancia com os crit\u00e9rios em sequ\u00eancia e espa\u00e7o para marcar atende ou n\u00e3o atende.",
+        "Fluxo simples: todos os crit\u00e9rios atendem, a imagem segue; algum falha, nomear, descrever e escalonar."
+      ],
+      "scene": {
+        "setting": "Simulation room workstation",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "There are three practice images on the screen. Which can move forward? Which ones would you bring to me, and why?"
+          },
+          {
+            "speaker": "duda",
+            "text": "This one looks bad to me. Does that count as a reason?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Be specific. What did you check on the image?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Check criteria one at a time",
+        "body": "Technical review uses specific criteria. Clinical interpretation is a separate task. For this lesson, start with identification and the side marker. Check whether the collimated field covers all the requested anatomy. Then look at alignment and distortion, sharpness, noise, and artifacts. Finally, compare the exposure index with the protocol's range. Processing can't restore information from a saturated area. If a criterion fails, name it and describe what you see to your supervisor. The team follows the facility's protocol to decide whether to accept it with limitations or repeat. Leave the record unchanged until the team reviews it.",
+        "keyPoints": [
+          "Name the criterion and describe what you see.",
+          "Assess technical image quality. Leave diagnosis to the appropriate provider.",
+          "Report any unmet criterion to your supervisor before changing the record."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last lesson, what came before any decision to repeat a blurry image?",
+          "options": [
+            {
+              "label": "Delete the first image from the workstation",
+              "correct": false,
+              "feedback": "Deleting it hides the repeat from the facility's review."
+            },
+            {
+              "label": "Increase the mAs to be safe",
+              "correct": false,
+              "feedback": "More mAs increases exposure. It doesn't address motion."
+            },
+            {
+              "label": "Make another exposure as quickly as possible",
+              "correct": false,
+              "feedback": "If you repeat before finding the cause, the same defect may come back."
+            },
+            {
+              "label": "Describe what you see and the likely cause",
+              "correct": true,
+              "feedback": "Find the cause first and discuss the decision with the team. Today you'll apply this to all of the criteria."
+            }
+          ],
+          "help": "Think about what Caio said about finding the cause of blur.",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the practice image checks in the lesson's order, starting with identification.",
+          "items": [
+            "Patient identification and side marker",
+            "All requested anatomy within the field",
+            "Alignment with no obvious distortion",
+            "Sharpness, noise, and artifacts",
+            "Exposure index within the protocol's range"
+          ],
+          "feedbackCorrect": "You verified the patient and side first. Then you checked the rest.",
+          "feedbackIncorrect": "Start by checking who the image belongs to and what it shows. Assess image quality next.",
+          "help": "What good is a sharp image if you can't tell whose it is or which side it shows?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each finding to the technical criterion it fails.",
+          "pairs": [
+            {
+              "left": "Unclear edges throughout the image",
+              "right": "No visible blur"
+            },
+            {
+              "left": "Graininess throughout the image",
+              "right": "Acceptable noise"
+            },
+            {
+              "left": "Part of the requested anatomy outside the image",
+              "right": "Full coverage of the requested anatomy"
+            },
+            {
+              "left": "A visibly elongated structure",
+              "right": "Alignment without distortion"
+            }
+          ],
+          "feedbackCorrect": "You identified the criterion for each finding. Name it when you describe the finding to the team.",
+          "feedbackIncorrect": "Recheck each match. Think about the specific issue you learned to recognize in each lesson.",
+          "help": "Think about geometry, exposure, field size, and motion. Which explains each finding?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "At the workstation, a simulated wrist image is sharp and well exposed, but there's no visible side marker. The practice order says right wrist. Duda suggests typing an \"R\" on the image before sending it to save time.",
+          "prompt": "What do you do before sending the image?",
+          "options": [
+            {
+              "label": "Pause and tell Prof. Lia the marker is missing",
+              "correct": true,
+              "feedback": "The side marker is part of identification. If it wasn't recorded during acquisition, have your supervisor verify it and decide what to do."
+            },
+            {
+              "label": "Type an \"R\" and send it because the order confirms the side",
+              "correct": false,
+              "feedback": "Adding a side on your own changes an unverified record. The order itself could contain an error."
+            },
+            {
+              "label": "Send it without a marker because the image looks good",
+              "correct": false,
+              "feedback": "A sharp image without verified laterality fails a basic identification check."
+            },
+            {
+              "label": "Repeat the exposure to include the marker",
+              "correct": false,
+              "feedback": "A repeat adds an exposure, and the team decides whether it's needed. Start by describing what's missing."
+            }
+          ],
+          "help": "Which check did the image fail? Who can decide how to handle it?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "A simulated chest image has identification and a marker, no blur, and an exposure index in range. At the bottom, the field ends just above the boundary the practice protocol requires. Duda thinks almost all of the area is enough.",
+          "prompt": "How do you explain your next step?",
+          "options": [
+            {
+              "label": "Accept it because it meets most criteria",
+              "correct": false,
+              "feedback": "Passing other checks doesn't make up for this one. Identify the criterion the image failed."
+            },
+            {
+              "label": "Report it because part of the requested anatomy is missing",
+              "correct": true,
+              "feedback": "You identified the criterion and described the finding. The team decides whether to accept the image with limitations or repeat it."
+            },
+            {
+              "label": "Repeat because any failed check requires another exposure",
+              "correct": false,
+              "feedback": "Some failed checks can be handled without a repeat. The team makes that decision in this simulation."
+            },
+            {
+              "label": "Crop it so the bottom is no longer visible",
+              "correct": false,
+              "feedback": "Cropping would hide the issue. It can't restore anatomy outside the field."
+            }
+          ],
+          "help": "Go through the criteria one at a time. Which one did the image fail?",
+          "sourceIds": [
+            "statpearls-image-acquisition",
+            "bomer-2013-electronic-collimation"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explain why the image can move forward or needs review",
+        "body": "Use the criteria to review an image and describe any that it fails. Explain why the image can move forward or needs your supervisor's review. Your role here is technical review. The team decides about a repeat.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tell the team what you checked and what you saw. That's the hardest part of the conversation."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An important area of a practice image is fully saturated. What does that mean for technical review?",
+          "options": [
+            {
+              "label": "You can fix it by darkening the window at the workstation",
+              "correct": false,
+              "feedback": "A window setting can't recover detail the detector didn't record."
+            },
+            {
+              "label": "Noise is too high in that area",
+              "correct": false,
+              "feedback": "Saturation means the signal has reached its maximum. Noise is random variation."
+            },
+            {
+              "label": "The information in that area cannot be recovered",
+              "correct": true,
+              "feedback": "Saturation loses information. Describe the finding and bring it to the team."
+            },
+            {
+              "label": "The side marker was switched",
+              "correct": false,
+              "feedback": "A side marker can't cause saturation. Think about what happens when the signal reaches its limit."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "prompt": "Which reason for asking your supervisor to review the image names a specific criterion?",
+          "options": [
+            {
+              "label": "\"I don't like how it turned out\"",
+              "correct": false,
+              "feedback": "A personal impression doesn't tell the team what to check or fix."
+            },
+            {
+              "label": "\"The image looks bad and unusual\"",
+              "correct": false,
+              "feedback": "Describe what you checked. The team's decision needs a specific criterion."
+            },
+            {
+              "label": "\"I think we should repeat it just in case\"",
+              "correct": false,
+              "feedback": "That doesn't identify a criterion the image failed or explain what happened."
+            },
+            {
+              "label": "\"Some of the requested anatomy is cut off\"",
+              "correct": true,
+              "feedback": "That statement names the coverage requirement and describes what's missing. The team can use it to decide."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. The criterion this image failed was … and what I see is …",
+          "item": {
+            "prompt": "A practice image passes the other checks, but the bone edges are blurred. Which statement describes what you see using a criterion?",
+            "options": [
+              {
+                "label": "\"I'm not sure about this image\"",
+                "correct": false,
+                "feedback": "Name what you checked. Think back to the opening scene."
+              },
+              {
+                "label": "\"This exam has to be repeated right away\"",
+                "correct": false,
+                "feedback": "The team makes that decision. Before deciding, explain which criterion the image failed."
+              },
+              {
+                "label": "\"Blurred edges reduce sharpness\"",
+                "correct": true,
+                "feedback": "You named the criterion and described the finding. Now the team has something to work with."
+              },
+              {
+                "label": "\"The simulated patient is restless\"",
+                "correct": false,
+                "feedback": "That assumes a cause. Start by describing what the image shows."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a document photography lab, one copy cuts off a corner of the page. The rest is legible. How could a reviewer describe the problem using a clear criterion?",
+            "options": [
+              {
+                "label": "\"The copy looks sloppy\"",
+                "correct": false,
+                "feedback": "A general impression doesn't identify the requirement that failed."
+              },
+              {
+                "label": "\"The paper wasn't the best\"",
+                "correct": false,
+                "feedback": "The paper doesn't explain what's missing. Look at where the page is cut off."
+              },
+              {
+                "label": "\"Most of it looks fine, so it can move forward\"",
+                "correct": false,
+                "feedback": "Passing most criteria doesn't make up for the requirement the copy failed."
+              },
+              {
+                "label": "\"The full page isn't in the image\"",
+                "correct": true,
+                "feedback": "Use the same reasoning as for the radiograph. Name the requirement and describe what's missing."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-acquisition"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

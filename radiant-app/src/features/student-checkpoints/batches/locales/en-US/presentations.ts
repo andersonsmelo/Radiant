@@ -23,7 +23,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m02": {
     "title": "Body Orientation and Imaging Language",
-    "description": "Build spatial body language: anatomic position, laterality, side markers, planes, cavities, and regions, until you can orient a new image on your own.",
+    "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
     "unitTitle": "Body Orientation and Imaging Language",
     "reward": {
       "title": "Unit complete",
@@ -76,12 +76,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m04": {
-    "title": "Radiation, Interaction, and Protection",
-    "description": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team.",
-    "unitTitle": "Radiation, Interaction, and Protection",
+    "title": "Radiation, Interactions, and Protection",
+    "description": "Follow x-rays from the tube to the detector. Learn how radiation interacts with matter and affects the body, then practice applying radiation protection principles and deciding when to pause and call the team.",
+    "unitTitle": "Radiation, Interactions, and Protection",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Radiation, Interaction, and Protection."
+      "description": "You completed the unit Radiation, Interactions, and Protection."
     }
   },
   "batch:rtg-2026:m21": {
@@ -95,7 +95,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m05": {
     "title": "Digital Image Formation",
-    "description": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose.",
+    "description": "Follow a digital image from the detector to an archive where it can be traced. Learn how images are acquired, sampled, processed, displayed, and stored, and why brightness on the screen doesn't reveal the dose.",
     "unitTitle": "Digital Image Formation",
     "reward": {
       "title": "Unit complete",
@@ -113,7 +113,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m06": {
     "title": "Geometry, Technique, and Image Quality",
-    "description": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team.",
+    "description": "Follow the image from setup to review. See how distance, alignment, exposure, field size, and motion affect image quality and when to pause and call the team.",
     "unitTitle": "Geometry, Technique, and Image Quality",
     "reward": {
       "title": "Unit complete",
@@ -131,7 +131,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m07": {
     "title": "Musculoskeletal Positioning",
-    "description": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations.",
+    "description": "Connect bony landmarks of the limbs, shoulder and pelvic girdles, and spine to basic projections. Check alignment and coverage, and adapt safely to patient limitations.",
     "unitTitle": "Musculoskeletal Positioning",
     "reward": {
       "title": "Unit complete",
@@ -149,7 +149,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m08": {
     "title": "Chest, Abdomen, and Head",
-    "description": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation.",
+    "description": "Connect anatomy to basic chest, abdominal, and skull projections. Check breathing, rotation, and coverage, and learn to adapt safely from the order through image review.",
     "unitTitle": "Chest, Abdomen, and Head",
     "reward": {
       "title": "Unit complete",
@@ -166,12 +166,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m09": {
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "description": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
-    "unitTitle": "Exam Prep, Contrast Media, and Extended Care",
+    "title": "Exam Prep, Contrast, and Patient Support",
+    "description": "Check exam prep against the facility protocol, report risks, and recognize a possible contrast reaction. Prescribing, selecting, and administering contrast stay with the team.",
+    "unitTitle": "Exam Prep, Contrast, and Patient Support",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Exam Prep, Contrast Media, and Extended Care."
+      "description": "You completed the unit Exam Prep, Contrast, and Patient Support."
     }
   },
   "batch:rtg-2026:m26": {
