@@ -23,7 +23,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m02": {
     "title": "Body Orientation and Imaging Language",
-    "description": "Build spatial body language: anatomic position, laterality, side markers, planes, cavities, and regions, until you can orient a new image on your own.",
+    "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
     "unitTitle": "Body Orientation and Imaging Language",
     "reward": {
       "title": "Unit complete",

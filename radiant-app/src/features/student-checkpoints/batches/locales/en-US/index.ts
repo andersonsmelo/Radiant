@@ -3,9 +3,11 @@
 import type { RtgUnitLocaleOverlay } from '../../rtgLocaleOverlay';
 import { RTG_2026_EN_US_PRESENTATIONS } from './presentations';
 import { RTG_2026_M01_EN_US } from './rtg-2026-m01';
+import { RTG_2026_M02_EN_US } from './rtg-2026-m02';
 
 export { RTG_2026_EN_US_PRESENTATIONS };
 
 export const RTG_2026_EN_US_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverlay>> = {
   "batch:rtg-2026:m01": RTG_2026_M01_EN_US,
+  "batch:rtg-2026:m02": RTG_2026_M02_EN_US,
 };
