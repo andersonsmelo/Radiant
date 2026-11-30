@@ -180,6 +180,13 @@ terceiro; tabela de preços dos concorrentes com fonte.
 **Porta P2:** o dono (e o revisor da D5) aprova a m01 em inglês antes do
 volume. Fecha D5, D6 e D8.
 
+**Porta P2 liberada pelo dono em 2026-11-30:** a tradução em volume começa
+com o glossário atual, antes da revisão do tecnólogo dos EUA; as correções
+dele entram por varredura de termos na rodada 8, com risco de retrabalho
+aceito. D8 fica na convenção provisória (SI, distância como `40 in (100 cm)`,
+ponto decimal). D5 segue aberta até o tecnólogo responder; D6 espera o
+contador; o nome (D2) não trava a tradução.
+
 ### Rodadas 5 a 7 — tradução em volume
 
 Um arquivo-fonte por unidade, então as faixas não se cruzam. Cada unidade
@@ -248,7 +255,9 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A4c | A | A4b | **aceita** em 2026-11-30 (PR 108, commit `12348f3e`): 12 frases do resumo no catálogo nos dois idiomas, guarda ampliada (saldo 141 → 173 em 104 arquivos), captura do resultado toda em inglês; a tela de revisão vazia é igual nos dois idiomas |
 | EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
 | EUA-B4b | B | B3, B4 | **aceita** em 2026-11-30 (PR 109, commit `15d2e16d`): quatro pacotes em inglês para advogado, advogado de marcas, contador e tecnólogo, quatro versões limpas dos documentos legais e guia do dono; nada enviado |
-| EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
+| EUA-A5 | A | A4c, P2 | prompt enviado em 2026-11-30; m02 a m09 |
+| EUA-B5 | B | A4c, B3, P2 | prompt enviado em 2026-11-30; m17 a m24 em JSON e glossário |
+| EUA-A6, A7, EUA-B6, B7a | A e B | rodada 5 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
