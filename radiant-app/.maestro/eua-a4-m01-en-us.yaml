@@ -10,9 +10,17 @@ tags:
     arguments:
       radiantReduceMotion: '1'
       radiantLocale: 'en-US'
+      # O dev client do iOS reconhece --initialUrl. O build Release ignora este argumento.
+      '--initialUrl': 'http://127.0.0.1:8081'
     clearState: true
     permissions:
       all: deny
+- runFlow: subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 90000
+# O menu do dev client pode aparecer só depois de a interface React montar.
 - runFlow: subflows/dismiss-dev-client.yaml
 - runFlow: subflows/dismiss-first-run.yaml
 - assertVisible:
@@ -179,3 +187,9 @@ tags:
     id: lesson-summary-continue
 - assertVisible:
     id: journey-trail
+- openLink: 'radiantapp://review'
+- extendedWaitUntil:
+    visible:
+      id: 'review-title|content-updated-screen'
+    timeout: 15000
+- takeScreenshot: m01-revisao
