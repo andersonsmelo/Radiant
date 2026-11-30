@@ -6,7 +6,7 @@
 > recomendada como boa prática, mas não bloqueia a publicação — o conteúdo
 > reflete fielmente o tratamento de dados atual.
 
-**Última atualização:** 2026-11-15
+**Última atualização:** 2026-11-29
 **Aplicativo:** Radiant — aplicativo educacional de radiologia
 **Controlador dos dados:** Anderson Melo (pessoa física)
 **Contato para privacidade:** anderson.smelo94@gmail.com
@@ -36,15 +36,18 @@ O app guarda as informações abaixo **localmente**, no armazenamento privado do
 próprio aplicativo (sandbox do sistema operacional). Elas **não são transmitidas
 para nós**:
 
-- **Progresso de aprendizado**: trilhas, lições, quizzes, revisões e checkpoints
-  concluídos, e o progresso separado por trilha (Fundamentos, Tórax, Abdome).
-- **Gamificação**: XP, sequência de dias (streak), "vidas" e conquistas.
+- **Progresso de aprendizado**: unidades, lições, quizzes, revisões, checkpoints
+  e caderno de erros ao longo da trilha de tecnologia em radiologia e
+  especialidades de imagem (40 unidades).
+- **Gamificação**: XP, sequência de dias (streak), "vidas", conquistas e
+  decorações do perfil.
 - **Preferências de onboarding**: especialidade de interesse e meta diária de
   estudo que você seleciona.
-- **Métricas de uso do próprio app** (telemetria): eventos de navegação e
-  contadores agregados por dia/coorte, usados apenas dentro do dispositivo para
-  o funcionamento do app. Nesta versão essa telemetria **não é enviada** a
-  nenhum servidor.
+- **Métricas de uso e convites do próprio app** (telemetria e funil local):
+  eventos de navegação, contadores agregados por dia/coorte e contadores locais
+  de convites da assinatura (incluindo o controle da amostra única de 30 minutos
+  de vidas ilimitadas), usados apenas dentro do dispositivo para o funcionamento
+  do app. Nesta versão nada disso **é enviado** a nenhum servidor.
 - **Estado dos lembretes de estudo**: preferências e histórico de agendamento
   das notificações locais.
 
@@ -72,8 +75,11 @@ anúncios**, **não usa rastreadores de marketing** e **não vende dados**.
 
 ## 4. Quando algum dado pode sair do dispositivo (terceiros)
 
-Há três situações em que dados técnicos podem ser processados por terceiros. Só
-a primeira é ativa na versão de lançamento.
+Há quatro situações em que dados técnicos ou de plataforma podem ser processados
+por terceiros. Na versão atual, a entrega de atualizações (4.1) é ativa, a liga
+do Game Center (4.3) é opcional e depende da sua entrada no serviço da Apple, o
+relatório de falhas (4.2) está desligado e a distribuição/assinatura (4.4)
+ocorre diretamente nas lojas.
 
 ### 4.1. Atualizações do aplicativo (Expo Updates) — ativo
 

@@ -5,7 +5,7 @@
 > que o app pode registrar, o que é **proibido** registrar, e como isso é
 > **imposto por teste** e **higienizado** antes de qualquer envio remoto.
 
-**Última atualização:** 2026-09-23
+**Última atualização:** 2026-11-29
 
 ## 1. Estado atual (verificado no código)
 
@@ -16,14 +16,34 @@
   reprova qualquer chamada de produção a `registerProductAnalyticsAdapter`.
   *(Até 2026-09-23 este item citava `ENABLE_PRODUCT_ANALYTICS=false`; a flag não
   tinha leitor em código nenhum e foi apagada.)*
-- O **único** caminho pelo qual uma propriedade de evento pode sair do device é
-  o **relatório de falhas (Sentry)**, que transforma cada evento em um breadcrumb.
-  O Sentry está **desligado no perfil `production`**: o portão exige
-  `SENTRY_DSN` **e** `EXPO_PUBLIC_ENABLE_CRASH_REPORTING`, e só o DSN existe
-  (gravado em 2026-09-16; a flag não). Usa `sendDefaultPii=false`.
-- Portanto, na build distribuída hoje, **nenhuma propriedade de telemetria sai do
-  dispositivo**. Este contrato governa o comportamento correto para quando o
-  relatório de falhas for habilitado (ex.: monitoramento crash-free no beta).
+- **Convites de assinatura e funil local (`ConversionService`, F8 — 1.6):**
+  ativo em `production` (`ENABLE_CONVERSION_PROMPTS="true"`). Persiste apenas em
+  `AsyncStorage` (`STORAGE_KEYS.CONVERSION`) o dia local do último convite
+  (`lastInviteDay`), o carimbo da amostra única de 30 minutos (`sampleTakenAt`)
+  e contadores inteiros dos seis eventos fechados do tipo `FunnelEvent`
+  (`invite_seen_hearts_empty`, `invite_seen_unit_complete`, `screen_opened`,
+  `purchase_started`, `purchase_completed`, `sample_taken`). Nenhum valor sai do
+  aparelho nem é encaminhado a analytics ou Sentry.
+- **Liga semanal no Game Center (`radiant-gamecenter`, F4 — 1.6):** ativo em
+  `production` no iOS (`EXPO_PUBLIC_ENABLE_LEAGUE="true"`), **opcional** para o
+  usuário. Quando o aluno entra no Game Center da Apple, o app envia à Apple
+  apenas o total semanal de XP para o placar recorrente
+  `radiant.liga.semanal.xp`. O módulo nativo
+  (`radiant-app/modules/radiant-gamecenter/ios/RadiantGameCenterModule.swift`)
+  utiliza somente o identificador escopado `GKLocalPlayer.local.gamePlayerID`
+  (não o `playerID` legado) e expõe à camada JS apenas `rank`, `score`, `alias`
+  e `isLocalPlayer` (e a aba "Amigos" somente com permissão explícita do iOS).
+  Nenhum dado do Game Center é copiado ou enviado a servidor próprio do Radiant.
+- O **único** caminho pelo qual uma propriedade de evento de telemetria pode
+  sair do device é o **relatório de falhas (Sentry)**, que transforma cada
+  evento em um breadcrumb. O Sentry está **desligado no perfil `production`**: o
+  portão exige `SENTRY_DSN` **e** `EXPO_PUBLIC_ENABLE_CRASH_REPORTING`, e nenhum
+  dos dois é ativado em produção. Usa `sendDefaultPii=false` e
+  `tracesSampleRate=0`.
+- Portanto, na build distribuída hoje, **nenhuma propriedade de telemetria ou do
+  funil de convites sai do dispositivo**. Este contrato governa o comportamento
+  correto para quando o relatório de falhas for habilitado (ex.: monitoramento
+  crash-free no beta) e delimita a fronteira do Game Center.
 
 ## 2. Allowlist de eventos
 
@@ -98,12 +118,20 @@ nunca o valor do token. Adicionar uma exceção é uma decisão explícita e ras
 
 ## 5. Mapeamento para as fichas das lojas
 
-Com a configuração atual (Sentry desligado, sem analytics remoto, sem sync):
+Com a configuração atual (Sentry desligado, sem analytics remoto, sem sync,
+`ConversionService` 100% local):
 
-- **App Store — Privacy labels:** *Data Not Collected* pelo app. (A entrega de
-  atualizações via Expo processa metadados técnicos de infraestrutura, não dados
-  do usuário coletados pelo app.)
-- **Google Play — Data safety:** nenhum dado coletado ou compartilhado.
+- **App Store — Privacy labels:** *Data Not Collected* pelo app. A entrega de
+  atualizações via Expo processa metadados técnicos de infraestrutura; o funil
+  de convites (`ConversionService`) fica integralmente em `AsyncStorage` local;
+  e o Game Center (1.6) opera pela camada first-party do GameKit da Apple com
+  `gamePlayerID` escopado, sem servidor próprio do Radiant. **Ressalva
+  obrigatória antes de cada envio (EUA-B10):** confirmar no questionário vivo do
+  App Store Connect se a Apple exige declarar **User Content → Gameplay
+  Content** (*não vinculado à identidade* e *sem rastreamento*) por causa do
+  placar opcional do Game Center.
+- **Google Play — Data safety:** nenhum dado coletado ou compartilhado (Game
+  Center e StoreKit não existem no Android).
 
 Quando o **relatório de falhas (Sentry)** for habilitado:
 
