@@ -255,9 +255,11 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A4c | A | A4b | **aceita** em 2026-11-30 (PR 108, commit `12348f3e`): 12 frases do resumo no catálogo nos dois idiomas, guarda ampliada (saldo 141 → 173 em 104 arquivos), captura do resultado toda em inglês; a tela de revisão vazia é igual nos dois idiomas |
 | EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
 | EUA-B4b | B | B3, B4 | **aceita** em 2026-11-30 (PR 109, commit `15d2e16d`): quatro pacotes em inglês para advogado, advogado de marcas, contador e tecnólogo, quatro versões limpas dos documentos legais e guia do dono; nada enviado |
-| EUA-A5 | A | A4c, P2 | prompt enviado em 2026-11-30; m02 a m09 |
-| EUA-B5 | B | A4c, B3, P2 | prompt enviado em 2026-11-30; m17 a m24 em JSON e glossário |
-| EUA-A6, A7, EUA-B6, B7a | A e B | rodada 5 | não iniciadas |
+| EUA-A5 | A | A4c, P2 | **aceita** em 2026-11-30 (PR 110, rascunho, `dc7eedf2`): m02 a m09 em inglês, 48 aulas, estrutura igual à do português nas 8 unidades; lista de 48 linhas de termos para o glossário |
+| EUA-B5 | B | A4c, B3, P2 | **aceita com ressalva** em 2026-11-30 (PR 111, `94e82338`): m17 a m24 em inglês, glossário com D8 e 116 termos novos; regenerou `locales/en-US/` fora do limite do prompt, dizendo ter ordem do dono, que o controlador não viu |
+| EUA-A6 | A | A5, B5 | prompt enviado em 2026-11-30; junta a PR 111 na faixa A, recompõe o índice e traduz m10 a m16 |
+| EUA-B6 | B | B5 | prompt enviado em 2026-11-30; m25 a m32 e os termos da EUA-A5 no glossário |
+| EUA-A7, EUA-B7a | A e B | rodada 6 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -327,6 +329,19 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | O disco caiu a 2,0 GiB no meio da EUA-A4c e o Codex limpou o cache do npm para seguir (122 GiB depois) | EUA-A4c | cache se refaz sozinho; os prompts voltam a proibir limpeza fora de pastas próprias sem ordem do dono |
 | O pacote do tecnólogo tem o lugar da m01 marcado, mas o caderno está em outra branch (PR 108) | EUA-B4b | dono anexa `m01-lado-a-lado.md` ao e-mail; nada a mesclar |
 | A ficha de loja e o pacote do advogado dizem 40 unidades; só vale com a tradução completa | EUA-B4b | conferir na EUA-B9 |
+
+### Achados da rodada 5 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| `RtgCatalog.test.ts` reprova qualquer branch com JSON em `aulas/en-US/` sem o lote gerado; a regra "faixa B entrega só o JSON" não fecha o `loop validate` | EUA-B5 | regra nova: cada faixa regenera os próprios lotes; a faixa A recompõe `locales/en-US/index.ts` ao juntar |
+| As PRs 110 e 111 conflitam só em `locales/en-US/index.ts` (conferido com `git merge-tree`) | controlador | EUA-A6 junta as duas e roda o gerador |
+| Campos internos (`licenseNote`, `competency`, `diagramIdeas`, título de fonte) ficaram em português na faixa A e foram traduzidos na B; nenhum chega ao app (0 ocorrências no lote gerado) | controlador | aceito; rodada 8 não precisa uniformizar |
+| A busca por acentos nos arquivos da faixa A dá zero porque o português restante está em escapes `\u00..`; a busca não prova ausência de português | controlador | daqui em diante a conferência é sobre o lote gerado, que é o que o aluno vê |
+| 48 linhas de termos da EUA-A5 fora do glossário (anatomia, física, contraste) | EUA-A5 | EUA-B6 leva ao glossário |
+| Na m02-02 os exemplos de marcador D/E viraram R/L em dois formatos; adaptação, não tradução | EUA-A5 | tecnólogo (D5), na rodada 8 |
+| 8 unidades acrescentam 460 KiB ao bytecode (180 KiB comprimido), cerca de 57 KiB por unidade | EUA-A5 | abaixo da estimativa da EUA-A4; reavaliar na EUA-A10 |
+| O `app-quality` passou a 6 s do teto de 180 s com a máquina quase livre | EUA-B5 | merge da PR 92 (teto de 300 s) deixa de ser opcional |
 
 ## 6. O que o pedido não citava e entrou no plano
 
