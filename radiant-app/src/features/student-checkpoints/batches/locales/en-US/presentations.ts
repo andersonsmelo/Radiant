@@ -113,7 +113,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m06": {
     "title": "Geometry, Technique, and Image Quality",
-    "description": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team.",
+    "description": "Follow the image from setup to review. See how distance, alignment, exposure, field size, and motion affect image quality and when to pause and call the team.",
     "unitTitle": "Geometry, Technique, and Image Quality",
     "reward": {
       "title": "Unit complete",
