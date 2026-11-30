@@ -76,12 +76,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m04": {
-    "title": "Radiation, Interaction, and Protection",
-    "description": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team.",
-    "unitTitle": "Radiation, Interaction, and Protection",
+    "title": "Radiation, Interactions, and Protection",
+    "description": "Follow x-rays from the tube to the detector. Learn how radiation interacts with matter and affects the body, then practice applying radiation protection principles and deciding when to pause and call the team.",
+    "unitTitle": "Radiation, Interactions, and Protection",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Radiation, Interaction, and Protection."
+      "description": "You completed the unit Radiation, Interactions, and Protection."
     }
   },
   "batch:rtg-2026:m21": {
