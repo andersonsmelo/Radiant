@@ -1,0 +1,2136 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m03",
+    "code": "M03",
+    "title": "Quantitative and Physics Foundations",
+    "summary": "Read units, proportions, and graphs, and connect atoms, waves, electricity, and magnetism to how imaging modalities work."
+  },
+  "sources": [
+    {
+      "id": "bipm-si-prefixos",
+      "title": "SI prefixes",
+      "publisher": "Bureau International des Poids et Mesures (BIPM)",
+      "url": "https://www.bipm.org/en/measurement-units/si-prefixes",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do BIPM; consultada para nomes, s\u00edmbolos e fatores dos prefixos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "bipm-si-unidades-base",
+      "title": "SI base units",
+      "publisher": "Bureau International des Poids et Mesures (BIPM)",
+      "url": "https://www.bipm.org/en/measurement-units/si-base-units",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do BIPM; consultada para as sete unidades de base, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "openstax-up1-escala",
+      "title": "University Physics Volume 1, 1.1 The Scope and Scale of Physics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria, sem reprodu\u00e7\u00e3o de texto ou figura."
+    },
+    {
+      "id": "openstax-up1-unidades",
+      "title": "University Physics Volume 1, 1.2 Units and Standards",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria, sem reprodu\u00e7\u00e3o de texto ou figura."
+    },
+    {
+      "id": "openstax-cp-graficos",
+      "title": "College Physics 2e, 2.8 Graphical Analysis of One-Dimensional Motion",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA na data do acesso; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria, sem reprodu\u00e7\u00e3o de texto ou figura."
+    },
+    {
+      "id": "openstax-up1-intensidade",
+      "title": "University Physics Volume 1, 17.3 Sound Intensity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para a rela\u00e7\u00e3o entre intensidade e dist\u00e2ncia, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up1-ondas",
+      "title": "University Physics Volume 1, 16.1 Traveling Waves",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria, sem reprodu\u00e7\u00e3o de texto ou figura."
+    },
+    {
+      "id": "openstax-up2-espectro",
+      "title": "University Physics Volume 2, 16.5 The Electromagnetic Spectrum",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria, sem reprodu\u00e7\u00e3o de texto ou figura."
+    },
+    {
+      "id": "openstax-up3-fotons",
+      "title": "University Physics Volume 3, 6.2 Photoelectric Effect",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para a energia do f\u00f3ton, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up3-bohr",
+      "title": "University Physics Volume 3, 6.4 Bohr's Model of the Hydrogen Atom",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para n\u00edveis de energia, emiss\u00e3o, absor\u00e7\u00e3o e ioniza\u00e7\u00e3o, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up3-nucleos",
+      "title": "University Physics Volume 3, 10.1 Properties of Nuclei",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para composi\u00e7\u00e3o do n\u00facleo, Z, A e is\u00f3topos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-potencial",
+      "title": "University Physics Volume 2, 7.2 Electric Potential and Potential Difference",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para volt e el\u00e9tron-volt, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-corrente",
+      "title": "University Physics Volume 2, 9.1 Electrical Current",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para corrente, ampere e carga, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-campo-magnetico",
+      "title": "University Physics Volume 2, 11.2 Magnetic Fields and Lines",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para o tesla e o campo da Terra, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-fontes-campo",
+      "title": "University Physics Volume 2, 12 Introduction (Sources of Magnetic Fields)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-introduction",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para a origem do campo magn\u00e9tico em cargas em movimento, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-faraday",
+      "title": "University Physics Volume 2, 13.1 Faraday's Law",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para a indu\u00e7\u00e3o por campo vari\u00e1vel, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-up2-transformadores",
+      "title": "University Physics Volume 2, 15.6 Transformers",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA 4.0 na data do acesso; consultada para a rela\u00e7\u00e3o entre tens\u00f5es e espiras, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-cp-raios-x",
+      "title": "College Physics 2e, 30.4 X Rays: Atomic Origins and Applications",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "A p\u00e1gina indicava licen\u00e7a CC BY-NC-SA na data do acesso; consultada para a acelera\u00e7\u00e3o dos el\u00e9trons no tubo de raios X, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-mas",
+      "title": "Milliampere-seconds (mAs)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/milliampere-seconds-mas",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado s\u00f3 para a defini\u00e7\u00e3o de mAs como produto de corrente e tempo, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "nibib-ultrassom",
+      "title": "Ultrasound",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do NIH; consultada para a natureza sonora do ultrassom e sua faixa de frequ\u00eancia, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "nibib-rm",
+      "title": "Magnetic Resonance Imaging (MRI)",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do NIH; consultada para o princ\u00edpio da resson\u00e2ncia magn\u00e9tica e o alcance do campo, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "fda-rm-riscos",
+      "title": "MRI (Magnetic Resonance Imaging): Benefits and Risks",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da FDA; consultada para o risco de proj\u00e9til e a triagem antes da sala, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "maglab-rm",
+      "title": "MRI: A Guided Tour",
+      "publisher": "National High Magnetic Field Laboratory (MagLab)",
+      "url": "https://nationalmaglab.org/magnet-academy/read-science-stories/science-simplified/mri-a-guided-tour/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina educativa do MagLab; consultada para a ordem de grandeza do campo de \u00edm\u00e3s de resson\u00e2ncia, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m03-01",
+      "code": "M03.01",
+      "title": "Units and Orders of Magnitude",
+      "objective": "Learn to compare measurements by checking the physical quantity, unit, and prefix.",
+      "competency": "Comparar grandezas sem confundir unidade e quantidade.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Hands-on classroom",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, I wrote 80 for time and 80 for voltage on the worksheet. Same thing, right?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Eighty what? One was 80 ms, and the other was 80 kV. A number tells you only half the story if the unit is missing."
+          },
+          {
+            "speaker": "pixel",
+            "text": "For each value, ask what it measures and what unit it uses."
+          }
+        ]
+      },
+      "concept": {
+        "title": "A measurement needs a number and a unit",
+        "body": "Measurements compare a quantity with a standard and express it as a number with a unit. The SI has seven base units, including the second (s), meter (m), kilogram (kg), and ampere (A). Other SI units derive from them. Prefixes scale a unit: kilo (k) is one thousand times, mega (M) is one million times, milli (m) is one thousandth, and micro (µ) is one millionth. Each factor of ten is an order of magnitude. For example, 0.1 s and 100 ms express the same duration. Compare measurements of the same physical quantity in a common unit.",
+        "keyPoints": [
+          "A measurement needs both a number and a unit.",
+          "A prefix changes how you write a measurement. The quantity stays the same.",
+          "Check that both measurements describe the same physical quantity. Convert them to a common unit before comparing."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "A recipe calls for 0.5 kg of flour, and your kitchen scale reads in grams. What should the display show?",
+          "options": [
+            {
+              "label": "5 g",
+              "correct": false,
+              "feedback": "That multiplies by ten. Kilo means one thousand times the unit, so try again with that factor."
+            },
+            {
+              "label": "50 g",
+              "correct": false,
+              "feedback": "This uses a factor of one hundred. The prefix kilo means one thousand. Try the calculation with that factor."
+            },
+            {
+              "label": "500 g",
+              "correct": true,
+              "feedback": "Kilo means one thousand. Multiply 0.5 by 1,000 to get 500 g. It's the same amount of flour in a different unit."
+            },
+            {
+              "label": "5,000 g",
+              "correct": false,
+              "feedback": "That would be 5 kg, ten times as much flour. Check where the decimal point moves when you multiply by 1,000."
+            }
+          ],
+          "help": "Think about what the prefix kilo does with the gram.",
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Classify each SI prefix according to its effect on the unit.",
+          "categories": [
+            "Scales the unit up",
+            "Scales the unit down"
+          ],
+          "items": [
+            {
+              "label": "kilo (k)",
+              "category": "Scales the unit up"
+            },
+            {
+              "label": "mega (M)",
+              "category": "Scales the unit up"
+            },
+            {
+              "label": "milli (m)",
+              "category": "Scales the unit down"
+            },
+            {
+              "label": "micro (µ)",
+              "category": "Scales the unit down"
+            }
+          ],
+          "feedbackCorrect": "Kilo and mega scale the unit up. Milli and micro scale it down. Each step from micro to milli, milli to the base unit, the base unit to kilo, and kilo to mega changes by a factor of 1,000.",
+          "feedbackIncorrect": "Check the two similar symbols. Uppercase M means mega, which scales the unit up. Lowercase m means milli, which scales it down.",
+          "help": "First separate those that increase the unit from those that reduce it.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-unidades"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the durations in order from shortest to longest.",
+          "items": [
+            "50 µs",
+            "2 ms",
+            "0.1 s",
+            "3 s"
+          ],
+          "feedbackCorrect": "In seconds, the order is 0.00005, then 0.002, then 0.1, and finally 3. The number 50 was the largest, but it had the smallest prefix.",
+          "feedbackIncorrect": "You put the numbers in order without using their prefixes. Convert all four durations to seconds and try again.",
+          "help": "Convert them all to the same unit before comparing.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-escala"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "A classmate hands Duda a worksheet in the simulation. The time column says 20 with no unit. Most entries use ms, but one uses s. Prof. Lia is next door.",
+          "prompt": "What should Duda do before using the value?",
+          "options": [
+            {
+              "label": "Assume ms, because that's what most lines use",
+              "correct": false,
+              "feedback": "Most entries use ms, but that doesn't tell you the unit for this one. 20 s is 1,000 times as long as 20 ms. Pause to verify it."
+            },
+            {
+              "label": "Pause, explain what's missing, and ask Prof. Lia for help",
+              "correct": true,
+              "feedback": "Pausing gives the person who can confirm the measurement a chance to clarify it. Use the value after you've confirmed the unit."
+            },
+            {
+              "label": "Complete the spreadsheet with s, which is the base unit",
+              "correct": false,
+              "feedback": "Filling in the unit yourself changes a classmate's record before you've verified the measurement. Ask someone who can confirm it."
+            },
+            {
+              "label": "Continue and ask at the end of the shift",
+              "correct": false,
+              "feedback": "Continuing would carry an uncertain value into the next steps. Verify the unit before using the number."
+            }
+          ],
+          "help": "How much would the measurement change if you assumed the wrong unit? Who could confirm it?",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Two training sheets show 100 kV and 100 mA. Evaluate each statement about them.",
+          "statements": [
+            {
+              "text": "Volts and amperes measure the same quantity.",
+              "correct": false,
+              "feedback": "A volt measures voltage, and an ampere measures current. The two units describe different quantities."
+            },
+            {
+              "text": "The two values are the same, because the number is the same.",
+              "correct": false,
+              "feedback": "The number alone doesn't tell you what was measured. Check whether the units describe the same physical quantity first."
+            },
+            {
+              "text": "Compare values of the same physical quantity.",
+              "correct": true,
+              "feedback": "Yes. You can tell which is larger once you know both values measure the same quantity and use the same unit."
+            },
+            {
+              "text": "The kV value is greater because kilo is larger than milli.",
+              "correct": false,
+              "feedback": "Use prefixes to compare measurements of the same quantity. Here one worksheet shows voltage and the other shows current."
+            }
+          ],
+          "feedbackCorrect": "Voltage and current measure different quantities. The numbers alone cannot tell you which measurement is larger.",
+          "feedbackIncorrect": "Some statements treated the number as if it was enough. Look at the unit after the prefix before comparing.",
+          "help": "Look at the letter that comes after the prefix in each value.",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "bipm-si-unidades-base"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Read a measurement before using it",
+        "body": "Look at the number, prefix, and unit. Convert to a common unit before comparing. If the unit is missing, pause and confirm it.",
+        "line": {
+          "speaker": "caio",
+          "text": "The next time someone says ‘eighty,’ you'll know what to ask. ‘Eighty what?’"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The training sheet indicates a current of 250 mA. How is this value written in amperes?",
+          "options": [
+            {
+              "label": "0.025 A",
+              "correct": false,
+              "feedback": "This divides by 10,000. Milli means one thousandth, so move the decimal point three places."
+            },
+            {
+              "label": "0.25 A",
+              "correct": true,
+              "feedback": "Milli means one thousandth, so 250 divided by 1,000 equals 0.25 A. The current stays the same."
+            },
+            {
+              "label": "2.5 A",
+              "correct": false,
+              "feedback": "This divides by one hundred. To convert mA to A, move the decimal point three places to the left."
+            },
+            {
+              "label": "25 A",
+              "correct": false,
+              "feedback": "This divides by ten and gives a current one hundred times larger than the value on the sheet. Check the factor for milli."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "prompt": "Which pair expresses the same measurement in two ways?",
+          "options": [
+            {
+              "label": "1,500 V and 1.5 MV",
+              "correct": false,
+              "feedback": "Mega multiplies by one million, so 1.5 MV is 1.5 million volts. Check the prefix again."
+            },
+            {
+              "label": "1,500 V and 15 kV",
+              "correct": false,
+              "feedback": "15 kV is 15,000 V, ten times 1,500 V. Check the position of the decimal point."
+            },
+            {
+              "label": "150 V and 1.5 kV",
+              "correct": false,
+              "feedback": "1.5 kV is 1,500 V. The 150 V option uses a factor of one hundred, but kilo means 1,000."
+            },
+            {
+              "label": "1,500 V and 1.5 kV",
+              "correct": true,
+              "feedback": "Kilo means one thousand. Multiply 1.5 by 1,000 to get 1,500 V. Both values describe the same voltage."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: milli means one thousandth, so I convert ms to s by dividing by …",
+          "item": {
+            "prompt": "How many seconds are in 40 ms?",
+            "options": [
+              {
+                "label": "0.4 s",
+                "correct": false,
+                "feedback": "That divides by one hundred. Milli means one thousandth, so move the decimal point three places to the left."
+              },
+              {
+                "label": "4 s",
+                "correct": false,
+                "feedback": "That divides by ten and makes the duration one hundred times longer. Check the factor for milli."
+              },
+              {
+                "label": "0.04 s",
+                "correct": true,
+                "feedback": "40 divided by 1,000 is 0.04 s. It's the same duration in seconds."
+              },
+              {
+                "label": "0.004 s",
+                "correct": false,
+                "feedback": "That divides by 10,000, moving the decimal one place too far. Move it three places to the left."
+              }
+            ],
+            "sourceIds": [
+              "bipm-si-prefixos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Two teaching magnets have fields of 0.5 mT and 500 µT. How do their field strengths compare?",
+            "options": [
+              {
+                "label": "The one with 500 µT is a thousand times stronger",
+                "correct": false,
+                "feedback": "500 is the larger number, but a microtesla is one thousandth of a millitesla. Convert both to a common unit."
+              },
+              {
+                "label": "The one at 0.5 mT is a thousand times stronger",
+                "correct": false,
+                "feedback": "A millitesla is the larger unit. The value in mT is also smaller, at 0.5. Check the conversion before deciding."
+              },
+              {
+                "label": "You can't compare mT with µT.",
+                "correct": false,
+                "feedback": "Both measure the same quantity in teslas. Convert them to a common unit."
+              },
+              {
+                "label": "The two fields have the same value",
+                "correct": true,
+                "feedback": "0.5 mT is 500 µT. Each millitesla contains 1,000 microteslas, so the field strengths are equal."
+              }
+            ],
+            "sourceIds": [
+              "bipm-si-prefixos",
+              "openstax-up2-campo-magnetico"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "R\u00e9gua de prefixos em escala de pot\u00eancias de dez, de micro a mega, com um mesmo valor deslizando entre as escritas.",
+        "Cart\u00e3o de valor dividido em tr\u00eas campos: n\u00famero, prefixo e unidade."
+      ]
+    },
+    {
+      "id": "m03-02",
+      "code": "M03.02",
+      "title": "Proportions and Graphs",
+      "objective": "Learn to read the axes and line on a simple graph and identify the relationship it shows.",
+      "competency": "Interpretar varia\u00e7\u00e3o e propor\u00e7\u00e3o em gr\u00e1fico simples.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Duda, this practice graph shows the current-time product in mAs for several exposure times at a fixed current."
+          },
+          {
+            "speaker": "duda",
+            "text": "I see a straight line going up. I just don't know what it's telling me."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Start with the axes. What's on the horizontal axis, what's on the vertical axis, and what units do they use?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Read the relationship from the graph",
+        "body": "A graph shows how one quantity changes as another changes. Start with the quantity and unit on each axis. In a direct proportion, doubling one quantity doubles the other. The graph is a straight line through the origin. Its slope is the vertical change divided by the horizontal change. The slope has its own unit. In an inverse proportion, doubling one quantity halves the other. Under the inverse-square law, doubling the distance reduces intensity to one-fourth. This model assumes a small source that spreads energy evenly, with no absorption along the way.",
+        "keyPoints": [
+          "Read the quantity and unit on each axis before you look at the line.",
+          "A straight line through the origin shows direct proportion.",
+          "In the small-source model, doubling the distance cuts the intensity to one-fourth."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You're looking at a new graph. What should you check first on each axis?",
+          "options": [
+            {
+              "label": "The line color and thickness",
+              "correct": false,
+              "feedback": "The color and thickness can help tell curves apart. Check the axes for the quantities and units."
+            },
+            {
+              "label": "The quantity it shows and its unit",
+              "correct": true,
+              "feedback": "The numbers need labels and units. Then each point gives you a measurement on both axes."
+            },
+            {
+              "label": "The largest number written at the end of the axis",
+              "correct": false,
+              "feedback": "The largest number only tells you where the scale ends. Look for what the number measures."
+            },
+            {
+              "label": "The point where the line ends on the paper",
+              "correct": false,
+              "feedback": "The end of the line is a point among many, and we still don't know what it measures. Start with what the axes represent."
+            }
+          ],
+          "help": "Think about what was missing from the number 80 on Duda's worksheet.",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-unidades"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "In a practice example, the tube current is fixed at 100 mA. At 0.1 s, the current-time product is 10 mAs. What do you expect at 0.2 s?",
+          "options": [
+            {
+              "label": "5 mAs",
+              "correct": false,
+              "feedback": "That would halve the product, as in an inverse proportion. Here you multiply the current by the time. Try the calculation again."
+            },
+            {
+              "label": "10 mAs",
+              "correct": false,
+              "feedback": "Keeping 10 mAs would ignore the longer time. The second factor has doubled."
+            },
+            {
+              "label": "40 mAs",
+              "correct": false,
+              "feedback": "The result would quadruple in a square relationship. Here you multiply two factors and only one doubles."
+            },
+            {
+              "label": "20 mAs",
+              "correct": true,
+              "feedback": "At fixed current, doubling the time doubles the mAs. That's a straight line through the origin on the graph."
+            }
+          ],
+          "help": "What happens to a product when only one of the factors doubles?",
+          "sourceIds": [
+            "radiopaedia-mas",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about reading graphs with the words from the bank.",
+          "text": "A straight line through the origin shows a {{1}} proportion. If doubling x halves y, the proportion is {{2}}.",
+          "answers": [
+            "direct",
+            "inverse"
+          ],
+          "distractors": [
+            "constant",
+            "horizontal"
+          ],
+          "feedbackCorrect": "A line through the origin shows direct proportion. When doubling one quantity halves the other, the proportion is inverse. Ask what happens to y when x doubles.",
+          "feedbackIncorrect": "Try the doubling test. If x and y both double, the proportion is direct. If doubling x halves y, it's inverse.",
+          "help": "Ask the same question for each graph: What happens to y when x doubles?",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-intensidade"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the steps to read a value on a line graph.",
+          "items": [
+            "Read the title and the quantity on each axis",
+            "Check the unit and scale of each axis",
+            "Find the requested value on the horizontal axis",
+            "Go up to the line and read the vertical axis",
+            "Say the result with a number and unit"
+          ],
+          "feedbackCorrect": "First check what the graph measures. Then find the point and give the answer with its unit.",
+          "feedbackIncorrect": "You read the point before checking what the axes measure. Check the quantities and units first, then read the value.",
+          "help": "What do you need to know about the axes before looking for a point?",
+          "sourceIds": [
+            "openstax-cp-graficos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "A sensor reads 80 units at 1 m from a small lamp. You move it to 2 m. Decide whether each statement fits the small-source model.",
+          "statements": [
+            {
+              "text": "At 2 m, the model predicts 20 units on the display.",
+              "correct": true,
+              "feedback": "Yes. Doubling the distance cuts the reading to one-fourth. 80 divided by four is 20."
+            },
+            {
+              "text": "At 2 m, the display would show 40 units, half of 80.",
+              "correct": false,
+              "feedback": "One-half would fit a simple inverse proportion. The area grows with the square of the distance."
+            },
+            {
+              "text": "From afar, the sensor captures more light, and the reading increases.",
+              "correct": false,
+              "feedback": "Wrong: the sensor has the same size; the light spreads over more area and the reading drops."
+            },
+            {
+              "text": "The same light covers an area four times larger at 2 m.",
+              "correct": true,
+              "feedback": "Right: the area grows with the square of the distance, so the sensor receives a quarter."
+            }
+          ],
+          "feedbackCorrect": "In the model, the light covers four times more area at 2 m, and the sensor receives a quarter. It is only valid for a small source, without absorption.",
+          "feedbackIncorrect": "One statement assumed a simple relationship with distance. Light spreads over an area that grows with the square of the distance.",
+          "help": "Why does the same light spread over the same area when the distance doubles?",
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What can you do now",
+        "body": "Start a graph with its axes. Watch what happens when a quantity doubles to distinguish direct, inverse, and inverse-square relationships. State the limits of the model you use.",
+        "line": {
+          "speaker": "lia",
+          "text": "Try the same question on a new curve: if one quantity doubles, what happens to the other?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A straight line through the origin passes through 40 mAs at 0.2 s. What fixed tube current does the slope represent?",
+          "options": [
+            {
+              "label": "8 mA",
+              "correct": false,
+              "feedback": "This value multiplies 40 by 0.2. The slope is a ratio: vertical change over horizontal change. Take another look at the calculation."
+            },
+            {
+              "label": "20 mA",
+              "correct": false,
+              "feedback": "Here the division lost a decimal place. Check again: 40 divided by 0.2."
+            },
+            {
+              "label": "200 mA",
+              "correct": true,
+              "feedback": "Divide 40 mAs by 0.2 s to get a slope of 200 mA. The unit comes from dividing the units on the two axes."
+            },
+            {
+              "label": "400 mA",
+              "correct": false,
+              "feedback": "That is twice the slope. It comes from dividing by 0.1 s. Use the point's time, 0.2 s, and divide again."
+            }
+          ],
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "radiopaedia-mas"
+          ]
+        },
+        {
+          "prompt": "A light sensor moves from 1 m to 3 m from a lamp. What happens to the reading in the small-source model with no absorption?",
+          "options": [
+            {
+              "label": "It falls to a ninth of the initial value",
+              "correct": true,
+              "feedback": "The distance tripled, and the area where the light spreads out became nine times larger. The sensor receives a ninth."
+            },
+            {
+              "label": "It drops to one-third of the original reading",
+              "correct": false,
+              "feedback": "One-third would fit a simple inverse proportion. In this model, square the factor by which distance changes."
+            },
+            {
+              "label": "It falls to a sixth of the initial value",
+              "correct": false,
+              "feedback": "One-sixth uses twice the factor of three. Try squaring three instead."
+            },
+            {
+              "label": "It stays the same as the initial value",
+              "correct": false,
+              "feedback": "The source emits the same amount, but the light spreads over a larger area. Think about what that does to intensity."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: in direct proportion, the two quantities change by the same factor; if one triples, the other...",
+          "item": {
+            "prompt": "A straight line on a distance-time graph goes through the origin and shows 6 m at 2 s. How far does it show at 6 s?",
+            "options": [
+              {
+                "label": "9 m",
+                "correct": false,
+                "feedback": "That adds 3 m. The time tripled, so the distance triples, too."
+              },
+              {
+                "label": "12 m",
+                "correct": false,
+                "feedback": "Doubling the distance would give the value at 4 s. Going from 2 s to 6 s triples the time."
+              },
+              {
+                "label": "18 m",
+                "correct": true,
+                "feedback": "The time tripled. Multiply 6 m by three to get 18 m. A line through the origin follows the same factor for both quantities."
+              },
+              {
+                "label": "36 m",
+                "correct": false,
+                "feedback": "That uses 6 s as the multiplier. The ratio between 6 s and 2 s is three."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-graficos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The table shows three speeds for crossing the same hallway: 20 s at 1 m/s, 10 s at 2 m/s, and 5 s at 4 m/s. How are speed and time related?",
+            "options": [
+              {
+                "label": "Inverse proportion: the product of the two values does not change",
+                "correct": true,
+                "feedback": "Time multiplied by speed gives 20 m in each row. When one doubles, the other halves."
+              },
+              {
+                "label": "Direct proportion: the two values increase together",
+                "correct": false,
+                "feedback": "In the table, when the speed increases, the time decreases. Check again the direction of the variation."
+              },
+              {
+                "label": "Inverse-square: doubling one divides the other by four",
+                "correct": false,
+                "feedback": "From 1 m/s to 2 m/s, the time dropped from 20 s to 10 s. That's half the time. Check what doubling does."
+              },
+              {
+                "label": "No relationship: the values vary without any pattern at all",
+                "correct": false,
+                "feedback": "There is a pattern: multiply time by speed in each line and compare the results."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-graficos"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tr\u00eas miniaturas de gr\u00e1fico lado a lado (reta pela origem, hip\u00e9rbole, inverso do quadrado) com o mesmo par de pontos destacado em x e 2x.",
+        "Esquema de fonte pequena com duas cascas esf\u00e9ricas, a r e a 2r, mostrando a mesma luz cobrindo uma \u00e1rea quatro vezes maior."
+      ]
+    },
+    {
+      "id": "m03-03",
+      "code": "M03.03",
+      "title": "Atoms and Energy",
+      "objective": "Identify the parts of an atom in a diagram and distinguish excitation, emission, and ionization.",
+      "competency": "Distinguir componentes e mudan\u00e7as de energia em esquema.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Pixel, the reading says energy levels, excitation, ionization. They all sound like electrons jumping to me."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's sort them out. Where is the electron before the change? Where is it afterward?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Use that question with the diagram. Look for whether the electron stays in the atom or leaves it."
+          }
+        ]
+      },
+      "concept": {
+        "title": "The nucleus and electron energy levels",
+        "body": "An atom has a tiny nucleus with positively charged protons and uncharged neutrons. Negatively charged electrons occupy defined energy levels around it. The atomic number Z counts protons. The mass number A counts protons and neutrons together. An electron can absorb energy and move to a higher level. That's excitation. When it drops to a lower level, the atom emits a photon whose energy equals the difference. If the electron gains enough energy to leave, the atom is ionized. Energy on this scale is measured in electronvolts (eV). In Bohr's hydrogen model, ionizing the ground state takes 13.6 eV.",
+        "keyPoints": [
+          "Z counts protons. A counts protons and neutrons together.",
+          "In excitation, an electron moves to a higher level and stays in the atom.",
+          "In ionization, an electron gains enough energy to leave the atom."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "An electronvolt (eV) is a unit of energy. Using what you know about prefixes, how many eV are in 1 keV?",
+          "options": [
+            {
+              "label": "0.001 eV",
+              "correct": false,
+              "feedback": "Dividing by 1,000 would use milli, written with a lowercase m. Here k stands for kilo."
+            },
+            {
+              "label": "100 eV",
+              "correct": false,
+              "feedback": "Hecto is a factor of one hundred. Check the factor for kilo."
+            },
+            {
+              "label": "1 million eV",
+              "correct": false,
+              "feedback": "Mega is a factor of one million and uses uppercase M. The lowercase k stands for a different prefix."
+            },
+            {
+              "label": "1,000 eV",
+              "correct": true,
+              "feedback": "Kilo multiplies by 1,000, whether the unit is a gram or an electronvolt."
+            }
+          ],
+          "help": "It's the same prefix as in kilogram and kilovolt.",
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the atom with the words from the bank.",
+          "text": "The nucleus contains {{1}} and neutrons, and {{2}} occupy energy levels around it.",
+          "answers": [
+            "protons",
+            "electrons"
+          ],
+          "distractors": [
+            "photons",
+            "atoms",
+            "ionization"
+          ],
+          "feedbackCorrect": "Protons and neutrons are in the nucleus. Electrons occupy energy levels around it. The atomic number Z counts protons.",
+          "feedbackIncorrect": "Think about location and charge. Protons carry positive charge inside the nucleus. Electrons carry negative charge outside it.",
+          "help": "Which particles are inside the nucleus, and which are around it?",
+          "sourceIds": [
+            "openstax-up3-nucleos",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order what happens when an atom absorbs energy and then emits light.",
+          "items": [
+            "The electron is at the lowest energy level",
+            "The atom absorbs energy",
+            "The electron moves to a higher energy level",
+            "The electron returns to its lowest energy level",
+            "The atom emits a photon with energy equal to the difference"
+          ],
+          "feedbackCorrect": "Absorbing energy raises the electron to a higher level. When it drops, the atom releases that energy as a photon. The energy in each step equals the difference between the levels.",
+          "feedbackIncorrect": "You placed emission before the electron drops. The atom emits the photon when the electron returns to a lower level.",
+          "help": "The atom takes in energy before releasing it. When does the electron move to the higher level?",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "In Bohr's hydrogen model, an electron starts at −13.6 eV and the atom absorbs a 10.2 eV photon. Decide whether each statement is true.",
+          "statements": [
+            {
+              "text": "The electron leaves the atom, which becomes ionized.",
+              "correct": false,
+              "feedback": "Removing the electron from the ground state takes 13.6 eV. At 10.2 eV, the electron is excited and stays bound."
+            },
+            {
+              "text": "The electron jumps to the next level, at -3.4 eV.",
+              "correct": true,
+              "feedback": "Yes. At −3.4 eV, it's at the next energy level. Absorption moves it there."
+            },
+            {
+              "text": "The difference between -3.4 eV and -13.6 eV is exactly 10.2 eV.",
+              "correct": true,
+              "feedback": "Right: the photon has exactly the energy that separates the two levels, so it is absorbed."
+            },
+            {
+              "text": "The nucleus loses a proton and the atom changes into a different element.",
+              "correct": false,
+              "feedback": "The diagram shows changes to electron energy levels. The nucleus doesn't take part in this absorption."
+            }
+          ],
+          "feedbackCorrect": "The gap is 10.2 eV. The electron moves up one level and stays in the atom, so this is excitation.",
+          "feedbackIncorrect": "Check whether the electron stays bound and whether the nucleus changes. Compare the photon's energy with the difference between the two levels.",
+          "help": "Compare the photon's energy with the energy gap between the two levels.",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "A practice diagram shows a model atom at two energy levels, −8 eV and −2 eV. An arrow shows an electron dropping from −2 eV to −8 eV. Duda needs to label what the atom does. These values apply only to this diagram.",
+          "prompt": "Which label describes the atom's change?",
+          "options": [
+            {
+              "label": "Absorbs a 6 eV photon",
+              "correct": false,
+              "feedback": "The difference is correct, but the arrow is pointing down. Absorbing would make the electron go up: check the direction again."
+            },
+            {
+              "label": "Emits a 10 eV photon",
+              "correct": false,
+              "feedback": "Ten comes from adding the magnitudes. The photon carries the energy difference between the levels. Check the subtraction."
+            },
+            {
+              "label": "Emits a 6 eV photon",
+              "correct": true,
+              "feedback": "The electron falls, so the energy is released. The difference between -2 eV and -8 eV is 6 eV, and that is what the photon carries."
+            },
+            {
+              "label": "It becomes ionized with 8 eV.",
+              "correct": false,
+              "feedback": "Ionization removes the electron. Here it stays bound and changes levels. Check where the arrow ends."
+            }
+          ],
+          "help": "Does the arrow go up or down? How much energy separates the two levels?",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Follow the electron's energy",
+        "body": "Find protons, neutrons, and electrons in a diagram. Use Z and A to count the particles. Then tell whether the electron moves up, drops and releases a photon, or leaves the atom.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Keep ionization in mind. It comes up again when we cover radiation and protection."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The nucleus's chart shows Z = 6 and A = 14. How many neutrons does this nucleus have?",
+          "options": [
+            {
+              "label": "6",
+              "correct": false,
+              "feedback": "Six is the number of protons, which is itself Z. The neutrons come from the difference between A and Z."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "A counts protons and neutrons together. Subtract 6 protons from 14 particles to get 8 neutrons."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Fourteen is the total number of particles in the nucleus. How many of those are protons?"
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Twenty comes from adding A and Z. Subtract Z from A to find the number of neutrons."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-nucleos"
+          ]
+        },
+        {
+          "prompt": "The diagram shows an electron gaining energy and leaving the atom. The atom now has one fewer electron. What is this change called?",
+          "options": [
+            {
+              "label": "Excitation of the atom",
+              "correct": false,
+              "feedback": "In excitation, the electron moves to a higher level and stays bound. Check whether it stays in this diagram."
+            },
+            {
+              "label": "Emission of a photon",
+              "correct": false,
+              "feedback": "The emission occurs when the electron drops to a lower level. In the diagram, it receives energy and then leaves."
+            },
+            {
+              "label": "Ionization of the atom",
+              "correct": true,
+              "feedback": "The electron gains enough energy to break free. With one fewer electron, the atom is ionized."
+            },
+            {
+              "label": "Change in atomic number",
+              "correct": false,
+              "feedback": "The atomic number counts the protons, and the nucleus has not changed. The diagram shows a change in the electrons."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: if the electron moves to a higher level and remains bound to the atom, the change is called...",
+          "item": {
+            "prompt": "The diagram shows an electron moving from the first to the third energy level and staying in the atom. What is this change called?",
+            "options": [
+              {
+                "label": "Excitation",
+                "correct": true,
+                "feedback": "The electron gains energy and moves to a higher level while remaining bound. That's excitation."
+              },
+              {
+                "label": "ionization",
+                "correct": false,
+                "feedback": "Ionizing means removing the electron from the atom. In the diagram, it only changed its level: check again where it ends."
+              },
+              {
+                "label": "Photon emission",
+                "correct": false,
+                "feedback": "Emission happens when an electron drops to a lower level. Here the arrow points up, showing that the electron gained energy."
+              },
+              {
+                "label": "Loss of proton",
+                "correct": false,
+                "feedback": "Protons stay in the nucleus. The particle changing levels here is the electron."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-bohr"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Two cards describe nuclei with Z = 1. One has A = 1, and the other has A = 3. What can you conclude?",
+            "options": [
+              {
+                "label": "They are different elements, because the value of A has changed",
+                "correct": false,
+                "feedback": "The number of protons, Z, identifies the element. It's the same on both cards. What does A count?"
+              },
+              {
+                "label": "They are the same element, with a different number of neutrons.",
+                "correct": true,
+                "feedback": "Both nuclei have the same Z, so they are the same element. They differ in neutron count: one has zero neutrons and the other has two. These are isotopes."
+              },
+              {
+                "label": "They are ions, because the charge of the nucleus has changed",
+                "correct": false,
+                "feedback": "The charge of the nucleus comes from the protons, and Z has not changed. Neutrons have no charge: check again."
+              },
+              {
+                "label": "They describe the same nucleus in two ways",
+                "correct": false,
+                "feedback": "A = 1 and A = 3 give different counts of particles in the nucleus."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-nucleos"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema de \u00e1tomo com n\u00facleo ampliado (pr\u00f3tons e n\u00eautrons em cores distintas) e el\u00e9trons em n\u00edveis, com legenda de Z e A.",
+        "Escada de n\u00edveis de energia do hidrog\u00eanio com setas de absor\u00e7\u00e3o, emiss\u00e3o e ioniza\u00e7\u00e3o, cada uma com o valor em eV."
+      ]
+    },
+    {
+      "id": "m03-04",
+      "code": "M03.04",
+      "title": "Waves and the Electromagnetic Spectrum",
+      "objective": "Connect frequency, wavelength, and photon energy as you compare parts of the spectrum.",
+      "competency": "Relacionar grandezas de onda em representa\u00e7\u00e3o autoral.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Hallway outside the imaging rooms (simulation)",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The car radio, the break room microwave, the hallway light, and the x-rays in room 2. They're all related."
+          },
+          {
+            "speaker": "duda",
+            "text": "Related how? One heats up lunch, and another makes an image."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Compare their frequencies and wavelengths. What changes from one to the next?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three properties of a wave",
+        "body": "A periodic wave has a wavelength, a frequency, and a speed. Wavelength is the distance between neighboring crests. Frequency is the number of cycles per second, measured in hertz. Their relationship is v = f \u00d7 λ. In a vacuum, electromagnetic waves all travel at about 300,000 km/s. A higher frequency means a shorter wavelength. The spectrum runs from radio waves through microwaves, infrared, visible light, and ultraviolet to x-rays and gamma rays. A photon's energy rises with frequency: E = h \u00d7 f. Sound, including ultrasound, is a mechanical wave that needs matter to travel.",
+        "keyPoints": [
+          "Use v = f \u00d7 λ to relate speed, frequency, and wavelength.",
+          "In a vacuum, a higher frequency means a shorter wavelength.",
+          "The higher the frequency, the greater the energy of each photon."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Two quantities have a constant product. What happens to one when the other doubles?",
+          "options": [
+            {
+              "label": "It doubles, too",
+              "correct": false,
+              "feedback": "If both doubled, that would be direct proportion and the product would quadruple. The question says the product stays the same."
+            },
+            {
+              "label": "It drops to half",
+              "correct": true,
+              "feedback": "In an inverse proportion, multiplying one quantity by a factor divides the other by the same factor. That's how the product stays constant."
+            },
+            {
+              "label": "It drops to one-fourth",
+              "correct": false,
+              "feedback": "One-fourth would fit an inverse-square relationship. Here one quantity is divided by the same factor that multiplies the other."
+            },
+            {
+              "label": "It does not change",
+              "correct": false,
+              "feedback": "If one doubled and the other stayed the same, the product would double. Check what the question says about the product."
+            }
+          ],
+          "help": "Test with numbers: two values whose product is 12.",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-ondas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Complete the relationship between frequency and wavelength in a vacuum.",
+          "text": "In a vacuum the speed is fixed. If frequency doubles, wavelength changes {{1}} its original value.",
+          "answers": [
+            "to half of"
+          ],
+          "distractors": [
+            "to a quarter of",
+            "to twice",
+            "to zero times"
+          ],
+          "feedbackCorrect": "Since f \u00d7 λ always gives the same speed, doubling the frequency halves the wavelength.",
+          "feedbackIncorrect": "At a fixed speed, frequency and wavelength change by reciprocal factors. One-fourth would come from an inverse-square relationship.",
+          "help": "What stays fixed when the electromagnetic wave is in a vacuum?",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "openstax-up1-ondas"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the bands of the electromagnetic spectrum from the lowest to the highest frequency.",
+          "items": [
+            "Radio waves",
+            "Microwaves",
+            "Visible light",
+            "Ultraviolet",
+            "X-rays"
+          ],
+          "feedbackCorrect": "From radio waves to x-rays, frequency increases, wavelength shortens, and the energy per photon rises.",
+          "feedbackIncorrect": "Start at the ends of the list. Radio waves have the lowest frequency here, and x-rays have the highest.",
+          "help": "Place the lowest and highest frequencies first. Then fill in the ones between them.",
+          "sourceIds": [
+            "openstax-up2-espectro"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Compare each property with the same property of visible light. Sort it into the matching group.",
+          "categories": [
+            "Greater than visible light",
+            "Less than visible light",
+            "Same as visible light"
+          ],
+          "items": [
+            {
+              "label": "Energy of an x-ray photon",
+              "category": "Greater than visible light"
+            },
+            {
+              "label": "Infrared wavelength",
+              "category": "Greater than visible light"
+            },
+            {
+              "label": "X-ray wavelength",
+              "category": "Less than visible light"
+            },
+            {
+              "label": "Energy of the infrared photon",
+              "category": "Less than visible light"
+            },
+            {
+              "label": "Speed of x-rays in a vacuum",
+              "category": "Same as visible light"
+            },
+            {
+              "label": "Speed of infrared in a vacuum",
+              "category": "Same as visible light"
+            }
+          ],
+          "feedbackCorrect": "All electromagnetic waves travel at the same speed in a vacuum. Higher frequencies have more energy per photon and shorter wavelengths. Lower frequencies have the opposite relationship.",
+          "feedbackIncorrect": "Use v = f \u00d7 λ and E = h \u00d7 f along with the order of the spectrum. X-rays have higher frequencies than visible light, and infrared has lower frequencies.",
+          "help": "In the order of the spectrum, X-rays come after visible light and infrared comes before. Does the speed in vacuum change throughout the spectrum?",
+          "sourceIds": [
+            "openstax-up1-ondas",
+            "openstax-up3-fotons"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda is making an electromagnetic spectrum chart with a classmate. She puts ultrasound between radio waves and microwaves. Her reasoning is that ultrasound transducers use megahertz, the same kind of unit as the rest of the chart.",
+          "prompt": "What do you point out when you look at the board with her?",
+          "options": [
+            {
+              "label": "The place is right: megahertz defines the range of the frame",
+              "correct": false,
+              "feedback": "Hertz measures how fast something oscillates. What is oscillating in ultrasound?"
+            },
+            {
+              "label": "Ultrasound belongs after x-rays",
+              "correct": false,
+              "feedback": "Moving it would still leave ultrasound on the electromagnetic chart. Think about what kind of wave ultrasound is."
+            },
+            {
+              "label": "Ultrasound is a mechanical sound wave outside this spectrum",
+              "correct": true,
+              "feedback": "Ultrasound is sound above the audible range. Sound needs a medium to travel. Hertz measures frequency for either kind of wave."
+            },
+            {
+              "label": "Ultrasound belongs next to visible light",
+              "correct": false,
+              "feedback": "Visible light can travel in a vacuum. Ultrasound needs matter to travel. That difference tells you which kind of wave it is."
+            }
+          ],
+          "help": "Does the same frequency unit guarantee that two waves are of the same type?",
+          "sourceIds": [
+            "nibib-ultrassom",
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Read the spectrum by frequency",
+        "body": "You use v = f \u00d7 λ to predict how frequency and wavelength are related, order the spectral bands, compare the energy of photons, and separate electromagnetic waves from mechanical waves.",
+        "line": {
+          "speaker": "caio",
+          "text": "Same family of waves, different frequencies. Ultrasound is the exception in our examples: it's sound."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Compare a visible-light photon with an x-ray photon. Which one has more energy, and why?",
+          "options": [
+            {
+              "label": "The visible-light photon because it has a longer wavelength",
+              "correct": false,
+              "feedback": "A longer wavelength means a lower frequency. Photon energy depends on frequency as E = h \u00d7 f."
+            },
+            {
+              "label": "The x-ray photon because it has a higher frequency",
+              "correct": true,
+              "feedback": "Photon energy increases with frequency. X-rays are much higher in frequency than visible light."
+            },
+            {
+              "label": "The two have the same energy, because the speed is the same.",
+              "correct": false,
+              "feedback": "The speed in vacuum is the same, but the energy of the photon depends on the frequency. Check the relationship again."
+            },
+            {
+              "label": "The x-ray photon because it travels faster in a vacuum",
+              "correct": false,
+              "feedback": "The choice of the photon is correct, but the reason is not: in vacuum, all electromagnetic waves have the same speed."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-fotons",
+            "openstax-up2-espectro"
+          ]
+        },
+        {
+          "prompt": "A wave in a lab tank has a frequency of 2 Hz and a wavelength of 3 m. How fast does it travel?",
+          "options": [
+            {
+              "label": "6 m/s",
+              "correct": true,
+              "feedback": "Multiply frequency by wavelength: 2 times 3 is 6 m/s. The wave travels two wavelengths per second, each 3 m long."
+            },
+            {
+              "label": "1.5 m/s",
+              "correct": false,
+              "feedback": "This value divides the wavelength by the frequency. Recall: in v = f \u00d7 λ the quantities multiply."
+            },
+            {
+              "label": "5 m/s",
+              "correct": false,
+              "feedback": "Adding different quantities does not give speed. Check again the relationship between the three."
+            },
+            {
+              "label": "0.67 m/s",
+              "correct": false,
+              "feedback": "Here the frequency was divided by the wavelength. The relation asks for the product of the two values."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: electromagnetic waves have the same speed in a vacuum, so when the frequency rises, the wavelength …",
+          "item": {
+            "prompt": "Microwaves have a higher frequency than radio waves. In a vacuum, what does this say about the wavelength of microwaves?",
+            "options": [
+              {
+                "label": "It is bigger than that of radio waves",
+                "correct": false,
+                "feedback": "If both increased, the speed would change. In a vacuum the speed is fixed. Use the product f \u00d7 λ."
+              },
+              {
+                "label": "It's the same as for radio waves",
+                "correct": false,
+                "feedback": "With the same speed and different frequencies, the wavelengths cannot coincide. Check again."
+              },
+              {
+                "label": "It's shorter than for radio waves",
+                "correct": true,
+                "feedback": "The product f \u00d7 λ is fixed in vacuum. Since the microwave frequency is higher, the wavelength is shorter."
+              },
+              {
+                "label": "It has no relation to the frequency",
+                "correct": false,
+                "feedback": "Wave speed links the two quantities in v = f \u00d7 λ."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-espectro"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A single-frequency light beam doubles in intensity while its color stays the same. In the photon model, what changes?",
+            "options": [
+              {
+                "label": "The energy of each photon doubles",
+                "correct": false,
+                "feedback": "Photon energy depends on frequency, which stays the same. Think about how many photons are arriving."
+              },
+              {
+                "label": "The frequency of each of the photons doubles",
+                "correct": false,
+                "feedback": "If the frequency doubled, the color would change. The statement says that the color remained the same: check again."
+              },
+              {
+                "label": "The speed of the photons doubles",
+                "correct": false,
+                "feedback": "The speed of light does not depend on the intensity of the beam. What increases is something else."
+              },
+              {
+                "label": "The number of photons per second doubles",
+                "correct": true,
+                "feedback": "Higher intensity, with the same frequency, means more photons arriving per second, each with the same energy."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-fotons"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Faixa horizontal do espectro eletromagn\u00e9tico com tr\u00eas r\u00e9guas alinhadas: frequ\u00eancia, comprimento de onda e energia do f\u00f3ton.",
+        "Duas ondas senoidais na mesma escala, uma com o dobro da frequ\u00eancia da outra, com o comprimento de onda marcado em cada uma."
+      ]
+    },
+    {
+      "id": "m03-05",
+      "code": "M03.05",
+      "title": "Electricity and Magnetism",
+      "objective": "Learn what voltage, current, and magnetic field describe and where each idea appears in medical imaging.",
+      "competency": "Identificar rela\u00e7\u00f5es f\u00edsicas usadas nas modalidades.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated control room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The practice console shows kVp and mAs. The sign at the MRI door uses teslas. Three units, three ideas."
+          },
+          {
+            "speaker": "duda",
+            "text": "kVp pushes, mA counts, and teslas pull? Is that close?"
+          },
+          {
+            "speaker": "lia",
+            "text": "That's a start. Now say what each one measures in terms of physics."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Voltage, current, and magnetic field",
+        "body": "Electric current is the rate of charge flow. One ampere is one coulomb per second. Current multiplied by time gives charge. That's what mAs represents. Voltage is energy per charge. One volt is one joule per coulomb. An electron accelerated through 100 kV gains 100 keV, as in an x-ray tube. Moving charges create magnetic fields, measured in teslas (T). A changing field induces voltage in a coil. A transformer uses this to change alternating voltage according to the number of turns in its windings. MRI uses radiofrequency pulses and a strong magnet. Its field extends beyond the scanner and attracts iron objects.",
+        "keyPoints": [
+          "Current multiplied by time gives charge: mA \u00d7 s = mAs.",
+          "An electron accelerated through a potential difference in volts gains the same number of electronvolts.",
+          "A changing magnetic field can induce voltage in a coil. A steady field leaves the voltage at zero."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Which part of the spectrum you sorted has the lowest frequency? MRI uses pulses in that range.",
+          "options": [
+            {
+              "label": "X-rays",
+              "correct": false,
+              "feedback": "X-rays are at the high-frequency end of the spectrum. Let's go back to order: which band opens the list?"
+            },
+            {
+              "label": "ultraviolet rays",
+              "correct": false,
+              "feedback": "Ultraviolet light comes right after visible light, already in the upper part. Check out the low-frequency end again."
+            },
+            {
+              "label": "Radio waves",
+              "correct": true,
+              "feedback": "Radio waves open the spectrum, with the lowest frequency. Magnetic resonance uses radiofrequency pulses."
+            },
+            {
+              "label": "Visible light",
+              "correct": false,
+              "feedback": "Visible light is in the middle of the spectrum. Resonance works in a much lower frequency range."
+            }
+          ],
+          "help": "Remember the two ends of the spectrum you covered in last class.",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about electric and magnetic units with the bank.",
+          "text": "Voltage is energy per unit charge, measured in {{1}}. Magnetic field strength is measured in {{2}}.",
+          "answers": [
+            "volt",
+            "tesla"
+          ],
+          "distractors": [
+            "ampere",
+            "coulomb",
+            "joule"
+          ],
+          "feedbackCorrect": "One volt is one joule per coulomb. Magnetic field is measured in teslas. Amperes measure current, and coulombs measure charge.",
+          "feedbackIncorrect": "Check which unit goes with each quantity. Volts measure energy per unit charge, and teslas measure magnetic field.",
+          "help": "Read the unit in full: what is being divided by what?",
+          "sourceIds": [
+            "openstax-up2-potencial",
+            "openstax-up2-corrente",
+            "openstax-up2-campo-magnetico",
+            "openstax-up2-fontes-campo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "In a diagram of an x-ray tube, the potential difference between the electrodes is 80 kV. How much energy does one electron gain as it crosses that potential difference?",
+          "options": [
+            {
+              "label": "80 eV",
+              "correct": false,
+              "feedback": "That drops the prefix. An electron would gain 80 eV across 80 V. Use the voltage in the diagram."
+            },
+            {
+              "label": "8 keV",
+              "correct": false,
+              "feedback": "That is one-tenth of the energy. For one electron, the number in eV matches the voltage in V."
+            },
+            {
+              "label": "800 keV",
+              "correct": false,
+              "feedback": "That is ten times the energy this voltage gives one electron. Match the number in eV to the voltage in V."
+            },
+            {
+              "label": "80 keV",
+              "correct": true,
+              "feedback": "An electron gains 1 eV across 1 V. Across 80 kV it gains 80 keV. The kilo prefix carries over."
+            }
+          ],
+          "help": "How much does an electron gain when it is accelerated by 1 volt?",
+          "sourceIds": [
+            "openstax-up2-potencial",
+            "openstax-cp-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "The class is touring the MRI room in a simulation. At the door, Duda notices her keys and small scissors in her lab coat pocket. The group is walking in, and Caio, who handles screening, is a few steps back talking with another student.",
+          "prompt": "What should Duda do before entering the room?",
+          "options": [
+            {
+              "label": "Enter quickly and stay away from the equipment",
+              "correct": false,
+              "feedback": "The magnetic field extends beyond the scanner and can attract ferromagnetic objects. Screening happens before entry."
+            },
+            {
+              "label": "Stop outside, tell Caio, and wait",
+              "correct": true,
+              "feedback": "By stopping outside, Duda keeps the objects out of the room. Telling Caio and waiting lets the person responsible complete the screening."
+            },
+            {
+              "label": "Go in and hold the pocket shut during the tour",
+              "correct": false,
+              "feedback": "The magnetic field can pull an object out of someone's grip and turn it into a projectile. Think about when screening takes place."
+            },
+            {
+              "label": "Set the objects down by the door and go in",
+              "correct": false,
+              "feedback": "Leaving those objects outside still skips screening. Caio may find other items during the check. Stop and tell him first."
+            }
+          ],
+          "help": "How far does the magnet's field extend, and who checks belongings before you go in?",
+          "sourceIds": [
+            "fda-rm-riscos",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "A magnet sits inside a coil connected to a meter. Then someone pulls the magnet out. Decide whether each statement is true.",
+          "statements": [
+            {
+              "text": "With the magnet stationary, the meter shows voltage because of the strong field.",
+              "correct": false,
+              "feedback": "A strong field that stays steady won't induce voltage. Look for a change in the field through the coil."
+            },
+            {
+              "text": "Voltage is induced without a battery when the field through the coil changes.",
+              "correct": true,
+              "feedback": "Yes. A changing field through a coil can induce voltage without a battery."
+            },
+            {
+              "text": "With the magnet stationary inside the coil, the meter reads zero.",
+              "correct": true,
+              "feedback": "Correct: without variation of the field passing through the coil, there is no induced voltage."
+            },
+            {
+              "text": "While the magnet moves, the magnetic field in the coil changes and a voltage is induced.",
+              "correct": true,
+              "feedback": "Right: the voltage only appears when the field that passes through the coil changes."
+            }
+          ],
+          "feedbackCorrect": "Voltage is induced while the field through the coil changes. With the magnet still, the meter reads zero.",
+          "feedbackIncorrect": "Some statement assumed that the presence of the field was enough. Compare the two moments: in which of them is the field inside the coil changing?",
+          "help": "Compare the two moments: in which of them is the field inside the coil changing?",
+          "sourceIds": [
+            "openstax-up2-faraday"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Connect physics to the equipment",
+        "body": "Distinguish voltage, current, charge, and magnetic field. Link kV to electron energy, mAs to charge, and a changing magnetic field to induced voltage. At the MRI room, pause if a metal object could enter.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next class, there is no new relationship. There is the choice: which one does the situation ask for."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A practice exposure uses 200 mA for 0.5 s. What's the current-time product?",
+          "options": [
+            {
+              "label": "400 mAs",
+              "correct": false,
+              "feedback": "That divides current by time. Multiply the two values to get their product."
+            },
+            {
+              "label": "100 mAs",
+              "correct": true,
+              "feedback": "Multiply 200 mA by 0.5 s to get 100 mAs. Current is charge per second, so current times seconds gives charge."
+            },
+            {
+              "label": "1000 mAs",
+              "correct": false,
+              "feedback": "That uses 5 s. The table says 0.5 s, which is half a second."
+            },
+            {
+              "label": "10 mAs",
+              "correct": false,
+              "feedback": "That uses 0.05 s. Check the decimal place in the time shown on the table."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-mas",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "prompt": "A teaching transformer's secondary winding has twice as many turns as its primary winding. With 10 V AC across the primary, what is the ideal secondary voltage?",
+          "options": [
+            {
+              "label": "5 V",
+              "correct": false,
+              "feedback": "Half the voltage would come from half as many turns in the secondary. This secondary has twice as many turns."
+            },
+            {
+              "label": "10 V",
+              "correct": false,
+              "feedback": "The voltages would match if the primary and secondary had the same number of turns. Compare the turns in this example."
+            },
+            {
+              "label": "20 V",
+              "correct": true,
+              "feedback": "For an ideal transformer, the voltage ratio equals the turns ratio. Twice the turns gives twice the voltage."
+            },
+            {
+              "label": "40 V",
+              "correct": false,
+              "feedback": "Doubling would require four times more breaths. The ratio of the statement is two to one."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up2-transformadores"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: an electron gains the same number of electronvolts as the potential difference in volts. Across 60 kV it gains …",
+          "item": {
+            "prompt": "In a circuit, an electron is accelerated by a potential difference of 60 kV. What energy does it gain?",
+            "options": [
+              {
+                "label": "60 keV",
+                "correct": true,
+                "feedback": "The number and prefix match. An electron accelerated through 60 kV gains 60 keV."
+              },
+              {
+                "label": "6 keV",
+                "correct": false,
+                "feedback": "That divides the value by ten. Keep the same number when you go from kV across the gap to keV gained by one electron."
+              },
+              {
+                "label": "60 eV",
+                "correct": false,
+                "feedback": "That drops the kilo prefix. An electron would gain 60 eV across 60 V."
+              },
+              {
+                "label": "600 keV",
+                "correct": false,
+                "feedback": "That is ten times what the voltage supplies to one electron. Keep the same number and prefix."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-potencial"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Earth's magnetic field is about 0.00005 T at the surface. Roughly how many times as strong is a 3 T MRI magnet?",
+            "options": [
+              {
+                "label": "About 60 times",
+                "correct": false,
+                "feedback": "This value lost three digits in the division. Write the Earth's field as 50 µT and redo the comparison."
+              },
+              {
+                "label": "About 600 times",
+                "correct": false,
+                "feedback": "There are still two orders of magnitude left. Check how many decimal places there are in 0.00005."
+              },
+              {
+                "label": "About 6,000 times",
+                "correct": false,
+                "feedback": "That's short by a factor of ten. Divide 3 by 0.00005 and check each decimal place."
+              },
+              {
+                "label": "About 60,000 times",
+                "correct": true,
+                "feedback": "3 divided by 0.00005 is 60,000. That difference helps explain why an MRI magnet can pull objects that Earth's field doesn't move."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-campo-magnetico",
+              "maglab-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema de tubo de raios X simplificado com a tens\u00e3o em kV entre c\u00e1todo e \u00e2nodo e a energia do el\u00e9tron crescendo ao longo do percurso.",
+        "Bobina com \u00edm\u00e3 em dois quadros (parado e em movimento) e o ponteiro do medidor em cada caso."
+      ]
+    },
+    {
+      "id": "m03-06",
+      "code": "M03.06",
+      "title": "Choosing the Right Physics Relationship",
+      "objective": "Given a new problem, choose the relationship that connects the known quantities to the one you need. Explain why it applies.",
+      "competency": "Aplicar uma rela\u00e7\u00e3o em situa\u00e7\u00e3o in\u00e9dita e justificar.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Review room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "No new formulas today. I'll give you a new problem, and you choose which relationship to use."
+          },
+          {
+            "speaker": "duda",
+            "text": "What if I know all the formulas, but get stuck when it comes to choosing?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Start with what you know. Which quantities are given, and which one do you need?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From the problem to the formula",
+        "body": "List the known quantities and the quantity you need, with their units. Then choose the relationship that connects them. Use prefixes to convert units, Q = I \u00d7 t for charge, and electronvolts equal to volts for the energy one accelerated electron gains. Use v = f \u00d7 λ for waves, E = h \u00d7 f for photons, and the inverse-square law for intensity versus distance from a small source. Check the unit and size of your result. Explain which assumptions let you use the model. If the data conflict, pause and ask for help.",
+        "keyPoints": [
+          "List the quantities you know and the one you need before choosing a formula.",
+          "Choose a relationship that connects those specific quantities.",
+          "Explain the limit of the model you're using."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Current is charge per unit time. If you know the current and the time, how do you find the charge?",
+          "options": [
+            {
+              "label": "Charge = current \u00f7 time",
+              "correct": false,
+              "feedback": "Dividing the current by time would give coulombs per second squared. Check the units again."
+            },
+            {
+              "label": "Charge = time \u00f7 current",
+              "correct": false,
+              "feedback": "That gives seconds per ampere. An ampere is a coulomb per second. Use the units to check your formula."
+            },
+            {
+              "label": "Charge = current \u00d7 time",
+              "correct": true,
+              "feedback": "Coulombs per second multiplied by seconds give coulombs. That's the relationship behind mAs."
+            },
+            {
+              "label": "Charge = current + time",
+              "correct": false,
+              "feedback": "Adding different physical quantities doesn't give charge. What can you multiply by coulombs per second to end up with coulombs?"
+            }
+          ],
+          "help": "Write amperes as coulombs per second and see what cancels.",
+          "sourceIds": [
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for solving a physics problem in order.",
+          "items": [
+            "List the given quantities, with units",
+            "Identify the quantity you need to find",
+            "Choose the relationship that connects these quantities",
+            "Calculate with the converted units",
+            "Check the result's unit and size"
+          ],
+          "feedbackCorrect": "List what's given and what's needed. Then choose the formula, calculate, and check the result. The formula comes third because you need to know what to connect.",
+          "feedbackIncorrect": "You chose a formula before identifying all the quantities. List what's given and what you need first.",
+          "help": "What information do you need before choosing a relationship?",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "openstax-up1-escala"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentences with the relationship that solves each situation.",
+          "text": "To find wavelength from frequency, I use {{1}}. To find charge from current and time, I use {{2}}.",
+          "answers": [
+            "v = f \u00d7 λ",
+            "Q = I \u00d7 t"
+          ],
+          "distractors": [
+            "E = h \u00d7 f",
+            "inverse-square law",
+            "SI prefix"
+          ],
+          "feedbackCorrect": "Choose a relationship with the quantities in the problem. Use v, f, and λ for a wave, and Q, I, and t for charge.",
+          "feedbackIncorrect": "Check which variables appear in each relationship. Neither situation asks about photon energy.",
+          "help": "Match the quantities in the problem to the variables in each relationship.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-ondas",
+            "openstax-up2-corrente",
+            "openstax-up2-potencial"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Two visible-light photons travel in a vacuum. One has a wavelength of 400 nm, and the other has a wavelength of 700 nm. Decide whether each statement is true.",
+          "statements": [
+            {
+              "text": "The one with 400 nm has a higher frequency, because the speed is fixed.",
+              "correct": true,
+              "feedback": "Correct: with fixed speed in vacuum, shorter wavelength comes with higher frequency."
+            },
+            {
+              "text": "The two have the same energy, because they travel at the same speed.",
+              "correct": false,
+              "feedback": "Both photons travel at the same speed. Their frequencies determine their energy."
+            },
+            {
+              "text": "The inverse-square law shows that the 400 nm photon is more intense.",
+              "correct": false,
+              "feedback": "The inverse-square law relates intensity to distance. Neither is given here."
+            },
+            {
+              "text": "The 400 nm photon carries less energy than the 700 nm one.",
+              "correct": false,
+              "feedback": "Wrong: E = h \u00d7 f, and the one at 400 nm has a higher frequency, so it carries more energy."
+            }
+          ],
+          "feedbackCorrect": "Use two relationships in order. A shorter wavelength means higher frequency. A higher frequency means more energy per photon.",
+          "feedbackIncorrect": "Follow the two equations. Use v = f \u00d7 λ to connect wavelength and frequency, then E = h \u00d7 f to connect frequency and energy.",
+          "help": "You're given wavelength and asked for energy. What quantity links the two?",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "openstax-up3-fotons"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In a lab kit, a motor shakes a stretched rope four times per second. Marks on the bench show the wave traveling 12 m each second. The instructor asks how far apart neighboring crests are and how you know. These values apply only to this kit.",
+          "prompt": "Which answer gives the distance and the right calculation?",
+          "options": [
+            {
+              "label": "3 m, because λ = v \u00f7 f",
+              "correct": true,
+              "feedback": "You know the frequency (4 Hz) and speed (12 m/s). Solve v = f \u00d7 λ for wavelength and divide 12 by 4 to get 3 m."
+            },
+            {
+              "label": "48 m, because λ = v \u00d7 f",
+              "correct": false,
+              "feedback": "Multiplying would give meters per second squared. Rearrange v = f \u00d7 λ so the wavelength is on its own."
+            },
+            {
+              "label": "8 m, because λ = v − f",
+              "correct": false,
+              "feedback": "Speed and frequency have different units. Use the equation that connects them to wavelength."
+            },
+            {
+              "label": "0.33 m, because λ = f \u00f7 v",
+              "correct": false,
+              "feedback": "That divides in the wrong order and gives reciprocal meters. Check that the result is in meters."
+            }
+          ],
+          "help": "What do four cycles per second and 12 m each second measure?",
+          "sourceIds": [
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Choose a formula for a new problem",
+        "body": "List what's given and what's needed. Choose the relationship that connects those quantities, then check the unit and size of the result. Explain the limit of the model you used.",
+        "line": {
+          "speaker": "pixel",
+          "text": "These relationships come back in the next unit, when the radiation encounters matter."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the small-source model with no absorption, a light sensor reads 90 units at 2 m from a lamp. What does it read at 6 m, and why?",
+          "options": [
+            {
+              "label": "30 units, by simple inverse proportion",
+              "correct": false,
+              "feedback": "Dividing by three misses the way the light spreads. In this model, it spreads over an area that grows with the square of distance."
+            },
+            {
+              "label": "15 units, dividing the reading by 6 m",
+              "correct": false,
+              "feedback": "This uses the final distance as the divisor. Compare the two distances first, then square that ratio."
+            },
+            {
+              "label": "10 units, using the inverse-square law",
+              "correct": true,
+              "feedback": "Going from 2 m to 6 m triples the distance. Divide 90 by three squared, or nine, to get 10 units."
+            },
+            {
+              "label": "2.5 units, dividing by 6 squared",
+              "correct": false,
+              "feedback": "Squaring is the right operation. Square the factor by which the distance changed. Here it triples from 2 m to 6 m."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        },
+        {
+          "prompt": "Before dividing to compare a 3 T field with a 0.5 mT field, what should you do?",
+          "options": [
+            {
+              "label": "Write the two values in the same unit",
+              "correct": true,
+              "feedback": "Put both measurements in teslas or both in milliteslas. In milliteslas, divide 3,000 mT by 0.5 mT."
+            },
+            {
+              "label": "Add the two values and find the average",
+              "correct": false,
+              "feedback": "An average doesn't tell you how many times as large one value is. Look for a ratio instead."
+            },
+            {
+              "label": "Replace the tesla with volt in both values",
+              "correct": false,
+              "feedback": "Volts measure voltage, a different quantity. You can change the prefix while keeping the same kind of unit."
+            },
+            {
+              "label": "Round 0.5 mT to 1 T and divide",
+              "correct": false,
+              "feedback": "That drops the prefix and changes the value by a factor of 2,000. Check what milli means."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-unidades"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: before choosing a formula, I list what's given and identify the quantity I need to …",
+          "item": {
+            "prompt": "The current is 100 mA and the time is 0.3 s. Which relationship gives the product in mAs?",
+            "options": [
+              {
+                "label": "v = f \u00d7 λ",
+                "correct": false,
+                "feedback": "This relationship refers to speed, frequency, and wavelength. None of them appear in the situation."
+              },
+              {
+                "label": "E = h \u00d7 f",
+                "correct": false,
+                "feedback": "Here the quantities are the energy of the photon and frequency. Recall: the situation mentions current and time."
+              },
+              {
+                "label": "Inverse-square law",
+                "correct": false,
+                "feedback": "The inverse-square law connects intensity and distance. Check which quantities this problem gives you."
+              },
+              {
+                "label": "Q = I \u00d7 t",
+                "correct": true,
+                "feedback": "Use current and time to get the required product. Multiply 100 mA by 0.3 s to get 30 mAs."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-corrente",
+              "radiopaedia-mas"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A test speaker emits sound at 500 Hz. Its wavelength in the room air is 0.7 m. Which equation gives the speed of sound in this kit, and what is the speed?",
+            "options": [
+              {
+                "label": "v = f \u00d7 λ, which gives 350 m/s.",
+                "correct": true,
+                "feedback": "Find speed by multiplying frequency by wavelength. 500 times 0.7 is 350 m/s. The wave equation also applies to sound."
+              },
+              {
+                "label": "v = f \u00f7 λ, which gives about 714 m/s.",
+                "correct": false,
+                "feedback": "Hertz divided by meters does not give meters per second. Use the units to check your relationship."
+              },
+              {
+                "label": "v = λ \u00f7 f, which gives 0.0014 m/s.",
+                "correct": false,
+                "feedback": "That is too slow for a sound wave moving across the room. Check how to combine frequency and wavelength."
+              },
+              {
+                "label": "v = f + λ, which gives 500.7 m/s.",
+                "correct": false,
+                "feedback": "Adding hertz with meter mixes different quantities. The relationship between the three is a product."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up1-ondas"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mapa de decis\u00e3o em uma tela: grandezas dadas e pedida de um lado, as seis rela\u00e7\u00f5es da unidade do outro, com as liga\u00e7\u00f5es poss\u00edveis.",
+        "Cart\u00f5es de rela\u00e7\u00e3o com as grandezas em destaque (Q, I, t; v, f, λ; E, f) para o aluno casar com a situa\u00e7\u00e3o."
+      ]
+    }
+  ]
+}
