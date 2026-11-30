@@ -95,7 +95,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m05": {
     "title": "Digital Image Formation",
-    "description": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose.",
+    "description": "Follow a digital image from the detector to an archive where it can be traced. Learn how images are acquired, sampled, processed, displayed, and stored, and why brightness on the screen doesn't reveal the dose.",
     "unitTitle": "Digital Image Formation",
     "reward": {
       "title": "Unit complete",

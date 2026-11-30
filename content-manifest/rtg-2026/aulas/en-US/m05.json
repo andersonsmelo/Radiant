@@ -1,0 +1,2155 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m05",
+    "code": "M05",
+    "title": "Digital Image Formation",
+    "summary": "Follow a digital image from the detector to an archive where it can be traced. Learn how images are acquired, sampled, processed, displayed, and stored, and why brightness on the screen doesn't reveal the dose."
+  },
+  "sources": [
+    {
+      "id": "nibib-medical-x-rays",
+      "title": "Medical X-rays",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://nibib.nih.gov/science-education/science-topics/medical-x-rays",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional; consultada para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-rpop-digital-radiography",
+      "title": "Digital radiography (Radiation Protection of Patients)",
+      "publisher": "IAEA",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/digital-radiography",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da AIEA; consultada para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "seibert-2006-flat-panel",
+      "title": "Flat-panel detectors: how much better are they? (Seibert JA, Pediatr Radiol 2006;36 Suppl 2:173-181)",
+      "publisher": "Pediatric Radiology / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2663651/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo com texto integral gratuito no PMC; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "seibert-morin-2011-exposure-index",
+      "title": "The standardized exposure index for digital radiography (Seibert JA, Morin RL, Pediatr Radiol 2011;41:573-581)",
+      "publisher": "Pediatric Radiology / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3076558/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto com licen\u00e7a n\u00e3o comercial; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "gale-2000-modality-worklist",
+      "title": "DICOM Modality Worklist: an essential component in a PACS environment (Gale ME, Gale DR, J Digit Imaging 2000;13:101-108)",
+      "publisher": "Journal of Digital Imaging / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3452969/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Resumo e texto gratuitos no PMC; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-about",
+      "title": "About DICOM: Overview",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://www.dicomstandard.org/about",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina oficial do padr\u00e3o; consultada para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-iod-model",
+      "title": "DICOM PS3.3, Anexo A, se\u00e7\u00e3o A.1.2: IOD Entity-Relationship Model",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-patient-module",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.7.1.1: Patient Module",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-study-module",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.7.2.1: General Study Module",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.2.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-series-module",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.7.3.1: General Series Module",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.3.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-sop-common",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.12.1: SOP Common Module",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.12.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-voi-lut",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.11.2: VOI LUT Module (Window Center e Window Width)",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.2.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "dicom-dx-series",
+      "title": "DICOM PS3.3, se\u00e7\u00e3o C.8.11.1: DX Series Module (Presentation Intent Type)",
+      "publisher": "DICOM Standard (NEMA/MITA)",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Texto do padr\u00e3o DICOM; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-digital-images",
+      "title": "Physics Teaching File for Radiology Residents: Digital Images",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/intro/digital.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-display",
+      "title": "Physics Teaching File for Radiology Residents: Displaying Images (window/level settings)",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/intro/display.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-image-quality",
+      "title": "Physics Teaching File for Radiology Residents: Image Quality Overview",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/intro/quality.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-pixel-size",
+      "title": "Physics Teaching File for Radiology Residents: Effect of Pixel Size on Resolution",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/pixelsize.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-mas",
+      "title": "Physics Teaching File for Radiology Residents: Tube Current - Exposure Time Product (mAs)",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/mas.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-exposure-issues",
+      "title": "Physics Teaching File for Radiology Residents: Exposure Issues",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/issues.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-artifacts",
+      "title": "Physics Teaching File for Radiology Residents: Digital Radiography Image Artifacts",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/artifact.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "upstate-image-processing",
+      "title": "Physics Teaching File for Radiology Residents: Image Processing",
+      "publisher": "SUNY Upstate Medical University (Huda, Seibert, Ogden, Gingold, Schaetzing; apoio RSNA R&E Foundation)",
+      "url": "https://www.upstate.edu/radiology/education/rsna/processing/index.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material did\u00e1tico universit\u00e1rio aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m05-01",
+      "code": "M05.01",
+      "title": "From Detector to Archive",
+      "objective": "Put the steps in order from the detector signal to the archived image.",
+      "competency": "Ordenar aquisi\u00e7\u00e3o, convers\u00e3o e apresenta\u00e7\u00e3o da imagem digital.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Radiography room in the teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I get how my phone takes a picture. Here the beam goes through the phantom and an image pops up in seconds. What happens in between?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The detector picks up the signal, the electronics turn it into numbers, and the computer prepares the image you see."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's follow the signal from the detector to the archive. Where does it turn into numbers?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Steps of Digital Imaging",
+        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for display. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
+        "keyPoints": [
+          "Indirect conversion uses light before forming charge. Direct conversion forms charge from x-rays.",
+          "The signal is digitized, corrected, and processed before it appears on the screen.",
+          "Acquisition, processing, and display are separate steps."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M04, you traced the beam through the body. What reaches the detector?",
+          "options": [
+            {
+              "label": "An unchanged beam straight from the tube",
+              "correct": false,
+              "feedback": "An unchanged beam would produce a uniform signal. Different tissues take different amounts out of the beam."
+            },
+            {
+              "label": "A beam that varies in intensity with attenuation",
+              "correct": true,
+              "feedback": "Exactly. Each detector location receives a different amount of radiation depending on what the beam passed through. The detector converts that pattern to a signal."
+            },
+            {
+              "label": "Only scatter radiation because the primary beam is completely absorbed",
+              "correct": false,
+              "feedback": "Some of the primary beam travels through the body and carries the image information. Scatter also reaches the detector and can degrade the image."
+            },
+            {
+              "label": "Visible light from within the body during the exposure",
+              "correct": false,
+              "feedback": "Visible light can be generated inside some detectors. The body doesn't emit visible light during radiography."
+            }
+          ],
+          "help": "Imagine a shadow. Why would one part of the detector receive less radiation than the area next to it?",
+          "sourceIds": [
+            "nibib-medical-x-rays"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In an indirect flat-panel detector, put the steps in order from incoming x-rays to an image ready to display.",
+          "items": [
+            "X-rays pass through the body and reach the scintillator",
+            "The scintillator converts x-rays into light",
+            "The photodiode converts light into electrical charge",
+            "The charge is read row by row and digitized",
+            "The system corrects and processes the data for display"
+          ],
+          "feedbackCorrect": "You followed the signal from x-rays to light to charge to numbers. Correction and processing prepare the image you see.",
+          "feedbackIncorrect": "In an indirect panel, light comes before charge. The system digitizes the charge before it processes the data.",
+          "help": "Follow how the signal changes: radiation, light, electrical charge, then numbers.",
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each component to its role in image formation.",
+          "pairs": [
+            {
+              "left": "Scintillator, such as cesium iodide",
+              "right": "Converts x-rays into light"
+            },
+            {
+              "left": "Photodiode",
+              "right": "Converts light into electrical charge"
+            },
+            {
+              "left": "Amorphous selenium",
+              "right": "Converts x-rays directly into charge"
+            },
+            {
+              "left": "CR phosphor plate",
+              "right": "Stores the signal until a laser reads it"
+            }
+          ],
+          "feedbackCorrect": "You separated the three paths: indirect with a scintillator and photodiode, direct with amorphous selenium, and CR with a plate that's read by a laser.",
+          "feedbackIncorrect": "Indirect conversion uses light. Direct conversion generates charge from x-rays. In CR, the plate stores the signal for later readout.",
+          "help": "What goes into each component, and what comes out?",
+          "sourceIds": [
+            "seibert-2006-flat-panel",
+            "iaea-rpop-digital-radiography",
+            "upstate-artifacts"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the lab, the class uses a cassette-based CR system. Caio explains that the reusable phosphor plate is erased after readout. Duda finds an unlabeled cassette and can't tell whether the plate was read and erased after the last use.",
+          "prompt": "What should Duda do before using that cassette in the simulation?",
+          "options": [
+            {
+              "label": "Use it because the reader separates the new and old images automatically",
+              "correct": false,
+              "feedback": "The reader can't separate them. A residual signal would be added to the new image. Think about how the plate is prepared for reuse."
+            },
+            {
+              "label": "Tell Caio and ask him to check the plate before exposure",
+              "correct": true,
+              "feedback": "Exactly. An unerased plate could leave a residual signal on the new image. Checking it first avoids an exposure that would need to be repeated."
+            },
+            {
+              "label": "Expose the plate twice so the new signal covers the old one",
+              "correct": false,
+              "feedback": "Two exposures on one plate add the signals together and create a double exposure. That wouldn't solve the problem, and it would double the exposure unnecessarily."
+            },
+            {
+              "label": "Increase the technique settings to compensate for a possible residual signal",
+              "correct": false,
+              "feedback": "Increasing the technique settings raises exposure and leaves the old signal in place. Ask the team to check the plate."
+            }
+          ],
+          "help": "The plate stores the signal until it's read and erased. What happens if you expose it again before erasing it?",
+          "sourceIds": [
+            "upstate-artifacts"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A detector's data sheet says x-rays generate charge in an amorphous selenium layer and a transistor array reads it. Which step of indirect conversion is missing?",
+          "options": [
+            {
+              "label": "Digitizing the electrical signal",
+              "correct": false,
+              "feedback": "Both panel types read and digitize charge. That step is needed to produce a digital image."
+            },
+            {
+              "label": "Reading charge with a transistor array",
+              "correct": false,
+              "feedback": "Both panels use a transistor array to pass charge from each element to the readout electronics."
+            },
+            {
+              "label": "Processing the image for display",
+              "correct": false,
+              "feedback": "In both detector types, the data are processed after digitization. The difference comes earlier, during conversion."
+            },
+            {
+              "label": "Converting x-rays into light",
+              "correct": true,
+              "feedback": "Exactly. In a direct panel, amorphous selenium turns x-rays into charge without a light step."
+            }
+          ],
+          "help": "Compare the data sheet with the steps for an indirect panel, starting where x-rays arrive.",
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Follow the Signal",
+        "body": "You can follow the signal through detection, conversion to charge, digitization, correction, processing, display, and archiving. You can also distinguish indirect conversion, direct conversion, and CR by the path the signal takes.",
+        "line": {
+          "speaker": "lia",
+          "text": "When an image looks off, ask which step could have caused it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In an indirect detector, what does the photodiode receive and what does it produce?",
+          "options": [
+            {
+              "label": "It takes in light and produces electrical charge",
+              "correct": true,
+              "feedback": "Exactly. The photodiode converts light from the scintillator into charge. The charge is then read and digitized."
+            },
+            {
+              "label": "It takes in x-rays and produces visible light",
+              "correct": false,
+              "feedback": "That's the scintillator's job. The photodiode works with the light the scintillator produces."
+            },
+            {
+              "label": "It takes in electrical charge and produces digital values",
+              "correct": false,
+              "feedback": "The readout electronics digitize the charge after it leaves the photodiode."
+            },
+            {
+              "label": "It takes in digital values and produces shades of gray",
+              "correct": false,
+              "feedback": "Shades of gray appear at the display step. The photodiode works near the start of the chain."
+            }
+          ],
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        },
+        {
+          "prompt": "At what point does the detector signal become a set of numbers?",
+          "options": [
+            {
+              "label": "When the beam passes through the patient",
+              "correct": false,
+              "feedback": "At that point there's radiation of varying intensity. There are no digital or electrical signals yet."
+            },
+            {
+              "label": "When the scintillator gives off light",
+              "correct": false,
+              "feedback": "The light is still a continuous signal. It must be converted to charge, then read and digitized."
+            },
+            {
+              "label": "When the readout signal is digitized",
+              "correct": true,
+              "feedback": "Exactly. Digitization converts the charge read from each detector element to a numeric value."
+            },
+            {
+              "label": "When the image is opened on the monitor",
+              "correct": false,
+              "feedback": "The numbers already exist by then. Display maps them to brightness."
+            }
+          ],
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "In indirect conversion, x-rays are converted to what before they become electrical charge?",
+          "item": {
+            "prompt": "What do x-rays become first in an indirect detector?",
+            "options": [
+              {
+                "label": "Electrical charge formed directly in the semiconductor",
+                "correct": false,
+                "feedback": "That's the direct-conversion path. Indirect conversion has one step before it produces charge."
+              },
+              {
+                "label": "Light produced by the scintillator",
+                "correct": true,
+                "feedback": "Exactly. The scintillator produces light. The photodiode converts that light into electrical charge."
+              },
+              {
+                "label": "Digital values in the detector array",
+                "correct": false,
+                "feedback": "The numbers are created when the electronics digitize the readout signal."
+              },
+              {
+                "label": "Shades of gray on the monitor",
+                "correct": false,
+                "feedback": "Shades of gray belong to the display step at the end. The question asks about the first conversion."
+              }
+            ],
+            "sourceIds": [
+              "seibert-2006-flat-panel"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a CR system, the exposed plate has yet to reach the reader. Where is the image information now?",
+            "options": [
+              {
+                "label": "In the facility's archive, sent there by the cassette",
+                "correct": false,
+                "feedback": "The cassette doesn't transmit anything. A file is created after readout and digitization."
+              },
+              {
+                "label": "On the workstation monitor, ready to open",
+                "correct": false,
+                "feedback": "The workstation gets the image once the plate has been read. Before that, there are no digital data."
+              },
+              {
+                "label": "In the x-ray tube, until the next exposure",
+                "correct": false,
+                "feedback": "The tube produces the beam. Where does CR store the signal before readout?"
+              },
+              {
+                "label": "On the phosphor plate, waiting for readout",
+                "correct": true,
+                "feedback": "Exactly. The CR plate holds the signal until a laser scans it. Then the signal is digitized."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-digital-radiography",
+              "upstate-artifacts"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte esquem\u00e1tico lado a lado de um detector indireto (cintilador, fotodiodo, matriz de transistores) e de um direto (sel\u00eanio amorfo, eletrodo), com setas raios X, luz, carga e raios X, carga.",
+        "Linha do tempo horizontal com sete caixas: detec\u00e7\u00e3o, convers\u00e3o, digitaliza\u00e7\u00e3o, corre\u00e7\u00e3o, processamento, exibi\u00e7\u00e3o e arquivo."
+      ]
+    },
+    {
+      "id": "m05-02",
+      "code": "M05.02",
+      "title": "Pixels, Matrix, and Field of View",
+      "objective": "Use a simple grid to relate pixel size, matrix size, and field of view.",
+      "competency": "Relacionar amostragem espacial (pixel, matriz e campo de vis\u00e3o) em diagramas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Computer workstation in the teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I zoomed in on the practice radiograph, and it turned into a bunch of little squares."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Each square is a pixel and stores one number. Its size depends on two things. Any guesses?"
+          },
+          {
+            "speaker": "duda",
+            "text": "How big an area the image covers and how many squares fit across it?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good thought. Let's test it on a grid and see what happens."
+          }
+        ]
+      },
+      "concept": {
+        "title": "An Image Is a Grid of Numbers",
+        "body": "A digital image is a grid of pixels. Each stores the average signal in that area. The matrix tells you how many pixels there are in each direction. The field of view tells you how much area the image covers. Divide field width by the number of pixels across. A 20 cm field with 1,000 pixels across gives 0.2 mm per pixel. With the field fixed, a larger matrix gives smaller pixels that can show finer detail. Bit depth determines how many values each pixel can store. With n bits, there are 2 to the power of n values. With 8 bits, there are 256 gray levels.",
+        "keyPoints": [
+          "Pixel size equals field width divided by the number of pixels across it.",
+          "A larger matrix with the same field of view gives smaller pixels.",
+          "With n bits, each pixel can store 2 to the power of n values."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Convert units to compare pixel sizes as you did in M03. How many micrometers equal 0.2 mm?",
+          "options": [
+            {
+              "label": "2 µm",
+              "correct": false,
+              "feedback": "That multiplies by 10. A millimeter contains 1,000 micrometers. Try again using that factor."
+            },
+            {
+              "label": "20 µm",
+              "correct": false,
+              "feedback": "That uses a factor of 100. There are 1,000 micrometers in a millimeter."
+            },
+            {
+              "label": "200 µm",
+              "correct": true,
+              "feedback": "Exactly. Multiply 0.2 by 1,000 to get 200 µm. That's the scale of the radiographic pixels used in this lesson."
+            },
+            {
+              "label": "2,000 µm",
+              "correct": false,
+              "feedback": "That equals 2 mm, ten times the value in the question. Check where the decimal point goes."
+            }
+          ],
+          "help": "One millimeter equals 1,000 micrometers.",
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "An image covers 20 cm with 1,000 pixels across. What happens to pixel size if the field stays 20 cm and the matrix increases to 2,000 pixels across?",
+          "options": [
+            {
+              "label": "It halves, from 0.2 mm to 0.1 mm",
+              "correct": true,
+              "feedback": "Exactly. Twice as many pixels across the same width makes each pixel half as wide."
+            },
+            {
+              "label": "It doubles, from 0.2 mm to 0.4 mm",
+              "correct": false,
+              "feedback": "The pixel would double in size if the matrix dropped to 500 pixels. Here the matrix increases, so the same width is split into more pieces."
+            },
+            {
+              "label": "It stays the same because the field hasn't changed",
+              "correct": false,
+              "feedback": "Pixel size depends on both values. More pixels across the same field means each pixel covers less."
+            },
+            {
+              "label": "It drops to one-fourth, from 0.2 mm to 0.05 mm",
+              "correct": false,
+              "feedback": "The area drops to one-fourth. The question asks for the width of each pixel, which drops by half."
+            }
+          ],
+          "help": "Divide the field width by the new number of pixels and compare your answer with the original.",
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each setup to its pixel size in this simplified square grid.",
+          "pairs": [
+            {
+              "left": "20 cm field, 500-pixel matrix",
+              "right": "0.4 mm per pixel"
+            },
+            {
+              "left": "20 cm field, 1,000-pixel matrix",
+              "right": "0.2 mm per pixel"
+            },
+            {
+              "left": "20 cm field, 2,000-pixel matrix",
+              "right": "0.1 mm per pixel"
+            },
+            {
+              "left": "30 cm field, 1,000-pixel matrix",
+              "right": "0.3 mm per pixel"
+            }
+          ],
+          "feedbackCorrect": "You used the same calculation in all four cases. Divide field width by the number of pixels across. Changing either one changes pixel size.",
+          "feedbackIncorrect": "Use millimeters for each field width. Divide 200 mm or 300 mm by the number of pixels across.",
+          "help": "Convert the field width to millimeters before dividing it by the number of pixels across.",
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the grids from smallest to largest pixel size. All cover the same 20 cm field.",
+          "items": [
+            "2,000 \u00d7 2,000 matrix",
+            "1,000 \u00d7 1,000 matrix",
+            "500 \u00d7 500 matrix",
+            "250 \u00d7 250 matrix"
+          ],
+          "feedbackCorrect": "Exactly. With the field fixed, the largest matrix has the smallest pixels. The sizes are 0.1 mm, 0.2 mm, 0.4 mm, and 0.8 mm.",
+          "feedbackIncorrect": "Divide the same field into more pixels and each pixel gets smaller.",
+          "help": "Think about what happens when you divide the same width into more or fewer parts.",
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Caio shows two images of the same test object. Image A uses a small image receptor and has 0.1 mm pixels. Image B uses a large receptor and has 0.18 mm pixels. Duda thinks the larger image has better resolution.",
+          "prompt": "Which statement is supported by the data sheet?",
+          "options": [
+            {
+              "label": "Image B shows finer details because it covers more area",
+              "correct": false,
+              "feedback": "Covering more area doesn't improve detail. Each pixel in B represents a larger piece of the object."
+            },
+            {
+              "label": "Both show the same detail because the object is the same",
+              "correct": false,
+              "feedback": "The object is the same, but the sampling differs. Pixel size affects which details can be recorded."
+            },
+            {
+              "label": "A can show finer detail because its pixels are smaller",
+              "correct": true,
+              "feedback": "Exactly. Smaller pixels sample the object in finer steps, so A can record smaller details."
+            },
+            {
+              "label": "You can't compare without knowing the exposure technique",
+              "correct": false,
+              "feedback": "Technique settings affect things like noise. Here the question is about the sampling limit, which depends on the pixel sizes on the sheet."
+            }
+          ],
+          "help": "Image size and pixel size tell you different things. Which one limits the smallest detail that can be recorded?",
+          "sourceIds": [
+            "upstate-pixel-size"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Calculate Pixel Size and Bit Depth",
+        "body": "You can calculate pixel size from the field of view and matrix, predict what happens when either changes, and find how many values can be stored with a given bit depth.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Smaller pixels show finer detail. The next lesson looks at how that fits into overall image quality."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A grid covers 25 cm with 500 pixels across. What's the width of each pixel?",
+          "options": [
+            {
+              "label": "0.05 mm",
+              "correct": false,
+              "feedback": "That comes from dividing with the field still in centimeters. Convert it to 250 mm first, then divide by 500."
+            },
+            {
+              "label": "0.5 mm",
+              "correct": true,
+              "feedback": "Exactly. Divide 250 mm by 500 pixels to get 0.5 mm per pixel."
+            },
+            {
+              "label": "5 mm",
+              "correct": false,
+              "feedback": "At 5 mm per pixel, only 50 pixels would cover 25 cm. Check the division."
+            },
+            {
+              "label": "20 mm",
+              "correct": false,
+              "feedback": "The division is flipped. Dividing 500 by 25 gives pixels per centimeter."
+            }
+          ],
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        },
+        {
+          "prompt": "How many different values can a pixel store with 10 bits?",
+          "options": [
+            {
+              "label": "10 values",
+              "correct": false,
+              "feedback": "Ten is the number of bits. Each bit doubles the number of possible values."
+            },
+            {
+              "label": "20 values",
+              "correct": false,
+              "feedback": "Twenty is 10 times 2. Use 2 to the power of 10, doubling ten times."
+            },
+            {
+              "label": "512 values",
+              "correct": false,
+              "feedback": "512 values correspond to 9 bits. One more bit doubles that number."
+            },
+            {
+              "label": "1,024 values",
+              "correct": true,
+              "feedback": "Exactly. Two to the power of 10 gives 1,024 values, from 0 to 1,023."
+            }
+          ],
+          "sourceIds": [
+            "upstate-digital-images"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "If the field stays the same and the matrix gets larger, what happens to each pixel?",
+          "item": {
+            "prompt": "Keep the field of view fixed and increase the matrix. What happens to the pixels?",
+            "options": [
+              {
+                "label": "They shrink because the field has more divisions",
+                "correct": true,
+                "feedback": "Exactly. More pixels across the same width means smaller pixels."
+              },
+              {
+                "label": "They get larger because each pixel receives more signal",
+                "correct": false,
+                "feedback": "A larger matrix divides the same area into more pieces. Each piece gets smaller."
+              },
+              {
+                "label": "They stay the same because only field size matters",
+                "correct": false,
+                "feedback": "Pixel size depends on both field size and matrix size. Changing the matrix changes pixel size."
+              },
+              {
+                "label": "They get darker because there are more pixels on screen",
+                "correct": false,
+                "feedback": "Brightness is a display property. Here you're finding size by dividing field width by the number of pixels."
+              }
+            ],
+            "sourceIds": [
+              "upstate-digital-images"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Bit depth increases from 8 to 9 bits. What happens to the number of values each pixel can store?",
+            "options": [
+              {
+                "label": "It increases by one, from 256 to 257",
+                "correct": false,
+                "feedback": "An extra bit doubles the possible combinations."
+              },
+              {
+                "label": "It stays at 256 values",
+                "correct": false,
+                "feedback": "Every added bit changes the count. Try 2 to the power of 9."
+              },
+              {
+                "label": "It halves, from 256 to 128",
+                "correct": false,
+                "feedback": "Removing a bit would halve the count. Here a bit is added."
+              },
+              {
+                "label": "It doubles, from 256 to 512",
+                "correct": true,
+                "feedback": "Exactly. Every extra bit doubles the count. Two to the power of 9 equals 512."
+              }
+            ],
+            "sourceIds": [
+              "upstate-digital-images"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "O mesmo quadrado de 20 cm dividido em grades 4 \u00d7 4, 8 \u00d7 8 e 16 \u00d7 16, com uma r\u00e9gua mostrando o tamanho do pixel em cada uma.",
+        "Barra de tons de cinza com 1, 2, 4 e 8 bits (2, 4, 16 e 256 degraus)."
+      ]
+    },
+    {
+      "id": "m05-03",
+      "code": "M05.03",
+      "title": "Contrast, Noise, and Resolution",
+      "objective": "Use image descriptions to tell whether two images differ in contrast, noise, or sharpness.",
+      "competency": "Distinguir dimens\u00f5es de qualidade (contraste, ru\u00eddo e resolu\u00e7\u00e3o) em pares de imagens.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Image review room in the teaching lab",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Three images of the same phantom: one's washed out, one's grainy, and one's blurry. Would you call them all bad images?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I'd call all three bad. How can I be more specific?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Each word points to a different problem. What would you look for in each image?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three Ways to Describe Image Quality",
+        "body": "Contrast is the brightness difference between a structure and its surroundings. More contrast makes the structure stand out. Noise is random variation that makes the image look grainy. It increases when fewer photons reach the detector and can hide low-contrast structures. Spatial resolution is the ability to show fine details separately. Motion blur and large pixels can reduce sharpness. Contrast, noise, and resolution can vary independently. An image can be sharp and grainy or smooth and blurry. Describe what you see before looking for the cause.",
+        "keyPoints": [
+          "Contrast is the brightness difference between a structure and the background.",
+          "Noise looks like random grain and increases when fewer photons reach the detector.",
+          "With good spatial resolution, fine details appear separate. Blur reduces sharpness."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Last lesson, what happened to the finest detail the grid could show when pixels got bigger?",
+          "options": [
+            {
+              "label": "It improved because each pixel picked up more signal",
+              "correct": false,
+              "feedback": "More signal per pixel doesn't give you finer detail. Larger pixels sample the object in bigger steps."
+            },
+            {
+              "label": "It stayed the same because only the monitor affects detail",
+              "correct": false,
+              "feedback": "The monitor displays the sampled image. It can't recover detail the grid didn't record."
+            },
+            {
+              "label": "Contrast increased and the details stood out more",
+              "correct": false,
+              "feedback": "Pixel size and contrast are different properties. Think back to images A and B from the last lesson."
+            },
+            {
+              "label": "It got worse because very fine details merged",
+              "correct": true,
+              "feedback": "Exactly. With larger pixels, two nearby details can fall within one pixel and blend together."
+            }
+          ],
+          "help": "Remember the two data sheets: 0.1 mm pixels and 0.18 mm pixels.",
+          "sourceIds": [
+            "upstate-pixel-size"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Two images of the same phantom use the same tube voltage. The second uses half the tube current-time product (mAs). In this lab model, what do you expect in the second image?",
+          "options": [
+            {
+              "label": "A lighter image, as with film",
+              "correct": false,
+              "feedback": "With film, lower exposure did make the image lighter. A digital system rescales the signal, so the images may look about the same brightness."
+            },
+            {
+              "label": "More grain because fewer photons reached the detector",
+              "correct": true,
+              "feedback": "Exactly. With half as many photons, random variation is more noticeable and the image looks grainier. Brightness may stay the same."
+            },
+            {
+              "label": "Blurrier edges because the exposure time changed",
+              "correct": false,
+              "feedback": "Blur can come from motion or sampling. With a stationary phantom, reducing mAs doesn't smear the edges."
+            },
+            {
+              "label": "More contrast because there's less scatter radiation",
+              "correct": false,
+              "feedback": "Reducing mAs lowers both primary and scatter radiation proportionally. It changes the photon count and with it the noise."
+            }
+          ],
+          "help": "The mAs affects the number of photons. Which property depends on how many reach the detector?",
+          "sourceIds": [
+            "upstate-mas",
+            "upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each image description to the aspect of image quality involved.",
+          "pairs": [
+            {
+              "left": "Nodule almost the same shade as the background",
+              "right": "Low contrast"
+            },
+            {
+              "left": "Nodule much darker than the background",
+              "right": "High contrast"
+            },
+            {
+              "left": "Grainy appearance across the image",
+              "right": "High noise"
+            },
+            {
+              "left": "Nearby fine lines appear to merge",
+              "right": "Low spatial resolution"
+            }
+          ],
+          "feedbackCorrect": "You matched tone differences to contrast, grain to noise, and merged details to spatial resolution.",
+          "feedbackIncorrect": "Does the structure stand out? Is the background smooth or grainy? Are nearby details distinct?",
+          "help": "Check whether each description is about differences in shade, texture, or fine detail.",
+          "sourceIds": [
+            "upstate-image-quality"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Two images show the same chest phantom. Image 1 has sharp rib edges and a smooth texture. Image 2 has the same smooth texture, but the rib edges smear horizontally. Their overall brightness looks similar.",
+          "prompt": "What change in image quality distinguishes the second image?",
+          "options": [
+            {
+              "label": "Noise, because the texture changed",
+              "correct": false,
+              "feedback": "Both backgrounds are smooth. Look at the edges instead."
+            },
+            {
+              "label": "Contrast, because the overall brightness changed",
+              "correct": false,
+              "feedback": "The descriptions give similar overall brightness. The edges differ in how well defined they are."
+            },
+            {
+              "label": "Sharpness, because the edges blur in one direction",
+              "correct": true,
+              "feedback": "Exactly. Edges that smear in one direction suggest a loss of sharpness, often from motion during the exposure."
+            },
+            {
+              "label": "Bit depth, because there are fewer shades of gray",
+              "correct": false,
+              "feedback": "There's no evidence of fewer gray levels. The smear along the edges tells you about sharpness."
+            }
+          ],
+          "help": "Compare shades, texture, and edges separately. Where do you see the difference?",
+          "sourceIds": [
+            "upstate-image-quality"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda compares two images of a test object with a low-contrast disk. In A, the disk is visible on a smooth background. In B, the disk differs from the background by the same amount, but the background is so grainy she can't find it.",
+          "prompt": "What best explains why the disk is hard to see in image B?",
+          "options": [
+            {
+              "label": "Noise hides a low-contrast structure",
+              "correct": true,
+              "feedback": "Exactly. The disk's contrast is unchanged, but the background varies as much as the disk stands out. Noise and contrast both affect detectability."
+            },
+            {
+              "label": "Image B has lower spatial resolution",
+              "correct": false,
+              "feedback": "The case says nothing about edges or details merging. Look at the background texture."
+            },
+            {
+              "label": "The disk has lower contrast in B than in A",
+              "correct": false,
+              "feedback": "The difference in brightness is the same in both. Check what changed in the background."
+            },
+            {
+              "label": "Image B has a larger field of view",
+              "correct": false,
+              "feedback": "There's no change in the field of view. Which background property is different?"
+            }
+          ],
+          "help": "Start with what's different between A and B in the description.",
+          "sourceIds": [
+            "upstate-image-quality"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Name the Difference",
+        "body": "You can describe how two images differ in contrast, noise, or sharpness. Any one of these properties can change on its own.",
+        "line": {
+          "speaker": "caio",
+          "text": "“Bad image” leaves us guessing. “Grainy with sharp edges” tells us where to look."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A data sheet describes a structure with sharp edges and a smooth background. Its brightness is nearly the same as the surrounding tissue. What's limiting this image?",
+          "options": [
+            {
+              "label": "High noise",
+              "correct": false,
+              "feedback": "The smooth background suggests low noise. Look again at the difference in brightness."
+            },
+            {
+              "label": "Low spatial resolution",
+              "correct": false,
+              "feedback": "The structure is sharp, which tells you spatial resolution isn't the limiting factor."
+            },
+            {
+              "label": "Low contrast",
+              "correct": true,
+              "feedback": "Exactly. A small difference in brightness between the structure and its surroundings means low contrast."
+            },
+            {
+              "label": "Small matrix",
+              "correct": false,
+              "feedback": "A small matrix can limit fine detail. Here the structure is described as sharp."
+            }
+          ],
+          "sourceIds": [
+            "upstate-image-quality"
+          ]
+        },
+        {
+          "prompt": "Which description matches an image with high noise and good sharpness?",
+          "options": [
+            {
+              "label": "Sharp edges and a grainy background",
+              "correct": true,
+              "feedback": "Exactly. Sharp edges and high noise can appear together. The grain tells you about noise."
+            },
+            {
+              "label": "Smeared edges and a smooth background",
+              "correct": false,
+              "feedback": "That describes poor sharpness and low noise."
+            },
+            {
+              "label": "Sharp edges and a smooth background",
+              "correct": false,
+              "feedback": "Sharpness is good, and the smooth background indicates low noise."
+            },
+            {
+              "label": "Smeared edges and a grainy background",
+              "correct": false,
+              "feedback": "The grain indicates high noise. The smeared edges indicate poor sharpness."
+            }
+          ],
+          "sourceIds": [
+            "upstate-image-quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What do we call the grainy appearance that becomes more noticeable when fewer photons reach the detector?",
+          "item": {
+            "prompt": "What do we call the random variation that makes an image look grainy?",
+            "options": [
+              {
+                "label": "Contrast",
+                "correct": false,
+                "feedback": "Contrast describes how much a structure differs in brightness from its background."
+              },
+              {
+                "label": "Noise",
+                "correct": true,
+                "feedback": "Exactly. Noise is random variation that is more visible when fewer photons reach the detector."
+              },
+              {
+                "label": "Blur",
+                "correct": false,
+                "feedback": "Blur makes edges less distinct. Grain describes a different property."
+              },
+              {
+                "label": "Distortion",
+                "correct": false,
+                "feedback": "Distortion changes the shape of an object in the image. Here we're asking about grainy texture."
+              }
+            ],
+            "sourceIds": [
+              "upstate-image-quality",
+              "upstate-mas"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The lab compares two images of a pelvis phantom. Twice as many photons reached the detector for the second image. Everything else stayed the same. What changes in this model?",
+            "options": [
+              {
+                "label": "The edges become more distinct",
+                "correct": false,
+                "feedback": "Sharpness depends on factors like motion and sampling. Neither changed in this test."
+              },
+              {
+                "label": "Contrast between bone and soft tissue doubles",
+                "correct": false,
+                "feedback": "Twice as many photons doesn't double the brightness difference between tissues. It changes how much random variation you see."
+              },
+              {
+                "label": "The pixels get smaller",
+                "correct": false,
+                "feedback": "Field of view and matrix determine pixel size. A change in photon count leaves that grid intact."
+              },
+              {
+                "label": "The grain decreases",
+                "correct": true,
+                "feedback": "Exactly. More photons reaching the detector make random variation less noticeable, so the image looks smoother."
+              }
+            ],
+            "sourceIds": [
+              "upstate-mas"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Trio autoral do mesmo objeto de teste (disco sobre fundo): vers\u00e3o com contraste baixo, vers\u00e3o granulada e vers\u00e3o borrada, ao lado da refer\u00eancia.",
+        "Perfil de linha cruzando o disco: degrau alto ou baixo (contraste), linha tremida (ru\u00eddo) e rampa suave (borramento)."
+      ]
+    },
+    {
+      "id": "m05-04",
+      "code": "M05.04",
+      "title": "Processing and Presentation",
+      "objective": "Tell which information comes from the detector and which changes are display adjustments.",
+      "competency": "Separar dado adquirido de apar\u00eancia exibida.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Display workstation in the teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I moved the mouse and the whole image got darker. Did I ruin the practice exam?"
+          },
+          {
+            "speaker": "caio",
+            "text": "You're fine. You adjusted the display window. Let's see what actually changed."
+          },
+          {
+            "speaker": "pixel",
+            "text": "There's the data, and there's how it looks. Which one do you think the mouse can change?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Image Data and What You See",
+        "body": "After detector corrections, the image is still “for processing.” Processing can adjust contrast, enhance edges, and reduce noise for the selected anatomical region. This produces an image “for presentation.” On the display, a lookup table maps pixel values to brightness. Window level sets the pixel value shown as midgray. Window width sets the range displayed. A narrower window increases contrast on the screen. Windowing leaves the stored values intact. Where the detector saturated, pixels all reached the maximum value. No display setting can recover information the detector didn't capture.",
+        "keyPoints": [
+          "Acquired data and displayed appearance are separate.",
+          "Window level changes brightness. Window width changes display contrast.",
+          "Windowing cannot restore detail lost to saturation."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the sequence from M05.01, which step comes after detector corrections and before display?",
+          "options": [
+            {
+              "label": "Converting x-rays to light",
+              "correct": false,
+              "feedback": "That conversion happens early in an indirect detector, before the signal becomes numbers."
+            },
+            {
+              "label": "Processing for presentation",
+              "correct": true,
+              "feedback": "Exactly. The corrected data is processed before the image appears on screen."
+            },
+            {
+              "label": "Reading charge from the panel",
+              "correct": false,
+              "feedback": "Charge readout comes before digitization and correction. Think back to the sequence from the first lesson."
+            },
+            {
+              "label": "Archiving the image",
+              "correct": false,
+              "feedback": "Archiving comes at the end. Which step prepares the corrected data for display?"
+            }
+          ],
+          "help": "Think through the order: digitization, correction, then what before display?",
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "At the workstation you narrow the window width and leave the level fixed. What do you expect to see?",
+          "options": [
+            {
+              "label": "A brighter image with the same contrast",
+              "correct": false,
+              "feedback": "Changing window level can brighten or darken the image. Width controls the range of values displayed."
+            },
+            {
+              "label": "Less grain because the noise is filtered out",
+              "correct": false,
+              "feedback": "Windowing remaps gray levels. A narrow window can make the noise more visible."
+            },
+            {
+              "label": "More contrast between close values in the range",
+              "correct": true,
+              "feedback": "Exactly. A smaller range fills the same brightness scale, so nearby values are easier to tell apart."
+            },
+            {
+              "label": "Finer detail because the pixels get smaller",
+              "correct": false,
+              "feedback": "Field size and matrix set pixel size at acquisition. A window adjustment leaves the grid intact."
+            }
+          ],
+          "help": "Window width determines the range of pixel values spread between black and white on screen.",
+          "sourceIds": [
+            "upstate-display"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each action to what it changes.",
+          "pairs": [
+            {
+              "left": "Increase the window level",
+              "right": "The image looks darker on screen"
+            },
+            {
+              "left": "Narrow the window width",
+              "right": "Display contrast increases"
+            },
+            {
+              "left": "Apply edge enhancement",
+              "right": "Edges and fine details stand out more"
+            },
+            {
+              "left": "Repeat the exposure with different technique settings",
+              "right": "The data captured by the detector changes"
+            }
+          ],
+          "feedbackCorrect": "You separated three stages. Windowing changes display, enhancement changes processing, and a new exposure changes what the detector acquires.",
+          "feedbackIncorrect": "For each action, check whether it affects display, processing, or acquisition. Which one requires another exposure?",
+          "help": "Does this require another exposure or happen at the workstation?",
+          "sourceIds": [
+            "upstate-display",
+            "upstate-image-processing",
+            "seibert-morin-2011-exposure-index"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulated chest image, a strip of the lung is uniformly black. Duda tries several window settings, but nothing appears. One classmate suggests an immediate repeat. Another wants to keep filtering the image until something shows up.",
+          "prompt": "What should Duda do now?",
+          "options": [
+            {
+              "label": "Repeat at lower technique settings without asking",
+              "correct": false,
+              "feedback": "A repeat means another exposure. Describe what you found and contact your supervisor so the team can decide."
+            },
+            {
+              "label": "Keep applying filters until something shows up",
+              "correct": false,
+              "feedback": "There is no detail to recover if the detector saturated. Filtering can make it look like a structure is present when it wasn't captured."
+            },
+            {
+              "label": "Send the image as it is without documenting the finding",
+              "correct": false,
+              "feedback": "Describe the area where information appears to be missing so the team knows what the image can and cannot show."
+            },
+            {
+              "label": "Pause, describe the area, and call your supervisor",
+              "correct": true,
+              "feedback": "Exactly. An area where no window setting reveals detail suggests saturation. Describe what you see and let the team decide what to do."
+            }
+          ],
+          "help": "Where is that detail missing, in the display settings or in the data? Who decides whether to repeat?",
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Caio processes one acquisition of a practice hand with two protocols. First he selects “Hand,” then deliberately selects “Chest.” The bones stand out less in the second version. There was only one exposure.",
+          "prompt": "What changed between the two versions?",
+          "options": [
+            {
+              "label": "The amount of radiation reaching the detector",
+              "correct": false,
+              "feedback": "Both versions came from the same acquisition and the same exposure."
+            },
+            {
+              "label": "The processing applied to the same data",
+              "correct": true,
+              "feedback": "Exactly. Processing is set for the anatomical region. Using a different protocol changes the appearance while the acquired data stays the same."
+            },
+            {
+              "label": "The detector's pixel size",
+              "correct": false,
+              "feedback": "Pixel size comes from acquisition and is the same in both versions. Think about what Caio changed."
+            },
+            {
+              "label": "The position of the hand on the detector",
+              "correct": false,
+              "feedback": "There was only one exposure, with the hand in one position. The difference came later."
+            }
+          ],
+          "help": "The scenario tells you what stayed the same and what was switched. At which stage did the change happen?",
+          "sourceIds": [
+            "upstate-image-processing",
+            "seibert-morin-2011-exposure-index",
+            "dicom-dx-series"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Know What Windowing Changes",
+        "body": "You can tell whether a change affects the acquired data or the display, predict the effect of window level and width, and recognize when no adjustment can recover missing information.",
+        "line": {
+          "speaker": "lia",
+          "text": "If the image looks light or dark, ask whether you're seeing the data or what the window does to it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You adjust window level and width and then close the image. What happened to the stored pixel values?",
+          "options": [
+            {
+              "label": "They stayed the same",
+              "correct": true,
+              "feedback": "Exactly. Windowing controls how stored values are mapped to brightness. The stored values are unchanged."
+            },
+            {
+              "label": "They were overwritten with the new gray levels",
+              "correct": false,
+              "feedback": "Windowing applies a mapping at display time. The acquired data remains intact."
+            },
+            {
+              "label": "They were reduced to the range shown on the screen",
+              "correct": false,
+              "feedback": "Values outside the range display as black or white. They're still present in the file."
+            },
+            {
+              "label": "Values outside the window range were erased",
+              "correct": false,
+              "feedback": "Widening the window reveals values outside the original display range. They stayed in the file."
+            }
+          ],
+          "sourceIds": [
+            "dicom-voi-lut",
+            "upstate-display"
+          ]
+        },
+        {
+          "prompt": "Which situation can't be resolved with windowing or processing?",
+          "options": [
+            {
+              "label": "The image looks too dark on the screen",
+              "correct": false,
+              "feedback": "Try adjusting window level for a dark display. The data is available."
+            },
+            {
+              "label": "Values close together look too similar",
+              "correct": false,
+              "feedback": "A narrower window can show more difference between nearby values."
+            },
+            {
+              "label": "The detector saturated in one area",
+              "correct": true,
+              "feedback": "Exactly. The saturated pixels all have the maximum value. There's no difference in the stored values for the window to reveal."
+            },
+            {
+              "label": "The window level is poorly set for the area",
+              "correct": false,
+              "feedback": "Window level sets the value shown as midgray. You can adjust it on the display."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "upstate-exposure-issues"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "When you change the window, what changes about the image?",
+          "item": {
+            "prompt": "What does adjusting window level and width change?",
+            "options": [
+              {
+                "label": "The dose received during exposure",
+                "correct": false,
+                "feedback": "The exposure already happened. Workstation changes can't change the radiation received."
+              },
+              {
+                "label": "The values acquired by the detector",
+                "correct": false,
+                "feedback": "The acquired values stay as stored. Windowing is applied later, when pixel values are mapped to brightness."
+              },
+              {
+                "label": "How the image looks on screen",
+                "correct": true,
+                "feedback": "Exactly. Level and width change how the values are shown. The values themselves stay the same."
+              },
+              {
+                "label": "The size of the image matrix",
+                "correct": false,
+                "feedback": "The matrix is determined at acquisition. Windowing leaves the number of pixels alone."
+              }
+            ],
+            "sourceIds": [
+              "dicom-voi-lut",
+              "upstate-display"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The facility saved the “for processing” image of a test object. The medical physics team wants to view the same data with a different algorithm. What do they need to do?",
+            "options": [
+              {
+                "label": "Expose the object again with the same technique",
+                "correct": false,
+                "feedback": "The corrected data is already stored and can be processed again without a new exposure."
+              },
+              {
+                "label": "Reprocess the stored data",
+                "correct": true,
+                "feedback": "Exactly. The “for processing” image can be processed again later."
+              },
+              {
+                "label": "Adjust the window until the algorithm changes",
+                "correct": false,
+                "feedback": "Windowing affects the display. Changing the processing algorithm requires reprocessing the data."
+              },
+              {
+                "label": "Replace the detector before opening the image",
+                "correct": false,
+                "feedback": "The detector did its job at acquisition. The change concerns a later step."
+              }
+            ],
+            "sourceIds": [
+              "dicom-dx-series"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Histograma de valores de pixel com uma janela deslizante (n\u00edvel no centro, largura na extens\u00e3o) ligada a uma rampa de preto a branco.",
+        "Fluxo em quatro caixas: dado corrigido ('para processamento'), processamento por regi\u00e3o anat\u00f4mica, imagem 'para apresenta\u00e7\u00e3o' e janela na tela."
+      ]
+    },
+    {
+      "id": "m05-05",
+      "code": "M05.05",
+      "title": "DICOM, PACS, and Traceability",
+      "objective": "In a simulated study, identify the patient and series and trace where the image file went.",
+      "competency": "Reconhecer identifica\u00e7\u00e3o, s\u00e9rie e percurso do arquivo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated imaging department reception",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "I had a hand x-ray yesterday. How will my doctor see it if no one gave me a film?"
+          },
+          {
+            "speaker": "duda",
+            "text": "It stays in the imaging system, Ms. Marta. I'll check with the team on how your doctor can get it."
+          },
+          {
+            "speaker": "caio",
+            "text": "Good. What has to be accurate from the start so we can find the right image in that system?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "How Images Are Identified and Stored",
+        "body": "DICOM is the international standard for medical images and their associated information. A DICOM file contains image data and a header with the patient name and ID, date, modality, and acquisition settings. The hierarchy is patient, study, series, and image. A study groups series, and a series groups images from the same equipment and modality. Studies, series, and images have unique identifiers. PACS, the picture archiving and communication system, stores and distributes the images. A modality worklist passes order data from the information system to the equipment without manual reentry.",
+        "keyPoints": [
+          "The hierarchy is patient, study, series, and image.",
+          "The DICOM header holds patient identification and acquisition data.",
+          "PACS stores and distributes images. The worklist passes along order data without reentry."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M02, you checked laterality and side markers. Why does placing the side marker during digital image acquisition still matter?",
+          "options": [
+            {
+              "label": "Right and left can be reversed without anyone noticing",
+              "correct": true,
+              "feedback": "Exactly. Exposing a CR cassette backward can reverse right and left. The marker placed at acquisition stays with the image as a reference."
+            },
+            {
+              "label": "It increases contrast in the area being imaged",
+              "correct": false,
+              "feedback": "The side marker records laterality at acquisition. Contrast is a separate image property."
+            },
+            {
+              "label": "Files can't be saved without a side marker",
+              "correct": false,
+              "feedback": "The system can still save the file. The risk is losing the reference for laterality."
+            },
+            {
+              "label": "It reduces noise around the edges",
+              "correct": false,
+              "feedback": "Noise depends on how many photons reach the detector. Think about what a side marker records."
+            }
+          ],
+          "help": "The marker goes into place before the exposure. What could happen to the image afterward without an obvious clue?",
+          "sourceIds": [
+            "upstate-artifacts"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the DICOM levels in order from broadest to most specific.",
+          "items": [
+            "Patient",
+            "Study",
+            "Series",
+            "Image"
+          ],
+          "feedbackCorrect": "Exactly. A patient can have several studies. Each study has series, and each series contains images.",
+          "feedbackIncorrect": "Think about what contains what. A series is part of a study, and a study belongs to a patient.",
+          "help": "Start with who can have several exams and end with what stores the pixels.",
+          "sourceIds": [
+            "dicom-iod-model"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each header field to the level it identifies.",
+          "pairs": [
+            {
+              "left": "Patient name and ID",
+              "right": "Patient"
+            },
+            {
+              "left": "Accession number, which identifies the exam order",
+              "right": "Study"
+            },
+            {
+              "left": "Modality and series number",
+              "right": "Series"
+            },
+            {
+              "left": "Unique instance identifier",
+              "right": "Image"
+            }
+          ],
+          "feedbackCorrect": "You matched each piece of information to its level. That structure lets you find one specific image among thousands.",
+          "feedbackIncorrect": "Think about the hierarchy. The exam order is tied to the study. Modality is associated with the series. Each image has its own identifier.",
+          "help": "Does each piece of data belong to a person, the full exam, a set of images, or one image?",
+          "sourceIds": [
+            "dicom-patient-module",
+            "dicom-study-module",
+            "dicom-series-module",
+            "dicom-sop-common"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different birthday. No exposure has been made. A classmate suggests editing the name afterward.",
+          "prompt": "What should Duda do?",
+          "options": [
+            {
+              "label": "Take the image and edit the header later",
+              "correct": false,
+              "feedback": "The image would be linked to another person. Editing the record on her own is outside Duda's role. Resolve the discrepancy before exposing."
+            },
+            {
+              "label": "Pause and report the mismatch to the team",
+              "correct": true,
+              "feedback": "Exactly. A different name and date of birth suggest the wrong record. Duda should pause and call the team before any exposure."
+            },
+            {
+              "label": "Create a new record herself and carry on with the exam",
+              "correct": false,
+              "feedback": "Creating a record on her own can duplicate or mix up patient records. Using the worklist avoids manual entry."
+            },
+            {
+              "label": "Pick the closest name on the list and continue",
+              "correct": false,
+              "feedback": "Similar names don't confirm identity. With two identifiers that disagree, continuing could mean imaging the wrong patient."
+            }
+          ],
+          "help": "The image inherits the patient information selected in the worklist. What happens if it belongs to someone else?",
+          "sourceIds": [
+            "gale-2000-modality-worklist",
+            "dicom-patient-module"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Days after a simulation, a mannequin wrist image is missing from the workstation. A classmate suggests a repeat exposure. Caio remembers that the image was sent to PACS that day.",
+          "prompt": "Before considering any repeat, how should you trace the file?",
+          "options": [
+            {
+              "label": "Repeat the exposure because it's faster than searching",
+              "correct": false,
+              "feedback": "That means exposing again when the issue might be a missing search result. Look for the existing file first."
+            },
+            {
+              "label": "Reprocess another image of the same mannequin",
+              "correct": false,
+              "feedback": "Another image can't replace the one that's missing. Trace the file that was sent."
+            },
+            {
+              "label": "Search PACS by name, date, and identifier",
+              "correct": true,
+              "feedback": "Exactly. Search by name, date, modality, and identifier before considering another exposure. If you can't find the image, tell the team what you found."
+            },
+            {
+              "label": "Delete older studies to free up space",
+              "correct": false,
+              "feedback": "Deleting studies could destroy records and won't help locate the image. Follow the file's path."
+            }
+          ],
+          "help": "The file was sent. Which details would help you find it?",
+          "sourceIds": [
+            "iaea-rpop-digital-radiography"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Trace the Right Image",
+        "body": "You can follow the hierarchy from patient to image, read what's in a DICOM header, and trace the file from equipment to PACS. If patient identifiers don't match, pause and contact the team.",
+        "line": {
+          "speaker": "caio",
+          "text": "Even a good image becomes a problem if it's linked to the wrong patient. Verify identity before you expose."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the DICOM hierarchy, what do images in a series have in common?",
+          "options": [
+            {
+              "label": "The same unique instance identifier",
+              "correct": false,
+              "feedback": "Each image instance has its own identifier."
+            },
+            {
+              "label": "Different patients imaged on the same day",
+              "correct": false,
+              "feedback": "A series belongs to one study, and a study belongs to one patient."
+            },
+            {
+              "label": "The same display window fixed in the file",
+              "correct": false,
+              "feedback": "Window settings are display adjustments. They don't define a series."
+            },
+            {
+              "label": "One study, the same equipment and modality",
+              "correct": true,
+              "feedback": "Exactly. A series groups images of one study made on the same equipment with the same modality."
+            }
+          ],
+          "sourceIds": [
+            "dicom-iod-model"
+          ]
+        },
+        {
+          "prompt": "Which system stores the images and makes them available elsewhere on the network?",
+          "options": [
+            {
+              "label": "The PACS",
+              "correct": true,
+              "feedback": "Exactly. PACS receives images from imaging equipment, archives them, and makes them available at workstations."
+            },
+            {
+              "label": "The modality worklist",
+              "correct": false,
+              "feedback": "The worklist takes order data to the equipment. It doesn't store images."
+            },
+            {
+              "label": "The digital detector",
+              "correct": false,
+              "feedback": "The detector acquires the signal. A separate system archives the images later."
+            },
+            {
+              "label": "The DICOM header",
+              "correct": false,
+              "feedback": "The header is part of an image file and holds information about it. It doesn't archive the file."
+            }
+          ],
+          "sourceIds": [
+            "gale-2000-modality-worklist",
+            "iaea-rpop-digital-radiography"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "In DICOM, a study can contain one or more of what, each containing images?",
+          "item": {
+            "prompt": "What comes between the study and the image in the DICOM hierarchy?",
+            "options": [
+              {
+                "label": "The patient",
+                "correct": false,
+                "feedback": "The patient is above the study, at the top of the hierarchy."
+              },
+              {
+                "label": "The series",
+                "correct": true,
+                "feedback": "Exactly. A study contains series. Each series contains images."
+              },
+              {
+                "label": "The modality worklist",
+                "correct": false,
+                "feedback": "The worklist sends data to imaging equipment. The hierarchy organizes the images themselves."
+              },
+              {
+                "label": "The PACS",
+                "correct": false,
+                "feedback": "PACS archives images. A series is the organizational level between study and image."
+              }
+            ],
+            "sourceIds": [
+              "dicom-iod-model"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate wants to know which exposure settings were used for a test image from a direct digital system. Its appearance doesn't help. Where should they look first?",
+            "options": [
+              {
+                "label": "At the overall brightness of the image",
+                "correct": false,
+                "feedback": "Brightness reflects processing and window settings. It doesn't reveal the exposure parameters."
+              },
+              {
+                "label": "At the size of the file",
+                "correct": false,
+                "feedback": "File size depends on things like the matrix and bit depth. It doesn't tell you the exposure settings."
+              },
+              {
+                "label": "In the image's DICOM header",
+                "correct": true,
+                "feedback": "Exactly. In direct digital systems, exposure parameters are usually recorded in the DICOM header."
+              },
+              {
+                "label": "In the name of the folder on the computer",
+                "correct": false,
+                "feedback": "Folder and file names are unreliable for acquisition details. Look inside the file itself."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-digital-radiography"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "\u00c1rvore com paciente, estudo, s\u00e9ries e imagens, com etiqueta do identificador em cada n\u00edvel.",
+        "Mapa do percurso: sistema de informa\u00e7\u00e3o, lista de trabalho, equipamento, PACS e esta\u00e7\u00e3o de visualiza\u00e7\u00e3o."
+      ]
+    },
+    {
+      "id": "m05-06",
+      "code": "M05.06",
+      "title": "Find the Source of an Image Problem",
+      "objective": "Use a clue to identify the likely stage of an image problem without inferring dose from how the image looks.",
+      "competency": "Localizar a etapa prov\u00e1vel de uma falha sem confundir apar\u00eancia com dose.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Teaching lab image review",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Time to play detective. Four practice images have problems. We're here to figure out when the problem started."
+          },
+          {
+            "speaker": "duda",
+            "text": "This one looks light. Does that mean it got less radiation?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Maybe with film. In digital imaging, what can the brightness on the screen actually tell you about exposure?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Let the Clue Point to the Stage",
+        "body": "Grain suggests a weak detector signal. A straight line suggests a readout or detector issue. Regular bands suggest interference between the grid and pixel sampling. Unusual contrast suggests processing. If windowing fixes brightness, look to display. Incorrect patient data points to identification. Brightness cannot measure exposure. The system rescales the signal, so an overexposed image can look good. The exposure index estimates detector exposure from a region of the image. It does not measure patient dose. A poorly selected region or incorrect body part can skew the index. When in doubt, describe what you see and call the team.",
+        "keyPoints": [
+          "Describe the clue before naming the stage.",
+          "You can't infer exposure or dose from display brightness.",
+          "The exposure index describes detector exposure."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "ordering",
+          "role": "prerequisite",
+          "prompt": "Recall the first lesson. Put the steps in order from the beam to the archive.",
+          "items": [
+            "Signal detection and conversion",
+            "Digitization and corrections",
+            "Processing for presentation",
+            "On-screen display",
+            "Archiving in PACS"
+          ],
+          "feedbackCorrect": "Use this sequence as your map. Each problem in this lesson can be traced to a stage in the process.",
+          "feedbackIncorrect": "Trace the signal from detection through conversion to numbers, correction, processing, display, and archiving.",
+          "help": "The signal becomes numbers before it can be processed. Processing prepares it for display.",
+          "sourceIds": [
+            "seibert-2006-flat-panel"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each clue to the stage where the problem probably began.",
+          "pairs": [
+            {
+              "left": "Graininess across the whole image",
+              "right": "Acquisition: weak detector signal"
+            },
+            {
+              "left": "A straight bright line across the image",
+              "right": "Plate readout or detector"
+            },
+            {
+              "left": "A dark image that windowing fixes",
+              "right": "Display"
+            },
+            {
+              "left": "An image filed under a different patient",
+              "right": "Identification and archiving"
+            }
+          ],
+          "feedbackCorrect": "You linked each clue to a likely stage. Describe what you see first, then trace where it came from.",
+          "feedbackIncorrect": "Does the clue concern signal strength, readout, display, or patient records?",
+          "help": "Could the clue have started in the signal, the reader, the display, or the patient record?",
+          "sourceIds": [
+            "upstate-exposure-issues",
+            "upstate-artifacts",
+            "upstate-display",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "A lateral CR image of a skull phantom was made with a stationary grid. Regular wavy bands cover the image and don't follow the anatomy. Grain looks normal, edges are sharp, and the patient information is correct.",
+          "prompt": "Which stage is the most likely source of the problem?",
+          "options": [
+            {
+              "label": "Display: the window is too narrow",
+              "correct": false,
+              "feedback": "A narrow window changes how gray levels appear. It doesn't produce a regular pattern over the whole image."
+            },
+            {
+              "label": "Identification: the study was saved to the wrong series",
+              "correct": false,
+              "feedback": "The identification is correct in this example. The clue is in the image itself."
+            },
+            {
+              "label": "Motion: the phantom shifted during the exposure",
+              "correct": false,
+              "feedback": "Motion blurs edges, which are sharp here. A repeating pattern suggests something else."
+            },
+            {
+              "label": "Sampling: the grid interfered with pixel sampling",
+              "correct": true,
+              "feedback": "Exactly. Sampling the regularly spaced strips of a stationary grid can produce a moire interference pattern across the image."
+            }
+          ],
+          "help": "The pattern doesn't follow the phantom's anatomy. What else in this setup has a regular structure?",
+          "sourceIds": [
+            "upstate-artifacts"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Three images of the abdominal phantom look smooth. In this system, the exposure index rises as more radiation reaches the detector. All three readings are well above the exam target. A classmate says, “They look great. Keep the same settings.”",
+          "prompt": "What should Duda do before the next image?",
+          "options": [
+            {
+              "label": "Keep the same technique settings because the images look good",
+              "correct": false,
+              "feedback": "An overexposed image can still look good. Judging by appearance alone can let exposure rise unnoticed."
+            },
+            {
+              "label": "Lower the technique settings on her own until the image is grainy",
+              "correct": false,
+              "feedback": "Making the image grainy creates another problem. The decision belongs to the team. Bring the readings to your supervisor."
+            },
+            {
+              "label": "Record the values and alert her supervisor before continuing",
+              "correct": true,
+              "feedback": "Exactly. The above-target index is a clue she couldn't get from looking at the image. Reporting it gives the team a chance to review the technique."
+            },
+            {
+              "label": "Adjust the window so the image looks less exposed",
+              "correct": false,
+              "feedback": "Windowing changes the display. It leaves detector exposure and the index unchanged."
+            }
+          ],
+          "help": "What tells you about detector exposure, the image's appearance or the exposure index?",
+          "sourceIds": [
+            "seibert-morin-2011-exposure-index",
+            "upstate-exposure-issues",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "A knee phantom contains a metal implant. The image looks good, but its exposure index differs considerably from images made with the same technique on the same phantom without the implant.",
+          "prompt": "Which possibility fits what you learned before drawing any conclusion about dose?",
+          "options": [
+            {
+              "label": "The system misidentified the relevant image region",
+              "correct": true,
+              "feedback": "Exactly. The index depends on which region the system analyzes. A metal implant can interfere with that step. Describe the discrepancy and bring it to the team."
+            },
+            {
+              "label": "The metal implant increased dose throughout the phantom",
+              "correct": false,
+              "feedback": "The index concerns the detector. With the technique unchanged, it doesn't support that conclusion about dose to the phantom."
+            },
+            {
+              "label": "The workstation monitor is set to the wrong brightness",
+              "correct": false,
+              "feedback": "The exposure index comes from acquired data. Monitor brightness does not enter into the calculation."
+            },
+            {
+              "label": "PACS changed the values when it archived the image",
+              "correct": false,
+              "feedback": "PACS archives the data it receives. The acquisition system calculates the index before sending the image."
+            }
+          ],
+          "help": "The system calculates the index by analyzing the image. What's different in this image compared with the others?",
+          "sourceIds": [
+            "seibert-morin-2011-exposure-index"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describe, Trace, and Report",
+        "body": "You can describe a clue and identify whether it points to acquisition, readout, processing, display, or identification. Use the record to assess exposure. If the index is off target or you're unsure, document it and call the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "The image can look great with the wrong settings. Check the exposure record."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A digital image looks light on the screen. What does that tell you about the exposure?",
+          "options": [
+            {
+              "label": "Exposure was lower than needed",
+              "correct": false,
+              "feedback": "That was a clue with film. In a digital image, lower detector exposure can show up as grain."
+            },
+            {
+              "label": "Nothing about the exposure",
+              "correct": true,
+              "feedback": "Exactly. Processing rescales the signal and windowing controls how bright it appears. A light image doesn't tell you the exposure."
+            },
+            {
+              "label": "Exposure was higher than needed",
+              "correct": false,
+              "feedback": "An image can look good with too much exposure. Its brightness doesn't tell you that happened."
+            },
+            {
+              "label": "The exposure index was on target",
+              "correct": false,
+              "feedback": "You have to read the exposure index in the system. You can't see it in the brightness."
+            }
+          ],
+          "sourceIds": [
+            "seibert-morin-2011-exposure-index",
+            "upstate-exposure-issues"
+          ]
+        },
+        {
+          "prompt": "What does the exposure index tell you?",
+          "options": [
+            {
+              "label": "The effective dose the patient received",
+              "correct": false,
+              "feedback": "Patient dose depends on technique, body size, and the irradiated area. The exposure index doesn't calculate it."
+            },
+            {
+              "label": "The average brightness of the displayed image",
+              "correct": false,
+              "feedback": "Brightness is a display property. The index is calculated from the acquired data."
+            },
+            {
+              "label": "The number of repeat images in the study",
+              "correct": false,
+              "feedback": "The study record tells you about repeats. The index describes an individual exposure."
+            },
+            {
+              "label": "An estimate of detector exposure",
+              "correct": true,
+              "feedback": "Exactly. It estimates the radiation that reached the detector and gives feedback on technique. It isn't a measure of patient dose."
+            }
+          ],
+          "sourceIds": [
+            "seibert-morin-2011-exposure-index"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What does low detector exposure tend to add to a digital image?",
+          "item": {
+            "prompt": "How does low detector exposure usually appear in a digital image?",
+            "options": [
+              {
+                "label": "A lighter image, as with film",
+                "correct": false,
+                "feedback": "Digital processing rescales the signal, so brightness tends to look similar. Look for a different clue."
+              },
+              {
+                "label": "More grain",
+                "correct": true,
+                "feedback": "Exactly. With fewer photons at the detector, noise can give the image a grainy appearance."
+              },
+              {
+                "label": "A darker image, as with film",
+                "correct": false,
+                "feedback": "Film got darker with too much exposure. We're looking at too little detector exposure in a digital system."
+              },
+              {
+                "label": "Straight lines across the image",
+                "correct": false,
+                "feedback": "Straight lines suggest a detector or readout problem. They don't tell you how much signal arrived."
+              }
+            ],
+            "sourceIds": [
+              "seibert-morin-2011-exposure-index",
+              "upstate-exposure-issues"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A test image has unusual contrast. The team reprocesses the same data with the appropriate anatomical protocol. It looks normal with no repeat exposure. Where was the problem?",
+            "options": [
+              {
+                "label": "In detector acquisition",
+                "correct": false,
+                "feedback": "The same acquired data produced an acceptable image when reprocessed. Acquisition was adequate."
+              },
+              {
+                "label": "In patient identification",
+                "correct": false,
+                "feedback": "The scenario gives no indication of a patient information mix-up. Appearance changed when the protocol changed."
+              },
+              {
+                "label": "In the PACS archive",
+                "correct": false,
+                "feedback": "The archived data was intact and could be reprocessed."
+              },
+              {
+                "label": "In processing",
+                "correct": true,
+                "feedback": "Exactly. The acquired data was fine. Using the appropriate processing protocol restored the expected appearance."
+              }
+            ],
+            "sourceIds": [
+              "upstate-image-processing",
+              "dicom-dx-series"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cadeia de cinco etapas com um cart\u00e3o de pista encaix\u00e1vel em cada uma (granulado, linha, contraste estranho, tela escura, pasta errada).",
+        "Par autoral: a mesma imagem com \u00edndice de exposi\u00e7\u00e3o no alvo e muito acima do alvo, visualmente quase id\u00eanticas, com o indicador ao lado."
+      ]
+    }
+  ]
+}
