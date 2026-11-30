@@ -131,7 +131,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m07": {
     "title": "Musculoskeletal Positioning",
-    "description": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations.",
+    "description": "Connect bony landmarks of the limbs, shoulder and pelvic girdles, and spine to basic projections. Check alignment and coverage, and adapt safely to patient limitations.",
     "unitTitle": "Musculoskeletal Positioning",
     "reward": {
       "title": "Unit complete",
