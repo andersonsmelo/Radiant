@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m17",
+    "code": "M17",
+    "title": "Patient Safety in the Exam Room",
+    "summary": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
+  },
+  "sources": [
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology and European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Attribution: ESR and EFRS (2019). Original synthesis and activities adapted into English; not a direct copy; no endorsement by the authors."
+    },
+    {
+      "id": "vic-quedas-hospital",
+      "title": "Falls (older people in hospital)",
+      "publisher": "Department of Health, State Government of Victoria, Australia",
+      "url": "https://health.vic.gov.au/older-people-in-hospital/falls-mobility-and-self-care/falls",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Institutional page consulted for environmental hazards, locked brakes, and calling for help; no text reproduction."
+    },
+    {
+      "id": "ott-emergencia-radiologia-2011",
+      "title": "Patients' Instability, Emergency Response, and Outcomes in the Radiology Department",
+      "publisher": "American Journal of Critical Care (2011), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3667404",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for emergency call triggers and calling by anyone present; no text reproduction."
+    },
+    {
+      "id": "pmc-movimento-paciente-dor-2023",
+      "title": "Radiographers' decision-making processes in the movement of pain-afflicted adult trauma patients in planar diagnostic imaging",
+      "publisher": "Via PubMed Central (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10500107/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for explaining the procedure to the patient and transfer aids; no text reproduction."
+    },
+    {
+      "id": "openstax-transferencia-2023",
+      "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "CC BY-NC-SA 4.0 material consulted only for factual reference on number of staff and calling for extra help; no text or figures reproduced."
+    },
+    {
+      "id": "bcit-transferencias-2015",
+      "title": "Clinical Procedures for Safer Patient Care, 3.7 Patient Transfers",
+      "publisher": "British Columbia Institute of Technology (BCIT), via eCampusOntario Pressbooks",
+      "url": "https://ecampusontario.pressbooks.pub/clinicalskills/chapter/3-7-transfers-and-ambulation/",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Attribution: BCIT (2015). Consulted for two patient identifiers, number of staff, explanation, securing lines, brakes, and comfort; original synthesis, no endorsement."
+    },
+    {
+      "id": "odeh-superficies-radiologia-2023",
+      "title": "Radiology Department: A Potential Source of Multidrug-Resistant Microorganisms: A Cross-Sectional Study at Tertiary Hospital",
+      "publisher": "Odeh, Abatli, and Qadi, Canadian Journal of Infectious Diseases and Medical Microbiology (2023), via Europe PMC (PMC10749721)",
+      "url": "https://europepmc.org/article/PMC/PMC10749721",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Attribution: Odeh, Abatli, and Qadi (2023). Consulted for keyboards and door handles as high-touch surfaces; original synthesis, no endorsement."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m17-01",
+      "code": "M17.01",
+      "title": "When Identification Fails",
+      "objective": "Today you will learn to pause and call the team when an ID check does not match or the patient cannot respond.",
+      "competency": "Act when wristband, order, and patient response are not enough to verify identity, or when the patient cannot respond.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated CT room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Mr. Jorge arrived on a stretcher, very drowsy. His wristband matches the order sheet, but he only mumbles when I call him."
+          },
+          {
+            "speaker": "duda",
+            "text": "So we already know who he is, right? The name on the wristband is the same as the order."
+          },
+          {
+            "speaker": "pixel",
+            "text": "When the person can't respond, what part of the ID check is missing?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "When the patient cannot confirm",
+        "body": "A routine ID check asks the patient to state their full name and date of birth so you can compare them with the wristband. That check depends on their response. When the patient is drowsy, unresponsive, or missing a wristband, the check is incomplete. A name sign above the bed does not replace it, because signs can be wrong. The facility defines how to verify identity in these cases: you pause, describe what is missing, and call the team. Identity is verified before every procedure, not only at reception.",
+        "keyPoints": [
+          "Without a response or a wristband, the ID check is incomplete.",
+          "The facility defines how to verify a patient who cannot respond."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the simulated reception area, two patients with the last name Lima are waiting side by side. Which check tells them apart?",
+          "options": [
+            {
+              "label": "Call out \"Ms. Lima\" and see who stands up first",
+              "correct": false,
+              "feedback": "Whoever stands up first could be the other Ms. Lima: calling only the last name does not separate them."
+            },
+            {
+              "label": "Ask each for full name and birth date, then match the wristband",
+              "correct": true,
+              "feedback": "Both identifiers, compared against each patient's wristband, tell the two patients apart."
+            },
+            {
+              "label": "Call the one who arrived first, since the queue runs in order",
+              "correct": false,
+              "feedback": "Arrival order does not verify identity: the check relies on the patient's own identifiers."
+            },
+            {
+              "label": "Ask one patient to confirm the other patient's last name",
+              "correct": false,
+              "feedback": "One patient cannot confirm another's identity: each person must be verified using their own details."
+            }
+          ],
+          "help": "Think about the identifiers only that specific person can give about themselves.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the four sources used in an ID check by tapping a tag and its spot in the scene.",
+          "diagramId": "conferencia-de-identidade",
+          "points": [
+            {
+              "label": "ID wristband",
+              "x": 0.3223,
+              "y": 0.5237,
+              "where": "the short blue band on the lying person's arm",
+              "alvo": "Pulseira no punho"
+            },
+            {
+              "label": "Printed order",
+              "x": 0.4862,
+              "y": 0.3921,
+              "where": "a lined sheet held by the standing staff member",
+              "alvo": "Pedido impresso"
+            },
+            {
+              "label": "Screen record",
+              "x": 0.8581,
+              "y": 0.3293,
+              "where": "top right, the blue display mounted on a stand",
+              "alvo": "Registro na tela"
+            },
+            {
+              "label": "Spoken response",
+              "x": 0.16,
+              "y": 0.3984,
+              "where": "on the left, the round head resting on the stretcher",
+              "alvo": "Fala do paciente (cabeça)"
+            }
+          ],
+          "distractors": [
+            "Bedside name sign"
+          ],
+          "feedbackCorrect": "That is it: wristband, order, screen, and the patient's spoken response are cross-checked, while the bedside sign is left out.",
+          "feedbackIncorrect": "One or more tags are in the wrong spot: try again, thinking about what each source tells you about the patient.",
+          "help": "Start with what is attached directly to the patient.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda is in the room with you. Help her decide what to do about Mr. Jorge, who arrived drowsy and does not answer his name.",
+          "turns": [
+            {
+              "line": "Mr. Jorge is drowsy and just mumbles. His wristband matches the sheet. Can I start the exam?",
+              "options": [
+                {
+                  "label": "Go ahead, the wristband and the order already tell us who he is.",
+                  "correct": false,
+                  "reply": "Okay, I will move him to the table now."
+                },
+                {
+                  "label": "Go ahead, as long as he mumbles something when you call his name.",
+                  "correct": false,
+                  "reply": "I will call his name and see if he mumbles."
+                },
+                {
+                  "label": "Not yet: we still need his response, so let's call for support.",
+                  "correct": true,
+                  "reply": "Got it, I will notify the team and wait for guidance."
+                }
+              ]
+            },
+            {
+              "line": "His companion says, \"Yes, that's Jorge, go ahead with the exam.\" What do we tell her?",
+              "options": [
+                {
+                  "label": "Thank her and say the team handles the ID check.",
+                  "correct": true,
+                  "reply": "Sure, we will wait for the team."
+                },
+                {
+                  "label": "Take her word for it and start, since she knows the patient well.",
+                  "correct": false,
+                  "reply": "Let's start the exam now, then."
+                },
+                {
+                  "label": "Ask her to write his name on the imaging order sheet and sign it.",
+                  "correct": false,
+                  "reply": "I will grab a pen so she can write it down."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nice work: without the patient's response, you pause and let the team verify identity under facility policy.",
+          "feedbackIncorrect": "Review each turn: when the ID check is incomplete, someone else's word does not replace it and the team must be called.",
+          "help": "Think about who decides how to verify identity when the patient cannot answer.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each arrival scenario into the group it belongs to.",
+          "categories": [
+            "Verify and proceed",
+            "Pause and call team"
+          ],
+          "items": [
+            {
+              "label": "Patient states name and birth date matching wristband",
+              "category": "Verify and proceed"
+            },
+            {
+              "label": "Patient checked at reception, now ready to start exam",
+              "category": "Verify and proceed"
+            },
+            {
+              "label": "Drowsy patient who cannot answer questions",
+              "category": "Pause and call team"
+            },
+            {
+              "label": "Patient's wrist has no wristband on it",
+              "category": "Pause and call team"
+            },
+            {
+              "label": "Last name on wristband differs from the imaging order",
+              "category": "Pause and call team"
+            }
+          ],
+          "feedbackCorrect": "You separated complete ID checks from situations that require calling the team.",
+          "feedbackIncorrect": "Ask of each case: are both sides of the ID check complete, or is something missing or mismatched?",
+          "help": "Look at whether the patient can respond and whether the wristband is present and matches.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "A sleeping patient arrives on a stretcher for a simulated MRI. Judge each statement about verifying her identity.",
+          "statements": [
+            {
+              "text": "Matching the wristband to the order sheet completes the check even without her response.",
+              "correct": false,
+              "feedback": "The part that relies on the patient is missing: without it, describe what is missing and call the team."
+            },
+            {
+              "text": "When the patient cannot respond, describe what is missing and call the team.",
+              "correct": true,
+              "feedback": "Describing what is missing and calling for support is the right action when the check is incomplete."
+            },
+            {
+              "text": "The name card clipped to the stretcher counts as proof of who is lying there.",
+              "correct": false,
+              "feedback": "A name card on a stretcher or bed can be wrong: it never replaces checking the patient and wristband."
+            },
+            {
+              "text": "Even if checked earlier, the patient is verified again before the procedure.",
+              "correct": true,
+              "feedback": "Identity is confirmed before every procedure, not only at initial check-in."
+            }
+          ],
+          "feedbackCorrect": "You treated an incomplete ID check as a reason to pause rather than guess.",
+          "feedbackIncorrect": "Reread the concept: the check only closes with the patient and wristband together, and doubts go to the team.",
+          "help": "For each statement, ask whether it completes the ID check or only seems to.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know when an ID check fails",
+        "body": "Now you recognize when a patient cannot respond or lacks a wristband, know that bedside signs and bystanders do not replace verification, and call the team instead of assuming.",
+        "line": {
+          "speaker": "lia",
+          "text": "Pausing to verify takes a minute. Assuming can cost far more."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Mr. Jorge's companion says, \"That's him, go ahead.\" Mr. Jorge is asleep and has no wristband. What is your role?",
+          "options": [
+            {
+              "label": "Start the exam, since someone who knows him confirmed his name",
+              "correct": false,
+              "feedback": "A companion's word does not complete verification when both the wristband and patient response are missing."
+            },
+            {
+              "label": "Write his name on a blank wristband with the companion's help",
+              "correct": false,
+              "feedback": "Creating or altering patient identification on your own is outside a student's role."
+            },
+            {
+              "label": "Pause and notify the team that his wristband and response are missing",
+              "correct": true,
+              "feedback": "Describing what is missing and asking for support is the proper step when the ID check is incomplete."
+            },
+            {
+              "label": "Wait for the patient to wake up on his own before telling anyone",
+              "correct": false,
+              "feedback": "Waiting in silence leaves the issue unresolved: the team needs to know right away."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "In which situation is the ID check complete so you can proceed?",
+          "options": [
+            {
+              "label": "Ms. Marta is asleep, and her wristband matches the imaging order",
+              "correct": false,
+              "feedback": "Without her response, the check is only half done, even if the wristband matches."
+            },
+            {
+              "label": "A companion gives his name, and Mr. Jorge has no wristband on",
+              "correct": false,
+              "feedback": "Someone else's word does not replace the wristband or the patient's own response."
+            },
+            {
+              "label": "Mr. Jorge states his name and birth date, matching his wristband",
+              "correct": true,
+              "feedback": "Two identifiers spoken by the patient and matched to the wristband complete the ID check."
+            },
+            {
+              "label": "The sign above the bed shows the exact same name as the order",
+              "correct": false,
+              "feedback": "A bedside sign can be outdated or wrong and never verifies a patient's identity."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if the patient cannot respond, the ID check is not...",
+          "item": {
+            "prompt": "Mr. Jorge does not respond when you call his name. What is the next step?",
+            "options": [
+              {
+                "label": "Proceed, since the wristband already shows the right name",
+                "correct": false,
+                "feedback": "A matching wristband without a patient response leaves the ID check incomplete."
+              },
+              {
+                "label": "Notify the team that he is unresponsive and wait for guidance",
+                "correct": true,
+                "feedback": "Describing what is missing and waiting for team guidance resolves the uncertainty safely."
+              },
+              {
+                "label": "Ask the patient in the next bay if they recognize Mr. Jorge",
+                "correct": false,
+                "feedback": "Another patient cannot verify anyone's identity."
+              },
+              {
+                "label": "Check the sign posted above his bed and move forward",
+                "correct": false,
+                "feedback": "A bed sign can be wrong and never replaces the ID check."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another room, a patient answers clearly, but her wristband is faded and unreadable. What do you do?",
+            "options": [
+              {
+                "label": "Write down the name she gives you on scrap paper and proceed",
+                "correct": false,
+                "feedback": "Relying on her answer alone leaves the wristband unverified."
+              },
+              {
+                "label": "Proceed with the exam because she answered clearly enough",
+                "correct": false,
+                "feedback": "Her response is only one side: the wristband must also be verified."
+              },
+              {
+                "label": "Ask Duda to guess the faded letters printed on the wristband",
+                "correct": false,
+                "feedback": "Guessing faded letters is assuming, not verifying."
+              },
+              {
+                "label": "Pause and notify the team about the unreadable wristband",
+                "correct": true,
+                "feedback": "An unreadable wristband cannot be matched: describe the issue and ask for support."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-02",
+      "code": "M17.02",
+      "title": "Before Anyone Falls",
+      "objective": "Today you will learn to spot fall hazards in the exam room and fix what is within your role before moving the patient.",
+      "competency": "Recognize room hazards that contribute to falls and correct what falls within the student's role before moving the patient.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room, before a transfer",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Ms. Marta is moving from the stretcher to the table. I was about to ask her to get up."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hold on. Check the room before you check her. What is unlocked, slippery, or pulled tight?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "A fall almost always starts before anyone moves. Where are the warning signs?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Scan the room before moving",
+        "body": "Hospital falls happen when patient factors meet room hazards. Environmental hazards include clutter, tubing or spills on the floor, equipment needing repair, and unlocked wheels. Before moving a patient, scan the room and fix what belongs to your role: lock the wheels and clear obstacles. IV lines, catheters, and drains must stay secure so they do not pull out during movement: if a line is pulled tight, call the team. In this lesson's scene, a locked wheel has its brake block resting down on it.",
+        "keyPoints": [
+          "Fix environmental hazards before anyone moves.",
+          "IV lines, catheters, and drains belong to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ms. Marta arrives in the room from another department. Which check from the last lesson still applies before any procedure?",
+          "options": [
+            {
+              "label": "Check the name printed on the sign above her bed",
+              "correct": false,
+              "feedback": "A bedside sign can be wrong, so it does not count as an ID check."
+            },
+            {
+              "label": "Match her spoken name and birth date with her wristband",
+              "correct": true,
+              "feedback": "Two spoken identifiers matched against the wristband is the check repeated before every procedure."
+            },
+            {
+              "label": "Rely on the ID check done at reception and proceed",
+              "correct": false,
+              "feedback": "Verifying before each procedure is the rule: reception check-in alone is not enough."
+            },
+            {
+              "label": "Ask her companion to state her name and move ahead",
+              "correct": false,
+              "feedback": "A companion's word does not replace verifying the patient and wristband."
+            }
+          ],
+          "help": "Remember what you compare and with whom.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each room finding: something you fix right now or something that needs the team.",
+          "categories": [
+            "Fix it myself",
+            "Call the team"
+          ],
+          "items": [
+            {
+              "label": "Unlocked stretcher wheel next to the table",
+              "category": "Fix it myself"
+            },
+            {
+              "label": "Chair sitting between the stretcher and table",
+              "category": "Fix it myself"
+            },
+            {
+              "label": "Spilled liquid on the floor beside the table",
+              "category": "Fix it myself"
+            },
+            {
+              "label": "Surgical drain clipped to the stretcher rail",
+              "category": "Call the team"
+            },
+            {
+              "label": "Catheter bag lying on the floor, still attached",
+              "category": "Call the team"
+            }
+          ],
+          "feedbackCorrect": "You separated room hazards you can clear from lines and drains attached to the patient.",
+          "feedbackIncorrect": "Ask of each item: is it part of the room you can fix, or is it connected to the patient?",
+          "help": "Anything attached to the patient's body is not yours to adjust.",
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The stretcher wheels stay {{1}}, and a tight IV line means you call the {{2}}.",
+          "answers": [
+            "locked",
+            "team"
+          ],
+          "distractors": [
+            "unlocked",
+            "patient",
+            "room"
+          ],
+          "feedbackCorrect": "Exactly: locking the wheels is your job, and handling the IV line belongs to the team.",
+          "feedbackIncorrect": "Think about what keeps the stretcher steady and who manages lines attached to the patient.",
+          "help": "One part is your room check, and the other belongs to the people managing medical lines.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "The stretcher is beside the table. Tap every hazard that could cause a fall or tug on a line.",
+          "diagramId": "transferencia-maca-mesa",
+          "regions": [
+            {
+              "label": "Stretcher wheel with blue block down",
+              "x": 0.1459,
+              "y": 0.6333,
+              "width": 0.08,
+              "height": 0.1479,
+              "risk": false,
+              "feedback": "With the block resting down, this wheel is locked: the stretcher will not roll away when weight shifts.",
+              "alvo": "Roda da maca com o bloco pousado (sob a cabeceira)"
+            },
+            {
+              "label": "Stretcher wheel with blue block raised",
+              "x": 0.4787,
+              "y": 0.6583,
+              "width": 0.08,
+              "height": 0.2125,
+              "risk": true,
+              "feedback": "With the block raised, this wheel is unlocked: the stretcher can slide away when the patient leans on it.",
+              "alvo": "Roda da maca com o bloco erguido (do lado dos pés)"
+            },
+            {
+              "label": "Transfer board against table pedestal",
+              "x": 0.7812,
+              "y": 0.4021,
+              "width": 0.1531,
+              "height": 0.3208,
+              "risk": false,
+              "feedback": "Resting against the pedestal and out of the walkway, the board is not in the way: it is used only if the facility method calls for it.",
+              "alvo": "Prancha de transferência encostada no pedestal"
+            },
+            {
+              "label": "IV line pulled tight toward the patient",
+              "x": 0.1405,
+              "y": 0.2746,
+              "width": 0.08,
+              "height": 0.08,
+              "risk": true,
+              "feedback": "A tight IV line can dislodge the access when the patient moves: alert the team without touching the line.",
+              "alvo": "Linha do soro esticada até a paciente"
+            }
+          ],
+          "feedbackCorrect": "You spotted both hazards and left the safe items unmarked.",
+          "feedbackIncorrect": "Look over the scene again: either a hazard was missed or a safe item was selected.",
+          "help": "Look for what can roll under weight and what could pull out of the patient's arm.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Mr. Jorge is on a stretcher, ready to move to the CT table. Select all actions within your role before any movement.",
+          "options": [
+            {
+              "label": "Ask him to stand up on his own to save time",
+              "correct": false,
+              "feedback": "Having him get up alone raises fall risk: movement starts only with the team."
+            },
+            {
+              "label": "Disconnect the IV line from his arm to ease the move",
+              "correct": false,
+              "feedback": "Disconnecting IV access is outside a student's role: the team manages the line."
+            },
+            {
+              "label": "Lock the stretcher wheels before anyone puts weight on it",
+              "correct": true,
+              "feedback": "Locked wheels keep the stretcher steady when he shifts his weight."
+            },
+            {
+              "label": "Start the transfer before the rest of the team arrives",
+              "correct": false,
+              "feedback": "Transfers begin only with the team present: moving alone leaves the patient unsupported."
+            },
+            {
+              "label": "Clear any obstacles lying on the floor in the path",
+              "correct": true,
+              "feedback": "Removing clutter and trip hazards is part of your room safety check."
+            },
+            {
+              "label": "Alert the team if the IV tubing is pulled tight",
+              "correct": true,
+              "feedback": "Tight tubing can tug on the IV site, and the team is responsible for adjusting it."
+            }
+          ],
+          "feedbackCorrect": "You selected the room checks within your role and left the IV line and movement to the team.",
+          "feedbackIncorrect": "Reread the concept: you prepare the room, while patient lines and the move itself belong to the team.",
+          "help": "Separate what belongs to the room from what belongs to the patient.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You scan the room before moving",
+        "body": "Now you spot unlocked wheels, clutter, floor spills, and tight lines, fix what belongs to your role, and call the team whenever a hazard involves something attached to the patient.",
+        "line": {
+          "speaker": "caio",
+          "text": "The easiest fall to prevent is the one the room was about to cause."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "There is a chair between the stretcher and the table, plus a wet cloth on the floor. What do you do before moving the patient?",
+          "options": [
+            {
+              "label": "Ask the patient to step carefully over both items",
+              "correct": false,
+              "feedback": "Asking someone to be careful does not remove the obstacle or the slip hazard."
+            },
+            {
+              "label": "Go ahead because the team is already standing by",
+              "correct": false,
+              "feedback": "Having the team ready does not make a cluttered path safe: hazards come out first."
+            },
+            {
+              "label": "Move the chair aside without dealing with the wet floor",
+              "correct": false,
+              "feedback": "A wet floor is also a fall hazard and must be cleared too."
+            },
+            {
+              "label": "Move the chair and dry the floor before any movement",
+              "correct": true,
+              "feedback": "Obstacles and spills are room hazards you clear before anyone moves."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "prompt": "The stretcher is parked right against the table, with one wheel unlocked. What is the risk and your action?",
+          "options": [
+            {
+              "label": "The stretcher can slip away, so lock the wheel first",
+              "correct": true,
+              "feedback": "An unlocked wheel lets the stretcher roll apart: lock it before any weight shifts."
+            },
+            {
+              "label": "There is no risk because the stretcher touches the table",
+              "correct": false,
+              "feedback": "Touching is not locked: the stretcher can still roll away under weight."
+            },
+            {
+              "label": "The only risk is the IV line, so report the wheel later",
+              "correct": false,
+              "feedback": "An unlocked wheel is a room hazard you fix before moving the patient."
+            },
+            {
+              "label": "Wheel brakes only matter when rolling down the hallway",
+              "correct": false,
+              "feedback": "An unlocked wheel is also dangerous while parked beside the exam table."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: before moving the patient, I first scan the...",
+          "item": {
+            "prompt": "Which of these is a room hazard you fix before moving the patient?",
+            "options": [
+              {
+                "label": "An object sitting in the path between stretcher and table",
+                "correct": true,
+                "feedback": "An obstacle in the path is an environmental hazard you clear before moving."
+              },
+              {
+                "label": "The IV line already running into the patient's arm",
+                "correct": false,
+                "feedback": "The IV line is part of patient care: do not remove it, and call the team if it is tight."
+              },
+              {
+                "label": "The patient's ID wristband, which has already been checked",
+                "correct": false,
+                "feedback": "The wristband is for identification, not a fall hazard."
+              },
+              {
+                "label": "The patient's name printed on the exam order sheet",
+                "correct": false,
+                "feedback": "The name on the order is not a fall hazard."
+              }
+            ],
+            "sourceIds": [
+              "vic-quedas-hospital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the x-ray room, a patient is moving from a wheelchair to the table. Which precaution still applies here?",
+            "options": [
+              {
+                "label": "Leave the wheelchair wheels unlocked so it rolls smoothly",
+                "correct": false,
+                "feedback": "Unlocked wheels let the wheelchair slide backward the moment the patient pushes off."
+              },
+              {
+                "label": "Lock the wheelchair brakes before the patient leans on it",
+                "correct": true,
+                "feedback": "Locking brakes on wheeled equipment applies to wheelchairs just as it does to stretchers."
+              },
+              {
+                "label": "Ask the patient to transfer alone to save some time",
+                "correct": false,
+                "feedback": "Transferring alone raises fall risk: the team assists."
+              },
+              {
+                "label": "Move the wheelchair out only after the patient is lying down",
+                "correct": false,
+                "feedback": "Moving it afterward does not protect the transfer: the chair must be locked before weight shifts."
+              }
+            ],
+            "sourceIds": [
+              "vic-quedas-hospital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-03",
+      "code": "M17.03",
+      "title": "Moving from Stretcher to Table",
+      "objective": "Today you will learn to order a team transfer while checking wheels, lines, and IV access.",
+      "competency": "Sequence a team patient transfer while protecting wheels, catheters, drains, and IV access without moving the patient alone.",
+      "minutes": 6,
+      "scene": {
+        "setting": "CT room, time for the transfer",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today the transfer team is you, Caio, and Duda. I will just observe."
+          },
+          {
+            "speaker": "caio",
+            "text": "Ms. Marta has an IV in her arm and wants to help scoot over. Who calls the count?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before anyone counts: what does each person check, and in what order?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Transfers are teamwork",
+        "body": "Moving a patient from stretcher to table is a team effort: the facility defines the method and how many staff are needed. In the order taught here: explain what will happen and agree on the count, lock the stretcher wheels, verify with the team that IV lines and catheters are secure and clear, slide together on the cue, and check the patient's comfort afterward. When used, a transfer board bridges the gap between stretcher and table.",
+        "keyPoints": [
+          "Never alone: the team moves the patient together.",
+          "Wheels locked and lines secure before the slide."
+        ],
+        "visual": "transferencia-maca-mesa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the last lesson, which situation in the scene could pull out the IV access when the patient moves?",
+          "options": [
+            {
+              "label": "A locked stretcher wheel parked beside the exam table",
+              "correct": false,
+              "feedback": "A locked wheel keeps the stretcher steady and does not tug on the IV."
+            },
+            {
+              "label": "An IV line stretched tight toward the patient's arm",
+              "correct": true,
+              "feedback": "A tight IV line can dislodge the access, which is why the team adjusts it before movement."
+            },
+            {
+              "label": "A transfer board stored upright against the pedestal",
+              "correct": false,
+              "feedback": "A stored transfer board is not connected to the patient and does not affect the IV."
+            },
+            {
+              "label": "A lowered stretcher side rail next to the patient",
+              "correct": false,
+              "feedback": "The side rail is not attached to the IV access in her arm."
+            }
+          ],
+          "help": "Recall which hazard from the previous scene you reported to the team.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the stretcher-to-table transfer steps in the order taught in this lesson.",
+          "items": [
+            "Explain what will happen to the patient and agree on the cue with the team",
+            "Lock the stretcher wheels",
+            "Check with the team that IV lines and catheters are secure and clear",
+            "Slide the patient together on the agreed cue",
+            "Position the patient on the table and check their comfort"
+          ],
+          "feedbackCorrect": "You got the sequence: explain and agree on the cue, lock wheels, check lines, slide together, and check comfort.",
+          "feedbackIncorrect": "Review the sequence: the slide happens only after explaining, locking wheels, and checking lines.",
+          "help": "The slide can only happen once everything else is ready.",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023",
+            "pmc-movimento-paciente-dor-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "The team is ready to slide. Tap the stretcher wheel that is not locked yet.",
+          "diagramId": "transferencia-maca-mesa",
+          "regions": [
+            {
+              "label": "Wheel under the head of the stretcher",
+              "x": 0.1459,
+              "y": 0.6333,
+              "width": 0.08,
+              "height": 0.1479,
+              "alvo": "Roda da maca com o bloco pousado (sob a cabeceira)"
+            },
+            {
+              "label": "Wheel at the foot end of the stretcher",
+              "x": 0.4787,
+              "y": 0.6583,
+              "width": 0.08,
+              "height": 0.2125,
+              "correct": true,
+              "alvo": "Roda da maca com o bloco erguido (do lado dos pés)"
+            },
+            {
+              "label": "Gap between stretcher and table",
+              "x": 0.5203,
+              "y": 0.3833,
+              "width": 0.1609,
+              "height": 0.0938,
+              "alvo": "Vão entre maca e mesa"
+            },
+            {
+              "label": "Transfer board",
+              "x": 0.7812,
+              "y": 0.4021,
+              "width": 0.1531,
+              "height": 0.3208,
+              "alvo": "Prancha de transferência encostada no pedestal"
+            }
+          ],
+          "feedbackCorrect": "Good eye: that wheel's block is raised, meaning it is unlocked and must be locked before sliding.",
+          "feedbackIncorrect": "Compare both wheels: one has the brake block resting down, and the other does not.",
+          "help": "Compare how the brake block sits on each wheel.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "The team is ready, and you are about to slide Ms. Marta onto the table. You notice her IV line is pulled tight between the pole and her arm. Nobody has mentioned it. Caio is on the opposite side of the stretcher.",
+          "prompt": "What do you do before sliding?",
+          "options": [
+            {
+              "label": "Slide quickly before the patient notices the tight line",
+              "correct": false,
+              "feedback": "Sliding with a tight line can pull out the IV access, and deciding to proceed anyway is not safe."
+            },
+            {
+              "label": "Disconnect the line from Ms. Marta's arm to make it easier",
+              "correct": false,
+              "feedback": "Disconnecting IV access is outside a student's role: the team manages the line."
+            },
+            {
+              "label": "Ask the patient to hold the IV tubing with her free hand",
+              "correct": false,
+              "feedback": "Handing the problem to the patient does not fix the tension or remove the risk."
+            },
+            {
+              "label": "Call a pause and alert the team to the tight IV line",
+              "correct": true,
+              "feedback": "Pausing and speaking up lets the team adjust the line safely before anyone slides."
+            }
+          ],
+          "help": "Who handles the IV line, and what happens before the slide starts?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Ms. Marta is on the table and the exam is done. Judge each statement about transferring her back to the stretcher.",
+          "statements": [
+            {
+              "text": "On the return transfer, the stretcher wheels need to be locked again.",
+              "correct": true,
+              "feedback": "The stretcher must be locked on the way back too, before any weight shifts."
+            },
+            {
+              "text": "Because she already moved once, the return slide skips explaining what will happen.",
+              "correct": false,
+              "feedback": "Explaining before every move applies on the return too: the patient still needs to know what is coming."
+            },
+            {
+              "text": "If the team is short a person, the student slides the patient alone to stay on schedule.",
+              "correct": false,
+              "feedback": "Transfers are team efforts: when short-staffed, wait and call for help."
+            },
+            {
+              "text": "If staff or equipment required by facility method are missing, the transfer waits for the team.",
+              "correct": true,
+              "feedback": "Waiting and calling for support prevents improvised moves that cause injuries."
+            }
+          ],
+          "feedbackCorrect": "You kept the same precautions and teamwork on the return transfer too.",
+          "feedbackIncorrect": "Reread the concept: the rules for moving onto the table apply on the way back, and transfers are never solo.",
+          "help": "Do the precautions from the first transfer still apply on the return?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023",
+            "pmc-movimento-paciente-dor-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know the transfer sequence",
+        "body": "Now you order a team transfer, lock the wheels, check lines with the team before sliding, and call a pause whenever staff or equipment are not ready.",
+        "line": {
+          "speaker": "lia",
+          "text": "Rushing is not part of any step in a patient transfer."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "When should a transfer wait while you call the team?",
+          "options": [
+            {
+              "label": "When facility policy requires more staff than are present",
+              "correct": true,
+              "feedback": "The facility method defines how many people are needed: if you are short, wait."
+            },
+            {
+              "label": "When the patient asks how long the exam will take",
+              "correct": false,
+              "feedback": "A patient's question does not block the transfer: answer calmly and continue."
+            },
+            {
+              "label": "When the stretcher wheels are already locked and steady",
+              "correct": false,
+              "feedback": "Locked wheels let you proceed safely rather than wait."
+            },
+            {
+              "label": "When the patient's ID is verified and the steps are explained",
+              "correct": false,
+              "feedback": "Verifying and explaining come before movement and prepare you to proceed."
+            }
+          ],
+          "sourceIds": [
+            "openstax-transferencia-2023",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "prompt": "The slide is finished and the patient is on the table. What is the final step of the transfer?",
+          "options": [
+            {
+              "label": "Roll the stretcher away and call in the next patient",
+              "correct": false,
+              "feedback": "Moving on to the next patient skips the final care step of this transfer."
+            },
+            {
+              "label": "Repeat the slide once more to make sure it went smoothly",
+              "correct": false,
+              "feedback": "Repeating the transfer puts unnecessary strain on the patient."
+            },
+            {
+              "label": "Ask the patient to adjust themselves on the table as best they can",
+              "correct": false,
+              "feedback": "Leaving adjustment to the patient takes positioning and comfort care away from the team."
+            },
+            {
+              "label": "Position the patient neatly and check that they are comfortable",
+              "correct": true,
+              "feedback": "Positioning and checking comfort completes the transfer before the exam begins."
+            }
+          ],
+          "sourceIds": [
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: before sliding, I lock the... and check the...",
+          "item": {
+            "prompt": "Which step comes first in a transfer, in the order taught in this lesson?",
+            "options": [
+              {
+                "label": "Slide the patient together on the agreed count",
+                "correct": false,
+                "feedback": "Sliding comes later, after explaining and preparing wheels and lines."
+              },
+              {
+                "label": "Check the patient's comfort once the slide ends",
+                "correct": false,
+                "feedback": "That is the final step, not the first."
+              },
+              {
+                "label": "Explain what will happen and agree on the cue",
+                "correct": true,
+                "feedback": "First the patient and team agree on what will happen and when."
+              },
+              {
+                "label": "Lock the wheels and check lines with the team",
+                "correct": false,
+                "feedback": "That comes after explaining and agreeing on the cue."
+              }
+            ],
+            "sourceIds": [
+              "bcit-transferencias-2015",
+              "pmc-movimento-paciente-dor-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In an x-ray room, a patient moves from stretcher to table using a transfer board. Which precaution still applies?",
+            "options": [
+              {
+                "label": "Use the board solo, since it replaces extra team members",
+                "correct": false,
+                "feedback": "A transfer board helps with sliding, but it never replaces the team."
+              },
+              {
+                "label": "Skip locking the wheels because the board holds the stretcher",
+                "correct": false,
+                "feedback": "The board does not lock the stretcher: wheels must still be locked."
+              },
+              {
+                "label": "Follow facility method, with the team present and wheels locked",
+                "correct": true,
+                "feedback": "Facility policy sets the method, and team support plus locked wheels still apply with a board."
+              },
+              {
+                "label": "Leave the IV tubing tight because the slide is very fast",
+                "correct": false,
+                "feedback": "Tight tubing can still pull out the IV access, with or without a board."
+              }
+            ],
+            "sourceIds": [
+              "bcit-transferencias-2015",
+              "openstax-transferencia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-04",
+      "code": "M17.04",
+      "title": "Cleaning Between Patients",
+      "objective": "Today you will learn to identify the exam room surfaces that cleaning between patients must cover.",
+      "competency": "Identify room contact surfaces and follow between-patient cleaning principles using the disinfectant and contact time defined by the facility.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, between two patients",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The patient just left. I wipe down the table and we're good to go, right?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The table is just one spot. Think about everything her hands, or yours, touched."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which spots in the room pass from hand to hand between one patient and the next?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Clean what passed from hand to hand",
+        "body": "Between one patient and the next, surfaces are cleaned after every exam, not only when dirt is visible. Chin rests, upright chest boards, side markers, the x-ray tube, and the image receptor can carry microorganisms to the next patient. Door handles and control console keyboards, which your hands touch after positioning, also belong in the routine. The facility defines the disinfectant and required contact time: follow the protocol, not the smell or the rush.",
+        "keyPoints": [
+          "Clean between every patient, not only when dirt is visible.",
+          "The facility defines the product and contact time."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "The transfer board touched the previous patient during the move. Before using it for the next patient, what does it need?",
+          "options": [
+            {
+              "label": "Nothing, because the board only slides and makes no real contact",
+              "correct": false,
+              "feedback": "The transfer board touches the patient: any contact surface goes into the cleaning routine."
+            },
+            {
+              "label": "Cleaning like other contact surfaces, following facility protocol",
+              "correct": true,
+              "feedback": "Any surface that contacted a patient is cleaned between patients under facility protocol."
+            },
+            {
+              "label": "Flipping it over so the next patient lies on the other side",
+              "correct": false,
+              "feedback": "Flipping the board removes nothing: cleaning is what breaks transmission."
+            },
+            {
+              "label": "Waiting until the end of the shift to clean all room surfaces",
+              "correct": false,
+              "feedback": "Waiting until shift end carries contamination from one patient to the next."
+            }
+          ],
+          "help": "Think about what happens to any surface a patient touches.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Mr. Jorge had an upright x-ray while holding on with his hands, then another lying down. Tap the two surfaces he touched directly that must be cleaned.",
+          "diagramId": "pontos-de-contato-da-sala",
+          "regions": [
+            {
+              "label": "Door handle",
+              "x": 0.065,
+              "y": 0.247,
+              "width": 0.1133,
+              "height": 0.125,
+              "alvo": "Maçaneta da porta"
+            },
+            {
+              "label": "Upright receptor handgrip",
+              "x": 0.2137,
+              "y": 0.3495,
+              "width": 0.1971,
+              "height": 0.1044,
+              "correct": true,
+              "alvo": "Apoio do receptor vertical"
+            },
+            {
+              "label": "Exam table",
+              "x": 0.3809,
+              "y": 0.5824,
+              "width": 0.3134,
+              "height": 0.1706,
+              "correct": true,
+              "alvo": "Mesa de exame"
+            },
+            {
+              "label": "X-ray tube handle",
+              "x": 0.4514,
+              "y": 0.3858,
+              "width": 0.1121,
+              "height": 0.104,
+              "alvo": "Manopla do tubo"
+            },
+            {
+              "label": "Console keyboard",
+              "x": 0.7533,
+              "y": 0.6218,
+              "width": 0.1817,
+              "height": 0.0971,
+              "alvo": "Teclado do comando"
+            }
+          ],
+          "feedbackCorrect": "Spot on: the upright receptor handgrip and exam table had direct patient contact and must be cleaned.",
+          "feedbackIncorrect": "Look for where his hands gripped while upright and where his body rested while lying down.",
+          "help": "Trace his path in the room: upright first, then lying down.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each surface by who typically touches it during an exam.",
+          "categories": [
+            "Touched by patient",
+            "Touched by operator"
+          ],
+          "items": [
+            {
+              "label": "Exam table",
+              "category": "Touched by patient"
+            },
+            {
+              "label": "Upright receptor grab bar",
+              "category": "Touched by patient"
+            },
+            {
+              "label": "Chin rest",
+              "category": "Touched by patient"
+            },
+            {
+              "label": "Control console keyboard",
+              "category": "Touched by operator"
+            },
+            {
+              "label": "X-ray tube handle",
+              "category": "Touched by operator"
+            }
+          ],
+          "feedbackCorrect": "You separated direct patient contact surfaces from high-touch operator surfaces.",
+          "feedbackIncorrect": "Ask of each item: who touches it during the exam, the patient or the person operating the unit?",
+          "help": "Picture where the patient's hands and your own hands go.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select all actions that belong to cleaning the room between one patient and the next.",
+          "options": [
+            {
+              "label": "Clean only when there is visible soil or smudges",
+              "correct": false,
+              "feedback": "Cleaning applies between every patient, and contamination is not always visible."
+            },
+            {
+              "label": "Clean the table and any supports the patient touched",
+              "correct": true,
+              "feedback": "Patient contact surfaces are at the core of between-patient cleaning."
+            },
+            {
+              "label": "Pick whichever cleaner has the strongest smell",
+              "correct": false,
+              "feedback": "The disinfectant comes from facility protocol, never from how strong it smells."
+            },
+            {
+              "label": "Include door handles and keyboards touched by hands",
+              "correct": true,
+              "feedback": "Hands transfer microorganisms to those surfaces, so they belong in the routine."
+            },
+            {
+              "label": "Skip cleaning if the previous patient looked healthy",
+              "correct": false,
+              "feedback": "Appearance cannot show what a surface carries: cleaning applies to every patient."
+            },
+            {
+              "label": "Use the disinfectant and contact time set by policy",
+              "correct": true,
+              "feedback": "The facility defines both the product and contact time, and you follow that protocol."
+            }
+          ],
+          "feedbackCorrect": "You selected the right surfaces and protocol while leaving out shortcuts and guesswork.",
+          "feedbackIncorrect": "Reread the concept: clean between every patient, cover contact surfaces, and follow the facility's product and contact time.",
+          "help": "Think about what applies to every patient and who sets the cleaning product.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In an ultrasound room, one transducer has been used on several patients. Judge each statement.",
+          "statements": [
+            {
+              "text": "The transducer goes through cleaning and disinfection after every exam.",
+              "correct": true,
+              "feedback": "The transducer contacts the patient directly, so it is cleaned after every exam."
+            },
+            {
+              "text": "A multi-patient gel bottle cannot carry contamination because ultrasound gel is clean.",
+              "correct": false,
+              "feedback": "Multi-patient gel bottles can transmit infection, so they also require infection-control care."
+            },
+            {
+              "text": "The facility defines the cleaning product and contact time for the transducer.",
+              "correct": true,
+              "feedback": "Just like other surfaces, facility protocol defines the product and contact time."
+            }
+          ],
+          "feedbackCorrect": "You applied the between-patient cleaning principle to a different modality.",
+          "feedbackIncorrect": "Reread the concept: patient contact calls for cleaning between exams using facility protocol.",
+          "help": "The principle is the same as the table: contact, cleaning, protocol.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know what cleaning must cover",
+        "body": "Now you identify contact surfaces, including what your own hands touch, clean between every patient, and follow the disinfectant and contact time set by the facility.",
+        "line": {
+          "speaker": "caio",
+          "text": "A truly clean room is one the next patient never has to worry about."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You positioned Mr. Jorge and then typed on the control console keyboard. Before the next patient, does the keyboard need cleaning?",
+          "options": [
+            {
+              "label": "No, because the patient never touched the keyboard",
+              "correct": false,
+              "feedback": "Your hands touched the patient and then the keyboard, carrying contact right to it."
+            },
+            {
+              "label": "Yes, because hands transfer contact onto the keys",
+              "correct": true,
+              "feedback": "Because your hands touch the keyboard after positioning, it belongs in the routine."
+            },
+            {
+              "label": "Only at the end of the shift along with the rest",
+              "correct": false,
+              "feedback": "Waiting until shift end lets contamination pass from one patient to the next."
+            },
+            {
+              "label": "Only if there is visible dirt or smudges on the keys",
+              "correct": false,
+              "feedback": "Contamination is rarely visible, and cleaning does not depend on seeing dirt."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "prompt": "Duda wants to use leftover spray from another room and wipe the table dry right away to save time. What do you suggest?",
+          "options": [
+            {
+              "label": "Agree, since any cleaner works once the table is dry",
+              "correct": false,
+              "feedback": "Product and contact time come from policy: wiping dry too fast cuts contact time short."
+            },
+            {
+              "label": "Spray extra product to make up for the shorter time",
+              "correct": false,
+              "feedback": "Adding more spray does not replace the contact time required by facility protocol."
+            },
+            {
+              "label": "Leave the table uncleaned until the next morning",
+              "correct": false,
+              "feedback": "Skipping cleaning passes contamination from one patient to the next."
+            },
+            {
+              "label": "Follow the disinfectant and contact time in policy",
+              "correct": true,
+              "feedback": "Facility protocol sets the disinfectant and contact time, and when unsure you ask for support."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: cleaning between patients applies to...",
+          "item": {
+            "prompt": "Which of these surfaces belongs in between-patient cleaning?",
+            "options": [
+              {
+                "label": "The exam table where the patient lay down",
+                "correct": true,
+                "feedback": "It made direct contact with the patient, so cleaning must cover it."
+              },
+              {
+                "label": "Only the floor out in the main hallway",
+                "correct": false,
+                "feedback": "The hallway floor is not an exam contact surface."
+              },
+              {
+                "label": "Only the ceiling tiles inside the room",
+                "correct": false,
+                "feedback": "Neither patients nor operators touch the ceiling."
+              },
+              {
+                "label": "None of them, if the patient kept clothes on",
+                "correct": false,
+                "feedback": "Clothing does not eliminate surface contact, and cleaning applies to every patient."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In simulated CT, the patient lay on the table and rested their head in the holder. Before the next patient, what gets cleaned?",
+            "options": [
+              {
+                "label": "Only the sheet, since it will be swapped out anyway",
+                "correct": false,
+                "feedback": "Changing the sheet does not disinfect the table or head holder underneath."
+              },
+              {
+                "label": "Both the table and head holder, following protocol",
+                "correct": true,
+                "feedback": "Every surface that contacted the patient is cleaned according to facility protocol."
+              },
+              {
+                "label": "Nothing, because the scan only took a few minutes",
+                "correct": false,
+                "feedback": "Between-patient cleaning applies regardless of how short the exam was."
+              },
+              {
+                "label": "Only the head holder, if the patient seemed sweaty",
+                "correct": false,
+                "feedback": "Appearance does not show what a surface carries: the table needs cleaning too."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-05",
+      "code": "M17.05",
+      "title": "Warning Signs in the Room",
+      "objective": "Today you will learn to recognize a warning sign, stop the exam, call for help, and locate each emergency resource in the room.",
+      "competency": "Recognize an acute change in a patient, pause, call for help through the facility channel, and locate room emergency resources.",
+      "minutes": 6,
+      "scene": {
+        "setting": "CT control room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Halfway through the scan, Mr. Jorge stopped answering over the intercom."
+          },
+          {
+            "speaker": "caio",
+            "text": "From the control room you can barely see his face. What else tells you something changed?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "And if you need help right now, do you know where each item is?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Recognize, stop, and call",
+        "body": "Certain signs require calling the team immediately: sudden loss of consciousness or collapse, a seizure, new shortness of breath, sudden skin color change such as pallor, and uncontrolled bleeding. You recognize the sign, stop the exam, and call: you do not assess vital signs or treat. At many facilities, anyone present can activate the team using the posted number. Know the room before you need it: exit door, call button, phone with posted emergency numbers, oxygen outlet, and crash cart. The team uses the oxygen and crash cart.",
+        "keyPoints": [
+          "Any warning sign: stop and call for help.",
+          "You know where resources are; the team operates them."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Lying on the stretcher, Ms. Marta suddenly goes limp and stops answering her name. Which principle from this unit applies now?",
+          "options": [
+            {
+              "label": "Continue the exam because her wristband already matched",
+              "correct": false,
+              "feedback": "A verified wristband does not address an acute change in her condition."
+            },
+            {
+              "label": "Stop, describe what you observed, and call the team",
+              "correct": true,
+              "feedback": "Stopping, describing what you saw, and calling the team is the right action whenever something exceeds your role."
+            },
+            {
+              "label": "Lift the patient upright to see if she perks back up",
+              "correct": false,
+              "feedback": "Moving a patient alone is outside a student's role and can increase the risk of harm."
+            },
+            {
+              "label": "Wait a few minutes quietly to see if the spell passes",
+              "correct": false,
+              "feedback": "Waiting without calling delays the help the patient needs."
+            }
+          ],
+          "help": "Think back to what you did when an ID check did not match.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the five resources along the exam room wall by tapping a tag and its spot.",
+          "diagramId": "itens-de-emergencia-da-sala",
+          "points": [
+            {
+              "label": "Exit door",
+              "x": 0.1253,
+              "y": 0.4532,
+              "where": "on the left, the tall opening with a yellow arrow above",
+              "alvo": "Porta de saída"
+            },
+            {
+              "label": "Crash cart",
+              "x": 0.3229,
+              "y": 0.6993,
+              "where": "on the floor, wheeled drawers with a blue unit on top",
+              "alvo": "Carrinho de emergência"
+            },
+            {
+              "label": "Oxygen outlet",
+              "x": 0.5245,
+              "y": 0.4698,
+              "where": "on the wall, the square panel with a green circle inside",
+              "alvo": "Saída de oxigênio"
+            },
+            {
+              "label": "Call button",
+              "x": 0.6952,
+              "y": 0.4311,
+              "where": "up high, the yellow disc with a hanging pull cord",
+              "alvo": "Botão de chamada"
+            },
+            {
+              "label": "Telephone",
+              "x": 0.867,
+              "y": 0.5641,
+              "where": "on the right, the wall-mounted keypad handset",
+              "alvo": "Telefone da parede"
+            }
+          ],
+          "distractors": [
+            "Fire extinguisher"
+          ],
+          "feedbackCorrect": "Nicely done: you know how to summon help and where the team's emergency equipment is kept.",
+          "feedbackIncorrect": "One or more tags are misplaced: check what each item looks like and what it is used for.",
+          "help": "Think about what each item does and how it typically appears on a hospital wall.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011",
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Mark true or false for each statement about warning signs and calling for help.",
+          "statements": [
+            {
+              "text": "Calling for help via the posted number is not restricted to physicians.",
+              "correct": true,
+              "feedback": "Where the emergency number is posted for everyone, anyone in the room can activate the team."
+            },
+            {
+              "text": "If a patient looks about to faint, wait a few minutes to see if it passes.",
+              "correct": false,
+              "feedback": "Waiting delays care: a warning sign requires calling right away."
+            },
+            {
+              "text": "Sudden loss of consciousness is a warning sign that calls for the team.",
+              "correct": true,
+              "feedback": "Loss of consciousness is a clear trigger to stop and call the team."
+            },
+            {
+              "text": "The student uses the crash cart to treat the patient in the room.",
+              "correct": false,
+              "feedback": "The crash cart belongs to the emergency team: you recognize, stop, and call without treating."
+            },
+            {
+              "text": "You check vital signs yourself and decide whether the exam goes on.",
+              "correct": false,
+              "feedback": "Assessing vital signs and deciding whether to continue belongs to the team, not the student."
+            },
+            {
+              "text": "A sudden change in skin color is a sign to alert the team.",
+              "correct": true,
+              "feedback": "Sudden pallor or color change is one of the warning signs that requires calling."
+            },
+            {
+              "text": "Uncontrolled bleeding is a warning sign that calls for the team.",
+              "correct": true,
+              "feedback": "Bleeding that will not stop is among the signs that require an immediate call."
+            },
+            {
+              "text": "New shortness of breath is a minor discomfort that needs no alert.",
+              "correct": false,
+              "feedback": "New shortness of breath is a warning sign that requires calling the team."
+            }
+          ],
+          "feedbackCorrect": "You separated what triggers an immediate call from actions outside a student's role.",
+          "feedbackIncorrect": "Review the statements: each note explains what triggers a call and what stays with the team.",
+          "help": "Read each statement carefully before answering.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "In simulated CT, Mr. Jorge suddenly goes limp and stops answering the intercom. Talk through the next steps with Caio at the console.",
+          "turns": [
+            {
+              "line": "Mr. Jorge went limp and isn't answering anymore. There are just a few seconds left in the scan. What do we do?",
+              "options": [
+                {
+                  "label": "I'll finish the series, it's just a few seconds, then check him.",
+                  "correct": false,
+                  "reply": "Then I will wait here beside you until the series finishes."
+                },
+                {
+                  "label": "I'll stop the scan now and we'll call the team.",
+                  "correct": true,
+                  "reply": "Stopping it now. Can you call the facility's emergency line?"
+                },
+                {
+                  "label": "I'll go in and sit him up on the table to see if he responds.",
+                  "correct": false,
+                  "reply": "I will come in with you and help sit him up."
+                }
+              ]
+            },
+            {
+              "line": "The team picked up. What do you tell them?",
+              "options": [
+                {
+                  "label": "That he fainted because of low blood pressure.",
+                  "correct": false,
+                  "reply": "I will pass that along to them, then."
+                },
+                {
+                  "label": "That we will wait for him to feel better and call back.",
+                  "correct": false,
+                  "reply": "Okay, I will hang up and we can wait."
+                },
+                {
+                  "label": "What I saw, when it started, and which room we're in.",
+                  "correct": true,
+                  "reply": "Got it, I will tell them it just happened in room two."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well handled: you stopped the scan, called the team, and reported what you saw without naming a diagnosis.",
+          "feedbackIncorrect": "Review each turn: a warning sign means stopping and calling, and your report sticks to observations rather than a diagnosis.",
+          "help": "Who decides if the exam continues, and what facts do you actually know?",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "In another room, a patient sits on the table, turns pale, and says she feels faint. Select all actions within your role.",
+          "options": [
+            {
+              "label": "Give her a cup of water and wait for it to pass",
+              "correct": false,
+              "feedback": "Offering water is outside a student's role, and waiting delays the call for help."
+            },
+            {
+              "label": "Call the team through the facility channel",
+              "correct": true,
+              "feedback": "Calling the team is the essential action when a warning sign appears."
+            },
+            {
+              "label": "Continue the exam if she says she feels better",
+              "correct": false,
+              "feedback": "Only the clinical team decides whether the exam should continue."
+            },
+            {
+              "label": "Stay where you can see her and do not leave her alone",
+              "correct": true,
+              "feedback": "Keeping the patient in sight until help arrives is part of safe care."
+            },
+            {
+              "label": "Take her blood pressure and decide whether to proceed",
+              "correct": false,
+              "feedback": "Measuring vital signs and deciding on the exam belong to the team, not the student."
+            },
+            {
+              "label": "Tell the team what you saw and when it began",
+              "correct": true,
+              "feedback": "Reporting what happened and when it started helps the responding team immediately."
+            }
+          ],
+          "feedbackCorrect": "You stayed within the student's role: recognize the sign, keep the patient in sight, and call the team.",
+          "feedbackIncorrect": "Reread the concept: you recognize, pause, and call, while assessment and clinical decisions stay with the team.",
+          "help": "Separate what helps the team respond from what is a clinical decision.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know how to stop and call",
+        "body": "Now you recognize warning signs, stop the exam, call for help through the facility channel, stay with the patient, and know where the team's emergency resources are located.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing where every item sits helps you summon the right help faster."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A patient begins having a seizure on the x-ray table. What is your first action?",
+          "options": [
+            {
+              "label": "Hold the patient down firmly so they stop shaking",
+              "correct": false,
+              "feedback": "Physically restraining a patient is outside a student's role: the responding team leads care."
+            },
+            {
+              "label": "Finish the exam quickly while the patient is still",
+              "correct": false,
+              "feedback": "Continuing the exam is not your decision: a seizure requires an immediate call."
+            },
+            {
+              "label": "Call the team via facility channel and stay in sight",
+              "correct": true,
+              "feedback": "Calling the team and staying with the patient is the student's role during a warning sign."
+            },
+            {
+              "label": "Search the crash cart drawers for emergency medication",
+              "correct": false,
+              "feedback": "Giving medication is outside a student's role, and the crash cart belongs to the team."
+            }
+          ],
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "prompt": "In this simulated facility, the emergency team number is posted for everyone. Who may call when a patient loses consciousness?",
+          "options": [
+            {
+              "label": "Anyone present in the room, using the posted number",
+              "correct": true,
+              "feedback": "When the emergency number is posted for all staff, anyone present can activate the team."
+            },
+            {
+              "label": "Only the physician responsible for the exam underway",
+              "correct": false,
+              "feedback": "Activating emergency help is not limited to physicians."
+            },
+            {
+              "label": "Only the most senior technologist in the exam room",
+              "correct": false,
+              "feedback": "Calling for help never depends on seniority."
+            },
+            {
+              "label": "Only someone trained to operate the room's crash cart",
+              "correct": false,
+              "feedback": "You do not need to operate the crash cart to make the emergency call."
+            }
+          ],
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: when I see a warning sign, I stop and...",
+          "item": {
+            "prompt": "Which of these actions belongs to a student when a warning sign appears?",
+            "options": [
+              {
+                "label": "Call the team through the facility channel",
+                "correct": true,
+                "feedback": "Calling the team is exactly your role when a warning sign appears."
+              },
+              {
+                "label": "Decide whether the exam should continue",
+                "correct": false,
+                "feedback": "Deciding to continue belongs to the team, not the student."
+              },
+              {
+                "label": "Open and use the room's crash cart",
+                "correct": false,
+                "feedback": "The crash cart is operated by the team, not the student."
+              },
+              {
+                "label": "Measure vital signs to classify the patient's status",
+                "correct": false,
+                "feedback": "Measuring and classifying clinical status belongs to the team."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In simulated MRI, a child accompanied by their mother suddenly grows very pale and quiet. What do you do?",
+            "options": [
+              {
+                "label": "Wait for the mother to say something before deciding",
+                "correct": false,
+                "feedback": "Waiting delays the alert: recognizing the warning sign is your responsibility."
+              },
+              {
+                "label": "Ask the mother to give the child a drink right away",
+                "correct": false,
+                "feedback": "Offering fluids is outside your role and delays calling for help."
+              },
+              {
+                "label": "Stop the exam and call the team via facility channel",
+                "correct": true,
+                "feedback": "Sudden pallor and behavioral change are warning signs: stop and call."
+              },
+              {
+                "label": "Keep scanning because the child is lying very still",
+                "correct": false,
+                "feedback": "Continuing is not your call: this warning sign requires stopping and calling."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-06",
+      "code": "M17.06",
+      "title": "A Safe Shift",
+      "objective": "Today you will bring together ID checks, transfers, cleaning, and warning signs in a new exam room.",
+      "competency": "Integrate ID verification, room checks, team transfers, cleaning, and warning signs across an unfamiliar shift by recognizing, pausing, and calling.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated shift, unfamiliar exam room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today this room is brand new to you both. I will let the shift run."
+          },
+          {
+            "speaker": "caio",
+            "text": "Our first patient arrives in ten minutes. Check the room before checking the schedule."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which question from each lesson comes into the exam room with you?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five habits, one mindset",
+        "body": "A safe shift combines everything from this unit. Once the room is scanned and cleared within your role, the patient arrives: verify who they are, transfer them to the table as a team, and monitor closely for warning signs. Between one patient and the next, clean contact surfaces according to facility protocol. At any point, if something does not match or a warning sign appears, the mindset is the same: recognize, pause, and call. Clinical decisions belong to the team.",
+        "keyPoints": [
+          "Scan the room, verify ID, transfer as a team, monitor, clean.",
+          "Recognize, pause, and call at every stage."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ms. Marta is on the stretcher and turns pale while you prep the room. What comes first?",
+          "options": [
+            {
+              "label": "Finish straightening up the room before checking her",
+              "correct": false,
+              "feedback": "Tidying the room never comes ahead of a warning sign."
+            },
+            {
+              "label": "Ask her to lie back comfortably and wait a minute",
+              "correct": false,
+              "feedback": "Waiting without calling delays needed help."
+            },
+            {
+              "label": "Call the team via facility channel and stay in sight",
+              "correct": true,
+              "feedback": "Recognizing the sign, calling the team, and staying in sight is your role."
+            },
+            {
+              "label": "Check her vital signs and decide about the exam",
+              "correct": false,
+              "feedback": "Checking vitals and deciding on the exam belong to the team, not the student."
+            }
+          ],
+          "help": "Recall what the last lesson asks you to do when a warning sign appears.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "In this new room, Mr. Jorge loses consciousness on the table. Tap the two wall resources you use to call the team.",
+          "diagramId": "itens-de-emergencia-da-sala",
+          "regions": [
+            {
+              "label": "Exit door",
+              "x": 0.0481,
+              "y": 0.1354,
+              "width": 0.1582,
+              "height": 0.6268,
+              "alvo": "Porta de saída"
+            },
+            {
+              "label": "Crash cart",
+              "x": 0.2282,
+              "y": 0.5052,
+              "width": 0.1894,
+              "height": 0.3882,
+              "alvo": "Carrinho de emergência"
+            },
+            {
+              "label": "Oxygen outlet",
+              "x": 0.4423,
+              "y": 0.3398,
+              "width": 0.1643,
+              "height": 0.2599,
+              "alvo": "Saída de oxigênio"
+            },
+            {
+              "label": "Call button",
+              "x": 0.6228,
+              "y": 0.3044,
+              "width": 0.1478,
+              "height": 0.3948,
+              "correct": true,
+              "alvo": "Botão de chamada"
+            },
+            {
+              "label": "Wall phone",
+              "x": 0.7821,
+              "y": 0.399,
+              "width": 0.1698,
+              "height": 0.3303,
+              "correct": true,
+              "alvo": "Telefone da parede"
+            }
+          ],
+          "feedbackCorrect": "That is it: the call button and wall phone summon help, while the crash cart and oxygen stay for the team.",
+          "feedbackIncorrect": "Separate the items you use to call for help from the equipment the team uses once they arrive.",
+          "help": "Which resources does a student use, and which ones are for the responding team?",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011",
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Ms. Marta",
+          "prompt": "Ms. Marta just finished her exam on the table and is in a hurry. Guide the conversation safely.",
+          "turns": [
+            {
+              "line": "Are we all done? I can hop down by myself, no need to call anyone.",
+              "options": [
+                {
+                  "label": "Sure, you know your own body best, just step down very carefully.",
+                  "correct": false,
+                  "reply": "Then I will get down on my own now."
+                },
+                {
+                  "label": "Let's wait for the team with the stretcher wheels locked.",
+                  "correct": true,
+                  "reply": "Okay, I will wait, though I am in a bit of a hurry."
+                },
+                {
+                  "label": "If you are in a hurry, I can hold your arm and help you step down.",
+                  "correct": false,
+                  "reply": "Great, go ahead and help me down."
+                }
+              ]
+            },
+            {
+              "line": "You know, I feel a little dizzy now.",
+              "options": [
+                {
+                  "label": "I'll call the team now, and you won't be left alone.",
+                  "correct": true,
+                  "reply": "Thank you, I don't want to be alone."
+                },
+                {
+                  "label": "It must be the rush: if you get down slowly, it will pass.",
+                  "correct": false,
+                  "reply": "Okay, I will get down slowly."
+                },
+                {
+                  "label": "You can check your blood pressure on that cuff over there.",
+                  "correct": false,
+                  "reply": "I will go check it over there, then."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nicely handled: transfers stay a team effort, and dizziness calls for alerting the team and staying with her.",
+          "feedbackIncorrect": "Review each turn: a patient's hurry does not change team transfers, and dizziness calls for notifying the team, not taking measurements.",
+          "help": "Who handles the transfer, and what do you do when a patient suddenly feels unwell?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the shift stages as taught in this lesson, from preparing the room to resetting it for the next patient.",
+          "items": [
+            "Scan the room and fix what belongs to your role, such as wheels and clutter",
+            "Verify the patient's identity by matching their details with the wristband",
+            "Transfer the patient to the table as a team with all lines checked",
+            "Monitor the patient throughout the exam for any warning signs",
+            "Clean contact surfaces according to facility protocol"
+          ],
+          "feedbackCorrect": "You built the full shift flow: room scan, ID check, team transfer, monitoring, and cleaning.",
+          "feedbackIncorrect": "Review the sequence: the room is scanned before arrival, and cleaning closes the cycle before the next patient.",
+          "help": "Think about what needs to be ready before the patient enters the room.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015",
+            "vic-quedas-hospital",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "The shift is running behind and the waiting area is full. Judge each statement about what stays unchanged.",
+          "statements": [
+            {
+              "text": "When the shift runs far behind, between-patient cleaning can wait until the end of the workday to make up time.",
+              "correct": false,
+              "feedback": "Cleaning applies between every patient: running behind never pushes it to the end of the day."
+            },
+            {
+              "text": "A warning sign at any stage calls for the same response: pause and call.",
+              "correct": true,
+              "feedback": "Recognizing, pausing, and calling applies during every phase of the shift."
+            },
+            {
+              "text": "When the team is busy, the student waits for support and does not decide on the exam.",
+              "correct": true,
+              "feedback": "Decisions belong to the team: the student waits for support and stays with the patient."
+            },
+            {
+              "text": "Identity is verified before every procedure, even when the schedule is behind.",
+              "correct": true,
+              "feedback": "Verifying identity before every procedure never depends on the clock."
+            }
+          ],
+          "feedbackCorrect": "You kept every safety habit intact under time pressure and left clinical decisions with the team.",
+          "feedbackIncorrect": "Reread the concept: time pressure does not alter safety habits, and clinical decisions belong to the team.",
+          "help": "Does running behind let you skip any stage of a safe shift?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You bring every habit into one shift",
+        "body": "Now you scan the room, verify identity, transfer patients as a team, monitor closely, clean between patients, and recognize, pause, and call at any warning sign.",
+        "line": {
+          "speaker": "lia",
+          "text": "A safe shift is built out of small pauses at the right moments."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which response applies across almost this entire unit whenever something does not match or suddenly changes?",
+          "options": [
+            {
+              "label": "Handle it alone so the shift stays on schedule",
+              "correct": false,
+              "feedback": "Handling it alone is outside a student's role and hides the problem."
+            },
+            {
+              "label": "Wait for the patient to complain before alerting anyone",
+              "correct": false,
+              "feedback": "Waiting for a complaint delays necessary help."
+            },
+            {
+              "label": "Jot it down for shift end and keep moving",
+              "correct": false,
+              "feedback": "Saving it for later leaves the hazard active right now."
+            },
+            {
+              "label": "Pause, describe what you saw, and call the team",
+              "correct": true,
+              "feedback": "Pausing, describing, and calling the team applies to ID checks, falls, cleaning, and warning signs."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "prompt": "When stepping into a new exam room, what do you do before the patient arrives?",
+          "options": [
+            {
+              "label": "Wait for the patient to arrive before looking around",
+              "correct": false,
+              "feedback": "Waiting leaves room hazards undiscovered until movement has already started."
+            },
+            {
+              "label": "Scan the room and fix what belongs to your role",
+              "correct": true,
+              "feedback": "Checking the room before arrival lets you clear environmental hazards in advance."
+            },
+            {
+              "label": "Start calling patients from the queue to save time",
+              "correct": false,
+              "feedback": "Bringing patients in before scanning the room leaves hazards in place."
+            },
+            {
+              "label": "Verify the wristband of someone who has not arrived",
+              "correct": false,
+              "feedback": "You cannot check a wristband before the patient is there."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: at any stage of the shift, when a warning sign appears, I...",
+          "item": {
+            "prompt": "The shift is running behind, and the patient starts feeling dizzy. What do you do?",
+            "options": [
+              {
+                "label": "Keep going with the exam to make up lost time",
+                "correct": false,
+                "feedback": "Running behind never changes how you respond to a warning sign."
+              },
+              {
+                "label": "Call the team and stay right with the patient",
+                "correct": true,
+                "feedback": "Recognizing, calling, and staying in sight is the student's role."
+              },
+              {
+                "label": "Check vital signs and decide on your own",
+                "correct": false,
+                "feedback": "Measuring vitals and deciding belong to the team, not the student."
+              },
+              {
+                "label": "Ask the patient to stand up to see if it helps",
+                "correct": false,
+                "feedback": "Having a dizzy patient stand up alone increases fall risk."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another room, a patient arrives without a wristband, and the stretcher wheels are unlocked. What do you do?",
+            "options": [
+              {
+                "label": "Proceed with the exam because the patient looks healthy",
+                "correct": false,
+                "feedback": "Looking healthy does not replace an ID check or locked brakes."
+              },
+              {
+                "label": "Lock the wheels and alert the team to the missing wristband",
+                "correct": true,
+                "feedback": "Fixing what belongs to your role and reporting what is missing defines a safe shift."
+              },
+              {
+                "label": "Write the patient's name on a wristband and proceed",
+                "correct": false,
+                "feedback": "Creating patient identification on your own is outside a student's role."
+              },
+              {
+                "label": "Ask the patient to stand up right away to save time",
+                "correct": false,
+                "feedback": "That increases the risk of a fall."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "vic-quedas-hospital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
