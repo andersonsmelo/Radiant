@@ -221,7 +221,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m11": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before entering the scanner room. Explore magnetic fields, radiofrequency, signal, relaxation, weighting, coils, and artifacts. Pause and ask the team for help when needed.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
