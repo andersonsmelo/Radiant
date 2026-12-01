@@ -1,0 +1,2301 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m25",
+    "code": "M25",
+    "title": "Skull, Facial Bones, Portable, and Trauma",
+    "summary": "Name skull bones, reference lines, and sinuses, distinguish frontal from lateral skull radiographs, and organize bedside and trauma exams with the team leading."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-cranio",
+      "title": "Anatomy and Physiology: The Skull (section 7.2)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto com licença restritiva (CC BY-NC-SA); consultado para fatos, sem reprodução de texto nem de figuras."
+    },
+    {
+      "id": "r101-cranio",
+      "title": "Skull X-Ray Positioning",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/skull-xray-positioning",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de ensino de radiografia, aberta; consultada para linhas, planos e critérios de alinhamento, sem reprodução de texto."
+    },
+    {
+      "id": "wiki-orbitomeatal",
+      "title": "Orbitomeatal line",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orbitomeatal_line",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta usada só para confirmar a definição da linha orbitomeatal, junto de fonte de ensino; sem reprodução de texto."
+    },
+    {
+      "id": "r101-movel",
+      "title": "Mobile and Portable Radiography",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/mobile-portable-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de ensino, aberta; consultada para preparo, distância, quem fica e aviso no exame no leito, sem reprodução de texto."
+    },
+    {
+      "id": "futureradtech-trauma",
+      "title": "Chapter 12: Trauma Radiography",
+      "publisher": "Future Rad Tech",
+      "url": "https://futureradtech.pages.dev/chapter12.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Material de estudo aberto; consultado para colar, prancha, feixe horizontal e aviso antes da exposição, sem reprodução de texto."
+    },
+    {
+      "id": "exam-prep-trauma",
+      "title": "Trauma, Mobile, Surgical and Special Populations",
+      "publisher": "Open Exam Prep",
+      "url": "https://open-exam-prep.com/study-guides/arrt-radiography/contrast-trauma-mobile/trauma-mobile-surgical-special",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Guia de estudo aberto; consultado para trauma e exame no leito, sem reprodução de texto."
+    },
+    {
+      "id": "wiki-seios",
+      "title": "Paranasal sinuses",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paranasal_sinuses",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta usada só para a posição dos seios em relação aos olhos, junto do OpenStax; sem reprodução de texto."
+    },
+    {
+      "id": "pmc-espalhamento-movel",
+      "title": "Spatial Scattering Radiation to the Radiological Technologist during Medical Mobile Radiography (Bioengineering, 2023)",
+      "publisher": "Bioengineering (MDPI), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952711/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto (CC BY 4.0); consultado para a queda da radiação espalhada com a distância no exame no leito, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m25-01",
+      "code": "M25.01",
+      "title": "Skull and Facial Bones",
+      "objective": "Today you will be able to name the skull bones seen from the side and separate the cranium from the facial bones.",
+      "competency": "Nomear sete ossos do crânio visto de perfil e separar os da caixa craniana dos da face.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Anatomy lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I picked up a skull model, and from the side I can't tell where one bone ends and the next begins."
+          },
+          {
+            "speaker": "caio",
+            "text": "In a lateral view you can name about seven bones. Each one has its own territory along the side."
+          },
+          {
+            "speaker": "pixel",
+            "text": "How about starting with the cranial vault that covers the brain, then working down to the face?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Skull bones in a lateral view",
+        "body": "In a lateral view, the cranium shows the frontal bone at the forehead, the parietal bone forming most of the upper side, the temporal bone on the lower side, and the occipital bone at the back. The sphenoid bone appears by its greater wing, in front of the temporal bone and, in this diagram, behind the orbit. The facial bones include the maxilla, which holds the upper teeth; the zygomatic bone, the cheekbone; and the mandible, which holds the lower teeth and has a ramus rising at the back.",
+        "keyPoints": [
+          "Cranium: frontal, parietal, temporal, occipital, and sphenoid.",
+          "Facial bones: maxilla, zygomatic, and mandible.",
+          "From the side, the sphenoid shows its greater wing."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M08. What is the only movable bone of the skull?",
+          "options": [
+            {
+              "label": "The maxilla",
+              "correct": false,
+              "feedback": "The maxilla is fixed: it holds the upper teeth and is part of the immovable facial skeleton."
+            },
+            {
+              "label": "The temporal",
+              "correct": false,
+              "feedback": "The temporal bone is fixed and forms part of the cranium along the side of the head."
+            },
+            {
+              "label": "The mandible",
+              "correct": true,
+              "feedback": "Yes: the mandible is the movable skull bone, which is how it opens and closes the mouth."
+            },
+            {
+              "label": "The occipital",
+              "correct": false,
+              "feedback": "The occipital bone is fixed and closes the back of the cranium."
+            }
+          ],
+          "help": "Think about which bone moves when you open and close your mouth.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label six skull bones seen in a lateral view, with the face turned left, by tapping the tag and the dot.",
+          "diagramId": "cranio-de-perfil-ossos",
+          "points": [
+            {
+              "label": "Frontal",
+              "x": 0.325,
+              "y": 0.242,
+              "where": "upper front, above the eye socket",
+              "alvo": "Frontal"
+            },
+            {
+              "label": "Parietal",
+              "x": 0.594,
+              "y": 0.2,
+              "where": "top middle of the vault, the widest area",
+              "alvo": "Parietal"
+            },
+            {
+              "label": "Occipital",
+              "x": 0.75,
+              "y": 0.6,
+              "where": "at the back, the curve closing the cranium",
+              "alvo": "Occipital"
+            },
+            {
+              "label": "Temporal",
+              "x": 0.5,
+              "y": 0.47,
+              "where": "below the upper vault, next to the ear opening",
+              "alvo": "Temporal"
+            },
+            {
+              "label": "Maxilla",
+              "x": 0.22,
+              "y": 0.63,
+              "where": "below the eye socket, holding the upper teeth",
+              "alvo": "Maxila"
+            },
+            {
+              "label": "Mandible",
+              "x": 0.28,
+              "y": 0.85,
+              "where": "at the bottom, the dark bone holding the lower teeth",
+              "alvo": "Mandíbula"
+            }
+          ],
+          "feedbackCorrect": "That's it: each bone holds its own territory along the side, from forehead to chin.",
+          "feedbackIncorrect": "One or more bones are out of place: review each bone's location from the top of the vault down to the teeth.",
+          "help": "Scan the diagram from top to bottom and front to back.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each bone into the group it belongs to.",
+          "categories": [
+            "Cranium",
+            "Facial bones"
+          ],
+          "items": [
+            {
+              "label": "Parietal",
+              "category": "Cranium"
+            },
+            {
+              "label": "Maxilla",
+              "category": "Facial bones"
+            },
+            {
+              "label": "Temporal",
+              "category": "Cranium"
+            },
+            {
+              "label": "Zygomatic",
+              "category": "Facial bones"
+            },
+            {
+              "label": "Sphenoid",
+              "category": "Cranium"
+            },
+            {
+              "label": "Mandible",
+              "category": "Facial bones"
+            }
+          ],
+          "feedbackCorrect": "You separated the bones that enclose the brain from the ones that shape the face.",
+          "feedbackIncorrect": "For each bone, ask whether it covers the brain or shapes the cheek, jaw, and tooth region.",
+          "help": "Facial bones hold the teeth and form the cheek and chin.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Duda wants to point out the two bones that hold the teeth. Tap both of them.",
+          "diagramId": "cranio-de-perfil-ossos",
+          "regions": [
+            {
+              "label": "Frontal",
+              "x": 0.2625,
+              "y": 0.15,
+              "width": 0.125,
+              "height": 0.1833,
+              "alvo": "Frontal"
+            },
+            {
+              "label": "Maxilla",
+              "x": 0.18,
+              "y": 0.57,
+              "width": 0.1,
+              "height": 0.13,
+              "correct": true,
+              "alvo": "Maxila"
+            },
+            {
+              "label": "Occipital",
+              "x": 0.7,
+              "y": 0.57,
+              "width": 0.09,
+              "height": 0.09,
+              "alvo": "Occipital"
+            },
+            {
+              "label": "Mandible",
+              "x": 0.2,
+              "y": 0.82,
+              "width": 0.2,
+              "height": 0.1,
+              "correct": true,
+              "alvo": "Mandíbula"
+            },
+            {
+              "label": "Temporal",
+              "x": 0.42,
+              "y": 0.4,
+              "width": 0.16,
+              "height": 0.14,
+              "alvo": "Temporal"
+            }
+          ],
+          "feedbackCorrect": "Yes: the maxilla holds the upper teeth and the mandible holds the lower teeth.",
+          "feedbackIncorrect": "Those bones do not hold teeth: look for the upper and lower bones that carry a row of teeth.",
+          "help": "Look for one row of teeth above and another below.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda puts together a skull model and makes four statements. Judge each one.",
+          "statements": [
+            {
+              "text": "From the side, the sphenoid shows its greater wing in front of the temporal.",
+              "correct": true,
+              "feedback": "True: the part of the sphenoid clearly visible on the side of the skull is its greater wing, in front of the temporal bone."
+            },
+            {
+              "text": "The parietal bone sits on the lower part of the side, below the temporal.",
+              "correct": false,
+              "feedback": "False: the parietal forms the upper side of the vault, and the temporal sits beneath it."
+            },
+            {
+              "text": "The zygomatic bone, or cheekbone, belongs to the facial bones.",
+              "correct": true,
+              "feedback": "True: the zygomatic forms the cheek and belongs to the facial bones, not the cranium."
+            },
+            {
+              "text": "The mandible is a facial bone and holds the lower teeth.",
+              "correct": true,
+              "feedback": "True: the mandible belongs to the face and carries the lower teeth."
+            }
+          ],
+          "feedbackCorrect": "You separated the accurate bone descriptions from the swapped ones on the model.",
+          "feedbackIncorrect": "Reread the concept: each bone has a specific location and group, and some were swapped.",
+          "help": "Ask where each bone sits on the side and whether it covers the brain.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Seven bones, two groups",
+        "body": "You can name the skull bones seen in a lateral view and separate the cranium from the facial bones.",
+        "line": {
+          "speaker": "lia",
+          "text": "Now the side of the skull has a name, bone by bone."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which bone forms the back of the cranium in a lateral view?",
+          "options": [
+            {
+              "label": "The occipital",
+              "correct": true,
+              "feedback": "Yes: the occipital bone closes the cranium at the back."
+            },
+            {
+              "label": "The frontal",
+              "correct": false,
+              "feedback": "The frontal bone sits at the forehead, on the front of the cranium."
+            },
+            {
+              "label": "The zygomatic",
+              "correct": false,
+              "feedback": "The zygomatic is a facial bone forming the cheek."
+            },
+            {
+              "label": "The mandible",
+              "correct": false,
+              "feedback": "The mandible is the movable facial bone at the bottom."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "prompt": "Which of these bones belongs to the face?",
+          "options": [
+            {
+              "label": "The temporal",
+              "correct": false,
+              "feedback": "The temporal belongs to the cranium, on the lower part of the side."
+            },
+            {
+              "label": "The maxilla",
+              "correct": true,
+              "feedback": "Yes: the maxilla holds the upper teeth and belongs to the facial bones."
+            },
+            {
+              "label": "The sphenoid",
+              "correct": false,
+              "feedback": "The sphenoid belongs to the cranium; from the side, its greater wing is visible."
+            },
+            {
+              "label": "The parietal",
+              "correct": false,
+              "feedback": "The parietal belongs to the cranium, on the upper side of the vault."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the bone that forms the forehead is the...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Which bone forms the forehead?",
+            "options": [
+              {
+                "label": "The occipital",
+                "correct": false,
+                "feedback": "The occipital sits at the back, not at the forehead."
+              },
+              {
+                "label": "The temporal",
+                "correct": false,
+                "feedback": "The temporal sits on the lower side of the head."
+              },
+              {
+                "label": "The maxilla",
+                "correct": false,
+                "feedback": "The maxilla is a facial bone that holds the upper teeth."
+              },
+              {
+                "label": "The frontal",
+                "correct": true,
+                "feedback": "Yes: the frontal bone forms the forehead at the front of the cranium."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Caio removes the mandible from the skull model. Which bone still holds the remaining teeth?",
+            "options": [
+              {
+                "label": "The frontal",
+                "correct": false,
+                "feedback": "The frontal covers the brain and does not hold teeth."
+              },
+              {
+                "label": "The maxilla",
+                "correct": true,
+                "feedback": "Yes: without the mandible, the upper teeth anchored in the maxilla remain."
+              },
+              {
+                "label": "The zygomatic",
+                "correct": false,
+                "feedback": "The zygomatic forms the cheek and does not hold teeth."
+              },
+              {
+                "label": "The parietal",
+                "correct": false,
+                "feedback": "The parietal forms the upper vault and does not hold teeth."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-02",
+      "code": "M25.02",
+      "title": "Head Reference Lines and Planes",
+      "objective": "Today you will be able to name the reference lines and planes used to align the head.",
+      "competency": "Nomear as linhas orbitomeatal, infraorbitomeatal e interpupilar e o plano sagital mediano e dizer para que cada uma serve.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated positioning room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The manikin's head looks slightly crooked, and I don't know what to use as my guide."
+          },
+          {
+            "speaker": "caio",
+            "text": "There are imaginary lines on the head that organize everything. Each one answers a specific question."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which questions? Let's walk through them line by line."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four references to align the head",
+        "body": "The orbitomeatal line runs from the outer canthus to the center of the external acoustic meatus. The infraorbitomeatal line runs from the inferior orbital margin to the same meatus. The interpupillary line joins the pupils; the midsagittal plane divides the head into right and left. On a lateral, that plane stays parallel to the receptor, the interpupillary line stays perpendicular for tilt, and the infraorbitomeatal line adjusts flexion or extension. On a PA, the orbitomeatal line is perpendicular.",
+        "keyPoints": [
+          "Orbitomeatal line: from the outer canthus of the eye to the meatus.",
+          "Infraorbitomeatal line: from the inferior orbital margin to the meatus.",
+          "Interpupillary line joins the pupils; the midsagittal plane splits right and left."
+        ],
+        "visual": "linhas-do-cranio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. Which bone forms most of the upper side of the cranium in a lateral view?",
+          "options": [
+            {
+              "label": "The temporal",
+              "correct": false,
+              "feedback": "The temporal sits lower down, on the lower part of the side."
+            },
+            {
+              "label": "The occipital",
+              "correct": false,
+              "feedback": "The occipital sits at the back, not on the upper side."
+            },
+            {
+              "label": "The frontal",
+              "correct": false,
+              "feedback": "The frontal forms the forehead at the front."
+            },
+            {
+              "label": "The parietal",
+              "correct": true,
+              "feedback": "Yes: the parietal forms most of the upper side of the cranium."
+            }
+          ],
+          "help": "It sits right above the temporal bone.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three head references by tapping the tag and the dot. The lateral view is on the left and the frontal view is on the right.",
+          "diagramId": "linhas-do-cranio",
+          "points": [
+            {
+              "label": "External acoustic meatus",
+              "x": 0.333,
+              "y": 0.583,
+              "where": "on the lateral view, the small ring where both lines meet",
+              "alvo": "Meato acústico externo"
+            },
+            {
+              "label": "Interpupillary line",
+              "x": 0.8803,
+              "y": 0.4813,
+              "where": "on the frontal view, the horizontal mark across both orbits",
+              "alvo": "Linha interpupilar"
+            },
+            {
+              "label": "Midsagittal plane",
+              "x": 0.8038,
+              "y": 0.2083,
+              "where": "on the frontal view, the vertical dashed mark at the top",
+              "alvo": "Plano sagital mediano"
+            }
+          ],
+          "distractors": [
+            "Coronal plane"
+          ],
+          "feedbackCorrect": "That's it: two lines end at the same meatus, one joins the pupils, and one plane splits the head down the middle.",
+          "feedbackIncorrect": "One or more references are out of place: recall where the two lateral lines meet and what each frontal reference joins.",
+          "help": "Both lateral lines end at the same landmark near the ear.",
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each head reference to how it is used during alignment.",
+          "pairs": [
+            {
+              "left": "Interpupillary line",
+              "right": "Perpendicular to the receptor on a lateral projection"
+            },
+            {
+              "left": "Midsagittal plane",
+              "right": "Parallel to the receptor on a lateral projection"
+            },
+            {
+              "left": "Orbitomeatal line",
+              "right": "Perpendicular to the receptor on a PA projection"
+            },
+            {
+              "left": "Infraorbitomeatal line",
+              "right": "Adjusted on a lateral by flexing or extending the head"
+            }
+          ],
+          "feedbackCorrect": "You matched each reference to its role in aligning the head.",
+          "feedbackIncorrect": "Reread the concept: each reference is perpendicular, parallel, or adjusted in its own specific way.",
+          "help": "Start with the line that connects the pupils.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the reference lines and planes of the head.",
+          "statements": [
+            {
+              "text": "The infraorbitomeatal line starts lower than the orbitomeatal line.",
+              "correct": true,
+              "feedback": "True: the infraorbitomeatal line starts at the inferior orbital margin, which sits lower than the outer canthus used by the orbitomeatal line."
+            },
+            {
+              "text": "The interpupillary line runs from the outer canthus to the external acoustic meatus.",
+              "correct": false,
+              "feedback": "False: the orbitomeatal line connects the outer canthus to the meatus; the interpupillary line connects the pupils."
+            },
+            {
+              "text": "The midsagittal plane divides the head into right and left halves.",
+              "correct": true,
+              "feedback": "True: the midsagittal plane splits the head into right and left sides."
+            },
+            {
+              "text": "The orbitomeatal line starts at the inferior margin of the orbit.",
+              "correct": false,
+              "feedback": "False: the infraorbitomeatal line starts at the inferior orbital margin; the orbitomeatal line starts at the outer canthus."
+            }
+          ],
+          "feedbackCorrect": "You separated what each line connects from what the plane divides.",
+          "feedbackIncorrect": "Review where each line starts and where it ends.",
+          "help": "Picture the starting and ending landmarks for each line.",
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Caio is aligning the manikin's head for a lateral projection and asks you to help check it.",
+          "turns": [
+            {
+              "line": "The manikin's head looks tilted toward the shoulder. Which reference should I check first?",
+              "options": [
+                {
+                  "label": "The midsagittal plane, which stays perpendicular to the receptor on a lateral.",
+                  "correct": false,
+                  "reply": "Hmm, so I'll check using that plane. Let me take a look."
+                },
+                {
+                  "label": "The interpupillary line, which stays perpendicular on a lateral.",
+                  "correct": true,
+                  "reply": "Got it, I'll check the line joining the pupils."
+                },
+                {
+                  "label": "The orbitomeatal line, which stays perpendicular to the receptor on a lateral.",
+                  "correct": false,
+                  "reply": "Okay, then I'll follow the line from the outer corner of the eye."
+                }
+              ]
+            },
+            {
+              "line": "Tilt checked. Now which reference needs to stay parallel to the receptor on a lateral?",
+              "options": [
+                {
+                  "label": "The midsagittal plane, parallel to the receptor.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll align the plane that divides the head down the middle."
+                },
+                {
+                  "label": "The interpupillary line again, now parallel to the receptor.",
+                  "correct": false,
+                  "reply": "Then I'll turn the head until that line sits parallel."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "That's it: a perpendicular interpupillary line checks tilt, and the midsagittal plane stays parallel to the receptor.",
+          "feedbackIncorrect": "Review both checks: on a lateral projection, one reference stays perpendicular to the receptor and the other stays parallel.",
+          "help": "One reference checks tilt; the other is the plane kept parallel.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "References that organize the head",
+        "body": "You can name the head reference lines and planes, state where each line starts, and explain what each one checks.",
+        "line": {
+          "speaker": "lia",
+          "text": "When you can name the references, you align the head without guessing."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which line runs from the outer canthus of the eye to the center of the external acoustic meatus?",
+          "options": [
+            {
+              "label": "The interpupillary line",
+              "correct": false,
+              "feedback": "The interpupillary line connects both pupils and does not reach the meatus."
+            },
+            {
+              "label": "The infraorbitomeatal line",
+              "correct": false,
+              "feedback": "The infraorbitomeatal line starts at the inferior orbital margin, not the outer canthus."
+            },
+            {
+              "label": "The orbitomeatal line",
+              "correct": true,
+              "feedback": "Yes: it starts at the outer canthus of the eye and runs to the meatus."
+            },
+            {
+              "label": "The midsagittal plane",
+              "correct": false,
+              "feedback": "The midsagittal plane divides the head into right and left and is not a line between two landmarks."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "prompt": "Which reference connects both pupils?",
+          "options": [
+            {
+              "label": "The orbitomeatal line",
+              "correct": false,
+              "feedback": "The orbitomeatal line runs from the outer canthus of the eye to the meatus."
+            },
+            {
+              "label": "The midsagittal plane",
+              "correct": false,
+              "feedback": "The midsagittal plane splits the head in half and does not connect the pupils."
+            },
+            {
+              "label": "The infraorbitomeatal line",
+              "correct": false,
+              "feedback": "The infraorbitomeatal line runs from the inferior orbital margin to the meatus."
+            },
+            {
+              "label": "The interpupillary line",
+              "correct": true,
+              "feedback": "Yes: the interpupillary line connects both pupils."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the plane that divides the head into right and left is the...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Which plane divides the head into right and left halves?",
+            "options": [
+              {
+                "label": "The midsagittal plane",
+                "correct": true,
+                "feedback": "Yes: the midsagittal plane separates right from left."
+              },
+              {
+                "label": "The coronal plane",
+                "correct": false,
+                "feedback": "The coronal plane separates front from back."
+              },
+              {
+                "label": "The axial plane",
+                "correct": false,
+                "feedback": "The axial plane separates top from bottom."
+              },
+              {
+                "label": "The interpupillary line",
+                "correct": false,
+                "feedback": "The interpupillary line joins the pupils and is a line, not a plane."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Caio describes a line that starts at the inferior orbital margin and reaches the meatus. Which line is he naming?",
+            "options": [
+              {
+                "label": "The orbitomeatal line",
+                "correct": false,
+                "feedback": "The orbitomeatal line starts at the outer canthus of the eye."
+              },
+              {
+                "label": "The interpupillary line",
+                "correct": false,
+                "feedback": "The interpupillary line joins the pupils and does not reach the meatus."
+              },
+              {
+                "label": "The infraorbitomeatal line",
+                "correct": true,
+                "feedback": "Yes: the infraorbitomeatal line starts at the inferior orbital margin."
+              },
+              {
+                "label": "The midsagittal plane",
+                "correct": false,
+                "feedback": "The midsagittal plane divides the head and is not a line."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio",
+              "wiki-orbitomeatal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-03",
+      "code": "M25.03",
+      "title": "Frontal or Lateral Skull",
+      "objective": "Today you will be able to recognize a frontal or lateral skull radiograph and check alignment on a lateral.",
+      "competency": "Reconhecer a projeção de uma radiografia de crânio e conferir, por descrição, a inclinação e a rotação no perfil.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Image review room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A skull radiograph came up with no projection label. How do I tell if it is frontal or lateral?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The skull itself tells you, once you know what to look for."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's find the clues that change from one projection to the other."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Clues for frontal and lateral views",
+        "body": "From the front, on a PA, the skull looks symmetrical: the midline sits in the center, and the lateral orbital margins lie equidistant from the skull borders. On a lateral, the face turns to one side and both halves are superimposed. To check a lateral, inspect two pairs: superimposed orbital roofs show no tilt, and superimposed mandibular rami show no rotation. A separated pair points to that specific positioning error. You describe what you see and bring it to your supervisor without interpreting the image.",
+        "keyPoints": [
+          "PA: symmetrical, centered midline, orbits equidistant from skull borders.",
+          "Lateral: face turned to one side, both halves superimposed.",
+          "Superimposed orbital roofs: no tilt. Superimposed mandibular rami: no rotation."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. On a lateral projection, which head reference stays parallel to the receptor?",
+          "options": [
+            {
+              "label": "The midsagittal plane",
+              "correct": true,
+              "feedback": "Yes: on a lateral projection, the midsagittal plane stays parallel to the receptor."
+            },
+            {
+              "label": "The interpupillary line",
+              "correct": false,
+              "feedback": "On a lateral projection, the interpupillary line stays perpendicular to the receptor, not parallel."
+            },
+            {
+              "label": "The orbitomeatal line",
+              "correct": false,
+              "feedback": "The orbitomeatal line is kept perpendicular to the receptor on a PA projection."
+            },
+            {
+              "label": "The coronal plane",
+              "correct": false,
+              "feedback": "The coronal plane was not one of the head alignment references in the previous lesson."
+            }
+          ],
+          "help": "It is the plane that splits the head into right and left.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "This skull radiograph is a lateral projection. Tap the half of the image that the face points toward.",
+          "imageId": "image:rtg-2026:m25:cranio-perfil-01",
+          "regions": [
+            {
+              "label": "Left half of the image",
+              "x": 0,
+              "y": 0.04,
+              "width": 0.46,
+              "height": 0.74,
+              "correct": true
+            },
+            {
+              "label": "Right half of the image",
+              "x": 0.54,
+              "y": 0.04,
+              "width": 0.46,
+              "height": 0.74
+            },
+            {
+              "label": "Side marker, lower right corner",
+              "x": 0.83,
+              "y": 0.81,
+              "width": 0.16,
+              "height": 0.16
+            }
+          ],
+          "feedbackCorrect": "Yes: in this lateral projection, the face points toward the left half of the image.",
+          "feedbackIncorrect": "Look for where the face points: on a lateral view, the head appears from the side with the face turned toward one half.",
+          "help": "Picture which way a person seen from the side would be looking.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each skull radiograph clue into the projection it suggests.",
+          "categories": [
+            "Lateral skull",
+            "Frontal skull (PA)"
+          ],
+          "items": [
+            {
+              "label": "Face turned toward one side of the image",
+              "category": "Lateral skull"
+            },
+            {
+              "label": "Midline centered, symmetrical halves",
+              "category": "Frontal skull (PA)"
+            },
+            {
+              "label": "Both halves of the skull superimposed",
+              "category": "Lateral skull"
+            },
+            {
+              "label": "Lateral orbital margins equidistant from skull borders",
+              "category": "Frontal skull (PA)"
+            },
+            {
+              "label": "Mandibular rami stacked over one another",
+              "category": "Lateral skull"
+            }
+          ],
+          "feedbackCorrect": "You separated each projection's clues: superimposition on one side, symmetry on the other.",
+          "feedbackIncorrect": "For each clue, ask whether it shows superimposed halves or symmetrical halves around the center.",
+          "help": "From the side the halves overlap; from the front they sit on either side of the center.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about checking a lateral skull radiograph.",
+          "statements": [
+            {
+              "text": "Superimposed orbital roofs indicate no head tilt.",
+              "correct": true,
+              "feedback": "True: when the orbital roofs are superimposed, the head is not tilted."
+            },
+            {
+              "text": "Superimposed mandibular rami indicate head rotation.",
+              "correct": false,
+              "feedback": "False: superimposed rami indicate no rotation; separated rami point to rotation."
+            },
+            {
+              "text": "Superimposed mandibular rami indicate no head rotation.",
+              "correct": true,
+              "feedback": "True: superimposed mandibular rami show that the head is not rotated."
+            },
+            {
+              "text": "Superimposed orbital roofs indicate head rotation.",
+              "correct": false,
+              "feedback": "False: superimposed orbital roofs show the absence of tilt, not rotation."
+            }
+          ],
+          "feedbackCorrect": "You linked each superimposed pair to the positioning error it checks.",
+          "feedbackIncorrect": "Reread the concept: the orbital pair checks tilt, and the mandibular pair checks rotation.",
+          "help": "One pair checks tilt and the other checks rotation.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the description of a lateral skull image.",
+          "text": "The orbital roofs are superimposed, but the mandibular rami appear separated: the head is {{1}}.",
+          "answers": [
+            "rotated"
+          ],
+          "distractors": [
+            "tilted",
+            "elevated",
+            "retracted"
+          ],
+          "feedbackCorrect": "Yes: separated mandibular rami point to rotation even when the orbital roofs are superimposed.",
+          "feedbackIncorrect": "Check which pair is separated: the mandibular pair checks rotation, while the orbital pair checks tilt.",
+          "help": "Which pair is separated, the orbital roofs or the mandibular rami?",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Frontal, lateral, and alignment",
+        "body": "You can distinguish frontal from lateral skull radiographs and verify tilt and rotation on a lateral by description.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describe what you see and bring it to your supervisor: interpretation stays with those authorized to read."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A skull radiograph shows both halves superimposed and the face turned to one side. Which projection does it suggest?",
+          "options": [
+            {
+              "label": "Frontal, PA projection",
+              "correct": false,
+              "feedback": "On a frontal view, both halves look symmetrical on either side of the midline."
+            },
+            {
+              "label": "Lateral, side-to-side",
+              "correct": true,
+              "feedback": "Yes: superimposed halves and the face turned to one side suggest a lateral projection."
+            },
+            {
+              "label": "Frontal, with a rotated head",
+              "correct": false,
+              "feedback": "A rotated PA loses symmetry, but it does not superimpose both halves or turn the face sideways."
+            },
+            {
+              "label": "Impossible to tell without a label",
+              "correct": false,
+              "feedback": "The image itself gives clear clues: superimposition points to a lateral projection."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "prompt": "In a lateral description, the orbital roofs appear separated, one above the other. What does this indicate?",
+          "options": [
+            {
+              "label": "No head rotation",
+              "correct": false,
+              "feedback": "Rotation is checked by the mandibular rami, not the orbital roofs."
+            },
+            {
+              "label": "Rotated head",
+              "correct": false,
+              "feedback": "Rotation appears as separated mandibular rami, not separated orbital roofs."
+            },
+            {
+              "label": "Tilted head",
+              "correct": true,
+              "feedback": "Yes: orbital roofs out of superimposition point to head tilt."
+            },
+            {
+              "label": "No head tilt",
+              "correct": false,
+              "feedback": "With no tilt, the orbital roofs would be superimposed directly over one another."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: superimposed orbital roofs indicate...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "In a lateral description, the orbital roofs are superimposed. What does this indicate?",
+            "options": [
+              {
+                "label": "No head rotation",
+                "correct": false,
+                "feedback": "Rotation is checked by the mandibular rami, not the orbital roofs."
+              },
+              {
+                "label": "No head tilt",
+                "correct": true,
+                "feedback": "Yes: superimposed orbital roofs indicate no head tilt."
+              },
+              {
+                "label": "Rotated head",
+                "correct": false,
+                "feedback": "A rotated head shows separated mandibular rami."
+              },
+              {
+                "label": "Flexed head",
+                "correct": false,
+                "feedback": "Flexion is not what the orbital roof pair checks in this lesson."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "An image description reads: midline centered and both orbits symmetrical. Which projection does it suggest?",
+            "options": [
+              {
+                "label": "Frontal, PA projection",
+                "correct": true,
+                "feedback": "Yes: a centered midline and symmetrical halves suggest a frontal projection."
+              },
+              {
+                "label": "Lateral, face turned sideways",
+                "correct": false,
+                "feedback": "On a lateral, the face turns to one side and both halves overlap."
+              },
+              {
+                "label": "Lateral, with head tilt",
+                "correct": false,
+                "feedback": "Tilt is a lateral check and does not produce symmetry around the center."
+              },
+              {
+                "label": "Lateral, with head rotation",
+                "correct": false,
+                "feedback": "Rotation is a lateral check and does not create left-right symmetry."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-04",
+      "code": "M25.04",
+      "title": "Paranasal Sinuses and Orbits",
+      "objective": "Today you will be able to locate the four groups of paranasal sinuses and the orbits.",
+      "competency": "Localizar os seios frontal, etmoidal, maxilar e esfenoidal e a órbita num esquema.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "When an imaging order mentions paranasal sinuses, I don't even know where to look."
+          },
+          {
+            "speaker": "caio",
+            "text": "There are four groups, and each is named after the bone it sits inside."
+          },
+          {
+            "speaker": "pixel",
+            "text": "You can map all four by position, working from front to back."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four sinus groups",
+        "body": "Paranasal sinuses are hollow spaces inside skull bones. The frontal sinus lies in the frontal bone, above the eyes and eyebrows. Ethmoid sinuses are small chambers on each side of the ethmoid bone, beside the nose. Maxillary sinuses sit below the orbits and are the largest. The sphenoid sinus lies on the midline, inside the sphenoid body, behind the eyes. The orbit is the bony eye socket. In the lateral cut, frontal is blue and sphenoid is amber.",
+        "keyPoints": [
+          "Frontal, ethmoid, maxillary, and sphenoid.",
+          "Frontal sits above the eyes; sphenoid lies behind them, the most posterior.",
+          "Maxillary sinuses: below the orbits, the largest group."
+        ],
+        "visual": "seios-da-face"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall lesson 1. Which facial bone holds the upper teeth?",
+          "options": [
+            {
+              "label": "The frontal",
+              "correct": false,
+              "feedback": "The frontal forms the forehead and belongs to the cranium."
+            },
+            {
+              "label": "The maxilla",
+              "correct": true,
+              "feedback": "Yes: the maxilla holds the upper teeth and gives its name to the sinus inside it."
+            },
+            {
+              "label": "The mandible",
+              "correct": false,
+              "feedback": "The mandible holds the lower teeth."
+            },
+            {
+              "label": "The zygomatic",
+              "correct": false,
+              "feedback": "The zygomatic forms the cheek and does not hold teeth."
+            }
+          ],
+          "help": "It is the upper jawbone, which does not move.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three parts of the frontal facial diagram by tapping the tag and the dot.",
+          "diagramId": "seios-da-face-frente",
+          "points": [
+            {
+              "label": "Frontal sinus",
+              "alvo": "Seio frontal",
+              "x": 0.383,
+              "y": 0.281,
+              "where": "front view, the upper blue lobe above the eye"
+            },
+            {
+              "label": "Ethmoid sinus",
+              "alvo": "Seio etmoidal",
+              "x": 0.365,
+              "y": 0.565,
+              "where": "front view, the cyan cells beside the nose near the eye"
+            },
+            {
+              "label": "Maxillary sinus",
+              "alvo": "Seio maxilar",
+              "x": 0.344,
+              "y": 0.785,
+              "where": "front view, the lower blue mass below the eye"
+            }
+          ],
+          "feedbackCorrect": "That's it: you found all three sinus groups visible from the front.",
+          "feedbackIncorrect": "One or more points are out of place: review where each group sits from top to bottom.",
+          "help": "Start with the group high up above the eyes.",
+          "sourceIds": [
+            "openstax-ap-cranio",
+            "wiki-seios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The {{1}} sinus sits above the eyes, and the {{2}} sinus is the largest of the four.",
+          "answers": [
+            "frontal",
+            "maxillary"
+          ],
+          "distractors": [
+            "ethmoid",
+            "sphenoid"
+          ],
+          "feedbackCorrect": "Yes: the frontal sinus sits above the eyes in the frontal bone, and the maxillary sinus below the orbits is the largest.",
+          "feedbackIncorrect": "Think about which group sits in the forehead bone and which one sits below the orbits as the largest of the four.",
+          "help": "One sits above the eyebrows and the other sits below the orbits.",
+          "sourceIds": [
+            "openstax-ap-cranio",
+            "wiki-seios"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the paranasal sinuses.",
+          "statements": [
+            {
+              "text": "The sphenoid sinus sits on the midline, inside the sphenoid body.",
+              "correct": true,
+              "feedback": "True: it sits centrally inside the body of the sphenoid bone, behind the eyes."
+            },
+            {
+              "text": "The maxillary sinuses are the smallest of the four sinus groups.",
+              "correct": false,
+              "feedback": "False: the maxillary sinuses, located below the orbits, are the largest of the four."
+            },
+            {
+              "text": "The ethmoid sinuses are small chambers on each side of the ethmoid.",
+              "correct": true,
+              "feedback": "True: the ethmoid group consists of several small chambers rather than one single cavity."
+            },
+            {
+              "text": "The frontal sinus lies inside the maxilla, below the orbits.",
+              "correct": false,
+              "feedback": "False: the frontal sinus sits inside the frontal bone, above the eyebrows."
+            }
+          ],
+          "feedbackCorrect": "You separated the accurate statements from the swapped sinus groups.",
+          "feedbackIncorrect": "Reread the concept: each group has its own bone, location, and size.",
+          "help": "Match each sinus group to its bone and position.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "hotspot",
+          "role": "transfer",
+          "prompt": "A sinus order focuses on the largest of the four groups. Duda wants to see where it sits: tap one of them on the front view.",
+          "diagramId": "seios-da-face-frente",
+          "regions": [
+            {
+              "label": "Frontal sinus",
+              "alvo": "Seio frontal",
+              "x": 0.2,
+              "y": 0.12,
+              "width": 0.22,
+              "height": 0.21
+            },
+            {
+              "label": "Ethmoid sinus",
+              "alvo": "Seio etmoidal",
+              "x": 0.27,
+              "y": 0.335,
+              "width": 0.12,
+              "height": 0.2
+            },
+            {
+              "label": "Maxillary sinus",
+              "alvo": "Seio maxilar",
+              "x": 0.2,
+              "y": 0.56,
+              "width": 0.27,
+              "height": 0.29,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Yes: the maxillary sinuses sit below the orbits and are the largest of the four groups.",
+          "feedbackIncorrect": "That group is not the largest: recall which group is largest and where it lies relative to the orbits.",
+          "help": "Recall which of the four groups the concept calls the largest.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The sinus map",
+        "body": "You can locate the frontal, ethmoid, maxillary, and sphenoid sinuses and the orbit on a diagram, from front to back.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing where each sinus sits already helps you see what an imaging order covers."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which sinus group sits inside the frontal bone, above the eyebrows?",
+          "options": [
+            {
+              "label": "The ethmoid sinuses",
+              "correct": false,
+              "feedback": "The ethmoid sinuses sit on each side of the ethmoid bone, not above the eyebrows."
+            },
+            {
+              "label": "The maxillary sinuses",
+              "correct": false,
+              "feedback": "The maxillary sinuses sit below the orbits."
+            },
+            {
+              "label": "The sphenoid sinus",
+              "correct": false,
+              "feedback": "The sphenoid sinus sits behind the eyes, inside the sphenoid body."
+            },
+            {
+              "label": "The frontal sinus",
+              "correct": true,
+              "feedback": "Yes: the frontal sinus sits inside the frontal bone."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "prompt": "The orbit is the bony socket for which structure?",
+          "options": [
+            {
+              "label": "The eye",
+              "correct": true,
+              "feedback": "Yes: the orbit is the bony socket that holds the eye."
+            },
+            {
+              "label": "The ear",
+              "correct": false,
+              "feedback": "The ear opens at the external acoustic meatus, not in an orbit."
+            },
+            {
+              "label": "The nose",
+              "correct": false,
+              "feedback": "The nose has its own opening; the orbit belongs to the eye."
+            },
+            {
+              "label": "The tongue",
+              "correct": false,
+              "feedback": "The tongue sits in the mouth and has no relation to the orbit."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the sinus behind the eyes, on the midline, lies inside the...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "The sphenoid sinus lies inside which bone?",
+            "options": [
+              {
+                "label": "The frontal",
+                "correct": false,
+                "feedback": "The frontal bone houses the frontal sinus."
+              },
+              {
+                "label": "The ethmoid",
+                "correct": false,
+                "feedback": "The ethmoid bone houses the ethmoid chambers."
+              },
+              {
+                "label": "The sphenoid",
+                "correct": true,
+                "feedback": "Yes: the sphenoid sinus sits inside the body of the sphenoid bone."
+              },
+              {
+                "label": "The maxilla",
+                "correct": false,
+                "feedback": "The maxilla houses the maxillary sinus."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "On the frontal diagram, the small chambers lined up between the two orbits near the midline belong to which group?",
+            "options": [
+              {
+                "label": "Ethmoid",
+                "correct": true,
+                "feedback": "Yes: the small chambers lined up near the midline are the ethmoid sinuses."
+              },
+              {
+                "label": "Frontal",
+                "correct": false,
+                "feedback": "The frontal sinus sits above the orbits."
+              },
+              {
+                "label": "Maxillary",
+                "correct": false,
+                "feedback": "The maxillary sinuses sit below the orbits."
+              },
+              {
+                "label": "Sphenoid",
+                "correct": false,
+                "feedback": "The sphenoid sinus sits on the midline behind the eyes, inside the sphenoid bone."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio",
+              "wiki-seios"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-05",
+      "code": "M25.05",
+      "title": "Portable Radiography at the Bedside",
+      "objective": "Today you will be able to organize a bedside exam: who steps away, alignment, where you stand, and announcing exposure.",
+      "competency": "Organizar o exame com aparelho móvel: afastar quem não precisa ficar, alinhar o tubo e o detector, fechar o campo, afastar-se e avisar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated hospital ward",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Excuse me, is that x-ray unit coming right up to my neighbor's bed? I can't leave mine."
+          },
+          {
+            "speaker": "caio",
+            "text": "It is, with no exam room or shielded wall. Out here, protection depends on the routine of the person running the exam."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Where do you start when the exam comes to the patient?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "At the bedside, you organize protection",
+        "body": "At the bedside, there is no exam room or shielded wall. First, ask visitors and nonessential staff to step away; anyone who must stay nearby wears the protection required by facility policy. Anyone who cannot leave stays as far away as possible, with the beam aimed elsewhere. Next, place the detector behind the patient and align the tube. Collimate the field to the ordered region. Step away from the unit and beam wearing required protection: about 2 m is a common distance, following facility policy. Finally, verify no one is in the beam and announce the exposure.",
+        "keyPoints": [
+          "Ask nonessential people to step away; protect anyone who cannot leave.",
+          "Place the detector behind the patient, aligned with the tube.",
+          "Verify no one is in the beam, and only then announce exposure."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M08. For a bedside AP chest radiograph, how is a patient positioned if they cannot stand?",
+          "options": [
+            {
+              "label": "Lying prone with the chest pressed against the receptor",
+              "correct": false,
+              "feedback": "Lying prone places the chest against the receptor like a PA; for an AP, the back rests against it."
+            },
+            {
+              "label": "Standing with support and arms raised above the head",
+              "correct": false,
+              "feedback": "This patient cannot stand, and raised arms belong to a lateral projection."
+            },
+            {
+              "label": "Seated as upright as possible, back against the receptor",
+              "correct": true,
+              "feedback": "Yes: seated as upright as their condition allows, with their back against the receptor."
+            },
+            {
+              "label": "Lying on one side with the beam passing side to side",
+              "correct": false,
+              "feedback": "A side-to-side beam path is a lateral projection, not an AP."
+            }
+          ],
+          "help": "Think about what the patient can safely do and where their back goes.",
+          "sourceIds": [
+            "r101-movel",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Before a bedside exposure, sort each person based on what the concept recommends.",
+          "categories": [
+            "Steps away from the area",
+            "Stays, with protection"
+          ],
+          "items": [
+            {
+              "label": "Family member visiting the patient",
+              "category": "Steps away from the area"
+            },
+            {
+              "label": "Staff member passing by with no role in the exam",
+              "category": "Steps away from the area"
+            },
+            {
+              "label": "Staff member who must stay near the bed",
+              "category": "Stays, with protection"
+            },
+            {
+              "label": "Patient in the next bed who cannot leave",
+              "category": "Stays, with protection"
+            }
+          ],
+          "feedbackCorrect": "You separated who steps away from who stays protected: facility policy defines the shielding for each person.",
+          "feedbackIncorrect": "Ask whether each person has a role or cannot leave: only people who stay need protection.",
+          "help": "Anyone with a role or who cannot leave stays; everyone else steps away.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the bedside exam steps in the order taught in this lesson.",
+          "items": [
+            "Ask visitors and nonessential staff to step away",
+            "Place the detector behind the patient and align the tube",
+            "Collimate the field to the ordered region",
+            "Step away from the unit and beam with protection",
+            "Verify no one is in the beam and announce exposure"
+          ],
+          "feedbackCorrect": "In order: clear nonessential people, align, collimate, step back, and only then announce the exposure.",
+          "feedbackIncorrect": "Reread the concept: the final check and announcement come last, and collimation happens before you step back.",
+          "help": "The announcement comes right after confirming no one is in the beam.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Tap every safety hazard you spot at the bedside at the moment of exposure.",
+          "diagramId": "raio-x-movel-no-leito",
+          "regions": [
+            {
+              "label": "Tube aligned with the detector",
+              "x": 0.5969,
+              "y": 0.425,
+              "width": 0.0953,
+              "height": 0.0854,
+              "risk": false,
+              "feedback": "The tube aims at the ordered region and the detector behind the patient: that is the expected setup, not a hazard.",
+              "alvo": "Tubo alinhado com o detector"
+            },
+            {
+              "label": "Unshielded person at the head of bed",
+              "x": 0.2625,
+              "y": 0.3958,
+              "width": 0.0969,
+              "height": 0.3812,
+              "risk": true,
+              "feedback": "This person is close to the patient without shielding, and the dashed lines show scatter radiation reaching them. Without a role, they step away before exposure.",
+              "alvo": "Pessoa sem avental junto à cabeceira"
+            },
+            {
+              "label": "Shielded operator behind the unit",
+              "x": 0.8641,
+              "y": 0.3167,
+              "width": 0.1094,
+              "height": 0.3833,
+              "risk": false,
+              "feedback": "Away from the unit and beam with facility-required protection is where the operator belongs; about 2 m is common, following facility policy.",
+              "alvo": "Operador de avental atrás do aparelho"
+            },
+            {
+              "label": "Next bed in the path of the beam",
+              "x": 0,
+              "y": 0.3063,
+              "width": 0.2172,
+              "height": 0.3083,
+              "risk": true,
+              "feedback": "The patient in the next bed cannot leave: call on team support for distance, aiming the beam away, and a barrier if required by facility policy.",
+              "alvo": "Leito vizinho, no sentido do feixe"
+            },
+            {
+              "label": "Detector behind the patient",
+              "x": 0.4319,
+              "y": 0.425,
+              "width": 0.08,
+              "height": 0.1521,
+              "risk": false,
+              "feedback": "The detector behind the patient, aligned with the tube, is part of the expected setup and not a hazard.",
+              "alvo": "Detector atrás do paciente"
+            }
+          ],
+          "feedbackCorrect": "That's it: you spotted who is too close or in the path of the beam and left the proper setup untouched.",
+          "feedbackIncorrect": "Revisit the scene: you missed someone too close or in the beam path, or you tapped part of the proper setup.",
+          "help": "Look for someone standing near the patient unnecessarily or in the direction the beam points.",
+          "sourceIds": [
+            "r101-movel",
+            "pmc-espalhamento-movel"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Mr. Jorge",
+          "prompt": "Mr. Jorge is in the next bed with his daughter beside him. Guide the conversation before his neighbor's exam.",
+          "turns": [
+            {
+              "line": "They're doing an x-ray on the bed next door and I can't leave mine. What changes for me?",
+              "options": [
+                {
+                  "label": "Don't worry, the beam never reaches the next bed under any circumstance.",
+                  "correct": false,
+                  "reply": "Oh, then I guess I don't need to worry about anything at all."
+                },
+                {
+                  "label": "I'll get team support: beam aimed away, and you kept back.",
+                  "correct": true,
+                  "reply": "Got it, so the team will take care of how the unit is positioned."
+                },
+                {
+                  "label": "You will get the same exposure as your neighbor, with no difference at all.",
+                  "correct": false,
+                  "reply": "Hmm, that makes me nervous. What happens now?"
+                }
+              ]
+            },
+            {
+              "line": "My daughter is sitting here with me. Does she need to step out too?",
+              "options": [
+                {
+                  "label": "Yes, I'll ask her to step out and call her when done.",
+                  "correct": true,
+                  "reply": "Okay, she will wait outside until you let us know."
+                },
+                {
+                  "label": "No, she can stay beside you as long as she turns her back to the unit.",
+                  "correct": false,
+                  "reply": "Okay, then she'll stay here with her back turned to the unit."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "That's it: you explained how we protect someone who cannot leave and asked a visitor with no role to step away.",
+          "feedbackIncorrect": "Review the conversation: someone who cannot leave is protected with team support, while anyone without a role steps away.",
+          "help": "Someone who cannot leave and a visitor with no role are handled differently.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From bedside to announcement",
+        "body": "You can organize a bedside exam: clear nonessential people, protect anyone who cannot leave, align, collimate, step back, and announce before exposing.",
+        "line": {
+          "speaker": "caio",
+          "text": "Without a shielded room, your routine is your barrier."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Before exposing at the bedside, what is your final check?",
+          "options": [
+            {
+              "label": "That the field is opened as wide as possible",
+              "correct": false,
+              "feedback": "An open field exposes tissue unnecessarily; the beam should be collimated to the ordered region."
+            },
+            {
+              "label": "That the detector is still in its carrying sleeve",
+              "correct": false,
+              "feedback": "The detector must be positioned behind the patient, not packed away."
+            },
+            {
+              "label": "That no one is in the beam, then announce",
+              "correct": true,
+              "feedback": "Yes: the final check is confirming the beam path is clear, followed by the announcement."
+            },
+            {
+              "label": "That visitors are gathered around the bed",
+              "correct": false,
+              "feedback": "Visitors without a role step away rather than gathering around the bed."
+            }
+          ],
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "prompt": "Where does the operator stand during a bedside exposure?",
+          "options": [
+            {
+              "label": "Away from the unit and out of the beam",
+              "correct": true,
+              "feedback": "Yes: away from the unit and out of the beam, using the protection and distance defined by facility policy."
+            },
+            {
+              "label": "Right beside the tube to watch the field up close",
+              "correct": false,
+              "feedback": "Standing next to the tube puts the operator close to the source, the opposite of safe practice."
+            },
+            {
+              "label": "Behind the detector to hold it steady in place",
+              "correct": false,
+              "feedback": "Standing behind the detector places the operator directly in the path of the beam."
+            },
+            {
+              "label": "At the bedside with one hand on the patient's shoulder",
+              "correct": false,
+              "feedback": "Standing right at the bed keeps the operator close to the beam and scatter radiation."
+            }
+          ],
+          "sourceIds": [
+            "r101-movel",
+            "pmc-espalhamento-movel"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: anyone who does not need to stay near the bed...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "What do you ask visitors to do before a bedside exposure?",
+            "options": [
+              {
+                "label": "Hold the detector steady in place",
+                "correct": false,
+                "feedback": "Holding the detector exposes the person holding it, which we avoid."
+              },
+              {
+                "label": "Step away from the area during exposure",
+                "correct": true,
+                "feedback": "Yes: anyone without a role steps away from the area during exposure."
+              },
+              {
+                "label": "Stand beside the x-ray tube",
+                "correct": false,
+                "feedback": "Standing beside the tube increases radiation exposure."
+              },
+              {
+                "label": "Stand directly behind the detector",
+                "correct": false,
+                "feedback": "Behind the detector puts them in the path of the primary beam."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-movel"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "A patient in the neighboring bed cannot leave. What should the student do?",
+            "options": [
+              {
+                "label": "Nothing, since a neighboring patient faces no risk",
+                "correct": false,
+                "feedback": "Someone who cannot leave still needs protection: distance and aiming the beam away."
+              },
+              {
+                "label": "Ask them to turn their back toward the tube",
+                "correct": false,
+                "feedback": "Turning their back is not a lesson measure: use distance, beam direction, and a barrier if policy requires it."
+              },
+              {
+                "label": "Rush the exposure without notifying ward staff",
+                "correct": false,
+                "feedback": "Rushing does not protect anyone, and the care team must be notified."
+              },
+              {
+                "label": "Ask the team for help: aim away, keep distance",
+                "correct": true,
+                "feedback": "Yes: aim the beam away, maximize distance, and let the team decide any further barrier."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-movel"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-06",
+      "code": "M25.06",
+      "title": "Trauma: Imaging Without Moving",
+      "objective": "Today you will be able to set up imaging with the collar and backboard in place while the team leads.",
+      "competency": "Descrever o arranjo com feixe horizontal em trauma, manter colar e prancha no lugar e comunicar com a equipe antes de expor.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated trauma bay",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "A trauma patient has arrived on a backboard wearing a cervical collar. The medical team coordinates care."
+          },
+          {
+            "speaker": "duda",
+            "text": "Should I help turn the patient so the image comes out clearer?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Before touching anything, ask who makes that call."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What is your role in this scene, Duda?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Move the equipment, not the patient",
+        "body": "In trauma, the medical team coordinates care and clears when the patient may be moved. The cervical collar and backboard stay in place: you do not remove them, and the image is acquired through them. Instead of turning the patient, you move the equipment: the tube sits on one side with a horizontal beam, and the detector stands upright on the other, beside the shoulder. The diagram shows the supine patient in perspective: the collar is the light ring around the neck, and the backboard lies underneath. Before exposing, call out loudly so nonessential people step away.",
+        "keyPoints": [
+          "The team decides when the patient may be moved.",
+          "The cervical collar and backboard stay in place.",
+          "Move the tube and detector, not the patient."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. How is a neighboring bed patient who cannot leave protected?",
+          "options": [
+            {
+              "label": "They get a warning and turn their back to the tube",
+              "correct": false,
+              "feedback": "Turning their back is not a lesson measure; protection relies on distance and beam direction."
+            },
+            {
+              "label": "The neighbor leaves the room on their own without help",
+              "correct": false,
+              "feedback": "A patient who cannot leave is not moved independently; care is coordinated with the team."
+            },
+            {
+              "label": "Nothing changes because the beam is too small to matter",
+              "correct": false,
+              "feedback": "Someone who cannot leave still needs protection: aim the beam away and maximize distance."
+            },
+            {
+              "label": "Aim the beam away and keep them as far back as possible",
+              "correct": true,
+              "feedback": "Yes: aim the beam elsewhere and keep maximum distance, supported by the team."
+            }
+          ],
+          "help": "Think about beam direction and distance.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "In the diagram, the patient lies supine on a backboard with a cervical collar on. Tap the part that receives the horizontal beam after it passes through the neck.",
+          "diagramId": "trauma-raio-horizontal",
+          "regions": [
+            {
+              "label": "Cervical collar",
+              "x": 0.2281,
+              "y": 0.4479,
+              "width": 0.0828,
+              "height": 0.1125,
+              "alvo": "Colar cervical"
+            },
+            {
+              "label": "X-ray tube",
+              "x": 0.5469,
+              "y": 0.5625,
+              "width": 0.2141,
+              "height": 0.2,
+              "alvo": "Tubo"
+            },
+            {
+              "label": "Horizontal beam",
+              "x": 0.3972,
+              "y": 0.5104,
+              "width": 0.1351,
+              "height": 0.1518,
+              "alvo": "Feixe horizontal"
+            },
+            {
+              "label": "Upright detector",
+              "x": 0.0437,
+              "y": 0.2292,
+              "width": 0.1266,
+              "height": 0.3812,
+              "correct": true,
+              "alvo": "Detector em pé"
+            }
+          ],
+          "feedbackCorrect": "Yes: the detector stands upright on the side opposite the tube and receives the horizontal beam.",
+          "feedbackIncorrect": "That part does not receive the beam after the neck: look for what stands upright on the other side of the patient.",
+          "help": "The beam leaves the tube; look at what catches it on the opposite side.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of the trauma setup to what happens with it.",
+          "pairs": [
+            {
+              "left": "Cervical collar",
+              "right": "Stays in place until the team decides"
+            },
+            {
+              "left": "Backboard",
+              "right": "Remains underneath the patient during imaging"
+            },
+            {
+              "left": "X-ray tube",
+              "right": "Positioned on one side with a horizontal beam"
+            },
+            {
+              "left": "Upright detector",
+              "right": "Placed on the opposite side to receive the beam"
+            }
+          ],
+          "feedbackCorrect": "You matched each part to its role: the patient stays still while the equipment moves.",
+          "feedbackIncorrect": "Reread the concept: collar and backboard stay put, while the tube and detector are adjusted.",
+          "help": "Which items stay still and which ones move?",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "duda",
+          "prompt": "Duda is anxious in the trauma bay. Guide the conversation carefully.",
+          "turns": [
+            {
+              "line": "The patient is wearing a collar, and the image might look clearer without it. Should I remove it?",
+              "options": [
+                {
+                  "label": "Take it off just for a moment and put it back on before exposing.",
+                  "correct": false,
+                  "reply": "Okay, I'll slip it off quickly and put it back on."
+                },
+                {
+                  "label": "No: the collar stays on, and the team decides about it.",
+                  "correct": true,
+                  "reply": "Got it, the collar stays where it is."
+                },
+                {
+                  "label": "Loosen it just a little so the neck shows up more clearly.",
+                  "correct": false,
+                  "reply": "Sure, then I'll loosen it just a tiny bit."
+                }
+              ]
+            },
+            {
+              "line": "What if their position gets in the way of the detector? Should I turn the patient slightly?",
+              "options": [
+                {
+                  "label": "Turn them slowly, just a bit, and let the team check later to save time.",
+                  "correct": false,
+                  "reply": "Okay, I'll turn them slowly then."
+                },
+                {
+                  "label": "Ask the patient to adjust their own position if they feel able to move.",
+                  "correct": false,
+                  "reply": "Hmm, then I'll ask them to shift over."
+                },
+                {
+                  "label": "We don't turn them: alert the team and move the tube and detector.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll alert the team and move the equipment."
+                }
+              ]
+            },
+            {
+              "line": "And right before we expose, what do we do?",
+              "options": [
+                {
+                  "label": "Call out loudly so anyone not needed can step away.",
+                  "correct": true,
+                  "reply": "Okay, I'll announce loudly to the whole bay."
+                },
+                {
+                  "label": "Expose right away since the team is standing around the bed anyway.",
+                  "correct": false,
+                  "reply": "Then I'll expose immediately."
+                },
+                {
+                  "label": "Wait for complete silence in the bay without alerting anyone.",
+                  "correct": false,
+                  "reply": "Hmm, then I'll wait until everyone goes quiet."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "That's it: collar and patient movement belong to the team, while you adjust the equipment and announce before exposing.",
+          "feedbackIncorrect": "Review all three points: collar removal, patient movement, and the exposure callout are coordinated with the team, never improvised alone.",
+          "help": "In trauma, the medical team decides whether the patient is moved.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Sort each trauma bay action: does it belong to you in supervised simulation, or to the team?",
+          "categories": [
+            "Student's role",
+            "Team's role"
+          ],
+          "items": [
+            {
+              "label": "Announce loudly before the exposure",
+              "category": "Student's role"
+            },
+            {
+              "label": "Set up the tube and detector with the patient still",
+              "category": "Student's role"
+            },
+            {
+              "label": "Remove the cervical collar",
+              "category": "Team's role"
+            },
+            {
+              "label": "Decide when the patient may be moved",
+              "category": "Team's role"
+            }
+          ],
+          "feedbackCorrect": "You separated actions that prepare the image from decisions about moving the patient.",
+          "feedbackIncorrect": "Ask whether each action sets up the equipment or makes a decision about the patient's body.",
+          "help": "Decisions about the patient's body do not belong to the student.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Imaging without moving",
+        "body": "You can set up a horizontal-beam layout without moving the patient, leave the collar and backboard in place, and announce before exposing with the team leading.",
+        "line": {
+          "speaker": "lia",
+          "text": "In trauma, the patient stays still and the team leads."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a trauma exam with a cervical collar and backboard, what do you do with the collar?",
+          "options": [
+            {
+              "label": "Remove it only during exposure, then put it back",
+              "correct": false,
+              "feedback": "Removing the collar, even briefly, is not the student's decision."
+            },
+            {
+              "label": "Leave it on; the team decides if it comes off",
+              "correct": true,
+              "feedback": "Yes: the collar stays in place and the team decides when it may be removed."
+            },
+            {
+              "label": "Loosen it so the image comes out sharper",
+              "correct": false,
+              "feedback": "Loosening the collar still alters immobilization, which belongs to the team."
+            },
+            {
+              "label": "Remove it if the patient seems calm",
+              "correct": false,
+              "feedback": "A calm patient does not authorize a student to remove the cervical collar."
+            }
+          ],
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "prompt": "To acquire the image without turning the patient, how is the equipment arranged?",
+          "options": [
+            {
+              "label": "Patient turned sideways, tube overhead, detector under the board",
+              "correct": false,
+              "feedback": "Turning the patient is exactly what the horizontal-beam layout avoids."
+            },
+            {
+              "label": "Tube overhead and detector standing upright beside the head",
+              "correct": false,
+              "feedback": "An overhead tube does not create a horizontal beam, so an upright detector would not catch it."
+            },
+            {
+              "label": "Patient standing upright with the detector behind their back",
+              "correct": false,
+              "feedback": "In trauma, the patient stays supine on the backboard rather than standing."
+            },
+            {
+              "label": "Tube on one side horizontally, upright detector on the other",
+              "correct": true,
+              "feedback": "Yes: the equipment is arranged around the still patient."
+            }
+          ],
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the people who decide when a trauma patient may be moved are...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Who decides when a trauma patient may be moved?",
+            "options": [
+              {
+                "label": "The student, if the patient seems stable",
+                "correct": false,
+                "feedback": "The student never decides when to move a trauma patient."
+              },
+              {
+                "label": "The patient themselves, if they say they can",
+                "correct": false,
+                "feedback": "A trauma patient does not decide on their own when it is safe to move."
+              },
+              {
+                "label": "The medical team coordinating care",
+                "correct": true,
+                "feedback": "Yes: the medical team decides when the patient may be moved."
+              },
+              {
+                "label": "Whoever is standing closest to the backboard",
+                "correct": false,
+                "feedback": "Standing closest to the backboard does not grant authority to move the patient."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "futureradtech-trauma"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "The upright detector sits opposite the tube, but alignment is slightly off. What do you move?",
+            "options": [
+              {
+                "label": "The equipment, not the patient",
+                "correct": true,
+                "feedback": "Yes: you adjust the equipment while keeping the patient still."
+              },
+              {
+                "label": "The patient, just a little",
+                "correct": false,
+                "feedback": "Moving the patient requires the medical team's decision."
+              },
+              {
+                "label": "The collar, to straighten the head",
+                "correct": false,
+                "feedback": "The collar stays in place: the medical team decides about it."
+              },
+              {
+                "label": "The backboard, to improve alignment",
+                "correct": false,
+                "feedback": "The backboard remains still underneath the patient during imaging."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "futureradtech-trauma",
+              "exam-prep-trauma"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
