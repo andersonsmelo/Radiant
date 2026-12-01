@@ -1,9 +1,9 @@
 # EUA-A6 — retorno
 
-- **Estado:** PARCIAL
-- **Pode prosseguir?** COM RESSALVAS — traduções entregues e validação final pendente.
+- **Estado:** BLOQUEADA
+- **Pode prosseguir?** COM RESSALVAS — m10 a m16 estão disponíveis para amostragem. O fechamento da task depende do `loop validate` verde.
 - **Branch e PR:** `eua/a6-traducao-m10-m16`, [PR #112](https://github.com/andersonsmelo/Radiant/pull/112), em rascunho, com base em `eua/a5-traducao-m02-m09` (`00057edb`).
-- **Run do Loop:** `run-1796086939480-25bbb62d`, `editing` no preparo da validação. Sessão do cérebro `brain-session-1796086865908-acb92476`, fechada.
+- **Run do Loop:** `run-1796086939480-25bbb62d`, `editing`, preservado para retomar a validação. Sessão do cérebro `brain-session-1796086865908-acb92476`, fechada.
 
 ## Feito
 
@@ -30,7 +30,7 @@
 - A D8 foi aplicada nos exemplos em SI e com ponto decimal. `rg -n '1\.5 T|8\.5 cm|1\.5 cm' radiant-app/src/features/student-checkpoints/batches/locales/en-US/rtg-2026-m1[0-6].ts` localiza os exemplos de RM e mamografia. As medidas da m12-03 são profundidades de tecido. O lote não tem valor de SID que exija a notação dupla.
 - `node --test --test-concurrency=1 scripts/content/{rtg-parity,rtg-lesson-lint,build-rtg-batches,audit-production-batches}.test.mjs` → 172/172 passaram.
 - Em `radiant-app`, `EXPO_NO_DOTENV=1 ./node_modules/.bin/jest --runInBand src/features/student-checkpoints/LocalizedCurriculumCatalog.test.ts` → 18/18 passaram em 1 suíte.
-- `loop validate --run run-1796086939480-25bbb62d` → pendente. A validação da EUA-B6 está em andamento na outra worktree.
+- `loop validate --run run-1796086939480-25bbb62d` → não iniciado. A validação da EUA-B6 continuava ativa quando o espaço livre caiu abaixo do limite.
 - Bundle Hermes em Node 20, medido de `1b26e0d7` a `60d86c66` com `EXPO_NO_DOTENV=1 EXPO_NO_TYPESCRIPT_SETUP=1 CI=1 npm_config_update_notifier=false ./node_modules/.bin/expo export --platform ios --platform android --output-dir "$OUT" --max-workers 3`. Tamanho medido com `wc -c < "$HBC"` e `gzip -9 -c < "$HBC" | wc -c`.
 
 | Plataforma | Hermes antes | Hermes depois | Delta | `gzip -9` antes | `gzip -9` depois | Delta |
@@ -41,6 +41,7 @@
 ## Problemas encontrados
 
 - O único conflito foi no `locales/en-US/index.ts`. O índice foi gerado a partir das duas faixas antes de confirmar o merge.
+- O disco caiu de 41 GiB para 14,89 GiB livres. O último `df -kP .` registrou 15.614.464 KiB disponíveis, abaixo dos 15 GiB exigidos. Parei a execução local nesse ponto.
 
 ## Desvios do pedido e por quê
 
@@ -48,14 +49,16 @@
 
 ## Não feito ou não verificado
 
+- Validação final, `loop step finish` e `loop run close` ficaram pendentes.
 - Revisão pelo tecnólogo dos EUA (D5) e revisão cruzada da rodada 8. Nesta task, a verificação do app foi feita pelo catálogo em teste e pelo export local de bytecode.
 
 ## Decisões que esperam o dono
 
-- Amostrar as traduções e encaminhar as escolhas terminológicas para a revisão. O merge da PR #112 cabe ao dono.
+- Amostrar as traduções e encaminhar as escolhas terminológicas para a revisão. O merge da PR #112 cabe ao dono. O checkout principal voltou para `claude/lancamento-eua`.
 
 ## O que a próxima task precisa saber
 
+- Para retomar a EUA-A6, volte à branch da PR com pelo menos 15 GiB livres. Confirme a carga e que a validação da outra worktree terminou. Reuse o run em `editing`.
 - Os commits m10 a m16 vão de `4cc55cd3` a `60d86c66`. Após integrar a próxima faixa, regenere o índice a partir das fontes e confira o total de overlays com `--check`.
 - As escolhas abaixo são termos fora do glossário ou usos que merecem confirmação na revisão.
 
@@ -65,7 +68,7 @@
 | m10-02 | ponta do coração, veia cava inferior | `apex of the heart`, `inferior vena cava` |
 | m10-03, m10-06 | localizador, topograma, faixa de varredura | `scout radiograph` na primeira menção, com `localizer` e `topogram` como sinônimos. `Scan range` para a faixa. |
 | m10-03 | aquisição helicoidal, aquisição axial, voxel | `helical scanning`, `axial scanning`, `voxel` |
-| m10-04 | mistura de tecidos no mesmo elemento | `mix tissue within a voxel` em linguagem de aula |
+| m10-04 | mistura de tecidos no mesmo elemento | `mix less tissue within a voxel` na explicação sobre cortes finos |
 | m10-05, m10-06 | comprimento varrido, relatório de dose da TC | `scan length`, `CT dose report` ou `dose report` quando a modalidade já está clara |
 | m10-06 | reformatação coronal | `coronal reformat` |
 | m11-01 | grampo de aneurisma, limalha no olho, maqueiro | `aneurysm clip`, `metal shaving in the eye`, `patient transporter` |
