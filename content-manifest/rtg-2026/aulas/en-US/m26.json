@@ -1,0 +1,2238 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m26",
+    "code": "M26",
+    "title": "Contrast Studies and Fluoroscopy",
+    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams."
+  },
+  "sources": [
+    {
+      "id": "rinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para vias do bário e do iodado, usos e eliminação do bário, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-trato-alto",
+      "title": "Upper GI Tract Imaging (Esophagram, Barium Swallow)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/uppergi",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para o estudo do trato digestivo alto, preparo e fezes claras depois do bário, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-colon",
+      "title": "Lower GI Tract Imaging (Barium Enema)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/lowergi",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para as etapas do estudo do cólon e do preparo, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-urografia",
+      "title": "Urography",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/urography",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para os papéis do tecnólogo, do radiologista e do médico que pediu o exame, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "cun-urografia",
+      "title": "Intravenous urography",
+      "publisher": "Clínica Universidad de Navarra",
+      "url": "https://www.cun.es/en/diseases-treatments/diagnosis-procedures/intravenous-urography",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para as fases da urografia e para a filtração do iodado pelos rins, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "medlineplus-cistouretrografia",
+      "title": "Voiding cystourethrogram",
+      "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+      "url": "https://medlineplus.gov/ency/article/003784.htm",
+      "use": "factual-reference",
+      "licenseNote": "Enciclopédia médica para pacientes; consultada para sonda, contraste na bexiga e fases de enchimento e de micção, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "niddk-trato-alto",
+      "title": "Upper GI Series",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para o papel do técnico e do radiologista e para o bário nas fezes, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "kjp-espalhamento",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto com licença CC BY-NC 4.0; consultado para espalhamento, lado do tubo, distância, avental, protetor de tireoide e pulsada, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "imagewisely-fluoroscopia",
+      "title": "Fluoroscopy: diagnostic procedures",
+      "publisher": "Image Wisely",
+      "url": "https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/Diagnostic-Procedures",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientação profissional; consultada para imagem retida, pulsada e tempo de feixe ligado, com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "imagewisely-equipe",
+      "title": "Fluoroscopy: team performance",
+      "publisher": "Image Wisely",
+      "url": "https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/Team-Performance",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientação profissional; consultada para o pedal (manter o pé no pedal sem olhar o monitor é erro de quem começa), com redação própria.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "landauer-protecao-fluoro",
+      "title": "Occupational radiation safety in interventional radiology",
+      "publisher": "Landauer (blog técnico)",
+      "url": "https://www.landauer.com/blog/occupational-radiation-safety-interventional-radiology",
+      "use": "factual-reference",
+      "licenseNote": "Texto técnico de fabricante de dosímetros; consultado para o espalhamento nas pernas com o tubo sob a mesa e para barreiras presas à mesa, suspensas e móveis, com redação própria.",
+      "accessedAt": "2026-11-19"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m26-01",
+      "code": "M26.01",
+      "title": "Two Agents, Two Paths",
+      "objective": "Today you will learn to trace where each contrast agent, barium or iodinated contrast, travels in the body.",
+      "competency": "Distinguir contraste de bário e iodado e o caminho de cada um no corpo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Clinical training site fluoroscopy room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Today we have one barium exam and another with IV contrast. Aren't they all the same contrast?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Not at all. Each agent enters a different way and takes a different path through the body."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's trace each one on the diagram. Where does it enter, where does it go, and how does it leave?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two agents, two paths",
+        "body": "Two contrast agents are used in x-ray imaging. Barium, given by mouth or enema, fills the digestive tract and leaves in the stool. Iodinated contrast usually enters a vein, travels in the blood, and is filtered by the kidneys into the ureters and bladder. In angiograms it also enters an artery, and some exams give it by mouth or enema. Yellow and blue here are diagram conventions, not real contrast colors.",
+        "keyPoints": [
+          "Barium: by mouth or enema, fills the digestive tract, and leaves in the stool.",
+          "IV iodinated contrast: travels through the blood and kidneys into the urinary tract.",
+          "The facility defines which contrast agent each exam uses."
+        ],
+        "visual": "contraste-no-corpo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the patient prep and contrast unit, what was your role regarding an exam's contrast agent?",
+          "options": [
+            {
+              "label": "Choose the contrast agent that best fits the patient.",
+              "correct": false,
+              "feedback": "Choosing the agent is the facility's decision, not yours. Review the limits of your role."
+            },
+            {
+              "label": "Administer the contrast whenever the team is busy.",
+              "correct": false,
+              "feedback": "Administering contrast is not a student task. Check again what belongs in your role."
+            },
+            {
+              "label": "Check exam prep and report anything that does not match.",
+              "correct": true,
+              "feedback": "You verify and communicate; the clinical team decides on and administers contrast."
+            },
+            {
+              "label": "Prescribe the dose after reading the imaging order.",
+              "correct": false,
+              "feedback": "Prescribing belongs to the physician on the team. Review who makes each decision."
+            }
+          ],
+          "help": "Think about what you can do without choosing, prescribing, or administering contrast.",
+          "sourceIds": [
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each statement into the contrast agent it describes.",
+          "categories": [
+            "Barium",
+            "IV iodinated contrast"
+          ],
+          "items": [
+            {
+              "label": "Fills the inside of the digestive tract",
+              "category": "Barium"
+            },
+            {
+              "label": "Enters by enema during a colon study",
+              "category": "Barium"
+            },
+            {
+              "label": "Swallowed by the patient",
+              "category": "Barium"
+            },
+            {
+              "label": "Travels through the blood to the kidneys",
+              "category": "IV iodinated contrast"
+            },
+            {
+              "label": "Fills the kidneys, ureters, and bladder",
+              "category": "IV iodinated contrast"
+            }
+          ],
+          "feedbackCorrect": "You separated the agent that travels through the digestive tract from the one that passes through the blood and kidneys.",
+          "feedbackIncorrect": "Ask yourself for each item: does the contrast stay inside the digestive tract or travel through the blood and kidneys?",
+          "help": "One agent is swallowed; the other enters through a vein.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each body region to the contrast agent and route used in this lesson's studies.",
+          "pairs": [
+            {
+              "left": "Esophagus, stomach, and duodenum",
+              "right": "Swallowed barium"
+            },
+            {
+              "left": "Colon and rectum",
+              "right": "Barium by rectal enema"
+            },
+            {
+              "left": "Kidneys, ureters, and bladder",
+              "right": "IV iodinated contrast filtered by the kidneys"
+            },
+            {
+              "left": "Blood vessels during an angiogram",
+              "right": "Iodinated contrast in a vein or artery"
+            }
+          ],
+          "feedbackCorrect": "Each region is matched to the contrast agent and route that fill it.",
+          "feedbackIncorrect": "Reread the concept: barium goes by mouth or enema; iodinated contrast usually travels through the bloodstream.",
+          "help": "Start with the agent that is swallowed and the one that enters through the rectum.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-trato-alto",
+            "rinfo-colon",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the two contrast agents.",
+          "statements": [
+            {
+              "text": "Barium fills the digestive tract from inside and leaves in the stool.",
+              "correct": true,
+              "feedback": "True: barium travels through the digestive tract and is expelled in the stool."
+            },
+            {
+              "text": "Barium is injected into a vein to fill the digestive tract.",
+              "correct": false,
+              "feedback": "False: barium is given by mouth or enema, never into a vein."
+            },
+            {
+              "text": "Swallowed barium is filtered by the kidneys before leaving the body.",
+              "correct": false,
+              "feedback": "False: barium stays inside the digestive tract and leaves in the stool; IV iodinated contrast passes through the kidneys."
+            },
+            {
+              "text": "IV iodinated contrast that fills the bladder passed through the kidneys first.",
+              "correct": true,
+              "feedback": "True: injected into a vein, iodinated contrast is filtered by the kidneys and flows down the ureters."
+            }
+          ],
+          "feedbackCorrect": "You distinguished both the entry route and the exit route of each agent.",
+          "feedbackIncorrect": "Revisit the concept: barium follows the digestive tract, while IV iodinated contrast passes through the kidneys.",
+          "help": "Think about which of the two agents is swallowed.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two days after her barium study, Ms. Marta calls the clinic because her stool looks pale. What can you share within your role?",
+          "options": [
+            {
+              "label": "Barium leaves in the stool and can turn it pale for a few days.",
+              "correct": true,
+              "feedback": "That's right: barium passes out in the stool and can make it light-colored for a few days."
+            },
+            {
+              "label": "That color shows the contrast was filtered through her kidneys.",
+              "correct": false,
+              "feedback": "Barium does not pass through the kidneys; it leaves in the stool. Review barium's path."
+            },
+            {
+              "label": "The exam must be repeated because the barium stayed inside.",
+              "correct": false,
+              "feedback": "Pale stool by itself does not mean repeating the exam. Review how barium leaves the body."
+            },
+            {
+              "label": "Barium never changes the color of stool after an exam.",
+              "correct": false,
+              "feedback": "It can make stool pale for a few days. Check again how barium exits the body."
+            }
+          ],
+          "help": "Think about how barium exits the body.",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "rinfo-contraste"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Two paths through the body",
+        "body": "You can now explain that barium travels inside the digestive tract and leaves in the stool, while IV iodinated contrast moves through the blood and kidneys. The facility decides which agent is used for each exam.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing the path helps you understand the exam. Choosing the contrast agent stays with the facility."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Mr. Jorge is going to swallow contrast for a stomach study. Which agent is it and where does it go?",
+          "options": [
+            {
+              "label": "Barium, which fills the digestive tract and leaves in stool.",
+              "correct": true,
+              "feedback": "That's right: swallowed barium travels through the digestive tract."
+            },
+            {
+              "label": "Iodinated contrast, which travels in the blood to the kidneys.",
+              "correct": false,
+              "feedback": "IV iodinated contrast is what passes through the kidneys. Review barium's path."
+            },
+            {
+              "label": "Iodinated contrast, which fills only the bladder after filtration.",
+              "correct": false,
+              "feedback": "Filling the bladder is the path of IV iodinated contrast. Check again."
+            },
+            {
+              "label": "Barium, which is injected and eliminated in the urine.",
+              "correct": false,
+              "feedback": "Barium is neither injected nor eliminated in urine. Review its route."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "prompt": "Before contrast fills the bladder during urography, where does it pass first?",
+          "options": [
+            {
+              "label": "Through the esophagus and stomach, just like barium.",
+              "correct": false,
+              "feedback": "That is the path of swallowed barium. Review IV iodinated contrast."
+            },
+            {
+              "label": "Through the colon, entering via a tube in the rectum.",
+              "correct": false,
+              "feedback": "That is the enema route. Check the path of iodinated contrast in urography."
+            },
+            {
+              "label": "Through the lungs, which send it down to the bladder.",
+              "correct": false,
+              "feedback": "Contrast does not go from the lungs to the bladder. Review the role of the kidneys."
+            },
+            {
+              "label": "Through the bloodstream and kidneys, which filter it.",
+              "correct": true,
+              "feedback": "That's right: injected into a vein, iodinated contrast is filtered by the kidneys."
+            }
+          ],
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blanks: barium fills the ... tract and leaves in the ...",
+          "item": {
+            "prompt": "How does swallowed barium leave the body?",
+            "options": [
+              {
+                "label": "In the urine, after passing the kidneys.",
+                "correct": false,
+                "feedback": "That describes IV iodinated contrast. Review barium's path."
+              },
+              {
+                "label": "In the stool.",
+                "correct": true,
+                "feedback": "That's right: barium is expelled in the stool."
+              },
+              {
+                "label": "In the air the patient exhales.",
+                "correct": false,
+                "feedback": "Barium does not leave through breathing. Check again."
+              },
+              {
+                "label": "It remains in the body permanently.",
+                "correct": false,
+                "feedback": "Barium is expelled from the body. Review its exit route."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says iodinated contrast can only be given through a vein. How do you correct that?",
+            "options": [
+              {
+                "label": "It can only be given by enema, never through a vein.",
+                "correct": false,
+                "feedback": "A vein is the most common route, not enema alone. Check again."
+              },
+              {
+                "label": "It can only be given into an artery, never by mouth.",
+                "correct": false,
+                "feedback": "An artery is one route, not the only one. Review the possible routes."
+              },
+              {
+                "label": "Some exams give iodinated contrast by mouth or enema.",
+                "correct": true,
+                "feedback": "That's right: iodinated contrast can also be given orally or rectally in some exams."
+              },
+              {
+                "label": "Nothing to correct: it is always given only in a vein.",
+                "correct": false,
+                "feedback": "Some exams use iodinated contrast by mouth or enema. Revisit the concept."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-contraste"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-02",
+      "code": "M26.02",
+      "title": "The Fluoroscopy Chain",
+      "objective": "Today you will learn to name the tube, receptor, monitor, and foot pedal and explain what each one does.",
+      "competency": "Nomear tubo, receptor, monitor e pedal e dizer o que cada um faz.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fluoroscopy room, clinical training site",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "This is fluoroscopy: a real-time x-ray video shown live on the screen."
+          },
+          {
+            "speaker": "duda",
+            "text": "X-ray video? Wait, what actually makes the video, the tube or the screen?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Each part has a specific job in the chain. Let's find every piece on the diagram."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four parts in the chain",
+        "body": "In fluoroscopy, the x-ray tube emits the beam, which passes through the table and the patient. On the opposite side, the image receptor captures what passed through and turns it into a signal. The monitor displays that signal as live video, almost instantaneously. The foot pedal stays with the operator and triggers the beam; the foot goes on the pedal only while watching the monitor. In this layout, the tube sits under the table and the receptor sits above the patient. In the order taught here, the chain runs from the foot pedal to the image.",
+        "keyPoints": [
+          "The tube emits, the receptor captures, and the monitor displays.",
+          "The foot pedal stays with the operator and triggers the beam.",
+          "In this layout, the tube is under the table and the receptor is above."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the radiography chain, which part sits beyond the patient and records the beam that passes through?",
+          "options": [
+            {
+              "label": "The tube, which both emits and records.",
+              "correct": false,
+              "feedback": "The tube only emits the beam. Review which component records the image."
+            },
+            {
+              "label": "The detector.",
+              "correct": true,
+              "feedback": "That's right: the detector receives the beam and records the image."
+            },
+            {
+              "label": "The collimator, which shapes the field.",
+              "correct": false,
+              "feedback": "The collimator limits the field, not image capture. Review the imaging chain."
+            },
+            {
+              "label": "The generator, which supplies voltage.",
+              "correct": false,
+              "feedback": "The generator powers the tube and does not record the image. Check again."
+            }
+          ],
+          "help": "Think of the component that receives the beam opposite the x-ray tube.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the four parts of the chain by tapping a card and then its matching point.",
+          "diagramId": "fluoroscopia-cadeia",
+          "points": [
+            {
+              "label": "Tube",
+              "x": 0.3922,
+              "y": 0.7375,
+              "where": "under the tabletop, the box where the yellow cone starts",
+              "alvo": "Tubo de raios X (sob a mesa)"
+            },
+            {
+              "label": "Receptor",
+              "x": 0.3906,
+              "y": 0.4125,
+              "where": "up top, the wide housing positioned above the patient",
+              "alvo": "Receptor de imagem (acima do paciente)"
+            },
+            {
+              "label": "Monitor",
+              "x": 0.7688,
+              "y": 0.2104,
+              "where": "on the right, the display screen mounted on a tall stand",
+              "alvo": "Monitor (num suporte)"
+            },
+            {
+              "label": "Foot pedal",
+              "x": 0.7781,
+              "y": 0.8396,
+              "where": "on the floor, the small switch near the operator's shoes",
+              "alvo": "Pedal (no chão)"
+            }
+          ],
+          "distractors": [],
+          "feedbackCorrect": "Every component is in its proper place along the chain.",
+          "feedbackIncorrect": "At least one label is on the wrong spot: remember the beam starts below and travels upward.",
+          "help": "Follow the yellow cone: where does it begin and where does it end?",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the order taught in this lesson, arrange the path of the beam from foot pedal to image.",
+          "items": [
+            "The operator presses the foot pedal",
+            "The tube emits the beam",
+            "The beam passes through the table and the patient",
+            "The receptor captures the transmitted beam",
+            "The monitor displays the live video image"
+          ],
+          "feedbackCorrect": "From foot pedal to displayed image, the whole chain is in order.",
+          "feedbackIncorrect": "Start with what turns the beam on and finish with what displays the image.",
+          "help": "First something triggers the beam; last, someone views the image.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-fluoroscopia",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each function by when it happens along the fluoroscopy chain.",
+          "categories": [
+            "Before the beam crosses the patient",
+            "After the beam crosses the patient"
+          ],
+          "items": [
+            {
+              "label": "Emits the x-ray beam",
+              "category": "Before the beam crosses the patient"
+            },
+            {
+              "label": "Triggers beam emission",
+              "category": "Before the beam crosses the patient"
+            },
+            {
+              "label": "Captures what passed through",
+              "category": "After the beam crosses the patient"
+            },
+            {
+              "label": "Displays the live video",
+              "category": "After the beam crosses the patient"
+            }
+          ],
+          "feedbackCorrect": "You separated what happens before the patient from what happens after.",
+          "feedbackIncorrect": "Trace the chain: triggering and emitting happen before the beam reaches the patient; capturing and displaying come after.",
+          "help": "The beam leaves from one side and is captured on the other.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Mr. Jorge",
+          "prompt": "Mr. Jorge is lying on the table and wants to know how the unit works. Answer as a student, staying within your role.",
+          "turns": [
+            {
+              "line": "Excuse me, is that screen what sends radiation toward me?",
+              "options": [
+                {
+                  "label": "The screen only displays; the beam comes from the tube under the table.",
+                  "correct": true,
+                  "reply": "Oh, so the screen is just showing a video of what passes through my body."
+                },
+                {
+                  "label": "Yes, the screen also emits radiation, just much less than the tube does.",
+                  "correct": false,
+                  "reply": "Much less... so a little bit still comes from the screen?"
+                },
+                {
+                  "label": "The receptor above you is what actually emits the beam toward the table.",
+                  "correct": false,
+                  "reply": "The part on top? I thought that piece just watched from above."
+                }
+              ]
+            },
+            {
+              "line": "And who decides when the beam turns on?",
+              "options": [
+                {
+                  "label": "The machine turns itself on automatically the moment you shift on the table.",
+                  "correct": false,
+                  "reply": "All by itself? Then I'd better stay completely still."
+                },
+                {
+                  "label": "The monitor runs the beam and switches it on whenever it wants a fresh view.",
+                  "correct": false,
+                  "reply": "The screen runs it? I had no idea the display was in charge."
+                },
+                {
+                  "label": "The operator presses the foot pedal, following the facility's protocol.",
+                  "correct": true,
+                  "reply": "Got it, so there is always someone controlling the pedal."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You explained the chain within your role: the monitor displays, the tube emits, and the operator controls the foot pedal.",
+          "feedbackIncorrect": "Review the chain: the tube emits, the receptor captures, the monitor displays, and the operator controls the pedal.",
+          "help": "Think about which part emits the beam and which one only displays the image.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The chain in order",
+        "body": "You can now name the tube, receptor, monitor, and foot pedal and state each part's job: the tube emits, the receptor captures, the monitor displays, and the operator triggers the beam with the foot pedal.",
+        "line": {
+          "speaker": "caio",
+          "text": "Once you know what each part does, the fluoroscopy room stops feeling like a mystery."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda points to the housing under the table that emits the beam. Which part of the chain is that?",
+          "options": [
+            {
+              "label": "The receptor, above the patient.",
+              "correct": false,
+              "feedback": "The receptor captures the beam rather than emitting it. Review each part's position."
+            },
+            {
+              "label": "The tube.",
+              "correct": true,
+              "feedback": "That's right: the x-ray tube emits the beam."
+            },
+            {
+              "label": "The monitor, beside the table.",
+              "correct": false,
+              "feedback": "The monitor displays the image. Check again."
+            },
+            {
+              "label": "The foot pedal, on the floor.",
+              "correct": false,
+              "feedback": "The foot pedal triggers the beam from the floor. Review which part emits it."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "prompt": "In fluoroscopy, what does the monitor do?",
+          "options": [
+            {
+              "label": "Emits the beam that passes through the patient.",
+              "correct": false,
+              "feedback": "The tube emits the beam. Review the monitor's role."
+            },
+            {
+              "label": "Captures the beam after it leaves the patient.",
+              "correct": false,
+              "feedback": "The receptor captures the beam. Check again."
+            },
+            {
+              "label": "Displays live video of what the receptor captured.",
+              "correct": true,
+              "feedback": "That's right: the monitor shows the captured signal as live video."
+            },
+            {
+              "label": "Triggers the x-ray beam.",
+              "correct": false,
+              "feedback": "That is the foot pedal's job, controlled by the operator. Review the chain."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blanks: the beam leaves the ... and is captured by the ...",
+          "item": {
+            "prompt": "In this lesson's layout, where does the beam come from?",
+            "options": [
+              {
+                "label": "The monitor, beside the table.",
+                "correct": false,
+                "feedback": "The monitor only displays. Review where the beam originates."
+              },
+              {
+                "label": "The receptor, above the patient.",
+                "correct": false,
+                "feedback": "The receptor captures the beam. Check again."
+              },
+              {
+                "label": "The foot pedal, on the floor.",
+                "correct": false,
+                "feedback": "The foot pedal only triggers the beam. Review which component emits it."
+              },
+              {
+                "label": "The tube, under the table.",
+                "correct": true,
+                "feedback": "That's right: the tube sits under the table and directs the beam upward."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says the receptor triggers the beam. How do you correct that?",
+            "options": [
+              {
+                "label": "The receptor only captures; the tube emits it.",
+                "correct": true,
+                "feedback": "That's right: the receptor captures what passed through the patient."
+              },
+              {
+                "label": "Nothing to fix: the receptor triggers the beam.",
+                "correct": false,
+                "feedback": "The foot pedal triggers the beam. Review the chain."
+              },
+              {
+                "label": "The receptor emits a weaker x-ray beam.",
+                "correct": false,
+                "feedback": "The receptor does not emit a beam. Check again."
+              },
+              {
+                "label": "The monitor is what triggers the beam.",
+                "correct": false,
+                "feedback": "The monitor only displays the image. Review each component's role."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-03",
+      "code": "M26.03",
+      "title": "Pulsing and Holding the Image",
+      "objective": "Today you will learn to explain how pulsed fluoroscopy, last-image hold, and pedal time affect exposure.",
+      "competency": "Explicar como pulso, última imagem retida e tempo de pedal mudam a exposição.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fluoroscopy room, clinical training site",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The image froze on the screen. Did the machine just lock up?"
+          },
+          {
+            "speaker": "caio",
+            "text": "It didn't freeze: that's last-image hold. And the beam can run in pulses instead of staying on nonstop."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the diagram: how does the beam change, and what does the screen keep?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Pulses, last-image hold, and time",
+        "body": "In continuous fluoroscopy, the beam stays on without a break. Time runs horizontally; beam-on runs vertically. In pulsed fluoroscopy, short pulses alternate with beam-off pauses: fewer pulses per second mean less exposure. Last-image hold keeps the final frame on screen for review without new exposure. Less beam-on time means less exposure, so the operator presses the pedal only while watching the monitor. Some exams, such as swallow studies, need more pulses.",
+        "keyPoints": [
+          "Pulsed fluoro: beam-off pauses sit between pulses.",
+          "Last-image hold: lets you review without another exposure.",
+          "Less beam-on time means less exposure."
+        ],
+        "visual": "fluoroscopia-pulsada"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, which part of the chain displays live video for the operator?",
+          "options": [
+            {
+              "label": "The tube, under the table.",
+              "correct": false,
+              "feedback": "The tube emits the beam. Review which part displays the image."
+            },
+            {
+              "label": "The receptor, above the patient.",
+              "correct": false,
+              "feedback": "The receptor captures the transmitted beam. Check again."
+            },
+            {
+              "label": "The monitor.",
+              "correct": true,
+              "feedback": "That's right: the monitor displays the captured signal as live video."
+            },
+            {
+              "label": "The foot pedal, on the floor.",
+              "correct": false,
+              "feedback": "The foot pedal turns the beam on. Review which part displays the video."
+            }
+          ],
+          "help": "Think about the part the operator looks at.",
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about pulsed fluoroscopy.",
+          "statements": [
+            {
+              "text": "In pulsed fluoroscopy, beam-off pauses occur between pulses.",
+              "correct": true,
+              "feedback": "True: the beam fires in short pulses with beam-off pauses between them."
+            },
+            {
+              "text": "Pulsing means making the same continuous beam stronger, with no pauses.",
+              "correct": false,
+              "feedback": "False: pulsing turns the beam on in brief pulses with pauses, not stronger nonstop."
+            },
+            {
+              "text": "Fewer pulses per second tend to lower exposure.",
+              "correct": true,
+              "feedback": "True: spacing pulses farther apart leaves less total beam-on time."
+            },
+            {
+              "text": "Pulsed fluoroscopy keeps the beam turned on during the pauses.",
+              "correct": false,
+              "feedback": "False: the beam is off during the pauses, and that is what lowers exposure."
+            }
+          ],
+          "feedbackCorrect": "You separated the pulse from the pause and saw how pulse rate affects exposure.",
+          "feedbackIncorrect": "Revisit the concept: pulsed fluoroscopy has beam-off pauses, and fewer pulses per second reduce exposure.",
+          "help": "Think about what happens between two consecutive pulses.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Mark true or false for each statement about pulses, last-image hold, and beam-on time.",
+          "statements": [
+            {
+              "text": "Last-image hold can be reviewed with no new beam.",
+              "correct": true,
+              "feedback": "True: with the beam off, the held image stays on screen for review."
+            },
+            {
+              "text": "Fewer pulses per second increase patient exposure.",
+              "correct": false,
+              "feedback": "False: fewer pulses per second mean less beam-on time, so exposure drops."
+            },
+            {
+              "text": "Less beam-on time means less exposure.",
+              "correct": true,
+              "feedback": "True: shorter beam-on time directly lowers exposure."
+            },
+            {
+              "text": "A swallow study may require more pulses per second.",
+              "correct": true,
+              "feedback": "True: some exams, such as swallow studies, need higher pulse rates."
+            },
+            {
+              "text": "Reviewing a held image requires a fresh exposure.",
+              "correct": false,
+              "feedback": "False: a held image can be reviewed on the monitor without another exposure."
+            },
+            {
+              "text": "The pulse rate per second is the same for every exam.",
+              "correct": false,
+              "feedback": "False: the setting varies by exam, and the facility defines the rate."
+            }
+          ],
+          "feedbackCorrect": "You kept the pace and separated what lowers exposure from what does not.",
+          "feedbackIncorrect": "Check the feedback on each item: pauses, last-image hold, and beam-on time each work in their own way.",
+          "help": "Read each statement carefully and ask whether the beam is on.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select every measure that reduces patient exposure, based on this lesson.",
+          "options": [
+            {
+              "label": "Keeping a foot on the pedal while talking instead of watching",
+              "correct": false,
+              "feedback": "Pressing the pedal keeps the beam on: talking with the pedal down only adds exposure."
+            },
+            {
+              "label": "Reviewing last-image hold instead of stepping on the pedal again",
+              "correct": true,
+              "feedback": "Last-image hold lets you review without another exposure, saving dose."
+            },
+            {
+              "label": "Reducing total beam-on time",
+              "correct": true,
+              "feedback": "Less beam-on time means less exposure."
+            },
+            {
+              "label": "Pressing the pedal extra times to make the screen sharper",
+              "correct": false,
+              "feedback": "Pressing more often adds beam-on time rather than reducing exposure."
+            },
+            {
+              "label": "Beam-off pauses between pulses in pulsed fluoroscopy",
+              "correct": true,
+              "feedback": "Pauses keep the beam off between pulses, which reduces exposure."
+            }
+          ],
+          "feedbackCorrect": "You selected what lowers beam-on time and left out what increases it.",
+          "feedbackIncorrect": "Ask for each option: does it cut down beam-on time or add to it?",
+          "help": "Look for actions that shorten the time the beam stays on.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "During Mr. Jorge's swallow study, the team uses more pulses per second than in a stomach study. Duda looks puzzled. Which explanation matches this lesson?",
+          "options": [
+            {
+              "label": "Fewer pulses lower exposure, but some exams need more.",
+              "correct": true,
+              "feedback": "That's right: exams like swallow studies need more pulses, and the facility sets the rate."
+            },
+            {
+              "label": "The team made a mistake: higher pulse rates are never appropriate.",
+              "correct": false,
+              "feedback": "Some studies, such as swallow studies, need more pulses. Revisit the concept."
+            },
+            {
+              "label": "More pulses keep the beam turned off for longer intervals.",
+              "correct": false,
+              "feedback": "More pulses mean more beam-on time, not less. Check again."
+            },
+            {
+              "label": "The pulse rate per second stays identical across all exams.",
+              "correct": false,
+              "feedback": "Pulse rate varies with the study, and the facility defines the setting. Review the concept."
+            }
+          ],
+          "help": "Think about the fast motion a swallow study needs to capture.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Pulses, held images, and time",
+        "body": "You can now explain that pulsed fluoroscopy adds beam-off pauses, last-image hold allows review without a new exposure, and shorter beam-on time means lower exposure.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saving dose comes from small habits repeated every time a foot touches the pedal."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In pulsed fluoroscopy, what happens to the beam between one pulse and the next?",
+          "options": [
+            {
+              "label": "It turns off during a pause.",
+              "correct": true,
+              "feedback": "That's right: beam-off pauses sit between pulses."
+            },
+            {
+              "label": "It stays on, just at lower intensity.",
+              "correct": false,
+              "feedback": "The beam turns off during pauses. Review how pulsing works."
+            },
+            {
+              "label": "It stays on and gets stronger to compensate.",
+              "correct": false,
+              "feedback": "Pulsing does not boost the beam. Check again."
+            },
+            {
+              "label": "It switches sides and comes from the receptor.",
+              "correct": false,
+              "feedback": "The beam does not switch sides. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "prompt": "The team wants another look at the final image from the study. How can they view it without a new exposure?",
+          "options": [
+            {
+              "label": "Keep the beam on until everyone finishes looking.",
+              "correct": false,
+              "feedback": "Leaving the beam on adds exposure. Review last-image hold."
+            },
+            {
+              "label": "Power the entire unit off and turn it back on.",
+              "correct": false,
+              "feedback": "Restarting the unit does not bring the frame back. Check again."
+            },
+            {
+              "label": "Review the final frame kept by last-image hold.",
+              "correct": true,
+              "feedback": "That's right: it stays on the monitor for review without another exposure."
+            },
+            {
+              "label": "Have the monitor emit a weaker beam instead.",
+              "correct": false,
+              "feedback": "The monitor only displays the image. Review its role."
+            }
+          ],
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blank: less beam-on time means ... exposure.",
+          "item": {
+            "prompt": "According to this lesson, what happens to exposure when beam-on time is shorter?",
+            "options": [
+              {
+                "label": "It increases because the image looks less sharp.",
+                "correct": false,
+                "feedback": "Shorter beam-on time lowers exposure. Review the relationship."
+              },
+              {
+                "label": "It decreases.",
+                "correct": true,
+                "feedback": "That's right: less beam-on time means less exposure."
+              },
+              {
+                "label": "It stays unchanged.",
+                "correct": false,
+                "feedback": "Beam-on time directly changes exposure. Check again."
+              },
+              {
+                "label": "It doubles with every pause.",
+                "correct": false,
+                "feedback": "Pauses reduce beam-on time. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "imagewisely-fluoroscopia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a training room, the team discusses a still image on the monitor without making a new exposure. Which explanation fits?",
+            "options": [
+              {
+                "label": "The beam is still on, and nobody noticed.",
+                "correct": false,
+                "feedback": "The scenario states there is no new exposure. Review last-image hold."
+              },
+              {
+                "label": "The monitor stores the frame and emits a beam.",
+                "correct": false,
+                "feedback": "The monitor never emits a beam. Check again."
+              },
+              {
+                "label": "It is a pause waiting for the next pulse.",
+                "correct": false,
+                "feedback": "A pause belongs to active pulsing, whereas the pedal is released here. Review the concept."
+              },
+              {
+                "label": "It is last-image hold staying on screen.",
+                "correct": true,
+                "feedback": "That's right: last-image hold stays on screen without a new beam."
+              }
+            ],
+            "sourceIds": [
+              "imagewisely-fluoroscopia"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-04",
+      "code": "M26.04",
+      "title": "Where to Stand in the Room",
+      "objective": "Today you will learn to pinpoint where scatter is strongest and which barriers and distances protect the team.",
+      "competency": "Achar os pontos de mais radiação espalhada e as barreiras na sala de fluoroscopia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fluoroscopy room with the beam active",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I'll stand right up against the table on the tube side so I can see the patient better."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hold on. Where does the radiation reaching us actually come from when the beam is on?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's check where it comes from and where it hits hardest."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Scatter and barriers",
+        "body": "In fluoroscopy, most radiation reaching the team is scatter radiation leaving the patient. With the tube under the table, scatter is strongest on the tube side at leg level and weaker above the table. Barriers add together: lead apron, thyroid shield, table-side lead drape, and protective barrier. Distance also helps: in this model, the reading drops with the square of the distance, so doubling distance leaves one quarter. Staff wear what facility policy specifies, and students stand where supervision directs.",
+        "keyPoints": [
+          "Scatter leaves the patient and is strongest on the tube side.",
+          "Lead apron, thyroid shield, table drape, and barrier add to distance.",
+          "Weaker does not mean zero: upper-body shielding still matters."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the dosimetry unit, you used a point-source model. What happens to the reading when distance doubles?",
+          "options": [
+            {
+              "label": "It drops to one quarter of the earlier reading.",
+              "correct": true,
+              "feedback": "That's right: in this model, doubling distance leaves one quarter of the reading."
+            },
+            {
+              "label": "It drops to one half of the earlier reading.",
+              "correct": false,
+              "feedback": "Cutting in half belongs to shielding layers, not distance. Review the inverse-square relationship."
+            },
+            {
+              "label": "It doubles because radiation spreads out more.",
+              "correct": false,
+              "feedback": "The reading decreases as distance increases. Check again."
+            },
+            {
+              "label": "It stays the same because the beam is unchanged.",
+              "correct": false,
+              "feedback": "The reading changes with distance. Review the model."
+            }
+          ],
+          "help": "Think of the square of the distance, which applies in this model.",
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "In this model, scatter leaves the patient like a point source. Starting from 1 m, find the smallest step back on the grid that already drops the reading below half.",
+          "model": "inverse-square",
+          "start": 1,
+          "goal": {
+            "atLeast": 1.5,
+            "atMost": 1.5
+          },
+          "hints": {
+            "tooLow": "At 1 m the reading is still at 100%: take the first step back.",
+            "tooHigh": "Here the reading is well below half, but it is not the smallest step: move back in by one step."
+          },
+          "feedbackCorrect": "That's right: in this model, stepping from 1 m to 1.5 m already drops the reading below half, to about 44%.",
+          "feedbackIncorrect": "Not quite: compare each step's reading with half and stop at the first step that falls below it.",
+          "help": "Square how many times the distance grew and see if the result exceeds 2.",
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "risk-hunt",
+          "role": "practice",
+          "prompt": "With the beam on, tap every region in the diagram reached by scatter coming from the patient.",
+          "diagramId": "sala-de-fluoroscopia-espalhada",
+          "regions": [
+            {
+              "label": "Operator's legs behind the table drape",
+              "x": 0.5953,
+              "y": 0.6813,
+              "width": 0.0844,
+              "height": 0.2333,
+              "risk": false,
+              "feedback": "In the diagram, the heavy rays stop at the table-side lead drape between the table and the operator, so they do not reach the legs.",
+              "alvo": "Pernas do operador, atrás do saiote"
+            },
+            {
+              "label": "Below the table on the tube side",
+              "x": 0.3781,
+              "y": 0.6542,
+              "width": 0.1688,
+              "height": 0.1625,
+              "risk": true,
+              "feedback": "The thick rays pass right through there: with the tube under the table, scatter is strongest at leg height.",
+              "alvo": "Abaixo da mesa, do lado do tubo"
+            },
+            {
+              "label": "Person standing behind the barrier",
+              "x": 0.7531,
+              "y": 0.1021,
+              "width": 0.1266,
+              "height": 0.5188,
+              "risk": false,
+              "feedback": "In the diagram no rays reach that spot: distance and the protective barrier greatly cut down what arrives there.",
+              "alvo": "Pessoa afastada, atrás do biombo"
+            },
+            {
+              "label": "Operator's neck",
+              "x": 0.5999,
+              "y": 0.4528,
+              "width": 0.08,
+              "height": 0.08,
+              "risk": true,
+              "feedback": "The thinner upper rays still reach the neck: weaker does not mean zero, which is why the thyroid shield exists.",
+              "alvo": "Pescoço do operador"
+            }
+          ],
+          "feedbackCorrect": "You flagged where scatter arrives and left out the areas protected by distance and barriers.",
+          "feedbackIncorrect": "Look at the diagram again: tap where the rays reach a body part or open space, not areas shielded behind barriers.",
+          "help": "Follow each ray leaving the patient until it ends.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select every measure that reduces scatter reaching the team, based on this lesson.",
+          "options": [
+            {
+              "label": "Standing next to the tube to see better while wearing an apron",
+              "correct": false,
+              "feedback": "Scatter is strongest near the tube, and an apron alone does not offset that. Stand where supervision directs."
+            },
+            {
+              "label": "Increasing distance from the patient when supervision allows",
+              "correct": true,
+              "feedback": "Distance cuts scatter: in this model, doubling distance leaves one quarter of the reading."
+            },
+            {
+              "label": "Wearing the lead apron and thyroid shield specified by the facility",
+              "correct": true,
+              "feedback": "Wearable barriers shield the torso and neck where scatter arrives."
+            },
+            {
+              "label": "Skipping the thyroid shield because scatter above the table is weaker",
+              "correct": false,
+              "feedback": "Weaker does not mean zero: the thyroid shield still applies per facility policy."
+            },
+            {
+              "label": "Standing behind the protective barrier when supervision directs",
+              "correct": true,
+              "feedback": "A protective barrier greatly reduces the scatter reaching anyone behind it."
+            }
+          ],
+          "feedbackCorrect": "You selected distance and barriers and left out moving closer to the source or skipping protection.",
+          "feedbackIncorrect": "Ask for each item: does it add distance or block scatter, or does it increase exposure?",
+          "help": "Distance and barriers reduce exposure; moving closer or skipping shielding does not.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro",
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda is wearing a lead apron and asks where to stand. Reply as a fellow student.",
+          "turns": [
+            {
+              "line": "I'll stand right up against the table on the tube side to see the patient better. Sound okay?",
+              "options": [
+                {
+                  "label": "Let's check where supervision directs us and use the facility's barriers.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll ask Prof. Lia where I should stand."
+                },
+                {
+                  "label": "Go ahead, wearing a lead apron works the same anywhere in the exam room.",
+                  "correct": false,
+                  "reply": "Then I'll just stay tight against the table."
+                },
+                {
+                  "label": "Go ahead, scatter is identical everywhere in the room, so it doesn't matter.",
+                  "correct": false,
+                  "reply": "The same everywhere? That makes things easy."
+                }
+              ]
+            },
+            {
+              "line": "Scatter above the table is weaker. Can I skip the thyroid shield today?",
+              "options": [
+                {
+                  "label": "Sure, if the exam is brief, because nothing reaches your neck in a short run.",
+                  "correct": false,
+                  "reply": "Then I'll skip it today since this exam is quick."
+                },
+                {
+                  "label": "No: weaker is not zero, and facility policy sets the shield.",
+                  "correct": true,
+                  "reply": "Okay, I'll put on the thyroid shield before we go in."
+                },
+                {
+                  "label": "Sure, because the thyroid shield only blocks scatter from under the table.",
+                  "correct": false,
+                  "reply": "Only from underneath? Good to know, I'll leave it off."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You confirmed where to stand with supervision and kept the thyroid shield on even where scatter is weaker.",
+          "feedbackIncorrect": "Revisit the lesson: supervision sets where you stand, and weaker never means zero.",
+          "help": "Think about who sets your position and what the thyroid shield protects.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Distance and barriers",
+        "body": "You can now point out that scatter is strongest on the tube side and remember that lead apron, thyroid shield, table drape, protective barrier, and distance all add up. Supervision directs where you stand.",
+        "line": {
+          "speaker": "caio",
+          "text": "Knowing where radiation comes from is the first step to choosing where not to stand."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "With the tube under the table, in which area is scatter strongest?",
+          "options": [
+            {
+              "label": "On the receptor side, at head height.",
+              "correct": false,
+              "feedback": "Above the table, scatter is weaker. Review the tube side."
+            },
+            {
+              "label": "Evenly spread across the whole room.",
+              "correct": false,
+              "feedback": "Scatter is not uniform: it depends on which side the tube sits on. Check again."
+            },
+            {
+              "label": "Behind the protective barrier, away from the patient.",
+              "correct": false,
+              "feedback": "Behind the barrier is where the least scatter arrives. Review the diagram."
+            },
+            {
+              "label": "On the tube side, at leg height.",
+              "correct": true,
+              "feedback": "That's right: scatter is strongest there and weaker above the table."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        },
+        {
+          "prompt": "Which of these is a barrier between the team and scatter radiation?",
+          "options": [
+            {
+              "label": "The operator's foot pedal.",
+              "correct": false,
+              "feedback": "The foot pedal triggers the beam and does not block scatter. Review the barriers."
+            },
+            {
+              "label": "The table-side lead drape.",
+              "correct": true,
+              "feedback": "That's right: the lead drape attached to the side of the table blocks scatter headed toward the legs."
+            },
+            {
+              "label": "The display monitor.",
+              "correct": false,
+              "feedback": "The monitor displays the image. Check again."
+            },
+            {
+              "label": "The pulse rate per second.",
+              "correct": false,
+              "feedback": "Pulse rate adjusts the beam; it is not a barrier. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blanks: scatter leaves the ... and is strongest on the ... side.",
+          "item": {
+            "prompt": "Which item protects the operator's neck where scatter still arrives?",
+            "options": [
+              {
+                "label": "The table-side lead drape.",
+                "correct": false,
+                "feedback": "The table drape shields the side of the table, not the neck. Review the barriers."
+              },
+              {
+                "label": "The operator's foot pedal.",
+                "correct": false,
+                "feedback": "The foot pedal triggers the beam. Check again."
+              },
+              {
+                "label": "The thyroid shield.",
+                "correct": true,
+                "feedback": "That's right: it shields the neck and thyroid."
+              },
+              {
+                "label": "The display monitor.",
+                "correct": false,
+                "feedback": "The monitor only displays the image. Review what shields the neck."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda plans to stand 1 m from the table, and Prof. Lia suggests 2 m. In the model, how does the reading change?",
+            "options": [
+              {
+                "label": "It drops to one quarter of the 1 m reading.",
+                "correct": true,
+                "feedback": "That's right: doubling distance leaves one quarter of the reading in this model."
+              },
+              {
+                "label": "It drops to one half of the 1 m reading.",
+                "correct": false,
+                "feedback": "Cutting in half describes a shielding layer. Review distance."
+              },
+              {
+                "label": "It stays identical because the beam is the same.",
+                "correct": false,
+                "feedback": "The reading drops with distance. Check again."
+              },
+              {
+                "label": "It doubles because the area is wider.",
+                "correct": false,
+                "feedback": "The reading falls as distance grows. Review the model."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-05",
+      "code": "M26.05",
+      "title": "Contrast Studies of the GI Tract",
+      "objective": "Today you will learn to order the path of swallowed barium and identify your role in checking exam prep.",
+      "competency": "Ordenar o percurso do bário nos estudos do tubo digestivo e dizer o que cabe ao estudante no preparo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fluoroscopy room, stomach study",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Am I drinking that thick, chalky liquid? I heard you can watch it go down on the screen."
+          },
+          {
+            "speaker": "caio",
+            "text": "You sure can. The radiologist watches the barium on the monitor as you drink it."
+          },
+          {
+            "speaker": "duda",
+            "text": "What about fasting and prep? Who checks all of that?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's trace the barium and see which steps belong to you."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Barium pathway and prep",
+        "body": "In an upper GI series, the patient drinks barium, which travels through the esophagus and stomach into the duodenum while the radiologist watches on screen. The table tilts, and images are taken once barium coats the tract. In a colon study, barium flows by gravity through a small tube in the rectum as the patient turns into several positions, and afterward the patient expels what remains. Prep, such as fasting or bowel cleansing, comes from the protocol: you check whether it was done and alert the team if not.",
+        "keyPoints": [
+          "Swallowed barium: esophagus, stomach, and duodenum.",
+          "Colon study: rectal tube and multiple body positions.",
+          "Prep comes from the protocol; you verify and notify the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the first lesson, how does barium given by mouth or enema leave the body?",
+          "options": [
+            {
+              "label": "In the urine, through the kidneys.",
+              "correct": false,
+              "feedback": "That is the path of IV iodinated contrast. Review barium."
+            },
+            {
+              "label": "In sweat throughout the day.",
+              "correct": false,
+              "feedback": "Barium does not leave in sweat. Check again."
+            },
+            {
+              "label": "By breathing it out as a gas.",
+              "correct": false,
+              "feedback": "Barium is not exhaled. Review its exit route."
+            },
+            {
+              "label": "In the stool.",
+              "correct": true,
+              "feedback": "That's right: barium is expelled in the stool."
+            }
+          ],
+          "help": "Think about where barium traveled inside the body.",
+          "sourceIds": [
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "In an upper GI series, barium travels down the esophagus. Tap the next organ it enters.",
+          "diagramId": "trato-digestivo",
+          "regions": [
+            {
+              "label": "Liver",
+              "x": 0.346,
+              "y": 0.245,
+              "width": 0.154,
+              "height": 0.21,
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Stomach",
+              "x": 0.542,
+              "y": 0.36,
+              "width": 0.08,
+              "height": 0.14,
+              "correct": true,
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Small intestine",
+              "x": 0.471,
+              "y": 0.649,
+              "width": 0.138,
+              "height": 0.228,
+              "alvo": "Intestino delgado"
+            },
+            {
+              "label": "Large intestine",
+              "x": 0.335,
+              "y": 0.526,
+              "width": 0.08,
+              "height": 0.369,
+              "alvo": "Intestino grosso"
+            }
+          ],
+          "feedbackCorrect": "That's right: after the esophagus, barium enters the stomach and continues into the duodenum.",
+          "feedbackIncorrect": "That is not the next stop for swallowed barium: follow the path downward from the esophagus.",
+          "help": "Follow the tube running down from the neck: what does it open into?",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "niddk-trato-alto"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the order taught in this lesson, arrange the path of swallowed barium.",
+          "items": [
+            "Mouth, as the patient drinks",
+            "Esophagus",
+            "Stomach",
+            "Duodenum, the start of the small intestine"
+          ],
+          "feedbackCorrect": "Barium moved down in order, from mouth to duodenum.",
+          "feedbackIncorrect": "Follow the liquid downward, from the mouth to the start of the small intestine.",
+          "help": "Barium follows the same path as swallowed food.",
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each action by who owns it in a GI contrast study.",
+          "categories": [
+            "Your responsibility",
+            "Protocol or team"
+          ],
+          "items": [
+            {
+              "label": "Check with the patient whether prep was done",
+              "category": "Your responsibility"
+            },
+            {
+              "label": "Notify colleagues if prep was incomplete",
+              "category": "Your responsibility"
+            },
+            {
+              "label": "Set fasting and bowel-cleansing rules",
+              "category": "Protocol or team"
+            },
+            {
+              "label": "Choose the exam's contrast agent",
+              "category": "Protocol or team"
+            },
+            {
+              "label": "Decide which barium mix and volume to give",
+              "category": "Protocol or team"
+            }
+          ],
+          "feedbackCorrect": "You separated what you verify and report from what the protocol and team define.",
+          "feedbackIncorrect": "Ask for each action: do you verify and communicate it, or does it set the prep and contrast?",
+          "help": "You verify and report; choosing and defining belong to the facility.",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "rinfo-colon",
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about a barium colon study.",
+          "statements": [
+            {
+              "text": "In a colon study, barium enters through a small rectal tube.",
+              "correct": true,
+              "feedback": "True: a small tube placed in the rectum lets barium flow in by gravity."
+            },
+            {
+              "text": "The patient turns and is repositioned several times during the study.",
+              "correct": true,
+              "feedback": "True: repositioning lets the team view the colon from different angles."
+            },
+            {
+              "text": "At the end, the patient expels the remaining barium.",
+              "correct": true,
+              "feedback": "True: most drains back through the tube, and the patient expels the rest in the restroom."
+            },
+            {
+              "text": "In a stomach study, barium enters through a tube placed in the rectum.",
+              "correct": false,
+              "feedback": "False: barium is swallowed for a stomach study; a rectal tube is used for a colon study."
+            }
+          ],
+          "feedbackCorrect": "You distinguished the colon study from the upper GI study.",
+          "feedbackIncorrect": "Revisit the concept: in a colon study, barium enters via a rectal tube and the patient changes positions several times.",
+          "help": "Think about how barium enters the body in each study.",
+          "sourceIds": [
+            "rinfo-colon",
+            "rinfo-trato-alto"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Pathway and prep",
+        "body": "You can now order the path of swallowed barium from mouth to duodenum, distinguish a colon study, and explain that prep comes from the protocol while you verify and alert the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Prep is part of the exam. Checking it carefully is what prevents repeat studies."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a colon study, how does barium enter the body?",
+          "options": [
+            {
+              "label": "Through a small rectal tube by gravity.",
+              "correct": true,
+              "feedback": "That's right: a small tube in the rectum lets barium flow in by gravity."
+            },
+            {
+              "label": "Swallowed by mouth, just like in a stomach study.",
+              "correct": false,
+              "feedback": "Swallowing is for an upper GI study. Review the colon study."
+            },
+            {
+              "label": "Injected into a vein in the arm.",
+              "correct": false,
+              "feedback": "Barium is never injected into a vein. Check again."
+            },
+            {
+              "label": "Inhaled through a breathing mask.",
+              "correct": false,
+              "feedback": "Barium is not inhaled. Review the route for a colon study."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-colon"
+          ]
+        },
+        {
+          "prompt": "Mr. Jorge asks who decides the bowel cleansing prep for his colon study. How do you respond?",
+          "options": [
+            {
+              "label": "I decide based on whatever you prefer that day.",
+              "correct": false,
+              "feedback": "Setting exam prep belongs to the protocol, not you. Review your role."
+            },
+            {
+              "label": "You decide on your own when you arrive for the exam.",
+              "correct": false,
+              "feedback": "Prep is set ahead of time by protocol. Check again."
+            },
+            {
+              "label": "The protocol sets it; I verify what was completed.",
+              "correct": true,
+              "feedback": "That's right: prep comes from the protocol, and you verify and report."
+            },
+            {
+              "label": "No cleansing is needed, you just show up for the exam.",
+              "correct": false,
+              "feedback": "Prep is required, and the protocol defines it. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-colon"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blank: swallowed barium travels down the esophagus and enters the ...",
+          "item": {
+            "prompt": "In an upper GI series, which structure comes right after the esophagus?",
+            "options": [
+              {
+                "label": "The liver, sitting beside it.",
+                "correct": false,
+                "feedback": "The liver is not part of the tract barium flows through. Review the pathway."
+              },
+              {
+                "label": "The stomach.",
+                "correct": true,
+                "feedback": "That's right: after the esophagus, barium enters the stomach."
+              },
+              {
+                "label": "The colon, framing the abdomen.",
+                "correct": false,
+                "feedback": "The colon comes much later in the tract. Check again."
+              },
+              {
+                "label": "The bladder, in the pelvis.",
+                "correct": false,
+                "feedback": "The bladder belongs to the urinary system. Review barium's path."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-trato-alto"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda says that in a stomach study, barium enters through a rectal tube. How do you correct that?",
+            "options": [
+              {
+                "label": "It is swallowed; a rectal tube is for a colon study.",
+                "correct": true,
+                "feedback": "That's right: barium for a stomach study is swallowed."
+              },
+              {
+                "label": "Nothing to fix: stomach studies also use a tube.",
+                "correct": false,
+                "feedback": "No: in a stomach study, barium is swallowed. Revisit the concept."
+              },
+              {
+                "label": "It is injected into a vein, but only for the stomach.",
+                "correct": false,
+                "feedback": "Barium is never injected into a vein. Check again."
+              },
+              {
+                "label": "It is inhaled through a mask before the exam starts.",
+                "correct": false,
+                "feedback": "Barium is not inhaled. Review the route for this study."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-trato-alto",
+              "rinfo-colon"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-06",
+      "code": "M26.06",
+      "title": "The Urinary Tract and the Team",
+      "objective": "Today you will learn to follow the phases of a urinary study and report what you observe without interpreting the image.",
+      "competency": "Seguir as fases de um estudo urinário e comunicar o que observa à equipe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fluoroscopy room, urinary study",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Are they putting contrast in my vein and then having me urinate in the middle of the exam?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Possibly, and the team will let you know the exact right moment to go."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's follow the phases of the study and practice what you say to her."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Phases of a urinary study",
+        "body": "In urography, an initial abdominal image checks the area; then iodinated contrast enters a vein and is filtered by the kidneys. Serial images track contrast moving through the kidneys, ureters, and bladder. Once the bladder is full, the patient voids, and a final image shows the empty bladder. In a voiding cystourethrogram, contrast enters the bladder through a catheter, with images captured during filling and voiding. The radiologist interprets the images; you report what the patient says and what you observe, without interpreting.",
+        "keyPoints": [
+          "Urography: initial image, IV contrast, serial images, and post-void image.",
+          "Voiding cystourethrogram: catheter, filling, and voiding.",
+          "The radiologist interprets the images."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the patient prep unit, a patient tells you before urography that they had a contrast reaction in an earlier exam. What do you do?",
+          "options": [
+            {
+              "label": "Continue the exam and mention it later at shift change.",
+              "correct": false,
+              "feedback": "Safety information must be reported before continuing. Review safety screening."
+            },
+            {
+              "label": "Note their exact words and alert the team before going on.",
+              "correct": true,
+              "feedback": "That's right: document it and alert the team to evaluate before proceeding."
+            },
+            {
+              "label": "Decide the exam is canceled and tell the patient to leave.",
+              "correct": false,
+              "feedback": "Making that decision is not your role: the clinical team evaluates. Check again."
+            },
+            {
+              "label": "Write down that there was no reaction so nobody worries.",
+              "correct": false,
+              "feedback": "Recording something different hides vital information. Review documentation rules."
+            }
+          ],
+          "help": "Remember safety screening: you document and communicate.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-urografia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the order taught in this lesson, arrange the phases of urography.",
+          "items": [
+            "Initial abdominal image without contrast",
+            "Iodinated contrast injected into a vein",
+            "Serial images as contrast moves through the urinary tract",
+            "Patient voids once the bladder is full",
+            "Final image showing the empty bladder"
+          ],
+          "feedbackCorrect": "Every phase is in order, from the initial image to the post-void image.",
+          "feedbackIncorrect": "Start with the non-contrast image and finish with the empty bladder.",
+          "help": "Contrast appears only after the injection, and the empty bladder comes last.",
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "During the voiding phase of a voiding cystourethrogram, contrast leaves the bladder. Tap the structure it passes through.",
+          "diagramId": "bexiga-e-uretra",
+          "regions": [
+            {
+              "label": "Patient's right ureter",
+              "x": 0.306,
+              "y": 0.058,
+              "width": 0.08,
+              "height": 0.133,
+              "alvo": "Ureter do lado direito do paciente"
+            },
+            {
+              "label": "Patient's left ureter",
+              "x": 0.645,
+              "y": 0.058,
+              "width": 0.08,
+              "height": 0.133,
+              "alvo": "Ureter do lado esquerdo do paciente"
+            },
+            {
+              "label": "Bladder",
+              "x": 0.256,
+              "y": 0.233,
+              "width": 0.488,
+              "height": 0.498,
+              "alvo": "Bexiga"
+            },
+            {
+              "label": "Urethra",
+              "x": 0.45,
+              "y": 0.7333,
+              "width": 0.1,
+              "height": 0.26,
+              "alvo": "Uretra",
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "That's right: during voiding, contrast leaves the bladder through the urethra.",
+          "feedbackIncorrect": "That structure is not the bladder's exit channel: look for the tube leading out of it.",
+          "help": "Look for the narrow channel exiting the base of the bladder.",
+          "sourceIds": [
+            "medlineplus-cistouretrografia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Ms. Marta",
+          "prompt": "Ms. Marta is having a urinary study and asks you two questions. Answer as a student, staying within your role.",
+          "turns": [
+            {
+              "line": "I really need to urinate. Can I go to the restroom now?",
+              "options": [
+                {
+                  "label": "I'll let the team know so they can tell us when to void.",
+                  "correct": true,
+                  "reply": "Okay, I'll wait here. Please hurry if you can, though!"
+                },
+                {
+                  "label": "Go ahead now, the machine can wait until you get back without any issue.",
+                  "correct": false,
+                  "reply": "Great, then I'll head to the restroom real quick."
+                },
+                {
+                  "label": "Just hold it on your own as long as you can without mentioning it to anyone.",
+                  "correct": false,
+                  "reply": "Without telling anyone? It's getting really hard to hold."
+                }
+              ]
+            },
+            {
+              "line": "Did you see anything on the image? Is everything okay with me?",
+              "options": [
+                {
+                  "label": "From what I saw on the screen, everything looks normal, so you can relax and head home.",
+                  "correct": false,
+                  "reply": "Whew, what a relief. Who confirms that for me officially?"
+                },
+                {
+                  "label": "The radiologist reviews the images, and the report goes to your ordering provider.",
+                  "correct": true,
+                  "reply": "I see. Then I'll wait for the results from my doctor."
+                },
+                {
+                  "label": "I spotted a small shadow in your bladder, though those usually clear up on their own.",
+                  "correct": false,
+                  "reply": "A shadow? Oh no, what does that mean?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You alerted the team about voiding timing and left image interpretation to the radiologist.",
+          "feedbackIncorrect": "Revisit the lesson: the team coordinates when to void, and the radiologist interprets the images.",
+          "help": "Think about what you decide versus what you simply communicate.",
+          "sourceIds": [
+            "cun-urografia",
+            "rinfo-urografia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about a voiding cystourethrogram.",
+          "statements": [
+            {
+              "text": "In a voiding cystourethrogram, contrast enters the bladder via a catheter.",
+              "correct": true,
+              "feedback": "True: a thin catheter passes through the urethra into the bladder to deliver contrast."
+            },
+            {
+              "text": "In a voiding cystourethrogram, contrast is injected into an arm vein.",
+              "correct": false,
+              "feedback": "False: IV injection belongs to urography. In a voiding cystourethrogram, contrast enters the bladder through a catheter."
+            },
+            {
+              "text": "Images are captured both as the bladder fills and during voiding.",
+              "correct": true,
+              "feedback": "True: images are taken while the bladder fills and again as it empties."
+            },
+            {
+              "text": "The student tells the patient what the images show.",
+              "correct": false,
+              "feedback": "False: the radiologist interprets the images; the student reports observations."
+            }
+          ],
+          "feedbackCorrect": "You separated the voiding cystourethrogram route from urography and kept your role distinct from the radiologist's.",
+          "feedbackIncorrect": "Revisit the concept: in a voiding cystourethrogram, contrast goes through a catheter, and interpretation belongs to the radiologist.",
+          "help": "Think about how contrast enters the body in each study.",
+          "sourceIds": [
+            "medlineplus-cistouretrografia",
+            "rinfo-urografia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Phases and communication",
+        "body": "You can now follow the phases of urography and a voiding cystourethrogram, trace where contrast travels, and report what the patient says and what you observe while leaving image interpretation to the radiologist.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describing what you observe clearly is valuable. Giving image results is not part of your role."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In urography, what does the patient do after the bladder fills with contrast?",
+          "options": [
+            {
+              "label": "Drinks more water so the final image shows a fuller bladder.",
+              "correct": false,
+              "feedback": "The final image is taken with an empty bladder. Review the phases."
+            },
+            {
+              "label": "Voids, and then a final image shows the empty bladder.",
+              "correct": true,
+              "feedback": "That's right: the patient voids, and a final image shows the empty bladder."
+            },
+            {
+              "label": "Swallows barium and waits for it to travel downward.",
+              "correct": false,
+              "feedback": "Barium is not used in urography. Check again."
+            },
+            {
+              "label": "Receives a second IV injection to restart the series.",
+              "correct": false,
+              "feedback": "No second injection is given for the final image. Review the phases."
+            }
+          ],
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        },
+        {
+          "prompt": "During which two phases are images captured in a voiding cystourethrogram?",
+          "options": [
+            {
+              "label": "During IV injection and as contrast leaves in the stool.",
+              "correct": false,
+              "feedback": "That does not describe this exam. Review voiding cystourethrogram phases."
+            },
+            {
+              "label": "Only before contrast enters, with none taken afterward.",
+              "correct": false,
+              "feedback": "Images are taken with contrast inside the bladder. Check again."
+            },
+            {
+              "label": "In the esophagus and then the stomach, one after another.",
+              "correct": false,
+              "feedback": "The esophagus and stomach belong to a GI study. Review the urinary tract."
+            },
+            {
+              "label": "During bladder filling and during voiding.",
+              "correct": true,
+              "feedback": "That's right: images are captured as the bladder fills and as it empties."
+            }
+          ],
+          "sourceIds": [
+            "medlineplus-cistouretrografia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Fill in the blanks: in urography, contrast enters a ... and the ... filter it.",
+          "item": {
+            "prompt": "How does iodinated contrast enter the body in urography?",
+            "options": [
+              {
+                "label": "Through a vein.",
+                "correct": true,
+                "feedback": "That's right: it is injected into a vein and filtered by the kidneys."
+              },
+              {
+                "label": "By mouth, swallowed like barium.",
+                "correct": false,
+                "feedback": "Swallowing belongs to barium GI studies. Review the route for urography."
+              },
+              {
+                "label": "Through a small tube in the rectum.",
+                "correct": false,
+                "feedback": "A rectal tube is used in a colon study. Check again."
+              },
+              {
+                "label": "Through a catheter straight into the bladder.",
+                "correct": false,
+                "feedback": "That describes a voiding cystourethrogram. Review urography's route."
+              }
+            ],
+            "sourceIds": [
+              "cun-urografia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "After urography, Mr. Jorge asks whether his exam showed anything bad. What should you answer?",
+            "options": [
+              {
+                "label": "The image looked normal based on what you saw on screen.",
+                "correct": false,
+                "feedback": "Saying that is interpreting the image. Review your role."
+              },
+              {
+                "label": "He can stop worrying because these exams are almost always normal.",
+                "correct": false,
+                "feedback": "Promising a result is outside your role. Check again."
+              },
+              {
+                "label": "The radiologist reviews the images and sends the report to his doctor.",
+                "correct": true,
+                "feedback": "That's right: you do not interpret; the radiologist reviews the images."
+              },
+              {
+                "label": "The image showed something, and you will explain it later.",
+                "correct": false,
+                "feedback": "Hinting at a finding is still interpreting. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-urografia"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
