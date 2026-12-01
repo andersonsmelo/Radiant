@@ -1,0 +1,115 @@
+# EUA-A6 — retorno
+
+- **Estado:** PARCIAL
+- **Pode prosseguir?** COM RESSALVAS — traduções entregues e validação final pendente.
+- **Branch e PR:** `eua/a6-traducao-m10-m16`, [PR #112](https://github.com/andersonsmelo/Radiant/pull/112), em rascunho, com base em `eua/a5-traducao-m02-m09` (`00057edb`).
+- **Run do Loop:** `run-1796086939480-25bbb62d`, `editing` no preparo da validação. Sessão do cérebro `brain-session-1796086865908-acb92476`, fechada.
+
+## Feito
+
+- O primeiro commit, `1b26e0d7`, incorporou a EUA-B5 (`94e82338`) e recompôs o índice em inglês. O catálogo passou a ter 17 unidades com aulas em inglês.
+- Traduzi m10 a m16 em sete commits individuais, com 42 aulas e 378 itens avaliáveis. O catálogo passou a carregar as aulas de m01 a m24 em inglês.
+- Os 7 JSONs preservam IDs, gabaritos, tipos, coordenadas, ordem, contagens e valores internos, incluindo `licenseNote`, `competency`, `diagramIdeas` e títulos de fontes. A acentuação dos metadados também foi preservada.
+
+## Arquivos alterados
+
+- As 7 fontes em `content-manifest/rtg-2026/aulas/en-US/` e os 7 lotes correspondentes em `radiant-app/src/features/student-checkpoints/batches/locales/en-US/`, mais `index.ts` e `presentations.ts`.
+- `radiant-app/src/features/student-checkpoints/LocalizedCurriculumCatalog.test.ts` cobre a abertura localizada das 42 aulas e os mesmos IDs de aula.
+- O merge também traz os arquivos da EUA-B5. [Diff da PR #112](https://github.com/andersonsmelo/Radiant/pull/112/files).
+
+## Documentação atualizada
+
+- Este retorno registra a verificação, a medição do bundle e as escolhas de terminologia. O glossário com a seção 5.8 entrou pelo merge da EUA-B5.
+
+## Verificação (comando e resultado, com números)
+
+- `node scripts/content/rtg-lesson-lint.mjs content-manifest/rtg-2026/aulas/en-US/m1[0-6].json` → 7/7 unidades. O lint e a comparação por unidade confirmaram 6 aulas, 30 interações, 12 itens de checkpoint e 12 de recuperação em cada idioma. O total é de 210 interações, 84 itens de checkpoint e 84 de recuperação.
+- `node scripts/content/build-rtg-batches.mjs --check` → passou após o merge com 17 overlays e após a tradução com 24. O gerador verifica a paridade entre fontes e também entre lotes.
+- Nos 7 lotes novos em `locales/en-US`, `sed '1,2d' "$ARQUIVO" | rg -ni '\b(ARRT|ASRT|voce|nao|repare|retome|confira|escolha|depois|agora|direita|direito|esquerda|esquerdo|aquisicao|imagem|imagens|paciente|feixe|cobertura|radiacao|pedido|espessura|conferencia|posicionamento|ressonancia|tomografia|medicao|dose absorvida|corte axial|pare e|antes de|correta|um dos|com a)\b|[ÁÀÂÃÉÊÍÓÔÕÚÜÇ]'` → 0 ocorrências no conteúdo dos 7 lotes. As duas primeiras linhas de cada arquivo são comentários do gerador.
+- `git diff --exit-code 1b26e0d7 60d86c66 -- 'content-manifest/rtg-2026/aulas/*.json' ':(exclude)content-manifest/rtg-2026/aulas/en-US/**' 'radiant-app/src/features/student-checkpoints/batches/**' ':(exclude)radiant-app/src/features/student-checkpoints/batches/locales/en-US/**'` → código 0. O diff dos commits A6 tem só os JSONs e lotes novos, o índice, a apresentação e o teste de catálogo.
+- A D8 foi aplicada nos exemplos em SI e com ponto decimal. `rg -n '1\.5 T|8\.5 cm|1\.5 cm' radiant-app/src/features/student-checkpoints/batches/locales/en-US/rtg-2026-m1[0-6].ts` localiza os exemplos de RM e mamografia. As medidas da m12-03 são profundidades de tecido. O lote não tem valor de SID que exija a notação dupla.
+- `node --test --test-concurrency=1 scripts/content/{rtg-parity,rtg-lesson-lint,build-rtg-batches,audit-production-batches}.test.mjs` → 172/172 passaram.
+- Em `radiant-app`, `EXPO_NO_DOTENV=1 ./node_modules/.bin/jest --runInBand src/features/student-checkpoints/LocalizedCurriculumCatalog.test.ts` → 18/18 passaram em 1 suíte.
+- `loop validate --run run-1796086939480-25bbb62d` → pendente. A validação da EUA-B6 está em andamento na outra worktree.
+- Bundle Hermes em Node 20, medido de `1b26e0d7` a `60d86c66` com `EXPO_NO_DOTENV=1 EXPO_NO_TYPESCRIPT_SETUP=1 CI=1 npm_config_update_notifier=false ./node_modules/.bin/expo export --platform ios --platform android --output-dir "$OUT" --max-workers 3`. Tamanho medido com `wc -c < "$HBC"` e `gzip -9 -c < "$HBC" | wc -c`.
+
+| Plataforma | Hermes antes | Hermes depois | Delta | `gzip -9` antes | `gzip -9` depois | Delta |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| iOS | 19.312.576 B | 19.724.475 B | +411.899 B | 6.344.883 B | 6.499.866 B | +154.983 B |
+| Android | 19.308.780 B | 19.720.444 B | +411.664 B | 6.340.090 B | 6.495.746 B | +155.656 B |
+
+## Problemas encontrados
+
+- O único conflito foi no `locales/en-US/index.ts`. O índice foi gerado a partir das duas faixas antes de confirmar o merge.
+
+## Desvios do pedido e por quê
+
+- Tradução distribuída em paralelo conforme autorizado. A revisão, a geração dos lotes, os commits e as medições ficaram na coordenação.
+
+## Não feito ou não verificado
+
+- Revisão pelo tecnólogo dos EUA (D5) e revisão cruzada da rodada 8. Nesta task, a verificação do app foi feita pelo catálogo em teste e pelo export local de bytecode.
+
+## Decisões que esperam o dono
+
+- Amostrar as traduções e encaminhar as escolhas terminológicas para a revisão. O merge da PR #112 cabe ao dono.
+
+## O que a próxima task precisa saber
+
+- Os commits m10 a m16 vão de `4cc55cd3` a `60d86c66`. Após integrar a próxima faixa, regenere o índice a partir das fontes e confira o total de overlays com `--check`.
+- As escolhas abaixo são termos fora do glossário ou usos que merecem confirmação na revisão.
+
+| Aula | Termo em pt-BR | Escolha em en-US |
+| --- | --- | --- |
+| m10-01 | bifurcação da aorta | `aortic bifurcation` |
+| m10-02 | ponta do coração, veia cava inferior | `apex of the heart`, `inferior vena cava` |
+| m10-03, m10-06 | localizador, topograma, faixa de varredura | `scout radiograph` na primeira menção, com `localizer` e `topogram` como sinônimos. `Scan range` para a faixa. |
+| m10-03 | aquisição helicoidal, aquisição axial, voxel | `helical scanning`, `axial scanning`, `voxel` |
+| m10-04 | mistura de tecidos no mesmo elemento | `mix tissue within a voxel` em linguagem de aula |
+| m10-05, m10-06 | comprimento varrido, relatório de dose da TC | `scan length`, `CT dose report` ou `dose report` quando a modalidade já está clara |
+| m10-06 | reformatação coronal | `coronal reformat` |
+| m11-01 | grampo de aneurisma, limalha no olho, maqueiro | `aneurysm clip`, `metal shaving in the eye`, `patient transporter` |
+| m11-02 | tubo do ímã | `bore` |
+| m11-03, m11-04 | tempo característico, leitura do sinal, líquor | `characteristic time` na explicação e `time constant` nos exercícios, `signal readout`, `cerebrospinal fluid` |
+| m11-05 | dobra, fantasmas, área sem sinal, bobina de recepção | `wraparound`, `ghosting`, `signal loss`, `receive coil` |
+| m11-05 | pele com pele, aparelho ortodôntico fixo, almofadas isolantes | `skin-to-skin contact`, `fixed braces`, `insulating pads` |
+| m11-06 | campainha da RM, protetor auricular | `call button` para o controle ao alcance do paciente, `hearing protection` |
+| m12-01 | acolhimento, peitoral maior, prolongamento em direção à axila | `patient communication` ou `welcome the patient`, `pectoralis major`, `extension of the breast toward the axilla` |
+| m12-01 | lobos, lóbulos, ductos, mamilo, aréola | `lobes`, `lobules`, `ducts`, `nipple`, `areola` |
+| m12-02 | bandeja de compressão, indicação de força, sala de laudos | `compression paddle`, `force indicator`, `reading room` |
+| m12-03 | profundidade de tecido medida do mamilo para trás | `tissue depth measured back from the nipple` |
+| m12-04 | talco, creme, dobra de pele | `powder`, `lotion`, `skin fold` |
+| m12-05 | densidade mineral óssea, bloco acolchoado, prótese de metal no quadril, pé girado para dentro | `bone mineral density`, `padded positioning block`, `metal hip implant`, `foot turned inward` |
+| m13-01 | tempo de espera após a administração | `uptake time` |
+| m13-02, m13-06 | monitor de contaminação, seringa no protetor blindado | `contamination survey meter`, `shielded syringe` |
+| m13-03 | técnico ou tecnólogo que opera RT, radioterapia externa, aplicador | `radiation therapist`, `external beam radiation therapy`, `applicator` |
+| m13-04 | imagem de localização em RT, imobilizador | `setup image`, `immobilization device` |
+| m13-05 | sala intervencionista, óculos plumbíferos, anteparo suspenso | `interventional radiology suite`, `lead glasses`, `ceiling-suspended shield` |
+| m13-06 | sonda portátil sensível à radiação | `handheld radiation-sensitive probe` |
+| m14-01 | teste de constância, teste de aceitação, rotina escrita, planilha de conferência | `constancy test`, `acceptance test`, `written procedure`, `check log` ou `log sheet` |
+| m14-02 | canal do serviço, cadastro | `approved facility channel`, `patient record` |
+| m14-03 | humanização, fragilidade, ordem de chegada, acolher | `patient-centered care`, `frailty`, `order of arrival`, `acknowledge the patient's concern` |
+| m14-04 | interesse ou vínculo financeiro, revisão sistemática, centro único | `financial interest` ou `financial tie`, `systematic review`, `single site` |
+| m14-05 | plano de resíduos, resíduo comum, perfurocortante, fixador, revelador | `waste management plan`, `general waste`, `sharps`, `fixer`, `developer` |
+| m14-05 | guardar para decaimento, plano de proteção radiológica | `store for decay`, `radiation safety plan` |
+| m14-06 | liberar implante em RM, plantão simulado | `clear an implant`, `simulated shift` |
+| m15-01 | lâmina de microscopia, núcleo, membrana plasmática, citoplasma, organela | `microscope slide`, `nucleus`, `plasma membrane`, `cytoplasm`, `organelle` |
+| m15-01 | mitocôndria, ribossomo, lisossomo, ATP | `mitochondrion` ou `mitochondria`, `ribosome`, `lysosome`, `ATP` |
+| m15-02 | ciclo celular, célula-filha, interfase, mitose, citocinese | `cell cycle`, `daughter cell`, `interphase`, `mitosis`, `cytokinesis` |
+| m15-02 | prófase, metáfase, anáfase, telófase, fase S | `prophase`, `metaphase`, `anaphase`, `telophase`, `S phase` |
+| m15-02 | replicação do DNA, cromátides-irmãs, neurônio | `DNA replication`, `sister chromatids`, `neuron` |
+| m15-03 | tecido epitelial, conjuntivo, muscular e nervoso | `epithelial tissue`, `connective tissue`, `muscle tissue`, `nervous tissue` |
+| m15-03 | epiderme, revestimento do intestino, tendão, impulsos eletroquímicos | `epidermis`, `intestinal lining`, `tendon`, `electrochemical impulses` |
+| m15-03 | músculo esquelético, liso e cardíaco | `skeletal muscle`, `smooth muscle`, `cardiac muscle` |
+| m15-04 | sistema como nível de organização, organismo | `organ system`, `organism` |
+| m15-05 | sensibilidade à radiação, regra de Bergonié e Tribondeau, primeira aproximação | `radiosensitivity` ou `radiation sensitivity`, `Bergonie and Tribondeau rule`, `rough guide` |
+| m15-05 | medula óssea, células-tronco imaturas, camada basal, proliferação celular | `bone marrow`, `immature stem cells`, `basal layer`, `cell proliferation` |
+| m15-06 | prognóstico individual | `prediction for an individual patient` |
+| m16-01 | condição ou história clínica, queixa, anticoagulante | `clinical history` no título, `symptom`, `anticoagulant` |
+| m16-01 | médico que acompanha a pessoa, serviço-escola | `patient's doctor`, `teaching clinic` |
+| m16-02 | mobilidade limitada, gesso, tala, imobilização, apoios do serviço, exposição de teste | `limited mobility`, `cast`, `splint`, `immobilization`, `positioning supports`, `test exposure` |
+| m16-03 | enfermaria, canal do serviço | `ward`, `facility's designated channel` ou `as directed` |
+| m16-04 | atraso menstrual, triagem de possível gestação, ficha, acompanhante, proteção acrescentada | `late period`, `screening for possible pregnancy`, `form`, `person accompanying the patient`, `shielding` |
+| m16-05 | precaução padrão, precauções por transmissão, contato, gotículas, aerossóis | `Standard Precautions`, `Transmission-Based Precautions`, `Contact Precautions`, `Droplet Precautions`, `Airborne Precautions` |
+| m16-05 | avental de isolamento, máscara comum, respirador N95 ou superior, quarto de isolamento, serviço de limpeza | `gown`, `regular mask`, `N95 or higher-level respirator`, `isolation room`, `environmental services team` |
+| m16-06 | imagem fora do padrão, pouca inspiração, mais disparo | `image that differs from the standard`, `insufficient inspiration`, `higher exposure` em um distrator |
