@@ -58,12 +58,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m15": {
-    "title": "Cells, Tissues, and Body Functions",
-    "description": "From cell to system: cell parts, cell cycle, four tissue types, organization levels, and the conceptual basis of tissue radiosensitivity without individual prognosis.",
-    "unitTitle": "Cells, Tissues, and Body Functions",
+    "title": "Cells, Tissues, and Their Functions",
+    "description": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity. The focus is on general concepts.",
+    "unitTitle": "Cells, Tissues, and Their Functions",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Cells, Tissues, and Body Functions."
+      "description": "You completed the unit Cells, Tissues, and Their Functions."
     }
   },
   "batch:rtg-2026:m20": {
