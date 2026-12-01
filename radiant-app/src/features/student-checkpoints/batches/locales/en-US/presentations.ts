@@ -184,12 +184,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m16": {
-    "title": "Patient Condition During Acquisition",
-    "description": "Pain, shortness of breath, pregnancy, isolation, and nonstandard images: adapt what the protocol allows and, when in doubt, pause and call the team.",
-    "unitTitle": "Patient Condition During Acquisition",
+    "title": "The Patient's Condition During Image Acquisition",
+    "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
+    "unitTitle": "The Patient's Condition During Image Acquisition",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Patient Condition During Acquisition."
+      "description": "You completed the unit The Patient's Condition During Image Acquisition."
     }
   },
   "batch:rtg-2026:m27": {

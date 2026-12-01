@@ -159,7 +159,10 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         }
     });
 
-    test.each(['m02', 'm03', 'm04', 'm05', 'm06', 'm07', 'm08', 'm09'])(
+    test.each([
+        'm02', 'm03', 'm04', 'm05', 'm06', 'm07', 'm08', 'm09',
+        'm10', 'm11', 'm12', 'm13', 'm14', 'm15', 'm16',
+    ])(
         'carrega as seis aulas da %s em en-US com os mesmos IDs de pt-BR', (unit) => {
             const pt = getProductionCurriculumCatalog('pt-BR');
             const en = getProductionCurriculumCatalog('en-US');
