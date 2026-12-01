@@ -203,7 +203,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m10": {
     "title": "Cross-Sectional Anatomy and CT Basics",
-    "description": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output.",
+    "description": "Orient an axial slice and follow CT from the scout image to the reconstructed series. Learn how windowing and slice thickness affect the image and how dose indicators describe scanner output.",
     "unitTitle": "Cross-Sectional Anatomy and CT Basics",
     "reward": {
       "title": "Unit complete",

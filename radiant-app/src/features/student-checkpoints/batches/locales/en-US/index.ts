@@ -19,6 +19,7 @@ import { RTG_2026_M07_EN_US } from './rtg-2026-m07';
 import { RTG_2026_M24_EN_US } from './rtg-2026-m24';
 import { RTG_2026_M08_EN_US } from './rtg-2026-m08';
 import { RTG_2026_M09_EN_US } from './rtg-2026-m09';
+import { RTG_2026_M10_EN_US } from './rtg-2026-m10';
 
 export { RTG_2026_EN_US_PRESENTATIONS };
 
@@ -40,4 +41,5 @@ export const RTG_2026_EN_US_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverl
   "batch:rtg-2026:m24": RTG_2026_M24_EN_US,
   "batch:rtg-2026:m08": RTG_2026_M08_EN_US,
   "batch:rtg-2026:m09": RTG_2026_M09_EN_US,
+  "batch:rtg-2026:m10": RTG_2026_M10_EN_US,
 };
