@@ -274,12 +274,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m14": {
-    "title": "Quality, Management, and Integration",
-    "description": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases.",
-    "unitTitle": "Quality, Management, and Integration",
+    "title": "Quality, Operations, and Applied Practice",
+    "description": "Practice the skills that make an imaging department reliable: quality testing and documentation, data protection, fair scheduling, critical reading, waste handling, and making decisions in new cases.",
+    "unitTitle": "Quality, Operations, and Applied Practice",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Quality, Management, and Integration."
+      "description": "You completed the unit Quality, Operations, and Applied Practice."
     }
   },
   "batch:rtg-2026:m32": {
