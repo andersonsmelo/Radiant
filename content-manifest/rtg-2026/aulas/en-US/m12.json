@@ -1,0 +1,2081 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m12",
+    "code": "M12",
+    "title": "Mammography and Bone Densitometry",
+    "summary": "Explore breast anatomy, patient communication, mammography equipment, CC and MLO coverage, documentation, and bone densitometry basics. Learn when to call the team and leave diagnosis to the physician."
+  },
+  "sources": [
+    {
+      "id": "nci-seer-breast-anatomy",
+      "title": "Breast Anatomy (SEER Training Modules: Breast Cancer)",
+      "publisher": "National Cancer Institute, SEER Program",
+      "url": "https://www.training.seer.cancer.gov/breast/anatomy.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do NCI; consultada para fatos de anatomia (lobos, lóbulos, ductos, gordura, ligamentos, peitoral maior, quadrantes e prolongamento axilar), sem reprodução de texto nem de figuras."
+    },
+    {
+      "id": "radiologyinfo-mammography",
+      "title": "Mammography",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/mammo",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientação ao paciente; consultada para fatos sobre preparo, relato ao profissional, compressão, imobilidade, incidências de rotina e quem interpreta, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-hhc-handbook-ch09",
+      "title": "Diagnostic Radiology Physics: A Handbook for Teachers and Students, capítulo 9, Mammography (slides)",
+      "publisher": "IAEA, Human Health Campus",
+      "url": "https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_09.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Material didático da IAEA; consultados os slides 4 e 7 a 17 para espectro de baixa energia, compressão, grade e controle automático de exposição, sem reprodução de texto ou figuras."
+    },
+    {
+      "id": "popli-2014-breast-positioning",
+      "title": "Breast Positioning during Mammography: Mistakes to be Avoided",
+      "publisher": "Breast Cancer: Basic and Clinical Research (via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125373/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto (CC BY-NC 3.0); consultado para critérios de posicionamento na CC e na MLO, sem reprodução de texto nem de figuras."
+    },
+    {
+      "id": "sweeney-2018-cc-criteria",
+      "title": "A review of mammographic positioning image quality criteria for the craniocaudal projection",
+      "publisher": "The British Journal of Radiology (via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965788/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de revisão disponível no PubMed Central; consultado para a regra de 1 cm entre CC e MLO e a presença do peitoral na CC, sem reprodução de texto."
+    },
+    {
+      "id": "inca-atualizacao-mamografia-2023",
+      "title": "Atualização em mamografia para técnicos e tecnólogos em radiologia, 3ª edição revista e atualizada (2023)",
+      "publisher": "Instituto Nacional de Câncer (INCA)",
+      "url": "https://ninho.inca.gov.br/jspui/bitstream/123456789/15417/1/3a%20edicao_Atualizacao%20em%20mamografia.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Publicação institucional sob CC BY-NC-SA 4.0; consultada só para fatos (critérios de qualidade da CC e da MLO, comparação de 1 cm entre as duas e anotação de resíduo de desodorante na ficha), sem reprodução de texto nem de figuras."
+    },
+    {
+      "id": "radiologyinfo-dxa",
+      "title": "Bone Density Scan (DEXA or DXA)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/dexa",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientação ao paciente; consultada para fatos sobre princípio de dupla energia, regiões medidas, preparo, posicionamento, limitações e acompanhamento no mesmo aparelho, sem reprodução de texto."
+    },
+    {
+      "id": "iscd-official-positions-adult-2023",
+      "title": "2023 ISCD Official Positions: Adult",
+      "publisher": "International Society for Clinical Densitometry (ISCD)",
+      "url": "https://iscd.org/learn/official-positions/adult-positions/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Posições oficiais da sociedade; consultadas para regiões de medida (L1 a L4, fêmur proximal, antebraço), artefatos, acompanhamento no mesmo aparelho e registro de limitações técnicas, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-hhs17-qa-mamografia-digital",
+      "title": "Quality Assurance Programme for Digital Mammography (IAEA Human Health Series No. 17)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1482_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Testes diários, semanais, mensais e de compressão em mamografia digital; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de proteção (justificação, otimização, limites, exposição médica, mulheres grávidas, área controlada, monitoração); consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: papéis, acompanhantes, EPI, monitoração, sinalização, qualidade, rejeitos; consulta para fatos, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m12-01",
+      "code": "M12.01",
+      "title": "Breast Anatomy and Patient Communication",
+      "objective": "Today you'll connect breast anatomy to the exam and explain the procedure respectfully before positioning the patient.",
+      "competency": "Relacionar estruturas e cuidado respeitoso.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Corte lateral esquemático da mama com lobos, ductos, gordura, ligamentos e músculo peitoral maior rotulados.",
+        "Vista frontal com os quatro quadrantes, a parte central e o prolongamento em direção à axila."
+      ],
+      "scene": {
+        "setting": "Mammography room in the simulation lab",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "This is my first mammogram. I heard it squeezes pretty hard. Will it hurt a lot?"
+          },
+          {
+            "speaker": "caio",
+            "text": "You'll feel pressure. I'll explain each step before I touch you, and you can ask me anything."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before positioning, ask yourself two things. What's inside the breast, and what does this patient need to hear from you?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Breast Anatomy and the Person in Front of You",
+        "body": "Each breast has 15 to 20 lobes divided into lobules and linked to the nipple by ducts. Fat surrounds the glandular tissue and gives the breast volume and shape. Ligaments anchor it to the chest wall over the pectoralis major muscle. Describe the region by its four quadrants, central area, and extension toward the axilla. Start by introducing yourself and verifying the patient's identity. Explain the exam and compression, listen to what the patient tells you, ask permission before touching, and agree on how they'll tell you if it hurts. Compression should be firm and tolerable.",
+        "keyPoints": [
+          "Glandular tissue (lobes, lobules, and ducts), fat, and ligaments sit over the pectoralis major.",
+          "Breast tissue extends toward the axilla.",
+          "Explain, listen, ask permission, and agree on how the patient will report pain."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the geometry and image quality unit, you saw what motion does to an image. What helps prevent motion blur before exposure?",
+          "options": [
+            {
+              "label": "Increase the screen brightness after acquisition",
+              "correct": false,
+              "feedback": "Brightness changes the display. The motion blur is already in the image."
+            },
+            {
+              "label": "Explain the exam and ask the patient to hold still",
+              "correct": true,
+              "feedback": "Patients can cooperate more easily when they know what's coming. In mammography, that conversation starts before positioning."
+            },
+            {
+              "label": "Crop the image to the part that looks sharpest",
+              "correct": false,
+              "feedback": "Cropping only hides part of the image. Motion needs to be addressed before exposure."
+            },
+            {
+              "label": "Repeat the exposure without telling the team",
+              "correct": false,
+              "feedback": "A repeat is another exposure and requires the team's input. Think about what you can do before exposure."
+            }
+          ],
+          "help": "Think about what happens before the exposure starts.",
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each breast structure with what it is or what it does.",
+          "pairs": [
+            {
+              "left": "Lobes and lobules",
+              "right": "Glandular tissue where milk is produced"
+            },
+            {
+              "left": "Ducts",
+              "right": "Narrow tubes that lead to the nipple"
+            },
+            {
+              "left": "Fat",
+              "right": "Surrounds the glandular tissue and gives volume and shape"
+            },
+            {
+              "left": "Pectoralis major muscle",
+              "right": "Lies behind the breast, on the chest wall"
+            }
+          ],
+          "feedbackCorrect": "You identified the glandular tissue, the route to the nipple, the tissue that gives the breast its shape, and the muscle behind it. The exam needs to show the whole region.",
+          "feedbackIncorrect": "Some structures are paired with the wrong jobs. Lobes produce milk, ducts carry it, and the pectoralis major lies behind the breast.",
+          "help": "For each structure, ask what it produces, carries, shapes, or supports.",
+          "sourceIds": [
+            "nci-seer-breast-anatomy"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for welcoming a patient before mammography positioning in the order taught here.",
+          "items": [
+            "Introduce yourself and verify the patient's identity",
+            "Explain the exam and the compression",
+            "Listen to what the patient has to tell you",
+            "Ask permission before touching the patient",
+            "Agree on how the patient will report pain"
+          ],
+          "feedbackCorrect": "Before being touched, the patient knows who you are, what will happen, and how to tell you if it hurts. Then you can start positioning.",
+          "feedbackIncorrect": "A step involving touch came before explaining or listening. Review the order. Start with who you are and what you'll do.",
+          "help": "What does the patient need to know before anyone touches them?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "radiologyinfo-mammography"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Ms. Marta says while getting ready that she might be pregnant and felt a lump in her left breast a month ago. The order is for a routine exam. The mammography unit is ready and the schedule is running late.",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Continue the exam and tell the team afterward",
+              "correct": false,
+              "feedback": "Waiting until afterward means the team won't have the information before exposure, when it matters. Think about how to handle something the patient just reported."
+            },
+            {
+              "label": "Tell her that a lump like this usually isn't anything serious",
+              "correct": false,
+              "feedback": "That's a clinical judgment outside your role. Document what she said and pass it along to the team."
+            },
+            {
+              "label": "Pause, document what she reported, and tell the team before exposure",
+              "correct": true,
+              "feedback": "Possible pregnancy and a new symptom need the team's review before exposure. Running late doesn't change that."
+            },
+            {
+              "label": "Switch to another exam that you think is a better choice",
+              "correct": false,
+              "feedback": "The ordering provider and medical team decide which exam to perform. Review your role here."
+            }
+          ],
+          "help": "What did the patient just tell you that wasn't in the order?",
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda says the breast ends at the edge you see from the outside. Based on this lesson, what other region contains breast tissue and needs to be considered during the exam?",
+          "options": [
+            {
+              "label": "The extension of the breast toward the axilla",
+              "correct": true,
+              "feedback": "Breast tissue extends toward the axilla. One routine view is designed to include that area."
+            },
+            {
+              "label": "The arm muscle, which is part of the gland",
+              "correct": false,
+              "feedback": "Arm muscle isn't breast tissue. Review where the gland extends."
+            },
+            {
+              "label": "The skin on the back, where the ducts are located",
+              "correct": false,
+              "feedback": "The ducts are inside the breast and lead to the nipple. Review the anatomy of the region."
+            },
+            {
+              "label": "The central area, which has no breast tissue",
+              "correct": false,
+              "feedback": "The central area includes the nipple and areola and is part of the breast. The question asks what lies beyond the visible edge."
+            }
+          ],
+          "help": "Recall the four quadrants, the central area, and one more part of the region.",
+          "sourceIds": [
+            "nci-seer-breast-anatomy",
+            "popli-2014-breast-positioning"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Anatomy and Respectful Care",
+        "body": "You can name the breast structures, describe what lies behind them and how far they extend, and welcome the patient in the right order. Document what the patient tells you and pass it along to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "A patient who knows what to expect can often tolerate compression better. Good care supports image quality."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You rest the breast on the support and think about what's behind it. Which muscle lies there on the chest wall?",
+          "options": [
+            {
+              "label": "The deltoid muscle at the shoulder",
+              "correct": false,
+              "feedback": "The deltoid covers the shoulder. The breast lies over a different muscle at the front of the chest."
+            },
+            {
+              "label": "The diaphragm below the ribs",
+              "correct": false,
+              "feedback": "The diaphragm separates the chest and abdomen internally. The breast doesn't rest on it."
+            },
+            {
+              "label": "The rectus abdominis muscle",
+              "correct": false,
+              "feedback": "The rectus abdominis is below the chest. Review the side view of the breast."
+            },
+            {
+              "label": "The pectoralis major muscle",
+              "correct": true,
+              "feedback": "The breast lies over the pectoralis major. You'll use it as a landmark when checking positioning."
+            }
+          ],
+          "sourceIds": [
+            "nci-seer-breast-anatomy"
+          ]
+        },
+        {
+          "prompt": "Partway through compression, Ms. Lucia says the pain has become too strong. What do you do first?",
+          "options": [
+            {
+              "label": "Stop compressing and ask her how she feels",
+              "correct": true,
+              "feedback": "Compression has to be tolerable. Stop, listen, and adjust as needed. Document anything you couldn't complete for the team."
+            },
+            {
+              "label": "Tell her you're almost done and keep compressing",
+              "correct": false,
+              "feedback": "Continuing ignores the signal you agreed on. Keep compression within what the patient can tolerate."
+            },
+            {
+              "label": "Make the exposure quickly before she moves",
+              "correct": false,
+              "feedback": "Exposing while the patient is in pain increases the chance of motion and undermines trust. Remember what you agreed before starting."
+            },
+            {
+              "label": "Explain that the image won't be good unless it hurts",
+              "correct": false,
+              "feedback": "Firm compression doesn't have to hurt. Telling the patient otherwise is inaccurate and may discourage them from continuing."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: Compression should be firm and also...",
+          "item": {
+            "prompt": "Before compression, what do you agree on with the patient to keep it within what they can tolerate?",
+            "options": [
+              {
+                "label": "That they'll stay quiet until it's over",
+                "correct": false,
+                "feedback": "Silence doesn't tell you how the patient feels. Agree that they'll speak up."
+              },
+              {
+                "label": "That they'll release the compression paddle if it hurts",
+                "correct": false,
+                "feedback": "The technologist operates the equipment. The patient tells you how they feel, and you respond."
+              },
+              {
+                "label": "That they'll tell you if it hurts so you can adjust",
+                "correct": true,
+                "feedback": "Once you've agreed on a signal, increase compression gradually and stop at a level the patient can tolerate."
+              },
+              {
+                "label": "That they'll hold their breath throughout positioning",
+                "correct": false,
+                "feedback": "Holding their breath for the whole exam isn't possible and doesn't address pain. Go back to the sentence you completed."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-mammography",
+              "iaea-hhs17-qa-mamografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a lab with a breast anatomy model, you're asked which structures carry milk to the nipple. What do you point to?",
+            "options": [
+              {
+                "label": "The ligaments that attach the breast to the chest wall",
+                "correct": false,
+                "feedback": "Ligaments support the breast. They don't carry milk."
+              },
+              {
+                "label": "The ducts, narrow tubes that come from the lobes",
+                "correct": true,
+                "feedback": "The ducts connect the lobes and lobules to the nipple. They carry the milk made in the glandular tissue."
+              },
+              {
+                "label": "The fat that gives the breast volume and shape",
+                "correct": false,
+                "feedback": "Fat fills out and shapes the breast. Other structures carry milk to the nipple."
+              },
+              {
+                "label": "The pectoral muscle behind the breast",
+                "correct": false,
+                "feedback": "The pectoral muscle helps support the breast and lies outside the gland. Review what connects the lobes to the nipple."
+              }
+            ],
+            "sourceIds": [
+              "nci-seer-breast-anatomy"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m12-02",
+      "code": "M12.02",
+      "title": "The Mammography Imaging Chain",
+      "objective": "Today you'll explain what each part of the mammography unit does and what to check before the first patient.",
+      "competency": "Distinguir componentes e verificações introdutórias.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Esquema lateral do mamógrafo com tubo, bandeja de compressão, mama comprimida, suporte com grade e detector, e o caminho do feixe.",
+        "Antes e depois da compressão: mesma mama, espessura menor e tecidos espalhados."
+      ],
+      "scene": {
+        "setting": "Mammography room before the first appointment",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "It looks like a regular x-ray machine, just smaller. Why don't we use the one in the next room?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The breast is soft tissue, and the differences between its parts are subtle. Every part of this system is designed with that in mind."
+          },
+          {
+            "speaker": "lia",
+            "text": "What do you check on the unit before your first patient of the day?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A System Designed for the Breast",
+        "body": "Mammography uses a dedicated x-ray tube with a low-energy beam to show small differences in soft tissue. The beam passes through the compression paddle and breast, then through the grid, which blocks scatter radiation, and reaches the detector. Compression thins and spreads out the tissue and holds it still. That means less overlap, blur, and dose. Automatic exposure control (AEC) adjusts technique for breast thickness and composition. Before seeing patients, follow protocol. Check that the paddle is intact and secure, the grid is in place, the force indicator works, and the daily image check is current. Stop and report anything unexpected.",
+        "keyPoints": [
+          "The beam path runs from the tube through the paddle, breast, and grid to the detector.",
+          "Compression reduces tissue overlap, blur, and dose.",
+          "If equipment has a defect, stop and tell the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You learned in the field size and collimation lesson that some radiation scatters in the body. What does scatter radiation do to the image?",
+          "options": [
+            {
+              "label": "Makes the thinnest edges appear sharper",
+              "correct": false,
+              "feedback": "Scatter doesn't sharpen edges. It reaches the detector where it doesn't belong and degrades the image."
+            },
+            {
+              "label": "Magnifies the image on the detector",
+              "correct": false,
+              "feedback": "Magnification depends on the distances between the source, object, and detector. Review what scatter does."
+            },
+            {
+              "label": "Corrects for movement by the patient",
+              "correct": false,
+              "feedback": "Scatter can't correct motion. Think about what it does to the differences between shades."
+            },
+            {
+              "label": "Reduces contrast between the structures",
+              "correct": true,
+              "feedback": "Scatter adds a haze that reduces contrast. That matters in breast imaging, where tissue differences are already subtle."
+            }
+          ],
+          "help": "Picture a haze over the image. What does it hide?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch09",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of the mammography unit to the main job described in this lesson.",
+          "pairs": [
+            {
+              "left": "X-ray tube",
+              "right": "Produces the low-energy beam"
+            },
+            {
+              "left": "Compression paddle",
+              "right": "Reduces breast thickness and holds the breast still"
+            },
+            {
+              "left": "Antiscatter grid",
+              "right": "Blocks scatter radiation"
+            },
+            {
+              "left": "Automatic exposure control",
+              "right": "Adjusts technique for thickness and composition"
+            }
+          ],
+          "feedbackCorrect": "Each part addresses a different challenge: low contrast, uneven thickness, scatter, or differences from one patient to another.",
+          "feedbackIncorrect": "Some jobs are matched to the wrong part. Review which part produces the beam, compresses the breast, blocks scatter, and adjusts technique.",
+          "help": "Follow the beam. Which part produces, compresses, blocks, or adjusts?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch09",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps in the order taught here, following the beam from the tube to the image.",
+          "items": [
+            "The tube produces the low-energy beam",
+            "The beam passes through the compression paddle",
+            "The beam passes through the compressed breast",
+            "The grid blocks scatter radiation",
+            "The detector captures the image"
+          ],
+          "feedbackCorrect": "Knowing the beam path helps you locate a problem before, within, or after the breast.",
+          "feedbackIncorrect": "A step is out of order. The paddle sits between the tube and the breast. The grid sits between the breast and the detector.",
+          "help": "What sits above the breast, and what sits below it?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch09",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "At the start of your shift in the simulation, you fit the compression paddle and notice a crack near the edge. It still locks onto the rail, but it wobbles a little. The first patient is already in the waiting room.",
+          "prompt": "What's the appropriate action?",
+          "options": [
+            {
+              "label": "Take the unit out of use and tell the team",
+              "correct": true,
+              "feedback": "A damaged or loose paddle makes the unit unsuitable for use. Stop and report it. The team decides how to handle the schedule."
+            },
+            {
+              "label": "Use it anyway and apply less compression force",
+              "correct": false,
+              "feedback": "Using less force won't fix the paddle and would make the image worse. The defect is still there."
+            },
+            {
+              "label": "Tape it in place and tell the team later",
+              "correct": false,
+              "feedback": "Making up a fix for a part that compresses the breast puts the patient at risk. Reporting it later doesn't undo the exam. Review what to do when something is wrong."
+            },
+            {
+              "label": "See the patient without a paddle, using only the support",
+              "correct": false,
+              "feedback": "Compression is necessary for adequate mammography. Review the rule for faulty equipment."
+            }
+          ],
+          "help": "The damaged part touches the patient. What does the lesson say to do when you find a problem?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two breasts have very different thicknesses after compression. The exposure technique changes between them without anyone entering values. Which part of the system made that adjustment?",
+          "options": [
+            {
+              "label": "The antiscatter grid beneath the breast support",
+              "correct": false,
+              "feedback": "The grid blocks scatter. It doesn't select the exposure technique."
+            },
+            {
+              "label": "The compression paddle on its own",
+              "correct": false,
+              "feedback": "The paddle compresses the breast and provides a thickness reading. A different system adjusts the technique."
+            },
+            {
+              "label": "The automatic exposure control system",
+              "correct": true,
+              "feedback": "It uses breast thickness and composition to adjust technique. It needs to work before you see patients."
+            },
+            {
+              "label": "The monitor in the reading room",
+              "correct": false,
+              "feedback": "The monitor shows the finished image. Think about what acts before and during exposure."
+            }
+          ],
+          "help": "Separate the parts that act on the beam or breast from the system that controls exposure.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch09",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From Tube to Detector",
+        "body": "You can trace the beam from the tube to the detector, explain why the breast is compressed, describe what the grid and AEC do, and name the checks before the first patient. Report a defect as soon as you find it.",
+        "line": {
+          "speaker": "caio",
+          "text": "A cracked paddle is enough to stop using the room and call the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Ms. Vera asks why you need to compress her breast. Which explanation is correct?",
+          "options": [
+            {
+              "label": "It lets the unit measure the breast's weight and volume",
+              "correct": false,
+              "feedback": "The unit doesn't weigh the breast. Compression helps control thickness and motion."
+            },
+            {
+              "label": "It thins the breast and holds it still, which lowers dose",
+              "correct": true,
+              "feedback": "A thinner, still breast means less overlap, less blur, and less radiation needed to make the image."
+            },
+            {
+              "label": "It increases the energy of the x-ray beam",
+              "correct": false,
+              "feedback": "Beam energy comes from the tube and technique. Compression doesn't change that."
+            },
+            {
+              "label": "It takes the place of the grid and detector during the exam",
+              "correct": false,
+              "feedback": "Compression, the grid, and the detector serve different purposes and work together."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhc-handbook-ch09",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "prompt": "The grid is missing from under the support for a routine mammogram without magnification. What does this mean for using the unit?",
+          "options": [
+            {
+              "label": "You can use it if you apply more compression",
+              "correct": false,
+              "feedback": "More compression doesn't do the grid's job. Scattered radiation would still reach the detector."
+            },
+            {
+              "label": "You can use it if the detector is digital",
+              "correct": false,
+              "feedback": "A digital detector doesn't remove the need for a grid during a routine exam."
+            },
+            {
+              "label": "Stop using it and tell the team about the missing grid",
+              "correct": true,
+              "feedback": "The grid is part of the imaging chain. The department checks that the equipment is complete before use. Stop and report the issue."
+            },
+            {
+              "label": "You can use it as long as the breast isn't thick",
+              "correct": false,
+              "feedback": "The rule doesn't depend on breast thickness. Review what to do when something is out of place."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: The grid sits before the detector to block ... radiation.",
+          "item": {
+            "prompt": "As the beam travels to the detector, what does the antiscatter grid do?",
+            "options": [
+              {
+                "label": "It blocks scatter radiation",
+                "correct": true,
+                "feedback": "The grid lets the direct beam through and absorbs much of the radiation that scattered in the breast."
+              },
+              {
+                "label": "It compresses the breast from underneath",
+                "correct": false,
+                "feedback": "The paddle compresses the breast from above. The grid is under the support."
+              },
+              {
+                "label": "It produces the x-ray beam used for exposure",
+                "correct": false,
+                "feedback": "The tube produces the beam. The grid comes after the breast."
+              },
+              {
+                "label": "It selects the exposure technique for the exam",
+                "correct": false,
+                "feedback": "Automatic exposure control adjusts the technique. Go back to the sentence you completed."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhc-handbook-ch09"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "You use a press to dry a thick, uneven leaf between two boards. What does the press do that resembles the mammography paddle?",
+            "options": [
+              {
+                "label": "Heats the leaf so it can dry much faster",
+                "correct": false,
+                "feedback": "The paddle doesn't heat anything. It works by applying pressure."
+              },
+              {
+                "label": "Cuts away the thickest parts of the leaf",
+                "correct": false,
+                "feedback": "Nothing is cut. The thickness changes in another way."
+              },
+              {
+                "label": "Changes the color of the leaf to improve contrast",
+                "correct": false,
+                "feedback": "Contrast doesn't come from changing the object's color. Think about thickness and motion."
+              },
+              {
+                "label": "Makes the thickness more even and holds everything still",
+                "correct": true,
+                "feedback": "That's what the paddle does for the breast. It keeps the thickness more uniform and prevents motion during the exposure."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhc-handbook-ch09"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m12-03",
+      "code": "M12.03",
+      "title": "Positioning and Coverage",
+      "objective": "Today you'll use a description of a mammogram to check coverage on CC and MLO views.",
+      "competency": "Comparar critérios técnicos de posicionamento e cobertura em descrições de imagens.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Dois esquemas lado a lado: CC com mamilo de perfil, lados medial e lateral e gordura posterior; MLO com peitoral até a altura do mamilo e sulco inframamário.",
+        "A mesma linha do mamilo para trás marcada na CC e na MLO, com a diferença máxima de 1 cm."
+      ],
+      "scene": {
+        "setting": "Image review station in the simulation lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "There are no images on the screen today. I'll describe each mammogram, and you tell me which criteria it meets."
+          },
+          {
+            "speaker": "duda",
+            "text": "Two views per breast, right? One straight down and one at an angle."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Craniocaudal and mediolateral oblique. What does each view need to show to include the whole breast?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two Views to Cover the Entire Breast",
+        "body": "In the craniocaudal (CC) view, the beam travels downward. The nipple is in profile and points forward, the medial and lateral tissue are included, and fat behind the gland shows that posterior tissue is included. In the angled mediolateral oblique (MLO) view, the pectoral muscle reaches at least to nipple level, the axilla and inframammary fold (the crease under the breast) are visible, and the nipple is in profile. The tissue depth measured back from the nipple should differ by no more than 1 cm between views. You check the technical criteria. The physician interprets findings.",
+        "keyPoints": [
+          "CC shows the nipple in profile, the medial and lateral tissue, and posterior fat.",
+          "MLO shows the pectoral muscle to nipple level, the axilla, and the inframammary fold.",
+          "Tissue depth differs by no more than 1 cm between CC and MLO."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the first lesson, you learned how far breast tissue extends. What region beyond the visible edge does the oblique view need to include?",
+          "options": [
+            {
+              "label": "The extension of the breast toward the axilla",
+              "correct": true,
+              "feedback": "The MLO angle brings this region and the pectoral muscle into the image."
+            },
+            {
+              "label": "The shoulder and the upper part of the arm",
+              "correct": false,
+              "feedback": "The shoulder and arm don't contain breast tissue. Review what the first lesson says about the region."
+            },
+            {
+              "label": "The upper part of the abdomen",
+              "correct": false,
+              "feedback": "The abdomen lies below the inframammary fold, outside the breast."
+            },
+            {
+              "label": "The region between the shoulder blades",
+              "correct": false,
+              "feedback": "The shoulder blades are in the back. Review which direction the gland extends."
+            }
+          ],
+          "help": "Review the first lesson. Beyond the quadrants and central area, which way does the gland extend?",
+          "sourceIds": [
+            "nci-seer-breast-anatomy",
+            "popli-2014-breast-positioning"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Lia describes four images. Match each description with the technical criterion it misses.",
+          "pairs": [
+            {
+              "left": "Nipple points sideways on the CC view",
+              "right": "Nipple in profile and pointing forward"
+            },
+            {
+              "left": "Pectoral muscle ends above the nipple on the MLO view",
+              "right": "Extent of the pectoral muscle"
+            },
+            {
+              "left": "Crease under the breast is cut off on the MLO view",
+              "right": "Inclusion of the inframammary fold"
+            },
+            {
+              "left": "CC shows 2 cm less tissue depth than MLO",
+              "right": "Maximum difference of 1 cm between views"
+            }
+          ],
+          "feedbackCorrect": "You named each positioning problem without saying anything about disease. That's how to describe a technical issue.",
+          "feedbackIncorrect": "Some descriptions are matched to the wrong criteria. The nipple, pectoral muscle, inframammary fold, and tissue depth are four distinct checks.",
+          "help": "In each description, look for the anatomical landmark it mentions.",
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "sweeney-2018-cc-criteria",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Lia describes an MLO view of a simulated patient's right breast. The pectoral muscle appears at the top and ends well above nipple level. The nipple is in profile. The crease under the breast isn't visible.",
+          "prompt": "Which technical criteria does this view fail to meet?",
+          "options": [
+            {
+              "label": "Nipple in profile and posterior fat included in the image",
+              "correct": false,
+              "feedback": "The nipple is in profile. Posterior fat is a criterion you learned for the CC view. Review the description."
+            },
+            {
+              "label": "Extent of the pectoral muscle and inclusion of the inframammary fold",
+              "correct": true,
+              "feedback": "The pectoral muscle should reach nipple level, and the crease under the breast should be visible. Both coverage criteria are missing."
+            },
+            {
+              "label": "Only the nipple criterion because it should point sideways",
+              "correct": false,
+              "feedback": "The nipple is in profile as expected in the MLO view. Check the other landmarks."
+            },
+            {
+              "label": "None because an MLO view doesn't need to show the pectoral muscle",
+              "correct": false,
+              "feedback": "The pectoral muscle is a key landmark on the MLO view. Review this lesson's criteria."
+            }
+          ],
+          "help": "Compare the description with the MLO checklist, one landmark at a time.",
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, the CC view of Ms. Rita's left breast shows the nipple in profile, but the lateral breast tissue is outside the image. She says compression hurt and asks if the exam is over. Caio is in the next room.",
+          "prompt": "What do you do before you answer her?",
+          "options": [
+            {
+              "label": "Repeat immediately with more force without telling anyone",
+              "correct": false,
+              "feedback": "A repeat is another exposure, and using more force disregards her pain. That decision needs the team's input."
+            },
+            {
+              "label": "Send the image as it is without telling anyone",
+              "correct": false,
+              "feedback": "If you don't report the coverage issue, the physician won't know that some tissue was left out."
+            },
+            {
+              "label": "Tell her that the image showed an abnormality",
+              "correct": false,
+              "feedback": "Calling it an abnormality sounds like a result and may worry her. It's a technical issue. The physician discusses results."
+            },
+            {
+              "label": "Describe the missed criterion and decide what to do with Caio",
+              "correct": true,
+              "feedback": "Describe what was missing and report her pain. Decide with the team whether and how to repeat. Explain the technical step honestly to the patient."
+            }
+          ],
+          "help": "There's a technical problem and a report of pain. Who needs to know about both before another exposure?",
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Another department's positioning audit lists the tissue depth measured back from the nipple as 10 cm on the MLO view and 8.5 cm on the CC view. What does this comparison suggest?",
+          "options": [
+            {
+              "label": "The MLO view magnified the breast more than it should",
+              "correct": false,
+              "feedback": "The rule compares coverage. Review the limit on the difference between the two views."
+            },
+            {
+              "label": "Both views are within the acceptable difference",
+              "correct": false,
+              "feedback": "The difference is 1.5 cm. Check the limit you learned."
+            },
+            {
+              "label": "The CC view may have missed some posterior tissue",
+              "correct": true,
+              "feedback": "The difference exceeds 1 cm, and the CC shows less depth. Describe that technical issue and take it to the team."
+            },
+            {
+              "label": "The breast changed size between the two images",
+              "correct": false,
+              "feedback": "The breast is the same. What changes is how much tissue each image includes."
+            }
+          ],
+          "help": "Calculate the difference and compare it with the limit from the lesson.",
+          "sourceIds": [
+            "sweeney-2018-cc-criteria",
+            "popli-2014-breast-positioning",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describing Coverage",
+        "body": "You can use a description of a CC or MLO view to check nipple position, the pectoral muscle, the inframammary fold, posterior fat, and the 1 cm rule. Once you've named the missed criterion, decide with the team whether to repeat the view.",
+        "line": {
+          "speaker": "lia",
+          "text": "You describe the positioning. The physician explains what the image means for the patient."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On an MLO view, how far down does the pectoral muscle need to reach to meet the criterion from this lesson?",
+          "options": [
+            {
+              "label": "Only to the top of the axilla",
+              "correct": false,
+              "feedback": "If the pectoral muscle appears only at the top, posterior breast tissue may be missing."
+            },
+            {
+              "label": "To the middle of the upper arm",
+              "correct": false,
+              "feedback": "The arm isn't the landmark for this check. Compare the muscle with the nipple level."
+            },
+            {
+              "label": "At least to the level of the nipple",
+              "correct": true,
+              "feedback": "When the pectoral muscle reaches nipple level, the MLO shows the expected depth."
+            },
+            {
+              "label": "All the way to the inframammary fold",
+              "correct": false,
+              "feedback": "The muscle doesn't have to reach that far. The landmark is nipple level."
+            }
+          ],
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "A CC view shows the nipple in profile and pointing forward, the medial and lateral tissue included, and fat behind the gland. What can you conclude about coverage?",
+          "options": [
+            {
+              "label": "The inframammary fold is missing, which the CC view requires",
+              "correct": false,
+              "feedback": "The inframammary fold is an MLO landmark. It isn't one of the CC criteria taught here."
+            },
+            {
+              "label": "The pectoral muscle doesn't reach down to nipple level",
+              "correct": false,
+              "feedback": "That's an MLO criterion. The pectoral muscle doesn't always appear on the CC view."
+            },
+            {
+              "label": "The axilla is missing, although the CC view always shows it",
+              "correct": false,
+              "feedback": "The MLO includes the axilla. Review the CC checklist."
+            },
+            {
+              "label": "The view meets the criteria in the description",
+              "correct": true,
+              "feedback": "The nipple, medial and lateral tissue, and posterior fat meet the CC criteria from the lesson."
+            }
+          ],
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "sweeney-2018-cc-criteria",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: On an MLO view, the pectoral muscle should reach at least to the level of the...",
+          "item": {
+            "prompt": "An MLO description says the pectoral muscle reaches nipple level and the inframammary fold is visible. Does it meet these two criteria?",
+            "options": [
+              {
+                "label": "Only the pectoral muscle criterion was missed",
+                "correct": false,
+                "feedback": "The pectoral muscle reaches nipple level, which meets the criterion."
+              },
+              {
+                "label": "The view meets both criteria",
+                "correct": true,
+                "feedback": "The muscle reaches nipple level and the inframammary fold is included. Both criteria are met."
+              },
+              {
+                "label": "Only the inframammary fold criterion was missed",
+                "correct": false,
+                "feedback": "The description includes the crease under the breast. Go back to the sentence you completed."
+              },
+              {
+                "label": "The view misses both criteria",
+                "correct": false,
+                "feedback": "Read the description again. Both landmarks are where they need to be."
+              }
+            ],
+            "sourceIds": [
+              "popli-2014-breast-positioning",
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A colleague at another department will describe a left MLO view for you to check. Before you hear the description, what landmarks will you look for?",
+            "options": [
+              {
+                "label": "Pectoral muscle, axilla, inframammary fold, and nipple",
+                "correct": true,
+                "feedback": "Those are the MLO landmarks taught here. Use the list to check each one."
+              },
+              {
+                "label": "Collarbone, shoulder, elbow, wrist, and fingers",
+                "correct": false,
+                "feedback": "Those are upper-limb landmarks. Review which landmarks show breast coverage."
+              },
+              {
+                "label": "Only the nipple because it represents the rest",
+                "correct": false,
+                "feedback": "The nipple is one of several criteria. Seeing it alone doesn't confirm coverage."
+              },
+              {
+                "label": "Heart, lungs, ribs, and sternum",
+                "correct": false,
+                "feedback": "Those are chest structures outside the scope of the mammogram check. Review the MLO list."
+              }
+            ],
+            "sourceIds": [
+              "popli-2014-breast-positioning",
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m12-04",
+      "code": "M12.04",
+      "title": "Quality and Documentation",
+      "objective": "Today you'll decide when to correct a technical mammography issue, document it, or call the team.",
+      "competency": "Escolher correção ou escalonamento sem emitir laudo.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Fluxo de três perguntas: identificação confere, há artefato ou falha técnica, o que precisa ficar registrado, com saída para a equipe.",
+        "Quadro de duas colunas: o que é técnico (você confere) e o que é achado (o médico interpreta)."
+      ],
+      "scene": {
+        "setting": "Image review station in the teaching clinic",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Before I look at today's images, I ask the patient if they used deodorant, powder, or lotion."
+          },
+          {
+            "speaker": "duda",
+            "text": "What if something shows up that I can't explain? Am I supposed to tell the patient what it is?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question. What can you check, and who can answer the rest?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Check Technique and Report Findings to the Team",
+        "body": "Ask three questions. Do the patient, side, and view match? Is there an artifact or technical issue, such as deodorant, powder, or lotion on the skin, a skin fold, motion blur, or incomplete coverage? What needs documenting, including patient reports, compression tolerance, or exam limitations? If the technical cause is clear, discuss it with the team before a repeat, which means another exposure. If identification doesn't match or you can't explain something, stop, describe it, and ask for help. The physician interprets the image and gives the patient the results.",
+        "keyPoints": [
+          "Check identification, artifacts or technical issues, and documentation.",
+          "A repeat is another exposure. Make the decision with the team.",
+          "The physician's report explains what the image shows."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, you checked coverage criteria. What type of issue is a missing inframammary fold on an MLO view?",
+          "options": [
+            {
+              "label": "A finding you should explain to the patient",
+              "correct": false,
+              "feedback": "A missing landmark is a technical issue. Interpreting the image for the patient is outside your role."
+            },
+            {
+              "label": "A permanent defect in the detector",
+              "correct": false,
+              "feedback": "The detector captured what was positioned. The problem occurred earlier."
+            },
+            {
+              "label": "A technical problem with positioning",
+              "correct": true,
+              "feedback": "This is a coverage issue. Part of the breast is missing from the image. Name the problem and tell the team."
+            },
+            {
+              "label": "An unimportant variation in breast anatomy",
+              "correct": false,
+              "feedback": "An unmet criterion matters because tissue may be missing. Review the MLO checklist."
+            }
+          ],
+          "help": "Does the fold fail to show because of the breast itself or how it was positioned?",
+          "sourceIds": [
+            "popli-2014-breast-positioning"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation with the first technical question it raises.",
+          "pairs": [
+            {
+              "left": "Specks near the axilla on both breast images",
+              "right": "Did the patient use deodorant, powder, or lotion?"
+            },
+            {
+              "left": "Edges are blurred across the image",
+              "right": "Did the patient move during the exposure?"
+            },
+            {
+              "left": "A line of skin overlaps breast tissue",
+              "right": "Did a skin fold get caught under the paddle?"
+            },
+            {
+              "left": "Side marker doesn't match the order",
+              "right": "Does the identification match the patient and order?"
+            }
+          ],
+          "feedbackCorrect": "You started with the simplest technical cause in each case. If that doesn't explain what you saw, describe it and ask for help.",
+          "feedbackIncorrect": "Some questions don't explain the situations they're paired with. Review skin residue, motion, skin folds, and identification.",
+          "help": "For each example, think about what could have happened in the room during the exam.",
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "popli-2014-breast-positioning",
+            "iaea-hhs17-qa-mamografia-digital",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the mammogram checks in the order taught here before the image goes to the physician.",
+          "items": [
+            "Verify the patient, side, and view",
+            "Look for artifacts and technical issues",
+            "Identify what needs to be documented",
+            "Take issues that need correction or support to the team"
+          ],
+          "feedbackCorrect": "First check whose image it is, then how it turned out, then what needs documenting. After that, the team decides.",
+          "feedbackIncorrect": "A step came before identification or after the decision. Review the three questions in their original order.",
+          "help": "Checking image quality doesn't help if the image is assigned to the wrong patient.",
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, you finish Ms. Celia's four views. One image has an area you can't explain. She sees you looking at it and asks, 'Did something show up? You can tell me. I can handle it.'",
+          "prompt": "Which response stays within your role?",
+          "options": [
+            {
+              "label": "Say that a suspicious area appeared on one of the images",
+              "correct": false,
+              "feedback": "That amounts to interpreting the image for the patient. You can't tell what it means, and interpreting it is outside your role."
+            },
+            {
+              "label": "Say the physician reviews the images and gives the results",
+              "correct": true,
+              "feedback": "You tell the patient who interprets the images and how she'll get the results. Describe what you noticed to the team without offering an interpretation."
+            },
+            {
+              "label": "Say the image looks completely normal to calm her down",
+              "correct": false,
+              "feedback": "An assurance you can't give still amounts to reporting a result. Review where your role ends."
+            },
+            {
+              "label": "Show her the screen and ask what she thinks",
+              "correct": false,
+              "feedback": "Showing the image without a medical interpretation can increase her anxiety. Remember who can answer her question."
+            }
+          ],
+          "help": "She's asking about the results. Does answering that fall within your role?",
+          "sourceIds": [
+            "radiologyinfo-mammography",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Ms. Ana couldn't tolerate full compression of the right breast even with breaks. The team decided to use the image they acquired. What should the physician receive with that image?",
+          "options": [
+            {
+              "label": "Nothing because the image speaks for itself",
+              "correct": false,
+              "feedback": "The image doesn't explain why the breast was less compressed. Without documentation, the physician won't know the reason for the limitation."
+            },
+            {
+              "label": "An apology in the patient's chart",
+              "correct": false,
+              "feedback": "The record gives technical information about how the exam was done. An apology wouldn't provide that information."
+            },
+            {
+              "label": "Your personal opinion about what the image shows",
+              "correct": false,
+              "feedback": "Interpreting a finding is outside your role. Think about what belongs in the record."
+            },
+            {
+              "label": "Documentation of the limitation and the reason reported",
+              "correct": true,
+              "feedback": "The reader needs to know that the pain the patient reported limited compression. Document that information."
+            }
+          ],
+          "help": "What can't the physician tell just by looking at the image?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Correct, Document, or Call the Team",
+        "body": "You can check identification and distinguish technical issues from findings. Recognize artifacts and coverage problems, document patient reports and exam limitations, and take anything that needs correction to the team. The physician explains the image to the patient.",
+        "line": {
+          "speaker": "caio",
+          "text": "Good documentation can prevent repeats. It tells the physician what the image alone can't."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An image is blurred because the patient moved during exposure. What comes first before you repeat it?",
+          "options": [
+            {
+              "label": "Discuss the repeat with the team",
+              "correct": true,
+              "feedback": "The cause is clear, but a repeat is another exposure. The team decides, and the patient gets clear instructions again."
+            },
+            {
+              "label": "Repeat right away and tell the team later",
+              "correct": false,
+              "feedback": "Discuss the decision before exposing the patient again."
+            },
+            {
+              "label": "Send the blurred image without documenting the issue",
+              "correct": false,
+              "feedback": "Sending an image with a known problem without documenting it leaves the physician without that information."
+            },
+            {
+              "label": "Sharpen the image on the computer",
+              "correct": false,
+              "feedback": "Image processing can't recover details lost to motion."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "The side marker on an image doesn't match the side on the order. What do you do?",
+          "options": [
+            {
+              "label": "Change the marker on the image yourself",
+              "correct": false,
+              "feedback": "Changing the record on your own can make the error permanent. Get help resolving the mismatch."
+            },
+            {
+              "label": "Stop, describe the mismatch, and ask for help",
+              "correct": true,
+              "feedback": "You don't know which is wrong yet. Stopping and describing the mismatch protects the patient and the record."
+            },
+            {
+              "label": "Follow the order and ignore the marker",
+              "correct": false,
+              "feedback": "Ignoring one piece of information means choosing without checking. The mismatch is still there."
+            },
+            {
+              "label": "Ask the patient and correct the order yourself",
+              "correct": false,
+              "feedback": "Listening to the patient helps. Correcting the order is outside your role. Review the rule for a mismatch."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: Making a repeat image means another...",
+          "item": {
+            "prompt": "Why is repeating a mammogram a team decision?",
+            "options": [
+              {
+                "label": "Because the equipment prevents repeats",
+                "correct": false,
+                "feedback": "The equipment doesn't prevent a repeat. The reason is patient safety."
+              },
+              {
+                "label": "Because the patient pays for each image",
+                "correct": false,
+                "feedback": "Cost isn't the issue here. Go back to the sentence you completed."
+              },
+              {
+                "label": "Because the first image is erased",
+                "correct": false,
+                "feedback": "Think about what the patient receives a second time."
+              },
+              {
+                "label": "Because a repeat is another exposure",
+                "correct": true,
+                "feedback": "Repeating an image exposes the patient to more radiation and, in mammography, another compression. There needs to be a reason and a team decision."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A photograph has spots, and the lens has fingerprints on it. What's a similar cause to check first when you see unexpected specks on a mammogram?",
+            "options": [
+              {
+                "label": "Breast disease that you should tell the patient about",
+                "correct": false,
+                "feedback": "Your role is to start with technical causes. The physician evaluates disease and discusses results."
+              },
+              {
+                "label": "A problem with the monitor in the waiting room",
+                "correct": false,
+                "feedback": "The waiting room monitor isn't part of image acquisition. Think about what's between the beam and the detector."
+              },
+              {
+                "label": "Residue on the skin, such as deodorant or powder",
+                "correct": true,
+                "feedback": "Like a mark on a lens, residue on the skin can appear in the image. If it doesn't explain the specks, describe what you see and ask for help."
+              },
+              {
+                "label": "A misspelled name on the exam order",
+                "correct": false,
+                "feedback": "Always check identification. A spelling error won't create specks in an image."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-mammography"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m12-05",
+      "code": "M12.05",
+      "title": "Bone Densitometry Basics",
+      "objective": "Today you'll connect what bone densitometry measures to the positioning and preparation that make the measurement reliable.",
+      "competency": "Relacionar medida, posicionamento e qualidade técnica.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Esquema da mesa de densitometria com a pessoa deitada, pernas sobre o bloco para a coluna lombar e pé no suporte para o fêmur proximal.",
+        "Dois feixes de energias diferentes atravessando osso e tecido mole, com a subtração do tecido mole."
+      ],
+      "scene": {
+        "setting": "Bone densitometry room in the teaching clinic",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I'm here to have my bones measured. Is it like a spine x-ray?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The machines look similar. Here we're taking a measurement, and it depends on how you're positioned on the table."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If the exam gives you a number, what could affect that number?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Positioning Shapes the Measurement",
+        "body": "Bone densitometry uses dual-energy x-ray absorptiometry (DXA, also called DEXA). Bone and soft tissue absorb the two low-dose x-ray energies differently. The system subtracts the soft-tissue contribution to estimate bone mineral density. Common sites are the lumbar spine (L1 through L4) and proximal femur. A block raises the legs to flatten the pelvis and lower back for the spine scan. A foot support turns the foot inward for the femur scan. Metal on clothing, movement, and inconsistent positioning affect the measurement. Remove metal, limit motion, and use the same scanner for follow-up. The physician interprets the result.",
+        "keyPoints": [
+          "Two energy levels distinguish bone from soft tissue.",
+          "Support the legs on a block for the lumbar spine. Turn the foot inward for the femur.",
+          "Metal, motion, and positioning outside the standard can alter the measurement."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the preparation and contrast unit, you checked what the patient did before the exam. Mr. Jorge says he had a barium exam three days ago. What do you do with that information?",
+          "options": [
+            {
+              "label": "Ignore it because barium doesn't show up on x-rays",
+              "correct": false,
+              "feedback": "Barium does show up on x-rays. It can overlap the area being measured, so the team needs to know."
+            },
+            {
+              "label": "Document it and tell the team before starting",
+              "correct": true,
+              "feedback": "Recent contrast can affect the measurement. The team decides whether to wait before doing the DXA scan."
+            },
+            {
+              "label": "Cancel and reschedule the exam yourself",
+              "correct": false,
+              "feedback": "The information needs review, but rescheduling on your own takes the decision away from the team. Review what to do with new information about exam preparation."
+            },
+            {
+              "label": "Increase the dose to compensate for the contrast",
+              "correct": false,
+              "feedback": "More dose won't remove the contrast and would expose the patient for no reason. Consider what the team needs to know."
+            }
+          ],
+          "help": "The team doesn't have this information yet. What did you do in this situation in the contrast unit?",
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the DXA steps in the order taught here, from the x-ray beam to the interpretation.",
+          "items": [
+            "X-rays at two energy levels pass through the area",
+            "Bone and soft tissue absorb them differently",
+            "The system subtracts the soft-tissue contribution",
+            "The system estimates bone mineral density",
+            "The physician interprets the result"
+          ],
+          "feedbackCorrect": "Follow the sequence: two energy levels, different absorption, subtraction, measurement, and then interpretation by the physician.",
+          "feedbackIncorrect": "A step is out of order. The system can subtract the soft-tissue contribution after bone and soft tissue have absorbed the two energies differently.",
+          "help": "What information does the system need before it can subtract anything?",
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each DXA precaution with the technical reason taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Legs supported on the block",
+              "right": "Flattens the pelvis and lumbar spine"
+            },
+            {
+              "left": "Foot turned inward in the support",
+              "right": "Positions the proximal femur for measurement"
+            },
+            {
+              "left": "Clothing without a metal zipper, button, or belt",
+              "right": "Prevents an artifact over the area being measured"
+            },
+            {
+              "left": "Same scanner for follow-up",
+              "right": "Lets the physician compare the exams"
+            }
+          ],
+          "feedbackCorrect": "Each precaution addresses a source of variation: curvature, rotation, artifact, or a change of equipment.",
+          "feedbackIncorrect": "Some precautions are matched to the wrong reasons. Review positioning for the spine and femur, metal removal, and using the same scanner.",
+          "help": "Two precautions are about positioning, one is about preparation, and one is about follow-up.",
+          "sourceIds": [
+            "radiologyinfo-dxa",
+            "iscd-official-positions-adult-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Mr. Antonio's order calls for DXA of the lumbar spine and right femur. He's already on the table when he mentions that he had a metal implant placed in his right hip two years ago. The form doesn't mention the surgery.",
+          "prompt": "What do you do with this new information?",
+          "options": [
+            {
+              "label": "Pause and tell the team what he reported",
+              "correct": true,
+              "feedback": "Metal in the area can affect the measurement, and the form didn't mention the surgery. The team decides which area to measure."
+            },
+            {
+              "label": "Measure the right femur and tell the team afterward",
+              "correct": false,
+              "feedback": "Reporting it afterward could leave the team with a measurement affected by metal. Share the information before acquisition."
+            },
+            {
+              "label": "Switch to the left femur on your own",
+              "correct": false,
+              "feedback": "Changing the side or site is a team decision. Review what you can do in this situation."
+            },
+            {
+              "label": "Switch to a scan of the forearm instead",
+              "correct": false,
+              "feedback": "Choosing another site is a medical decision. Review what to do when a patient reports something missing from the form."
+            }
+          ],
+          "help": "The surgery is new information. What comes before carrying out the order as written?",
+          "sourceIds": [
+            "iscd-official-positions-adult-2023",
+            "radiologyinfo-dxa",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Ms. Ivone's DXA scan last year was done at another facility on a scanner from a different manufacturer. The physician will compare the two scans. What technical limitation should be documented?",
+          "options": [
+            {
+              "label": "The patient aged a year between exams",
+              "correct": false,
+              "feedback": "Age is a patient detail. It isn't a technical limitation of comparing the exams."
+            },
+            {
+              "label": "The earlier exam used low-dose x-rays",
+              "correct": false,
+              "feedback": "Low dose is typical of DXA. It doesn't explain why these exams are hard to compare."
+            },
+            {
+              "label": "The exams were done on different scanners",
+              "correct": true,
+              "feedback": "Measurements from different scanners can't be directly compared. The person interpreting the exams needs to know."
+            },
+            {
+              "label": "The lumbar spine has five vertebrae",
+              "correct": false,
+              "feedback": "The anatomy is the same on both scans. Review what has to stay consistent at follow-up."
+            }
+          ],
+          "help": "Aside from the time between exams, what changed?",
+          "sourceIds": [
+            "radiologyinfo-dxa",
+            "iscd-official-positions-adult-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "A Reliable Measurement Starts at the Table",
+        "body": "You can explain what DXA measures, why it uses two energy levels, how the patient is positioned for the spine and femur, and what can affect the measurement. Your job is to obtain a technically reliable measurement and document what limited it. The physician interprets the number.",
+        "line": {
+          "speaker": "lia",
+          "text": "Consistent positioning matters just as much as accurate positioning."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You're preparing Mr. Jorge for a lumbar spine measurement. How do you position his legs?",
+          "options": [
+            {
+              "label": "Straight, with his feet turned outward",
+              "correct": false,
+              "feedback": "Keeping the legs straight preserves the lumbar curve. The block helps reduce it."
+            },
+            {
+              "label": "Hanging off the edge of the table",
+              "correct": false,
+              "feedback": "Dangling legs make it harder to keep the patient and spine stable. Review how the legs are supported for the spine."
+            },
+            {
+              "label": "Crossed, one over the other",
+              "correct": false,
+              "feedback": "Crossing the legs rotates the pelvis. Review the position taught here."
+            },
+            {
+              "label": "Resting on a padded positioning block",
+              "correct": true,
+              "feedback": "With the legs on the block, the pelvis and lumbar spine lie flatter on the table."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "prompt": "Why does DXA use two x-ray energy levels?",
+          "options": [
+            {
+              "label": "To make separate images of two different organs",
+              "correct": false,
+              "feedback": "Both energies pass through the same region. The goal is to distinguish tissues."
+            },
+            {
+              "label": "To distinguish bone from soft tissue in the measurement",
+              "correct": true,
+              "feedback": "Bone and soft tissue absorb the two energies differently. That lets the system subtract the soft-tissue contribution."
+            },
+            {
+              "label": "To double the dose and brighten the image",
+              "correct": false,
+              "feedback": "DXA is a low-dose exam. Using two energies doesn't mean doubling the dose for brightness."
+            },
+            {
+              "label": "To measure the spine and femur at the same time",
+              "correct": false,
+              "feedback": "The spine and femur are measured in separate acquisitions, each with its own positioning."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: Ideally, a follow-up DXA is performed on the same...",
+          "item": {
+            "prompt": "What makes two DXA scans of the same patient easier to compare?",
+            "options": [
+              {
+                "label": "The same scanner and patient positioning",
+                "correct": true,
+                "feedback": "With the same scanner and positioning, differences in the measurements give you a clearer picture of changes in bone."
+              },
+              {
+                "label": "The same time of day and the same clothes",
+                "correct": false,
+                "feedback": "Time of day and clothing don't standardize the measurement. The clothing just needs to be free of metal."
+              },
+              {
+                "label": "The same technologist and waiting room",
+                "correct": false,
+                "feedback": "The waiting room doesn't affect the measurement. Go back to the sentence you completed."
+              },
+              {
+                "label": "The same calcium dose the day before",
+                "correct": false,
+                "feedback": "A supplement doesn't standardize the exam. Think about the equipment and positioning."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dxa",
+              "iscd-official-positions-adult-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "You weigh the same suitcase on two scales and get different numbers. What DXA practice addresses the same problem?",
+            "options": [
+              {
+                "label": "Resting both legs on a padded positioning block",
+                "correct": false,
+                "feedback": "The block helps position the spine. It doesn't address a change in equipment."
+              },
+              {
+                "label": "Turning the foot inward in the foot support",
+                "correct": false,
+                "feedback": "That's how you position the femur. The suitcase example is about something else."
+              },
+              {
+                "label": "Removing the patient's belt before the exam",
+                "correct": false,
+                "feedback": "Removing metal prevents artifacts. It doesn't address differences between machines."
+              },
+              {
+                "label": "Using the same scanner for follow-up exams",
+                "correct": true,
+                "feedback": "Two instruments can give different numbers for the same thing. Using the same scanner makes comparison more reliable."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dxa",
+              "iscd-official-positions-adult-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m12-06",
+      "code": "M12.06",
+      "title": "Two Modalities, Different Criteria",
+      "objective": "Today you'll choose the technical criteria for each modality and communicate a limitation to the team.",
+      "competency": "Escolher critério adequado e comunicar limitação.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Quadro comparativo: mamografia (cobertura, compressão, artefato) e densitometria (região, padrão de posição, metal, mesmo aparelho).",
+        "Roteiro de comunicação em quatro caixas: o que falhou, por quê, o que foi tentado, decisão da equipe."
+      ],
+      "scene": {
+        "setting": "Hallway between the mammography and bone densitometry rooms",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today you'll see patients in both rooms. They need the same care, but you'll be checking for different things."
+          },
+          {
+            "speaker": "duda",
+            "text": "In mammography I check coverage. In bone densitometry I'm not looking for a nipple or pectoral muscle. What am I checking?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "In one room you need to show all the tissue. In the other you need to take measurements the same way every time. What changes on your checklist?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Exam Determines What to Check",
+        "body": "Mammography and DXA both use x-rays, but they answer different questions. Mammography needs to show all breast tissue. Check CC and MLO coverage, firm and tolerable compression, and whether the image is free of artifacts. DXA needs a comparable measurement. Check the site, standard positioning, no metal or movement, and use of the same scanner for follow-up. In either modality, if you can't meet a criterion, tell the team what you couldn't do, why, and what you tried. Document the limitation. The team decides whether to repeat, change the exam site, or proceed as planned.",
+        "keyPoints": [
+          "Mammography: Show all the breast tissue.",
+          "DXA: Measure the same way each time.",
+          "For a limitation, document what didn't work, why, and what you tried."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the quality and documentation lesson, what did you learn to do about a limitation, such as a patient not tolerating compression?",
+          "options": [
+            {
+              "label": "Keep it to yourself and stay on schedule",
+              "correct": false,
+              "feedback": "If you keep it to yourself, the person interpreting the exam won't know. Review what follows the image."
+            },
+            {
+              "label": "Explain what the image shows to the patient",
+              "correct": false,
+              "feedback": "The physician interprets the image. The question is about a technical limitation."
+            },
+            {
+              "label": "Delete the image that turned out worse",
+              "correct": false,
+              "feedback": "Deleting the image hides what happened. Write down the limitation instead."
+            },
+            {
+              "label": "Document the limitation and the reason",
+              "correct": true,
+              "feedback": "Documentation tells the reader what the image alone can't. That applies to both mammography and DXA."
+            }
+          ],
+          "help": "What can't the physician tell by looking at the image alone?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each criterion with the modality that uses it and what it helps achieve.",
+          "pairs": [
+            {
+              "left": "Pectoral muscle down to nipple level",
+              "right": "Mammography: MLO coverage"
+            },
+            {
+              "left": "Legs resting on the positioning block",
+              "right": "DXA: Flatter lumbar spine"
+            },
+            {
+              "left": "Firm, tolerable compression",
+              "right": "Mammography: Thinner, still breast"
+            },
+            {
+              "left": "Same scanner for follow-up",
+              "right": "DXA: Comparable measurements"
+            }
+          ],
+          "feedbackCorrect": "You separated the checks for showing breast tissue from the checks for taking comparable measurements.",
+          "feedbackIncorrect": "A criterion was matched to the wrong modality. Check coverage and compression for mammography. Check consistency and comparability for DXA.",
+          "help": "Does the criterion help show tissue or make a measurement repeatable?",
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "radiologyinfo-dxa",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for reporting a technical limitation to the team in the order taught here.",
+          "items": [
+            "Name the criterion you couldn't meet",
+            "Explain why you couldn't meet it",
+            "Describe what you've already tried",
+            "Document the limitation",
+            "Tell the team and wait for a decision"
+          ],
+          "feedbackCorrect": "When the team knows the criterion, the reason, and what you tried, they can decide without guessing what happened in the room.",
+          "feedbackIncorrect": "A step came before naming the criterion or after the decision. Review the three details: what didn't work, why, and what you tried.",
+          "help": "The team first needs to know which criterion you're talking about.",
+          "sourceIds": [
+            "iscd-official-positions-adult-2023",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulated DXA room, Mr. Raul has hip pain and can't keep his foot turned inward in the support. After two tries with breaks, his leg still turns outward. Duda suggests securing his foot more tightly so the scan 'comes out right.'",
+          "prompt": "How do you respond to Duda's suggestion?",
+          "options": [
+            {
+              "label": "Secure his foot tightly until the measurement is complete",
+              "correct": false,
+              "feedback": "Forcing a painful position could injure the patient. The patient's safety comes first."
+            },
+            {
+              "label": "Take the measurement as is without mentioning the position",
+              "correct": false,
+              "feedback": "A measurement outside the standard can look reliable if you leave out the limitation. The person interpreting it needs to know."
+            },
+            {
+              "label": "Stop, document what you tried, and call the team",
+              "correct": true,
+              "feedback": "Name the criterion you couldn't meet, why you couldn't meet it, and what you tried. The team decides how to proceed."
+            },
+            {
+              "label": "Switch to the spine and skip the femur measurement",
+              "correct": false,
+              "feedback": "The team decides whether to change the exam site. Review what to do when you encounter a limitation."
+            }
+          ],
+          "help": "The patient is in pain, and you can't meet the positioning criterion. What should you do in either modality?",
+          "sourceIds": [
+            "radiologyinfo-dxa",
+            "iscd-official-positions-adult-2023",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "It's morning in the teaching clinic. Ms. Clara's MLO view shows the pectoral muscle ending well above the nipple. In the DXA room, Mr. Paulo's scan was done with a metal belt buckle over his lower back. Lia asks you to name the criterion missed in each room.",
+          "prompt": "Which pair of criteria explains the two issues?",
+          "options": [
+            {
+              "label": "MLO coverage and no metal over the measurement site",
+              "correct": true,
+              "feedback": "The mammogram has incomplete coverage. The DXA scan has metal over the area being measured. Each modality has its own check."
+            },
+            {
+              "label": "Tolerable compression and use of the same scanner",
+              "correct": false,
+              "feedback": "Neither description mentions pain or a change of equipment. Review what each one says."
+            },
+            {
+              "label": "Nipple in profile and legs supported on the block",
+              "correct": false,
+              "feedback": "Neither description mentions the nipple's profile or the positioning block. Look for the landmark or item named in each room."
+            },
+            {
+              "label": "No artifacts and posterior fat visible on the CC view",
+              "correct": false,
+              "feedback": "The view described is an MLO, and the landmark is the pectoral muscle. Review each modality's checklist."
+            }
+          ],
+          "help": "Underline the word in each description that identifies what went wrong.",
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "radiologyinfo-dxa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Choose the Right Criterion and Report the Limitation",
+        "body": "You can check coverage and compression in mammography, and consistency and comparability in DXA. If you can't meet a criterion, explain what didn't work, why, and what you tried. The team makes the decision.",
+        "line": {
+          "speaker": "pixel",
+          "text": "The same rule applies in both rooms. Tell the team when you couldn't meet a criterion."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Lia describes legs on a block, no metal over the area, and the same scanner as last year. Which exam uses these checks?",
+          "options": [
+            {
+              "label": "Mammography with a CC view",
+              "correct": false,
+              "feedback": "CC criteria include the nipple, medial and lateral breast tissue, and posterior fat."
+            },
+            {
+              "label": "Mammography with a mediolateral oblique (MLO) view",
+              "correct": false,
+              "feedback": "MLO criteria include the pectoral muscle, axilla, and inframammary fold."
+            },
+            {
+              "label": "Lumbar spine DXA",
+              "correct": true,
+              "feedback": "A block under the legs, no metal, and the same scanner support a comparable lumbar spine measurement."
+            },
+            {
+              "label": "Forearm DXA",
+              "correct": false,
+              "feedback": "The block under the legs is used for the lumbar spine."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dxa",
+            "iscd-official-positions-adult-2023"
+          ]
+        },
+        {
+          "prompt": "Ms. Elza's left CC view didn't include the lateral breast tissue, and she can't tolerate more compression today. What do you tell the team?",
+          "options": [
+            {
+              "label": "Which criterion was missed, why, and what you tried",
+              "correct": true,
+              "feedback": "With those three details, the team can decide whether to reschedule, get additional images, or continue with what they have."
+            },
+            {
+              "label": "Send only the image with no explanation",
+              "correct": false,
+              "feedback": "The image alone doesn't explain why coverage was incomplete or what the patient reported."
+            },
+            {
+              "label": "Suggest switching to a different type of exam",
+              "correct": false,
+              "feedback": "Recommending a different exam is outside your role. Describe the limitation."
+            },
+            {
+              "label": "Tell them what you think the image shows",
+              "correct": false,
+              "feedback": "A theory about a finding is an interpretation. Report the technical issue."
+            }
+          ],
+          "sourceIds": [
+            "popli-2014-breast-positioning",
+            "iaea-hhs17-qa-mamografia-digital",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: Mammography aims to show all breast tissue. DXA aims to measure the same...",
+          "item": {
+            "prompt": "Which of these checks belongs to DXA?",
+            "options": [
+              {
+                "label": "The entire inframammary fold is included in the image",
+                "correct": false,
+                "feedback": "The inframammary fold is a coverage landmark in the MLO view."
+              },
+              {
+                "label": "Positioning matches the previous exam",
+                "correct": true,
+                "feedback": "Repeating the same positioning lets you compare DXA measurements."
+              },
+              {
+                "label": "The nipple appears in profile on both views",
+                "correct": false,
+                "feedback": "The nipple in profile is a criterion for CC and MLO views. Go back to the sentence you completed."
+              },
+              {
+                "label": "Fat is visible behind the gland",
+                "correct": false,
+                "feedback": "Posterior fat is a sign of coverage on the mammographic CC view."
+              }
+            ],
+            "sourceIds": [
+              "iscd-official-positions-adult-2023",
+              "popli-2014-breast-positioning"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated chest x-ray, the patient can't stand for the requested position. Using what you practiced here, what do you tell the team?",
+            "options": [
+              {
+                "label": "Nothing. Choose a different position on your own.",
+                "correct": false,
+                "feedback": "Changing the exam without telling anyone hides the limitation and bypasses the team."
+              },
+              {
+                "label": "Tell them the patient didn't cooperate with the exam",
+                "correct": false,
+                "feedback": "Describe what the patient couldn't do without blaming them for it."
+              },
+              {
+                "label": "Explain what couldn't be done, why, and what you tried",
+                "correct": true,
+                "feedback": "Report the criterion, the reason, and what you tried in any modality. The team decides how to proceed."
+              },
+              {
+                "label": "Tell them what you think the image will show",
+                "correct": false,
+                "feedback": "Predicting a finding doesn't explain the technical limitation. Review the order for reporting it."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

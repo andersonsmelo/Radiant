@@ -239,7 +239,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m12": {
     "title": "Mammography and Bone Densitometry",
-    "description": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting.",
+    "description": "Explore breast anatomy, patient communication, mammography equipment, CC and MLO coverage, documentation, and bone densitometry basics. Learn when to call the team and leave diagnosis to the physician.",
     "unitTitle": "Mammography and Bone Densitometry",
     "reward": {
       "title": "Unit complete",
