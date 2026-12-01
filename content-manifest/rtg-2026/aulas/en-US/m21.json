@@ -1,0 +1,2212 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m21",
+    "code": "M21",
+    "title": "Radiobiology and Dosimetry",
+    "summary": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log."
+  },
+  "sources": [
+    {
+      "id": "icrpaedia-grandezas",
+      "title": "Absorbed, Equivalent, and Effective Dose",
+      "publisher": "ICRPaedia (ICRP)",
+      "url": "https://icrpaedia.org/Absorbed,_Equivalent,_and_Effective_Dose",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "openstax-bio-32-2",
+      "title": "College Physics 2e, 32.2 Biological Effects of Ionizing Radiation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "CC BY-NC-SA 4.0 material; consulted for facts, original wording."
+    },
+    {
+      "id": "hps-dano-indireto",
+      "title": "Ask the Expert: indirect ionization and its effects on DNA",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/publicinformation/ate/q13187/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "pmc-dano-dna-2017",
+      "title": "Review article on DNA damage and repair by ionizing radiation (Int J Mol Sci 2017, 18:2749)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5751348/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "pmc-kap-pele",
+      "title": "Reference air kerma and kerma-area product as estimators of peak skin dose for fluoroscopically guided interventions",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145218/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "pmc-protecao-ir",
+      "title": "Radiation Protection in Interventional Radiology",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8817818/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "pmc-dosimetro-controle",
+      "title": "Ionising Radiation Exposure to Orthopaedic Trainees: The Effect of Sub-Specialty Training",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1963658/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "wiki-hvl",
+      "title": "Half-value layer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Half-value_layer",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for general physics facts; secondary source, so the model states its limits."
+    },
+    {
+      "id": "wiki-inverso",
+      "title": "Inverse-square law",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for general physics facts; secondary source, so the model states its limits."
+    },
+    {
+      "id": "cdc-alara",
+      "title": "ALARA: time, distance and shielding",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-health/safety/alara.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "icrpaedia-efeitos",
+      "title": "Effects of Exposure",
+      "publisher": "ICRPaedia (ICRP)",
+      "url": "https://icrpaedia.org/Effects_of_Exposure",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "pmc-dosimetro-olho",
+      "title": "Characterization of Small Dosimeters Used for Measurement of Eye Lens Dose for Medical Staff during Fluoroscopic Examination",
+      "publisher": "PubMed Central (Diagnostics, 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7909523/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    },
+    {
+      "id": "ptw-diamentor",
+      "title": "DIAMENTOR RS-KDK (dose-area product chamber)",
+      "publisher": "PTW Dosimetry (manufacturer)",
+      "url": "https://www.ptwdosimetry.com/en/products/diamentor-rs-kdk",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, no text reproduction."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m21-01",
+      "code": "M21.01",
+      "title": "From Photon to DNA",
+      "objective": "Today you will learn to distinguish direct from indirect radiation action on DNA and single-strand from double-strand breaks.",
+      "competency": "Distinguish direct and indirect action and single-strand and double-strand DNA breaks in a simplified model.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Prof. Lia, does radiation punch straight through DNA like a bullet?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Sometimes it strikes the molecule directly. But cells are full of water, and that changes the story."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Today we will trace the path from photon to DNA strand."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Direct, indirect, single, double",
+        "body": "Radiation can damage DNA in two ways. In direct action, it ionizes the DNA molecule itself. In indirect action, it strikes cell water: the photon hits a water molecule, forming a highly reactive free radical that reaches DNA and breaks a strand. X-rays also damage DNA through this indirect path. A single-strand break affects one strand and is usually repaired easily. A double-strand break cuts both strands close together: it is a more serious lesion, and repair is often imprecise. This simplified model does not predict what happens to an individual.",
+        "keyPoints": [
+          "Direct: radiation hits DNA itself. Indirect: it hits water and a radical reaches DNA.",
+          "Single-strand breaks are usually repaired; double-strand repair is often imprecise.",
+          "This is a cellular model and does not predict an individual's outcome."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M04, you separated tissue reactions from stochastic effects. Which of these is an example of a tissue reaction?",
+          "options": [
+            {
+              "label": "Skin burn",
+              "correct": true,
+              "feedback": "Right: a skin burn appears only above a threshold dose."
+            },
+            {
+              "label": "Increased cancer risk",
+              "correct": false,
+              "feedback": "That is a stochastic effect: probability rises with dose, with no threshold."
+            },
+            {
+              "label": "Hereditary effect",
+              "correct": false,
+              "feedback": "Hereditary effects are also stochastic, treated as probability."
+            },
+            {
+              "label": "No effect at any dose",
+              "correct": false,
+              "feedback": "For radiation protection, even small doses are assumed to carry a small increase in risk."
+            }
+          ],
+          "help": "Think of the example that appears only above a threshold dose.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the DNA diagram by tapping each tag and the point it names.",
+          "diagramId": "dano-ao-dna",
+          "points": [
+            {
+              "label": "Direct hit",
+              "x": 0.2,
+              "y": 0.667,
+              "where": "on the left, circled spot on the upper strand"
+            },
+            {
+              "label": "Water struck",
+              "x": 0.669,
+              "y": 0.292,
+              "where": "top right, large circle with two smaller ones"
+            },
+            {
+              "label": "Free radical",
+              "x": 0.7063,
+              "y": 0.5292,
+              "where": "on the right, halo along the dashed track"
+            },
+            {
+              "label": "Single-strand break",
+              "x": 0.425,
+              "y": 0.817,
+              "where": "at the bottom, one gap in the lower strand"
+            },
+            {
+              "label": "Double-strand break",
+              "x": 0.8,
+              "y": 0.742,
+              "where": "on the right, both strands cut at the same level"
+            }
+          ],
+          "distractors": [
+            "Cell repair"
+          ],
+          "feedbackCorrect": "Spot on: the direct hit is on the strand, the radical comes from water, and the double-strand break cuts both strands.",
+          "feedbackIncorrect": "At least one tag is out of place: trace the radical coming from water and count how many strands each cut breaks.",
+          "help": "Start with the spot where the photon arrow strikes the upper strand.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put indirect action in the order taught in this lesson.",
+          "items": [
+            "A photon strikes a water molecule",
+            "A free radical forms",
+            "The radical reaches DNA",
+            "The DNA strand breaks"
+          ],
+          "feedbackCorrect": "That is it: from photon to water, from water to radical, and from radical to the strand.",
+          "feedbackIncorrect": "Revisit the path: DNA damage happens last, after the radical forms and reaches the strand.",
+          "help": "The radical forms only after the photon strikes water.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about DNA damage.",
+          "statements": [
+            {
+              "text": "In direct action, radiation ionizes the DNA molecule itself.",
+              "correct": true,
+              "feedback": "True: in the direct path, the photon or particle strikes DNA directly."
+            },
+            {
+              "text": "A single-strand break cuts both strands of the DNA molecule.",
+              "correct": false,
+              "feedback": "False: a single-strand break cuts one strand; cutting both close together is a double-strand break."
+            },
+            {
+              "text": "X-rays also damage DNA indirectly through water inside the cell.",
+              "correct": true,
+              "feedback": "True: free radicals formed in cell water reach DNA and damage it."
+            },
+            {
+              "text": "Every double-strand break leaves damage the cell can never repair.",
+              "correct": false,
+              "feedback": "False: cells have repair systems that can restore DNA or make errors."
+            }
+          ],
+          "feedbackCorrect": "You separated what each pathway does and how many strands each break cuts.",
+          "feedbackIncorrect": "Reread the concept: direct and indirect differ by pathway, while single and double differ by the number of broken strands.",
+          "help": "Count the broken strands and ask where the damage came from.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the sentence about the diagram.",
+          "text": "In a diagram, a radical from water cuts just one DNA strand: that is {{1}} action leaving a {{2}} break.",
+          "answers": [
+            "indirect",
+            "single-strand"
+          ],
+          "distractors": [
+            "direct",
+            "double-strand",
+            "oblique"
+          ],
+          "feedbackCorrect": "Right: the radical comes from water, so the action is indirect, and one strand gives a single-strand break.",
+          "feedbackIncorrect": "Look at where the damage came from and how many strands broke: water and a radical point to indirect action.",
+          "help": "Origin in water and only one strand: two clues, two blanks.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can distinguish direct from indirect action, trace the radical from water to DNA, and tell single-strand from double-strand breaks without predicting an individual's outcome.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next lesson, we put names and units on the energy reaching tissue."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a diagram, a photon strikes a water molecule and a radical travels to DNA. Which action is this?",
+          "options": [
+            {
+              "label": "Direct action on DNA itself",
+              "correct": false,
+              "feedback": "In direct action, the photon strikes DNA without going through water."
+            },
+            {
+              "label": "Double-strand break by definition",
+              "correct": false,
+              "feedback": "Single or double depends on how many strands break, not the pathway."
+            },
+            {
+              "label": "Indirect action via cell water",
+              "correct": true,
+              "feedback": "Right: the damage comes from a radical formed in water."
+            },
+            {
+              "label": "Cellular repair driven by water",
+              "correct": false,
+              "feedback": "Repair is the cell's response to damage, not a step in the action."
+            }
+          ],
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "prompt": "What sets a double-strand break apart from a single-strand break?",
+          "options": [
+            {
+              "label": "It breaks both strands, and repair is often imprecise",
+              "correct": true,
+              "feedback": "Right: two breaks close together on opposite strands are more serious and often repaired imprecisely."
+            },
+            {
+              "label": "It always comes from direct action, and single from indirect",
+              "correct": false,
+              "feedback": "Both break types can result from either pathway."
+            },
+            {
+              "label": "Single breaks cut both strands, and double cuts just one",
+              "correct": false,
+              "feedback": "It is the opposite: a double-strand break cuts both strands."
+            },
+            {
+              "label": "It happens only in cells that do not divide at all",
+              "correct": false,
+              "feedback": "The number of broken strands does not depend on that."
+            }
+          ],
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: in indirect action, the radical comes from water struck by the...",
+          "item": {
+            "prompt": "In indirect action, where does the radical that reaches DNA come from?",
+            "options": [
+              {
+                "label": "From the DNA strand itself",
+                "correct": false,
+                "feedback": "That is the direct pathway, without a radical from water."
+              },
+              {
+                "label": "From cell water struck by the photon",
+                "correct": true,
+                "feedback": "Right: the photon strikes cell water, forming the radical."
+              },
+              {
+                "label": "From the x-ray tube housing",
+                "correct": false,
+                "feedback": "The tube produces the beam, not radicals inside the cell."
+              },
+              {
+                "label": "From the tungsten target nucleus",
+                "correct": false,
+                "feedback": "The tungsten target produces x-rays, not cellular radicals."
+              }
+            ],
+            "sourceIds": [
+              "hps-dano-indireto",
+              "pmc-dano-dna-2017"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says DNA is damaged only when a photon hits it directly. What do you reply?",
+            "options": [
+              {
+                "label": "Right, water in the cell plays no role in DNA damage",
+                "correct": false,
+                "feedback": "Cell water plays a major role: free radicals form there."
+              },
+              {
+                "label": "Only indirect damage occurs; direct action does not exist",
+                "correct": false,
+                "feedback": "Both pathways exist: direct and indirect."
+              },
+              {
+                "label": "Only double breaks come from water; single ones from photons",
+                "correct": false,
+                "feedback": "Both break types can come from either pathway."
+              },
+              {
+                "label": "There is also indirect action through cell water",
+                "correct": true,
+                "feedback": "Right: radicals formed in cell water also reach and damage DNA."
+              }
+            ],
+            "sourceIds": [
+              "hps-dano-indireto",
+              "pmc-dano-dna-2017"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-02",
+      "code": "M21.02",
+      "title": "Three Dose Quantities",
+      "objective": "Today you will learn to explain what absorbed, equivalent, and effective dose each answer, along with their units.",
+      "competency": "State what absorbed, equivalent, and effective dose each answer, along with their units.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The report shows gray, and the staff log shows sievert. Are those the same thing?"
+          },
+          {
+            "speaker": "caio",
+            "text": "They look like cousins, but they answer different questions."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's separate the three questions."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three questions, three doses",
+        "body": "Absorbed dose is energy deposited per kilogram of matter, in gray (Gy). Equivalent dose multiplies an organ's absorbed dose by a radiation weighting factor, which is 1 for photons and higher for particles like alpha particles, in sievert (Sv). Effective dose sums weighted equivalent doses across organs using tissue weighting factors, also in sievert. Weighting factors come from the ICRP. These are protection quantities, not an individual's risk.",
+        "keyPoints": [
+          "Absorbed: energy per kilogram, in gray.",
+          "Equivalent: accounts for radiation type, in sievert.",
+          "Effective: accounts for multiple organs, in sievert."
+        ],
+        "visual": "grandezas-de-dose"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M04, occupational and public dose limits appeared in mSv. Which unit is mSv a subunit of?",
+          "options": [
+            {
+              "label": "Sievert",
+              "correct": true,
+              "feedback": "Right: one millisievert is one-thousandth of a sievert."
+            },
+            {
+              "label": "Gray",
+              "correct": false,
+              "feedback": "Gray measures absorbed dose; radiation protection limits use sievert."
+            },
+            {
+              "label": "Becquerel",
+              "correct": false,
+              "feedback": "Becquerel measures source activity, not dose."
+            },
+            {
+              "label": "Coulomb per kilogram",
+              "correct": false,
+              "feedback": "That unit measures exposure in air, not dose limits."
+            }
+          ],
+          "help": "Protection dose limits use the unit for weighted dose quantities.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each quantity to the question it answers.",
+          "pairs": [
+            {
+              "left": "Absorbed dose",
+              "right": "How much energy was deposited per kilogram?"
+            },
+            {
+              "left": "Equivalent dose",
+              "right": "How does radiation type weigh on an organ?"
+            },
+            {
+              "left": "Effective dose",
+              "right": "How do weighted organs add up together?"
+            },
+            {
+              "left": "Radiation factor for photons",
+              "right": "Equals 1"
+            }
+          ],
+          "feedbackCorrect": "Right: each dose quantity answers a distinct question.",
+          "feedbackIncorrect": "Revisit the concept: absorbed counts energy only, equivalent weights radiation type, and effective weights organs.",
+          "help": "Ask of each one: does it weight radiation type, organs, or neither?",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Which unit applies to each quantity? Sort each card.",
+          "categories": [
+            "Gray (Gy)",
+            "Sievert (Sv)"
+          ],
+          "items": [
+            {
+              "label": "Energy deposited per kilogram",
+              "category": "Gray (Gy)"
+            },
+            {
+              "label": "Organ dose weighted by radiation type",
+              "category": "Sievert (Sv)"
+            },
+            {
+              "label": "Dose in a tissue block without weights",
+              "category": "Gray (Gy)"
+            },
+            {
+              "label": "Weighted sum across multiple organs",
+              "category": "Sievert (Sv)"
+            }
+          ],
+          "feedbackCorrect": "Right: unweighted energy uses gray; anything with radiation or tissue weights uses sievert.",
+          "feedbackIncorrect": "Check whether the card applies a weighting factor: no weight means gray; with weights means sievert.",
+          "help": "Any quantity that uses a weighting factor is expressed in sievert.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Two beams, one of photons and one of heavy particles, deposit the same energy per kilogram in the same tissue block. What differs between them?",
+          "options": [
+            {
+              "label": "Absorbed dose, which becomes higher for the particles",
+              "correct": false,
+              "feedback": "Energy per kilogram is the same, so absorbed dose is equal."
+            },
+            {
+              "label": "Equivalent dose, due to the particles' radiation factor",
+              "correct": true,
+              "feedback": "Right: absorbed dose is equal, but equivalent dose weights radiation type."
+            },
+            {
+              "label": "The photon weighting factor, which is no longer 1",
+              "correct": false,
+              "feedback": "The radiation weighting factor for photons stays 1."
+            },
+            {
+              "label": "The number of organs summed into effective dose",
+              "correct": false,
+              "feedback": "This comparison involves only one tissue block, with no organ sum."
+            }
+          ],
+          "help": "Energy per kilogram is identical. What does the next quantity add?",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about dose quantities.",
+          "statements": [
+            {
+              "text": "Effective dose represents the whole body, not just a single organ.",
+              "correct": true,
+              "feedback": "True: it sums weighted equivalent doses across multiple organs."
+            },
+            {
+              "text": "Absorbed dose in gray already includes radiation type and organ weights.",
+              "correct": false,
+              "feedback": "False: gray counts only energy per kilogram, with no weighting factors."
+            },
+            {
+              "text": "For photons, the radiation weighting factor equals 1.",
+              "correct": true,
+              "feedback": "True: for photons, equivalent dose in sievert has the same numeric value as absorbed dose in gray."
+            },
+            {
+              "text": "Effective dose tells you the exact risk for one specific person.",
+              "correct": false,
+              "feedback": "False: weighting factors use reference averages for protection, not individual predictions."
+            }
+          ],
+          "feedbackCorrect": "You separated what each quantity answers and its limits of use.",
+          "feedbackIncorrect": "Reread the concept: gray applies no weights, sievert applies weights, and none of them predicts an individual's risk.",
+          "help": "Recall what each quantity adds or weights.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can state what each dose answers: absorbed in gray, equivalent and effective in sievert, and remember they serve radiation protection rather than individual risk.",
+        "line": {
+          "speaker": "caio",
+          "text": "Now that badge report starts to make real sense."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What is the unit of absorbed dose, and what does it measure?",
+          "options": [
+            {
+              "label": "Sievert: energy deposited per kilogram",
+              "correct": false,
+              "feedback": "Sievert is for weighted quantities, not raw energy per mass."
+            },
+            {
+              "label": "Gray: energy deposited per kilogram",
+              "correct": true,
+              "feedback": "Right: one gray equals one joule per kilogram."
+            },
+            {
+              "label": "Gray: weighted sum of multiple organs",
+              "correct": false,
+              "feedback": "A weighted sum of organs is effective dose, in sievert."
+            },
+            {
+              "label": "Sievert: radiation weighting factor",
+              "correct": false,
+              "feedback": "A weighting factor has no dose unit; it multiplies absorbed dose."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "prompt": "A report lists a quantity in sievert that sums several organs, each with its own factor. Which quantity is it?",
+          "options": [
+            {
+              "label": "Absorbed dose",
+              "correct": false,
+              "feedback": "Absorbed dose is in gray and has no weighted sum."
+            },
+            {
+              "label": "Equivalent dose",
+              "correct": false,
+              "feedback": "Equivalent dose applies to one organ without summing tissues."
+            },
+            {
+              "label": "Source activity",
+              "correct": false,
+              "feedback": "Activity is measured in becquerel, not dose."
+            },
+            {
+              "label": "Effective dose",
+              "correct": true,
+              "feedback": "Right: effective dose sums tissue-weighted equivalent doses."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: absorbed dose is energy deposited per...",
+          "item": {
+            "prompt": "Which unit expresses absorbed dose?",
+            "options": [
+              {
+                "label": "Sievert",
+                "correct": false,
+                "feedback": "Sievert is used for weighted quantities."
+              },
+              {
+                "label": "Becquerel",
+                "correct": false,
+                "feedback": "Becquerel measures source activity."
+              },
+              {
+                "label": "Gray",
+                "correct": true,
+                "feedback": "Right: gray, equal to one joule per kilogram."
+              },
+              {
+                "label": "Hertz",
+                "correct": false,
+                "feedback": "Hertz measures frequency, not dose."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-grandezas",
+              "openstax-bio-32-2"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A study note claims effective dose predicts what will happen to a specific patient. How do you respond?",
+            "options": [
+              {
+                "label": "It is a protection quantity, not an individual forecast",
+                "correct": true,
+                "feedback": "Right: its weighting factors are reference averages for protection."
+              },
+              {
+                "label": "That is accurate; effective dose forecasts each patient's fate",
+                "correct": false,
+                "feedback": "Effective dose does not predict individual outcomes."
+              },
+              {
+                "label": "That is accurate, but only for photons with factor 1",
+                "correct": false,
+                "feedback": "A factor of 1 does not make the quantity an individual forecast."
+              },
+              {
+                "label": "That is false because effective dose is measured in gray",
+                "correct": false,
+                "feedback": "Effective dose is measured in sievert, not gray."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-grandezas",
+              "openstax-bio-32-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-03",
+      "code": "M21.03",
+      "title": "The Personal Dosimeter",
+      "objective": "Today you will learn where each dosimeter is worn, what it records, and what never to do with it.",
+      "competency": "State where each dosimeter is worn, what it measures, and what not to do with it.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, before the shift",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, why are you wearing one badge on your chest and another on your finger?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Each one tracks a different part of the body. And there is a third one that never leaves the wall."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's find out what each one belongs to."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Which dosimeter goes where",
+        "body": "A personal dosimeter records the wearer's dose over a monitoring period; it does not block radiation. A torso dosimeter represents the body, a ring dosimeter tracks the hand, and one near the eye, or at the collar, helps estimate eye lens dose. A control dosimeter stays away from sources to measure background radiation. With a lead apron, facility policy defines badge placement and whether a second badge is worn; the figure shows one setup. Wear only your own badge, and store it away from radiation sources off shift.",
+        "keyPoints": [
+          "It records the wearer's dose and does not protect against radiation.",
+          "Each location tracks a body region: torso, hand, eye.",
+          "The control dosimeter stays stored away from sources, never worn on shift."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, which factor in equivalent dose equals 1 for photons?",
+          "options": [
+            {
+              "label": "The tissue weighting factor",
+              "correct": false,
+              "feedback": "That factor weights each organ in effective dose."
+            },
+            {
+              "label": "The gray unit",
+              "correct": false,
+              "feedback": "Gray is the unit of absorbed dose, not a weighting factor."
+            },
+            {
+              "label": "The radiation weighting factor",
+              "correct": true,
+              "feedback": "Right: it weights radiation type and equals 1 for photons."
+            },
+            {
+              "label": "The source activity",
+              "correct": false,
+              "feedback": "Activity is measured in becquerel and does not weight dose."
+            }
+          ],
+          "help": "Think of the factor based on radiation type, not the organ.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the dosimeters in the figure by tapping each tag and its spot.",
+          "diagramId": "dosimetro-no-corpo",
+          "points": [
+            {
+              "label": "Torso dosimeter",
+              "x": 0.264,
+              "y": 0.6021,
+              "where": "on the chest, front of the blue apron",
+              "alvo": "Peito (tronco, sobre o avental)"
+            },
+            {
+              "label": "Ring dosimeter",
+              "x": 0.4844,
+              "y": 0.5979,
+              "where": "on the hand of the outstretched arm",
+              "alvo": "Mão estendida (anel)"
+            },
+            {
+              "label": "Eye dosimeter",
+              "x": 0.2953,
+              "y": 0.3083,
+              "where": "on the head, clipped to the glasses temple",
+              "alvo": "Olho (haste dos óculos)"
+            },
+            {
+              "label": "Control dosimeter",
+              "x": 0.712,
+              "y": 0.1711,
+              "where": "on the right, hanging on a wall board",
+              "alvo": "Quadro de parede (referência)"
+            }
+          ],
+          "distractors": [
+            "Foot dosimeter"
+          ],
+          "feedbackCorrect": "Spot on: torso, hand, eye, and the control badge hanging on the board away from the beam.",
+          "feedbackIncorrect": "At least one tag is out of place: match each dosimeter to the body region it represents.",
+          "help": "Four dosimeters: one on the body, one on the hand, one on the head, and one off the worker.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle",
+            "pmc-dosimetro-olho"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select every practice that follows proper personal dosimeter use.",
+          "options": [
+            {
+              "label": "Lend your badge to a coworker who forgot theirs",
+              "correct": false,
+              "feedback": "A dosimeter is personal: the reading must belong to one wearer."
+            },
+            {
+              "label": "Wear only your own dosimeter",
+              "correct": true,
+              "feedback": "Right: the reading is valid only for the person who wears it."
+            },
+            {
+              "label": "Move it on your own to get a lower reading",
+              "correct": false,
+              "feedback": "Placement follows facility policy; moving it to lower numbers skews the log."
+            },
+            {
+              "label": "Wear it in the position set by the facility",
+              "correct": true,
+              "feedback": "Right: with a lead apron, for example, facility policy sets the placement."
+            },
+            {
+              "label": "Leave it hanging in the exam room during the shift",
+              "correct": false,
+              "feedback": "Hanging in the room records room radiation, not your own dose."
+            },
+            {
+              "label": "Store it away from radiation sources off shift",
+              "correct": true,
+              "feedback": "Right: near a source, it would record dose nobody received."
+            }
+          ],
+          "feedbackCorrect": "You picked all three proper practices and left out the ones that distort the reading.",
+          "feedbackIncorrect": "Reread the concept: personal badge only, worn per facility policy, and stored away from sources off shift.",
+          "help": "The reading must reflect the wearer in the facility-specified position.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Judge each statement about dosimeters.",
+          "statements": [
+            {
+              "text": "A ring dosimeter records the dose to the wearer's hand.",
+              "correct": true,
+              "feedback": "True: the ring tracks the hand, while the torso badge tracks the body."
+            },
+            {
+              "text": "The control dosimeter should be worn by staff entering the room.",
+              "correct": false,
+              "feedback": "False: it stays stored away from sources and measures only background radiation."
+            },
+            {
+              "text": "Leaving a badge alone in the beam is a good way to test it.",
+              "correct": false,
+              "feedback": "False: testing belongs to safety staff; in the beam it records dose nobody received."
+            },
+            {
+              "text": "Facility policy sets whether the torso badge goes over or under an apron.",
+              "correct": true,
+              "feedback": "True: the figure shows one setup, not a universal rule."
+            }
+          ],
+          "feedbackCorrect": "You separated proper dosimeter use from actions that corrupt the reading.",
+          "feedbackIncorrect": "Revisit the basics: each badge tracks a region, the control badge is never worn, and apron placement follows facility policy.",
+          "help": "Think about what each badge measures and who sets the placement rules.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the sentence about an exam done outside the x-ray room.",
+          "text": "During a bedside radiograph on the ward, the {{1}} dosimeter goes with the worker, and the control dosimeter stays {{2}}.",
+          "answers": [
+            "personal",
+            "stored away"
+          ],
+          "distractors": [
+            "shared",
+            "at bedside",
+            "exposed"
+          ],
+          "feedbackCorrect": "Right: the personal dosimeter stays with the worker everywhere, while the control badge stays stored away from sources.",
+          "feedbackIncorrect": "Think about each badge's role: one tracks one person's dose, while the other measures only background and stays put.",
+          "help": "Which badge belongs to one worker, and which never leaves storage?",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can state what each dosimeter tracks, where the control badge belongs, and what never to do with yours: lend it out, move it on your own, or leave it near sources.",
+        "line": {
+          "speaker": "lia",
+          "text": "And what if a reading looks off? We will cover that in the last lesson."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which part of the body does a ring dosimeter represent?",
+          "options": [
+            {
+              "label": "The whole body",
+              "correct": false,
+              "feedback": "The body is tracked by the torso dosimeter."
+            },
+            {
+              "label": "The eye lens",
+              "correct": false,
+              "feedback": "The eye lens is tracked by a badge near the eye or at the collar."
+            },
+            {
+              "label": "The exam room air",
+              "correct": false,
+              "feedback": "The ring stays on the wearer's hand and does not monitor the room."
+            },
+            {
+              "label": "The wearer's hand",
+              "correct": true,
+              "feedback": "Right: the ring tracks dose to the hand."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle",
+            "pmc-dosimetro-olho"
+          ]
+        },
+        {
+          "prompt": "A coworker suggests wearing the control dosimeter on shift since it is sitting unused. What do you reply?",
+          "options": [
+            {
+              "label": "It stays stored away from sources, never worn",
+              "correct": true,
+              "feedback": "Right: wearing it on shift would ruin its background radiation measurement."
+            },
+            {
+              "label": "Go ahead, it measures the same thing as a personal badge",
+              "correct": false,
+              "feedback": "The control dosimeter does not measure any worker's dose."
+            },
+            {
+              "label": "Go ahead, as long as it is only for short exams",
+              "correct": false,
+              "feedback": "Exam length does not change the control badge's role."
+            },
+            {
+              "label": "Go ahead, if your own badge is still in your locker",
+              "correct": false,
+              "feedback": "Without your own badge, notify the safety officer before entering."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the torso dosimeter records the dose to the...",
+          "item": {
+            "prompt": "Which dosimeter records the dose to the body, rather than a single small region?",
+            "options": [
+              {
+                "label": "Ring dosimeter",
+                "correct": false,
+                "feedback": "The ring tracks the hand, not the whole body."
+              },
+              {
+                "label": "Torso dosimeter",
+                "correct": true,
+                "feedback": "Right: the torso dosimeter represents the body."
+              },
+              {
+                "label": "Control dosimeter",
+                "correct": false,
+                "feedback": "It stays stored away from sources to measure background."
+              },
+              {
+                "label": "Foot dosimeter",
+                "correct": false,
+                "feedback": "That is not part of the setup shown."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Your dosimeter fell onto the exam room floor during a shift and may have been exposed. What is the right action?",
+            "options": [
+              {
+                "label": "Keep wearing it without telling anyone what happened",
+                "correct": false,
+                "feedback": "Without a report, the log could carry a reading nobody can explain."
+              },
+              {
+                "label": "Swap it on your own for the control dosimeter",
+                "correct": false,
+                "feedback": "The control badge stays stored for background; swapping is not your call."
+              },
+              {
+                "label": "Notify the radiation safety officer and describe what happened",
+                "correct": true,
+                "feedback": "Right: pause, describe what happened, and ask for support."
+              },
+              {
+                "label": "Throw the badge away and finish the shift without one",
+                "correct": false,
+                "feedback": "Without a dosimeter, report it before entering the room."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-04",
+      "code": "M21.04",
+      "title": "What the Equipment Reports",
+      "objective": "Today you will learn to read dose-area product as an equipment indicator without treating it as patient dose.",
+      "competency": "Read dose-area product as an equipment indicator without treating it as patient dose.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "After the exam, a number in Gy·cm² popped up on the screen. Is that the patient's dose?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question. What two things do you think that number multiplies?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Today's math involves the field size and tube output."
+          }
+        ]
+      },
+      "concept": {
+        "title": "An equipment number",
+        "body": "Dose-area product (DAP, also called kerma-area product or KAP) is an equipment indicator multiplying beam radiation by field area. A chamber on the collimator measures the beam. Units vary by system, such as Gy·cm² or µGy·m². At equal output, a wider field raises the reading. Because low dose over a wide area and high dose over a small area yield the same number, it is neither patient dose nor skin dose.",
+        "keyPoints": [
+          "Multiplies beam radiation by field area.",
+          "It is an equipment indicator, not patient dose.",
+          "Questions about the value go to the person in charge."
+        ],
+        "visual": "produto-dose-area"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, whose dose did the personal dosimeter record?",
+          "options": [
+            {
+              "label": "The patient having the exam",
+              "correct": false,
+              "feedback": "A personal dosimeter tracks the staff member wearing it."
+            },
+            {
+              "label": "The wearer over the period",
+              "correct": true,
+              "feedback": "Right: a personal dosimeter belongs to one individual."
+            },
+            {
+              "label": "The whole room, not any person",
+              "correct": false,
+              "feedback": "Monitoring room background is not the personal dosimeter's job."
+            },
+            {
+              "label": "Anyone walking through the room",
+              "correct": false,
+              "feedback": "The reading applies only to the person who wore it."
+            }
+          ],
+          "help": "Recall who wears the badge and whom the reading belongs to.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "Dose-area product multiplies beam radiation by field {{1}}, and the displayed unit varies by {{2}}.",
+          "answers": [
+            "area",
+            "equipment"
+          ],
+          "distractors": [
+            "thickness",
+            "patient",
+            "temperature"
+          ],
+          "feedbackCorrect": "Right: beam times field area, in a unit that varies by equipment.",
+          "feedbackIncorrect": "Reread the concept: the product involves field size, and the unit depends on the equipment displaying it.",
+          "help": "What gets multiplied by beam radiation is a measurement of the field.",
+          "sourceIds": [
+            "pmc-kap-pele",
+            "ptw-diamentor"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Mark each statement about dose-area product as true or false.",
+          "statements": [
+            {
+              "text": "Dose-area product is the dose absorbed by the patient.",
+              "correct": false,
+              "feedback": "False: it is an equipment indicator, not patient dose."
+            },
+            {
+              "text": "At the same output, a wider field gives a higher value.",
+              "correct": true,
+              "feedback": "True: the value grows as field area increases."
+            },
+            {
+              "text": "The displayed number is an equipment indicator.",
+              "correct": true,
+              "feedback": "True: the system calculates it from beam radiation and area."
+            },
+            {
+              "text": "A single reading tells you a person's skin dose.",
+              "correct": false,
+              "feedback": "False: the same reading can come from different dose and area combinations."
+            },
+            {
+              "text": "The displayed unit can vary from one system to another.",
+              "correct": true,
+              "feedback": "True: Gy·cm² is one example, and systems may use different units."
+            },
+            {
+              "text": "Two exams with the same value gave the same dose at every point.",
+              "correct": false,
+              "feedback": "False: low dose over a wide area and high dose over a small area give the same product."
+            },
+            {
+              "text": "At the same output, collimating tighter lowers the reading.",
+              "correct": true,
+              "feedback": "True: smaller field area lowers the product."
+            }
+          ],
+          "feedbackCorrect": "You separated an equipment indicator from patient dose.",
+          "feedbackIncorrect": "Reread the concept: the value depends on beam and area, and does not reveal dose at a single spot.",
+          "help": "Read each statement carefully before choosing.",
+          "sourceIds": [
+            "pmc-kap-pele",
+            "ptw-diamentor"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "After a practice exam, the screen displays dose-area product. Duda asks: so is that the dose the patient received on the skin?",
+          "prompt": "What do you answer within your role as a student?",
+          "options": [
+            {
+              "label": "Yes, the displayed value is the dose received on the skin",
+              "correct": false,
+              "feedback": "That number does not tell you skin dose."
+            },
+            {
+              "label": "Yes, as long as the unit is gray times square centimeters",
+              "correct": false,
+              "feedback": "The unit does not turn an equipment indicator into patient dose."
+            },
+            {
+              "label": "No: it is an equipment indicator, and the team interprets it",
+              "correct": true,
+              "feedback": "Right: you explain what the number is and direct interpretation to the team."
+            },
+            {
+              "label": "Not sure, so I will calculate the patient's dose from it",
+              "correct": false,
+              "feedback": "Students do not calculate patient dose; the team handles that."
+            }
+          ],
+          "help": "State what the number is and who interprets the case.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Select everything that changes the equipment's dose-area product reading.",
+          "options": [
+            {
+              "label": "Adjusting window width on the display monitor",
+              "correct": false,
+              "feedback": "Windowing changes display only, not the beam or field."
+            },
+            {
+              "label": "Opening the field wider at the same output",
+              "correct": true,
+              "feedback": "Right: a larger field area raises the product."
+            },
+            {
+              "label": "Changing brightness on the viewing screen",
+              "correct": false,
+              "feedback": "Brightness belongs to the display, not the beam."
+            },
+            {
+              "label": "Increasing beam output at the same field size",
+              "correct": true,
+              "feedback": "Right: more radiation over the same area raises the product."
+            }
+          ],
+          "feedbackCorrect": "You selected field size and output, which enter the product, and left out display settings.",
+          "feedbackIncorrect": "Review: the product comes from beam output and field area; display changes do not affect it.",
+          "help": "Only the beam and the field enter the calculation.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can read dose-area product as an equipment indicator that rises with output and field size, and refer questions to the team without treating it as patient dose.",
+        "line": {
+          "speaker": "caio",
+          "text": "A number on the console is not a dose report, and now you can explain what it actually is."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Two practice exams show the same dose-area product. What can you conclude?",
+          "options": [
+            {
+              "label": "The patient got the same skin dose in both exams",
+              "correct": false,
+              "feedback": "The value does not tell you skin dose."
+            },
+            {
+              "label": "The field size was identical in both exams",
+              "correct": false,
+              "feedback": "Different field sizes can yield the same product."
+            },
+            {
+              "label": "Only that the indicator matches; local dose may differ",
+              "correct": true,
+              "feedback": "Right: the same value can come from different dose and area combinations."
+            },
+            {
+              "label": "The equipment is out of calibration and needs service",
+              "correct": false,
+              "feedback": "Matching values do not signal a malfunction."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "prompt": "With tube output held constant, the field is opened wider. What happens to the displayed value?",
+          "options": [
+            {
+              "label": "It drops because the radiation spreads out",
+              "correct": false,
+              "feedback": "The product sums over the area and does not drop from spreading."
+            },
+            {
+              "label": "It rises because field area increases",
+              "correct": true,
+              "feedback": "Right: the product grows with field area."
+            },
+            {
+              "label": "It stays the same because only output matters",
+              "correct": false,
+              "feedback": "Field area is also part of the product."
+            },
+            {
+              "label": "It turns into the patient's absorbed dose",
+              "correct": false,
+              "feedback": "Changing the field does not make the indicator patient dose."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: dose-area product multiplies beam radiation by...",
+          "item": {
+            "prompt": "What is the role of dose-area product during an exam?",
+            "options": [
+              {
+                "label": "The dose received on the patient's skin",
+                "correct": false,
+                "feedback": "The value does not report skin dose."
+              },
+              {
+                "label": "A measure of image quality on the monitor",
+                "correct": false,
+                "feedback": "Image quality is described by noise, contrast, and resolution."
+              },
+              {
+                "label": "The dose to the technologist in the room",
+                "correct": false,
+                "feedback": "Staff dose is tracked by a personal dosimeter."
+              },
+              {
+                "label": "An equipment indicator, not patient dose",
+                "correct": true,
+                "feedback": "Right: it reflects beam radiation and field area."
+              }
+            ],
+            "sourceIds": [
+              "pmc-kap-pele"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A family member asks whether the number on the screen is safe for the patient. What do you do?",
+            "options": [
+              {
+                "label": "Explain what the indicator is and refer the question",
+                "correct": true,
+                "feedback": "Right: you explain the concept and route the clinical question to the team."
+              },
+              {
+                "label": "Say it is safe simply because the number is on screen",
+                "correct": false,
+                "feedback": "Judging safety for a case is outside a student's role."
+              },
+              {
+                "label": "Calculate the patient's dose and share your result",
+                "correct": false,
+                "feedback": "Students do not calculate patient dose."
+              },
+              {
+                "label": "Ask them not to ask questions during the exam",
+                "correct": false,
+                "feedback": "Family questions should be welcomed and referred appropriately."
+              }
+            ],
+            "sourceIds": [
+              "pmc-kap-pele"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-05",
+      "code": "M21.05",
+      "title": "Distance and Shielding in Numbers",
+      "objective": "Today you will learn to predict how distance and shielding layers change a relative reading in a simplified model.",
+      "competency": "Predict the effect of doubling distance and adding shielding layers in a simplified model.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Everyone knows stepping back helps. The question is: by how much?"
+          },
+          {
+            "speaker": "duda",
+            "text": "And what about shielding? How much does each layer cut?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's test it in the model, predicting before we move anything."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Distance and layers, in fractions",
+        "body": "In this model, a point source emits radiation and the relative reading drops with the square of the distance: at 2 m, one-fourth of the 1 m reading remains, and at 3 m, one-ninth. Shielding is counted in half-value layers (HVLs): each layer lets half pass through. Two layers leave one-fourth, and three leave one-eighth. These readings are fractions of the starting value, not anyone's dose. This applies only to this simplified model, not to a real clinical beam.",
+        "keyPoints": [
+          "Distance: the reading drops with the square of the distance.",
+          "Each half-value layer lets half pass through.",
+          "Relative reading in this model only, not a dose."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, why is dose-area product not the patient's dose?",
+          "options": [
+            {
+              "label": "Because it applies only to very small fields",
+              "correct": false,
+              "feedback": "The product applies to any field size."
+            },
+            {
+              "label": "Because the reading varies from one practice exam to another",
+              "correct": false,
+              "feedback": "Varying between exams does not explain the difference."
+            },
+            {
+              "label": "Because its unit is always expressed in sievert",
+              "correct": false,
+              "feedback": "Displayed units are like Gy·cm² and vary by equipment."
+            },
+            {
+              "label": "Equal values can come from different doses and areas",
+              "correct": true,
+              "feedback": "Right: dose and area can trade places without changing the product."
+            }
+          ],
+          "help": "Think about what two identical readings can hide.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "Move the source away until the relative reading drops below 10% of the starting value.",
+          "model": "inverse-square",
+          "start": 1,
+          "goal": {
+            "atLeast": 3.5
+          },
+          "hints": {
+            "tooLow": "The reading is still above 10%: move the source farther from the measurement point.",
+            "tooHigh": "You moved farther than needed: bring the source a little closer."
+          },
+          "feedbackCorrect": "Right: from 3.5 m onward, the reading stays below 10% of the starting value in this model.",
+          "feedbackIncorrect": "Not quite there yet: the reading drops with the square of the distance, so watch the value as you move back.",
+          "help": "At 3 m the reading is one-ninth. Is that already below 10%?",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "Add half-value layers until only one-eighth of the radiation passes through.",
+          "model": "shielding",
+          "start": 0,
+          "goal": {
+            "atLeast": 3,
+            "atMost": 3
+          },
+          "hints": {
+            "tooLow": "More than one-eighth still gets through: add more half-value layers.",
+            "tooHigh": "You went past the target: remove one half-value layer."
+          },
+          "feedbackCorrect": "Right: three half-value layers, each letting half pass, leave one-eighth.",
+          "feedbackIncorrect": "Not quite there yet: each layer lets half of the incoming radiation pass through.",
+          "help": "Half, half of half, and half once more.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Before adjusting the model, match each change to the expected reading.",
+          "pairs": [
+            {
+              "left": "Triple the distance",
+              "right": "Reading drops to one-ninth"
+            },
+            {
+              "left": "Double the distance",
+              "right": "Reading drops to one-fourth"
+            },
+            {
+              "left": "Add one layer",
+              "right": "Half passes through"
+            },
+            {
+              "left": "Add four layers",
+              "right": "One-sixteenth passes through"
+            }
+          ],
+          "feedbackCorrect": "Right: distance squares the factor, and each layer divides by two.",
+          "feedbackIncorrect": "Try again: distance works by squaring, and each layer cuts what reaches it in half.",
+          "help": "Square the factor for distance; divide by two for each layer.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about this model.",
+          "statements": [
+            {
+              "text": "In this model, at 4 m one-sixteenth of the 1 m reading remains.",
+              "correct": true,
+              "feedback": "True: four times the distance divides the reading by four squared, which is sixteen."
+            },
+            {
+              "text": "A 25% relative reading equals someone's monthly occupational dose.",
+              "correct": false,
+              "feedback": "False: it is a fraction of the starting reading in the model, not anyone's dose."
+            },
+            {
+              "text": "In this model, three layers let less radiation through than two.",
+              "correct": true,
+              "feedback": "True: each added layer reduces what passes through."
+            },
+            {
+              "text": "This works only as a simplified model, not for real beams.",
+              "correct": true,
+              "feedback": "True: the model simplifies the physics, and real beams do not follow these fractions strictly."
+            }
+          ],
+          "feedbackCorrect": "You used the model while keeping its limits in mind.",
+          "feedbackIncorrect": "Reread: distance and layers give fractions of the starting reading in this model only.",
+          "help": "For distance, square the factor; for layers, divide by two each time.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can predict the remaining fraction in the model after changing distance or adding layers, while keeping in mind these are relative fractions, not dose.",
+        "line": {
+          "speaker": "lia",
+          "text": "Now let's see what to do when a real number looks out of place."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the model, the source moves from 1 m to 3 m. What fraction of the starting reading remains?",
+          "options": [
+            {
+              "label": "One-third",
+              "correct": false,
+              "feedback": "That would be a linear drop with distance, not inverse-square."
+            },
+            {
+              "label": "One-sixth",
+              "correct": false,
+              "feedback": "That value does not follow the inverse-square rule."
+            },
+            {
+              "label": "One-half",
+              "correct": false,
+              "feedback": "One-half comes from one shielding layer, not this distance change."
+            },
+            {
+              "label": "One-ninth",
+              "correct": true,
+              "feedback": "Right: the reading drops with the square of the distance."
+            }
+          ],
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "prompt": "In the model, how many half-value layers leave one-sixteenth of the radiation?",
+          "options": [
+            {
+              "label": "Two",
+              "correct": false,
+              "feedback": "Two layers leave one-fourth."
+            },
+            {
+              "label": "Four",
+              "correct": true,
+              "feedback": "Right: halving four times leaves one-sixteenth."
+            },
+            {
+              "label": "Eight",
+              "correct": false,
+              "feedback": "Eight layers would leave far less."
+            },
+            {
+              "label": "Sixteen",
+              "correct": false,
+              "feedback": "Sixteen is the denominator, not the layer count: count how many halves give one-sixteenth."
+            }
+          ],
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: doubling the distance drops the reading to...",
+          "item": {
+            "prompt": "In a point-source model, the distance doubles. What happens to the reading?",
+            "options": [
+              {
+                "label": "Drops to one-third",
+                "correct": false,
+                "feedback": "One-third does not follow squaring the distance."
+              },
+              {
+                "label": "Stays the same as before",
+                "correct": false,
+                "feedback": "Distance changes the reading dramatically."
+              },
+              {
+                "label": "Drops to one-fourth",
+                "correct": true,
+                "feedback": "Right: doubling distance leaves one-fourth."
+              },
+              {
+                "label": "Rises to double",
+                "correct": false,
+                "feedback": "Moving farther away lowers the reading, not raises it."
+              }
+            ],
+            "sourceIds": [
+              "wiki-inverso",
+              "wiki-hvl",
+              "cdc-alara"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the model, the relative reading shows 12.5%. What conclusion fits a student's role?",
+            "options": [
+              {
+                "label": "It is a fraction of the starting reading, not a dose",
+                "correct": true,
+                "feedback": "Right: it is only a relative reading from the model."
+              },
+              {
+                "label": "Someone received 12.5% of the annual dose limit",
+                "correct": false,
+                "feedback": "The reading does not refer to any limit or person."
+              },
+              {
+                "label": "The shielding in the model failed to block the beam",
+                "correct": false,
+                "feedback": "12.5% is the expected value for three layers."
+              },
+              {
+                "label": "The model also applies directly to a real clinical beam",
+                "correct": false,
+                "feedback": "This simplified model does not cover real beams."
+              }
+            ],
+            "sourceIds": [
+              "wiki-inverso",
+              "wiki-hvl",
+              "cdc-alara"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-06",
+      "code": "M21.06",
+      "title": "Reading an Occupational Dose Log",
+      "objective": "Today you will learn to spot an unusual reading in a dose log, pause, and bring it to the radiation safety officer.",
+      "competency": "Spot an unusual reading, pause, and bring it to the radiation safety officer.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Department break room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The monthly report is in. My torso reading came back way higher than usual."
+          },
+          {
+            "speaker": "duda",
+            "text": "Could the dosimeter be broken? Can you fix the number?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Hold on. First, what can you actually do with a number that looks off?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A reading that stands out",
+        "body": "A dose log tracks each worker's exposure over a monitoring period. An unusual reading compared with past reports may stem from work habits or dosimeter handling: exposure time, badge placement, or where it was stored. As a student, you do not explain away, edit, or discard the value. You pause, describe what you know (dates, badge placement, and tasks), and bring the log to the radiation safety officer (RSO), who investigates the cause by checking both the reading and work practices.",
+        "keyPoints": [
+          "Unusual reading: pause and describe what you know.",
+          "Bring it to the radiation safety officer, who investigates.",
+          "Never explain away, edit, or discard the value on your own."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In Lesson 5, the model's readings were:",
+          "options": [
+            {
+              "label": "Fractions of the starting reading, not dose",
+              "correct": true,
+              "feedback": "Right: they were relative readings from the model only."
+            },
+            {
+              "label": "The dose received by a worker during the month",
+              "correct": false,
+              "feedback": "The model does not represent any person's dose."
+            },
+            {
+              "label": "The worker's annual occupational dose limit",
+              "correct": false,
+              "feedback": "The model does not deal with dose limits."
+            },
+            {
+              "label": "The dose absorbed by the patient during an exam",
+              "correct": false,
+              "feedback": "The model does not calculate patient dose."
+            }
+          ],
+          "help": "Recall what the model said about the meaning of those percentages.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "On this month's report, torso, eye, and control readings look normal, but the ring reading is much higher. Tap the body site whose reading you will describe to the safety officer.",
+          "diagramId": "dosimetro-no-corpo",
+          "regions": [
+            {
+              "label": "Chest",
+              "x": 0.1952,
+              "y": 0.4909,
+              "width": 0.1317,
+              "height": 0.1757,
+              "alvo": "Peito (tronco, sobre o avental)"
+            },
+            {
+              "label": "Outstretched hand",
+              "x": 0.394,
+              "y": 0.454,
+              "width": 0.1786,
+              "height": 0.1746,
+              "correct": true,
+              "alvo": "Mão estendida (anel)"
+            },
+            {
+              "label": "Eye",
+              "x": 0.2147,
+              "y": 0.2772,
+              "width": 0.0937,
+              "height": 0.135,
+              "alvo": "Olho (haste dos óculos)"
+            },
+            {
+              "label": "Wall board",
+              "x": 0.6052,
+              "y": 0.0208,
+              "width": 0.2256,
+              "height": 0.4573,
+              "alvo": "Quadro de parede (referência)"
+            }
+          ],
+          "feedbackCorrect": "Right: the ring tracks the hand, and that is what you describe to the safety officer.",
+          "feedbackIncorrect": "That spot is not the ring badge: check which reading stood out and recall which body part it tracks.",
+          "help": "The ring is on the hand of the outstretched arm.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "prompt": "Caio received a report with an unusual reading. Help him handle it.",
+          "speaker": "caio",
+          "turns": [
+            {
+              "line": "My torso reading came back much higher than previous months. What would you do first?",
+              "options": [
+                {
+                  "label": "Pause and bring the report to the radiation safety officer.",
+                  "correct": true,
+                  "reply": "Okay, I will bring the report today."
+                },
+                {
+                  "label": "Wait until next month to see if the reading repeats before telling anyone.",
+                  "correct": false,
+                  "reply": "Okay, I will wait until next month."
+                },
+                {
+                  "label": "Blame it on an old badge and just leave the matter alone.",
+                  "correct": false,
+                  "reply": "Okay, I will leave it alone then."
+                }
+              ]
+            },
+            {
+              "line": "There is a notes field on the log. Can I just adjust the number back to my usual value?",
+              "options": [
+                {
+                  "label": "Adjust it, as long as you write down the reason next to it.",
+                  "correct": false,
+                  "reply": "Okay, I will adjust it and add a note."
+                },
+                {
+                  "label": "Adjust it just a little so it looks closer to your usual reading.",
+                  "correct": false,
+                  "reply": "Okay, I will adjust it just a little."
+                },
+                {
+                  "label": "Leave the value untouched and bring it as it is.",
+                  "correct": true,
+                  "reply": "Okay, I will bring the number as it is."
+                }
+              ]
+            },
+            {
+              "line": "I just remembered my badge hung on a hook inside the room for several exams while I was at the console. Should I mention that?",
+              "options": [
+                {
+                  "label": "Mention it only if the reading passes the annual dose limit.",
+                  "correct": false,
+                  "reply": "Okay, I will mention it only if it passes the limit."
+                },
+                {
+                  "label": "Share what you remember: dates, location, and tasks.",
+                  "correct": true,
+                  "reply": "Okay, I will share all of that."
+                },
+                {
+                  "label": "Skip it: the safety officer only needs the number on the report.",
+                  "correct": false,
+                  "reply": "Okay, I will just bring the number."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You paused, left the value untouched, and shared what you remembered with the safety officer.",
+          "feedbackIncorrect": "Review the turn: pause, describe what you know, and bring the untouched value to the safety officer.",
+          "help": "Investigating the cause and checking the badge belong to the safety officer, not the student.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Sort each action when facing an unusual dose reading.",
+          "categories": [
+            "Bring to safety officer",
+            "Never do on your own"
+          ],
+          "items": [
+            {
+              "label": "Describe the period and badge placement",
+              "category": "Bring to safety officer"
+            },
+            {
+              "label": "Submit the log with the original reading",
+              "category": "Bring to safety officer"
+            },
+            {
+              "label": "Erase the reading from the log",
+              "category": "Never do on your own"
+            },
+            {
+              "label": "Dismiss the reading as a faulty badge",
+              "category": "Never do on your own"
+            },
+            {
+              "label": "Lower the value to match usual reports",
+              "category": "Never do on your own"
+            }
+          ],
+          "feedbackCorrect": "You separated what belongs in the report from what nobody should do alone.",
+          "feedbackIncorrect": "Ask of each action: does it report the facts to the safety officer, or alter and explain away the value alone?",
+          "help": "Describing and handing in the original helps; erasing, editing, or explaining it away does not.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about an unusual dose reading.",
+          "statements": [
+            {
+              "text": "A high reading alone proves someone exceeded the dose limit.",
+              "correct": false,
+              "feedback": "False: the number alone does not prove that; the safety officer investigates."
+            },
+            {
+              "text": "The safety officer checks both the reading and work habits.",
+              "correct": true,
+              "feedback": "True: the investigation looks at both factors."
+            },
+            {
+              "text": "A student can decide the cause of a high reading on their own.",
+              "correct": false,
+              "feedback": "False: the cause must be investigated, not guessed by a student."
+            },
+            {
+              "text": "Describing what you recall from the period aids the review.",
+              "correct": true,
+              "feedback": "True: placement, storage location, and tasks all help the review."
+            }
+          ],
+          "feedbackCorrect": "You separated what the student does from the safety officer's role.",
+          "feedbackIncorrect": "Reread: the student describes and reports; the safety officer checks the badge and the cause.",
+          "help": "Who investigates the cause?",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "When facing an unusual reading, you pause, describe what you know, and bring the untouched value to the radiation safety officer without explaining it away, editing, or discarding it.",
+        "line": {
+          "speaker": "lia",
+          "text": "Pausing and describing what happened is radiation protection too."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A reading on the report stands out from usual values. What is the student's first step?",
+          "options": [
+            {
+              "label": "Adjust the value to match past reports before speaking up",
+              "correct": false,
+              "feedback": "Altering the log on your own hides the facts."
+            },
+            {
+              "label": "Tell the team the cause as if you were certain",
+              "correct": false,
+              "feedback": "Investigating the cause belongs to the safety officer."
+            },
+            {
+              "label": "Pause, describe, and report to the safety officer",
+              "correct": true,
+              "feedback": "Right: the case goes to the person who investigates."
+            },
+            {
+              "label": "Wait until next month to compare the readings",
+              "correct": false,
+              "feedback": "Waiting delays a needed check."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "prompt": "Which information helps the person investigating the reading?",
+          "options": [
+            {
+              "label": "Where the badge was kept and tasks during that period",
+              "correct": true,
+              "feedback": "Right: placement and tasks enter the review."
+            },
+            {
+              "label": "Your own estimate of the patient's exam dose",
+              "correct": false,
+              "feedback": "Students do not calculate patient dose."
+            },
+            {
+              "label": "The student's guess about why the reading was high",
+              "correct": false,
+              "feedback": "Guesses do not replace factual details."
+            },
+            {
+              "label": "A revised number adjusted to look more typical",
+              "correct": false,
+              "feedback": "The value must be reported as it is, without edits."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: with an unusual reading, I pause, describe, and bring it to the...",
+          "item": {
+            "prompt": "When facing an unusual dose reading, whom do you bring it to?",
+            "options": [
+              {
+                "label": "The radiation safety officer",
+                "correct": true,
+                "feedback": "Right: that person investigates the reading and work practices."
+              },
+              {
+                "label": "The patient from the exam",
+                "correct": false,
+                "feedback": "The patient is not involved in staff dose records."
+              },
+              {
+                "label": "The coworker on the next shift",
+                "correct": false,
+                "feedback": "A coworker does not investigate dose logs."
+              },
+              {
+                "label": "Nobody, until the next monthly report",
+                "correct": false,
+                "feedback": "Waiting delays the investigation."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate thinks her reading is a badge error and wants to ignore it. What do you suggest?",
+            "options": [
+              {
+                "label": "Ignore it, because dosimeters make mistakes often",
+                "correct": false,
+                "feedback": "Discarding the value hides the facts."
+              },
+              {
+                "label": "Bring the reading to the safety officer to review",
+                "correct": true,
+                "feedback": "Right: reviewing the reading belongs to the safety officer."
+              },
+              {
+                "label": "Ask her to edit the number directly on the log",
+                "correct": false,
+                "feedback": "Editing the log is neither her role nor yours."
+              },
+              {
+                "label": "Swap the badge and forget the previous reading",
+                "correct": false,
+                "feedback": "The prior reading stays on the log and must be reported."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
