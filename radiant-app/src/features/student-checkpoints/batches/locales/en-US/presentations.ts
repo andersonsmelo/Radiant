@@ -256,12 +256,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m13": {
-    "title": "Overview of NM, RT, and Interventional",
-    "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
-    "unitTitle": "Overview of NM, RT, and Interventional",
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
+    "description": "Explore nuclear medicine, radiation therapy, and interventional radiology. Learn where radiation comes from, how each service works, who does what, and when to pause and ask for help.",
+    "unitTitle": "Nuclear Medicine, Radiation Therapy, and IR",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Overview of NM, RT, and Interventional."
+      "description": "You completed the unit Nuclear Medicine, Radiation Therapy, and IR."
     }
   },
   "batch:rtg-2026:m31": {
