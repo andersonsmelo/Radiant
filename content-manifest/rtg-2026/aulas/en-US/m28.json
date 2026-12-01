@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m28",
+    "code": "M28",
+    "title": "Cross-Sectional Anatomy II: Body and Spine",
+    "summary": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-1-6",
+      "title": "Anatomical Terminology (planos e quadrantes)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-23-6",
+      "title": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-21-1",
+      "title": "Anatomy of the Lymphatic and Immune Systems (baço e ligamento gastroesplênico)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-23-5",
+      "title": "The Small and Large Intestines (reto)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-25-2",
+      "title": "Gross Anatomy of Urine Transport (bexiga)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-8-3",
+      "title": "The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-8-4",
+      "title": "Bones of the Lower Limb (cabeça do fêmur)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-22-1",
+      "title": "Organs and Structures of the Respiratory System (traqueia e esôfago)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-22-2",
+      "title": "The Lungs (base dos pulmões e diafragma)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-17-4",
+      "title": "The Thyroid Gland",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "openstax-ap-7-3",
+      "title": "The Vertebral Column (corpo, disco e canal)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "wikipedia-carotid-sheath",
+      "title": "Carotid sheath",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carotid_sheath",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "commons-tc-abdome-pelve",
+      "title": "Série de tomografia do abdome e da pelve (planos axial, coronal e sagital), Mikael Häggström, CC0",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_13.png",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Páginas dos arquivos lidas em 2026-11-19: licença CC0 e descrição do plano. A ordem dos cortes 13 e 33 foi conferida pela linha de referência do quadro de localização dos arquivos originais."
+    },
+    {
+      "id": "teachmeanatomy-baco",
+      "title": "The Spleen",
+      "publisher": "TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/abdomen/viscera/spleen/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página aberta; consultada para fatos (baço no quadrante superior esquerdo, estômago à frente, rim esquerdo por dentro), sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m28-01",
+      "code": "M28.01",
+      "title": "Upper Abdomen in Cross-Section",
+      "objective": "Today you will learn to locate the liver, stomach, spleen, pancreas, kidney, and spine on an axial CT slice of the upper abdomen.",
+      "competency": "Localizar as vísceras do abdome superior num corte axial de tomografia real e dizer o lado do paciente de cada uma.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I pulled up an axial CT slice of the upper abdomen and there are so many shapes. I know the liver is huge, but what about everything else?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Go by neighbors. For each shape, ask what is in front of it, what is behind it, and which side of the patient it sits on."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Remember: the patient's right side is on the left of the screen, and the front of the body is at the top."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Upper abdomen neighbors",
+        "body": "On a real axial CT slice of the upper abdomen, viewed from the feet, the liver occupies the patient's right side, on the left of the image. The stomach sits anteriorly and crosses the midline to the patient's left; when fluid-filled, it looks large. The spleen sits posteriorly on the patient's left, against the body wall. The pancreas is a band behind the stomach ending near the spleen. The kidneys sit posteriorly on either side of the spine. Not every slice shows the entire pancreas.",
+        "keyPoints": [
+          "Liver on the patient's right; stomach and spleen on the left.",
+          "Pancreas: a band behind the stomach reaching near the spleen.",
+          "Kidneys sit posteriorly on either side of the spine."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M10. Going down the landmark order in axial series, the liver appears right below which structure?",
+          "options": [
+            {
+              "label": "The diaphragm",
+              "correct": true,
+              "feedback": "Right: the liver sits right below the diaphragm, which is the landmark from M10."
+            },
+            {
+              "label": "The sternum",
+              "correct": false,
+              "feedback": "The sternum sits at the front of the chest and does not sit directly above the liver. Revisit the M10 landmark order."
+            },
+            {
+              "label": "The heart, touching it",
+              "correct": false,
+              "feedback": "The heart comes earlier in the series, but the diaphragm separates it from the liver below."
+            },
+            {
+              "label": "The clavicle",
+              "correct": false,
+              "feedback": "The clavicle sits at the top of the chest, far above the liver."
+            }
+          ],
+          "help": "Think back to the head-to-toe landmark list.",
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label five upper abdominal structures by tapping the tag and the marker. The patient's right side is on the left of the image.",
+          "imageId": "image:rtg-2026:m28:tc-axial-abdome-superior-01",
+          "points": [
+            {
+              "label": "Liver",
+              "x": 0.1727,
+              "y": 0.4526,
+              "where": "very large gray mass filling the left half of the image"
+            },
+            {
+              "label": "Stomach",
+              "x": 0.7364,
+              "y": 0.4526,
+              "where": "large darker gray oval to the right of image center"
+            },
+            {
+              "label": "Spleen",
+              "x": 0.8955,
+              "y": 0.7053,
+              "where": "gray mass along the far right posterior edge of the image"
+            },
+            {
+              "label": "Pancreas",
+              "x": 0.5682,
+              "y": 0.4547,
+              "where": "bright angled band behind the large oval near center"
+            },
+            {
+              "label": "Patient's right kidney",
+              "x": 0.3045,
+              "y": 0.7263,
+              "where": "very bright oval posteriorly to the left of the spine"
+            }
+          ],
+          "distractors": [
+            "Bladder"
+          ],
+          "feedbackCorrect": "Nice work: you used the patient's side and neighboring structures to locate each organ.",
+          "feedbackIncorrect": "At least one tag is off: check the patient's side and which structure sits in front of which.",
+          "help": "Start with the largest organ: it occupies the patient's right side.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-1-6",
+            "openstax-ap-21-1",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each structure to where it appears on the slice.",
+          "pairs": [
+            {
+              "left": "Stomach",
+              "right": "Anteriorly, on the patient's left side"
+            },
+            {
+              "left": "Spleen",
+              "right": "Posteriorly on the left, against the body wall"
+            },
+            {
+              "left": "Pancreas",
+              "right": "Band behind the stomach, reaching near the spleen"
+            },
+            {
+              "left": "Vertebra",
+              "right": "Posteriorly at the midline, with the spinal canal"
+            }
+          ],
+          "feedbackCorrect": "Exactly: you can locate each organ by the patient's side and its neighbors.",
+          "feedbackIncorrect": "Check which side of the patient each organ sits on and what lies in front of and behind it.",
+          "help": "Two of these sit on the patient's left side, one behind the other.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "openstax-ap-7-3",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about an axial slice of the upper abdomen.",
+          "statements": [
+            {
+              "text": "The stomach appears anteriorly on the patient's left side.",
+              "correct": true,
+              "feedback": "True: on the slice, the stomach sits anteriorly on the patient's left side."
+            },
+            {
+              "text": "The spleen sits in front of the stomach, near the anterior abdominal wall.",
+              "correct": false,
+              "feedback": "False: the spleen sits behind the stomach, against the posterior body wall."
+            },
+            {
+              "text": "The pancreas appears as a band lying behind the stomach.",
+              "correct": true,
+              "feedback": "True: the pancreas sits behind the stomach and its tail ends near the spleen."
+            },
+            {
+              "text": "The liver sits on the patient's left side, behind the spine.",
+              "correct": false,
+              "feedback": "False: the liver occupies the patient's right side and does not sit behind the spine."
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated anterior from posterior and right from left.",
+          "feedbackIncorrect": "Reread the concept: the stomach sits in front, the spleen sits behind it, and the liver fills the patient's right side.",
+          "help": "For each organ, ask: front or back, patient's right or patient's left?",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "On an upper abdominal slice, a large organ occupies the patient's right side. On the patient's left, one organ sits in front and another sits behind it. What are they, from front to back?",
+          "options": [
+            {
+              "label": "Spleen and stomach",
+              "correct": false,
+              "feedback": "The order is reversed: the stomach sits anteriorly and the spleen sits posteriorly."
+            },
+            {
+              "label": "Stomach and spleen",
+              "correct": true,
+              "feedback": "Right: on the patient's left side, the stomach sits anteriorly and the spleen sits posteriorly."
+            },
+            {
+              "label": "Kidney and stomach",
+              "correct": false,
+              "feedback": "The kidney sits posteriorly beside the spine, while the stomach is anterior; that pair does not match."
+            },
+            {
+              "label": "Pancreas and spleen",
+              "correct": false,
+              "feedback": "The pancreas is a band behind the stomach, not the anterior organ."
+            }
+          ],
+          "help": "Think about which organ rests against the posterior wall.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "openstax-ap-21-1",
+            "teachmeanatomy-baco"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can locate the liver, stomach, spleen, pancreas, kidney, and vertebra on a real upper abdominal CT slice by naming the patient's side and each structure's neighbors. Locating is not interpreting: here you only orient and identify where structures sit.",
+        "line": {
+          "speaker": "lia",
+          "text": "Patient's side first, neighbors second. With those two checks, you can orient yourself on any slice."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On an upper abdominal slice, which structure appears as a band behind the stomach that ends near the spleen?",
+          "options": [
+            {
+              "label": "Pancreas",
+              "correct": true,
+              "feedback": "Right: the pancreas lies behind the stomach and its tail ends near the spleen."
+            },
+            {
+              "label": "Kidney",
+              "correct": false,
+              "feedback": "The kidney is an oval posteriorly beside the spine, not a band behind the stomach."
+            },
+            {
+              "label": "Liver",
+              "correct": false,
+              "feedback": "The liver occupies the patient's right side rather than lying behind the stomach."
+            },
+            {
+              "label": "Vertebra",
+              "correct": false,
+              "feedback": "The vertebra sits posteriorly at the midline and is not a band beside the stomach."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "prompt": "On which side of the patient does most of the stomach sit anteriorly?",
+          "options": [
+            {
+              "label": "On the patient's right side",
+              "correct": false,
+              "feedback": "The patient's right side holds the liver; the stomach sits on the opposite side."
+            },
+            {
+              "label": "At the midline, behind the spine",
+              "correct": false,
+              "feedback": "Behind the spine is the patient's back, whereas the stomach sits anteriorly."
+            },
+            {
+              "label": "On the patient's left side",
+              "correct": true,
+              "feedback": "Right: the stomach occupies the anterior space on the patient's left side."
+            },
+            {
+              "label": "Directly over the right kidney",
+              "correct": false,
+              "feedback": "The right kidney sits posteriorly on the right, while the stomach is anterior on the left."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the liver occupies the patient's ... side, while the stomach and spleen sit on the opposite side.",
+          "item": {
+            "prompt": "Which organ occupies a large share of the slice on the patient's right side?",
+            "options": [
+              {
+                "label": "The spleen",
+                "correct": false,
+                "feedback": "The spleen sits posteriorly on the left and is much smaller than the right-sided organ."
+              },
+              {
+                "label": "The liver",
+                "correct": true,
+                "feedback": "Right: the liver occupies the patient's right side."
+              },
+              {
+                "label": "The stomach",
+                "correct": false,
+                "feedback": "The stomach sits anteriorly on the patient's left side."
+              },
+              {
+                "label": "The pancreas",
+                "correct": false,
+                "feedback": "The pancreas is a narrow band, not the large mass on the patient's right."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a cross-sectional model, a classmate points to a narrow band behind the stomach and calls it the kidney. How do you correct that?",
+            "options": [
+              {
+                "label": "It is the spleen, crossing the entire slice",
+                "correct": false,
+                "feedback": "The spleen is a curved organ at the posterior left edge and does not cross the slice."
+              },
+              {
+                "label": "That is right: the kidney lies behind the stomach",
+                "correct": false,
+                "feedback": "The kidney sits beside the spine, while the band behind the stomach is the pancreas."
+              },
+              {
+                "label": "It is the vertebra, sitting behind the stomach",
+                "correct": false,
+                "feedback": "The vertebra sits posteriorly at the midline, well away from the stomach, and is bone."
+              },
+              {
+                "label": "It is the pancreas; the kidney sits by the spine",
+                "correct": true,
+                "feedback": "Right: the band behind the stomach is the pancreas."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6",
+              "teachmeanatomy-baco"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-02",
+      "code": "M28.02",
+      "title": "Pelvis in Cross-Section",
+      "objective": "Today you will learn to locate the pubic symphysis, femoral heads, and coccyx on a real axial pelvic CT slice and order the bladder and rectum.",
+      "competency": "Localizar sínfise púbica, acetábulo, cabeça do fêmur e cóccix num corte axial real da pelve e dizer a ordem de bexiga e reto na linha média.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Now we have a pelvic slice. There are two round bones on the sides, two bony arches in front, and a bunch of shapes in the middle. Where do I even start?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Start with the bones, since they stand out clearly. Then walk from front to back right down the midline."
+          },
+          {
+            "speaker": "pixel",
+            "text": "The midline follows a clear order. What sits in front, and what sits behind?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Front to back along the midline",
+        "body": "On this real axial CT slice of the pelvis, viewed from the feet, the pubic symphysis sits anteriorly at the midline. Behind the pubic bone lies the bladder, and behind the bladder lies the rectum, just in front of the coccyx. On each side, the femoral head fits into the acetabulum. Because this slice is low in the pelvis, only part of the bladder and rectum appears, and the organs between them vary by sex.",
+        "keyPoints": [
+          "Midline, front to back: symphysis, bladder, rectum, coccyx.",
+          "The femoral head fits into the acetabulum.",
+          "Organs between the bladder and rectum vary by sex."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M24. Which bone sits posteriorly at the pelvic midline, between the two hip bones?",
+          "options": [
+            {
+              "label": "The sacrum",
+              "correct": true,
+              "feedback": "Right: the sacrum sits posteriorly at the midline between the two hip bones."
+            },
+            {
+              "label": "The pubis",
+              "correct": false,
+              "feedback": "The pubis sits anteriorly, where the two hip bones meet at the symphysis."
+            },
+            {
+              "label": "The ischium",
+              "correct": false,
+              "feedback": "The ischium is part of each hip bone, not a separate midline bone."
+            },
+            {
+              "label": "The patella",
+              "correct": false,
+              "feedback": "The patella is at the knee, far from the pelvis."
+            }
+          ],
+          "help": "Think of the bone that continues the spine into the pelvis.",
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four pelvic structures by tapping the tag and the marker. The patient's right side is on the left of the image.",
+          "imageId": "image:rtg-2026:m28:tc-axial-pelve-01",
+          "points": [
+            {
+              "label": "Pubic symphysis",
+              "x": 0.4882,
+              "y": 0.32,
+              "where": "junction of the two bright anterior bones at top center"
+            },
+            {
+              "label": "Femoral head",
+              "x": 0.7818,
+              "y": 0.4824,
+              "where": "very bright round bone on the right side of the image"
+            },
+            {
+              "label": "Acetabulum",
+              "x": 0.3,
+              "y": 0.5529,
+              "where": "curved bone cupping the round bone on the left side"
+            },
+            {
+              "label": "Coccyx",
+              "x": 0.4909,
+              "y": 0.8235,
+              "where": "small bright bone at midline near the bottom edge"
+            }
+          ],
+          "distractors": [
+            "Liver"
+          ],
+          "feedbackCorrect": "Nice work: you found the anterior bone, the posterior bone, and the lateral hip structures.",
+          "feedbackIncorrect": "At least one tag is off: start with the bright bones and double-check which side each one is on.",
+          "help": "Along the midline, the first structure is bone near the top of the image.",
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the pelvic midline using words from the bank.",
+          "text": "The bladder sits behind the {{1}} bone and in front of the {{2}}.",
+          "answers": [
+            "pubic",
+            "rectum"
+          ],
+          "distractors": [
+            "sacrum",
+            "ischium",
+            "femur"
+          ],
+          "feedbackCorrect": "Right: the bladder sits between the pubic bone in front and the rectum behind.",
+          "feedbackIncorrect": "Walk down the midline from front to back: pubic bone, bladder, and then rectum.",
+          "help": "What sits in front of the bladder, and what sits behind it?",
+          "sourceIds": [
+            "openstax-ap-25-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the pelvis.",
+          "statements": [
+            {
+              "text": "The bladder sits behind the pubic bone and in front of the rectum.",
+              "correct": true,
+              "feedback": "True: the bladder lies between the pubic bone and the rectum."
+            },
+            {
+              "text": "The rectum sits in front of the bladder, close to the pubic symphysis.",
+              "correct": false,
+              "feedback": "False: the rectum sits behind the bladder, in front of the sacrum and coccyx."
+            },
+            {
+              "text": "The femoral head fits into the pubic symphysis at the front.",
+              "correct": false,
+              "feedback": "False: the femoral head fits into the acetabulum on the lateral side of the hip bone."
+            },
+            {
+              "text": "Between the bladder and the rectum sit organs that vary by sex.",
+              "correct": true,
+              "feedback": "True: the organs in that space vary by sex and are not the same in every person."
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated the midline order from the lateral hip structures.",
+          "feedbackIncorrect": "Reread the concept: bladder behind the pubis, rectum behind the bladder, femoral head in the acetabulum.",
+          "help": "Along the midline, what comes first going from front to back?",
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A description of an axial pelvic slice lists the midline from front to back: pubic bone, an oval structure, the rectum, and a small bone. Which structure is the oval?",
+          "options": [
+            {
+              "label": "The acetabulum",
+              "correct": false,
+              "feedback": "The acetabulum is a bony socket on the side, not on the midline."
+            },
+            {
+              "label": "The femoral head",
+              "correct": false,
+              "feedback": "The femoral head sits laterally inside the acetabulum."
+            },
+            {
+              "label": "The bladder",
+              "correct": true,
+              "feedback": "Right: the bladder sits between the pubic bone and the rectum."
+            },
+            {
+              "label": "The entire sacrum",
+              "correct": false,
+              "feedback": "The sacrum sits behind the rectum; the oval lies between the pubis and the rectum."
+            }
+          ],
+          "help": "Check the neighbors directly in front of and behind the oval.",
+          "sourceIds": [
+            "openstax-ap-25-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can trace the pelvic midline from front to back and locate the lateral hip bones. Between the bladder and the rectum, you note that the organs vary by sex instead of guessing which ones are present.",
+        "line": {
+          "speaker": "lia",
+          "text": "When a region varies from person to person, you never guess what is sitting there."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Along the pelvic midline, what sits right behind the bladder?",
+          "options": [
+            {
+              "label": "The pubic bone",
+              "correct": false,
+              "feedback": "The pubic bone sits in front of the bladder, not behind it."
+            },
+            {
+              "label": "The rectum",
+              "correct": true,
+              "feedback": "Right: the rectum sits behind the bladder, in front of the sacrum and coccyx."
+            },
+            {
+              "label": "The femoral head",
+              "correct": false,
+              "feedback": "The femoral head sits laterally inside the acetabulum."
+            },
+            {
+              "label": "The pubic symphysis",
+              "correct": false,
+              "feedback": "The pubic symphysis joins the two pubic bones in front of the bladder."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5"
+          ]
+        },
+        {
+          "prompt": "Where does the femoral head fit on each side of the pelvis?",
+          "options": [
+            {
+              "label": "Into the pubic symphysis",
+              "correct": false,
+              "feedback": "The pubic symphysis joins the two pubic bones in front and does not receive the femoral head."
+            },
+            {
+              "label": "Into the coccyx",
+              "correct": false,
+              "feedback": "The coccyx is a small bone at the posterior midline."
+            },
+            {
+              "label": "Into the obturator foramen",
+              "correct": false,
+              "feedback": "The obturator foramen is an opening in the hip bone, not the socket for the femoral head."
+            },
+            {
+              "label": "Into the acetabulum",
+              "correct": true,
+              "feedback": "Right: the femoral head fits into the acetabulum."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: along the midline from front to back come the pubic symphysis, the ..., and the rectum.",
+          "item": {
+            "prompt": "Along the pelvic midline, which structure sits between the pubic symphysis and the rectum?",
+            "options": [
+              {
+                "label": "The acetabulum",
+                "correct": false,
+                "feedback": "The acetabulum sits on the side, not along the midline."
+              },
+              {
+                "label": "The sacrum",
+                "correct": false,
+                "feedback": "The sacrum sits behind the rectum."
+              },
+              {
+                "label": "The bladder",
+                "correct": true,
+                "feedback": "Right: the bladder sits between the pubic bone and the rectum."
+              },
+              {
+                "label": "The femoral head",
+                "correct": false,
+                "feedback": "The femoral head sits laterally inside the acetabulum."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-25-2"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a diagram from another textbook, the space between the bladder and the rectum is left blank. Duda asks what goes there. What do you say?",
+            "options": [
+              {
+                "label": "Organs there vary by sex, so the diagram omits them",
+                "correct": true,
+                "feedback": "Right: the blank space is intentional because the organs in that region vary by sex."
+              },
+              {
+                "label": "The same organ always sits there, left out by mistake",
+                "correct": false,
+                "feedback": "Those organs vary by sex and the blank space is intentional, not a drawing error."
+              },
+              {
+                "label": "It is only fat tissue, so textbooks never draw it",
+                "correct": false,
+                "feedback": "There is no basis for that claim: the blank space indicates variation, not just fat."
+              },
+              {
+                "label": "The diagram is incomplete and cannot be used for study",
+                "correct": false,
+                "feedback": "The blank space is intentional and explained: the diagram is useful, it simply leaves out what varies."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-25-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-03",
+      "code": "M28.03",
+      "title": "Neck in Cross-Section",
+      "objective": "Today you will learn to locate the trachea, major vessels, and vertebra on a real axial CT slice of the neck and orient the thyroid and esophagus.",
+      "competency": "Localizar traqueia, carótida, jugular interna e vértebra cervical num corte axial real do pescoço e situar a tireoide e o esôfago em relação à traqueia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The neck slice is small and packed with structures. There is a circle in the middle, wing-like shapes around it, and two vessels on each side."
+          },
+          {
+            "speaker": "caio",
+            "text": "That circle in the middle is your anchor. From there, check what wraps around it, what sits behind it, and what runs alongside it."
+          },
+          {
+            "speaker": "pixel",
+            "text": "One wraps around, one sits behind, and two run side by side. Who is who?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Using the trachea as a landmark",
+        "body": "On a real axial CT slice of the neck, viewed from the feet, the air-filled trachea sits anteriorly at the midline. The thyroid wraps around it like a butterfly: this slice shows both lobes, one on each side, while the isthmus connecting them in front sits at another neck level. The esophagus lies discreetly behind the trachea. On each side, the carotid artery and internal jugular vein run together. Posteriorly sit the vertebra and its spinal canal. Here, the artery is a smaller circle and the vein is a larger oval.",
+        "keyPoints": [
+          "Trachea at center; thyroid around it, esophagus behind.",
+          "Carotid artery and internal jugular vein run together on each side.",
+          "Vertebra and spinal canal sit posteriorly."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M18. How many vertebrae make up the cervical spine passing through the neck?",
+          "options": [
+            {
+              "label": "Five",
+              "correct": false,
+              "feedback": "Five is the number of lumbar vertebrae, not cervical vertebrae."
+            },
+            {
+              "label": "Seven",
+              "correct": true,
+              "feedback": "Right: the cervical spine has seven vertebrae."
+            },
+            {
+              "label": "Twelve",
+              "correct": false,
+              "feedback": "Twelve is the number of thoracic vertebrae, which attach to the ribs."
+            },
+            {
+              "label": "Nine",
+              "correct": false,
+              "feedback": "Nine does not match any region of the vertebral column."
+            }
+          ],
+          "help": "Recall the vertebral count by region: cervical, thoracic, lumbar.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four neck structures by tapping the tag and the marker. The patient's right side is on the left of the image.",
+          "imageId": "image:rtg-2026:m28:tc-axial-pescoco-01",
+          "points": [
+            {
+              "label": "Trachea",
+              "x": 0.4213,
+              "y": 0.2437,
+              "where": "large black circle at the midline near the top"
+            },
+            {
+              "label": "Carotid artery",
+              "x": 0.5833,
+              "y": 0.3287,
+              "where": "small bright circle on the right beside a larger oval"
+            },
+            {
+              "label": "Internal jugular vein",
+              "x": 0.2574,
+              "y": 0.335,
+              "where": "large bright oval near the left edge of the image"
+            },
+            {
+              "label": "Vertebra",
+              "x": 0.4185,
+              "y": 0.475,
+              "where": "wide bright bone at midline below the black circle"
+            }
+          ],
+          "feedbackCorrect": "Nice work: you found the central landmark first, then the side vessels and the bone behind.",
+          "feedbackIncorrect": "At least one tag is off: start with the black air-filled circle, then check what runs laterally and what sits posteriorly.",
+          "help": "Start with the black circle in the middle that holds air.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "wikipedia-carotid-sheath",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each structure by its position relative to the trachea.",
+          "categories": [
+            "Wraps around the trachea",
+            "Sits behind, at the midline",
+            "Runs farther out on each side"
+          ],
+          "items": [
+            {
+              "label": "Thyroid isthmus, in front",
+              "category": "Wraps around the trachea"
+            },
+            {
+              "label": "Esophagus",
+              "category": "Sits behind, at the midline"
+            },
+            {
+              "label": "Carotid artery",
+              "category": "Runs farther out on each side"
+            },
+            {
+              "label": "Thyroid lobes, on the sides",
+              "category": "Wraps around the trachea"
+            },
+            {
+              "label": "Vertebral body",
+              "category": "Sits behind, at the midline"
+            },
+            {
+              "label": "Internal jugular vein",
+              "category": "Runs farther out on each side"
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated what wraps around, what sits behind, and what runs alongside.",
+          "feedbackIncorrect": "For each structure, ask: does it surround the trachea, sit behind it at the midline, or run farther out on each side?",
+          "help": "The thyroid has one bridging part in front and two lobes on the sides.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "wikipedia-carotid-sheath",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all structures that sit behind the trachea along the midline.",
+          "options": [
+            {
+              "label": "Thyroid isthmus",
+              "correct": false,
+              "feedback": "The isthmus crosses in front of the trachea, connecting the two lobes."
+            },
+            {
+              "label": "Esophagus",
+              "correct": true,
+              "feedback": "The esophagus sits directly behind the trachea."
+            },
+            {
+              "label": "Carotid artery",
+              "correct": false,
+              "feedback": "The carotid artery runs farther out on each side, not behind the trachea."
+            },
+            {
+              "label": "Vertebral body",
+              "correct": true,
+              "feedback": "The vertebral body sits posteriorly, behind the esophagus."
+            },
+            {
+              "label": "Spinal canal",
+              "correct": true,
+              "feedback": "The spinal canal lies inside the vertebral arch, even farther posteriorly."
+            },
+            {
+              "label": "Thyroid lobes",
+              "correct": false,
+              "feedback": "The thyroid lobes sit on the sides of the trachea, not behind it."
+            }
+          ],
+          "feedbackCorrect": "You selected everything lined up behind the trachea and left out what wraps around or runs laterally.",
+          "feedbackIncorrect": "Reread the concept: the thyroid wraps around outside and the vessels run laterally; behind sit the esophagus, vertebra, and spinal canal.",
+          "help": "Walk straight from the trachea toward the back and select everything you pass.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda describes from memory: \"The thyroid sits behind the trachea, right next to the esophagus.\" What correction is needed?",
+          "options": [
+            {
+              "label": "The thyroid sits in front; the esophagus sits behind",
+              "correct": true,
+              "feedback": "Right: the thyroid wraps around the front and sides of the trachea, while the esophagus sits behind it."
+            },
+            {
+              "label": "That is right: both the thyroid and esophagus sit behind",
+              "correct": false,
+              "feedback": "The thyroid sits in front of and beside the trachea; only the esophagus sits behind."
+            },
+            {
+              "label": "The trachea actually sits behind the esophagus instead",
+              "correct": false,
+              "feedback": "The esophagus sits behind the trachea, not the other way around."
+            },
+            {
+              "label": "The thyroid sits inside the lumen of the trachea",
+              "correct": false,
+              "feedback": "The thyroid wraps around the outside of the trachea, never inside it."
+            }
+          ],
+          "help": "Which structure wraps around the front, and which sits behind?",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can locate the trachea, major vessels, and vertebra on a real axial CT slice of the neck and orient the thyroid and esophagus using the trachea as your anchor. Locating is not interpreting: here you only identify each structure and its position.",
+        "line": {
+          "speaker": "lia",
+          "text": "Pick one anchor and describe everything else relative to it: in front, behind, or to the side."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On an axial slice of the neck, which pair of structures runs together on each side, farther out from the trachea?",
+          "options": [
+            {
+              "label": "The trachea and the esophagus",
+              "correct": false,
+              "feedback": "Both sit on the midline, one behind the other, not out to each side."
+            },
+            {
+              "label": "The thyroid isthmus and thyroid lobes",
+              "correct": false,
+              "feedback": "The thyroid closely hugs the front and sides of the trachea."
+            },
+            {
+              "label": "The carotid artery and internal jugular vein",
+              "correct": true,
+              "feedback": "Right: the artery and vein run together on each side, lateral to the thyroid."
+            },
+            {
+              "label": "The vertebral body and spinal cord",
+              "correct": false,
+              "feedback": "Both sit posteriorly at the midline, not out to each side."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-carotid-sheath",
+            "openstax-ap-22-1"
+          ]
+        },
+        {
+          "prompt": "Which description matches the thyroid on an axial slice of the neck?",
+          "options": [
+            {
+              "label": "Wraps around the front and sides of the trachea",
+              "correct": true,
+              "feedback": "Right: the thyroid wraps around the trachea in a butterfly shape."
+            },
+            {
+              "label": "Sits behind the esophagus, against the vertebra",
+              "correct": false,
+              "feedback": "The vertebra sits behind the esophagus, while the thyroid sits anteriorly."
+            },
+            {
+              "label": "Is a major blood vessel running along each side",
+              "correct": false,
+              "feedback": "The vessels are the carotid artery and jugular vein; the thyroid is a gland."
+            },
+            {
+              "label": "Sits inside the canal of the cervical vertebra",
+              "correct": false,
+              "feedback": "The canal houses the spinal cord, while the thyroid sits at the front of the neck."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-17-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: on a neck slice, the thyroid wraps around the ... and sides of the trachea.",
+          "item": {
+            "prompt": "Which part of the thyroid crosses in front of the trachea?",
+            "options": [
+              {
+                "label": "The esophagus",
+                "correct": false,
+                "feedback": "The esophagus is a tube behind the trachea, not part of the thyroid."
+              },
+              {
+                "label": "The jugular vein",
+                "correct": false,
+                "feedback": "The jugular vein runs laterally on each side."
+              },
+              {
+                "label": "The lobe, behind the trachea",
+                "correct": false,
+                "feedback": "The lobes sit on the sides of the trachea, not behind it."
+              },
+              {
+                "label": "The isthmus",
+                "correct": true,
+                "feedback": "Right: the isthmus links the two lobes across the front."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-17-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a cross-sectional neck model, a classmate says the flattened tube behind the trachea is an artery. How do you respond?",
+            "options": [
+              {
+                "label": "I agree, every flattened structure is an artery",
+                "correct": false,
+                "feedback": "A flattened shape does not make it an artery: the esophagus sits behind the trachea."
+              },
+              {
+                "label": "The structure behind the trachea is the esophagus",
+                "correct": true,
+                "feedback": "Right: the tube sitting behind the trachea is the esophagus."
+              },
+              {
+                "label": "The entire thyroid gland sits behind the trachea",
+                "correct": false,
+                "feedback": "The thyroid sits in front of and along the sides of the trachea."
+              },
+              {
+                "label": "That is the spinal cord directly behind the trachea",
+                "correct": false,
+                "feedback": "The spinal cord lies inside the vertebral canal, farther back than the esophagus."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-22-1",
+              "wikipedia-carotid-sheath"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-04",
+      "code": "M28.04",
+      "title": "The Spine in Two Planes",
+      "objective": "Today you will learn to relate the vertebral body, intervertebral disc, and vertebral canal across sagittal and axial planes.",
+      "competency": "Relacionar corpo vertebral, disco, canal e processo espinhoso entre o corte sagital e o axial da coluna lombar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The same spine shows up two different ways and I get lost: on the sagittal slice I see a stack, and on the axial slice I see a kidney shape."
+          },
+          {
+            "speaker": "caio",
+            "text": "It is the exact same anatomy sliced in two directions. Sagittal cuts from top to bottom and shows the whole stack; axial cuts at a single level."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If an axial slice cuts through a disc, what sits in front of the canal: bone or disc?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A stack from the side, a ring from above",
+        "body": "On a sagittal slice, the spine looks like a stack: vertebral bodies separated by discs, with the vertebral canal behind all of them. On an axial slice through a disc, the disc sits in front of the canal with a soft core inside. On an axial slice through a vertebral body, you see the vertebra from above, as in the diagram: body in front, opening in the middle, spinous process in back.",
+        "keyPoints": [
+          "Sagittal: stacked bodies and discs, canal behind.",
+          "Axial at a disc: disc in front, canal behind it.",
+          "Axial at a body: vertebra seen from above."
+        ],
+        "visual": "vertebra-tipica"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M24. Which part of a vertebra lies behind the body and encloses the vertebral foramen?",
+          "options": [
+            {
+              "label": "The intervertebral disc",
+              "correct": false,
+              "feedback": "The disc sits between two vertebral bodies rather than enclosing the opening behind one."
+            },
+            {
+              "label": "The vertebral arch",
+              "correct": true,
+              "feedback": "Right: the arch extends back via the pedicles and closes via the laminae around the foramen."
+            },
+            {
+              "label": "The transverse process",
+              "correct": false,
+              "feedback": "The transverse process projects laterally from the arch and does not close the opening."
+            },
+            {
+              "label": "Another vertebral body",
+              "correct": false,
+              "feedback": "Each vertebra encloses its own foramen with its vertebral arch behind the body."
+            }
+          ],
+          "help": "Think of the parts of a vertebra viewed from above, front to back.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four parts of the lumbar spine on this sagittal slice by tapping the tag and the marker.",
+          "diagramId": "coluna-sagital-e-axial",
+          "points": [
+            {
+              "label": "Vertebral body",
+              "alvo": "Corpo vertebral",
+              "x": 0.26,
+              "y": 0.47,
+              "where": "large speckled light block in the left-hand stack"
+            },
+            {
+              "label": "Intervertebral disc",
+              "alvo": "Disco intervertebral",
+              "x": 0.29,
+              "y": 0.76,
+              "where": "blue angled band sitting between two lower blocks"
+            },
+            {
+              "label": "Vertebral canal",
+              "alvo": "Canal vertebral",
+              "x": 0.6,
+              "y": 0.62,
+              "where": "cyan vertical band behind the blocks with thin strands"
+            },
+            {
+              "label": "Spinous process",
+              "alvo": "Processo espinhoso",
+              "x": 0.77,
+              "y": 0.39,
+              "where": "bean-shaped light piece behind the cyan band"
+            }
+          ],
+          "feedbackCorrect": "Nice work: you located each part of the spine on the side slice.",
+          "feedbackIncorrect": "At least one tag is off: check what forms the stack, what sits between the blocks, and what runs behind.",
+          "help": "Look at the stack from the side: large blocks, blue cushions between them, and the cyan path behind.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each spine structure and plane to how it appears on the slice.",
+          "pairs": [
+            {
+              "left": "Disc, sagittal slice",
+              "right": "Band between two vertebral bodies in the stack"
+            },
+            {
+              "left": "Disc, axial slice",
+              "right": "Kidney-shaped pad with a soft core at the center"
+            },
+            {
+              "left": "Canal, sagittal slice",
+              "right": "Continuous passage running behind the whole stack"
+            },
+            {
+              "left": "Canal, axial slice",
+              "right": "Space behind the disc, framed by the bony arch"
+            }
+          ],
+          "feedbackCorrect": "You matched each part to how it looks in each plane.",
+          "feedbackIncorrect": "Think about what the slice cuts through: the whole stack in sagittal, or a single level in axial.",
+          "help": "In sagittal, parts repeat top to bottom; in axial, you see only one level.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "On an axial slice through a disc, put what you see from front to back in the order taught in this lesson.",
+          "items": [
+            "The disc, in front",
+            "The vertebral canal, behind the disc",
+            "The bony arch, surrounding the canal",
+            "The spinous process, at the posterior tip"
+          ],
+          "feedbackCorrect": "Right: from front to back come the disc, vertebral canal, bony arch, and spinous process.",
+          "feedbackIncorrect": "Move from the front of the body toward the back: the disc comes first, and the spinous process is at the very back.",
+          "help": "The spinous process is the bony ridge you can feel along the back.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Picture one axial slice through the middle of an intervertebral disc and another through the middle of the vertebral body just below it. On the second slice, what no longer appears in front of the canal?",
+          "options": [
+            {
+              "label": "The spinous process",
+              "correct": false,
+              "feedback": "The spinous process sits behind the canal, not in front of it."
+            },
+            {
+              "label": "The disc with its soft core",
+              "correct": true,
+              "feedback": "Right: at the mid-body level, bone of the vertebral body takes the disc's place in front of the canal."
+            },
+            {
+              "label": "The vertebral body",
+              "correct": false,
+              "feedback": "The vertebral body is exactly what now appears in front of the canal."
+            },
+            {
+              "label": "Nothing: the front stays identical",
+              "correct": false,
+              "feedback": "It does change: the slice moved from the disc level down into the vertebral body."
+            }
+          ],
+          "help": "Think about what the slice passes through at each height in the stack.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can connect the stack shown on a sagittal slice to the single level shown on an axial slice, naming what sits in front of the canal. Here you only locate the parts; interpreting an exam belongs to another professional.",
+        "line": {
+          "speaker": "lia",
+          "text": "Before describing a spine image, name the plane and the slice level. Everything else follows."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On a sagittal slice, where does the vertebral canal lie relative to the vertebral bodies?",
+          "options": [
+            {
+              "label": "In front of the bodies, next to the disc",
+              "correct": false,
+              "feedback": "The front of the bodies is on the opposite side from the canal."
+            },
+            {
+              "label": "Inside each vertebral body on its own",
+              "correct": false,
+              "feedback": "The canal is formed by aligned vertebral foramina behind the bodies."
+            },
+            {
+              "label": "Between the bodies, where the disc sits",
+              "correct": false,
+              "feedback": "Discs sit between the bodies, while the canal runs behind them."
+            },
+            {
+              "label": "Behind the bodies, along the entire stack",
+              "correct": true,
+              "feedback": "Right: the canal runs continuously behind the stack of vertebral bodies."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "prompt": "On an axial slice at the level of a disc, which structure appears in front of the canal?",
+          "options": [
+            {
+              "label": "The spinous process",
+              "correct": false,
+              "feedback": "The spinous process points posteriorly and does not sit in front of the canal."
+            },
+            {
+              "label": "The disc, with a soft core at center",
+              "correct": true,
+              "feedback": "Right: at a disc level, the intervertebral disc sits in front of the canal."
+            },
+            {
+              "label": "Two ribs, one on each side",
+              "correct": false,
+              "feedback": "The lumbar spine does not have ribs."
+            },
+            {
+              "label": "The canal of a second vertebra",
+              "correct": false,
+              "feedback": "A single axial slice shows one canal, not two."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: on a sagittal slice, the vertebral bodies and the ... form a stack.",
+          "item": {
+            "prompt": "Which structure sits between two vertebral bodies like a cushion?",
+            "options": [
+              {
+                "label": "The intervertebral disc",
+                "correct": true,
+                "feedback": "Right: the disc sits between two vertebral bodies and cushions load."
+              },
+              {
+                "label": "The spinous process",
+                "correct": false,
+                "feedback": "The spinous process projects backward and does not sit between bodies."
+              },
+              {
+                "label": "The vertebral foramen",
+                "correct": false,
+                "feedback": "The vertebral foramen is the opening inside the arch, not a cushion."
+              },
+              {
+                "label": "The pubic symphysis",
+                "correct": false,
+                "feedback": "The pubic symphysis is in the pelvis between the two pubic bones."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda holds up a spine image showing a vertical stack of blocks and discs and calls it an axial slice. How do you correct her?",
+            "options": [
+              {
+                "label": "It is coronal, since every vertical slice is coronal",
+                "correct": false,
+                "feedback": "Both sagittal and coronal slices are vertical; a stack seen from the side is sagittal."
+              },
+              {
+                "label": "That is right: axial slices show the entire stack",
+                "correct": false,
+                "feedback": "An axial slice shows only a single level, not the whole stack."
+              },
+              {
+                "label": "It is sagittal, showing the stack from the side",
+                "correct": true,
+                "feedback": "Right: a stack viewed from the side is sagittal; axial shows a single level."
+              },
+              {
+                "label": "It is axial, just reconstructed much thinner",
+                "correct": false,
+                "feedback": "Slice thickness does not change the plane: a side view of the stack is sagittal."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-05",
+      "code": "M28.05",
+      "title": "Three Planes, One Body",
+      "objective": "Today you will learn to recognize axial, coronal, and sagittal planes on real CT scans.",
+      "competency": "Reconhecer o plano de uma tomografia pela aparência do tronco e da coluna, sem nomear estruturas finas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I got three images of the same simulated patient: one looks like the body from the front, one from the side, and one from above. How do I tell which is which?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Look at the overall shape and the spine. The spine shows up differently in each plane, and so do the lungs when they are included."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Stick to what jumps right out: the slice shape, the lungs, and the spine."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three planes, three distinct looks",
+        "body": "The same CT volume produces slices in three planes. In the axial plane, the torso appears as an oval viewed from the feet; in the chest, the lungs form two large dark areas, one on each side, and the spine is a bright block at the back. In the coronal plane, the body appears from the front in a tall image, with a bright vertical row of vertebrae in the center and symmetric sides. In the sagittal plane, the body appears from the side, with the spine as a bright curved row off-center.",
+        "keyPoints": [
+          "Axial: oval torso with the spine in back.",
+          "Coronal: body from the front, spine centered, similar sides.",
+          "Sagittal: body from the side, spine off-center."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M02. A standing anatomical model is sliced from top to bottom by a plane passing through both ears. Which plane is that?",
+          "options": [
+            {
+              "label": "The sagittal plane",
+              "correct": false,
+              "feedback": "A sagittal plane would pass between the eyes, dividing right from left."
+            },
+            {
+              "label": "The axial plane",
+              "correct": false,
+              "feedback": "An axial plane is horizontal, dividing top from bottom."
+            },
+            {
+              "label": "The coronal plane",
+              "correct": true,
+              "feedback": "Right: a plane through both ears divides the body into anterior and posterior halves."
+            },
+            {
+              "label": "None: that cut has no standard name",
+              "correct": false,
+              "feedback": "It does have a name: it is one of the three anatomical planes you already learned."
+            }
+          ],
+          "help": "Ask which two halves of the body end up on either side of the cut.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "You received three CT scans of the same simulated patient. Which one is in the sagittal plane?",
+          "help": "In the sagittal plane, the body is seen from the side and the two halves of the image are not mirror images.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Image A",
+              "imageId": "image:rtg-2026:m28:tc-sagital-abdome-01",
+              "correct": true,
+              "feedback": "Right. The reference archive classifies this scan as sagittal: the body is seen from the side and the spine forms a bright curved row off-center."
+            },
+            {
+              "label": "Image B",
+              "imageId": "image:rtg-2026:m28:tc-axial-torax-01",
+              "correct": false,
+              "feedback": "The reference archive classifies this scan as axial: the torso forms an oval, with the lungs as two dark areas and the spine at the back."
+            },
+            {
+              "label": "Image C",
+              "imageId": "image:rtg-2026:m28:tc-coronal-abdome-01",
+              "correct": false,
+              "feedback": "The reference archive classifies this scan as coronal: the body is seen from the front in a tall image, with the spine centered and similar sides."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each plane or structure to what appears on the CT scan.",
+          "pairs": [
+            {
+              "left": "Axial plane",
+              "right": "Oval torso, with the spine in back"
+            },
+            {
+              "left": "Coronal plane",
+              "right": "Body seen from the front, spine in the center"
+            },
+            {
+              "left": "Sagittal plane",
+              "right": "Body seen from the side, spine off-center"
+            },
+            {
+              "left": "Lungs, axial chest slice",
+              "right": "Two large dark areas, one on each side"
+            }
+          ],
+          "feedbackCorrect": "Right: each plane has a clear look, and the lungs stand out on an axial chest slice.",
+          "feedbackIncorrect": "Think about which angle you are viewing the body from and where the spine sits on the image.",
+          "help": "Ask from which direction you see the body in each plane and where the spine lands.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about imaging planes on CT scans.",
+          "statements": [
+            {
+              "text": "On an axial chest slice, the lungs appear as two dark areas, one on each side.",
+              "correct": true,
+              "feedback": "True: on an axial chest slice, there is a dark lung area on each side."
+            },
+            {
+              "text": "On a coronal slice, the spine is a single round bright block at the bottom of the image.",
+              "correct": false,
+              "feedback": "False: that single posterior block is axial; on a coronal slice, the spine is a vertical row."
+            },
+            {
+              "text": "On a sagittal slice, the spine stays centered and both halves mirror each other.",
+              "correct": false,
+              "feedback": "False: on a sagittal slice, the body is seen from the side, the spine is off-center, and the halves do not mirror each other."
+            },
+            {
+              "text": "On an axial slice, the body appears from the side in a tall image.",
+              "correct": false,
+              "feedback": "False: a tall side view is sagittal; on an axial slice, the torso is an oval viewed from the feet."
+            }
+          ],
+          "feedbackCorrect": "You distinguished each plane by the spine's position and the slice's overall shape.",
+          "feedbackIncorrect": "Reread the concept: the spine lands in a different spot in each of the three planes.",
+          "help": "Picture where the spine appears in each plane.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "comparison",
+          "role": "transfer",
+          "prompt": "Another series from the same simulated patient includes two images. Which one is in the coronal plane?",
+          "help": "In the coronal plane, the body is seen from the front and the spine runs down the center of a tall image.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Image D",
+              "imageId": "image:rtg-2026:m28:tc-axial-abdome-figado-01",
+              "correct": false,
+              "feedback": "The reference archive classifies this scan as axial: the torso is an oval with the spine in back and dark lung areas along the edges."
+            },
+            {
+              "label": "Image E",
+              "imageId": "image:rtg-2026:m28:tc-coronal-abdome-01",
+              "correct": true,
+              "feedback": "Right. The reference archive classifies this scan as coronal: the body is seen from the front, with a centered vertical spine and similar sides."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can tell whether a CT scan is in the axial, coronal, or sagittal plane from the slice shape and spine position. Here you only recognize the plane; interpreting what is inside a clinical image is outside what you practiced.",
+        "line": {
+          "speaker": "lia",
+          "text": "Plane first, description second. Without the plane, you cannot orient the image."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A CT scan shows the body from the front in a tall image, with the spine running down the center and similar sides. Which plane is it?",
+          "options": [
+            {
+              "label": "Coronal",
+              "correct": true,
+              "feedback": "Right: front view with similar sides indicates the coronal plane."
+            },
+            {
+              "label": "Sagittal",
+              "correct": false,
+              "feedback": "In the sagittal plane, the body is seen from the side and the spine is off-center."
+            },
+            {
+              "label": "Axial",
+              "correct": false,
+              "feedback": "An axial slice shows an oval torso with the spine in back, not a vertical row."
+            },
+            {
+              "label": "Midsagittal",
+              "correct": false,
+              "feedback": "Midsagittal is a sagittal plane right down the midline and still shows the body from the side."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "prompt": "Which combination describes an axial chest CT slice?",
+          "options": [
+            {
+              "label": "Body from the side, curved spine off-center",
+              "correct": false,
+              "feedback": "A side view with a curved off-center spine describes the sagittal plane."
+            },
+            {
+              "label": "Body from the front in a tall image, spine centered",
+              "correct": false,
+              "feedback": "That describes the coronal plane."
+            },
+            {
+              "label": "One dark lung area and the spine at the front",
+              "correct": false,
+              "feedback": "On an axial slice, the spine sits in back and there are two lung areas, one on each side."
+            },
+            {
+              "label": "Oval torso, two dark lung areas, and spine in back",
+              "correct": true,
+              "feedback": "Right: an oval torso, lungs on both sides, and spine in back identify an axial chest slice."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: in the sagittal plane, the body appears from the ... and the spine sits off-center.",
+          "item": {
+            "prompt": "In which plane does the body appear from the side?",
+            "options": [
+              {
+                "label": "Coronal",
+                "correct": false,
+                "feedback": "In the coronal plane, the body appears from the front."
+              },
+              {
+                "label": "Sagittal",
+                "correct": true,
+                "feedback": "Right: the sagittal plane shows the body from the side."
+              },
+              {
+                "label": "Axial",
+                "correct": false,
+                "feedback": "The axial plane shows an oval torso viewed from the feet."
+              },
+              {
+                "label": "None, only on plain radiographs",
+                "correct": false,
+                "feedback": "CT planes include the sagittal plane, which shows the body from the side."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a practice head CT series, one image shows the head from the front with both sides looking symmetric. Which plane is it in?",
+            "options": [
+              {
+                "label": "Sagittal",
+                "correct": false,
+                "feedback": "Sagittal would show the head from the side, with asymmetric front and back halves."
+              },
+              {
+                "label": "Axial",
+                "correct": false,
+                "feedback": "Axial would show the head viewed from below as an oval."
+              },
+              {
+                "label": "Coronal",
+                "correct": true,
+                "feedback": "Right: a front view with symmetric sides is coronal, whether for the head or torso."
+              },
+              {
+                "label": "None: the head has no planes",
+                "correct": false,
+                "feedback": "All three anatomical planes apply to the entire body, including the head."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-06",
+      "code": "M28.06",
+      "title": "What Level Am I At?",
+      "objective": "Today you will learn to identify the body level of an axial slice using the anatomical landmarks visible on it.",
+      "competency": "Dizer a altura de um corte axial pela presença e pelo tamanho dos pulmões e pelas estruturas de referência do pescoço, abdome e pelve.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging lab, study workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I have two loose axial slices and need to tell which one is higher in the body. Without slice numbers, how do I figure it out?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Use what you can clearly see: the lungs and the spine, plus the landmarks you already know for each level."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Large lungs, small lungs, no lungs at all: each clue points to a different level."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Finding slice level by landmarks",
+        "body": "In the chest, the lungs appear as large dark areas. Because the diaphragm is dome-shaped, upper abdominal organs rise into the center of slices near it, shrinking the dark lung areas toward the edges. That rule holds from the mid-chest downward; high near the neck, the lungs are also small. Below the diaphragm, no lungs appear: the upper abdomen slice in this lesson has no dark lung areas, and its black spots are bowel gas. From head to toe: neck, chest, upper abdomen, pelvis.",
+        "keyPoints": [
+          "From mid-chest down: smaller lung areas mean a lower slice.",
+          "Below the diaphragm, lungs vanish; other landmarks show the level.",
+          "Head to toe: neck, chest, upper abdomen, pelvis."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall M10. Moving downward through an axial series, which landmark appears right after the heart?",
+          "options": [
+            {
+              "label": "The dome of the liver",
+              "correct": true,
+              "feedback": "Right: after the heart comes the dome of the liver, just below the diaphragm."
+            },
+            {
+              "label": "The kidneys on either side of the spine",
+              "correct": false,
+              "feedback": "The kidneys appear farther down, below the upper liver."
+            },
+            {
+              "label": "The aortic bifurcation into the iliac arteries",
+              "correct": false,
+              "feedback": "The aortic bifurcation is a much lower landmark, near L4."
+            },
+            {
+              "label": "The neck, with the thyroid gland",
+              "correct": false,
+              "feedback": "The neck sits above the heart, not below it as you move downward."
+            }
+          ],
+          "help": "Think back to the M10 head-to-toe landmark order.",
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Both of these axial CT slices come from the same series, from the mid-chest downward. Which one is higher in the body?",
+          "help": "Remember what happens to the lungs as slices approach the diaphragm.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-22-2",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Image A",
+              "imageId": "image:rtg-2026:m28:tc-axial-abdome-figado-01",
+              "correct": false,
+              "feedback": "This slice is lower: the dark lung areas have shrunk toward the edges because the slice sits closer to the diaphragm."
+            },
+            {
+              "label": "Image B",
+              "imageId": "image:rtg-2026:m28:tc-axial-torax-01",
+              "correct": true,
+              "feedback": "Right: the two dark lung areas are much larger, meaning this slice is farther above the diaphragm and higher in the body."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda is practicing how to tell slice level from individual slices. Help her place each one.",
+          "turns": [
+            {
+              "line": "I opened a slice and see two large dark areas, one on each side, and a bright spine in back. What level am I at?",
+              "options": [
+                {
+                  "label": "At the chest level: the dark areas are the lungs.",
+                  "correct": true,
+                  "reply": "So I am in the chest. If those areas shrink, am I moving lower?"
+                },
+                {
+                  "label": "In the pelvis, because the spine shows up in back.",
+                  "correct": false,
+                  "reply": "Wait, did we see large dark areas in the pelvis? I don't think so."
+                },
+                {
+                  "label": "At any level: every axial slice has dark areas like that.",
+                  "correct": false,
+                  "reply": "Oh, so you can't tell the level just by looking?"
+                }
+              ]
+            },
+            {
+              "line": "Another slice from a different series shows the bladder behind the pubic bone and both femoral heads. What level is this?",
+              "options": [
+                {
+                  "label": "In the neck, next to the trachea.",
+                  "correct": false,
+                  "reply": "Wait, I didn't see any trachea on this slice..."
+                },
+                {
+                  "label": "In the pelvis, below the abdomen.",
+                  "correct": true,
+                  "reply": "Got it, so this slice is much lower than the chest."
+                },
+                {
+                  "label": "In the upper abdomen, at the level of the spleen.",
+                  "correct": false,
+                  "reply": "Hmm, I didn't see a spleen on this slice, just the bladder and bone."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You used lung size and pelvic landmarks to identify each slice level.",
+          "feedbackIncorrect": "Reread the concept: large lungs indicate the chest, while the bladder and femoral heads indicate the pelvis.",
+          "help": "Look at which landmarks appear at each level: lungs, upper abdominal organs, or bladder?",
+          "sourceIds": [
+            "openstax-ap-22-2",
+            "openstax-ap-25-2",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "On a slice with no lungs, Duda is looking for the organ that sits posteriorly against the body wall on the patient's left side. Tap it.",
+          "imageId": "image:rtg-2026:m28:tc-axial-abdome-superior-01",
+          "regions": [
+            {
+              "label": "Liver",
+              "x": 0.0227,
+              "y": 0.2,
+              "width": 0.3682,
+              "height": 0.6526
+            },
+            {
+              "label": "Spleen",
+              "x": 0.8091,
+              "y": 0.5895,
+              "width": 0.1682,
+              "height": 0.2842,
+              "correct": true
+            },
+            {
+              "label": "Patient's left kidney",
+              "x": 0.6273,
+              "y": 0.6579,
+              "width": 0.1773,
+              "height": 0.1737
+            },
+            {
+              "label": "Vertebra",
+              "x": 0.4273,
+              "y": 0.6211,
+              "width": 0.1409,
+              "height": 0.3053
+            }
+          ],
+          "feedbackCorrect": "Right: the spleen sits posteriorly against the wall on the patient's left; the left kidney sits farther inward beside the spine.",
+          "feedbackIncorrect": "That structure does not sit posteriorly against the wall on the patient's left: check the side and which organ touches the wall.",
+          "help": "Look along the posterior outer edge on the patient's left side.",
+          "sourceIds": [
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "Put the slice levels in order from head to toe, as taught in this lesson.",
+          "items": [
+            "Neck: trachea, thyroid, and cervical vertebra",
+            "Chest: lungs as large dark areas",
+            "Upper abdomen: liver, stomach, and spleen",
+            "Pelvis: bladder, rectum, and femoral heads"
+          ],
+          "feedbackCorrect": "Right: from top to bottom come neck, chest, upper abdomen, and pelvis.",
+          "feedbackIncorrect": "Move from top to bottom through the body: the neck comes right below the head, and the pelvis is last.",
+          "help": "Start with the level closest to the head.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "openstax-ap-22-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can identify the body level of an axial slice from the lungs and anatomical landmarks: neck, chest, upper abdomen, and pelvis. Here you only orient the slice; interpreting findings on a real scan is outside what you practiced.",
+        "line": {
+          "speaker": "lia",
+          "text": "Level, plane, sides: once those three come naturally, any CT series makes sense."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "From the mid-chest downward, the dark lung areas shrink as slices approach the diaphragm. Why?",
+          "options": [
+            {
+              "label": "The patient breathes less on lower slices",
+              "correct": false,
+              "feedback": "The size of the dark areas reflects the slice level, not breathing."
+            },
+            {
+              "label": "Abdominal organs fill the center under the dome",
+              "correct": true,
+              "feedback": "Right: the diaphragm is dome-shaped, so abdominal organs rise into the center and push the lungs toward the edges."
+            },
+            {
+              "label": "The lungs end near the top of the chest",
+              "correct": false,
+              "feedback": "The lungs extend down to the diaphragm, and their bases appear on lower slices."
+            },
+            {
+              "label": "The spine grows larger and replaces the lungs",
+              "correct": false,
+              "feedback": "The spine does not expand into the lungs; organs beneath the diaphragm fill the center."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-22-2",
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "prompt": "An axial slice with no lungs shows, along the midline from front to back, the pubic bone, bladder, and rectum. What level is it?",
+          "options": [
+            {
+              "label": "Neck",
+              "correct": false,
+              "feedback": "The neck sits above the chest and shows the trachea and thyroid."
+            },
+            {
+              "label": "Chest",
+              "correct": false,
+              "feedback": "The chest shows large dark lung areas, and no lungs appear here."
+            },
+            {
+              "label": "Pelvis",
+              "correct": true,
+              "feedback": "Right: the pubic bone, bladder, and rectum identify the pelvis."
+            },
+            {
+              "label": "Upper abdomen",
+              "correct": false,
+              "feedback": "The upper abdomen shows the liver, stomach, and spleen rather than the bladder and rectum."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: above the chest sits the ..., and below the upper abdomen sits the pelvis.",
+          "item": {
+            "prompt": "Which body level sits directly above the chest?",
+            "options": [
+              {
+                "label": "The pelvis",
+                "correct": false,
+                "feedback": "The pelvis sits at the bottom of the torso."
+              },
+              {
+                "label": "The upper abdomen",
+                "correct": false,
+                "feedback": "The upper abdomen sits below the chest, not above it."
+              },
+              {
+                "label": "None: the chest is the highest level",
+                "correct": false,
+                "feedback": "The neck sits directly above the chest."
+              },
+              {
+                "label": "The neck",
+                "correct": true,
+                "feedback": "Right: the neck sits above the chest."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the workstation, Duda says a slice with small dark lung areas and a large organ on the patient's right must be near the diaphragm. Which answer agrees?",
+            "options": [
+              {
+                "label": "Near the diaphragm, between chest and abdomen",
+                "correct": true,
+                "feedback": "Right: small lung areas alongside an upper abdominal organ mark the chest-to-abdomen transition."
+              },
+              {
+                "label": "In the neck, because dark areas are visible",
+                "correct": false,
+                "feedback": "The neck has no lungs; its dark circle is the trachea."
+              },
+              {
+                "label": "In the pelvis, because there is a large organ",
+                "correct": false,
+                "feedback": "The pelvis has neither lungs nor that large right-sided organ."
+              },
+              {
+                "label": "In the mid-chest, where the lungs are large",
+                "correct": false,
+                "feedback": "In the mid-chest, the dark lung areas are large, not small."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-22-2",
+              "openstax-ap-23-6"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
