@@ -343,6 +343,18 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | 8 unidades acrescentam 460 KiB ao bytecode (180 KiB comprimido), cerca de 57 KiB por unidade | EUA-A5 | abaixo da estimativa da EUA-A4; reavaliar na EUA-A10 |
 | O `app-quality` passou a 6 s do teto de 180 s com a máquina quase livre | EUA-B5 | merge da PR 92 (teto de 300 s) deixa de ser opcional |
 
+### Achados fora de rodada
+
+Origem: e-mail do Google Play ao dono, de 2026-11-26, lido pelo controlador em
+2026-12-02. O texto das leis e a documentação da API 0.0.5 **não foram
+verificados**; o que está abaixo é o que o e-mail afirma.
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| A matriz de conformidade não tem linha para a Alabama HB 161, que o Google Play lista entre as leis de idade em loja; o e-mail não dá data | e-mail do Google Play | EUA-B7a acrescenta a linha à matriz, com fonte primária e data |
+| A matriz cobre só os EUA, e o Radiant para Android já está publicado no Brasil: a partir de janeiro de 2027 o Google Play compartilha indicadores de idade pela API Play Age Signals para todos os usuários no Brasil (ECA Digital). Não depende do lançamento nos EUA | e-mail do Google Play | EUA-B7a acrescenta a linha: o Radiant (13+, estudantes e profissionais de radiologia) entra no alcance da lei? Se entrar, o que deve fazer com o sinal? A resposta vai ao advogado (D4), junto com a D11 |
+| A linha do Google Play na matriz cita a API para Texas, Utah, Louisiana e Califórnia; a versão 0.0.5 vale no mundo todo e traz um método que diz se o compartilhamento obrigatório se aplica ao usuário. O app não usa a API (0 ocorrências no código) e o Google não exige o uso | e-mail do Google Play | EUA-B7a atualiza a linha; sem mudança na 1ª onda, que é só iOS (D7) |
+
 ## 6. O que o pedido não citava e entrou no plano
 
 - **Marca.** "RadiAnt" já existe em radiologia; a checagem está na EUA-B1 (D2).
