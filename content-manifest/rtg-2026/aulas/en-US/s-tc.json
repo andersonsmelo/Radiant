@@ -1,0 +1,2758 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-tc",
+    "code": "S-TC",
+    "title": "Computed Tomography Deep Dive",
+    "summary": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation."
+  },
+  "sources": [
+    {
+      "id": "statpearls-tc-fisica",
+      "title": "Computed Tomography Instrumentation and Physics (StatPearls)",
+      "publisher": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK597347/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "statpearls-contraste-iv",
+      "title": "Intravenous Contrast Media in Medical Imaging (StatPearls)",
+      "publisher": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557794/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-tc-torax",
+      "title": "Chest CT",
+      "publisher": "RadiologyInfo (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/chestct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "esur-extravasamento-2022",
+      "title": "Intravenous contrast medium extravasation: systematic review and updated ESUR Contrast Media Safety Committee Guidelines",
+      "publisher": "European Radiology, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038843/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-ctdi",
+      "title": "CT dose index",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/ct-dose-index-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-artefatos-tc",
+      "title": "CT artifacts",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/ct-artifacts",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "burbridge-mah-tc",
+      "title": "Computed Tomography (CT), em Undergraduate Diagnostic Imaging Fundamentals",
+      "publisher": "Burbridge e Mah, via LibreTexts",
+      "url": "https://med.libretexts.org/Bookshelves/Allied_Health/Undergraduate_Diagnostic_Imaging_Fundamentals_(Burbridge_and_Mah)/03%3A_Principles_of_Imaging_Techniques/3.06%3A_Computed_Tomography_(CT)",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licença CC BY-NC-SA 4.0 declarada na página; só consulta de fatos, com redação própria."
+    },
+    {
+      "id": "mccollough-2011-ctdi",
+      "title": "CT Dose Index and Patient Dose: They Are Not the Same Thing",
+      "publisher": "Radiology, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3079120",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-angio-tc",
+      "title": "CT Angiography (CTA)",
+      "publisher": "RadiologyInfo (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/angioct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-hu",
+      "title": "Hounsfield unit",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/hounsfield-unit",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta de fatos com redação própria; sem reprodução de texto."
+    },
+    {
+      "id": "tanabe-2022-kernel",
+      "title": "Kernel Conversion for Robust Quantitative Measurements of Archived Chest Computed Tomography Using Deep Learning-Based Image-to-Image Translation",
+      "publisher": "Frontiers in Artificial Intelligence, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8801695/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licença CC BY declarada na página; só consulta de fatos, com redação própria."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: papéis, acompanhantes, EPI, monitoração, sinalização, qualidade, rejeitos; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de proteção (justificação, otimização, limites, exposição médica, mulheres grávidas, área controlada, monitoração); consulta para fatos, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-tc-01",
+      "code": "S-TC.01",
+      "title": "Cross-Sectional Review and Safety",
+      "objective": "Today you will verify side, plane, and HU values on a series and know what to report to the team before moving on.",
+      "competency": "Retomar a leitura seccional e reconhecer as regras de sala que pedem parar e avisar a equipe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated CT lab, start of shift",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, it has been a while since I looked at CT. I open a series and immediately forget which side I am looking at."
+          },
+          {
+            "speaker": "caio",
+            "text": "Totally normal. Before anything detailed, I reset to the basics: side, plane, and number. And the room has its own rules."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If one of those checks does not add up, what comes first: fixing it or telling someone?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Side, plane, number, and room rules",
+        "body": "Side: the viewer stands at the foot of the table, so the patient's right appears on the left of the screen. Plane: coronal and sagittal planes come from axial data, with no new exposure. Number: lung is -950 to -650 HU, fat near -100, soft tissue 25 to 50 by organ, and bone hundreds of HU or more. Room rules: one patient at a time; a companion stays only if essential, as a willing, briefed, shielded, nonpregnant adult; avoid a child if another adult can help; report possible pregnancy first. If something is off: stop, describe without interpreting, alert the team, and follow their guidance.",
+        "keyPoints": [
+          "The patient's right side appears on the left of the screen.",
+          "Coronal and sagittal planes come from axial data, with no new exposure.",
+          "Something is off: stop, describe, alert the team, and follow guidance."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M10 you learned the axial series convention. With the viewer at the foot of the table, where does the patient's right side appear?",
+          "options": [
+            {
+              "label": "On the right of the screen",
+              "correct": false,
+              "feedback": "That goes against the convention. Remember: the viewer looks from the foot of the table, facing the patient."
+            },
+            {
+              "label": "On the left of the screen",
+              "correct": true,
+              "feedback": "Right. The viewer looks from the feet toward the head, so the patient's right side sits on the viewer's left."
+            },
+            {
+              "label": "At the top of the screen",
+              "correct": false,
+              "feedback": "Patient laterality is not read at the top of the screen. Check the left and right edges instead."
+            },
+            {
+              "label": "At the bottom of the screen",
+              "correct": false,
+              "feedback": "The question asks about right and left, which are read along the side edges, not at the bottom."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ],
+          "help": "Picture yourself standing at the foot of the table, facing someone lying supine."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "You are checking reference values on a noncontrast training series. Match each material to the value taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Lung",
+              "right": "Between -950 and -650 HU"
+            },
+            {
+              "left": "Fat",
+              "right": "Near -100 HU"
+            },
+            {
+              "left": "Soft tissue",
+              "right": "Between 25 and 50 HU"
+            },
+            {
+              "left": "Bone",
+              "right": "Hundreds of HU or more"
+            }
+          ],
+          "feedbackCorrect": "Scale refreshed: lung well below zero, fat just below zero, soft tissue slightly above, and bone far above.",
+          "feedbackIncorrect": "Review the order on the scale: materials with more air fall further below zero, and denser materials sit higher.",
+          "help": "Start with the two ends of the scale: the most air-filled material and the densest one.",
+          "sourceIds": [
+            "radiopaedia-hu"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "A check does not match at the training workstation. Put the actions in the order taught in this lesson.",
+          "items": [
+            "Stop what you were doing",
+            "Describe what you saw, without interpreting",
+            "Bring the description to the team",
+            "Proceed only with the guidance received"
+          ],
+          "feedbackCorrect": "That is the sequence: stop first, describe without interpreting, bring it to the team, and move forward only with guidance.",
+          "feedbackIncorrect": "Check again: nothing moves ahead before stopping, and proceeding is always the last step, after receiving guidance.",
+          "help": "Think about what stops an error from spreading and what the team needs before they can help.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In simulation, mock patient Ms. Marta is already on the table and says: \"My period is late. Could that be a problem?\" The mock chart does not list this information, and the exam is ready on the console.",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Proceed, since the exam order already authorized the scan",
+              "correct": false,
+              "feedback": "The order was written without this information. Follow the room rule: possible pregnancy must reach the team before scanning."
+            },
+            {
+              "label": "Tell her CT dose is low and continue prepping the exam",
+              "correct": false,
+              "feedback": "Reassuring her with a risk judgment is not your role. Pause and bring what she said to the team who can evaluate it."
+            },
+            {
+              "label": "Cancel the exam and ask her to come back another day",
+              "correct": false,
+              "feedback": "Canceling is also deciding on your own. Revisit your role: pause and notify the team."
+            },
+            {
+              "label": "Pause prep and alert the team before any exposure",
+              "correct": true,
+              "feedback": "Right. Possible pregnancy must be reported before the exam. The team evaluates it, and you make sure the information reaches them."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "radiologyinfo-tc-torax"
+          ],
+          "help": "What does the room rule require for possible pregnancy, and who needs to hear it?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "At the training workstation, an axial shoulder series shows the letter L on the left of the screen and R on the right. R marks the patient's right side; L marks the left. The mock order requests the patient's left shoulder, and the series is ready to archive.",
+          "prompt": "What do you do with this series?",
+          "options": [
+            {
+              "label": "Describe the reversed letters to the team and wait before archiving",
+              "correct": true,
+              "feedback": "Right. The markers go against the convention, and patient laterality is at stake. You describe it; the team verifies."
+            },
+            {
+              "label": "Flip the image on the workstation and archive the corrected series",
+              "correct": false,
+              "feedback": "Flipping it yourself can create a side error instead of fixing one. Stop and bring the discrepancy to the team."
+            },
+            {
+              "label": "Archive it, since the anatomical region matches the exam order",
+              "correct": false,
+              "feedback": "The region matches, but laterality is not confirmed. Check the convention again: the letters are reversed."
+            },
+            {
+              "label": "Change the side on the order form to match what looks right",
+              "correct": false,
+              "feedback": "You never alter an order based on a guess. Follow the sequence: stop, describe, and report to the team."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "iaea-ssg46-2018"
+          ],
+          "help": "Compare the letters against the axial convention and think about who can verify the discrepancy."
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can review side, plane, and HU values on a described series and recognize when a room rule calls for stopping, describing, and alerting the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Reviewing the basics before moving ahead saves the team from plenty of surprises."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Mock patient Mr. Alceu asks for his 8-year-old grandson to stay in the room to calm him during the scan. His adult daughter is also there. What do you do?",
+          "options": [
+            {
+              "label": "Let him stay, as long as he wears a protective garment",
+              "correct": false,
+              "feedback": "Shielding helps, but it does not change who should be avoided in this role. Review who can serve as a companion."
+            },
+            {
+              "label": "Agree, since it is Mr. Alceu's first CT scan",
+              "correct": false,
+              "feedback": "A first scan does not change the rule: avoid using a child in that role whenever another adult is available."
+            },
+            {
+              "label": "Avoid involving the grandson and bring the request to the team",
+              "correct": true,
+              "feedback": "Right. A child is avoided in that role whenever someone else is available. The team decides if a willing adult can stay or use another option."
+            },
+            {
+              "label": "Approve it, since the boy is a family member",
+              "correct": false,
+              "feedback": "Being related does not change the safeguard. A companion must be a willing, briefed, shielded adult."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "A classmate suggests repeating a training scan just to get the sagittal plane. What do you bring up with the team?",
+          "options": [
+            {
+              "label": "The sagittal plane comes from axial data, with no new exposure",
+              "correct": true,
+              "feedback": "Right. Coronal and sagittal planes are computed from the axial data, so needing another plane does not require a repeat scan."
+            },
+            {
+              "label": "The sagittal plane requires a new scan with different positioning",
+              "correct": false,
+              "feedback": "That would expose the patient again unnecessarily. Remember where coronal and sagittal planes come from."
+            },
+            {
+              "label": "The sagittal plane is only available with a lung window",
+              "correct": false,
+              "feedback": "Windowing is a display setting that works on any plane. It does not restrict whether a sagittal plane exists."
+            },
+            {
+              "label": "The sagittal plane requires a different IV contrast agent",
+              "correct": false,
+              "feedback": "Creating another plane is a calculation from data already acquired. Contrast is not part of that step."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: in the axial convention, the viewer stands at the ... of the table.",
+          "item": {
+            "prompt": "Where does the viewer look from in the axial series convention?",
+            "options": [
+              {
+                "label": "From the head of the table",
+                "correct": false,
+                "feedback": "From the head, the patient's sides would appear flipped compared with the standard convention."
+              },
+              {
+                "label": "From the patient's right side",
+                "correct": false,
+                "feedback": "That would be a side view, whereas an axial slice is viewed along the length of the body."
+              },
+              {
+                "label": "From the foot of the table",
+                "correct": true,
+                "feedback": "Right. Looking from the feet toward the head puts the patient's right side on the left of the screen."
+              },
+              {
+                "label": "From directly above the patient",
+                "correct": false,
+                "feedback": "Directly above is not the standard viewpoint. The convention looks along the body from one end of the table."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a training scenario, another mock patient walks into the exam room to sit and wait while the first is on the table. What does the room rule require?",
+            "options": [
+              {
+                "label": "They can stay if they wear a protective apron",
+                "correct": false,
+                "feedback": "An apron does not change the rule. Only one patient stays in the exam room at a time."
+              },
+              {
+                "label": "They can stay if they sit far from the gantry",
+                "correct": false,
+                "feedback": "Distance does not override the rule. The issue is who is allowed inside the room during a scan."
+              },
+              {
+                "label": "They cannot stay: alert the team",
+                "correct": true,
+                "feedback": "Right. Another patient is treated as a member of the public and waits outside where the facility designates. Alert the team to arrange waiting."
+              },
+              {
+                "label": "They can stay if the exposure is very short",
+                "correct": false,
+                "feedback": "Exposure length does not change the rule. Review the room rule for patients waiting."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte axial esquemático com um observador ao pé da mesa e uma seta do lado direito do paciente até a margem esquerda da tela.",
+        "Porta de sala com as regras: um paciente por vez, acompanhante só se imprescindível, gravidez informada antes."
+      ]
+    },
+    {
+      "id": "s-tc-02",
+      "code": "S-TC.02",
+      "title": "Instrumentation and Acquisition",
+      "objective": "Today you will trace the x-ray beam from tube to detectors and explain what pitch compares.",
+      "competency": "Relacionar componentes do tomógrafo à sua função e interpretar o pitch como relação entre mesa e feixe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "CT scanner model in the lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The model has a filter, collimator, detector... I memorized the names, but I keep mixing up what each part does."
+          },
+          {
+            "speaker": "caio",
+            "text": "Memorizing names does not help much. I trace the beam path, part by part. It is much harder to lose track."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So before the beam even reaches the patient, what has already changed in it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The beam path and pitch",
+        "body": "Follow the beam path. The x-ray tube produces x-rays, and tube voltage and current set the beam intensity. The filter removes low-energy photons, lowering dose and reducing beam hardening. The collimator reduces scatter radiation and defines the beam and slice thickness. Detectors convert incoming x-rays into a signal, and the computer reconstructs the slices. The tube and detectors rotate inside the gantry. In helical mode, the table moves while the assembly rotates. Pitch divides table travel per rotation by beam width: 1 gives no overlap; below 1 overlaps; above 1 leaves gaps.",
+        "keyPoints": [
+          "Tube, filter, collimator, detectors, computer.",
+          "Collimator: beam shape and slice thickness.",
+          "Pitch: table travel per rotation divided by beam width."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M10 you saw CT geometry. What happens to the x-ray tube and detectors during acquisition?",
+          "options": [
+            {
+              "label": "They rotate around the patient inside the gantry",
+              "correct": true,
+              "feedback": "Right. The gantry houses both components, and they rotate around the patient together."
+            },
+            {
+              "label": "They stay still while only the table moves forward",
+              "correct": false,
+              "feedback": "The table can move, but measurements from many angles come from rotation. Review M10."
+            },
+            {
+              "label": "Only the tube rotates, while detectors sit in the table",
+              "correct": false,
+              "feedback": "The detectors are not in the table: they sit inside the gantry along with the x-ray tube."
+            },
+            {
+              "label": "They spin in opposite directions outside the gantry",
+              "correct": false,
+              "feedback": "Both sit inside the gantry and rotate together as a single assembly. Check again."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Think about how the scanner collects measurements from many angles around the body."
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Predict from this model: in one rotation, the table travels twice the beam width. What is the pitch?",
+          "options": [
+            {
+              "label": "0.5, half a beam width per rotation",
+              "correct": false,
+              "feedback": "That ratio is flipped. The table travels more than one beam width, so the result is greater than 1."
+            },
+            {
+              "label": "1, one beam width per rotation",
+              "correct": false,
+              "feedback": "A pitch of 1 means the table travels exactly one beam width. Here it travels twice that."
+            },
+            {
+              "label": "4, twice the width squared",
+              "correct": false,
+              "feedback": "Pitch is a simple division with no squaring. Remember: table travel per rotation divided by beam width."
+            },
+            {
+              "label": "2, two beam widths per rotation",
+              "correct": true,
+              "feedback": "Right. Pitch divides table travel by beam width. This is a model calculation, not a setting to apply."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Set up the fraction: which distance goes on top and which goes on the bottom?"
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each CT scanner component to the role taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Filter",
+              "right": "Removes low-energy photons"
+            },
+            {
+              "left": "Collimator",
+              "right": "Defines the beam and slice thickness"
+            },
+            {
+              "left": "Detectors",
+              "right": "Convert x-rays into a signal"
+            },
+            {
+              "left": "Gantry",
+              "right": "Houses the tube and detectors"
+            }
+          ],
+          "feedbackCorrect": "Map complete: the filter shapes beam energy, the collimator shapes beam geometry, detectors measure, and the gantry supports the assembly.",
+          "feedbackIncorrect": "Retrace the beam path. The filter and collimator act before measurement, detectors measure, and the gantry is the housing.",
+          "help": "Ask for each part: does it shape the beam, measure the beam, or house the assembly?",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Follow the beam in the order taught in this lesson, from x-ray production to finished slice.",
+          "items": [
+            "Tube produces the x-rays",
+            "Filter removes low-energy photons",
+            "Collimator defines the beam",
+            "Detectors convert incoming rays into a signal",
+            "Computer reconstructs the slices"
+          ],
+          "feedbackCorrect": "Right path: the beam starts at the tube, is filtered and collimated, reaches the detectors, and becomes a slice in the computer.",
+          "feedbackIncorrect": "Check again: the slice is last and depends on the signal, which depends on the beam. Start at the tube and move forward.",
+          "help": "Start where the x-rays are produced and finish with what appears on screen.",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In simulation, the mock equipment log shows that the constancy test, a routine check of equipment parameters, is overdue. Caio has not arrived yet, and the group wants to start right away.",
+          "prompt": "What do you do about the equipment log?",
+          "options": [
+            {
+              "label": "Ignore the log and start, since the exercise is simple",
+              "correct": false,
+              "feedback": "The log flags something that can affect quality, whether the exercise is simple or not. Report it before starting."
+            },
+            {
+              "label": "Hold off and report the log entry to supervision",
+              "correct": true,
+              "feedback": "Right. Any circumstance that could affect quality or safety is reported right away. What to do with the scanner is the facility's decision."
+            },
+            {
+              "label": "Run a test myself and record the result in the log",
+              "correct": false,
+              "feedback": "Testing and logging on your own creates an unverified record. Bring the log to supervision."
+            },
+            {
+              "label": "Start anyway and check later if the image looks fine",
+              "correct": false,
+              "feedback": "A nice-looking image does not replace a constancy test. Remember what is expected: report the issue right away."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ],
+          "help": "Who in the department needs to know about this, and when?"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can follow the beam part by part, state what each component does, and read pitch as the ratio between table travel and beam width.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the scan room, knowing the beam path makes every system alert easier to understand."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda wrote in her notes that the beam filter reconstructs the slices. What correction do you suggest?",
+          "options": [
+            {
+              "label": "It defines the beam and the slice thickness",
+              "correct": false,
+              "feedback": "Defining the beam and slice thickness is the collimator's job. Review what changes when the beam passes through the filter."
+            },
+            {
+              "label": "It converts incoming x-rays into an electrical signal",
+              "correct": false,
+              "feedback": "Converting x-rays into a signal is the detectors' job. The filter acts much earlier, right near the tube."
+            },
+            {
+              "label": "It houses the scanner's tube and detectors",
+              "correct": false,
+              "feedback": "Housing the tube and detectors is the gantry's role. Retrace the beam path."
+            },
+            {
+              "label": "It removes low-energy photons from the beam",
+              "correct": true,
+              "feedback": "Right. The filter acts on the beam before any slice exists, removing low-energy photons."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "A simulated acquisition log shows a pitch below 1. What does that tell you about the table?",
+          "options": [
+            {
+              "label": "It travels more than one beam width per rotation",
+              "correct": false,
+              "feedback": "That would give a pitch above 1. Review the ratio: table travel per rotation divided by beam width."
+            },
+            {
+              "label": "It travels less than one beam width per rotation",
+              "correct": true,
+              "feedback": "Right. A pitch below 1 means table travel is less than the beam width, creating overlap."
+            },
+            {
+              "label": "It stays stationary during the entire acquisition",
+              "correct": false,
+              "feedback": "A stationary table gives no travel per rotation. Here the value describes how far the table moves."
+            },
+            {
+              "label": "It travels exactly one beam width per rotation",
+              "correct": false,
+              "feedback": "That defines a pitch of 1, not a value below 1."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: pitch is table travel per rotation divided by beam ...",
+          "item": {
+            "prompt": "What goes in the denominator of pitch?",
+            "options": [
+              {
+                "label": "Table thickness",
+                "correct": false,
+                "feedback": "The table enters the formula through its travel distance, not its thickness. Review the definition."
+              },
+              {
+                "label": "Rotation time",
+                "correct": false,
+                "feedback": "Time does not appear in this ratio. Pitch compares two distances."
+              },
+              {
+                "label": "Tube current value",
+                "correct": false,
+                "feedback": "Tube current affects beam intensity, not pitch. Review the comparison between table and beam."
+              },
+              {
+                "label": "Beam width",
+                "correct": true,
+                "feedback": "Right. Pitch equals table travel per rotation divided by beam width."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "You paint a wall with a roller, advancing less than the roller's width on each pass. Which CT situation matches this?",
+            "options": [
+              {
+                "label": "Pitch above 1, with no overlap",
+                "correct": false,
+                "feedback": "Advancing more than the roller's width would match pitch above 1. On this wall, each pass advances less."
+              },
+              {
+                "label": "Pitch below 1, with overlap",
+                "correct": true,
+                "feedback": "Right. Because each pass advances less than the roller's width, the strips overlap, just like pitch below 1."
+              },
+              {
+                "label": "Pitch equal to 1, with no overlap",
+                "correct": false,
+                "feedback": "At pitch 1, advance equals width. On this wall, the advance is less than the roller's width."
+              },
+              {
+                "label": "Pitch of zero, with a stationary table",
+                "correct": false,
+                "feedback": "The roller still advances on each pass, even if only slightly. A stationary table does not fit this scene."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte lateral do gantry com o feixe saindo do tubo, passando por filtro e colimador, atravessando o corpo e chegando aos detectores.",
+        "Três hélices em volta de um cilindro: pitch abaixo de 1, igual a 1 e acima de 1."
+      ]
+    },
+    {
+      "id": "s-tc-03",
+      "code": "S-TC.03",
+      "title": "Parameters, Image Quality, and Dose Indicators",
+      "objective": "Today you will predict how mAs, kV, pitch, and slice thickness shift noise, iodine visibility, and dose indicators without changing settings.",
+      "competency": "Prever o sentido das relações entre parâmetros, qualidade e indicadores no protocolo aprovado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Classroom, mock dose reports on the desk",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If higher tube current gives less noise, why not always set it to the maximum?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question. What else rises along with tube current? And who sets that balance in the department?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's look at every setting this way: what it gains and what it costs."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Every setting comes at a cost",
+        "body": "Every setting has a trade-off, and the facility's approved protocol sets them. Higher mA or mAs gives less noise and higher dose. In this model alone, with everything else equal, quadrupling tube current doubles the signal-to-noise ratio and quadruples dose. Higher kV tends to give less noise with higher dose; lower kV makes iodine more visible. CTDIvol equals CTDIw divided by pitch: for the same CTDIw, higher pitch gives lower CTDIvol; lower pitch produces fewer interpolation artifacts. Thinner slices give more detail and more noise. CTDIvol and DLP indicate scanner output, not patient dose.",
+        "keyPoints": [
+          "Higher mAs: less noise, higher dose.",
+          "Lower kV: iodine becomes more visible.",
+          "CTDIvol and DLP indicate scanner output, not patient dose."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M10 you saw DLP on the dose report. How does it relate to CTDIvol?",
+          "options": [
+            {
+              "label": "It is CTDIvol divided by pitch",
+              "correct": false,
+              "feedback": "That division happens one step earlier: CTDIw divided by pitch gives CTDIvol. Review what goes into DLP."
+            },
+            {
+              "label": "It is CTDIvol plus series image noise",
+              "correct": false,
+              "feedback": "Noise describes image quality and is not part of DLP. Look at the unit mGy·cm for a clue."
+            },
+            {
+              "label": "It is CTDIvol times scan length",
+              "correct": true,
+              "feedback": "Right. That is why a longer scan range increases DLP even when CTDIvol stays the same."
+            },
+            {
+              "label": "It is CTDIvol adjusted for patient weight",
+              "correct": false,
+              "feedback": "These indicators do not account for patient size. Remember: they describe scanner output."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi"
+          ],
+          "help": "The unit for DLP is mGy·cm. Where does that cm come from?"
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Make a prediction. On a phantom, only tube current goes up while everything else stays the same. What changes?",
+          "options": [
+            {
+              "label": "Less noise and higher dose",
+              "correct": true,
+              "feedback": "Right. More photons improve the signal-to-noise ratio, and dose rises along with tube current."
+            },
+            {
+              "label": "More noise and lower dose",
+              "correct": false,
+              "feedback": "That is the opposite direction: it would happen if tube current dropped. Check both arrows again."
+            },
+            {
+              "label": "Less noise and lower dose",
+              "correct": false,
+              "feedback": "Lower noise comes at a cost. Dose does not drop when tube current increases."
+            },
+            {
+              "label": "More noise and higher dose",
+              "correct": false,
+              "feedback": "Dose does rise, but noise drops because more photons reach the detector."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Think about how many photons reach the detector when tube current increases."
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each change to the effect taught in this lesson, with everything else equal.",
+          "pairs": [
+            {
+              "left": "Higher mAs",
+              "right": "Less noise and higher dose"
+            },
+            {
+              "left": "Lower kV",
+              "right": "Iodine more visible"
+            },
+            {
+              "left": "Higher pitch, same CTDIw",
+              "right": "Lower CTDIvol"
+            },
+            {
+              "left": "Thinner slice",
+              "right": "More detail and more noise"
+            }
+          ],
+          "feedbackCorrect": "All four relationships in place. They explain what you see, while the approved protocol sets the values.",
+          "feedbackIncorrect": "Take one arrow at a time. Start with mAs and thin slices, then place kV and pitch.",
+          "help": "For each change, ask: what does it improve and what does it cost?",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In simulation, Duda reads a series dose report and sees the CTDIvol. Mock patient Mr. Jorge asks: \"How much radiation did I get?\" Duda is about to read that number back to him.",
+          "prompt": "What guidance do you give Duda?",
+          "options": [
+            {
+              "label": "The index shows scanner output: bring his question to the team",
+              "correct": true,
+              "feedback": "Right. CTDIvol is an output index for comparison, not his absorbed dose, which also depends on body size. His question belongs with the team."
+            },
+            {
+              "label": "Give him the CTDIvol, since that is the dose he received",
+              "correct": false,
+              "feedback": "CTDIvol is not the dose to the person on the table. Revisit what the index describes and refer his question to the team."
+            },
+            {
+              "label": "Add CTDIvol and DLP together and tell him the total",
+              "correct": false,
+              "feedback": "Adding those two has no physical meaning, and estimating patient dose is not a student's role."
+            },
+            {
+              "label": "Tell him the dose was zero so he does not worry",
+              "correct": false,
+              "feedback": "That would be untrue. Supporting him means listening and passing his question to the team without making up a number."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "mccollough-2011-ctdi",
+            "iaea-ssg46-2018"
+          ],
+          "help": "Does the index describe the patient or the scanner? And who answers Mr. Jorge?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Two simulated series of the same region have the same CTDIvol. Series B has a much higher DLP than Series A. The values for mAs, kV, and pitch are identical on both reports.",
+          "prompt": "What technical difference explains this?",
+          "options": [
+            {
+              "label": "Series B was displayed with a wider window",
+              "correct": false,
+              "feedback": "Windowing is a display adjustment and does not enter any dose indicator. Review what makes up DLP."
+            },
+            {
+              "label": "Series B used a much higher pitch",
+              "correct": false,
+              "feedback": "The case states that pitch is the same. Also, pitch affects CTDIvol, which is identical in both series."
+            },
+            {
+              "label": "Series B covered a longer scan range",
+              "correct": true,
+              "feedback": "Right. With CTDIvol identical, scan length is the remaining factor that explains a higher DLP."
+            },
+            {
+              "label": "Series B shows less noise on the image",
+              "correct": false,
+              "feedback": "Noise is an image quality feature and does not enter the DLP formula. Review its two terms."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi"
+          ],
+          "help": "Write DLP as a product. If one factor is equal, which one is left?"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can predict how mAs, kV, pitch, slice thickness, and dose indicators relate, and separate what the report says about the scanner from what it does not say about the patient.",
+        "line": {
+          "speaker": "lia",
+          "text": "Understanding the relationship is yours. Changing the value belongs to the approved protocol and the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Noise on a training series catches your eye. A classmate suggests raising mAs in the protocol for the next scan without telling anyone. How do you respond?",
+          "options": [
+            {
+              "label": "Raise mAs, since more current always improves the scan",
+              "correct": false,
+              "feedback": "Less noise comes with higher dose, and changing settings is not your role. Remember who defines the protocol."
+            },
+            {
+              "label": "The facility owns the protocol: describe the noise to the team",
+              "correct": true,
+              "feedback": "Right. The team follows the facility's protocols. You describe what you saw, and those qualified to evaluate decide."
+            },
+            {
+              "label": "Lower kV, since that removes noise from the image",
+              "correct": false,
+              "feedback": "The direction is flipped: in this lesson, higher kV reduces noise. And adjusting parameters is not yours to do."
+            },
+            {
+              "label": "Change the window and log that the noise was corrected",
+              "correct": false,
+              "feedback": "Windowing changes display, not acquisition, and that log entry would be false. Describe it to the team."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "In this model, with everything else equal, tube current is quadrupled. What happens to the signal-to-noise ratio?",
+          "options": [
+            {
+              "label": "It quadruples",
+              "correct": false,
+              "feedback": "Dose is what quadruples in this model. The signal-to-noise ratio rises by a smaller factor."
+            },
+            {
+              "label": "It drops by half",
+              "correct": false,
+              "feedback": "More photons improve the ratio rather than worsening it. Check the direction again."
+            },
+            {
+              "label": "It stays the same",
+              "correct": false,
+              "feedback": "The ratio changes because more photons reach the detector. Check how much it rises in the model."
+            },
+            {
+              "label": "It doubles",
+              "correct": true,
+              "feedback": "Right. The ratio improves much less than the current rises: four times the current gives twice the signal-to-noise ratio."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: with higher mAs and everything else equal, image noise ...",
+          "item": {
+            "prompt": "With higher mAs and everything else unchanged, what does image noise do?",
+            "options": [
+              {
+                "label": "It increases",
+                "correct": false,
+                "feedback": "That would be the effect of using lower mAs. Think about what happens to the photon count."
+              },
+              {
+                "label": "It decreases",
+                "correct": true,
+                "feedback": "Right. More photons reach the detector so noise drops, while dose goes up."
+              },
+              {
+                "label": "It stays unchanged",
+                "correct": false,
+                "feedback": "mAs has a direct effect on noise. Review the signal-to-noise relationship."
+              },
+              {
+                "label": "It disappears completely",
+                "correct": false,
+                "feedback": "Noise drops, but it never vanishes completely. Some always remains, and the cost of lowering it is dose."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a phone, a low-light photo looks grainy; with more light, the graininess drops. Which CT relationship works the same way?",
+            "options": [
+              {
+                "label": "Thinner slices give less noise, like bright light",
+                "correct": false,
+                "feedback": "Thinner slices bring more noise, not less. Review the direction of that relationship."
+              },
+              {
+                "label": "Wider window sends fewer photons to the detector",
+                "correct": false,
+                "feedback": "Windowing only affects display and does not change how many photons arrived. Look for what changes the signal."
+              },
+              {
+                "label": "Higher kV makes iodine more visible on the image",
+                "correct": false,
+                "feedback": "That direction is reversed: lower kV makes iodine more visible. Here, focus on the amount of signal."
+              },
+              {
+                "label": "More photons give less noise, as with higher mAs",
+                "correct": true,
+                "feedback": "Right. In both cases, more signal reaching the sensor makes the image less grainy."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Painel com quatro alavancas (mAs, kV, pitch, espessura) e, para cada uma, setas de ruído e de indicador; a etiqueta \"protocolo aprovado\" trava todas.",
+        "Duas barras de faixa varrida com o mesmo CTDIvol e áreas diferentes representando o DLP."
+      ]
+    },
+    {
+      "id": "s-tc-04",
+      "code": "S-TC.04",
+      "title": "Deepening Reconstruction and Display",
+      "objective": "Today you will compare kernel, reconstruction method, and display field of view across described series and explain what changes.",
+      "competency": "Prever o efeito de kernel, método de reconstrução e campo de visão em séries descritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Lab viewing workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Two series from the same training scan: one looks smooth, the other grainy with super crisp edges. Same window. What changed?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Check the reconstruction filter label. I always check that before thinking about radiation."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If there was only one acquisition, what kind of difference is between them?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Kernel, method, and field of view",
+        "body": "The computer turns measurements into slices. Filtered back projection is still used; iterative reconstruction compares calculated projections with measured data and reduces noise; deep-learning reconstruction also reduces noise and artifacts. The reconstruction filter, or kernel, trades detail against noise: a smooth kernel gives less noise and less detail, common for soft tissues; a sharp kernel gives more detail and, by comparison, more noise, common for bone. Increasing the display field of view makes pixels larger and lowers spatial resolution. If a required reconstruction is missing, describe the gap to the team and ask how to proceed.",
+        "keyPoints": [
+          "Smooth kernel: less noise, less detail.",
+          "Sharp kernel: more detail, more noise, common for bone.",
+          "Larger display field of view: larger pixel, lower resolution."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling the previous lesson: an acquisition is reconstructed with thinner slices. What tends to happen?",
+          "options": [
+            {
+              "label": "Less detail and less noise",
+              "correct": false,
+              "feedback": "That is the effect of thicker slices. Review what changes inside a thinner voxel."
+            },
+            {
+              "label": "More detail and more noise",
+              "correct": true,
+              "feedback": "Right. A thinner voxel mixes fewer tissues together and collects less signal."
+            },
+            {
+              "label": "More detail and less noise",
+              "correct": false,
+              "feedback": "Detail improves, but signal per voxel drops so noise increases. You do not get both gains together."
+            },
+            {
+              "label": "Less detail and more noise",
+              "correct": false,
+              "feedback": "Thin slices do not lose detail; they mix fewer tissues. Check both arrows again."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Think about how much tissue and how much signal fit inside a thin voxel."
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Make a prediction. Two training series share the same acquisition and window: one uses a smooth kernel, the other a sharp kernel. What will the sharp-kernel series tend to show?",
+          "options": [
+            {
+              "label": "Less detail and less noise",
+              "correct": false,
+              "feedback": "That describes the smooth kernel. Review both sides of the trade-off."
+            },
+            {
+              "label": "More detail and lower dose",
+              "correct": false,
+              "feedback": "The kernel belongs to reconstruction, and this case has only one acquisition. Review what it actually trades."
+            },
+            {
+              "label": "More noise and higher dose",
+              "correct": false,
+              "feedback": "The acquisition is identical, so dose does not change. Look for what the kernel really trades."
+            },
+            {
+              "label": "More detail and more noise",
+              "correct": true,
+              "feedback": "Right. A sharp kernel increases spatial resolution and, by comparison, makes the background look grainier."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "The kernel acts after acquisition. What does it trade for what?"
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each reconstruction feature to the effect taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Smooth kernel",
+              "right": "Less noise, less detail"
+            },
+            {
+              "left": "Sharp kernel",
+              "right": "More detail, common for bone"
+            },
+            {
+              "left": "Larger display field of view",
+              "right": "Larger pixel, lower spatial resolution"
+            },
+            {
+              "left": "Iterative reconstruction",
+              "right": "Compares projections and reduces noise"
+            }
+          ],
+          "feedbackCorrect": "Four features, one effect each. All of them work on data already measured.",
+          "feedbackIncorrect": "Take them one at a time: the two kernels trade detail for noise, while field of view changes pixel size.",
+          "help": "Start with the two kernels, then ask which remaining feature changes pixel size.",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "A mock training protocol calls for a sharp-kernel reconstruction for bone. On the workstation, only the smooth-kernel series is present, and the bone edges look poorly defined.",
+          "prompt": "What do you do about this missing series?",
+          "options": [
+            {
+              "label": "Describe the missing series to the team and ask how to proceed",
+              "correct": true,
+              "feedback": "Right. The gap is clearly described, and deciding how to resolve it belongs to the team."
+            },
+            {
+              "label": "Request a new scan because the bone edges look poor",
+              "correct": false,
+              "feedback": "Requesting a rescan is deciding on your own, and rescanning means new exposure. Describe the gap and ask."
+            },
+            {
+              "label": "Narrow the window until edges look sharp and archive it",
+              "correct": false,
+              "feedback": "Windowing changes display, and the required kernel would still be missing. Check the protocol again."
+            },
+            {
+              "label": "Archive it anyway, because less noise is always better",
+              "correct": false,
+              "feedback": "A smooth kernel lowers noise at the cost of detail, and the protocol calls for another kernel for bone. Report the gap."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "iaea-ssg46-2018"
+          ],
+          "help": "What do you know for sure is missing, and who decides how to handle it?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In another training series, slices were generated with a display field of view much larger than the ordered region. A small structure looks blocky, while the same acquisition with a smaller field of view does not show this.",
+          "prompt": "What is the technical reading and next step?",
+          "options": [
+            {
+              "label": "The scan lacked radiation: ask the team for higher mAs",
+              "correct": false,
+              "feedback": "The same acquisition with a smaller field of view does not look blocky. The cause is after acquisition, in pixel size."
+            },
+            {
+              "label": "The structure really looks like that: log it as a finding",
+              "correct": false,
+              "feedback": "Logging a finding is interpreting. Because the look changes with field of view, this is a technical observation."
+            },
+            {
+              "label": "Larger pixels lowered resolution: share the comparison with the team",
+              "correct": true,
+              "feedback": "Right. A larger field of view means larger pixels, and describing the comparison helps the team evaluate it."
+            },
+            {
+              "label": "The patient moved during scanning: repeat the exam",
+              "correct": false,
+              "feedback": "Motion would also show up in the other series. And repeating means new exposure, which is not your call."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Compare the two series: what changes when only the field of view changes?"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can predict how kernel, reconstruction method, and display field of view affect detail and noise, and report differences between series to the team without requesting a new exposure on your own.",
+        "line": {
+          "speaker": "caio",
+          "text": "Plenty of odd-looking images make sense once you read the series label before asking for anything."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda compares two reconstructions of the same acquisition at the same slice thickness: one iterative and one filtered back projection. Which tends to show less noise?",
+          "options": [
+            {
+              "label": "Iterative reconstruction",
+              "correct": true,
+              "feedback": "Right. Iterative reconstruction compares calculated projections against measured data and reduces noise."
+            },
+            {
+              "label": "Filtered back projection",
+              "correct": false,
+              "feedback": "That method is still used, but noise reduction is the advantage of the other one. Review what the lesson compared."
+            },
+            {
+              "label": "Both will have equal noise",
+              "correct": false,
+              "feedback": "The reconstruction method changes noise even with identical raw data. Check again."
+            },
+            {
+              "label": "It depends only on the window",
+              "correct": false,
+              "feedback": "Windowing changes display, while the method changes the calculated image. Those are separate steps."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "In a training series, the display field of view decreases while the matrix stays the same. What happens to pixel size and spatial resolution?",
+          "options": [
+            {
+              "label": "Larger pixel and lower spatial resolution",
+              "correct": false,
+              "feedback": "That is the effect of increasing the field of view. Here the field of view gets smaller."
+            },
+            {
+              "label": "Larger pixel and higher spatial resolution",
+              "correct": false,
+              "feedback": "A larger pixel does not increase spatial resolution. Review the direction of the relationship."
+            },
+            {
+              "label": "Smaller pixel and higher spatial resolution",
+              "correct": true,
+              "feedback": "Right. With the same matrix, a smaller field of view produces smaller pixels and higher spatial resolution."
+            },
+            {
+              "label": "Smaller pixel and lower spatial resolution",
+              "correct": false,
+              "feedback": "The pixel does get smaller, but spatial resolution improves rather than dropping. Check again."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: a smooth kernel gives less noise and less ...",
+          "item": {
+            "prompt": "What does a smooth kernel give up in exchange for less noise?",
+            "options": [
+              {
+                "label": "Radiation dose",
+                "correct": false,
+                "feedback": "The kernel acts after acquisition and does not change radiation. Look for what it trades in the image."
+              },
+              {
+                "label": "Iodine contrast",
+                "correct": false,
+                "feedback": "The kernel does not alter the iodine present. Think about what becomes less defined along borders."
+              },
+              {
+                "label": "Detail",
+                "correct": true,
+                "feedback": "Right. That is the kernel trade-off: less noise means lower spatial resolution."
+              },
+              {
+                "label": "Number of slices",
+                "correct": false,
+                "feedback": "The slice count does not depend on the kernel. Review what changes within each slice."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A photo app has a smoothing filter and a sharpening filter. On the same photo, the sharpening filter enhances edges and also brings out grain. Which CT feature is this most like?",
+            "options": [
+              {
+                "label": "A sharp kernel",
+                "correct": true,
+                "feedback": "Right. Just like that filter, a sharp kernel enhances fine detail and makes the background grainier."
+              },
+              {
+                "label": "A smooth kernel",
+                "correct": false,
+                "feedback": "A smooth kernel is like the smoothing filter: it reduces grain and softens edges."
+              },
+              {
+                "label": "A higher pitch",
+                "correct": false,
+                "feedback": "Pitch belongs to acquisition, while the photo filter works on an image already captured."
+              },
+              {
+                "label": "Higher mAs during the scan",
+                "correct": false,
+                "feedback": "mAs changes the captured signal. The photo filter only recalculates what was already captured."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica",
+              "tanabe-2022-kernel"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mesmo trecho de borda óssea em duas versões, kernel suave e kernel duro, com setas de detalhe e ruído.",
+        "Campo de visão pequeno e grande sobre a mesma região, com grades mostrando o tamanho do pixel."
+      ]
+    },
+    {
+      "id": "s-tc-05",
+      "code": "S-TC.05",
+      "title": "Exam Prep and Contrast Media",
+      "objective": "Today you will recognize what to report to the team during prep and contrast without deciding, prescribing, or administering.",
+      "competency": "Reconhecer informações e sinais ligados ao preparo e ao contraste e transmiti-los à equipe na hora.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated prep room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "Excuse me, last time I got this contrast I broke out in skin patches. Do I need to tell someone?",
+            "name": "Mr. Jorge"
+          },
+          {
+            "speaker": "duda",
+            "text": "Caio, should I tell him not to worry? Or does that change the exam?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The team decides. Still, if what he said never reaches us, nobody can decide anything."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So what is the student's exact role in this conversation?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What is the team's role and what is yours",
+        "body": "Prep and contrast belong to the team and the protocol; in training, you observe and report. The facility may instruct fasting for a few hours, removing jewelry, and changing clothes. For IV iodinated contrast, screening covers prior reactions, allergies, kidney disease, diabetes, thyroid conditions, and pregnancy. A prior reaction is the strongest risk factor. Mild signs: nausea, itching, hives. Severe signs: trouble breathing, throat swelling, sharp drop in blood pressure. Pain or swelling at the IV site may signal extravasation. A skin rash can appear hours or days later. For any sign, your role is to alert the team right away.",
+        "keyPoints": [
+          "Deciding, prescribing, and administering: the team's role.",
+          "Prior contrast reaction: the strongest risk factor.",
+          "Any new sign or patient statement: alert the team right away."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In lesson S-TC.03 you learned a relationship between kV and iodine. What is it?",
+          "options": [
+            {
+              "label": "Higher kV makes iodine more visible",
+              "correct": false,
+              "feedback": "That is the opposite direction. Review the relationship taught in the parameters lesson."
+            },
+            {
+              "label": "kV does not affect iodine visibility",
+              "correct": false,
+              "feedback": "Iodine visibility does change with kV. Revisit the parameters lesson and check the direction."
+            },
+            {
+              "label": "Lower kV erases iodine from the image",
+              "correct": false,
+              "feedback": "Iodine does not disappear at lower kV: it stands out more clearly. Check again."
+            },
+            {
+              "label": "Lower kV makes iodine more visible",
+              "correct": true,
+              "feedback": "Right. That is a physical relationship; choosing the kV setting still belongs to the approved protocol."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Think back to the parameters lesson and the sentence about iodine."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each training situation to what it represents and what you do.",
+          "pairs": [
+            {
+              "left": "Nausea and itching",
+              "right": "Mild sign: alert the team right away"
+            },
+            {
+              "left": "Trouble breathing",
+              "right": "Severe sign: call the team right away"
+            },
+            {
+              "left": "Pain and swelling at the IV site",
+              "right": "Possible extravasation: alert the team right away"
+            },
+            {
+              "left": "Prior reaction on the chart",
+              "right": "Information to report before the exam"
+            }
+          ],
+          "feedbackCorrect": "In every case your role is the same: report right away. What changes is what the team will evaluate.",
+          "feedbackIncorrect": "Review the lesson groups: mild signs, severe signs, IV site signs, and history found before the exam.",
+          "help": "First separate what shows up before the scan from what happens during the injection.",
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "radiologyinfo-contraste",
+            "esur-extravasamento-2022"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge's mock chart reads: \"developed hives after iodinated contrast two years ago.\" The console protocol includes contrast. Caio is in another room, and the training group is waiting.",
+          "prompt": "What is your role right now?",
+          "options": [
+            {
+              "label": "Remove contrast from the order and proceed without it",
+              "correct": false,
+              "feedback": "Deciding whether to use contrast is not a student's task. Bring the history to those who decide."
+            },
+            {
+              "label": "Bring this information to the team before any prep",
+              "correct": true,
+              "feedback": "Right. A prior reaction is the strongest risk factor. The team evaluates it, and they need to know before proceeding."
+            },
+            {
+              "label": "Proceed, since the reaction was mild and years ago",
+              "correct": false,
+              "feedback": "Weighing severity and timing is the team's evaluation. Your role is to make sure they have the information."
+            },
+            {
+              "label": "Tell Mr. Jorge to take allergy medication beforehand",
+              "correct": false,
+              "feedback": "That would be prescribing, which is outside your role. Remember: observe and report."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "radiologyinfo-contraste"
+          ],
+          "help": "Who decides what to do with this history, and what needs to happen first?"
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "During a simulated injection, Ms. Marta says: \"It hurts and feels swollen right here in my arm where the needle is.\" The simulated injection is still running, and technologist Caio is at the console.",
+          "prompt": "What do you do when she says this?",
+          "options": [
+            {
+              "label": "Ask her to hold on until the injection finishes",
+              "correct": false,
+              "feedback": "European guidelines call for stopping the injection, and asking her to wait goes the opposite way. That pain must be reported right away."
+            },
+            {
+              "label": "Massage her arm to help spread the fluid out",
+              "correct": false,
+              "feedback": "Touching the site and treating it is not your role. Alert the team who can assess the patient."
+            },
+            {
+              "label": "Place a compress on it and tell Caio afterward",
+              "correct": false,
+              "feedback": "Local management belongs to the team, and alerting cannot wait until the end. Remember: report right away."
+            },
+            {
+              "label": "Alert Caio right away about what she reported",
+              "correct": true,
+              "feedback": "Right. Pain and swelling can mean extravasation. European guidelines call for stopping the injection and consulting the physician; that action is the team's, and reporting immediately is yours."
+            }
+          ],
+          "sourceIds": [
+            "esur-extravasamento-2022",
+            "statpearls-contraste-iv"
+          ],
+          "help": "What could her statement point to? Review what the lesson says about this sign."
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On the mock chart, Mr. Alceu checked no allergies. Before lying on the table, he mentions to you: \"I only have a shrimp allergy, I skipped writing it down because it probably does not matter.\"",
+          "prompt": "What do you do with what he told you?",
+          "options": [
+            {
+              "label": "Tell him a shrimp allergy rules out using contrast",
+              "correct": false,
+              "feedback": "According to the reference, seafood allergy is not linked to iodinated contrast, and making that call is not your role."
+            },
+            {
+              "label": "Note what he said and report it to the team to evaluate",
+              "correct": true,
+              "feedback": "Right. The facility screens for allergies, and the team evaluates what matters for his case."
+            },
+            {
+              "label": "Tell him it does not matter and proceed silently",
+              "correct": false,
+              "feedback": "He just shared information missing from the chart. Judging and omitting it is not your role: pass it along."
+            },
+            {
+              "label": "Ask him to bring it up with the physician afterward",
+              "correct": false,
+              "feedback": "Afterward could be too late, and the information already reached you. Bring it to the team now."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "statpearls-contraste-iv"
+          ],
+          "help": "The chart differs from what he said. Who needs to know?"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can recognize information or signs that must reach the team and report them right away, without deciding on contrast, prescribing, administering, or managing a reaction.",
+        "line": {
+          "speaker": "lia",
+          "text": "The right report at the right moment is a real part of patient safety."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "At the training reception desk, Ms. Marta mentions she just drank coffee, even though her prep instructions called for fasting. What is your role?",
+          "options": [
+            {
+              "label": "Cancel the exam and reschedule it for another day",
+              "correct": false,
+              "feedback": "Canceling is a team decision. Revisit your role: observe and report."
+            },
+            {
+              "label": "Proceed, since coffee does not count as a real meal",
+              "correct": false,
+              "feedback": "Deciding what counts as fasting is not your role. Pass along what she told you."
+            },
+            {
+              "label": "Ask her to wait one hour and then start the exam",
+              "correct": false,
+              "feedback": "Setting a new wait time would be deciding for the team. Report her statement."
+            },
+            {
+              "label": "Report what she said to the team before proceeding",
+              "correct": true,
+              "feedback": "Right. Fasting instructions come from the facility, and the team evaluates what to do with what she said."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-tc-torax"
+          ]
+        },
+        {
+          "prompt": "Right after a simulated injection, Mr. Alceu says his throat is swelling and it is hard to breathe. How do you classify this, and what do you do?",
+          "options": [
+            {
+              "label": "Mild sign: alert the team at the end of the session",
+              "correct": false,
+              "feedback": "Throat swelling and trouble breathing are not mild signs, and no sign waits until the end. Review the groups."
+            },
+            {
+              "label": "Severe sign: call the team right away",
+              "correct": true,
+              "feedback": "Right. Both signs are severe. Managing the reaction belongs to the team; calling right away is yours."
+            },
+            {
+              "label": "Severe sign: have him breathe slowly and wait",
+              "correct": false,
+              "feedback": "You recognized the severity, but waiting delays help, and managing a reaction belongs to the team. Call right away."
+            },
+            {
+              "label": "Delayed reaction: advise him to see a physician later",
+              "correct": false,
+              "feedback": "A delayed reaction appears hours or days later. Here the sign is happening now, and the team needs to know immediately."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: a prior contrast reaction is the strongest risk ...",
+          "item": {
+            "prompt": "The chart lists a prior contrast reaction. What does that information represent?",
+            "options": [
+              {
+                "label": "A detail unrelated to iodinated contrast",
+                "correct": false,
+                "feedback": "It is directly related. That is the main piece of history the team looks for in screening."
+              },
+              {
+                "label": "A reaction that never happens again",
+                "correct": false,
+                "feedback": "It can happen again, which is why the team needs to know. Review the risk factor."
+              },
+              {
+                "label": "The strongest risk factor for a repeat reaction",
+                "correct": true,
+                "feedback": "Right. That is why it must reach the team before the exam moves forward."
+              },
+              {
+                "label": "A reason to increase the injection rate",
+                "correct": false,
+                "feedback": "Changing the injection is not your role, and that idea goes the wrong way. Report the history."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-contraste-iv"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "One day after a simulated contrast exam, the patient calls the department and says a skin rash appeared. You answer the training call. What do you do?",
+            "options": [
+              {
+                "label": "Note the report and pass it to the team right away",
+                "correct": true,
+                "feedback": "Right. A skin rash can appear hours or days later. The team guides the patient using your report."
+              },
+              {
+                "label": "Say it is impossible because a full day has passed",
+                "correct": false,
+                "feedback": "Delayed reactions do occur. Check again: a rash can appear hours or days later."
+              },
+              {
+                "label": "Recommend an ointment and end the phone call",
+                "correct": false,
+                "feedback": "Recommending treatment is not your role. Pass the report to those who can advise the patient."
+              },
+              {
+                "label": "Ask them to wait until their next clinic visit",
+                "correct": false,
+                "feedback": "That guidance belongs to the team after hearing the report. Pass it along right away."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Duas colunas, \"da equipe\" (decidir, prescrever, administrar, conduzir) e \"sua, no treino\" (observar, registrar, avisar na hora).",
+        "Linha do tempo do exame: antes (perguntas), durante (sinais e local da veia), depois (erupção tardia)."
+      ]
+    },
+    {
+      "id": "s-tc-06",
+      "code": "S-TC.06",
+      "title": "Technical Organization by Region and Purpose",
+      "objective": "Today you will verify whether region, scan range, phases, and reconstructions match the protocol, without choosing them yourself.",
+      "competency": "Conferir se o que está no console combina com o pedido e com o protocolo aprovado do serviço.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Mock protocol board in the lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Chest, abdomen, bone, vessels... There are so many protocols here. Do I have to memorize all of them?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Not from memory. That is exactly why they are written down. I still check them after all these years."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If the team sets the protocol, what is left for you to verify?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The protocol organizes; you verify",
+        "body": "The department needs written, current, accessible protocols, and the team follows them. The ordered region and clinical question organize the protocol: scan range, phases, and reconstructions. Choosing protocols belongs to the team. In simulation, check in order: read the region and question; open the indicated protocol; compare scan range, phases, and reconstructions; report discrepancies to the team. Examples: in the chest, breathing and motion blur images; bone usually uses a sharp kernel and soft tissue a smooth one; CT angiography acquires images as contrast passes through vessels; phase timing depends on the question. Limiting scan range to the ordered region also lowers DLP.",
+        "keyPoints": [
+          "Written, current, and accessible protocols.",
+          "Choosing belongs to the team; verifying is your role here.",
+          "Scanning beyond what is needed raises DLP."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling S-TC.04: in a reconstruction intended for bone, which kernel is typically used?",
+          "options": [
+            {
+              "label": "Sharp kernel",
+              "correct": true,
+              "feedback": "Right. It increases spatial resolution, which helps show bone borders, at the cost of more noise."
+            },
+            {
+              "label": "Smooth kernel",
+              "correct": false,
+              "feedback": "A smooth kernel is more common for soft tissues. Review the trade-off between detail and noise."
+            },
+            {
+              "label": "Unfiltered back projection",
+              "correct": false,
+              "feedback": "The method taught is filtered back projection, and the kernel is that filter. Revisit the two kernel types."
+            },
+            {
+              "label": "Bone window, with no kernel",
+              "correct": false,
+              "feedback": "Windowing is a display setting and does not replace the reconstruction filter. Review S-TC.04."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "Bone calls for crisp edges. Which of the two kernels gives more detail?"
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "You receive a mock order at the training workstation. Put the verification steps in the order taught in this lesson.",
+          "items": [
+            "Read the ordered region and clinical question",
+            "Open the protocol indicated by the team",
+            "Compare scan range, phases, and reconstructions",
+            "Report any discrepancy to the team"
+          ],
+          "feedbackCorrect": "Right sequence: read the order first, open the indicated protocol, compare, and report to the team if needed.",
+          "feedbackIncorrect": "Check again: without reading the order you cannot compare anything, and the team hears about discrepancies after comparison.",
+          "help": "What do you need in hand before you can compare?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each region or purpose to the key point taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Chest",
+              "right": "Breathing and motion can blur the image"
+            },
+            {
+              "left": "Bone reconstruction",
+              "right": "Usually uses a sharp kernel"
+            },
+            {
+              "left": "Soft-tissue reconstruction",
+              "right": "Usually uses a smooth kernel"
+            },
+            {
+              "left": "CT angiography",
+              "right": "Images acquired as contrast passes through vessels"
+            }
+          ],
+          "feedbackCorrect": "Four key points in place. They help you understand the protocol, not choose it on your own.",
+          "feedbackIncorrect": "Review the concept examples. The two kernels go with the reconstruction goals; the other two deal with motion and contrast.",
+          "help": "Start with the two reconstructions, which call for different kernels.",
+          "sourceIds": [
+            "radiologyinfo-tc-torax",
+            "statpearls-tc-fisica",
+            "radiologyinfo-angio-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "The mock order is for an abdominal CT, and the team-indicated protocol covers that region. Before the simulated scan starts, you see the console scan range starting high enough to cover the entire chest.",
+          "prompt": "What do you do about this scan range?",
+          "options": [
+            {
+              "label": "Shorten the scan range myself to save training time",
+              "correct": false,
+              "feedback": "You spotted the issue accurately, but adjusting it yourself is not your role. Bring it to the team."
+            },
+            {
+              "label": "Proceed, since covering more anatomy always helps",
+              "correct": false,
+              "feedback": "Covering extra anatomy also increases DLP, and the protocol is for the abdomen. Review optimization."
+            },
+            {
+              "label": "Alert the team before scanning that range exceeds the region",
+              "correct": true,
+              "feedback": "Right. Scanning beyond what is needed raises DLP. You flag the discrepancy, and the team verifies and adjusts."
+            },
+            {
+              "label": "Proceed and note the difference in the log afterward",
+              "correct": false,
+              "feedback": "Once the scan runs, the exposure has already happened. The alert matters before acquisition."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiopaedia-ctdi",
+            "burbridge-mah-tc"
+          ],
+          "help": "Compare the scan range with the protocol and think about when the alert matters."
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "During a training check, the mock protocol lists two contrast phases for the exam. The archive contains only one series, and the report does not explain why the other is missing. The mock patient has already left the room.",
+          "prompt": "What do you do about the missing phase?",
+          "options": [
+            {
+              "label": "Call the patient back in to acquire the second phase",
+              "correct": false,
+              "feedback": "Calling the patient back means another exposure and injection, which is the team's decision. Start by describing."
+            },
+            {
+              "label": "Describe the missing phase and bring the question to the team",
+              "correct": true,
+              "feedback": "Right. There may be a reason you do not know, and the team who ran the exam needs to verify the omission."
+            },
+            {
+              "label": "Mark the exam complete because one series is archived",
+              "correct": false,
+              "feedback": "Having one series does not finish the check. Compare the archive against what the protocol lists."
+            },
+            {
+              "label": "Rename the series so it counts as both phases",
+              "correct": false,
+              "feedback": "That falsifies the record. Describe what is missing and ask the team for support."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "iaea-ssg46-2018"
+          ],
+          "help": "Compare the archive with the protocol and think about who can explain the difference."
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can read an order, compare it with the indicated protocol, and point out scan range, phase, or reconstruction discrepancies to the team without choosing the exam, protocol, or phase.",
+        "line": {
+          "speaker": "caio",
+          "text": "Protocols are not for people who forget. They are for people who work as a team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A classmate says they know the protocols by heart and writing them down wastes time. What does a department need to maintain?",
+          "options": [
+            {
+              "label": "Protocols kept only in senior staff memory",
+              "correct": false,
+              "feedback": "The opposite is true: protocols must be written down and within reach of the team."
+            },
+            {
+              "label": "Protocols stored only with department leadership",
+              "correct": false,
+              "feedback": "Leadership oversees them, but the entire team needs easy access. Review that point."
+            },
+            {
+              "label": "Written, up-to-date, accessible protocols",
+              "correct": true,
+              "feedback": "Right. Procedures stay written, current, and accessible to everyone on the team."
+            },
+            {
+              "label": "Protocols written only for contrast exams",
+              "correct": false,
+              "feedback": "This applies to every exam in the department, not only contrast studies."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "Why does limiting the scan range to the ordered region count as optimization?",
+          "options": [
+            {
+              "label": "Because scan length enters into DLP",
+              "correct": true,
+              "feedback": "Right. For the same CTDIvol, shorter scan length produces a lower DLP."
+            },
+            {
+              "label": "Because a shorter range lowers slice noise",
+              "correct": false,
+              "feedback": "Noise depends on other factors such as mAs and slice thickness. Review the DLP calculation."
+            },
+            {
+              "label": "Because a shorter range changes the kernel",
+              "correct": false,
+              "feedback": "The kernel is part of reconstruction and does not depend on scan range length."
+            },
+            {
+              "label": "Because a shorter range removes the need for a protocol",
+              "correct": false,
+              "feedback": "The protocol still applies. Scan range is one of the elements it organizes."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: choosing the protocol belongs to the team; in this simulation, your role is to ...",
+          "item": {
+            "prompt": "In simulation, what is your role regarding the protocol?",
+            "options": [
+              {
+                "label": "Choose the right protocol from the order",
+                "correct": false,
+                "feedback": "Choosing is not your role. The team indicates which protocol applies."
+              },
+              {
+                "label": "Adjust the contrast phase timing",
+                "correct": false,
+                "feedback": "That is set by the team. Your role is to check what is planned."
+              },
+              {
+                "label": "Adapt the protocol to the patient",
+                "correct": false,
+                "feedback": "Adapting requires team evaluation. Your step comes first: flagging what does not match."
+              },
+              {
+                "label": "Verify and report discrepancies to the team",
+                "correct": true,
+                "feedback": "Right. You compare what is on the console with the protocol and flag anything that does not match."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a radiography room on clinical rotation, the posted technique chart differs from what a colleague does from memory. Nothing looks wrong on the image. What do you do?",
+            "options": [
+              {
+                "label": "Copy the colleague's habit, since they have more experience",
+                "correct": false,
+                "feedback": "Experience helps, but work follows the facility's written protocol. Bring the difference up."
+              },
+              {
+                "label": "Bring the difference to supervision without blaming anyone",
+                "correct": true,
+                "feedback": "Right. Work follows written department protocols, and anything that may affect quality gets reported so supervision can clarify."
+              },
+              {
+                "label": "Edit the posted chart so it matches the colleague",
+                "correct": false,
+                "feedback": "Changing a protocol is not your role. Show the difference to those responsible for it."
+              },
+              {
+                "label": "Let it go as long as the image looks acceptable",
+                "correct": false,
+                "feedback": "One good image does not resolve a discrepancy. It could affect other exams, so report it."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Ficha de pedido ao lado de ficha de protocolo, com linhas ligando região, faixa, fases e reconstruções, e um sinal de divergência em uma delas.",
+        "Silhueta de corpo com uma faixa correta sobre o abdome e outra excedente subindo pelo tórax, com o DLP de cada uma."
+      ]
+    },
+    {
+      "id": "s-tc-07",
+      "code": "S-TC.07",
+      "title": "Artifacts and Equipment Faults",
+      "objective": "Today you will describe an artifact on a described series, identify its likely source, and report it to the team without calling it disease.",
+      "competency": "Reconhecer artefatos em descrições, situar a origem e relatar o achado técnico à equipe.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Reviewing training series",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Lia, look at this series: dark bands between the bones. Could that be something inside the patient?"
+          },
+          {
+            "speaker": "lia",
+            "text": "What exactly do you see, and on which slices? Before saying what it is, say what it looks like."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If a pattern on the image is not really in the body, where could it come from?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three sources and one clear report",
+        "body": "An artifact is something on the image not present in the body. There are three sources. Patient: motion causes blur, double images, and streaks; patient jewelry and metal, removed when possible, cause intense streaks. Physics: beam hardening creates dark bands between dense structures and cupping artifact; partial volume mixes tissues in a voxel and shades borders, which thinner slices reduce. Equipment: rings come from a faulty or misaligned detector element; tube arcing requires technical evaluation. Some artifacts mimic disease, so do not interpret. Describe series, slices, and appearance to the team. Repeating is their call, as it adds exposure.",
+        "keyPoints": [
+          "Sources: patient, physics, equipment.",
+          "Artifacts can mimic disease: describe, do not interpret.",
+          "Repeating adds exposure, so the team decides."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling M10: what does a thinner slice do to tissue mixing inside a voxel?",
+          "options": [
+            {
+              "label": "It mixes more tissues together",
+              "correct": false,
+              "feedback": "That happens with thicker slices, which pack more tissue into the same voxel."
+            },
+            {
+              "label": "It eliminates all image noise",
+              "correct": false,
+              "feedback": "Thinner slices increase noise rather than removing it. Review the trade-off."
+            },
+            {
+              "label": "It does not change tissue mixing",
+              "correct": false,
+              "feedback": "Slice thickness directly changes how much tissue fits inside a voxel. Check again."
+            },
+            {
+              "label": "It mixes fewer tissues together",
+              "correct": true,
+              "feedback": "Right. That is why thinner slices reduce partial volume effect, at the cost of more noise."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Think about voxel size when slice thickness decreases."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match what the series shows to the technical cause taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Blur and double image after the patient moved",
+              "right": "Motion"
+            },
+            {
+              "left": "Intense streaks radiating from jewelry",
+              "right": "Metal"
+            },
+            {
+              "left": "Dark bands between two dense structures",
+              "right": "Beam hardening"
+            },
+            {
+              "left": "Rings across the image",
+              "right": "Faulty detector element"
+            }
+          ],
+          "feedbackCorrect": "Four appearances, four causes. This link sharpens your description to the team, while they still verify it.",
+          "feedbackIncorrect": "Review the three sources in the concept. Start with patient factors, then beam physics and equipment.",
+          "help": "Two of these are patient-related, one is beam physics, and one is equipment.",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "On a training series, dark bands appear between two dense structures across consecutive slices. Which source taught in this lesson fits this pattern?",
+          "options": [
+            {
+              "label": "Beam physics",
+              "correct": true,
+              "feedback": "Right. Low-energy photons are absorbed first and the beam hardens, creating those dark bands."
+            },
+            {
+              "label": "Patient motion",
+              "correct": false,
+              "feedback": "Motion causes blur and double images, not dark bands locked between dense structures."
+            },
+            {
+              "label": "Detector fault",
+              "correct": false,
+              "feedback": "A detector fault typically appears as rings. Review the pattern described in this case."
+            },
+            {
+              "label": "Window setting",
+              "correct": false,
+              "feedback": "Windowing changes display, not a pattern tied to dense structures in the beam."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc"
+          ],
+          "help": "Look at what sits on either side of the dark bands: dense structures."
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "While reviewing training scans, you notice rings on several series acquired on the same mock scanner across different mock patients. Nobody has mentioned it during the shift, and the next list of simulated exams is already open.",
+          "prompt": "What do you do about this pattern?",
+          "options": [
+            {
+              "label": "Proceed, because rings do not affect exam safety",
+              "correct": false,
+              "feedback": "Rings can degrade image quality, and that must be reported. Pause and bring the series to supervision."
+            },
+            {
+              "label": "Recalibrate the detectors from the console menu",
+              "correct": false,
+              "feedback": "Intervening on the scanner is not your role. Evaluation belongs to service engineering. Alert supervision."
+            },
+            {
+              "label": "Alert supervision and cite the affected series",
+              "correct": true,
+              "feedback": "Right. The pattern points to the equipment. Reporting immediately is every team member's duty, and the facility decides next steps."
+            },
+            {
+              "label": "Delete the series and redo the shift's training scans",
+              "correct": false,
+              "feedback": "Deleting destroys the evidence the team needs. Preserve the series and report them."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "iaea-ssg46-2018"
+          ],
+          "help": "The pattern repeats across different patients. What does that point to, and who needs to know?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On a simulated neck series, intense streaks radiate from a very dense spot. The chart notes that Ms. Marta lay on the table wearing a necklace. The image is on the console, and she is still in the room.",
+          "prompt": "What do you do about these streaks?",
+          "options": [
+            {
+              "label": "Repeat the scan without the necklace to save time",
+              "correct": false,
+              "feedback": "The likely cause makes sense, but repeating means new exposure and is the team's decision. Start by describing."
+            },
+            {
+              "label": "Adjust the window until the streaks fade and archive",
+              "correct": false,
+              "feedback": "Hiding streaks on screen does not fix the acquisition. Describe them and bring them to the team."
+            },
+            {
+              "label": "Describe the streaks and necklace to the team and wait",
+              "correct": true,
+              "feedback": "Right. Your description links the appearance to its likely source, and the team decides whether anything changes, including repeating."
+            },
+            {
+              "label": "Note in the chart that there is a neck finding",
+              "correct": false,
+              "feedback": "Logging a clinical finding is interpreting, and the pattern points to metal. Describe what you saw without naming disease."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc",
+            "radiologyinfo-tc-torax"
+          ],
+          "help": "What in the chart explains the appearance, and what would repeating cause?"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can describe an artifact by appearance, identify its likely source, and give the team a report with series and slice numbers, without interpreting it as disease or repeating on your own.",
+        "line": {
+          "speaker": "lia",
+          "text": "A clear report can prevent an unnecessary exposure. That is patient care too."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A thick-slice training series shows shading at the border of a dense structure, likely partial volume. According to the lesson, which series tends to show less of this effect?",
+          "options": [
+            {
+              "label": "A series with thinner slices",
+              "correct": true,
+              "feedback": "Right. Fewer tissues per voxel means less partial volume, at the cost of more noise. Changing technique belongs to the team."
+            },
+            {
+              "label": "A series with thicker slices",
+              "correct": false,
+              "feedback": "Thicker slices increase tissue mixing inside each voxel. Review the direction of that relationship."
+            },
+            {
+              "label": "A series with a narrower window",
+              "correct": false,
+              "feedback": "Windowing only alters display; tissue mixing inside the voxel stays the same."
+            },
+            {
+              "label": "A series with a larger field of view",
+              "correct": false,
+              "feedback": "That enlarges the pixel and does not reduce tissue mixing across slice thickness."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "When you spot an artifact, why do you avoid writing that the patient has an abnormality?",
+          "options": [
+            {
+              "label": "Because artifacts never occur on real scans",
+              "correct": false,
+              "feedback": "Artifacts are common on real images. Review the definition in the concept."
+            },
+            {
+              "label": "Because artifacts exist only on axial slices",
+              "correct": false,
+              "feedback": "Artifacts are not limited to one display plane. Check the reason stated in the concept."
+            },
+            {
+              "label": "Because some artifacts can mimic disease",
+              "correct": true,
+              "feedback": "Right. That is why you describe the appearance and bring it to the team without naming disease."
+            },
+            {
+              "label": "Because artifacts always vanish when changing the window",
+              "correct": false,
+              "feedback": "Changing the window does not remove an artifact. The reason is the risk of mistaking it for pathology."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-artefatos-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: rings on the image usually point to a faulty ... element.",
+          "item": {
+            "prompt": "Where is the likely cause of ring artifacts on an image?",
+            "options": [
+              {
+                "label": "In the detector",
+                "correct": true,
+                "feedback": "Right. A faulty or misaligned detector element is the cause taught here. Evaluation is a technical task."
+              },
+              {
+                "label": "In the patient table",
+                "correct": false,
+                "feedback": "The table does not create that ring pattern. Review the source tied to the measurement hardware."
+              },
+              {
+                "label": "In the display window",
+                "correct": false,
+                "feedback": "Windowing is a screen adjustment and does not create rings."
+              },
+              {
+                "label": "In the patient's apron",
+                "correct": false,
+                "feedback": "The clue is the pattern itself: rings point to the scanner hardware, not the patient."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Every photo from a phone shows the exact same smudge in the same spot, regardless of the scene. By analogy with ring artifacts, what does that pattern suggest?",
+            "options": [
+              {
+                "label": "The flaw is in each photographed scene",
+                "correct": false,
+                "feedback": "If it came from the scene, it would change from photo to photo. Here it repeats every time."
+              },
+              {
+                "label": "The smudge depends on each photo's lighting",
+                "correct": false,
+                "feedback": "The smudge does not change with the scene. Focus on the clue of repetition."
+              },
+              {
+                "label": "The smudge disappears if you adjust screen brightness",
+                "correct": false,
+                "feedback": "Changing screen brightness is like changing the window: it does not remove the underlying cause."
+              },
+              {
+                "label": "The flaw is in the device, not the scene",
+                "correct": true,
+                "feedback": "Right. A pattern repeating across different scenes points to the device, just like rings across different patients."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quadro com três colunas (paciente, física, equipamento) e um esquema de cada aspecto: borrão, riscos, faixas escuras, anéis.",
+        "Modelo de relato em uma linha: série, cortes, aspecto, origem provável, pedido à equipe."
+      ]
+    },
+    {
+      "id": "s-tc-08",
+      "code": "S-TC.08",
+      "title": "Capstone Case: Comparing Series",
+      "objective": "Today you will compare two described series and justify a verification request to the team.",
+      "competency": "Comparar séries inéditas descritas em texto e justificar conferência, sem corrigir nem diagnosticar.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Training workstation, end of simulated shift",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Two series from the same training scan. I want a justification another person can verify, not an opinion."
+          },
+          {
+            "speaker": "duda",
+            "text": "But these two differ in a bunch of ways. Where do I even start?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "It helps to ask four questions, always in the same order. Which one would you ask first?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four questions for comparing series",
+        "body": "Comparing two series means answering four questions in order. What is the same? What differs? Does the difference come from display, reconstruction, acquisition, or equipment? What should go to the team? Display and reconstruction use already measured data; acquisition does not. Your handoff is a verifiable justification another person can check: series, slices, appearance, likely source, and request. You do not fix things alone, diagnose, or decide to repeat. This lesson trains reasoning on text descriptions: it does not prove live CT scanner operation, which requires formal training and supervision.",
+        "keyPoints": [
+          "Same, different, source, request: in that order.",
+          "Justification: series, slices, appearance, source, request.",
+          "Training on text descriptions does not prove live operation."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling S-TC.07: a series shows an artifact and someone suggests repeating the scan. Who decides, and why?",
+          "options": [
+            {
+              "label": "The student, if the image looks poor",
+              "correct": false,
+              "feedback": "Describing the image is part of your report, but the decision is not yours. Review S-TC.07."
+            },
+            {
+              "label": "The team, because repeating adds exposure",
+              "correct": true,
+              "feedback": "Right. Your role is to deliver the description that helps the team make that call."
+            },
+            {
+              "label": "The patient, if they agree to repeat",
+              "correct": false,
+              "feedback": "Patient agreement is not enough: the technical decision belongs to the team. Check again."
+            },
+            {
+              "label": "The student, if the DLP value is low",
+              "correct": false,
+              "feedback": "A low indicator does not authorize a repeat. Deciding to repeat still belongs to the team."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ],
+          "help": "Think about what repeating causes and who is responsible for it."
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "You receive two training series to compare. Put the steps in the order taught in this lesson.",
+          "items": [
+            "List what is the same in both series",
+            "List what differs between them",
+            "Identify the likely source of the difference",
+            "Bring the justification to the team"
+          ],
+          "feedbackCorrect": "Right sequence: what is the same narrows the possibilities, what differs guides the source, and the justification goes to the team.",
+          "feedbackIncorrect": "Check again: you can only pinpoint the source after knowing what differs, and the team receives the finished justification.",
+          "help": "What has to be clear before you can identify a likely source?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Two series from the same training scan share the same CTDIvol, DLP, slice thickness, and window. On Series B, bone borders look crisper and the background looks grainier.",
+          "prompt": "Where does the difference most likely come from?",
+          "options": [
+            {
+              "label": "Display: Series B uses a different window",
+              "correct": false,
+              "feedback": "The case states that the window is the same. Look at what remains after ruling out what matches."
+            },
+            {
+              "label": "Acquisition: Series B received higher mAs",
+              "correct": false,
+              "feedback": "Higher mAs would lower noise and change CTDIvol, yet the dose indicators are identical."
+            },
+            {
+              "label": "Patient: there was motion during Series B",
+              "correct": false,
+              "feedback": "Motion produces blur and double images. Here the bone borders are actually sharper."
+            },
+            {
+              "label": "Reconstruction: Series B uses a sharp kernel",
+              "correct": true,
+              "feedback": "Right. With acquisition unchanged, sharper detail and grainier background point to the kernel."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "Cross out everything the case says is the same. What is left to explain sharper detail and grain?"
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each difference between two series to its most likely source, according to this lesson.",
+          "pairs": [
+            {
+              "left": "Only the window differs",
+              "right": "Display"
+            },
+            {
+              "left": "Only the kernel differs",
+              "right": "Reconstruction"
+            },
+            {
+              "left": "CTDIvol differs",
+              "right": "Acquisition"
+            },
+            {
+              "left": "Rings across different patients",
+              "right": "Equipment"
+            }
+          ],
+          "feedbackCorrect": "Four sources in place. Knowing where a difference comes from structures what you bring to the team.",
+          "feedbackIncorrect": "Review: windowing is display, kernel is calculation, dose index comes from acquisition, and a pattern repeating across patients points to hardware.",
+          "help": "Ask for each difference: is it screen, calculation, scan, or hardware?",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Series A and Series B come from the same training scan, with an abdominal order. CTDIvol is the same. Series B has a higher DLP, and its scan range starts well above the abdomen. The first slices of Series B show blur and double images, and the chart notes the mock patient coughed right then.",
+          "prompt": "Which justification do you bring to the team?",
+          "options": [
+            {
+              "label": "B is more complete and has more data: propose archiving only B",
+              "correct": false,
+              "feedback": "Extra scan range is not an advantage when it exceeds the order, and it drives the higher DLP. Compare with the order."
+            },
+            {
+              "label": "B exceeds the ordered range and shows motion blur: request review",
+              "correct": true,
+              "feedback": "Right. You state what differs, the likely source of each issue, and a clear request. The team decides."
+            },
+            {
+              "label": "A is incomplete because DLP is lower: propose redoing Series A",
+              "correct": false,
+              "feedback": "A lower DLP fits Series A's shorter scan range. Redoing it would add exposure with no described reason."
+            },
+            {
+              "label": "B's blur vanishes with another window: adjust and archive it",
+              "correct": false,
+              "feedback": "Windowing cannot undo motion, and archiving alone bypasses the team. Revisit the four questions."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "statpearls-tc-fisica"
+          ],
+          "help": "Answer the four questions in order before reading the options."
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can compare text-described series, separate display, reconstruction, acquisition, and equipment, and write a verifiable justification. This is reasoning in simulation, not proof of live operation.",
+        "line": {
+          "speaker": "lia",
+          "text": "A strong justification is one another person can check without being inside your head."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which note works best as a justification when comparing two training series?",
+          "options": [
+            {
+              "label": "Series B looked bad on a few slices; better redo everything before shift end",
+              "correct": false,
+              "feedback": "Without slice numbers or appearance, nobody can verify it, and redoing the scan is not your decision."
+            },
+            {
+              "label": "Series B, slices 40 to 52: dark bands between bones; likely hardening; requesting review",
+              "correct": true,
+              "feedback": "Right. Series, slices, appearance, likely source, and request: another person can verify that note."
+            },
+            {
+              "label": "Series B shows bone abnormality on slices 40 to 52; logged as a finding in the record",
+              "correct": false,
+              "feedback": "That interprets it as disease and logs it alone. Describe the appearance and bring it to the team."
+            },
+            {
+              "label": "Series B looks fine enough; switched the window and archived it without telling the team",
+              "correct": false,
+              "feedback": "Switching the window and archiving silently skips verification. Review the elements of a justification."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "Two series have identical CTDIvol, DLP, slice thickness, and kernel. Series B has less noise, and the report lists different reconstruction methods. What explains the difference?",
+          "options": [
+            {
+              "label": "Filtered back projection on Series B",
+              "correct": false,
+              "feedback": "Between the two methods, the other one reduces noise. Review S-TC.04."
+            },
+            {
+              "label": "Higher mAs during Series B's scan",
+              "correct": false,
+              "feedback": "Higher mAs would change CTDIvol, and the dose indicators are identical in both series."
+            },
+            {
+              "label": "A wider display window on Series B",
+              "correct": false,
+              "feedback": "Windowing changes display, and the report points to a different kind of change."
+            },
+            {
+              "label": "Iterative reconstruction on Series B",
+              "correct": true,
+              "feedback": "Right. With acquisition unchanged, the reconstruction method is what remains, and iterative reconstruction reduces noise."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: display and reconstruction use already ... data.",
+          "item": {
+            "prompt": "Which difference between series does not require a new exposure?",
+            "options": [
+              {
+                "label": "Higher mAs during the scan",
+                "correct": false,
+                "feedback": "mAs is part of acquisition, so changing it requires scanning again."
+              },
+              {
+                "label": "A longer scan range",
+                "correct": false,
+                "feedback": "A longer scan range has to be acquired: that is acquisition."
+              },
+              {
+                "label": "Another window or plane",
+                "correct": true,
+                "feedback": "Right. Both come from data already measured, with no new scan."
+              },
+              {
+                "label": "Another contrast phase",
+                "correct": false,
+                "feedback": "Contrast phase depends on acquisition timing, so it cannot be pulled from already measured data."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc",
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On clinical rotation, a classmate says: \"I finished this unit in the app, so I can run the CT scanner on my own now.\" Which response matches what this unit trained?",
+            "options": [
+              {
+                "label": "No: operating requires training and supervision",
+                "correct": true,
+                "feedback": "Right. This unit trains reasoning on text descriptions. Live operation requires formal training and department supervision."
+              },
+              {
+                "label": "Yes, as long as you follow protocols from memory",
+                "correct": false,
+                "feedback": "Protocols are written, and this unit does not prove live operation. Review the limit of this lesson."
+              },
+              {
+                "label": "Yes, if the very first image comes out clear",
+                "correct": false,
+                "feedback": "One clear image does not qualify anyone to operate a scanner. Review the unit's limit."
+              },
+              {
+                "label": "Yes, since you already know the main artifacts",
+                "correct": false,
+                "feedback": "Recognizing artifacts in text is reasoning practice, not supervised clinical operation."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tabela comparativa de duas séries com linhas igual ou diferente e, à direita, a origem provável de cada diferença.",
+        "Funil com as quatro perguntas terminando numa etiqueta de justificativa: série, cortes, aspecto, origem, pedido."
+      ]
+    }
+  ]
+}
