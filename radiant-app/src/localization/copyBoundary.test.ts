@@ -65,6 +65,7 @@ test('primeiro uso e assinatura obtêm a copy de interface do catálogo', () => 
 const productionExclusions = [
     { pattern: /(?:^|\/)(?:__tests__|__mocks__|fixtures|test-utils|test)(?:\/|$)|\.(?:test|spec|stories|bench)\.[cm]?tsx?$|\.d\.ts$/, reason: 'Test, benchmark, and Storybook support is not app interface.' },
     { pattern: /^localization\//, reason: 'This directory owns the bilingual copy and the original license text.' },
+    { pattern: /^ui\/diagrams\/specs\//, reason: 'pt-BR source of each diagram description (`alt`), generated with the figure. DiagramView reads it through diagramCopy.ts, and diagramCopy.test.ts requires an en-US description for every diagram.' },
     { pattern: /^features\/student-checkpoints\/batches\//, reason: 'Generated lesson payload and source credit data. Lesson language is EUA-A4 and later.' },
     { pattern: /^data\/(?:lessons\.ts|ai-lessons\.ts|journey\/defaultBlocks\.ts)$/, reason: 'Authored teaching content, not interface chrome.' },
     { pattern: /^app\/(?:dev-console|telemetry)\.tsx$/, reason: 'Dev/homologation routes gated off in production (SHOW_DEV_TOOLS and ENABLE_TELEMETRY_DEBUG_SCREEN are false).' },
