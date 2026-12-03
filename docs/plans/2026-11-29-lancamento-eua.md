@@ -262,10 +262,11 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B4b | B | B3, B4 | **aceita** em 2026-11-30 (PR 109, commit `15d2e16d`): quatro pacotes em inglês para advogado, advogado de marcas, contador e tecnólogo, quatro versões limpas dos documentos legais e guia do dono; nada enviado |
 | EUA-A5 | A | A4c, P2 | **aceita** em 2026-11-30 (PR 110, rascunho, `dc7eedf2`): m02 a m09 em inglês, 48 aulas, estrutura igual à do português nas 8 unidades; lista de 48 linhas de termos para o glossário |
 | EUA-B5 | B | A4c, B3, P2 | **aceita com ressalva** em 2026-11-30 (PR 111, `94e82338`): m17 a m24 em inglês, glossário com D8 e 116 termos novos; regenerou `locales/en-US/` fora do limite do prompt, dizendo ter ordem do dono, que o controlador não viu |
-| EUA-A6 | A | A5, B5 | **conteúdo aceito, fechamento pendente** em 2026-12-03 (PR 112, rascunho, `18a3b691`): PR 111 juntada com o índice recomposto, m10 a m16 em inglês (42 aulas), 24 unidades no catálogo; o `loop validate` não rodou porque o disco caiu abaixo de 15 GiB, e o run `run-1796086939480-25bbb62d` segue em `editing` |
-| EUA-A6b | A | A6 | prompt enviado em 2026-12-03; validar e fechar o run da EUA-A6, sem trabalho novo |
-| EUA-B6 | B | B5 | prompt enviado em 2026-11-30; m25 a m32 e os termos da EUA-A5 no glossário |
-| EUA-A7, EUA-B7a | A e B | rodada 6 | não iniciadas |
+| EUA-A6 | A | A5, B5 | **aceita** em 2026-12-03 (PR 112, rascunho, `36f688ab`): PR 111 juntada, m10 a m16 em inglês, 24 unidades no catálogo; `loop validate` 15/15 e run fechado pelo Opus 5.5 na EUA-A6b |
+| EUA-A6b | A | A6 | **aceita** em 2026-12-03: run `run-1796086939480-25bbb62d` fechado; o primeiro ciclo caiu por `node_modules` ausente, o segundo passou |
+| EUA-B6 | B | B5 | **aceita com ressalva** em 2026-12-03 (PR 113, `150b0b56`): m25 a m32 em inglês com os lotes, glossário com as 48 linhas da EUA-A5 e 38 novas, 11 divergências entre faixas listadas; 12 textos alternativos de imagem saem em português em m28 e m29 |
+| EUA-A7 | A | A6, B6 | prompt enviado em 2026-12-03; junta a PR 113, traduz `s-ir`, `s-md`, `s-mn`, `s-od` e leva ao inglês os textos alternativos das imagens e as descrições de diagramas |
+| EUA-B7a | B | B6 | prompt enviado em 2026-12-03; traduz `s-rm`, `s-rt`, `s-tc`, `s-us`, créditos e licenças das imagens em inglês e os termos da EUA-A6 no glossário |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -351,6 +352,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | O disco caiu de 41 para 15 GiB durante a EUA-A6 (duas exportações de bundle e duas IAs); em 2026-12-03 havia 89 GiB | EUA-A6 | medir o bundle uma vez por rodada e apagar a saída da exportação, que é pasta do próprio executor |
 | 53 linhas de termos da EUA-A6 fora do glossário (TC, RM, mamografia, medicina nuclear, biologia celular, precauções) | EUA-A6 | glossário, na EUA-B7a |
 | 7 unidades acrescentam 412 KiB ao bytecode (155 KiB comprimido) | EUA-A6 | reavaliar na EUA-A10 |
+| `node_modules` sumiu do checkout principal e da worktree da faixa B (reinício do host em 2026-12-01); seis validadores reprovam em menos de 0,2 s e gastam um ciclo | EUA-A6b | todo prompt manda conferir as duas pastas antes do `loop validate`; na worktree, `cp -cR` a partir do checkout principal com o lockfile igual |
+| O texto alternativo das imagens vem de `imagens.json`, que só tem português: 12 ocorrências em m28 e m29, lidas pelo leitor de tela | EUA-B6 | EUA-A7 |
+| 11 divergências de termo entre as faixas (breathing cue ou instructions, imaging plate ou CR phosphor plate, anatomic ou anatomical e outras) | EUA-B6 | tecnólogo (D5) e rodada 8; ninguém uniformiza antes |
+| O lint reprova `ASRT` até em nome de editora de fonte; a m26 em inglês cita só "Image Wisely" | EUA-B6 | aceito |
 
 ### Achados fora de rodada
 
