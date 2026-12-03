@@ -7,7 +7,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-mn",
   "contentVersion": "rtg-2026-s-mn-v1",
   "locale": "en-US",
-  "materialSha256": "bd3ecfee2c8d08c186a70147263a3765a14dc4597ac8df467727759f8eec7f85",
+  "materialSha256": "70624fa38855c908b97a1de391c26016ca1d1169693a7028b868ba43a807166f",
   "presentation": {
     "title": "Nuclear Medicine in Depth",
     "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
@@ -730,7 +730,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Front desk and prep room of the department",
           "lines": [
             {
-              "text": "Miss, my doctor mentioned fasting, but I took a little pill with a sip of juice. And I'm picking up my grandson afterward. Is that a problem?",
+              "text": "My doctor mentioned fasting, but I took a little pill with a sip of juice. And I'm picking up my grandson afterward. Is that a problem?",
               "name": "Ms. Marta"
             },
             {

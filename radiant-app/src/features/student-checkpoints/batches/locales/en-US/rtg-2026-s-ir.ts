@@ -7,7 +7,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-ir",
   "contentVersion": "rtg-2026-s-ir-v1",
   "locale": "en-US",
-  "materialSha256": "62a6e5ac811ece4f33d9931c8161ce58a68bce6b450ae176598f8de592cd0149",
+  "materialSha256": "5144419727bf6f703026cb7e4ac172cf1bccd89b1eaa8d3dab453ad7de7f2af1",
   "presentation": {
     "title": "Interventional Radiology in Depth",
     "description": "Go deeper into interventional radiology through supervised simulation: vessels, imaging, the suite, protection, prep, documentation, and quality. Performing invasive procedures is not taught.",
@@ -754,7 +754,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Prep room, simulated patient encounter",
           "lines": [
             {
-              "text": "Dear, last time that liquid gave me a strange hot flush. And I took my medicine today, okay? Is that a problem?",
+              "text": "Last time, that liquid gave me a strange hot flush. And I took my medicine today, okay? Is that a problem?",
               "name": "Ms. Marta"
             },
             {
