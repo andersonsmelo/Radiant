@@ -310,12 +310,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-md": {
-    "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
-    "unitTitle": "Mammography and Densitometry Deep Dive",
+    "title": "Advanced Mammography and Bone Densitometry",
+    "description": "Builds on breast anatomy, physics, positioning, image criteria, technologies, and bone densitometry in supervised simulation. Trains coverage and documentation, without interpretation, and doesn't certify real operation.",
+    "unitTitle": "Advanced Mammography and Bone Densitometry",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Mammography and Densitometry Deep Dive."
+      "description": "You completed the unit Advanced Mammography and Bone Densitometry."
     }
   },
   "batch:rtg-2026:s-mn": {
