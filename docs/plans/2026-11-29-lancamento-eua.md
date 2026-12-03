@@ -6,6 +6,11 @@
 > pelo dono em 2026-11-29. O controlador (Claude, na conversa com o dono)
 > não executa: escreve os prompts, lê os retornos e decide se a rodada seguinte
 > pode sair.
+>
+> **Troca de executor em 2026-12-03:** o Codex parou de funcionar. A faixa A
+> passa ao **Opus 5.5**, em outra conversa do Claude Code, no mesmo checkout
+> principal. A faixa B segue com o Antigravity. As tasks até a EUA-A6 foram
+> executadas pelo Codex.
 
 ## 1. Ponto de partida, medido em 2026-11-29
 
