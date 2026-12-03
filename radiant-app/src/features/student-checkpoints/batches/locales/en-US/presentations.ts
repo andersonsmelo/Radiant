@@ -58,12 +58,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m15": {
-    "title": "Cells, Tissues, and Body Functions",
-    "description": "From cell to system: cell parts, cell cycle, four tissue types, organization levels, and the conceptual basis of tissue radiosensitivity without individual prognosis.",
-    "unitTitle": "Cells, Tissues, and Body Functions",
+    "title": "Cells, Tissues, and Their Functions",
+    "description": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity. The focus is on general concepts.",
+    "unitTitle": "Cells, Tissues, and Their Functions",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Cells, Tissues, and Body Functions."
+      "description": "You completed the unit Cells, Tissues, and Their Functions."
     }
   },
   "batch:rtg-2026:m20": {
@@ -184,12 +184,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m16": {
-    "title": "Patient Condition During Acquisition",
-    "description": "Pain, shortness of breath, pregnancy, isolation, and nonstandard images: adapt what the protocol allows and, when in doubt, pause and call the team.",
-    "unitTitle": "Patient Condition During Acquisition",
+    "title": "The Patient's Condition During Image Acquisition",
+    "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
+    "unitTitle": "The Patient's Condition During Image Acquisition",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Patient Condition During Acquisition."
+      "description": "You completed the unit The Patient's Condition During Image Acquisition."
     }
   },
   "batch:rtg-2026:m27": {
@@ -203,7 +203,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m10": {
     "title": "Cross-Sectional Anatomy and CT Basics",
-    "description": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output.",
+    "description": "Orient an axial slice and follow CT from the scout image to the reconstructed series. Learn how windowing and slice thickness affect the image and how dose indicators describe scanner output.",
     "unitTitle": "Cross-Sectional Anatomy and CT Basics",
     "reward": {
       "title": "Unit complete",
@@ -221,7 +221,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m11": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before entering the scanner room. Explore magnetic fields, radiofrequency, signal, relaxation, weighting, coils, and artifacts. Pause and ask the team for help when needed.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
@@ -239,7 +239,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m12": {
     "title": "Mammography and Bone Densitometry",
-    "description": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting.",
+    "description": "Explore breast anatomy, patient communication, mammography equipment, CC and MLO coverage, documentation, and bone densitometry basics. Learn when to call the team and leave diagnosis to the physician.",
     "unitTitle": "Mammography and Bone Densitometry",
     "reward": {
       "title": "Unit complete",
@@ -256,12 +256,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m13": {
-    "title": "Overview of NM, RT, and Interventional",
-    "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
-    "unitTitle": "Overview of NM, RT, and Interventional",
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
+    "description": "Explore nuclear medicine, radiation therapy, and interventional radiology. Learn where radiation comes from, how each service works, who does what, and when to pause and ask for help.",
+    "unitTitle": "Nuclear Medicine, Radiation Therapy, and IR",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Overview of NM, RT, and Interventional."
+      "description": "You completed the unit Nuclear Medicine, Radiation Therapy, and IR."
     }
   },
   "batch:rtg-2026:m31": {
@@ -274,12 +274,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m14": {
-    "title": "Quality, Management, and Integration",
-    "description": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases.",
-    "unitTitle": "Quality, Management, and Integration",
+    "title": "Quality, Operations, and Applied Practice",
+    "description": "Practice the skills that make an imaging department reliable: quality testing and documentation, data protection, fair scheduling, critical reading, waste handling, and making decisions in new cases.",
+    "unitTitle": "Quality, Operations, and Applied Practice",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Quality, Management, and Integration."
+      "description": "You completed the unit Quality, Operations, and Applied Practice."
     }
   },
   "batch:rtg-2026:m32": {

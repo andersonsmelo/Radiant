@@ -1,0 +1,2086 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m16",
+    "code": "M16",
+    "title": "The Patient's Condition During Image Acquisition",
+    "summary": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure."
+  },
+  "sources": [
+    {
+      "id": "cdc-precaucoes-transmissao",
+      "title": "Transmission-Based Precautions (Isolation Precautions in Healthcare Settings)",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página do CDC, domínio público dos EUA; consultada para fatos, com redação própria."
+    },
+    {
+      "id": "hps-gestante-radiologia",
+      "title": "Radiation and pregnancy: perguntas e respostas para radiologia",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/physicians/radiology_pregnant_patient_qa/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-torax",
+      "title": "Radiografia do tórax (Chest X-ray)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/chestrad",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-osso",
+      "title": "Radiografia óssea (Bone X-ray)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/bonerad",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientação ao paciente; consultada para o que informar antes do exame, sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-torax-ap",
+      "title": "Chest (AP erect view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-ap-erect-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Fonte da M08.05, citada aqui só para a recuperação do que aquela aula ensinou; licença restritiva, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m16-01",
+      "code": "M16.01",
+      "title": "Clinical History and Diagnosis",
+      "objective": "Today you'll learn to distinguish what an exam order tells you from what other professionals decide.",
+      "competency": "Separar o que a solicitação informa do que o tecnólogo decide.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Radiography room at the teaching clinic",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "My doctor wrote that it's for my shoulder pain. So you know what's wrong with me, right?",
+            "name": "Ms. Marta"
+          },
+          {
+            "speaker": "duda",
+            "text": "The order says it's shoulder pain after a fall. I was about to tell you what I think it could be."
+          },
+          {
+            "speaker": "lia",
+            "text": "Duda, the order describes the patient's symptoms. Whose job is it to make a diagnosis?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's separate what the order tells us from what other clinicians decide."
+          }
+        ]
+      },
+      "concept": {
+        "title": "What an exam order tells you",
+        "body": "The exam order gives the clinical history available to the team: the patient's symptoms, what happened, and why the exam was ordered. Use that information to understand what the patient is experiencing and prepare the room for their needs. The radiologist interprets the images, and the patient's doctor discusses the results with them. Changing the exam is also outside your role. If the exam order and the patient's account differ, describe what you found and ask the team for help.",
+        "keyPoints": [
+          "Use the symptoms and reason for the exam to prepare the room.",
+          "Other clinicians diagnose the condition, change the exam, and discuss results.",
+          "If the order and the patient's account differ, describe the difference and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "During contrast screening, the patient reported an allergy. What was your role?",
+          "options": [
+            {
+              "label": "Decide on my own that the exam cannot go ahead.",
+              "correct": false,
+              "feedback": "The team makes that decision. Your role during screening is to document and report."
+            },
+            {
+              "label": "Clear the patient for the exam without consulting the team.",
+              "correct": false,
+              "feedback": "Clearing the patient without an assessment also oversteps your role. Review what screening entails."
+            },
+            {
+              "label": "Document it in the patient's own words and tell the team.",
+              "correct": true,
+              "feedback": "Right. You document the allergy and alert the team. They assess it before you proceed."
+            },
+            {
+              "label": "Skip documenting it because the team already knows the patient.",
+              "correct": false,
+              "feedback": "Without a note, the team could miss the information. Review what screening entails."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ],
+          "help": "During screening, is it your role to document what you hear or make the decision?"
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each item by what the exam order says and what another clinician decides.",
+          "categories": [
+            "What the order says",
+            "What another clinician decides"
+          ],
+          "items": [
+            {
+              "label": "Wrist pain after a fall down stairs",
+              "category": "What the order says"
+            },
+            {
+              "label": "Anticoagulant use documented on the order",
+              "category": "What the order says"
+            },
+            {
+              "label": "A three-day cough documented on the order",
+              "category": "What the order says"
+            },
+            {
+              "label": "Tell the patient the diagnosis",
+              "category": "What another clinician decides"
+            },
+            {
+              "label": "Substitute a different exam",
+              "category": "What another clinician decides"
+            },
+            {
+              "label": "Interpret the images and write the radiology report",
+              "category": "What another clinician decides"
+            }
+          ],
+          "feedbackCorrect": "You separated the information on the order from decisions other clinicians make.",
+          "feedbackIncorrect": "For each item, ask whether it describes the patient or calls for a diagnosis or a change to the exam.",
+          "help": "The order describes the situation. Who decides what?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about the exam order and your role is true or false.",
+          "statements": [
+            {
+              "text": "The order can state the patient's symptoms and the reason for the exam.",
+              "correct": true,
+              "feedback": "True. The team documents symptoms and clinical history for the exam."
+            },
+            {
+              "text": "Anyone who reads the order can tell the patient what's wrong to reassure them.",
+              "correct": false,
+              "feedback": "False. Reading the symptoms doesn't establish a diagnosis. The patient's doctor discusses the results."
+            },
+            {
+              "text": "If the order and the patient's account differ, describe the difference and ask for help.",
+              "correct": true,
+              "feedback": "True. Describe the discrepancy so the team can decide how to proceed."
+            }
+          ],
+          "feedbackCorrect": "You distinguished reading the order from making decisions about it.",
+          "feedbackIncorrect": "Review the concept. The order describes the situation. Other clinicians make the diagnosis or change the exam.",
+          "help": "Does reading about a symptom tell you what caused it?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "How do you respond to Mr. Jorge?",
+          "options": [
+            {
+              "label": "Acknowledge his concern and say his doctor will discuss the results.",
+              "correct": true,
+              "feedback": "Right. You acknowledge his concern and refer him to the clinician who can discuss the results."
+            },
+            {
+              "label": "Tell him it's probably something minor just to calm him down.",
+              "correct": false,
+              "feedback": "Guessing at the cause is making a diagnosis. Review who makes that decision."
+            },
+            {
+              "label": "Say you'll look at the images and tell him after the exam.",
+              "correct": false,
+              "feedback": "Commenting on the images amounts to interpreting them, which is the radiologist's role."
+            },
+            {
+              "label": "Stay quiet and continue the exam without answering.",
+              "correct": false,
+              "feedback": "His concern goes unaddressed. You can acknowledge it and refer him to the clinician responsible for explaining results."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "context": "Mr. Jorge hands you a chest x-ray order that lists \"cough and fever.\" He looks worried and asks, \"Is it serious? Can you tell me what's wrong?\"",
+          "help": "You can acknowledge the patient's concern. A diagnosis is outside your role.",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "The order is for a wrist x-ray and lists \"pain after a fall.\" The patient points to their ankle as the place that hurts. What do you do?",
+          "options": [
+            {
+              "label": "X-ray the ankle because the patient can tell you where it hurts.",
+              "correct": false,
+              "feedback": "Imaging a different area changes the exam and is outside your role. Review the concept."
+            },
+            {
+              "label": "X-ray the wrist because the order is the official document.",
+              "correct": false,
+              "feedback": "That would overlook the discrepancy. Tell the team before making an exposure."
+            },
+            {
+              "label": "Correct the order yourself and continue the exam.",
+              "correct": false,
+              "feedback": "That takes the decision away from the team. Describe the discrepancy and ask for help."
+            },
+            {
+              "label": "Tell the team about the discrepancy and wait before making an exposure.",
+              "correct": true,
+              "feedback": "Right. When the order and the patient's account differ, explain the discrepancy so the team can decide."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "help": "Who decides when the order and the patient's account don't match?"
+        }
+      ],
+      "closing": {
+        "title": "Read the order and involve the team",
+        "body": "You can tell what the order says and what belongs to other clinicians: diagnosing, changing the exam, and discussing results. If the order and the patient's account differ, describe the discrepancy and tell the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing where your role ends is part of providing good care."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An exam order lists \"shoulder pain after a fall.\" How do you use that information?",
+          "options": [
+            {
+              "label": "Tell the patient what likely caused the pain.",
+              "correct": false,
+              "feedback": "Naming the cause is making a diagnosis. Review who is responsible for that."
+            },
+            {
+              "label": "Use it to prepare the room without guessing at the cause.",
+              "correct": true,
+              "feedback": "Right. The symptom guides how you prepare and care for the patient."
+            },
+            {
+              "label": "Substitute the exam you think would be more appropriate.",
+              "correct": false,
+              "feedback": "Changing the exam is another clinician's decision."
+            },
+            {
+              "label": "Ignore the symptom and check only the name of the exam.",
+              "correct": false,
+              "feedback": "The symptom helps you prepare the room. Review what the order tells you."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "prompt": "The patient asks for the result right after you take the image. How should you respond?",
+          "options": [
+            {
+              "label": "Say what the image appears to show to reassure the patient.",
+              "correct": false,
+              "feedback": "Commenting on the image is interpreting it. Review whose role that is."
+            },
+            {
+              "label": "Tell the patient your best guess about the diagnosis but qualify it.",
+              "correct": false,
+              "feedback": "Even a cautious guess amounts to diagnosing. Review the concept."
+            },
+            {
+              "label": "Tell the patient to return another day without explaining why.",
+              "correct": false,
+              "feedback": "That leaves the patient unsure whom to ask. Explain who will discuss the results."
+            },
+            {
+              "label": "Say the radiologist reads the images and their doctor explains the results.",
+              "correct": true,
+              "feedback": "Right. You explain who reads the images and who will discuss the results with the patient."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. The order describes the symptoms, and the person who interprets the images is the ...",
+          "item": {
+            "prompt": "Who interprets the images and sends the radiology report to the patient's doctor?",
+            "options": [
+              {
+                "label": "The radiologic technologist, at the time of the exposure",
+                "correct": false,
+                "feedback": "The technologist acquires the images. Review who interprets them."
+              },
+              {
+                "label": "The radiologist",
+                "correct": true,
+                "feedback": "Right. The radiologist reads the images, and the report goes to the patient's doctor."
+              },
+              {
+                "label": "The patient, by looking at the screen",
+                "correct": false,
+                "feedback": "The patient's doctor discusses the findings with them. Review how the results get to the patient."
+              },
+              {
+                "label": "The colleague who positioned the patient",
+                "correct": false,
+                "feedback": "Positioning the patient is a different role. Review who writes the report."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A CT order lists \"abdominal pain for two days.\" The patient asks you to tell her what's wrong. How do you respond?",
+            "options": [
+              {
+                "label": "Tell her it's probably something minor.",
+                "correct": false,
+                "feedback": "Saying that it's something minor amounts to offering a diagnosis. Review the concept."
+              },
+              {
+                "label": "Acknowledge her concern and refer her to her doctor.",
+                "correct": true,
+                "feedback": "Right. Acknowledge her concern and refer the conversation to the clinician responsible."
+              },
+              {
+                "label": "Suggest substituting a different exam for the CT.",
+                "correct": false,
+                "feedback": "Changing the exam is outside your role. Review who makes that decision."
+              },
+              {
+                "label": "Say you can't tell her anything and turn away.",
+                "correct": false,
+                "feedback": "You can still acknowledge her concern. Review the appropriate response."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m16-02",
+      "code": "M16.02",
+      "title": "Pain and Limited Mobility",
+      "objective": "Today you'll learn how to adapt when a patient is in pain, without forcing the limb and with help from the team.",
+      "competency": "Adaptar a abordagem sem forçar o membro e pedir apoio.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room, with the patient on a stretcher",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "My arm really hurts. Can you just pull it to the side real quick?",
+            "name": "Mr. Jorge"
+          },
+          {
+            "speaker": "caio",
+            "text": "If the pain gets worse, the patient tenses up and the image suffers. I talk it through before moving a limb."
+          },
+          {
+            "speaker": "pixel",
+            "text": "When a patient is in pain, do you go for the quickest approach or talk it through first?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Pain tells you when to adapt",
+        "body": "Severe pain or limited movement changes your approach. Avoid moving a limb against pain or when you suspect an injury, and leave any immobilization in place. Ask where it hurts and what the patient can move on their own. Explain each step and tell them before you touch them. Follow the facility's protocol when adjusting the stretcher, x-ray tube, detector, or positioning supports. If the standard position is impossible or the pain gets worse, stop and call the team. The team decides how to move the patient under the facility's protocol.",
+        "keyPoints": [
+          "Avoid moving a limb against pain or removing immobilization on your own.",
+          "Adjust equipment and positioning supports as allowed by the protocol.",
+          "If pain gets worse or the position is impossible, stop and call the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the positioning unit, the patient can't get into the standard position. What do you do first?",
+          "options": [
+            {
+              "label": "Gradually force the patient into position until they can tolerate it.",
+              "correct": false,
+              "feedback": "Forcing the position is outside your role. First, stop and describe the limitation."
+            },
+            {
+              "label": "Make a test exposure to see how the image looks.",
+              "correct": false,
+              "feedback": "A test exposure won't address the limitation and adds unnecessary exposure. Review the first step."
+            },
+            {
+              "label": "Adjust the x-ray tube before talking to the patient.",
+              "correct": false,
+              "feedback": "First, talk to the patient to find out what movements they can make."
+            },
+            {
+              "label": "Stop, describe the limitation, and ask for help if needed.",
+              "correct": true,
+              "feedback": "Right. Stop and describe the limitation before making any adjustments."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "help": "What comes first: stopping or adjusting?"
+        },
+        {
+          "id": "i2",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all the safe actions when a patient has severe arm pain.",
+          "options": [
+            {
+              "label": "Ask them to rotate the arm until it starts to hurt a little.",
+              "correct": false,
+              "feedback": "Asking the patient to rotate a painful arm moves it without a plan. The team decides how to move it."
+            },
+            {
+              "label": "Explain each step and give notice before touching them.",
+              "correct": true,
+              "feedback": "Right. Explaining and giving notice helps the patient feel less startled or tense."
+            },
+            {
+              "label": "Remove their splint to make positioning the arm easier.",
+              "correct": false,
+              "feedback": "Removing immobilization on your own is outside your role. Call the team."
+            },
+            {
+              "label": "Move the stretcher, tube, and detector instead of the arm.",
+              "correct": true,
+              "feedback": "Right. Adjusting the equipment protects the limb."
+            },
+            {
+              "label": "Ask where it hurts and what they can move on their own.",
+              "correct": true,
+              "feedback": "Right. The patient tells you what they can tolerate, which guides your adjustments."
+            },
+            {
+              "label": "Hold their arm firmly to keep the patient from moving.",
+              "correct": false,
+              "feedback": "Holding the arm down goes against the care plan. Ask for help instead."
+            }
+          ],
+          "feedbackCorrect": "You chose actions that protect the limb and avoid forcing it.",
+          "feedbackIncorrect": "Review the concept. Leave immobilization in place and avoid moving through pain. Adjust equipment and communicate with the team.",
+          "help": "What can you move without touching the area that hurts?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using the word bank.",
+          "text": "If the pain increases during positioning, {{1}} and call the {{2}}.",
+          "answers": [
+            "stop",
+            "team"
+          ],
+          "distractors": [
+            "persist",
+            "hurry",
+            "family"
+          ],
+          "feedbackCorrect": "Right. If pain is getting worse, stop and call the team.",
+          "feedbackIncorrect": "Think of the safe response. Stop when the pain gets worse and leave decisions about moving the limb to the team.",
+          "help": "What do you do first when pain gets worse?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "What should you do next?",
+          "options": [
+            {
+              "label": "Stop, leave the cast and arm alone, and call the team.",
+              "correct": true,
+              "feedback": "Right. Stop and protect the limb, and call the team so they can decide."
+            },
+            {
+              "label": "Cut open the cast to try to relieve the pressure.",
+              "correct": false,
+              "feedback": "The team decides whether to cut or open the cast. Review the concept."
+            },
+            {
+              "label": "Ask the patient to hold on for just one more image.",
+              "correct": false,
+              "feedback": "That ignores the increase in pain. Stop and call the team."
+            },
+            {
+              "label": "Slowly rotate the forearm into the position specified by the protocol.",
+              "correct": false,
+              "feedback": "That moves the arm through pain. Adjust the equipment while leaving the limb where it is."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "context": "Ms. Marta arrived in a wheelchair with her forearm in a cast. The order is for a forearm x-ray. As you position her, she cries out and says the cast feels tight and the pain is getting worse.",
+          "help": "The pain got worse. What comes next?",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Mr. Jorge has hip pain and can't turn on the stretcher. What can you adjust without moving his leg?",
+          "options": [
+            {
+              "label": "Ask him to turn slowly onto his side with Duda's help.",
+              "correct": false,
+              "feedback": "Turning through pain, even with help, moves the patient before the team has made a decision."
+            },
+            {
+              "label": "Pull his leg into line with the detector on the table.",
+              "correct": false,
+              "feedback": "Pulling his leg moves the limb through pain. Adjust the equipment."
+            },
+            {
+              "label": "Adjust the tube and detector, use supports, and tell the team.",
+              "correct": true,
+              "feedback": "Right. You adjust the equipment, protect the leg, and tell the team."
+            },
+            {
+              "label": "Take the x-ray as he is without telling anyone on the team.",
+              "correct": false,
+              "feedback": "Proceeding without telling the team leaves them unaware of the limitation. Describe it and ask for help."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "help": "Which can you adjust: the limb or the equipment?"
+        }
+      ],
+      "closing": {
+        "title": "Adjust the setup without forcing the limb",
+        "body": "You can ask about the pain, explain each step, and adjust the equipment within the protocol. If pain gets worse or the patient can't get into position, stop and call the team. Avoid moving the limb through pain.",
+        "line": {
+          "speaker": "caio",
+          "text": "A good image isn't worth causing more pain."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A patient with severe shoulder pain can't lift their arm. What should guide your response?",
+          "options": [
+            {
+              "label": "Avoid forcing it, adjust the equipment, and tell the team.",
+              "correct": true,
+              "feedback": "Right. You protect the limb and communicate with the team."
+            },
+            {
+              "label": "Save time by asking the patient to lift their arm as high as they can tolerate.",
+              "correct": false,
+              "feedback": "Asking them to move farther still forces movement. Review the concept."
+            },
+            {
+              "label": "Support and lift their arm from underneath, just this once.",
+              "correct": false,
+              "feedback": "Lifting the arm means moving it through pain. Adjust the equipment instead."
+            },
+            {
+              "label": "Wait for the pain to ease and ask for the same movement again.",
+              "correct": false,
+              "feedback": "That still asks the patient to repeat the same motion. Call the team."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "prompt": "What's the safest thing to do before touching a patient in pain?",
+          "options": [
+            {
+              "label": "Touch the patient first to feel for the source of the pain.",
+              "correct": false,
+              "feedback": "Touching the area can cause pain. Ask the patient instead."
+            },
+            {
+              "label": "Ask them to stay quiet so you can focus on positioning.",
+              "correct": false,
+              "feedback": "That cuts off communication with the patient. Review the concept."
+            },
+            {
+              "label": "Explain what you'll do and tell them before touching them.",
+              "correct": true,
+              "feedback": "Right. Explain what you'll do and give notice before touching."
+            },
+            {
+              "label": "Start with the area that hurts least, without giving notice.",
+              "correct": false,
+              "feedback": "Even when you touch the area that hurts least, tell the patient first."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. When the patient has severe pain, I adjust the equipment and leave the ... in place.",
+          "item": {
+            "prompt": "What do you adjust first when a limb hurts?",
+            "options": [
+              {
+                "label": "The limb, until it fits the standard position",
+                "correct": false,
+                "feedback": "Moving the limb until it fits forces it into position. Review the concept."
+              },
+              {
+                "label": "The level of pain, by asking the patient to ignore it",
+                "correct": false,
+                "feedback": "Asking the patient to ignore pain doesn't resolve it. Adjust the equipment."
+              },
+              {
+                "label": "The tube, detector, and stretcher, without moving the limb",
+                "correct": true,
+                "feedback": "Right. Move the equipment and leave the limb in place."
+              },
+              {
+                "label": "The protocol, by ignoring the facility's standard position",
+                "correct": false,
+                "feedback": "Setting aside the protocol means deciding on your own. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An older adult with back pain can't sit up for an x-ray. What do you do?",
+            "options": [
+              {
+                "label": "Leave the patient in place and call the team for help.",
+                "correct": true,
+                "feedback": "Right. Avoid moving the patient through pain and involve the team."
+              },
+              {
+                "label": "Help them sit up with pillows supporting their back.",
+                "correct": false,
+                "feedback": "Helping them sit through pain still moves them. Call the team."
+              },
+              {
+                "label": "Ask them to turn their upper body just enough for the image.",
+                "correct": false,
+                "feedback": "Turning their upper body through pain moves them without a decision by the team. Review the concept."
+              },
+              {
+                "label": "Save time by proceeding with the patient in a chair.",
+                "correct": false,
+                "feedback": "Transferring to a chair also moves the patient. Ask for help."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m16-03",
+      "code": "M16.03",
+      "title": "Shortness of Breath and Difficulty Lying Flat",
+      "objective": "Today you'll learn to recognize when shortness of breath makes the standard position impossible and tell the team.",
+      "competency": "Reconhecer quando a posição padrão não é possível e comunicar.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room at the teaching clinic",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "I can't lie down. When I do, I feel like I can't catch my breath.",
+            "name": "Ms. Marta"
+          },
+          {
+            "speaker": "caio",
+            "text": "So we shouldn't start with the stretcher flat. First, let's find out what she can tolerate."
+          },
+          {
+            "speaker": "duda",
+            "text": "But the order is for a chest x-ray. I get her standing up no matter what, right?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "No matter what? Or do you talk it over with her and the team?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Agree on the position",
+        "body": "Standard positioning assumes that the patient can tolerate standing, sitting, or lying as the protocol specifies. Shortness of breath can make that impossible. For chest radiography, the reference describes standing as usual and offers an alternative when the patient can't stand. In M08, you saw one option: seated as upright as possible. Ask which position makes breathing easiest. Offer options the protocol allows, document the position you use, and tell the team. If shortness of breath worsens, stop and call the team.",
+        "keyPoints": [
+          "If the standard position isn't possible, ask which position the patient can tolerate.",
+          "Use a position the protocol allows and document it.",
+          "If shortness of breath worsens, stop and call the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the chest imaging unit, which position was described for a patient who couldn't stand?",
+          "options": [
+            {
+              "label": "Lying face down, with their chest against the table",
+              "correct": false,
+              "feedback": "That isn't the alternative described for a patient who can't stand. Review M08."
+            },
+            {
+              "label": "Standing with support from the wall despite trouble staying upright",
+              "correct": false,
+              "feedback": "That forces the patient to stand. Review the seated alternative."
+            },
+            {
+              "label": "Squatting with their chest angled forward",
+              "correct": false,
+              "feedback": "Squatting wasn't described. Review the upright seated position."
+            },
+            {
+              "label": "Seated as upright as possible, back against the image receptor",
+              "correct": true,
+              "feedback": "Right. Seat the patient as upright as possible, using support if needed."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "radiologyinfo-torax"
+          ],
+          "help": "If the patient can't stand, remember which seated position you learned."
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about positioning a patient with shortness of breath is true or false.",
+          "statements": [
+            {
+              "text": "Avoid forcing the patient into a position they can't tolerate.",
+              "correct": true,
+              "feedback": "True. Agree on a position with the patient within the protocol."
+            },
+            {
+              "text": "Ask which position makes breathing easier before adjusting it.",
+              "correct": true,
+              "feedback": "True. What the patient can tolerate guides any adjustment allowed by the protocol."
+            },
+            {
+              "text": "If shortness of breath worsens during positioning, stop and call the team.",
+              "correct": true,
+              "feedback": "True. If it worsens, stop and alert the team before completing the image."
+            },
+            {
+              "text": "It's fine to ask the patient to lie down and put up with shortness of breath to finish faster.",
+              "correct": false,
+              "feedback": "False. Being in a hurry doesn't justify forcing a position. Stop and consult the team."
+            }
+          ],
+          "feedbackCorrect": "You distinguished agreeing on a position from forcing it.",
+          "feedbackIncorrect": "Review the concept. Agree on the position with the patient and the team, and stop if shortness of breath worsens.",
+          "help": "Who knows which position makes it easier for the patient to breathe?",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the appropriate response.",
+          "pairs": [
+            {
+              "left": "The patient can't tolerate lying down.",
+              "right": "Agree on a position the protocol allows and document it."
+            },
+            {
+              "left": "Shortness of breath worsens during positioning.",
+              "right": "Stop and call the team."
+            },
+            {
+              "left": "The patient breathes more easily when propped up on pillows.",
+              "right": "Use the support allowed by the facility and document it."
+            },
+            {
+              "left": "The patient asks for a position outside the protocol.",
+              "right": "Describe the request and let the team decide."
+            }
+          ],
+          "feedbackCorrect": "You matched each situation to an action that respects the patient and the protocol.",
+          "feedbackIncorrect": "Review the options. Agree on and document a position the protocol allows. Report worsening symptoms or requests outside the protocol to the team.",
+          "help": "What does the protocol allow, and what goes to the team?",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "What should you do next?",
+          "options": [
+            {
+              "label": "Take the image quickly since he asked you to get started.",
+              "correct": false,
+              "feedback": "Hurrying when shortness of breath is worsening puts him at risk. Review the concept."
+            },
+            {
+              "label": "Stop, stay with him, and call the team as directed.",
+              "correct": true,
+              "feedback": "Right. If shortness of breath worsens, stop, stay with the patient, and call the team."
+            },
+            {
+              "label": "Lower him carefully so you can get the standard image.",
+              "correct": false,
+              "feedback": "Lying down goes against what he said he can tolerate. Stop and call the team."
+            },
+            {
+              "label": "Leave him alone while you look for the protocol in the hall.",
+              "correct": false,
+              "feedback": "Leaving the patient alone increases the risk. Stay with him and call the team."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ],
+          "context": "Mr. Jorge is in a wheelchair, breathing quickly, and says he can't lie down. The order is for a chest x-ray. He says, \"Go ahead. I can handle it.\" While you adjust the detector, he says it's getting harder to breathe.",
+          "help": "His breathing is getting worse. How does that change what you do?",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Ms. Marta can sit but can't stand. The facility's protocol allows a seated position. What do you do?",
+          "options": [
+            {
+              "label": "Position her standing anyway to match the textbook standard.",
+              "correct": false,
+              "feedback": "Forcing her to stand ignores her limitation. Review the concept."
+            },
+            {
+              "label": "Explain the setup, seat her with the permitted support, and document it.",
+              "correct": true,
+              "feedback": "Right. Explain and use the permitted position, then document it."
+            },
+            {
+              "label": "Change the exam on your own because the position has changed.",
+              "correct": false,
+              "feedback": "The position changed, but changing the exam is outside your role. Review the concept."
+            },
+            {
+              "label": "Take the image without documenting the position because it's just a detail.",
+              "correct": false,
+              "feedback": "Document the position so the person interpreting the image can take it into account."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ],
+          "help": "Where do you record the position you used?"
+        }
+      ],
+      "closing": {
+        "title": "Find a position the patient can tolerate",
+        "body": "You can recognize when shortness of breath makes the standard position impossible. Ask what the patient can tolerate, use a position the protocol allows, document it, and call the team if breathing gets worse.",
+        "line": {
+          "speaker": "lia",
+          "text": "Getting the image should never come at the cost of making it harder for the patient to breathe."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A patient arrives for an x-ray and can't tolerate lying down. What do you do first?",
+          "options": [
+            {
+              "label": "Lower the patient very slowly to help them get used to it.",
+              "correct": false,
+              "feedback": "Lowering them slowly still forces the position. Review the concept."
+            },
+            {
+              "label": "Choose the position that looks most like the one in the textbook.",
+              "correct": false,
+              "feedback": "Following the textbook alone ignores the patient. Ask and check the protocol."
+            },
+            {
+              "label": "Ask where they breathe most easily and check the protocol.",
+              "correct": true,
+              "feedback": "Right. Listen to the patient and check the protocol."
+            },
+            {
+              "label": "Wait for the patient to feel better before telling the team.",
+              "correct": false,
+              "feedback": "Waiting without telling the team delays care. Communicating is part of your response."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "prompt": "During positioning, the patient says it's getting harder to breathe. What should you do?",
+          "options": [
+            {
+              "label": "Stop, stay with the patient, and call the team.",
+              "correct": true,
+              "feedback": "Right. Stop, stay with the patient, and get help."
+            },
+            {
+              "label": "Finish the image in the next few seconds and tell the team afterward.",
+              "correct": false,
+              "feedback": "Finishing the image first delays help. Review the concept."
+            },
+            {
+              "label": "Ask for a deep breath and continue positioning.",
+              "correct": false,
+              "feedback": "Continuing after asking for a deep breath ignores the sign. Stop."
+            },
+            {
+              "label": "Make a note and tell the team at the end of the shift.",
+              "correct": false,
+              "feedback": "Waiting until the end of the shift leaves the patient without help now. Act promptly."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. The standard position isn't possible, so I agree on a position the protocol ...",
+          "item": {
+            "prompt": "The patient can't tolerate lying down. What action fits the protocol?",
+            "options": [
+              {
+                "label": "Have the patient lie down anyway to keep the exam safe.",
+                "correct": false,
+                "feedback": "Forcing a position the patient can't tolerate isn't safe. Review the concept."
+              },
+              {
+                "label": "Cancel the exam and send the patient home without discussion.",
+                "correct": false,
+                "feedback": "Canceling the exam is the team's decision. Review the alternatives in the protocol."
+              },
+              {
+                "label": "Invent a new position without consulting anyone.",
+                "correct": false,
+                "feedback": "Inventing a position is improvising. Check the protocol."
+              },
+              {
+                "label": "Use the alternative in the protocol and document it.",
+                "correct": true,
+                "feedback": "Right. Use the permitted alternative and document it."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "radiologyinfo-osso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On the ward, a patient with shortness of breath is sitting up in bed for a bedside x-ray and asks to lie down. What do you do?",
+            "options": [
+              {
+                "label": "Check with the team before changing the position.",
+                "correct": true,
+                "feedback": "Right. Coordinate any change in position with the team."
+              },
+              {
+                "label": "Have the patient lie down and continue because they asked.",
+                "correct": false,
+                "feedback": "Consult the team before changing the position, even when the patient asks."
+              },
+              {
+                "label": "Keep the patient seated without explaining why.",
+                "correct": false,
+                "feedback": "Leaving them seated without an explanation ignores their request. Consult the team."
+              },
+              {
+                "label": "Wait for the patient to calm down and leave everything as it is.",
+                "correct": false,
+                "feedback": "Waiting without communicating delays the decision. Alert the team."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "radiologyinfo-osso"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m16-04",
+      "code": "M16.04",
+      "title": "Screening for Possible Pregnancy",
+      "objective": "Today you'll learn to screen for possible pregnancy and bring any uncertainty to the team that decides whether to proceed.",
+      "competency": "Aplicar a triagem e encaminhar a dúvida, sem decidir o exame.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography reception",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "My period is late, but it might just be stress. I don't think I'm pregnant.",
+            "name": "Carla"
+          },
+          {
+            "speaker": "duda",
+            "text": "She said she doesn't think she is. So I can go ahead, right?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Duda, how certain is \"I don't think so\"?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "What do you do first if the answer isn't a clear \"no\"?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "If you're unsure, stop and tell the team",
+        "body": "Follow the facility's protocol for asking about possible pregnancy before exams that use radiation. Ask respectfully and in private. Record the patient's own words. If they report a possible pregnancy, a late period, or uncertainty, pause before exposure and tell the team. The Health Physics Society advises treating a patient whose period is late as pregnant until pregnancy is ruled out. The ordering physician justifies the use of radiation, and the team decides how to proceed. Leave changes to the exam, cancellation, and shielding to the team. Follow this sequence: ask, document, pause, notify, and wait for a decision.",
+        "keyPoints": [
+          "Ask in private and document the patient's own words.",
+          "If pregnancy is possible, a period is late, or the patient is unsure, pause before exposure and tell the team.",
+          "Leave decisions about cancellation, changing the exam, or adding shielding to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "During contrast screening, \"I don't know\" was a valid answer. What do you do with it?",
+          "options": [
+            {
+              "label": "Change it to \"no\" to complete the form.",
+              "correct": false,
+              "feedback": "Changing the response alters the record. Review what screening requires."
+            },
+            {
+              "label": "Ask again until the patient says yes or no.",
+              "correct": false,
+              "feedback": "Pressing for an answer may hide genuine uncertainty. Document it and tell the team."
+            },
+            {
+              "label": "Record their words and tell the team first.",
+              "correct": true,
+              "feedback": "Right. Record \"I don't know\" as stated and pass it on to the team."
+            },
+            {
+              "label": "Assume the patient is cleared and go ahead.",
+              "correct": false,
+              "feedback": "Assuming clearance means deciding on your own. The team assesses the case."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ],
+          "help": "During screening, what do you do with an answer of \"I don't know\"?"
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps in the order taught in this lesson.",
+          "items": [
+            "Ask respectfully and in private about possible pregnancy.",
+            "Document the response in the patient's own words.",
+            "Pause before making any exposure.",
+            "Notify the team through the facility's designated channel.",
+            "Wait for the team to decide and follow their direction."
+          ],
+          "feedbackCorrect": "You put the steps in order: ask, document, pause, notify the team, and wait for their decision.",
+          "feedbackIncorrect": "Review the order. Ask and document, then pause and notify the team. Finally, wait for the team to decide.",
+          "help": "What needs to happen before you pause?",
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all appropriate actions when a patient says, \"My period is late.\"",
+          "options": [
+            {
+              "label": "Proceed with the exam because stress could explain the delay.",
+              "correct": false,
+              "feedback": "Proceeding means deciding on your own. Pause and tell the team about the late period."
+            },
+            {
+              "label": "Pause before making an exposure and tell the team.",
+              "correct": true,
+              "feedback": "Right. Pausing gives the team a chance to assess before exposure."
+            },
+            {
+              "label": "Document the response in the patient's own words.",
+              "correct": true,
+              "feedback": "Right. The team needs an accurate record of what the patient said."
+            },
+            {
+              "label": "Cancel the exam and send the patient home.",
+              "correct": false,
+              "feedback": "Canceling also means deciding on your own. Pausing keeps the decision with the team."
+            },
+            {
+              "label": "Wait for the team to decide and leave the exam order as it is.",
+              "correct": true,
+              "feedback": "Right. The team decides what to do."
+            },
+            {
+              "label": "Add shielding on your own and proceed with the exam.",
+              "correct": false,
+              "feedback": "Adding shielding and proceeding means deciding on your own. The team determines what to do."
+            }
+          ],
+          "feedbackCorrect": "You chose to pause, document, and wait for the team rather than making decisions on your own.",
+          "feedbackIncorrect": "Review the concept. A late period calls for a pause, an accurate record, and the team's decision. Leave proceeding, canceling, and adding shielding to the team.",
+          "help": "Is your role to make a decision or to communicate the information?",
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "How should you respond to Carla?",
+          "options": [
+            {
+              "label": "Go ahead because she only said she wasn't sure, not that she was pregnant.",
+              "correct": false,
+              "feedback": "Going ahead ignores the uncertainty the patient expressed. Review the concept."
+            },
+            {
+              "label": "Mark \"no\" on the form to keep the visit moving.",
+              "correct": false,
+              "feedback": "Changing the answer alters the record. Write down what she said."
+            },
+            {
+              "label": "Document \"I don't know,\" pause, and tell the team.",
+              "correct": true,
+              "feedback": "Right. Record \"I don't know\" and tell the team before making an exposure."
+            },
+            {
+              "label": "Image a different area on your own instead of the abdomen without telling anyone.",
+              "correct": false,
+              "feedback": "Imaging a different area changes the exam and is outside your role."
+            }
+          ],
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ],
+          "context": "On her form, Carla marked \"I don't know\" next to the question about pregnancy. The requested x-ray includes the abdomen. She says she's in a hurry and asks you to keep things simple. Duda suggests going ahead because Carla didn't say she was pregnant.",
+          "help": "The patient said, \"I don't know.\" What do you do with that answer?",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A patient is already in position when she says she might be pregnant. What do you do?",
+          "options": [
+            {
+              "label": "Stop before making an exposure and tell the team.",
+              "correct": true,
+              "feedback": "Right. Even when the patient is already in position, pause before exposure."
+            },
+            {
+              "label": "Take the image because the patient is already in position.",
+              "correct": false,
+              "feedback": "Being in position doesn't remove the need to pause. Review the concept."
+            },
+            {
+              "label": "End the visit without telling anyone on the team.",
+              "correct": false,
+              "feedback": "Ending the visit without telling the team leaves them without this information. Alert them."
+            },
+            {
+              "label": "Reassure her that there's no problem and go ahead with the exam.",
+              "correct": false,
+              "feedback": "Assuring her that there's no problem would be deciding on your own. Stop and notify the team."
+            }
+          ],
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ],
+          "help": "The patient is already in position. Does that change your response?"
+        }
+      ],
+      "closing": {
+        "title": "Ask, document, and pause",
+        "body": "You can screen for possible pregnancy by asking, documenting the patient's own words, pausing before exposure, and telling the team. The team decides whether to cancel, change, or proceed with the exam.",
+        "line": {
+          "speaker": "lia",
+          "text": "Pausing is part of caring for a patient who may be pregnant."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who decides how to proceed when a patient reports a possible pregnancy?",
+          "options": [
+            {
+              "label": "The technologist in the room, acting alone",
+              "correct": false,
+              "feedback": "Deciding on your own is outside your role. Review the concept."
+            },
+            {
+              "label": "The patient, by signing the facility's form",
+              "correct": false,
+              "feedback": "Signing the form doesn't decide whether the exam goes ahead. Review who makes that decision."
+            },
+            {
+              "label": "The colleague who cared for the patient at the last visit",
+              "correct": false,
+              "feedback": "The person who saw the patient last time isn't the team responsible for this exam."
+            },
+            {
+              "label": "The team responsible for the exam and its justification",
+              "correct": true,
+              "feedback": "Right. The team makes the decision."
+            }
+          ],
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "prompt": "Why do you pause before making any exposure?",
+          "options": [
+            {
+              "label": "The pause is part of getting the exam room ready.",
+              "correct": false,
+              "feedback": "The pause is for the team's assessment. Review the concept."
+            },
+            {
+              "label": "The team needs to assess before using radiation.",
+              "correct": true,
+              "feedback": "Right. Assess before exposure."
+            },
+            {
+              "label": "The patient needs to calm down before imaging.",
+              "correct": false,
+              "feedback": "Helping the patient feel calm can be useful, but it isn't the reason for the pause."
+            },
+            {
+              "label": "The technologist must calculate the risk to the fetus.",
+              "correct": false,
+              "feedback": "Calculating the risk is outside the technologist's role. The team assesses the situation."
+            }
+          ],
+          "sourceIds": [
+            "hps-gestante-radiologia",
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. If pregnancy is possible, I pause, notify the team, and leave the decision to ...",
+          "item": {
+            "prompt": "The patient says she might be pregnant. What's the first safe step?",
+            "options": [
+              {
+                "label": "Speed up the exam and take fewer images.",
+                "correct": false,
+                "feedback": "Taking fewer images still means deciding on your own. Review the concept."
+              },
+              {
+                "label": "Choose a different exam that uses no radiation.",
+                "correct": false,
+                "feedback": "Choosing the exam is outside your role. Pause and tell the team."
+              },
+              {
+                "label": "Ask the person with the patient if it's okay to go ahead.",
+                "correct": false,
+                "feedback": "The person accompanying the patient doesn't decide whether the exam proceeds. Tell the team."
+              },
+              {
+                "label": "Pause before making an exposure and tell the team.",
+                "correct": true,
+                "feedback": "Right. Pause before exposure and tell the team."
+              }
+            ],
+            "sourceIds": [
+              "hps-gestante-radiologia",
+              "radiologyinfo-osso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a routine exam, the answer to the pregnancy question on the form is blank. What do you do?",
+            "options": [
+              {
+                "label": "Fill in \"no\" as the facility's default answer.",
+                "correct": false,
+                "feedback": "Answering on the patient's behalf alters the record. Ask the patient."
+              },
+              {
+                "label": "Ask, document the response, and tell the team if there's any uncertainty.",
+                "correct": true,
+                "feedback": "Right. Ask, document, and notify the team if the patient is unsure."
+              },
+              {
+                "label": "Proceed without asking because nobody flagged anything.",
+                "correct": false,
+                "feedback": "Proceeding without asking skips the screening. Review the order of steps."
+              },
+              {
+                "label": "Return the form without saying anything to the patient at reception.",
+                "correct": false,
+                "feedback": "Returning it without speaking to the patient leaves the question unanswered. Ask and document."
+              }
+            ],
+            "sourceIds": [
+              "hps-gestante-radiologia",
+              "radiologyinfo-osso"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m16-05",
+      "code": "M16.05",
+      "title": "Isolation and Precautions",
+      "objective": "Today you'll learn to choose protective equipment for the indicated precautions and set up the room accordingly.",
+      "competency": "Escolher a barreira pela precaução indicada e organizar a sala.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiology department hallway",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "A patient arrived with a precautions sign at the door. Their care team specified which precautions to use."
+          },
+          {
+            "speaker": "duda",
+            "text": "So does everybody wear a regular mask? Or a gown?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Who determines which precautions to use, and how do you find out?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Who orders the precautions, and what changes from one type to another?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Match the protective equipment to the precautions",
+        "body": "Standard Precautions apply to every patient. Use hand hygiene and protective equipment appropriate to the contact. The team determines any additional Transmission-Based Precautions. CDC guidance calls for a gown and gloves on entry under Contact Precautions, discarded before you leave. For Droplet Precautions, wear a mask, typically on entry. The patient wears a mask outside the room if tolerated. For Airborne Precautions, put on an N95 or higher-level respirator before entering. The patient stays in an isolation room or a room with the door closed. Confirm the precautions, prepare the room, and ask for help if supplies are missing. The team determines any changes.",
+        "keyPoints": [
+          "Contact: Put on a gown and gloves on entry and discard them before leaving.",
+          "Droplet: Wear a mask on entry. Airborne: Put on an N95 or higher-level respirator before entering.",
+          "The team specifies the precautions. Confirm what they indicated and ask for help if needed."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the exam preparation unit, a field in the protocol was blank. What did you do?",
+          "options": [
+            {
+              "label": "Fill in what you usually do.",
+              "correct": false,
+              "feedback": "Usual practice doesn't replace the protocol. Review M09."
+            },
+            {
+              "label": "Describe what you found and ask the team to check.",
+              "correct": true,
+              "feedback": "Right. Describe it and ask for verification so the team can decide."
+            },
+            {
+              "label": "Skip the field so you don't hold up the shift.",
+              "correct": false,
+              "feedback": "Skipping the field ignores the missing information. Describe it and ask the team to check."
+            },
+            {
+              "label": "Suspend the exam on your own.",
+              "correct": false,
+              "feedback": "Suspending the exam means deciding on your own. Review how to ask for verification."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ],
+          "help": "The field is blank. Do you fill it in, ignore it, or report it?"
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Match each measure to the type of precautions that calls for it.",
+          "categories": [
+            "Contact",
+            "Droplet",
+            "Airborne"
+          ],
+          "items": [
+            {
+              "label": "Put on a gown and gloves on entering the room.",
+              "category": "Contact"
+            },
+            {
+              "label": "Discard gloves and gown before leaving.",
+              "category": "Contact"
+            },
+            {
+              "label": "Put on a mask on entering the room.",
+              "category": "Droplet"
+            },
+            {
+              "label": "Have the patient wear a mask outside the room if tolerated.",
+              "category": "Droplet"
+            },
+            {
+              "label": "Put on an N95 or higher-level respirator before entering.",
+              "category": "Airborne"
+            },
+            {
+              "label": "Use an isolation room and keep the door closed.",
+              "category": "Airborne"
+            }
+          ],
+          "feedbackCorrect": "You matched the protective equipment to the corresponding precautions.",
+          "feedbackIncorrect": "Think about how it spreads: by touch, by droplets, or through the air. Each route calls for different protective equipment.",
+          "help": "Touch, droplets, or air: which protective equipment fits?",
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using the word bank.",
+          "text": "With Contact Precautions, put on a gown and {{1}} on entry, then remove them before {{2}}.",
+          "answers": [
+            "gloves",
+            "leaving"
+          ],
+          "distractors": [
+            "goggles",
+            "entering",
+            "cap"
+          ],
+          "feedbackCorrect": "Right. Put on a gown and gloves on entry and remove them before leaving.",
+          "feedbackIncorrect": "For Contact Precautions, put on the protective equipment on entry and remove it before leaving the room.",
+          "help": "When do you put on and remove protective equipment for Contact Precautions?",
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "What should you do next?",
+          "options": [
+            {
+              "label": "Enter with gloves alone because there's very little time.",
+              "correct": false,
+              "feedback": "Gloves alone don't meet Droplet Precautions. Review the concept."
+            },
+            {
+              "label": "Replace the sign with the precautions that seem right to you.",
+              "correct": false,
+              "feedback": "Changing the sign means deciding on your own. The care team specifies the precautions."
+            },
+            {
+              "label": "Cancel the exam without telling anyone in the department.",
+              "correct": false,
+              "feedback": "Canceling without telling the team doesn't solve the missing supply. Report it and ask for what you need."
+            },
+            {
+              "label": "Check the sign and ask for a mask before entering.",
+              "correct": true,
+              "feedback": "Right. Use the protective equipment specified. If the mask is missing, ask for one before entering."
+            }
+          ],
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ],
+          "context": "Ms. Marta is scheduled for a bedside x-ray. The sign on the door says Droplet Precautions, but only gloves and a gown are on hand. Duda says gloves are enough if you're in a hurry.",
+          "help": "The sign says Droplet Precautions. What protective equipment does that require?",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A patient under Airborne Precautions needs a bedside x-ray. How do you prepare before entering?",
+          "options": [
+            {
+              "label": "Put on an N95 or higher-level respirator and keep the door closed.",
+              "correct": true,
+              "feedback": "Right. Put on the respirator before entering and keep the door closed."
+            },
+            {
+              "label": "Wear a regular mask and leave the door open to ventilate the room.",
+              "correct": false,
+              "feedback": "A regular mask and open door don't meet Airborne Precautions. Review the concept."
+            },
+            {
+              "label": "Wear only a gown and gloves, as for Contact Precautions.",
+              "correct": false,
+              "feedback": "A gown and gloves are the specified protection for Contact Precautions. Review what Airborne Precautions require."
+            },
+            {
+              "label": "Skip preparation because the exam will be quick and simple.",
+              "correct": false,
+              "feedback": "Even a quick exam requires protective equipment. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ],
+          "help": "What protection do you put on before entering under Airborne Precautions?"
+        }
+      ],
+      "closing": {
+        "title": "Choose the protection and prepare the room",
+        "body": "You can confirm the precautions, select the protective equipment they require, and prepare the room. The type of precautions is up to the care team. Ask for help if something is missing.",
+        "line": {
+          "speaker": "caio",
+          "text": "The sign on the door is the team's instruction. My job is to follow it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who specifies which precautions a patient needs?",
+          "options": [
+            {
+              "label": "The radiologic technologist, based on the patient's appearance",
+              "correct": false,
+              "feedback": "Appearance doesn't determine the precautions. Review the concept."
+            },
+            {
+              "label": "The care team specifies them and you confirm them.",
+              "correct": true,
+              "feedback": "Right. The care team specifies the precautions, and you confirm them."
+            },
+            {
+              "label": "The patient, by choosing the room",
+              "correct": false,
+              "feedback": "The patient doesn't choose the type of precautions. Review who does."
+            },
+            {
+              "label": "The environmental services team while preparing the room",
+              "correct": false,
+              "feedback": "Environmental services prepares the room. The care team determines the precautions."
+            }
+          ],
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ]
+        },
+        {
+          "prompt": "Under Droplet Precautions, what should the patient wear outside the room if tolerated?",
+          "options": [
+            {
+              "label": "A gown and gloves",
+              "correct": false,
+              "feedback": "Staff wear a gown and gloves for Contact Precautions."
+            },
+            {
+              "label": "An N95 respirator",
+              "correct": false,
+              "feedback": "Staff wear a respirator for Airborne Precautions. Review the concept."
+            },
+            {
+              "label": "A mask",
+              "correct": true,
+              "feedback": "Right. A mask, if tolerated."
+            },
+            {
+              "label": "A thyroid shield",
+              "correct": false,
+              "feedback": "A thyroid shield is for radiation protection. Review what Droplet Precautions require."
+            }
+          ],
+          "sourceIds": [
+            "cdc-precaucoes-transmissao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. I check what's indicated, and the team chooses the type of ...",
+          "item": {
+            "prompt": "You see a precautions sign on the door. What do you do first?",
+            "options": [
+              {
+                "label": "Enter quickly and put on protective equipment later.",
+                "correct": false,
+                "feedback": "Entering without protective equipment exposes you and others. Review the concept."
+              },
+              {
+                "label": "Choose whatever protective equipment looks safest to you.",
+                "correct": false,
+                "feedback": "Guessing ignores the prescribed precautions. Check the sign."
+              },
+              {
+                "label": "Check the precautions and gather the required equipment.",
+                "correct": true,
+                "feedback": "Right. Check the type of precautions and gather what you need."
+              },
+              {
+                "label": "Ask the patient to explain the precautions.",
+                "correct": false,
+                "feedback": "The care team determines the precautions. Check with them."
+              }
+            ],
+            "sourceIds": [
+              "cdc-precaucoes-transmissao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "There is no N95 available in the department and the patient is on Airborne Precautions. What do you do?",
+            "options": [
+              {
+                "label": "Go in with a regular mask just this once.",
+                "correct": false,
+                "feedback": "Substituting protective equipment on your own changes the prescribed precautions. The team decides how to proceed when an item is missing."
+              },
+              {
+                "label": "Enter without protective equipment because you'll be quick.",
+                "correct": false,
+                "feedback": "A quick exam still requires protective equipment. Review the concept."
+              },
+              {
+                "label": "Stay outside and ask the team for the respirator.",
+                "correct": true,
+                "feedback": "Right. Stay outside until you have the item and tell the team."
+              },
+              {
+                "label": "Take the image from outside with the door open.",
+                "correct": false,
+                "feedback": "Leaving the door open breaks the precautions. Ask for the required equipment."
+              }
+            ],
+            "sourceIds": [
+              "cdc-precaucoes-transmissao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m16-06",
+      "code": "M16.06",
+      "title": "When an Image Differs From the Standard",
+      "objective": "Today you'll learn to follow the protocol and involve the team when an image differs from the standard.",
+      "competency": "Reconhecer uma imagem fora do padrão e seguir o protocolo, sem improvisar nem interpretar.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Radiography room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "This image looks different from the standard. The patient has a cast on their wrist."
+          },
+          {
+            "speaker": "duda",
+            "text": "Should I increase the exposure until it looks like the one in the textbook?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Duda, what determines the adjustment: the textbook, your guess, or the protocol?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Before you adjust the equipment, what does the difference in the image tell you?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "When the image looks different",
+        "body": "Images don't always look like the examples you study. The area may be in a cast, the patient may be unable to assume the ideal position, and anatomy varies. Check the facility's protocol, use only the adjustments it allows, and describe what you observed to the team. Leave casts and splints in place unless the team decides otherwise. Repeating an image adds another exposure, so consult the team before repeating it. If the protocol doesn't address the problem, stop and call the team. A difference in appearance doesn't establish a diagnosis. The radiologist interprets the image.",
+        "keyPoints": [
+          "If the image differs from the standard, check the protocol and leave the cast or splint in place.",
+          "Follow the technique in the protocol and consult the team before repeating an image.",
+          "If the problem persists, describe what you see and call the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the chest imaging unit, you noticed a technical problem, such as insufficient inspiration. What did you do?",
+          "options": [
+            {
+              "label": "Tell the patient what the image shows.",
+              "correct": false,
+              "feedback": "Saying what the image shows amounts to interpreting it. In M08 you learned to describe the issue and tell your supervisor."
+            },
+            {
+              "label": "Repeat the image immediately without telling anyone.",
+              "correct": false,
+              "feedback": "That adds an exposure without consulting the team. Review what M08 asked you to do."
+            },
+            {
+              "label": "Describe what I observed and tell my supervisor.",
+              "correct": true,
+              "feedback": "Right. Describe the technical problem and take it to your supervisor without interpreting the image."
+            },
+            {
+              "label": "Leave it as it is and let the radiology report address it.",
+              "correct": false,
+              "feedback": "That hides the technical problem. Describe it and tell your supervisor."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-torax"
+          ],
+          "help": "Is recognizing a technical problem the same as interpreting the image?"
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the response the protocol calls for.",
+          "pairs": [
+            {
+              "left": "The image of a wrist in a cast shows little detail.",
+              "right": "Check the protocol and describe what you saw to the team."
+            },
+            {
+              "left": "You're thinking about repeating the image based on a guess.",
+              "right": "Consult the team before making another exposure."
+            },
+            {
+              "left": "The protocol doesn't address the issue with the image.",
+              "right": "Stop and call the team."
+            },
+            {
+              "left": "The patient asks what the image shows.",
+              "right": "Explain that the radiologist interprets the images."
+            }
+          ],
+          "feedbackCorrect": "You matched each situation to its response: check the protocol, consult the team, call for help, and refer interpretation to the radiologist.",
+          "feedbackIncorrect": "Review the matches. Check the protocol first, consult the team before repeating, and call them if the problem persists. The radiologist interprets the image.",
+          "help": "What falls to you, what does the protocol cover, and what goes to the team?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about an image that differs from the standard is true or false.",
+          "statements": [
+            {
+              "text": "It's fine to increase the exposure on your own until the image looks like the textbook example.",
+              "correct": false,
+              "feedback": "False. Follow the protocol for technique and consult the team before repeating the image or increasing the exposure."
+            },
+            {
+              "text": "The team decides whether to remove a cast to get a standard image.",
+              "correct": true,
+              "feedback": "True. Leave casts and splints in place unless the team directs otherwise. Follow the protocol for technique adjustments."
+            },
+            {
+              "text": "Your role includes identifying the cause of a difference seen on the image.",
+              "correct": false,
+              "feedback": "False. The radiologist interprets the image. You describe what you observed."
+            }
+          ],
+          "feedbackCorrect": "You distinguished adjusting under the protocol from interpreting an image or improvising.",
+          "feedbackIncorrect": "Review the concept. Follow the protocol for technique, consult the team before repeating, and leave interpretation to the radiologist.",
+          "help": "What determines technique, and who interprets the image?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "prompt": "What's the safest response?",
+          "options": [
+            {
+              "label": "Cut off the cast and repeat the image so it matches the standard.",
+              "correct": false,
+              "feedback": "Removing the cast is the team's decision. Review the concept."
+            },
+            {
+              "label": "Show him the image and calmly explain what you think it shows.",
+              "correct": false,
+              "feedback": "Saying what it appears to show amounts to interpreting it. That's the radiologist's role."
+            },
+            {
+              "label": "Repeat the image at a higher exposure without telling anyone.",
+              "correct": false,
+              "feedback": "That makes another exposure based on a guess. Call the team."
+            },
+            {
+              "label": "Leave the cast in place, describe the issue, and call the team.",
+              "correct": true,
+              "feedback": "Right. Leave the cast in place, consult the team before repeating, and leave interpretation to the radiologist."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ],
+          "context": "Mr. Jorge has pain and his forearm is in a cast. The first forearm image shows little detail. Duda suggests removing the cast and repeating the image. Mr. Jorge asks to see the image and find out whether the forearm is broken.",
+          "help": "Which decisions should you leave to the team?",
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Select all appropriate actions when an image differs from the standard.",
+          "options": [
+            {
+              "label": "Repeat the image with different settings based on a guess.",
+              "correct": false,
+              "feedback": "Repeating based on a guess adds an exposure without consulting the team. Check the protocol."
+            },
+            {
+              "label": "Check the facility's protocol.",
+              "correct": true,
+              "feedback": "Right. The protocol specifies which adjustments are allowed."
+            },
+            {
+              "label": "Describe what you observed to the team.",
+              "correct": true,
+              "feedback": "Right. Your description helps the team decide what to do."
+            },
+            {
+              "label": "Tell the patient what the image's appearance means.",
+              "correct": false,
+              "feedback": "Interpreting images is the radiologist's role."
+            },
+            {
+              "label": "Call the team if the protocol doesn't address the issue.",
+              "correct": true,
+              "feedback": "Right. If the problem persists, the team decides what to do."
+            },
+            {
+              "label": "Discard the image without documenting it.",
+              "correct": false,
+              "feedback": "Discarding the image without documenting it leaves no record. Describe the issue to the team."
+            }
+          ],
+          "feedbackCorrect": "You chose to check the protocol, describe the issue, and call the team. You ruled out guessing, interpreting, and discarding the image.",
+          "feedbackIncorrect": "Review the concept. Check the protocol first, describe the issue, and call the team if it persists. Avoid guessing, interpreting, or discarding the image on your own.",
+          "help": "Which steps can you take without deciding on your own?",
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Follow the protocol and involve the team",
+        "body": "If an image differs from the standard, check the protocol, describe what you observed, and call the team if the adjustment doesn't address the problem. Leave the cast in place, follow the specified technique, and leave interpretation to the radiologist.",
+        "line": {
+          "speaker": "lia",
+          "text": "When an image looks different, check the protocol before making adjustments."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An image differs from the standard, and the protocol doesn't address the issue. What do you do?",
+          "options": [
+            {
+              "label": "Stop and call the team.",
+              "correct": true,
+              "feedback": "Right. The team decides when the protocol doesn't address the issue."
+            },
+            {
+              "label": "Repeat with different settings until the image looks right.",
+              "correct": false,
+              "feedback": "Repeating with different settings means guessing. Review the concept."
+            },
+            {
+              "label": "Send the image as it is without raising the issue.",
+              "correct": false,
+              "feedback": "Sending it without comment hides the problem. Describe what you saw."
+            },
+            {
+              "label": "Ask the patient to leave.",
+              "correct": false,
+              "feedback": "Sending the patient away means deciding on your own. Call the team."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        },
+        {
+          "prompt": "Who interprets the differences you see on the image?",
+          "options": [
+            {
+              "label": "The radiologic technologist who acquired the image",
+              "correct": false,
+              "feedback": "The technologist describes observations. Review who interprets them."
+            },
+            {
+              "label": "The patient who had the exam",
+              "correct": false,
+              "feedback": "The patient's doctor discusses the findings with them. Review the concept."
+            },
+            {
+              "label": "The colleague who saw the image first",
+              "correct": false,
+              "feedback": "Seeing the image first doesn't determine who interprets it. Review that role."
+            },
+            {
+              "label": "The radiologist",
+              "correct": true,
+              "feedback": "Right. The radiologist interprets the image."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-osso"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. When an image differs from the standard, I check the ... and describe what I saw to the team.",
+          "item": {
+            "prompt": "An image came out differently from the standard. What comes before any adjustment?",
+            "options": [
+              {
+                "label": "Repeat the image at a higher exposure.",
+                "correct": false,
+                "feedback": "Repeating at a higher exposure is guessing. Review the concept."
+              },
+              {
+                "label": "Check the facility's protocol.",
+                "correct": true,
+                "feedback": "Right. Check the protocol before adjusting."
+              },
+              {
+                "label": "Ask the patient for their opinion.",
+                "correct": false,
+                "feedback": "The patient doesn't determine the technique. Check the protocol."
+              },
+              {
+                "label": "Delete the image and take another one.",
+                "correct": false,
+                "feedback": "Deleting and repeating the image hides the problem. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the bedside, the patient couldn't assume the ideal position and the image differs from the standard. What do you do?",
+            "options": [
+              {
+                "label": "Increase the exposure and repeat without telling anyone.",
+                "correct": false,
+                "feedback": "Repeating at a higher exposure without telling the team adds an exposure based on a guess. Review the concept."
+              },
+              {
+                "label": "Follow the protocol and consult the team.",
+                "correct": true,
+                "feedback": "Right. Follow the protocol and involve the team."
+              },
+              {
+                "label": "Cancel the exam on your own.",
+                "correct": false,
+                "feedback": "Canceling means deciding on your own. Review the protocol."
+              },
+              {
+                "label": "Force the patient into position if necessary.",
+                "correct": false,
+                "feedback": "Forcing the position goes against the patient's care. Consult the team."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-osso"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
