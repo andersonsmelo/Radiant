@@ -1,0 +1,2360 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m31",
+    "code": "M31",
+    "title": "Other Fields: Veterinary, Forensic, Research",
+    "summary": "The same technique for other purposes: animal imaging, images as evidence, human-subject research, and object radiography, and how your role changes."
+  },
+  "sources": [
+    {
+      "id": "hps-segurar",
+      "title": "Ask the Experts: holding patients during veterinary x-ray examinations",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/publicinformation/ate/q8775/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de sociedade profissional que resume recomendações dos EUA; consultada só para princípios físicos de proteção de quem segura (contenção mecânica ou sedação primeiro, avental e luvas, nenhuma parte do corpo no feixe útil), com redação própria. Regras de quem pode segurar não foram tomadas como universais."
+    },
+    {
+      "id": "dvm360-basico",
+      "title": "Radiation safety basics",
+      "publisher": "dvm360",
+      "url": "https://dvm360.com/view/radiation-safety-basics",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de divulgação profissional; consultado para apoios no lugar de mãos, proteção pessoal e distância, com redação própria."
+    },
+    {
+      "id": "vpn-seguranca",
+      "title": "Ensuring radiation safety in the practice",
+      "publisher": "Veterinary Practice News",
+      "url": "https://www.veterinarypracticenews.com/?p=45872",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de divulgação profissional; consultado para sedação e técnicas sem mãos, com redação própria."
+    },
+    {
+      "id": "idexx-posicionamento",
+      "title": "Avoid common pitfalls in veterinary imaging",
+      "publisher": "IDEXX",
+      "url": "https://www.idexx.com/en/veterinary/diagnostic-imaging-telemedicine-consultants/avoid-common-pitfalls-in-veterinary-imaging/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de serviço de diagnóstico veterinário; consultada para calhas, espumas, sacos de areia e fitas como apoios, para o movimento como causa frequente de repetição e para os apoios reduzirem a contenção manual, com redação própria."
+    },
+    {
+      "id": "swgde-integridade",
+      "title": "Best Practices for Maintaining the Integrity of Digital and Multimedia Evidence (SWGDE 17-I-001)",
+      "publisher": "SWGDE",
+      "url": "https://www.swgde.org/documents/published-complete-listing/17-i-001-best-practices-for-maintaining-the-integrity-of-imagery",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Documento de boas práticas de livre acesso; consultado para cadeia de custódia, original sem alteração e acesso limitado, com redação própria."
+    },
+    {
+      "id": "review-forense-2025",
+      "title": "Revisão sistemática sobre imagem forense (Diagnostics, 2025, PMC12154265)",
+      "publisher": "Diagnostics, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154265",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto lido pelo texto completo do Europe PMC; consultado para imagem como registro de evidência e risco à admissibilidade quando faltam protocolos, com redação própria."
+    },
+    {
+      "id": "helsinki-wma",
+      "title": "WMA Declaration of Helsinki: ethical principles for medical research involving human participants",
+      "publisher": "World Medical Association",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Declaração internacional de livre acesso; consultada para aprovação do protocolo por comitê de ética, participação voluntária e proteção da privacidade, com redação própria."
+    },
+    {
+      "id": "who-erc",
+      "title": "Research Ethics Review Committee: informed consent templates",
+      "publisher": "Organização Mundial da Saúde",
+      "url": "https://www.who.int/groups/research-ethics-review-committee/guidelines-on-submitting-research-proposals-for-ethics-review/templates-for-informed-consent-forms",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para a revisão ética de pesquisas com participantes humanos e a estrutura do termo de consentimento, com redação própria."
+    },
+    {
+      "id": "art-test-raiosx",
+      "title": "X-ray imaging: an old but gold technique for art analysis",
+      "publisher": "Art-Test",
+      "url": "https://www.art-test.com/en/xray-imaging-an-old-by-gold-technique-for-art-analysis-let-discover-it-together/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de laboratório de análise de arte; consultada para densidade, absorção e camadas escondidas em pinturas, com redação própria."
+    },
+    {
+      "id": "wiki-patrimonio",
+      "title": "Cultural property radiography",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cultural_property_radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Fonte enciclopédica complementar, nunca única de fato de segurança; consultada para o uso em pinturas e para a proteção da equipe, com redação própria."
+    },
+    {
+      "id": "weeklysafety-ind",
+      "title": "Industrial radiography",
+      "publisher": "Weekly Safety",
+      "url": "https://weeklysafety.com/blog/industrial-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de segurança do trabalho; consultada para isolamento e esvaziamento da área controlada, sinais de aviso e queda da intensidade com a distância, com redação própria."
+    },
+    {
+      "id": "wiki-cadeia-custodia",
+      "title": "Chain of custody",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_custody",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Fonte enciclopédica complementar; consultada para a definição da cadeia de custódia (quem teve, por quanto tempo, transferências assinadas, guarda segura) e para a cadeia rompida pôr a evidência em dúvida, com redação própria."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m31-01",
+      "code": "M31.01",
+      "title": "The Patient Who Cannot Cooperate",
+      "objective": "Today you will learn to explain what changes during an animal exam and who makes each decision.",
+      "competency": "Reconhecer o que muda na radiografia de um animal: apoios no lugar de mãos, tutor fora do feixe e decisões do veterinário.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Veterinary radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A dog can't understand \"hold still.\" How does the team get the image without someone holding Thor the whole time?"
+          },
+          {
+            "speaker": "caio",
+            "text": "With positioning aids. And notice: sedating or restraining the animal is the veterinarian's decision, not ours."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Today: what keeps Thor in place, and what belongs to each person in the room?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "When the patient cannot follow instructions",
+        "body": "An animal cannot understand instructions to hold still, and motion blurs the image, a common cause of repeats. That is why the team prefers positioning aids: sandbags over the paws, a foam trough under the trunk, and tape, as directed by the team. They hold the animal in place without keeping a person next to the x-ray beam. When the animal is agitated or in pain, the veterinarian decides on sedation and restraint. Under supervision, the student alerts the team and reassures the pet owner, without ever promising a good outcome.",
+        "keyPoints": [
+          "Positioning aids instead of hands: the animal stays still without anyone next to the beam.",
+          "Sedation and restraint are the veterinarian's decisions.",
+          "The student alerts the team and reassures the pet owner without promising results."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M04, you learned when someone may stay in the room during an exposure. What was the condition?",
+          "options": [
+            {
+              "label": "When the person asks and promises to stay still",
+              "correct": false,
+              "feedback": "A promise is not enough: staying in the room is only allowed when the person is needed for the exam."
+            },
+            {
+              "label": "When no other patients are waiting in the room",
+              "correct": false,
+              "feedback": "Other patients are not the rule; the rule is whether the person's presence is essential."
+            },
+            {
+              "label": "When the person is essential to the exam",
+              "correct": true,
+              "feedback": "Right: only people essential to the exam stay in the room."
+            },
+            {
+              "label": "When the person has had the same exam before",
+              "correct": false,
+              "feedback": "Having had the exam before does not make someone essential to this exposure."
+            }
+          ],
+          "help": "Think about who is truly needed in the room during an exposure.",
+          "sourceIds": [
+            "hps-segurar"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "To keep hands out of the beam, the team placed positioning aids around the dog. Tap the aid supporting its trunk on the side.",
+          "diagramId": "radiografia-veterinaria",
+          "regions": [
+            {
+              "label": "Person without an apron beside the table",
+              "x": 0.3334,
+              "y": 0.4313,
+              "width": 0.08,
+              "height": 0.4688,
+              "alvo": "Pessoa sem avental ao lado da mesa"
+            },
+            {
+              "label": "Hands of the person wearing an apron",
+              "x": 0.7022,
+              "y": 0.584,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Mãos da pessoa de avental"
+            },
+            {
+              "label": "Foam trough",
+              "x": 0.4641,
+              "y": 0.5729,
+              "width": 0.1938,
+              "height": 0.1521,
+              "correct": true,
+              "alvo": "Calha de espuma"
+            },
+            {
+              "label": "X-ray tube",
+              "x": 0.5156,
+              "y": 0.3604,
+              "width": 0.1109,
+              "height": 0.1333,
+              "alvo": "Tubo de raios X"
+            }
+          ],
+          "feedbackCorrect": "Good: the foam trough supports the trunk so no one has to stand next to the beam.",
+          "feedbackIncorrect": "That is not a positioning aid: look for what sits under the dog's trunk in place of a hand.",
+          "help": "Look for what touches the dog's body and is not a person.",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising what belongs to the team.",
+          "turns": [
+            {
+              "line": "Can I stay and hold Thor? He is much calmer with me.",
+              "options": [
+                {
+                  "label": "Sure, you can stand beside him the whole time even without an apron.",
+                  "correct": false,
+                  "reply": "Then I will stay close to him, no problem."
+                },
+                {
+                  "label": "I understand. The vet decides how he stays still; I will tell the team.",
+                  "correct": true,
+                  "reply": "Okay. Should I wait where they tell me?"
+                },
+                {
+                  "label": "No, you will only get in the way in here. Please just wait outside now.",
+                  "correct": false,
+                  "reply": "Oh, I only wanted to help my dog."
+                }
+              ]
+            },
+            {
+              "line": "Can you guarantee the image will turn out well on the first try?",
+              "options": [
+                {
+                  "label": "I guarantee it, this unit almost never misses, so do not worry at all.",
+                  "correct": false,
+                  "reply": "What a relief, then I can stop worrying."
+                },
+                {
+                  "label": "That is not my job, please go ask someone else at the clinic instead.",
+                  "correct": false,
+                  "reply": "Then who am I supposed to talk to?"
+                },
+                {
+                  "label": "I cannot promise results; the team will do its best and guide you.",
+                  "correct": true,
+                  "reply": "Fair enough, I just wanted to know how it works."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well handled: you reassured the pet owner, left restraint to the veterinarian, and made no promises about results.",
+          "feedbackIncorrect": "Review the conversation: restraint and sedation belong to the veterinarian, and students do not promise outcomes to pet owners.",
+          "help": "Who decides how the animal is kept still, and what can a student promise?",
+          "sourceIds": [
+            "vpn-seguranca",
+            "hps-segurar"
+          ],
+          "name": "Ms. Vera"
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about imaging an animal.",
+          "statements": [
+            {
+              "text": "Positioning aids hold the animal still without keeping a person near the beam.",
+              "correct": true,
+              "feedback": "True: sandbags and foam troughs maintain position so no one needs to stand near the beam."
+            },
+            {
+              "text": "The student decides whether an agitated animal should receive sedation.",
+              "correct": false,
+              "feedback": "False: sedation is the veterinarian's decision; the student alerts the team about the agitation."
+            },
+            {
+              "text": "After a blurry image, the student guarantees the owner the next one will be clear.",
+              "correct": false,
+              "feedback": "False: students never promise outcomes; the veterinary team guides the pet owner."
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated what positioning aids do from the roles of the veterinarian and the student.",
+          "feedbackIncorrect": "Reread the concept: positioning aids hold the animal, the veterinarian decides on sedation, and outcomes are never promised.",
+          "help": "For each statement, ask: whose decision is this?",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento",
+            "vpn-seguranca"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "A frightened cat arrives for a radiograph. Select everything that belongs to your role as a student.",
+          "options": [
+            {
+              "label": "Decide whether she should receive a sedative",
+              "correct": false,
+              "feedback": "Sedation is the veterinarian's decision; a student never decides or offers medication."
+            },
+            {
+              "label": "Alert the veterinarian that she is agitated",
+              "correct": true,
+              "feedback": "Alerting the team is your role so the veterinarian can decide how to handle the cat."
+            },
+            {
+              "label": "Promise the owner that the cat will be fine",
+              "correct": false,
+              "feedback": "A student does not promise outcomes or clinical status to the pet owner."
+            },
+            {
+              "label": "Help place positioning aids as directed",
+              "correct": true,
+              "feedback": "Positioning aids keep the cat in place; you help position them under team supervision."
+            }
+          ],
+          "feedbackCorrect": "You selected what fits the student role and left out clinical decisions and promises.",
+          "feedbackIncorrect": "Check again: a student alerts the team and helps place positioning aids, leaving sedation and promises out.",
+          "help": "What is the veterinarian's decision, and what is supervised help?",
+          "sourceIds": [
+            "vpn-seguranca",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know what changes with an animal",
+        "body": "You can now point out positioning aids that replace hands, recognize that sedation and restraint belong to the veterinarian, and speak with pet owners without promising results.",
+        "line": {
+          "speaker": "lia",
+          "text": "With an animal, positioning aids come before hands. And the veterinarian makes the call."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An agitated dog will not stay in position. Who decides whether it receives sedation?",
+          "options": [
+            {
+              "label": "The veterinarian caring for the animal",
+              "correct": true,
+              "feedback": "Correct: sedation is the veterinarian's decision."
+            },
+            {
+              "label": "The student standing beside the table",
+              "correct": false,
+              "feedback": "The student alerts the team, but does not decide on sedation."
+            },
+            {
+              "label": "The owner who knows the animal best",
+              "correct": false,
+              "feedback": "The owner provides history, but does not make the clinical decision."
+            },
+            {
+              "label": "The technologist operating the unit",
+              "correct": false,
+              "feedback": "Operating the x-ray unit does not include deciding on sedation."
+            }
+          ],
+          "sourceIds": [
+            "vpn-seguranca"
+          ]
+        },
+        {
+          "prompt": "Why does the team prefer positioning aids over holding the animal by hand?",
+          "options": [
+            {
+              "label": "Because every image always turns out motion-free",
+              "correct": false,
+              "feedback": "Positioning aids reduce motion, but they do not guarantee zero motion every time."
+            },
+            {
+              "label": "Because the animal stays still without anyone near the beam",
+              "correct": true,
+              "feedback": "Correct: positioning aids eliminate the need for someone next to the beam."
+            },
+            {
+              "label": "Because the animal feels no pain while on them",
+              "correct": false,
+              "feedback": "Positioning aids are not anesthetics; they maintain body position."
+            },
+            {
+              "label": "Because the owner no longer needs to visit the clinic",
+              "correct": false,
+              "feedback": "The owner still brings the animal; positioning aids serve radiation safety."
+            }
+          ],
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the person who decides on sedation for an agitated animal is...",
+          "item": {
+            "prompt": "A cat struggles on the table. Who decides what to do next for the animal?",
+            "options": [
+              {
+                "label": "The owner, who knows the cat best",
+                "correct": false,
+                "feedback": "The owner gives helpful context, but does not make clinical decisions."
+              },
+              {
+                "label": "The student standing closest to it",
+                "correct": false,
+                "feedback": "The student alerts the team rather than making the decision."
+              },
+              {
+                "label": "The supervising veterinarian",
+                "correct": true,
+                "feedback": "Correct: handling and sedation decisions belong to the veterinarian."
+              },
+              {
+                "label": "The teammate who arrived first",
+                "correct": false,
+                "feedback": "Arriving first does not grant clinical decision-making authority."
+              }
+            ],
+            "sourceIds": [
+              "vpn-seguranca"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At another clinic, a pet owner asks you to guarantee her dog's x-ray will not fail. What is your role?",
+            "options": [
+              {
+                "label": "Guarantee the result just to help calm her down",
+                "correct": false,
+                "feedback": "Guaranteeing the outcome promises something you do not control."
+              },
+              {
+                "label": "Say that if it fails, it will be the dog's fault",
+                "correct": false,
+                "feedback": "Blaming the animal neither reassures nor informs the owner."
+              },
+              {
+                "label": "Avoid answering and walk out of the room silently",
+                "correct": false,
+                "feedback": "Walking away leaves the pet owner unsupported."
+              },
+              {
+                "label": "Reassure her without promises; the team guides her",
+                "correct": true,
+                "feedback": "Correct: reassure the owner without promising results and defer to the team."
+              }
+            ],
+            "sourceIds": [
+              "vpn-seguranca"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-02",
+      "code": "M31.02",
+      "title": "Protecting Anyone Who Holds",
+      "objective": "Today you will learn to explain who may stay near an animal during exposure and how that person stays protected.",
+      "competency": "Aplicar distância, apoio e proteção ao animal quando alguém precisa ficar na sala.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Veterinary radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Thor already has positioning aids, but Ms. Vera wants to stay right next to him. Can she?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Only people who are needed stay. And when someone must hold, the facility designates and protects them."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the whole room: who is close to the beam, who is far away, and who is wearing a lead apron?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Who holds and how they stay protected",
+        "body": "First, try hands-free imaging with positioning aids and, when the veterinarian decides, sedation. If someone still must hold the animal, the facility designates who may stay and what protection they wear. Anyone holding wears a lead apron and protective gloves and keeps hands and body outside the useful beam. No one ever holds the cassette by hand, even with gloves on. Anyone not needed for the exposure, such as the pet owner when aids are enough, waits outside the room away from scatter radiation. When unsure, pause and call the team.",
+        "keyPoints": [
+          "Positioning aids first; the facility decides who may stay and hold.",
+          "Anyone holding wears an apron and gloves and keeps hands and body outside the useful beam.",
+          "Anyone not needed waits outside the room, away from scatter radiation."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson, what does the team use to keep an animal still without a person next to the beam?",
+          "options": [
+            {
+              "label": "The pet owner holding closely beside it",
+              "correct": false,
+              "feedback": "Keeping the owner near the beam is exactly what positioning aids prevent."
+            },
+            {
+              "label": "Positioning aids like sandbags and troughs",
+              "correct": true,
+              "feedback": "Right: positioning aids hold the animal still without keeping someone next to the beam."
+            },
+            {
+              "label": "A sedative chosen by the student alone",
+              "correct": false,
+              "feedback": "Sedation is always the veterinarian's decision, never the student's."
+            },
+            {
+              "label": "An unshielded teammate for a quick moment",
+              "correct": false,
+              "feedback": "Positioning aids exist to avoid putting anyone unshielded near the beam."
+            }
+          ],
+          "help": "Recall what holds Thor in place without using hands.",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Two people in this scene are not wearing a lead apron. Tap the one more exposed to scatter radiation.",
+          "diagramId": "radiografia-veterinaria",
+          "regions": [
+            {
+              "label": "Person without an apron by the door",
+              "x": 0.1547,
+              "y": 0.1667,
+              "width": 0.1203,
+              "height": 0.475,
+              "alvo": "Pessoa sem avental junto à porta"
+            },
+            {
+              "label": "Person without an apron beside the table",
+              "x": 0.3334,
+              "y": 0.4313,
+              "width": 0.08,
+              "height": 0.4688,
+              "correct": true,
+              "alvo": "Pessoa sem avental ao lado da mesa"
+            },
+            {
+              "label": "Hands of the person wearing an apron",
+              "x": 0.7022,
+              "y": 0.584,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Mãos da pessoa de avental"
+            },
+            {
+              "label": "Foam trough",
+              "x": 0.4641,
+              "y": 0.5729,
+              "width": 0.1938,
+              "height": 0.1521,
+              "alvo": "Calha de espuma"
+            }
+          ],
+          "feedbackCorrect": "Correct: standing right beside the table without an apron exposes that person to scatter radiation, while the person by the door is farther from the animal.",
+          "feedbackIncorrect": "That region is not the most exposed: look for the person without an apron who is closest to the animal.",
+          "help": "Compare how far each unshielded person is from the animal.",
+          "sourceIds": [
+            "dvm360-basico",
+            "hps-segurar"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each person based on the rules from this lesson for holding an animal.",
+          "categories": [
+            "Allowed to hold",
+            "Should not hold"
+          ],
+          "items": [
+            {
+              "label": "Designated teammate wearing an apron and gloves",
+              "category": "Allowed to hold"
+            },
+            {
+              "label": "Teammate without an apron or protective gloves",
+              "category": "Should not hold"
+            },
+            {
+              "label": "Pet owner when positioning aids are enough",
+              "category": "Should not hold"
+            },
+            {
+              "label": "Gloved teammate supporting the cassette by hand",
+              "category": "Should not hold"
+            },
+            {
+              "label": "Designated, shielded teammate, hands outside the beam",
+              "category": "Allowed to hold"
+            }
+          ],
+          "feedbackCorrect": "You applied every condition: designated by the facility, shielded, and with hands and body outside the useful beam.",
+          "feedbackIncorrect": "Review the rules: anyone holding must be needed, designated, wearing an apron and gloves, and keeping hands off the cassette and out of the beam.",
+          "help": "Check each person: are they needed, shielded, and outside the beam?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence with words from the bank.",
+          "text": "Anyone who must hold the animal wears an apron and {{1}} and keeps hands and body {{2}} the useful beam.",
+          "answers": [
+            "gloves",
+            "outside"
+          ],
+          "distractors": [
+            "goggles",
+            "inside",
+            "nearby"
+          ],
+          "feedbackCorrect": "Correct: apron and gloves, with hands and body outside the useful beam.",
+          "feedbackIncorrect": "Think about hand protection and body position: no part of the holder's body may enter the useful beam.",
+          "help": "What shields the hands, and where must the body stay relative to the beam?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "A frightened cat is about to be x-rayed, and the owner offers to help. Judge each statement.",
+          "statements": [
+            {
+              "text": "Positioning aids come first, and the veterinarian decides on sedation.",
+              "correct": true,
+              "feedback": "True: positioning aids come first, and sedation belongs to the veterinarian."
+            },
+            {
+              "text": "The owner may stand beside the table during exposure if she promises not to move.",
+              "correct": false,
+              "feedback": "False: anyone not needed for the exam waits outside the room, away from scatter radiation."
+            },
+            {
+              "text": "If someone must hold the cat, their hands and body stay outside the useful beam.",
+              "correct": true,
+              "feedback": "True: no part of the holder's body ever enters the useful beam."
+            },
+            {
+              "text": "The person holding may support the cassette by hand while wearing gloves.",
+              "correct": false,
+              "feedback": "False: no one holds the cassette by hand, even while wearing protective gloves."
+            }
+          ],
+          "feedbackCorrect": "You applied the restraint safety rules to a new animal case.",
+          "feedbackIncorrect": "Review the lesson: aids come first, nonessential people step out, and no body part enters the useful beam.",
+          "help": "Ask for each statement: is anyone entering the beam or staying nearby unnecessarily?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know who holds and who steps out",
+        "body": "You can now explain who may hold an animal, how that person stays shielded, and where the pet owner waits.",
+        "line": {
+          "speaker": "caio",
+          "text": "Aids first, hands only if needed. And hands stay out of the beam."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who may hold the animal when positioning aids are not enough?",
+          "options": [
+            {
+              "label": "Anyone in the room who volunteers to help",
+              "correct": false,
+              "feedback": "Volunteering is not enough; the person must meet the safety conditions."
+            },
+            {
+              "label": "The pet owner, because she knows the animal",
+              "correct": false,
+              "feedback": "Knowing the animal does not make someone designated and properly shielded."
+            },
+            {
+              "label": "A shielded teammate designated by the facility",
+              "correct": true,
+              "feedback": "Correct: the holder is designated by the facility and wears an apron and gloves."
+            },
+            {
+              "label": "A gloved teammate holding the cassette steady",
+              "correct": false,
+              "feedback": "No one holds the cassette by hand, even with protective gloves."
+            }
+          ],
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "prompt": "Where does the pet owner wait during exposure, based on this lesson?",
+          "options": [
+            {
+              "label": "Beside the table, right behind the animal",
+              "correct": false,
+              "feedback": "Standing beside the table exposes the owner to scatter radiation unnecessarily."
+            },
+            {
+              "label": "In the open doorway, watching the exam",
+              "correct": false,
+              "feedback": "An open doorway keeps the owner too close and provides no shielding."
+            },
+            {
+              "label": "Next to the tube to watch the light field",
+              "correct": false,
+              "feedback": "Standing next to the tube places the owner even closer to the source."
+            },
+            {
+              "label": "Outside the room, away from scatter radiation",
+              "correct": true,
+              "feedback": "Correct: anyone not needed for the exam waits outside the room."
+            }
+          ],
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the hands of anyone holding an animal must always stay...",
+          "item": {
+            "prompt": "Relative to the useful beam, where must the hands of the person holding the animal stay?",
+            "options": [
+              {
+                "label": "Inside it, for just a few seconds",
+                "correct": false,
+                "feedback": "Not even for a few seconds: hands never enter the useful beam."
+              },
+              {
+                "label": "Outside it, at all times",
+                "correct": true,
+                "feedback": "Correct: hands and body always stay outside the useful beam."
+              },
+              {
+                "label": "At its edge, with gloves on",
+                "correct": false,
+                "feedback": "Gloves or not, the edge of the beam is too close."
+              },
+              {
+                "label": "Inside it, holding the cassette",
+                "correct": false,
+                "feedback": "No one holds the cassette by hand, even with gloves."
+              }
+            ],
+            "sourceIds": [
+              "hps-segurar",
+              "dvm360-basico"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a rabbit exam, a teammate without a lead apron offers to hold it \"just for a second.\" What do you do?",
+            "options": [
+              {
+                "label": "Pause, alert the team, and let them designate a holder",
+                "correct": true,
+                "feedback": "Correct: pause and call the team whenever safety is in question."
+              },
+              {
+                "label": "Agree, because it is brief and the rabbit is small",
+                "correct": false,
+                "feedback": "Even a brief exposure without shielding exposes that person."
+              },
+              {
+                "label": "Lend your apron and step back toward the open door",
+                "correct": false,
+                "feedback": "Improvising protection on your own does not follow the designation rule."
+              },
+              {
+                "label": "Ask the pet owner to hold, since that is much faster",
+                "correct": false,
+                "feedback": "The owner is not a designated, shielded holder."
+              }
+            ],
+            "sourceIds": [
+              "hps-segurar"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-03",
+      "code": "M31.03",
+      "title": "The Chain of Custody",
+      "objective": "Today you will learn to order the links that keep an item traceable and label each one on the diagram.",
+      "competency": "Ordenar os elos que mantêm um material rastreável.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging department, simulated forensic case",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "A sealed item just arrived from the forensic team for radiography. Before you open anything, check the tag."
+          },
+          {
+            "speaker": "duda",
+            "text": "Why all the formality? It is just an x-ray."
+          },
+          {
+            "speaker": "lia",
+            "text": "The image only holds up if we can prove everywhere the item went: who handled it, and when."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tracking everywhere the item went",
+        "body": "In forensic cases, an image can become evidence, and it only holds up if you can show everywhere the item went. Chain of custody is the continuous record of who had the item, when, and why, with a signature from the recipient at every handoff. In the sequence taught in this lesson: the item arrives sealed and tagged; the handoff is signed by the recipient; the image is acquired; every action is logged; and the item and original image are stored locked with restricted access. One missing link puts everything in doubt. Facility policy sets the details.",
+        "keyPoints": [
+          "Chain of custody: continuous record of who had the item.",
+          "In this diagram: seal, signed handoff, image, log, and locked storage.",
+          "Broken seal or missing link: pause and notify the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what was the rule about the cassette during exposure?",
+          "options": [
+            {
+              "label": "It may be held by hand if wearing gloves",
+              "correct": false,
+              "feedback": "Not even with gloves: nobody holds the cassette by hand."
+            },
+            {
+              "label": "Only the pet owner may hold it at arm's length",
+              "correct": false,
+              "feedback": "The owner waits outside; nobody holds the cassette by hand."
+            },
+            {
+              "label": "Nobody holds it by hand, even with gloves",
+              "correct": true,
+              "feedback": "Right: hands never hold the cassette during an exposure."
+            },
+            {
+              "label": "The student should hold it while wearing an apron",
+              "correct": false,
+              "feedback": "Students never hold the cassette by hand either."
+            }
+          ],
+          "help": "Recall the rule about hands and the cassette.",
+          "sourceIds": [
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the five links in the chain of custody by tapping a card and its matching spot.",
+          "diagramId": "cadeia-de-custodia",
+          "points": [
+            {
+              "label": "Sealed package",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "top left, the closed box",
+              "alvo": "Invólucro lacrado"
+            },
+            {
+              "label": "Signed handoff",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "top center, the two shaking hands",
+              "alvo": "Entrega assinada"
+            },
+            {
+              "label": "Image acquisition",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "top right, the amber frame with a line across it",
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "Logbook",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "bottom right, the notebook with a pen",
+              "alvo": "Livro de registro"
+            },
+            {
+              "label": "Locked cabinet",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "bottom center, the folder with a padlock",
+              "alvo": "Armário trancado"
+            }
+          ],
+          "distractors": [
+            "Case conclusion"
+          ],
+          "feedbackCorrect": "Correct: five links, from the seal to the locked cabinet, each leaving a record of who held the item.",
+          "feedbackIncorrect": "At least one link is out of place: review what each block records along the item's path.",
+          "help": "Start with what arrives sealed and end with what stays locked away.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the links of the chain of custody in the order taught in this lesson.",
+          "items": [
+            "The item arrives sealed and tagged",
+            "The handoff is signed by the recipient",
+            "The image is acquired",
+            "What was done is logged",
+            "The item and image are stored and locked"
+          ],
+          "feedbackCorrect": "Correct: from seal to locked storage, every step leaves a trace of the item's path.",
+          "feedbackIncorrect": "Review the lesson sequence: the item arrives, the handoff is signed, the image is acquired, actions are logged, and everything is locked away.",
+          "help": "What must happen before the image is acquired, and what comes right after?",
+          "sourceIds": [
+            "swgde-integridade",
+            "wiki-cadeia-custodia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about chain of custody.",
+          "statements": [
+            {
+              "text": "Chain of custody records who had the item, when, and for what purpose.",
+              "correct": true,
+              "feedback": "True: it is the continuous record of who held the item, when, and why."
+            },
+            {
+              "text": "A broken seal with no note can be patched up so the exam can continue.",
+              "correct": false,
+              "feedback": "False: an undocumented broken seal compromises traceability; pause and notify the team."
+            },
+            {
+              "text": "The original image must be preserved without alteration.",
+              "correct": true,
+              "feedback": "True: the original remains untouched, and any work is done on a copy."
+            },
+            {
+              "text": "Storing the image is enough, no matter who has access to open it.",
+              "correct": false,
+              "feedback": "False: access to both the image and the item must be restricted to authorized staff."
+            }
+          ],
+          "feedbackCorrect": "You distinguished what preserves traceability from what breaks it.",
+          "feedbackIncorrect": "Review the lesson: continuous logging, untouched original image, and restricted access.",
+          "help": "Ask for each statement: does this preserve or erase the item's trail?",
+          "sourceIds": [
+            "swgde-integridade",
+            "wiki-cadeia-custodia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Caio received an item with a loose tag. Help him decide what to do.",
+          "turns": [
+            {
+              "line": "The tag on this item peeled off, though the seal looks intact. Can I stick it back on and go ahead?",
+              "options": [
+                {
+                  "label": "Stick the tag back on and continue since the seal is still intact.",
+                  "correct": false,
+                  "reply": "Okay, then I will stick it back on and start the exam."
+                },
+                {
+                  "label": "Do not touch it: document what you see and call the forensic team.",
+                  "correct": true,
+                  "reply": "Got it, I will document it and call the team."
+                },
+                {
+                  "label": "Toss the loose tag and write a new one from what you remember.",
+                  "correct": false,
+                  "reply": "Okay, then I will write a new one from memory."
+                }
+              ]
+            },
+            {
+              "line": "The forensic team came to pick up the image. What should I do before handing it over?",
+              "options": [
+                {
+                  "label": "Log the handoff: who takes it, when, and what they took.",
+                  "correct": true,
+                  "reply": "I will log it now before handing it over."
+                },
+                {
+                  "label": "Hand it over now and write it down later if you have spare time.",
+                  "correct": false,
+                  "reply": "Then I will hand it over and log it later."
+                },
+                {
+                  "label": "Hand it over without logging since the team already knows who they are.",
+                  "correct": false,
+                  "reply": "Okay, I will hand it over without writing anything down."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well done: a loose tag is documented and reported, and every handoff is logged.",
+          "feedbackIncorrect": "Review the lesson: students do not fix seals or tags, and every handoff goes in the log.",
+          "help": "What keeps the item's path visible from start to finish?",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can follow the item's trail",
+        "body": "You can now label and order the links that keep an item traceable, and you know to pause and alert the team if any link fails.",
+        "line": {
+          "speaker": "lia",
+          "text": "Seal, signature, image, log, and locked storage: no link disappears without a record."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An item arrives with a broken seal and no note explaining it. What should you do?",
+          "options": [
+            {
+              "label": "Reseal the package and proceed with the normal exam",
+              "correct": false,
+              "feedback": "Resealing it yourself erases the record of how it arrived."
+            },
+            {
+              "label": "Pause, document what you see, and alert the team",
+              "correct": true,
+              "feedback": "Correct: pause, document the finding, and notify the team."
+            },
+            {
+              "label": "Proceed and only note the issue after the full exam",
+              "correct": false,
+              "feedback": "Continuing with a broken seal already compromises traceability."
+            },
+            {
+              "label": "Swap the package for a fresh one before starting",
+              "correct": false,
+              "feedback": "Replacing the package destroys evidence of its arrival condition."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "prompt": "Which link comes immediately after the image is acquired, in this lesson's order?",
+          "options": [
+            {
+              "label": "The signed handoff",
+              "correct": false,
+              "feedback": "The signed handoff comes before image acquisition."
+            },
+            {
+              "label": "The seal and tag",
+              "correct": false,
+              "feedback": "The seal and tag come first, when the item arrives."
+            },
+            {
+              "label": "Logging what was done",
+              "correct": true,
+              "feedback": "Correct: right after acquiring the image, you log what was done."
+            },
+            {
+              "label": "The forensic team's conclusion",
+              "correct": false,
+              "feedback": "Drawing conclusions is not a link handled by the person acquiring the image."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: chain of custody is the continuous record of who had the item, when, and...",
+          "item": {
+            "prompt": "Why do we log who had the item and when?",
+            "options": [
+              {
+                "label": "To speed up the imaging exam",
+                "correct": false,
+                "feedback": "Logging does not speed up the exam; it proves the item's trail."
+              },
+              {
+                "label": "To prove everywhere the item went",
+                "correct": true,
+                "feedback": "Correct: logging lets you demonstrate the item's continuous trail."
+              },
+              {
+                "label": "To skip using a seal and tag",
+                "correct": false,
+                "feedback": "Logging does not replace the seal or tag; each link supports the others."
+              },
+              {
+                "label": "To choose which exposure settings to use",
+                "correct": false,
+                "feedback": "Exposure factors do not depend on chain of custody."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "wiki-cadeia-custodia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A lab receives a sealed vial for imaging and loses the handoff record. What does that affect?",
+            "options": [
+              {
+                "label": "The sharpness of the vial on the console monitor",
+                "correct": false,
+                "feedback": "A missing record does not change sharpness; it breaks proof of custody."
+              },
+              {
+                "label": "The exposure time the vial will receive",
+                "correct": false,
+                "feedback": "Exposure time has nothing to do with the handoff log."
+              },
+              {
+                "label": "Traceability: you cannot prove who held the vial",
+                "correct": true,
+                "feedback": "Correct: without the handoff log, the vial's custody trail is in doubt."
+              },
+              {
+                "label": "The color of the vial shown in the final image",
+                "correct": false,
+                "feedback": "Image appearance does not depend on the handoff record."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "wiki-cadeia-custodia"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-04",
+      "code": "M31.04",
+      "title": "Forensic Imaging: Record Without Interpreting",
+      "objective": "Today you will learn to separate what the person acquiring the image records from what the forensic team concludes.",
+      "competency": "Distinguir o que quem adquire registra e preserva do que a equipe forense conclui.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging department, simulated forensic case",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The image of the object came up and you can see a crack. Can I tell the officer it looks like an impact?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Stop there. You saw an image; saying what caused that mark is someone else's job."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Today: what do you record and preserve, and what stays with the forensic team?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Record and preserve, do not conclude",
+        "body": "The person acquiring the image records and preserves: they log the date, time, who delivered the item, and what was done, and store the original unchanged. They do not interpret or draw conclusions about the cause, ownership, or age of what they see. Conclusions belong to the forensic team responsible for the investigation, who combine this image with other findings. If someone asks what the image shows, the student says the record goes to the team and does not comment on findings. Preserving the image lets the team review it later.",
+        "keyPoints": [
+          "The acquisition role records and preserves; it never interprets.",
+          "Cause, ownership, and age of a finding are forensic team conclusions.",
+          "If asked what the image shows: the record goes to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, which link comes right before the image is acquired?",
+          "options": [
+            {
+              "label": "Logging what was done",
+              "correct": false,
+              "feedback": "Logging what was done comes after acquisition."
+            },
+            {
+              "label": "Storage in the locked cabinet",
+              "correct": false,
+              "feedback": "Locked storage is the final link in the chain."
+            },
+            {
+              "label": "Returning the item to the team",
+              "correct": false,
+              "feedback": "Returning the item is not a link before acquisition."
+            },
+            {
+              "label": "The handoff signed by the recipient",
+              "correct": true,
+              "feedback": "Right: the signed handoff comes immediately before acquiring the image."
+            }
+          ],
+          "help": "Follow the links from the seal up to the image.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the two steps that come after acquisition: where you log what was done and where you store the result.",
+          "diagramId": "cadeia-de-custodia",
+          "regions": [
+            {
+              "label": "Sealed package",
+              "x": 0.0563,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Invólucro lacrado"
+            },
+            {
+              "label": "Logbook",
+              "x": 0.7063,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Livro de registro"
+            },
+            {
+              "label": "Image acquisition",
+              "x": 0.7063,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "Locked cabinet",
+              "x": 0.3812,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Armário trancado"
+            },
+            {
+              "label": "Signed handoff",
+              "x": 0.3812,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Entrega assinada"
+            }
+          ],
+          "feedbackCorrect": "Correct: the logbook and the locked cabinet are where actions are recorded and the result is safely stored.",
+          "feedbackIncorrect": "That step happens before or during acquisition: look for what creates the written log and secure storage afterward.",
+          "help": "Which steps happen after the image already exists?",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about acquiring a forensic image.",
+          "statements": [
+            {
+              "text": "The person acquiring the image logs the date, time, and who delivered the item.",
+              "correct": true,
+              "feedback": "True: those details are part of the acquisition log."
+            },
+            {
+              "text": "If the image shows a crack, the student tells the officer what caused it.",
+              "correct": false,
+              "feedback": "False: determining cause is a forensic team conclusion, not part of acquisition."
+            },
+            {
+              "text": "The student may retouch the original image to make the finding stand out better.",
+              "correct": false,
+              "feedback": "False: the original stays untouched; any adjustments are made only on a copy."
+            },
+            {
+              "text": "Concluding what the image means for the case belongs to the forensic team.",
+              "correct": true,
+              "feedback": "True: acquisition records and preserves, while the forensic team concludes."
+            }
+          ],
+          "feedbackCorrect": "You separated recording from concluding.",
+          "feedbackIncorrect": "Reread the concept: the acquisition role records and preserves, while conclusions belong to the forensic team.",
+          "help": "Ask for each statement: is this recording or concluding?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each task into the right group.",
+          "categories": [
+            "Acquisition role",
+            "Forensic team"
+          ],
+          "items": [
+            {
+              "label": "Log the exact time the image was taken",
+              "category": "Acquisition role"
+            },
+            {
+              "label": "Store the original image without altering it",
+              "category": "Acquisition role"
+            },
+            {
+              "label": "State what caused the mark on the object",
+              "category": "Forensic team"
+            },
+            {
+              "label": "Determine who the object belongs to",
+              "category": "Forensic team"
+            },
+            {
+              "label": "Pass the record to the lead investigators",
+              "category": "Acquisition role"
+            }
+          ],
+          "feedbackCorrect": "You separated what gets recorded and preserved from what gets concluded.",
+          "feedbackIncorrect": "Ask for each task: does it log and store, or draw a conclusion from what the image shows?",
+          "help": "Who logs and preserves, and who draws conclusions?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Someone from the investigative team asks Duda what the image shows. Help her reply.",
+          "turns": [
+            {
+              "line": "He wants to know if the mark on the piece is old or recent. Should I tell him what it looks like to me?",
+              "options": [
+                {
+                  "label": "Tell him your first impression, he just wants a rough idea of the case.",
+                  "correct": false,
+                  "reply": "Okay, then I will tell him what it looks like."
+                },
+                {
+                  "label": "Say you handle the record, and conclusions come from the forensic team.",
+                  "correct": true,
+                  "reply": "Got it, I will let him know conclusions come from the team."
+                },
+                {
+                  "label": "Say it depends on image contrast and order another exposure today.",
+                  "correct": false,
+                  "reply": "Okay, then I will request another exam for him."
+                }
+              ]
+            },
+            {
+              "line": "Now he asked for a copy of the image to take with him.",
+              "options": [
+                {
+                  "label": "Give him the copy, it is just an image file.",
+                  "correct": false,
+                  "reply": "Then I will copy it and hand it over now."
+                },
+                {
+                  "label": "Edit the copy to make it sharper before handing it over.",
+                  "correct": false,
+                  "reply": "Then I will adjust the copy before giving it to him."
+                },
+                {
+                  "label": "Have the team authorize and log the handoff first.",
+                  "correct": true,
+                  "reply": "Will do, I will check with the team and log the handoff."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well done: you recorded without concluding, and releasing a copy went through team approval and logging.",
+          "feedbackIncorrect": "Review the lesson: students do not comment on findings, and every release is authorized and logged.",
+          "help": "What can the person acquiring the image say, and how is a release documented?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You record and leave conclusions to the team",
+        "body": "You can now separate what the acquisition role logs and preserves from what the forensic team concludes, and respond without commenting on findings.",
+        "line": {
+          "speaker": "lia",
+          "text": "Your part is recording accurately and preserving the original. Conclusions belong to the forensic investigators."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who draws conclusions about the cause of a mark seen on a forensic image?",
+          "options": [
+            {
+              "label": "The student who acquired the image",
+              "correct": false,
+              "feedback": "The acquisition role records and preserves; it does not draw conclusions."
+            },
+            {
+              "label": "The technologist who operated the unit",
+              "correct": false,
+              "feedback": "Operating the equipment does not grant authority to conclude on the case."
+            },
+            {
+              "label": "The officer who delivered the item",
+              "correct": false,
+              "feedback": "Delivering the item is not analyzing it; conclusions belong to the forensic team."
+            },
+            {
+              "label": "The forensic team handling the case",
+              "correct": true,
+              "feedback": "Correct: case conclusions belong to the forensic team."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "prompt": "What happens to the original image after it is logged?",
+          "options": [
+            {
+              "label": "Stored unchanged with restricted access",
+              "correct": true,
+              "feedback": "Correct: the original stays untouched with restricted access."
+            },
+            {
+              "label": "Retouched to highlight the main finding",
+              "correct": false,
+              "feedback": "Retouching alters the original; any adjustments belong on a copy."
+            },
+            {
+              "label": "Handed out to anyone who asks for it",
+              "correct": false,
+              "feedback": "Access is restricted to authorized personnel only."
+            },
+            {
+              "label": "Deleted once notes have been written down",
+              "correct": false,
+              "feedback": "Deleting the original destroys evidence the team may need to review."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the person acquiring a forensic image records and...",
+          "item": {
+            "prompt": "Which of these tasks belongs to the person acquiring a forensic image?",
+            "options": [
+              {
+                "label": "State what caused the mark on the item",
+                "correct": false,
+                "feedback": "Stating the cause is a forensic team conclusion."
+              },
+              {
+                "label": "Confirm who the item belongs to",
+                "correct": false,
+                "feedback": "Determining ownership is a forensic team conclusion."
+              },
+              {
+                "label": "Log who delivered the item and when",
+                "correct": true,
+                "feedback": "Correct: logging delivery and time is part of the acquisition record."
+              },
+              {
+                "label": "Judge whether the mark is old or recent",
+                "correct": false,
+                "feedback": "Estimating the age of a mark is interpreting the finding."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a case, a student spots something unusual on the image. What is the student's role?",
+            "options": [
+              {
+                "label": "Conclude what the mark means and tell the officer",
+                "correct": false,
+                "feedback": "Drawing conclusions is outside the acquisition role."
+              },
+              {
+                "label": "Record, preserve, and notify the team without concluding",
+                "correct": true,
+                "feedback": "Correct: record, preserve, and alert the team without interpreting."
+              },
+              {
+                "label": "Delete the image so you can start over from scratch",
+                "correct": false,
+                "feedback": "Deleting the original destroys the record; repeating depends on the team."
+              },
+              {
+                "label": "Retouch the image until the unusual mark disappears",
+                "correct": false,
+                "feedback": "Retouching alters the original and erases the finding."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "review-forense-2025"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-05",
+      "code": "M31.05",
+      "title": "Imaging in Research",
+      "objective": "Today you will learn to follow the workflow of a study, from an approved protocol to de-identified data.",
+      "competency": "Seguir o percurso de um estudo: protocolo aprovado, consentimento, aquisição e dado sem identificação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging research center",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A study volunteer is coming in today. The scanner is the same one we use in routine care, isn't it?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The unit is the same. What changes is everything that happens before and after the image."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Follow the workflow: what has to be in place before the first participant even walks into the room?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The workflow of a study",
+        "body": "In research, imaging answers a study question, and the workflow protects the participant. First, an ethics committee approves the protocol, and any change returns to that committee. Participation is voluntary, with the participant's informed consent. Only then does image acquisition happen, following the approved protocol. In this diagram, the crossed-out eye marks the de-identified record with the name hidden, one step that protects privacy, and the file stays in a locked archive with restricted access. Students never recruit participants or change the protocol: when unsure, alert the research team.",
+        "keyPoints": [
+          "An ethics committee approves the protocol before the study starts.",
+          "Participants give voluntary informed consent.",
+          "Students do not recruit participants or change the protocol."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what does the forensic team do that the person acquiring the image does not?",
+          "options": [
+            {
+              "label": "Draw conclusions about the case",
+              "correct": true,
+              "feedback": "Right: drawing conclusions belongs to the forensic team."
+            },
+            {
+              "label": "Log the exact time of acquisition",
+              "correct": false,
+              "feedback": "Logging the time is part of the acquisition role."
+            },
+            {
+              "label": "Store the original image unchanged",
+              "correct": false,
+              "feedback": "Preserving the original is part of the acquisition role."
+            },
+            {
+              "label": "Record who delivered the item",
+              "correct": false,
+              "feedback": "Logging the delivery is part of the acquisition role."
+            }
+          ],
+          "help": "Recall who draws conclusions and who records and preserves.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the five steps in a research study workflow by tapping a card and its matching spot.",
+          "diagramId": "fluxo-de-pesquisa",
+          "points": [
+            {
+              "label": "Ethics approval",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "top left, the sheet with a checkmark",
+              "alvo": "Aprovação do comitê"
+            },
+            {
+              "label": "Signed consent",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "top center, the sheet with a pen",
+              "alvo": "Consentimento assinado"
+            },
+            {
+              "label": "Image acquisition",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "top right, the amber frame with a line across it",
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "De-identified record",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "bottom right, the crossed-out eye",
+              "alvo": "Ficha com o nome coberto"
+            },
+            {
+              "label": "Locked archive",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "bottom center, the folder with a padlock",
+              "alvo": "Arquivo trancado"
+            }
+          ],
+          "distractors": [
+            "Participant invitation"
+          ],
+          "feedbackCorrect": "Correct: from ethics approval to the locked archive, every step protects the participant.",
+          "feedbackIncorrect": "At least one step is in the wrong spot: review the workflow from approval to archive.",
+          "help": "Start with what must exist before any imaging begins.",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence with words from the bank.",
+          "text": "Before any image is acquired, an ethics {{1}} approves the protocol and the participant gives voluntary {{2}}.",
+          "answers": [
+            "committee",
+            "consent"
+          ],
+          "distractors": [
+            "diagnosis",
+            "report",
+            "lottery"
+          ],
+          "feedbackCorrect": "Correct: the ethics committee approves the protocol, and the participant gives consent.",
+          "feedbackIncorrect": "Think about who approves the protocol and what the participant voluntarily grants before imaging.",
+          "help": "Who approves the protocol, and what does the participant give?",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each study task into the right group.",
+          "categories": [
+            "Research team",
+            "Student"
+          ],
+          "items": [
+            {
+              "label": "Invite people to join the study",
+              "category": "Research team"
+            },
+            {
+              "label": "Submit a protocol change to the ethics committee",
+              "category": "Research team"
+            },
+            {
+              "label": "Follow the approved protocol during acquisition",
+              "category": "Student"
+            },
+            {
+              "label": "Speak up when a question arises about the study",
+              "category": "Student"
+            }
+          ],
+          "feedbackCorrect": "You separated what the research team decides from what the student carries out.",
+          "feedbackIncorrect": "Ask for each task: does it decide study design or carry out what was already approved?",
+          "help": "Who makes decisions about the study, and who follows the approved steps?",
+          "sourceIds": [
+            "helsinki-wma"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "prompt": "Mr. Otavio is a study volunteer asking about his data. Guide the conversation without stepping outside your role.",
+          "turns": [
+            {
+              "line": "Will my name appear in the study results?",
+              "options": [
+                {
+                  "label": "Do not worry at all, your name never appears anywhere in any record.",
+                  "correct": false,
+                  "reply": "Oh, then I do not need to think about it."
+                },
+                {
+                  "label": "Yes, it appears on every single form in the study without exception.",
+                  "correct": false,
+                  "reply": "Oh no, I had no idea it would show up like that."
+                },
+                {
+                  "label": "The study protects your privacy; the research team can explain.",
+                  "correct": true,
+                  "reply": "I see. Can I ask them about it then?"
+                }
+              ]
+            },
+            {
+              "line": "Can I join another study I saw on the poster?",
+              "options": [
+                {
+                  "label": "Sure thing, I can sign you up myself in a moment, it is quick.",
+                  "correct": false,
+                  "reply": "Great, then go ahead and sign me up."
+                },
+                {
+                  "label": "The research team handles enrollment; I will let them know.",
+                  "correct": true,
+                  "reply": "Sounds good, I will wait to hear from them."
+                },
+                {
+                  "label": "Better not, that other study is honestly not worth your time at all.",
+                  "correct": false,
+                  "reply": "Hmm, I do not really know much about the other one."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well done: you reassured him without promising details that belong to the team, and you did not recruit anyone.",
+          "feedbackIncorrect": "Review the lesson: students do not recruit, do not change study rules, and route questions to the research team.",
+          "help": "What can a student explain, and what goes to the research team?",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ],
+          "name": "Mr. Otavio"
+        }
+      ],
+      "closing": {
+        "title": "You can follow the research workflow",
+        "body": "You can now trace a study from approved protocol to locked archive, and you know that recruiting and changing protocols are outside the student role.",
+        "line": {
+          "speaker": "lia",
+          "text": "Committee approval and consent first, imaging second. And privacy runs all the way to the end."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which of these comes before image acquisition in a research study?",
+          "options": [
+            {
+              "label": "Protocol approval by an ethics committee",
+              "correct": true,
+              "feedback": "Correct: the ethics committee approves the protocol before the study starts."
+            },
+            {
+              "label": "Publishing the final results of the study",
+              "correct": false,
+              "feedback": "Publication happens long after image acquisition."
+            },
+            {
+              "label": "Archiving the de-identified data securely",
+              "correct": false,
+              "feedback": "Archiving happens after image acquisition."
+            },
+            {
+              "label": "A protocol change made by the student",
+              "correct": false,
+              "feedback": "Students never alter a research protocol."
+            }
+          ],
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "prompt": "A study participant asks if she can change one step of the scan. What is the student's role?",
+          "options": [
+            {
+              "label": "Change the step if she asks politely enough",
+              "correct": false,
+              "feedback": "Students never alter an approved protocol, even on request."
+            },
+            {
+              "label": "Refuse her request without any explanation",
+              "correct": false,
+              "feedback": "Refusing without explaining leaves the participant unsupported."
+            },
+            {
+              "label": "Ask a senior classmate and then change it",
+              "correct": false,
+              "feedback": "A senior classmate cannot change the protocol either; changes go to the research team and ethics committee."
+            },
+            {
+              "label": "Alert the research team without altering it",
+              "correct": true,
+              "feedback": "Correct: bring the question to the research team and follow the approved protocol."
+            }
+          ],
+          "sourceIds": [
+            "helsinki-wma"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a participant joins a study through their voluntary...",
+          "item": {
+            "prompt": "What does a participant voluntarily give before image acquisition?",
+            "options": [
+              {
+                "label": "A diagnosis for the study records",
+                "correct": false,
+                "feedback": "A diagnosis is not what a participant provides when joining a study."
+              },
+              {
+                "label": "A report from an earlier exam",
+                "correct": false,
+                "feedback": "A prior report does not replace consent."
+              },
+              {
+                "label": "Consent to take part in the study",
+                "correct": true,
+                "feedback": "Correct: participation is voluntary and requires informed consent."
+              },
+              {
+                "label": "Names of other people to recruit",
+                "correct": false,
+                "feedback": "Referring others is not consent."
+              }
+            ],
+            "sourceIds": [
+              "helsinki-wma",
+              "who-erc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a study at another site, a participant's full name appears on an open list. What should the student do?",
+            "options": [
+              {
+                "label": "Copy the list to double-check the names",
+                "correct": false,
+                "feedback": "Copying the list spreads identifying data that should stay protected."
+              },
+              {
+                "label": "Edit the list on your own to fix it",
+                "correct": false,
+                "feedback": "Students do not modify study records on their own."
+              },
+              {
+                "label": "Mention it to the participant at check-in",
+                "correct": false,
+                "feedback": "Discussing it openly spreads the privacy issue."
+              },
+              {
+                "label": "Keep it private and alert the research team",
+                "correct": true,
+                "feedback": "Correct: do not share the list and report the issue to the research team."
+              }
+            ],
+            "sourceIds": [
+              "helsinki-wma"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-06",
+      "code": "M31.06",
+      "title": "Objects, Artwork, and Parts",
+      "objective": "Today you will learn to recognize object radiography and the restricted area around it.",
+      "competency": "Reconhecer a radiografia de objetos e a área isolada em torno dela.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Conservation studio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "X-raying a painting? I thought x-rays were only for hospitals."
+          },
+          {
+            "speaker": "caio",
+            "text": "The principle is the same, only the patient is a canvas. What changes most is the area around it."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the radiography area: who can be inside it when the beam turns on?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Another target, the same principle",
+        "body": "Object radiography uses the same principle as imaging the body: denser material absorbs more x-rays and looks different from less dense material. In a painting, the image can reveal underdrawings and hidden layers beneath the paint. Because no one should receive unnecessary radiation, the surrounding area is cordoned off with a barrier rope and warning sign, and cleared before exposure. Only trained personnel operate the unit, from outside the area at the control panel, because beam intensity drops with distance. Students do not set boundaries or operate: they observe under supervision and speak up if anyone enters.",
+        "keyPoints": [
+          "Same technique, new target: denser material absorbs more x-rays.",
+          "A barrier rope and warning sign mark the area, cleared before exposure.",
+          "The operator stays outside; the student speaks up if anyone enters."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M13, you learned that an interventional suite is a controlled area. Who may enter it?",
+          "options": [
+            {
+              "label": "Everyone working in the department right then",
+              "correct": false,
+              "feedback": "Being in the department is not the rule; necessity is."
+            },
+            {
+              "label": "Only people needed for the procedure",
+              "correct": true,
+              "feedback": "Right: only people needed for the procedure enter a controlled area."
+            },
+            {
+              "label": "Only staff wearing the newest lead aprons",
+              "correct": false,
+              "feedback": "Apron age does not decide who may enter."
+            },
+            {
+              "label": "Whoever reaches the door first",
+              "correct": false,
+              "feedback": "Arriving first does not make someone essential."
+            }
+          ],
+          "help": "Think about the rule for who may be present during exposure.",
+          "sourceIds": [
+            "hps-segurar",
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the two items in the scene that warn people and mark the boundary of the restricted area.",
+          "diagramId": "radiografia-de-objeto",
+          "regions": [
+            {
+              "label": "X-ray tube",
+              "x": 0.4125,
+              "y": 0.2958,
+              "width": 0.1313,
+              "height": 0.1104,
+              "alvo": "Tubo de raios X"
+            },
+            {
+              "label": "Warning triangle",
+              "x": 0.4217,
+              "y": 0.5208,
+              "width": 0.08,
+              "height": 0.1292,
+              "correct": true,
+              "alvo": "Triângulo de aviso"
+            },
+            {
+              "label": "Painting on the easel",
+              "x": 0.2625,
+              "y": 0.1604,
+              "width": 0.0875,
+              "height": 0.3063,
+              "alvo": "Quadro no cavalete"
+            },
+            {
+              "label": "Barrier rope between posts",
+              "x": 0.6031,
+              "y": 0.5146,
+              "width": 0.1,
+              "height": 0.3417,
+              "correct": true,
+              "alvo": "Cordão entre os postes"
+            },
+            {
+              "label": "Detector behind the painting",
+              "x": 0.0969,
+              "y": 0.0583,
+              "width": 0.0969,
+              "height": 0.4083,
+              "alvo": "Detector atrás do quadro"
+            },
+            {
+              "label": "Person beside the control panel",
+              "x": 0.8156,
+              "y": 0.3479,
+              "width": 0.1047,
+              "height": 0.5229,
+              "alvo": "Pessoa ao lado do painel"
+            }
+          ],
+          "feedbackCorrect": "Correct: the barrier rope and warning triangle mark the area that stays restricted during exposure.",
+          "feedbackIncorrect": "That is part of the setup or team, not the boundary: look for what warns people and marks the perimeter.",
+          "help": "Look for what alerts anyone approaching and what draws the boundary line.",
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about object radiography.",
+          "statements": [
+            {
+              "text": "A radiograph of a painting can reveal hidden layers beneath the paint.",
+              "correct": true,
+              "feedback": "True: x-ray imaging can show alterations and layers under the painted surface."
+            },
+            {
+              "text": "When the object is in the beam, the operator stands inside the restricted area.",
+              "correct": false,
+              "feedback": "False: the operator stays outside the restricted area, at the control panel."
+            },
+            {
+              "text": "The barrier rope and warning sign mark the restricted area during exposure.",
+              "correct": true,
+              "feedback": "True: the barrier rope and warning sign define the restricted area."
+            },
+            {
+              "text": "The farther you stand from the source, the lower the radiation intensity.",
+              "correct": true,
+              "feedback": "True: intensity drops with distance, which is why the operator stands back."
+            },
+            {
+              "text": "The student decides alone when the barrier rope can be taken down.",
+              "correct": false,
+              "feedback": "False: students do not set boundaries; the responsible team controls them."
+            },
+            {
+              "text": "Materials with different densities absorb x-rays in different amounts.",
+              "correct": true,
+              "feedback": "True: that is why denser materials appear distinct from less dense ones."
+            }
+          ],
+          "feedbackCorrect": "You kept what the technique reveals separate from area safety at full pace.",
+          "feedbackIncorrect": "Review the concept: the image reveals hidden layers, the area is restricted, and the operator stays outside.",
+          "help": "Read each statement carefully before choosing.",
+          "sourceIds": [
+            "art-test-raiosx",
+            "wiki-patrimonio",
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "The painting is in the beam and exposure is about to begin. Select everything the setup uses to keep people from being exposed.",
+          "options": [
+            {
+              "label": "A person inside the area holding the painting steady",
+              "correct": false,
+              "feedback": "Nobody stays inside the area during exposure; the easel holds the painting."
+            },
+            {
+              "label": "Barrier rope marking the restricted area perimeter",
+              "correct": true,
+              "feedback": "The rope marks the restricted area, which is cleared before exposure."
+            },
+            {
+              "label": "Warning sign visible to anyone approaching",
+              "correct": true,
+              "feedback": "The warning sign alerts anyone approaching the restricted area."
+            },
+            {
+              "label": "Control panel inside the area right by the painting",
+              "correct": false,
+              "feedback": "The control panel stays outside the area because intensity drops with distance."
+            },
+            {
+              "label": "Operator outside the area at the control panel",
+              "correct": true,
+              "feedback": "The operator stays outside the restricted area and triggers exposure from a distance."
+            }
+          ],
+          "feedbackCorrect": "You selected what isolates the area and left out what puts people at risk.",
+          "feedbackIncorrect": "Check again: the area is marked with rope and a warning sign, cleared, and operated from outside.",
+          "help": "Who and what stay inside the area, and who stays outside?",
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "A studio visitor wants to step inside the roped-off area to look closely at the piece. Help Caio handle it.",
+          "turns": [
+            {
+              "line": "A visitor wants to step inside the area for a closer look at the piece. Can I let him in for just a minute?",
+              "options": [
+                {
+                  "label": "Let him in, just one minute like that makes no difference in here.",
+                  "correct": false,
+                  "reply": "Okay, then I will let him step in for a minute."
+                },
+                {
+                  "label": "No: it is a restricted area; call supervision and ask him to wait.",
+                  "correct": true,
+                  "reply": "Got it, I will call supervision and ask him to wait."
+                },
+                {
+                  "label": "Open the rope and have him stand off to the side behind the detector.",
+                  "correct": false,
+                  "reply": "Okay, then I will open the rope and place him over there."
+                }
+              ]
+            },
+            {
+              "line": "He also wants to know how much radiation the painting gets. Should I give him a number?",
+              "options": [
+                {
+                  "label": "Give him any rough number just so he feels satisfied and moves on.",
+                  "correct": false,
+                  "reply": "Then I will make up a number so he stops asking."
+                },
+                {
+                  "label": "Tell him the painting receives none at all because it is an object.",
+                  "correct": false,
+                  "reply": "Then I will tell him it does not receive any."
+                },
+                {
+                  "label": "Do not guess: say the team will explain, and note his question.",
+                  "correct": true,
+                  "reply": "Will do, I will not guess and I will note his question."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Well handled: the area stays restricted, questions go to the team, and no numbers are guessed.",
+          "feedbackIncorrect": "Review the lesson: nobody enters the restricted area, and students refer questions to the responsible team.",
+          "help": "Who controls access to the area, and what should a student tell a visitor?",
+          "sourceIds": [
+            "weeklysafety-ind",
+            "wiki-patrimonio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You recognize the restricted area",
+        "body": "You can now explain what object radiography shows, spot the barrier rope and warning sign isolating the area, and identify where the operator stands.",
+        "line": {
+          "speaker": "lia",
+          "text": "New target, same rule: the area stays restricted, and the operator stays back."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "During exposure of the painting, where does the person operating the unit stand?",
+          "options": [
+            {
+              "label": "Beside the easel to keep an eye on the piece",
+              "correct": false,
+              "feedback": "Beside the easel puts the operator inside the restricted area."
+            },
+            {
+              "label": "Outside the restricted area at the control panel",
+              "correct": true,
+              "feedback": "Correct: the operator controls the exposure from outside the area."
+            },
+            {
+              "label": "Behind the detector inside the roped-off zone",
+              "correct": false,
+              "feedback": "Behind the detector is still inside the restricted area."
+            },
+            {
+              "label": "Next to the tube to adjust settings mid-exposure",
+              "correct": false,
+              "feedback": "Next to the tube is the closest point to the radiation source."
+            }
+          ],
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "prompt": "What is the purpose of the barrier rope and warning sign?",
+          "options": [
+            {
+              "label": "To hold the painting steady on the easel during exposure",
+              "correct": false,
+              "feedback": "The rope does not support the painting; it marks the perimeter."
+            },
+            {
+              "label": "To widen the light field across the surface of the canvas",
+              "correct": false,
+              "feedback": "The barrier rope has nothing to do with the light field."
+            },
+            {
+              "label": "To mark the restricted area and warn anyone approaching",
+              "correct": true,
+              "feedback": "Correct: the rope and warning sign define the area and alert passersby."
+            },
+            {
+              "label": "To log everyone who walked past the studio all day",
+              "correct": false,
+              "feedback": "The rope does not log traffic; it marks the area and warns people."
+            }
+          ],
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: radiation intensity drops with...",
+          "item": {
+            "prompt": "What happens to radiation intensity as someone moves farther from the source?",
+            "options": [
+              {
+                "label": "It drops, so the operator stays back from the beam",
+                "correct": true,
+                "feedback": "Correct: intensity decreases with distance."
+              },
+              {
+                "label": "It rises, so the barrier rope stays near the beam",
+                "correct": false,
+                "feedback": "Intensity does not rise with distance; it drops."
+              },
+              {
+                "label": "It stays the same, and only exposure time matters",
+                "correct": false,
+                "feedback": "Distance changes intensity; time is a separate factor."
+              },
+              {
+                "label": "It disappears all at once past a fixed line",
+                "correct": false,
+                "feedback": "Intensity decreases gradually with distance rather than vanishing abruptly."
+              }
+            ],
+            "sourceIds": [
+              "weeklysafety-ind"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A stone statue will be x-rayed in a studio. Which rule from this lesson still applies?",
+            "options": [
+              {
+                "label": "A statue needs no restricted area set up around it",
+                "correct": false,
+                "feedback": "Changing the object does not change the rule: the area stays restricted."
+              },
+              {
+                "label": "The operator stands beside the statue during exposure",
+                "correct": false,
+                "feedback": "Beside the statue is inside the restricted area."
+              },
+              {
+                "label": "The student decides alone where to set the barrier rope",
+                "correct": false,
+                "feedback": "Students do not set boundaries; the responsible team defines them."
+              },
+              {
+                "label": "The surrounding area is restricted and operators stay out",
+                "correct": true,
+                "feedback": "Correct: the exact same safety rule applies to another object."
+              }
+            ],
+            "sourceIds": [
+              "weeklysafety-ind",
+              "art-test-raiosx"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

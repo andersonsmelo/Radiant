@@ -19,13 +19,21 @@ import { RTG_2026_M23_EN_US } from './rtg-2026-m23';
 import { RTG_2026_M07_EN_US } from './rtg-2026-m07';
 import { RTG_2026_M24_EN_US } from './rtg-2026-m24';
 import { RTG_2026_M08_EN_US } from './rtg-2026-m08';
+import { RTG_2026_M25_EN_US } from './rtg-2026-m25';
 import { RTG_2026_M09_EN_US } from './rtg-2026-m09';
+import { RTG_2026_M26_EN_US } from './rtg-2026-m26';
 import { RTG_2026_M16_EN_US } from './rtg-2026-m16';
+import { RTG_2026_M27_EN_US } from './rtg-2026-m27';
 import { RTG_2026_M10_EN_US } from './rtg-2026-m10';
+import { RTG_2026_M28_EN_US } from './rtg-2026-m28';
 import { RTG_2026_M11_EN_US } from './rtg-2026-m11';
+import { RTG_2026_M29_EN_US } from './rtg-2026-m29';
 import { RTG_2026_M12_EN_US } from './rtg-2026-m12';
+import { RTG_2026_M30_EN_US } from './rtg-2026-m30';
 import { RTG_2026_M13_EN_US } from './rtg-2026-m13';
+import { RTG_2026_M31_EN_US } from './rtg-2026-m31';
 import { RTG_2026_M14_EN_US } from './rtg-2026-m14';
+import { RTG_2026_M32_EN_US } from './rtg-2026-m32';
 
 export { RTG_2026_EN_US_PRESENTATIONS };
 
@@ -47,11 +55,19 @@ export const RTG_2026_EN_US_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverl
   "batch:rtg-2026:m07": RTG_2026_M07_EN_US,
   "batch:rtg-2026:m24": RTG_2026_M24_EN_US,
   "batch:rtg-2026:m08": RTG_2026_M08_EN_US,
+  "batch:rtg-2026:m25": RTG_2026_M25_EN_US,
   "batch:rtg-2026:m09": RTG_2026_M09_EN_US,
+  "batch:rtg-2026:m26": RTG_2026_M26_EN_US,
   "batch:rtg-2026:m16": RTG_2026_M16_EN_US,
+  "batch:rtg-2026:m27": RTG_2026_M27_EN_US,
   "batch:rtg-2026:m10": RTG_2026_M10_EN_US,
+  "batch:rtg-2026:m28": RTG_2026_M28_EN_US,
   "batch:rtg-2026:m11": RTG_2026_M11_EN_US,
+  "batch:rtg-2026:m29": RTG_2026_M29_EN_US,
   "batch:rtg-2026:m12": RTG_2026_M12_EN_US,
+  "batch:rtg-2026:m30": RTG_2026_M30_EN_US,
   "batch:rtg-2026:m13": RTG_2026_M13_EN_US,
+  "batch:rtg-2026:m31": RTG_2026_M31_EN_US,
   "batch:rtg-2026:m14": RTG_2026_M14_EN_US,
+  "batch:rtg-2026:m32": RTG_2026_M32_EN_US,
 };
