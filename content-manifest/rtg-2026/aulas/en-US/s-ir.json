@@ -1,0 +1,2710 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-ir",
+    "code": "S-IR",
+    "title": "Interventional Radiology in Depth",
+    "summary": "Go deeper into interventional radiology through supervised simulation: vessels, imaging, the suite, protection, prep, documentation, and quality. Performing invasive procedures is not taught."
+  },
+  "sources": [
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: papéis, acompanhantes, EPI, monitoração, sinalização, qualidade, rejeitos; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-angiografia",
+      "title": "Catheter Angiography",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/angiocath",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional estrangeira; consulta de fatos, redação própria. Papéis descritos valem para o contexto da fonte."
+    },
+    {
+      "id": "radiologyinfo-angioplastia",
+      "title": "Angioplasty and Vascular Stenting",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/angioplasty",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional estrangeira; consulta de fatos, redação própria."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional estrangeira; consulta de fatos, redação própria."
+    },
+    {
+      "id": "openstax-vias-circulatorias",
+      "title": "Anatomy and Physiology 2e, 20.5 Circulatory Pathways",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto com licença não comercial; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "pmc-acesso-femoral-radial",
+      "title": "Contemporary Techniques for Femoral and Radial Arterial Access in the Cardiac Catheterization Laboratory (Gladden, Gulati e Sandoval, Rev Cardiovasc Med 2022;23(9):316)",
+      "publisher": "Reviews in Cardiovascular Medicine, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11262397",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo em acesso aberto; consulta de fatos anatômicos, redação própria. A técnica descrita não é ensinada aqui."
+    },
+    {
+      "id": "kjp-seguranca-radiacao",
+      "title": "Radiation safety for pain physicians: principles and recommendations (Park, Kim e Kim, Korean J Pain 2022;35(2):129-139)",
+      "publisher": "Korean Journal of Pain, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo em acesso aberto; consulta de fatos, redação própria."
+    },
+    {
+      "id": "pmc-kerma-pka",
+      "title": "Reference air kerma and kerma-area product as estimators of peak skin dose for fluoroscopically guided interventions",
+      "publisher": "PubMed Central, NCBI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145218/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo em acesso aberto; consulta de definições, redação própria. Usado só como vocabulário."
+    },
+    {
+      "id": "rcr-lista-verificacao",
+      "title": "Standards for the NPSA and RCR safety checklist for radiological interventions (2010)",
+      "publisher": "The Royal College of Radiologists, cópia no site da BSIR",
+      "url": "https://www.bsir.org/media/resources/NPSA_RCR_checklist_RCR_2010.pdf",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Documento de colégio profissional; consulta de fatos, redação própria. Cada serviço define a sua lista."
+    },
+    {
+      "id": "rpt-patchdsa-2025",
+      "title": "PatchDSA: improving digital subtraction angiography with patch-based phase-matching in natural breathing scenarios (Sekiguchi et al., Radiol Phys Technol 2025;18(3):698-706)",
+      "publisher": "Radiological Physics and Technology, via Europe PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12339635/fullTextXML",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo em acesso aberto, CC BY 4.0; consulta de fatos, redação própria. Só o princípio, os artefatos por desalinhamento, a repetição e a respiração no abdome vêm daqui: o método do estudo não é ensinado."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-ir-01",
+      "code": "S-IR.01",
+      "title": "Vascular and Cross-Sectional Anatomy",
+      "objective": "Trace the arterial pathways to the aorta and locate the aorta and vena cava relative to the spine.",
+      "competency": "Traçar os trajetos arteriais de membro inferior e superior e situar os grandes vasos num corte descrito.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Anatomy lab with a vascular model",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "In the overview, I memorized the suite. Then Caio asked me where the catheter goes, and I froze."
+          },
+          {
+            "speaker": "caio",
+            "text": "In the suite, if you know the map, you understand what shows up on the monitor. Nobody asks you to steer, but they do ask you to keep up."
+          },
+          {
+            "speaker": "lia",
+            "text": "Grab the model. Start at the heart and name each segment all the way to the thigh. What comes after the arch?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Map the Catheter Follows",
+        "body": "The aorta rises, forms the arch, and descends through the chest and abdomen. Near L4, it divides into the common iliac arteries. The external iliac continues as the femoral artery. In the upper limb: subclavian, axillary, and brachial, which divides into radial and ulnar. The groin, arm, and wrist are cited access sites. The common femoral passes under the inguinal ligament and can be compressed against the femoral head. The radial is relatively superficial. In cross section, the abdominal aorta lies left of the patient's spine and the inferior vena cava to the right. The invasive procedure is the physician's: you study the map to follow along.",
+        "keyPoints": [
+          "Aorta, common iliacs, external iliac, and femoral: the path to the thigh.",
+          "Subclavian, axillary, brachial, radial, and ulnar: the path down the arm.",
+          "Aorta to the left and vena cava to the right of the patient's spine."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the overview, you saw that interventional radiology uses an image-guided catheter. Where does the physician guide that catheter?",
+          "options": [
+            {
+              "label": "Outside the skin, over the area",
+              "correct": false,
+              "feedback": "That way the catheter wouldn't reach the target. Review what you saw about the image that guides the internal path."
+            },
+            {
+              "label": "Through the patient's digestive tract",
+              "correct": false,
+              "feedback": "The digestive tract isn't the route used in angiography. Check again what the contrast shows on the image."
+            },
+            {
+              "label": "Inside the blood vessels",
+              "correct": true,
+              "feedback": "That's right. The catheter enters a vessel and travels inside it, which is why the vascular map matters."
+            },
+            {
+              "label": "Through the airway, into the lungs",
+              "correct": false,
+              "feedback": "The airway isn't the route studied here. Review the definition from the interventional radiology overview."
+            }
+          ],
+          "help": "Remember what contrast makes visible on these images.",
+          "sourceIds": [
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Starting at the heart and heading toward the thigh, put the arterial segments in order along the path.",
+          "items": [
+            "Ascending aorta",
+            "Aortic arch",
+            "Thoracic aorta and abdominal aorta",
+            "Common iliac and external iliac arteries",
+            "Femoral artery"
+          ],
+          "feedbackCorrect": "That's the path: up, around the arch, down, a split near L4, and into the thigh as the femoral artery.",
+          "feedbackIncorrect": "Check again: the aorta divides only after it passes through the abdomen. Start over from the arch.",
+          "help": "Think about where the large vessel stops being a single vessel.",
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each vessel to the feature taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Common femoral",
+              "right": "Passes under the inguinal ligament"
+            },
+            {
+              "left": "Radial",
+              "right": "Relatively superficial vessel"
+            },
+            {
+              "left": "Abdominal aorta",
+              "right": "To the left of the patient's spine"
+            },
+            {
+              "left": "Inferior vena cava",
+              "right": "To the right of the patient's spine"
+            }
+          ],
+          "feedbackCorrect": "That's right. Two vessels are placed by region and two by side of the spine, always the patient's side.",
+          "feedbackIncorrect": "Review the concept. Two pairs refer to a side of the patient's spine, and two describe where the vessel runs.",
+          "help": "First, separate the two large vessels of the abdomen.",
+          "sourceIds": [
+            "pmc-acesso-femoral-radial",
+            "openstax-vias-circulatorias"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "On the model, Prof. Lia points to the wrist and asks for the path back to the subclavian. Which sequence is correct?",
+          "options": [
+            {
+              "label": "Radial, brachial, axillary, and subclavian",
+              "correct": true,
+              "feedback": "That's right. From the wrist toward the chest, you reverse the path down the arm."
+            },
+            {
+              "label": "Radial, axillary, brachial, and subclavian",
+              "correct": false,
+              "feedback": "The axillary is closer to the chest than the brachial. Check the order again, starting from the subclavian."
+            },
+            {
+              "label": "Ulnar, radial, femoral, and subclavian",
+              "correct": false,
+              "feedback": "The femoral belongs to the lower limb. Review the path down the arm in the concept."
+            },
+            {
+              "label": "Brachial, radial, subclavian, and axillary",
+              "correct": false,
+              "feedback": "This sequence doesn't start at the wrist, and the axillary is out of place. Start over from the radial."
+            }
+          ],
+          "help": "The radial arises from a split. Which artery divides?",
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A study sheet describes an axial slice of the abdomen: \"large vessel to the right of the patient's spine, parallel to the aorta.\" Which vessel does the sheet describe?",
+          "options": [
+            {
+              "label": "The abdominal aorta",
+              "correct": false,
+              "feedback": "The sheet says the vessel runs parallel to the aorta, and the aorta lies to the left of the patient's spine. Check the sides again."
+            },
+            {
+              "label": "The celiac trunk",
+              "correct": false,
+              "feedback": "The celiac trunk is a branch of the aorta, not a vessel running parallel to it. Review the large vessels of the abdomen."
+            },
+            {
+              "label": "The common femoral artery",
+              "correct": false,
+              "feedback": "The femoral is already in the thigh, outside an abdominal slice. Review where it begins."
+            },
+            {
+              "label": "The inferior vena cava",
+              "correct": true,
+              "feedback": "That's right. To the right of the patient's spine and parallel to the aorta: that's the inferior vena cava."
+            }
+          ],
+          "help": "Whose side does the sheet give? Compare it with the concept.",
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The Map in Your Head",
+        "body": "You can now follow the paths from the thigh and the wrist to the aorta and locate the aorta and inferior vena cava relative to the patient's spine. This map helps you follow the procedure without replacing the physician's work.",
+        "line": {
+          "speaker": "caio",
+          "text": "Next time a vessel shows up on the monitor, try to say where it came from before you ask."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Heading toward the thigh, the external iliac artery continues as which artery?",
+          "options": [
+            {
+              "label": "Brachial artery",
+              "correct": false,
+              "feedback": "The brachial is in the arm. Review the path through the lower limb."
+            },
+            {
+              "label": "Radial artery",
+              "correct": false,
+              "feedback": "The radial reaches the wrist, in the upper limb. Check the path to the thigh again."
+            },
+            {
+              "label": "Femoral artery",
+              "correct": true,
+              "feedback": "That's right. Once it passes through the body wall, the external iliac becomes the femoral artery."
+            },
+            {
+              "label": "Axillary artery",
+              "correct": false,
+              "feedback": "The axillary continues from the subclavian, in the upper limb. Review where the external iliac ends."
+            }
+          ],
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        },
+        {
+          "prompt": "According to the lesson, at about what level does the aorta divide into the common iliac arteries?",
+          "options": [
+            {
+              "label": "Near the L4 vertebra",
+              "correct": true,
+              "feedback": "That's right. Near L4, the abdominal aorta ends and divides into two common iliac arteries."
+            },
+            {
+              "label": "Right after the aortic arch",
+              "correct": false,
+              "feedback": "After the arch, the aorta still descends through the chest and abdomen. Review the path."
+            },
+            {
+              "label": "Next to the inguinal ligament",
+              "correct": false,
+              "feedback": "This ligament relates to the common femoral. Check again where the aorta divides."
+            },
+            {
+              "label": "Where it passes the diaphragm",
+              "correct": false,
+              "feedback": "At the diaphragm, the thoracic aorta becomes the abdominal aorta without dividing. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: in the upper limb, the path runs from the subclavian to the axillary and then to the brachial, which divides into…",
+          "item": {
+            "prompt": "The brachial artery divides into which arteries?",
+            "options": [
+              {
+                "label": "Axillary and subclavian",
+                "correct": false,
+                "feedback": "These come before the brachial along the path. Review what happens after it."
+              },
+              {
+                "label": "Radial and ulnar",
+                "correct": true,
+                "feedback": "That's right. The brachial divides and continues through the forearm as the radial and ulnar arteries."
+              },
+              {
+                "label": "Femoral and popliteal",
+                "correct": false,
+                "feedback": "These arteries are in the lower limb. Check the path down the arm again."
+              },
+              {
+                "label": "Internal and external iliac",
+                "correct": false,
+                "feedback": "These come from the common iliac, in the pelvis. Review the upper limb."
+              }
+            ],
+            "sourceIds": [
+              "openstax-vias-circulatorias"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a group study session at the model, a classmate asks which bone the lesson relates to the common femoral artery. What do you say?",
+            "options": [
+              {
+                "label": "The tibia, below the knee",
+                "correct": false,
+                "feedback": "The tibia is far from where the femoral begins. Review the groin region."
+              },
+              {
+                "label": "The L4 vertebra, behind the aorta",
+                "correct": false,
+                "feedback": "L4 marks where the aorta divides, not the common femoral. Check the concept again."
+              },
+              {
+                "label": "The radius, in the forearm",
+                "correct": false,
+                "feedback": "The forearm is radial artery territory. Review the common femoral."
+              },
+              {
+                "label": "The femoral head, in the groin",
+                "correct": true,
+                "feedback": "That's right. The lesson says the common femoral can be compressed against the femoral head."
+              }
+            ],
+            "sourceIds": [
+              "pmc-acesso-femoral-radial"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema da aorta até as femorais e do arco até as radiais, sem rótulos, para o aluno nomear",
+        "Corte axial esquemático com coluna, aorta e veia cava, marcando o lado direito e o esquerdo do paciente"
+      ]
+    },
+    {
+      "id": "s-ir-02",
+      "code": "S-IR.02",
+      "title": "Imaging and Equipment",
+      "objective": "Tell fluoroscopy apart from image acquisition mode and say what the signals, alarm, and control panel need to show.",
+      "competency": "Reconhecer os modos de imagem da sala e as indicações do equipamento numa simulação supervisionada.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Interventional simulation suite, no patient",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "In the class video, the image was running live, and suddenly I heard a sound in the room. What did that mean?"
+          },
+          {
+            "speaker": "caio",
+            "text": "In here, every sound and every light means something. Today you learn to read them without touching anything."
+          },
+          {
+            "speaker": "lia",
+            "text": "Before you look at the screen, think: what needs to alert the people in the room, and what needs to show on the equipment?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What the Suite Shows and Signals",
+        "body": "Fluoroscopy converts x-rays into live video to guide the procedure. Image acquisition mode records the sequence at a higher dose rate than fluoroscopy. Digital subtraction angiography subtracts the image without contrast from the images with contrast, highlighting vessels. Misaligned images create artifacts; repeating them requires more contrast and radiation. While radiation is being produced, a warning light stays on at the entrance to the controlled area. The fluoroscopy timer adds up fluoroscopy time: at the end of a preset interval, typically 5 minutes, an audible alarm sounds. The equipment displays voltage, current, and time; in fluoroscopy, also the kerma-area product and cumulative reference air kerma.",
+        "keyPoints": [
+          "Fluoroscopy guides; acquisition records; subtraction highlights vessels.",
+          "Signals and alarms inform: you describe and report to your supervisor.",
+          "During training, operate only under direct supervision of a qualified professional."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the suite overview, you saw what the contrast injected through the catheter is for. What does it do on the image?",
+          "options": [
+            {
+              "label": "Makes the vessels visible",
+              "correct": true,
+              "feedback": "That's right. Contrast makes the vessels visible on the images. Today you'll see how the suite signals when those images are taken."
+            },
+            {
+              "label": "Reduces scatter radiation",
+              "correct": false,
+              "feedback": "Contrast isn't a protective barrier. Review what it changes on the image."
+            },
+            {
+              "label": "Replaces the x-ray beam",
+              "correct": false,
+              "feedback": "Without the beam, there's no image. Check the role of contrast again."
+            },
+            {
+              "label": "Keeps the patient still",
+              "correct": false,
+              "feedback": "Contrast doesn't immobilize anyone. Review what it shows on the screen."
+            }
+          ],
+          "help": "What appears on the screen after the injection that wasn't there before?",
+          "sourceIds": [
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "In a study scenario, the suite is producing x-rays. According to the lesson's source, where do you expect to see a warning light on?",
+          "options": [
+            {
+              "label": "On the supply cart in the room",
+              "correct": false,
+              "feedback": "The cart holds supplies and doesn't warn anyone arriving. Review what the source says about the entrance."
+            },
+            {
+              "label": "At the controlled area entrance",
+              "correct": true,
+              "feedback": "That's right. The warning light at the entrance to the controlled area stays on while radiation is being produced, to prevent accidental entry."
+            },
+            {
+              "label": "On the patient's exam table",
+              "correct": false,
+              "feedback": "The table doesn't warn people arriving at the door. Check the concept again."
+            },
+            {
+              "label": "On the room's image monitor",
+              "correct": false,
+              "feedback": "The monitor shows the image and doesn't warn people coming in. Review the concept."
+            }
+          ],
+          "help": "Think about who needs to know about the exposure before opening the door.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In a supervised simulation of abdominal digital subtraction angiography, the image without contrast has already been taken, and the team is getting ready for the contrast images. At the team's request, Ms. Marta, a simulated patient, holds her breath but says quietly that she can't hold it. The team is looking at the screen.",
+          "prompt": "What do you do right now?",
+          "options": [
+            {
+              "label": "Stay quiet, since subtraction will handle it",
+              "correct": false,
+              "feedback": "In the abdomen, breathing motion affects subtraction, and the team needs to know what she said. Review the principle from the lesson."
+            },
+            {
+              "label": "Take a new image without contrast on your own",
+              "correct": false,
+              "feedback": "Activating the equipment on your own is outside your role. Review who operates during training."
+            },
+            {
+              "label": "Tell the team what she just said",
+              "correct": true,
+              "feedback": "That's right. Repeating images requires more contrast and radiation, and the team can act before that. You describe what you heard; the team decides what to do."
+            },
+            {
+              "label": "Wait until the end to tell the supervisor",
+              "correct": false,
+              "feedback": "By the end, the contrast images will already be taken, and the team couldn't act sooner. Check again when to speak up."
+            }
+          ],
+          "help": "Compare each option with what the team is about to do, and remember who runs the room.",
+          "sourceIds": [
+            "rpt-patchdsa-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term from the suite to what it does or shows.",
+          "pairs": [
+            {
+              "left": "Fluoroscopy",
+              "right": "Converts x-rays into video for guidance"
+            },
+            {
+              "left": "Acquisition mode",
+              "right": "Records the sequence, with more dose"
+            },
+            {
+              "left": "Fluoroscopy timer",
+              "right": "Sounds an alarm at the end of the preset interval"
+            },
+            {
+              "left": "Equipment control panel",
+              "right": "Shows voltage, current, time, kerma-area product, and cumulative kerma"
+            }
+          ],
+          "feedbackCorrect": "That's right. Guiding, recording, timing, and reporting values: four different roles.",
+          "feedbackIncorrect": "Review the concept. One term is live video, one is recording, one warns about time, and one reports values.",
+          "help": "First, find the term that records images.",
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On a site visit to another facility, you watch a simulation suite being set up with equipment from a different manufacturer. Looking at the control panel, you can't find any display of voltage, current, fluoroscopy time, or kerma-area product. The supervisor is talking on the other side of the room.",
+          "prompt": "What do you do in this situation?",
+          "options": [
+            {
+              "label": "Find the menu and change the display yourself",
+              "correct": false,
+              "feedback": "Changing the panel on your own is outside your role. Review who operates during training."
+            },
+            {
+              "label": "Assume it's normal for this brand and move on",
+              "correct": false,
+              "feedback": "The source expects these displays on fluoroscopy equipment, and the brand doesn't change that. Check again what the equipment should show."
+            },
+            {
+              "label": "Make a note to bring it up in the next class",
+              "correct": false,
+              "feedback": "Meanwhile, the equipment stays in use without the supervisor knowing. Review when to report a problem."
+            },
+            {
+              "label": "Tell the supervisor what isn't displayed",
+              "correct": true,
+              "feedback": "That's right. These displays are part of what's expected of fluoroscopy equipment. The facility assesses what's missing and whether the equipment stays in use."
+            }
+          ],
+          "help": "Who needs to know this now, and what does that person need to hear?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Each Mode Has Its Job",
+        "body": "You can now explain what fluoroscopy and image acquisition mode are for, recognize the suite's signals and alarm, and say what the equipment should display. If a display is missing, you describe it and report it to your supervisor.",
+        "line": {
+          "speaker": "lia",
+          "text": "When you walk into a new room, check the control panel before the screen. Then tell me what you found."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "During angiography, the team wants to record the sequence at a higher dose rate than fluoroscopy. According to the lesson, which mode does this?",
+          "options": [
+            {
+              "label": "Table height adjustment mode",
+              "correct": false,
+              "feedback": "This mode doesn't record images. Review the mode that saves the sequence."
+            },
+            {
+              "label": "Video monitor standby mode",
+              "correct": false,
+              "feedback": "A monitor on standby doesn't record anything. Check the concept again."
+            },
+            {
+              "label": "Equipment transport mode",
+              "correct": false,
+              "feedback": "Moving the equipment around the room doesn't record images. Review the concept."
+            },
+            {
+              "label": "Image acquisition mode",
+              "correct": true,
+              "feedback": "That's right. Image acquisition mode records the sequence at a higher dose rate than fluoroscopy."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "During a fluoroscopy demonstration, an audible alarm sounds in the room. According to the lesson's source, what does this alarm indicate?",
+          "options": [
+            {
+              "label": "Imaging system failure",
+              "correct": false,
+              "feedback": "The source links this alarm to time, not to an imaging failure. Review the fluoroscopy timer."
+            },
+            {
+              "label": "End of the interval",
+              "correct": true,
+              "feedback": "That's right. The timer adds up fluoroscopy time and signals when the preset interval ends."
+            },
+            {
+              "label": "Someone entering the room",
+              "correct": false,
+              "feedback": "The alarm doesn't monitor the door. Check again what the timer adds up."
+            },
+            {
+              "label": "Contrast running low",
+              "correct": false,
+              "feedback": "The timer doesn't track contrast. Review what it adds up."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: fluoroscopy equipment displays the kerma-area product, the cumulative reference air kerma, and…",
+          "item": {
+            "prompt": "Besides the kerma-area product and cumulative reference air kerma, what does fluoroscopy equipment display?",
+            "options": [
+              {
+                "label": "The patient's weight and height",
+                "correct": false,
+                "feedback": "That information belongs in another record, not on the equipment display. Review what it shows."
+              },
+              {
+                "label": "The expiration date of the contrast",
+                "correct": false,
+                "feedback": "The expiration date is on the supply, not on the panel. Check the concept again."
+              },
+              {
+                "label": "Voltage, current, and time",
+                "correct": true,
+                "feedback": "That's right. Voltage, current, and time, along with the kerma-area product and cumulative air kerma, are what the equipment displays."
+              },
+              {
+                "label": "Room temperature and humidity",
+                "correct": false,
+                "feedback": "The panel reports on the equipment, not the environment. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At a team meeting, a nurse explains to the class which tool lets you follow the catheter's progress live. What tool is it?",
+            "options": [
+              {
+                "label": "Fluoroscopy, as live video",
+                "correct": true,
+                "feedback": "That's right. Fluoroscopy converts x-rays into video, and that video guides the procedure."
+              },
+              {
+                "label": "A recorded still image",
+                "correct": false,
+                "feedback": "A still image can't show live progress. Review which one is video."
+              },
+              {
+                "label": "The radiologist's report",
+                "correct": false,
+                "feedback": "The report comes after the images are reviewed. Check again what guides during the procedure."
+              },
+              {
+                "label": "The light at the door",
+                "correct": false,
+                "feedback": "The door light warns people outside; it doesn't show an image. Review the tool that produces video."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-angiografia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Painel fictício com tensão, corrente, tempo, produto kerma-área e kerma acumulado, ao lado de uma porta com a luz de aviso marcada, para nomear"
+      ]
+    },
+    {
+      "id": "s-ir-03",
+      "code": "S-IR.03",
+      "title": "Devices and the Suite",
+      "objective": "Name the devices used in the procedure and check what the suite needs to have and display.",
+      "competency": "Reconhecer acessórios pelo nome e pela função e verificar requisitos da sala num cenário simulado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulation bench next to the suite",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the scenario list and read sheath, guidewire, balloon, and stent. It sounds like a fishing catalog."
+          },
+          {
+            "speaker": "caio",
+            "text": "Everyone thinks that at first. In the suite, someone asks for things by name, and you need to know what they mean without touching what isn't yours."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Nice division of labor. Before opening anything, what can you check just by reading the list and looking around the room?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Know It by Name, Check It Against the List",
+        "body": "A catheter is a long, thin plastic tube. A sheath is a tube placed in the access artery. The guidewire's position is checked under fluoroscopy. A balloon catheter has a small balloon at its tip. A stent is a mesh delivered collapsed on a catheter and expands against the vessel wall. A closure device seals the puncture. You recognize them but don't handle them on a patient. The suite is a controlled area: access is limited to essential personnel, with a radiation symbol and warning light. Lead curtains and mobile shields protect the team. A ceiling-suspended shield protects the eyes and thyroid without blocking the view of the patient.",
+        "keyPoints": [
+          "The source checklist requires equipment that is available and within its expiration date.",
+          "Warning light on: radiation is being produced, so don't enter unless needed.",
+          "Recognizing and checking is your part; handling items on a patient is not."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the overview, you saw that the interventional suite is a controlled area. Who may enter it?",
+          "options": [
+            {
+              "label": "Anyone who works in any hospital department",
+              "correct": false,
+              "feedback": "Working at the hospital isn't enough. Review who the procedure actually needs."
+            },
+            {
+              "label": "Any companion who wants to stay with the patient",
+              "correct": false,
+              "feedback": "Visitors enter only as an exception, escorted by a team member. Check the rule again."
+            },
+            {
+              "label": "Visitors, as long as they wear a lead apron",
+              "correct": false,
+              "feedback": "An apron doesn't authorize entry. Review what determines access to the suite."
+            },
+            {
+              "label": "The necessary staff and the patient",
+              "correct": true,
+              "feedback": "That's right. Access is limited to them; a visitor enters only as an exception, escorted by someone who knows the protective measures."
+            }
+          ],
+          "help": "Think about who the procedure really needs inside the room.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each device to the description taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Sheath",
+              "right": "Tube placed in the access artery"
+            },
+            {
+              "left": "Balloon catheter",
+              "right": "Thin tube with a small balloon at the tip"
+            },
+            {
+              "left": "Stent",
+              "right": "Mesh that expands against the vessel wall"
+            },
+            {
+              "left": "Closure device",
+              "right": "Can seal the small puncture in the artery"
+            }
+          ],
+          "feedbackCorrect": "That's right. Entry, balloon, mesh, and closure: now the scenario list makes sense.",
+          "feedbackIncorrect": "Review the concept. Find which item sits at the vessel entry and which one is used at the end.",
+          "help": "Start with the item that isn't a tube.",
+          "sourceIds": [
+            "radiologyinfo-angioplastia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "You arrive at the simulation suite to pick up the list and see the warning light above the door is on. What does this signal mean?",
+          "options": [
+            {
+              "label": "The room is ready for cleaning",
+              "correct": false,
+              "feedback": "This signal isn't about cleaning. Review the warning that goes with the light on the door."
+            },
+            {
+              "label": "Radiation is on: don't go in now",
+              "correct": true,
+              "feedback": "That's right. The warning light stays on while radiation is being produced, and only those the procedure needs may enter."
+            },
+            {
+              "label": "The procedure has just ended",
+              "correct": false,
+              "feedback": "It's the opposite: the light comes on during the procedure. Check the concept again."
+            },
+            {
+              "label": "The team is asking for backup",
+              "correct": false,
+              "feedback": "The light isn't a call for help. Review what it tells people outside."
+            }
+          ],
+          "help": "Think about who this signal protects, and from what.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "At the simulated bench, you check the scenario's supply list. Everything matches except one guidewire package that is past its expiration date. Caio is at the other end of the room helping another group, and the scenario starts in a few minutes.",
+          "prompt": "What do you do with this package?",
+          "options": [
+            {
+              "label": "Swap it for one from the cabinet without saying anything",
+              "correct": false,
+              "feedback": "The team wouldn't know about the problem or the swap. Review what needs to be reported right away."
+            },
+            {
+              "label": "Use it anyway, since it's only a simulation",
+              "correct": false,
+              "feedback": "Simulation exists to build the right habit. Check the safety standard on expiration dates again."
+            },
+            {
+              "label": "Leave it sealed and report it to the team now",
+              "correct": true,
+              "feedback": "That's right. Keeping the package sealed preserves what you found, and the team decides what to do before the start."
+            },
+            {
+              "label": "Fix the date on the list and keep checking",
+              "correct": false,
+              "feedback": "Changing the record hides the discrepancy. You don't correct a record on your own: describe what you found."
+            }
+          ],
+          "help": "Who decides what to do with an item that doesn't meet the standard?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "During an observation rotation, a sales representative from a supplier shows up in the hallway with a catalog. The suite's warning light is on, and she asks if she can step in quickly to talk to the physician, since she brought an apron.",
+          "prompt": "Which response follows what you studied?",
+          "options": [
+            {
+              "label": "Don't take her in, and let the team know",
+              "correct": true,
+              "feedback": "That's right. With the light on, radiation is present in the suite, and access is limited to those the procedure needs. The team decides the rest."
+            },
+            {
+              "label": "Open the door and go in with her quickly",
+              "correct": false,
+              "feedback": "Opening the door with the light on goes against the warning. Review what the signal requires."
+            },
+            {
+              "label": "Let her in, since she's already wearing an apron",
+              "correct": false,
+              "feedback": "An apron protects, but it doesn't grant access. Check again who may enter."
+            },
+            {
+              "label": "Go in alone and call the physician right away",
+              "correct": false,
+              "feedback": "The light applies to you too, and the request isn't part of the procedure. Review the warning on the door."
+            }
+          ],
+          "help": "Two criteria apply here: the signal on the door and who is needed.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "List and Suite Checked",
+        "body": "You can now recognize a sheath, balloon catheter, stent, and closure device, check expiration dates, and verify the suite's signals and protective devices. Anything that doesn't match, you leave as it is and report to the team.",
+        "line": {
+          "speaker": "duda",
+          "text": "Okay, the fishing catalog is now a checklist. Now I just have to stop calling the balloon a party balloon."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The scenario list mentions an item that goes in collapsed on a catheter and then expands against the vessel wall. What item is it?",
+          "options": [
+            {
+              "label": "The stent",
+              "correct": true,
+              "feedback": "That's right. A stent is a mesh that arrives collapsed and then expands."
+            },
+            {
+              "label": "The sheath",
+              "correct": false,
+              "feedback": "The sheath sits in the access artery and doesn't expand against the vessel wall. Review the concept."
+            },
+            {
+              "label": "The guidewire",
+              "correct": false,
+              "feedback": "The guidewire isn't the mesh described. Check again what expands."
+            },
+            {
+              "label": "The shield",
+              "correct": false,
+              "feedback": "The shield is a radiation barrier outside the vessel. Review the devices."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-angioplastia"
+          ]
+        },
+        {
+          "prompt": "According to the lesson, which of these devices in the suite protects the team's eyes and thyroid without blocking their view of the patient?",
+          "options": [
+            {
+              "label": "Vital signs monitor",
+              "correct": false,
+              "feedback": "The monitor tracks the patient and doesn't block radiation. Review the suite's protective devices."
+            },
+            {
+              "label": "Ordinary fabric curtain",
+              "correct": false,
+              "feedback": "Ordinary fabric doesn't attenuate radiation. Check the concept again."
+            },
+            {
+              "label": "Ceiling-suspended shield",
+              "correct": true,
+              "feedback": "That's right. The ceiling-suspended shield protects the eyes and thyroid while keeping the patient in view."
+            },
+            {
+              "label": "Table with the patient lying on it",
+              "correct": false,
+              "feedback": "The table supports the patient and doesn't protect the team. Review what the lesson lists."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: the tube placed in the access artery, for example the femoral, is called…",
+          "item": {
+            "prompt": "Which device is the tube placed in the access artery?",
+            "options": [
+              {
+                "label": "The mesh stent",
+                "correct": false,
+                "feedback": "The stent expands inside the vessel, far from this role. Review the entry point."
+              },
+              {
+                "label": "The closure device",
+                "correct": false,
+                "feedback": "This one can seal the puncture at the end. Check again what sits at the entry."
+              },
+              {
+                "label": "The lead apron",
+                "correct": false,
+                "feedback": "The apron protects the team and never goes into the patient. Review the list of devices."
+              },
+              {
+                "label": "The vascular sheath",
+                "correct": true,
+                "feedback": "That's right. The sheath is the tube placed in the access artery."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-angioplastia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a simulated inspection, you notice the suite entrance has no controlled area signage at all. Which rule from the lesson applies to what you'll describe to the team?",
+            "options": [
+              {
+                "label": "A room with no sign on the door is acceptable",
+                "correct": false,
+                "feedback": "The source requires clear signage at the entrance to prevent accidental entry. Review the concept."
+              },
+              {
+                "label": "The entrance must have clear signage",
+                "correct": true,
+                "feedback": "That's right. You describe what you saw, and the team resolves it. Putting up a sign isn't your decision."
+              },
+              {
+                "label": "Just close the door and say nothing",
+                "correct": false,
+                "feedback": "Closing the door doesn't warn people arriving and hides what you found. Review the rule."
+              },
+              {
+                "label": "You should put up a sign on your own",
+                "correct": false,
+                "feedback": "Putting up a sign is the facility's decision, not yours. Check your role again."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Bandeja desenhada com cateter, bainha, fio-guia, cateter-balão e stent, sem rótulos, para nomear",
+        "Porta da sala com luz de aviso, símbolo de radiação e aviso de entrada restrita"
+      ]
+    },
+    {
+      "id": "s-ir-04",
+      "code": "S-IR.04",
+      "title": "Infection Control and Radiation Protection",
+      "objective": "Apply the right care with shielding and dosimeters, and know when to stop over a sterile field or contamination concern.",
+      "competency": "Aplicar cuidados com barreiras e dosímetro e interromper diante de dúvida sobre campo estéril ou contaminação.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Locker room and hallway outside the simulation suite",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Apron, thyroid shield, glasses, dosimeter. Putting them on is the easy part. The hard part is remembering how each one protects you while you move."
+          },
+          {
+            "speaker": "duda",
+            "text": "What about the sterile field on the table? I'm scared to walk near it. What if I touch it and don't even notice?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Those are two different questions, Duda. What protects you from radiation, and what protects the patient from infection? Sort them out before you answer."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two Kinds of Protection Work Together",
+        "body": "For infection, follow facility protocol. In the simulation, you don't touch the sterile field: if in doubt, stop and speak up. For radiation, the facility chooses the protective garments: lead equivalence is on the label, and integrity is checked by imaging periodically. A front-only apron doesn't protect you when you turn your back. The thyroid shield fits snugly, glasses fit closely, and the ceiling shield stays near the patient. In a simple model, doubling the distance cuts your dose to one quarter. A dosimeter has a single user; the facility sets the exchange cycle, usually 1 to 3 months. Report suspected accidental exposure to the radiation safety officer.",
+        "keyPoints": [
+          "Unsure about the sterile field or contamination? Stop, don't touch, and speak up.",
+          "Shielding isn't just putting it on: fit and integrity matter.",
+          "Each dosimeter has a single user."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Before shielding, a quick review: in the overview, you saw that the team receives radiation in the suite. Where does it come from?",
+          "options": [
+            {
+              "label": "The image monitor in the exam room",
+              "correct": false,
+              "feedback": "The monitor only displays video. Review what happens to the beam in the body."
+            },
+            {
+              "label": "Scatter radiation from the patient",
+              "correct": true,
+              "feedback": "That's right. Scatter is the main source for the team, which is why shielding and distance matter."
+            },
+            {
+              "label": "The dosimeter the team wears",
+              "correct": false,
+              "feedback": "The dosimeter measures exposure; it doesn't produce it. Check the source again."
+            },
+            {
+              "label": "The contrast inside the vessel",
+              "correct": false,
+              "feedback": "Contrast enhances the image and doesn't emit radiation toward the team. Review where scatter comes from."
+            }
+          ],
+          "help": "The beam is aimed at the patient. What comes out of there?",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each piece of shielding to the care the lesson highlighted.",
+          "pairs": [
+            {
+              "left": "Front-only apron",
+              "right": "Don't turn your back to the source"
+            },
+            {
+              "left": "Thyroid shield",
+              "right": "Covers the whole gland and fits snugly"
+            },
+            {
+              "left": "Lead glasses",
+              "right": "Little gap around the eyes"
+            },
+            {
+              "left": "Ceiling-suspended shield",
+              "right": "Stays close to the patient"
+            }
+          ],
+          "feedbackCorrect": "That's right. For each barrier, protection depends on how you use it, not just on the item.",
+          "feedbackIncorrect": "Review the concept and think about where scatter could get past each barrier.",
+          "help": "For each barrier, look for the gap that would let radiation through.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "In a radiation protection simulation, you move from 1 m to 2 m away from the part of the patient in the beam, changing nothing else. In the lesson's simple model, which applies only to this setup, what happens to your scatter dose?",
+          "options": [
+            {
+              "label": "The same, since the beam is the same",
+              "correct": false,
+              "feedback": "The beam is the same, but you moved away from the source of scatter. Review the distance rule."
+            },
+            {
+              "label": "Half the value at 1 m",
+              "correct": false,
+              "feedback": "The drop is larger than a simple proportion. Check again what the concept says about doubling the distance."
+            },
+            {
+              "label": "One quarter of the value at 1 m",
+              "correct": true,
+              "feedback": "That's right. In this setup, doubling the distance cuts your dose to one quarter. The calculation is about your exposure, not the patient's dose."
+            },
+            {
+              "label": "Double, because there's more area",
+              "correct": false,
+              "feedback": "That's backward: moving away reduces the dose. Review the distance rule."
+            }
+          ],
+          "help": "The drop with distance isn't a simple proportion.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulated scenario with a manikin, the team has already prepared the table. As you move to your spot, you feel your apron sleeve brush the edge of the field. Nobody was looking at you, and you can't be sure whether you touched it.",
+          "prompt": "What do you do right now?",
+          "options": [
+            {
+              "label": "Stop where you are and say what may have happened",
+              "correct": true,
+              "feedback": "That's right. When in doubt about the field, you stop and tell. The team decides what to do with the information."
+            },
+            {
+              "label": "Straighten the field by hand so it looks like before",
+              "correct": false,
+              "feedback": "You don't touch the field in this simulation, and moving it hides what happened. Review your role."
+            },
+            {
+              "label": "Wait until the scenario ends to mention it privately",
+              "correct": false,
+              "feedback": "Until then, the team would go on without the information. Check again when to speak up."
+            },
+            {
+              "label": "Keep quiet, since you're not sure you touched it",
+              "correct": false,
+              "feedback": "The uncertainty is exactly why you speak up. Review what to do when you're in doubt."
+            }
+          ],
+          "help": "Who can assess the field, and what does that person need to know?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On a shift during a supervised clinical rotation, you realize at the door of the controlled area that you left your dosimeter at home. A classmate from another shift says his is in the locker and you can borrow it just for today.",
+          "prompt": "Which action follows what you studied?",
+          "options": [
+            {
+              "label": "Wear your classmate's and write it in your notebook",
+              "correct": false,
+              "feedback": "The reading would be mixed with your classmate's. Review how many users each dosimeter has."
+            },
+            {
+              "label": "Go in without a dosimeter, just to observe",
+              "correct": false,
+              "feedback": "Individual monitoring applies to anyone working in a controlled area, and the facility decides how you proceed. Check the rule again."
+            },
+            {
+              "label": "Go in with the control dosimeter from the cabinet",
+              "correct": false,
+              "feedback": "The control dosimeter is stored outside the controlled area and isn't for personal use. Review the rule for use."
+            },
+            {
+              "label": "Don't go in, and tell the supervisor",
+              "correct": true,
+              "feedback": "That's right. Each dosimeter has a single user. The supervisor decides how you proceed in the rotation."
+            }
+          ],
+          "help": "Whose dose would that dosimeter record?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Protect and Speak Up",
+        "body": "You can now separate infection protection from radiation protection, name the care each barrier needs, and use your dosimeter the way the facility requires. When in doubt about the field or contamination, you stop, don't touch anything, and speak up.",
+        "line": {
+          "speaker": "pixel",
+          "text": "A good question before you go in: is my shielding intact, snug, and facing the right way?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "According to the lesson's source, how does the facility periodically confirm that a protective apron still protects?",
+          "options": [
+            {
+              "label": "By the color and age of the fabric",
+              "correct": false,
+              "feedback": "Color and age don't reveal a defect in the shielding. Review the concept."
+            },
+            {
+              "label": "By periodic imaging of the apron",
+              "correct": true,
+              "feedback": "That's right. Periodic checks with fluoroscopy or radiography confirm the integrity of the shielding."
+            },
+            {
+              "label": "Only when a tear becomes visible",
+              "correct": false,
+              "feedback": "Waiting for visible damage doesn't confirm integrity. Check the routine again."
+            },
+            {
+              "label": "By asking whoever wore it on shift",
+              "correct": false,
+              "feedback": "The wearer's opinion doesn't measure the shielding. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "In a simulated scenario, a classmate reports a suspected accidental exposure. What is the right action?",
+          "options": [
+            {
+              "label": "Wait for the routine dosimeter exchange",
+              "correct": false,
+              "feedback": "A suspected exposure doesn't wait for the exchange cycle. Review what the lesson calls for."
+            },
+            {
+              "label": "Pass the dosimeter to another team member",
+              "correct": false,
+              "feedback": "Each dosimeter has a single user, and the reading must stay with its owner. Check again."
+            },
+            {
+              "label": "Reset the dosimeter in the room",
+              "correct": false,
+              "feedback": "That would erase the very information needed. Review what the lesson calls for."
+            },
+            {
+              "label": "Notify the radiation safety officer",
+              "correct": true,
+              "feedback": "That's right. The suspicion is reported right away so the radiation safety officer can investigate and decide next steps, including reading the dosimeter."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: if you're unsure about the sterile field, the lesson's action is to…",
+          "item": {
+            "prompt": "In the simulation, you don't know whether you touched the sterile field. What is the right action?",
+            "options": [
+              {
+                "label": "Carefully straighten the field",
+                "correct": false,
+                "feedback": "You don't touch the field in the simulation. Review the action you learned."
+              },
+              {
+                "label": "Watch whether anyone noticed",
+                "correct": false,
+                "feedback": "Relying on someone else noticing leaves the question unanswered. Check the action again."
+              },
+              {
+                "label": "Stop and tell the team",
+                "correct": true,
+                "feedback": "That's right. You stop and report, and the team decides what to do with the field."
+              },
+              {
+                "label": "Wash your hands and continue",
+                "correct": false,
+                "feedback": "That doesn't resolve the doubt about the field, and the team still doesn't know. Review the action."
+              }
+            ],
+            "sourceIds": [
+              "rcr-lista-verificacao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "While putting together a training kit, an unidentified liquid splashes on your forearm. The label is unreadable, and no one in the group knows what it is. What do you do?",
+            "options": [
+              {
+                "label": "Stop and report it to the team",
+                "correct": true,
+                "feedback": "That's right. When you suspect contamination, you stop, don't touch anything, and tell the team; facility protocol defines the cleanup."
+              },
+              {
+                "label": "Finish the kit and check later",
+                "correct": false,
+                "feedback": "Continuing delays the guidance you need. Review what to do when in doubt."
+              },
+              {
+                "label": "Throw the bottle away without a word",
+                "correct": false,
+                "feedback": "That loses the information about what it was. Keep what's there and speak up."
+              },
+              {
+                "label": "Decide on your own it's just water",
+                "correct": false,
+                "feedback": "Without a label, that's an assumption. Check the stop-and-report rule again."
+              }
+            ],
+            "sourceIds": [
+              "rcr-lista-verificacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Figura da equipe com avental, protetor de tireoide, óculos e dosímetro, marcando pontos de folga",
+        "Duas colunas: proteção contra infecção e proteção radiológica, com itens para separar"
+      ]
+    },
+    {
+      "id": "s-ir-05",
+      "code": "S-IR.05",
+      "title": "Patient Prep, Contrast, and the Team",
+      "objective": "Gather what the patient reports during prep and bring any new symptom after contrast to the team.",
+      "competency": "Colher e repassar informações do preparo e comunicar à equipe sinais novos, sem escolher nem administrar nada.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Prep room, simulated patient encounter",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Dear, last time that liquid gave me a strange hot flush. And I took my medicine today, okay? Is that a problem?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I think I know the answer about the heat. Not about the medicine. Can I answer just the part I know?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Before you answer, think: what information did she just give, and who on the team needs to hear it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Listen, Write It Down, Tell the Team",
+        "body": "For prep, RadiologyInfo lists what the patient should report: medications, allergies, especially to iodinated contrast, illnesses, and possible pregnancy. The patient removes jewelry, removable dentures, eyeglasses, and metal objects. With iodinated contrast, the source mentions warmth and a metallic taste for a few minutes. Serious reactions are very uncommon, but itching, hives, nausea, shortness of breath, or swelling may occur; a rash can appear hours or days later. In the source, the physician makes the incision, the technologist obtains the images, and the radiologist interprets them and signs the report. At your facility, local protocol defines roles. You don't choose or administer contrast or medication. New symptom: call the team.",
+        "keyPoints": [
+          "What the patient reports goes on the form and to the team.",
+          "You don't decide whether a symptom is minor: call the team.",
+          "Prescribing, choosing, and administering are not student tasks."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on the vascular map, you saw who performs the invasive procedure. Who guides the catheter through the vessels?",
+          "options": [
+            {
+              "label": "The student, using the manikin",
+              "correct": false,
+              "feedback": "Simulation is for following along, not for performing the procedure on a patient. Review whose role it is."
+            },
+            {
+              "label": "The technologist who directs the beam",
+              "correct": false,
+              "feedback": "In the overview, the technologist directs the beam and records images without performing the invasive procedure. Check the concept again."
+            },
+            {
+              "label": "Whoever happens to be closest",
+              "correct": false,
+              "feedback": "Roles aren't defined by who's closest. Review each person's role."
+            },
+            {
+              "label": "The physician qualified for it",
+              "correct": true,
+              "feedback": "That's right. The physician performs the invasive procedure. The team provides support according to protocol."
+            }
+          ],
+          "help": "Review the last sentence of the concept in the first lesson.",
+          "sourceIds": [
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each person to what the source and this lesson assign to them.",
+          "pairs": [
+            {
+              "left": "Physician performing the procedure",
+              "right": "Makes the incision for access"
+            },
+            {
+              "left": "Radiologist",
+              "right": "Interprets the images and signs the report"
+            },
+            {
+              "left": "Technologist, in the source",
+              "right": "Obtains the exam images"
+            },
+            {
+              "left": "Student in the simulation",
+              "right": "Observes, takes notes, and reports to the team"
+            }
+          ],
+          "feedbackCorrect": "That's right. Each role is clear, and yours is getting the information to whoever decides.",
+          "feedbackIncorrect": "Review the concept. Start with your own role, which includes no procedure on the patient.",
+          "help": "First, find the row that describes working with the finished images.",
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "radiologyinfo-angioplastia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "During simulated prep, Ms. Marta says that years ago she had hives after contrast and that she took her usual medication today. Those fields on the form are still blank, and Prof. Lia is in the next room.",
+          "prompt": "What do you do with this information?",
+          "options": [
+            {
+              "label": "Record it as the form asks and tell the team",
+              "correct": true,
+              "feedback": "That's right. Prior allergy and medications are prep data. The team decides what to do with them."
+            },
+            {
+              "label": "Explain that today's contrast will be different",
+              "correct": false,
+              "feedback": "Choosing the contrast isn't within your scope, and the promise has no basis. Review your role."
+            },
+            {
+              "label": "Say hives are mild and don't need to be recorded",
+              "correct": false,
+              "feedback": "The team would lose important information. Check again what goes on the form."
+            },
+            {
+              "label": "Tell her to skip the medication next time",
+              "correct": false,
+              "feedback": "Advising on medication is another professional's job. Review what your part is."
+            }
+          ],
+          "help": "Ask yourself: is this information mine to decide on or to pass along?",
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulated scenario, Mr. Jorge, a fictional patient, has just received contrast from another team member. He says his throat feels strange, he's short of breath, and his arm has started to itch. You're beside the table, and the others are in charge.",
+          "prompt": "What is your immediate action?",
+          "options": [
+            {
+              "label": "Ask him to breathe deeply and wait for it to pass",
+              "correct": false,
+              "feedback": "Waiting leaves the team without a symptom they need to hear about. Review what to do with a new symptom."
+            },
+            {
+              "label": "Get a medication from the cart in the room",
+              "correct": false,
+              "feedback": "Choosing or administering medication isn't your role. The team manages the reaction."
+            },
+            {
+              "label": "Stay with him and call the team right away",
+              "correct": true,
+              "feedback": "That's right. You don't judge severity or manage the reaction: you stay with him, repeat what he said, and the team takes over."
+            },
+            {
+              "label": "Note it on the form and report it at the end",
+              "correct": false,
+              "feedback": "Recording matters, but not before reporting. Check again when the team needs to know."
+            }
+          ],
+          "help": "Who needs to know about this first?",
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "During a supervised clinical rotation, the suite is busy. A coworker says, \"Draw up the syringe and inject it for me. It's the same contrast as yesterday, and I'll confirm with the supervisor later.\" You have never been assigned this task at the facility.",
+          "prompt": "Which response follows what you studied?",
+          "options": [
+            {
+              "label": "Draw it up, since it's the same contrast",
+              "correct": false,
+              "feedback": "Repeating yesterday's contrast doesn't give you this role. Review the student's limits."
+            },
+            {
+              "label": "Decline and take the request to the supervisor",
+              "correct": true,
+              "feedback": "That's right. Each task belongs to whoever the facility authorizes for it, per protocol. Taking the request to your supervisor keeps things safe."
+            },
+            {
+              "label": "Inject slowly to reduce the risk",
+              "correct": false,
+              "feedback": "Going slowly doesn't change whose task it is. Check the lesson's limit again."
+            },
+            {
+              "label": "Cut the dose in half and inject it",
+              "correct": false,
+              "feedback": "Changing the dose is not your decision. Review what students don't do."
+            }
+          ],
+          "help": "Does being in a hurry change whose task it is?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Information Reaches Whoever Decides",
+        "body": "You can now gather what the patient reports during prep, explain what the source says about contrast, and call the team when a new symptom appears. Choosing, administering, and managing a reaction are not part of your role.",
+        "line": {
+          "speaker": "caio",
+          "text": "When the room is busy, the best student line is: this isn't mine to do, so I'll get the person whose job it is."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a study group, Duda asks what the lesson's source mentions as a sensation people feel when they receive iodinated contrast. What do you say?",
+          "options": [
+            {
+              "label": "Drowsiness for several days",
+              "correct": false,
+              "feedback": "That isn't the sensation mentioned. Review what the source describes about iodinated contrast."
+            },
+            {
+              "label": "Intense cold all over the body",
+              "correct": false,
+              "feedback": "The source mentions a different sensation, in the opposite direction. Check the concept again."
+            },
+            {
+              "label": "Warmth and a metallic taste",
+              "correct": true,
+              "feedback": "That's right. The source mentions warmth and a metallic taste for a few minutes. If another symptom appears, call the team."
+            },
+            {
+              "label": "Temporary loss of vision",
+              "correct": false,
+              "feedback": "The lesson doesn't mention this as a common sensation, and a new symptom goes to the team. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        },
+        {
+          "prompt": "Which set contains what RadiologyInfo asks patients to report during prep for a contrast exam?",
+          "options": [
+            {
+              "label": "Medications, allergies, illnesses, and possible pregnancy",
+              "correct": true,
+              "feedback": "That's right. This information helps the team prepare the procedure safely."
+            },
+            {
+              "label": "Occupation, address, insurance, weight, and height",
+              "correct": false,
+              "feedback": "This is registration data, not what the source lists. Review the list in the concept."
+            },
+            {
+              "label": "Only food allergies, and nothing else",
+              "correct": false,
+              "feedback": "The source asks for much more than that. Check the list again."
+            },
+            {
+              "label": "Only the result of the last imaging exam",
+              "correct": false,
+              "feedback": "That information alone doesn't cover the source's list. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "radiologyinfo-contraste"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: after contrast, any new symptom the patient reports should go to…",
+          "item": {
+            "prompt": "The simulated patient reports new itching after contrast. Where does this information go?",
+            "options": [
+              {
+                "label": "To the end of your rotation report",
+                "correct": false,
+                "feedback": "It would arrive there far too late. Review who needs to know now."
+              },
+              {
+                "label": "To your own decision about the case",
+                "correct": false,
+                "feedback": "Deciding about the symptom isn't your role. Check the concept again."
+              },
+              {
+                "label": "To the family member in the waiting room",
+                "correct": false,
+                "feedback": "The family member can't manage the situation. Review who takes over."
+              },
+              {
+                "label": "To the team, at that very moment",
+                "correct": true,
+                "feedback": "That's right. The information goes immediately to the people managing the situation."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated phone call, a fictional patient tells the front desk that a red rash appeared on her skin a day after her contrast exam. The receptionist asks you what to tell her. What do you do?",
+            "options": [
+              {
+                "label": "Say it's normal and she can wait",
+                "correct": false,
+                "feedback": "Assessing the rash isn't your task. Review what the source says about timing and who gives guidance."
+              },
+              {
+                "label": "Take the report to the team for guidance",
+                "correct": true,
+                "feedback": "That's right. A rash can appear hours or days later, and guidance comes from the person responsible on the team."
+              },
+              {
+                "label": "Recommend an ointment that worked for you",
+                "correct": false,
+                "feedback": "Recommending treatment is outside your role. Check the lesson's limit again."
+              },
+              {
+                "label": "Say it has nothing to do with the contrast",
+                "correct": false,
+                "feedback": "The source describes delayed reactions, and that conclusion isn't yours to make. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Ficha de preparo fictícia com os campos da lista: medicamentos, alergias, doenças, possível gravidez"
+      ]
+    },
+    {
+      "id": "s-ir-06",
+      "code": "S-IR.06",
+      "title": "Protocols, Positioning, and Documentation",
+      "objective": "Put the phases of a safety checklist in order and stop at a laterality discrepancy without correcting records.",
+      "competency": "Acompanhar a lista de verificação, conferir pedido e lado e documentar como o serviço pede, sem alterar registro sozinho.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Control room, simulated scenario",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The form came already filled out. Can we skip ahead? It's all written here; reading it out loud seems like a waste of time."
+          },
+          {
+            "speaker": "caio",
+            "text": "I know plenty of experienced people who thought that on a busy day. Reading it is quick. The problem is the day nobody reads it."
+          },
+          {
+            "speaker": "lia",
+            "text": "Fair enough. If the documents say different things, who should notice? And who resolves it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Pause That Protects",
+        "body": "The Royal College of Radiologists checklist has three phases: sign in, time out, and sign out. Each step takes under a minute; a participant reads it, and the team doesn't proceed until every item is resolved. The day starts with a team briefing and ends with a debriefing. Each facility adapts its checklist. Protocols are documented, reviewed, and known to the whole team, and procedures are recorded. Table position and patient side come from the order and the protocol: you check, you don't decide. Discrepancy: stop, describe, and report to the team. Don't photograph the screen: photos expose patient data, and the record belongs in the facility's system.",
+        "keyPoints": [
+          "Sign in, time out, and sign out: no moving on with an open item.",
+          "Side always means the patient's side, as stated in the order.",
+          "You don't correct records on your own."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on the vascular map, you read that the abdominal aorta lies to the left of the spine. Whose left?",
+          "options": [
+            {
+              "label": "The patient's",
+              "correct": true,
+              "feedback": "That's right. Side always means the patient's side, and the same care applies to the order and the form."
+            },
+            {
+              "label": "The person viewing the monitor",
+              "correct": false,
+              "feedback": "The person viewing the screen could be anywhere. Review whose side the lesson used."
+            },
+            {
+              "label": "The physician at the table",
+              "correct": false,
+              "feedback": "The physician's position changes from case to case. Check the reference used again."
+            },
+            {
+              "label": "The exam table's",
+              "correct": false,
+              "feedback": "The table has no anatomical side. Review who right and left belong to."
+            }
+          ],
+          "help": "What is the only reference that doesn't move around the room?",
+          "sourceIds": [
+            "openstax-vias-circulatorias"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the order taught in this lesson, arrange the moments of the source's safety checklist.",
+          "items": [
+            "Team briefing before the day's list",
+            "Sign in",
+            "Time out",
+            "Sign out",
+            "Team debriefing at the end of the list"
+          ],
+          "feedbackCorrect": "That's right. The briefing opens the day, the three phases go with each patient, and the debriefing closes the learning.",
+          "feedbackIncorrect": "Review the concept. The three phases happen for each patient; the other two moments cover the whole day.",
+          "help": "First, separate what happens once a day from what happens for each patient.",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "While the simulated checklist is read, one item goes unanswered because nobody knows the information. According to the lesson's source, what does the team do?",
+          "options": [
+            {
+              "label": "Marks the item as done and moves on",
+              "correct": false,
+              "feedback": "Marking it without an answer hides the doubt. Check again what the source says about moving on."
+            },
+            {
+              "label": "Leaves the item for after the procedure",
+              "correct": false,
+              "feedback": "The checklist exists to answer before going ahead. Review the rule."
+            },
+            {
+              "label": "Doesn't proceed until it's resolved",
+              "correct": true,
+              "feedback": "That's right. The team moves to the next phase only when each step has been resolved."
+            },
+            {
+              "label": "Removes the item from the checklist",
+              "correct": false,
+              "feedback": "Adapting the checklist is a facility process, not an on-the-spot shortcut. Review the concept."
+            }
+          ],
+          "help": "What's the point of a pause if nothing changes after it?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "While setting up a simulated scenario, the fictional exam order indicates the patient's right side. The room form, filled out earlier, indicates the patient's left side. Everything else matches, and the team is almost ready to start.",
+          "prompt": "What do you do at this point?",
+          "options": [
+            {
+              "label": "Change the form to match the order",
+              "correct": false,
+              "feedback": "You'd be correcting a record on your own without knowing which document is right. Review who resolves it."
+            },
+            {
+              "label": "Stop and show both documents to the team",
+              "correct": true,
+              "feedback": "That's right. Right patient and right site are the checklist's first standard. You describe the discrepancy, and the team resolves it."
+            },
+            {
+              "label": "Ask the patient and record the answer",
+              "correct": false,
+              "feedback": "What the patient says helps the team, but it doesn't settle the discrepancy. Check again who to take it to."
+            },
+            {
+              "label": "Follow the order, since it's the physician's document",
+              "correct": false,
+              "feedback": "Choosing between the documents isn't your decision. Review the rule to stop."
+            }
+          ],
+          "help": "Which of the two is right? Can you know that on your own?",
+          "sourceIds": [
+            "rcr-lista-verificacao",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "After a manikin training session, the simulation's archiving system goes down. A classmate suggests taking a photo of the screen with a phone and attaching it to the form so the record isn't missing, and says nobody will remember it later.",
+          "prompt": "Which action follows what you studied?",
+          "options": [
+            {
+              "label": "Take the photo and delete it after attaching it",
+              "correct": false,
+              "feedback": "Deleting it later doesn't undo what was done, and the photo already exposed patient data. Review what the lesson says about photographing the screen."
+            },
+            {
+              "label": "Copy the screen data from memory",
+              "correct": false,
+              "feedback": "Writing from memory introduces errors into the record. Check again who to take the problem to."
+            },
+            {
+              "label": "Discard the session and record nothing in the system",
+              "correct": false,
+              "feedback": "That keeps the failure hidden. Review what gets reported to the team."
+            },
+            {
+              "label": "Don't take the photo; report the failure to the team",
+              "correct": true,
+              "feedback": "That's right. Don't photograph the screen: the photo exposes patient data, and the record is the one in the facility's system. The system failure goes to whoever is responsible for it."
+            }
+          ],
+          "help": "Does a shortcut of yours fix a system problem?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Check Without Correcting",
+        "body": "You can now order the moments of the safety checklist, explain why the team doesn't move on with an open item, and take any laterality discrepancy to the team. A record changes only at the hands of whoever is responsible for it.",
+        "line": {
+          "speaker": "lia",
+          "text": "Notice that you don't need to be sure before you speak. Just say what you saw: that's what makes the pause work."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "While checking the simulated form, you notice the name is spelled differently from the order. What do you do?",
+          "options": [
+            {
+              "label": "Correct the name on the form to save time",
+              "correct": false,
+              "feedback": "Correcting it yourself erases the discrepancy without resolving it. Review the rule."
+            },
+            {
+              "label": "Assume it's a typo and move on",
+              "correct": false,
+              "feedback": "That's an assumption you can't confirm on your own. Check again what to do."
+            },
+            {
+              "label": "Cross out both names and leave it blank",
+              "correct": false,
+              "feedback": "Crossing out changes the record and doesn't help the team. Review the concept."
+            },
+            {
+              "label": "Stop and describe the difference to the team",
+              "correct": true,
+              "feedback": "That's right. A patient identity discrepancy goes to the team, and the record stays as it is until someone responsible resolves it."
+            }
+          ],
+          "sourceIds": [
+            "rcr-lista-verificacao",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "According to the lesson's source, how does the facility maintain its protocols and procedures?",
+          "options": [
+            {
+              "label": "Kept by the person in charge, strictly confidential",
+              "correct": false,
+              "feedback": "A confidential protocol never reaches the team, which needs to know it to follow it. Review the concept."
+            },
+            {
+              "label": "Documented and reviewed periodically",
+              "correct": true,
+              "feedback": "That's right. Documenting and reviewing keeps the protocol current, and the team needs to know it to follow it."
+            },
+            {
+              "label": "Only agreed on verbally among coworkers",
+              "correct": false,
+              "feedback": "A verbal agreement documents nothing. Check the expected format again."
+            },
+            {
+              "label": "Written only in the manufacturer's language",
+              "correct": false,
+              "feedback": "A protocol the team doesn't understand doesn't get followed. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: for each patient, the three phases of the source's checklist are sign in, time out, and…",
+          "item": {
+            "prompt": "What is the third phase of the source checklist taught in this lesson?",
+            "options": [
+              {
+                "label": "Sign out",
+                "correct": true,
+                "feedback": "That's right. Sign in, time out, and sign out are the three phases for each patient."
+              },
+              {
+                "label": "Report",
+                "correct": false,
+                "feedback": "The report is a different stage of care, outside these phases. Review the sequence."
+              },
+              {
+                "label": "Discharge",
+                "correct": false,
+                "feedback": "Discharge isn't a phase of the checklist you studied. Check the concept again."
+              },
+              {
+                "label": "Testing",
+                "correct": false,
+                "feedback": "Equipment testing is a different topic. Review the three phases."
+              }
+            ],
+            "sourceIds": [
+              "rcr-lista-verificacao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At another facility, during an observation, a newly hired technologist asks who may read the checklist aloud. According to the lesson's source, what is the answer?",
+            "options": [
+              {
+                "label": "Only the physician performing it",
+                "correct": false,
+                "feedback": "The source doesn't limit the reading to the physician. Review what it says."
+              },
+              {
+                "label": "Only the department head on site",
+                "correct": false,
+                "feedback": "Reading it doesn't depend on seniority. Check the concept again."
+              },
+              {
+                "label": "Anyone taking part in the procedure",
+                "correct": true,
+                "feedback": "That's right. It's often the radiology nursing staff, but it can be anyone taking part."
+              },
+              {
+                "label": "Only someone outside the room",
+                "correct": false,
+                "feedback": "The checklist belongs to the team taking part in the procedure. Review the source."
+              }
+            ],
+            "sourceIds": [
+              "rcr-lista-verificacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Linha do tempo do dia: reunião, três fases para cada paciente e conversa final",
+        "Par de fichas fictícias com lado divergente, para treinar a conferência"
+      ]
+    },
+    {
+      "id": "s-ir-07",
+      "code": "S-IR.07",
+      "title": "Processing, Quality, and Optimization",
+      "objective": "Name the dose indicators and optimization tools, and report a failed test.",
+      "competency": "Reconhecer indicadores e recursos de otimização, ler e registrar valores como pedido e relatar falha de teste.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Control room, quality control class",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A number in Gy·cm² shows up on the control panel. If it goes up, should I worry? Should I say it's high?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Good question. Before reacting to any number, I ask myself two things: what does it measure, and who is responsible for it?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Then let's name it. What does this number measure, and what can't it tell you on its own?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Read, Recognize, and Report",
+        "body": "Optimization seeks the lowest exposure consistent with an adequate image. The operator uses the tools; you recognize them. Collimation reduces the irradiated area and scatter; magnification increases exposure and scatter; pulsed mode uses fewer frames and less beam-on time; low-dose mode uses less radiation. On the panel: reference air kerma, accumulated at a fixed point relative to the C-arm, and kerma-area product, summed over the whole beam, in Gy·cm². Neither directly measures peak skin dose. You read and record them as the facility requires. The facility defines constancy tests: an image compared with the reference, within tolerance. Failed test: stop and report it.",
+        "keyPoints": [
+          "Indicators are vocabulary and records; assessment belongs to whoever is responsible.",
+          "Cumulative fluoroscopy time alarm: tell the person in charge, don't reset it.",
+          "Collimation reduces area and scatter; magnification increases scatter."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the imaging and equipment lesson, you saw the device that sounds the alarm in the suite. What does it add up?",
+          "options": [
+            {
+              "label": "Room cleaning time",
+              "correct": false,
+              "feedback": "Cleaning isn't tracked by this device. Review when the alarm sounds."
+            },
+            {
+              "label": "Fluoroscopy time",
+              "correct": true,
+              "feedback": "That's right. It adds up fluoroscopy time. In this lesson, you'll name other values the equipment shows."
+            },
+            {
+              "label": "Patient waiting time",
+              "correct": false,
+              "feedback": "The equipment doesn't measure waiting. Check again what the alarm indicates."
+            },
+            {
+              "label": "Dosimeter exchange time",
+              "correct": false,
+              "feedback": "Dosimeter exchange follows a different routine set by the facility. Review the device from the lesson."
+            }
+          ],
+          "help": "Think about what the tube is doing while the time runs.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each tool, used by the operator, to the effect described in the lesson's source.",
+          "pairs": [
+            {
+              "left": "Collimation",
+              "right": "Reduces the irradiated area and scatter"
+            },
+            {
+              "left": "Magnification",
+              "right": "Increases patient exposure and scatter"
+            },
+            {
+              "left": "Pulsed mode",
+              "right": "Fewer frames and less beam-on time"
+            },
+            {
+              "left": "Low-dose mode",
+              "right": "Less radiation when capturing images"
+            }
+          ],
+          "feedbackCorrect": "That's right. Three tools reduce radiation, and one works the other way. The operator is the one who uses them.",
+          "feedbackIncorrect": "Review the direction of each effect. One tool increases exposure, and two reduce it in different ways.",
+          "help": "Look for the tool that works the opposite way from the other three.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "In class, the panel shows a value in Gy·cm². When you fill out your study sheet, what do you write that this term means?",
+          "options": [
+            {
+              "label": "Air kerma summed over the whole beam",
+              "correct": true,
+              "feedback": "That's right. It's the kerma-area product: it combines kerma over the entire beam area without telling you, on its own, the peak skin dose."
+            },
+            {
+              "label": "Cumulative fluoroscopy time for the exam",
+              "correct": false,
+              "feedback": "Time is shown in minutes. Check again what the unit Gy·cm² reveals."
+            },
+            {
+              "label": "Exact peak skin dose",
+              "correct": false,
+              "feedback": "Neither indicator measures that directly. Review the concept."
+            },
+            {
+              "label": "Number of frames per second",
+              "correct": false,
+              "feedback": "Frames don't use this unit. Review the panel terms."
+            }
+          ],
+          "help": "The unit combines gray and area. What quantity brings the two together?",
+          "sourceIds": [
+            "pmc-kerma-pka"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a quality control class, the periodic image of the test tool, taken with the same technique as the reference image, looks visibly worse than the reference. A classmate says it's the monitor, the equipment has been working fine, and there are procedures scheduled tomorrow.",
+          "prompt": "What is the right action for you?",
+          "options": [
+            {
+              "label": "Repeat with a different technique until it improves",
+              "correct": false,
+              "feedback": "Changing the technique ruins the comparison with the reference. Review how the test is done."
+            },
+            {
+              "label": "Save the old image in place of the new one",
+              "correct": false,
+              "feedback": "Swapping images falsifies the test record. The record stays as it came out; review who to report to."
+            },
+            {
+              "label": "Treat it as a pass, since the room works",
+              "correct": false,
+              "feedback": "The decision about use isn't yours or your classmate's. Check again what to do with the difference."
+            },
+            {
+              "label": "Stop the test and report what you saw to your supervisor",
+              "correct": true,
+              "feedback": "That's right. A failed test gets reported. If the measurement is out of tolerance, whoever is responsible for the facility decides whether use continues or is suspended."
+            }
+          ],
+          "help": "Whose decision is it to use the equipment tomorrow?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "During a supervised demonstration with a simulator, an audible alarm starts sounding in the room. You remember the unit has a cumulative fluoroscopy timer. The supervisor has her back turned, talking with a group, and there's a reset button near you.",
+          "prompt": "What do you do at this point?",
+          "options": [
+            {
+              "label": "Press the button to stop the alarm",
+              "correct": false,
+              "feedback": "Resetting the timer is an operating task. Review whose control it is."
+            },
+            {
+              "label": "Wait for the alarm to stop on its own",
+              "correct": false,
+              "feedback": "Waiting doesn't alert the person running the procedure. Review what the alarm asks of you."
+            },
+            {
+              "label": "Tell the supervisor about the alarm",
+              "correct": true,
+              "feedback": "That's right. The alarm signals the end of the preset time, and the person running the procedure is responsible for it."
+            },
+            {
+              "label": "Leave the room without telling anyone",
+              "correct": false,
+              "feedback": "Leaving doesn't inform the person in charge. Review what the alarm is asking you to do."
+            }
+          ],
+          "help": "Whose attention is this alarm trying to get?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Recognize and Report",
+        "body": "You can now explain the two dose indicators on the panel, recognize the optimization tools, and report a test that doesn't match. Judging the patient's dose and deciding about the equipment are up to whoever is responsible.",
+        "line": {
+          "speaker": "caio",
+          "text": "A number on the panel isn't a scare: it's data to record correctly. And a bad test gets reported, even with a full schedule."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Where is the panel's reference air kerma accumulated?",
+          "options": [
+            {
+              "label": "At a fixed point relative to the C-arm",
+              "correct": true,
+              "feedback": "That's right. The reference point is defined by the C-arm geometry, not by the patient's body."
+            },
+            {
+              "label": "On the patient's skin, at the peak point",
+              "correct": false,
+              "feedback": "The indicator doesn't directly measure the peak on the skin. Review the concept."
+            },
+            {
+              "label": "On the operator's dosimeter",
+              "correct": false,
+              "feedback": "The dosimeter is for staff monitoring, and the indicator comes from the equipment. Check again."
+            },
+            {
+              "label": "On the table, just below the patient",
+              "correct": false,
+              "feedback": "The point is defined relative to the C-arm, not the table. Review the concept."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kerma-pka"
+          ]
+        },
+        {
+          "prompt": "At the end of the simulated scenario, the panel shows reference air kerma and kerma-area product. What is your part?",
+          "options": [
+            {
+              "label": "Calculate the maximum skin dose",
+              "correct": false,
+              "feedback": "That calculation isn't yours, and the source explains that it doesn't come directly from these values. Review your part."
+            },
+            {
+              "label": "Tell the patient whether it was safe",
+              "correct": false,
+              "feedback": "Judging risk isn't your role. Check again what to do with the values."
+            },
+            {
+              "label": "Record them as the facility requires",
+              "correct": true,
+              "feedback": "That's right. You read and record them as required, and the assessment stays with whoever is responsible."
+            },
+            {
+              "label": "Round them down to lower values",
+              "correct": false,
+              "feedback": "Changing a value falsifies the record. Review what to do with what you read."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kerma-pka"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: when the operator collimates the beam, the irradiated area and scatter…",
+          "item": {
+            "prompt": "According to the lesson's source, what does collimation do to the irradiated area and to scatter?",
+            "options": [
+              {
+                "label": "Increases both",
+                "correct": false,
+                "feedback": "That's backward. Review the effect of limiting the field."
+              },
+              {
+                "label": "Reduces both",
+                "correct": true,
+                "feedback": "That's right. With less area irradiated, there's less scatter."
+              },
+              {
+                "label": "Changes neither",
+                "correct": false,
+                "feedback": "Collimation changes the very size of the field. Check again."
+              },
+              {
+                "label": "Only increases the area",
+                "correct": false,
+                "feedback": "Collimating doesn't enlarge the field. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "kjp-seguranca-radiacao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a study group, a classmate says, \"With the kerma-area product, I know the exact peak skin dose.\" How do you respond based on the lesson?",
+            "options": [
+              {
+                "label": "She's right: it's a direct measure",
+                "correct": false,
+                "feedback": "The source says neither indicator measures the peak directly. Review the concept."
+              },
+              {
+                "label": "She's right, but only in adults",
+                "correct": false,
+                "feedback": "The limitation has nothing to do with age. Check again what the indicator represents."
+              },
+              {
+                "label": "She's wrong: it only measures time",
+                "correct": false,
+                "feedback": "The indicator isn't time; it's kerma over the whole beam. Review the definition."
+              },
+              {
+                "label": "She's wrong: it doesn't measure the peak",
+                "correct": true,
+                "feedback": "That's right. The source says peak skin dose can't be calculated directly from this value."
+              }
+            ],
+            "sourceIds": [
+              "pmc-kerma-pka"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Painel fictício com tempo, kerma no ar de referência e produto kerma-área, para nomear cada valor",
+        "Campo largo e campo colimado lado a lado, mostrando a área irradiada"
+      ]
+    },
+    {
+      "id": "s-ir-08",
+      "code": "S-IR.08",
+      "title": "Integrated Technical Support",
+      "objective": "Prepare and check a simulated scenario in five steps and stop at any discrepancy.",
+      "competency": "Preparar e verificar um cenário simulado de intervencionista, reconhecendo divergências e escalando à equipe.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Simulation suite, before the final scenario",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today you're the ones setting up the simulation suite. I'll observe. I won't remind you of anything, and neither will the manikin."
+          },
+          {
+            "speaker": "duda",
+            "text": "Oh no. Order, room, apron, checklist... Where do I start? I feel like I'm going to forget something."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Good question. If you find a problem at the second step, what happens to the steps after it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five Steps and a Brake",
+        "body": "In this simulated scenario, follow five steps in the order taught here. First, check the order and form: patient, site, and side. Next, the room and supplies: signage, checklist, and expiration dates. Then your own protection: protective equipment and dosimeter. During the time out, follow the checklist and speak up if an item stays open. At the end, record what the facility requires. Any discrepancy stops the sequence: stop, describe it, and report it to the team. Simulation trains your eye and your communication. It doesn't authorize you to perform invasive procedures, operate fluoroscopy on your own, choose technique, or correct records by yourself.",
+        "keyPoints": [
+          "Order, room, protection, time out, and record: the order for this scenario.",
+          "A discrepancy stops the sequence.",
+          "Simulation doesn't prove you can perform tasks on your own."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the protocols lesson, you saw the checklist phases for each patient. Which option lists all three in order?",
+          "options": [
+            {
+              "label": "Sign out, sign in, and time out",
+              "correct": false,
+              "feedback": "Sign out doesn't open the sequence. Review the order from the protocols lesson."
+            },
+            {
+              "label": "Time out, sign out, and sign in",
+              "correct": false,
+              "feedback": "Sign in doesn't come last. Check the sequence again."
+            },
+            {
+              "label": "Sign in, time out, and sign out",
+              "correct": true,
+              "feedback": "That's right. That's the source's sequence. Each facility adapts its own, and today it's part of your scenario."
+            },
+            {
+              "label": "Sign in, sign out, and time out",
+              "correct": false,
+              "feedback": "The time out doesn't come after sign out. Review the order."
+            }
+          ],
+          "help": "Think about what happens with each patient over the course of the procedure.",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "In the order taught in this lesson, arrange the steps for setting up and checking the simulated scenario.",
+          "items": [
+            "Check the order and form: patient, site, and side",
+            "Check the room and supplies: signage, checklist, and expiration dates",
+            "Check your own protection and dosimeter",
+            "Follow the time out and speak up if an item stays open",
+            "Record what the facility requires"
+          ],
+          "feedbackCorrect": "That's right. From the order to the record, with a brake at any step where something doesn't match.",
+          "feedbackIncorrect": "Review the concept. Paperwork comes first, then the environment, then you, then the team, and last the record.",
+          "help": "Without knowing who the patient is, does it make sense to prepare the room?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each scenario item to where you check it.",
+          "pairs": [
+            {
+              "left": "Patient, site, and side",
+              "right": "Scenario order and form"
+            },
+            {
+              "left": "Access to the room",
+              "right": "Warning light and signage on the door"
+            },
+            {
+              "left": "Apron and thyroid shield",
+              "right": "Integrity inspection record"
+            },
+            {
+              "left": "Time and dose indicators",
+              "right": "Equipment control panel"
+            }
+          ],
+          "feedbackCorrect": "That's right. Each check has its proper place, so you don't rely on memory alone.",
+          "feedbackIncorrect": "Review the earlier lessons. Each item has its own document or signal.",
+          "help": "Start with what's written in a medical document.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the final scenario, during the time out, nobody confirms the patient's side. Caio, playing a coworker, says, \"Come on, we've done this case ten times and everyone's in a hurry.\" You noticed the item is still open, but you're the newest student in the group.",
+          "prompt": "What do you do at this point?",
+          "options": [
+            {
+              "label": "Confirm out loud the side you think is right",
+              "correct": false,
+              "feedback": "Confirming based on a guess makes something look resolved when it isn't. Review how the time out works."
+            },
+            {
+              "label": "Stay quiet, since the experienced people already know",
+              "correct": false,
+              "feedback": "The checklist source values whoever speaks up, whoever they are. Check again what to do with an open item."
+            },
+            {
+              "label": "Check off the item on the form to avoid delays",
+              "correct": false,
+              "feedback": "Checking it off without verifying changes the record and leaves the doubt. Review the rule."
+            },
+            {
+              "label": "Say the side is still open and ask for a check",
+              "correct": true,
+              "feedback": "That's right. You say what you saw, and the team checks. The time out only protects when someone speaks up."
+            }
+          ],
+          "help": "What's the point of the time out if nobody can speak up during it?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On your first day at another facility, you notice their safety checklist has different items and phase names from the ones you studied. A coworker who is also new wants to use the checklist you both learned in school so as not to confuse the team.",
+          "prompt": "What is the right reasoning?",
+          "options": [
+            {
+              "label": "Follow their protocol and ask your questions",
+              "correct": true,
+              "feedback": "That's right. Checklists can be adapted locally, and the team should follow the facility's own protocols."
+            },
+            {
+              "label": "Use the school's, since it's more complete",
+              "correct": false,
+              "feedback": "Switching on your own puts you out of step with the team. Review whose protocol it is."
+            },
+            {
+              "label": "Fix the facility's checklist before starting",
+              "correct": false,
+              "feedback": "Changing a facility document isn't your role. Check again how a checklist gets adapted."
+            },
+            {
+              "label": "Ignore checklists, since they're all different",
+              "correct": false,
+              "feedback": "The differences between checklists don't reduce their value. Review what verification is for."
+            }
+          ],
+          "help": "Who defines a facility's protocol?",
+          "sourceIds": [
+            "rcr-lista-verificacao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Prepare, Check, Escalate",
+        "body": "You can now prepare and check a simulated scenario in five steps, recognize discrepancies, and take them to the team. Practice trains your eye and communication without proving that you can perform invasive procedures or operate equipment on your own.",
+        "line": {
+          "speaker": "lia",
+          "text": "That was a good scenario. When in doubt, you stopped and spoke up, and that's what I'm here to observe."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "While setting up the simulated scenario, which of these findings requires you to stop the sequence and take it to the team?",
+          "options": [
+            {
+              "label": "The simulator's panel is turned on",
+              "correct": false,
+              "feedback": "A panel that's on isn't a discrepancy in itself. Review what the lesson calls a discrepancy."
+            },
+            {
+              "label": "The name on the form differs from the order",
+              "correct": true,
+              "feedback": "That's right. An identity discrepancy stops the sequence and goes to the team, with the documents left as they are."
+            },
+            {
+              "label": "The checklist has more than five items",
+              "correct": false,
+              "feedback": "The number of items isn't a problem in itself. Check the first step again."
+            },
+            {
+              "label": "The apron is on the department's rack",
+              "correct": false,
+              "feedback": "An apron on the rack isn't a discrepancy. Review what stops the sequence."
+            }
+          ],
+          "sourceIds": [
+            "rcr-lista-verificacao",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "At the end of the unit, a classmate says that after this scenario, he'll be able to perform a vascular puncture on his own during his rotation. How do you respond based on the lesson?",
+          "options": [
+            {
+              "label": "Yes, if it went well on the manikin",
+              "correct": false,
+              "feedback": "The manikin result doesn't change the limit. Review the last sentence of the concept."
+            },
+            {
+              "label": "Yes, if a classmate is in the room",
+              "correct": false,
+              "feedback": "Having a classmate present doesn't give him this role. Check again what simulation authorizes."
+            },
+            {
+              "label": "Yes, as long as he records everything",
+              "correct": false,
+              "feedback": "Recording doesn't authorize the procedure. Review whose role it is."
+            },
+            {
+              "label": "No: simulation doesn't authorize that",
+              "correct": true,
+              "feedback": "That's right. Simulation trains your eye and communication; the invasive procedure belongs to whoever is qualified for it."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-angioplastia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought: the first step of the scenario is to check the order and form, looking at patient, site, and…",
+          "item": {
+            "prompt": "What's missing from the first-step check: patient, site, and what else?",
+            "options": [
+              {
+                "label": "Manufacturer",
+                "correct": false,
+                "feedback": "The manufacturer may appear on supplies, not in this step. Review the list."
+              },
+              {
+                "label": "Dosimeter",
+                "correct": false,
+                "feedback": "The dosimeter belongs to the protection step. Check the first step again."
+              },
+              {
+                "label": "Side",
+                "correct": true,
+                "feedback": "That's right. Patient, site, and the patient's side come from the order and form."
+              },
+              {
+                "label": "Schedule",
+                "correct": false,
+                "feedback": "The schedule isn't the focus of this check. Review the concept."
+              }
+            ],
+            "sourceIds": [
+              "rcr-lista-verificacao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a training session with another group, the apron set aside for you has no up-to-date integrity inspection record and has a tear near the collar. What do you do?",
+            "options": [
+              {
+                "label": "Don't use it; report the findings to the team",
+                "correct": true,
+                "feedback": "That's right. You preserve the finding and take it to the team. Deciding what happens to the apron and what to do next isn't up to you."
+              },
+              {
+                "label": "Use it anyway, since it's only training",
+                "correct": false,
+                "feedback": "Training exists to build the right habit. Review what to do with a finding."
+              },
+              {
+                "label": "Tape the tear and use it as usual",
+                "correct": false,
+                "feedback": "Tape doesn't restore the barrier's integrity. Check again who to take it to."
+              },
+              {
+                "label": "Update the record date with your own pen",
+                "correct": false,
+                "feedback": "Changing the record hides the problem. You don't correct a record on your own."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista de cinco passos com um sinal de pare ao lado de cada um, indicando onde a sequência pode ser interrompida"
+      ]
+    }
+  ]
+}

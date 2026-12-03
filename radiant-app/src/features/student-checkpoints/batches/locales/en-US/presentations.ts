@@ -337,12 +337,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-ir": {
-    "title": "Interventional Radiology Deep Dive",
-    "description": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures.",
-    "unitTitle": "Interventional Radiology Deep Dive",
+    "title": "Interventional Radiology in Depth",
+    "description": "Go deeper into interventional radiology through supervised simulation: vessels, imaging, the suite, protection, prep, documentation, and quality. Performing invasive procedures is not taught.",
+    "unitTitle": "Interventional Radiology in Depth",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Interventional Radiology Deep Dive."
+      "description": "You completed the unit Interventional Radiology in Depth."
     }
   },
   "batch:rtg-2026:s-od": {
