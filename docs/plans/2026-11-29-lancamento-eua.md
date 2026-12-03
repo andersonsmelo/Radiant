@@ -257,7 +257,8 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B4b | B | B3, B4 | **aceita** em 2026-11-30 (PR 109, commit `15d2e16d`): quatro pacotes em inglês para advogado, advogado de marcas, contador e tecnólogo, quatro versões limpas dos documentos legais e guia do dono; nada enviado |
 | EUA-A5 | A | A4c, P2 | **aceita** em 2026-11-30 (PR 110, rascunho, `dc7eedf2`): m02 a m09 em inglês, 48 aulas, estrutura igual à do português nas 8 unidades; lista de 48 linhas de termos para o glossário |
 | EUA-B5 | B | A4c, B3, P2 | **aceita com ressalva** em 2026-11-30 (PR 111, `94e82338`): m17 a m24 em inglês, glossário com D8 e 116 termos novos; regenerou `locales/en-US/` fora do limite do prompt, dizendo ter ordem do dono, que o controlador não viu |
-| EUA-A6 | A | A5, B5 | prompt enviado em 2026-11-30; junta a PR 111 na faixa A, recompõe o índice e traduz m10 a m16 |
+| EUA-A6 | A | A5, B5 | **conteúdo aceito, fechamento pendente** em 2026-12-03 (PR 112, rascunho, `18a3b691`): PR 111 juntada com o índice recomposto, m10 a m16 em inglês (42 aulas), 24 unidades no catálogo; o `loop validate` não rodou porque o disco caiu abaixo de 15 GiB, e o run `run-1796086939480-25bbb62d` segue em `editing` |
+| EUA-A6b | A | A6 | prompt enviado em 2026-12-03; validar e fechar o run da EUA-A6, sem trabalho novo |
 | EUA-B6 | B | B5 | prompt enviado em 2026-11-30; m25 a m32 e os termos da EUA-A5 no glossário |
 | EUA-A7, EUA-B7a | A e B | rodada 6 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
@@ -342,6 +343,9 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Na m02-02 os exemplos de marcador D/E viraram R/L em dois formatos; adaptação, não tradução | EUA-A5 | tecnólogo (D5), na rodada 8 |
 | 8 unidades acrescentam 460 KiB ao bytecode (180 KiB comprimido), cerca de 57 KiB por unidade | EUA-A5 | abaixo da estimativa da EUA-A4; reavaliar na EUA-A10 |
 | O `app-quality` passou a 6 s do teto de 180 s com a máquina quase livre | EUA-B5 | merge da PR 92 (teto de 300 s) deixa de ser opcional |
+| O disco caiu de 41 para 15 GiB durante a EUA-A6 (duas exportações de bundle e duas IAs); em 2026-12-03 havia 89 GiB | EUA-A6 | medir o bundle uma vez por rodada e apagar a saída da exportação, que é pasta do próprio executor |
+| 53 linhas de termos da EUA-A6 fora do glossário (TC, RM, mamografia, medicina nuclear, biologia celular, precauções) | EUA-A6 | glossário, na EUA-B7a |
+| 7 unidades acrescentam 412 KiB ao bytecode (155 KiB comprimido) | EUA-A6 | reavaliar na EUA-A10 |
 
 ### Achados fora de rodada
 
