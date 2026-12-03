@@ -2,7 +2,7 @@
 
 - **Estado:** CONCLUÍDA
 - **Pode prosseguir?** COM RESSALVAS — tudo o que a task pedia está feito e validado; duas escolhas de desenho (itens 3 e 4) esperam o aceite do controlador, e a revisão de termos segue para o tecnólogo.
-- **Branch e PR:** `eua/a7-especialidades-e-figuras`, criada de `origin/eua/a6-traducao-m10-m16` (`36f688ab`); PR em rascunho contra `eua/a6-traducao-m10-m16` (número na resposta ao dono).
+- **Branch e PR:** `eua/a7-especialidades-e-figuras`, criada de `origin/eua/a6-traducao-m10-m16` (`36f688ab`); [PR #114](https://github.com/andersonsmelo/Radiant/pull/114), em rascunho, contra `eua/a6-traducao-m10-m16`.
 - **Run do Loop:** `run-1796303086186-cf81ce88` (82 arquivos declarados), `closed` depois de `VALIDATION_PASSED` 15/15, `STEP_SUCCEEDED` e `RUN_CLOSED`. Sessão do cérebro `brain-session-1796302809098-37f02588`, fechada. Um primeiro run, `run-1796302809275-d2acef74`, foi fechado sem validar para ampliar a lista de arquivos (ver "Problemas encontrados").
 
 ## Feito
