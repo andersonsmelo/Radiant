@@ -31,6 +31,7 @@ const overlayContract = appContract.loadAppContract('features/student-checkpoint
 const { createProductionCurriculumCatalog } = appContract.loadAppContract('features/student-checkpoints/createProductionCurriculumCatalog.ts');
 const { isValidLicensedImage } = appContract.loadAppContract('features/student-checkpoints/EditorialWideContract.ts');
 const { DIAGRAMS } = appContract.loadAppContract('ui/diagrams/diagramRegistry.ts');
+const { RTG_IMAGE_ALT_EN_US } = appContract.loadAppContract('features/student-checkpoints/batches/rtgImageAlt.ts');
 const constantName = unit => `RTG_2026_${unit.toUpperCase().replace(/-/g, '_')}`;
 
 /**
@@ -82,6 +83,8 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
     const enInputs = Array.isArray(enSource.units) ? enSource.units : [];
     const unitLabels = enSource.presentations && typeof enSource.presentations === 'object' ? enSource.presentations : {};
     const seenEn = new Set();
+    // Alt por idioma: imagem usada sem texto em inglês fica com alt vazio e o contrato reprova a unidade.
+    const enImages = images.map(image => ({ ...image, alt: enSource.imageAlts?.[image.id] ?? '' }));
     const enOverlays = [];
 
     for (const { file, doc } of enInputs) {
@@ -100,7 +103,7 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
       if (sourceParityErrors.length) throw new Error(`rtg-parity-source:en-US:${file}\n${sourceParityErrors.map(error => `  - ${error}`).join('\n')}`);
 
       let enBuilt;
-      try { enBuilt = factory.buildRtgBatch(doc, images, { locale: 'en-US' }); }
+      try { enBuilt = factory.buildRtgBatch(doc, enImages, { locale: 'en-US' }); }
       catch (error) { throw new Error(`rtg-contract-en-US:${file}:${error.message}`); }
 
       const baseBuilt = buildsByUnit.get(unit);
@@ -233,7 +236,7 @@ export async function readRtgLocaleSources(sourceDir = DEFAULT_SOURCE, unitLabel
   try { presentations = JSON.parse(await readFile(unitLabelsPath, 'utf8')); }
   catch (error) { if (error?.code !== 'ENOENT') throw error; }
   if (!enUnits.length && !presentations) return null;
-  return { 'en-US': { units: enUnits, presentations: presentations ?? {} } };
+  return { 'en-US': { units: enUnits, presentations: presentations ?? {}, imageAlts: RTG_IMAGE_ALT_EN_US } };
 }
 
 /** Arquivos gerados que diferem do disco: defasados, ausentes ou sobrando. */

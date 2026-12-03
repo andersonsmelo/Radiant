@@ -310,21 +310,21 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-md": {
-    "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
-    "unitTitle": "Mammography and Densitometry Deep Dive",
+    "title": "Advanced Mammography and Bone Densitometry",
+    "description": "Builds on breast anatomy, physics, positioning, image criteria, technologies, and bone densitometry in supervised simulation. Trains coverage and documentation, without interpretation, and doesn't certify real operation.",
+    "unitTitle": "Advanced Mammography and Bone Densitometry",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Mammography and Densitometry Deep Dive."
+      "description": "You completed the unit Advanced Mammography and Bone Densitometry."
     }
   },
   "batch:rtg-2026:s-mn": {
-    "title": "Nuclear Medicine Deep Dive",
-    "description": "Physics, radiopharmaceutical pathway, detection, protection, prep, quality, hybrid imaging, and traceability in supervised simulation. Not for handling radiotracers.",
-    "unitTitle": "Nuclear Medicine Deep Dive",
+    "title": "Nuclear Medicine in Depth",
+    "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
+    "unitTitle": "Nuclear Medicine in Depth",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Nuclear Medicine Deep Dive."
+      "description": "You completed the unit Nuclear Medicine in Depth."
     }
   },
   "batch:rtg-2026:s-rt": {
@@ -337,17 +337,17 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-ir": {
-    "title": "Interventional Radiology Deep Dive",
-    "description": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures.",
-    "unitTitle": "Interventional Radiology Deep Dive",
+    "title": "Interventional Radiology in Depth",
+    "description": "Go deeper into interventional radiology through supervised simulation: vessels, imaging, the suite, protection, prep, documentation, and quality. Performing invasive procedures is not taught.",
+    "unitTitle": "Interventional Radiology in Depth",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Interventional Radiology Deep Dive."
+      "description": "You completed the unit Interventional Radiology in Depth."
     }
   },
   "batch:rtg-2026:s-od": {
     "title": "Dental Radiography",
-    "description": "Teeth and arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and radiation protection within the scope of a trainee.",
+    "description": "Teeth and dental arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and protection, always within what a trainee is allowed to do.",
     "unitTitle": "Dental Radiography",
     "reward": {
       "title": "Unit complete",

@@ -1,0 +1,2357 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m27",
+    "code": "M27",
+    "title": "Pediatric, Older Adult, and Pregnant Patients",
+    "summary": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients."
+  },
+  "sources": [
+    {
+      "id": "r101-ped",
+      "title": "Pediatric Radiography: Techniques, Positioning, and Dose Reduction",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/pediatric-radiography-techniques",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de ensino de radiografia, aberta; consultada para fatos sobre comunicação por idade, imobilização e proteção de quem segura, sem reprodução de texto."
+    },
+    {
+      "id": "r101-shield",
+      "title": "Patient Contact Shielding in X-Ray Imaging: Current Guidance",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/patient-shielding-radiography-obsolete",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de ensino, aberta; consultada para fatos sobre colimação, gestação, repetição e política do serviço, sem reprodução de texto."
+    },
+    {
+      "id": "r101-hip",
+      "title": "Hip X-Ray Positioning: AP, Frog-Leg Lateral, Cross-Table, and Dunn Methods",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/hip-xray-positioning",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de ensino, aberta; consultada para o cuidado com a pele frágil e com o movimento do paciente idoso, sem reprodução de texto."
+    },
+    {
+      "id": "who-falls",
+      "title": "Falls (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional da OMS; consultada para fatos sobre fatores de risco de queda, sem reprodução de texto."
+    },
+    {
+      "id": "who-ageing",
+      "title": "Ageing and health (fact sheet)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional da OMS; consultada para fatos sobre perda auditiva, visão e quedas na idade avançada, sem reprodução de texto."
+    },
+    {
+      "id": "pmc-hearing",
+      "title": "Patient–healthcare provider communication and age-related hearing loss: a qualitative study of patients' perspectives",
+      "publisher": "Irish Journal of Medical Science (2023), PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808372/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos sobre comunicação com idosos que ouvem menos, sem reprodução de texto."
+    },
+    {
+      "id": "pmc-geri-chest",
+      "title": "Geriatric Chest Imaging: When and How to Image the Elderly Lung, Age-Related Changes, and Common Pathologies",
+      "publisher": "Radiology Research and Practice (2013), PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3713368/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos sobre tempo, assistência e apoio no posicionamento do idoso, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m27-01",
+      "code": "M27.01",
+      "title": "Talking with Children and Caregivers",
+      "objective": "Today you will learn to match your explanation to a child's age and align with the team on the caregiver's role.",
+      "competency": "Ajustar a fala à idade da criança e combinar, com a equipe, o papel do acompanhante na sala.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "My son Teo is four and arrived crying. He doesn't understand why he has to lie down by himself."
+          },
+          {
+            "speaker": "caio",
+            "text": "With a child, the exam starts with conversation. The equipment comes second."
+          },
+          {
+            "speaker": "duda",
+            "text": "What do I even say to a four-year-old? And where should his dad stand?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Two questions: how to talk at each age, and who stays in the room with the child."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Every age needs its own conversation",
+        "body": "How you speak changes with age. With an infant, talk mainly to the parent or guardian and explain each step. Toddlers understand simple, concrete sentences; avoid yes-or-no questions that invite refusal. With preschoolers, turning the exam into a game helps, as long as your explanation stays honest. Adolescents hear the explanation directly and decide whether they want a parent or guardian nearby. The facility and the team decide who stays in the room during exposure: that person wears protection and stays out of the beam.",
+        "keyPoints": [
+          "Age guides your words: speak to the caregiver for an infant, and directly to an adolescent.",
+          "Toddlers: use simple, concrete sentences without yes-or-no questions.",
+          "Who stays in the room: the team decides, with protection and out of the beam."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on pain, what did you do before touching the patient?",
+          "options": [
+            {
+              "label": "Touch them right away to finish faster",
+              "correct": false,
+              "feedback": "Touching without warning startles the patient and can worsen pain; the lesson on pain called for a heads-up first."
+            },
+            {
+              "label": "Explain each step and warn before touching",
+              "correct": true,
+              "feedback": "Yes: explaining each step and letting the patient know before touching works for pain and for pediatric patients too."
+            },
+            {
+              "label": "Wait for the patient to ask what comes next",
+              "correct": false,
+              "feedback": "Waiting for a question leaves the patient guessing; the person guiding the exam explains beforehand."
+            },
+            {
+              "label": "Explain only after you finish positioning",
+              "correct": false,
+              "feedback": "Explaining afterward puts the surprise right in the middle of positioning; the explanation comes first."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Think about what reassures someone who feels pain when touched."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each age group to the communication approach taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Infant",
+              "right": "Talk mainly to the parent or guardian, explaining each step"
+            },
+            {
+              "left": "Toddler",
+              "right": "Use simple, concrete sentences without yes-or-no questions"
+            },
+            {
+              "left": "Preschooler",
+              "right": "Turn the exam into a game with an honest explanation"
+            },
+            {
+              "left": "Adolescent",
+              "right": "Explain directly to them and ask if they want a caregiver nearby"
+            }
+          ],
+          "feedbackCorrect": "Each age calls for its own approach: from infants, who rely on their caregiver, to adolescents, who hear the explanation directly.",
+          "feedbackIncorrect": "Reread the concept: infants rely on the parent or guardian, adolescents hear the explanation directly, and toddlers need simple sentences.",
+          "help": "Ask who understands the explanation at each age.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Before exposure, one person in this scene means you need to alert the team. Tap them.",
+          "diagramId": "contencao-pediatrica",
+          "regions": [
+            {
+              "label": "Caregiver at the head of the table",
+              "x": 0.0058,
+              "y": 0.1815,
+              "width": 0.1897,
+              "height": 0.5877,
+              "alvo": "Acompanhante à cabeceira"
+            },
+            {
+              "label": "Strap across the legs",
+              "x": 0.45,
+              "y": 0.5333,
+              "width": 0.1031,
+              "height": 0.1604,
+              "alvo": "Faixa sobre as pernas"
+            },
+            {
+              "label": "Person near the foot of the table",
+              "x": 0.7594,
+              "y": 0.1104,
+              "width": 0.1734,
+              "height": 0.8896,
+              "correct": true,
+              "alvo": "Pessoa junto aos pés da mesa"
+            },
+            {
+              "label": "Light field",
+              "x": 0.2683,
+              "y": 0.4815,
+              "width": 0.1487,
+              "height": 0.1133,
+              "alvo": "Campo de luz"
+            }
+          ],
+          "feedbackCorrect": "Yes: anyone staying in the room during exposure wears the protection defined by the facility and stays out of the beam; without protection, alert the team before exposure.",
+          "feedbackIncorrect": "That area does not require an alert. Compare what each person is wearing and who is within reach of scatter radiation without protection.",
+          "help": "Compare what each person in the scene is wearing and where they are standing.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Mr. Jorge",
+          "prompt": "Mr. Jorge is the father of four-year-old Teo and feels anxious. Help clarify his role without promising what belongs to the team.",
+          "turns": [
+            {
+              "line": "Teo won't lie down. Should I stay with him or step out? I'll do whatever you need.",
+              "options": [
+                {
+                  "label": "Stay with him; a parent is always allowed inside the exam room.",
+                  "correct": false,
+                  "reply": "Okay, then I'll stay beside him the whole time."
+                },
+                {
+                  "label": "The team confirms if you stay and what protection you wear.",
+                  "correct": true,
+                  "reply": "Okay, I'll wait for the team to let me know."
+                },
+                {
+                  "label": "Better step out; children calm down faster alone without parents.",
+                  "correct": false,
+                  "reply": "He's going to be so scared without me there."
+                }
+              ]
+            },
+            {
+              "line": "What should I tell him? He keeps asking if it's going to hurt.",
+              "options": [
+                {
+                  "label": "Tell him he won't feel a thing so he calms down as fast as possible.",
+                  "correct": false,
+                  "reply": "So I just say that and leave it there?"
+                },
+                {
+                  "label": "Tell him to stay still and quiet without explaining anything else.",
+                  "correct": false,
+                  "reply": "He'll cry even harder if I only give him orders."
+                },
+                {
+                  "label": "Tell him what will happen in simple, honest sentences.",
+                  "correct": true,
+                  "reply": "Got it. I'll explain it simply to him."
+                }
+              ]
+            },
+            {
+              "line": "Can I hold his arm when the machine turns on?",
+              "options": [
+                {
+                  "label": "Sure, hold him firmly with both hands wherever you can reach best.",
+                  "correct": false,
+                  "reply": "Okay, I'll grip firmly wherever I can reach."
+                },
+                {
+                  "label": "Hold him, just skip the apron so he doesn't feel uneasy.",
+                  "correct": false,
+                  "reply": "Okay, no apron then, so he doesn't get scared."
+                },
+                {
+                  "label": "If the team approves, wear an apron and stay out of the field.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll wait to talk with the team."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You aligned the father's role with the team and guided him to speak with his son in simple, honest sentences.",
+          "feedbackIncorrect": "Reread the concept: the role of anyone staying in the room is confirmed with the team, and the child hears simple, honest explanations.",
+          "help": "What can you explain directly, and what depends on the team?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about talking with children of different ages.",
+          "statements": [
+            {
+              "text": "With a toddler, asking if they want to start is a good way to invite cooperation.",
+              "correct": false,
+              "feedback": "Yes-or-no questions invite refusal; instead, tell them in a simple sentence what will happen."
+            },
+            {
+              "text": "With an adolescent, direct your explanation to them, not only to the caregiver.",
+              "correct": true,
+              "feedback": "True: the adolescent is the patient, hears the explanation directly, and says whether they want a caregiver nearby."
+            },
+            {
+              "text": "With an infant, you talk mainly to the parent or guardian, step by step.",
+              "correct": true,
+              "feedback": "True: an infant cannot follow verbal explanations, so the parent or guardian receives each step."
+            },
+            {
+              "text": "Telling a preschooler that nothing will happen helps keep them calm.",
+              "correct": false,
+              "feedback": "Even when making the exam playful, keep the explanation honest; false promises break trust."
+            }
+          ],
+          "feedbackCorrect": "You separated phrasing that invites refusal from honest explanations tailored to each age.",
+          "feedbackIncorrect": "Reread the concept: simple, honest phrases for young children, caregiver-centered steps for infants, and direct talk for adolescents.",
+          "help": "Think about who understands the explanation and who hears the question.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conversation before the machine",
+        "body": "You adapt your words to the child's age, involve the parent or guardian, and confirm with the team who stays in the room and what protection they wear.",
+        "line": {
+          "speaker": "lia",
+          "text": "A good conversation saves time and avoids repeat exposures."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A two-year-old refuses to lie on the table. Which phrase matches what this lesson taught?",
+          "options": [
+            {
+              "label": "Do you want to lie down now?",
+              "correct": false,
+              "feedback": "A yes-or-no question invites refusal, and a two-year-old can easily say no."
+            },
+            {
+              "label": "If you don't lie down, we will never finish.",
+              "correct": false,
+              "feedback": "Threats explain nothing and increase fear; use a simple, honest sentence instead."
+            },
+            {
+              "label": "Hold still, it's quick, there is nothing to explain.",
+              "correct": false,
+              "feedback": "Saying there is nothing to explain leaves the child out of the conversation that helps them calm down."
+            },
+            {
+              "label": "Let's lie on the table now, and I'll walk through each step.",
+              "correct": true,
+              "feedback": "Yes: a simple, concrete sentence explaining each step as it happens."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "An adolescent arrives with their mother for an exam. Who do you explain the procedure to?",
+          "options": [
+            {
+              "label": "Directly to them, and ask if they want their mom nearby.",
+              "correct": true,
+              "feedback": "Yes: the adolescent is the patient, receives the explanation directly, and decides if they want their mom nearby."
+            },
+            {
+              "label": "Only to the mother, because the patient is under eighteen.",
+              "correct": false,
+              "feedback": "Speaking only to the parent leaves the patient out; explain directly to the adolescent."
+            },
+            {
+              "label": "To nobody, because they already know how exams work.",
+              "correct": false,
+              "feedback": "Without an explanation, they do not know what to expect or why; explain directly beforehand."
+            },
+            {
+              "label": "To both of them, but only after the exposure is done.",
+              "correct": false,
+              "feedback": "Explaining after exposure is too late; the explanation always comes beforehand."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: with an infant, I talk mainly to...",
+          "item": {
+            "prompt": "With an infant, who do you talk to mainly, and how?",
+            "options": [
+              {
+                "label": "The infant, using long technical explanations",
+                "correct": false,
+                "feedback": "An infant cannot follow the explanation, and technical jargon helps no one."
+              },
+              {
+                "label": "Nobody, so the exam room stays completely quiet",
+                "correct": false,
+                "feedback": "Silence explains nothing; the parent or guardian needs to know each step."
+              },
+              {
+                "label": "The parent or guardian, explaining each step",
+                "correct": true,
+                "feedback": "Yes: the parent or guardian receives the explanation of every step."
+              },
+              {
+                "label": "The parent or guardian, but only at the end",
+                "correct": false,
+                "feedback": "Explaining only at the end is too late; walk through each step beforehand."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A grandmother wants to come into the room to calm her grandson. How should the student respond?",
+            "options": [
+              {
+                "label": "Come in; grandparents can always stay inside.",
+                "correct": false,
+                "feedback": "Family relationship alone does not grant entry; role and protection are confirmed with the team."
+              },
+              {
+                "label": "I'll confirm your role and protection with the team.",
+                "correct": true,
+                "feedback": "Yes: anyone staying has their role and protection confirmed with the team."
+              },
+              {
+                "label": "Better wait outside without checking with the team.",
+                "correct": false,
+                "feedback": "Deciding on your own skips the team and may remove a helpful caregiver."
+              },
+              {
+                "label": "Come in, but wait until after the first exposure.",
+                "correct": false,
+                "feedback": "Entering after exposure fails to align her role and protection beforehand."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-02",
+      "code": "M27.02",
+      "title": "Holding and Immobilization",
+      "objective": "Today you will learn the order of choices for keeping a child still and the limits immobilization never crosses.",
+      "competency": "Reconhecer o que mantém a criança parada com o mínimo de restrição, os cuidados com quem segura e os limites da imobilização.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Teo won't stay still. Can I pull the strap really tight, just to be sure?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Immobilizing is not restraining by force. The question is: what is the gentlest support that works?"
+          },
+          {
+            "speaker": "lia",
+            "text": "And in that decision, Duda, what is your role?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's build the ladder of options, from gentlest to most restrictive."
+          }
+        ]
+      },
+      "concept": {
+        "title": "The gentlest support that works",
+        "body": "Keeping a child still prevents repeat exposures, and you start with the least restrictive support that works: first explain and reassure, then use a facility-approved support or strap, and rely on manual holding only when needed. If someone holds the child, the same protection rules apply: a willing, nonpregnant adult, never another patient, wearing protective gear with their entire body out of the beam. Never fasten a strap over an injured site, restrict breathing or circulation, or leave a child alone in a support. The team selects the device following facility protocol.",
+        "keyPoints": [
+          "From gentlest to most restrictive: conversation, support or strap, then manual holding.",
+          "Whoever holds the child: willing, nonpregnant adult, protected, out of the beam.",
+          "Immobilization is never force: no pressure on injuries, no breathing restriction, never left alone."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson, what phrasing fits a toddler's age?",
+          "options": [
+            {
+              "label": "A yes-or-no question so they can choose",
+              "correct": false,
+              "feedback": "Yes-or-no questions invite refusal; a toddler needs a simple, concrete sentence."
+            },
+            {
+              "label": "A long explanation directed only to the caregiver",
+              "correct": false,
+              "feedback": "The caregiver is involved, yet toddlers also hear simple sentences directed to them."
+            },
+            {
+              "label": "A simple sentence saying what will happen",
+              "correct": true,
+              "feedback": "Yes: a simple, concrete, honest sentence about what comes next."
+            },
+            {
+              "label": "Staying silent until they calm down alone",
+              "correct": false,
+              "feedback": "Silence explains nothing and can make fear worse."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Remember how a toddler understands an explanation."
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the two aids in this scene that help keep the child still without anyone holding them by hand.",
+          "diagramId": "contencao-pediatrica",
+          "regions": [
+            {
+              "label": "Caregiver's hand",
+              "x": 0.1124,
+              "y": 0.4467,
+              "width": 0.1402,
+              "height": 0.1844,
+              "alvo": "Mão do acompanhante"
+            },
+            {
+              "label": "Strap across the legs",
+              "x": 0.45,
+              "y": 0.5333,
+              "width": 0.1031,
+              "height": 0.1604,
+              "correct": true,
+              "alvo": "Faixa sobre as pernas"
+            },
+            {
+              "label": "Light field",
+              "x": 0.2683,
+              "y": 0.4815,
+              "width": 0.1487,
+              "height": 0.1133,
+              "alvo": "Campo de luz"
+            },
+            {
+              "label": "Foam support",
+              "x": 0.6297,
+              "y": 0.5813,
+              "width": 0.0922,
+              "height": 0.1479,
+              "correct": true,
+              "alvo": "Apoio de espuma"
+            },
+            {
+              "label": "Person near the foot of the table",
+              "x": 0.7594,
+              "y": 0.1104,
+              "width": 0.1734,
+              "height": 0.8896,
+              "alvo": "Pessoa junto aos pés da mesa"
+            }
+          ],
+          "feedbackCorrect": "The strap and the foam support hold position without putting hands near the beam; they are the gentler aids the team approves and selects.",
+          "feedbackIncorrect": "Look for objects that support or secure the body rather than people or light: two aids in the scene work without manual holding.",
+          "help": "Think about what stays in place even if nobody touches the child.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each action by the order of choices taught in this lesson.",
+          "categories": [
+            "First choice",
+            "Only if needed",
+            "Never"
+          ],
+          "items": [
+            {
+              "label": "Explain and calm the child beforehand",
+              "category": "First choice"
+            },
+            {
+              "label": "Facility-approved positioning support or strap",
+              "category": "First choice"
+            },
+            {
+              "label": "Willing adult in a lead apron holding the child",
+              "category": "Only if needed"
+            },
+            {
+              "label": "Tight strap fastened over the injured area",
+              "category": "Never"
+            },
+            {
+              "label": "Leaving the child unattended in a support",
+              "category": "Never"
+            },
+            {
+              "label": "Having another patient hold the child",
+              "category": "Never"
+            }
+          ],
+          "feedbackCorrect": "You ordered the options from gentlest to most restrictive and separated what is off-limits.",
+          "feedbackIncorrect": "Ask about each action: is it the gentlest option, used only if needed, or unsafe and off-limits?",
+          "help": "What comes first: conversation and positioning aids, or holding by hand?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select all safe actions when the child keeps moving even though the strap is already in place.",
+          "options": [
+            {
+              "label": "Alert the team and wait for their choice of aid",
+              "correct": true,
+              "feedback": "The team selects the immobilization aid; you describe what you see and wait."
+            },
+            {
+              "label": "Tighten the strap more until the child stops moving",
+              "correct": false,
+              "feedback": "Tightening harder uses force and can restrict breathing or circulation."
+            },
+            {
+              "label": "Check that breathing is easy and the strap is not tight",
+              "correct": true,
+              "feedback": "No immobilization aid may interfere with breathing or circulation."
+            },
+            {
+              "label": "Ask another patient in the area to hold the legs",
+              "correct": false,
+              "feedback": "Another patient never holds the child; doing so exposes them unnecessarily."
+            },
+            {
+              "label": "Do not leave the child alone in the support, even briefly",
+              "correct": true,
+              "feedback": "A child in an immobilization aid is never left alone; someone stays with them the entire time."
+            },
+            {
+              "label": "Place your hand inside the light field to steady the arm",
+              "correct": false,
+              "feedback": "No part of a helper's body ever enters the primary beam."
+            }
+          ],
+          "feedbackCorrect": "You selected the actions that protect the child and left out force and hands in the beam.",
+          "feedbackIncorrect": "Reread the limits: no force, no breathing restriction, never leave the child alone, no hands in the beam, and never use another patient.",
+          "help": "Which actions describe, check, or stay with the child instead of forcing?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "A child with arm pain arrives for an exam. Judge each statement about keeping the arm still.",
+          "statements": [
+            {
+              "text": "The team chooses the immobilization aid, and you describe what you observe.",
+              "correct": true,
+              "feedback": "True: the team selects the device, and your role is to observe, describe, and assist."
+            },
+            {
+              "text": "You can fasten the strap directly over the painful area to hold the arm still.",
+              "correct": false,
+              "feedback": "Never fasten a strap over an injured site; pressure increases pain and risk."
+            },
+            {
+              "text": "Leaving the child alone in the support while you adjust the panel is safe.",
+              "correct": false,
+              "feedback": "A child is never left alone in an immobilization device, not even for a moment."
+            }
+          ],
+          "feedbackCorrect": "You held the safety limits: never strap over an injury and never leave the child unattended.",
+          "feedbackIncorrect": "Reread the concept: the team chooses the aid, straps never cross an injured area, and the child stays supervised.",
+          "help": "Who selects the device, and what must a strap never cover?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Immobilizing with care",
+        "body": "You know the ladder of support, who may hold the child with protection, and the limits immobilization never crosses. The team selects the device.",
+        "line": {
+          "speaker": "caio",
+          "text": "Gentle support, and keep your eyes on the child the whole time."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which of these is the first choice for keeping a child still?",
+          "options": [
+            {
+              "label": "Ask another patient to help hold the child",
+              "correct": false,
+              "feedback": "Another patient never holds a child; they would be exposed unnecessarily."
+            },
+            {
+              "label": "Tighten the strap until the child stops resisting",
+              "correct": false,
+              "feedback": "Tightening uses force; support must stay gentle and never restrict breathing."
+            },
+            {
+              "label": "Reassure them and use a facility-approved support",
+              "correct": true,
+              "feedback": "Yes: conversation and an approved positioning aid come before manual holding."
+            },
+            {
+              "label": "Hold the child by hand right from the start",
+              "correct": false,
+              "feedback": "Manual holding is used only when gentler aids are not enough."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "Which situation does immobilization never allow?",
+          "options": [
+            {
+              "label": "A snug, gentle strap across the legs without squeezing",
+              "correct": false,
+              "feedback": "A gentle strap that does not squeeze or restrict breathing stays within safe limits."
+            },
+            {
+              "label": "An approved foam support placed beside the body",
+              "correct": false,
+              "feedback": "An approved foam support is the gentle aid placed before manual holding."
+            },
+            {
+              "label": "A protected caregiver standing beside the table, out of the beam",
+              "correct": false,
+              "feedback": "With an aligned role, lead protection, and their body out of the beam, a caregiver may help under facility policy."
+            },
+            {
+              "label": "A chest strap tight enough to shorten breathing",
+              "correct": true,
+              "feedback": "Yes: no aid may interfere with breathing; a tight strap is force."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: if the child keeps moving, I first...",
+          "item": {
+            "prompt": "The child keeps moving even with the strap in place. What is the student's first step?",
+            "options": [
+              {
+                "label": "Pull the strap tighter until they stop",
+                "correct": false,
+                "feedback": "Pulling tighter uses force and can restrict breathing or circulation."
+              },
+              {
+                "label": "Ask another patient to help hold them",
+                "correct": false,
+                "feedback": "Another patient never holds the child."
+              },
+              {
+                "label": "Hold the child inside the light field",
+                "correct": false,
+                "feedback": "No part of a helper's body enters the beam."
+              },
+              {
+                "label": "Describe it to the team and wait for guidance",
+                "correct": true,
+                "feedback": "Yes: describe what you see and wait, because the team chooses the aid."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A father wants to hold his child, has no apron on, and puts his hand near the light field. What do you do?",
+            "options": [
+              {
+                "label": "Let him, since he is the father and knows his child",
+                "correct": false,
+                "feedback": "Being the parent does not replace a lead apron or keep his hand out of the beam."
+              },
+              {
+                "label": "Alert the team first: lead apron and hands out of the beam",
+                "correct": true,
+                "feedback": "Yes: protective gear and keeping hands out of the beam are confirmed with the team before exposure."
+              },
+              {
+                "label": "Time the exposure quickly so the exam finishes sooner",
+                "correct": false,
+                "feedback": "Exposing like that puts his hand straight in the beam."
+              },
+              {
+                "label": "Send him into the hall alone without telling the team",
+                "correct": false,
+                "feedback": "Deciding alone bypasses the team, which aligns the caregiver's role."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-03",
+      "code": "M27.03",
+      "title": "Small Field, Short Time",
+      "objective": "Today you will learn to spot an oversized field on a child and verify tight collimation before exposure.",
+      "competency": "Reconhecer um campo aberto além da região de interesse numa criança e conferir o campo ajustado à região definida pelo protocolo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the field really wide so nothing gets clipped. Isn't that safer?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Everything inside the field outside the order gets unnecessary radiation."
+          },
+          {
+            "speaker": "lia",
+            "text": "Small body, small region. And who defines that region?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's compare a wide-open field with a tightly collimated field."
+          }
+        ]
+      },
+      "concept": {
+        "title": "The field fits the anatomy",
+        "body": "A child's body is small, so a wide-open field exposes parts the exam order does not include. Before exposure, collimate the field to the region of interest defined by facility protocol, and never beyond that anatomy. The student does not choose the region; the order and protocol define it. Your job is to check the light field on the child. Short exam time matters too: when the child is calm and well supported, you get the image on the first try instead of repeating the exposure.",
+        "keyPoints": [
+          "Collimate the field to the region defined by the order and protocol.",
+          "Check the light field before making the exposure.",
+          "Getting the image on the first try avoids a repeat exposure."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what comes before holding a child by hand?",
+          "options": [
+            {
+              "label": "Asking another patient in the area to help",
+              "correct": false,
+              "feedback": "Another patient never holds the child."
+            },
+            {
+              "label": "Pulling the strap tighter until they stop",
+              "correct": false,
+              "feedback": "Tightening uses force; choose the gentlest support that works."
+            },
+            {
+              "label": "Calling extra people into the exam room",
+              "correct": false,
+              "feedback": "Bringing more people in increases who gets exposed; start with the gentlest aid."
+            },
+            {
+              "label": "A facility-approved support or positioning strap",
+              "correct": true,
+              "feedback": "Yes: an approved support or positioning strap comes before manual holding."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Think back to the ladder from gentlest to most restrictive support."
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Both children have an order for a chest radiograph. Tap the body parts caught in the beam even though the order does not include them.",
+          "diagramId": "colimacao-pediatrica",
+          "regions": [
+            {
+              "label": "Left child's legs",
+              "x": 0.5878,
+              "y": 0.5654,
+              "width": 0.3414,
+              "height": 0.2837,
+              "correct": true,
+              "alvo": "Pernas da criança da esquerda"
+            },
+            {
+              "label": "Left child's head",
+              "x": 0.1954,
+              "y": 0.4383,
+              "width": 0.1579,
+              "height": 0.2448,
+              "correct": true,
+              "alvo": "Cabeça da criança da esquerda"
+            },
+            {
+              "label": "Right child's chest",
+              "x": 0.6756,
+              "y": 0.1489,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Tórax da criança da direita"
+            },
+            {
+              "label": "Right child's abdomen and pelvis",
+              "x": 0.8402,
+              "y": 0.1932,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Abdome e pelve da criança da direita"
+            }
+          ],
+          "feedbackCorrect": "Yes: the wide-open field on the left reaches the head and legs, which a chest order does not include. This applies to this diagram only.",
+          "feedbackIncorrect": "That area was not exposed outside the order: it is either the ordered chest or kept outside the beam. Look at the wide-open field extending past the chest.",
+          "help": "Compare both light-field rectangles with the ordered anatomy.",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "The order is for a chest radiograph. Judge each statement about the two fields in the diagram.",
+          "statements": [
+            {
+              "text": "A head-to-toe field exposes body parts the exam order does not include.",
+              "correct": true,
+              "feedback": "True: a wide-open field reaches anatomy outside the region of interest."
+            },
+            {
+              "text": "The student decides which region to image by looking at the small child.",
+              "correct": false,
+              "feedback": "The region comes from the exam order and facility protocol; the student collimates the field to match it."
+            },
+            {
+              "text": "A wide field is preferable because it keeps you from cutting off the region.",
+              "correct": false,
+              "feedback": "A properly collimated field already covers the region; an oversized field only adds unnecessary exposure."
+            },
+            {
+              "text": "Checking the light field before making the exposure is part of your job.",
+              "correct": true,
+              "feedback": "True: the light field shows what the beam will cover, and you verify it before exposure."
+            }
+          ],
+          "feedbackCorrect": "You distinguished tight collimation from a wide-open field and kept the region decision with the order and protocol.",
+          "feedbackIncorrect": "Reread the concept: the field fits the ordered region, and the student checks it rather than choosing the region.",
+          "help": "Who defines the region, and what does a wide-open field add?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The field is collimated to the {{1}} of interest defined by the {{2}} before exposure.",
+          "answers": [
+            "region",
+            "protocol"
+          ],
+          "distractors": [
+            "child",
+            "student",
+            "timer"
+          ],
+          "feedbackCorrect": "Yes: the field fits the region of interest defined by the protocol.",
+          "feedbackIncorrect": "Think about what the field covers and what defines it: not the student, but the facility protocol.",
+          "help": "The field covers one part of the body; what specifies which part?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "A two-year-old is having a chest radiograph. Select everything you check before exposure.",
+          "options": [
+            {
+              "label": "The light field covers the region defined by protocol",
+              "correct": true,
+              "feedback": "The light field matches the region of interest defined by facility protocol."
+            },
+            {
+              "label": "No part of any helper's body is inside the beam",
+              "correct": true,
+              "feedback": "Anyone assisting keeps their entire body outside the beam."
+            },
+            {
+              "label": "The field is opened down to the feet just in case",
+              "correct": false,
+              "feedback": "A wide-open field exposes parts the exam order does not include."
+            },
+            {
+              "label": "The child is calm, supported, and watched continuously",
+              "correct": true,
+              "feedback": "A calm, supported child helps capture the image on the first try without a repeat."
+            },
+            {
+              "label": "Switch to a different exam if the field looks large",
+              "correct": false,
+              "feedback": "Changing the exam is not the student's decision; collimate to the region or alert the team."
+            }
+          ],
+          "feedbackCorrect": "You checked the light field, the helper, and the child, and left out opening the field wide or changing the exam.",
+          "feedbackIncorrect": "Reread the concept: collimate to the protocol region, keep helpers out of the beam, and leave exam decisions to the team.",
+          "help": "What do you check on the field, the helper, and the child?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The field fits the child",
+        "body": "You spot an oversized field, verify tight collimation to the protocol region, and set up the room so the image succeeds on the first try.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tight field, quick check, calm child."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What happens when a field is opened past the region of interest on a child?",
+          "options": [
+            {
+              "label": "Extra body parts are exposed unnecessarily",
+              "correct": true,
+              "feedback": "Yes: a wide-open field exposes anatomy that the exam order does not include."
+            },
+            {
+              "label": "The image becomes sharper in the ordered region",
+              "correct": false,
+              "feedback": "Opening the field wider does not improve the region; it only exposes more tissue."
+            },
+            {
+              "label": "The chance of repeating the image goes down",
+              "correct": false,
+              "feedback": "An oversized field does not prevent repeats; good support and calm cooperation do."
+            },
+            {
+              "label": "Positioning support is no longer needed",
+              "correct": false,
+              "feedback": "Whether a child needs support does not depend on field size."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "What defines the region the light field should cover?",
+          "options": [
+            {
+              "label": "The student, by estimating on the child",
+              "correct": false,
+              "feedback": "The student verifies the field, while the exam order defines the region."
+            },
+            {
+              "label": "The caregiver who accompanies the child",
+              "correct": false,
+              "feedback": "The caregiver helps with communication but does not define the anatomy to image."
+            },
+            {
+              "label": "The exam order and facility protocol",
+              "correct": true,
+              "feedback": "Yes: the exam order and facility protocol specify the region, and you collimate to match it."
+            },
+            {
+              "label": "The child, based on where it feels sore",
+              "correct": false,
+              "feedback": "Where the child feels discomfort is useful to note, but it does not define the ordered region."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: collimate the field to the region of interest and never beyond that...",
+          "item": {
+            "prompt": "What is the goal of collimating the field to the region of interest on a child?",
+            "options": [
+              {
+                "label": "Keep the child still without using supports",
+                "correct": false,
+                "feedback": "Collimation does not immobilize; approved supports do."
+              },
+              {
+                "label": "Expose only the region included in the order",
+                "correct": true,
+                "feedback": "Yes: tight collimation covers only the region of interest."
+              },
+              {
+                "label": "Skip checking the light field before exposure",
+                "correct": false,
+                "feedback": "You still verify the light field before exposure."
+              },
+              {
+                "label": "Swap the ordered exam for a shorter one",
+                "correct": false,
+                "feedback": "Changing the exam is a team decision, not a field adjustment."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda opens the field wide \"just in case\" on a child. What do you suggest?",
+            "options": [
+              {
+                "label": "Leave it wide, because that is safer",
+                "correct": false,
+                "feedback": "A wide-open field exposes parts outside the exam order."
+              },
+              {
+                "label": "Close the field so tight it clips the anatomy",
+                "correct": false,
+                "feedback": "Closing past the region can cut off anatomy the order requires."
+              },
+              {
+                "label": "Skip checking the light field and expose",
+                "correct": false,
+                "feedback": "The light field is your check before making the exposure."
+              },
+              {
+                "label": "Collimate the field to the protocol region",
+                "correct": true,
+                "feedback": "Yes: collimate to the region defined by protocol and verify with the light field."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-04",
+      "code": "M27.04",
+      "title": "The Older Adult Patient",
+      "objective": "Today you will learn to spot fall risks and adapt your speech and support for an older adult during positioning.",
+      "competency": "Reconhecer pele frágil, audição, visão e equilíbrio como parte do posicionamento e adaptar a abordagem, sem forçar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Please face me when you talk. My hearing isn't what it used to be, and my eyes get tired too."
+          },
+          {
+            "speaker": "duda",
+            "text": "Should I speak louder then?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Shouting distorts your voice. Think about what really helps: face her, slow down, and watch where she steps."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hearing, vision, skin, and balance: four things to check before positioning."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Positioning with age in mind",
+        "body": "With age, hearing and vision often decline, balance becomes less steady, and skin can be fragile. During positioning, turn that into action: face the patient, speak slowly and clearly without shouting, use plain words, and confirm they understood. Keep the room well lit and the walkway clear of loose rugs or obstacles. Touch and move them gently, without pulling, with help from the team under facility protocol. If the patient cannot hold the standard position, never force it: describe what you see and ask the team for support.",
+        "keyPoints": [
+          "Hearing: face them, speak slowly without shouting, and check understanding.",
+          "Vision and balance: well-lit room and clear walkway.",
+          "Fragile skin: move gently with the team's help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on pain, what do you do when a patient hurts while moving?",
+          "options": [
+            {
+              "label": "Ask what they can manage and never force",
+              "correct": true,
+              "feedback": "Yes: asking what the patient can manage and never forcing is the foundation of pain-aware care."
+            },
+            {
+              "label": "Move the limb slowly into standard position",
+              "correct": false,
+              "feedback": "Pushing through pain is exactly what the pain lesson tells you to avoid."
+            },
+            {
+              "label": "Ask them to tough it out since it is quick",
+              "correct": false,
+              "feedback": "Asking them to endure pain ignores their limits and can make injury worse."
+            },
+            {
+              "label": "Remove the cast to make positioning easier",
+              "correct": false,
+              "feedback": "You never remove a cast or splint on your own."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "r101-hip"
+          ],
+          "help": "Remember whether you push through pain or ask first."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each age-related change to the adaptation taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Reduced hearing",
+              "right": "Face the patient, speak slowly without shouting, and check understanding"
+            },
+            {
+              "left": "Reduced vision",
+              "right": "Keep the room well lit along the path to the receptor"
+            },
+            {
+              "left": "Fragile skin",
+              "right": "Move gently without pulling, with help from the team"
+            },
+            {
+              "left": "Unsteady balance",
+              "right": "Clear loose rugs and obstacles from the walkway"
+            }
+          ],
+          "feedbackCorrect": "You turned each age-related change into a concrete action in the exam room.",
+          "feedbackIncorrect": "Reread the concept: hearing calls for facing them and slowing down, vision needs light, fragile skin needs gentle handling, and balance needs a clear walkway.",
+          "help": "Ask which sense or safety risk each adaptation addresses.",
+          "sourceIds": [
+            "pmc-hearing",
+            "who-ageing",
+            "who-falls",
+            "r101-hip"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all actions that help an older adult with hearing loss understand the exam.",
+          "options": [
+            {
+              "label": "Stand facing them so they can see your face",
+              "correct": true,
+              "feedback": "Facing the patient lets them use visual cues to support what they hear."
+            },
+            {
+              "label": "Raise your voice almost to a shout",
+              "correct": false,
+              "feedback": "Shouting often distorts speech for someone with hearing loss; speak slowly and clearly instead."
+            },
+            {
+              "label": "Speak slowly and pause between ideas",
+              "correct": true,
+              "feedback": "Pauses give time to process speech, whereas rushing makes it harder to follow."
+            },
+            {
+              "label": "Use plain words instead of technical terms",
+              "correct": true,
+              "feedback": "Technical jargon is the easiest part to miss in conversation."
+            },
+            {
+              "label": "Talk with your back turned while setting up",
+              "correct": false,
+              "feedback": "With your back turned, they cannot see your face or follow your words."
+            },
+            {
+              "label": "Invite them to let you know if anything is unclear",
+              "correct": true,
+              "feedback": "Inviting feedback makes it easy to repeat or rephrase."
+            }
+          ],
+          "feedbackCorrect": "You picked what supports clear listening and left out shouting and talking with your back turned.",
+          "feedbackIncorrect": "Reread the concept: face them, speak slowly without shouting, use plain language, and confirm understanding.",
+          "help": "What helps the patient both hear and see you, instead of just raising volume?",
+          "sourceIds": [
+            "pmc-hearing"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Ms. Marta is going to stand in front of the upright receptor. Tap every hazard in the scene that raises her risk of falling.",
+          "diagramId": "idoso-apoios-e-riscos",
+          "regions": [
+            {
+              "label": "Grab bar beside the receptor",
+              "x": 0.325,
+              "y": 0.3235,
+              "width": 0.1391,
+              "height": 0.08,
+              "risk": false,
+              "feedback": "The sturdy grab bar next to the receptor gives her something to hold; it is a support, not a hazard.",
+              "alvo": "Barra de apoio junto ao receptor"
+            },
+            {
+              "label": "Step on the floor",
+              "x": 0.4141,
+              "y": 0.6646,
+              "width": 0.1469,
+              "height": 0.1271,
+              "risk": true,
+              "feedback": "A step on the floor is a tripping obstacle for someone with unsteady balance; the team clears the path before the exam.",
+              "alvo": "Degrau no chão"
+            },
+            {
+              "label": "Bench to the side",
+              "x": 0.0766,
+              "y": 0.4521,
+              "width": 0.1141,
+              "height": 0.2021,
+              "risk": false,
+              "feedback": "The bench is off to the side, out of her walkway, so it is not an obstacle here. If she needs to sit, the team checks that it is steady.",
+              "alvo": "Banco ao lado"
+            },
+            {
+              "label": "Rug with a loose corner",
+              "x": 0.6031,
+              "y": 0.7417,
+              "width": 0.1641,
+              "height": 0.0958,
+              "risk": true,
+              "feedback": "A curled rug corner can catch a foot; uneven flooring is a fall hazard for anyone with unsteady balance.",
+              "alvo": "Tapete com a ponta solta"
+            },
+            {
+              "label": "Walker out of reach",
+              "x": 0.8078,
+              "y": 0.525,
+              "width": 0.1688,
+              "height": 0.3729,
+              "risk": true,
+              "feedback": "She relies on her walker for stability, and it was left out of reach; alert the team before she walks toward it and follow facility protocol.",
+              "alvo": "Andador longe da pessoa"
+            }
+          ],
+          "feedbackCorrect": "Yes: you spotted the step, the loose rug, and the out-of-reach walker while leaving the helpful grab bar and bench.",
+          "feedbackIncorrect": "Check the scene again: you either missed a floor hazard or the walker, or tapped a helpful support as a risk.",
+          "help": "Look for tripping hazards and anything that should be within her reach.",
+          "sourceIds": [
+            "who-falls",
+            "pmc-geri-chest"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Ms. Marta",
+          "prompt": "Ms. Marta, an older adult, is on a stretcher, has hearing loss, and has thin skin on her arms. Guide her transfer to the exam table.",
+          "turns": [
+            {
+              "line": "What did you say? I couldn't catch that; it's loud in here.",
+              "options": [
+                {
+                  "label": "I'll repeat it much louder, almost shouting, until you can hear me.",
+                  "correct": false,
+                  "reply": "When people shout, I hear even worse because the sound gets garbled."
+                },
+                {
+                  "label": "I'll step closer, face you directly, and speak more slowly.",
+                  "correct": true,
+                  "reply": "That way I can see your face and follow along much better."
+                },
+                {
+                  "label": "Never mind, a coworker will come explain everything to you later.",
+                  "correct": false,
+                  "reply": "I'd rather understand before anyone starts moving me."
+                }
+              ]
+            },
+            {
+              "line": "My arms have thin skin that tears easily. Please be careful moving me.",
+              "options": [
+                {
+                  "label": "I'll alert the team and we will move you slowly.",
+                  "correct": true,
+                  "reply": "That makes me feel much calmer, thank you."
+                },
+                {
+                  "label": "Don't worry, I'll pull quickly by your arm since that is faster.",
+                  "correct": false,
+                  "reply": "Pulling quickly by my arm really makes me nervous."
+                },
+                {
+                  "label": "Then shift over on your own so nobody touches your skin.",
+                  "correct": false,
+                  "reply": "I can't do it alone; I'm afraid of falling."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You faced her, spoke slowly, protected her fragile skin, and coordinated the move with the team.",
+          "feedbackIncorrect": "Reread the concept: hearing loss calls for facing the patient and speaking slowly, and fragile skin calls for gentle, team-assisted movement.",
+          "help": "How does she hear best, and what keeps thin skin from tearing?",
+          "sourceIds": [
+            "pmc-hearing",
+            "r101-hip"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The whole person before the position",
+        "body": "You treat hearing, vision, skin, and balance as part of positioning, adapt your speech and support, and when a standard position is not possible, describe what you see and ask the team for help.",
+        "line": {
+          "speaker": "caio",
+          "text": "A good position is one the patient can hold safely without getting hurt."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An older adult has trouble hearing. Which approach helps most?",
+          "options": [
+            {
+              "label": "Face them, speak slowly, and avoid shouting",
+              "correct": true,
+              "feedback": "Yes: face the patient, speak slowly without shouting, and confirm they understood."
+            },
+            {
+              "label": "Speak very loudly from across the room",
+              "correct": false,
+              "feedback": "Shouting from a distance distorts speech and hides your face."
+            },
+            {
+              "label": "Speak quickly so the exam finishes sooner",
+              "correct": false,
+              "feedback": "Speaking quickly takes away the time needed to understand."
+            },
+            {
+              "label": "Talk only to their companion without looking at them",
+              "correct": false,
+              "feedback": "They are the patient and deserve a direct explanation."
+            }
+          ],
+          "sourceIds": [
+            "pmc-hearing"
+          ]
+        },
+        {
+          "prompt": "Which room condition increases the fall risk for someone with unsteady balance?",
+          "options": [
+            {
+              "label": "A sturdy grab bar mounted beside the receptor",
+              "correct": false,
+              "feedback": "A sturdy grab bar is a support that helps the patient steady themselves."
+            },
+            {
+              "label": "A rug with a loose corner along the walkway",
+              "correct": true,
+              "feedback": "Yes: a loose rug corner can catch a foot and cause a fall."
+            },
+            {
+              "label": "A bench out of the walkway beside the receptor",
+              "correct": false,
+              "feedback": "A bench out of the walkway provides a place to sit without blocking the path."
+            },
+            {
+              "label": "Good lighting along the path to the receptor",
+              "correct": false,
+              "feedback": "Good lighting helps someone with reduced vision see where they step."
+            }
+          ],
+          "sourceIds": [
+            "who-falls"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: for someone with unsteady balance, keep the walkway clear of...",
+          "item": {
+            "prompt": "Which action helps an older adult with unsteady balance?",
+            "options": [
+              {
+                "label": "Clear loose rugs and obstacles from the path",
+                "correct": true,
+                "feedback": "Yes: a clear path with no loose rugs lowers fall risk."
+              },
+              {
+                "label": "Ask them to hurry so the exam takes less time",
+                "correct": false,
+                "feedback": "Rushing increases the risk of falling."
+              },
+              {
+                "label": "Move their support away so they stay independent",
+                "correct": false,
+                "feedback": "Removing support leaves the patient with nothing to steady themselves."
+              },
+              {
+                "label": "Leave a loose rug down to cushion the floor",
+                "correct": false,
+                "feedback": "A loose rug is a tripping hazard, not protection."
+              }
+            ],
+            "sourceIds": [
+              "who-falls"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An older adult with fragile skin needs to shift position on the table. What do you do?",
+            "options": [
+              {
+                "label": "Pull them quickly by the arm to save time",
+                "correct": false,
+                "feedback": "Pulling by the arm can tear fragile skin."
+              },
+              {
+                "label": "Tell them to turn over quickly on their own",
+                "correct": false,
+                "feedback": "Rushing them raises both fall risk and skin-tear risk."
+              },
+              {
+                "label": "Move them slowly and gently with team help",
+                "correct": true,
+                "feedback": "Yes: moving slowly and gently with team support protects fragile skin."
+              },
+              {
+                "label": "Skip the position change on your own",
+                "correct": false,
+                "feedback": "Dropping a view is not the student's decision; describe the limit and ask the team."
+              }
+            ],
+            "sourceIds": [
+              "r101-hip"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-05",
+      "code": "M27.05",
+      "title": "The Pregnant Patient with an Approved Exam",
+      "objective": "Today you will learn what changes in the exam room once the team approves imaging for a pregnant patient.",
+      "competency": "Dizer o que muda na sala quando a equipe decidiu o exame da gestante: abdome fora do feixe, proteção de contato do serviço, conversa sem promessa.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Paula",
+            "text": "The team explained that I need this exam even though I'm pregnant. Still, I keep thinking about the baby."
+          },
+          {
+            "speaker": "duda",
+            "text": "So the decision is already made. What do I do differently in the room now?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The team made the clinical decision. Your work starts right after that."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at the diagram: what does the field cover, and what does it leave out?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What changes after the decision",
+        "body": "The team decides whether to proceed, delay, or change the exam under facility protocol. Once approved, collimate tightly to the ordered region so the abdomen stays out of the beam. The facility defines contact shielding policy. Explain each step calmly without making promises. If the field seems to reach the abdomen, pause and ask the team for support. In the diagram, the solid field covers only the chest; the dashed field is too wide and reaches the abdomen.",
+        "keyPoints": [
+          "The team decides whether to proceed, delay, or change the exam.",
+          "Tight collimation to the ordered region keeps the abdomen out of the beam.",
+          "The facility sets the contact shielding policy."
+        ],
+        "visual": "gestante-campo-e-feixe"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the earlier lesson on pregnancy, a patient mentions her period is late. What comes before any exposure?",
+          "options": [
+            {
+              "label": "Expose right away because the exam is ordered",
+              "correct": false,
+              "feedback": "Exposing without pausing ignores possible pregnancy, which must go to the team first."
+            },
+            {
+              "label": "Pause and alert the team right away",
+              "correct": true,
+              "feedback": "Yes: pausing and alerting the team always comes before any exposure."
+            },
+            {
+              "label": "Decide on your own whether to go ahead",
+              "correct": false,
+              "feedback": "Deciding to proceed or delay belongs to the team, not the student."
+            },
+            {
+              "label": "Rewrite her answer differently and proceed",
+              "correct": false,
+              "feedback": "Rewording what the patient said alters her report and leaves the question unresolved."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "Remember what any possibility of pregnancy requires before exposure."
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The {{1}} decides whether to proceed, delay, or change the exam, and the {{2}} defines contact shielding.",
+          "answers": [
+            "team",
+            "facility"
+          ],
+          "distractors": [
+            "student",
+            "patient",
+            "companion"
+          ],
+          "feedbackCorrect": "Yes: the team decides on the exam, and the facility defines contact shielding policy.",
+          "feedbackIncorrect": "Think about who makes each decision: not the student, patient, or companion, and contact shielding follows facility policy.",
+          "help": "Who decides on the exam, and who sets contact shielding policy?",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about a pregnant patient whose exam was approved by the team.",
+          "statements": [
+            {
+              "text": "The team decides whether to perform the exam, not the student.",
+              "correct": true,
+              "feedback": "Deciding to proceed, delay, or change the exam belongs to the team."
+            },
+            {
+              "text": "The student can delay the exam on their own just to be cautious.",
+              "correct": false,
+              "feedback": "Delaying is a team decision; the student describes any concern and asks for support."
+            },
+            {
+              "text": "Collimating to the ordered region helps keep the abdomen out of the beam.",
+              "correct": true,
+              "feedback": "Proper positioning and tight collimation are what keep the abdomen out of the beam."
+            },
+            {
+              "text": "Contact shielding policy is identical at every imaging facility.",
+              "correct": false,
+              "feedback": "Contact shielding is defined by each facility, and practices vary across facilities."
+            },
+            {
+              "text": "Explaining calmly what will happen is part of caring for the patient.",
+              "correct": true,
+              "feedback": "A calm explanation supports the patient without making promises outside your role."
+            },
+            {
+              "text": "You can promise the patient that the exam carries zero risk.",
+              "correct": false,
+              "feedback": "Making that promise is outside the student's role; bring her concern to the team."
+            },
+            {
+              "text": "If she asks about her baby, switch the exam to a nonionizing modality.",
+              "correct": false,
+              "feedback": "Changing the exam modality is a team decision, not the student's."
+            }
+          ],
+          "feedbackCorrect": "You separated what belongs to the team, what belongs to facility policy, and what you handle in the room.",
+          "feedbackIncorrect": "Reread the concept: the team decides on the exam, the facility sets contact shielding, and you manage positioning and calm communication.",
+          "help": "For each statement, ask whether it belongs to the team, the facility, or you.",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Paula is positioned for a PA chest radiograph, and the team approved the exam. She asks whether the beam will hit her belly. When you look at the light field, it appears to cover part of her abdomen.",
+          "prompt": "What do you do as a student?",
+          "options": [
+            {
+              "label": "Expose as set, because the team already approved the exam",
+              "correct": false,
+              "feedback": "Approval of the exam never replaces verifying the light field before exposure."
+            },
+            {
+              "label": "Promise Paula that the beam will not reach her baby",
+              "correct": false,
+              "feedback": "Making promises is outside a student's role, especially when the light field appears to cover the abdomen."
+            },
+            {
+              "label": "Pause, describe the light field to the team, and wait",
+              "correct": true,
+              "feedback": "Yes: pause before exposing, describe what you see, and let the team verify the field."
+            },
+            {
+              "label": "Postpone the exam because her belly is inside the field",
+              "correct": false,
+              "feedback": "Postponing is a team decision; you describe the field and ask for support."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "Who verifies a field that looks off, and who decides to postpone an exam?"
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Paula",
+          "prompt": "Paula is pregnant, the team approved her exam, and she is worried about her baby. Guide the conversation without making promises outside your role.",
+          "turns": [
+            {
+              "line": "Are you going ahead with the exam while I'm pregnant? Won't that harm my baby?",
+              "options": [
+                {
+                  "label": "It causes no harm at all, don't worry, I guarantee it.",
+                  "correct": false,
+                  "reply": "You guarantee that so fast? That makes me even more uneasy."
+                },
+                {
+                  "label": "The team approved the exam; I can explain each step.",
+                  "correct": true,
+                  "reply": "Okay, please go ahead and explain what will happen."
+                },
+                {
+                  "label": "If you feel worried, we can cancel the whole exam now.",
+                  "correct": false,
+                  "reply": "Cancel it just like that? I only wanted to understand."
+                }
+              ]
+            },
+            {
+              "line": "Are you going to place a lead apron over my belly?",
+              "options": [
+                {
+                  "label": "Yes, we always put a lead apron over every pregnant patient's belly.",
+                  "correct": false,
+                  "reply": "Always? So there are no exceptions at all?"
+                },
+                {
+                  "label": "No, we never use a lead apron on a pregnant patient's belly.",
+                  "correct": false,
+                  "reply": "Never? A friend told me she wore one during hers."
+                },
+                {
+                  "label": "The facility sets that policy, so I'll check with the team.",
+                  "correct": true,
+                  "reply": "Okay, I'll wait to hear what the team says."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You reassured the patient calmly, routed the exam decision and contact shielding question to the team, and made no promises outside your role.",
+          "feedbackIncorrect": "Reread the concept: the team decides the exam, the facility defines contact shielding, and you explain without promising.",
+          "help": "What should you avoid promising, and what do you bring to the team?",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "After the team's decision",
+        "body": "You know what changes in the room: keep the abdomen out of the beam through positioning and collimation, follow facility contact shielding policy, and speak calmly without promises.",
+        "line": {
+          "speaker": "lia",
+          "text": "The team decides on the exam, and you take care of everything inside the room."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who decides whether to proceed with, delay, or change an exam for a pregnant patient?",
+          "options": [
+            {
+              "label": "The team, following facility protocol",
+              "correct": true,
+              "feedback": "Yes: the decision belongs to the team under facility protocol."
+            },
+            {
+              "label": "The student, after talking with the patient",
+              "correct": false,
+              "feedback": "The student communicates and describes concerns, while the team makes the decision."
+            },
+            {
+              "label": "The patient alone right at exposure time",
+              "correct": false,
+              "feedback": "The patient is part of the conversation, yet does not make the clinical imaging decision alone."
+            },
+            {
+              "label": "The companion, if the patient feels anxious",
+              "correct": false,
+              "feedback": "The companion supports the patient, while the clinical decision belongs to the team."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "prompt": "Paula asks whether the exam is safe for her baby. Which response fits a student's role?",
+          "options": [
+            {
+              "label": "Guarantee that the exam carries no risk",
+              "correct": false,
+              "feedback": "Making guarantees about risk is outside the student's role."
+            },
+            {
+              "label": "Tell her the exam should be canceled",
+              "correct": false,
+              "feedback": "Canceling the exam is a team decision."
+            },
+            {
+              "label": "Explain each step and alert the team",
+              "correct": true,
+              "feedback": "Yes: explain calmly what will happen and bring her question to the team without promising."
+            },
+            {
+              "label": "Change the subject until she forgets",
+              "correct": false,
+              "feedback": "Changing the subject dismisses the patient's concern."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: after the team approves the exam, I keep the abdomen out of the...",
+          "item": {
+            "prompt": "After the team approves the exam, what does protecting the abdomen require of positioning and the field?",
+            "options": [
+              {
+                "label": "Open the field wide so nothing gets clipped",
+                "correct": false,
+                "feedback": "A wide-open field exposes parts that were not ordered."
+              },
+              {
+                "label": "Skip checking the light field at exposure time",
+                "correct": false,
+                "feedback": "Checking the light field remains essential before exposure."
+              },
+              {
+                "label": "Keep the abdomen out of the beam with tight collimation",
+                "correct": true,
+                "feedback": "Yes: proper positioning and tight collimation to the region keep the abdomen out of the beam."
+              },
+              {
+                "label": "Switch the exam if the field looks too large",
+                "correct": false,
+                "feedback": "Changing the exam belongs to the team."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says she will postpone a pregnant patient's exam as a precaution. What do you point out?",
+            "options": [
+              {
+                "label": "Good call; postponing is always the safest choice",
+                "correct": false,
+                "feedback": "Postponing is not always safer, and the decision belongs to the team."
+              },
+              {
+                "label": "Postponing is a team decision, not a student's",
+                "correct": true,
+                "feedback": "Yes: proceeding, delaying, or changing an exam is always a team decision."
+              },
+              {
+                "label": "Postponing works only if the patient agrees",
+                "correct": false,
+                "feedback": "The patient's input matters in the conversation, yet the clinical decision belongs to the team."
+              },
+              {
+                "label": "Swap the exam yourself so she will not delay it",
+                "correct": false,
+                "feedback": "Changing the exam is outside a student's role too."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-06",
+      "code": "M27.06",
+      "title": "Three Patients, Three Adaptations",
+      "objective": "Today you will learn to match each patient to the right adaptation and recognize what remains a team decision.",
+      "competency": "Integrar as adaptações para criança, pessoa idosa e gestante e reconhecer o que é decisão da equipe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated radiography room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Morning shift: a three-year-old boy, an eighty-year-old woman, and a pregnant patient with an approved exam."
+          },
+          {
+            "speaker": "duda",
+            "text": "Three patients, three different needs. I mix up which adaptation goes with whom."
+          },
+          {
+            "speaker": "caio",
+            "text": "Ask one question about each adaptation: what problem does it solve?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's bring all five lessons together."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Each patient, a tailored approach",
+        "body": "Each patient changes the exam room in a distinct way. For a child: adapt your speech to their age, use the gentlest support that works, never use force, and collimate to the region. For an older adult: face them and speak slowly, protect fragile skin, light the room well, and keep the walkway clear. For a pregnant patient: collimate tightly so the abdomen stays out of the beam. In all cases, the team decides whether to proceed, delay, or change the exam, the facility defines contact shielding, and when unsure you pause, describe, and ask for support.",
+        "keyPoints": [
+          "Child: age-matched talk, gentle support, tight collimation.",
+          "Older adult: face-to-face talk, fragile-skin care, clear walkway.",
+          "Pregnant patient: abdomen out of the beam; exam and contact shielding are not student decisions."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, who defines whether contact shielding is used over a pregnant patient's abdomen?",
+          "options": [
+            {
+              "label": "The student, based on how the patient stands",
+              "correct": false,
+              "feedback": "The student manages positioning but does not set contact shielding policy."
+            },
+            {
+              "label": "The patient, right when the exam starts",
+              "correct": false,
+              "feedback": "The patient joins the conversation, yet contact shielding policy is not chosen ad hoc."
+            },
+            {
+              "label": "The companion, if they stay in the room",
+              "correct": false,
+              "feedback": "A companion supports the patient and does not define shielding policy."
+            },
+            {
+              "label": "The facility, through its protocol",
+              "correct": true,
+              "feedback": "Yes: contact shielding is defined by the facility's protocol."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "Remember who sets shielding policy and who decides on the exam."
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each care practice under the patient group it applies to most.",
+          "categories": [
+            "Child",
+            "Older adult",
+            "Pregnant patient"
+          ],
+          "items": [
+            {
+              "label": "Simple sentences, no yes-or-no questions",
+              "category": "Child"
+            },
+            {
+              "label": "Positioning strap or sponge, never force",
+              "category": "Child"
+            },
+            {
+              "label": "Face them, speak slowly, and do not shout",
+              "category": "Older adult"
+            },
+            {
+              "label": "Clear walkway without loose rugs and good light",
+              "category": "Older adult"
+            },
+            {
+              "label": "Keep the abdomen out of the beam via collimation",
+              "category": "Pregnant patient"
+            },
+            {
+              "label": "Bring concerns about the baby to the team",
+              "category": "Pregnant patient"
+            }
+          ],
+          "feedbackCorrect": "You matched each care practice to the patient group whose need it addresses.",
+          "feedbackIncorrect": "Ask what risk each practice addresses: motion, falling, or exposing the abdomen.",
+          "help": "Think about what problem each action solves and who faces that issue.",
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "who-falls",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Ms. Marta has unsteady balance and arrived with the walking aid she relies on, which was left out of reach. Tap that aid.",
+          "diagramId": "idoso-apoios-e-riscos",
+          "regions": [
+            {
+              "label": "Grab bar",
+              "x": 0.325,
+              "y": 0.3235,
+              "width": 0.1391,
+              "height": 0.08,
+              "alvo": "Barra de apoio junto ao receptor"
+            },
+            {
+              "label": "Bench",
+              "x": 0.0766,
+              "y": 0.4521,
+              "width": 0.1141,
+              "height": 0.2021,
+              "alvo": "Banco ao lado"
+            },
+            {
+              "label": "Step",
+              "x": 0.4141,
+              "y": 0.6646,
+              "width": 0.1469,
+              "height": 0.1271,
+              "alvo": "Degrau no chão"
+            },
+            {
+              "label": "Rug",
+              "x": 0.6031,
+              "y": 0.7417,
+              "width": 0.1641,
+              "height": 0.0958,
+              "alvo": "Tapete com a ponta solta"
+            },
+            {
+              "label": "Walker",
+              "x": 0.8078,
+              "y": 0.525,
+              "width": 0.1688,
+              "height": 0.3729,
+              "correct": true,
+              "alvo": "Andador longe da pessoa"
+            }
+          ],
+          "feedbackCorrect": "Yes: her walker was left out of reach; alert the team before she walks toward it and follow facility protocol.",
+          "feedbackIncorrect": "That item is not the walking aid she brought with her. Look for her own aid sitting out of reach.",
+          "help": "Separate room fixtures from the aid she brought with her.",
+          "sourceIds": [
+            "who-falls",
+            "pmc-geri-chest"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "lia",
+          "prompt": "Lia wants to hear how you organize what you tell the team when three patients arrive at once.",
+          "turns": [
+            {
+              "line": "The pregnant patient with an approved exam arrives along with the three-year-old who needs support. Where do you start?",
+              "options": [
+                {
+                  "label": "Take whoever walked in first and figure out the rest afterward.",
+                  "correct": false,
+                  "reply": "So the order depends only on who arrived first."
+                },
+                {
+                  "label": "Ask the team about the order and what each case needs.",
+                  "correct": true,
+                  "reply": "Good, check in with the team before starting."
+                },
+                {
+                  "label": "Handle both alone so you do not interrupt the team now.",
+                  "correct": false,
+                  "reply": "On your own? Tell me how you would manage that."
+                }
+              ]
+            },
+            {
+              "line": "The boy's 80-year-old grandmother wants to hold him, and she feels dizzy. What do you tell the team?",
+              "options": [
+                {
+                  "label": "Tell the team she feels dizzy and let them decide.",
+                  "correct": true,
+                  "reply": "Understood. And while they decide, where does she wait?"
+                },
+                {
+                  "label": "Let her stand and hold him without an apron to keep things fast.",
+                  "correct": false,
+                  "reply": "Standing and without an apron, just to save time?"
+                },
+                {
+                  "label": "Ask her to wait standing in the hallway with no support nearby.",
+                  "correct": false,
+                  "reply": "Standing alone in the hallway? Hmm, think about that."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You brought the exam order and the caregiver's dizziness to the team instead of deciding alone.",
+          "feedbackIncorrect": "Reread the concept: exam priority and caregiver roles are aligned with the team, and someone who feels dizzy does not hold a child without team approval.",
+          "help": "What do you align with the team, and what do you decide on your own?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield",
+            "who-falls"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "An 80-year-old grandfather wants to accompany his three-year-old granddaughter. Judge each statement.",
+          "statements": [
+            {
+              "text": "The team confirms his role and protection before he stays in the room.",
+              "correct": true,
+              "feedback": "True: anyone staying has their role and protection confirmed with the team."
+            },
+            {
+              "text": "If his balance is unsteady, keep his walkway free of loose rugs.",
+              "correct": true,
+              "feedback": "True: a loose rug on the floor is a fall hazard for anyone with unsteady balance."
+            },
+            {
+              "text": "He can hold his granddaughter without a lead apron if it is only brief.",
+              "correct": false,
+              "feedback": "Anyone holding a child wears a lead apron and stays out of the beam, even for a moment."
+            },
+            {
+              "text": "Facing him and speaking slowly helps if he has trouble hearing.",
+              "correct": true,
+              "feedback": "True: facing the person and speaking slowly without shouting helps when hearing is reduced."
+            }
+          ],
+          "feedbackCorrect": "You combined the aligned caregiver role, lead protection, fall safety, and adapted speech.",
+          "feedbackIncorrect": "Reread the concept: confirm role and protection, keep the walkway clear, require an apron for holding, and speak face-to-face slowly.",
+          "help": "He is both a caregiver and an older adult: which practices apply to both roles?",
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "who-falls"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Three patients, one room",
+        "body": "You match each patient to the right adaptation and keep team decisions with the team: deciding on the exam and setting contact shielding policy. When unsure, pause, describe, and ask for support.",
+        "line": {
+          "speaker": "lia",
+          "text": "Adapting means caring for the person in front of you, within what the team decided."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which rule applies to all three patient groups in this unit?",
+          "options": [
+            {
+              "label": "The student switches the exam whenever it seems better",
+              "correct": false,
+              "feedback": "Changing the exam is never the student's decision in any of the three cases."
+            },
+            {
+              "label": "The team decides whether to proceed, delay, or change the exam",
+              "correct": true,
+              "feedback": "Yes: across all three groups, the clinical exam decision belongs to the team."
+            },
+            {
+              "label": "Contact shielding policy is always the same everywhere",
+              "correct": false,
+              "feedback": "Contact shielding is defined by each facility and varies across facilities."
+            },
+            {
+              "label": "Force is the fastest support when someone will not cooperate",
+              "correct": false,
+              "feedback": "Immobilization never uses force."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "prompt": "Which pair matches the patient to the right adaptation?",
+          "options": [
+            {
+              "label": "Older adult with hearing loss: face them, slow down",
+              "correct": true,
+              "feedback": "Yes: facing them and speaking slowly without shouting helps when hearing is reduced."
+            },
+            {
+              "label": "Toddler: ask a yes-or-no question to begin",
+              "correct": false,
+              "feedback": "Yes-or-no questions invite refusal."
+            },
+            {
+              "label": "Pregnant patient: open the field wide just in case",
+              "correct": false,
+              "feedback": "A wide-open field exposes parts outside the exam order."
+            },
+            {
+              "label": "Older adult with thin skin: pull by the arm",
+              "correct": false,
+              "feedback": "Pulling by the arm can tear fragile skin."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "r101-hip"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: when in doubt, I pause, describe, and...",
+          "item": {
+            "prompt": "When you are unsure about one of these patients, what is the student's step?",
+            "options": [
+              {
+                "label": "Decide on your own to save time in the room",
+                "correct": false,
+                "feedback": "Deciding on your own bypasses the team."
+              },
+              {
+                "label": "Wait for the concern to pass without telling anyone",
+                "correct": false,
+                "feedback": "Uncertainty does not resolve itself, and waiting can put the patient at risk."
+              },
+              {
+                "label": "Pause, describe what you see, and ask the team",
+                "correct": true,
+                "feedback": "Yes: pausing, describing, and asking for support is the student's step."
+              },
+              {
+                "label": "Go ahead with the exam and note the question later",
+                "correct": false,
+                "feedback": "Going ahead leaves the concern unaddressed until after exposure."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An infant arrives with their father, who pulls the strap tight \"just to be sure.\" What do you do?",
+            "options": [
+              {
+                "label": "Leave it, because the father knows his child best",
+                "correct": false,
+                "feedback": "The father is involved, yet a strap may never restrict breathing or circulation."
+              },
+              {
+                "label": "Tighten it more so the infant cannot move at all",
+                "correct": false,
+                "feedback": "Tightening uses force and can restrict the infant's breathing."
+              },
+              {
+                "label": "Ask him to loosen the strap and alert the team",
+                "correct": true,
+                "feedback": "Yes: loosen it and alert the team, because a strap must never squeeze tightly."
+              },
+              {
+                "label": "Remove the strap and hold the infant without an apron",
+                "correct": false,
+                "feedback": "Holding without a lead apron exposes the person holding."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
