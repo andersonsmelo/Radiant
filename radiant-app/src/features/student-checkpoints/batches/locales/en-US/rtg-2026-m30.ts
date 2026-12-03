@@ -7,7 +7,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m30",
   "contentVersion": "rtg-2026-m30-v1",
   "locale": "en-US",
-  "materialSha256": "6905fd89a18425147ee6568f27220b53f94dc57f99d7edd91913d62e6a0b487b",
+  "materialSha256": "fd616c7e4162eefe7c633672029ea8f2b2c93e95efca1f119d5c8961c77e0504",
   "presentation": {
     "title": "Bone Densitometry and Body Composition",
     "description": "Explore DXA: dual energy levels, measured regions, repeatable positioning, what spoils measurements, whole-body scans, and serial comparison without interpreting.",

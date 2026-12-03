@@ -7,7 +7,7 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m28",
   "contentVersion": "rtg-2026-m28-v1",
   "locale": "en-US",
-  "materialSha256": "4fa4c71f444d23d2fa6b497231a9c1740766673ef6a0b6a32ea26abd2f0711fe",
+  "materialSha256": "b03a907ab23cbbe2b39a35dca90e35d070392b8ca7cf5d73a1a1ab02ba634b20",
   "presentation": {
     "title": "Cross-Sectional Anatomy II: Body and Spine",
     "description": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting.",
@@ -786,17 +786,17 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-05:i2:a": {
             "label": "Image A",
             "explanation": "Right. The reference archive classifies this scan as sagittal: the body is seen from the side and the spine forms a bright curved row off-center.",
-            "imageAlt": "Tomografia em tons de cinza, em formato vertical e estreito. Uma coluna de estruturas claras e arredondadas corre de cima para baixo, curvando-se na parte inferior. Não há marcações de texto visíveis."
+            "imageAlt": "Grayscale CT image in a narrow portrait format. A column of bright, rounded structures runs from top to bottom, curving at the lower end. There are no visible text markers."
           },
           "option:rtg-2026:m28:aula-05:i2:b": {
             "label": "Image B",
             "explanation": "The reference archive classifies this scan as axial: the torso forms an oval, with the lungs as two dark areas and the spine at the back.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto, em formato horizontal. Dois campos escuros grandes ladeiam uma massa clara central, e há a letra P no canto inferior esquerdo. Não há outras marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark fields flank a bright central mass, and there is a letter P in the lower left corner. There are no other text markers."
           },
           "option:rtg-2026:m28:aula-05:i2:c": {
             "label": "Image C",
             "explanation": "The reference archive classifies this scan as coronal: the body is seen from the front in a tall image, with the spine centered and similar sides.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto. O tronco aparece de frente, da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background. The trunk is seen from the front, from the base of the chest to the hips, with the bright spine in the center. There are no text markers."
           }
         }
       },
@@ -869,12 +869,12 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-05:i5:a": {
             "label": "Image D",
             "explanation": "The reference archive classifies this scan as axial: the torso is an oval with the spine in back and dark lung areas along the edges.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto, em formato horizontal. Uma silhueta oval do corpo ocupa a imagem, e há a letra P no canto inferior esquerdo. Não há outras marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. An oval outline of the body fills the image, and there is a letter P in the lower left corner. There are no other text markers."
           },
           "option:rtg-2026:m28:aula-05:i5:b": {
             "label": "Image E",
             "explanation": "Right. The reference archive classifies this scan as coronal: the body is seen from the front, with a centered vertical spine and similar sides.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto. O tronco aparece de frente, da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background. The trunk is seen from the front, from the base of the chest to the hips, with the bright spine in the center. There are no text markers."
           }
         }
       },
@@ -962,12 +962,12 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-06:i2:a": {
             "label": "Image A",
             "explanation": "This slice is lower: the dark lung areas have shrunk toward the edges because the slice sits closer to the diaphragm.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto, em formato horizontal. Uma silhueta oval do corpo ocupa a imagem, e há a letra P no canto inferior esquerdo. Não há outras marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. An oval outline of the body fills the image, and there is a letter P in the lower left corner. There are no other text markers."
           },
           "option:rtg-2026:m28:aula-06:i2:b": {
             "label": "Image B",
             "explanation": "Right: the two dark lung areas are much larger, meaning this slice is farther above the diaphragm and higher in the body.",
-            "imageAlt": "Tomografia em tons de cinza sobre fundo preto, em formato horizontal. Dois campos escuros grandes ladeiam uma massa clara central, e há a letra P no canto inferior esquerdo. Não há outras marcações de texto."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark fields flank a bright central mass, and there is a letter P in the lower left corner. There are no other text markers."
           }
         }
       },

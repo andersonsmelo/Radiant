@@ -7,7 +7,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m25",
   "contentVersion": "rtg-2026-m25-v1",
   "locale": "en-US",
-  "materialSha256": "0b08b8db6dbf700ccc5ee5a979aaa9227aeffeb34b185090095d90e9a0ccc6e2",
+  "materialSha256": "d36bc8c676eee316ee04732be7d6c30596bf070786e260cd89c2f32b82534ba6",
   "presentation": {
     "title": "Skull, Facial Bones, Portable, and Trauma",
     "description": "Name skull bones, reference lines, and sinuses, distinguish frontal from lateral skull radiographs, and organize bedside and trauma exams with the team leading.",

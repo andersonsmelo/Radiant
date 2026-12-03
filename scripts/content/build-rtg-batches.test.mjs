@@ -133,6 +133,27 @@ test('os lotes versionados no app estão em dia com as aulas-fonte do repositór
   assert.deepEqual(await staleRtgFiles(files), []);
 });
 
+test('o lote en-US usa o texto alternativo do idioma e o lote pt-BR não muda um byte', async () => {
+  const source = name => readFile(new URL(`../../content-manifest/rtg-2026/aulas/${name}`, import.meta.url), 'utf8').then(JSON.parse);
+  const images = await readRtgImages();
+  const figuras = await readFiguras();
+  const pt = [{ file: 'm28.json', doc: await source('m28.json') }];
+  const en = imageAlts => ({ 'en-US': { units: [{ file: 'm28.json', doc: structuredClone(enDoc) }], presentations: {}, imageAlts } });
+  const enDoc = await source('en-US/m28.json');
+  const imageAlts = Object.fromEntries(images.map(image => [image.id, `EN ${image.id}`]));
+
+  const built = renderRtgBatches(pt, images, figuras, en(imageAlts));
+  const enLot = built.files.get('locales/en-US/rtg-2026-m28.ts');
+  const used = [...enLot.matchAll(/"imageAlt": "([^"]*)"/g)].map(match => match[1]);
+  assert.equal(used.length, 7);
+  assert.deepEqual(used.filter(alt => !alt.startsWith('EN image:rtg-2026:m28:')), []);
+  assert.equal(built.files.get('rtg-2026-m28.ts'), renderRtgBatches(pt, images, figuras).files.get('rtg-2026-m28.ts'));
+  assert.equal(built.files.get('rtgImages.ts'), renderRtgBatches(pt, images, figuras).files.get('rtgImages.ts'));
+
+  // Imagem usada sem texto em inglês reprova a unidade: nunca cai no português.
+  assert.throws(() => renderRtgBatches(pt, images, figuras, en({})), /rtg-contract-en-US:m28\.json/);
+});
+
 test('gera overlays en-US, valida paridade e recusa divergência de gabarito', () => {
   const ptDoc = fixture();
   const enDoc = fixture();

@@ -7,7 +7,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "en-US",
-  "materialSha256": "552c12cc45a1c1445f0d0246f022e9e54e6c3e21ba135e1f38a3c826d5c11edf",
+  "materialSha256": "913f6777242f343f40bffa4e576bde104173db3f4a9ee6b4fbbc5a029ac1b307",
   "presentation": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
     "description": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team.",
@@ -773,17 +773,17 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m29:aula-05:i2:a": {
             "label": "Image A",
             "explanation": "In Image A, motion blurred the contours. Look for signal loss with concentrated brightness around it.",
-            "imageAlt": "Corte axial do encéfalo em tons de cinza, com contornos internos pouco definidos e faixas difusas."
+            "imageAlt": "Axial slice of the brain in grayscale, with poorly defined internal outlines and diffuse bands."
           },
           "option:rtg-2026:m29:aula-05:i2:b": {
             "label": "Image B",
             "explanation": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas.",
-            "imageAlt": "Corte sagital de um ombro em tons de cinza, com áreas muito claras agrupadas ao redor de pontos escuros."
+            "imageAlt": "Sagittal slice of a shoulder in grayscale, with very bright areas clustered around dark spots."
           },
           "option:rtg-2026:m29:aula-05:i2:c": {
             "label": "Image C",
             "explanation": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wrap-around.",
-            "imageAlt": "Duas imagens em tons de cinza de uma esfera de teste. Na primeira, há um contorno arredondado isolado. Na segunda, partes claras da esfera aparecem em bordas opostas."
+            "imageAlt": "Two grayscale images of a test sphere. In the first, there is a single rounded outline. In the second, bright parts of the sphere appear at opposite edges."
           }
         }
       },
@@ -966,12 +966,12 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m29:aula-06:i2:a": {
             "label": "Image A",
             "explanation": "Look closely at the brain outline on both images. On Image B it is more blurred.",
-            "imageAlt": "Corte sagital do encéfalo em tons de cinza. Linhas escuras de vários sulcos se distinguem do tecido cinza ao redor."
+            "imageAlt": "Sagittal slice of the brain in grayscale. The dark lines of several sulci stand out from the surrounding gray tissue."
           },
           "option:rtg-2026:m29:aula-06:i2:b": {
             "label": "Image B",
             "explanation": "That is it. On Image B, motion made the contours less sharp.",
-            "imageAlt": "Corte sagital do encéfalo em tons de cinza. Vários sulcos se confundem com as regiões cinzas vizinhas."
+            "imageAlt": "Sagittal slice of the brain in grayscale. Several sulci blend into the neighboring gray regions."
           }
         }
       },

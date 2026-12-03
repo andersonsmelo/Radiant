@@ -7,7 +7,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m08",
   "contentVersion": "rtg-2026-m08-v1",
   "locale": "en-US",
-  "materialSha256": "bdc20ebb9e5edcb90d2e63a6c7a18713a00b1c2ba04bc53d5f233c29f9519069",
+  "materialSha256": "5c3852d1ac7fd7ae35baa53978f7b4ba18746b2a05e6505474eb38f6d8861653",
   "presentation": {
     "title": "Chest, Abdomen, and Head",
     "description": "Connect anatomy to basic chest, abdominal, and skull projections. Check breathing, rotation, and coverage, and learn to adapt safely from the order through image review.",
@@ -89,12 +89,12 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m08:aula-01:i2:a": {
             "label": "Radiograph A",
             "explanation": "The collection identifies this as posteroanterior. The patient faces the receptor and the beam enters through the back. Think about what changes with a side-to-side beam.",
-            "imageAlt": "Radiografia do tórax em tons de cinza, em formato vertical. Nos cantos superiores há as marcações de texto Dx, à esquerda de quem olha, e Sin, à direita."
+            "imageAlt": "Grayscale chest radiograph in portrait format. The upper corners carry the text markers Dx, on the viewer’s left, and Sin, on the right."
           },
           "option:rtg-2026:m08:aula-01:i2:b": {
             "label": "Radiograph B",
             "explanation": "The collection identifies this as a lateral chest radiograph. The beam crosses the chest from side to side, the arms are raised, and the thoracic spine is visible.",
-            "imageAlt": "Radiografia do tórax em tons de cinza, em formato vertical. Não há marcações de texto visíveis."
+            "imageAlt": "Grayscale chest radiograph in portrait format. There are no visible text markers."
           }
         }
       },

@@ -7,7 +7,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m23",
   "contentVersion": "rtg-2026-m23-v1",
   "locale": "en-US",
-  "materialSha256": "d6320dbde782c37b0dead0b8588257ea9776ac977514b8e4d657aaec874d4415",
+  "materialSha256": "917aab231cc01f1ff681f198e8787f36997a04f84a5d1104527705f78e64f6ba",
   "presentation": {
     "title": "Critical Image Reading and Repeat Analysis",
     "description": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images.",
