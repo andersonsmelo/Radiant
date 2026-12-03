@@ -265,8 +265,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A6 | A | A5, B5 | **aceita** em 2026-12-03 (PR 112, rascunho, `36f688ab`): PR 111 juntada, m10 a m16 em inglês, 24 unidades no catálogo; `loop validate` 15/15 e run fechado pelo Opus 5.5 na EUA-A6b |
 | EUA-A6b | A | A6 | **aceita** em 2026-12-03: run `run-1796086939480-25bbb62d` fechado; o primeiro ciclo caiu por `node_modules` ausente, o segundo passou |
 | EUA-B6 | B | B5 | **aceita com ressalva** em 2026-12-03 (PR 113, `150b0b56`): m25 a m32 em inglês com os lotes, glossário com as 48 linhas da EUA-A5 e 38 novas, 11 divergências entre faixas listadas; 12 textos alternativos de imagem saem em português em m28 e m29 |
-| EUA-A7 | A | A6, B6 | prompt enviado em 2026-12-03; junta a PR 113, traduz `s-ir`, `s-md`, `s-mn`, `s-od` e leva ao inglês os textos alternativos das imagens e as descrições de diagramas |
-| EUA-B7a | B | B6 | prompt enviado em 2026-12-03; traduz `s-rm`, `s-rt`, `s-tc`, `s-us`, créditos e licenças das imagens em inglês e os termos da EUA-A6 no glossário |
+| EUA-A7 | A | A6, B6 | **aceita** em 2026-12-03 (PR 114, rascunho, `3b5af28b`): PR 113 juntada, `s-ir`, `s-md`, `s-mn`, `s-od` em inglês (36 unidades no catálogo), texto alternativo das 22 imagens e descrição dos 89 diagramas em inglês; saldo da guarda 173 → 83 em 14 arquivos |
+| EUA-B7a | B | B6 | **aceita** em 2026-12-03 (PR 115, aberta pelo controlador, `8c2fee83`): `s-rm`, `s-rt`, `s-tc`, `s-us` em inglês, notas de autoria dos créditos em inglês, glossário com os termos da EUA-A6 e das 4 unidades; mais 11 divergências entre faixas |
+| EUA-A8 | A | A7, B7a | prompt enviado em 2026-12-03; junta a PR 115 (40 unidades em inglês), sobe o prazo dos dois gates do app para 300 s e revisa sem editar as 20 unidades traduzidas pela faixa B |
+| EUA-B8r | B | A7 | prompt enviado em 2026-12-03; revisa sem editar as 20 unidades traduzidas pela faixa A e monta a tabela única de divergências para o tecnólogo |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -368,6 +370,20 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | A matriz de conformidade não tem linha para a Alabama HB 161, que o Google Play lista entre as leis de idade em loja; o e-mail não dá data | e-mail do Google Play | EUA-B7a acrescenta a linha à matriz, com fonte primária e data |
 | A matriz cobre só os EUA, e o Radiant para Android já está publicado no Brasil: a partir de janeiro de 2027 o Google Play compartilha indicadores de idade pela API Play Age Signals para todos os usuários no Brasil (ECA Digital). Não depende do lançamento nos EUA | e-mail do Google Play | EUA-B7a acrescenta a linha: o Radiant (13+, estudantes e profissionais de radiologia) entra no alcance da lei? Se entrar, o que deve fazer com o sinal? A resposta vai ao advogado (D4), junto com a D11 |
 | A linha do Google Play na matriz cita a API para Texas, Utah, Louisiana e Califórnia; a versão 0.0.5 vale no mundo todo e traz um método que diz se o compartilhamento obrigatório se aplica ao usuário. O app não usa a API (0 ocorrências no código) e o Google não exige o uso | e-mail do Google Play | EUA-B7a atualiza a linha; sem mudança na 1ª onda, que é só iOS (D7) |
+
+### Achados da rodada 7 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| `app-quality` e `app-test` passaram a 4 s e 6 s do prazo de 180 s com a máquina livre; na faixa B o `app-quality` estourou uma vez | EUA-A7, EUA-B7a | dono autorizou em 2026-12-03 subir os dois para 300 s na pilha dos EUA; EUA-A8 aplica |
+| Eram 14 textos alternativos em português, não 12: a m08 tinha 2 | EUA-A7 | resolvido na EUA-A7 |
+| Descrição dos diagramas: o português ficou no `alt` de cada figura gerada e a guarda deixou de contar `ui/diagrams/specs/`; o inglês está em `diagramCopy.ts`, com teste que exige uma entrada por diagrama | EUA-A7 | aceito pelo controlador: mexer em 89 arquivos gerados para mover o português não compra nada |
+| Há dois textos em inglês por imagem: o resumo da tela de créditos (`creditsMetadata.ts`) e a tradução inteira das aulas (`rtgImageAlt.ts`) | EUA-A7 | EUA-A9 decide se unifica |
+| Título da unidade difere entre o mapa da trilha (`unidades-en-US.json`) e a aula, por exemplo "Nuclear Medicine Deep Dive" e "Nuclear Medicine in Depth" | EUA-A7 | EUA-A8 lista todos; correção na rodada seguinte |
+| 23 divergências de termo entre as faixas (11 da EUA-B6, 11 da EUA-B7a e `manikin` ou `mannequin`) | EUA-B6, EUA-B7a, EUA-A7 | EUA-B8r monta a tabela única; tecnólogo (D5) decide |
+| Três figuras têm duas URLs unidas por " e " em `sourcePage`; o link "ver origem" abre um endereço inválido, também em português | EUA-B7a | defeito anterior ao lançamento nos EUA; EUA-A9 |
+| O `gh` do Antigravity falhou por certificado TLS e a PR não foi aberta | EUA-B7a | controlador abriu a PR 115; se repetir, o executor relata e o controlador abre |
+| Nenhuma figura tem palavra em português desenhada; a busca não enxerga letra convertida em contorno | EUA-A7 | conferência visual na EUA-A9, no simulador |
 
 ## 6. O que o pedido não citava e entrou no plano
 
