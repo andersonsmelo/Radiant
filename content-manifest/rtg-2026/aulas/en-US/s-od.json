@@ -1,0 +1,2407 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-od",
+    "code": "S-OD",
+    "title": "Dental Radiography",
+    "summary": "Teeth and dental arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and protection, always within what a trainee is allowed to do."
+  },
+  "sources": [
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de proteção (justificação, otimização, limites, exposição médica, mulheres grávidas, área controlada, monitoração); consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: papéis, acompanhantes, EPI, monitoração, sinalização, qualidade, rejeitos; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dois identificadores sem o número do quarto; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "fda-ada-2012",
+      "title": "Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure",
+      "publisher": "FDA e ADA",
+      "url": "https://www.fda.gov/media/84818/download",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Documento de 2012 consultado para fatos, sem reprodução de texto. As orientações sobre avental e protetor de tireoide foram atualizadas depois, ver a página da ADA."
+    },
+    {
+      "id": "ada-raios-x-2024",
+      "title": "X-rays/Radiographs",
+      "publisher": "American Dental Association",
+      "url": "https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/x-rays-radiographs",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "rondon-2014",
+      "title": "Common positioning errors in panoramic radiography: A review",
+      "publisher": "Imaging Science in Dentistry (Rondon, Pereira, do Nascimento)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972400",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto sob CC BY-NC 3.0; consultado para fatos, sem reprodução de texto nem de figuras."
+    },
+    {
+      "id": "vanacker-2019",
+      "title": "A reject analysis of cone-beam CTs in under-aged patients",
+      "publisher": "Dentomaxillofacial Radiology (Van Acker et al.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6476357",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para o uso do menor campo de visão compatível com a aplicação clínica, aplicando critérios do SEDENTEXCT."
+    },
+    {
+      "id": "hpa-crce-010-2010",
+      "title": "Guidance on the Safe Use of Dental Cone Beam CT (Computed Tomography) Equipment, HPA-CRCE-010",
+      "publisher": "Health Protection Agency (Reino Unido)",
+      "url": "https://www.scottishdental.nhs.scot/wp-content/uploads/2014/10/HPA-CRCE-010_for_website.pdf",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Documento de 2010 consultado para a comparação de doses e o papel do campo de visão, sem reprodução de texto."
+    },
+    {
+      "id": "teachme-dentition",
+      "title": "The Dentition",
+      "publisher": "TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/head/other/child-adult-dentition",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa consultada para coroa, raiz, ápice, grupos dentários e arcadas, sem reprodução de texto."
+    },
+    {
+      "id": "cleveland-dental-xrays",
+      "title": "Dental X-Rays",
+      "publisher": "Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para o que mostram as radiografias interproximal, periapical, oclusal e panorâmica, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-od-01",
+      "code": "S-OD.01",
+      "title": "Teeth and Arches on the Image",
+      "objective": "Today you'll learn to name the tooth groups and supporting structures in an image description.",
+      "competency": "Nomear grupos dentários e estruturas de suporte numa descrição.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I asked to see a dental radiograph and all I saw were light and dark patches. Where do I start?"
+          },
+          {
+            "speaker": "lia",
+            "text": "With vocabulary. Without the names, you can't describe anything."
+          },
+          {
+            "speaker": "caio",
+            "text": "And describing is what we do. Say what's there, without making up a story."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Names That Organize a Description",
+        "body": "Each tooth has a crown and a root. The tip of the root is the apex, and the bone around the root supports the tooth. The upper arch belongs to the maxilla; the lower arch, to the mandible. The incisors are in front; the canines sit at the corners of the mouth. Behind the canines come the premolars and, at the back of the mouth, the molars. On the image, we describe what appears: which group, which arch, which side of the patient. Saying what it means for the person's health isn't the role of whoever operates the equipment.",
+        "keyPoints": [
+          "The apex is the tip of the root; the bone around it supports the tooth.",
+          "From front to back: incisors, canines, premolars, and molars.",
+          "Describe the image using the patient's side, without interpreting."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the collimation lesson (M06.04), you saw what collimation does. Which option describes this adjustment?",
+          "options": [
+            {
+              "label": "Restrict the beam to the area of interest.",
+              "correct": true,
+              "feedback": "Yes: collimation limits the beam to the region of interest, and the dose follows."
+            },
+            {
+              "label": "Enlarge the beam to cover the whole face.",
+              "correct": false,
+              "feedback": "That's the opposite of collimation. Go back to what the adjustment does to the irradiated area."
+            },
+            {
+              "label": "Swap the receptor for a slower one.",
+              "correct": false,
+              "feedback": "The receptor is a different part of the system. Collimation works on the beam."
+            },
+            {
+              "label": "Ask the patient to hold still.",
+              "correct": false,
+              "feedback": "Holding still helps sharpness, but it isn't collimation. Think about the size of the beam."
+            }
+          ],
+          "help": "To collimate is to limit. Limit what?",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each structure to its description.",
+          "pairs": [
+            {
+              "left": "Apex",
+              "right": "Tip of the tooth root"
+            },
+            {
+              "left": "Root",
+              "right": "Part of the tooth that sits inside the bone"
+            },
+            {
+              "left": "Mandible",
+              "right": "Bone of the lower arch"
+            },
+            {
+              "left": "Maxilla",
+              "right": "Bone of the upper arch"
+            }
+          ],
+          "feedbackCorrect": "You matched each name to its place, from the root to the arches.",
+          "feedbackIncorrect": "Check again: work from the bottom up, from the tip of the root to the bones of both arches.",
+          "help": "Two of the structures are bones. Which one is on top?",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence with words from the bank.",
+          "text": "The tip of the root is called the {{1}}, and the bone of the lower arch is the {{2}}.",
+          "answers": [
+            "apex",
+            "mandible"
+          ],
+          "distractors": [
+            "pulp",
+            "maxilla",
+            "crown",
+            "ligament"
+          ],
+          "feedbackCorrect": "The apex is the tip of the root, and the mandible is the lower bone.",
+          "feedbackIncorrect": "Reread the concept: one word names the tip of the root and the other names the bone of the lower arch. The maxilla is the upper one.",
+          "help": "Where does the root end? And which bone is on the bottom?",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A mock description mentions the teeth behind the canines on the patient's right side. Which groups are included?",
+          "options": [
+            {
+              "label": "Only the incisors.",
+              "correct": false,
+              "feedback": "The incisors are in front, before the canines. Go back to the order of the groups."
+            },
+            {
+              "label": "Premolars and molars.",
+              "correct": true,
+              "feedback": "Yes: behind the canines come the premolars and, at the back, the molars."
+            },
+            {
+              "label": "Incisors and premolars.",
+              "correct": false,
+              "feedback": "The premolars are behind the canines, but the incisors are in front. Check again."
+            },
+            {
+              "label": "Only the apices of the teeth.",
+              "correct": false,
+              "feedback": "The apex is part of a tooth, not a group of teeth. Look for the groups."
+            }
+          ],
+          "help": "Think about the order of the groups, from the front to the back of the mouth.",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, Lia shows a mock image and asks you to describe it out loud to practice the vocabulary.",
+          "prompt": "On a mock image, there's a dark area next to the apex of a lower molar on the patient's left side. Which statement only describes?",
+          "options": [
+            {
+              "label": "The lower molar on the patient's left side has an infection.",
+              "correct": false,
+              "feedback": "That's a diagnosis, and it isn't your call. Describe what you see."
+            },
+            {
+              "label": "This tooth needs a root canal right now.",
+              "correct": false,
+              "feedback": "Recommending treatment isn't the operator's role. Go back to describing location and appearance."
+            },
+            {
+              "label": "This tooth should be pulled today.",
+              "correct": false,
+              "feedback": "Deciding on care isn't your role. Check again what a description includes."
+            },
+            {
+              "label": "Dark area next to the molar apex, patient's left side.",
+              "correct": true,
+              "feedback": "You described location and appearance without drawing any conclusion."
+            }
+          ],
+          "help": "Describing means saying where and how something appears, not why.",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describe with the Right Names",
+        "body": "Now you can name the apex, root, mandible, and maxilla, put the tooth groups in order from front to back, and describe without interpreting. Interpreting the image belongs to whoever holds that responsibility.",
+        "line": {
+          "speaker": "lia",
+          "text": "The right name, the patient's side, and no conclusions. That's already a good description."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a description, what is the tip of a tooth root called?",
+          "options": [
+            {
+              "label": "Apex",
+              "correct": true,
+              "feedback": "Yes: the apex is the tip of the root."
+            },
+            {
+              "label": "Crown",
+              "correct": false,
+              "feedback": "The crown is the part opposite the root. Check where the tip of the root is."
+            },
+            {
+              "label": "Maxilla",
+              "correct": false,
+              "feedback": "The maxilla is a bone, not part of a tooth. Look for a part of the root."
+            },
+            {
+              "label": "Incisor",
+              "correct": false,
+              "feedback": "An incisor is a group of teeth, not a part of a tooth. Go back to the concept."
+            }
+          ],
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "prompt": "Which two tooth groups sit behind the canines in the arch?",
+          "options": [
+            {
+              "label": "Incisors and molars",
+              "correct": false,
+              "feedback": "The molars are at the back, but the incisors are in front of the canines."
+            },
+            {
+              "label": "Incisors and apices",
+              "correct": false,
+              "feedback": "An apex isn't a tooth group, and the incisors are in front."
+            },
+            {
+              "label": "Premolars and molars",
+              "correct": true,
+              "feedback": "Yes: the premolars and molars sit behind the canines."
+            },
+            {
+              "label": "Mandible and maxilla",
+              "correct": false,
+              "feedback": "Those are the bones of the arches, not tooth groups."
+            }
+          ],
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the lower arch belongs to the…",
+          "item": {
+            "prompt": "Teeth sit in either the upper or the lower arch. Which bone forms the upper arch?",
+            "options": [
+              {
+                "label": "The mandible",
+                "correct": false,
+                "feedback": "The mandible forms the lower arch. Go back to the position."
+              },
+              {
+                "label": "The maxilla",
+                "correct": true,
+                "feedback": "Yes: the maxilla forms the upper arch."
+              },
+              {
+                "label": "The apex",
+                "correct": false,
+                "feedback": "The apex is the tip of a tooth root. It isn't a bone of the arch."
+              },
+              {
+                "label": "The pulp",
+                "correct": false,
+                "feedback": "The pulp is inside the tooth, and it isn't a bone."
+              }
+            ],
+            "sourceIds": [
+              "teachme-dentition"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a mock description, which sentence names a location without interpreting?",
+            "options": [
+              {
+                "label": "The bone on the patient's right side is diseased.",
+                "correct": false,
+                "feedback": "Saying something is diseased is interpreting. Describe the location."
+              },
+              {
+                "label": "The molar root needs to be treated.",
+                "correct": false,
+                "feedback": "Recommending treatment isn't the operator's role."
+              },
+              {
+                "label": "The molar on the patient's right side is going to fall out.",
+                "correct": false,
+                "feedback": "That's a prognosis, and it isn't your call."
+              },
+              {
+                "label": "Bone around the root, patient's right side.",
+                "correct": true,
+                "feedback": "You named the location without drawing any conclusion."
+              }
+            ],
+            "sourceIds": [
+              "teachme-dentition"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-02",
+      "code": "S-OD.02",
+      "title": "Dental Imaging Equipment",
+      "objective": "Today you'll learn to tell the intraoral, panoramic, and cone-beam units apart by what each one produces.",
+      "competency": "Distinguir aparelho intraoral, panorâmico e tomógrafo de feixe cônico pelo que cada um produz.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "There are three units here, and they're all for dentistry. Why don't they always use the same one?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Because each one gives a different image. Careful: the facility orders the exam, not us."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So let's sort out what each unit produces."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three Units, Three Images",
+        "body": "The intraoral unit uses a receptor inside the mouth and shows a few teeth in detail. The panoramic unit is extraoral: it rotates around the head and records the teeth and jaws in a flat image. Cone-beam CT (CBCT) produces a three-dimensional image of the mandible and facial structures, used in oral surgery, orthodontics, and endodontics. Which unit to use for each patient is the facility's decision, not the student's.",
+        "keyPoints": [
+          "Intraoral: a few teeth, in detail.",
+          "Panoramic: teeth and jaws in a flat image.",
+          "Cone-beam: a three-dimensional image."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the geometry lesson (M06.01), you saw the parts of the system. Which part receives the radiation that passes through the patient and forms the image?",
+          "options": [
+            {
+              "label": "The image receptor.",
+              "correct": true,
+              "feedback": "Yes: the receptor records the radiation that passed through the patient."
+            },
+            {
+              "label": "The collimator.",
+              "correct": false,
+              "feedback": "The collimator limits the beam before it reaches the patient. The receptor is on the other side."
+            },
+            {
+              "label": "The unit's tube head.",
+              "correct": false,
+              "feedback": "The tube head produces and emits the beam. It doesn't record the image."
+            },
+            {
+              "label": "The protective apron.",
+              "correct": false,
+              "feedback": "The apron is protection, not image capture. Go back to the parts of the system."
+            }
+          ],
+          "help": "Think about what sits on the opposite side from the beam.",
+          "sourceIds": [
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each feature into the unit it describes.",
+          "categories": [
+            "Intraoral",
+            "Panoramic",
+            "Cone-beam"
+          ],
+          "items": [
+            {
+              "label": "Receptor inside the mouth",
+              "category": "Intraoral"
+            },
+            {
+              "label": "Shows a few teeth in detail",
+              "category": "Intraoral"
+            },
+            {
+              "label": "Flat image of the teeth and jaws together",
+              "category": "Panoramic"
+            },
+            {
+              "label": "Rotates around the head, outside the mouth",
+              "category": "Panoramic"
+            },
+            {
+              "label": "Three-dimensional image of the face",
+              "category": "Cone-beam"
+            },
+            {
+              "label": "Delivers a volume rather than a flat image",
+              "category": "Cone-beam"
+            }
+          ],
+          "feedbackCorrect": "Each feature ended up with the unit that produces it.",
+          "feedbackIncorrect": "Ask about each item: is the image small and detailed, flat and wide, or three-dimensional?",
+          "help": "Which unit delivers a volume rather than a flat image?",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A mock order calls for a three-dimensional image of the mandible and face. Which unit produces this kind of image?",
+          "options": [
+            {
+              "label": "The intraoral unit.",
+              "correct": false,
+              "feedback": "The intraoral unit shows a few teeth in a flat image. Check again what each one produces."
+            },
+            {
+              "label": "The panoramic unit.",
+              "correct": false,
+              "feedback": "The panoramic unit makes a wide, flat image. Look for the unit that delivers a volume."
+            },
+            {
+              "label": "Cone-beam CT.",
+              "correct": true,
+              "feedback": "Yes: it's the unit that produces a three-dimensional image."
+            },
+            {
+              "label": "No dental unit does.",
+              "correct": false,
+              "feedback": "Cone-beam CT exists precisely for this. Go back to the concept."
+            }
+          ],
+          "help": "Look for the word three-dimensional.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge, a simulated patient, sees the three units and wonders how they differ.",
+          "prompt": "In the simulation, Mr. Jorge asks, \"Why don't they just do the CT scan for everything?\" Which answer is the most appropriate for you to give?",
+          "options": [
+            {
+              "label": "Say that CT is always the best option.",
+              "correct": false,
+              "feedback": "That isn't true, and the choice isn't yours. Go back to what each unit produces."
+            },
+            {
+              "label": "Explain what each one does and who orders it.",
+              "correct": true,
+              "feedback": "You informed without deciding: the dentist and the facility choose the exam."
+            },
+            {
+              "label": "Promise him he'll have the CT scan tomorrow.",
+              "correct": false,
+              "feedback": "You don't choose the exam. The dentist orders it, through the facility."
+            },
+            {
+              "label": "Say you don't know and change the subject.",
+              "correct": false,
+              "feedback": "Avoiding the question doesn't help. You can explain what each unit produces."
+            }
+          ],
+          "help": "You explain the unit; someone else orders the exam.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Which statement about the panoramic unit is accurate?",
+          "options": [
+            {
+              "label": "It's intraoral and uses a receptor inside the patient's mouth.",
+              "correct": false,
+              "feedback": "The intraoral unit is the one that uses a receptor inside the mouth. Go back to the difference."
+            },
+            {
+              "label": "It produces a three-dimensional image of the face.",
+              "correct": false,
+              "feedback": "That's cone-beam CT. Check again."
+            },
+            {
+              "label": "It shows a single tooth, in more detail and as a volume.",
+              "correct": false,
+              "feedback": "A volume comes from cone-beam CT, and a few teeth in detail comes from the intraoral unit. The panoramic image is wide and flat."
+            },
+            {
+              "label": "It's extraoral and records the arches in a flat image.",
+              "correct": true,
+              "feedback": "Yes: the panoramic unit stays outside the mouth and shows both arches in a flat image."
+            }
+          ],
+          "help": "It rotates around the head.",
+          "sourceIds": [
+            "cleveland-dental-xrays"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What Each Unit Produces",
+        "body": "You can now tell the intraoral, panoramic, and cone-beam units apart by what each one delivers, and you know the choice of unit belongs to the facility.",
+        "line": {
+          "speaker": "caio",
+          "text": "If you know what each unit delivers, you can explain it better to the patient. And you leave the decision to the people responsible for it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which unit records the teeth and jaws in a flat image while rotating around the head?",
+          "options": [
+            {
+              "label": "The intraoral unit",
+              "correct": false,
+              "feedback": "The intraoral unit uses a receptor in the mouth and shows a few teeth."
+            },
+            {
+              "label": "The panoramic unit",
+              "correct": true,
+              "feedback": "Yes: it's extraoral and records both arches."
+            },
+            {
+              "label": "The cone-beam unit",
+              "correct": false,
+              "feedback": "That one makes a three-dimensional image."
+            },
+            {
+              "label": "None of the three",
+              "correct": false,
+              "feedback": "The panoramic unit does exactly that. Go back to the concept."
+            }
+          ],
+          "sourceIds": [
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "prompt": "You're asked for a three-dimensional image of the facial structures. Which unit produces it?",
+          "options": [
+            {
+              "label": "The intraoral unit",
+              "correct": false,
+              "feedback": "The intraoral unit delivers a flat image of a few teeth."
+            },
+            {
+              "label": "The panoramic unit",
+              "correct": false,
+              "feedback": "The panoramic image is flat, even though it's wide."
+            },
+            {
+              "label": "The patient's lead apron",
+              "correct": false,
+              "feedback": "An apron is protection, not an imaging unit."
+            },
+            {
+              "label": "Cone-beam CT",
+              "correct": true,
+              "feedback": "Yes: cone-beam CT delivers the volume."
+            }
+          ],
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the intraoral unit shows a few teeth, with…",
+          "item": {
+            "prompt": "Which unit uses the receptor inside the mouth?",
+            "options": [
+              {
+                "label": "The intraoral unit",
+                "correct": true,
+                "feedback": "Yes: the name says it all, the receptor goes inside the mouth."
+              },
+              {
+                "label": "The panoramic unit",
+                "correct": false,
+                "feedback": "It's extraoral; it stays outside the mouth."
+              },
+              {
+                "label": "The cone-beam unit",
+                "correct": false,
+                "feedback": "That one is also external, and it delivers a volume."
+              },
+              {
+                "label": "All three",
+                "correct": false,
+                "feedback": "Only one of them uses a receptor inside the mouth."
+              }
+            ],
+            "sourceIds": [
+              "cleveland-dental-xrays"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A patient's question about which exam to have comes to you. What do you do?",
+            "options": [
+              {
+                "label": "I choose the unit I think is most suitable.",
+                "correct": false,
+                "feedback": "The choice isn't yours. The dentist orders the exam."
+              },
+              {
+                "label": "I swap the unit on the order for another one I prefer.",
+                "correct": false,
+                "feedback": "Changing the order on your own is outside your role."
+              },
+              {
+                "label": "I explain each unit's role and take the question to the dentist.",
+                "correct": true,
+                "feedback": "You guided the patient without deciding, and took the choice to the right person."
+              },
+              {
+                "label": "I say any unit works for any case.",
+                "correct": false,
+                "feedback": "Each unit delivers a different image. Go back to the concept."
+              }
+            ],
+            "sourceIds": [
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-03",
+      "code": "S-OD.03",
+      "title": "Intraoral Radiography",
+      "objective": "Today you'll learn to tell periapical, bitewing, and occlusal radiographs apart by purpose and region.",
+      "competency": "Diferenciar periapical, interproximal e oclusal pela finalidade e pela região.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The order says \"bitewing.\" Is that the same as periapical?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Same unit, different types. What does each one show?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's sort them by purpose and region."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three Types, Three Purposes",
+        "body": "In dentistry, the bitewing radiograph shows the surfaces between neighboring teeth, the sides that touch. It's usually taken on the back teeth. The periapical radiograph shows the tooth with the tip of the root and the surrounding bone. The occlusal radiograph covers an area of the arch and can be used, for example, to locate the position of a tooth. Which type to take for each patient is the decision of the dentist and the facility. You don't swap one type for another.",
+        "keyPoints": [
+          "Bitewing: surfaces between neighboring teeth.",
+          "Periapical: root and surrounding bone.",
+          "Occlusal: locate the position of a tooth."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the protection lesson (M04.05), you saw the idea of keeping exposure as low as reasonably achievable. Which action fits that idea?",
+          "options": [
+            {
+              "label": "Take only the images on the order.",
+              "correct": true,
+              "feedback": "Yes: no extra images on your own initiative."
+            },
+            {
+              "label": "Take one more image, just to be safe.",
+              "correct": false,
+              "feedback": "An extra image increases exposure without an order. Go back to the idea from the lesson."
+            },
+            {
+              "label": "Repeat the image until it looks nice.",
+              "correct": false,
+              "feedback": "Repeating on your own increases the dose. Check the facility's protocol."
+            },
+            {
+              "label": "Enlarge the beam so nothing is missed.",
+              "correct": false,
+              "feedback": "A larger beam exposes more tissue than needed. Think about limiting."
+            }
+          ],
+          "help": "The idea is to cut what isn't necessary.",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each type of radiograph to its purpose.",
+          "pairs": [
+            {
+              "left": "Bitewing",
+              "right": "Show the surfaces between neighboring teeth"
+            },
+            {
+              "left": "Periapical",
+              "right": "Show the tip of the root and the surrounding bone"
+            },
+            {
+              "left": "Occlusal",
+              "right": "Locate the position of a tooth"
+            },
+            {
+              "left": "Panoramic",
+              "right": "Show the teeth and jaws in a flat image"
+            }
+          ],
+          "feedbackCorrect": "You matched each type to the purpose it serves.",
+          "feedbackIncorrect": "Reread the three purposes in the concept. The panoramic radiograph came up in the previous lesson, along with what it usually shows.",
+          "help": "One of them is about surfaces that touch.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "The mock order asks for an image of the surfaces between two neighboring back teeth. Which type serves this purpose?",
+          "options": [
+            {
+              "label": "Periapical.",
+              "correct": false,
+              "feedback": "The periapical radiograph shows the tip of the root and the bone. Go back to the purpose of the bitewing."
+            },
+            {
+              "label": "Occlusal.",
+              "correct": false,
+              "feedback": "The occlusal radiograph locates the position of a tooth. That isn't the focus here."
+            },
+            {
+              "label": "Bitewing.",
+              "correct": true,
+              "feedback": "Yes: it shows the surfaces between neighboring teeth."
+            },
+            {
+              "label": "None of them.",
+              "correct": false,
+              "feedback": "One of the three serves this purpose. Reread the concept."
+            }
+          ],
+          "help": "Look for the word between.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence with words from the bank.",
+          "text": "The {{1}} radiograph shows the surfaces between neighboring teeth, and the {{2}} radiograph shows the tip of the root and the surrounding bone.",
+          "answers": [
+            "bitewing",
+            "periapical"
+          ],
+          "distractors": [
+            "panoramic",
+            "tomographic",
+            "occlusal"
+          ],
+          "feedbackCorrect": "Bitewing for the surfaces between teeth, periapical for the root and bone.",
+          "feedbackIncorrect": "Reread the concept: one word is about sides that touch and the other is about the tip of the root.",
+          "help": "One starts with bite; the other, with peri.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, Ms. Marta, a mock patient, arrives with an order for a bitewing radiograph. As she sits down, she says the root of one tooth is bothering her.",
+          "prompt": "The mock order says bitewing, but the patient points to a root that's bothering her. What do you do?",
+          "options": [
+            {
+              "label": "I switch to a periapical, since she pointed to the root.",
+              "correct": false,
+              "feedback": "Switching the type means choosing the exam. That isn't your role."
+            },
+            {
+              "label": "I do what the order says and take her complaint to the dentist.",
+              "correct": true,
+              "feedback": "Yes: you follow the order and take the complaint to the person who decides."
+            },
+            {
+              "label": "I take both, just to be safe.",
+              "correct": false,
+              "feedback": "An extra image without an order increases exposure. Go back to the limits of your role."
+            },
+            {
+              "label": "I dismiss the complaint and move on.",
+              "correct": false,
+              "feedback": "The complaint is information the team needs to receive. Take it to the dentist."
+            }
+          ],
+          "help": "You don't choose the exam, but you can pass along information.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Each Type Has Its Purpose",
+        "body": "Now you can tell bitewing, periapical, and occlusal radiographs apart by purpose, and you know the dentist decides the type of radiograph, not you.",
+        "line": {
+          "speaker": "lia",
+          "text": "When the order names the type, you know what to expect from the image. Someone else changes the type."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which type of radiograph shows the tooth with the tip of the root and the surrounding bone?",
+          "options": [
+            {
+              "label": "Bitewing",
+              "correct": false,
+              "feedback": "That one shows the surfaces between neighboring teeth."
+            },
+            {
+              "label": "Occlusal",
+              "correct": false,
+              "feedback": "That one is used, for example, to locate the position of a tooth."
+            },
+            {
+              "label": "Periapical",
+              "correct": true,
+              "feedback": "Yes: it includes the tip of the root and the bone."
+            },
+            {
+              "label": "None of them works",
+              "correct": false,
+              "feedback": "One of them serves this purpose. Reread the concept."
+            }
+          ],
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "prompt": "Which type shows the surfaces between neighboring teeth, such as those of the back teeth?",
+          "options": [
+            {
+              "label": "Bitewing",
+              "correct": true,
+              "feedback": "Yes: it shows the sides that touch."
+            },
+            {
+              "label": "Periapical",
+              "correct": false,
+              "feedback": "That one shows the tip of the root."
+            },
+            {
+              "label": "Occlusal",
+              "correct": false,
+              "feedback": "That one locates the position of a tooth."
+            },
+            {
+              "label": "Wide panoramic",
+              "correct": false,
+              "feedback": "That one is wide, covering the teeth and jaws together."
+            }
+          ],
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: a bitewing shows the surfaces between…",
+          "item": {
+            "prompt": "Which purpose fits the occlusal radiograph?",
+            "options": [
+              {
+                "label": "See the surfaces between neighboring teeth",
+                "correct": false,
+                "feedback": "That's the purpose of the bitewing."
+              },
+              {
+                "label": "Locate the position of a tooth",
+                "correct": true,
+                "feedback": "Yes: that's one of the uses of the occlusal radiograph."
+              },
+              {
+                "label": "See only the tip of the root",
+                "correct": false,
+                "feedback": "That's the purpose of the periapical radiograph."
+              },
+              {
+                "label": "Always replace the panoramic",
+                "correct": false,
+                "feedback": "One doesn't always replace the other. Each has its purpose."
+              }
+            ],
+            "sourceIds": [
+              "fda-ada-2012",
+              "cleveland-dental-xrays"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate asks you to change the type of radiograph on the order because she thinks another is better. What do you do?",
+            "options": [
+              {
+                "label": "I change it, because she has more time in the room.",
+                "correct": false,
+                "feedback": "Time in the room doesn't replace the order. Go back to your role."
+              },
+              {
+                "label": "I take both, to please my classmate.",
+                "correct": false,
+                "feedback": "An extra image without an order increases exposure."
+              },
+              {
+                "label": "I ignore the suggestion and say nothing.",
+                "correct": false,
+                "feedback": "You can take the suggestion to the person who orders the exam."
+              },
+              {
+                "label": "I follow the order and take the suggestion to the dentist.",
+                "correct": true,
+                "feedback": "Yes: any change depends on the person who orders the exam."
+              }
+            ],
+            "sourceIds": [
+              "fda-ada-2012",
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-04",
+      "code": "S-OD.04",
+      "title": "Panoramic Imaging: Positioning and Errors",
+      "objective": "Today you'll learn to link a head positioning error to the effect it causes on the panoramic image.",
+      "competency": "Relacionar erro de posição da cabeça ao efeito na imagem.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The panoramic image came out with a shadow over the upper teeth. Is the unit broken?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Hardly ever. Patient positioning explains a lot."
+          },
+          {
+            "speaker": "lia",
+            "text": "Which positioning error produces that shadow? That's what we're going to learn."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Positioning and Its Effect on the Image",
+        "body": "In panoramic imaging, the position of the head changes the image. Chin raised: the palate casts a shadow over the roots of the upper teeth. Tongue away from the palate: a dark band appears next to the tips of those roots. Head turned to one side: the two sides come out different. Movement during the exposure: blurred areas and steps along the lower border of the mandible. Head in front of the focal trough: blurred, narrow front teeth. If the image comes out like that, you describe it and take it to the team; repeating it is the facility's decision.",
+        "keyPoints": [
+          "Chin raised: palate shadow over the upper roots.",
+          "Tongue away from the palate: dark band at the root tips.",
+          "If the image has an error, describe it and take it to the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the motion and sharpness lesson (M06.05), you saw what motion causes. What happens to the image if the patient moves during the exposure?",
+          "options": [
+            {
+              "label": "The image gets lighter, without blurring.",
+              "correct": false,
+              "feedback": "Moving doesn't lighten the image. Go back to the effect of motion."
+            },
+            {
+              "label": "The image gets sharper.",
+              "correct": false,
+              "feedback": "Sharpness drops when there's motion; it doesn't increase."
+            },
+            {
+              "label": "Nothing changes in the image.",
+              "correct": false,
+              "feedback": "Motion during the exposure changes the image. Go back to the lesson."
+            },
+            {
+              "label": "The image comes out blurred.",
+              "correct": true,
+              "feedback": "Yes: motion blurs the image."
+            }
+          ],
+          "help": "Think of a photo taken with a shaky hand.",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each positioning error to its effect on the image.",
+          "pairs": [
+            {
+              "left": "Chin raised",
+              "right": "Palate shadow over the upper roots"
+            },
+            {
+              "left": "Tongue away from the palate",
+              "right": "Dark band at the tips of the upper roots"
+            },
+            {
+              "left": "Head turned to one side",
+              "right": "The two sides come out different"
+            },
+            {
+              "left": "Movement during exposure",
+              "right": "Blurred areas and steps along the mandible border"
+            }
+          ],
+          "feedbackCorrect": "You matched each positioning error to the effect it leaves.",
+          "feedbackIncorrect": "Check again: each error leaves its own mark, one in the shadow, one in the dark band, one in symmetry, and one in sharpness.",
+          "help": "The palate is on top. Which error casts its shadow?",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, a mock patient's panoramic image comes up on the screen. Over the roots of the upper teeth there's a light band, like a shadow.",
+          "prompt": "The mock image shows the palate shadow over the roots of the upper teeth. What do you do?",
+          "options": [
+            {
+              "label": "I describe what I see and notify the team.",
+              "correct": true,
+              "feedback": "Yes: you described the finding and took it to the team, which decides what comes next."
+            },
+            {
+              "label": "I retake the image myself, right away.",
+              "correct": false,
+              "feedback": "Repeating is the facility's decision, and it exposes the patient again. Notify the team."
+            },
+            {
+              "label": "I delete the image and move on.",
+              "correct": false,
+              "feedback": "Deleting hides the problem. Describe it and take it to the team."
+            },
+            {
+              "label": "I write the report saying what's in the roots.",
+              "correct": false,
+              "feedback": "The report isn't yours to write, and the shadow may be hiding the region."
+            }
+          ],
+          "help": "Describing and notifying isn't the same as deciding.",
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "On the mock image, the front teeth appear blurred and narrow. Which positioning error is most likely?",
+          "options": [
+            {
+              "label": "The head was behind the focal trough.",
+              "correct": false,
+              "feedback": "Behind it, the front teeth come out widened, not narrow. Check the direction."
+            },
+            {
+              "label": "The tongue was away from the palate.",
+              "correct": false,
+              "feedback": "That leaves a dark band at the root tips, not narrowing."
+            },
+            {
+              "label": "The head was in front of the focal trough.",
+              "correct": true,
+              "feedback": "Yes: in that position, the front teeth come out blurred and narrow."
+            },
+            {
+              "label": "The chin was raised.",
+              "correct": false,
+              "feedback": "A raised chin leaves the palate shadow, not narrowing."
+            }
+          ],
+          "help": "Narrow and blurred: was the head in front of or behind the focal trough?",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Decide whether each statement about errors on the mock panoramic image is true or false.",
+          "statements": [
+            {
+              "text": "The palate shadow over the upper roots can come from a raised chin.",
+              "correct": true,
+              "feedback": "True: with the chin raised, the palate appears over the upper roots."
+            },
+            {
+              "text": "A dark band at the upper root tips can come from a tongue away from the palate.",
+              "correct": true,
+              "feedback": "True: the air between the tongue and the palate leaves the dark band."
+            },
+            {
+              "text": "With the head behind the focal trough, the front teeth come out narrow.",
+              "correct": false,
+              "feedback": "False: behind it, the front teeth come out widened. Narrow is the effect of the head being in front."
+            },
+            {
+              "text": "If the image has an error, you repeat it on your own.",
+              "correct": false,
+              "feedback": "False: repeating is the facility's decision, made after review with the team."
+            }
+          ],
+          "feedbackCorrect": "You sorted out the effects and remembered that repeating isn't your decision.",
+          "feedbackIncorrect": "Reread the concept: each error has its own effect, and the decision to repeat belongs to the facility.",
+          "help": "Which error makes a tooth narrow, and which makes it wide?",
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "From Position to Effect",
+        "body": "Now you can link a raised chin, the tongue away from the palate, a turned head, and motion to their effects on the image, and you take the finding to the team instead of deciding alone.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Position and effect go together. And the decision to repeat stays with the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A mock panoramic image shows the palate shadow over the upper roots. Which positioning error typically causes this?",
+          "options": [
+            {
+              "label": "Head turned to one side",
+              "correct": false,
+              "feedback": "That makes the two sides different, not a shadow on top."
+            },
+            {
+              "label": "Movement during exposure",
+              "correct": false,
+              "feedback": "That blurs the image and leaves steps, not the palate shadow."
+            },
+            {
+              "label": "Tongue resting on the palate",
+              "correct": false,
+              "feedback": "A tongue resting on the palate is the goal; it prevents the dark band."
+            },
+            {
+              "label": "Chin raised",
+              "correct": true,
+              "feedback": "Yes: the palate appears over the upper roots."
+            }
+          ],
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "prompt": "A mock panoramic image comes out with blurred areas and steps along the border of the mandible. What do you do?",
+          "options": [
+            {
+              "label": "I repeat the image right away to fix it.",
+              "correct": false,
+              "feedback": "Repeating is the facility's decision, and it exposes the patient again."
+            },
+            {
+              "label": "I describe it and notify the team, without repeating.",
+              "correct": true,
+              "feedback": "Yes: you described it, and the decision to repeat stayed with the facility."
+            },
+            {
+              "label": "I save the image as is, without telling anyone.",
+              "correct": false,
+              "feedback": "Saving it without telling anyone leaves the problem unaddressed."
+            },
+            {
+              "label": "I fix the image in the room's software.",
+              "correct": false,
+              "feedback": "Fixing it on your own isn't your role."
+            }
+          ],
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: chin raised, shadow of the…",
+          "item": {
+            "prompt": "Which error leaves a dark band next to the tips of the upper tooth roots?",
+            "options": [
+              {
+                "label": "The chin tipped down",
+                "correct": false,
+                "feedback": "That error causes other effects, not this dark band."
+              },
+              {
+                "label": "A poorly placed apron",
+                "correct": false,
+                "feedback": "The apron doesn't change the dark band at the roots."
+              },
+              {
+                "label": "The tongue away from the palate",
+                "correct": true,
+                "feedback": "Yes: the air between the tongue and the palate leaves the band."
+              },
+              {
+                "label": "The patient's eyes left open",
+                "correct": false,
+                "feedback": "Open eyes have nothing to do with this band."
+              }
+            ],
+            "sourceIds": [
+              "rondon-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a mock panoramic image, the patient's two sides come out different. Which positioning error fits?",
+            "options": [
+              {
+                "label": "The head turned to one side",
+                "correct": true,
+                "feedback": "Yes: turning the head makes the two sides different."
+              },
+              {
+                "label": "The chin raised",
+                "correct": false,
+                "feedback": "That error leaves the palate shadow, not asymmetry."
+              },
+              {
+                "label": "The tongue resting on the palate",
+                "correct": false,
+                "feedback": "That's the goal; it doesn't cause asymmetry."
+              },
+              {
+                "label": "The patient holding still",
+                "correct": false,
+                "feedback": "Holding still is the goal; it doesn't cause asymmetry."
+              }
+            ],
+            "sourceIds": [
+              "rondon-2014"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-05",
+      "code": "S-OD.05",
+      "title": "Cone-Beam CT",
+      "objective": "Today you'll learn to explain what the field of view changes in dose and in the image.",
+      "competency": "Explicar o que muda do campo de visão para a dose e para a imagem.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The order has a large field of view for just one tooth. Isn't that overkill?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question, but the facility sets the protocol. What you need to know is what the field changes."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Then let's see what it changes in the dose and in the image."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Field of View: How Much Fits in the Volume",
+        "body": "The field of view (FOV) is the size of the volume that cone-beam CT records. The dose from this exam can range from a few times to dozens of times that of a standard panoramic radiograph, and the ADA identifies CBCT as a major contributor to diagnostic radiation in dentistry. That's why you use the smallest field compatible with the clinical application. Large fields tend to be reserved for areas beyond the teeth and the bone that supports them. The dose ranges of small and large fields overlap: they depend on the unit. The facility sets the field, not the student.",
+        "keyPoints": [
+          "Smallest field compatible with the clinical application.",
+          "The dose from cone-beam CT can be much higher than from a panoramic.",
+          "The facility sets the field."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the CT lesson (M10), you saw what sets CT apart from plain radiography. Which option describes it?",
+          "options": [
+            {
+              "label": "The image is always two-dimensional.",
+              "correct": false,
+              "feedback": "Two dimensions describes plain radiography. CT delivers a volume."
+            },
+            {
+              "label": "The image is three-dimensional.",
+              "correct": true,
+              "feedback": "Yes: CT delivers a volume rather than a flat image."
+            },
+            {
+              "label": "It doesn't use ionizing radiation.",
+              "correct": false,
+              "feedback": "It does use it. Go back to the basics of CT."
+            },
+            {
+              "label": "It works with no patient in the room.",
+              "correct": false,
+              "feedback": "The patient has to be in the room for the image to exist. Check again."
+            }
+          ],
+          "help": "Flat on one side, volume on the other.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence with words from the bank.",
+          "text": "In cone-beam CT, you use the {{1}} field compatible with the clinical application to {{2}} the dose.",
+          "answers": [
+            "smallest",
+            "reduce"
+          ],
+          "distractors": [
+            "largest",
+            "increase",
+            "equalize"
+          ],
+          "feedbackCorrect": "The smallest field compatible with the application reduces the dose.",
+          "feedbackIncorrect": "Reread the concept: the field is as small as possible for the application, and the goal is a low dose.",
+          "help": "The less volume recorded, the less unnecessary exposure.",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all the accurate statements about the field of view.",
+          "options": [
+            {
+              "label": "Large fields are usually reserved for areas beyond the teeth.",
+              "correct": true,
+              "feedback": "Right: large fields tend to be reserved for areas beyond the teeth."
+            },
+            {
+              "label": "The operator enlarges the field whenever in doubt, just to be safe.",
+              "correct": false,
+              "feedback": "Enlarging the field because of doubt exposes more tissue. Doubts go to the team."
+            },
+            {
+              "label": "You use the smallest field compatible with the application.",
+              "correct": true,
+              "feedback": "Right: smaller field, less unnecessary exposure."
+            },
+            {
+              "label": "The dose from CBCT can be much higher than from a standard panoramic.",
+              "correct": true,
+              "feedback": "Right: it can be much higher, which is why the field matters."
+            },
+            {
+              "label": "A small field always gives a lower dose, on any unit.",
+              "correct": false,
+              "feedback": "Dose ranges overlap between field sizes. It depends on the unit."
+            }
+          ],
+          "feedbackCorrect": "You selected what's accurate and left out what isn't.",
+          "feedbackIncorrect": "Reread the concept: the smallest compatible field, overlapping doses, and a CBCT dose higher than a panoramic.",
+          "help": "Which statement promises something \"on any unit\"?",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, the mock cone-beam CT order specifies a large field to evaluate a single tooth.",
+          "prompt": "In the simulation, the order has a large field for just one tooth. You think the field is excessive. What do you do?",
+          "options": [
+            {
+              "label": "I reduce the field on my own, right away.",
+              "correct": false,
+              "feedback": "Changing the protocol without guidance isn't your role."
+            },
+            {
+              "label": "I enlarge the field, just to be sure of the image.",
+              "correct": false,
+              "feedback": "That exposes more tissue than the order calls for. Take your doubt to the supervisor."
+            },
+            {
+              "label": "I run the scan and raise my doubt with her later.",
+              "correct": false,
+              "feedback": "Doubts come before the exposure, because afterward it can't be undone."
+            },
+            {
+              "label": "I describe my doubt to the supervisor and wait.",
+              "correct": true,
+              "feedback": "Yes: you took your doubt to the person who sets the protocol."
+            }
+          ],
+          "help": "Doubts about the protocol come before the exposure.",
+          "sourceIds": [
+            "vanacker-2019",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Ms. Marta asks whether the CT scan gives the same dose as the panoramic. Which answer is appropriate?",
+          "options": [
+            {
+              "label": "Say it can be much higher and that the facility decides.",
+              "correct": true,
+              "feedback": "Yes: accurate information, with no promises beyond the protocol."
+            },
+            {
+              "label": "Say it's exactly the same as the panoramic dose.",
+              "correct": false,
+              "feedback": "The dose can be much higher. Go back to the difference."
+            },
+            {
+              "label": "Say CT never harms anyone.",
+              "correct": false,
+              "feedback": "No exposure is risk-free. Go back to the concept."
+            },
+            {
+              "label": "Say she gets to choose the CT field herself.",
+              "correct": false,
+              "feedback": "The facility sets the field, not the patient."
+            }
+          ],
+          "help": "Be honest and inform without deciding for the facility.",
+          "sourceIds": [
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What the Field Changes",
+        "body": "Now you can explain that the field is the size of the volume, that the smallest compatible field reduces exposure, and that the facility sets the protocol.",
+        "line": {
+          "speaker": "lia",
+          "text": "The field of view is something you discuss with whoever sets the protocol, not something you adjust on your own."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What rule guides the choice of field in cone-beam CT?",
+          "options": [
+            {
+              "label": "The smallest field compatible with the application",
+              "correct": true,
+              "feedback": "Yes: smaller field, less unnecessary exposure."
+            },
+            {
+              "label": "The largest field available, to be safe",
+              "correct": false,
+              "feedback": "That exposes more tissue than necessary."
+            },
+            {
+              "label": "Whatever field the patient asks for on the spot",
+              "correct": false,
+              "feedback": "The facility sets the field."
+            },
+            {
+              "label": "Always the same field, for any order",
+              "correct": false,
+              "feedback": "The field follows the clinical application."
+            }
+          ],
+          "sourceIds": [
+            "vanacker-2019"
+          ]
+        },
+        {
+          "prompt": "Which statement about the dose from cone-beam CT is accurate?",
+          "options": [
+            {
+              "label": "It's always lower than that of a standard panoramic.",
+              "correct": false,
+              "feedback": "The dose can be much higher, not lower."
+            },
+            {
+              "label": "It equals that of an intraoral image in every case.",
+              "correct": false,
+              "feedback": "There's no such equivalence. The dose depends on the unit and the protocol."
+            },
+            {
+              "label": "There is none, because it's a 3D image.",
+              "correct": false,
+              "feedback": "There is a dose. It's ionizing radiation."
+            },
+            {
+              "label": "It can be much higher than a panoramic.",
+              "correct": true,
+              "feedback": "Yes: it can be much higher than that of a conventional radiograph."
+            }
+          ],
+          "sourceIds": [
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: smallest compatible field, less…",
+          "item": {
+            "prompt": "Who sets the field of view in the simulation?",
+            "options": [
+              {
+                "label": "The student, based on experience",
+                "correct": false,
+                "feedback": "A student in training doesn't set the field."
+              },
+              {
+                "label": "The facility, by protocol",
+                "correct": true,
+                "feedback": "Yes: the student doesn't set the field."
+              },
+              {
+                "label": "The patient, by preference",
+                "correct": false,
+                "feedback": "The patient doesn't set the protocol."
+              },
+              {
+                "label": "The manufacturer, always",
+                "correct": false,
+                "feedback": "The manufacturer provides instructions, but the protocol belongs to the facility."
+              }
+            ],
+            "sourceIds": [
+              "vanacker-2019",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "What should you do when a field looks too large for the order?",
+            "options": [
+              {
+                "label": "Reduce the field yourself, right away",
+                "correct": false,
+                "feedback": "Changing the protocol on your own isn't your role."
+              },
+              {
+                "label": "Expose first and raise the doubt later",
+                "correct": false,
+                "feedback": "After the exposure, it can't be undone."
+              },
+              {
+                "label": "Describe the doubt and wait",
+                "correct": true,
+                "feedback": "Yes: the doubt goes to the team before the exposure."
+              },
+              {
+                "label": "Enlarge the field to capture everything",
+                "correct": false,
+                "feedback": "That increases unnecessary exposure."
+              }
+            ],
+            "sourceIds": [
+              "vanacker-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-06",
+      "code": "S-OD.06",
+      "title": "Protection in Dental Imaging",
+      "objective": "Today you'll learn to apply justification, collimation, and barriers, and to follow the facility's protocol for patient shielding.",
+      "competency": "Aplicar justificação, colimação e barreiras, e seguir o protocolo do serviço para proteções do paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I read that one organization recommends an apron and collar, and another no longer does. Who do I believe?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Both exist. In the room, the facility's protocol applies. If you're ever unsure, call me."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's see what justification requires and where each thing applies."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Justify, Limit, Protect",
+        "body": "Every procedure calls for justification, optimization, and dose limitation. Unjustified exposure shouldn't happen, including exposing a classmate for practice. Guidance on lead aprons and thyroid shields varies: follow the facility's protocol and, if in doubt, call the team. In intraoral imaging, the patient holds the receptor, with a holder when possible; the operator doesn't hold it. To keep a patient still, use an immobilization device; failing that, an instructed, protected, willing adult, never a pregnant person. Avoid a child if someone else can help. This lesson's check: order on file, patient shielding, collimation to the receptor, the exposure position set by the facility, and exposure with the supervisor present.",
+        "keyPoints": [
+          "An exposure without justification shouldn't happen, not even for practice.",
+          "Patient shielding: follow the facility's protocol.",
+          "Helper: an instructed adult volunteer, never a pregnant person."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the justification lesson (M04.05), you saw a condition for any exposure. What is it?",
+          "options": [
+            {
+              "label": "Having a patient available.",
+              "correct": false,
+              "feedback": "Having a patient available isn't a justification. Go back to the condition."
+            },
+            {
+              "label": "Having the unit turned on.",
+              "correct": false,
+              "feedback": "A unit that's turned on doesn't justify anything. Justification comes first."
+            },
+            {
+              "label": "Having a justification.",
+              "correct": true,
+              "feedback": "Yes: without a justification, the exposure shouldn't happen."
+            },
+            {
+              "label": "Having a classmate ask for it.",
+              "correct": false,
+              "feedback": "A classmate's request doesn't justify an exposure. Check the condition."
+            }
+          ],
+          "help": "Think about what has to exist before you expose anyone.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the check in the order taught in this lesson.",
+          "items": [
+            "Confirm that the exam order is on file",
+            "Check patient shielding according to the facility's protocol",
+            "Check that the beam is collimated to the receptor size",
+            "Go to the exposure position set by the facility",
+            "Expose only with the supervisor present"
+          ],
+          "feedbackCorrect": "You followed the check: order, shielding, collimation, position, and exposure. This applies to this lesson; each facility sets its own.",
+          "feedbackIncorrect": "Rebuild the sequence: each card depends on the one before it. The exposure comes last, under supervision.",
+          "help": "The exposure is the last step.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the simulation, Ms. Marta, a mock patient, compares this facility with another one she went to before.",
+          "prompt": "Ms. Marta asks, \"At the other office they used a shield on my neck. Aren't you going to use one here?\" Which answer is the most appropriate?",
+          "options": [
+            {
+              "label": "Say the shield is always required, everywhere you go.",
+              "correct": false,
+              "feedback": "You'd be stating a rule on your own. Go back to the lesson: what applies here is the facility's protocol."
+            },
+            {
+              "label": "Say the facility follows a protocol and call the supervisor.",
+              "correct": true,
+              "feedback": "Yes: guidance varies, and you follow the facility's protocol."
+            },
+            {
+              "label": "Say the shield is never needed, anywhere.",
+              "correct": false,
+              "feedback": "That would also be a rule coming from you. The answer points to the facility's protocol."
+            },
+            {
+              "label": "Ask her to decide whether to use it.",
+              "correct": false,
+              "feedback": "The decision isn't the patient's or yours. Follow the facility's protocol."
+            }
+          ],
+          "help": "The answer points to the protocol.",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, a mock child patient needs help to stay still. The mother, who says she's pregnant, wants to hold the child.",
+          "prompt": "In the simulation, a child's pregnant mother offers to hold her son during the radiograph. What do you do?",
+          "options": [
+            {
+              "label": "I let her, because she offered to help herself.",
+              "correct": false,
+              "feedback": "Her offer doesn't change the precaution: a pregnant person doesn't take on this role."
+            },
+            {
+              "label": "I let her, as long as she wears a protective apron.",
+              "correct": false,
+              "feedback": "The apron doesn't cancel the precaution. A pregnant person doesn't take on this role."
+            },
+            {
+              "label": "I ask the child to hold the receptor alone.",
+              "correct": false,
+              "feedback": "That doesn't solve the problem of keeping him still. Call the team."
+            },
+            {
+              "label": "I don't let her hold him, and I call the team.",
+              "correct": true,
+              "feedback": "Yes: a pregnant person doesn't take on this role, and the team works out how to proceed."
+            }
+          ],
+          "help": "Think about who shouldn't help hold the patient still.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Select all the measures that reduce unnecessary exposure.",
+          "options": [
+            {
+              "label": "Collimate the beam to the receptor size, when possible.",
+              "correct": true,
+              "feedback": "Right: a limited beam means less tissue exposed."
+            },
+            {
+              "label": "Expose a volunteer classmate to practice the technique.",
+              "correct": false,
+              "feedback": "An exposure just for practice has no exam justification. It isn't done."
+            },
+            {
+              "label": "Take only the images on the order, with no extras.",
+              "correct": true,
+              "feedback": "Right: an extra image without an order is an unnecessary exposure."
+            },
+            {
+              "label": "Repeat the image on your own, just to be safe.",
+              "correct": false,
+              "feedback": "Repeating on your own exposes the patient again without justification. The facility decides."
+            },
+            {
+              "label": "Follow the facility's protocol for patient shielding.",
+              "correct": true,
+              "feedback": "Right: guidance varies, and the protocol sets the rule."
+            }
+          ],
+          "feedbackCorrect": "You selected what reduces exposure and left out what increases it.",
+          "feedbackIncorrect": "Reread the concept: reducing exposure means limiting the beam, taking only what's ordered, and following the protocol. Practicing on a person and repeating on your own increase exposure.",
+          "help": "Which measure limits the beam to the receptor?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "fda-ada-2012"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Protection by Protocol",
+        "body": "Now you check the order, shielding, and collimation before exposing, follow the facility's protocol for patient shielding, and call the team when you're unsure.",
+        "line": {
+          "speaker": "caio",
+          "text": "Guidance changes; the protocol stays. And when I'm unsure, I'd rather ask than guess."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Under the principle of justification, what happens to an exposure that can't be justified?",
+          "options": [
+            {
+              "label": "It's fine if the student wears an apron",
+              "correct": false,
+              "feedback": "The apron doesn't make the exposure justified."
+            },
+            {
+              "label": "It shouldn't happen.",
+              "correct": true,
+              "feedback": "Yes: an exposure without justification shouldn't happen."
+            },
+            {
+              "label": "It's accepted if the patient agrees",
+              "correct": false,
+              "feedback": "The patient's agreement doesn't justify the exposure."
+            },
+            {
+              "label": "It serves as practice for students",
+              "correct": false,
+              "feedback": "Student practice isn't an exam justification."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ],
+          "help": "Think about what justification requires before you expose anyone."
+        },
+        {
+          "prompt": "A mock patient asks whether they'll wear a thyroid shield. Which answer fits this lesson?",
+          "options": [
+            {
+              "label": "We always use one, because it's a general rule for every facility.",
+              "correct": false,
+              "feedback": "You'd be stating a rule on your own. What applies is the facility's protocol."
+            },
+            {
+              "label": "We never use one, because it's a general rule for every facility.",
+              "correct": false,
+              "feedback": "That would also be a rule coming from you, not the facility's protocol."
+            },
+            {
+              "label": "We follow the facility's protocol, and if in doubt, I call the supervisor.",
+              "correct": true,
+              "feedback": "Yes: guidance varies, and the protocol sets the rule."
+            },
+            {
+              "label": "You decide on the spot, however you like, without a protocol.",
+              "correct": false,
+              "feedback": "The decision follows the protocol, not personal preference."
+            }
+          ],
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: pregnant people can't be…",
+          "item": {
+            "prompt": "According to the lesson, who can't act as a helper to hold a patient still?",
+            "options": [
+              {
+                "label": "The adult father, who volunteered",
+                "correct": false,
+                "feedback": "An instructed adult volunteer can help when it's essential. Look for who's excluded."
+              },
+              {
+                "label": "A pregnant person, even if she offers",
+                "correct": true,
+                "feedback": "Yes: a pregnant person doesn't take on this role, even if she offers."
+              },
+              {
+                "label": "The adult grandmother, by choice",
+                "correct": false,
+                "feedback": "Being a grandmother doesn't rule her out. Go back to who's excluded."
+              },
+              {
+                "label": "An adult uncle, not at work",
+                "correct": false,
+                "feedback": "An instructed adult volunteer can help. The person excluded is the one who's pregnant."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate offers to be exposed a little, just to adjust the beam. What do you do?",
+            "options": [
+              {
+                "label": "I agree, because it's quick.",
+                "correct": false,
+                "feedback": "Being quick doesn't justify the exposure."
+              },
+              {
+                "label": "I agree, if he wears an apron.",
+                "correct": false,
+                "feedback": "The apron doesn't make the exposure justified."
+              },
+              {
+                "label": "I agree, if it's just once.",
+                "correct": false,
+                "feedback": "Just once is still an exposure without justification."
+              },
+              {
+                "label": "I refuse and tell the supervisor.",
+                "correct": true,
+                "feedback": "Yes: an exposure just for practice can't be justified."
+              }
+            ],
+            "sourceIds": [
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-07",
+      "code": "S-OD.07",
+      "title": "Integrated Case",
+      "objective": "Today you'll learn to check identification, positioning, and protection during a simulated appointment and call the team when needed.",
+      "competency": "Conferir identificação, posição e proteção num atendimento simulado e acionar a equipe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated dental radiography room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today is a complete simulated appointment. Ms. Marta, a mock patient, has an order for a periapical radiograph."
+          },
+          {
+            "speaker": "duda",
+            "text": "And what if something odd comes up partway through?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Then you describe it, stop, and call me. Let's begin."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Do It Under Supervision, Take the Rest to the Team",
+        "body": "Anyone who operates the equipment needs the training and competence to do so, and the facility and local rules define who may. A trainee works under the direct supervision of a qualified professional at the facility. In the simulation, that's you. You check the patient's details against the record, and the collimation and positioning against the protocol. Anything that requires a decision goes to the team: changing the type of exam, changing the field, repeating an image, skipping a shield. And an exposure just for practice has no exam justification.",
+        "keyPoints": [
+          "As a trainee, you work under direct supervision.",
+          "Details that don't match, images with errors, and doubts: take them to the team.",
+          "No exposures just for practice."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, you saw what happens to an exposure without justification. What applies?",
+          "options": [
+            {
+              "label": "It shouldn't happen.",
+              "correct": true,
+              "feedback": "Yes: an exposure that can't be justified shouldn't happen."
+            },
+            {
+              "label": "It's fine if the patient agrees",
+              "correct": false,
+              "feedback": "Agreement doesn't justify it. Go back to the rule."
+            },
+            {
+              "label": "It serves as student practice",
+              "correct": false,
+              "feedback": "Student practice isn't an exam justification."
+            },
+            {
+              "label": "It's accepted when it's quick",
+              "correct": false,
+              "feedback": "Speed doesn't replace justification."
+            }
+          ],
+          "help": "Think about what justification requires.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the simulation, the mock chart shows one last name and Ms. Marta gives another, with the same date of birth.",
+          "prompt": "Ms. Marta gives a last name that differs from the one on the mock chart. What do you do?",
+          "options": [
+            {
+              "label": "I go ahead, because the first name matched.",
+              "correct": false,
+              "feedback": "One matching detail doesn't make up for the other. Stop and call the team."
+            },
+            {
+              "label": "I correct the chart with the last name she gave.",
+              "correct": false,
+              "feedback": "Correcting the record on your own isn't your role."
+            },
+            {
+              "label": "I stop and call the team, without correcting the chart.",
+              "correct": true,
+              "feedback": "Yes: a detail that doesn't match halts the appointment."
+            },
+            {
+              "label": "I ask again until she agrees.",
+              "correct": false,
+              "feedback": "Insisting until she agrees leads the answer. Call the team."
+            }
+          ],
+          "help": "A discrepancy is a reason to stop.",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each situation from the simulated appointment.",
+          "categories": [
+            "I do it, under supervision",
+            "I take it to the team"
+          ],
+          "items": [
+            {
+              "label": "Check the name and date against the mock chart",
+              "category": "I do it, under supervision"
+            },
+            {
+              "label": "Adjust the beam to the receptor size",
+              "category": "I do it, under supervision"
+            },
+            {
+              "label": "Patient wants to know whether they can skip the shield",
+              "category": "I take it to the team"
+            },
+            {
+              "label": "Image with the palate shadow over the roots",
+              "category": "I take it to the team"
+            },
+            {
+              "label": "Order for one type, complaint about another region",
+              "category": "I take it to the team"
+            }
+          ],
+          "feedbackCorrect": "You separated what you do under supervision from what depends on the team.",
+          "feedbackIncorrect": "Ask about each situation: does it just carry out the protocol, or does it require deciding something?",
+          "help": "Who decides about shielding, repeats, and changing the exam?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, before you call in the mock patient, a classmate suggests rehearsing the technique on him.",
+          "prompt": "A classmate suggests, \"Let me be the patient, just to see if your positioning is good.\" What do you do?",
+          "options": [
+            {
+              "label": "I agree, because it's quick.",
+              "correct": false,
+              "feedback": "Being quick doesn't justify the exposure."
+            },
+            {
+              "label": "I refuse and tell the supervisor.",
+              "correct": true,
+              "feedback": "Yes: an exposure just for practice has no exam justification."
+            },
+            {
+              "label": "I agree, with an apron.",
+              "correct": false,
+              "feedback": "The apron doesn't make the exposure justified."
+            },
+            {
+              "label": "I agree, if the supervisor is far away.",
+              "correct": false,
+              "feedback": "Hiding it from the supervisor makes the problem worse."
+            }
+          ],
+          "help": "Is practice an exam justification?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "The cone-beam CT order has a large field, and the mock patient asks whether it can be smaller. What do you do?",
+          "options": [
+            {
+              "label": "I reduce the field, because she asked me to.",
+              "correct": false,
+              "feedback": "Changing the protocol at the patient's request isn't your role."
+            },
+            {
+              "label": "I say the field size makes no difference at all.",
+              "correct": false,
+              "feedback": "It does matter: the smallest compatible field reduces exposure."
+            },
+            {
+              "label": "I enlarge the field, just to be sure of the image.",
+              "correct": false,
+              "feedback": "That increases exposure. The doubt goes to the supervisor."
+            },
+            {
+              "label": "I explain the facility sets it and consult the supervisor.",
+              "correct": true,
+              "feedback": "Yes: the facility sets the field, and the question reached the person who decides."
+            }
+          ],
+          "help": "The field is part of the facility's protocol.",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "A Complete Appointment",
+        "body": "Now you bring together identification, positioning, and protection, work under supervision, and take to the team everything that requires a decision: discrepancies, repeats, changing the exam, the field, and shielding.",
+        "line": {
+          "speaker": "lia",
+          "text": "Do your own part well and ask about what isn't yours: that's what protects the patient and you."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "According to the lesson, under what condition does a trainee operate the equipment?",
+          "options": [
+            {
+              "label": "Alone, if they already have plenty of practice",
+              "correct": false,
+              "feedback": "Practice doesn't replace direct supervision."
+            },
+            {
+              "label": "With a classmate alongside, helping",
+              "correct": false,
+              "feedback": "A classmate isn't a qualified professional at the facility."
+            },
+            {
+              "label": "Alone, during a quiet time at the facility",
+              "correct": false,
+              "feedback": "The time of day doesn't change the supervision requirement."
+            },
+            {
+              "label": "Under direct supervision by a qualified person",
+              "correct": true,
+              "feedback": "Yes: the lesson requires direct supervision."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "The mock image comes out with a positioning error. Who decides whether it will be repeated?",
+          "options": [
+            {
+              "label": "The facility's team",
+              "correct": true,
+              "feedback": "Yes: repeating is the facility's decision."
+            },
+            {
+              "label": "You, on the spot",
+              "correct": false,
+              "feedback": "Repeating isn't your decision."
+            },
+            {
+              "label": "The patient, if they ask",
+              "correct": false,
+              "feedback": "The patient doesn't decide on the repeat."
+            },
+            {
+              "label": "The next student on the shift",
+              "correct": false,
+              "feedback": "The next student doesn't decide that."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "rondon-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: anything that requires a decision, I take to the…",
+          "item": {
+            "prompt": "The detail on the chart doesn't match what the mock patient says. What should you do?",
+            "options": [
+              {
+                "label": "Go with the detail on the chart",
+                "correct": false,
+                "feedback": "Picking one of the details doesn't resolve the discrepancy."
+              },
+              {
+                "label": "Go with what the patient said",
+                "correct": false,
+                "feedback": "That doesn't resolve the discrepancy either."
+              },
+              {
+                "label": "Stop and call the team",
+                "correct": true,
+                "feedback": "Yes: a discrepancy halts the appointment."
+              },
+              {
+                "label": "Change the detail on the chart",
+                "correct": false,
+                "feedback": "Correcting the record on your own isn't your role."
+              }
+            ],
+            "sourceIds": [
+              "who-identificacao-paciente-2007",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A mock patient asks whether they can skip the shield. What do you do?",
+            "options": [
+              {
+                "label": "I tell them they can skip the shield",
+                "correct": false,
+                "feedback": "You don't decide that on your own."
+              },
+              {
+                "label": "I take the question to the team, per protocol.",
+                "correct": true,
+                "feedback": "Yes: shielding follows the facility's protocol."
+              },
+              {
+                "label": "I tell them the shield is always mandatory",
+                "correct": false,
+                "feedback": "That would be a rule coming from you. Shielding follows the facility's protocol."
+              },
+              {
+                "label": "I tell them the choice is theirs alone",
+                "correct": false,
+                "feedback": "The choice follows the facility's protocol."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
