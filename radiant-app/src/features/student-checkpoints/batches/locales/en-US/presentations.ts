@@ -319,12 +319,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-mn": {
-    "title": "Nuclear Medicine Deep Dive",
-    "description": "Physics, radiopharmaceutical pathway, detection, protection, prep, quality, hybrid imaging, and traceability in supervised simulation. Not for handling radiotracers.",
-    "unitTitle": "Nuclear Medicine Deep Dive",
+    "title": "Nuclear Medicine in Depth",
+    "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
+    "unitTitle": "Nuclear Medicine in Depth",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Nuclear Medicine Deep Dive."
+      "description": "You completed the unit Nuclear Medicine in Depth."
     }
   },
   "batch:rtg-2026:s-rt": {
@@ -347,7 +347,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:s-od": {
     "title": "Dental Radiography",
-    "description": "Teeth and arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and radiation protection within the scope of a trainee.",
+    "description": "Teeth and dental arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and protection, always within what a trainee is allowed to do.",
     "unitTitle": "Dental Radiography",
     "reward": {
       "title": "Unit complete",
