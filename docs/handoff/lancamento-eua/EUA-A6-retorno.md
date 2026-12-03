@@ -1,9 +1,9 @@
 # EUA-A6 — retorno
 
-- **Estado:** BLOQUEADA
-- **Pode prosseguir?** COM RESSALVAS — m10 a m16 estão disponíveis para amostragem. O fechamento da task depende do `loop validate` verde.
+- **Estado:** CONCLUÍDA
+- **Pode prosseguir?** SIM — m10 a m16 estão em inglês, o `loop validate` passou 15/15 em 2026-12-03 e o run está fechado (fechamento feito na EUA-A6b).
 - **Branch e PR:** `eua/a6-traducao-m10-m16`, [PR #112](https://github.com/andersonsmelo/Radiant/pull/112), em rascunho, com base em `eua/a5-traducao-m02-m09` (`00057edb`).
-- **Run do Loop:** `run-1796086939480-25bbb62d`, `editing`, preservado para retomar a validação. Sessão do cérebro `brain-session-1796086865908-acb92476`, fechada.
+- **Run do Loop:** `run-1796086939480-25bbb62d`, `closed` em 2026-12-03, depois de `VALIDATION_PASSED`, `STEP_SUCCEEDED` e `RUN_CLOSED`. Sessões do cérebro `brain-session-1796086865908-acb92476` (EUA-A6) e `brain-session-1796301608236-7a590cbc` (EUA-A6b), fechadas.
 
 ## Feito
 
@@ -30,7 +30,30 @@
 - A D8 foi aplicada nos exemplos em SI e com ponto decimal. `rg -n '1\.5 T|8\.5 cm|1\.5 cm' radiant-app/src/features/student-checkpoints/batches/locales/en-US/rtg-2026-m1[0-6].ts` localiza os exemplos de RM e mamografia. As medidas da m12-03 são profundidades de tecido. O lote não tem valor de SID que exija a notação dupla.
 - `node --test --test-concurrency=1 scripts/content/{rtg-parity,rtg-lesson-lint,build-rtg-batches,audit-production-batches}.test.mjs` → 172/172 passaram.
 - Em `radiant-app`, `EXPO_NO_DOTENV=1 ./node_modules/.bin/jest --runInBand src/features/student-checkpoints/LocalizedCurriculumCatalog.test.ts` → 18/18 passaram em 1 suíte.
-- `loop validate --run run-1796086939480-25bbb62d` → não iniciado. A validação da EUA-B6 continuava ativa quando o espaço livre caiu abaixo do limite.
+- `caffeinate -i loop validate --run run-1796086939480-25bbb62d`, em 2026-12-03, no commit `18a3b691`, com 85,6 GiB livres:
+  - ciclo 1 → `VALIDATION_FAILED`, 9/15. Os seis reprovados caíram por ambiente: `radiant-app/node_modules` e `radiant-api/node_modules` não existiam no disco. `content-production` saiu com código 1 em 53 ms (`Cannot find module 'typescript'`), e `app-quality`, `app-test`, `api-lint`, `api-typecheck` e `api-test` saíram com código 127 em 68 a 169 ms. Nenhum por prazo nem por conteúdo.
+  - `npm ci --no-audit --no-fund` no Node 20.20.2 em `radiant-app` (1.576 pacotes) e em `radiant-api` (247 pacotes). `git status --porcelain` continuou só com `.playwright-mcp/` e `.serena/`.
+  - ciclo 2 → `VALIDATION_PASSED`, 15/15, com carga de 1 minuto abaixo de 4 na largada. Tempos por validador:
+
+| Validador | Tempo | Prazo |
+| --- | ---: | ---: |
+| `docs-contract` | 0,15 s | 120 s |
+| `content-foundation` | 0,09 s | 120 s |
+| `content-wave1` | 0,05 s | 120 s |
+| `content-production` | 5,11 s | 120 s |
+| `content-anchoring` | 0,08 s | 120 s |
+| `content-anchoring-data` | 0,02 s | 120 s |
+| `content-no-verbatim` | 3,07 s | 120 s |
+| `content-source-rights` | 0,08 s | 120 s |
+| `content-python` | 2,02 s | 120 s |
+| `app-quality` | 150,11 s | 180 s |
+| `app-test` | 127,39 s | 180 s |
+| `api-lint` | 0,91 s | 120 s |
+| `api-typecheck` | 0,90 s | 120 s |
+| `api-test` | 1,31 s | 120 s |
+| `brain-links` | 0,09 s | 120 s |
+
+- `loop step finish` → `STEP_SUCCEEDED`. `loop run close` → `RUN_CLOSED`. O run terminou com 2 ciclos de validação e `noProgressCount` 1; `.loop/write.lock` foi liberado.
 - Bundle Hermes em Node 20, medido de `1b26e0d7` a `60d86c66` com `EXPO_NO_DOTENV=1 EXPO_NO_TYPESCRIPT_SETUP=1 CI=1 npm_config_update_notifier=false ./node_modules/.bin/expo export --platform ios --platform android --output-dir "$OUT" --max-workers 3`. Tamanho medido com `wc -c < "$HBC"` e `gzip -9 -c < "$HBC" | wc -c`.
 
 | Plataforma | Hermes antes | Hermes depois | Delta | `gzip -9` antes | `gzip -9` depois | Delta |
@@ -42,14 +65,18 @@
 
 - O único conflito foi no `locales/en-US/index.ts`. O índice foi gerado a partir das duas faixas antes de confirmar o merge.
 - O disco caiu de 41 GiB para 14,89 GiB livres. O último `df -kP .` registrou 15.614.464 KiB disponíveis, abaixo dos 15 GiB exigidos. Parei a execução local nesse ponto.
+- No fechamento (EUA-A6b, 2026-12-03), `radiant-app/node_modules` e `radiant-api/node_modules` tinham sumido do checkout principal, e a worktree `../Radiant-eua-b` também não tem `radiant-app/node_modules`. O primeiro ciclo de validação foi gasto nisso.
+- Um processo de vídeo do dono ocupava mais de 400% da CPU na chegada (carga de 1 minuto em 9,31), e a indexação do Spotlight sobre as pastas reinstaladas levou a carga a 10,91. Esperei cair nas duas vezes antes de validar.
 
 ## Desvios do pedido e por quê
 
 - Tradução distribuída em paralelo conforme autorizado. A revisão, a geração dos lotes, os commits e as medições ficaram na coordenação.
+- EUA-A6b: o prompt previa só reprovação por prazo ou por conteúdo. A reprovação foi por ambiente, e reinstalei as dependências com `npm ci` a partir dos lockfiles, sem dependência nova e sem mudar arquivo rastreado. Não gravei memória do run no cérebro.
+- EUA-A6b: este retorno foi atualizado depois do `run close`, porque o estado final do run só existe depois dele. O commit tem só este arquivo.
 
 ## Não feito ou não verificado
 
-- Validação final, `loop step finish` e `loop run close` ficaram pendentes.
+- A validação cobriu o commit `18a3b691`. O commit que atualiza este retorno veio depois do fechamento e não passou pelo `loop validate`; ele muda só este arquivo.
 - Revisão pelo tecnólogo dos EUA (D5) e revisão cruzada da rodada 8. Nesta task, a verificação do app foi feita pelo catálogo em teste e pelo export local de bytecode.
 
 ## Decisões que esperam o dono
@@ -58,7 +85,9 @@
 
 ## O que a próxima task precisa saber
 
-- Para retomar a EUA-A6, volte à branch da PR com pelo menos 15 GiB livres. Confirme a carga e que a validação da outra worktree terminou. Reuse o run em `editing`.
+- A EUA-A6 está fechada. O Loop não tem run de escrita aberto no checkout principal.
+- Antes de qualquer `loop validate`, confira `ls -d radiant-app/node_modules radiant-api/node_modules`. Sem elas, seis validadores reprovam em menos de 0,2 s com código 127 ou 1, e o ciclo é gasto. A worktree da faixa B estava sem `radiant-app/node_modules` em 2026-12-03.
+- Nesta branch o prazo de `app-quality` e `app-test` ainda é de 180 s. Com a máquina livre, sobraram 30 s e 53 s.
 - Os commits m10 a m16 vão de `4cc55cd3` a `60d86c66`. Após integrar a próxima faixa, regenere o índice a partir das fontes e confira o total de overlays com `--check`.
 - As escolhas abaixo são termos fora do glossário ou usos que merecem confirmação na revisão.
 
