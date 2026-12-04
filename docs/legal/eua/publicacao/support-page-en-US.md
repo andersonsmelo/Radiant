@@ -1,0 +1,82 @@
+# Support — [US APP NAME] (`en-US`)
+
+**App:** `[US APP NAME]` — Educational Radiology Study App (iOS)  
+**Last Updated:** `[EFFECTIVE DATE]`
+
+---
+
+## 1. Contact Support
+
+For questions, bug reports, subscription help, privacy inquiries, accessibility assistance, or copyright notices:
+
+- **Email:** `[CONTACT EMAIL]`
+- **Developer:** `[SELLER NAME]`
+
+When reporting a technical issue, please include your **iPhone model**, **iOS version**, **app version**, what you tapped, and what happened. Please **do not** include personal medical records or sensitive patient information in support emails.
+
+---
+
+## 2. Frequently Asked Questions
+
+### Getting Started & Privacy
+
+**Do I need to create an account?**  
+No. `[US APP NAME]` is **local-first** — there is no sign-up or login. Open the app and start studying right away.
+
+**Does it work offline?**  
+Yes. All 40 units, lessons, quizzes, and spaced reviews work **offline**. Internet access is only needed for checking software updates, managing App Store subscriptions, or using the optional Apple Game Center weekly league.
+
+**Where is my study progress stored?**  
+On **your iPhone**. Your progress is not sent to our servers. If **iCloud Backup** is turned on in your iOS Settings, Apple may include a copy in your private iCloud backup. See our Privacy Policy for details.
+
+**How do I transfer my progress to a new iPhone?**  
+Set up your new iPhone from your Apple iCloud backup or encrypted computer backup. Because `[US APP NAME]` does not sync progress to a cloud account, starting without a backup starts fresh.
+
+**How do I reset or delete my data?**  
+Delete `[US APP NAME]` from your iPhone and reinstall it to start from zero. To also remove any backed-up copy, turn off `[US APP NAME]` under iOS Settings → `[Your Name]` → iCloud → iCloud Backup.
+
+### Subscriptions & Hearts
+
+**What is included in `[US APP NAME] Unlimited`?**  
+Every lesson, review, and assessment across all 40 units is available in the free version (using 5 regenerating Hearts). `[US APP NAME] Unlimited` is an optional Monthly or Annual subscription that unlocks **Unlimited Hearts** plus **3 exclusive profile decorations** (`Gold Frame`, `Comet Badge`, and `Gold Card`).
+
+**Does the 30-Minute Preview charge me automatically?**  
+No. The one-time **30-Minute Preview** of Unlimited Hearts does not ask for payment details and never converts into a paid subscription.
+
+**How do I cancel or change my subscription?**  
+You can manage or cancel anytime inside the app under **Settings / Subscription → Manage Subscription**, or directly in **iOS Settings → [Your Name] → Subscriptions**. Cancel at least 24 hours before your renewal date to avoid being charged for the next billing period.
+
+**How do I restore a purchase on another iPhone?**  
+Make sure you are signed in to the same **Apple Account**, open the subscription screen inside `[US APP NAME]`, and tap **Restore Purchases**.
+
+**How do I request a refund?**  
+All billing and refunds are handled by Apple. Visit `https://reportaproblem.apple.com` and sign in with your Apple Account to request a refund directly from Apple.
+
+### Study Reminders & Weekly League
+
+**Why am I not receiving study reminders?**  
+Study reminders are **local notifications** scheduled on your iPhone. Check **iOS Settings → Notifications → `[US APP NAME]`** and confirm notifications are allowed.
+
+**How does the optional Weekly League work?**  
+The Weekly League uses **Apple Game Center** to display weekly XP rankings. Participation is completely optional; you can sign in or out of Game Center anytime in **iOS Settings → Game Center**.
+
+### Accessibility Support
+
+`[US APP NAME]` is designed with **WCAG 2.1 Level AA** goals in mind, including VoiceOver labels, Dynamic Type / larger text support, Reduce Motion support, and minimum touch target sizes. If you encounter any accessibility barrier in the app or on our web pages, please email `[CONTACT EMAIL]` with **"Accessibility"** in the subject line so we can investigate and help.
+
+### Copyright & Intellectual Property Notices
+
+`[US APP NAME]` does not host user-generated content. Credits for third-party illustrations, de-identified clinical images, sounds, and open-source/font licenses (including the **SIL Open Font License 1.1** for the Sora typeface) are listed inside the app under **Settings → Image Credits** and **Open-Source & Font Licenses**. If you believe any content in the app infringes your intellectual property rights, email `[CONTACT EMAIL]` with **"Copyright Notice"** in the subject line.
+
+---
+
+## 3. Legal & Privacy Links
+
+- **Privacy Policy:** `[EN-US PRIVACY URL]`
+- **Terms of Use:** `[EN-US TERMS URL]`
+
+---
+
+## 4. Educational Notice
+
+*`[US APP NAME]` is an independent educational study app for learning radiologic technology concepts. It is **not** medical advice, clinical diagnosis, or patient-care decision support, and is not affiliated with or endorsed by any certification or licensing organization.*
