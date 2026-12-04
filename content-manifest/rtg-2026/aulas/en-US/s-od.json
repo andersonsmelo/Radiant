@@ -4,7 +4,7 @@
     "id": "s-od",
     "code": "S-OD",
     "title": "Dental Radiography",
-    "summary": "Teeth and dental arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and protection, always within what a trainee is allowed to do."
+    "summary": "Teeth and arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and radiation protection within the scope of a trainee."
   },
   "sources": [
     {
@@ -877,7 +877,7 @@
               "feedback": "One of the three serves this purpose. Reread the concept."
             }
           ],
-          "help": "Look for the word between.",
+          "help": "Think of the view used for the touching surfaces of the back teeth.",
           "sourceIds": [
             "fda-ada-2012",
             "cleveland-dental-xrays"
@@ -910,7 +910,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In the simulation, Ms. Marta, a mock patient, arrives with an order for a bitewing radiograph. As she sits down, she says the root of one tooth is bothering her.",
+          "context": "In the simulation, Ms. Marta, a fictional patient, arrives with an order for a bitewing radiograph. As she sits down, she says the root of one tooth is bothering her.",
           "prompt": "The mock order says bitewing, but the patient points to a root that's bothering her. What do you do?",
           "options": [
             {
@@ -1044,10 +1044,10 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A classmate asks you to change the type of radiograph on the order because she thinks another is better. What do you do?",
+            "prompt": "A classmate asks you to change the type of radiograph on the order because they think another is better. What do you do?",
             "options": [
               {
-                "label": "I change it, because she has more time in the room.",
+                "label": "I change it, because they have more time in the room.",
                 "correct": false,
                 "feedback": "Time in the room doesn't replace the order. Go back to your role."
               },
@@ -1176,7 +1176,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, a mock patient's panoramic image comes up on the screen. Over the roots of the upper teeth there's a light band, like a shadow.",
+          "context": "In the simulation, a fictional patient's panoramic image comes up on the screen. Over the roots of the upper teeth there's a light band, like a shadow.",
           "prompt": "The mock image shows the palate shadow over the roots of the upper teeth. What do you do?",
           "options": [
             {
@@ -1554,7 +1554,7 @@
               "feedback": "That exposes more tissue than the order calls for. Take your doubt to the supervisor."
             },
             {
-              "label": "I run the scan and raise my doubt with her later.",
+              "label": "I run the scan and raise my doubt with the supervisor later.",
               "correct": false,
               "feedback": "Doubts come before the exposure, because afterward it can't be undone."
             },
@@ -1762,7 +1762,7 @@
       },
       "concept": {
         "title": "Justify, Limit, Protect",
-        "body": "Every procedure calls for justification, optimization, and dose limitation. Unjustified exposure shouldn't happen, including exposing a classmate for practice. Guidance on lead aprons and thyroid shields varies: follow the facility's protocol and, if in doubt, call the team. In intraoral imaging, the patient holds the receptor, with a holder when possible; the operator doesn't hold it. To keep a patient still, use an immobilization device; failing that, an instructed, protected, willing adult, never a pregnant person. Avoid a child if someone else can help. This lesson's check: order on file, patient shielding, collimation to the receptor, the exposure position set by the facility, and exposure with the supervisor present.",
+        "body": "Every procedure calls for justification, optimization, and dose limitation. Unjustified exposure shouldn't happen, including exposing a classmate for practice. Guidance on lead aprons and thyroid shields varies: follow the facility's protocol and, if in doubt, call the team. In intraoral imaging, the patient holds the receptor, with a holder when possible; the operator doesn't hold it. To keep a patient still, use an immobilization device; failing that, an instructed, protected, willing adult, never a pregnant person. Avoid a child if someone else can help. This lesson's check: order on file, patient shielding, collimation to the receptor, moving to the facility's exposure position, and exposure with the supervisor present.",
         "keyPoints": [
           "An exposure without justification shouldn't happen, not even for practice.",
           "Patient shielding: follow the facility's protocol.",
@@ -1826,7 +1826,7 @@
           "id": "i3",
           "type": "case-decision",
           "role": "practice",
-          "context": "In the simulation, Ms. Marta, a mock patient, compares this facility with another one she went to before.",
+          "context": "In the simulation, Ms. Marta, a fictional patient, compares this facility with another one she went to before.",
           "prompt": "Ms. Marta asks, \"At the other office they used a shield on my neck. Aren't you going to use one here?\" Which answer is the most appropriate?",
           "options": [
             {
@@ -1861,7 +1861,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, a mock child patient needs help to stay still. The mother, who says she's pregnant, wants to hold the child.",
+          "context": "In the simulation, a fictional child patient needs help to stay still. The mother, who says she's pregnant, wants to hold the child.",
           "prompt": "In the simulation, a child's pregnant mother offers to hold her son during the radiograph. What do you do?",
           "options": [
             {
@@ -1970,7 +1970,7 @@
           "help": "Think about what justification requires before you expose anyone."
         },
         {
-          "prompt": "A mock patient asks whether they'll wear a thyroid shield. Which answer fits this lesson?",
+          "prompt": "A fictional patient asks whether they'll wear a thyroid shield. Which answer fits this lesson?",
           "options": [
             {
               "label": "We always use one, because it's a general rule for every facility.",
@@ -2011,9 +2011,9 @@
                 "feedback": "An instructed adult volunteer can help when it's essential. Look for who's excluded."
               },
               {
-                "label": "A pregnant person, even if she offers",
+                "label": "A pregnant person, even if they offer",
                 "correct": true,
-                "feedback": "Yes: a pregnant person doesn't take on this role, even if she offers."
+                "feedback": "Yes: a pregnant person doesn't take on this role, even if they offer."
               },
               {
                 "label": "The adult grandmother, by choice",
@@ -2041,7 +2041,7 @@
                 "feedback": "Being quick doesn't justify the exposure."
               },
               {
-                "label": "I agree, if he wears an apron.",
+                "label": "I agree, if they wear an apron.",
                 "correct": false,
                 "feedback": "The apron doesn't make the exposure justified."
               },
@@ -2075,7 +2075,7 @@
         "lines": [
           {
             "speaker": "lia",
-            "text": "Today is a complete simulated appointment. Ms. Marta, a mock patient, has an order for a periapical radiograph."
+            "text": "Today is a complete simulated appointment. Ms. Marta, a fictional patient, has an order for a periapical radiograph."
           },
           {
             "speaker": "duda",
@@ -2207,7 +2207,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, before you call in the mock patient, a classmate suggests rehearsing the technique on him.",
+          "context": "In the simulation, before you call in the fictional patient, a classmate suggests rehearsing the technique on themselves.",
           "prompt": "A classmate suggests, \"Let me be the patient, just to see if your positioning is good.\" What do you do?",
           "options": [
             {
@@ -2240,10 +2240,10 @@
           "id": "i5",
           "type": "multiple-choice",
           "role": "transfer",
-          "prompt": "The cone-beam CT order has a large field, and the mock patient asks whether it can be smaller. What do you do?",
+          "prompt": "The cone-beam CT order has a large field, and the fictional patient asks whether it can be smaller. What do you do?",
           "options": [
             {
-              "label": "I reduce the field, because she asked me to.",
+              "label": "I reduce the field, because the patient asked me to.",
               "correct": false,
               "feedback": "Changing the protocol at the patient's request isn't your role."
             },
@@ -2341,7 +2341,7 @@
         "guided": {
           "hook": "Complete the sentence: anything that requires a decision, I take to the…",
           "item": {
-            "prompt": "The detail on the chart doesn't match what the mock patient says. What should you do?",
+            "prompt": "The detail on the chart doesn't match what the fictional patient says. What should you do?",
             "options": [
               {
                 "label": "Go with the detail on the chart",
@@ -2372,7 +2372,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A mock patient asks whether they can skip the shield. What do you do?",
+            "prompt": "A fictional patient asks whether they can skip the shield. What do you do?",
             "options": [
               {
                 "label": "I tell them they can skip the shield",
