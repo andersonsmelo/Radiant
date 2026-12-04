@@ -267,8 +267,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B6 | B | B5 | **aceita com ressalva** em 2026-12-03 (PR 113, `150b0b56`): m25 a m32 em inglês com os lotes, glossário com as 48 linhas da EUA-A5 e 38 novas, 11 divergências entre faixas listadas; 12 textos alternativos de imagem saem em português em m28 e m29 |
 | EUA-A7 | A | A6, B6 | **aceita** em 2026-12-03 (PR 114, rascunho, `3b5af28b`): PR 113 juntada, `s-ir`, `s-md`, `s-mn`, `s-od` em inglês (36 unidades no catálogo), texto alternativo das 22 imagens e descrição dos 89 diagramas em inglês; saldo da guarda 173 → 83 em 14 arquivos |
 | EUA-B7a | B | B6 | **aceita** em 2026-12-03 (PR 115, aberta pelo controlador, `8c2fee83`): `s-rm`, `s-rt`, `s-tc`, `s-us` em inglês, notas de autoria dos créditos em inglês, glossário com os termos da EUA-A6 e das 4 unidades; mais 11 divergências entre faixas |
-| EUA-A8 | A | A7, B7a | prompt enviado em 2026-12-03; junta a PR 115 (40 unidades em inglês), sobe o prazo dos dois gates do app para 300 s e revisa sem editar as 20 unidades traduzidas pela faixa B |
-| EUA-B8r | B | A7 | prompt enviado em 2026-12-03; revisa sem editar as 20 unidades traduzidas pela faixa A e monta a tabela única de divergências para o tecnólogo |
+| EUA-A8 | A | A7, B7a | **aceita** em 2026-12-04 (PR 116, rascunho, `8d4dc06f`): 40 unidades no catálogo em inglês, zero português nos 40 lotes, prazo dos dois gates em 300 s, tabela de títulos (9 títulos e 18 resumos diferem entre mapa e aula) e revisão da faixa B com 96 defeitos, nenhum de gabarito |
+| EUA-B8r | B | A7 | **aceita com ressalva** em 2026-12-04 (PR 117, aberta pelo controlador, `435eb055`): revisão da faixa A com 239 achados e tabela das 23 divergências em inglês; dos dez mais graves, o controlador confirmou sete na fonte e recusou dois |
+| EUA-A9c | A | A8, B8r | prompt enviado em 2026-12-04; corrige as 20 unidades da faixa A e as descrições de diagramas, relendo m02 e m03 por inteiro |
+| EUA-B9c | B | A8 | prompt enviado em 2026-12-04; corrige as 20 unidades da faixa B, os textos alternativos de imagem e alinha títulos e resumos ao mapa |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -384,6 +386,18 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | Três figuras têm duas URLs unidas por " e " em `sourcePage`; o link "ver origem" abre um endereço inválido, também em português | EUA-B7a | defeito anterior ao lançamento nos EUA; EUA-A9 |
 | O `gh` do Antigravity falhou por certificado TLS e a PR não foi aberta | EUA-B7a | controlador abriu a PR 115; se repetir, o executor relata e o controlador abre |
 | Nenhuma figura tem palavra em português desenhada; a busca não enxerga letra convertida em contorno | EUA-A7 | conferência visual na EUA-A9, no simulador |
+
+### Achados da rodada 8 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Sete erros graves confirmados na fonte na faixa A: gabarito `Nervous tissue` numa pergunta sobre sistema (m15-04), "four times more breaths" para espiras (m03-05), "comes from alignment" (m06-02), "over the same area" (m03-02), feedback trocado (m15-04), "before changing the record" (m06-06), "in charge" para sala de comando (s-ir-05) | EUA-B8r, conferido pelo controlador | EUA-A9c |
+| Dois dos dez mais graves não procedem: "falls with the inverse square of the distance" é a forma corrente em inglês (m04-06), e a pista da s-od-03 entrega os prefixos também no português | controlador | os prompts de correção mandam conferir cada achado contra o português e recusar com motivo |
+| m02 e m03 concentram 52 achados e são as unidades que o Codex rascunhou com o tradutor do macOS | EUA-A5, EUA-B8r | EUA-A9c relê as duas por inteiro |
+| Faixa B: metatarsais chamados de `midfoot` em 6 campos da m24, "snug" para faixa folgada (m27-02), "woven" entrega a resposta (m23-02) | EUA-A8 | EUA-B9c |
+| Três textos alternativos de imagem entregam a resposta ao leitor de tela em m28 e m29; o português do cadastro tem o mesmo defeito | EUA-B8r | inglês na EUA-B9c; português vira item da fila do dono |
+| 9 títulos e 18 resumos de unidade diferem entre `unidades-en-US.json` e a aula | EUA-A8 | cada faixa alinha as suas ao mapa na correção |
+| Aspas simples e gênero herdado do português ("she" depois de enunciado neutro) recorrem na faixa A | EUA-B8r | EUA-A9c |
 
 ## 6. O que o pedido não citava e entrou no plano
 
