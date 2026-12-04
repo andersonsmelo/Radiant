@@ -7,7 +7,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "en-US",
-  "materialSha256": "913f6777242f343f40bffa4e576bde104173db3f4a9ee6b4fbbc5a029ac1b307",
+  "materialSha256": "4dd79b53da5fe9febd77053cd039de0e861ec71a2da41e9be990523c49153fc9",
   "presentation": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
     "description": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team.",
@@ -383,7 +383,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-03:conceito": {
         "kind": "presentation",
         "title": "Brightness reveals the weighting",
-        "body": "In this activity, the same head slice appears in three MRI images. On the T1-weighted image, ventricular fluid is dark, fat is bright, and white matter is brighter than gray matter. On the T2-weighted image, fluid is bright and white matter is darker than gray matter. The third is a T2-based fluid-suppressed image: dark fluid, with white matter darker than gray matter. In this image, scalp fat is also dark due to an added technique, fat suppression, covered next lesson. You recognize the weighting; the team decides what the image means.",
+        "body": "In this activity, the same head slice appears in three MRI images. On the T1-weighted image, ventricular fluid is dark, fat is bright, and white matter is brighter than gray matter. On the T2-weighted image, fluid is bright and white matter is darker than gray matter. The third is a T2-based fluid-suppressed image: dark fluid, with white matter darker than gray matter. In this image, scalp fat is also dark due to an added technique, fat suppression, covered in the next lesson. You recognize the weighting; the team decides what the image means.",
         "keyPoints": [
           "T1: dark fluid, bright fat, white matter brighter than gray matter.",
           "T2: bright fluid, white matter darker than gray matter.",
@@ -778,7 +778,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m29:aula-05:i2:b": {
             "label": "Image B",
             "explanation": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas.",
-            "imageAlt": "Sagittal slice of a shoulder in grayscale, with very bright areas clustered around dark spots."
+            "imageAlt": "Grayscale sagittal MRI slice of a shoulder showing bone, soft tissues, and localized regions of high contrast near the joint."
           },
           "option:rtg-2026:m29:aula-05:i2:c": {
             "label": "Image C",
@@ -864,7 +864,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Repeating the series or changing the field of view is not your task and will not fix a metal artifact."
           },
           "option:rtg-2026:m29:aula-05:i5:b": {
-            "label": "Stop and describe the mark and location to the tech",
+            "label": "Stop and describe the mark and site to the technologist",
             "explanation": "Stopping and describing gives the team both the appearance and exact location."
           },
           "option:rtg-2026:m29:aula-05:i5:c": {
@@ -966,12 +966,12 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m29:aula-06:i2:a": {
             "label": "Image A",
             "explanation": "Look closely at the brain outline on both images. On Image B it is more blurred.",
-            "imageAlt": "Sagittal slice of the brain in grayscale. The dark lines of several sulci stand out from the surrounding gray tissue."
+            "imageAlt": "Grayscale sagittal MRI slice of the brain showing cortical folds and internal structures across the cerebral hemisphere."
           },
           "option:rtg-2026:m29:aula-06:i2:b": {
             "label": "Image B",
             "explanation": "That is it. On Image B, motion made the contours less sharp.",
-            "imageAlt": "Sagittal slice of the brain in grayscale. Several sulci blend into the neighboring gray regions."
+            "imageAlt": "Grayscale sagittal MRI slice of the brain at the same midline level, showing cortical folds and internal structures."
           }
         }
       },
@@ -999,7 +999,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m29:aula-06:i3:1c": {
                 "label": "You get used to it in a few minutes, just try to ignore it.",
-                "reply": "A few minutes? I am not sure I can get used to it."
+                "reply": "A few minutes? I'm not sure I can get used to it."
               }
             }
           },
@@ -1007,8 +1007,8 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "line": "And how long will I have to lie still inside there?",
             "options": {
               "option:rtg-2026:m29:aula-06:i3:2a": {
-                "label": "The technologist gives the time; I will get her.",
-                "reply": "Okay, I would rather hear it directly from her."
+                "label": "The technologist gives the time; I'll get her.",
+                "reply": "Okay, I'd rather hear it directly from her."
               },
               "option:rtg-2026:m29:aula-06:i3:2b": {
                 "label": "Just ten quick minutes, I promise it goes by fast.",
@@ -1021,7 +1021,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             }
           },
           "turn:rtg-2026:m29:aula-06:i3:3": {
-            "line": "What if I cannot stand lying still anymore?",
+            "line": "What if I can't stay still anymore?",
             "options": {
               "option:rtg-2026:m29:aula-06:i3:3a": {
                 "label": "Hold on until the end, and we can talk afterward.",
@@ -1033,7 +1033,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m29:aula-06:i3:3c": {
                 "label": "Press the call button, and the team comes to you.",
-                "reply": "Oh, there is a call button. I will keep a good hold on it."
+                "reply": "Oh, there's a call button. I'll keep a good hold on it."
               }
             }
           }
@@ -1206,7 +1206,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m29:aula-04:c2:a": "When nearby metal distorts the magnetic field",
         "option:rtg-2026:m29:aula-04:c2:b": "When the patient breathes slowly and calmly",
-        "option:rtg-2026:m29:aula-04:c2:c": "When TE is lengthened slightly too much",
+        "option:rtg-2026:m29:aula-04:c2:c": "When TE is lengthened too much",
         "option:rtg-2026:m29:aula-04:c2:d": "When the coil is well positioned on the patient"
       },
       "feedback": {
@@ -1432,9 +1432,9 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In simulation, a child asks whether the MRI will hurt. Which response belongs to you?",
         "options": {
           "option:rtg-2026:m29:aula-06:rt:a": "Guarantee it will not hurt at all so they relax",
-          "option:rtg-2026:m29:aula-06:rt:b": "Tell them they need to be brave and stay quiet",
+          "option:rtg-2026:m29:aula-06:rt:b": "Tell them they need to be brave and hold still",
           "option:rtg-2026:m29:aula-06:rt:c": "Reply that it depends on what their image shows",
-          "option:rtg-2026:m29:aula-06:rt:d": "Share what you know and bring the rest to the tech"
+          "option:rtg-2026:m29:aula-06:rt:d": "Share what you know and ask the technologist the rest"
         },
         "feedback": {
           "correct": "Sharing what you know and bringing the rest to the technologist is your role.",
