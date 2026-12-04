@@ -7,10 +7,10 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m01",
   "contentVersion": "rtg-2026-m01-v1",
   "locale": "en-US",
-  "materialSha256": "0660f335b42b139a034bd41e261c96ed765cf143cc4bb988f5479bd9c1290e0e",
+  "materialSha256": "b05e99db8fd5eba1d01cc8a2048b88cb0a58c0218337939b365eaafbc3c56a31",
   "presentation": {
     "title": "Entering the Profession and Patient Care",
-    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, pause signals, privacy, and communication.",
+    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
     "unitTitle": "Entering the Profession and Patient Care",
     "reward": {
       "title": "Unit complete",
@@ -27,7 +27,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Teaching lab, first day of simulation",
           "lines": [
             {
-              "text": "First day. The simulated patient asked me if her exam will show anything wrong. What do I even say?"
+              "text": "First day. The simulated patient asked me if their exam will show anything wrong. What do I even say?"
             },
             {
               "text": "Great question to start with. In the exam room, half the job is knowing what belongs to you and what belongs to someone else on the team."
@@ -71,7 +71,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "You brought the discrepancy to the people who can clarify it before moving on. That is the habit this unit builds."
           },
           "option:rtg-2026:m01:aula-01:i1:d": {
-            "label": "Ask the diner at the next table who watched.",
+            "label": "Ask the diner at the next table who saw it all.",
             "explanation": "The next table is not responsible for the order. Revisit who took the order and who prepared the dish."
           }
         }
@@ -92,7 +92,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         },
         "items": {
           "item:rtg-2026:m01:aula-01:i2:1": "Position the patient and check framing",
-          "item:rtg-2026:m01:aula-01:i2:4": "Choose which exam answers the complaint",
+          "item:rtg-2026:m01:aula-01:i2:4": "Choose which exam addresses the patient's symptoms",
           "item:rtg-2026:m01:aula-01:i2:5": "The order does not match the patient's story",
           "item:rtg-2026:m01:aula-01:i2:2": "State what the image shows",
           "item:rtg-2026:m01:aula-01:i2:3": "Guide the patient during the exam"
@@ -104,7 +104,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "help": "Look for the response that guides the patient without saying what the image shows.",
         "feedback": {
           "correct": "You evaluated all four replies: only the one explaining who reviews the image and where the report comes from guides without interpreting.",
-          "incorrect": "Reread each reply and ask: does it interpret the image, order a new exam, leave the patient without guidance, or explain the path to results?"
+          "incorrect": "Reread each reply and ask: does it interpret the image, order a new exam, leave the patient without guidance, or explain how results are shared?"
         },
         "prompt": "Ms. Marta asks if you can tell whether her bone is broken. Judge each response against your role in this simulation.",
         "statements": {
@@ -113,12 +113,12 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "False: stating what the image shows is interpretation, which belongs to whoever the facility authorizes to issue reports."
           },
           "statement:rtg-2026:m01:aula-01:i3:2": {
-            "text": "Saying the facility assigns a reviewer and results come in the report guides her.",
+            "text": "Saying who reviews the image and that results come in the report guides her without interpreting.",
             "explanation": "True: you guided the patient without interpreting, explaining who reviews the image and where the result appears."
           },
           "statement:rtg-2026:m01:aula-01:i3:3": {
             "text": "Offering to repeat the exam right now so she feels sure fits within your role.",
-            "explanation": "False: repeating to settle a doubt would mean ordering a new exposure, and that decision is outside acquisition."
+            "explanation": "False: repeating to reassure her would mean ordering a new exposure, and that decision is outside acquisition."
           },
           "statement:rtg-2026:m01:aula-01:i3:4": {
             "text": "Replying \"I can't say anything, ask later\" fulfills your task of guiding the patient.",
@@ -157,13 +157,13 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m01:aula-01:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: At the simulated CT reception desk, a companion asks you to \"give a heads-up\" on whether his father's scan was normal. You saw the image during acquisition. What is your role?",
+        "accessibilityLabel": "Multiple choice: At the simulated CT reception desk, a family member asks you for a \"quick preview\" on whether their father's scan was normal. You saw the image during acquisition. What is your role?",
         "help": "Ask yourself: is this acquiring, interpreting, or guiding someone on how results arrive?",
         "feedback": {
-          "correct": "You acknowledged the request and explained the path to the results without interpreting the image.",
+          "correct": "You acknowledged the request and explained how to get the results without interpreting the image.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "At the simulated CT reception desk, a companion asks you to \"give a heads-up\" on whether his father's scan was normal. You saw the image during acquisition. What is your role?",
+        "prompt": "At the simulated CT reception desk, a family member asks you for a \"quick preview\" on whether their father's scan was normal. You saw the image during acquisition. What is your role?",
         "options": {
           "option:rtg-2026:m01:aula-01:i5:a": {
             "label": "Say it looked normal to reassure the family.",
@@ -171,26 +171,26 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m01:aula-01:i5:b": {
             "label": "Explain that results come in the report.",
-            "explanation": "You acknowledged the request and explained the path to the results without interpreting the image."
+            "explanation": "You acknowledged the request and explained how to get the results without interpreting the image."
           },
           "option:rtg-2026:m01:aula-01:i5:c": {
-            "label": "Show the image on screen so he can decide.",
+            "label": "Show the image on screen so they can decide.",
             "explanation": "Showing the screen exposes the exam and hands interpretation to someone who cannot do it. Recheck your role."
           },
           "option:rtg-2026:m01:aula-01:i5:d": {
-            "label": "Tell him to come back another day without explanation.",
-            "explanation": "Sending him away without explaining leaves him without guidance. Revisit what you can share."
+            "label": "Tell them to come back another day without explanation.",
+            "explanation": "Sending them away without explaining leaves them without guidance. Revisit what you can share."
           }
         }
       },
       "step:rtg-2026:m01:aula-01:fecho": {
         "kind": "presentation",
-        "title": "Knowing what is yours",
-        "body": "You can now separate technical tasks from clinical decisions and spot the moment to bring a doubt to the team. In the next lessons, this boundary shows up at every step of the patient workflow.",
+        "title": "Knowing your role",
+        "body": "You can now separate technical tasks from clinical decisions and spot the moment to bring a question to the team. In the next lessons, this boundary shows up at every step of the patient workflow.",
         "dialogue": {
           "lines": [
             {
-              "text": "When in doubt, nobody here minds being called in. What hurts is finding out later."
+              "text": "If you're unsure, ask. We'd rather hear from you now than find out something went wrong later."
             }
           ]
         }
@@ -219,10 +219,10 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m01:aula-02:conceito": {
         "kind": "presentation",
         "title": "Ask, compare, explain",
-        "body": "Before any step, confirm who you are speaking with. Ask the person to state their own details and compare them with the wristband or chart. The WHO recommends two identifiers, such as full name and date of birth, never a room number. Saying a name and waiting for a yes leads the answer: someone who misheard may agree. Queue order, room, or bed never identify anyone. If anything does not match, pause and ask for support. Once identity is confirmed, explain the step in everyday words and ask the person to describe or show what they will do. Here, charts and wristbands are always mock.",
+        "body": "Before any step, confirm who you are speaking with. Ask the person to state their own details and compare them with the wristband or chart. The WHO recommends two identifiers, such as full name and date of birth, never a room number. Saying a name and waiting for a yes leads the answer: someone who misheard may agree. Place in line, room, or bed never identify anyone. If anything does not match, pause and ask for support. Once identity is confirmed, explain the step in everyday words and ask the person to describe or show what they will do. Here, all charts and wristbands are simulated.",
         "keyPoints": [
           "The person states their details; you compare them with the record.",
-          "At least two identifiers, never the room or queue order.",
+          "At least two identifiers, never the room or place in line.",
           "Explain without jargon and check understanding."
         ]
       },
@@ -250,14 +250,14 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m01:aula-02:i1:d": {
             "label": "Routine: proceed with the name on the chart.",
-            "explanation": "Picking the chart name closes the doubt without resolving it. Check the third category again."
+            "explanation": "Picking the chart name dismisses the mismatch without resolving it. Check the third category again."
           }
         }
       },
       "interaction:rtg-2026:m01:aula-02:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Fill in the blank: Before practicing, predict and complete the sentence about verifying identity using the word bank.",
-        "help": "Look for the difference between stating details and agreeing with a single word.",
+        "help": "Look for the question someone could answer with a single word of agreement.",
         "feedback": {
           "correct": "When the person states their details, they supply the information themselves. A yes to a name you said can just be someone who misheard.",
           "incorrect": "Reread the prompt: if the name is already inside the question, the person only has to agree. Ask them to state their full name and date of birth."
@@ -272,7 +272,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           "token:rtg-2026:m01:aula-02:i2:5": "hide",
           "token:rtg-2026:m01:aula-02:i2:1": "state",
           "token:rtg-2026:m01:aula-02:i2:2": "yes",
-          "token:rtg-2026:m01:aula-02:i2:4": "write",
+          "token:rtg-2026:m01:aula-02:i2:4": "initial",
           "token:rtg-2026:m01:aula-02:i2:3": "no"
         }
       },
@@ -281,7 +281,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Ordering: Put the four cards in the order they happen in this simulation.",
         "help": "For each card, ask: what must already be confirmed before this step?",
         "feedback": {
-          "correct": "Verification comes before explanation, and understanding comes before moving on. This applies to this script; each facility sets its own procedure.",
+          "correct": "Verification comes before explanation, and understanding comes before moving on. This applies to this workflow; each facility sets its own procedure.",
           "incorrect": "Rebuild the sequence: each card depends on what was confirmed before it. Without verified identity, the explanation has not started yet."
         },
         "prompt": "Put the four cards in the order they happen in this simulation.",
@@ -336,7 +336,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "True: the sentence describes the step in plain words without terms the patient does not know."
           },
           "statement:rtg-2026:m01:aula-02:i5:2": {
-            "text": "Terms like orthostasis and maximal inspiratory apnea work well to explain the step.",
+            "text": "Terms like erect positioning and suspended maximal inspiration work well to explain the step to the patient.",
             "explanation": "False: those terms are accurate for the team, but the patient does not know them. Explanations call for plain language."
           },
           "statement:rtg-2026:m01:aula-02:i5:3": {
@@ -356,7 +356,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "Good questions mean you never have to guess. In the next lesson, care continues with your hands."
+              "text": "Good questions mean you never have to guess. Next, we'll look at hand hygiene."
             }
           ]
         }
@@ -371,10 +371,10 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulated x-ray room, between two exams",
           "lines": [
             {
-              "text": "I didn't even touch the patient, only the detector and the table. Do I still need to sanitize my hands?"
+              "text": "I didn't even touch the patient, only the detector and the table. Do I still need to clean my hands?"
             },
             {
-              "text": "The table touched him, and you touched the table. And where is the next patient going to lie down?"
+              "text": "The table touched them, and you touched the table. And where is the next patient going to lie down?"
             },
             {
               "text": "What path could a germ take from here to the next person?"
@@ -385,7 +385,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m01:aula-03:conceito": {
         "kind": "presentation",
         "title": "Breaking the chain",
-        "body": "Microorganisms move from one person to another on hands and surfaces. Hand hygiene breaks that chain at five moments: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings. Gloves, masks, and gowns are used when exposure is possible. Gloves never replace hand hygiene: sanitize your hands as soon as you remove them. The table, chin rest, detector holder, and side markers can become contaminated, so surfaces are cleaned between patients according to facility routine.",
+        "body": "Microorganisms move from one person to another on hands and surfaces. Hand hygiene breaks that chain at five moments: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, and after touching patient surroundings. Gloves, masks, and gowns are used when exposure is possible. Gloves never replace hand hygiene: clean your hands as soon as you remove them. The table, chin rest, detector holder, and side markers can become contaminated, so surfaces are cleaned between patients according to facility routine.",
         "keyPoints": [
           "Five moments: two before, three after.",
           "Gloves are an extra barrier; they never replace hand hygiene.",
@@ -443,19 +443,19 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m01:aula-03:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Ordering: Put this simulation script in order, from the first patient until the room is ready for the next.",
+        "accessibilityLabel": "Ordering: Put this simulation workflow in order, from the first patient until the room is ready for the next.",
         "help": "Follow the time cues on each card: before touching, right after, once they leave, after cleaning.",
         "feedback": {
           "correct": "Hand hygiene frames every contact, and surfaces are cleaned before the next patient. This applies here; each facility sets its own cleaning routine.",
           "incorrect": "Rebuild the path: every contact with the patient or surface pairs with hand hygiene. Check the time cues on each card."
         },
-        "prompt": "Put this simulation script in order, from the first patient until the room is ready for the next.",
+        "prompt": "Put this simulation workflow in order, from the first patient until the room is ready for the next.",
         "items": {
           "item:rtg-2026:m01:aula-03:i3:2": "Help the patient into position and acquire the image",
-          "item:rtg-2026:m01:aula-03:i3:1": "Sanitize your hands before touching the patient",
+          "item:rtg-2026:m01:aula-03:i3:1": "Perform hand hygiene before touching the patient",
           "item:rtg-2026:m01:aula-03:i3:4": "Clean the table and supports once the patient leaves",
-          "item:rtg-2026:m01:aula-03:i3:5": "Sanitize your hands after cleaning, before the next patient",
-          "item:rtg-2026:m01:aula-03:i3:3": "Sanitize your hands right after the last touch"
+          "item:rtg-2026:m01:aula-03:i3:5": "Perform hand hygiene after cleaning, before the next patient",
+          "item:rtg-2026:m01:aula-03:i3:3": "Perform hand hygiene right after the last touch"
         }
       },
       "interaction:rtg-2026:m01:aula-03:i4": {
@@ -475,7 +475,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m01:aula-03:i4:b": {
             "label": "Put on a fresh pair of gloves and welcome her.",
-            "explanation": "Fresh gloves over uncleaned hands leave the chain open. Check the role of gloves again."
+            "explanation": "Fresh gloves over unwashed hands leave the chain open. Check the role of gloves again."
           },
           "option:rtg-2026:m01:aula-03:i4:c": {
             "label": "Perform hand hygiene before any contact.",
@@ -489,20 +489,20 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m01:aula-03:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Select all that apply: The patient rested her chin and hands on the detector stand and left; the next patient has been called. Select all actions needed before she enters.",
+        "accessibilityLabel": "Select all that apply: The patient rested their chin and hands on the detector stand and left; the next patient has been called. Select all actions that must happen first.",
         "help": "List what the patient touched and what you will touch next.",
         "feedback": {
-          "correct": "You broke both paths: the surface she touched and the hands that will touch the next person.",
+          "correct": "You broke both paths: the surface the patient touched and the hands that will touch the next person.",
           "incorrect": "Review both sources of risk: the touched stand and your hands. Visible signs do not decide cleaning, and gloves or lead aprons do not replace it."
         },
-        "prompt": "The patient rested her chin and hands on the detector stand and left; the next patient has been called. Select all actions needed before she enters.",
+        "prompt": "The patient rested their chin and hands on the detector stand and left; the next patient has been called. Select all actions that must happen first.",
         "options": {
           "option:rtg-2026:m01:aula-03:i5:a": {
             "label": "Wait for visible signs of infection on the patient.",
             "explanation": "Cleaning between patients never depends on visible signs. Revisit: the surface was touched."
           },
           "option:rtg-2026:m01:aula-03:i5:b": {
-            "label": "Clean the supports she touched.",
+            "label": "Clean the supports the patient touched.",
             "explanation": "Chin rests and detector stands can become contaminated and are cleaned between patients."
           },
           "option:rtg-2026:m01:aula-03:i5:c": {
@@ -521,12 +521,12 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m01:aula-03:fecho": {
         "kind": "presentation",
-        "title": "Hands and surfaces in the script",
+        "title": "Hand hygiene and surface cleaning",
         "body": "You can now locate the moments for hand hygiene, the role of gloves, and surface cleaning between patients in a simulated workflow. Each facility defines its exact cleaning routine.",
         "dialogue": {
           "lines": [
             {
-              "text": "A delayed schedule we can make up. An open path for germs, we cannot."
+              "text": "We can catch up when we're behind. We can't undo exposing someone to germs."
             }
           ]
         }
@@ -556,7 +556,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m01:aula-04:conceito": {
         "kind": "presentation",
         "title": "When to pause before moving on",
-        "body": "Before acquisition, the team verifies the right person, right exam, right side, and whether the history matches the order. Certain details call for a pause: a mismatch between order and history, possible pregnancy before an ionizing radiation exam, or an implant or metallic object on the patient or companion before entering the MRI room. Pausing is not canceling. Possible pregnancy does not automatically forbid an exam: the physician weighs benefit and risk. In MRI, some implants are conditional, and the team needs the exact model. Your role is to notice, pause, report what you heard, and call for support.",
+        "body": "Before acquisition, the team verifies the right person, right exam, right side, and whether the history matches the order. Certain details call for a pause: a mismatch between order and history, possible pregnancy before an ionizing radiation exam, or an implant or metallic object on the patient or companion before entering the MRI room. Pausing is not canceling. Possible pregnancy does not automatically forbid an exam: the physician weighs benefit and risk. In MRI, some implants can be scanned safely under specific conditions, and the team needs the exact type. Your role is to notice, pause, report what you heard, and call for support.",
         "keyPoints": [
           "Do person, exam, side, and history match the order?",
           "Possible pregnancy or implant: pause and verify.",
@@ -593,13 +593,13 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m01:aula-04:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "True or false: Ms. Marta said her period is late, and the order is for an abdomen radiograph. Judge each statement about what happens next.",
+        "accessibilityLabel": "True or false: Ms. Marta said her period is late, and the order is for an abdominal radiograph. Judge each statement about what happens next.",
         "help": "Are pausing and canceling the same thing? Who weighs benefit and risk?",
         "feedback": {
           "correct": "You saw that new information calls for a pause and medical evaluation, and pausing is neither canceling nor proceeding blindly.",
           "incorrect": "Revisit the rule: possible pregnancy does not forbid an exam on its own, and the order lacked this detail. The team pauses and the physician weighs benefit and risk."
         },
-        "prompt": "Ms. Marta said her period is late, and the order is for an abdomen radiograph. Judge each statement about what happens next.",
+        "prompt": "Ms. Marta said her period is late, and the order is for an abdominal radiograph. Judge each statement about what happens next.",
         "statements": {
           "statement:rtg-2026:m01:aula-04:i2:1": {
             "text": "Possible pregnancy automatically forbids the exam, so it is canceled on the spot.",
@@ -660,7 +660,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m01:aula-04:i4:a": {
             "label": "Continue: the signed form is what counts.",
-            "explanation": "His statement contradicts the form. With that discrepancy open, nobody enters the MRI room."
+            "explanation": "What he told you doesn't match the form. No one enters the MRI room until the team resolves the discrepancy."
           },
           "option:rtg-2026:m01:aula-04:i4:b": {
             "label": "Bring him in and watch if he feels anything.",
@@ -686,7 +686,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Complete the sentence that resolves a mismatch between order and history using the word bank.",
         "segments": [
-          "The order is for a chest CT, but the patient talks about her spine: you ",
+          "The order is for a chest CT, but the patient talks about their spine: you ",
           " and clarify with the ",
           "."
         ],
@@ -761,7 +761,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m01:aula-05:i1:c": {
             "label": "Permanently cancel the entire exam.",
-            "explanation": "Pausing is not canceling: some implants are conditional, and the team evaluates them."
+            "explanation": "Pausing is not canceling: some implants can be scanned safely, and the team evaluates them."
           },
           "option:rtg-2026:m01:aula-05:i1:d": {
             "label": "Give a quick notice once inside the room.",
@@ -774,7 +774,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "True or false: The simulated waiting room is full. Judge each way of calling the next person for respect and confidentiality.",
         "help": "Which call could a stranger in the waiting room overhear without learning anything about the person's health?",
         "feedback": {
-          "correct": "You saw that calling the facility's way without naming exam or reason protects privacy, while exam, appearance, or reason exposes care.",
+          "correct": "You saw that calling patients the facility's way, without naming the exam or reason, protects privacy, while naming the exam, appearance, or reason exposes care.",
           "incorrect": "Revisit privacy: the call should not reveal exam or reason, and identifiers are verified privately with the person in the room."
         },
         "prompt": "The simulated waiting room is full. Judge each way of calling the next person for respect and confidentiality.",
@@ -784,7 +784,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "False: calling out the exam tells everyone which procedure the person is having. Revisit respectful ways to call someone."
           },
           "statement:rtg-2026:m01:aula-05:i2:2": {
-            "text": "Calling the facility's way without naming exam or reason protects privacy.",
+            "text": "Calling patients the facility's way, without naming the exam or reason, protects privacy.",
             "explanation": "True: it identifies the person without revealing care details, and identifiers are verified privately in the room."
           },
           "statement:rtg-2026:m01:aula-05:i2:3": {
@@ -808,7 +808,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Match each simulation situation to the respectful habit it calls for.",
         "pairs": {
           "pair:rtg-2026:m01:aula-05:i3:1": {
-            "left": "Patient asks for her daughter to come along",
+            "left": "Patient asks for their daughter to come along",
             "right": "Support helps; the team guides whether and where she stays"
           },
           "pair:rtg-2026:m01:aula-05:i3:2": {
@@ -820,7 +820,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
             "right": "Protect the data: no photos and no personal sharing"
           },
           "pair:rtg-2026:m01:aula-05:i3:4": {
-            "left": "Patient says he no longer wants the exam",
+            "left": "Patient says they no longer want the exam",
             "right": "Respect the refusal: pause and call the team"
           }
         }
@@ -856,7 +856,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which response respects his decision and your role in the simulation?",
-        "context": "CT simulation. Mr. Jorge is already lying on the table. When you explain he needs to stay still, he says: \"Look, I don't want to do this anymore. I'm scared.\" The schedule is full, and the team is in the next room.",
+        "context": "Simulated CT exam. Mr. Jorge is already lying on the table. When you explain he needs to stay still, he says: \"Look, I don't want to do this anymore. I'm scared.\" The schedule is full, and the team is in the next room.",
         "options": {
           "option:rtg-2026:m01:aula-05:i5:a": {
             "label": "\"It's quick, we already started, we can't stop now.\"",
@@ -883,7 +883,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "Got it. About Mr. Jorge, I speak with the team, in the room, and only what the task needs."
+              "text": "Got it. I'll talk about Mr. Jorge with the care team in private and share only what they need to know."
             }
           ]
         }
@@ -916,7 +916,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m01:aula-06:conceito": {
         "kind": "presentation",
         "title": "One question per step",
-        "body": "A safe workflow pulls together everything you practiced in this unit. First, who is it: the person states their details and you compare them with the record. Next, what is ordered: do exam, region, and side match what they describe? Then, what might have changed: is there possible pregnancy, an implant, or another new detail? After that, the explanation: plain words, with room for questions and refusal. Hands are sanitized before and after contact, and surfaces are cleaned for the next person. At any point, if something does not match, the workflow pauses and the team is called.",
+        "body": "A safe workflow pulls together everything you practiced in this unit. First, who is it: the person states their details and you compare them with the record. Next, what is ordered: do exam, region, and side match what they describe? Then, what might have changed: is there possible pregnancy, an implant, or another new detail? After that, the explanation: plain words, with room for questions and refusal. Hand hygiene is performed before and after contact, and surfaces are cleaned for the next person. At any point, if something does not match, the workflow pauses and the team is called.",
         "keyPoints": [
           "Who is it, what is ordered, what changed, did they understand?",
           "Hand hygiene before and after contact; clean surfaces.",
@@ -928,14 +928,14 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Multiple choice: Revisit the previous lesson. A classmate asks for a screen photo showing a simulated patient's image and mock name. What protects the information?",
         "help": "Remember why the image was acquired and who can authorize another use.",
         "feedback": {
-          "correct": "The image stays where it was made, and the request goes to who can authorize study material.",
+          "correct": "The image stays in the system, and the request goes to someone who can authorize study material.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Revisit the previous lesson. A classmate asks for a screen photo showing a simulated patient's image and mock name. What protects the information?",
         "options": {
           "option:rtg-2026:m01:aula-06:i1:a": {
             "label": "Decline and refer them to the instructor.",
-            "explanation": "The image stays where it was made, and the request goes to who can authorize study material."
+            "explanation": "The image stays in the system, and the request goes to someone who can authorize study material."
           },
           "option:rtg-2026:m01:aula-06:i1:b": {
             "label": "Send it as long as it is only for studying.",
@@ -956,15 +956,15 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Ordering: Put the steps of this simulation workflow in order, from the person's arrival until the room is ready again.",
         "help": "For each card, ask: what must be confirmed before this step?",
         "feedback": {
-          "correct": "Each step rests on the one before it: identity, order, explanation, and only then acquisition. This fits our script; each facility sets its own procedure.",
-          "incorrect": "Rebuild the workflow with the four questions: who is it, what is ordered, did they understand, and only then acquisition. Recheck what each card assumes."
+          "correct": "Each step rests on the one before it: identity, order, explanation, and only then acquisition. This fits this workflow; each facility sets its own procedure.",
+          "incorrect": "Rebuild the workflow with the questions: who is it, what is ordered, did they understand, and only then acquisition. Recheck what each card assumes."
         },
         "prompt": "Put the steps of this simulation workflow in order, from the person's arrival until the room is ready again.",
         "items": {
           "item:rtg-2026:m01:aula-06:i2:5": "Complete the mock acquisition and clean touched areas",
           "item:rtg-2026:m01:aula-06:i2:4": "Explain the step in plain words and hear questions",
           "item:rtg-2026:m01:aula-06:i2:3": "Check that exam, region, and side match their story",
-          "item:rtg-2026:m01:aula-06:i2:1": "Sanitize your hands and greet the person by name",
+          "item:rtg-2026:m01:aula-06:i2:1": "Clean your hands and greet the person by name",
           "item:rtg-2026:m01:aula-06:i2:2": "Ask for their details and compare with the mock chart"
         }
       },
@@ -984,7 +984,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "items": {
           "item:rtg-2026:m01:aula-06:i3:3": "Order says right knee; pain is in the left",
           "item:rtg-2026:m01:aula-06:i3:4": "Patient says they no longer want the exam",
-          "item:rtg-2026:m01:aula-06:i3:2": "Patient mentions her period is late",
+          "item:rtg-2026:m01:aula-06:i3:2": "Patient mentions a late period",
           "item:rtg-2026:m01:aula-06:i3:1": "Stated birth date differs from the wristband"
         }
       },
@@ -993,7 +993,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What is your next action in this workflow?",
         "help": "Walk through the four questions. At which one did a detail missing from the order appear?",
         "feedback": {
-          "correct": "You caught the new detail, paused before exposure, and reported it to supervision in the patient's own words.",
+          "correct": "You caught the new detail, paused before exposure, and reported it to your supervisor in the patient's own words.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What is your next action in this workflow?",
@@ -1009,7 +1009,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m01:aula-06:i4:c": {
             "label": "Pause and tell Lia what she said.",
-            "explanation": "You caught the new detail, paused before exposure, and reported it to supervision in the patient's own words."
+            "explanation": "You caught the new detail, paused before exposure, and reported it to your supervisor in the patient's own words."
           },
           "option:rtg-2026:m01:aula-06:i4:d": {
             "label": "Ask whether she wants to go ahead anyway.",
@@ -1019,13 +1019,13 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m01:aula-06:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "True or false: In a simulated knee MRI, identity, order, screening, and understanding all checked out with no open signals. Judge each statement about the next step.",
+        "accessibilityLabel": "True or false: In a simulated knee MRI, identity, order, screening, and understanding all checked out with no unresolved concerns. Judge each statement about the next step.",
         "help": "Walk through the four workflow questions and see if any remained unanswered.",
         "feedback": {
           "correct": "You recognized that pausing responds to a signal: with no discrepancy the workflow proceeds, and any discrepancy pauses it.",
           "incorrect": "Revisit the four workflow questions: when all check out, there is no reason to pause or repeat steps. Only a discrepancy pauses the flow."
         },
-        "prompt": "In a simulated knee MRI, identity, order, screening, and understanding all checked out with no open signals. Judge each statement about the next step.",
+        "prompt": "In a simulated knee MRI, identity, order, screening, and understanding all checked out with no unresolved concerns. Judge each statement about the next step.",
         "statements": {
           "statement:rtg-2026:m01:aula-06:i5:1": {
             "text": "With every check confirmed, the workflow moves on to the next step.",
@@ -1047,7 +1047,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m01:aula-06:fecho": {
         "kind": "presentation",
-        "title": "The workflow is yours",
+        "title": "Putting the workflow into practice",
         "body": "You can now guide a simulated workflow from start to finish: identify, check the order, notice what changed, explain, care for hands and surfaces, and pause when something does not match. In the next unit, the body gains directions and names.",
         "dialogue": {
           "lines": [
@@ -1074,7 +1074,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-01:c2": {
-      "prompt": "During simulation, the instructor gives a direction you only half understood. The equipment is already ready. Which action counts as asking for support?",
+      "prompt": "During simulation, the instructor gives an instruction you only half understood. The equipment is already set up. Which action counts as asking for support?",
       "options": {
         "option:rtg-2026:m01:aula-01:c2:a": "Go ahead and see if the result looks acceptable.",
         "option:rtg-2026:m01:aula-01:c2:b": "Copy what the pair next to you is doing.",
@@ -1113,7 +1113,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-03:c1": {
-      "prompt": "You adjusted the height of the table the simulated patient was lying on, without touching him, and are about to leave the room. Which hand hygiene moment applies?",
+      "prompt": "You adjusted the height of the table the simulated patient was lying on, without touching the patient, and are about to leave the room. Which hand hygiene moment applies?",
       "options": {
         "option:rtg-2026:m01:aula-03:c1:a": "None, because you did not touch the patient.",
         "option:rtg-2026:m01:aula-03:c1:b": "Before a clean or aseptic procedure.",
@@ -1126,9 +1126,9 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-03:c2": {
-      "prompt": "A classmate says: \"I wore gloves the whole exam, so I don't need to sanitize my hands.\" What best answers that idea?",
+      "prompt": "A classmate says: \"I wore gloves the whole exam, so I don't need to clean my hands.\" What best answers that idea?",
       "options": {
-        "option:rtg-2026:m01:aula-03:c2:a": "Gloves get contaminated; sanitize hands after removal.",
+        "option:rtg-2026:m01:aula-03:c2:a": "Gloves get contaminated; clean hands after removal.",
         "option:rtg-2026:m01:aula-03:c2:b": "Right: gloves replace hygiene as long as they don't tear.",
         "option:rtg-2026:m01:aula-03:c2:c": "Just rub alcohol on the gloves and reuse them.",
         "option:rtg-2026:m01:aula-03:c2:d": "Hygiene is only needed if the gloves look visibly soiled."
@@ -1142,9 +1142,9 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "In a radiography simulation, the mock order is for the lumbar spine. Already in the room, the patient asks: \"if I'm pregnant, is that a problem?\" What is your action?",
       "options": {
         "option:rtg-2026:m01:aula-04:c1:a": "Pause and report the detail to the team.",
-        "option:rtg-2026:m01:aula-04:c1:b": "Reassure her: the dose is low, proceed.",
-        "option:rtg-2026:m01:aula-04:c1:c": "Cancel the exam and send her home.",
-        "option:rtg-2026:m01:aula-04:c1:d": "Have her sign a waiver and proceed."
+        "option:rtg-2026:m01:aula-04:c1:b": "Reassure them: the dose is low, proceed.",
+        "option:rtg-2026:m01:aula-04:c1:c": "Cancel the exam and send them home.",
+        "option:rtg-2026:m01:aula-04:c1:d": "Have them sign a waiver and proceed."
       },
       "feedback": {
         "correct": "The possibility of pregnancy reached the provider who weighs benefit and risk before any exposure.",
@@ -1154,10 +1154,10 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m01:aula-04:c2": {
       "prompt": "Before entering the simulated MRI room, the companion staying beside a child mentions having an implanted ear device. What does this require?",
       "options": {
-        "option:rtg-2026:m01:aula-04:c2:a": "Nothing, since the exam is not for him.",
-        "option:rtg-2026:m01:aula-04:c2:b": "Having him stand far from the scanner center.",
-        "option:rtg-2026:m01:aula-04:c2:c": "Team screening for him before entering.",
-        "option:rtg-2026:m01:aula-04:c2:d": "Having him remove only his watch and keys."
+        "option:rtg-2026:m01:aula-04:c2:a": "Nothing, since the exam is not for them.",
+        "option:rtg-2026:m01:aula-04:c2:b": "Having them stand far from the scanner center.",
+        "option:rtg-2026:m01:aula-04:c2:c": "Having the team screen them before they enter.",
+        "option:rtg-2026:m01:aula-04:c2:d": "Having them remove only their watch and keys."
       },
       "feedback": {
         "correct": "Everyone entering the MRI room goes through screening, and the team needs to verify the exact device.",
@@ -1168,9 +1168,9 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "A neighbor of Ms. Marta works at the simulated hospital and asks you in the cafeteria what she was doing in the imaging department. Which reply protects her privacy?",
       "options": {
         "option:rtg-2026:m01:aula-05:c1:a": "Share only the exam type, not the result.",
-        "option:rtg-2026:m01:aula-05:c1:b": "Tell him he can check the system himself.",
+        "option:rtg-2026:m01:aula-05:c1:b": "Tell them they can check the system themselves.",
         "option:rtg-2026:m01:aula-05:c1:c": "Say that you do not discuss patient visits.",
-        "option:rtg-2026:m01:aula-05:c1:d": "Tell him, since he also works at the hospital."
+        "option:rtg-2026:m01:aula-05:c1:d": "Tell them, since they also work at the hospital."
       },
       "feedback": {
         "correct": "You kept the information within the care team without confirming or denying her visit.",
@@ -1178,41 +1178,41 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-05:c2": {
-      "prompt": "A simulated patient asks you to explain the step again because she did not understand, and the line is long. Which approach is welcoming and keeps consent informed?",
+      "prompt": "A simulated patient asks you to explain the step again because they did not understand, and the line is long. Which approach is welcoming and keeps consent informed?",
       "options": {
         "option:rtg-2026:m01:aula-05:c2:a": "Explain it again using different words.",
         "option:rtg-2026:m01:aula-05:c2:b": "Say the physician already explained everything.",
-        "option:rtg-2026:m01:aula-05:c2:c": "Ask her to sign first and ask questions later.",
-        "option:rtg-2026:m01:aula-05:c2:d": "Continue, since she already agreed to come."
+        "option:rtg-2026:m01:aula-05:c2:c": "Ask them to sign first and ask questions later.",
+        "option:rtg-2026:m01:aula-05:c2:d": "Continue, since they already agreed to come."
       },
       "feedback": {
-        "correct": "You treated her question as part of care: without understanding, she cannot give informed consent.",
+        "correct": "You treated their question as part of care: without understanding, they cannot give informed consent.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-06:c1": {
-      "prompt": "In an MRI simulation, the patient confirms her details, the order matches her story, and she understands the explanation. At the room door, she mentions wearing a medication pump attached to her body. What should you do?",
+      "prompt": "In an MRI simulation, the patient confirms their details, the order matches their story, and they understand the explanation. At the room door, they mention wearing a medication pump attached to their body. What should you do?",
       "options": {
         "option:rtg-2026:m01:aula-06:c1:a": "Proceed, since earlier steps all checked out.",
-        "option:rtg-2026:m01:aula-06:c1:b": "Ask her to detach the pump herself and proceed.",
+        "option:rtg-2026:m01:aula-06:c1:b": "Ask them to detach the pump themselves and proceed.",
         "option:rtg-2026:m01:aula-06:c1:c": "Pause and alert the team.",
         "option:rtg-2026:m01:aula-06:c1:d": "Note it on the chart and check after the exam."
       },
       "feedback": {
-        "correct": "The new detail came up before the door: you kept her outside the room and called who evaluates the device.",
+        "correct": "The new detail came up before the door: you kept the patient outside the room and called the team that evaluates the device.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-06:c2": {
       "prompt": "You finished the simulated acquisition and the patient left the room. The next patient has already been called. What closes the workflow before welcoming them?",
       "options": {
-        "option:rtg-2026:m01:aula-06:c2:a": "Clean touched surfaces and sanitize your hands.",
+        "option:rtg-2026:m01:aula-06:c2:a": "Clean touched surfaces and perform hand hygiene.",
         "option:rtg-2026:m01:aula-06:c2:b": "Verify the identity of the person who just left.",
         "option:rtg-2026:m01:aula-06:c2:c": "Leave room cleaning until the end of the shift.",
         "option:rtg-2026:m01:aula-06:c2:d": "Explain the step to the next patient in the hall."
       },
       "feedback": {
-        "correct": "Clean surfaces and sanitized hands close one workflow and open the next.",
+        "correct": "Clean surfaces and hand hygiene close one workflow and open the next.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     }
@@ -1224,12 +1224,12 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "The simulation sheet states the goal, but uses a term you do not recognize. Before touching the controls, what helps define your task?",
         "options": {
           "option:rtg-2026:m01:aula-01:rg:a": "Repeat what a classmate did without checking first.",
-          "option:rtg-2026:m01:aula-01:rg:b": "Adjust the controls by trial until the screen changes.",
+          "option:rtg-2026:m01:aula-01:rg:b": "Adjust the controls by trial and error until the screen changes.",
           "option:rtg-2026:m01:aula-01:rg:c": "Treat the instructor's silence as approval.",
           "option:rtg-2026:m01:aula-01:rg:d": "Name the unclear term and ask for guidance."
         },
         "feedback": {
-          "correct": "Describing the exact doubt lets you receive specific guidance before taking action.",
+          "correct": "Describing what is unclear lets you receive specific guidance before taking action.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
@@ -1254,11 +1254,11 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m01:aula-02:rg:a": "Ask for their details and compare.",
           "option:rtg-2026:m01:aula-02:rg:b": "Call the chart name and continue.",
-          "option:rtg-2026:m01:aula-02:rg:c": "Rely on the waiting queue order.",
+          "option:rtg-2026:m01:aula-02:rg:c": "Rely on the waiting-room order.",
           "option:rtg-2026:m01:aula-02:rg:d": "Explain the step and check at the end."
         },
         "feedback": {
-          "correct": "Asking for and comparing two identifiers confirms identity without relying on queue order.",
+          "correct": "Asking for and comparing two identifiers confirms identity without relying on place in line.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
@@ -1297,7 +1297,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m01:aula-03:rt:a": "Move straight on, since you did not touch the patient.",
           "option:rtg-2026:m01:aula-03:rt:b": "Only replace the mattress cover on the first bed.",
           "option:rtg-2026:m01:aula-03:rt:c": "Pull fresh gloves over the pair you are wearing.",
-          "option:rtg-2026:m01:aula-03:rt:d": "Clean the detector and sanitize your hands."
+          "option:rtg-2026:m01:aula-03:rt:d": "Clean the detector and perform hand hygiene."
         },
         "feedback": {
           "correct": "You broke both paths between beds: the equipment that touched the bed and the hands carrying it.",
@@ -1308,24 +1308,24 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:m01:aula-04": {
       "hook": "Complete the sentence: the order says one thing, the patient says another, so I...",
       "guided": {
-        "prompt": "The mock order says \"left shoulder.\" The simulated patient points to his right shoulder and says that is where it hurts. What is the next step?",
+        "prompt": "The mock order says \"left shoulder.\" The simulated patient points to their right shoulder and says that is where it hurts. What is the next step?",
         "options": {
           "option:rtg-2026:m01:aula-04:rg:a": "Pause and clarify the side with the team.",
           "option:rtg-2026:m01:aula-04:rg:b": "Follow the order, since it is the official document.",
-          "option:rtg-2026:m01:aula-04:rg:c": "Follow the patient, since he knows where it hurts.",
+          "option:rtg-2026:m01:aula-04:rg:c": "Follow the patient, since they know where it hurts.",
           "option:rtg-2026:m01:aula-04:rg:d": "Cross out the order and write \"right.\""
         },
         "feedback": {
-          "correct": "With order and history in conflict, you paused and reached out to who can clarify the side.",
+          "correct": "With order and history in conflict, you paused and reached out to someone who can clarify the side.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
       "transfer": {
-        "prompt": "At the simulated CT reception desk, while putting away her bag, a patient mentions she had a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
+        "prompt": "At the simulated CT reception desk, while putting away their bag, a patient mentions a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
         "options": {
-          "option:rtg-2026:m01:aula-04:rt:a": "Proceed, since she made no complaint.",
-          "option:rtg-2026:m01:aula-04:rt:b": "Place a lead apron on her and run the scan.",
-          "option:rtg-2026:m01:aula-04:rt:c": "Reschedule her yourself for another month.",
+          "option:rtg-2026:m01:aula-04:rt:a": "Proceed, since they made no complaint.",
+          "option:rtg-2026:m01:aula-04:rt:b": "Place a lead apron on them and run the scan.",
+          "option:rtg-2026:m01:aula-04:rt:c": "Reschedule them yourself for another month.",
           "option:rtg-2026:m01:aula-04:rt:d": "Alert the team before any step begins."
         },
         "feedback": {
@@ -1337,7 +1337,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:m01:aula-05": {
       "hook": "Complete the sentence: I only share patient information with...",
       "guided": {
-        "prompt": "In the simulation elevator, a classmate starts sharing the full name and details of the case she just finished. Other people are riding too. What do you do?",
+        "prompt": "In the simulation elevator, a classmate starts sharing the full name and details of the case they just finished. Other people are riding too. What do you do?",
         "options": {
           "option:rtg-2026:m01:aula-05:rg:a": "Finish the story while speaking more quietly.",
           "option:rtg-2026:m01:aula-05:rg:b": "Listen silently, since you did not start it.",
@@ -1379,15 +1379,15 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In the simulated mammography room, the patient confirms her details and order. After hearing your explanation, she says: \"I don't understand why I need to remove my shirt.\" What comes next?",
+        "prompt": "In the simulated mammography room, the patient confirms their details and order. After hearing your explanation, they say: \"I don't understand why I need to remove my shirt.\" What comes next?",
         "options": {
-          "option:rtg-2026:m01:aula-06:rt:a": "Proceed, since her details and order matched.",
-          "option:rtg-2026:m01:aula-06:rt:b": "Call the next patient and let her think it over.",
+          "option:rtg-2026:m01:aula-06:rt:a": "Proceed, since their details and order matched.",
+          "option:rtg-2026:m01:aula-06:rt:b": "Call the next patient and leave this one to think it over.",
           "option:rtg-2026:m01:aula-06:rt:c": "Say it is policy and not up for discussion.",
           "option:rtg-2026:m01:aula-06:rt:d": "Explain again using different words."
         },
         "feedback": {
-          "correct": "You returned to the open step: without understanding, she cannot give informed consent.",
+          "correct": "You returned to the open step: without understanding, they cannot give informed consent.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }
