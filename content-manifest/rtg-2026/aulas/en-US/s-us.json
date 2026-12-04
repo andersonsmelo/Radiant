@@ -75,7 +75,7 @@
         "lines": [
           {
             "speaker": "caio",
-            "text": "No x-ray beam here. The machine sends sound waves into the body and listens for what comes back."
+            "text": "No x-ray beam here. The unit sends sound waves into the body and listens for what comes back."
           },
           {
             "speaker": "duda",
@@ -89,7 +89,7 @@
       },
       "concept": {
         "title": "Sound that comes back",
-        "body": "Ultrasound is sound with a frequency above human hearing, over 20 kHz, and most transducers operate in the megahertz range. It is a mechanical wave and uses no ionizing radiation. When a sound pulse hits a boundary between two tissues, part of it bounces back as an echo. The system measures the return time and, using the speed of sound in soft tissue, about 1540 m/s, estimates the distance. From v = f × λ, with speed held constant, doubling the frequency cuts the wavelength in half.",
+        "body": "Ultrasound is sound with a frequency above human hearing, over 20 kHz, and most transducers operate in the megahertz range. It is a mechanical wave and uses no ionizing radiation. When a sound pulse hits a boundary between two tissues, part of it bounces back as an echo. The unit measures the return time and, using the speed of sound in soft tissue, about 1540 m/s, estimates the distance. From v = f × λ, with speed held constant, doubling the frequency cuts the wavelength in half.",
         "keyPoints": [
           "Ultrasound is sound above 20 kHz, usually in the megahertz range.",
           "An echo forms at a boundary between tissues; return time gives the distance.",
@@ -158,7 +158,7 @@
           "prompt": "Judge each statement about sound and echoes.",
           "statements": [
             {
-              "text": "The system estimates distance from the echo's return time.",
+              "text": "The unit estimates distance from the echo's return time.",
               "correct": true,
               "feedback": "True: it measures each echo's return time and uses the speed of sound in tissue."
             },
@@ -178,9 +178,9 @@
               "feedback": "True: ultrasound uses sound waves and produces no ionizing radiation like x-rays do."
             }
           ],
-          "feedbackCorrect": "You separated what the system measures from the nature of the wave.",
+          "feedbackCorrect": "You separated what the unit measures from the nature of the wave.",
           "feedbackIncorrect": "Revisit the concept: ultrasound is sound, and the echo's return time is what turns into distance.",
-          "help": "Ask yourself: what kind of wave is this, and what returns to the machine?",
+          "help": "Ask yourself: what kind of wave is this, and what returns to the unit?",
           "sourceIds": [
             "nibib-us",
             "fda-us",
@@ -191,7 +191,7 @@
           "id": "i4",
           "type": "multiple-choice",
           "role": "practice",
-          "prompt": "Where along the pulse's path does the echo that the system uses form?",
+          "prompt": "Where along the pulse's path does the echo that the unit uses form?",
           "options": [
             {
               "label": "Inside the transducer itself",
@@ -224,7 +224,7 @@
           "type": "case-decision",
           "role": "transfer",
           "context": "On the simulation screen, a single pulse produced two echoes along the same line: the first returned quickly, and the second returned much later.",
-          "prompt": "What does the system conclude about the boundary that produced the second echo?",
+          "prompt": "What does the unit conclude about the boundary that produced the second echo?",
           "options": [
             {
               "label": "It is closer to the transducer",
@@ -247,7 +247,7 @@
               "feedback": "Equal distances would produce the same return time."
             }
           ],
-          "help": "Which quantity does the system measure for each echo?",
+          "help": "Which quantity does the unit measure for each echo?",
           "sourceIds": [
             "nibib-us",
             "acep-physics"
@@ -255,11 +255,11 @@
         }
       ],
       "closing": {
-        "title": "What the system measures",
+        "title": "What the unit measures",
         "body": "You know that ultrasound is sound above 20 kHz, that echoes form at boundaries between tissues, and that return time becomes distance. At a fixed speed, higher frequency shortens the wavelength.",
         "line": {
           "speaker": "lia",
-          "text": "Whenever the image feels like magic, come back to one question: what return time did the system measure?"
+          "text": "Whenever the image feels like magic, come back to one question: what return time did the unit measure?"
         }
       },
       "checkpoint": [
@@ -322,14 +322,14 @@
       ],
       "recovery": {
         "guided": {
-          "hook": "Complete the sentence: the system measures the return time of the ____.",
+          "hook": "Complete the sentence: the unit measures the return time of the ____.",
           "item": {
-            "prompt": "What does the system measure for each echo to estimate distance?",
+            "prompt": "What does the unit measure for each echo to estimate distance?",
             "options": [
               {
                 "label": "The color of the tissue",
                 "correct": false,
-                "feedback": "The system does not measure color; it measures echo return time and strength."
+                "feedback": "The unit does not measure color; it measures echo return time and strength."
               },
               {
                 "label": "The return time",
@@ -397,7 +397,7 @@
         "lines": [
           {
             "speaker": "duda",
-            "text": "Does this machine have both a speaker and a microphone inside the transducer?"
+            "text": "Does this unit have both a speaker and a microphone inside the transducer?"
           },
           {
             "speaker": "caio",
@@ -411,7 +411,7 @@
       },
       "concept": {
         "title": "A crystal that speaks and listens",
-        "body": "The active elements in a transducer are usually piezoelectric ceramic crystals. When an electric field is applied, they produce sound: that is the outgoing pulse. When an echo returns, the same crystal generates an electric field that the system reads. Between the skin and the transducer, ultrasound gel eliminates air pockets, because air blocks sound waves. The pathway, in the order taught in this lesson, is: electric signal to the crystal, sound pulse, reflection at a boundary, echo back to the crystal, and distance calculation.",
+        "body": "The active elements in a transducer are usually piezoelectric ceramic crystals. When an electric field is applied, they produce sound: that is the outgoing pulse. When an echo returns, the same crystal generates an electric field that the unit reads. Between the skin and the transducer, ultrasound gel eliminates air pockets, because air blocks sound waves. The pathway, in the order taught in this lesson, is: electric signal to the crystal, sound pulse, reflection at a boundary, echo back to the crystal, and distance calculation.",
         "keyPoints": [
           "A piezoelectric crystal converts an electric field into sound and sound into an electric field.",
           "Ultrasound gel eliminates air pockets, which block sound waves.",
@@ -423,7 +423,7 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "From the previous lesson: what does the system measure in each echo to calculate distance?",
+          "prompt": "From the previous lesson: what does the unit measure in each echo to calculate distance?",
           "options": [
             {
               "label": "The absorbed radiation",
@@ -446,7 +446,7 @@
               "feedback": "Crystal temperature is not used to calculate distance."
             }
           ],
-          "help": "Recall what each echo brings back to the system.",
+          "help": "Recall what each echo brings back to the unit.",
           "sourceIds": [
             "nibib-us"
           ]
@@ -457,11 +457,11 @@
           "role": "practice",
           "prompt": "Put the pathway from pulse to echo in the order taught in this lesson.",
           "items": [
-            "The system applies an electric signal to the crystal",
+            "The unit applies an electric signal to the crystal",
             "The crystal produces the sound pulse",
             "The pulse reflects at a boundary between tissues",
             "The echo returns and the crystal generates an electric signal",
-            "The system calculates distance from the return time"
+            "The unit calculates distance from the return time"
           ],
           "feedbackCorrect": "That is right: from electric signal to sound, from returning echo back to signal, and then to distance.",
           "feedbackIncorrect": "Start with what makes the crystal vibrate and end with the calculation; the echo only exists after reflection.",
@@ -606,7 +606,7 @@
               "feedback": "That would be re-emitting sound; instead, it converts sound into electricity."
             },
             {
-              "label": "An electric field read by the system",
+              "label": "An electric field read by the unit",
               "correct": true,
               "feedback": "The piezoelectric conversion works in both directions."
             },
@@ -630,7 +630,7 @@
         "guided": {
           "hook": "Complete the sentence: the crystal converts an electric field into ____ and sound into an electric field.",
           "item": {
-            "prompt": "Which step happens right before the system calculates distance?",
+            "prompt": "Which step happens right before the unit calculates distance?",
             "options": [
               {
                 "label": "The crystal emits the sound pulse",
@@ -645,7 +645,7 @@
               {
                 "label": "The echo returns as an electric signal",
                 "correct": true,
-                "feedback": "Only after receiving the returning echo does the system have a time to measure."
+                "feedback": "Only after receiving the returning echo does the unit have a time to measure."
               },
               {
                 "label": "The pulse reflects at a tissue boundary",
@@ -670,7 +670,7 @@
               {
                 "label": "Converting sound into an electric signal",
                 "correct": true,
-                "feedback": "Without that conversion, the system cannot read the returning echo."
+                "feedback": "Without that conversion, the unit cannot read the returning echo."
               },
               {
                 "label": "Heat released by the ultrasound gel",
@@ -716,7 +716,7 @@
       },
       "concept": {
         "title": "Detail versus reach",
-        "body": "Diagnostic transducers generally operate between 2 and 20 MHz. Higher frequency shows finer detail, but with less penetration: the waves lose more energy through attenuation over distance. Lower frequency reaches deeper, with less detail. That is why the transducer depends on the target. A high-frequency linear transducer suits shallow structures and blood vessels. Lower-frequency curvilinear and phased-array transducers reach deeper structures in the abdomen or between the ribs. Here you learn the physical principle, not how to select an exam.",
+        "body": "Diagnostic transducers generally operate between 2 and 20 MHz. Higher frequency shows finer detail, but with less penetration: the waves lose more energy through attenuation over distance. Lower frequency reaches deeper, with less detail. That is why transducer choice depends on the target. A high-frequency linear transducer suits shallow structures and blood vessels. Lower-frequency curvilinear and phased-array transducers reach deeper structures in the abdomen or between the ribs. Here you learn the physical principle, not how to select an exam.",
         "keyPoints": [
           "Higher frequency: more detail, less depth.",
           "Lower frequency: more depth, less detail.",
@@ -728,7 +728,7 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "From the previous lesson: what is the active element of a transducer made of so it converts electric fields into sound and back?",
+          "prompt": "From the previous lesson: the active element of a transducer converts electric fields into sound and back. What is it made of?",
           "options": [
             {
               "label": "Conductive ultrasound gel",
@@ -830,7 +830,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "In simulation, a deep structure disappeared from the screen after switching to a higher-frequency transducer. Duda thinks the machine broke.",
+          "context": "In simulation, a deep structure disappeared from the screen after switching to a higher-frequency transducer. Duda thinks the unit broke.",
           "prompt": "Which physical explanation do you offer first?",
           "options": [
             {
@@ -849,9 +849,9 @@
               "feedback": "Return time cannot be negative; the echo simply became too weak."
             },
             {
-              "label": "The system can only display shallow structures",
+              "label": "The unit can only display shallow structures",
               "correct": false,
-              "feedback": "Nothing stops the system from showing deep structures with a lower frequency."
+              "feedback": "Nothing stops the unit from showing deep structures with a lower frequency."
             }
           ],
           "help": "What does higher frequency do to the sound wave over distance?",
@@ -1687,7 +1687,7 @@
         "lines": [
           {
             "speaker": "duda",
-            "text": "If the machine is this straightforward to understand, can I already run the exam?"
+            "text": "If the unit is this straightforward to understand, can I already run the exam?"
           },
           {
             "speaker": "lia",
@@ -1701,7 +1701,7 @@
       },
       "concept": {
         "title": "Your role on the team",
-        "body": "The scope of who works in ultrasound varies by facility. In many countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
+        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
         "keyPoints": [
           "Scope of each role (prep, scanning, reporting) varies by facility; ask and follow local policy.",
           "Everywhere, students support: room setup, transducer cleaning, greeting, and documentation.",

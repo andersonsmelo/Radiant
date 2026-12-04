@@ -4,7 +4,7 @@
     "id": "m27",
     "code": "M27",
     "title": "Pediatric, Older Adult, and Pregnant Patients",
-    "summary": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients."
+    "summary": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved."
   },
   "sources": [
     {
@@ -75,8 +75,8 @@
     {
       "id": "m27-01",
       "code": "M27.01",
-      "title": "Talking with Children and Caregivers",
-      "objective": "Today you will learn to match your explanation to a child's age and align with the team on the caregiver's role.",
+      "title": "Talking with Children and Companions",
+      "objective": "Today you will learn to match your explanation to a child's age and align with the team on the parent or guardian's role.",
       "competency": "Ajustar a fala à idade da criança e combinar, com a equipe, o papel do acompanhante na sala.",
       "minutes": 5,
       "scene": {
@@ -105,7 +105,7 @@
         "title": "Every age needs its own conversation",
         "body": "How you speak changes with age. With an infant, talk mainly to the parent or guardian and explain each step. Toddlers understand simple, concrete sentences; avoid yes-or-no questions that invite refusal. With preschoolers, turning the exam into a game helps, as long as your explanation stays honest. Adolescents hear the explanation directly and decide whether they want a parent or guardian nearby. The facility and the team decide who stays in the room during exposure: that person wears protection and stays out of the beam.",
         "keyPoints": [
-          "Age guides your words: speak to the caregiver for an infant, and directly to an adolescent.",
+          "Age guides your words: speak to the parent or guardian for an infant, and directly to an adolescent.",
           "Toddlers: use simple, concrete sentences without yes-or-no questions.",
           "Who stays in the room: the team decides, with protection and out of the beam."
         ]
@@ -163,10 +163,10 @@
             },
             {
               "left": "Adolescent",
-              "right": "Explain directly to them and ask if they want a caregiver nearby"
+              "right": "Explain directly to them and ask if they want a parent or guardian nearby"
             }
           ],
-          "feedbackCorrect": "Each age calls for its own approach: from infants, who rely on their caregiver, to adolescents, who hear the explanation directly.",
+          "feedbackCorrect": "Each age calls for its own approach: from infants, who rely on their parent or guardian, to adolescents, who hear the explanation directly.",
           "feedbackIncorrect": "Reread the concept: infants rely on the parent or guardian, adolescents hear the explanation directly, and toddlers need simple sentences.",
           "help": "Ask who understands the explanation at each age.",
           "sourceIds": [
@@ -181,7 +181,7 @@
           "diagramId": "contencao-pediatrica",
           "regions": [
             {
-              "label": "Caregiver at the head of the table",
+              "label": "Companion at the head of the table",
               "x": 0.0058,
               "y": 0.1815,
               "width": 0.1897,
@@ -309,9 +309,9 @@
               "feedback": "Yes-or-no questions invite refusal; instead, tell them in a simple sentence what will happen."
             },
             {
-              "text": "With an adolescent, direct your explanation to them, not only to the caregiver.",
+              "text": "With an adolescent, direct your explanation to them, not only to the parent or guardian.",
               "correct": true,
-              "feedback": "True: the adolescent is the patient, hears the explanation directly, and says whether they want a caregiver nearby."
+              "feedback": "True: the adolescent is the patient, hears the explanation directly, and says whether they want a parent or guardian nearby."
             },
             {
               "text": "With an infant, you talk mainly to the parent or guardian, step by step.",
@@ -325,7 +325,7 @@
             }
           ],
           "feedbackCorrect": "You separated phrasing that invites refusal from honest explanations tailored to each age.",
-          "feedbackIncorrect": "Reread the concept: simple, honest phrases for young children, caregiver-centered steps for infants, and direct talk for adolescents.",
+          "feedbackIncorrect": "Reread the concept: simple, honest phrases for young children, parent-or-guardian-centered steps for infants, and direct talk for adolescents.",
           "help": "Think about who understands the explanation and who hears the question.",
           "sourceIds": [
             "r101-ped"
@@ -447,7 +447,7 @@
               {
                 "label": "Better wait outside without checking with the team.",
                 "correct": false,
-                "feedback": "Deciding on your own skips the team and may remove a helpful caregiver."
+                "feedback": "Deciding on your own skips the team and may remove a helpful parent or guardian."
               },
               {
                 "label": "Come in, but wait until after the first exposure.",
@@ -512,9 +512,9 @@
               "feedback": "Yes-or-no questions invite refusal; a toddler needs a simple, concrete sentence."
             },
             {
-              "label": "A long explanation directed only to the caregiver",
+              "label": "A long explanation directed only to the parent or guardian",
               "correct": false,
-              "feedback": "The caregiver is involved, yet toddlers also hear simple sentences directed to them."
+              "feedback": "The parent or guardian is involved, yet toddlers also hear simple sentences directed to them."
             },
             {
               "label": "A simple sentence saying what will happen",
@@ -540,7 +540,7 @@
           "diagramId": "contencao-pediatrica",
           "regions": [
             {
-              "label": "Caregiver's hand",
+              "label": "Companion's hand",
               "x": 0.1124,
               "y": 0.4467,
               "width": 0.1402,
@@ -748,7 +748,7 @@
           "prompt": "Which situation does immobilization never allow?",
           "options": [
             {
-              "label": "A snug, gentle strap across the legs without squeezing",
+              "label": "A loose strap across the legs that does not squeeze",
               "correct": false,
               "feedback": "A gentle strap that does not squeeze or restrict breathing stays within safe limits."
             },
@@ -758,9 +758,9 @@
               "feedback": "An approved foam support is the gentle aid placed before manual holding."
             },
             {
-              "label": "A protected caregiver standing beside the table, out of the beam",
+              "label": "A protected parent or guardian standing beside the table, out of the beam",
               "correct": false,
-              "feedback": "With an aligned role, lead protection, and their body out of the beam, a caregiver may help under facility policy."
+              "feedback": "With an aligned role, lead protection, and their body out of the beam, a parent or guardian may help under facility policy."
             },
             {
               "label": "A chest strap tight enough to shorten breathing",
@@ -827,7 +827,7 @@
               {
                 "label": "Send him into the hall alone without telling the team",
                 "correct": false,
-                "feedback": "Deciding alone bypasses the team, which aligns the caregiver's role."
+                "feedback": "Deciding alone bypasses the team, which aligns the parent or guardian's role."
               }
             ],
             "sourceIds": [
@@ -853,7 +853,7 @@
           },
           {
             "speaker": "caio",
-            "text": "Everything inside the field outside the order gets unnecessary radiation."
+            "text": "Anything in the field beyond what the order calls for gets unnecessary radiation."
           },
           {
             "speaker": "lia",
@@ -915,7 +915,7 @@
           "diagramId": "colimacao-pediatrica",
           "regions": [
             {
-              "label": "Left child's legs",
+              "label": "Child on the left: legs",
               "x": 0.5878,
               "y": 0.5654,
               "width": 0.3414,
@@ -924,7 +924,7 @@
               "alvo": "Pernas da criança da esquerda"
             },
             {
-              "label": "Left child's head",
+              "label": "Child on the left: head",
               "x": 0.1954,
               "y": 0.4383,
               "width": 0.1579,
@@ -933,7 +933,7 @@
               "alvo": "Cabeça da criança da esquerda"
             },
             {
-              "label": "Right child's chest",
+              "label": "Child on the right: chest",
               "x": 0.6756,
               "y": 0.1489,
               "width": 0.08,
@@ -941,7 +941,7 @@
               "alvo": "Tórax da criança da direita"
             },
             {
-              "label": "Right child's abdomen and pelvis",
+              "label": "Child on the right: abdomen and pelvis",
               "x": 0.8402,
               "y": 0.1932,
               "width": 0.08,
@@ -1101,9 +1101,9 @@
               "feedback": "The student verifies the field, while the exam order defines the region."
             },
             {
-              "label": "The caregiver who accompanies the child",
+              "label": "The parent or guardian who accompanies the child",
               "correct": false,
-              "feedback": "The caregiver helps with communication but does not define the anatomy to image."
+              "feedback": "The parent or guardian helps with communication but does not define the anatomy to image."
             },
             {
               "label": "The exam order and facility protocol",
@@ -1111,7 +1111,7 @@
               "feedback": "Yes: the exam order and facility protocol specify the region, and you collimate to match it."
             },
             {
-              "label": "The child, based on where it feels sore",
+              "label": "The child, based on where they feel sore",
               "correct": false,
               "feedback": "Where the child feels discomfort is useful to note, but it does not define the ordered region."
             }
@@ -1579,7 +1579,7 @@
               {
                 "label": "Skip the position change on your own",
                 "correct": false,
-                "feedback": "Dropping a view is not the student's decision; describe the limit and ask the team."
+                "feedback": "Skipping the position change is not the student's decision; describe what you see and ask the team for support."
               }
             ],
             "sourceIds": [
@@ -2144,7 +2144,7 @@
                 {
                   "label": "Ask the team about the order and what each case needs.",
                   "correct": true,
-                  "reply": "Good, check in with the team before starting."
+                  "reply": "So you check in with the team before starting."
                 },
                 {
                   "label": "Handle both alone so you do not interrupt the team now.",
@@ -2174,7 +2174,7 @@
               ]
             }
           ],
-          "feedbackCorrect": "You brought the exam order and the caregiver's dizziness to the team instead of deciding alone.",
+          "feedbackCorrect": "You brought the order of patients and the companion's dizziness to the team instead of deciding alone.",
           "feedbackIncorrect": "Reread the concept: exam priority and caregiver roles are aligned with the team, and someone who feels dizzy does not hold a child without team approval.",
           "help": "What do you align with the team, and what do you decide on your own?",
           "sourceIds": [

@@ -7,7 +7,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m23",
   "contentVersion": "rtg-2026-m23-v1",
   "locale": "en-US",
-  "materialSha256": "917aab231cc01f1ff681f198e8787f36997a04f84a5d1104527705f78e64f6ba",
+  "materialSha256": "020cf538b90efdc70aff0f8c942838f85744cd25191f64fbd4a53d5be3114f49",
   "presentation": {
     "title": "Critical Image Reading and Repeat Analysis",
     "description": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images.",
@@ -672,7 +672,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
         "phantomLabel": "Simulated phantom, stylized knee",
         "controls": {
           "mas": {
-            "label": "Tube current-time",
+            "label": "Tube current-time product",
             "unit": "mAs"
           }
         },
@@ -1041,7 +1041,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "Hmm, that puts blame on someone."
               },
               "option:rtg-2026:m23:aula-06:i3:1c": {
-                "label": "Mistake made by the classmate from last shift.",
+                "label": "Mistake made by a coworker on the last shift.",
                 "reply": "Hmm, how would you even know that?"
               }
             }
@@ -1167,7 +1167,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m23:aula-02:c1": {
-      "prompt": "On another radiograph, a bright chain of woven links runs down from the top across the shoulder to a lung apex without following any bone. What is the likely source?",
+      "prompt": "On another radiograph, a row of bright links runs down from the top across the shoulder to a lung apex without following any bone. What is the likely source?",
       "options": {
         "option:rtg-2026:m23:aula-02:c1:a": "One of the patient's ribs",
         "option:rtg-2026:m23:aula-02:c1:b": "A hair braid",
@@ -1175,7 +1175,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m23:aula-02:c1:d": "The bright collimation border"
       },
       "feedback": {
-        "correct": "Yes: a woven pattern coming down from the neck matches a hair braid outside the body.",
+        "correct": "Yes: a row of links coming down from the neck matches a hair braid outside the body.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
