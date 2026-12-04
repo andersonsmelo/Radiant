@@ -271,8 +271,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B8r | B | A7 | **aceita com ressalva** em 2026-12-04 (PR 117, aberta pelo controlador, `435eb055`): revisão da faixa A com 239 achados e tabela das 23 divergências em inglês; dos dez mais graves, o controlador confirmou sete na fonte e recusou dois |
 | EUA-A9c | A | A8, B8r | **aceita com ressalva** em 2026-12-04 (PR 118, rascunho): 233 achados com destino (164 aplicados, 55 com outra redação, 14 recusados), os sete erros graves corrigidos e conferidos na fonte, m02 e m03 relidas (78 correções além da lista), 91 pronomes neutralizados; as redações finais não tiveram segunda leitura |
 | EUA-B9c | B | A8 | **aceita** em 2026-12-04 (PR 119, rascunho, aberta pelo controlador): 96 achados com destino (81 aplicados, 14 com outra redação, 1 recusado) e 6 textos alternativos de imagem corrigidos |
-| EUA-A9 | A | A9c, B9c | prompt enviado em 2026-12-04; junta as duas correções, corrige o mapa da trilha, localiza os 83 textos restantes da interface e faz o QA do app em inglês no simulador |
-| EUA-B10 | B | B4, B4b | prompt enviado em 2026-12-04; roteiro dos consoles e conferência da ficha de loja contra o código, só documentos |
+| EUA-A9 | A | A9c, B9c | **aceita com ressalvas** em 2026-12-04 (PR 121, rascunho): correções juntadas, mapa igual à aula nas 40 unidades com guarda no gerador, saldo de textos da interface em zero, QA no simulador com 147 telas em inglês sem português; a tela de planos não mostra produto nem preço, e a liga só foi vista sem Game Center |
+| EUA-B10 | B | B4, B4b | **aceita** em 2026-12-04 (PR 120, rascunho): ficha de loja conferida contra o código (23 afirmações, 2 corrigidas), roteiros do App Store Connect (13 passos, 10 bloqueados por decisão) e do Play Console, seção dos EUA em dados e classificação |
+| EUA-A10p | A | A9 | prompt enviado em 2026-12-04; acabamento do app em inglês, telas não percorridas, idioma pelo aparelho, StoreKit de teste dos EUA e capturas de loja em inglês; sem build |
+| EUA-B11p | B | B10 | prompt enviado em 2026-12-04; lista final de lançamento, plano de reversão, páginas legais em inglês prontas para publicar e acompanhamento das duas primeiras semanas; só documentos |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -411,6 +413,20 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | O português tem defeito próprio em 5 lugares: 3 textos alternativos que entregam a resposta (m28-05, m29-05, m29-06), o distrator "irreversível" da m22-05 e a pista da m23-02 que aponta o passo errado | EUA-B9c | fora do lançamento nos EUA; item para a fila do dono |
 | As redações finais das correções são de modelo, sem segunda leitura, e só m02 e m03 foram relidas por inteiro | EUA-A9c | tecnólogo (D5) continua sendo a única revisão humana prevista |
 | Sugestões do revisor estouraram o teto de caracteres ou a regra de 1,2× do verificador em cerca de 20 itens | EUA-A9c, EUA-B9c | reescritas dentro da regra; nada a fazer |
+
+### Achados da rodada 9 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Quatro textos em português apareceram em aula em inglês fora do alcance da guarda ("Faltou marcar:", selo "3 seguidas", "Profa. Lia", "1,5 m"); o Opus corrigiu além do limite do prompt, em commit separado | EUA-A9 | aceito pelo controlador: mesma natureza dos 83 da parte 2 |
+| O StoreKit local é só brasileiro; a tela de planos em inglês mostra "The store isn't responding" | EUA-A9 | EUA-A10p prepara configuração de teste dos EUA com preço provisório; o preço real espera D6 |
+| `legal.ts` aponta o inglês para as páginas em português e para o EULA padrão da Apple | EUA-B10 | bloqueado até as páginas em inglês existirem (D2, D4, D9); EUA-B11p deixa as páginas prontas para publicar |
+| Abrir os EUA no console publica na hora a versão atual, em português e com o nome antigo | EUA-B10 | disponibilidade é o último passo do roteiro, depois da aprovação |
+| O app em inglês mostra "Radiant Unlimited" e "Radiant" em várias telas; a D2 pede outro nome nos EUA | controlador, nas capturas | o nome é parâmetro do catálogo desde a EUA-A2; troca quando o dono escolher |
+| "Golden" na tela de decorações e "Gold Card" na tela de planos; maiúsculas diferentes para a mesma ação; seta dos links legais cai para a linha de baixo; botão "Close quiz" no leitor de tela | EUA-A9, EUA-B10 | EUA-A10p |
+| A revisão sem item devido mostra "Content Updated", nos dois idiomas | EUA-A4c, EUA-A9 | muda o português; decisão do dono |
+| Título da m09 usa "Exam Prep", expressão que a D1 tirou da loja | EUA-B10 | tecnólogo (D5), junto com "exam room" |
+| O repositório passou a ser aberto em `/Volumes/Conteudo/Developer/Radiant`, e a worktree da faixa B é `.claude/worktrees/eua-b` | EUA-B10 | prompts usam os caminhos novos |
 
 ## 6. O que o pedido não citava e entrou no plano
 
