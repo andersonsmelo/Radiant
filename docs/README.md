@@ -48,6 +48,11 @@ Quando documentos divergirem, use esta ordem:
 - [`CONTENT_PIPELINE.md`](CONTENT_PIPELINE.md)
 - [`STATUS.md`](STATUS.md) — estado vivo e handoff para a próxima sessão
 
+### Lançamento nos Estados Unidos — aberto em 2026-11-29
+
+- [Plano por tasks](plans/2026-11-29-lancamento-eua.md), para duas IAs em
+  paralelo, com decisões do dono, portas e quadro das tasks.
+
 ### Conteúdo — reinício de 2026-11-02
 
 - [Plano único](plans/2026-11-02-planejamento-conteudo-radiant.md), com decisões
