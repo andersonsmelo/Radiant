@@ -1,11 +1,11 @@
 {
   "m01": {
     "title": "Entering the Profession and Patient Care",
-    "summary": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, pause signals, privacy, and communication."
+    "summary": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication."
   },
   "m02": {
     "title": "Body Orientation and Imaging Language",
-    "summary": "Build spatial body language: anatomic position, laterality, side markers, planes, cavities, and regions, until you can orient a new image on your own."
+    "summary": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
   },
   "m03": {
     "title": "Quantitative and Physics Foundations",
@@ -29,7 +29,7 @@
   },
   "m08": {
     "title": "Chest, Abdomen, and Head",
-    "summary": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation."
+    "summary": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review."
   },
   "m09": {
     "title": "Exam Prep, Contrast Media, and Extended Care",
@@ -41,14 +41,14 @@
   },
   "m11": {
     "title": "MRI Foundations",
-    "summary": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team."
+    "summary": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team."
   },
   "m12": {
     "title": "Mammography and Bone Densitometry",
     "summary": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting."
   },
   "m13": {
-    "title": "Overview of NM, RT, and Interventional",
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
     "summary": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support."
   },
   "m14": {
@@ -57,11 +57,11 @@
   },
   "m15": {
     "title": "Cells, Tissues, and Body Functions",
-    "summary": "From cell to system: cell parts, cell cycle, four tissue types, organization levels, and the conceptual basis of tissue radiosensitivity without individual prognosis."
+    "summary": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients."
   },
   "m16": {
     "title": "Patient Condition During Acquisition",
-    "summary": "Pain, shortness of breath, pregnancy, isolation, and nonstandard images: adapt what the protocol allows and, when in doubt, pause and call the team."
+    "summary": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure."
   },
   "m17": {
     "title": "Patient Safety in the Exam Room",
@@ -85,7 +85,7 @@
   },
   "m22": {
     "title": "Image Processing, Display, and Informatics",
-    "summary": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits."
+    "summary": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure."
   },
   "m23": {
     "title": "Critical Image Reading and Repeat Analysis",
@@ -101,15 +101,15 @@
   },
   "m26": {
     "title": "Contrast Studies and Fluoroscopy",
-    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams."
+    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams."
   },
   "m27": {
     "title": "Pediatric, Older Adult, and Pregnant Patients",
-    "summary": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients."
+    "summary": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved."
   },
   "m28": {
     "title": "Cross-Sectional Anatomy II: Body and Spine",
-    "summary": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting."
+    "summary": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting."
   },
   "m29": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
@@ -133,11 +133,11 @@
   },
   "s-md": {
     "title": "Mammography and Densitometry Deep Dive",
-    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting."
+    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation."
   },
   "s-mn": {
     "title": "Nuclear Medicine Deep Dive",
-    "summary": "Physics, radiopharmaceutical pathway, detection, protection, prep, quality, hybrid imaging, and traceability in supervised simulation. Not for handling radiotracers."
+    "summary": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals."
   },
   "s-od": {
     "title": "Dental Radiography",

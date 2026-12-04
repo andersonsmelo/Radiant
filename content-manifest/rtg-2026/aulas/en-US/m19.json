@@ -97,7 +97,7 @@
         ]
       },
       "concept": {
-        "title": "From wall line to x-ray tube",
+        "title": "From line power to x-ray tube",
         "body": "Line power delivers relatively low alternating voltage. The high-voltage transformer steps it up because its secondary coil has more turns than its primary. Next, the rectifier, a diode bridge, keeps current flowing in one direction only. Only then does high voltage reach the x-ray tube, between cathode and anode. A second, smaller transformer supplies the filament with the current that heats it. The sequence taught in this lesson is: line power, high-voltage transformer, rectifier, tube. This diagram is simplified: a real generator contains additional stages.",
         "keyPoints": [
           "The high-voltage transformer steps up alternating voltage.",
@@ -381,7 +381,7 @@
                 "feedback": "Rectification is the diode bridge's job, not a transformer's."
               },
               {
-                "label": "It connects the tube directly to the wall line power",
+                "label": "It connects the tube directly to line power",
                 "correct": false,
                 "feedback": "The tube receives high voltage from the rectifier, not directly from line power."
               },
@@ -988,7 +988,7 @@
             {
               "label": "The current heating the filament wire",
               "correct": false,
-              "feedback": "Filament current is a separate circuit fed by the smaller transformer."
+              "feedback": "Filament current is a separate current, supplied by the smaller transformer."
             },
             {
               "label": "The electron stream from cathode to anode",
@@ -1434,7 +1434,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "Let's read the shape before worrying about numbers?"
+            "text": "Shall we read the shape before worrying about numbers?"
           }
         ]
       },
@@ -1465,7 +1465,7 @@
               "feedback": "Photons make up the x-ray beam; tube current is the electron stream that produces it."
             },
             {
-              "label": "Alternating current in the wall line",
+              "label": "Alternating current from line power",
               "correct": false,
               "feedback": "Line power is the source; tube current is measured across cathode and anode."
             },
@@ -1506,7 +1506,7 @@
               "where": "where the wide curve meets the horizontal axis"
             },
             {
-              "label": "Filtered portion",
+              "label": "Portion removed by filtration",
               "x": 0.223,
               "y": 0.459,
               "where": "on the left, the shaded band above the curve"
@@ -1781,7 +1781,7 @@
       },
       "concept": {
         "title": "Warning signs and what to do",
-        "body": "A struggling x-ray tube often gives warning signs: an unfamiliar noise, or an arcing or heat alert on the control panel. Tube warm-up before use follows manufacturer guidelines and facility protocol based on idle time. Whenever you notice anything unusual, stop, document what you saw or heard, and notify the team. As a student, never open the housing, clear a warning, or reboot the unit on your own.",
+        "body": "A struggling x-ray tube can give unusual warning signs: an unfamiliar noise, or an arcing or heat alert on the control panel. Tube warm-up before use follows manufacturer guidelines and facility protocol based on idle time. Whenever you notice anything unusual, stop, document what you saw or heard, and notify the team. As a student, never open the housing, clear a warning, or reboot the unit on your own.",
         "keyPoints": [
           "Unusual signs: a new noise, an arcing alert, or a heat alert.",
           "Stop, note what you observed, and notify the team.",

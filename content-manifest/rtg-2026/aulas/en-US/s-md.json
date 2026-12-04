@@ -4,7 +4,7 @@
     "id": "s-md",
     "code": "S-MD",
     "title": "Mammography and Densitometry Deep Dive",
-    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting."
+    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation."
   },
   "sources": [
     {

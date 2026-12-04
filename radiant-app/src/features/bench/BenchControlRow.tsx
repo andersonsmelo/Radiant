@@ -7,6 +7,8 @@ import { galaxyColors } from '../../ui/theme';
 import { semanticColors } from '../../ui/semantic-colors';
 import { radius, space, typography } from '../../ui/styles';
 import { useLargeTextLayout } from '../../ui/accessibility/useLargeTextLayout';
+import { useCopy } from '../../localization/localization';
+import { getActiveLocale } from '../../localization/activeLocale';
 
 /** Alvo mínimo de toque dos botões − e +: 48 dp (spec da bancada, seção 8). */
 const TOUCH_TARGET = 48;
@@ -23,7 +25,9 @@ function tidy(value: number): number {
 /** O valor com vírgula decimal e as casas do passo ou, se forem mais, as do próprio valor (até 6, sem zeros à direita): "1,5 m", "2,5 mAs". */
 export function formatBenchValue(value: number, step: number): string {
   const places = (n: number) => (String(n).split('.')[1] ?? '').length;
-  return String(Number(value.toFixed(Math.min(6, Math.max(places(step), places(Number(value.toFixed(6)))))))).replace('.', ',');
+  const text = String(Number(value.toFixed(Math.min(6, Math.max(places(step), places(Number(value.toFixed(6))))))));
+  // Vírgula decimal em pt-BR, ponto em en-US.
+  return getActiveLocale() === 'pt-BR' ? text.replace('.', ',') : text;
 }
 
 function stepOf(control: BenchControl): number {
@@ -73,9 +77,11 @@ export function BenchControlRow({
 }): React.ReactElement {
   const [live, setLive] = useState<number | null>(null);
   const largeText = useLargeTextLayout();
+  const t = useCopy();
 
   const unitFor = (n: number) => (n === 1 && unitSingular ? unitSingular : control.unit);
   const text = `${formatBenchValue(value, stepOf(control))} ${unitFor(value)}`;
+  const stepText = `${formatBenchValue(stepOf(control), stepOf(control))} ${unitFor(stepOf(control))}`;
   const atMin = value <= control.min;
   const atMax = value >= control.max;
 
@@ -119,8 +125,8 @@ export function BenchControlRow({
           onPress={decrement}
           disabled={disabled || atMin}
           accessibilityRole="button"
-          accessibilityLabel={`Diminuir ${control.label}`}
-          accessibilityHint={`Tira um passo de ${formatBenchValue(stepOf(control), stepOf(control))} ${unitFor(stepOf(control))}.`}
+          accessibilityLabel={t('lessonBenchDecrease', { label: control.label })}
+          accessibilityHint={t('lessonBenchDecreaseHint', { step: stepText })}
           accessibilityState={{ disabled: disabled || atMin }}
           style={[styles.button, largeText && styles.buttonLarge, (disabled || atMin) && styles.buttonOff]}
         >
@@ -158,8 +164,8 @@ export function BenchControlRow({
           onPress={increment}
           disabled={disabled || atMax}
           accessibilityRole="button"
-          accessibilityLabel={`Aumentar ${control.label}`}
-          accessibilityHint={`Soma um passo de ${formatBenchValue(stepOf(control), stepOf(control))} ${unitFor(stepOf(control))}.`}
+          accessibilityLabel={t('lessonBenchIncrease', { label: control.label })}
+          accessibilityHint={t('lessonBenchIncreaseHint', { step: stepText })}
           accessibilityState={{ disabled: disabled || atMax }}
           style={[styles.button, largeText && styles.buttonLarge, (disabled || atMax) && styles.buttonOff]}
         >

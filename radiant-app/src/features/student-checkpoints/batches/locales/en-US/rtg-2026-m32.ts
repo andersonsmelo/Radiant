@@ -7,7 +7,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
   "locale": "en-US",
-  "materialSha256": "ecb683bf2453407bd0939cee08f12ffa3fb280a1c68ff66aaaa66ec405c5ef4b",
+  "materialSha256": "7c3bd23284a61a330b76171e361e1daf42f2d5f5deaa40c9684e628ba3a3f3b3",
   "presentation": {
     "title": "Equipment Quality Control and DRLs",
     "description": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for.",
@@ -510,11 +510,11 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m32:aula-03:i5:1b": {
                 "label": "Nothing: the exposed rectangle usually comes out a bit larger than the light.",
-                "reply": "Hmm, it did not just grow larger. The whole rectangle shifted to one side."
+                "reply": "Hmm, but it didn't get bigger. The whole rectangle shifted to one side."
               },
               "option:rtg-2026:m32:aula-03:i5:1c": {
                 "label": "It is a detector fault, since a test image is supposed to look completely smooth.",
-                "reply": "I do not see any line or spot, though, just the rectangle sitting off-center."
+                "reply": "I don't see any line or spot, though, just the rectangle sitting off-center."
               }
             }
           },
@@ -671,7 +671,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Caio is running routine QC checks with you. Help him handle the reporting.",
         "turns": {
           "turn:rtg-2026:m32:aula-04:i4:1": {
-            "line": "On the uniformity image, a brighter band runs down one side. I bet it is just dust. What should we do?",
+            "line": "On the uniformity image, a brighter band runs down one side. I bet it's just dust. What should we do?",
             "options": {
               "option:rtg-2026:m32:aula-04:i4:1a": {
                 "label": "Describe where the band is and notify the medical physicist.",
@@ -908,7 +908,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Duda saw the department chart and came back full of questions. Help guide the conversation.",
         "turns": {
           "turn:rtg-2026:m32:aula-05:i5:1": {
-            "line": "My room ended up above the line for this exam. Does that mean I am doing something wrong?",
+            "line": "My room ended up above the line for this exam. Does that mean I'm doing something wrong?",
             "options": {
               "option:rtg-2026:m32:aula-05:i5:1a": {
                 "label": "Not necessarily: above the line, the team investigates the causes.",
@@ -1081,11 +1081,11 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
             "options": {
               "option:rtg-2026:m32:aula-06:i4:1a": {
                 "label": "Call them in: with the supervisor gone, the two of us make the call.",
-                "reply": "Okay then, I will call them in and we will keep the schedule moving."
+                "reply": "Okay then, I'll call them in and we'll keep the schedule moving."
               },
               "option:rtg-2026:m32:aula-06:i4:1b": {
                 "label": "First, find out who covers the room while she is away.",
-                "reply": "Makes sense: someone has to be designated. I will check the shift roster."
+                "reply": "Makes sense: there must be someone designated. I'll check the shift roster."
               },
               "option:rtg-2026:m32:aula-06:i4:1c": {
                 "label": "Repeat the test until the reading falls back in range, then call them.",

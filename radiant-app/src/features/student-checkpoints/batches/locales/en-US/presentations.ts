@@ -104,7 +104,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m22": {
     "title": "Image Processing, Display, and Informatics",
-    "description": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits.",
+    "description": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure.",
     "unitTitle": "Image Processing, Display, and Informatics",
     "reward": {
       "title": "Unit complete",
@@ -149,7 +149,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m08": {
     "title": "Chest, Abdomen, and Head",
-    "description": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation.",
+    "description": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review.",
     "unitTitle": "Chest, Abdomen, and Head",
     "reward": {
       "title": "Unit complete",
@@ -176,7 +176,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m26": {
     "title": "Contrast Studies and Fluoroscopy",
-    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams.",
+    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams.",
     "unitTitle": "Contrast Studies and Fluoroscopy",
     "reward": {
       "title": "Unit complete",
@@ -194,7 +194,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m27": {
     "title": "Pediatric, Older Adult, and Pregnant Patients",
-    "description": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients.",
+    "description": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved.",
     "unitTitle": "Pediatric, Older Adult, and Pregnant Patients",
     "reward": {
       "title": "Unit complete",
@@ -212,7 +212,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m28": {
     "title": "Cross-Sectional Anatomy II: Body and Spine",
-    "description": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting.",
+    "description": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting.",
     "unitTitle": "Cross-Sectional Anatomy II: Body and Spine",
     "reward": {
       "title": "Unit complete",
@@ -221,7 +221,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m11": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
@@ -311,7 +311,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:s-md": {
     "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
+    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
     "unitTitle": "Mammography and Densitometry Deep Dive",
     "reward": {
       "title": "Unit complete",

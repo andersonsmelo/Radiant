@@ -1,0 +1,39 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: liga em en-US, com a liga ligada como na build de produção'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 60000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://league'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: league-title
+- takeScreenshot: telas-18-league
+- scroll
+- takeScreenshot: telas-18-league-lower

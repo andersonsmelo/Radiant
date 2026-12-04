@@ -7,7 +7,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m17",
   "contentVersion": "rtg-2026-m17-v1",
   "locale": "en-US",
-  "materialSha256": "b19a715e0b2825f03a3463c64c2887c4203ff65ec15904de8620ec8acfc0cac7",
+  "materialSha256": "a9ec6a59b2a32197323eb532489aa9f53c046d24aab1589faee42f5448048cff",
   "presentation": {
     "title": "Patient Safety in the Exam Room",
     "description": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
@@ -94,7 +94,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
           "label:rtg-2026:m17:aula-01:i2:4": "Spoken response",
           "label:rtg-2026:m17:aula-01:i2:1": "ID wristband",
           "label:rtg-2026:m17:aula-01:i2:2": "Printed order",
-          "label:rtg-2026:m17:aula-01:i2:3": "Screen record",
+          "label:rtg-2026:m17:aula-01:i2:3": "On-screen record",
           "label:rtg-2026:m17:aula-01:i2:5": "Bedside name sign"
         }
       },
@@ -387,7 +387,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-03:abertura": {
         "kind": "presentation",
         "title": "Moving from Stretcher to Table",
-        "body": "Today you will learn to order a team transfer while checking wheels, lines, and IV access.",
+        "body": "Today you will learn to put the steps of a team transfer in order while checking wheels, lines, and IV access.",
         "dialogue": {
           "setting": "CT room, time for the transfer",
           "lines": [
@@ -406,7 +406,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-03:conceito": {
         "kind": "presentation",
         "title": "Transfers are teamwork",
-        "body": "Moving a patient from stretcher to table is a team effort: the facility defines the method and how many staff are needed. In the order taught here: explain what will happen and agree on the count, lock the stretcher wheels, verify with the team that IV lines and catheters are secure and clear, slide together on the cue, and check the patient's comfort afterward. When used, a transfer board bridges the gap between stretcher and table.",
+        "body": "Moving a patient from stretcher to table is a team effort: the facility defines the method and how many staff are needed. In the order taught here: explain what will happen and agree on the count, lock the stretcher wheels, verify with the team that IV lines and catheters are secure and clear, slide together on the count, and check the patient's comfort afterward. When used, a transfer board bridges the gap between stretcher and table.",
         "keyPoints": [
           "Never alone: the team moves the patient together.",
           "Wheels locked and lines secure before the slide."
@@ -445,15 +445,15 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Ordering: Put the stretcher-to-table transfer steps in the order taught in this lesson.",
         "help": "The slide can only happen once everything else is ready.",
         "feedback": {
-          "correct": "You got the sequence: explain and agree on the cue, lock wheels, check lines, slide together, and check comfort.",
+          "correct": "You got the sequence: explain and agree on the count, lock wheels, check lines, slide together, and check comfort.",
           "incorrect": "Review the sequence: the slide happens only after explaining, locking wheels, and checking lines."
         },
         "prompt": "Put the stretcher-to-table transfer steps in the order taught in this lesson.",
         "items": {
-          "item:rtg-2026:m17:aula-03:i2:4": "Slide the patient together on the agreed cue",
+          "item:rtg-2026:m17:aula-03:i2:4": "Slide the patient together on the agreed count",
           "item:rtg-2026:m17:aula-03:i2:5": "Position the patient on the table and check their comfort",
           "item:rtg-2026:m17:aula-03:i2:2": "Lock the stretcher wheels",
-          "item:rtg-2026:m17:aula-03:i2:1": "Explain what will happen to the patient and agree on the cue with the team",
+          "item:rtg-2026:m17:aula-03:i2:1": "Explain what will happen to the patient and agree on the count with the team",
           "item:rtg-2026:m17:aula-03:i2:3": "Check with the team that IV lines and catheters are secure and clear"
         }
       },
@@ -533,7 +533,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-03:fecho": {
         "kind": "presentation",
         "title": "You know the transfer sequence",
-        "body": "Now you order a team transfer, lock the wheels, check lines with the team before sliding, and call a pause whenever staff or equipment are not ready.",
+        "body": "Now you sequence a team transfer, lock the wheels, check lines with the team before sliding, and call a pause whenever staff or equipment are not ready.",
         "dialogue": {
           "lines": [
             {
@@ -889,7 +889,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
         "help": "Separate what helps the team respond from what is a clinical decision.",
         "feedback": {
           "correct": "You stayed within the student's role: recognize the sign, keep the patient in sight, and call the team.",
-          "incorrect": "Reread the concept: you recognize, pause, and call, while assessment and clinical decisions stay with the team."
+          "incorrect": "Reread the concept: you recognize, stop, and call, while assessment and clinical decisions stay with the team."
         },
         "prompt": "In another room, a patient sits on the table, turns pale, and says she feels faint. Select all actions within your role.",
         "options": {
@@ -955,10 +955,10 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-06:conceito": {
         "kind": "presentation",
         "title": "Five habits, one mindset",
-        "body": "A safe shift combines everything from this unit. Once the room is scanned and cleared within your role, the patient arrives: verify who they are, transfer them to the table as a team, and monitor closely for warning signs. Between one patient and the next, clean contact surfaces according to facility protocol. At any point, if something does not match or a warning sign appears, the mindset is the same: recognize, pause, and call. Clinical decisions belong to the team.",
+        "body": "A safe shift combines everything from this unit. Once the room is scanned and cleared within your role, the patient arrives: verify who they are, transfer them to the table as a team, and monitor closely for warning signs. Between one patient and the next, clean contact surfaces according to facility protocol. At any point, if something does not match or a warning sign appears, the mindset is the same: recognize, stop, and call. Clinical decisions belong to the team.",
         "keyPoints": [
           "Scan the room, verify ID, transfer as a team, monitor, clean.",
-          "Recognize, pause, and call at every stage."
+          "Recognize, stop, and call at every stage."
         ]
       },
       "interaction:rtg-2026:m17:aula-06:i1": {
@@ -1101,7 +1101,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-06:fecho": {
         "kind": "presentation",
         "title": "You bring every habit into one shift",
-        "body": "Now you scan the room, verify identity, transfer patients as a team, monitor closely, clean between patients, and recognize, pause, and call at any warning sign.",
+        "body": "Now you scan the room, verify identity, transfer patients as a team, monitor closely, clean between patients, and recognize, stop, and call at any warning sign.",
         "dialogue": {
           "lines": [
             {
@@ -1336,7 +1336,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m17:aula-03:rg:a": "Slide the patient together on the agreed count",
           "option:rtg-2026:m17:aula-03:rg:b": "Check the patient's comfort once the slide ends",
-          "option:rtg-2026:m17:aula-03:rg:c": "Explain what will happen and agree on the cue",
+          "option:rtg-2026:m17:aula-03:rg:c": "Explain what will happen and agree on the count",
           "option:rtg-2026:m17:aula-03:rg:d": "Lock the wheels and check lines with the team"
         },
         "feedback": {

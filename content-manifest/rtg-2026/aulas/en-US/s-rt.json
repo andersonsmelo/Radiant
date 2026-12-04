@@ -290,7 +290,7 @@
           "prompt": "In the hallway, another patient asks you, \"After all of this, I'm going to be cured, right?\" Which response respects your role?",
           "options": [
             {
-              "label": "Listen and refer her to the radiation oncologist",
+              "label": "Listen and take her question to the radiation oncologist",
               "correct": true,
               "feedback": "Right. You listen without making promises, and any discussion of outcomes belongs to the physician overseeing her treatment."
             },
@@ -476,7 +476,7 @@
       },
       "concept": {
         "title": "From waveguide to vault door",
-        "body": "In a linear accelerator, microwaves accelerate electrons down a waveguide. Striking a heavy-metal target produces high-energy x-rays, and the beam exits shaped to the target. Radiation damages DNA, including through reactive radicals formed from water. The five Rs name biological factors in the response to fractionated treatment. Protection layers multiple barriers: lead and concrete walls, a control room outside, a door interlock, and emergency stop buttons. Triggering a safety device stops irradiation immediately, and restart happens only from the console. With a sealed source, it retracts into the shielded head, including during a power outage.",
+        "body": "In a linear accelerator, microwaves accelerate electrons down a waveguide. Striking a heavy-metal target produces high-energy x-rays, and the beam is shaped as it exits the machine. Radiation damages DNA, including through reactive radicals formed from water. The five Rs name biological factors in the response to fractionated treatment. Protection layers multiple barriers: lead and concrete walls, a control room outside, a door interlock, and emergency stop buttons. Triggering a safety device stops irradiation immediately, and restart happens only from the console. With a sealed source, it retracts into the shielded head, including during a power outage.",
         "keyPoints": [
           "Repair: fixing DNA damage. Redistribution: shifting into a more sensitive cell-cycle phase.",
           "Repopulation: cell growth between fractions. Reoxygenation: more oxygen raises sensitivity. Radiosensitivity: response varies.",
@@ -626,7 +626,7 @@
               "feedback": "Right. Without power, the source retracts into the shielded head and only emerges from console restart, just as door interlocks and stop buttons halt irradiation."
             }
           ],
-          "help": "Think about where the unit's shielding keeps the source when the beam is off.",
+          "help": "Think about what the unit's shielding does when there is no beam.",
           "sourceIds": [
             "iaea-ssg46-2018"
           ]
@@ -812,7 +812,7 @@
               "feedback": "Rotation changes the beam direction without producing x-rays. Revisit the production chain from the last lesson."
             },
             {
-              "label": "The collimator leaves opening inside the head",
+              "label": "The collimator, when its leaves open",
               "correct": false,
               "feedback": "The collimator shapes a beam that already exists. Check again where the x-rays are produced."
             },
@@ -1152,7 +1152,7 @@
               "feedback": "Immobilization devices are not shielding. Revisit what happens if the patient moves."
             },
             {
-              "label": "To acquire the daily reference image",
+              "label": "To acquire the reference image",
               "correct": false,
               "feedback": "Images come from the CT simulator or imaging system, not from the mask. Check its role again."
             },
@@ -1762,7 +1762,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "So today's question is simpler: what does each name stand for?"
+            "text": "So today's question is a different one: what is each name for?"
           }
         ]
       },
@@ -2108,7 +2108,7 @@
               "feedback": "Right. Today you see that machines, just like plans, also go through regular quality checks."
             },
             {
-              "label": "The therapist rewrites it before each day",
+              "label": "The therapist rewrites it every day",
               "correct": false,
               "feedback": "The radiation therapist follows the approved plan without rewriting it. Revisit the step before the first session."
             },
@@ -2118,7 +2118,7 @@
               "feedback": "The lesson does not say that; plan verification belongs to the team. Check the verification step again."
             },
             {
-              "label": "It is replaced by the daily reference scan",
+              "label": "It is replaced by the reference scan",
               "correct": false,
               "feedback": "Images and plans are separate and do not replace one another. Revisit the planning sequence."
             }

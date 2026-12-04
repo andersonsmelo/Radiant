@@ -7,7 +7,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m13",
   "contentVersion": "rtg-2026-m13-v1",
   "locale": "en-US",
-  "materialSha256": "4a3f26587378b712d90ce20c1c49b4985d3285514462869bfc6ec36460ff1c42",
+  "materialSha256": "a0bb41f6a8681adb337aa0ffca9ad8e60f0f7ec494eafbece4cee5178fdc1d3a",
   "presentation": {
     "title": "Nuclear Medicine, Radiation Therapy, and IR",
     "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
@@ -1259,7 +1259,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m13:aula-06:c2:d": "A monitor in an interventional suite shows no image"
       },
       "feedback": {
-        "correct": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the person in charge.",
+        "correct": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the radiation safety officer.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     }

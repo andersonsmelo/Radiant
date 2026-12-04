@@ -4,7 +4,7 @@
     "id": "m26",
     "code": "M26",
     "title": "Contrast Studies and Fluoroscopy",
-    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams."
+    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams."
   },
   "sources": [
     {
@@ -500,7 +500,7 @@
             {
               "label": "The collimator, which shapes the field.",
               "correct": false,
-              "feedback": "The collimator limits the field, not image capture. Review the imaging chain."
+              "feedback": "The collimator limits the field but does not record the image. Review the imaging chain."
             },
             {
               "label": "The generator, which supplies voltage.",
@@ -1736,7 +1736,7 @@
               "feedback": "False: barium is swallowed for a stomach study; a rectal tube is used for a colon study."
             }
           ],
-          "feedbackCorrect": "You distinguished the colon study from the upper GI study.",
+          "feedbackCorrect": "You distinguished the colon study from the upper GI series.",
           "feedbackIncorrect": "Revisit the concept: in a colon study, barium enters via a rectal tube and the patient changes positions several times.",
           "help": "Think about how barium enters the body in each study.",
           "sourceIds": [
@@ -1765,7 +1765,7 @@
             {
               "label": "Swallowed by mouth, just like in a stomach study.",
               "correct": false,
-              "feedback": "Swallowing is for an upper GI study. Review the colon study."
+              "feedback": "Swallowing is for an upper GI series. Review the colon study."
             },
             {
               "label": "Injected into a vein in the arm.",
@@ -2023,7 +2023,7 @@
               "line": "I really need to urinate. Can I go to the restroom now?",
               "options": [
                 {
-                  "label": "I'll let the team know so they can tell us when to void.",
+                  "label": "I'll let the team know, and they'll tell you the right time to go.",
                   "correct": true,
                   "reply": "Okay, I'll wait here. Please hurry if you can, though!"
                 },

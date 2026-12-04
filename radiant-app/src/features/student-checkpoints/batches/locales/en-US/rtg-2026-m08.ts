@@ -10,7 +10,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
   "materialSha256": "5c3852d1ac7fd7ae35baa53978f7b4ba18746b2a05e6505474eb38f6d8861653",
   "presentation": {
     "title": "Chest, Abdomen, and Head",
-    "description": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation.",
+    "description": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review.",
     "unitTitle": "Chest, Abdomen, and Head",
     "reward": {
       "title": "Unit complete",

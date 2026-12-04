@@ -7,7 +7,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m25",
   "contentVersion": "rtg-2026-m25-v1",
   "locale": "en-US",
-  "materialSha256": "d36bc8c676eee316ee04732be7d6c30596bf070786e260cd89c2f32b82534ba6",
+  "materialSha256": "b437856af61191efeb9ec8ec9687e7859986a3bb66fe2578413c903646f889d1",
   "presentation": {
     "title": "Skull, Facial Bones, Portable, and Trauma",
     "description": "Name skull bones, reference lines, and sinuses, distinguish frontal from lateral skull radiographs, and organize bedside and trauma exams with the team leading.",
@@ -829,7 +829,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "Oh, then I guess I don't need to worry about anything at all."
               },
               "option:rtg-2026:m25:aula-05:i5:1b": {
-                "label": "I'll get team support: beam aimed away, and you kept back.",
+                "label": "I'll get the team: we'll aim the beam away and keep you at a distance.",
                 "reply": "Got it, so the team will take care of how the unit is positioned."
               },
               "option:rtg-2026:m25:aula-05:i5:1c": {
@@ -892,7 +892,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m25:aula-06:conceito": {
         "kind": "presentation",
         "title": "Move the equipment, not the patient",
-        "body": "In trauma, the medical team coordinates care and clears when the patient may be moved. The cervical collar and backboard stay in place: you do not remove them, and the image is acquired through them. Instead of turning the patient, you move the equipment: the tube sits on one side with a horizontal beam, and the detector stands upright on the other, beside the shoulder. The diagram shows the supine patient in perspective: the collar is the light ring around the neck, and the backboard lies underneath. Before exposing, call out loudly so nonessential people step away.",
+        "body": "In trauma, the medical team coordinates care and decides when the patient may be moved. The cervical collar and backboard stay in place: you do not remove them, and the image is acquired through them. Instead of turning the patient, you move the equipment: the tube sits on one side with a horizontal beam, and the detector stands upright on the other, beside the shoulder. The diagram shows the supine patient in perspective: the collar is the light ring around the neck, and the backboard lies underneath. Before exposing, call out loudly so nonessential people step away.",
         "keyPoints": [
           "The team decides when the patient may be moved.",
           "The cervical collar and backboard stay in place.",

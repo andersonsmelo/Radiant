@@ -10,7 +10,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
   "materialSha256": "374773cf387df2badc11abdcd9db1ffc91b52a5954a248a09918457e3d036d02",
   "presentation": {
     "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
+    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
     "unitTitle": "Mammography and Densitometry Deep Dive",
     "reward": {
       "title": "Unit complete",

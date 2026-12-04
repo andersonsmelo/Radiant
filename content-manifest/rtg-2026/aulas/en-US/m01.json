@@ -1269,17 +1269,17 @@
               "feedback": "The possibility of pregnancy reached the provider who weighs benefit and risk before any exposure."
             },
             {
-              "label": "Reassure them: the dose is low, proceed.",
+              "label": "Reassure her: the dose is low, proceed.",
               "correct": false,
               "feedback": "Weighing pregnancy risk is not an acquisition task. Revisit what new information requires."
             },
             {
-              "label": "Cancel the exam and send them home.",
+              "label": "Cancel the exam and send her home.",
               "correct": false,
               "feedback": "Canceling decides for the physician. Pausing is not canceling: the team evaluates what to do."
             },
             {
-              "label": "Have them sign a waiver and proceed.",
+              "label": "Have her sign a waiver and proceed.",
               "correct": false,
               "feedback": "A signature does not replace evaluation by the responsible provider. Recheck your role."
             }
@@ -1351,20 +1351,20 @@
         },
         "transfer": {
           "item": {
-            "prompt": "At the simulated CT reception desk, while putting away their bag, a patient mentions a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
+            "prompt": "At the simulated CT reception desk, while putting away her bag, a patient mentions a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
             "options": [
               {
-                "label": "Proceed, since they made no complaint.",
+                "label": "Proceed, since she made no complaint.",
                 "correct": false,
-                "feedback": "They did not complain, yet they shared a detail missing from the order. Revisit what new information requires."
+                "feedback": "She did not complain, yet she shared a detail missing from the order. Revisit what new information requires."
               },
               {
-                "label": "Place a lead apron on them and run the scan.",
+                "label": "Place a lead apron on her and run the scan.",
                 "correct": false,
                 "feedback": "Choosing shielding and proceeding is deciding alone. Check again who weighs benefit and risk."
               },
               {
-                "label": "Reschedule them yourself for another month.",
+                "label": "Reschedule her yourself for another month.",
                 "correct": false,
                 "feedback": "Rescheduling decides the fate of the exam, which is outside acquisition."
               },
@@ -2000,27 +2000,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In the simulated mammography room, the patient confirms their details and order. After hearing your explanation, they say: \"I don't understand why I need to remove my shirt.\" What comes next?",
+            "prompt": "In the simulated mammography room, the patient confirms her details and order. After hearing your explanation, she says: \"I don't understand why I need to remove my shirt.\" What comes next?",
             "options": [
               {
-                "label": "Proceed, since their details and order matched.",
+                "label": "Proceed, since her details and order matched.",
                 "correct": false,
                 "feedback": "Two questions checked out, but understanding stayed open. Revisit the workflow."
               },
               {
                 "label": "Call the next patient and leave this one to think it over.",
                 "correct": false,
-                "feedback": "Leaving them waiting does not answer the question they raised. Recheck what the explanation stage calls for."
+                "feedback": "Leaving her waiting does not answer the question she raised. Recheck what the explanation stage calls for."
               },
               {
                 "label": "Say it is policy and not up for discussion.",
                 "correct": false,
-                "feedback": "Shutting down the conversation takes away their chance to understand before consenting."
+                "feedback": "Shutting down the conversation takes away her chance to understand before consenting."
               },
               {
                 "label": "Explain again using different words.",
                 "correct": true,
-                "feedback": "You returned to the open step: without understanding, they cannot give informed consent."
+                "feedback": "You returned to the open step: without understanding, she cannot give informed consent."
               }
             ],
             "sourceIds": [

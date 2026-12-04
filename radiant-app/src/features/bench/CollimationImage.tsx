@@ -6,6 +6,7 @@ import { space, typography } from '../../ui/styles';
 import { collimationModel, type CollimationInput } from './collimationModel';
 import { REFERENCE_EXPOSURE } from './exposureModel';
 import { ExposureImage } from './ExposureImage';
+import { useCopy } from '../../localization/localization';
 
 /** Centímetros com até uma casa, com vírgula: "18", "12,5". */
 function centimeters(value: number): string {
@@ -37,6 +38,7 @@ export function CollimationImage({
  * dose-área. A linha dele é uma região viva, para quem não vê a imagem ouvir o efeito de cada passo.
  */
 export function CollimationReadout({ field }: { field: CollimationInput }): React.ReactElement {
+  const t = useCopy();
   const out = collimationModel(field);
   const area = Math.round(out.area);
   const doseArea = Math.round(out.relativeDoseArea * 100);
@@ -44,10 +46,10 @@ export function CollimationReadout({ field }: { field: CollimationInput }): Reac
   return (
     <View style={styles.readout}>
       <Text style={styles.line}>
-        {`Campo de ${centimeters(out.fieldWidth)} × ${centimeters(out.fieldHeight)} cm, ${area} cm²`}
+        {t('lessonBenchFieldLine', { width: centimeters(out.fieldWidth), height: centimeters(out.fieldHeight), area })}
       </Text>
       <Text style={styles.line} accessibilityLiveRegion="polite">
-        {`Produto dose-área: ${doseArea}% do campo todo`}
+        {t('lessonBenchDoseAreaLine', { percent: doseArea })}
       </Text>
     </View>
   );

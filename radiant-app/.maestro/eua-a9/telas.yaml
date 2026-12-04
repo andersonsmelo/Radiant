@@ -1,0 +1,317 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: telas em en-US, da primeira abertura à tela de planos'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 90000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 60000
+- takeScreenshot: telas-01-first-run
+- tapOn:
+    id: welcome-continue
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: telas-aula-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: telas-aula-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: telas-aula-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+- takeScreenshot: telas-aula-03-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: telas-aula-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: telas-aula-04-01-step
+# interaction i2 categorize
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Position the patient and check framing'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Position the patient and check framing'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Choose which exam addresses the patient''s symptoms'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Choose which exam addresses the patient''s symptoms'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-The order does not match the patient''s story'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-The order does not match the patient''s story'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Ask for support'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Ask for support'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-State what the image shows'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-State what the image shows'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Guide the patient during the exam'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Guide the patient during the exam'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- takeScreenshot: telas-aula-04-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: telas-aula-04-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: telas-aula-05-01-step
+# interaction i3 true-false
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- assertVisible: 'Statement 2 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-certo'
+- tapOn:
+    id: 'true-false-certo'
+- assertVisible: 'Statement 3 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- assertVisible: 'Statement 4 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- takeScreenshot: telas-aula-05-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: telas-aula-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: telas-aula-06-01-step
+# interaction i4 case-decision
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+- takeScreenshot: telas-aula-06-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: telas-aula-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: telas-aula-07-01-step
+# interaction i5 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+- takeScreenshot: telas-aula-07-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: telas-aula-07-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: telas-aula-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: telas-aula-08-02-summary
+- tapOn:
+    id: lesson-summary-continue
+- assertVisible:
+    id: journey-trail
+- takeScreenshot: telas-09-trail-after-lesson
+- openLink: 'radiantapp://checkpoint?nodeId=node%3Acheckpoint%3Artg-2026%3Am01%3Aaula-01'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- extendedWaitUntil:
+    visible: 'Start assessment'
+    timeout: 15000
+- takeScreenshot: telas-10-checkpoint-start
+- tapOn: 'Start assessment'
+- scrollUntilVisible:
+    element:
+      text: 'A technical check of the acquisition\.'
+- tapOn: 'A technical check of the acquisition\.'
+- takeScreenshot: telas-11-checkpoint-question
+- scrollUntilVisible:
+    element:
+      text: 'Next question'
+- tapOn: 'Next question'
+- scrollUntilVisible:
+    element:
+      text: 'State what was unclear before continuing\.'
+- tapOn: 'State what was unclear before continuing\.'
+- scrollUntilVisible:
+    element:
+      text: 'Submit assessment'
+- tapOn: 'Submit assessment'
+- extendedWaitUntil:
+    visible: 'Assessment completed'
+    timeout: 15000
+- takeScreenshot: telas-12-checkpoint-result
+- openLink: 'radiantapp://review'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- extendedWaitUntil:
+    visible:
+      id: 'review-title|review-empty|content-updated-screen'
+    timeout: 15000
+- takeScreenshot: telas-13-review
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 60000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- takeScreenshot: telas-14-trail-with-progress
+- openLink: 'radiantapp://missions'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: missions-title
+- takeScreenshot: telas-15-missions
+- tapOn:
+    id: missions-back
+- assertVisible:
+    id: journey-trail
+- tapOn:
+    id: tab-profile
+- assertVisible:
+    id: profile-identity-text
+- takeScreenshot: telas-16-profile
+- scroll
+- takeScreenshot: telas-17-profile-lower
+- scrollUntilVisible:
+    element:
+      id: profile-settings
+    direction: UP
+- tapOn:
+    id: profile-settings
+- assertVisible:
+    id: settings-title
+- takeScreenshot: telas-19-settings
+- scroll
+- takeScreenshot: telas-20-settings-lower
+- scrollUntilVisible:
+    element:
+      id: settings-image-credits
+    direction: DOWN
+    centerElement: true
+- takeScreenshot: telas-21-settings-end
+- tapOn:
+    id: settings-image-credits
+- assertVisible:
+    id: image-credits-title
+- takeScreenshot: telas-22-image-credits
+- openLink: 'radiantapp://licencas'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: font-licenses-title
+- takeScreenshot: telas-23-font-licenses
+- openLink: 'radiantapp://subscription'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- extendedWaitUntil:
+    visible:
+      id: subscription-benefits
+    timeout: 15000
+- takeScreenshot: telas-24-subscription
+- scroll
+- takeScreenshot: telas-25-subscription-lower

@@ -10,7 +10,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
   "materialSha256": "bbc941d1fbe8af9ef143dbac0fc1fbb8b3d771bb004ada3a0c858110ab43c108",
   "presentation": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",

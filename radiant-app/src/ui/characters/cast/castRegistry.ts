@@ -1,19 +1,28 @@
 import type { LessonCastId } from '../../../types/learningActivity';
 import { CAST_LOOKS, type CastLook } from './castLooks';
+import { activeCopy } from '../../../localization/activeLocale';
+import type { pixelPtBR } from '../../../localization/pixelCopy';
 
 /**
  * Elenco das cenas de diálogo da trilha rtg-2026 (plano de 2026-11-05, I5).
  *
  * `displayName` é o nome que aparece e que o leitor de tela lê antes da fala.
  * O paciente muda a cada cena: a fala traz o nome dele em `name`, e
- * `displayName` é só a reserva.
+ * `displayName` é só a reserva. Título e papel vêm do catálogo, no idioma ativo;
+ * nome próprio não se traduz.
  */
+type CastCopyKey = keyof typeof pixelPtBR;
+const member = (name: { text: string } | { copy: CastCopyKey }, role: CastCopyKey) => ({
+    get displayName() { return 'text' in name ? name.text : activeCopy()(name.copy); },
+    get role() { return activeCopy()(role); },
+});
+
 export const CAST: Record<LessonCastId, { displayName: string; role: string }> = {
-    pixel: { displayName: 'Pixel', role: 'guia de estudo' },
-    lia: { displayName: 'Profa. Lia', role: 'supervisora de estágio' },
-    caio: { displayName: 'Caio', role: 'tecnólogo do plantão' },
-    duda: { displayName: 'Duda', role: 'colega de turma' },
-    paciente: { displayName: 'Paciente', role: 'paciente' },
+    pixel: member({ text: 'Pixel' }, 'castRoleGuide'),
+    lia: member({ copy: 'castNameLia' }, 'castRoleSupervisor'),
+    caio: member({ text: 'Caio' }, 'castRoleTechnologist'),
+    duda: member({ text: 'Duda' }, 'castRoleClassmate'),
+    paciente: member({ copy: 'castNamePatient' }, 'castRolePatient'),
 };
 
 /** Quem fala: o nome da própria fala vence o do elenco. */

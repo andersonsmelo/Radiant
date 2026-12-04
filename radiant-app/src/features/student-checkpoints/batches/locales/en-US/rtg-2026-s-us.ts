@@ -7,7 +7,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-us",
   "contentVersion": "rtg-2026-s-us-v1",
   "locale": "en-US",
-  "materialSha256": "bafefb8d1561fdf68099cee75088be8cd98c9d67d08b1981c8dbd15f978abfbd",
+  "materialSha256": "4ad97524e92612532f55b110256f3a351dbe5fd750fa51a176716f318d3dc711",
   "presentation": {
     "title": "Ultrasound for the Technologist",
     "description": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities.",
@@ -27,7 +27,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulated ultrasound room",
           "lines": [
             {
-              "text": "No x-ray beam here. The machine sends sound waves into the body and listens for what comes back."
+              "text": "No x-ray beam here. The unit sends sound waves into the body and listens for what comes back."
             },
             {
               "text": "Listening for what? Sound can't take a picture of anyone."
@@ -41,7 +41,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-us:aula-01:conceito": {
         "kind": "presentation",
         "title": "Sound that comes back",
-        "body": "Ultrasound is sound with a frequency above human hearing, over 20 kHz, and most transducers operate in the megahertz range. It is a mechanical wave and uses no ionizing radiation. When a sound pulse hits a boundary between two tissues, part of it bounces back as an echo. The system measures the return time and, using the speed of sound in soft tissue, about 1540 m/s, estimates the distance. From v = f × λ, with speed held constant, doubling the frequency cuts the wavelength in half.",
+        "body": "Ultrasound is sound with a frequency above human hearing, over 20 kHz, and most transducers operate in the megahertz range. It is a mechanical wave and uses no ionizing radiation. When a sound pulse hits a boundary between two tissues, part of it bounces back as an echo. The unit measures the return time and, using the speed of sound in soft tissue, about 1540 m/s, estimates the distance. From v = f × λ, with speed held constant, doubling the frequency cuts the wavelength in half.",
         "keyPoints": [
           "Ultrasound is sound above 20 kHz, usually in the megahertz range.",
           "An echo forms at a boundary between tissues; return time gives the distance.",
@@ -101,15 +101,15 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:s-us:aula-01:i3": {
         "kind": "interaction",
         "accessibilityLabel": "True or false: Judge each statement about sound and echoes.",
-        "help": "Ask yourself: what kind of wave is this, and what returns to the machine?",
+        "help": "Ask yourself: what kind of wave is this, and what returns to the unit?",
         "feedback": {
-          "correct": "You separated what the system measures from the nature of the wave.",
+          "correct": "You separated what the unit measures from the nature of the wave.",
           "incorrect": "Revisit the concept: ultrasound is sound, and the echo's return time is what turns into distance."
         },
         "prompt": "Judge each statement about sound and echoes.",
         "statements": {
           "statement:rtg-2026:s-us:aula-01:i3:1": {
-            "text": "The system estimates distance from the echo's return time.",
+            "text": "The unit estimates distance from the echo's return time.",
             "explanation": "True: it measures each echo's return time and uses the speed of sound in tissue."
           },
           "statement:rtg-2026:s-us:aula-01:i3:2": {
@@ -128,13 +128,13 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-us:aula-01:i4": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Where along the pulse's path does the echo that the system uses form?",
+        "accessibilityLabel": "Multiple choice: Where along the pulse's path does the echo that the unit uses form?",
         "help": "Think about what the sound pulse encounters along its path.",
         "feedback": {
           "correct": "The pulse partially reflects where the tissue changes, and that reflection is the echo.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Where along the pulse's path does the echo that the system uses form?",
+        "prompt": "Where along the pulse's path does the echo that the unit uses form?",
         "options": {
           "option:rtg-2026:s-us:aula-01:i4:a": {
             "label": "Inside the transducer itself",
@@ -156,13 +156,13 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-us:aula-01:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Case decision: What does the system conclude about the boundary that produced the second echo?",
-        "help": "Which quantity does the system measure for each echo?",
+        "accessibilityLabel": "Case decision: What does the unit conclude about the boundary that produced the second echo?",
+        "help": "Which quantity does the unit measure for each echo?",
         "feedback": {
           "correct": "The longer the return time, the farther the sound wave had to travel.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "What does the system conclude about the boundary that produced the second echo?",
+        "prompt": "What does the unit conclude about the boundary that produced the second echo?",
         "context": "On the simulation screen, a single pulse produced two echoes along the same line: the first returned quickly, and the second returned much later.",
         "options": {
           "option:rtg-2026:s-us:aula-01:i5:a": {
@@ -185,12 +185,12 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:s-us:aula-01:fecho": {
         "kind": "presentation",
-        "title": "What the system measures",
+        "title": "What the unit measures",
         "body": "You know that ultrasound is sound above 20 kHz, that echoes form at boundaries between tissues, and that return time becomes distance. At a fixed speed, higher frequency shortens the wavelength.",
         "dialogue": {
           "lines": [
             {
-              "text": "Whenever the image feels like magic, come back to one question: what return time did the system measure?"
+              "text": "Whenever the image feels like magic, come back to one question: what return time did the unit measure?"
             }
           ]
         }
@@ -205,7 +205,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulated ultrasound room",
           "lines": [
             {
-              "text": "Does this machine have both a speaker and a microphone inside the transducer?"
+              "text": "Does this unit have both a speaker and a microphone inside the transducer?"
             },
             {
               "text": "It uses special crystals. The same crystals do both jobs."
@@ -219,7 +219,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-us:aula-02:conceito": {
         "kind": "presentation",
         "title": "A crystal that speaks and listens",
-        "body": "The active elements in a transducer are usually piezoelectric ceramic crystals. When an electric field is applied, they produce sound: that is the outgoing pulse. When an echo returns, the same crystal generates an electric field that the system reads. Between the skin and the transducer, ultrasound gel eliminates air pockets, because air blocks sound waves. The pathway, in the order taught in this lesson, is: electric signal to the crystal, sound pulse, reflection at a boundary, echo back to the crystal, and distance calculation.",
+        "body": "The active elements in a transducer are usually piezoelectric ceramic crystals. When an electric field is applied, they produce sound: that is the outgoing pulse. When an echo returns, the same crystal generates an electric field that the unit reads. Between the skin and the transducer, ultrasound gel eliminates air pockets, because air blocks sound waves. The pathway, in the order taught in this lesson, is: electric signal to the crystal, sound pulse, reflection at a boundary, echo back to the crystal, and distance calculation.",
         "keyPoints": [
           "A piezoelectric crystal converts an electric field into sound and sound into an electric field.",
           "Ultrasound gel eliminates air pockets, which block sound waves.",
@@ -228,13 +228,13 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-us:aula-02:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: From the previous lesson: what does the system measure in each echo to calculate distance?",
-        "help": "Recall what each echo brings back to the system.",
+        "accessibilityLabel": "Multiple choice: From the previous lesson: what does the unit measure in each echo to calculate distance?",
+        "help": "Recall what each echo brings back to the unit.",
         "feedback": {
           "correct": "Using the speed of sound, return time becomes distance.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "From the previous lesson: what does the system measure in each echo to calculate distance?",
+        "prompt": "From the previous lesson: what does the unit measure in each echo to calculate distance?",
         "options": {
           "option:rtg-2026:s-us:aula-02:i1:a": {
             "label": "The absorbed radiation",
@@ -265,10 +265,10 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Put the pathway from pulse to echo in the order taught in this lesson.",
         "items": {
           "item:rtg-2026:s-us:aula-02:i2:2": "The crystal produces the sound pulse",
-          "item:rtg-2026:s-us:aula-02:i2:5": "The system calculates distance from the return time",
+          "item:rtg-2026:s-us:aula-02:i2:5": "The unit calculates distance from the return time",
           "item:rtg-2026:s-us:aula-02:i2:3": "The pulse reflects at a boundary between tissues",
           "item:rtg-2026:s-us:aula-02:i2:4": "The echo returns and the crystal generates an electric signal",
-          "item:rtg-2026:s-us:aula-02:i2:1": "The system applies an electric signal to the crystal"
+          "item:rtg-2026:s-us:aula-02:i2:1": "The unit applies an electric signal to the crystal"
         }
       },
       "interaction:rtg-2026:s-us:aula-02:i3": {
@@ -386,7 +386,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-us:aula-03:conceito": {
         "kind": "presentation",
         "title": "Detail versus reach",
-        "body": "Diagnostic transducers generally operate between 2 and 20 MHz. Higher frequency shows finer detail, but with less penetration: the waves lose more energy through attenuation over distance. Lower frequency reaches deeper, with less detail. That is why the transducer depends on the target. A high-frequency linear transducer suits shallow structures and blood vessels. Lower-frequency curvilinear and phased-array transducers reach deeper structures in the abdomen or between the ribs. Here you learn the physical principle, not how to select an exam.",
+        "body": "Diagnostic transducers generally operate between 2 and 20 MHz. Higher frequency shows finer detail, but with less penetration: the waves lose more energy through attenuation over distance. Lower frequency reaches deeper, with less detail. That is why transducer choice depends on the target. A high-frequency linear transducer suits shallow structures and blood vessels. Lower-frequency curvilinear and phased-array transducers reach deeper structures in the abdomen or between the ribs. Here you learn the physical principle, not how to select an exam.",
         "keyPoints": [
           "Higher frequency: more detail, less depth.",
           "Lower frequency: more depth, less detail.",
@@ -395,13 +395,13 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-us:aula-03:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: From the previous lesson: what is the active element of a transducer made of so it converts electric fields into sound and back?",
+        "accessibilityLabel": "Multiple choice: From the previous lesson: the active element of a transducer converts electric fields into sound and back. What is it made of?",
         "help": "Recall the name of the crystal's special property.",
         "feedback": {
           "correct": "The crystal's piezoelectric property handles the conversion in both directions.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "From the previous lesson: what is the active element of a transducer made of so it converts electric fields into sound and back?",
+        "prompt": "From the previous lesson: the active element of a transducer converts electric fields into sound and back. What is it made of?",
         "options": {
           "option:rtg-2026:s-us:aula-03:i1:a": {
             "label": "Conductive ultrasound gel",
@@ -479,7 +479,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which physical explanation do you offer first?",
-        "context": "In simulation, a deep structure disappeared from the screen after switching to a higher-frequency transducer. Duda thinks the machine broke.",
+        "context": "In simulation, a deep structure disappeared from the screen after switching to a higher-frequency transducer. Duda thinks the unit broke.",
         "options": {
           "option:rtg-2026:s-us:aula-03:i4:a": {
             "label": "Higher frequency attenuates more and penetrates less",
@@ -494,8 +494,8 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Return time cannot be negative; the echo simply became too weak."
           },
           "option:rtg-2026:s-us:aula-03:i4:d": {
-            "label": "The system can only display shallow structures",
-            "explanation": "Nothing stops the system from showing deep structures with a lower frequency."
+            "label": "The unit can only display shallow structures",
+            "explanation": "Nothing stops the unit from showing deep structures with a lower frequency."
           }
         }
       },
@@ -908,7 +908,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulated ultrasound room",
           "lines": [
             {
-              "text": "If the machine is this straightforward to understand, can I already run the exam?"
+              "text": "If the unit is this straightforward to understand, can I already run the exam?"
             },
             {
               "text": "Understanding the physics does not credential anyone. Who preps, who scans, and who signs the report varies from facility to facility."
@@ -922,7 +922,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-us:aula-06:conceito": {
         "kind": "presentation",
         "title": "Your role on the team",
-        "body": "The scope of who works in ultrasound varies by facility. In many countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
+        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
         "keyPoints": [
           "Scope of each role (prep, scanning, reporting) varies by facility; ask and follow local policy.",
           "Everywhere, students support: room setup, transducer cleaning, greeting, and documentation.",
@@ -1122,7 +1122,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "What does the piezoelectric crystal produce when an echo reaches it?",
       "options": {
         "option:rtg-2026:s-us:aula-02:c2:a": "A new sound pulse matching the echo",
-        "option:rtg-2026:s-us:aula-02:c2:b": "An electric field read by the system",
+        "option:rtg-2026:s-us:aula-02:c2:b": "An electric field read by the unit",
         "option:rtg-2026:s-us:aula-02:c2:c": "Heat that warms the patient's skin",
         "option:rtg-2026:s-us:aula-02:c2:d": "Light that builds the final image"
       },
@@ -1238,9 +1238,9 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
   },
   "recovery": {
     "competency:rtg-2026:s-us:aula-01": {
-      "hook": "Complete the sentence: the system measures the return time of the ____.",
+      "hook": "Complete the sentence: the unit measures the return time of the ____.",
       "guided": {
-        "prompt": "What does the system measure for each echo to estimate distance?",
+        "prompt": "What does the unit measure for each echo to estimate distance?",
         "options": {
           "option:rtg-2026:s-us:aula-01:rg:a": "The color of the tissue",
           "option:rtg-2026:s-us:aula-01:rg:b": "The return time",
@@ -1269,7 +1269,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:s-us:aula-02": {
       "hook": "Complete the sentence: the crystal converts an electric field into ____ and sound into an electric field.",
       "guided": {
-        "prompt": "Which step happens right before the system calculates distance?",
+        "prompt": "Which step happens right before the unit calculates distance?",
         "options": {
           "option:rtg-2026:s-us:aula-02:rg:a": "The crystal emits the sound pulse",
           "option:rtg-2026:s-us:aula-02:rg:b": "Ultrasound gel is applied to skin",
@@ -1277,7 +1277,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-us:aula-02:rg:d": "The pulse reflects at a tissue boundary"
         },
         "feedback": {
-          "correct": "Only after receiving the returning echo does the system have a time to measure.",
+          "correct": "Only after receiving the returning echo does the unit have a time to measure.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
@@ -1290,7 +1290,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-us:aula-02:rt:d": "A change in the color of the tissue"
         },
         "feedback": {
-          "correct": "Without that conversion, the system cannot read the returning echo.",
+          "correct": "Without that conversion, the unit cannot read the returning echo.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

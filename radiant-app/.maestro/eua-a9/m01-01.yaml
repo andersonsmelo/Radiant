@@ -1,0 +1,190 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: m01-01 em en-US até o resumo'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 90000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 60000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am01%3Aaula-01&nodeId=node%3Aactivity%3Artg-2026%3Am01%3Aaula-01'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: m01-01-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: m01-01-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: m01-01-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
+- takeScreenshot: m01-01-03-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: m01-01-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: m01-01-04-01-step
+# interaction i2 categorize
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Position the patient and check framing'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Position the patient and check framing'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Choose which exam addresses the patient''s symptoms'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Choose which exam addresses the patient''s symptoms'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-The order does not match the patient''s story'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-The order does not match the patient''s story'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Ask for support'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Ask for support'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-State what the image shows'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-State what the image shows'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Clinical decision'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Clinical decision'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-item-Guide the patient during the exam'
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: 'categorize-item-Guide the patient during the exam'
+- scrollUntilVisible:
+    element:
+      id: 'categorize-group-Technical task'
+    direction: UP
+    centerElement: true
+- tapOn:
+    id: 'categorize-group-Technical task'
+- takeScreenshot: m01-01-04-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: m01-01-04-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: m01-01-05-01-step
+# interaction i3 true-false
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- assertVisible: 'Statement 2 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-certo'
+- tapOn:
+    id: 'true-false-certo'
+- assertVisible: 'Statement 3 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- assertVisible: 'Statement 4 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- takeScreenshot: m01-01-05-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: m01-01-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: m01-01-06-01-step
+# interaction i4 case-decision
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
+- takeScreenshot: m01-01-06-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: m01-01-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: m01-01-07-01-step
+# interaction i5 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
+- takeScreenshot: m01-01-07-02-answered
+- tapOn: 'Check answer'
+- takeScreenshot: m01-01-07-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: m01-01-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: m01-01-08-02-summary
