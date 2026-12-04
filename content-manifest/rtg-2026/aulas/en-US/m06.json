@@ -4,7 +4,7 @@
     "id": "m06",
     "code": "M06",
     "title": "Geometry, Technique, and Image Quality",
-    "summary": "Follow the image from setup to review. See how distance, alignment, exposure, field size, and motion affect image quality and when to pause and call the team."
+    "summary": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team."
   },
   "sources": [
     {
@@ -156,11 +156,11 @@
       },
       "concept": {
         "title": "How the beam spreads",
-        "body": "The x-ray beam spreads from a small area in the tube called the focal spot. This divergence magnifies the object. Increasing the object-to-image-receptor distance (OID) increases magnification. Increasing the source-to-image-receptor distance (SID) reduces magnification if the object stays put. A smaller focal spot helps show fine detail. For a point source, beam intensity falls with the square of the distance. Use this simplified model to compare setups. Follow the exam protocol for technique and patient dose decisions.",
+        "body": "The x-ray beam spreads from a small area in the tube called the focal spot. This divergence magnifies the object. Increasing the object-to-image-receptor distance (OID) increases magnification. Increasing the source-to-image-receptor distance (SID) reduces magnification if the object stays put. A smaller focal spot helps show fine detail. For a point source, beam intensity follows the inverse-square law: it falls with the square of the distance. Use this simplified model to compare setups. Follow the exam protocol for technique and patient dose decisions.",
         "keyPoints": [
           "Move the object farther from the detector and its image grows.",
           "Move the source farther from the detector and magnification decreases.",
-          "For a point source, intensity follows the inverse square law."
+          "For a point source, intensity follows the inverse-square law."
         ]
       },
       "interactions": [
@@ -253,7 +253,7 @@
               "right": "Intensity falls to one-quarter"
             }
           ],
-          "feedbackCorrect": "Distances affect size, the focal spot affects sharpness, and intensity follows the inverse square law.",
+          "feedbackCorrect": "Distances affect size, the focal spot affects sharpness, and intensity follows the inverse-square law.",
           "feedbackIncorrect": "Check which effects concern size, sharpness, or intensity. Both distances affect magnification.",
           "help": "Does each change affect size, edge sharpness, or how much radiation arrives?",
           "sourceIds": [
@@ -287,7 +287,7 @@
             {
               "label": "It doubles because magnification decreased",
               "correct": false,
-              "feedback": "Magnification and intensity change in different ways. Check what the inverse square law says about distance."
+              "feedback": "Magnification and intensity change in different ways. Check what the inverse-square law says about distance."
             }
           ],
           "help": "The tube output is the same. What happens to the area it covers as the detector gets farther away?",
@@ -330,7 +330,7 @@
       ],
       "closing": {
         "title": "Check geometry before exposure",
-        "body": "You can now predict how moving the source, object, or detector affects projection size and beam intensity. You can also explain why a smaller focal spot sharpens edges. Use these relationships to compare setups and the facility's protocol to choose technique.",
+        "body": "You can now predict how moving the source, object, or detector affects projection size and beam intensity. You can also explain why a smaller focal spot sharpens edges. Use these relationships to compare setups, and follow the facility's protocol to choose technique.",
         "line": {
           "speaker": "lia",
           "text": "Start with the setup before you look at the image. It already tells you half the story."
@@ -341,7 +341,7 @@
           "prompt": "The source moves farther from the detector. The object stays the same distance from the detector. What happens to magnification?",
           "options": [
             {
-              "label": "It decreases as the beam diverges less",
+              "label": "It decreases because the beam diverges less at the object",
               "correct": true,
               "feedback": "With the source farther away, rays passing the object's edges spread less before they reach the detector."
             },
@@ -491,7 +491,7 @@
       },
       "concept": {
         "title": "Parallel and perpendicular",
-        "body": "Distortion misrepresents an object's size or shape. Magnification is the size distortion from the last lesson. Shape distortion comes from alignment. In the reference setup, the object is parallel to the detector and the central ray is perpendicular to both. Tilt the object while keeping the ray perpendicular to the detector, and the projection foreshortens. Angle the tube so the ray is perpendicular to the tilted object, and the projection tends to elongate. Distortion also increases at the beam edges, where rays arrive at steeper angles. Use these simplified models to compare geometry. Follow the protocol for technique.",
+        "body": "Distortion misrepresents an object's size or shape. Magnification is the size distortion from the last lesson. Shape distortion comes from misalignment. In the reference setup, the object is parallel to the detector and the central ray is perpendicular to both. Tilt the object while keeping the ray perpendicular to the detector, and the projection foreshortens. Angle the tube so the ray is perpendicular to the tilted object while the detector stays in place, and the projection tends to elongate. Distortion also increases at the beam edges, where rays arrive at more oblique angles. Use these simplified models to compare geometry. Follow the protocol for technique.",
         "keyPoints": [
           "Reference setup: object parallel to the detector and central ray perpendicular to both.",
           "Tilted object and an unangled beam: foreshortening.",
@@ -641,7 +641,7 @@
             {
               "label": "Its projected shape tends to distort",
               "correct": true,
-              "feedback": "Rays near the edge arrive at steeper angles, so they distort the shape more than rays at the center."
+              "feedback": "Rays near the edge arrive at more oblique angles, so they distort the shape more than rays at the center."
             },
             {
               "label": "Nothing changes because the spheres are identical",
@@ -751,10 +751,10 @@
               {
                 "label": "The object will appear reversed left to right",
                 "correct": false,
-                "feedback": "This alignment doesn't mirror the image. Think about the reference setup from the opening scene."
+                "feedback": "This alignment doesn't mirror the image. Go back to the sentence you completed about the reference setup."
               },
               {
-                "label": "A shape close to the object's",
+                "label": "The object will appear close to its actual shape",
                 "correct": true,
                 "feedback": "A parallel object and perpendicular beam best preserve the object's shape in this model."
               }
@@ -827,7 +827,7 @@
       },
       "concept": {
         "title": "What the controls change",
-        "body": "Peak tube voltage (kVp) affects beam energy. Higher kVp increases penetration and generally decreases contrast. The tube current-time product (mAs) affects how much radiation is produced. With too little mAs, noise makes the image look grainy. Processing adjusts brightness, so a digital image can look excellent even with excess exposure. Check the equipment's exposure index and follow the facility's technique chart. Lowering kVp can require more mAs to maintain detector signal. The simulator illustrates trends. Use the facility's protocol for technique and dose decisions.",
+        "body": "Kilovoltage peak (kVp) affects beam energy. Higher kVp increases penetration and generally decreases contrast. The tube current-time product (mAs) affects how much radiation is produced. With too little mAs, noise makes the image look grainy. Processing adjusts brightness, so a digital image can look excellent even with excess exposure. Check the equipment's exposure index and follow the facility's technique chart. Lowering kVp can require more mAs to maintain detector signal. The simulator illustrates trends. Use the facility's protocol for technique and dose decisions.",
         "keyPoints": [
           "kVp affects beam energy, penetration, and contrast.",
           "mAs affects the amount of radiation and image noise.",
@@ -842,7 +842,7 @@
           "prompt": "In the last unit, you distinguished contrast, noise, and resolution. Which one describes the speckled look of a grainy image?",
           "options": [
             {
-              "label": "Contrast, which tells adjacent shades apart",
+              "label": "Contrast, which is how adjacent shades differ",
               "correct": false,
               "feedback": "Contrast describes differences between tones. Speckling comes from random variation."
             },
@@ -908,15 +908,15 @@
           "prompt": "Match each simulator change to its expected effect.",
           "pairs": [
             {
-              "left": "Increase the kVp",
+              "left": "Increase kVp",
               "right": "Greater penetration and generally lower contrast"
             },
             {
-              "left": "Increase the mAs",
+              "left": "Increase mAs",
               "right": "More radiation reaches the detector and noise decreases"
             },
             {
-              "left": "Reduce the mAs substantially",
+              "left": "Reduce mAs substantially",
               "right": "Grainier image"
             },
             {
@@ -1003,7 +1003,7 @@
         }
       ],
       "closing": {
-        "title": "Use the trends to read the image",
+        "title": "Trends, not a recipe",
         "body": "You can now predict how kVp and mAs affect penetration, contrast, and noise. A good-looking digital image can hide excess exposure. Use the simulator to see trends and the facility's technique chart to select factors for an exam.",
         "line": {
           "speaker": "pixel",
@@ -1486,7 +1486,7 @@
       },
       "concept": {
         "title": "Find the cause before repeating",
-        "body": "Patient motion during exposure blurs edges. Clear instructions, comfortable support, and a short exposure time within protocol can help. If the patient is coughing, wait until it passes. Digital images are easy to delete and repeat, so an unrecorded repeat can go unnoticed. Each repeat adds an exposure. The facility reviews rejected images to find causes and improve technique and training. In this simulation, describe the blur, identify its likely cause, and tell your supervisor. The team decides whether to repeat.",
+        "body": "Patient motion during exposure blurs edges. Clear instructions, comfortable support, and a short exposure time within protocol can help. If the patient is coughing, wait for the cough to pass. Digital images are easy to delete and repeat, so an unrecorded repeat can go unnoticed. Each repeat adds an exposure. The facility reviews rejected images to find causes and improve technique and training. In this simulation, describe the blur, identify its likely cause, and tell your supervisor. The team decides whether to repeat.",
         "keyPoints": [
           "Motion during exposure blurs edges.",
           "Prevent motion with clear instructions, support, and a short exposure time within protocol.",
@@ -1566,7 +1566,7 @@
               "right": "Ask your supervisor to review the technique"
             },
             {
-              "left": "The patient coughs as you make the exposure",
+              "left": "The patient starts coughing just before the exposure",
               "right": "Wait for the cough to pass and agree on when to start"
             }
           ],
@@ -1809,11 +1809,11 @@
       },
       "concept": {
         "title": "Check criteria one at a time",
-        "body": "Technical review uses specific criteria. Clinical interpretation is a separate task. For this lesson, start with identification and the side marker. Check whether the collimated field covers all the requested anatomy. Then look at alignment and distortion, sharpness, noise, and artifacts. Finally, compare the exposure index with the protocol's range. Processing can't restore information from a saturated area. If a criterion fails, name it and describe what you see to your supervisor. The team follows the facility's protocol to decide whether to accept it with limitations or repeat. Leave the record unchanged until the team reviews it.",
+        "body": "Technical review uses specific criteria. Clinical interpretation is a separate task. For this lesson, start with identification and the side marker. Check whether the collimated field covers all the requested anatomy. Next, check alignment and distortion. Then check sharpness, noise, and artifacts. Finally, compare the exposure index with the protocol's range. Processing can't restore information from a saturated area. If a criterion fails, name it and describe what you see to your supervisor. The team follows the facility's protocol to decide whether to accept it with limitations or repeat. Leave the record unchanged until the team reviews it.",
         "keyPoints": [
           "Name the criterion and describe what you see.",
           "Assess technical image quality. Leave diagnosis to the appropriate provider.",
-          "Report any unmet criterion to your supervisor before changing the record."
+          "Report any unmet criterion to your supervisor instead of changing the record on your own."
         ]
       },
       "interactions": [
@@ -1829,7 +1829,7 @@
               "feedback": "Deleting it hides the repeat from the facility's review."
             },
             {
-              "label": "Increase the mAs to be safe",
+              "label": "Increase mAs to be safe",
               "correct": false,
               "feedback": "More mAs increases exposure. It doesn't address motion."
             },
