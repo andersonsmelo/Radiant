@@ -1117,7 +1117,7 @@
               {
                 "label": "Toward the patient's left side.",
                 "correct": false,
-                "feedback": "Sideways curves are not among the four normal lateral curves of the spine."
+                "feedback": "Curves toward the patient's left are not among the four normal curves seen from the side."
               },
               {
                 "label": "Backward.",
@@ -1190,7 +1190,7 @@
         "title": "Where bones meet",
         "body": "In a fibrous joint, fibrous tissue joins the bones, as in skull sutures. In a cartilaginous joint, cartilage binds them, like the pubic symphysis and intervertebral discs. In a synovial joint, like the shoulder and elbow, movement is free: a capsule encloses a fluid-filled cavity, the synovial membrane lines the capsule and produces fluid, and cartilage covers the bone ends. Ligaments connect bone to bone; tendons connect muscle to bone. Flexion decreases the angle; extension increases it. Abduction moves away from the midline; adduction moves closer. Rotation turns around an axis.",
         "keyPoints": [
-          "Fibrous and cartilaginous move little or none; synovial moves freely.",
+          "Fibrous and cartilaginous joints move little or not at all; synovial joints move freely.",
           "Ligaments link bone to bone; tendons link muscle to bone.",
           "Flexion and extension change the angle; abduction and adduction change midline distance."
         ]
@@ -1348,7 +1348,7 @@
               "feedback": "Abduction moves a limb away from the midline, like raising an arm out to the side."
             },
             {
-              "text": "Bending the knee and narrowing the angle between thigh and leg is extension.",
+              "text": "Bending the knee and narrowing the angle between the thigh and lower leg is extension.",
               "correct": false,
               "feedback": "Bending decreases the angle, which is flexion; extension straightens and increases the angle."
             },
@@ -2036,7 +2036,7 @@
                   "reply": "That puts me much more at ease. You can go ahead, just take it slow."
                 },
                 {
-                  "label": "No need to feel embarrassed, it's just a bone, and I'm almost done anyway here.",
+                  "label": "No need to feel embarrassed, it's just a bone, and I'm almost done anyway.",
                   "correct": false,
                   "reply": "Even so, I still feel uncomfortable. Keep talking me through it, I'm listening."
                 },
@@ -2091,7 +2091,7 @@
               "feedback": "Without the patient's agreement, touching does not happen."
             },
             {
-              "label": "Keep pushing until he agrees to finish the task",
+              "label": "Keep pushing until he agrees, so you can finish the task",
               "correct": false,
               "feedback": "Pushing pressures the patient: a refusal must be respected."
             },
