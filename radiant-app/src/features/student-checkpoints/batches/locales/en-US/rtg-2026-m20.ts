@@ -7,7 +7,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m20",
   "contentVersion": "rtg-2026-m20-v1",
   "locale": "en-US",
-  "materialSha256": "9c396969488887081375e61fb18e84863f15a99e83dee0bde03d505446b809e6",
+  "materialSha256": "5fe2f6c735aea147cd0ccbe4f0616c416555033eb599563efe570a6f6a74893a",
   "presentation": {
     "title": "Body Systems at Work",
     "description": "How respiration, circulation, digestion, elimination, and nervous control work in ways that matter for image acquisition, without teaching disease or clinical care.",
@@ -559,7 +559,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Label three parts of the urinary system by tapping each card and its matching point.",
         "points": {
-          "point:rtg-2026:m20:aula-04:i2:1": "on the viewer's left, whole bean-shaped outer organ",
+          "point:rtg-2026:m20:aula-04:i2:1": "viewer's left, whole bean-shaped organ (outside view)",
           "point:rtg-2026:m20:aula-04:i2:2": "light-blue tube leaving the open kidney, viewer's right",
           "point:rtg-2026:m20:aula-04:i2:3": "wide open blue pouch at the bottom center of the pelvis"
         },
@@ -768,7 +768,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Nerves belong to the peripheral system, which links the central system to the body."
           },
           "statement:rtg-2026:m20:aula-05:i4:3": {
-            "text": "Motor nerves carry the command to contract to a muscle.",
+            "text": "Motor nerves carry the command for a muscle to contract.",
             "explanation": "Motor nerves carry the response, such as a muscle contraction."
           },
           "statement:rtg-2026:m20:aula-05:i4:4": {
@@ -823,7 +823,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m20:aula-06:abertura": {
         "kind": "presentation",
         "title": "Systems Together in an Exam",
-        "body": "Today you will learn to link breathing, digestive tract motion, and exam prep to what changes during acquisition, without choosing clinical care.",
+        "body": "Today you will learn to link breathing, digestive tract motion, and exam prep to what changes during acquisition, without making clinical decisions.",
         "dialogue": {
           "setting": "Clinical training site, before simulation",
           "lines": [
@@ -903,7 +903,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
         "name": "Ms. Marta",
         "turns": {
           "turn:rtg-2026:m20:aula-06:i3:1": {
-            "line": "They told me I will have to hold my breath. I get mixed up. What should I do?",
+            "line": "They told me I'll have to hold my breath. I get mixed up. What should I do?",
             "options": {
               "option:rtg-2026:m20:aula-06:i3:1a": {
                 "label": "Just breathe however feels comfortable, the image turns out the same either way, no need to worry.",
@@ -915,7 +915,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m20:aula-06:i3:1c": {
                 "label": "Hold your breath as long as you possibly can, because the longer you hold, the sharper it looks.",
-                "reply": "Hmm, I will try to hold it a long time then."
+                "reply": "Hmm, I'll try to hold it a long time then."
               }
             }
           },
@@ -924,7 +924,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
             "options": {
               "option:rtg-2026:m20:aula-06:i3:2a": {
                 "label": "Inside, your body keeps moving: breathing and bowel waves shift abdominal organs.",
-                "reply": "Oh, so things still move even when I hold still. I did not know that."
+                "reply": "Oh, so things still move even when I hold still. I didn't know that."
               },
               "option:rtg-2026:m20:aula-06:i3:2b": {
                 "label": "It must have been a machine glitch, because nothing moves inside when someone stays totally still.",
@@ -932,7 +932,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m20:aula-06:i3:2c": {
                 "label": "You must have moved without noticing; this time stay rigid and do not breathe at all for the scan.",
-                "reply": "Do not breathe at all? I am not sure I can do that."
+                "reply": "Don't breathe at all? I'm not sure I can do that."
               }
             }
           }

@@ -1224,7 +1224,7 @@
               "x": 0.36,
               "y": 0.18,
               "alvo": "Rim do lado direito do paciente",
-              "where": "on the viewer's left, whole bean-shaped outer organ"
+              "where": "viewer's left, whole bean-shaped organ (outside view)"
             },
             {
               "label": "Patient's left ureter",
@@ -1630,7 +1630,7 @@
               "feedback": "Nerves belong to the peripheral system, which links the central system to the body."
             },
             {
-              "text": "Motor nerves carry the command to contract to a muscle.",
+              "text": "Motor nerves carry the command for a muscle to contract.",
               "correct": true,
               "feedback": "Motor nerves carry the response, such as a muscle contraction."
             },
@@ -1818,7 +1818,7 @@
       "id": "m20-06",
       "code": "M20.06",
       "title": "Systems Together in an Exam",
-      "objective": "Today you will learn to link breathing, digestive tract motion, and exam prep to what changes during acquisition, without choosing clinical care.",
+      "objective": "Today you will learn to link breathing, digestive tract motion, and exam prep to what changes during acquisition, without making clinical decisions.",
       "competency": "Link breathing, digestive tract motion, and exam prep to what changes during acquisition, stating what the student explains and what the facility defines.",
       "minutes": 6,
       "scene": {
@@ -1930,7 +1930,7 @@
           "name": "Ms. Marta",
           "turns": [
             {
-              "line": "They told me I will have to hold my breath. I get mixed up. What should I do?",
+              "line": "They told me I'll have to hold my breath. I get mixed up. What should I do?",
               "options": [
                 {
                   "label": "Just breathe however feels comfortable, the image turns out the same either way, no need to worry.",
@@ -1945,7 +1945,7 @@
                 {
                   "label": "Hold your breath as long as you possibly can, because the longer you hold, the sharper it looks.",
                   "correct": false,
-                  "reply": "Hmm, I will try to hold it a long time then."
+                  "reply": "Hmm, I'll try to hold it a long time then."
                 }
               ]
             },
@@ -1955,7 +1955,7 @@
                 {
                   "label": "Inside, your body keeps moving: breathing and bowel waves shift abdominal organs.",
                   "correct": true,
-                  "reply": "Oh, so things still move even when I hold still. I did not know that."
+                  "reply": "Oh, so things still move even when I hold still. I didn't know that."
                 },
                 {
                   "label": "It must have been a machine glitch, because nothing moves inside when someone stays totally still.",
@@ -1965,7 +1965,7 @@
                 {
                   "label": "You must have moved without noticing; this time stay rigid and do not breathe at all for the scan.",
                   "correct": false,
-                  "reply": "Do not breathe at all? I am not sure I can do that."
+                  "reply": "Don't breathe at all? I'm not sure I can do that."
                 }
               ]
             }
