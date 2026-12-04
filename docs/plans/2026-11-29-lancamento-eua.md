@@ -269,8 +269,10 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B7a | B | B6 | **aceita** em 2026-12-03 (PR 115, aberta pelo controlador, `8c2fee83`): `s-rm`, `s-rt`, `s-tc`, `s-us` em inglês, notas de autoria dos créditos em inglês, glossário com os termos da EUA-A6 e das 4 unidades; mais 11 divergências entre faixas |
 | EUA-A8 | A | A7, B7a | **aceita** em 2026-12-04 (PR 116, rascunho, `8d4dc06f`): 40 unidades no catálogo em inglês, zero português nos 40 lotes, prazo dos dois gates em 300 s, tabela de títulos (9 títulos e 18 resumos diferem entre mapa e aula) e revisão da faixa B com 96 defeitos, nenhum de gabarito |
 | EUA-B8r | B | A7 | **aceita com ressalva** em 2026-12-04 (PR 117, aberta pelo controlador, `435eb055`): revisão da faixa A com 239 achados e tabela das 23 divergências em inglês; dos dez mais graves, o controlador confirmou sete na fonte e recusou dois |
-| EUA-A9c | A | A8, B8r | prompt enviado em 2026-12-04; corrige as 20 unidades da faixa A e as descrições de diagramas, relendo m02 e m03 por inteiro |
-| EUA-B9c | B | A8 | prompt enviado em 2026-12-04; corrige as 20 unidades da faixa B, os textos alternativos de imagem e alinha títulos e resumos ao mapa |
+| EUA-A9c | A | A8, B8r | **aceita com ressalva** em 2026-12-04 (PR 118, rascunho): 233 achados com destino (164 aplicados, 55 com outra redação, 14 recusados), os sete erros graves corrigidos e conferidos na fonte, m02 e m03 relidas (78 correções além da lista), 91 pronomes neutralizados; as redações finais não tiveram segunda leitura |
+| EUA-B9c | B | A8 | **aceita** em 2026-12-04 (PR 119, rascunho, aberta pelo controlador): 96 achados com destino (81 aplicados, 14 com outra redação, 1 recusado) e 6 textos alternativos de imagem corrigidos |
+| EUA-A9 | A | A9c, B9c | prompt enviado em 2026-12-04; junta as duas correções, corrige o mapa da trilha, localiza os 83 textos restantes da interface e faz o QA do app em inglês no simulador |
+| EUA-B10 | B | B4, B4b | prompt enviado em 2026-12-04; roteiro dos consoles e conferência da ficha de loja contra o código, só documentos |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -398,6 +400,17 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | Três textos alternativos de imagem entregam a resposta ao leitor de tela em m28 e m29; o português do cadastro tem o mesmo defeito | EUA-B8r | inglês na EUA-B9c; português vira item da fila do dono |
 | 9 títulos e 18 resumos de unidade diferem entre `unidades-en-US.json` e a aula | EUA-A8 | cada faixa alinha as suas ao mapa na correção |
 | Aspas simples e gênero herdado do português ("she" depois de enunciado neutro) recorrem na faixa A | EUA-B8r | EUA-A9c |
+
+### Achados da rodada de correções e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| O mapa da trilha (`unidades-en-US.json`) tem texto pior que o da aula em 10 unidades: 6 da faixa A (resumos de m01, m02, m15, m16, s-mn e título de m13) e 4 resumos da faixa B (m22, m26, m27, m28) | EUA-A9c, EUA-B9c | controlador decide: a aula corrigida vence; EUA-A9 copia para o mapa |
+| Na m01 o corretor trocou por `they` pacientes de cenário de gestação e de mamografia, onde o sexo faz parte do caso | EUA-A9c | controlador decide: voltar ao pronome nesses cenários; EUA-A9 |
+| `m13-06`: um feedback ainda diz "the person in charge" e o enunciado diz "radiation safety officer" | EUA-A9c | EUA-A9 |
+| O português tem defeito próprio em 5 lugares: 3 textos alternativos que entregam a resposta (m28-05, m29-05, m29-06), o distrator "irreversível" da m22-05 e a pista da m23-02 que aponta o passo errado | EUA-B9c | fora do lançamento nos EUA; item para a fila do dono |
+| As redações finais das correções são de modelo, sem segunda leitura, e só m02 e m03 foram relidas por inteiro | EUA-A9c | tecnólogo (D5) continua sendo a única revisão humana prevista |
+| Sugestões do revisor estouraram o teto de caracteres ou a regra de 1,2× do verificador em cerca de 20 itens | EUA-A9c, EUA-B9c | reescritas dentro da regra; nada a fazer |
 
 ## 6. O que o pedido não citava e entrou no plano
 
