@@ -7,14 +7,14 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m14",
   "contentVersion": "rtg-2026-m14-v1",
   "locale": "en-US",
-  "materialSha256": "2d0bd204162e481991b4b4266899abc53d46fda1df650f1de95f7bf371021ac6",
+  "materialSha256": "9ce4af6ecfd02df74aeeb793e20840a9d9e6db2c9bd178d970591f429d2c19d2",
   "presentation": {
-    "title": "Quality, Operations, and Applied Practice",
-    "description": "Practice the skills that make an imaging department reliable: quality testing and documentation, data protection, fair scheduling, critical reading, waste handling, and making decisions in new cases.",
-    "unitTitle": "Quality, Operations, and Applied Practice",
+    "title": "Quality, Management, and Integration",
+    "description": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases.",
+    "unitTitle": "Quality, Management, and Integration",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Quality, Operations, and Applied Practice."
+      "description": "You completed the unit Quality, Management, and Integration."
     }
   },
   "activities": {
@@ -161,7 +161,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In another simulated room, the CT scanner comes back from maintenance with a part replaced. The schedule is full. What does the quality program require before seeing patients?",
         "options": {
           "option:rtg-2026:m14:aula-01:i5:a": {
-            "label": "Test the affected settings and record the result",
+            "label": "Test the affected parameters and record the result",
             "explanation": "After an adjustment or replacement, the team repeats the tests related to what changed and files the report at the facility."
           },
           "option:rtg-2026:m14:aula-01:i5:b": {
@@ -337,13 +337,13 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m14:aula-02:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can she verify it privately?",
+        "accessibilityLabel": "Multiple choice: At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can the receptionist verify it privately?",
         "help": "The check still needs to happen. Think about who needs to hear the information.",
         "feedback": {
           "correct": "The patient provides the information, and the receptionist compares it with the record without sharing it with the people in line.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can she verify it privately?",
+        "prompt": "At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can the receptionist verify it privately?",
         "options": {
           "option:rtg-2026:m14:aula-02:i5:a": {
             "label": "Read the date aloud and ask Ms. Marta to nod if it's correct",
@@ -510,13 +510,13 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m14:aula-03:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Case decision: What do you tell the supervisor so she can decide whom to reschedule?",
+        "accessibilityLabel": "Case decision: What do you tell the supervisor so they can decide whom to reschedule?",
         "help": "How many factors appear in this case, and who has to weigh them?",
         "feedback": {
           "correct": "You provided all three facts with their reasons and left the decision with the person responsible for the schedule.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "What do you tell the supervisor so she can decide whom to reschedule?",
+        "prompt": "What do you tell the supervisor so they can decide whom to reschedule?",
         "context": "It's late afternoon in a public hospital MRI simulation. One exam ran long, and there are slots for only two of the three patients waiting. The care team's physician marked the first exam as urgent. The second patient is 81. The third arrived before the others for a routine exam. The supervisor asks for your proposal.",
         "options": {
           "option:rtg-2026:m14:aula-03:i5:a": {
@@ -1003,7 +1003,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m14:aula-06:i3:3": {
             "left": "The patient’s companion wants to stay in the x-ray room",
-            "right": "The team decides if their presence is essential and requires protection"
+            "right": "Only if their presence is essential, with protection, as decided by the team"
           },
           "pair:rtg-2026:m14:aula-06:i3:4": {
             "left": "A used needle and a clean wrapper are on the counter",
@@ -1139,10 +1139,10 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m14:aula-03:c1": {
       "prompt": "In the simulation, the only CT room returns to service two hours late. What's a valid reason to propose that the supervisor see a patient ahead of the others?",
       "options": {
-        "option:rtg-2026:m14:aula-03:c1:a": "She knows someone who works in the department",
-        "option:rtg-2026:m14:aula-03:c1:b": "She complained the loudest at the check-in desk",
-        "option:rtg-2026:m14:aula-03:c1:c": "The clinical team assessed her case as urgent",
-        "option:rtg-2026:m14:aula-03:c1:d": "She seems to be in more of a hurry than the others"
+        "option:rtg-2026:m14:aula-03:c1:a": "They know someone who works in the department",
+        "option:rtg-2026:m14:aula-03:c1:b": "They complained the loudest at the check-in desk",
+        "option:rtg-2026:m14:aula-03:c1:c": "The clinical team assessed their case as urgent",
+        "option:rtg-2026:m14:aula-03:c1:d": "They seem to be in more of a hurry than the others"
       },
       "feedback": {
         "correct": "Severity and risk assessed by the clinical team are recognized reasons to give a patient priority.",
@@ -1150,12 +1150,12 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m14:aula-03:c2": {
-      "prompt": "In a simulated imaging department, an 84-year-old patient has difficulty walking and has no signs of urgency. She asks at the desk whether she should join the regular line. What should guide your answer?",
+      "prompt": "In a simulated imaging department, an 84-year-old patient has difficulty walking and has no signs of urgency. They ask at the desk whether they should join the regular line. What should guide your answer?",
       "options": {
         "option:rtg-2026:m14:aula-03:c2:a": "Use the regular line because arrival order applies when cases aren't urgent",
         "option:rtg-2026:m14:aula-03:c2:b": "The team assesses frailty and considers it in scheduling",
-        "option:rtg-2026:m14:aula-03:c2:c": "Let her choose where she wants to go in the line",
-        "option:rtg-2026:m14:aula-03:c2:d": "Move her to the front yourself without telling the team"
+        "option:rtg-2026:m14:aula-03:c2:c": "Let them choose where they want to go in the line",
+        "option:rtg-2026:m14:aula-03:c2:d": "Move them to the front yourself without telling the team"
       },
       "feedback": {
         "correct": "Frailty and support needs matter. The team assesses them, proposes the order, and explains the reasoning.",
@@ -1189,7 +1189,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m14:aula-05:c1": {
-      "prompt": "In the simulation, a procedure glove is left over. It didn't touch blood or other body fluids. Under WHO waste segregation, which category does it belong to?",
+      "prompt": "In the simulation, an exam glove is left over. It didn't touch blood or other body fluids. Under WHO waste segregation, which category does it belong to?",
       "options": {
         "option:rtg-2026:m14:aula-05:c1:a": "Infectious waste with a biological hazard",
         "option:rtg-2026:m14:aula-05:c1:b": "General waste",
@@ -1217,10 +1217,10 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m14:aula-06:c1": {
       "prompt": "During a simulated CT shift, the worklist shows two records with the same name and different dates of birth. The patient is already on the table. What do you do before starting?",
       "options": {
-        "option:rtg-2026:m14:aula-06:c1:a": "Verify her date of birth and call the team if it doesn't match",
+        "option:rtg-2026:m14:aula-06:c1:a": "Verify their date of birth and call the team if it doesn't match",
         "option:rtg-2026:m14:aula-06:c1:b": "Choose the first record because it's usually the latest on the list",
         "option:rtg-2026:m14:aula-06:c1:c": "Pick either record and have someone fix it once the exam is over",
-        "option:rtg-2026:m14:aula-06:c1:d": "Create a record with her name and start acquiring images"
+        "option:rtg-2026:m14:aula-06:c1:d": "Create a record with their name and start acquiring images"
       },
       "feedback": {
         "correct": "The second identifier distinguishes the two records. Ask the team if anything is still unclear.",
@@ -1258,7 +1258,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" she says. Which part of the quality program is this notebook?",
+        "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
         "options": {
           "option:rtg-2026:m14:aula-01:rt:a": "The written procedure",
           "option:rtg-2026:m14:aula-01:rt:b": "The constancy test",

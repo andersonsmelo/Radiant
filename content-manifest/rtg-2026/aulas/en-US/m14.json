@@ -3,8 +3,8 @@
   "unit": {
     "id": "m14",
     "code": "M14",
-    "title": "Quality, Operations, and Applied Practice",
-    "summary": "Practice the skills that make an imaging department reliable: quality testing and documentation, data protection, fair scheduling, critical reading, waste handling, and making decisions in new cases."
+    "title": "Quality, Management, and Integration",
+    "summary": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases."
   },
   "sources": [
     {
@@ -276,7 +276,7 @@
           "prompt": "In another simulated room, the CT scanner comes back from maintenance with a part replaced. The schedule is full. What does the quality program require before seeing patients?",
           "options": [
             {
-              "label": "Test the affected settings and record the result",
+              "label": "Test the affected parameters and record the result",
               "correct": true,
               "feedback": "After an adjustment or replacement, the team repeats the tests related to what changed and files the report at the facility."
             },
@@ -404,7 +404,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" she says. Which part of the quality program is this notebook?",
+            "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
             "options": [
               {
                 "label": "The written procedure",
@@ -610,7 +610,7 @@
           "id": "i5",
           "type": "multiple-choice",
           "role": "transfer",
-          "prompt": "At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can she verify it privately?",
+          "prompt": "At a crowded mammography check-in desk in the simulation, the receptionist needs to confirm Ms. Marta's date of birth. How can the receptionist verify it privately?",
           "options": [
             {
               "label": "Read the date aloud and ask Ms. Marta to nod if it's correct",
@@ -665,7 +665,7 @@
             {
               "label": "Ask the patient to correct the label by hand",
               "correct": false,
-              "feedback": "The patient can verify her own information. The facility handles corrections to its documents."
+              "feedback": "The patient can verify their own information. The facility handles corrections to its documents."
             },
             {
               "label": "Stop and show the team the mismatch",
@@ -931,7 +931,7 @@
           "type": "case-decision",
           "role": "transfer",
           "context": "It's late afternoon in a public hospital MRI simulation. One exam ran long, and there are slots for only two of the three patients waiting. The care team's physician marked the first exam as urgent. The second patient is 81. The third arrived before the others for a routine exam. The supervisor asks for your proposal.",
-          "prompt": "What do you tell the supervisor so she can decide whom to reschedule?",
+          "prompt": "What do you tell the supervisor so they can decide whom to reschedule?",
           "options": [
             {
               "label": "Who arrived first, because it's the easiest criterion to explain",
@@ -975,22 +975,22 @@
           "prompt": "In the simulation, the only CT room returns to service two hours late. What's a valid reason to propose that the supervisor see a patient ahead of the others?",
           "options": [
             {
-              "label": "She knows someone who works in the department",
+              "label": "They know someone who works in the department",
               "correct": false,
               "feedback": "A personal connection gives a favor, not a basis for priority. Review the factors behind priority."
             },
             {
-              "label": "She complained the loudest at the check-in desk",
+              "label": "They complained the loudest at the check-in desk",
               "correct": false,
               "feedback": "Serving whoever complains most rewards the loudest voice. Review the criteria from the lesson."
             },
             {
-              "label": "The clinical team assessed her case as urgent",
+              "label": "The clinical team assessed their case as urgent",
               "correct": true,
               "feedback": "Severity and risk assessed by the clinical team are recognized reasons to give a patient priority."
             },
             {
-              "label": "She seems to be in more of a hurry than the others",
+              "label": "They seem to be in more of a hurry than the others",
               "correct": false,
               "feedback": "An impression of how hurried someone looks isn't an assessment by the team or a facility criterion."
             }
@@ -1001,7 +1001,7 @@
           ]
         },
         {
-          "prompt": "In a simulated imaging department, an 84-year-old patient has difficulty walking and has no signs of urgency. She asks at the desk whether she should join the regular line. What should guide your answer?",
+          "prompt": "In a simulated imaging department, an 84-year-old patient has difficulty walking and has no signs of urgency. They ask at the desk whether they should join the regular line. What should guide your answer?",
           "options": [
             {
               "label": "Use the regular line because arrival order applies when cases aren't urgent",
@@ -1014,12 +1014,12 @@
               "feedback": "Frailty and support needs matter. The team assesses them, proposes the order, and explains the reasoning."
             },
             {
-              "label": "Let her choose where she wants to go in the line",
+              "label": "Let them choose where they want to go in the line",
               "correct": false,
-              "feedback": "The patient can describe her needs. The team proposes the order. Review who makes the decision."
+              "feedback": "The patient can describe their needs. The team proposes the order. Review who makes the decision."
             },
             {
-              "label": "Move her to the front yourself without telling the team",
+              "label": "Move them to the front yourself without telling the team",
               "correct": false,
               "feedback": "The team proposes the order to the supervisor. That's outside your individual role."
             }
@@ -1611,7 +1611,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "In the simulation, a procedure glove is left over. It didn't touch blood or other body fluids. Under WHO waste segregation, which category does it belong to?",
+          "prompt": "In the simulation, an exam glove is left over. It didn't touch blood or other body fluids. Under WHO waste segregation, which category does it belong to?",
           "options": [
             {
               "label": "Infectious waste with a biological hazard",
@@ -1851,7 +1851,7 @@
             },
             {
               "left": "The patient’s companion wants to stay in the x-ray room",
-              "right": "The team decides if their presence is essential and requires protection"
+              "right": "Only if their presence is essential, with protection, as decided by the team"
             },
             {
               "left": "A used needle and a clean wrapper are on the counter",
@@ -1950,7 +1950,7 @@
           "prompt": "During a simulated CT shift, the worklist shows two records with the same name and different dates of birth. The patient is already on the table. What do you do before starting?",
           "options": [
             {
-              "label": "Verify her date of birth and call the team if it doesn't match",
+              "label": "Verify their date of birth and call the team if it doesn't match",
               "correct": true,
               "feedback": "The second identifier distinguishes the two records. Ask the team if anything is still unclear."
             },
@@ -1965,9 +1965,9 @@
               "feedback": "Fixing it later means saving the exam in the wrong place first."
             },
             {
-              "label": "Create a record with her name and start acquiring images",
+              "label": "Create a record with their name and start acquiring images",
               "correct": false,
-              "feedback": "A third record adds to the confusion without identifying which of the two existing records is hers."
+              "feedback": "A third record adds to the confusion without identifying which of the two existing records is theirs."
             }
           ],
           "sourceIds": [
