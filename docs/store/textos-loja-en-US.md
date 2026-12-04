@@ -1,13 +1,22 @@
 # Textos de Loja em Inglês Americano (`en-US`), Pesquisa de Preço (D6) e Roteiro de Capturas
 
-> **Status:** rascunho pronto para revisão antes da EUA-B10 (**nada foi cadastrado em console nem publicado**).  
+> **Status:** rascunho **conferido contra o código na EUA-B10 em 2026-12-04** (**nada foi cadastrado em console nem publicado**). A conferência afirmação por afirmação está na [Seção 7](#7-conferência-contra-o-código-eua-b10-2026-12-04); ela substitui a coluna de código da Seção 5. Os roteiros de cadastro estão em [`eua/roteiro-app-store-connect.md`](./eua/roteiro-app-store-connect.md) e [`eua/roteiro-play-console.md`](./eua/roteiro-play-console.md).  
 > **Decisões vigentes aplicadas (`docs/plans/2026-11-29-lancamento-eua.md`, § 2):**
 > - **D1:** traduzir e adaptar terminologia sem prometer preparo para exame de certificação e **sem usar marcas de terceiros** (`ARRT`, `ASRT`, `ACR`, `RSNA`, etc.) nos textos da loja, palavras-chave, assinaturas, placar ou capturas.
 > - **D2:** nome nos EUA ainda aberto — usado o marcador `[US APP NAME]`. Todos os limites de caracteres foram aferidos substituindo `[US APP NAME]` pelo candidato mais longo de [`docs/store/eua/nomes-candidatos.md`](./eua/nomes-candidatos.md): **`RadCadence` (10 caracteres)**.
 > - **D3:** vendedor pessoa física (`IRS Form W-8BEN`; nenhum dado pessoal do dono aparece neste documento).
 > - **D7:** 1ª onda somente iOS (Google Play entra apenas com texto pronto, sem data de lançamento e sem recursos exclusivos do iOS).
 > - **Glossário aplicado (`docs/content/eua/glossario-pt-en.md`):** `Hearts`, `Streak`, `Weekly League`, `Path`, `Review`, `Assessment`, `Daily Goal`, `30-Minute Preview` (nunca *"Free Trial"*), `Apple Account`, `Gold Frame`, `Comet Badge`, `Gold Card`, `exam room`, `radiologic technologist`.
-> - **Números reais medidos no repositório em `2026-11-29`:** `40` unidades e `253` aulas em `content-manifest/rtg-2026/aulas/*.json`.
+> - **Números remedidos em `2026-12-04` na fonte em inglês:** `40` unidades e `253` aulas em `content-manifest/rtg-2026/aulas/en-US/*.json`, iguais às do português, e `40` lotes gerados em `radiant-app/src/features/student-checkpoints/batches/locales/en-US/`. Comando na Seção 7. Os números da ficha já estavam certos e não mudaram; a ressalva da EUA-B4 ("só vale depois da tradução completa") está satisfeita na fonte.
+
+> **⚠ PENDÊNCIA ABERTA — "exam room" (não decidida; decide o tecnólogo dos EUA, D5).** A ficha usa a expressão num app que **não promete preparo para exame** (D1). Um leitor americano pode ler *exam* como prova, e não como sala de exame. A expressão aparece em: texto promocional (§ 1.4), descrição da App Store (§ 1.5, duas vezes), descrição longa do Play (§ 2.3, duas vezes) e título da captura 2 (§ 4). O glossário (`docs/content/eua/glossario-pt-en.md`, linhas 442 e 480) registra `exam room` com `imaging room` como alternativa, e o app já usa `exam room` na interface (`radiant-app/src/localization/firstRunCopy.ts`) e no título da m17 (*Patient Safety in the Exam Room*).
+>
+> | Alternativa | O que muda | Limites com a troca |
+> | --- | --- | --- |
+> | **A — manter `exam room`** | Nada. É o termo do ofício para a sala, e o resto da ficha diz que o app não prepara para prova (aviso educacional e ausência de *exam prep*). | Os atuais |
+> | **B — trocar por `imaging room`** | `exam-room scenario(s)` vira `imaging-room scenario(s)` e `from the exam room` vira `from the imaging room` nas cinco ocorrências da ficha. A interface e a m17 continuam com `exam room`, então a troca na loja pede a mesma troca no app (faixa A) para a ficha descrever o que o aluno vê. | Promocional `169 / 170`; título da captura 2 `Real imaging-room scenarios`, `27 / 38` |
+>
+> Até a decisão, o texto da ficha fica como está (alternativa A) e os passos dos roteiros que colam esses campos ficam **bloqueados** por esta pendência.
 
 ---
 
@@ -143,7 +152,7 @@ Thank you for reviewing [US APP NAME] 1.8.0 (en-US).
 [US APP NAME] is local-first and works offline without account creation or sign-in. Open the app, complete or skip the brief Pixel welcome screens, and tap Unit 1 on the Study Path to start a lesson immediately.
 
 2. Testing Auto-Renewable Subscriptions & 3 exclusive decorations
-- Go to the Profile tab -> tap the [US APP NAME] Unlimited card (or Settings -> Subscription).
+- Go to the Profile tab -> tap the Settings button at the top of the screen -> tap the [US APP NAME] Unlimited card.
 - Monthly and Annual auto-renewable subscriptions are loaded live via StoreKit 2.
 - The screen displays total prices, renewal terms, cancellation instructions, Restore Purchases, Manage Subscription (when subscribed), and functional links to our Privacy Policy and Terms of Use.
 - Subscribing unlocks Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card), visible under Profile -> Decorations.
@@ -153,7 +162,7 @@ Thank you for reviewing [US APP NAME] 1.8.0 (en-US).
 - This preview requires no payment method, does not trigger StoreKit billing, and ends automatically after 30 minutes without converting to a paid subscription.
 
 4. Privacy Policy, Terms of Use & Open Licenses
-- Privacy Policy and Terms of Use are accessible inside Settings -> Legal, on the Subscription screen, and in the App Store Description (Guideline 3.1.2).
+- Privacy Policy and Terms of Use are accessible inside Settings (Privacy, Terms of Use, and Support Center links), on the Subscription screen, and in the App Store Description (Guideline 3.1.2).
 - Third-party image attributions and the full SIL Open Font License 1.1 notice for the Sora font are available inside Settings -> Image Credits and Open-Source & Font Licenses.
 
 5. Optional Game Center & Widgets
@@ -285,6 +294,8 @@ Educational Use Only: [US APP NAME] is an independent educational study app for 
 ## 5. Tabela de auditoria: alegações da loja × Matriz de Conformidade × Código real
 
 > Separada propositalmente dos textos acima (nada desta tabela vai para a loja). Cada alegação das Seções 1, 2 e 4 foi conferida contra [`docs/legal/eua/matriz-de-conformidade.md`](../legal/eua/matriz-de-conformidade.md) e contra o comportamento real verificado no repositório.
+>
+> **Desde a EUA-B10 (2026-12-04):** a coluna "o que o app faz no código" desta tabela é de 2026-11-29 e cita arquivos sem linha. Vale a [Seção 7](#7-conferência-contra-o-código-eua-b10-2026-12-04), que refez cada afirmação com `arquivo:linha`. As colunas de norma e de linha da matriz continuam valendo.
 
 | Alegação usada nos textos de loja (`en-US`) | O que o app faz no código (verificado em `2026-11-29`) | Linha da `matriz-de-conformidade.md` | Situação |
 | --- | --- | --- | --- |
@@ -375,3 +386,47 @@ assert not hits and not play_hits
 print("ALL STORE COPY CHECKS PASSED.")
 PY
 ```
+
+---
+
+## 7. Conferência contra o código (EUA-B10, 2026-12-04)
+
+> Feita na branch `eua/b10-roteiro-dos-consoles`, que parte de `eua/b9c-correcoes-faixa-b` com `eua/b4b-pacotes-de-revisao` mesclada. Uma linha por afirmação da ficha sobre o que o app **faz, tem ou cobra**, com o arquivo que a sustenta. Busca por texto e leitura do trecho; nada foi visto rodando no aparelho nesta task (o QA em inglês é da faixa A, EUA-A9). Nada desta seção vai para a loja.
+
+**Números.** Remedir com:
+
+```bash
+python3 -c "import json,glob;f=sorted(glob.glob('content-manifest/rtg-2026/aulas/en-US/*.json'));print(len(f),sum(len(json.load(open(x))['lessons']) for x in f))"
+```
+
+Resultado em 2026-12-04: `40 253`. O mesmo comando sobre `content-manifest/rtg-2026/aulas/*.json` dá `40 253`; `ls radiant-app/src/features/student-checkpoints/batches/locales/en-US | wc -l` dá `42` (40 lotes, `index.ts` e `presentations.ts`).
+
+| # | Afirmação da ficha (onde aparece) | Situação | Arquivo que sustenta |
+| --- | --- | --- | --- |
+| 1 | 40 units and 253 lessons (§ 1.4, 1.5, 1.6, 2.3) | Sustentada | Comando acima; `content-manifest/rtg-2026/aulas/en-US/` |
+| 2 | Positioning, physics, protection, image quality, equipment and the specialties CT, MRI, ultrasound, mammography, fluoroscopy, nuclear medicine, densitometry, dental, IR, radiation therapy (§ 1.5, 1.6, 2.3) | Sustentada | Títulos das unidades em `content-manifest/rtg-2026/aulas/en-US/*.json`: `m07`, `m24` (posicionamento), `m03`, `m19` (física), `m04`, `m21` (proteção), `m06` (qualidade), `m32` (equipamento), `s-tc`, `s-rm`, `s-us`, `m12`, `m26`, `s-mn`, `m30`, `s-od`, `s-ir`, `s-rt` |
+| 3 | Practice formats: multiple choice, fill-in-the-blank, true or false, classification, ordering, matching, image comparison (§ 1.5, 2.3) | Sustentada | Tipos de interação na fonte en-US: `multiple-choice` 388, `cloze` 43, `true-false` 91, `categorize` 56, `ordering` 111, `matching` 150, `comparison` 6, todos os seis com `imageId`; tipo declarado em `radiant-app/src/types/learningActivity.ts:70` |
+| 4 | Immediate feedback that explains why (§ 1.5, 2.3, § 4) | Sustentada | `feedbackCorrect` e `feedbackIncorrect` em 633 interações da fonte en-US |
+| 5 | Spaced Review; mistakes never cost Hearts during Review (§ 1.5, 2.3) | Sustentada | `radiant-app/src/features/lesson-flow/screens/LessonFlowScreen.tsx:518` (`gated = !isReview`); `radiant-app/src/features/review/screens/ReviewScreen.tsx:157` (a revisão só devolve vida); texto do app em `radiant-app/src/localization/subscriptionCopy.ts:142` ("reviews never do") |
+| 6 | Checkpoints and Assessments along the Path (§ 1.5, 2.3) | Sustentada | `radiant-app/src/features/journey/services/JourneyNodeRouting.ts:37`; `radiant-app/src/localization/checkpointCopy.ts:59`. A chave `EXPO_PUBLIC_STUDENT_CHECKPOINT_MODE: "off"` do perfil `production` desliga só a restauração nativa (`ActiveCheckpointRuntime.ts`), não a avaliação |
+| 7 | XP, Daily Goal, Streak, Achievements, Badges (§ 1.5, 2.3) | Sustentada | `radiant-app/src/types/dailyGoal.ts`; `radiant-app/src/types/gamification.ts`; conquista opcional em `radiant-app/src/localization/journeyCopy.ts:89`; medalhas em `radiant-app/src/localization/profileCopy.ts:120` |
+| 8 | Profile decorations no plano gratuito (§ 1.5) | Sustentada | Nove decorações gratuitas em `radiant-app/src/features/decorations/catalog.ts:33` a `:53` |
+| 9 | Works offline; no account or login (§ 1.4, 1.5, 2.2, 2.3) | Sustentada | `radiant-app/eas.json:16` (`EXPO_PUBLIC_ENABLE_REMOTE_SYNC: "false"`) e nenhuma `API_BASE_URL` no `eas.json` (0 ocorrências) |
+| 10 | Progress stays on your iPhone and in your private iCloud Backup if enabled (§ 1.5) | Sustentada | `radiant-app/app.json:26` (`RCTAsyncStorageExcludeFromBackup: false`) e o contêiner iCloud privado em `radiant-app/app.json:17` |
+| 11 | Optional local Study Reminders you control in Settings (§ 1.5, 1.6, 2.3) | Sustentada | `radiant-app/src/features/push/services/PushService.ts:320` (`scheduleNotificationAsync`, zero token de push no código); controle em `radiant-app/src/localization/settingsCopy.ts:101` |
+| 12 | Optional Weekly League via Apple Game Center, with other learners or friends (§ 1.4, 1.5, 1.6, 1.9) | Sustentada | `radiant-app/eas.json:91` (`EXPO_PUBLIC_ENABLE_LEAGUE: "true"`); `radiant-app/src/config.ts:51` (`radiant.liga.semanal.xp`); `radiant-app/src/localization/leagueCopy.ts:48` e `:65` (amigos); aberta pelo Perfil em `radiant-app/src/features/profile/screens/ProfileScreen.tsx:88` |
+| 13 | Home Screen Widgets with Streak, Daily Goal and next lesson (§ 1.4, 1.5, 1.6, 1.9) | Sustentada | `radiant-app/eas.json:92`; `radiant-app/modules/radiant-widgets/targets/widget/RadiantWidgets.swift:235` (`MediumView`: sequência, meta e próxima aula) |
+| 14 | All 40 units accessible in the free tier with regenerating Hearts; 5 Hearts (§ 1.5, 1.9) | Sustentada | Nenhuma tela de aula consulta a assinatura além das vidas (`JourneyHomeScreen.tsx`, `LessonFlowScreen.tsx`, `CheckpointScreen.tsx` só leem `hearts.status`); `radiant-app/src/localization/heartsCopy.ts:52` ("Both plans include the same lessons"); `radiant-app/src/features/hearts/HeartsService.ts:3` (`MAX_HEARTS = 5`) |
+| 15 | One-time 30-Minute Preview of Unlimited Hearts that never charges (§ 1.5, 1.9) | Sustentada | `radiant-app/src/features/conversion/ConversionService.ts:12` e `:167` (uma vez só, sem StoreKit); `radiant-app/eas.json:90`; texto do app em `radiant-app/src/localization/heartsCopy.ts:55` |
+| 16 | Subscription unlocks Unlimited Hearts and 3 exclusive decorations: Gold Frame, Comet Badge, Gold Card (§ 1.5, 1.6, 1.7, 1.9) | Sustentada, com ressalva | Tela de planos: `radiant-app/src/localization/subscriptionCopy.ts:106` a `:108`; decorações da assinatura em `radiant-app/src/features/decorations/catalog.ts:39`, `:48`, `:55`. **Ressalva:** na tela de decorações o cartão se chama `Golden` (`radiant-app/src/localization/profileCopy.ts:221`), e não `Gold`; a ficha segue a tela de planos e o glossário, e a divergência interna do app vai para a faixa A |
+| 17 | Monthly and Annual via StoreKit 2; cancel instructions; Restore Purchases; Manage Subscription (§ 1.5, 1.9) | Sustentada | `radiant-app/src/features/subscription/StoreKit2Adapter.ts`; `radiant-app/src/localization/subscriptionCopy.ts:80`, `:94`, `:119` |
+| 18 | Brief Pixel welcome screens that can be skipped (§ 1.9) | Sustentada | `radiant-app/src/localization/firstRunCopy.ts:14` (`Skip`); `radiant-app/src/features/first-run/components/WelcomeSlide.tsx` |
+| 19 | Decorations under Profile -> Decorations (§ 1.9) | Sustentada | `radiant-app/src/features/profile/screens/ProfileScreen.tsx:23` |
+| 20 | Image Credits and Open-Source & Font Licenses in Settings (§ 1.9) | Sustentada | `radiant-app/src/features/settings/screens/SettingsScreen.tsx:168` e `:172`; rótulos em `radiant-app/src/localization/settingsCopy.ts` (`settingsCredits`, `settingsFontLicenses`) |
+| 21 | ~~Profile tab -> tap the [US APP NAME] Unlimited card (or Settings -> Subscription)~~ (§ 1.9) | **Não sustentada — corrigida nesta task** | O Perfil não tem cartão de assinatura; o cartão está em Ajustes (`radiant-app/src/features/settings/screens/SettingsScreen.tsx:139`), aberto pelo botão do Perfil (`ProfileScreen.tsx:81`). A nota agora diz *Profile tab -> Settings button -> Unlimited card* |
+| 22 | ~~Settings -> Legal~~ (§ 1.9) | **Não sustentada — corrigida nesta task** | Não há item "Legal": Ajustes mostra um cartão com *Privacy*, *Terms of Use* e *Support Center* (`SettingsScreen.tsx:176`; `radiant-app/src/features/progress/components/LegalLinksCard.tsx:16`). A nota agora nomeia os três links |
+| 23 | Privacy Policy and Terms of Use reachable in the app, on the plans screen and in the description, em inglês (§ 1.5, 1.9) | **Sustentada no caminho, bloqueada no destino** | Os links existem (`SettingsScreen.tsx:176`, `SubscriptionScreen.tsx`), mas `radiant-app/src/config/legal.ts:12` ainda manda o en-US para a política e o suporte **em português** e os termos para o **EULA padrão da Apple**. Os Termos próprios de `docs/legal/eua/publicacao/terms-of-use-en-US.md` não estão publicados. Passo bloqueado nos roteiros até P3 (D4), publicação das páginas e troca de `legal.ts` pela faixa A |
+
+**Saldo:** 23 afirmações; 20 sustentadas, 1 sustentada com ressalva do lado do app (nome do cartão), 2 não sustentadas e corrigidas no texto, nenhuma retirada da ficha; 1 bloqueada por URL que não existe. A pendência do "exam room" está no topo do documento.
+
+**Achado de passagem, fora da ficha:** a unidade m09 se chama *Exam Prep, Contrast, and Patient Support* em inglês. "Exam prep" ali é o preparo do paciente para o exame, mas é exatamente a expressão que a D1 tira da loja. A ficha não a usa; o título é da faixa A e do tecnólogo (D5).
