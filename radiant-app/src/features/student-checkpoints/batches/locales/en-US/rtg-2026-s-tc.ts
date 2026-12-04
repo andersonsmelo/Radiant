@@ -7,7 +7,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-tc",
   "contentVersion": "rtg-2026-s-tc-v1",
   "locale": "en-US",
-  "materialSha256": "642dab651ce4e1ee3cc9fe1ad3aaac8b83d4a2c928775ad632bb49e5685c3f62",
+  "materialSha256": "42034d052f1844426519916954ec0a52cb8e1cc335de99c142fbe7d10141a973",
   "presentation": {
     "title": "Computed Tomography Deep Dive",
     "description": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation.",
@@ -552,7 +552,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:s-tc:aula-04": {
       "step:rtg-2026:s-tc:aula-04:abertura": {
         "kind": "presentation",
-        "title": "Deepening Reconstruction and Display",
+        "title": "Reconstruction and Display in Depth",
         "body": "Today you will compare kernel, reconstruction method, and display field of view across described series and explain what changes.",
         "dialogue": {
           "setting": "Lab viewing workstation",
@@ -564,7 +564,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
               "text": "Check the reconstruction filter label. I always check that before thinking about radiation."
             },
             {
-              "text": "If there was only one acquisition, what kind of difference is between them?"
+              "text": "If there was only one acquisition, what kind of difference is there between them?"
             }
           ]
         }
@@ -761,7 +761,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-tc:aula-05:conceito": {
         "kind": "presentation",
         "title": "What is the team's role and what is yours",
-        "body": "Prep and contrast belong to the team and the protocol; in training, you observe and report. The facility may instruct fasting for a few hours, removing jewelry, and changing clothes. For IV iodinated contrast, screening covers prior reactions, allergies, kidney disease, diabetes, thyroid conditions, and pregnancy. A prior reaction is the strongest risk factor. Mild signs: nausea, itching, hives. Severe signs: trouble breathing, throat swelling, sharp drop in blood pressure. Pain or swelling at the IV site may signal extravasation. A skin rash can appear hours or days later. For any sign, your role is to alert the team right away.",
+        "body": "Prep and contrast belong to the team and the protocol; in training, you observe and report. The facility may instruct fasting for a few hours, removing jewelry, and changing clothes. For IV iodinated contrast, screening covers, among other things, prior reactions, allergies, kidney disease, diabetes, thyroid conditions, and pregnancy. A prior reaction is the strongest risk factor. Mild signs: nausea, itching, hives. Severe signs: trouble breathing, throat swelling, sharp drop in blood pressure. Pain or swelling at the IV site may signal extravasation. A skin rash can appear hours or days later. For any sign, your role is to alert the team right away.",
         "keyPoints": [
           "Deciding, prescribing, and administering: the team's role.",
           "Prior contrast reaction: the strongest risk factor.",
@@ -1046,7 +1046,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Covering extra anatomy also increases DLP, and the protocol is for the abdomen. Review optimization."
           },
           "option:rtg-2026:s-tc:aula-06:i4:c": {
-            "label": "Alert the team before scanning that range exceeds the region",
+            "label": "Before scanning, tell the team the range exceeds the region",
             "explanation": "Right. Scanning beyond what is needed raises DLP. You flag the discrepancy, and the team verifies and adjusts."
           },
           "option:rtg-2026:s-tc:aula-06:i4:d": {
@@ -1091,7 +1091,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "Protocols are not for people who forget. They are for people who work as a team."
+              "text": "Protocols aren't a crutch for people who forget. They're how a team works together."
             }
           ]
         }
@@ -1466,7 +1466,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:s-tc:aula-01:c1:d": "Approve it, since the boy is a family member"
       },
       "feedback": {
-        "correct": "Right. A child is avoided in that role whenever someone else is available. The team decides if a willing adult can stay or use another option.",
+        "correct": "Right. A child is avoided in that role whenever someone else is available. The team decides whether a willing adult can stay or whether another approach works.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },

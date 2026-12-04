@@ -344,7 +344,7 @@
             {
               "label": "Avoid involving the grandson and bring the request to the team",
               "correct": true,
-              "feedback": "Right. A child is avoided in that role whenever someone else is available. The team decides if a willing adult can stay or use another option."
+              "feedback": "Right. A child is avoided in that role whenever someone else is available. The team decides whether a willing adult can stay or whether another approach works."
             },
             {
               "label": "Approve it, since the boy is a family member",
@@ -1105,7 +1105,7 @@
     {
       "id": "s-tc-04",
       "code": "S-TC.04",
-      "title": "Deepening Reconstruction and Display",
+      "title": "Reconstruction and Display in Depth",
       "objective": "Today you will compare kernel, reconstruction method, and display field of view across described series and explain what changes.",
       "competency": "Prever o efeito de kernel, método de reconstrução e campo de visão em séries descritas.",
       "minutes": 6,
@@ -1122,7 +1122,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "If there was only one acquisition, what kind of difference is between them?"
+            "text": "If there was only one acquisition, what kind of difference is there between them?"
           }
         ]
       },
@@ -1465,7 +1465,7 @@
       },
       "concept": {
         "title": "What is the team's role and what is yours",
-        "body": "Prep and contrast belong to the team and the protocol; in training, you observe and report. The facility may instruct fasting for a few hours, removing jewelry, and changing clothes. For IV iodinated contrast, screening covers prior reactions, allergies, kidney disease, diabetes, thyroid conditions, and pregnancy. A prior reaction is the strongest risk factor. Mild signs: nausea, itching, hives. Severe signs: trouble breathing, throat swelling, sharp drop in blood pressure. Pain or swelling at the IV site may signal extravasation. A skin rash can appear hours or days later. For any sign, your role is to alert the team right away.",
+        "body": "Prep and contrast belong to the team and the protocol; in training, you observe and report. The facility may instruct fasting for a few hours, removing jewelry, and changing clothes. For IV iodinated contrast, screening covers, among other things, prior reactions, allergies, kidney disease, diabetes, thyroid conditions, and pregnancy. A prior reaction is the strongest risk factor. Mild signs: nausea, itching, hives. Severe signs: trouble breathing, throat swelling, sharp drop in blood pressure. Pain or swelling at the IV site may signal extravasation. A skin rash can appear hours or days later. For any sign, your role is to alert the team right away.",
         "keyPoints": [
           "Deciding, prescribing, and administering: the team's role.",
           "Prior contrast reaction: the strongest risk factor.",
@@ -1911,7 +1911,7 @@
               "feedback": "Covering extra anatomy also increases DLP, and the protocol is for the abdomen. Review optimization."
             },
             {
-              "label": "Alert the team before scanning that range exceeds the region",
+              "label": "Before scanning, tell the team the range exceeds the region",
               "correct": true,
               "feedback": "Right. Scanning beyond what is needed raises DLP. You flag the discrepancy, and the team verifies and adjusts."
             },
@@ -1968,7 +1968,7 @@
         "body": "You can read an order, compare it with the indicated protocol, and point out scan range, phase, or reconstruction discrepancies to the team without choosing the exam, protocol, or phase.",
         "line": {
           "speaker": "caio",
-          "text": "Protocols are not for people who forget. They are for people who work as a team."
+          "text": "Protocols aren't a crutch for people who forget. They're how a team works together."
         }
       },
       "checkpoint": [

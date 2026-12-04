@@ -137,7 +137,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "Today: what keeps Thor in place, and what belongs to each person in the room?"
+            "text": "Today: what keeps Thor in place, and whose job is each part in the room?"
           }
         ]
       },
@@ -237,7 +237,7 @@
           "type": "conversation",
           "role": "practice",
           "speaker": "paciente",
-          "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising what belongs to the team.",
+          "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
           "turns": [
             {
               "line": "Can I stay and hold Thor? He is much calmer with me.",
@@ -490,7 +490,7 @@
     {
       "id": "m31-02",
       "code": "M31.02",
-      "title": "Protecting Anyone Who Holds",
+      "title": "Protecting Whoever Holds the Animal",
       "objective": "Today you will learn to explain who may stay near an animal during exposure and how that person stays protected.",
       "competency": "Aplicar distância, apoio e proteção ao animal quando alguém precisa ficar na sala.",
       "minutes": 5,
@@ -919,7 +919,7 @@
               "label": "Signed handoff",
               "x": 0.4063,
               "y": 0.1667,
-              "where": "top center, the two shaking hands",
+              "where": "top center, the two hands in a handshake",
               "alvo": "Entrega assinada"
             },
             {
@@ -1223,10 +1223,10 @@
       },
       "concept": {
         "title": "Record and preserve, do not conclude",
-        "body": "The person acquiring the image records and preserves: they log the date, time, who delivered the item, and what was done, and store the original unchanged. They do not interpret or draw conclusions about the cause, ownership, or age of what they see. Conclusions belong to the forensic team responsible for the investigation, who combine this image with other findings. If someone asks what the image shows, the student says the record goes to the team and does not comment on findings. Preserving the image lets the team review it later.",
+        "body": "The person acquiring the image records and preserves: they log the date, time, who delivered the item, and what was done, and store the original unchanged. They do not interpret or draw conclusions about the cause, who was responsible, or the age of what they see. Conclusions belong to the forensic team responsible for the investigation, who combine this image with other findings. If someone asks what the image shows, the student says the record goes to the team and does not comment on findings. Preserving the image lets the team review it later.",
         "keyPoints": [
           "The acquisition role records and preserves; it never interprets.",
-          "Cause, ownership, and age of a finding are forensic team conclusions.",
+          "Cause, who was responsible, and age of a finding are forensic team conclusions.",
           "If asked what the image shows: the record goes to the team."
         ]
       },

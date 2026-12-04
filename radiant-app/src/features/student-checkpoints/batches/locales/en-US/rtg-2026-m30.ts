@@ -7,7 +7,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m30",
   "contentVersion": "rtg-2026-m30-v1",
   "locale": "en-US",
-  "materialSha256": "fd616c7e4162eefe7c633672029ea8f2b2c93e95efca1f119d5c8961c77e0504",
+  "materialSha256": "e677d2dc6b91c97106aa8003454bac64668eeeb2924927e9cdd95f9d2de9a736",
   "presentation": {
     "title": "Bone Densitometry and Body Composition",
     "description": "Explore DXA: dual energy levels, measured regions, repeatable positioning, what spoils measurements, whole-body scans, and serial comparison without interpreting.",
@@ -87,7 +87,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Label the parts of the DXA scanner by tapping the tag and the matching point.",
         "points": {
-          "point:rtg-2026:m30:aula-01:i2:1": "below, the blue block under the top, center of drawing",
+          "point:rtg-2026:m30:aula-01:i2:1": "below, blue block under the padded surface, at the center",
           "point:rtg-2026:m30:aula-01:i2:2": "at the top, the blue block sitting above the body",
           "point:rtg-2026:m30:aula-01:i2:3": "two thin colored lines rising straight upward",
           "point:rtg-2026:m30:aula-01:i2:4": "the figure lying supine, near chest level",
@@ -385,7 +385,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m30:aula-03:conceito": {
         "kind": "presentation",
         "title": "Every aid has a reason",
-        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: lie the patient supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
+        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
         "keyPoints": [
           "Leg block: flattens the lumbar curve.",
           "Foot positioner: rotates the hip inward.",
@@ -784,8 +784,8 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
         "points": {
           "point:rtg-2026:m30:aula-05:i2:1": "round shape at the top of the left panel",
           "point:rtg-2026:m30:aula-05:i2:2": "over the ribs beside the spine, left panel",
-          "point:rtg-2026:m30:aula-05:i2:3": "long upper limb left of the chest, left panel",
-          "point:rtg-2026:m30:aula-05:i2:4": "long lower limb below the V shape, left panel"
+          "point:rtg-2026:m30:aula-05:i2:3": "long shape left of the chest, left panel",
+          "point:rtg-2026:m30:aula-05:i2:4": "long shape at the bottom, below the V, left panel"
         },
         "labels": {
           "label:rtg-2026:m30:aula-05:i2:1": "Head",
