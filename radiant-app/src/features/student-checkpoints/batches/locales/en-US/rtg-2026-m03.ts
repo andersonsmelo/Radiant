@@ -7,7 +7,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m03",
   "contentVersion": "rtg-2026-m03-v1",
   "locale": "en-US",
-  "materialSha256": "1d742037447cc3bb72c853e683a5bcb95ce16e0d5bc7ac160e24a6e0dc40e13d",
+  "materialSha256": "ef532023523001e6d32b004061e8266a866ed7377e43ec65bef2a7a28d7e91f7",
   "presentation": {
     "title": "Quantitative and Physics Foundations",
     "description": "Read units, proportions, and graphs, and connect atoms, waves, electricity, and magnetism to how imaging modalities work.",
@@ -51,7 +51,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-01:i1": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: A recipe calls for 0.5 kg of flour, and your kitchen scale reads in grams. What should the display show?",
-        "help": "Think about what the prefix kilo does with the gram.",
+        "help": "Think about what the prefix kilo does to a gram.",
         "feedback": {
           "correct": "Kilo means one thousand. Multiply 0.5 by 1,000 to get 500 g. It's the same amount of flour in a different unit.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -79,7 +79,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-01:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Categorize: Classify each SI prefix according to its effect on the unit.",
-        "help": "First separate those that increase the unit from those that reduce it.",
+        "help": "First separate the prefixes that scale the unit up from those that scale it down.",
         "feedback": {
           "correct": "Kilo and mega scale the unit up. Milli and micro scale it down. Each step from micro to milli, milli to the base unit, the base unit to kilo, and kilo to mega changes by a factor of 1,000.",
           "incorrect": "Check the two similar symbols. Uppercase M means mega, which scales the unit up. Lowercase m means milli, which scales it down."
@@ -132,7 +132,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Pausing gives the person who can confirm the measurement a chance to clarify it. Use the value after you've confirmed the unit."
           },
           "option:rtg-2026:m03:aula-01:i4:c": {
-            "label": "Complete the spreadsheet with s, which is the base unit",
+            "label": "Fill in s on the worksheet, since it is the base unit",
             "explanation": "Filling in the unit yourself changes a classmate's record before you've verified the measurement. Ask someone who can confirm it."
           },
           "option:rtg-2026:m03:aula-01:i4:d": {
@@ -160,7 +160,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The number alone doesn't tell you what was measured. Check whether the units describe the same physical quantity first."
           },
           "statement:rtg-2026:m03:aula-01:i5:3": {
-            "text": "Compare values of the same physical quantity.",
+            "text": "You can only compare values of the same physical quantity.",
             "explanation": "Yes. You can tell which is larger once you know both values measure the same quantity and use the same unit."
           },
           "statement:rtg-2026:m03:aula-01:i5:4": {
@@ -176,7 +176,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "The next time someone says ‘eighty,’ you'll know what to ask. ‘Eighty what?’"
+              "text": "The next time someone says \"eighty,\" you'll know what to ask. \"Eighty what?\""
             }
           ]
         }
@@ -236,7 +236,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m03:aula-02:i1:d": {
             "label": "The point where the line ends on the paper",
-            "explanation": "The end of the line is a point among many, and we still don't know what it measures. Start with what the axes represent."
+            "explanation": "The end of the line is just one point among many, and you still don't know what it measures. Start with what the axes represent."
           }
         }
       },
@@ -309,9 +309,9 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-02:i5": {
         "kind": "interaction",
         "accessibilityLabel": "True or false: A sensor reads 80 units at 1 m from a small lamp. You move it to 2 m. Decide whether each statement fits the small-source model.",
-        "help": "Why does the same light spread over the same area when the distance doubles?",
+        "help": "How much area does the same light spread over when the distance doubles?",
         "feedback": {
-          "correct": "In the model, the light covers four times more area at 2 m, and the sensor receives a quarter. It is only valid for a small source, without absorption.",
+          "correct": "In the model, the light covers four times as much area at 2 m, and the sensor receives one-fourth. This holds only for a small source with no absorption.",
           "incorrect": "One statement assumed a simple relationship with distance. Light spreads over an area that grows with the square of the distance."
         },
         "prompt": "A sensor reads 80 units at 1 m from a small lamp. You move it to 2 m. Decide whether each statement fits the small-source model.",
@@ -325,8 +325,8 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "One-half would fit a simple inverse proportion. The area grows with the square of the distance."
           },
           "statement:rtg-2026:m03:aula-02:i5:3": {
-            "text": "From afar, the sensor captures more light, and the reading increases.",
-            "explanation": "Wrong: the sensor has the same size; the light spreads over more area and the reading drops."
+            "text": "Farther away, the sensor captures more light, and the reading increases.",
+            "explanation": "The sensor stays the same size. The light spreads over a larger area, and the reading drops."
           },
           "statement:rtg-2026:m03:aula-02:i5:4": {
             "text": "The same light covers an area four times larger at 2 m.",
@@ -336,8 +336,8 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m03:aula-02:fecho": {
         "kind": "presentation",
-        "title": "What can you do now",
-        "body": "Start a graph with its axes. Watch what happens when a quantity doubles to distinguish direct, inverse, and inverse-square relationships. State the limits of the model you use.",
+        "title": "What you can do now",
+        "body": "Start reading a graph with its axes. Watch what happens when a quantity doubles to distinguish direct, inverse, and inverse-square relationships. State the limits of the model you use.",
         "dialogue": {
           "lines": [
             {
@@ -481,7 +481,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which label describes the atom's change?",
-        "context": "A practice diagram shows a model atom at two energy levels, −8 eV and −2 eV. An arrow shows an electron dropping from −2 eV to −8 eV. Duda needs to label what the atom does. These values apply only to this diagram.",
+        "context": "A practice diagram shows a model atom with two energy levels, −8 eV and −2 eV. An arrow shows an electron dropping from −2 eV to −8 eV. Duda needs to label what the atom does. These values apply only to this diagram.",
         "options": {
           "option:rtg-2026:m03:aula-03:i5:a": {
             "label": "Absorbs a 6 eV photon",
@@ -496,7 +496,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The electron falls, so the energy is released. The difference between -2 eV and -8 eV is 6 eV, and that is what the photon carries."
           },
           "option:rtg-2026:m03:aula-03:i5:d": {
-            "label": "It becomes ionized with 8 eV.",
+            "label": "Becomes ionized with 8 eV",
             "explanation": "Ionization removes the electron. Here it stays bound and changes levels. Check where the arrow ends."
           }
         }
@@ -612,7 +612,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-04:i4": {
         "kind": "interaction",
         "accessibilityLabel": "Categorize: Compare each property with the same property of visible light. Sort it into the matching group.",
-        "help": "In the order of the spectrum, X-rays come after visible light and infrared comes before. Does the speed in vacuum change throughout the spectrum?",
+        "help": "In the order of the spectrum, x-rays come after visible light and infrared comes before. Does the speed in a vacuum change across the spectrum?",
         "feedback": {
           "correct": "All electromagnetic waves travel at the same speed in a vacuum. Higher frequencies have more energy per photon and shorter wavelengths. Lower frequencies have the opposite relationship.",
           "incorrect": "Use v = f × λ and E = h × f along with the order of the spectrum. X-rays have higher frequencies than visible light, and infrared has lower frequencies."
@@ -634,17 +634,17 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m03:aula-04:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Case decision: What do you point out when you look at the board with her?",
+        "accessibilityLabel": "Case decision: What do you point out when you review the chart with her?",
         "help": "Does the same frequency unit guarantee that two waves are of the same type?",
         "feedback": {
           "correct": "Ultrasound is sound above the audible range. Sound needs a medium to travel. Hertz measures frequency for either kind of wave.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "What do you point out when you look at the board with her?",
+        "prompt": "What do you point out when you review the chart with her?",
         "context": "Duda is making an electromagnetic spectrum chart with a classmate. She puts ultrasound between radio waves and microwaves. Her reasoning is that ultrasound transducers use megahertz, the same kind of unit as the rest of the chart.",
         "options": {
           "option:rtg-2026:m03:aula-04:i5:a": {
-            "label": "The place is right: megahertz defines the range of the frame",
+            "label": "The placement is right: megahertz defines the band on the chart",
             "explanation": "Hertz measures how fast something oscillates. What is oscillating in ultrasound?"
           },
           "option:rtg-2026:m03:aula-04:i5:b": {
@@ -664,7 +664,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m03:aula-04:fecho": {
         "kind": "presentation",
         "title": "Read the spectrum by frequency",
-        "body": "You use v = f × λ to predict how frequency and wavelength are related, order the spectral bands, compare the energy of photons, and separate electromagnetic waves from mechanical waves.",
+        "body": "You use v = f × λ to predict how frequency and wavelength offset each other, order the spectral bands, compare photon energies, and distinguish electromagnetic waves from mechanical waves.",
         "dialogue": {
           "lines": [
             {
@@ -707,57 +707,57 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-05:i1": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: Which part of the spectrum you sorted has the lowest frequency? MRI uses pulses in that range.",
-        "help": "Remember the two ends of the spectrum you covered in last class.",
+        "help": "Remember the two ends of the spectrum you covered in the last lesson.",
         "feedback": {
-          "correct": "Radio waves open the spectrum, with the lowest frequency. Magnetic resonance uses radiofrequency pulses.",
+          "correct": "Radio waves open the spectrum, with the lowest frequency. MRI uses radiofrequency pulses.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which part of the spectrum you sorted has the lowest frequency? MRI uses pulses in that range.",
         "options": {
           "option:rtg-2026:m03:aula-05:i1:a": {
             "label": "X-rays",
-            "explanation": "X-rays are at the high-frequency end of the spectrum. Let's go back to order: which band opens the list?"
+            "explanation": "X-rays are at the high-frequency end of the spectrum. Go back to the spectrum order: which band comes first?"
           },
           "option:rtg-2026:m03:aula-05:i1:b": {
-            "label": "ultraviolet rays",
-            "explanation": "Ultraviolet light comes right after visible light, already in the upper part. Check out the low-frequency end again."
+            "label": "Ultraviolet rays",
+            "explanation": "Ultraviolet light comes right after visible light, toward the higher-frequency end. Check the low-frequency end again."
           },
           "option:rtg-2026:m03:aula-05:i1:c": {
             "label": "Radio waves",
-            "explanation": "Radio waves open the spectrum, with the lowest frequency. Magnetic resonance uses radiofrequency pulses."
+            "explanation": "Radio waves open the spectrum, with the lowest frequency. MRI uses radiofrequency pulses."
           },
           "option:rtg-2026:m03:aula-05:i1:d": {
             "label": "Visible light",
-            "explanation": "Visible light is in the middle of the spectrum. Resonance works in a much lower frequency range."
+            "explanation": "Visible light is in the middle of the spectrum. MRI works in a much lower frequency range."
           }
         }
       },
       "interaction:rtg-2026:m03:aula-05:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "Fill in the blank: Complete the sentence about electric and magnetic units with the bank.",
+        "accessibilityLabel": "Fill in the blank: Complete the sentence about electric and magnetic units with the words from the bank.",
         "help": "Read the unit in full: what is being divided by what?",
         "feedback": {
           "correct": "One volt is one joule per coulomb. Magnetic field is measured in teslas. Amperes measure current, and coulombs measure charge.",
           "incorrect": "Check which unit goes with each quantity. Volts measure energy per unit charge, and teslas measure magnetic field."
         },
-        "prompt": "Complete the sentence about electric and magnetic units with the bank.",
+        "prompt": "Complete the sentence about electric and magnetic units with the words from the bank.",
         "segments": [
           "Voltage is energy per unit charge, measured in ",
           ". Magnetic field strength is measured in ",
           "."
         ],
         "tokens": {
-          "token:rtg-2026:m03:aula-05:i2:3": "ampere",
-          "token:rtg-2026:m03:aula-05:i2:2": "tesla",
-          "token:rtg-2026:m03:aula-05:i2:4": "coulomb",
-          "token:rtg-2026:m03:aula-05:i2:5": "joule",
-          "token:rtg-2026:m03:aula-05:i2:1": "volt"
+          "token:rtg-2026:m03:aula-05:i2:3": "amperes",
+          "token:rtg-2026:m03:aula-05:i2:2": "teslas",
+          "token:rtg-2026:m03:aula-05:i2:4": "coulombs",
+          "token:rtg-2026:m03:aula-05:i2:5": "joules",
+          "token:rtg-2026:m03:aula-05:i2:1": "volts"
         }
       },
       "interaction:rtg-2026:m03:aula-05:i3": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: In a diagram of an x-ray tube, the potential difference between the electrodes is 80 kV. How much energy does one electron gain as it crosses that potential difference?",
-        "help": "How much does an electron gain when it is accelerated by 1 volt?",
+        "help": "How much energy does an electron gain when it is accelerated through 1 volt?",
         "feedback": {
           "correct": "An electron gains 1 eV across 1 V. Across 80 kV it gains 80 keV. The kilo prefix carries over.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -814,10 +814,10 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m03:aula-05:i5": {
         "kind": "interaction",
         "accessibilityLabel": "True or false: A magnet sits inside a coil connected to a meter. Then someone pulls the magnet out. Decide whether each statement is true.",
-        "help": "Compare the two moments: in which of them is the field inside the coil changing?",
+        "help": "Compare the two moments. When is the field inside the coil changing?",
         "feedback": {
           "correct": "Voltage is induced while the field through the coil changes. With the magnet still, the meter reads zero.",
-          "incorrect": "Some statement assumed that the presence of the field was enough. Compare the two moments: in which of them is the field inside the coil changing?"
+          "incorrect": "At least one answer assumed that a steady field was enough. Compare the two moments: when is the field inside the coil changing?"
         },
         "prompt": "A magnet sits inside a coil connected to a meter. Then someone pulls the magnet out. Decide whether each statement is true.",
         "statements": {
@@ -831,22 +831,22 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
           },
           "statement:rtg-2026:m03:aula-05:i5:3": {
             "text": "With the magnet stationary inside the coil, the meter reads zero.",
-            "explanation": "Correct: without variation of the field passing through the coil, there is no induced voltage."
+            "explanation": "Yes. If the field through the coil doesn't change, no voltage is induced."
           },
           "statement:rtg-2026:m03:aula-05:i5:4": {
             "text": "While the magnet moves, the magnetic field in the coil changes and a voltage is induced.",
-            "explanation": "Right: the voltage only appears when the field that passes through the coil changes."
+            "explanation": "Right: voltage appears only while the field through the coil is changing."
           }
         }
       },
       "step:rtg-2026:m03:aula-05:fecho": {
         "kind": "presentation",
         "title": "Connect physics to the equipment",
-        "body": "Distinguish voltage, current, charge, and magnetic field. Link kV to electron energy, mAs to charge, and a changing magnetic field to induced voltage. At the MRI room, pause if a metal object could enter.",
+        "body": "Distinguish voltage, current, charge, and magnetic field. Link kV to electron energy, mAs to charge, and a changing magnetic field to induced voltage. Stop outside the MRI room door if you're carrying a metal object.",
         "dialogue": {
           "lines": [
             {
-              "text": "In the next class, there is no new relationship. There is the choice: which one does the situation ask for."
+              "text": "In the next lesson, there are no new relationships. You'll just choose which one the situation calls for."
             }
           ]
         }
@@ -960,8 +960,8 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Two visible-light photons travel in a vacuum. One has a wavelength of 400 nm, and the other has a wavelength of 700 nm. Decide whether each statement is true.",
         "statements": {
           "statement:rtg-2026:m03:aula-06:i4:1": {
-            "text": "The one with 400 nm has a higher frequency, because the speed is fixed.",
-            "explanation": "Correct: with fixed speed in vacuum, shorter wavelength comes with higher frequency."
+            "text": "The 400 nm photon has a higher frequency, because the speed is fixed.",
+            "explanation": "Yes. With the speed fixed in a vacuum, a shorter wavelength means a higher frequency."
           },
           "statement:rtg-2026:m03:aula-06:i4:2": {
             "text": "The two have the same energy, because they travel at the same speed.",
@@ -973,7 +973,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
           },
           "statement:rtg-2026:m03:aula-06:i4:4": {
             "text": "The 400 nm photon carries less energy than the 700 nm one.",
-            "explanation": "Wrong: E = h × f, and the one at 400 nm has a higher frequency, so it carries more energy."
+            "explanation": "E = h × f, and the 400 nm photon has a higher frequency, so it carries more energy."
           }
         }
       },
@@ -1013,7 +1013,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "These relationships come back in the next unit, when the radiation encounters matter."
+              "text": "These relationships come back in the next unit, when radiation meets matter."
             }
           ]
         }
@@ -1074,7 +1074,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m03:aula-03:c1": {
-      "prompt": "The nucleus's chart shows Z = 6 and A = 14. How many neutrons does this nucleus have?",
+      "prompt": "A reference card for a nucleus lists Z = 6 and A = 14. How many neutrons does this nucleus have?",
       "options": {
         "option:rtg-2026:m03:aula-03:c1:a": "6",
         "option:rtg-2026:m03:aula-03:c1:b": "8",
@@ -1104,7 +1104,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m03:aula-04:c1:a": "The visible-light photon because it has a longer wavelength",
         "option:rtg-2026:m03:aula-04:c1:b": "The x-ray photon because it has a higher frequency",
-        "option:rtg-2026:m03:aula-04:c1:c": "The two have the same energy, because the speed is the same.",
+        "option:rtg-2026:m03:aula-04:c1:c": "The two have the same energy, because the speed is the same",
         "option:rtg-2026:m03:aula-04:c1:d": "The x-ray photon because it travels faster in a vacuum"
       },
       "feedback": {
@@ -1130,7 +1130,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m03:aula-05:c1:a": "400 mAs",
         "option:rtg-2026:m03:aula-05:c1:b": "100 mAs",
-        "option:rtg-2026:m03:aula-05:c1:c": "1000 mAs",
+        "option:rtg-2026:m03:aula-05:c1:c": "1,000 mAs",
         "option:rtg-2026:m03:aula-05:c1:d": "10 mAs"
       },
       "feedback": {
@@ -1169,7 +1169,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m03:aula-06:c2:a": "Write the two values in the same unit",
         "option:rtg-2026:m03:aula-06:c2:b": "Add the two values and find the average",
-        "option:rtg-2026:m03:aula-06:c2:c": "Replace the tesla with volt in both values",
+        "option:rtg-2026:m03:aula-06:c2:c": "Replace teslas with volts in both values",
         "option:rtg-2026:m03:aula-06:c2:d": "Round 0.5 mT to 1 T and divide"
       },
       "feedback": {
@@ -1199,7 +1199,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m03:aula-01:rt:a": "The one with 500 µT is a thousand times stronger",
           "option:rtg-2026:m03:aula-01:rt:b": "The one at 0.5 mT is a thousand times stronger",
-          "option:rtg-2026:m03:aula-01:rt:c": "You can't compare mT with µT.",
+          "option:rtg-2026:m03:aula-01:rt:c": "You can't compare mT with µT",
           "option:rtg-2026:m03:aula-01:rt:d": "The two fields have the same value"
         },
         "feedback": {
@@ -1224,7 +1224,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "The table shows three speeds for crossing the same hallway: 20 s at 1 m/s, 10 s at 2 m/s, and 5 s at 4 m/s. How are speed and time related?",
+        "prompt": "The table shows the time it takes to cross the same hallway at three speeds: 20 s at 1 m/s, 10 s at 2 m/s, and 5 s at 4 m/s. How are speed and time related?",
         "options": {
           "option:rtg-2026:m03:aula-02:rt:a": "Inverse proportion: the product of the two values does not change",
           "option:rtg-2026:m03:aula-02:rt:b": "Direct proportion: the two values increase together",
@@ -1243,9 +1243,9 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "The diagram shows an electron moving from the first to the third energy level and staying in the atom. What is this change called?",
         "options": {
           "option:rtg-2026:m03:aula-03:rg:a": "Excitation",
-          "option:rtg-2026:m03:aula-03:rg:b": "ionization",
+          "option:rtg-2026:m03:aula-03:rg:b": "Ionization",
           "option:rtg-2026:m03:aula-03:rg:c": "Photon emission",
-          "option:rtg-2026:m03:aula-03:rg:d": "Loss of proton"
+          "option:rtg-2026:m03:aula-03:rg:d": "Loss of a proton"
         },
         "feedback": {
           "correct": "The electron gains energy and moves to a higher level while remaining bound. That's excitation.",
@@ -1256,7 +1256,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Two cards describe nuclei with Z = 1. One has A = 1, and the other has A = 3. What can you conclude?",
         "options": {
           "option:rtg-2026:m03:aula-03:rt:a": "They are different elements, because the value of A has changed",
-          "option:rtg-2026:m03:aula-03:rt:b": "They are the same element, with a different number of neutrons.",
+          "option:rtg-2026:m03:aula-03:rt:b": "They are the same element with a different number of neutrons",
           "option:rtg-2026:m03:aula-03:rt:c": "They are ions, because the charge of the nucleus has changed",
           "option:rtg-2026:m03:aula-03:rt:d": "They describe the same nucleus in two ways"
         },
@@ -1271,13 +1271,13 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
       "guided": {
         "prompt": "Microwaves have a higher frequency than radio waves. In a vacuum, what does this say about the wavelength of microwaves?",
         "options": {
-          "option:rtg-2026:m03:aula-04:rg:a": "It is bigger than that of radio waves",
+          "option:rtg-2026:m03:aula-04:rg:a": "It is longer than that of radio waves",
           "option:rtg-2026:m03:aula-04:rg:b": "It's the same as for radio waves",
           "option:rtg-2026:m03:aula-04:rg:c": "It's shorter than for radio waves",
           "option:rtg-2026:m03:aula-04:rg:d": "It has no relation to the frequency"
         },
         "feedback": {
-          "correct": "The product f × λ is fixed in vacuum. Since the microwave frequency is higher, the wavelength is shorter.",
+          "correct": "The product f × λ is fixed in a vacuum. Since the microwave frequency is higher, the wavelength is shorter.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
@@ -1298,7 +1298,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:m03:aula-05": {
       "hook": "Finish the sentence: an electron gains the same number of electronvolts as the potential difference in volts. Across 60 kV it gains …",
       "guided": {
-        "prompt": "In a circuit, an electron is accelerated by a potential difference of 60 kV. What energy does it gain?",
+        "prompt": "In a diagram, an electron is accelerated through a potential difference of 60 kV. How much energy does it gain?",
         "options": {
           "option:rtg-2026:m03:aula-05:rg:a": "60 keV",
           "option:rtg-2026:m03:aula-05:rg:b": "6 keV",
@@ -1340,7 +1340,7 @@ export const RTG_2026_M03_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A test speaker emits sound at 500 Hz. Its wavelength in the room air is 0.7 m. Which equation gives the speed of sound in this kit, and what is the speed?",
+        "prompt": "A test speaker emits sound at 500 Hz, and the kit's table lists a wavelength of 0.7 m in the room air. Which equation gives the speed of sound in this kit, and what is the speed?",
         "options": {
           "option:rtg-2026:m03:aula-06:rt:a": "v = f × λ, which gives 350 m/s.",
           "option:rtg-2026:m03:aula-06:rt:b": "v = f ÷ λ, which gives about 714 m/s.",
