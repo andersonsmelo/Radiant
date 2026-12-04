@@ -7,14 +7,14 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-ir",
   "contentVersion": "rtg-2026-s-ir-v1",
   "locale": "en-US",
-  "materialSha256": "5144419727bf6f703026cb7e4ac172cf1bccd89b1eaa8d3dab453ad7de7f2af1",
+  "materialSha256": "a195fbd0055d4eaa11c642b02de8ee1a78169fa429ff15f4e8bb169c1c3fdb44",
   "presentation": {
-    "title": "Interventional Radiology in Depth",
-    "description": "Go deeper into interventional radiology through supervised simulation: vessels, imaging, the suite, protection, prep, documentation, and quality. Performing invasive procedures is not taught.",
-    "unitTitle": "Interventional Radiology in Depth",
+    "title": "Interventional Radiology Deep Dive",
+    "description": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures.",
+    "unitTitle": "Interventional Radiology Deep Dive",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Interventional Radiology in Depth."
+      "description": "You completed the unit Interventional Radiology Deep Dive."
     }
   },
   "activities": {
@@ -213,7 +213,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-ir:aula-02:conceito": {
         "kind": "presentation",
         "title": "What the Suite Shows and Signals",
-        "body": "Fluoroscopy converts x-rays into live video to guide the procedure. Image acquisition mode records the sequence at a higher dose rate than fluoroscopy. Digital subtraction angiography subtracts the image without contrast from the images with contrast, highlighting vessels. Misaligned images create artifacts; repeating them requires more contrast and radiation. While radiation is being produced, a warning light stays on at the entrance to the controlled area. The fluoroscopy timer adds up fluoroscopy time: at the end of a preset interval, typically 5 minutes, an audible alarm sounds. The equipment displays voltage, current, and time; in fluoroscopy, also the kerma-area product and cumulative reference air kerma.",
+        "body": "Fluoroscopy converts x-rays into live video to guide the procedure. Image acquisition mode records the sequence at a higher dose rate than fluoroscopy. Digital subtraction angiography subtracts the image without contrast from the images with contrast, highlighting vessels. Misaligned images create artifacts; repeating them requires more contrast and radiation. While radiation is being produced, a warning light stays on at the entrance to the controlled area. The fluoroscopy timer adds up fluoroscopy time: at the end of a preset interval, typically 5 minutes, an audible alarm sounds. The equipment displays voltage, current, and time; in fluoroscopy, also the kerma-area product (KAP, or dose-area product, DAP) and cumulative reference air kerma.",
         "keyPoints": [
           "Fluoroscopy guides; acquisition records; subtraction highlights vessels.",
           "Signals and alarms inform: you describe and report to your supervisor.",
@@ -329,7 +329,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:s-ir:aula-02:i4:4": {
             "left": "Equipment control panel",
-            "right": "Shows voltage, current, time, kerma-area product, and cumulative kerma"
+            "right": "Shows voltage, current, time, kerma-area product, and cumulative air kerma"
           }
         }
       },
@@ -398,9 +398,9 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-ir:aula-03:conceito": {
         "kind": "presentation",
         "title": "Know It by Name, Check It Against the List",
-        "body": "A catheter is a long, thin plastic tube. A sheath is a tube placed in the access artery. The guidewire's position is checked under fluoroscopy. A balloon catheter has a small balloon at its tip. A stent is a mesh delivered collapsed on a catheter and expands against the vessel wall. A closure device seals the puncture. You recognize them but don't handle them on a patient. The suite is a controlled area: access is limited to essential personnel, with a radiation symbol and warning light. Lead curtains and mobile shields protect the team. A ceiling-suspended shield protects the eyes and thyroid without blocking the view of the patient.",
+        "body": "A catheter is a long, thin plastic tube. A sheath is a tube placed in the access artery. The guidewire's position is checked under fluoroscopy. A balloon catheter has a small balloon at its tip. A stent is a mesh, delivered collapsed on a catheter, that expands against the vessel wall. A closure device seals the puncture. You recognize them but don't handle them on a patient. The suite is a controlled area: access is limited to essential personnel, with a radiation symbol and warning light. Lead curtains and mobile shields protect the team. A ceiling-suspended shield protects the eyes and thyroid without blocking the view of the patient.",
         "keyPoints": [
-          "The source checklist requires equipment that is available and within its expiration date.",
+          "The source checklist requires equipment that is available and not past its expiration date.",
           "Warning light on: radiation is being produced, so don't enter unless needed.",
           "Recognizing and checking is your part; handling items on a patient is not."
         ]
@@ -527,18 +527,18 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which response follows what you studied?",
-        "context": "During an observation rotation, a sales representative from a supplier shows up in the hallway with a catalog. The suite's warning light is on, and she asks if she can step in quickly to talk to the physician, since she brought an apron.",
+        "context": "During an observation rotation, a sales representative from a supplier shows up in the hallway with a catalog. The suite's warning light is on, and they ask if they can step in quickly to talk to the physician, since they brought an apron.",
         "options": {
           "option:rtg-2026:s-ir:aula-03:i5:a": {
-            "label": "Don't take her in, and let the team know",
+            "label": "Don't take them in, and let the team know",
             "explanation": "That's right. With the light on, radiation is present in the suite, and access is limited to those the procedure needs. The team decides the rest."
           },
           "option:rtg-2026:s-ir:aula-03:i5:b": {
-            "label": "Open the door and go in with her quickly",
+            "label": "Open the door and go in with them quickly",
             "explanation": "Opening the door with the light on goes against the warning. Review what the signal requires."
           },
           "option:rtg-2026:s-ir:aula-03:i5:c": {
-            "label": "Let her in, since she's already wearing an apron",
+            "label": "Let them in, since they're already wearing an apron",
             "explanation": "An apron protects, but it doesn't grant access. Check again who may enter."
           },
           "option:rtg-2026:s-ir:aula-03:i5:d": {
@@ -638,7 +638,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:s-ir:aula-04:i2:3": {
             "left": "Lead glasses",
-            "right": "Little gap around the eyes"
+            "right": "Minimal gap around the eyes"
           },
           "pair:rtg-2026:s-ir:aula-04:i2:4": {
             "left": "Ceiling-suspended shield",
@@ -712,7 +712,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which action follows what you studied?",
-        "context": "On a shift during a supervised clinical rotation, you realize at the door of the controlled area that you left your dosimeter at home. A classmate from another shift says his is in the locker and you can borrow it just for today.",
+        "context": "On a shift during a supervised clinical rotation, you realize at the door of the controlled area that you left your dosimeter at home. A classmate from another shift says theirs is in the locker and you can borrow it just for today.",
         "options": {
           "option:rtg-2026:s-ir:aula-04:i5:a": {
             "label": "Wear your classmate's and write it in your notebook",
@@ -754,7 +754,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Prep room, simulated patient encounter",
           "lines": [
             {
-              "text": "Last time, that liquid gave me a strange hot flush. And I took my medicine today, okay? Is that a problem?",
+              "text": "Last time, that liquid gave me a strange hot flush. And I took my medicine today, just so you know. Is that a problem?",
               "name": "Ms. Marta"
             },
             {
@@ -870,7 +870,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What is your immediate action?",
-        "context": "In a simulated scenario, Mr. Jorge, a fictional patient, has just received contrast from another team member. He says his throat feels strange, he's short of breath, and his arm has started to itch. You're beside the table, and the others are in charge.",
+        "context": "In a simulated scenario, Mr. Jorge, a fictional patient, has just received contrast from another team member. He says his throat feels strange, he's short of breath, and his arm has started to itch. You're beside the table, and the others are in the control room.",
         "options": {
           "option:rtg-2026:s-ir:aula-05:i4:a": {
             "label": "Ask him to breathe deeply and wait for it to pass",
@@ -1001,10 +1001,10 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In the order taught in this lesson, arrange the moments of the source's safety checklist.",
         "items": {
           "item:rtg-2026:s-ir:aula-06:i2:3": "Time out",
-          "item:rtg-2026:s-ir:aula-06:i2:1": "Team briefing before the day's list",
+          "item:rtg-2026:s-ir:aula-06:i2:1": "Team briefing before the day's schedule",
           "item:rtg-2026:s-ir:aula-06:i2:4": "Sign out",
           "item:rtg-2026:s-ir:aula-06:i2:2": "Sign in",
-          "item:rtg-2026:s-ir:aula-06:i2:5": "Team debriefing at the end of the list"
+          "item:rtg-2026:s-ir:aula-06:i2:5": "Team debriefing at the end of the schedule"
         }
       },
       "interaction:rtg-2026:s-ir:aula-06:i3": {
@@ -1129,7 +1129,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-ir:aula-07:conceito": {
         "kind": "presentation",
         "title": "Read, Recognize, and Report",
-        "body": "Optimization seeks the lowest exposure consistent with an adequate image. The operator uses the tools; you recognize them. Collimation reduces the irradiated area and scatter; magnification increases exposure and scatter; pulsed mode uses fewer frames and less beam-on time; low-dose mode uses less radiation. On the panel: reference air kerma, accumulated at a fixed point relative to the C-arm, and kerma-area product, summed over the whole beam, in Gy·cm². Neither directly measures peak skin dose. You read and record them as the facility requires. The facility defines constancy tests: an image compared with the reference, within tolerance. Failed test: stop and report it.",
+        "body": "Optimization seeks the lowest exposure consistent with an adequate image. The operator uses the tools; you recognize them. Collimation reduces the irradiated area and scatter; magnification increases exposure and scatter; pulsed mode uses fewer frames and less beam-on time; low-dose mode uses less radiation. On the panel: reference air kerma, accumulated at a fixed point relative to the C-arm, and kerma-area product (KAP, or DAP), summed over the whole beam, in Gy·cm². Neither directly measures peak skin dose. You read and record them as the facility requires. The facility defines constancy tests: an image compared with the reference, within tolerance. Failed test: stop and report it.",
         "keyPoints": [
           "Indicators are vocabulary and records; assessment belongs to whoever is responsible.",
           "Cumulative fluoroscopy time alarm: tell the person in charge, don't reset it.",
@@ -1258,7 +1258,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do at this point?",
-        "context": "During a supervised demonstration with a simulator, an audible alarm starts sounding in the room. You remember the unit has a cumulative fluoroscopy timer. The supervisor has her back turned, talking with a group, and there's a reset button near you.",
+        "context": "During a supervised demonstration with a simulator, an audible alarm starts sounding in the room. You remember the unit has a cumulative fluoroscopy timer. The supervisor is turned away, talking with a group, and there's a reset button near you.",
         "options": {
           "option:rtg-2026:s-ir:aula-07:i5:a": {
             "label": "Press the button to stop the alarm",
@@ -1663,11 +1663,11 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:s-ir:aula-08:c2": {
-      "prompt": "At the end of the unit, a classmate says that after this scenario, he'll be able to perform a vascular puncture on his own during his rotation. How do you respond based on the lesson?",
+      "prompt": "At the end of the unit, a classmate says that after this scenario, they'll be able to perform a vascular puncture on their own during their rotation. How do you respond based on the lesson?",
       "options": {
         "option:rtg-2026:s-ir:aula-08:c2:a": "Yes, if it went well on the manikin",
         "option:rtg-2026:s-ir:aula-08:c2:b": "Yes, if a classmate is in the room",
-        "option:rtg-2026:s-ir:aula-08:c2:c": "Yes, as long as he records everything",
+        "option:rtg-2026:s-ir:aula-08:c2:c": "Yes, as long as they record everything",
         "option:rtg-2026:s-ir:aula-08:c2:d": "No: simulation doesn't authorize that"
       },
       "feedback": {
@@ -1809,9 +1809,9 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In a simulated phone call, a fictional patient tells the front desk that a red rash appeared on her skin a day after her contrast exam. The receptionist asks you what to tell her. What do you do?",
+        "prompt": "In a simulated phone call, a fictional patient tells the front desk that a red rash appeared on their skin a day after their contrast exam. The receptionist asks you what to tell them. What do you do?",
         "options": {
-          "option:rtg-2026:s-ir:aula-05:rt:a": "Say it's normal and she can wait",
+          "option:rtg-2026:s-ir:aula-05:rt:a": "Say it's normal and they can wait",
           "option:rtg-2026:s-ir:aula-05:rt:b": "Take the report to the team for guidance",
           "option:rtg-2026:s-ir:aula-05:rt:c": "Recommend an ointment that worked for you",
           "option:rtg-2026:s-ir:aula-05:rt:d": "Say it has nothing to do with the contrast"
@@ -1869,10 +1869,10 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       "transfer": {
         "prompt": "In a study group, a classmate says, \"With the kerma-area product, I know the exact peak skin dose.\" How do you respond based on the lesson?",
         "options": {
-          "option:rtg-2026:s-ir:aula-07:rt:a": "She's right: it's a direct measure",
-          "option:rtg-2026:s-ir:aula-07:rt:b": "She's right, but only in adults",
-          "option:rtg-2026:s-ir:aula-07:rt:c": "She's wrong: it only measures time",
-          "option:rtg-2026:s-ir:aula-07:rt:d": "She's wrong: it doesn't measure the peak"
+          "option:rtg-2026:s-ir:aula-07:rt:a": "They're right: it's a direct measure",
+          "option:rtg-2026:s-ir:aula-07:rt:b": "They're right, but only in adults",
+          "option:rtg-2026:s-ir:aula-07:rt:c": "They're wrong: it only measures time",
+          "option:rtg-2026:s-ir:aula-07:rt:d": "They're wrong: it doesn't measure the peak"
         },
         "feedback": {
           "correct": "That's right. The source says peak skin dose can't be calculated directly from this value.",
