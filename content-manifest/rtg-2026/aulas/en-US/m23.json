@@ -734,22 +734,22 @@
       },
       "checkpoint": [
         {
-          "prompt": "On another radiograph, a bright chain of woven links runs down from the top across the shoulder to a lung apex without following any bone. What is the likely source?",
+          "prompt": "On another radiograph, a row of bright links runs down from the top across the shoulder to a lung apex without following any bone. What is the likely source?",
           "options": [
             {
               "label": "One of the patient's ribs",
               "correct": false,
-              "feedback": "Ribs are curved bones crossing the chest sideways, not woven links coming down from above."
+              "feedback": "Ribs are curved bones crossing the chest sideways, not a row of links coming down from above."
             },
             {
               "label": "A hair braid",
               "correct": true,
-              "feedback": "Yes: a woven pattern coming down from the neck matches a hair braid outside the body."
+              "feedback": "Yes: a row of links coming down from the neck matches a hair braid outside the body."
             },
             {
               "label": "A line of defective detector pixels",
               "correct": false,
-              "feedback": "A detector defect creates a thin straight line, not a row of woven links."
+              "feedback": "A detector defect creates a thin straight line, not a row of links."
             },
             {
               "label": "The bright collimation border",
@@ -1312,7 +1312,7 @@
           "controls": [
             {
               "id": "mas",
-              "label": "Tube current-time",
+              "label": "Tube current-time product",
               "unit": "mAs",
               "min": 1,
               "max": 40,
@@ -2051,7 +2051,7 @@
                   "reply": "Hmm, that puts blame on someone."
                 },
                 {
-                  "label": "Mistake made by the classmate from last shift.",
+                  "label": "Mistake made by a coworker on the last shift.",
                   "correct": false,
                   "reply": "Hmm, how would you even know that?"
                 }
