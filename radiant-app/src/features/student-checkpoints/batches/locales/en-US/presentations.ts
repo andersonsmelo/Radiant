@@ -149,7 +149,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m08": {
     "title": "Chest, Abdomen, and Head",
-    "description": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation.",
+    "description": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review.",
     "unitTitle": "Chest, Abdomen, and Head",
     "reward": {
       "title": "Unit complete",
@@ -221,7 +221,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m11": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
@@ -311,7 +311,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:s-md": {
     "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
+    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
     "unitTitle": "Mammography and Densitometry Deep Dive",
     "reward": {
       "title": "Unit complete",

@@ -170,6 +170,13 @@ test('gera overlays en-US, valida paridade e recusa divergência de gabarito', (
   assert.ok(built.files.has('locales/en-US/presentations.ts'));
   assert.ok(built.files.has('locales/en-US/index.ts'));
 
+  // Mapa da trilha diferente da aula reprova, no título e no resumo; igual, passa.
+  const withMap = label => () => renderRtgBatches([{ file: 'm01.json', doc: ptDoc }], [], [], { 'en-US': { units: [{ file: 'm01.json', doc: enDoc }], presentations: { m01: label } } });
+  assert.doesNotThrow(withMap({ title: enDoc.unit.title, summary: enDoc.unit.summary }));
+  assert.throws(withMap({ title: 'Entering', summary: enDoc.unit.summary }), /rtg-en-US-unit-label-mismatch:m01:title/);
+  assert.throws(withMap({ title: enDoc.unit.title, summary: `${enDoc.unit.summary} More.` }), /rtg-en-US-unit-label-mismatch:m01:summary/);
+  assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc: ptDoc }], [], [], { 'en-US': { units: [{ file: 'm01.json', doc: enDoc }], presentations: { m02: { title: 'x', summary: 'y' } } } }), /rtg-en-US-unit-label-mismatch:m01:title/);
+
   // Quebrar o gabarito em en-US precisa falhar na paridade
   const broken = fixture();
   const opts = broken.lessons[0].interactions[0].options;
