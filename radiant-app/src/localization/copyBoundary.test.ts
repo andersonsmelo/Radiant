@@ -155,7 +155,7 @@ function visibleLiterals(file: string, contents: string): string[] {
             const localProse = file === summaryPhraseModule || arrayProse
                 || /[\p{L}][\s.,!?;:]+[\p{L}]|[áéíóúãõçâêôà]/iu.test(text)
                 && (/\.tsx$/.test(file)
-                    || /(?:copy|messages|phrases|unlocks|reminder|state|titles|week)\.ts$/i.test(file));
+                    || /(?:copy|messages|phrases|unlocks|reminder|state|titles|week|feedbackFor|castRegistry|castExpressions|lessonCombo)\.ts$/i.test(file));
             const machineValue = ts.isTemplateExpression(node)
                 && /^(?:[a-z0-9.-]+-|\+[0-9]*|\(.*?)$/u.test(node.head.text)
                 && !/[\p{L}][\s.,!?;:]+[\p{L}]/u.test(text);

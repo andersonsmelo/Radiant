@@ -128,3 +128,33 @@ test('módulos fora da árvore React leem o catálogo do idioma ativo, e o portu
         resetActiveLocale();
     }
 });
+
+test('retorno de conjunto marcado, elenco e valor da bancada seguem o idioma ativo', () => {
+    const { resetActiveLocale, setActiveLocale } = require('./activeLocale');
+    const { feedbackFor } = require('../features/lesson-flow/services/feedbackFor');
+    const { CAST, castSpeakerName } = require('../ui/characters/cast/castRegistry');
+    const { castAvatarLabel } = require('../ui/characters/cast/CastAvatar');
+    const { formatBenchValue } = require('../features/bench/BenchControlRow');
+    const { comboLabel } = require('../features/lesson-flow/services/lessonCombo');
+    const multiSelect = {
+        type: 'multi-select', feedback: { correct: 'ok', incorrect: 'fallback' },
+        payload: { options: [{ id: 'a', label: 'A' }, { id: 'b', label: 'B' }, { id: 'c', label: 'C' }], correctOptionIds: ['a', 'b'] },
+    };
+    try {
+        expect(feedbackFor(multiSelect, JSON.stringify(['a', 'c']), false)).toBe('Faltou marcar: B. Marcou a mais: C. fallback');
+        expect(castSpeakerName('lia')).toBe('Profa. Lia');
+        expect(castAvatarLabel('lia', undefined, 'feliz')).toBe('Profa. Lia, supervisora de estágio, sorrindo');
+        expect(formatBenchValue(1.5, 0.5)).toBe('1,5');
+        expect(comboLabel(3)).toBe('3 seguidas');
+
+        setActiveLocale('en-US');
+        expect(feedbackFor(multiSelect, JSON.stringify(['a', 'c']), false)).toBe('You missed: B. Marked by mistake: C. fallback');
+        expect(castSpeakerName('lia')).toBe('Prof. Lia');
+        expect(CAST.caio).toMatchObject({ displayName: 'Caio', role: 'technologist on shift' });
+        expect(castAvatarLabel('lia', undefined, 'feliz')).toBe('Prof. Lia, clinical instructor, smiling');
+        expect(formatBenchValue(1.5, 0.5)).toBe('1.5');
+        expect(comboLabel(3)).toBe('3 in a row');
+    } finally {
+        resetActiveLocale();
+    }
+});

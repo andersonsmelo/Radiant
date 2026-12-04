@@ -11,6 +11,7 @@ export const lessonFlowPtBR = {
   lessonFeedbackCorrectAnswer: 'Resposta certa: {label}',
   // ComboBadge
   lessonComboA11y: '{count} respostas certas seguidas',
+  lessonComboBadge: '{count} seguidas',
   // DialogueScene
   lessonDialogueCount: 'Fala {current} de {total}',
   // LessonHelpButton
@@ -49,6 +50,11 @@ export const lessonFlowPtBR = {
   lessonLabGoalAtMost: 'até {value}',
   lessonChoiceVerdictCorrect: 'certa',
   lessonChoiceVerdictIncorrect: 'errada',
+  lessonFeedbackMissed: 'Faltou marcar: {list}.',
+  lessonFeedbackExtra: 'Marcou a mais: {list}.',
+  lessonFeedbackBlitzScore: 'Você acertou {hits} de {total}; para passar eram {pass}.',
+  lessonFeedbackConversationTurn: 'No turno {turn}, a resposta era: {answer}',
+  lessonFeedbackLabelPoint: 'Ponto {point} é {label}.',
   // CaseDecisionStepRenderer
   lessonCasePhaseDecision: 'Decisão',
   lessonCasePhaseReason: 'Motivo',
@@ -219,6 +225,7 @@ export const lessonFlowEnUS: Record<keyof typeof lessonFlowPtBR, string> = {
   lessonFeedbackCorrectAnswer: 'Correct answer: {label}',
   // ComboBadge
   lessonComboA11y: '{count} correct answers in a row',
+  lessonComboBadge: '{count} in a row',
   // DialogueScene
   lessonDialogueCount: 'Line {current} of {total}',
   // LessonHelpButton
@@ -257,6 +264,11 @@ export const lessonFlowEnUS: Record<keyof typeof lessonFlowPtBR, string> = {
   lessonLabGoalAtMost: 'up to {value}',
   lessonChoiceVerdictCorrect: 'correct',
   lessonChoiceVerdictIncorrect: 'incorrect',
+  lessonFeedbackMissed: 'You missed: {list}.',
+  lessonFeedbackExtra: 'Marked by mistake: {list}.',
+  lessonFeedbackBlitzScore: 'You got {hits} of {total} right; you needed {pass} to pass.',
+  lessonFeedbackConversationTurn: 'In turn {turn}, the answer was: {answer}',
+  lessonFeedbackLabelPoint: 'Point {point} is {label}.',
   // CaseDecisionStepRenderer
   lessonCasePhaseDecision: 'Decision',
   lessonCasePhaseReason: 'Reason',
