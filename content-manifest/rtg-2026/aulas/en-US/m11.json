@@ -4,7 +4,7 @@
     "id": "m11",
     "code": "M11",
     "title": "MRI Foundations",
-    "summary": "Learn MRI safety before entering the scanner room. Explore magnetic fields, radiofrequency, signal, relaxation, weighting, coils, and artifacts. Pause and ask the team for help when needed."
+    "summary": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team."
   },
   "sources": [
     {
@@ -520,7 +520,7 @@
             }
           ],
           "feedbackCorrect": "The main magnet creates the magnetization. RF perturbs it and receives the signal. The gradients tell us where the signal comes from.",
-          "feedbackIncorrect": "Think again about who holds the field steady, who varies it with position, and who transmits and receives.",
+          "feedbackIncorrect": "Think again about which component holds the field steady, which varies it with position, and which transmits and receives.",
           "help": "Pick which field is steady, which varies, and which delivers a pulse.",
           "sourceIds": [
             "maglab-rm-visita",
@@ -1600,9 +1600,9 @@
               "feedback": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
             },
             {
-              "label": "Write 'artifact' in your notes and move on to the next series",
+              "label": "Write \"artifact\" in your notes and move on to the next series",
               "correct": false,
-              "feedback": "Writing it down and moving on treats a possible sign of metal in the field as a detail. Review what this mark suggests."
+              "feedback": "Writing it down and moving on treats a possible sign of metal in the field as a minor detail. Review what this mark suggests."
             },
             {
               "label": "Go into the room and ask if the patient lied on their form",
@@ -1645,7 +1645,7 @@
               "feedback": "Metal causes signal loss and distortion around it. It doesn't move an entire body part. Look at what appeared in the image."
             },
             {
-              "label": "Signal loss from a coil far from the wrist",
+              "label": "Weak signal from a coil far from the wrist",
               "correct": false,
               "feedback": "A distant coil makes the entire image weak and grainy. Here a body part appears in the wrong place."
             }
@@ -1779,7 +1779,7 @@
       },
       "concept": {
         "title": "Five Checks Before a Scan",
-        "body": "Check what's in front of you against what's planned, and stop when something doesn't match. Start with the patient's identity and exam order. Check that the team reviewed today's safety screening. Check that the patient has removed their belongings and is dressed for the scan. For positioning, check the coil, pads, hearing protection, and that the call button is within reach. Finally, check the planned series against the protocol. At each step you can say 'it matches,' 'it doesn't match,' or 'I'm not sure.' For the last two, stop, describe what you saw, and ask for help. Leave implant clearance, parameter changes, and record corrections to the team.",
+        "body": "Check what's in front of you against what's planned, and stop when something doesn't match. Start with the patient's identity and exam order. Check that the team reviewed today's safety screening. Check that the patient has removed their belongings and is dressed for the scan. For positioning, check the coil, pads, hearing protection, and that the call button is within reach. Finally, check the planned series against the protocol. At each step you can say \"it matches,\" \"it doesn't match,\" or \"I'm not sure.\" For the last two, stop, describe what you saw, and ask for help. Leave implant clearance, parameter changes, and record corrections to the team.",
         "keyPoints": [
           "Screen the patient again today. A previous scan doesn't clear them for this one.",
           "If something doesn't match or you're unsure, stop, describe it, and ask for help."
@@ -1843,7 +1843,7 @@
           "id": "i3",
           "type": "case-decision",
           "role": "practice",
-          "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered 'no' to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
+          "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
           "prompt": "What do you tell the technologist before the table moves in?",
           "options": [
             {
@@ -1879,7 +1879,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, 'Last month they put a little device in my chest to watch my heart. It's so small you can't see it.' Today's form says 'no' to devices. The table is still outside the bore, and the technologist is at the door.",
+          "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the technologist is at the door.",
           "prompt": "What do you do right away?",
           "options": [
             {
@@ -1898,7 +1898,7 @@
               "feedback": "Looking up and judging compatibility yourself amounts to clearing the implant. That's the team's responsibility."
             },
             {
-              "label": "Add a 'yes' to the form yourself and let the exam start",
+              "label": "Add a \"yes\" to the form yourself and let the exam start",
               "correct": false,
               "feedback": "Changing the record on your own and moving on hides the mismatch and leaves the risk unresolved. Stop until the team knows and can evaluate it."
             }
@@ -1914,7 +1914,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says 'left knee.' The technologist is arranging pads beside the table.",
+          "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The technologist is arranging pads beside the table.",
           "prompt": "What do you do when you notice this?",
           "options": [
             {
@@ -1923,7 +1923,7 @@
               "feedback": "Repositioning the coil yourself takes the side check away from the technologist. Think about who needs to hear about the mismatch."
             },
             {
-              "label": "Switch the series to 'right knee' to match the coil",
+              "label": "Switch the series to \"right knee\" to match the coil",
               "correct": false,
               "feedback": "Changing the series to match the setup error leads to an exam of the wrong side. Check the order again."
             },
@@ -1955,7 +1955,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "In a simulated head scan, the identity and screening check out. During positioning, the patient asks if a medication patch on her shoulder 'will get in the way.' The form doesn't mention a patch. What do you do?",
+          "prompt": "In a simulated head scan, the identity and screening check out. During positioning, the patient asks if a medication patch on her shoulder \"will get in the way.\" The form doesn't mention a patch. What do you do?",
           "options": [
             {
               "label": "Pause preparation and tell the team responsible for the exam",
@@ -2047,7 +2047,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In a simulation, a maintenance technician arrives at the Zone IV door with a toolbox and says they're 'used to working around magnets.' There is no patient in the room. What do you do?",
+            "prompt": "In a simulation, a maintenance technician arrives at the Zone IV door with a toolbox and says they're \"used to working around magnets.\" There is no patient in the room. What do you do?",
             "options": [
               {
                 "label": "Let them in because there is no patient in the room",

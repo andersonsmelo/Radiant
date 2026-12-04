@@ -7,14 +7,14 @@ export const RTG_2026_M15_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m15",
   "contentVersion": "rtg-2026-m15-v1",
   "locale": "en-US",
-  "materialSha256": "d67cf0ae8ee615f32d04d26bbf843b80e1e4fb8d530fe6dd168c0e856f6b4b5b",
+  "materialSha256": "2ec7ce256af1037b8532a136948a876e42d0871af0d475aa29d5509b46d42708",
   "presentation": {
-    "title": "Cells, Tissues, and Their Functions",
-    "description": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity. The focus is on general concepts.",
-    "unitTitle": "Cells, Tissues, and Their Functions",
+    "title": "Cells, Tissues, and Body Functions",
+    "description": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients.",
+    "unitTitle": "Cells, Tissues, and Body Functions",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Cells, Tissues, and Their Functions."
+      "description": "You completed the unit Cells, Tissues, and Body Functions."
     }
   },
   "activities": {
@@ -902,7 +902,7 @@ export const RTG_2026_M15_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "Next, you'll study biological effects at the level of general concepts."
+              "text": "This sets you up to study biological effects: general concepts, not predictions for individual patients."
             }
           ]
         }
@@ -1184,7 +1184,7 @@ export const RTG_2026_M15_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "Which system detects and processes sensory information and triggers responses in the body?",
       "options": {
         "option:rtg-2026:m15:aula-04:c2:a": "The digestive system",
-        "option:rtg-2026:m15:aula-04:c2:b": "Nervous tissue",
+        "option:rtg-2026:m15:aula-04:c2:b": "The nervous system",
         "option:rtg-2026:m15:aula-04:c2:c": "The urinary system",
         "option:rtg-2026:m15:aula-04:c2:d": "The skeletal system"
       },
@@ -1236,7 +1236,7 @@ export const RTG_2026_M15_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "Which statement is a general concept a student can explain?",
       "options": {
         "option:rtg-2026:m15:aula-06:c2:a": "Sensitivity varies across tissues.",
-        "option:rtg-2026:m15:aula-06:c2:b": "This patient will have an effect on the intestine.",
+        "option:rtg-2026:m15:aula-06:c2:b": "This patient will have intestinal effects.",
         "option:rtg-2026:m15:aula-06:c2:c": "The risk to this boy is low.",
         "option:rtg-2026:m15:aula-06:c2:d": "This exam needs to be canceled."
       },
