@@ -38,10 +38,15 @@ export default function ImageCreditsScreen(): React.ReactElement {
           <Text style={styles.detail}>{t('creditsAuthor', { author })}</Text>
           <Text style={styles.detail}>{t('creditsLicense', { license })}</Text>
           <Text style={styles.detail}>{t('creditsModification', { modification: metadata.modification })}</Text>
-          <Pressable accessibilityRole="link" accessibilityLabel={t(image ? 'creditsOpenRadiographSource' : 'creditsOpenIllustrationSource', { number })}
-            onPress={() => { void Linking.openURL(credit.sourcePage).catch(() => undefined); }} style={styles.link}>
-            <Text style={styles.linkLabel}>{t('creditsViewSource')}</Text>
-          </Pressable>
+          {/* O cadastro junta duas páginas de origem com " e "; cada uma ganha o seu link, numerado. */}
+          {credit.sourcePage.split(' e ').map((page, position, pages) => {
+            const suffix = pages.length > 1 ? ` ${formatCount(position + 1, locale)}` : '';
+            const sourceLabel = t(image ? 'creditsOpenRadiographSource' : 'creditsOpenIllustrationSource', { number });
+            return <Pressable key={page} accessibilityRole="link" accessibilityLabel={suffix ? `${sourceLabel} (${suffix.trim()})` : sourceLabel}
+              onPress={() => { void Linking.openURL(page).catch(() => undefined); }} style={styles.link}>
+              <Text style={styles.linkLabel}>{t('creditsViewSource')}{suffix}</Text>
+            </Pressable>;
+          })}
           <Pressable accessibilityRole="link" accessibilityLabel={t(image ? 'creditsOpenRadiographLicense' : 'creditsOpenIllustrationLicense', { number })}
             onPress={() => { void Linking.openURL(credit.licenseUrl).catch(() => undefined); }} style={styles.link}>
             <Text style={styles.linkLabel}>{t('creditsViewLicense')}</Text>

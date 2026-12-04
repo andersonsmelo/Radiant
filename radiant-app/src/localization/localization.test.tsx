@@ -100,3 +100,31 @@ test.each([0, 1, 2, 1000])('a reserva de plural mantém contagens inteiras comun
         Object.defineProperty(Intl, 'PluralRules', descriptor);
     }
 });
+
+test('módulos fora da árvore React leem o catálogo do idioma ativo, e o português não muda', () => {
+    const { activeCopy, resetActiveLocale, setActiveLocale } = require('./activeLocale');
+    const { PIXEL_MOMENTS } = require('../features/pixel-mood/pixelPhrases');
+    const { encouragementFor } = require('../ui/feedback/encouragement');
+    const { LAB_MODELS, labGoalText } = require('../features/parameter-lab/labModels');
+    const { DEFAULT_JOURNEY_TRACK_DEFINITION } = require('../data/journey/defaultTrack');
+    try {
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases[0]).toBe('Olha só quem lembrou que radiologia existe.');
+        expect(encouragementFor({ kind: 'retomada' }, 2)).toBe('Boa retomada.');
+        expect(LAB_MODELS.shielding.readouts(1)).toEqual([{ label: 'Radiação que passa', value: '50%' }]);
+        expect(labGoalText('inverse-square', { atMost: 1.5 })).toBe('até 1,5 m');
+        expect(DEFAULT_JOURNEY_TRACK_DEFINITION.title).toBe('Sua trilha');
+
+        setActiveLocale('en-US');
+        expect(activeCopy()('reviewSaveFailure')).toBe(catalogs['en-US'].reviewSaveFailure);
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases).toHaveLength(5);
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases[0]).toBe('Look who remembered radiology exists.');
+        expect(encouragementFor({ kind: 'retomada' }, 2)).toBe('Nice recovery.');
+        expect(LAB_MODELS.shielding.parameter).toMatchObject({ label: 'Half-value layers', unit: 'layers', unitSingular: 'layer' });
+        expect(LAB_MODELS['inverse-square'].readouts(1.5)).toEqual([{ label: 'Relative intensity', value: '44.4%' }]);
+        expect(labGoalText('inverse-square', { atMost: 1.5 })).toBe('up to 1.5 m');
+        expect(labGoalText('decay', { atLeast: 1, atMost: 3 })).toBe('1 to 3 half-lives');
+        expect(DEFAULT_JOURNEY_TRACK_DEFINITION.title).toBe('Your Study Path');
+    } finally {
+        resetActiveLocale();
+    }
+});

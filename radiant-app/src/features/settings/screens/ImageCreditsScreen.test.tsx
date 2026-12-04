@@ -12,12 +12,31 @@ jest.mock('react-native-safe-area-context', () => {
     return { SafeAreaView: View };
 });
 
+// O cadastro junta duas páginas de origem com " e " em três figuras; cada página ganha o seu link.
+const sourcePages = (credit: { sourcePage: string }) => credit.sourcePage.split(' e ');
+const extraSourceLinks = [...RTG_IMAGES, ...RTG_FIGURE_CREDITS].reduce((sum, credit) => sum + sourcePages(credit).length - 1, 0);
+
+test('every source link opens one valid address, including figures with two source pages', () => {
+    const open = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+    render(<ImageCreditsScreen />);
+    expect(extraSourceLinks).toBe(3);
+    const links = screen.getAllByRole('link');
+    links.forEach(link => fireEvent.press(link));
+    const opened = open.mock.calls.map(([url]) => url);
+    expect(opened).toHaveLength(links.length);
+    for (const url of opened) expect(url).toMatch(/^https:\/\/\S+$/);
+    for (const credit of RTG_FIGURE_CREDITS) for (const page of sourcePages(credit)) expect(opened).toContain(page);
+    const double = RTG_FIGURE_CREDITS.findIndex(credit => sourcePages(credit).length === 2);
+    expect(screen.getByRole('link', { name: `Abrir a página de origem da ilustração ${double + 1} (2)` })).toBeTruthy();
+    open.mockRestore();
+});
+
 test('covers every generated credit in en-US and keeps its source and license', () => {
     const credits = [...RTG_IMAGES, ...RTG_FIGURE_CREDITS];
     expect(Object.keys(creditsMetadataEnUS).sort()).toEqual(credits.map(credit => credit.id).sort());
     render(<AppLocaleContext.Provider value="en-US"><ImageCreditsScreen /></AppLocaleContext.Provider>);
     expect(screen.getByRole('header', { name: 'Image Credits' })).toBeTruthy();
-    expect(screen.getAllByRole('link')).toHaveLength(credits.length * 2);
+    expect(screen.getAllByRole('link')).toHaveLength(credits.length * 2 + extraSourceLinks);
     expect(screen.getAllByText('License: Public Domain').length).toBeGreaterThan(0);
     expect(screen.getAllByText(`Author: ${credits[0].author}`).length).toBeGreaterThan(0);
     expect(screen.getByText(creditsMetadataEnUS[credits[0].id].alt)).toBeTruthy();
@@ -41,7 +60,7 @@ describe('ImageCreditsScreen', () => {
             expect(screen.getAllByText(new RegExp(`Autoria: ${image.author}`)).length).toBeGreaterThan(0);
             expect(screen.getAllByText(new RegExp(`Licença: ${image.license.replace(/\./g, '\\.')}`)).length).toBeGreaterThan(0);
         }
-        expect(screen.getAllByRole('link')).toHaveLength(2 * (RTG_IMAGES.length + RTG_FIGURE_CREDITS.length));
+        expect(screen.getAllByRole('link')).toHaveLength(2 * (RTG_IMAGES.length + RTG_FIGURE_CREDITS.length) + extraSourceLinks);
     });
 
     it('credita a arte de terceiros das figuras desenhadas', () => {
