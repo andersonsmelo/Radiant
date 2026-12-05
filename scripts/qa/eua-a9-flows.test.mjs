@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { QA_LESSONS, renderQaFlows, toEnglish } from './eua-a9-flows.mjs';
 
 test('troca o texto de interface pelo par do catálogo e deixa o conteúdo da aula como veio', () => {
-  assert.equal(toEnglish('Conferir resposta'), 'Check answer');
+  assert.equal(toEnglish('Conferir resposta'), 'Check Answer');
   assert.equal(toEnglish('Passo 2 de 8'), 'Step 2 of 8');
   assert.equal(toEnglish('Associar Root a Tip'), 'Match Root with Tip');
   // Texto de interface dentro de outro: o estado do ponto vem traduzido junto.
@@ -14,7 +14,7 @@ test('troca o texto de interface pelo par do catálogo e deixa o conteúdo da au
 
 test('os roteiros versionados estão em dia e nenhum seletor ficou em português', async () => {
   const files = await renderQaFlows();
-  assert.equal(files.size, QA_LESSONS.length + 5);
+  assert.equal(files.size, QA_LESSONS.length + 6);
   for (const [name, content] of files) {
     assert.equal(await readFile(new URL(`../../radiant-app/.maestro/eua-a9/${name}`, import.meta.url), 'utf8'), content, name);
     if (name === 'progresso-pt-br.yaml') continue;

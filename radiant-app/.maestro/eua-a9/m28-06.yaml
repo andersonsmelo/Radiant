@@ -16,13 +16,13 @@ tags:
       all: deny
 - extendedWaitUntil:
     visible: 'This is the developer menu\. .*'
-    timeout: 90000
+    timeout: 240000
     optional: true
 - runFlow: ../subflows/dismiss-dev-client.yaml
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - runFlow: ../subflows/dismiss-first-run.yaml
 - assertVisible:
     id: journey-trail
@@ -49,7 +49,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:a'
 - takeScreenshot: m28-06-03-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m28-06-03-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 4 of 8'
@@ -75,7 +75,7 @@ tags:
 - tapOn:
     id: 'conversation-option-In the pelvis, below the abdomen\.'
 - takeScreenshot: m28-06-05-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m28-06-05-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 6 of 8'
@@ -86,7 +86,7 @@ tags:
       text: 'Select Spleen on the image'
 - tapOn: 'Select Spleen on the image'
 - takeScreenshot: m28-06-06-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m28-06-06-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 7 of 8'

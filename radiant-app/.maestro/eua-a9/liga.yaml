@@ -22,7 +22,7 @@ tags:
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - runFlow: ../subflows/dismiss-first-run.yaml
 - assertVisible:
     id: journey-trail

@@ -234,7 +234,7 @@ export const lessonFlowEnUS: Record<keyof typeof lessonFlowPtBR, string> = {
   lessonHelpHint: 'Shows a hint without giving away the answer',
   // ActivityRendererRegistry
   lessonContinue: 'Continue',
-  lessonCheckAnswer: 'Check answer',
+  lessonCheckAnswer: 'Check Answer',
   lessonUnsupportedTitle: 'This activity cannot be displayed',
   lessonUnsupportedBody: 'The “{type}” type does not have a renderer in this version of the app yet. Update the app to continue this practice.',
   // BenchStepRenderer
