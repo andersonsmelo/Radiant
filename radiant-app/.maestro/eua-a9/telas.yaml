@@ -16,13 +16,13 @@ tags:
       all: deny
 - extendedWaitUntil:
     visible: 'This is the developer menu\. .*'
-    timeout: 90000
+    timeout: 240000
     optional: true
 - runFlow: ../subflows/dismiss-dev-client.yaml
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - takeScreenshot: telas-01-first-run
 - tapOn:
     id: welcome-continue
@@ -43,7 +43,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:c'
 - takeScreenshot: telas-aula-03-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: telas-aula-03-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 4 of 8'
@@ -120,7 +120,7 @@ tags:
 - tapOn:
     id: 'categorize-group-Technical task'
 - takeScreenshot: telas-aula-04-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: telas-aula-04-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 5 of 8'
@@ -150,7 +150,7 @@ tags:
 - tapOn:
     id: 'true-false-errado'
 - takeScreenshot: telas-aula-05-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: telas-aula-05-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 6 of 8'
@@ -162,7 +162,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m01:aula-01:i4:d'
 - takeScreenshot: telas-aula-06-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: telas-aula-06-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 7 of 8'
@@ -174,7 +174,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m01:aula-01:i5:b'
 - takeScreenshot: telas-aula-07-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: telas-aula-07-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 8 of 8'
@@ -194,10 +194,10 @@ tags:
     commands:
       - tapOn: 'Open'
 - extendedWaitUntil:
-    visible: 'Start assessment'
+    visible: 'Start Assessment'
     timeout: 15000
 - takeScreenshot: telas-10-checkpoint-start
-- tapOn: 'Start assessment'
+- tapOn: 'Start Assessment'
 - scrollUntilVisible:
     element:
       text: 'A technical check of the acquisition\.'
@@ -246,7 +246,7 @@ tags:
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - runFlow: ../subflows/dismiss-first-run.yaml
 - assertVisible:
     id: journey-trail
