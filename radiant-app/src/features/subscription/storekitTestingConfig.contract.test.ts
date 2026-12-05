@@ -52,7 +52,7 @@ describe('StoreKit Testing — RadiantIlimitado.storekit', () => {
  */
 describe('StoreKit Testing — RadiantUnlimited-US.storekit', () => {
     const US = path.resolve(__dirname, '../../../modules/radiant-storekit/testing/RadiantUnlimited-US.storekit');
-    const us = JSON.parse(fs.readFileSync(US, 'utf8')) as Configuracao & {
+    const us = JSON.parse(fs.readFileSync(US, 'utf8')) as {
         settings: { _storefront: string; _locale: string };
         subscriptionGroups: { subscriptions: (Assinatura & { displayPrice: string; localizations: { locale: string }[] })[] }[];
     };
