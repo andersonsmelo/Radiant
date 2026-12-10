@@ -66,7 +66,7 @@ const defaultFigureTargets = readFigureTargets();
  * da região de toque) precisa cair dentro dela, e a região declarada precisa caber no quadro (0 a 1).
  * Só vale para figura que tem arquivo de alvos: sem ele, nada é cobrado.
  */
-export function figureTargetErrors(where, list, declared) {
+export function figureTargetErrors(where, list, declared, { locale = 'pt-BR' } = {}) {
   if (!declared || !Array.isArray(list)) return [];
   const found = [];
   const linkedNames = new Set();
@@ -81,7 +81,7 @@ export function figureTargetErrors(where, list, declared) {
     if (![region.x, region.y, region.width, region.height].every(Number.isFinite) || region.x < 0 || region.y < 0 || region.x + region.width > 1 || region.y + region.height > 1) {
       return found.push(`${at}: figure-target-frame: a região declarada de "${region.nome}" não cabe no quadro (0 a 1)`);
     }
-    if (typeof target.label === 'string' && ![region.nome, ...(region.rotulos ?? [])].some((accepted) => fold(accepted) === fold(target.label))) {
+    if (locale === 'pt-BR' && typeof target.label === 'string' && ![region.nome, ...(region.rotulos ?? [])].some((accepted) => fold(accepted) === fold(target.label))) {
       found.push(`${at}: figure-target-label-mismatch: a aula mostra "${target.label}" neste alvo, mas ele aponta para "${region.nome}"; troque o rótulo ou o alvo, ou declare o texto em "rotulos" do arquivo de alvos`);
     }
     const cx = target.x + (target.width ?? 0) / 2;
@@ -155,7 +155,7 @@ export function targetErrors(where, list, { allowed = ['label', 'x', 'y', 'width
   return found;
 }
 
-export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets } = {}) {
+export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets, locale = 'pt-BR' } = {}) {
   if (doc === null || typeof doc !== 'object' || Array.isArray(doc)) return ['raiz: o arquivo deve conter um objeto JSON'];
   const errors = [];
   const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -164,10 +164,12 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     if (value.length > max) err(where, `texto com ${value.length} caracteres (máx. ${max})`);
     if (/\s[—–]\s/.test(value)) err(where, 'travessão com espaços; reescreva com vírgula, ponto ou dois-pontos');
     // Mesma régua do contrato de texto do app (radiant-app/scripts/copy-style-contract.mjs): quatro letras ou mais, tudo em maiúsculas.
-    if (caps && (value.match(/\p{L}/gu) ?? []).length >= 4 && value === value.toLocaleUpperCase('pt-BR')) err(where, 'texto todo em caixa alta; o app lê como ênfase. Acompanhe a sigla de uma palavra ("O sistema PACS")');
+    if (caps && (value.match(/\p{L}/gu) ?? []).length >= 4 && value === value.toLocaleUpperCase(locale)) err(where, 'texto todo em caixa alta; o app lê como ênfase. Acompanhe a sigla de uma palavra ("O sistema PACS")');
     if (/\b(todas|nenhuma) das (anteriores|alternativas)\b/i.test(value)) err(where, '"todas/nenhuma das anteriores" não é alternativa válida');
+    if (locale === 'en-US' && /\b(all|none) of the above\b/i.test(value)) err(where, '"all/none of the above" is not a valid option');
+    if (locale === 'en-US' && /\b(?:ARRT|ASRT)\b/.test(value)) err(where, 'marca proibida pela decisão D1 (ARRT/ASRT)');
     // Mesma lista do contrato de texto do app: palavras que ele trata como jargão de interface.
-    if (/(?<![\p{L}\p{N}_])(?:jornada|elegível|nó(?: liberado)?|checkpoint|configuraç(?:ão|ões))(?![\p{L}\p{N}_])/iu.test(value)) err(where, 'palavra reservada do app (jornada, nó, checkpoint, configuração, elegível); troque por outra, como "turno", "ajuste" ou "conferência"');
+    if (locale === 'pt-BR' && /(?<![\p{L}\p{N}_])(?:jornada|elegível|nó(?: liberado)?|checkpoint|configuraç(?:ão|ões))(?![\p{L}\p{N}_])/iu.test(value)) err(where, 'palavra reservada do app (jornada, nó, checkpoint, configuração, elegível); troque por outra, como "turno", "ajuste" ou "conferência"');
   };
 
   if (doc.schemaVersion !== 1) err('raiz', 'schemaVersion deve ser 1');
@@ -247,7 +249,7 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     targetErrors(where, list, options).forEach((message) => errors.push(message));
     // Arte importada sem arquivo de alvos deixaria o toque solto da figura: o vínculo com a região só vale se ela for declarada.
     if (item?.diagramId !== undefined && DIAGRAMS[item.diagramId]?.art === 'imported' && !Object.hasOwn(figureTargets, item.diagramId)) errors.push(`${where}: figure-target-missing-file: a figura ${item.diagramId} é arte importada e precisa de content-manifest/rtg-2026/figuras/${item.diagramId}.alvos.json`);
-    if (item?.diagramId !== undefined && Object.hasOwn(figureTargets, item.diagramId)) figureTargetErrors(where, list, figureTargets[item.diagramId]).forEach((message) => errors.push(message));
+    if (item?.diagramId !== undefined && Object.hasOwn(figureTargets, item.diagramId)) figureTargetErrors(where, list, figureTargets[item.diagramId], { locale }).forEach((message) => errors.push(message));
     if (Array.isArray(list)) list.forEach((target, i) => text(`${where}[${i}].label`, target?.label, { min: 2, max: 40 }));
   };
 
@@ -409,7 +411,10 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
           text(`${tw}.options[${o}].label`, option?.label, { max: 120 });
           text(`${tw}.options[${o}].reply`, option?.reply, { max: 200 });
           // A reação é cena: palavra de veredito entregaria o gabarito antes de conferir.
-          if (/(?<![\p{L}\p{N}_])(?:certo|certa|errado|errada|correto|correta|incorreto|incorreta|acertou|errou)(?![\p{L}\p{N}_])/iu.test(String(option?.reply ?? '').normalize('NFD').replace(/\p{M}/gu, ''))) err(`${tw}.options[${o}].reply`, 'a reação não pode julgar (certo, errado, acertou, errou...); descreva a cena');
+          const replyVerdict = locale === 'en-US'
+            ? /(?<![\p{L}\p{N}_])(?:correct|incorrect|wrong)(?![\p{L}\p{N}_])/iu
+            : /(?<![\p{L}\p{N}_])(?:certo|certa|errado|errada|correto|correta|incorreto|incorreta|acertou|errou)(?![\p{L}\p{N}_])/iu;
+          if (replyVerdict.test(String(option?.reply ?? '').normalize('NFD').replace(/\p{M}/gu, ''))) err(`${tw}.options[${o}].reply`, 'a reação não pode julgar (certo, errado, acertou, errou...); descreva a cena');
         });
         if (options.some((option) => typeof option?.correct !== 'boolean')) return err(tw, 'correct deve ser true ou false em cada resposta');
         const right = options.filter((option) => option.correct === true);
@@ -597,9 +602,12 @@ if (process.argv[1] && process.argv[1] === fileURLToPath(import.meta.url)) {
   let failed = false;
   const registry = fileURLToPath(new URL('../../content-manifest/rtg-2026/imagens.json', import.meta.url));
   const registeredImages = existsSync(registry) ? JSON.parse(readFileSync(registry, 'utf8')) : [];
-  for (const file of process.argv.slice(2)) {
+  const args = process.argv.slice(2);
+  const localeArg = args.find((arg) => arg.startsWith('--locale='))?.slice('--locale='.length);
+  for (const file of args.filter((arg) => !arg.startsWith('--locale='))) {
+    const fileLocale = localeArg ?? (/(?:^|[\\/])en-US(?:[\\/]|$)/.test(file) ? 'en-US' : 'pt-BR');
     let errors;
-    try { errors = lintUnit(JSON.parse(readFileSync(file, 'utf8')), { images: registeredImages }); } catch (e) { errors = [`JSON inválido: ${e.message}`]; }
+    try { errors = lintUnit(JSON.parse(readFileSync(file, 'utf8')), { images: registeredImages, locale: fileLocale }); } catch (e) { errors = [`JSON inválido: ${e.message}`]; }
     console.log(`${errors.length ? 'REPROVADO' : 'OK'} ${file}${errors.length ? ` (${errors.length} erros)` : ''}`);
     errors.slice(0, 60).forEach((e) => console.log(`  - ${e}`));
     failed ||= errors.length > 0;

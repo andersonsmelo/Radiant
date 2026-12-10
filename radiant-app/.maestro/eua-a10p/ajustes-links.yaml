@@ -1,0 +1,82 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A10p: links legais dos ajustes em en-US e em pt-BR: rótulo e seta na mesma linha'
+tags:
+  - explicit
+  - localization
+  - eua-a10p
+---
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://settings'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: settings-title
+- scrollUntilVisible:
+    element:
+      id: settings-font-licenses
+    direction: DOWN
+    centerElement: true
+- scroll
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: ajustes-links-depois-en-US
+# O conserto mexe no leiaute dos dois idiomas: a mesma tela em pt-BR.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'pt-BR'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://settings'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: settings-title
+- scrollUntilVisible:
+    element:
+      id: settings-font-licenses
+    direction: DOWN
+    centerElement: true
+- scroll
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: ajustes-links-depois-pt-BR

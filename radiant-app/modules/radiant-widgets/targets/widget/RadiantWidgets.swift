@@ -66,7 +66,7 @@ struct RadiantProvider: TimelineProvider {
         RadiantEntry(
             date: .now,
             day: .init(startsAt: 0, streakDays: 5, countsToday: true, goalCompleted: 2, goalTarget: 3),
-            nextLesson: .init(title: "Incidências de tórax", url: "radiantapp://")
+            nextLesson: .init(title: WidgetCopy.current.previewLesson, url: "radiantapp://")
         )
     }
 
@@ -82,21 +82,89 @@ struct RadiantProvider: TimelineProvider {
 
 // MARK: - Textos
 
-func streakLabel(_ days: Int) -> String {
-    days == 1 ? "1 dia seguido" : "\(days) dias seguidos"
+private struct WidgetCopy {
+    let locale: Locale
+    let appName: String
+    let streakDay: String
+    let streakDays: String
+    let countedToday: String
+    let keepStreak: String
+    let startToday: String
+    let goal: String
+    let nextLesson: String
+    let openPath: String
+    let streakTitle: String
+    let streakDescription: String
+    let studyTitle: String
+    let studyDescription: String
+    let previewLesson: String
+    let previewDetailedLesson: String
+
+    private var english: Bool { locale.language.languageCode?.identifier == "en" }
+
+    static var current: WidgetCopy {
+        let language = Locale.preferredLanguages.lazy
+            .compactMap { Locale(identifier: $0).language.languageCode?.identifier }
+            .first { $0 == "pt" || $0 == "en" } ?? "pt"
+        let english = language == "en"
+        let tag = english ? "en-US" : "pt-BR"
+        // WidgetKit runs inside an extension. The app's localized name is in
+        // the enclosing app bundle generated from app.json's locales.
+        let appURL = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
+        let appBundle = Bundle(url: appURL)
+        let resources = appBundle?.path(forResource: tag, ofType: "lproj").flatMap(Bundle.init(path:))
+        let appName = resources?.localizedString(forKey: "CFBundleDisplayName", value: nil, table: "InfoPlist")
+        let name = (appName == "CFBundleDisplayName" ? nil : appName)
+            ?? appBundle?.infoDictionary?["CFBundleDisplayName"] as? String
+            ?? Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String
+            ?? ""
+        return english
+            ? WidgetCopy(locale: Locale(identifier: tag), appName: name, streakDay: "day in a row",
+                streakDays: "days in a row", countedToday: "Today counts", keepStreak: "Study to keep your streak",
+                startToday: "Start today", goal: "Daily Goal", nextLesson: "Next Lesson", openPath: "Open Study Path",
+                streakTitle: "Streak", streakDescription: "Your study streak and whether today counts.",
+                studyTitle: "Today’s Study", studyDescription: "Your streak, daily goal, and next lesson.",
+                previewLesson: "Chest projections", previewDetailedLesson: "PA and lateral chest projections")
+            : WidgetCopy(locale: Locale(identifier: tag), appName: name, streakDay: "dia seguido",
+                streakDays: "dias seguidos", countedToday: "Hoje já conta", keepStreak: "Estude hoje para manter",
+                startToday: "Comece hoje", goal: "Meta do dia", nextLesson: "Próxima aula", openPath: "Abra a trilha",
+                streakTitle: "Sequência", streakDescription: "Seus dias seguidos e se hoje já conta.",
+                studyTitle: "Estudo do dia", studyDescription: "Sequência, meta do dia e a próxima aula.",
+                previewLesson: "Incidências de tórax", previewDetailedLesson: "Incidências de tórax em PA e perfil")
+    }
+
+    func number(_ value: Int) -> String {
+        value.formatted(.number.locale(locale).grouping(english ? .automatic : .never))
+    }
+
+    func goalCount(_ completed: Int, _ target: Int) -> String {
+        english ? "\(number(completed)) of \(number(target))" : "\(number(completed)) de \(number(target))"
+    }
+
+    var openApp: String { english ? "Open \(appName)" : "Abra o \(appName)" }
+
+    var neutralAccessibility: String {
+        english ? "\(appName). Open the app to see your streak." : "\(appName). Abra o app para ver sua sequência."
+    }
+
+    func streakAccessibility(_ days: Int) -> String {
+        let count = "\(number(days)) \(days == 1 ? streakDay : streakDays)"
+        return english ? "Study streak: \(count)" : "Sequência de \(count)"
+    }
 }
 
-func todayLabel(_ day: WidgetSnapshot.Day) -> String {
-    if day.countsToday { return "Hoje já conta" }
-    return day.streakDays > 0 ? "Estude hoje para manter" : "Comece hoje"
+private func todayLabel(_ day: WidgetSnapshot.Day, copy: WidgetCopy) -> String {
+    if day.countsToday { return copy.countedToday }
+    return day.streakDays > 0 ? copy.keepStreak : copy.startToday
 }
 
 func accessibilitySummary(_ entry: RadiantEntry, medium: Bool) -> String {
-    guard let day = entry.day else { return "Radiant. Abra o app para ver sua sequência." }
-    var parts = ["Sequência de \(streakLabel(day.streakDays))", todayLabel(day)]
+    let copy = WidgetCopy.current
+    guard let day = entry.day else { return copy.neutralAccessibility }
+    var parts = [copy.streakAccessibility(day.streakDays), todayLabel(day, copy: copy)]
     if medium {
-        parts.append("Meta do dia: \(day.goalCompleted) de \(day.goalTarget)")
-        if let lesson = entry.nextLesson { parts.append("Próxima aula: \(lesson.title)") }
+        parts.append("\(copy.goal): \(copy.goalCount(day.goalCompleted, day.goalTarget))")
+        if let lesson = entry.nextLesson { parts.append("\(copy.nextLesson): \(lesson.title)") }
     }
     return parts.joined(separator: ". ")
 }
@@ -108,7 +176,7 @@ struct NeutralView: View {
         VStack(alignment: .leading, spacing: 4) {
             Image(systemName: "flame.fill").foregroundStyle(Color("chama")).font(.title2)
             Spacer(minLength: 0)
-            Text("Abra o Radiant")
+            Text(WidgetCopy.current.openApp)
                 .font(.headline)
                 .foregroundStyle(Color("texto"))
                 .minimumScaleFactor(0.7)
@@ -121,17 +189,18 @@ struct StreakBlock: View {
     let day: WidgetSnapshot.Day
 
     var body: some View {
+        let copy = WidgetCopy.current
         VStack(alignment: .leading, spacing: 2) {
             Image(systemName: "flame.fill")
                 .font(.title3)
                 .foregroundStyle(day.streakDays > 0 ? Color("chama") : Color("textoSecundario"))
             Spacer(minLength: 0)
-            Text("\(day.streakDays)")
+            Text(copy.number(day.streakDays))
                 .font(.system(.largeTitle, design: .rounded).weight(.bold))
                 .foregroundStyle(Color("texto"))
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
-            Text(day.streakDays == 1 ? "dia seguido" : "dias seguidos")
+            Text(day.streakDays == 1 ? copy.streakDay : copy.streakDays)
                 .font(.caption)
                 .foregroundStyle(Color("textoSecundario"))
                 .lineLimit(1)
@@ -139,7 +208,7 @@ struct StreakBlock: View {
             HStack(spacing: 4) {
                 Image(systemName: day.countsToday ? "checkmark.circle.fill" : "circle")
                     .foregroundStyle(day.countsToday ? Color("sucesso") : Color("textoSecundario"))
-                Text(todayLabel(day))
+                Text(todayLabel(day, copy: copy))
                     .foregroundStyle(Color("texto"))
                     .lineLimit(2)
                     .minimumScaleFactor(0.7)
@@ -167,24 +236,25 @@ struct MediumView: View {
     let entry: RadiantEntry
 
     var body: some View {
+        let copy = WidgetCopy.current
         Group {
             if let day = entry.day {
                 HStack(alignment: .top, spacing: 16) {
                     StreakBlock(day: day)
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("Meta do dia")
+                        Text(copy.goal)
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(Color("textoSecundario"))
                         ProgressView(value: Double(min(day.goalCompleted, day.goalTarget)), total: Double(max(day.goalTarget, 1)))
                             .tint(Color("primaria"))
-                        Text("\(day.goalCompleted) de \(day.goalTarget)")
+                        Text(copy.goalCount(day.goalCompleted, day.goalTarget))
                             .font(.caption)
                             .foregroundStyle(Color("texto"))
                         Spacer(minLength: 0)
-                        Text("Próxima aula")
+                        Text(copy.nextLesson)
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(Color("textoSecundario"))
-                        Text(entry.nextLesson?.title ?? "Abra a trilha")
+                        Text(entry.nextLesson?.title ?? copy.openPath)
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(Color("texto"))
                             .lineLimit(2)
@@ -207,8 +277,8 @@ struct SmallWidget: Widget {
         StaticConfiguration(kind: "RadiantStreakSmall", provider: RadiantProvider()) { entry in
             SmallView(entry: entry).containerBackground(Color("fundo"), for: .widget)
         }
-        .configurationDisplayName("Sequência")
-        .description("Seus dias seguidos e se hoje já conta.")
+        .configurationDisplayName(WidgetCopy.current.streakTitle)
+        .description(WidgetCopy.current.streakDescription)
         .supportedFamilies([.systemSmall])
     }
 }
@@ -218,8 +288,8 @@ struct MediumWidget: Widget {
         StaticConfiguration(kind: "RadiantStudyMedium", provider: RadiantProvider()) { entry in
             MediumView(entry: entry).containerBackground(Color("fundo"), for: .widget)
         }
-        .configurationDisplayName("Estudo do dia")
-        .description("Sequência, meta do dia e a próxima aula.")
+        .configurationDisplayName(WidgetCopy.current.studyTitle)
+        .description(WidgetCopy.current.studyDescription)
         .supportedFamilies([.systemMedium])
     }
 }
@@ -242,5 +312,5 @@ struct RadiantWidgetBundle: WidgetBundle {
 #Preview(as: .systemMedium) {
     MediumWidget()
 } timeline: {
-    RadiantEntry(date: .now, day: .init(startsAt: 0, streakDays: 0, countsToday: false, goalCompleted: 0, goalTarget: 3), nextLesson: .init(title: "Incidências de tórax em PA e perfil", url: "radiantapp://"))
+    RadiantEntry(date: .now, day: .init(startsAt: 0, streakDays: 0, countsToday: false, goalCompleted: 0, goalTarget: 3), nextLesson: .init(title: WidgetCopy.current.previewDetailedLesson, url: "radiantapp://"))
 }

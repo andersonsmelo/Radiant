@@ -1,8 +1,8 @@
 # ADR — Idiomas do Radiant e identidade do catálogo RTG
 
-- **Status** — proposta
+- **Status** — aceita
 - **Data** — 2026-11-29
-- **Decisão** — Anderson, na porta P1 do [plano dos EUA](../plans/2026-11-29-lancamento-eua.md#4-rodadas).
+- **Decisão** — Anderson, em 2026-11-29, na porta P1 do [plano dos EUA](../plans/2026-11-29-lancamento-eua.md#4-rodadas).
 
 ## Contexto
 

@@ -6,6 +6,7 @@ import { semanticColors } from '../../../ui/semantic-colors';
 import { radius } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
 import { isResolvedInteractionImage, type InteractionImageResolver } from './InteractionImageSource';
+import { useCopy } from '../../../localization/localization';
 
 type InteractionFigureProps = {
     /** Identificador da imagem licenciada, ou `diagram:<id>` para um diagrama em código. */
@@ -25,11 +26,12 @@ export function isFigureAvailable(imageRef: string, resolveImage?: InteractionIm
 
 /** A figura de uma interação (imagem licenciada ou diagrama) na largura disponível e na proporção dela. */
 export function InteractionFigure({ imageRef, alt, resolveImage, children }: InteractionFigureProps) {
+    const t = useCopy();
     const [size, setSize] = useState({ width: 0, height: 0 });
     const diagramId = parseDiagramRef(imageRef);
     const diagram = diagramId === null ? undefined : DIAGRAMS[diagramId];
     const resolved = diagramId === null ? resolveImage?.(imageRef) : undefined;
-    if (!isFigureAvailable(imageRef, resolveImage)) return <Text style={styles.unavailable}>Imagem indisponível</Text>;
+    if (!isFigureAvailable(imageRef, resolveImage)) return <Text style={styles.unavailable}>{t('lessonImageUnavailable')}</Text>;
 
     // Figura tocável fica parada no quadro de pôster: os alvos não acompanham o laço.
     const poster = diagram?.posterAt ?? 0;

@@ -1,6 +1,7 @@
 import type { PixelExpression } from '../pixelExpressions';
 import { PIXEL_EXPRESSIONS } from '../pixelExpressions';
 import { CAST_STROKE, type CastShape } from './castLooks';
+import { activeCopy } from '../../../localization/activeLocale';
 
 /**
  * O conjunto comum do elenco (bíblia de 2026-11-13). Todo personagem humano
@@ -86,10 +87,10 @@ export const CAST_FACES: Record<CastExpression, CastFace> = {
  */
 export const CAST_EXPRESSION_LABEL: Record<CastExpression, string | null> = {
     neutro: null,
-    feliz: 'sorrindo',
-    pensativo: 'pensando',
-    preocupado: 'com ar de preocupação',
-    comemorando: 'comemorando',
+    get feliz() { return activeCopy()('castMoodSmiling'); },
+    get pensativo() { return activeCopy()('castMoodThinking'); },
+    get preocupado() { return activeCopy()('castMoodWorried'); },
+    get comemorando() { return activeCopy()('castMoodCelebrating'); },
 };
 
 /**

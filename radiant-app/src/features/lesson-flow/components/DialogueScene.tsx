@@ -9,6 +9,7 @@ import { motionMsFor } from '../../../ui/feedback/lessonFeedback';
 import { useCardEnter } from '../../../ui/motion';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
+import { useCopy } from '../../../localization/localization';
 
 /** Quantas falas a cena mostra: pelo menos a primeira, no máximo todas. */
 export function visibleDialogueLines(dialogue: LessonDialogue, visibleCount: number): LessonDialogueLine[] {
@@ -55,6 +56,7 @@ type DialogueSceneProps = {
  * inteira continua legível sem som e sem movimento.
  */
 export function DialogueScene({ dialogue, visibleCount }: DialogueSceneProps) {
+    const t = useCopy();
     const lines = visibleDialogueLines(dialogue, visibleCount);
     const total = dialogue.lines.length;
 
@@ -63,7 +65,7 @@ export function DialogueScene({ dialogue, visibleCount }: DialogueSceneProps) {
             {dialogue.setting ? <Text style={styles.setting}>{dialogue.setting}</Text> : null}
             {lines.map((line, index) => <DialogueBubble key={index} line={line} />)}
             {/* Diz em texto por que o botão ainda não avança de passo. */}
-            {lines.length < total ? <Text style={styles.count}>{`Fala ${lines.length} de ${total}`}</Text> : null}
+            {lines.length < total ? <Text style={styles.count}>{t('lessonDialogueCount', { current: lines.length, total })}</Text> : null}
         </View>
     );
 }

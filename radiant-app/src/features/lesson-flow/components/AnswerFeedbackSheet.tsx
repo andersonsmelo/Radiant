@@ -10,6 +10,7 @@ import { semanticColors } from '../../../ui/semantic-colors';
 import { space, typography } from '../../../ui/styles';
 import { feedbackColors, galaxyColors } from '../../../ui/theme';
 import { HeartLossNotice } from '../../hearts/components/HeartLossNotice';
+import { useCopy } from '../../../localization/localization';
 
 type AnswerFeedbackSheetProps = {
     correct: boolean;
@@ -53,10 +54,10 @@ export function revealOffset({ top, bottom, scrollY, viewportHeight, sheetHeight
     return Math.max(0, target);
 }
 
-function pixelLabel(correct: boolean, celebrate: boolean, rich: boolean): string {
+function pixelLabel(correct: boolean, celebrate: boolean, rich: boolean, t: ReturnType<typeof useCopy>): string {
     // O Pixel preocupado é desenhado pensando: o rótulo diz o que se vê, e acolhe.
-    if (!correct) return 'Pixel pensando com você';
-    return !rich || celebrate ? 'Pixel comemorando o acerto' : 'Pixel feliz com o acerto';
+    if (!correct) return t('lessonFeedbackPixelThinkingA11y');
+    return !rich || celebrate ? t('lessonFeedbackPixelCelebrateA11y') : t('lessonFeedbackPixelHappyA11y');
 }
 
 /**
@@ -68,6 +69,7 @@ export function AnswerFeedbackSheet({
     correct, message, correctLabel, heartLost = false, heartsLeft, actionLabel, onAction,
     rich = false, celebrate = false, encouragement, onHeightChange,
 }: AnswerFeedbackSheetProps) {
+    const t = useCopy();
     const { height } = useWindowDimensions();
     // A tela não aplica a borda de baixo da área segura: a cor da folha desce até
     // a borda, e o inset vira padding interno. Sem provider (testes), é 0.
@@ -91,25 +93,25 @@ export function AnswerFeedbackSheet({
                 <View style={styles.header}>
                     <CastAvatar speaker="pixel" size={rich ? 'md' : 'sm'}
                         expression={rich ? castExpressionFor({ kind: 'retorno', correct, celebrate }) : correct ? 'feliz' : 'pensando'}
-                        accessibilityLabel={pixelLabel(correct, celebrate, rich)} />
+                        accessibilityLabel={pixelLabel(correct, celebrate, rich, t)} />
                     <Text ref={title} style={[styles.title, { color: correct ? semanticColors.galaxy.statusSuccess : semanticColors.galaxy.statusError }]}
-                        accessibilityRole="header" accessibilityLabel={correct ? 'Resposta correta' : 'Resposta incorreta. Vamos reforçar'} onLayout={() => {
+                        accessibilityRole="header" accessibilityLabel={correct ? t('lessonFeedbackCorrectTitle') : t('lessonFeedbackIncorrectA11y')} onLayout={() => {
                             if (focused.current) return;
                             focused.current = true;
                             const target = findNodeHandle(title.current);
                             if (target != null) AccessibilityInfo.setAccessibilityFocus(target);
                         }}>
-                        {correct ? 'Resposta correta' : 'Vamos reforçar'}
+                        {correct ? t('lessonFeedbackCorrectTitle') : t('lessonFeedbackIncorrectTitle')}
                     </Text>
                     {heartLost ? (
                         // Um nó só para o leitor de tela: o aviso visível diz "Menos 1 vida", e o rótulo diz quantas restam.
                         <View testID="lesson-feedback-heart-loss-group" accessible accessibilityRole="text"
-                            accessibilityLabel={`Você perdeu uma vida.${heartsLeft ? ` Restam ${heartsLeft.current} de ${heartsLeft.max}.` : ''}`}>
+                            accessibilityLabel={`${t('lessonFeedbackHeartLost')}${heartsLeft ? ` ${t('lessonFeedbackHeartsRemaining', { current: heartsLeft.current, max: heartsLeft.max })}` : ''}`}>
                             <HeartLossNotice testID="lesson-feedback-heart-loss" />
                         </View>
                     ) : null}
                 </View>
-                {!correct && correctLabel !== undefined ? <Text style={styles.text}>{`Resposta certa: ${correctLabel}`}</Text> : null}
+                {!correct && correctLabel !== undefined ? <Text style={styles.text}>{t('lessonFeedbackCorrectAnswer', { label: correctLabel })}</Text> : null}
                 <Text style={styles.text}>{message}</Text>
                 {rich && encouragement ? <Text style={styles.encouragement}>{encouragement}</Text> : null}
             </ScrollView>

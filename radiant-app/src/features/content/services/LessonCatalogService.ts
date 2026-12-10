@@ -8,6 +8,8 @@ import { RemoteCatalogService } from './RemoteCatalogService';
 import { TelemetryService } from '../../telemetry/TelemetryService';
 import { ProductionCurriculumCatalog } from '../../student-checkpoints/ProductionCurriculumCatalog';
 import { CurriculumMigrationService } from '../../curriculum-v3/CurriculumMigrationService';
+import { getActiveLocale } from '../../../localization/activeLocale';
+import type { AppLocale } from '../../../localization/catalog';
 
 const ALL_LOCAL_LESSONS = [...AI_LESSONS, ...LESSONS];
 const LOCAL_LESSONS_BY_ID = new Map(ALL_LOCAL_LESSONS.map((lesson) => [lesson.id, lesson] as const));
@@ -131,9 +133,23 @@ function resolveRemoteLessonPayload(summary: LessonCatalogSummary): ContentLesso
 }
 
 class LessonCatalogServiceImpl {
+    private manifestLocale: AppLocale = getActiveLocale();
     private manifest: LessonCatalogManifest = createLocalManifest();
     private lessonsById = new Map(LOCAL_LESSONS_BY_ID);
     private refreshPromise: Promise<LessonCatalogManifest> | null = null;
+
+    private ensureLocaleManifest(): LessonCatalogManifest {
+        const activeLocale = getActiveLocale();
+        if (activeLocale !== this.manifestLocale) {
+            this.manifestLocale = activeLocale;
+            if (this.manifest.source !== 'remote') {
+                this.manifest = createLocalManifest();
+            } else {
+                this.manifest = withProductionCurriculum(this.manifest);
+            }
+        }
+        return this.manifest;
+    }
 
     async bootstrap(): Promise<LessonCatalogManifest> {
         if (curriculumState.state === 'retired') return this.refresh();
@@ -193,23 +209,23 @@ class LessonCatalogServiceImpl {
     }
 
     getManifest(): LessonCatalogManifest {
-        return this.manifest;
+        return this.ensureLocaleManifest();
     }
 
     listTracks(): LearningTrack[] {
-        return [...this.manifest.tracks];
+        return [...this.ensureLocaleManifest().tracks];
     }
 
     listLessonSummaries(): LessonCatalogSummary[] {
-        return [...this.manifest.lessons];
+        return [...this.ensureLocaleManifest().lessons];
     }
 
     getInitialLessonId(): string | null {
-        return this.manifest.initialLessonId ?? null;
+        return this.ensureLocaleManifest().initialLessonId ?? null;
     }
 
     listLessons(): ContentLesson[] {
-        return this.manifest.lessons
+        return this.ensureLocaleManifest().lessons
             .map((lesson) => this.lessonsById.get(lesson.id))
             .filter((lesson): lesson is ContentLesson => Boolean(lesson));
     }

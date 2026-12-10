@@ -2,6 +2,9 @@ import React from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { copyFor } from '../../../localization/catalog';
+import { formatCount } from '../../../localization/formats';
+import { useLocale } from '../../../localization/localization';
 import { HeartIcon } from '../../../ui/components/HudIcons';
 import { AppButton } from '../../../components/ui/AppButton';
 import { galaxyColors } from '../../../ui/theme';
@@ -35,14 +38,14 @@ type HeartsSheetProps = {
   conversion?: Pick<ConversionService, 'peekInvite' | 'markInviteSeen' | 'takeSample'>;
 };
 
-function waitCopy(snapshot: HeartsSnapshot, nowMs: number): string {
-  if (snapshot.status === 'full') return 'Suas vidas estão cheias';
-  if (snapshot.status === 'unlimited') return 'Suas vidas são ilimitadas';
-  if (snapshot.nextRefillAt === null) return 'A próxima vida chegará em breve';
+function waitCopy(snapshot: HeartsSnapshot, nowMs: number, t: ReturnType<typeof copyFor>): string {
+  if (snapshot.status === 'full') return t('heartsFull');
+  if (snapshot.status === 'unlimited') return t('heartsUnlimitedStatus');
+  if (snapshot.nextRefillAt === null) return t('heartsRefillSoon');
 
   const remainingMs = Math.max(0, Date.parse(snapshot.nextRefillAt) - nowMs);
   const minutes = Math.max(1, Math.ceil(remainingMs / 60_000));
-  return `A próxima volta em ${minutes} min.`;
+  return t('heartsRefillIn', { minutes });
 }
 
 export function HeartsSheet({
@@ -58,6 +61,8 @@ export function HeartsSheet({
   inviteAllowed = false,
   conversion,
 }: HeartsSheetProps) {
+  const locale = useLocale();
+  const t = copyFor(locale);
   const now = useNow(visible && nowMs === undefined && snapshot.nextRefillAt !== null);
   // Só sem vidas: é o momento em que a assinatura muda algo agora (ADR 2026-11-15).
   const { invite, takeSample } = useConversionInvite('hearts-empty', visible && inviteAllowed && storeAvailable && snapshot.status === 'empty', conversion);
@@ -71,27 +76,27 @@ export function HeartsSheet({
           style={StyleSheet.absoluteFill}
           onPress={onClose}
           accessibilityRole="button"
-          accessibilityLabel="Fechar opções de vidas"
+          accessibilityLabel={t('heartsClose')}
         />
         <View style={styles.sheet} accessibilityViewIsModal>
           <View style={styles.handle} />
           <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
             <Text accessibilityRole="header" style={styles.title}>
-              {snapshot.count === 0 ? 'Sem vidas' : 'Suas vidas'}
+              {t(snapshot.count === 0 ? 'heartsEmpty' : 'heartsTitle')}
             </Text>
-            <View style={styles.hearts} accessible accessibilityLabel={`${snapshot.count} de 5 vidas`}>
+            <View style={styles.hearts} accessible accessibilityLabel={t('heartsCount', { count: formatCount(snapshot.count, locale) })}>
               {[0, 1, 2, 3, 4].map(index => (
                 <HeartIcon key={index} size={40} filled={index < snapshot.count} />
               ))}
             </View>
             <Text style={styles.body}>
-              Você pode esperar, revisar algo que já estudou ou conhecer as vidas ilimitadas.
+              {t('heartsOptions')}
             </Text>
 
-            <Text style={styles.waitText}>{waitCopy(snapshot, nowMs ?? now)}</Text>
+            <Text style={styles.waitText}>{waitCopy(snapshot, nowMs ?? now, t)}</Text>
 
             {dueReviewCount > 0 ? (
-              <AppButton label="Revisar agora" variant="galaxy" onPress={onReview} />
+              <AppButton label={t('heartsReviewNow')} variant="galaxy" onPress={onReview} />
             ) : null}
 
             {storeAvailable && invite ? (
@@ -107,13 +112,13 @@ export function HeartsSheet({
               />
             ) : storeAvailable ? (
               <Pressable accessibilityRole="link" onPress={onSubscribe} style={styles.subscribe}>
-                <Text style={styles.subscribeText}>Vidas ilimitadas</Text>
+                <Text style={styles.subscribeText}>{t('subscriptionUnlimitedLives')}</Text>
               </Pressable>
             ) : (
-              <Text style={styles.unavailable}>Assinatura indisponível neste aparelho.</Text>
+              <Text style={styles.unavailable}>{t('heartsStoreUnavailable')}</Text>
             )}
 
-            <AppButton label="Voltar" variant={dueReviewCount > 0 ? 'ghost' : 'galaxy'} onPress={onClose} />
+            <AppButton label={t('heartsBack')} variant={dueReviewCount > 0 ? 'ghost' : 'galaxy'} onPress={onClose} />
           </ScrollView>
         </View>
       </SafeAreaView>

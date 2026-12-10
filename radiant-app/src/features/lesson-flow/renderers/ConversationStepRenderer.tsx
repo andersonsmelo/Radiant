@@ -10,6 +10,7 @@ import { galaxyColors } from '../../../ui/theme';
 import { decodeInteractionIdSequence, encodeInteractionIdSequence } from './InteractionAnswerValue';
 import { EnterView, TapChip, f2Styles } from './TapChip';
 import type { CastExpression } from '../../../ui/characters/cast/castExpressions';
+import { useCopy } from '../../../localization/localization';
 
 type Props = { payload: ConversationPayload; value?: string; onChange: (value: string) => void; submitted?: boolean; confirmationLabel?: string };
 
@@ -32,7 +33,9 @@ function CastBubble({ payload, text, expression }: { payload: ConversationPayloa
  * e o personagem reage com o `reply` dela. A reação nunca diz se estava certo;
  * o veredito de cada turno só aparece depois de conferir. A escolha não se desfaz.
  */
-export function ConversationStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel = 'Conferir resposta' }: Props) {
+export function ConversationStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel }: Props) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonCheckAnswer');
     const { turns } = payload;
     const chosen = decodeInteractionIdSequence(value).slice(0, turns.length);
     const who = castSpeakerName(payload.speaker, payload.name);
@@ -54,7 +57,7 @@ export function ConversationStepRenderer({ payload, value, onChange, submitted =
     return (
         <EnterView>
             <Text style={f2Styles.prompt}>{payload.prompt}</Text>
-            <Text style={f2Styles.secondary}>{`Turno ${shown.length} de ${turns.length}`}</Text>
+            <Text style={f2Styles.secondary}>{t('lessonConversationTurnCount', { current: shown.length, total: turns.length })}</Text>
             <View testID="conversation-scene" style={styles.scene}>
                 {shown.map((turn, index) => {
                     const pickedId = chosen[index];
@@ -67,13 +70,13 @@ export function ConversationStepRenderer({ payload, value, onChange, submitted =
                             {picked ? (
                                 <>
                                     <View testID="conversation-answer" style={[styles.bubble, styles.mine]} accessible accessibilityRole="text"
-                                        accessibilityLabel={`Você: ${picked.label}${submitted ? `, ${right ? 'certo' : `errado; a resposta certa era: ${correctLabel}`}` : ''}`}>
-                                        <Text style={styles.name}>Você</Text>
+                                        accessibilityLabel={!submitted ? t('lessonConversationAnswerA11y', { label: picked.label }) : right ? t('lessonConversationAnswerCorrectA11y', { label: picked.label }) : t('lessonConversationAnswerWrongA11y', { label: picked.label, correct: correctLabel })}>
+                                        <Text style={styles.name}>{t('lessonConversationYou')}</Text>
                                         <Text style={styles.text}>{picked.label}</Text>
                                         {submitted ? (
                                             <View style={styles.verdict}>
                                                 <VerdictIcon verdict={right ? 'correct' : 'incorrect'} size={20} testID={`conversation-verdict-${right ? 'correct' : 'incorrect'}`} />
-                                                <Text style={styles.text}>{right ? 'Certo' : `Errado. Cabia: ${correctLabel}`}</Text>
+                                                <Text style={styles.text}>{right ? t('lessonConversationRight') : t('lessonConversationWrong', { correct: correctLabel })}</Text>
                                             </View>
                                         ) : null}
                                     </View>
@@ -84,8 +87,8 @@ export function ConversationStepRenderer({ payload, value, onChange, submitted =
                                 <View style={f2Styles.column}>
                                     {turn.options.map(option => (
                                         <TapChip key={option.id} testID={`conversation-option-${option.label}`} label={option.label}
-                                            accessibilityLabel={`Responder: ${option.label}`}
-                                            accessibilityHint={`Envia esta resposta, e ela não pode ser trocada. Você confirma ao fim em ${confirmationLabel}.`}
+                                            accessibilityLabel={t('lessonConversationReplyA11y', { label: option.label })}
+                                            accessibilityHint={t('lessonConversationReplyHint', { confirm })}
                                             disabled={submitted} onPress={() => choose(index, option.id)} />
                                     ))}
                                 </View>

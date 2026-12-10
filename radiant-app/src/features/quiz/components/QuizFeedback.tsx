@@ -8,6 +8,7 @@ import type { PixelExpression } from '../../../ui/characters/pixelExpressions';
 import { feedbackColors, galaxyColors } from '../../../ui/theme';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { radius, space, typography } from '../../../ui/styles';
+import { useCopy } from '../../../localization/localization';
 
 const galaxy = semanticColors.galaxy;
 
@@ -24,6 +25,7 @@ export function QuizFeedback({
   moodPhrase,
   moodExpression,
 }: QuizFeedbackProps) {
+  const t = useCopy();
   const scalePop = useScalePop();
   const shakeError = useShakeError();
 
@@ -54,7 +56,7 @@ export function QuizFeedback({
             tier="intermediate"
             expression={moodExpression ?? (isCorrect ? 'feliz' : 'neutro')}
             accessibilityLabel={
-              isCorrect ? 'Pixel comemorando o acerto' : 'Pixel acompanhando o erro'
+              isCorrect ? t('quizFeedbackPixelCorrectA11y') : t('quizFeedbackPixelIncorrectA11y')
             }
           />
           <View style={styles.headerCopy}>
@@ -63,7 +65,7 @@ export function QuizFeedback({
             </Text>
           </View>
           <View style={[styles.badge, isCorrect ? styles.correctBadge : styles.incorrectBadge]}>
-            <Text style={[styles.badgeText, isCorrect ? styles.correctBadgeText : styles.incorrectBadgeText]}>{isCorrect ? 'Mantém' : 'Reforçar'}</Text>
+            <Text style={[styles.badgeText, isCorrect ? styles.correctBadgeText : styles.incorrectBadgeText]}>{isCorrect ? t('quizFeedbackKeepBadge') : t('quizFeedbackReinforceBadge')}</Text>
           </View>
         </View>
         <Text style={styles.explanation}>{explanation}</Text>

@@ -2,6 +2,7 @@ import React from 'react';
 import { fireEvent, render, screen } from '@testing-library/react-native';
 import { StyleSheet } from 'react-native';
 import { galaxyColors } from '../../../ui/theme';
+import { catalogs } from '../../../localization/catalog';
 import { QuizTopBar } from './QuizTopBar';
 
 jest.mock('@expo/vector-icons/MaterialIcons', () => 'MaterialIcons');
@@ -41,6 +42,11 @@ jest.mock('react-native-reanimated', () => {
 });
 
 describe('QuizTopBar', () => {
+  it('em inglês o botão de fechar se chama "Close lesson", e em português segue "Fechar quiz"', () => {
+    expect(catalogs['en-US'].quizTopBarCloseA11y).toBe('Close lesson');
+    expect(catalogs['pt-BR'].quizTopBarCloseA11y).toBe('Fechar quiz');
+  });
+
   it('chama onClose ao tocar em fechar', () => {
     const onClose = jest.fn();
     render(<QuizTopBar questionIndex={0} totalQuestions={5} hearts={3} maxHearts={5} onClose={onClose} />);

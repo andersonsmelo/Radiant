@@ -30,16 +30,17 @@ o dono confirma ou troca até a porta indicada.
 
 | # | Decisão | Recomendação | Trava |
 | --- | --- | --- | --- |
-| D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | Traduzir e adaptar a terminologia. Não prometer preparo para o ARRT nem usar a marca ARRT na 1ª versão | EUA-B2, EUA-B4 |
-| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | Esperar a checagem da EUA-B1 e decidir entre manter o nome com subtítulo distintivo ou consultar advogado de marcas | Porta P1 |
-| D3 | Quem vende nos EUA: pessoa física ou empresa | Converter as contas antes (item 9 da FILA), porque o nome do vendedor aparece na loja e nos documentos legais | EUA-B3, EUA-B7 |
+| D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | **Decidido em 2026-11-29:** traduzir e adaptar a terminologia, sem prometer preparo para o ARRT e sem as marcas ARRT e ASRT | EUA-B2, EUA-B4 |
+| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | **Decidido em 2026-11-29:** outro nome nos EUA. O nome em si está aberto: a EUA-B2 entrega candidatos com checagem de colisão e o dono escolhe na P2. Até lá o nome é um texto localizável, nunca fixo no código | EUA-B4, EUA-A3 |
+| D3 | Quem vende nos EUA: pessoa física ou empresa | **Decidido em 2026-11-29:** pessoa física agora; a conversão para a empresa fica para depois do lançamento. Formulário W-8BEN e controlador pessoa física nos documentos | EUA-B3, EUA-B10 |
 | D4 | Revisão jurídica por advogado dos EUA para Política e Termos | Contratar revisão pontual. IA redige; não substitui advogado | Porta P3 |
 | D5 | Revisão do conteúdo por tecnólogo registrado nos EUA | Revisão por amostra (piloto m01 e mais 10%) antes do volume; hoje o conteúdo foi revisado só por IA | Porta P2 |
 | D6 | Preço em dólar do mensal e do anual | Decidir depois da pesquisa de concorrentes da EUA-B4 | EUA-B7 |
-| D7 | Plataformas da 1ª onda | iOS primeiro. Android entra quando houver acesso de produção | EUA-B7 |
+| D7 | Plataformas da 1ª onda | **Assumido em 2026-11-29, sem objeção do dono:** iOS primeiro, porque o Android segue sem acesso de produção | EUA-B10 |
 | D8 | Unidades e convenções: SI, convencionais (rad, rem, R) ou as duas; centímetro ou polegada na distância | Seguir o que a EUA-B2 medir nas referências dos EUA e registrar no glossário | EUA-A4 |
 | D9 | E-mail de contato público em inglês | Endereço próprio do produto, no lugar do pessoal | EUA-B3 |
-| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A8 |
+| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A10 |
+| D11 | Texas SB 2420 está exigível (suspensão da liminar pelo 5º Circuito em 2026-06-04; Suprema Corte negou o pedido em 2026-07-06): integrar a API de faixa etária da Apple? | Esperar o adendo da EUA-B2 com o que a Apple exige do desenvolvedor e levar ao advogado (D4) | Porta P2 |
 
 ## 3. Como as duas IAs trabalham
 
@@ -163,7 +164,8 @@ para o advogado estão listadas; nada publicado.
 **EUA-A4 · Conteúdo por idioma e piloto da m01.** Estender esquema, gerador,
 validadores e seleção em tempo de execução para aulas por idioma, com os mesmos
 identificadores. Traduzir a m01 inteira pelo glossário e levá-la até o
-simulador. Medir o peso do bundle.
+simulador. Medir o peso do bundle. Leva também a interface do fluxo de aula
+que a EUA-A3 deixou e os nomes das 40 unidades.
 *Pronto:* validadores de conteúdo verdes nos dois idiomas; progresso feito em
 um idioma aparece no outro; capturas da m01 em inglês na evidência.
 
@@ -235,19 +237,77 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 
 | Task | Faixa | Depende de | Estado |
 | --- | --- | --- | --- |
-| EUA-A1 | A | — | prompt enviado em 2026-11-29 |
-| EUA-B1 | B | — | prompt enviado em 2026-11-29 |
-| EUA-A2 | A | A1, P1 | não iniciada |
-| EUA-B2 | B | P1 (D1) | não iniciada |
-| EUA-A3 | A | A2, B2 | não iniciada |
-| EUA-B3 | B | B1, D3, D9 | não iniciada |
-| EUA-A4 | A | A2, B2 | não iniciada |
-| EUA-B4 | B | B1, B2 | não iniciada |
+| EUA-A1 | A | — | **aceita** em 2026-11-29 (PR #101); ADR de idiomas aprovada pelo dono |
+| EUA-B1 | B | — | **aceita com ressalvas** em 2026-11-29 (PR #102); adendo na EUA-B2 |
+| EUA-A2 | A | A1, P1 | **aceita com ressalvas** em 2026-11-29 (PR #103, rascunho); copy pt-BR da tela de planos espera o dono |
+| EUA-B2 | B | P1 (D1) | **aceita com ressalvas** em 2026-11-29 (PR #104); adendo na EUA-B3 |
+| EUA-A3 | A | A2, B2 | **aceita como parcial** em 2026-11-29 (PR #106, rascunho); o saldo de textos segue na EUA-A4 e na EUA-A9 |
+| EUA-B3 | B | B1, D3, D9 | **aceita com ressalvas** em 2026-11-29 (PR #105); rascunhos esperam o advogado (P3) e as mudanças em pt-BR esperam o dono |
+| EUA-A4 | A | A3, B3 | **aceita como parcial** em 2026-11-29 (PR #108, rascunho); faltam só as capturas da m01 em inglês, por disco cheio |
+| EUA-A4b | A | A4 | prompt enviado em 2026-11-29; capturas, fluxos pt-BR ao vivo e caderno lado a lado da m01 para a porta P2 |
+| EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
+| EUA-B4b | B | B3, B4 | prompt enviado em 2026-11-29; pacotes para advogado, advogado de marcas, contador e tecnólogo, enquanto a EUA-A4 corre |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
 | EUA-A11, EUA-B11 | A e B | rodada 10 | não iniciadas |
+
+### Achados da rodada 1 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| A tela de planos cita só vidas ilimitadas; a assinatura também libera três decorações | EUA-B1 | EUA-A2 |
+| A fonte Sora (SIL OFL 1.1) pede aviso de copyright e texto da licença no app | EUA-B1 | EUA-A3 |
+| Contrato de telemetria sem Game Center nem convites; política cita trilhas antigas | EUA-B1 | EUA-B3 |
+| Oito imagens têm inscrição dentro do pixel | EUA-A1 | EUA-A7 |
+| O Maestro tem 3.023 seletores por texto, não 351 | EUA-A1 | EUA-A3 |
+| Identificadores derivados de posição e `contentVersion` na troca de idioma | EUA-A1 | EUA-A4 |
+| A linha do Texas na matriz cita a página do projeto de lei, não a decisão judicial | controlador | EUA-B2 (adendo) |
+| Retenção de imposto nos EUA sem tratado Brasil–EUA: alíquota não verificada | EUA-B1 | contador, antes da D6 |
+
+### Achados da rodada 2 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| O inglês provisório da EUA-A2 diz "lives"; o glossário manda "Hearts" | controlador | EUA-A3 |
+| O Hermes do iOS pode não ter `Intl.PluralRules`; plural precisa de reserva | EUA-A2 | EUA-A3 |
+| Componente não pode importar módulo nativo de idioma (quebra suítes); leitura fica na raiz | EUA-A2 | EUA-A3 |
+| O nome provisório "Radiant" está em três textos de `native/en-US.json` e na chave `appName` | controlador | troca quando a D2 fechar |
+| `CHARACTER_COPY_VOICE.md` ainda cita "Lux" e "Olá, doutor(a)." | EUA-B2 | EUA-A3 |
+| A cobertura "218 de 218" do glossário mede uma lista escolhida pelo autor, não o corpus | controlador | EUA-B3 (adendo) |
+| `resultCount: 0` da App Store não se repete (refiz três nomes: 2, 1 e 5 resultados, nenhum título igual) | controlador | EUA-B3 (adendo) |
+| Compilação local do iOS pediu `IPHONEOS_DEPLOYMENT_TARGET=17.0` por causa de Pods | EUA-A2 | EUA-A10 |
+
+### Achados da rodada 3 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Sobram 965 ocorrências candidatas de texto em 165 arquivos, congeladas em `copyBoundaryPending.json` | EUA-A3 | fluxo de aula (aula, quiz, checkpoint, Home, recompensas, progresso) na EUA-A4; rótulos do currículo no canal de conteúdo da EUA-A4; o resto na EUA-A9 |
+| Console de desenvolvimento, rotas de desenvolvimento, prévia editorial e telemetria entram na contagem sem serem texto de usuário | controlador | EUA-A4 classifica: o que não chega ao usuário vira exceção com motivo na guarda |
+| Migrar 2.680 seletores do Maestro para `testID` não é necessário: os fluxos em pt-BR seguem por texto com o idioma fixado, e o inglês usa roteiros por ID | controlador | decisão do controlador em 2026-11-29; a EUA-A4 fixa o idioma nos fluxos |
+| Títulos do currículo aparecem em pt-BR ao lado de controles em inglês | EUA-A3 | EUA-A4 |
+| Aula, sessão de revisão ativa, placar autenticado e widget instalado sem prova nativa em inglês | EUA-A3 | EUA-A4 (aula) e EUA-A9 (os demais) |
+| Texto novo em pt-BR na tela de licença ("Licenças de código aberto e fontes", "Fonte Sora", "A licença original está em inglês.") | EUA-A3 | dono |
+| Os rascunhos legais trazem anotações "(Matriz: …)" no corpo; a versão publicada sai sem elas | controlador | EUA-B10 |
+| A classificação "técnico ou não" das 300 palavras do corpus é julgamento do executor (121 técnicas) | controlador | revisão cruzada da rodada 8 |
+| Termos próprios recomendados no lugar do EULA padrão da Apple; lei aplicável e foro ficam para o advogado | EUA-B3 | P3 (D4) |
+| Textos do placar em inglês para cadastro no App Store Connect | EUA-A3 | EUA-B4 |
+
+### Achados da rodada 4 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| A ficha en-US afirma 40 unidades e 253 aulas; só vale depois da tradução completa | EUA-B4 | EUA-B10 |
+| `textos-loja-pt-BR.md` ainda diz 24 unidades e 157 aulas | EUA-B4 | EUA-B11 |
+| "Exam room" na ficha pode ser lido como prova, num app que não promete preparo para exame | controlador | tecnólogo dos EUA (D5), no pacote da EUA-B4b |
+| Concorrentes cobram de US$ 8,99 a US$ 49,99 por mês; a recomendação é US$ 4,99 e US$ 39,99 por ano | EUA-B4 | dono (D6), depois do contador |
+| Período grátis de sete concorrentes não aparece na página da loja | EUA-B4 | não verificado |
+| O disco do Mac chegou a 171 MiB livres e derrubou o Maestro; em seguida havia 7,1 GiB | EUA-A4 | dono libera espaço; EUA-A4b confere antes de subir o simulador |
+| Cada unidade traduzida acrescenta de 85 a 95 KiB ao bundle; as 39 restantes somam cerca de 3,5 MiB | EUA-A4 | aceito; reavaliar na EUA-A10 |
+| Sobram 141 textos alcançáveis em produção, 90 deles descrições de diagramas | EUA-A4 | EUA-A7 (diagramas) e EUA-A9 (o resto) |
+| A faixa B entrega só o JSON traduzido; quem regenera `locales/en-US/` é a faixa A | EUA-A4 | regra das rodadas 5 a 7 |
+| Seis dúvidas de termo da m01 (exam order, radiology report, medical record, companion e outras) | EUA-A4 | glossário, na EUA-B5, e tecnólogo (D5) |
 
 ## 6. O que o pedido não citava e entrou no plano
 

@@ -9,6 +9,9 @@ import { useScreenFocused } from '../useScreenFocused';
 import { DiagramView } from './DiagramView';
 import { diagramSvgAt } from './diagramMotion';
 import { DIAGRAMS } from './diagramRegistry';
+import { LocalizationProvider } from '../../localization/localization';
+import { resetActiveLocale } from '../../localization/activeLocale';
+import { diagramAltEnUS } from '../../localization/diagramCopy';
 
 jest.mock('../accessibility/useReducedMotionPreference', () => ({
   useReducedMotionPreferenceState: jest.fn(),
@@ -80,5 +83,13 @@ describe('DiagramView', () => {
     const view = render(<DiagramView id="nao-existe" />);
     expect(view.getByLabelText('Figura indisponível')).toBeTruthy();
     expect(view.queryByTestId('diagram-still')).toBeNull();
+  });
+
+  it('em inglês, lê a descrição e o aviso de figura ausente em inglês', () => {
+    const inEnglish = (node: React.ReactElement) =>
+      render(<LocalizationProvider locales={[{ languageTag: 'en-US' }]}>{node}</LocalizationProvider>);
+    expect(inEnglish(<DiagramView id="tubo-raios-x" progress={0} />).getByLabelText(diagramAltEnUS['tubo-raios-x'])).toBeTruthy();
+    expect(inEnglish(<DiagramView id="inexistente" />).getByLabelText('Figure unavailable')).toBeTruthy();
+    resetActiveLocale();
   });
 });

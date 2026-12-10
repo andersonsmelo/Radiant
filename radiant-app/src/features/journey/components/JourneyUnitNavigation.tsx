@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import React from 'react';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { galaxyColors } from '../../../ui/theme';
@@ -11,9 +13,11 @@ type Props = { destinations: JourneyUnitDestination[]; onSelect: (itemIndex: num
 
 /** Navega para o contexto da unidade, inclusive bloqueada, sem abrir atividade. */
 export function JourneyUnitNavigation({ destinations, onSelect }: Props) {
+  const t = useCopy();
+  const locale = useLocale();
   return (
     <View style={styles.section}>
-      <Text accessibilityRole="header" style={styles.heading}>Unidades</Text>
+      <Text accessibilityRole="header" style={styles.heading}>{t('journeyUnits')}</Text>
       <FlatList
         testID="journey-unit-navigation"
         horizontal
@@ -26,12 +30,12 @@ export function JourneyUnitNavigation({ destinations, onSelect }: Props) {
         renderItem={({ item }) => (
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={`Ver unidade ${item.unitNumber} de ${item.unitCount}: ${item.title}. ${item.trackTitle}`}
+            accessibilityLabel={t('journeyUnitsLabel', { number: formatCount(item.unitNumber, locale), total: formatCount(item.unitCount, locale), title: item.title, track: item.trackTitle })}
             onPress={() => onSelect(item.itemIndex)}
             style={styles.button}
           >
             <Text style={styles.area}>{item.trackTitle}</Text>
-            <Text style={styles.title}>{item.unitNumber}. {item.title}</Text>
+            <Text style={styles.title}>{formatCount(item.unitNumber, locale)}. {item.title}</Text>
           </Pressable>
         )}
       />

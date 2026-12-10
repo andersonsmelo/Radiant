@@ -3,6 +3,8 @@ import { Modal, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensio
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router, useFocusEffect } from 'expo-router';
 import { IconSymbol } from '../../../../components/ui/icon-symbol';
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import { AppConfig } from '../../../config';
 import { AppButton } from '../../../components/ui/AppButton';
 import { DAILY_GOAL_TIERS, type DailyGoalTierId } from '../../../constants/dailyGoal';
@@ -28,10 +30,14 @@ import { readFeedbackPreferences, writeFeedbackPreferences, type FeedbackPrefere
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
 
+const goalTierLabels = { start: 'settingsTierStart', rhythm: 'settingsTierRhythm', focus: 'settingsTierFocus', challenge: 'settingsTierChallenge' } as const;
+
 type Reading<T> = { state: 'loading' } | { state: 'ready'; data: T } | { state: 'unavailable' };
 
 /** Preferências e destinos existentes. Capacidade do binário não se confunde com falha de rede. */
 export default function SettingsScreen() {
+  const locale = useLocale();
+  const t = useCopy();
   const { fontScale } = useWindowDimensions();
   const [subscription, setSubscription] = useState<SubscriptionStatus | null>(null);
   const [backup, setBackup] = useState<BackupState | null>(null);
@@ -122,54 +128,58 @@ export default function SettingsScreen() {
     <StarfieldBackground backgroundColor={galaxyColors.background} starCount={120} />
     <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
       <View style={styles.header}>
-        <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Voltar ao Perfil" hitSlop={space.s1}
+        <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('settingsBackProfile')} hitSlop={space.s1}
           style={({ pressed }) => [styles.back, pressed && styles.pressed]}>
           <IconSymbol name="chevron.left" size={20} color={galaxyColors.navBlue} />
-          <Text key={`back-${fontScale}`} style={styles.backLabel}>Perfil</Text>
+          <Text key={`back-${fontScale}`} style={styles.backLabel}>{t('appProfileTab')}</Text>
         </Pressable>
-        <Text key={`title-${fontScale}`} style={styles.title} accessibilityRole="header">Ajustes</Text>
+        <Text key={`title-${fontScale}`} style={styles.title} accessibilityRole="header" testID="settings-title">{t('settingsTitle')}</Text>
       </View>
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <SubscriptionCard status={subscription} onOpen={() => router.push('/subscription')} />
         <FeedbackPreferencesCard preferences={feedbackPreferences} onChange={changeFeedbackPreferences} />
-        {feedbackError ? <Text key={`feedback-error-${fontScale}`} style={styles.detail} accessibilityRole="alert">Não foi possível salvar sons e vibração. Tente novamente.</Text> : null}
-        <GroupedList header="Lembrete"><ReminderRow visible />{AppConfig.ENABLE_PERSONALIZED_NOTIFICATIONS ? <NotificationTypeRows /> : null}</GroupedList>
-        <GroupedList header="Meta diária">
-          {goal.state === 'loading' ? <Text key={`goal-loading-${fontScale}`} style={styles.message}>Carregando meta…</Text>
-            : !validGoal ? <Text key={`goal-unavailable-${fontScale}`} style={styles.message}>Meta diária indisponível</Text>
+        {feedbackError ? <Text key={`feedback-error-${fontScale}`} style={styles.detail} accessibilityRole="alert">{t('settingsFeedbackSaveError')}</Text> : null}
+        <GroupedList header={t('settingsReminder')}><ReminderRow visible />{AppConfig.ENABLE_PERSONALIZED_NOTIFICATIONS ? <NotificationTypeRows /> : null}</GroupedList>
+        <GroupedList header={t('settingsDailyGoal')}>
+          {goal.state === 'loading' ? <Text key={`goal-loading-${fontScale}`} style={styles.message}>{t('settingsGoalLoading')}</Text>
+            : !validGoal ? <Text key={`goal-unavailable-${fontScale}`} style={styles.message}>{t('settingsGoalUnavailable')}</Text>
               : <View>
-                <Pressable accessibilityRole="button" accessibilityLabel={`Meta diária: ${tier?.label ?? 'nível sem registro'}`}
+                <Pressable accessibilityRole="button" accessibilityLabel={t('settingsGoalLabel', { tier: tier ? t(goalTierLabels[tier.id]) : t('settingsTierMissing') })}
                   accessibilityState={{ expanded: goalExpanded, disabled: goalSaving, busy: goalSaving }} disabled={goalSaving}
                   onPress={() => setGoalExpanded(previous => !previous)} style={styles.row}>
                   <View style={styles.copy}>
-                    <Text key={`goal-label-${fontScale}`} style={styles.label}>Meta diária</Text>
-                    <Text key={`goal-tier-${fontScale}`} style={styles.detail}>{tier ? `${tier.label} · ${goalTarget} XP` : 'Nível sem registro'}</Text>
+                    <Text key={`goal-label-${fontScale}`} style={styles.label}>{t('settingsDailyGoal')}</Text>
+                    <Text key={`goal-tier-${fontScale}`} style={styles.detail}>{tier ? t('settingsTierWithXp', { tier: t(goalTierLabels[tier.id]), xp: formatCount(goalTarget, locale) }) : t('settingsTierUnknown')}</Text>
                   </View>
                   <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
                 </Pressable>
-                {goalExpanded ? <View accessibilityRole="radiogroup" accessibilityLabel="Escolha sua meta diária">
-                  {DAILY_GOAL_TIERS.map(option => <Pressable key={option.id} accessibilityRole="radio" accessibilityLabel={`${option.label}, ${option.xp} XP`}
+                {goalExpanded ? <View accessibilityRole="radiogroup" accessibilityLabel={t('settingsChooseGoal')}>
+                  {DAILY_GOAL_TIERS.map(option => <Pressable key={option.id} accessibilityRole="radio" accessibilityLabel={t('settingsTierWithXpLabel', { tier: t(goalTierLabels[option.id]), xp: formatCount(option.xp, locale) })}
                     accessibilityState={{ checked: snapshot?.tierId === option.id, disabled: goalSaving }} disabled={goalSaving}
                     onPress={() => selectTier(option.id)} style={[styles.option, snapshot?.tierId === option.id && styles.selected]}>
-                    <Text key={`option-${fontScale}`} style={styles.label}>{option.label} · {option.xp} XP</Text>
+                    <Text key={`option-${fontScale}`} style={styles.label}>{t('settingsTierWithXp', { tier: t(goalTierLabels[option.id]), xp: formatCount(option.xp, locale) })}</Text>
                   </Pressable>)}
                 </View> : null}
-                {goalSaving ? <Text key={`goal-saving-${fontScale}`} style={styles.message} accessibilityLiveRegion="polite">Salvando meta…</Text> : null}
+                {goalSaving ? <Text key={`goal-saving-${fontScale}`} style={styles.message} accessibilityLiveRegion="polite">{t('settingsGoalSaving')}</Text> : null}
               </View>}
-          {goalSaveError ? <Text key={`goal-error-${fontScale}`} style={styles.message} accessibilityRole="alert">Não foi possível salvar a meta. Tente novamente.</Text> : null}
+          {goalSaveError ? <Text key={`goal-error-${fontScale}`} style={styles.message} accessibilityRole="alert">{t('settingsGoalSaveError')}</Text> : null}
         </GroupedList>
         <ICloudBackupCard state={backup} available={backupAvailable} onToggle={toggleBackup} busy={backupBusy} />
-        <Pressable accessibilityRole="button" accessibilityLabel="Créditos das imagens" onPress={() => router.push('/creditos-imagens')} style={styles.row}>
-          <View style={styles.copy}><Text key={`credits-${fontScale}`} style={styles.label}>Créditos das imagens</Text></View>
+        <Pressable accessibilityRole="button" accessibilityLabel={t('settingsCredits')} testID="settings-image-credits" onPress={() => router.push('/creditos-imagens')} style={styles.row}>
+          <View style={styles.copy}><Text key={`credits-${fontScale}`} style={styles.label}>{t('settingsCredits')}</Text></View>
           <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
         </Pressable>
-        <LegalLinksCard footer={<Pressable accessibilityRole="button" accessibilityLabel="Rever a apresentação" onPress={() => setShowWelcomeReplay(true)} style={styles.row}>
-          <Text key={`replay-${fontScale}`} style={[styles.label, styles.copy]}>Rever a apresentação</Text>
+        <Pressable testID="settings-font-licenses" accessibilityRole="button" accessibilityLabel={t('settingsFontLicenses')} onPress={() => router.push('/licencas')} style={styles.row}>
+          <View style={styles.copy}><Text key={`licenses-${fontScale}`} style={styles.label}>{t('settingsFontLicenses')}</Text></View>
+          <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
+        </Pressable>
+        <LegalLinksCard footer={<Pressable accessibilityRole="button" accessibilityLabel={t('settingsReplayWelcome')} onPress={() => setShowWelcomeReplay(true)} style={styles.row}>
+          <Text key={`replay-${fontScale}`} style={[styles.label, styles.copy]}>{t('settingsReplayWelcome')}</Text>
           <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
         </Pressable>} />
         <AccountSyncCard />
         {AppConfig.SHOW_DEV_TOOLS ? <AppButton variant="ghost" onPress={() => router.push('/dev-console')}
-          accessibilityLabel="Abrir o console de desenvolvimento" accessibilityHint="Ferramentas de homologação. Não aparece no build do aluno.">Console de desenvolvimento</AppButton> : null}
+          accessibilityLabel={t('settingsDevLabel')} accessibilityHint={t('settingsDevHint')}>{t('settingsDevConsole')}</AppButton> : null}
       </ScrollView>
     </SafeAreaView>
     <Modal visible={showWelcomeReplay} animationType="slide" onRequestClose={() => setShowWelcomeReplay(false)}>

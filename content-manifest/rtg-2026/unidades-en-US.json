@@ -1,0 +1,162 @@
+{
+  "m01": {
+    "title": "Entering the Profession and Patient Care",
+    "summary": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication."
+  },
+  "m02": {
+    "title": "Body Orientation and Imaging Language",
+    "summary": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
+  },
+  "m03": {
+    "title": "Quantitative and Physics Foundations",
+    "summary": "Read units, proportions, and graphs, and connect atoms, waves, electricity, and magnetism to how imaging modalities work."
+  },
+  "m04": {
+    "title": "Radiation, Interaction, and Protection",
+    "summary": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team."
+  },
+  "m05": {
+    "title": "Digital Image Formation",
+    "summary": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose."
+  },
+  "m06": {
+    "title": "Geometry, Technique, and Image Quality",
+    "summary": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team."
+  },
+  "m07": {
+    "title": "Musculoskeletal Positioning",
+    "summary": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations."
+  },
+  "m08": {
+    "title": "Chest, Abdomen, and Head",
+    "summary": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review."
+  },
+  "m09": {
+    "title": "Exam Prep, Contrast Media, and Extended Care",
+    "summary": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering."
+  },
+  "m10": {
+    "title": "Cross-Sectional Anatomy and CT Basics",
+    "summary": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output."
+  },
+  "m11": {
+    "title": "MRI Foundations",
+    "summary": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team."
+  },
+  "m12": {
+    "title": "Mammography and Bone Densitometry",
+    "summary": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting."
+  },
+  "m13": {
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
+    "summary": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support."
+  },
+  "m14": {
+    "title": "Quality, Management, and Integration",
+    "summary": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases."
+  },
+  "m15": {
+    "title": "Cells, Tissues, and Body Functions",
+    "summary": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients."
+  },
+  "m16": {
+    "title": "Patient Condition During Acquisition",
+    "summary": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure."
+  },
+  "m17": {
+    "title": "Patient Safety in the Exam Room",
+    "summary": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
+  },
+  "m18": {
+    "title": "Skeleton, Joints, and Surface Landmarks",
+    "summary": "The skeletal names positioning relies on: axial and appendicular groups, long bones, spine regions, joints, and trunk and pelvis landmarks, announcing before touching."
+  },
+  "m19": {
+    "title": "Electricity, X-Ray Tube, and Generator",
+    "summary": "Look inside the unit: where high voltage comes from, what the filament and anode do inside the x-ray tube, what the spectrum shows, and how to care for the tube."
+  },
+  "m20": {
+    "title": "Body Systems at Work",
+    "summary": "How respiration, circulation, digestion, elimination, and nervous control work in ways that matter for image acquisition, without teaching disease or clinical care."
+  },
+  "m21": {
+    "title": "Radiobiology and Dosimetry",
+    "summary": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log."
+  },
+  "m22": {
+    "title": "Image Processing, Display, and Informatics",
+    "summary": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure."
+  },
+  "m23": {
+    "title": "Critical Image Reading and Repeat Analysis",
+    "summary": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images."
+  },
+  "m24": {
+    "title": "Lower Extremity, Pelvis, and Spine",
+    "summary": "Down to the bone: foot groups and ankle bones, knee parts, proximal femur, pelvis, and vertebra, plus reading the ordered region and asking for support."
+  },
+  "m25": {
+    "title": "Skull, Facial Bones, Portable, and Trauma",
+    "summary": "Name skull bones, reference lines, and sinuses, distinguish frontal from lateral skull radiographs, and organize bedside and trauma exams with the team leading."
+  },
+  "m26": {
+    "title": "Contrast Studies and Fluoroscopy",
+    "summary": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams."
+  },
+  "m27": {
+    "title": "Pediatric, Older Adult, and Pregnant Patients",
+    "summary": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved."
+  },
+  "m28": {
+    "title": "Cross-Sectional Anatomy II: Body and Spine",
+    "summary": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting."
+  },
+  "m29": {
+    "title": "MRI Sequences, Contrast, and Basic Artifacts",
+    "summary": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team."
+  },
+  "m30": {
+    "title": "Bone Densitometry and Body Composition",
+    "summary": "Explore DXA: dual energy levels, measured regions, repeatable positioning, what spoils measurements, whole-body scans, and serial comparison without interpreting."
+  },
+  "m31": {
+    "title": "Other Fields: Veterinary, Forensic, Research",
+    "summary": "The same technique for other purposes: animal imaging, images as evidence, human-subject research, and object radiography, and how your role changes."
+  },
+  "m32": {
+    "title": "Equipment Quality Control and DRLs",
+    "summary": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for."
+  },
+  "s-ir": {
+    "title": "Interventional Radiology Deep Dive",
+    "summary": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures."
+  },
+  "s-md": {
+    "title": "Mammography and Densitometry Deep Dive",
+    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation."
+  },
+  "s-mn": {
+    "title": "Nuclear Medicine Deep Dive",
+    "summary": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals."
+  },
+  "s-od": {
+    "title": "Dental Radiography",
+    "summary": "Teeth and arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and radiation protection within the scope of a trainee."
+  },
+  "s-rm": {
+    "title": "MRI Deep Dive",
+    "summary": "Deepen MRI physics, equipment, safety, sequences, parameters, positioning, and artifacts in supervised simulation. Does not clear implants or prove live operation."
+  },
+  "s-rt": {
+    "title": "Radiation Therapy Deep Dive",
+    "summary": "Patient, team, physics, equipment, positioning, CT simulation, planning terms, and checks to spot discrepancies and report them to the team in supervised simulation."
+  },
+  "s-tc": {
+    "title": "Computed Tomography Deep Dive",
+    "summary": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation."
+  },
+  "s-us": {
+    "title": "Ultrasound for the Technologist",
+    "summary": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities."
+  }
+}

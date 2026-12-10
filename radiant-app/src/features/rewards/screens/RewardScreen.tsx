@@ -27,6 +27,7 @@ import { space, typography } from '../../../ui/styles';
 import { RatingPromptService } from '../../../services/RatingPromptService';
 import { computeUnitPrimaryProgress } from '../../journey/services/JourneyUnitProgress';
 import { SummaryHero, useFixedFooter } from '../../quiz/components/SummaryHero';
+import { useCopy } from '../../../localization/localization';
 
 interface RewardScreenProps {
   nodeId?: string;
@@ -81,35 +82,35 @@ export function canCollectReward(rewardNode: JourneyNode | null, alreadyComplete
   return rewardNode.status === 'available' || rewardNode.status === 'active';
 }
 
-function resolveNextAction(snapshot: JourneySnapshot | null) {
+function resolveNextAction(snapshot: JourneySnapshot | null, t: ReturnType<typeof useCopy>) {
   const nextNode = snapshot?.nextRecommendedNode;
 
   if (!nextNode) {
-    return { label: 'Voltar para jornada', action: () => router.dismissTo('/(tabs)') };
+    return { label: t('rewardBackToJourney'), action: () => router.dismissTo('/(tabs)') };
   }
 
   const href = getJourneyNodeHref(nextNode);
   if (!canOpenJourneyNode(nextNode) || !href) {
-    return { label: 'Voltar para jornada', action: () => router.dismissTo('/(tabs)') };
+    return { label: t('rewardBackToJourney'), action: () => router.dismissTo('/(tabs)') };
   }
 
   if (nextNode.type === 'review') {
-    return { label: 'Seguir para revisão', action: () => router.replace(href) };
+    return { label: t('rewardContinueReview'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'lesson') {
-    return { label: 'Abrir próxima lição', action: () => router.replace(href) };
+    return { label: t('rewardOpenNextLesson'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'checkpoint') {
-    return { label: 'Abrir checkpoint', action: () => router.replace(href) };
+    return { label: t('rewardOpenCheckpoint'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'reward') {
-    return { label: 'Receber próxima conquista', action: () => router.replace(href) };
+    return { label: t('rewardCollectNext'), action: () => router.replace(href) };
   }
 
-  return { label: 'Voltar para jornada', action: () => router.dismissTo('/(tabs)') };
+  return { label: t('rewardBackToJourney'), action: () => router.dismissTo('/(tabs)') };
 }
 
 /** Uma linha de detalhe, como as do resumo da aula: rótulo e valor, sem caixa. */
@@ -123,6 +124,7 @@ function DetailRow({ label, value, fontScale }: { label: string; value: string; 
 }
 
 export default function RewardScreen({ nodeId }: RewardScreenProps) {
+  const t = useCopy();
   const { fontScale } = useWindowDimensions();
   const fixedFooter = useFixedFooter();
   const [snapshot, setSnapshot] = useState<JourneySnapshot | null>(null);
@@ -172,11 +174,11 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
       setSnapshot(baseSnapshot);
     } catch (cause) {
       console.error('[RewardScreen] Failed to load reward snapshot:', cause);
-      setError('Nao foi possivel carregar a conquista.');
+      setError(t('rewardLoadError'));
     } finally {
       setLoading(false);
     }
-  }, [nodeId]);
+  }, [nodeId, t]);
 
   useEffect(() => {
     void loadSnapshot();
@@ -222,7 +224,7 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
   // `loadSnapshot` já checava status antes de mover o nó atual; só o caminho de
   // coleta não checava. Render e handler agora leem a MESMA função.
   const rewardLocked = !!rewardNode && !rewardCompleted && !canCollectReward(rewardNode, rewardCompleted);
-  const nextAction = useMemo(() => resolveNextAction(snapshot), [snapshot]);
+  const nextAction = useMemo(() => resolveNextAction(snapshot, t), [snapshot, t]);
 
   useShadowCheckpoint({
     surface: 'reward',
@@ -273,12 +275,12 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
       });
     } catch (cause) {
       console.error('[RewardScreen] Failed to complete reward:', cause);
-      setError('Nao foi possivel registrar a conquista agora.');
+      setError(t('rewardCollectError'));
     } finally {
       collectionPending.current = false;
       setSubmitting(false);
     }
-  }, [rewardCompleted, rewardNode]);
+  }, [rewardCompleted, rewardNode, t]);
 
   if (loading) {
     return (
@@ -306,10 +308,10 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
             <View style={styles.emptyCard}>
               <Text key={`reward-load-error-${fontScale}`} style={styles.errorText} accessibilityRole="alert">{error}</Text>
               <AppButton onPress={() => void loadSnapshot()} style={styles.fullWidthButton}>
-                Tentar novamente
+                {t('rewardRetry')}
               </AppButton>
               <AppButton onPress={() => router.dismissTo('/(tabs)')} style={styles.fullWidthButton}>
-                Voltar para jornada
+                {t('rewardBackToJourney')}
               </AppButton>
             </View>
           </View>
@@ -319,8 +321,8 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
   }
 
   const phrase = rewardCompleted
-    ? rewardOptional ? 'Conquista sua! O registro está salvo na sua jornada.' : 'Conquista sua! Já deixei o próximo passo pronto quando você quiser voltar.'
-    : rewardOptional ? 'Você chegou até aqui. Colete sua conquista quando quiser.' : 'Você chegou até aqui. Recolha sua conquista antes de seguir.';
+    ? rewardOptional ? t('rewardCompletedOptionalPhrase') : t('rewardCompletedRequiredPhrase')
+    : rewardOptional ? t('rewardPendingOptionalPhrase') : t('rewardPendingRequiredPhrase');
 
   return (
     <View style={styles.root}>
@@ -337,7 +339,7 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
           <Pressable
             onPress={() => router.back()}
             accessibilityRole="button"
-            accessibilityLabel="Voltar"
+            accessibilityLabel={t('rewardBack')}
             style={styles.iconButton}
           >
             <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
@@ -347,7 +349,7 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
             pixel={{
               state: rewardCompleted ? 'celebrate' : 'guide',
               expression: rewardCompleted ? 'orgulhoso' : 'neutro',
-              accessibilityLabel: 'Pixel apresentando a conquista da jornada',
+              accessibilityLabel: t('rewardPixelA11y'),
             }}
           >
             <JourneyMedal
@@ -356,7 +358,10 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
               state={rewardLocked ? 'locked' : rewardCompleted ? 'done' : 'next'}
               pulsing={false}
               size={68}
-              accessibilityLabel={`${rewardNode.title}. ${rewardCompleted ? 'Conquista registrada' : rewardLocked ? 'Conquista bloqueada' : 'Pronta para coleta'}.`}
+              accessibilityLabel={t('rewardMedalA11y', {
+                title: rewardNode.title,
+                status: rewardCompleted ? t('rewardStatusRecorded') : rewardLocked ? t('rewardStatusLocked') : t('rewardStatusReady'),
+              })}
             />
           </SummaryHero>
 
@@ -364,37 +369,37 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
           <Text key={`reward-title-${fontScale}`} style={styles.title} accessibilityRole="header">{rewardNode.title}</Text>
           <Text key={`reward-phrase-${fontScale}`} style={styles.phrase}>{phrase}</Text>
           <Text key={`reward-description-${fontScale}`} style={styles.subtitle}>
-            {rewardNode.description ?? (rewardOptional ? 'Reconhecimento pelas etapas que você concluiu.' : 'Esta conquista fecha o ciclo atual antes do próximo trecho da estrada.')}
+            {rewardNode.description ?? (rewardOptional ? t('rewardDefaultOptionalDesc') : t('rewardDefaultRequiredDesc'))}
           </Text>
 
           <View style={styles.details}>
-            <DetailRow label="Unidade" value={activeUnit.title} fontScale={fontScale} />
+            <DetailRow label={t('rewardUnitLabel')} value={activeUnit.title} fontScale={fontScale} />
             <DetailRow
-              label="Status"
-              value={rewardCompleted ? 'Salva no seu progresso' : rewardLocked ? 'Bloqueada até a unidade fechar' : 'Pronta para ser coletada'}
+              label={t('rewardStatusLabel')}
+              value={rewardCompleted ? t('rewardStatusSavedValue') : rewardLocked ? t('rewardStatusLockedValue') : t('rewardStatusReadyValue')}
               fontScale={fontScale}
             />
-            <DetailRow label="Progresso" value={`${completedPrimaryNodes} de ${totalPrimaryNodes} marcos da unidade concluídos`} fontScale={fontScale} />
+            <DetailRow label={t('rewardProgressLabel')} value={t('rewardProgressValue', { completed: completedPrimaryNodes, total: totalPrimaryNodes })} fontScale={fontScale} />
             <DetailRow
-              label="Revisão"
-              value={dueReviewCount > 0 ? `${dueReviewCount} revisão pendente nesta unidade` : 'Nenhuma revisão crítica bloqueando a trilha'}
+              label={t('rewardReviewLabel')}
+              value={dueReviewCount > 0 ? t('rewardReviewDueValue', { count: dueReviewCount }) : t('rewardReviewNoneValue')}
               fontScale={fontScale}
             />
           </View>
 
           <Text key={`reward-action-title-${fontScale}`} style={styles.actionTitle}>
             {rewardCompleted
-              ? 'Conquista registrada'
+              ? t('rewardStatusRecorded')
               : rewardLocked
-                ? 'Esta conquista ainda não abriu'
-                : 'Pronto para coletar essa conquista?'}
+                ? t('rewardLockedTitle')
+                : t('rewardReadyTitle')}
           </Text>
           <Text key={`reward-action-body-${fontScale}`} style={styles.phrase}>
             {rewardCompleted
-              ? rewardOptional ? 'Sua conquista está salva. Volte à jornada para continuar ou rever o que estudou.' : 'Seu progresso está salvo e o próximo passo já está esperando por você.'
+              ? rewardOptional ? t('rewardCompletedOptionalBody') : t('rewardCompletedRequiredBody')
               : rewardLocked
-                ? 'Ela abre quando os marcos da unidade forem concluídos. O progresso acima mostra quanto falta.'
-                : rewardOptional ? 'A coleta é opcional e não bloqueia seus estudos.' : 'Coletar marca esta etapa como concluída e libera a próxima parte da trilha.'}
+                ? t('rewardLockedBody')
+                : rewardOptional ? t('rewardPendingOptionalBody') : t('rewardPendingRequiredBody')}
           </Text>
 
           {error ? (
@@ -405,19 +410,19 @@ export default function RewardScreen({ nodeId }: RewardScreenProps) {
         <View style={[styles.footer, fixedFooter.footerStyle]} testID="reward-footer">
           {rewardLocked ? (
             <AppButton onPress={() => router.dismissTo('/(tabs)')} variant="galaxy" style={styles.fullWidthButton}>
-              Voltar para jornada
+              {t('rewardBackToJourney')}
             </AppButton>
           ) : rewardCompleted ? (
             <AppButton onPress={nextAction.action} accessibilityHint={nextAction.label} variant="galaxy" style={styles.fullWidthButton}>
-              Continuar
+              {t('rewardContinue')}
             </AppButton>
           ) : (
             <>
               <AppButton onPress={() => void handleComplete()} disabled={submitting} variant="galaxy" style={styles.fullWidthButton}>
-                {submitting ? 'Registrando conquista...' : 'Receber conquista'}
+                {submitting ? t('rewardCollecting') : t('rewardCollectCta')}
               </AppButton>
               <AppButton onPress={() => router.dismissTo('/(tabs)')} variant="ghost" style={styles.fullWidthButton}>
-                Voltar para jornada
+                {t('rewardBackToJourney')}
               </AppButton>
             </>
           )}

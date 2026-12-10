@@ -4,6 +4,7 @@ import { useScalePop } from '../../../ui/motion';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors, hudLabelTones } from '../../../ui/theme';
 import { comboLabel, type ComboMilestone } from '../services/lessonCombo';
+import { useCopy } from '../../../localization/localization';
 
 /**
  * Selo de respostas certas seguidas, no topo da aula. O número vem escrito: a
@@ -11,12 +12,13 @@ import { comboLabel, type ComboMilestone } from '../services/lessonCombo';
  * aparece parado (`useScalePop` cuida disso).
  */
 export function ComboBadge({ milestone }: { milestone: ComboMilestone }) {
+    const t = useCopy();
     const { animateIn, style } = useScalePop();
     useEffect(() => { animateIn(); }, [animateIn, milestone]);
 
     return (
         <Animated.View testID="combo-badge" style={[styles.badge, style]}
-            accessible accessibilityRole="text" accessibilityLabel={`${milestone} respostas certas seguidas`}>
+            accessible accessibilityRole="text" accessibilityLabel={t('lessonComboA11y', { count: milestone })}>
             <Text style={styles.label}>{comboLabel(milestone)}</Text>
         </Animated.View>
     );

@@ -181,10 +181,10 @@ export const openLink = target => [
   '- runFlow:\n    when:\n      visible: \'Open\'\n    commands:\n      - tapOn: \'Open\'',
 ];
 
-export function flowFile({ name, tags, notes, commands, reduceMotion = '1' }) {
+export function flowFile({ name, tags, notes, commands, reduceMotion = '1', locale = 'pt-BR' }) {
   const comments = notes.map(note => `# ${note}`);
   return [`appId: ${APP_ID}`, `name: ${quote(name)}`, 'tags:', ...tags.map(tag => `  - ${tag}`), '---', ...comments,
-    `- launchApp:\n    arguments:\n      radiantReduceMotion: '${reduceMotion}'\n    clearState: true\n    permissions:\n      all: deny`,
+    `- launchApp:\n    arguments:\n      radiantReduceMotion: '${reduceMotion}'\n      radiantLocale: '${locale}'\n    clearState: true\n    permissions:\n      all: deny`,
     '- runFlow: ../subflows/dismiss-dev-client.yaml', '- runFlow: ../subflows/dismiss-first-run.yaml',
     '- assertVisible:\n    id: journey-trail', ...commands].join('\n') + '\n';
 }

@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react-native';
-import { Text } from 'react-native';
+import { StyleSheet, Text } from 'react-native';
 
 import { LEGAL_LINKS } from '../../../config/legal';
 import { LegalLinksCard } from './LegalLinksCard';
@@ -38,6 +38,16 @@ describe('LegalLinksCard', () => {
 
     expect(screen.queryByText('↗')).toBeNull();
     expect(screen.getAllByRole('link')).toHaveLength(3);
+  });
+
+  it('rótulo e seta ficam na mesma linha, com estilo que o Link com asChild não descarta', () => {
+    render(<LegalLinksCard />);
+
+    const rows = screen.getAllByTestId('legal-link-row');
+    expect(rows).toHaveLength(3);
+    for (const row of rows) expect(StyleSheet.flatten(row.props.style)).toMatchObject({ flexDirection: 'row', alignItems: 'center' });
+    // Estilo em função no filho de um Link com asChild some no aparelho: foi o que derrubou a seta.
+    for (const link of screen.getAllByRole('link')) expect(typeof link.props.style).not.toBe('function');
   });
 
   it('renderiza a ação extra dentro do card', () => {

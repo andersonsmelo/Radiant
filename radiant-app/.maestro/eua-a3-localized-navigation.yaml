@@ -1,0 +1,41 @@
+appId: com.ascendcreative.radiant
+name: Localized navigation, independent of display language
+tags:
+  - explicit
+  - localization
+---
+- runFlow: subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- tapOn:
+    id: daily-missions-row
+- assertVisible:
+    id: missions-title
+- tapOn:
+    id: missions-back
+- tapOn:
+    id: tab-profile
+- assertVisible:
+    id: profile-identity-text
+- takeScreenshot: profile
+- tapOn:
+    id: league-profile-row
+- assertVisible:
+    id: league-title
+- takeScreenshot: league
+- tapOn:
+    id: league-back
+- tapOn:
+    id: profile-settings
+- assertVisible:
+    id: settings-title
+- takeScreenshot: settings
+- scrollUntilVisible:
+    element:
+      id: settings-font-licenses
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: settings-font-licenses
+- assertVisible:
+    id: font-licenses-title

@@ -1,5 +1,6 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import { useCopy } from '../../../localization/localization';
 import { HeartIcon } from '../../../ui/components/HudIcons';
 import { hudLabelTones } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
@@ -14,11 +15,12 @@ export const TOP_NOTICE_MS = 2400;
  * avaliação usam o mesmo aviso, e o som da vida só toca junto dele.
  */
 export function HeartLossNotice({ testID }: { testID: string }) {
+    const t = useCopy();
     return (
         <View testID={testID} style={styles.heartLoss}
-            accessible accessibilityRole="text" accessibilityLabel="Você perdeu uma vida">
+            accessible accessibilityRole="text" accessibilityLabel={t('heartsLostLabel')}>
             <HeartIcon size={20} filled={false} losing />
-            <Text style={styles.heartLossText}>Menos 1 vida</Text>
+            <Text style={styles.heartLossText}>{t('heartsLostNotice')}</Text>
         </View>
     );
 }
