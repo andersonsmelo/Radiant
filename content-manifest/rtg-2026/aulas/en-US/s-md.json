@@ -3,8 +3,8 @@
   "unit": {
     "id": "s-md",
     "code": "S-MD",
-    "title": "Advanced Mammography and Bone Densitometry",
-    "summary": "Builds on breast anatomy, physics, positioning, image criteria, technologies, and bone densitometry in supervised simulation. Trains coverage and documentation, without interpretation, and doesn't certify real operation."
+    "title": "Mammography and Densitometry Deep Dive",
+    "summary": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation."
   },
   "sources": [
     {
@@ -541,7 +541,7 @@
               "feedback": "A damaged paddle can't be used, and being careful doesn't change that. The routine is to stop and report it."
             },
             {
-              "label": "Stop using the paddle and tell the supervisor",
+              "label": "Don't use the paddle and tell the supervisor",
               "correct": true,
               "feedback": "The mammography unit's safety checklist includes cracks in the compression paddle. You stop and report it."
             },
@@ -1669,7 +1669,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A coworker says breast ultrasound and MRI also expose the patient to x-rays. How do you correct her?",
+            "prompt": "A coworker says breast ultrasound and MRI also expose the patient to x-rays. How do you correct this?",
             "options": [
               {
                 "label": "Only MRI uses x-rays",
@@ -2044,7 +2044,7 @@
       },
       "concept": {
         "title": "Measure the Same Way to Compare",
-        "body": "Preparation: remove metal, jewelry, and glasses; ask about possible pregnancy, calcium in the past 24 hours, and recent contrast, barium, or radioisotope exams, which may require waiting. Doubts go to the team. Spine order taught: prepare, lay the patient down, legs on the block, ask for stillness, document limitations. For the femur, the foot goes into the support that rotates the hip inward. Comparison requires the same scanner or cross-calibration; without it, no numerical comparison, only a new baseline. The report states which study and site it compares and omits change below the facility's least significant change. Outside exam: note manufacturer and model. Deformity, spine surgery, or fracture: document it.",
+        "body": "Preparation: remove metal, jewelry, and glasses; ask about possible pregnancy, calcium in the past 24 hours, and recent contrast, barium, or radioisotope exams, which may require waiting. Doubts go to the team. Spine order taught: prepare, have the patient lie down, legs on the block, ask for stillness, document limitations. For the femur, the foot goes into the support that rotates the hip inward. Comparison requires the same scanner or cross-calibration; without it, no numerical comparison, only a new baseline. The report names the study and site compared and omits change below the facility's least significant change. Outside exam: note manufacturer and model. Deformity, spine surgery, or fracture: document it.",
         "keyPoints": [
           "Metal, calcium, contrast, and possible pregnancy are part of preparation.",
           "Legs on the block for the spine; foot in the support for the femur.",
@@ -2143,7 +2143,7 @@
           "prompt": "How do you answer Ms. Neide?",
           "options": [
             {
-              "label": "The physician gives the result; I document the exam",
+              "label": "The physician compares and reports; I document the exam",
               "correct": true,
               "feedback": "You don't read scores or classify. You document the prior exam, including the scanner if known, and take the question to the team."
             },
@@ -2493,7 +2493,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "On another simulation day, Mr. Rui has both exams. On the MLO of his right side, the inframammary fold was left out. On the bone densitometry scan, a belt with a metal buckle was over the hip area. He's already dressed and waiting in reception.",
+          "context": "On another simulation day, Mr. Rui has both exams. On the MLO of his right side, the inframammary fold was left out. On the bone densitometry scan, a belt with a metal buckle was over the hip area. He's already dressed and waiting in the waiting room.",
           "prompt": "What do you take to the team?",
           "options": [
             {

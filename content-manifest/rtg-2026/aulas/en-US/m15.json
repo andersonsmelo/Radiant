@@ -3,8 +3,8 @@
   "unit": {
     "id": "m15",
     "code": "M15",
-    "title": "Cells, Tissues, and Their Functions",
-    "summary": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity. The focus is on general concepts."
+    "title": "Cells, Tissues, and Body Functions",
+    "summary": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients."
   },
   "sources": [
     {
@@ -1324,7 +1324,7 @@
               "feedback": "The digestive system processes food. Think back to the jobs of the other systems."
             },
             {
-              "label": "Nervous tissue",
+              "label": "The nervous system",
               "correct": true,
               "feedback": "Yes. That is a function of the nervous system."
             },
@@ -1398,7 +1398,7 @@
               {
                 "label": "The skeletal system",
                 "correct": false,
-                "feedback": "The skeletal system supports the body. Think back to the system that processes information."
+                "feedback": "The skeletal system supports the body. Review which system delivers oxygen and nutrients."
               }
             ],
             "sourceIds": [
@@ -1626,7 +1626,7 @@
         "body": "You can explain why tissues with frequent cell division tend to be more sensitive without predicting how one person will respond.",
         "line": {
           "speaker": "lia",
-          "text": "Next, you'll study biological effects at the level of general concepts."
+          "text": "This sets you up to study biological effects: general concepts, not predictions for individual patients."
         }
       },
       "checkpoint": [
@@ -2010,7 +2010,7 @@
               "feedback": "Right. That's a general concept about tissues. It doesn't predict what will happen to anyone."
             },
             {
-              "label": "This patient will have an effect on the intestine.",
+              "label": "This patient will have intestinal effects.",
               "correct": false,
               "feedback": "That predicts what will happen to a specific patient."
             },

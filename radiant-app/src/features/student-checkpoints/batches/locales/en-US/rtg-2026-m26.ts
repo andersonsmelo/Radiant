@@ -7,10 +7,10 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m26",
   "contentVersion": "rtg-2026-m26-v1",
   "locale": "en-US",
-  "materialSha256": "966a189fea4621f128b61dcd309833d0ac7e2b39ca6e6749b49a59fc5f0b5744",
+  "materialSha256": "40fe482d4b617e1f6c7a0fb25f29929704edb0d803362553279b969a17935dc9",
   "presentation": {
     "title": "Contrast Studies and Fluoroscopy",
-    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams.",
+    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams.",
     "unitTitle": "Contrast Studies and Fluoroscopy",
     "reward": {
       "title": "Unit complete",
@@ -244,7 +244,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m26:aula-02:i1:c": {
             "label": "The collimator, which shapes the field.",
-            "explanation": "The collimator limits the field, not image capture. Review the imaging chain."
+            "explanation": "The collimator limits the field but does not record the image. Review the imaging chain."
           },
           "option:rtg-2026:m26:aula-02:i1:d": {
             "label": "The generator, which supplies voltage.",
@@ -877,7 +877,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "True or false: Judge each statement about a barium colon study.",
         "help": "Think about how barium enters the body in each study.",
         "feedback": {
-          "correct": "You distinguished the colon study from the upper GI study.",
+          "correct": "You distinguished the colon study from the upper GI series.",
           "incorrect": "Revisit the concept: in a colon study, barium enters via a rectal tube and the patient changes positions several times."
         },
         "prompt": "Judge each statement about a barium colon study.",
@@ -1020,7 +1020,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
             "line": "I really need to urinate. Can I go to the restroom now?",
             "options": {
               "option:rtg-2026:m26:aula-06:i4:1a": {
-                "label": "I'll let the team know so they can tell us when to void.",
+                "label": "I'll let the team know, and they'll tell you the right time to go.",
                 "reply": "Okay, I'll wait here. Please hurry if you can, though!"
               },
               "option:rtg-2026:m26:aula-06:i4:1b": {

@@ -4,7 +4,7 @@
     "id": "m05",
     "code": "M05",
     "title": "Digital Image Formation",
-    "summary": "Follow a digital image from the detector to an archive where it can be traced. Learn how images are acquired, sampled, processed, displayed, and stored, and why brightness on the screen doesn't reveal the dose."
+    "summary": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose."
   },
   "sources": [
     {
@@ -224,9 +224,9 @@
       },
       "concept": {
         "title": "The Steps of Digital Imaging",
-        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for display. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
+        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for presentation. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
         "keyPoints": [
-          "Indirect conversion uses light before forming charge. Direct conversion forms charge from x-rays.",
+          "Indirect conversion uses light before forming charge. Direct conversion forms charge directly from x-rays.",
           "The signal is digitized, corrected, and processed before it appears on the screen.",
           "Acquisition, processing, and display are separate steps."
         ]
@@ -274,7 +274,7 @@
             "The scintillator converts x-rays into light",
             "The photodiode converts light into electrical charge",
             "The charge is read row by row and digitized",
-            "The system corrects and processes the data for display"
+            "The system corrects and processes the data for presentation"
           ],
           "feedbackCorrect": "You followed the signal from x-rays to light to charge to numbers. Correction and processing prepare the image you see.",
           "feedbackIncorrect": "In an indirect panel, light comes before charge. The system digitizes the charge before it processes the data.",
@@ -365,7 +365,7 @@
               "feedback": "Both panels use a transistor array to pass charge from each element to the readout electronics."
             },
             {
-              "label": "Processing the image for display",
+              "label": "Processing the image for presentation",
               "correct": false,
               "feedback": "In both detector types, the data are processed after digitization. The difference comes earlier, during conversion."
             },
@@ -394,22 +394,22 @@
           "prompt": "In an indirect detector, what does the photodiode receive and what does it produce?",
           "options": [
             {
-              "label": "It takes in light and produces electrical charge",
+              "label": "Receives light and produces electrical charge",
               "correct": true,
               "feedback": "Exactly. The photodiode converts light from the scintillator into charge. The charge is then read and digitized."
             },
             {
-              "label": "It takes in x-rays and produces visible light",
+              "label": "Receives x-rays and produces visible light",
               "correct": false,
               "feedback": "That's the scintillator's job. The photodiode works with the light the scintillator produces."
             },
             {
-              "label": "It takes in electrical charge and produces digital values",
+              "label": "Receives electrical charge and produces digital values",
               "correct": false,
               "feedback": "The readout electronics digitize the charge after it leaves the photodiode."
             },
             {
-              "label": "It takes in digital values and produces shades of gray",
+              "label": "Receives digital values and produces shades of gray",
               "correct": false,
               "feedback": "Shades of gray appear at the display step. The photodiode works near the start of the chain."
             }
@@ -625,19 +625,19 @@
           "prompt": "Match each setup to its pixel size in this simplified square grid.",
           "pairs": [
             {
-              "left": "20 cm field, 500-pixel matrix",
+              "left": "20 cm field, 500 × 500 matrix",
               "right": "0.4 mm per pixel"
             },
             {
-              "left": "20 cm field, 1,000-pixel matrix",
+              "left": "20 cm field, 1,000 × 1,000 matrix",
               "right": "0.2 mm per pixel"
             },
             {
-              "left": "20 cm field, 2,000-pixel matrix",
+              "left": "20 cm field, 2,000 × 2,000 matrix",
               "right": "0.1 mm per pixel"
             },
             {
-              "left": "30 cm field, 1,000-pixel matrix",
+              "left": "30 cm field, 1,000 × 1,000 matrix",
               "right": "0.3 mm per pixel"
             }
           ],
@@ -670,7 +670,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "Caio shows two images of the same test object. Image A uses a small image receptor and has 0.1 mm pixels. Image B uses a large receptor and has 0.18 mm pixels. Duda thinks the larger image has better resolution.",
+          "context": "Caio shows two images of the same test object, described on a lab data sheet. Image A uses a small image receptor and has 0.1 mm pixels. Image B uses a large receptor and has 0.18 mm pixels. Duda thinks the larger image has better resolution.",
           "prompt": "Which statement is supported by the data sheet?",
           "options": [
             {
@@ -927,7 +927,7 @@
               "feedback": "Reducing mAs lowers both primary and scatter radiation proportionally. It changes the photon count and with it the noise."
             }
           ],
-          "help": "The mAs affects the number of photons. Which property depends on how many reach the detector?",
+          "help": "The mAs controls the number of photons. Which property depends on how many reach the detector?",
           "sourceIds": [
             "upstate-mas",
             "upstate-exposure-issues"
@@ -1141,7 +1141,7 @@
               {
                 "label": "Contrast between bone and soft tissue doubles",
                 "correct": false,
-                "feedback": "Twice as many photons doesn't double the brightness difference between tissues. It changes how much random variation you see."
+                "feedback": "Doubling the number of photons doesn't double the brightness difference between tissues. It changes how much random variation you see."
               },
               {
                 "label": "The pixels get smaller",
@@ -1173,7 +1173,7 @@
       "competency": "Separar dado adquirido de apar\u00eancia exibida.",
       "minutes": 6,
       "scene": {
-        "setting": "Display workstation in the teaching lab",
+        "setting": "Viewing workstation in the teaching lab",
         "lines": [
           {
             "speaker": "duda",
@@ -1319,7 +1319,7 @@
               "feedback": "Describe the area where information appears to be missing so the team knows what the image can and cannot show."
             },
             {
-              "label": "Pause, describe the area, and call your supervisor",
+              "label": "Pause, describe the area, and call her supervisor",
               "correct": true,
               "feedback": "Exactly. An area where no window setting reveals detail suggests saturation. Describe what you see and let the team decide what to do."
             }
@@ -1334,7 +1334,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "Caio processes one acquisition of a practice hand with two protocols. First he selects “Hand,” then deliberately selects “Chest.” The bones stand out less in the second version. There was only one exposure.",
+          "context": "Caio processes one acquisition of a hand phantom with two protocols. First he selects “Hand,” then deliberately selects “Chest.” The bones stand out less in the second version. There was only one exposure.",
           "prompt": "What changed between the two versions?",
           "options": [
             {
@@ -1626,7 +1626,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different birthday. No exposure has been made. A classmate suggests editing the name afterward.",
+          "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different date of birth. No exposure has been made. A classmate suggests editing the name afterward.",
           "prompt": "What should Duda do?",
           "options": [
             {
@@ -1666,7 +1666,7 @@
             {
               "label": "Repeat the exposure because it's faster than searching",
               "correct": false,
-              "feedback": "That means exposing again when the issue might be a missing search result. Look for the existing file first."
+              "feedback": "That means exposing again when the only problem may be finding the file. Look for the existing file first."
             },
             {
               "label": "Reprocess another image of the same mannequin",
@@ -1718,7 +1718,7 @@
               "feedback": "Window settings are display adjustments. They don't define a series."
             },
             {
-              "label": "One study, the same equipment and modality",
+              "label": "The same study, equipment, and modality",
               "correct": true,
               "feedback": "Exactly. A series groups images of one study made on the same equipment with the same modality."
             }
@@ -1791,7 +1791,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A classmate wants to know which exposure settings were used for a test image from a direct digital system. Its appearance doesn't help. Where should they look first?",
+            "prompt": "A classmate wants to know which exposure settings were used for a test image from a digital radiography (DR) system. Its appearance doesn't help. Where should they look first?",
             "options": [
               {
                 "label": "At the overall brightness of the image",
@@ -1806,7 +1806,7 @@
               {
                 "label": "In the image's DICOM header",
                 "correct": true,
-                "feedback": "Exactly. In direct digital systems, exposure parameters are usually recorded in the DICOM header."
+                "feedback": "Exactly. In DR systems, exposure parameters are usually recorded in the DICOM header."
               },
               {
                 "label": "In the name of the folder on the computer",
@@ -1837,7 +1837,7 @@
         "lines": [
           {
             "speaker": "caio",
-            "text": "Time to play detective. Four practice images have problems. We're here to figure out when the problem started."
+            "text": "Time to play detective. Four practice images have problems. We're not looking for someone to blame. We're finding the stage where each problem appeared."
           },
           {
             "speaker": "duda",
@@ -1949,7 +1949,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Three images of the abdominal phantom look smooth. In this system, the exposure index rises as more radiation reaches the detector. All three readings are well above the exam target. A classmate says, “They look great. Keep the same settings.”",
+          "context": "Three images of the abdominal phantom look smooth. In this system, the exposure index rises as more radiation reaches the detector. Duda notices that all three readings are well above the exam target. A classmate says, “They look great. Keep the same settings.”",
           "prompt": "What should Duda do before the next image?",
           "options": [
             {

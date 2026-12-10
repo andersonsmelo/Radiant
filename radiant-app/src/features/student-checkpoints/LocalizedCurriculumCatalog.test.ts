@@ -165,6 +165,7 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
             'm10', 'm11', 'm12', 'm13', 'm14', 'm15', 'm16',
         ].map(unit => [unit, 6] as const),
         ['s-ir', 8], ['s-md', 8], ['s-mn', 8], ['s-od', 7],
+        ['s-rm', 8], ['s-rt', 8], ['s-tc', 8], ['s-us', 6],
     ] as const)(
         'carrega as aulas da %s (%i) em en-US com os mesmos IDs de pt-BR', (unit, lessonCount) => {
             const pt = getProductionCurriculumCatalog('pt-BR');

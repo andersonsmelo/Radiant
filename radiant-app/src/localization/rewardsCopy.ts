@@ -49,7 +49,7 @@ export const rewardsEnUS: Record<keyof typeof rewardsPtBR, string> = {
   rewardCollectNext: 'Claim next milestone',
   rewardLoadError: 'Could not load this milestone.',
   rewardCollectError: 'Could not record this milestone right now.',
-  rewardRetry: 'Try again',
+  rewardRetry: 'Try Again',
   rewardCompletedOptionalPhrase: 'Milestone unlocked! Your record is saved on your path.',
   rewardCompletedRequiredPhrase: 'Milestone unlocked! The next step is ready whenever you want to come back.',
   rewardPendingOptionalPhrase: 'You made it here. Claim your milestone whenever you like.',

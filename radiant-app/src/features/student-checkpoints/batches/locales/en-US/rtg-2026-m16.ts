@@ -7,14 +7,14 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m16",
   "contentVersion": "rtg-2026-m16-v1",
   "locale": "en-US",
-  "materialSha256": "df4ca150bd1ee3150823bd0a18d491d72767551799da0ba369d1d0092e8a91b5",
+  "materialSha256": "e1bde67f937d20d8766d25e4ccc8b9ce3bf087478c01ba2b04c84a6682d8420c",
   "presentation": {
-    "title": "The Patient's Condition During Image Acquisition",
+    "title": "Patient Condition During Acquisition",
     "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
-    "unitTitle": "The Patient's Condition During Image Acquisition",
+    "unitTitle": "Patient Condition During Acquisition",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit The Patient's Condition During Image Acquisition."
+      "description": "You completed the unit Patient Condition During Acquisition."
     }
   },
   "activities": {
@@ -533,7 +533,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m16:aula-03:i5": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: Ms. Marta can sit but can't stand. The facility's protocol allows a seated position. What do you do?",
-        "help": "Where do you record the position you used?",
+        "help": "Should the position you used stay only in your memory?",
         "feedback": {
           "correct": "Right. Explain and use the permitted position, then document it.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -820,10 +820,10 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m16:aula-05:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Categorize: Match each measure to the type of precautions that calls for it.",
-        "help": "Touch, droplets, or air: which protective equipment fits?",
+        "help": "Touch, droplets, or air: which protective measure fits?",
         "feedback": {
-          "correct": "You matched the protective equipment to the corresponding precautions.",
-          "incorrect": "Think about how it spreads: by touch, by droplets, or through the air. Each route calls for different protective equipment."
+          "correct": "You matched each protective measure to the corresponding precautions.",
+          "incorrect": "Think about how it spreads: by touch, by droplets, or through the air. Each route calls for different protective measures."
         },
         "prompt": "Match each measure to the type of precautions that calls for it.",
         "categories": {
@@ -1040,7 +1040,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "True. Leave casts and splints in place unless the team directs otherwise. Follow the protocol for technique adjustments."
           },
           "statement:rtg-2026:m16:aula-06:i3:3": {
-            "text": "Your role includes identifying the cause of a difference seen on the image.",
+            "text": "Your role includes interpreting or diagnosing what a different-looking image shows.",
             "explanation": "False. The radiologist interprets the image. You describe what you observed."
           }
         }
@@ -1182,7 +1182,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m16:aula-03:c1:a": "Lower the patient very slowly to help them get used to it.",
         "option:rtg-2026:m16:aula-03:c1:b": "Choose the position that looks most like the one in the textbook.",
-        "option:rtg-2026:m16:aula-03:c1:c": "Ask where they breathe most easily and check the protocol.",
+        "option:rtg-2026:m16:aula-03:c1:c": "Ask which position makes breathing easiest and check the protocol.",
         "option:rtg-2026:m16:aula-03:c1:d": "Wait for the patient to feel better before telling the team."
       },
       "feedback": {
@@ -1299,15 +1299,15 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A CT order lists \"abdominal pain for two days.\" The patient asks you to tell her what's wrong. How do you respond?",
+        "prompt": "A CT order lists \"abdominal pain for two days.\" The patient asks you to tell them what's wrong. How do you respond?",
         "options": {
-          "option:rtg-2026:m16:aula-01:rt:a": "Tell her it's probably something minor.",
-          "option:rtg-2026:m16:aula-01:rt:b": "Acknowledge her concern and refer her to her doctor.",
+          "option:rtg-2026:m16:aula-01:rt:a": "Tell the patient it's probably something minor.",
+          "option:rtg-2026:m16:aula-01:rt:b": "Acknowledge their concern and refer them to their doctor.",
           "option:rtg-2026:m16:aula-01:rt:c": "Suggest substituting a different exam for the CT.",
-          "option:rtg-2026:m16:aula-01:rt:d": "Say you can't tell her anything and turn away."
+          "option:rtg-2026:m16:aula-01:rt:d": "Say you can't tell the patient anything and turn away."
         },
         "feedback": {
-          "correct": "Right. Acknowledge her concern and refer the conversation to the clinician responsible.",
+          "correct": "Right. Acknowledge their concern and refer the conversation to the clinician responsible.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

@@ -7,10 +7,10 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m06",
   "contentVersion": "rtg-2026-m06-v1",
   "locale": "en-US",
-  "materialSha256": "40a0c86efa4927c4646529e8ab9d47ceaeb8b7324691b4742101108c646ce17d",
+  "materialSha256": "f422eb633bfb818cfe4625c1e0b28b01b5e36dc2b56dc52b769a2dfc2559e674",
   "presentation": {
     "title": "Geometry, Technique, and Image Quality",
-    "description": "Follow the image from setup to review. See how distance, alignment, exposure, field size, and motion affect image quality and when to pause and call the team.",
+    "description": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team.",
     "unitTitle": "Geometry, Technique, and Image Quality",
     "reward": {
       "title": "Unit complete",
@@ -41,11 +41,11 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-01:conceito": {
         "kind": "presentation",
         "title": "How the beam spreads",
-        "body": "The x-ray beam spreads from a small area in the tube called the focal spot. This divergence magnifies the object. Increasing the object-to-image-receptor distance (OID) increases magnification. Increasing the source-to-image-receptor distance (SID) reduces magnification if the object stays put. A smaller focal spot helps show fine detail. For a point source, beam intensity falls with the square of the distance. Use this simplified model to compare setups. Follow the exam protocol for technique and patient dose decisions.",
+        "body": "The x-ray beam spreads from a small area in the tube called the focal spot. This divergence magnifies the object. Increasing the object-to-image-receptor distance (OID) increases magnification. Increasing the source-to-image-receptor distance (SID) reduces magnification if the object stays put. A smaller focal spot helps show fine detail. For a point source, beam intensity follows the inverse-square law: it falls with the square of the distance. Use this simplified model to compare setups. Follow the exam protocol for technique and patient dose decisions.",
         "keyPoints": [
           "Move the object farther from the detector and its image grows.",
           "Move the source farther from the detector and magnification decreases.",
-          "For a point source, intensity follows the inverse square law."
+          "For a point source, intensity follows the inverse-square law."
         ]
       },
       "interaction:rtg-2026:m06:aula-01:i1": {
@@ -109,7 +109,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Matching: Match each change to its effect in this simplified point-source model.",
         "help": "Does each change affect size, edge sharpness, or how much radiation arrives?",
         "feedback": {
-          "correct": "Distances affect size, the focal spot affects sharpness, and intensity follows the inverse square law.",
+          "correct": "Distances affect size, the focal spot affects sharpness, and intensity follows the inverse-square law.",
           "incorrect": "Check which effects concern size, sharpness, or intensity. Both distances affect magnification."
         },
         "prompt": "Match each change to its effect in this simplified point-source model.",
@@ -157,7 +157,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m06:aula-01:i4:d": {
             "label": "It doubles because magnification decreased",
-            "explanation": "Magnification and intensity change in different ways. Check what the inverse square law says about distance."
+            "explanation": "Magnification and intensity change in different ways. Check what the inverse-square law says about distance."
           }
         }
       },
@@ -192,7 +192,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-01:fecho": {
         "kind": "presentation",
         "title": "Check geometry before exposure",
-        "body": "You can now predict how moving the source, object, or detector affects projection size and beam intensity. You can also explain why a smaller focal spot sharpens edges. Use these relationships to compare setups and the facility's protocol to choose technique.",
+        "body": "You can now predict how moving the source, object, or detector affects projection size and beam intensity. You can also explain why a smaller focal spot sharpens edges. Use these relationships to compare setups, and follow the facility's protocol to choose technique.",
         "dialogue": {
           "lines": [
             {
@@ -225,7 +225,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-02:conceito": {
         "kind": "presentation",
         "title": "Parallel and perpendicular",
-        "body": "Distortion misrepresents an object's size or shape. Magnification is the size distortion from the last lesson. Shape distortion comes from alignment. In the reference setup, the object is parallel to the detector and the central ray is perpendicular to both. Tilt the object while keeping the ray perpendicular to the detector, and the projection foreshortens. Angle the tube so the ray is perpendicular to the tilted object, and the projection tends to elongate. Distortion also increases at the beam edges, where rays arrive at steeper angles. Use these simplified models to compare geometry. Follow the protocol for technique.",
+        "body": "Distortion misrepresents an object's size or shape. Magnification is the size distortion from the last lesson. Shape distortion comes from misalignment. In the reference setup, the object is parallel to the detector and the central ray is perpendicular to both. Tilt the object while keeping the ray perpendicular to the detector, and the projection foreshortens. Angle the tube so the ray is perpendicular to the tilted object while the detector stays in place, and the projection tends to elongate. Distortion also increases at the beam edges, where rays arrive at more oblique angles. Use these simplified models to compare geometry. Follow the protocol for technique.",
         "keyPoints": [
           "Reference setup: object parallel to the detector and central ray perpendicular to both.",
           "Tilted object and an unangled beam: foreshortening.",
@@ -350,14 +350,14 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Multiple choice: Two identical spheres are projected, one at the center of the beam and one near the edge of the field. What happens to the sphere at the edge?",
         "help": "Compare the direction of a ray through the center with one near the edge.",
         "feedback": {
-          "correct": "Rays near the edge arrive at steeper angles, so they distort the shape more than rays at the center.",
+          "correct": "Rays near the edge arrive at more oblique angles, so they distort the shape more than rays at the center.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Two identical spheres are projected, one at the center of the beam and one near the edge of the field. What happens to the sphere at the edge?",
         "options": {
           "option:rtg-2026:m06:aula-02:i5:a": {
             "label": "Its projected shape tends to distort",
-            "explanation": "Rays near the edge arrive at steeper angles, so they distort the shape more than rays at the center."
+            "explanation": "Rays near the edge arrive at more oblique angles, so they distort the shape more than rays at the center."
           },
           "option:rtg-2026:m06:aula-02:i5:b": {
             "label": "Nothing changes because the spheres are identical",
@@ -409,7 +409,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-03:conceito": {
         "kind": "presentation",
         "title": "What the controls change",
-        "body": "Peak tube voltage (kVp) affects beam energy. Higher kVp increases penetration and generally decreases contrast. The tube current-time product (mAs) affects how much radiation is produced. With too little mAs, noise makes the image look grainy. Processing adjusts brightness, so a digital image can look excellent even with excess exposure. Check the equipment's exposure index and follow the facility's technique chart. Lowering kVp can require more mAs to maintain detector signal. The simulator illustrates trends. Use the facility's protocol for technique and dose decisions.",
+        "body": "Kilovoltage peak (kVp) affects beam energy. Higher kVp increases penetration and generally decreases contrast. The tube current-time product (mAs) affects how much radiation is produced. With too little mAs, noise makes the image look grainy. Processing adjusts brightness, so a digital image can look excellent even with excess exposure. Check the equipment's exposure index and follow the facility's technique chart. Lowering kVp can require more mAs to maintain detector signal. The simulator illustrates trends. Use the facility's protocol for technique and dose decisions.",
         "keyPoints": [
           "kVp affects beam energy, penetration, and contrast.",
           "mAs affects the amount of radiation and image noise.",
@@ -427,7 +427,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In the last unit, you distinguished contrast, noise, and resolution. Which one describes the speckled look of a grainy image?",
         "options": {
           "option:rtg-2026:m06:aula-03:i1:a": {
-            "label": "Contrast, which tells adjacent shades apart",
+            "label": "Contrast, which is how adjacent shades differ",
             "explanation": "Contrast describes differences between tones. Speckling comes from random variation."
           },
           "option:rtg-2026:m06:aula-03:i1:b": {
@@ -483,15 +483,15 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Match each simulator change to its expected effect.",
         "pairs": {
           "pair:rtg-2026:m06:aula-03:i3:1": {
-            "left": "Increase the kVp",
+            "left": "Increase kVp",
             "right": "Greater penetration and generally lower contrast"
           },
           "pair:rtg-2026:m06:aula-03:i3:2": {
-            "left": "Increase the mAs",
+            "left": "Increase mAs",
             "right": "More radiation reaches the detector and noise decreases"
           },
           "pair:rtg-2026:m06:aula-03:i3:3": {
-            "left": "Reduce the mAs substantially",
+            "left": "Reduce mAs substantially",
             "right": "Grainier image"
           },
           "pair:rtg-2026:m06:aula-03:i3:4": {
@@ -559,7 +559,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m06:aula-03:fecho": {
         "kind": "presentation",
-        "title": "Use the trends to read the image",
+        "title": "Trends, not a recipe",
         "body": "You can now predict how kVp and mAs affect penetration, contrast, and noise. A good-looking digital image can hide excess exposure. Use the simulator to see trends and the facility's technique chart to select factors for an exam.",
         "dialogue": {
           "lines": [
@@ -767,7 +767,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-05:conceito": {
         "kind": "presentation",
         "title": "Find the cause before repeating",
-        "body": "Patient motion during exposure blurs edges. Clear instructions, comfortable support, and a short exposure time within protocol can help. If the patient is coughing, wait until it passes. Digital images are easy to delete and repeat, so an unrecorded repeat can go unnoticed. Each repeat adds an exposure. The facility reviews rejected images to find causes and improve technique and training. In this simulation, describe the blur, identify its likely cause, and tell your supervisor. The team decides whether to repeat.",
+        "body": "Patient motion during exposure blurs edges. Clear instructions, comfortable support, and a short exposure time within protocol can help. If the patient is coughing, wait for the cough to pass. Digital images are easy to delete and repeat, so an unrecorded repeat can go unnoticed. Each repeat adds an exposure. The facility reviews rejected images to find causes and improve technique and training. In this simulation, describe the blur, identify its likely cause, and tell your supervisor. The team decides whether to repeat.",
         "keyPoints": [
           "Motion during exposure blurs edges.",
           "Prevent motion with clear instructions, support, and a short exposure time within protocol.",
@@ -842,7 +842,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
             "right": "Ask your supervisor to review the technique"
           },
           "pair:rtg-2026:m06:aula-05:i3:4": {
-            "left": "The patient coughs as you make the exposure",
+            "left": "The patient starts coughing just before the exposure",
             "right": "Wait for the cough to pass and agree on when to start"
           }
         }
@@ -941,11 +941,11 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m06:aula-06:conceito": {
         "kind": "presentation",
         "title": "Check criteria one at a time",
-        "body": "Technical review uses specific criteria. Clinical interpretation is a separate task. For this lesson, start with identification and the side marker. Check whether the collimated field covers all the requested anatomy. Then look at alignment and distortion, sharpness, noise, and artifacts. Finally, compare the exposure index with the protocol's range. Processing can't restore information from a saturated area. If a criterion fails, name it and describe what you see to your supervisor. The team follows the facility's protocol to decide whether to accept it with limitations or repeat. Leave the record unchanged until the team reviews it.",
+        "body": "Technical review uses specific criteria. Clinical interpretation is a separate task. For this lesson, start with identification and the side marker. Check whether the collimated field covers all the requested anatomy. Next, check alignment and distortion. Then check sharpness, noise, and artifacts. Finally, compare the exposure index with the protocol's range. Processing can't restore information from a saturated area. If a criterion fails, name it and describe what you see to your supervisor. The team follows the facility's protocol to decide whether to accept it with limitations or repeat. Leave the record unchanged until the team reviews it.",
         "keyPoints": [
           "Name the criterion and describe what you see.",
           "Assess technical image quality. Leave diagnosis to the appropriate provider.",
-          "Report any unmet criterion to your supervisor before changing the record."
+          "Report any unmet criterion to your supervisor instead of changing the record on your own."
         ]
       },
       "interaction:rtg-2026:m06:aula-06:i1": {
@@ -963,7 +963,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Deleting it hides the repeat from the facility's review."
           },
           "option:rtg-2026:m06:aula-06:i1:b": {
-            "label": "Increase the mAs to be safe",
+            "label": "Increase mAs to be safe",
             "explanation": "More mAs increases exposure. It doesn't address motion."
           },
           "option:rtg-2026:m06:aula-06:i1:c": {
@@ -1097,7 +1097,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m06:aula-01:c1": {
       "prompt": "The source moves farther from the detector. The object stays the same distance from the detector. What happens to magnification?",
       "options": {
-        "option:rtg-2026:m06:aula-01:c1:a": "It decreases as the beam diverges less",
+        "option:rtg-2026:m06:aula-01:c1:a": "It decreases because the beam diverges less at the object",
         "option:rtg-2026:m06:aula-01:c1:b": "It increases because the beam has farther to spread",
         "option:rtg-2026:m06:aula-01:c1:c": "It stays the same because only the object matters",
         "option:rtg-2026:m06:aula-01:c1:d": "It doubles as the source moves farther away"
@@ -1289,7 +1289,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m06:aula-02:rg:a": "The object will appear much longer",
           "option:rtg-2026:m06:aula-02:rg:b": "The object will appear much shorter",
           "option:rtg-2026:m06:aula-02:rg:c": "The object will appear reversed left to right",
-          "option:rtg-2026:m06:aula-02:rg:d": "A shape close to the object's"
+          "option:rtg-2026:m06:aula-02:rg:d": "The object will appear close to its actual shape"
         },
         "feedback": {
           "correct": "A parallel object and perpendicular beam best preserve the object's shape in this model.",

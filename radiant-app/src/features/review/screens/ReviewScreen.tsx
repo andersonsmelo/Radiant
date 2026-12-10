@@ -19,7 +19,7 @@ import { shownStreakDays, type GamificationSnapshot } from '../../../types/gamif
 import { duration, useFadeInUp } from '../../../ui/motion';
 import { galaxyColors } from '../../../ui/theme';
 import { layout, radius, space, typography } from '../../../ui/styles';
-import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
+import { copyFor, type AppLocale } from '../../../localization/catalog';
 import { useCopy, useLocale } from '../../../localization/localization';
 import { formatCount, isSingularCount } from '../../../localization/formats';
 import { PushOptInCard } from '../../push/components/PushOptInCard';
@@ -104,10 +104,8 @@ export default function ReviewScreen({ resumeCheckpointId, resumeCursorId }: Rev
     origin: originSummary,
     time: t(isSingularCount(minutes, locale) ? 'reviewMinuteOne' : 'reviewMinuteMany', { count: formatCount(minutes, locale) }),
   });
-  const pt = copyFor(defaultLocale);
-  const localizedError = !persistenceError || locale === defaultLocale ? persistenceError
-    : t(persistenceError === pt('reviewLoadFailure') ? 'reviewLoadFailure'
-      : persistenceError === pt('reviewFinishFailure') ? 'reviewFinishFailure' : 'reviewSaveFailure');
+  // useReview já entrega a mensagem no idioma ativo.
+  const localizedError = persistenceError;
   const retryRef = useRef(retrySubmission);
   retryRef.current = retrySubmission;
   useEffect(() => {

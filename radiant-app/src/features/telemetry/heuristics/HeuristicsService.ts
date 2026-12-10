@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { TelemetryService } from '../TelemetryService';
 import { HEURISTICS_CONSTANTS as C } from './heuristics.constants';
 import type { HeuristicAlert, HeuristicsStore } from './heuristics.types';
+import { activeCopy } from '../../../localization/activeLocale';
 
 class HeuristicsServiceImpl {
     private memCache: HeuristicsStore | null = null;
@@ -84,7 +85,7 @@ class HeuristicsServiceImpl {
                 id: 'H3',
                 level: 'critical',
                 mascotState: 'thinking',
-                message: 'Vamos retomar com algo rápido?',
+                message: activeCopy()('heuristicHabitBreak'),
                 suggestedAction: 'continue_learning', // or start_review based on implementation preference
                 createdAt: Date.now(),
                 context: { hoursAbsent: hoursAbsentBeforeSession.toFixed(1) }
@@ -97,7 +98,7 @@ class HeuristicsServiceImpl {
                 id: 'H1',
                 level: 'critical',
                 mascotState: 'oops',
-                message: 'Que tal uma revisão rápida hoje? Prometo que é curta.',
+                message: activeCopy()('heuristicQuickReview'),
                 suggestedAction: 'start_review',
                 createdAt: Date.now(),
                 context: { reviewRatio: reviewRatio.toFixed(2) }
@@ -110,7 +111,7 @@ class HeuristicsServiceImpl {
                 id: 'H2',
                 level: 'warning',
                 mascotState: 'thinking',
-                message: 'Sua revisão está ficando longa. Vamos fazer uma versão rápida hoje?',
+                message: activeCopy()('heuristicLongReview'),
                 suggestedAction: 'start_review_quick',
                 createdAt: Date.now(),
                 context: { avgDuration: Math.round(avgReviewDuration / 1000) }
@@ -123,7 +124,7 @@ class HeuristicsServiceImpl {
                 id: 'H4',
                 level: 'warning',
                 mascotState: 'thinking',
-                message: 'Só 1 passo hoje já conta. Quer bater a meta rapidinho?',
+                message: activeCopy()('heuristicOneStep'),
                 suggestedAction: 'continue_learning',
                 createdAt: Date.now(),
                 context: { consistency: goalConsistency.toFixed(2) }
@@ -141,7 +142,7 @@ class HeuristicsServiceImpl {
                 id: 'H5',
                 level: 'info',
                 mascotState: 'happy',
-                message: 'Seu ritmo está excelente. Continue assim.',
+                message: activeCopy()('heuristicGreatPace'),
                 suggestedAction: 'none',
                 createdAt: Date.now(),
                 context: { ratio: learnReviewRatio.toFixed(2), consistency: goalConsistency.toFixed(2) }

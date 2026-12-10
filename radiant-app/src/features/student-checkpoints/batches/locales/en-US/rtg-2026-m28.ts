@@ -7,10 +7,10 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m28",
   "contentVersion": "rtg-2026-m28-v1",
   "locale": "en-US",
-  "materialSha256": "b03a907ab23cbbe2b39a35dca90e35d070392b8ca7cf5d73a1a1ab02ba634b20",
+  "materialSha256": "98931b4a1ae99828a4a2491c70d4c523522a5923ca94bad7a8a2da826bc9bcbd",
   "presentation": {
     "title": "Cross-Sectional Anatomy II: Body and Spine",
-    "description": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting.",
+    "description": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting.",
     "unitTitle": "Cross-Sectional Anatomy II: Body and Spine",
     "reward": {
       "title": "Unit complete",
@@ -393,7 +393,7 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m28:aula-03:conceito": {
         "kind": "presentation",
         "title": "Using the trachea as a landmark",
-        "body": "On a real axial CT slice of the neck, viewed from the feet, the air-filled trachea sits anteriorly at the midline. The thyroid wraps around it like a butterfly: this slice shows both lobes, one on each side, while the isthmus connecting them in front sits at another neck level. The esophagus lies discreetly behind the trachea. On each side, the carotid artery and internal jugular vein run together. Posteriorly sit the vertebra and its spinal canal. Here, the artery is a smaller circle and the vein is a larger oval.",
+        "body": "On a real axial CT slice of the neck, viewed from the feet, the air-filled trachea sits anteriorly at the midline. The thyroid wraps around it like a butterfly: this slice shows both lobes, one on each side, while the isthmus connecting them in front sits at another neck level. The esophagus lies discreetly behind the trachea. On each side, the carotid artery and internal jugular vein run together. Posteriorly sit the vertebra and, inside its spinal canal, the spinal cord. Here, the artery is a smaller circle and the vein is a larger oval.",
         "keyPoints": [
           "Trachea at center; thyroid around it, esophagus behind.",
           "Carotid artery and internal jugular vein run together on each side.",
@@ -613,7 +613,7 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Label the image: Label four parts of the lumbar spine on this sagittal slice by tapping the tag and the marker.",
         "help": "Look at the stack from the side: large blocks, blue cushions between them, and the cyan path behind.",
         "feedback": {
-          "correct": "Nice work: you located each part of the spine on the side slice.",
+          "correct": "Nice work: you located each part of the spine on the sagittal slice.",
           "incorrect": "At least one tag is off: check what forms the stack, what sits between the blocks, and what runs behind."
         },
         "prompt": "Label four parts of the lumbar spine on this sagittal slice by tapping the tag and the marker.",
@@ -791,12 +791,12 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-05:i2:b": {
             "label": "Image B",
             "explanation": "The reference archive classifies this scan as axial: the torso forms an oval, with the lungs as two dark areas and the spine at the back.",
-            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark fields flank a bright central mass, and there is a letter P in the lower left corner. There are no other text markers."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark areas flank a bright central region, and there is a letter P in the lower left corner. There are no other text markers."
           },
           "option:rtg-2026:m28:aula-05:i2:c": {
             "label": "Image C",
             "explanation": "The reference archive classifies this scan as coronal: the body is seen from the front in a tall image, with the spine centered and similar sides.",
-            "imageAlt": "Grayscale CT image on a black background. The trunk is seen from the front, from the base of the chest to the hips, with the bright spine in the center. There are no text markers."
+            "imageAlt": "Grayscale CT image on a black background, in portrait format. A bright vertical column runs down the center of the torso between softer gray structures. There are no text markers."
           }
         }
       },
@@ -874,7 +874,7 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-05:i5:b": {
             "label": "Image E",
             "explanation": "Right. The reference archive classifies this scan as coronal: the body is seen from the front, with a centered vertical spine and similar sides.",
-            "imageAlt": "Grayscale CT image on a black background. The trunk is seen from the front, from the base of the chest to the hips, with the bright spine in the center. There are no text markers."
+            "imageAlt": "Grayscale CT image on a black background, in portrait format. A bright vertical column runs down the center of the torso between softer gray structures. There are no text markers."
           }
         }
       },
@@ -967,7 +967,7 @@ export const RTG_2026_M28_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m28:aula-06:i2:b": {
             "label": "Image B",
             "explanation": "Right: the two dark lung areas are much larger, meaning this slice is farther above the diaphragm and higher in the body.",
-            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark fields flank a bright central mass, and there is a letter P in the lower left corner. There are no other text markers."
+            "imageAlt": "Grayscale CT image on a black background, in landscape format. Two large dark areas flank a bright central region, and there is a letter P in the lower left corner. There are no other text markers."
           }
         }
       },

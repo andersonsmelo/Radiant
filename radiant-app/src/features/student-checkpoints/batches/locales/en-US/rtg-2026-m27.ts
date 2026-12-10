@@ -7,10 +7,10 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m27",
   "contentVersion": "rtg-2026-m27-v1",
   "locale": "en-US",
-  "materialSha256": "be05d31b1754e6ef82b292f25a37ef584bd7f37f0bed5e542f21daeccc15b543",
+  "materialSha256": "232d97cecb2dc3b17ad74f013a5ffe8cb2041893cd6f182de0539266cd1534c7",
   "presentation": {
     "title": "Pediatric, Older Adult, and Pregnant Patients",
-    "description": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients.",
+    "description": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved.",
     "unitTitle": "Pediatric, Older Adult, and Pregnant Patients",
     "reward": {
       "title": "Unit complete",
@@ -21,8 +21,8 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:m27:aula-01": {
       "step:rtg-2026:m27:aula-01:abertura": {
         "kind": "presentation",
-        "title": "Talking with Children and Caregivers",
-        "body": "Today you will learn to match your explanation to a child's age and align with the team on the caregiver's role.",
+        "title": "Talking with Children and Companions",
+        "body": "Today you will learn to match your explanation to a child's age and align with the team on the parent or guardian's role.",
         "dialogue": {
           "setting": "Simulated radiography room",
           "lines": [
@@ -47,7 +47,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "title": "Every age needs its own conversation",
         "body": "How you speak changes with age. With an infant, talk mainly to the parent or guardian and explain each step. Toddlers understand simple, concrete sentences; avoid yes-or-no questions that invite refusal. With preschoolers, turning the exam into a game helps, as long as your explanation stays honest. Adolescents hear the explanation directly and decide whether they want a parent or guardian nearby. The facility and the team decide who stays in the room during exposure: that person wears protection and stays out of the beam.",
         "keyPoints": [
-          "Age guides your words: speak to the caregiver for an infant, and directly to an adolescent.",
+          "Age guides your words: speak to the parent or guardian for an infant, and directly to an adolescent.",
           "Toddlers: use simple, concrete sentences without yes-or-no questions.",
           "Who stays in the room: the team decides, with protection and out of the beam."
         ]
@@ -85,7 +85,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Matching: Match each age group to the communication approach taught in this lesson.",
         "help": "Ask who understands the explanation at each age.",
         "feedback": {
-          "correct": "Each age calls for its own approach: from infants, who rely on their caregiver, to adolescents, who hear the explanation directly.",
+          "correct": "Each age calls for its own approach: from infants, who rely on their parent or guardian, to adolescents, who hear the explanation directly.",
           "incorrect": "Reread the concept: infants rely on the parent or guardian, adolescents hear the explanation directly, and toddlers need simple sentences."
         },
         "prompt": "Match each age group to the communication approach taught in this lesson.",
@@ -104,7 +104,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m27:aula-01:i2:4": {
             "left": "Adolescent",
-            "right": "Explain directly to them and ask if they want a caregiver nearby"
+            "right": "Explain directly to them and ask if they want a parent or guardian nearby"
           }
         }
       },
@@ -118,7 +118,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Before exposure, one person in this scene means you need to alert the team. Tap them.",
         "regions": {
-          "region:rtg-2026:m27:aula-01:i3:1": "Caregiver at the head of the table",
+          "region:rtg-2026:m27:aula-01:i3:1": "Companion at the head of the table",
           "region:rtg-2026:m27:aula-01:i3:2": "Strap across the legs",
           "region:rtg-2026:m27:aula-01:i3:3": "Person near the foot of the table",
           "region:rtg-2026:m27:aula-01:i3:4": "Light field"
@@ -194,7 +194,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "help": "Think about who understands the explanation and who hears the question.",
         "feedback": {
           "correct": "You separated phrasing that invites refusal from honest explanations tailored to each age.",
-          "incorrect": "Reread the concept: simple, honest phrases for young children, caregiver-centered steps for infants, and direct talk for adolescents."
+          "incorrect": "Reread the concept: simple, honest phrases for young children, parent-or-guardian-centered steps for infants, and direct talk for adolescents."
         },
         "prompt": "Judge each statement about talking with children of different ages.",
         "statements": {
@@ -203,8 +203,8 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Yes-or-no questions invite refusal; instead, tell them in a simple sentence what will happen."
           },
           "statement:rtg-2026:m27:aula-01:i5:2": {
-            "text": "With an adolescent, direct your explanation to them, not only to the caregiver.",
-            "explanation": "True: the adolescent is the patient, hears the explanation directly, and says whether they want a caregiver nearby."
+            "text": "With an adolescent, direct your explanation to them, not only to the parent or guardian.",
+            "explanation": "True: the adolescent is the patient, hears the explanation directly, and says whether they want a parent or guardian nearby."
           },
           "statement:rtg-2026:m27:aula-01:i5:3": {
             "text": "With an infant, you talk mainly to the parent or guardian, step by step.",
@@ -277,8 +277,8 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Yes-or-no questions invite refusal; a toddler needs a simple, concrete sentence."
           },
           "option:rtg-2026:m27:aula-02:i1:b": {
-            "label": "A long explanation directed only to the caregiver",
-            "explanation": "The caregiver is involved, yet toddlers also hear simple sentences directed to them."
+            "label": "A long explanation directed only to the parent or guardian",
+            "explanation": "The parent or guardian is involved, yet toddlers also hear simple sentences directed to them."
           },
           "option:rtg-2026:m27:aula-02:i1:c": {
             "label": "A simple sentence saying what will happen",
@@ -300,7 +300,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Tap the two aids in this scene that help keep the child still without anyone holding them by hand.",
         "regions": {
-          "region:rtg-2026:m27:aula-02:i2:1": "Caregiver's hand",
+          "region:rtg-2026:m27:aula-02:i2:1": "Companion's hand",
           "region:rtg-2026:m27:aula-02:i2:2": "Strap across the legs",
           "region:rtg-2026:m27:aula-02:i2:3": "Light field",
           "region:rtg-2026:m27:aula-02:i2:4": "Foam support",
@@ -415,7 +415,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
               "text": "I opened the field really wide so nothing gets clipped. Isn't that safer?"
             },
             {
-              "text": "Everything inside the field outside the order gets unnecessary radiation."
+              "text": "Anything in the field beyond what the order calls for gets unnecessary radiation."
             },
             {
               "text": "Small body, small region. And who defines that region?"
@@ -474,10 +474,10 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Both children have an order for a chest radiograph. Tap the body parts caught in the beam even though the order does not include them.",
         "regions": {
-          "region:rtg-2026:m27:aula-03:i2:1": "Left child's legs",
-          "region:rtg-2026:m27:aula-03:i2:2": "Left child's head",
-          "region:rtg-2026:m27:aula-03:i2:3": "Right child's chest",
-          "region:rtg-2026:m27:aula-03:i2:4": "Right child's abdomen and pelvis"
+          "region:rtg-2026:m27:aula-03:i2:1": "Child on the left: legs",
+          "region:rtg-2026:m27:aula-03:i2:2": "Child on the left: head",
+          "region:rtg-2026:m27:aula-03:i2:3": "Child on the right: chest",
+          "region:rtg-2026:m27:aula-03:i2:4": "Child on the right: abdomen and pelvis"
         }
       },
       "interaction:rtg-2026:m27:aula-03:i3": {
@@ -1112,7 +1112,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Conversation: Lia wants to hear how you organize what you tell the team when three patients arrive at once.",
         "help": "What do you align with the team, and what do you decide on your own?",
         "feedback": {
-          "correct": "You brought the exam order and the caregiver's dizziness to the team instead of deciding alone.",
+          "correct": "You brought the order of patients and the companion's dizziness to the team instead of deciding alone.",
           "incorrect": "Reread the concept: exam priority and caregiver roles are aligned with the team, and someone who feels dizzy does not hold a child without team approval."
         },
         "prompt": "Lia wants to hear how you organize what you tell the team when three patients arrive at once.",
@@ -1126,7 +1126,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m27:aula-06:i4:1b": {
                 "label": "Ask the team about the order and what each case needs.",
-                "reply": "Good, check in with the team before starting."
+                "reply": "So you check in with the team before starting."
               },
               "option:rtg-2026:m27:aula-06:i4:1c": {
                 "label": "Handle both alone so you do not interrupt the team now.",
@@ -1238,9 +1238,9 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m27:aula-02:c2": {
       "prompt": "Which situation does immobilization never allow?",
       "options": {
-        "option:rtg-2026:m27:aula-02:c2:a": "A snug, gentle strap across the legs without squeezing",
+        "option:rtg-2026:m27:aula-02:c2:a": "A loose strap across the legs that does not squeeze",
         "option:rtg-2026:m27:aula-02:c2:b": "An approved foam support placed beside the body",
-        "option:rtg-2026:m27:aula-02:c2:c": "A protected caregiver standing beside the table, out of the beam",
+        "option:rtg-2026:m27:aula-02:c2:c": "A protected parent or guardian standing beside the table, out of the beam",
         "option:rtg-2026:m27:aula-02:c2:d": "A chest strap tight enough to shorten breathing"
       },
       "feedback": {
@@ -1265,9 +1265,9 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "What defines the region the light field should cover?",
       "options": {
         "option:rtg-2026:m27:aula-03:c2:a": "The student, by estimating on the child",
-        "option:rtg-2026:m27:aula-03:c2:b": "The caregiver who accompanies the child",
+        "option:rtg-2026:m27:aula-03:c2:b": "The parent or guardian who accompanies the child",
         "option:rtg-2026:m27:aula-03:c2:c": "The exam order and facility protocol",
-        "option:rtg-2026:m27:aula-03:c2:d": "The child, based on where it feels sore"
+        "option:rtg-2026:m27:aula-03:c2:d": "The child, based on where they feel sore"
       },
       "feedback": {
         "correct": "Yes: the exam order and facility protocol specify the region, and you collimate to match it.",

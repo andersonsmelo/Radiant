@@ -277,7 +277,7 @@
               "feedback": "That would be 5 kg, ten times as much flour. Check where the decimal point moves when you multiply by 1,000."
             }
           ],
-          "help": "Think about what the prefix kilo does with the gram.",
+          "help": "Think about what the prefix kilo does to a gram.",
           "sourceIds": [
             "bipm-si-prefixos"
           ]
@@ -311,7 +311,7 @@
           ],
           "feedbackCorrect": "Kilo and mega scale the unit up. Milli and micro scale it down. Each step from micro to milli, milli to the base unit, the base unit to kilo, and kilo to mega changes by a factor of 1,000.",
           "feedbackIncorrect": "Check the two similar symbols. Uppercase M means mega, which scales the unit up. Lowercase m means milli, which scales it down.",
-          "help": "First separate those that increase the unit from those that reduce it.",
+          "help": "First separate the prefixes that scale the unit up from those that scale it down.",
           "sourceIds": [
             "bipm-si-prefixos",
             "openstax-up1-unidades"
@@ -355,7 +355,7 @@
               "feedback": "Pausing gives the person who can confirm the measurement a chance to clarify it. Use the value after you've confirmed the unit."
             },
             {
-              "label": "Complete the spreadsheet with s, which is the base unit",
+              "label": "Fill in s on the worksheet, since it is the base unit",
               "correct": false,
               "feedback": "Filling in the unit yourself changes a classmate's record before you've verified the measurement. Ask someone who can confirm it."
             },
@@ -388,7 +388,7 @@
               "feedback": "The number alone doesn't tell you what was measured. Check whether the units describe the same physical quantity first."
             },
             {
-              "text": "Compare values of the same physical quantity.",
+              "text": "You can only compare values of the same physical quantity.",
               "correct": true,
               "feedback": "Yes. You can tell which is larger once you know both values measure the same quantity and use the same unit."
             },
@@ -412,7 +412,7 @@
         "body": "Look at the number, prefix, and unit. Convert to a common unit before comparing. If the unit is missing, pause and confirm it.",
         "line": {
           "speaker": "caio",
-          "text": "The next time someone says ‘eighty,’ you'll know what to ask. ‘Eighty what?’"
+          "text": "The next time someone says \"eighty,\" you'll know what to ask. \"Eighty what?\""
         }
       },
       "checkpoint": [
@@ -517,10 +517,10 @@
               {
                 "label": "The one at 0.5 mT is a thousand times stronger",
                 "correct": false,
-                "feedback": "A millitesla is the larger unit. The value in mT is also smaller, at 0.5. Check the conversion before deciding."
+                "feedback": "A millitesla is the larger unit, but the number 0.5 is smaller and offsets that. Check the conversion before deciding."
               },
               {
-                "label": "You can't compare mT with µT.",
+                "label": "You can't compare mT with µT",
                 "correct": false,
                 "feedback": "Both measure the same quantity in teslas. Convert them to a common unit."
               },
@@ -600,7 +600,7 @@
             {
               "label": "The point where the line ends on the paper",
               "correct": false,
-              "feedback": "The end of the line is a point among many, and we still don't know what it measures. Start with what the axes represent."
+              "feedback": "The end of the line is just one point among many, and you still don't know what it measures. Start with what the axes represent."
             }
           ],
           "help": "Think about what was missing from the number 80 on Duda's worksheet.",
@@ -700,9 +700,9 @@
               "feedback": "One-half would fit a simple inverse proportion. The area grows with the square of the distance."
             },
             {
-              "text": "From afar, the sensor captures more light, and the reading increases.",
+              "text": "Farther away, the sensor captures more light, and the reading increases.",
               "correct": false,
-              "feedback": "Wrong: the sensor has the same size; the light spreads over more area and the reading drops."
+              "feedback": "The sensor stays the same size. The light spreads over a larger area, and the reading drops."
             },
             {
               "text": "The same light covers an area four times larger at 2 m.",
@@ -710,17 +710,17 @@
               "feedback": "Right: the area grows with the square of the distance, so the sensor receives a quarter."
             }
           ],
-          "feedbackCorrect": "In the model, the light covers four times more area at 2 m, and the sensor receives a quarter. It is only valid for a small source, without absorption.",
+          "feedbackCorrect": "In the model, the light covers four times as much area at 2 m, and the sensor receives one-fourth. This holds only for a small source with no absorption.",
           "feedbackIncorrect": "One statement assumed a simple relationship with distance. Light spreads over an area that grows with the square of the distance.",
-          "help": "Why does the same light spread over the same area when the distance doubles?",
+          "help": "How much area does the same light spread over when the distance doubles?",
           "sourceIds": [
             "openstax-up1-intensidade"
           ]
         }
       ],
       "closing": {
-        "title": "What can you do now",
-        "body": "Start a graph with its axes. Watch what happens when a quantity doubles to distinguish direct, inverse, and inverse-square relationships. State the limits of the model you use.",
+        "title": "What you can do now",
+        "body": "Start reading a graph with its axes. Watch what happens when a quantity doubles to distinguish direct, inverse, and inverse-square relationships. State the limits of the model you use.",
         "line": {
           "speaker": "lia",
           "text": "Try the same question on a new curve: if one quantity doubles, what happens to the other?"
@@ -738,7 +738,7 @@
             {
               "label": "20 mA",
               "correct": false,
-              "feedback": "Here the division lost a decimal place. Check again: 40 divided by 0.2."
+              "feedback": "This answer is off by one decimal place. Check 40 divided by 0.2 again."
             },
             {
               "label": "200 mA",
@@ -819,7 +819,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "The table shows three speeds for crossing the same hallway: 20 s at 1 m/s, 10 s at 2 m/s, and 5 s at 4 m/s. How are speed and time related?",
+            "prompt": "The table shows the time it takes to cross the same hallway at three speeds: 20 s at 1 m/s, 10 s at 2 m/s, and 5 s at 4 m/s. How are speed and time related?",
             "options": [
               {
                 "label": "Inverse proportion: the product of the two values does not change",
@@ -829,7 +829,7 @@
               {
                 "label": "Direct proportion: the two values increase together",
                 "correct": false,
-                "feedback": "In the table, when the speed increases, the time decreases. Check again the direction of the variation."
+                "feedback": "In the table, as speed increases, time decreases. Check the direction of change again."
               },
               {
                 "label": "Inverse-square: doubling one divides the other by four",
@@ -839,7 +839,7 @@
               {
                 "label": "No relationship: the values vary without any pattern at all",
                 "correct": false,
-                "feedback": "There is a pattern: multiply time by speed in each line and compare the results."
+                "feedback": "There is a pattern: multiply time by speed in each row and compare the results."
               }
             ],
             "sourceIds": [
@@ -999,7 +999,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "A practice diagram shows a model atom at two energy levels, −8 eV and −2 eV. An arrow shows an electron dropping from −2 eV to −8 eV. Duda needs to label what the atom does. These values apply only to this diagram.",
+          "context": "A practice diagram shows a model atom with two energy levels, −8 eV and −2 eV. An arrow shows an electron dropping from −2 eV to −8 eV. Duda needs to label what the atom does. These values apply only to this diagram.",
           "prompt": "Which label describes the atom's change?",
           "options": [
             {
@@ -1018,7 +1018,7 @@
               "feedback": "The electron falls, so the energy is released. The difference between -2 eV and -8 eV is 6 eV, and that is what the photon carries."
             },
             {
-              "label": "It becomes ionized with 8 eV.",
+              "label": "Becomes ionized with 8 eV",
               "correct": false,
               "feedback": "Ionization removes the electron. Here it stays bound and changes levels. Check where the arrow ends."
             }
@@ -1039,12 +1039,12 @@
       },
       "checkpoint": [
         {
-          "prompt": "The nucleus's chart shows Z = 6 and A = 14. How many neutrons does this nucleus have?",
+          "prompt": "A reference card for a nucleus lists Z = 6 and A = 14. How many neutrons does this nucleus have?",
           "options": [
             {
               "label": "6",
               "correct": false,
-              "feedback": "Six is the number of protons, which is itself Z. The neutrons come from the difference between A and Z."
+              "feedback": "Six is the number of protons, which is Z. Find the number of neutrons by subtracting Z from A."
             },
             {
               "label": "8",
@@ -1077,7 +1077,7 @@
             {
               "label": "Emission of a photon",
               "correct": false,
-              "feedback": "The emission occurs when the electron drops to a lower level. In the diagram, it receives energy and then leaves."
+              "feedback": "Emission occurs when the electron drops to a lower level. In the diagram, it receives energy and then leaves."
             },
             {
               "label": "Ionization of the atom",
@@ -1107,9 +1107,9 @@
                 "feedback": "The electron gains energy and moves to a higher level while remaining bound. That's excitation."
               },
               {
-                "label": "ionization",
+                "label": "Ionization",
                 "correct": false,
-                "feedback": "Ionizing means removing the electron from the atom. In the diagram, it only changed its level: check again where it ends."
+                "feedback": "Ionizing means removing the electron from the atom. In the diagram, it only changes levels. Check again where it ends up."
               },
               {
                 "label": "Photon emission",
@@ -1117,7 +1117,7 @@
                 "feedback": "Emission happens when an electron drops to a lower level. Here the arrow points up, showing that the electron gained energy."
               },
               {
-                "label": "Loss of proton",
+                "label": "Loss of a proton",
                 "correct": false,
                 "feedback": "Protons stay in the nucleus. The particle changing levels here is the electron."
               }
@@ -1137,7 +1137,7 @@
                 "feedback": "The number of protons, Z, identifies the element. It's the same on both cards. What does A count?"
               },
               {
-                "label": "They are the same element, with a different number of neutrons.",
+                "label": "They are the same element with a different number of neutrons",
                 "correct": true,
                 "feedback": "Both nuclei have the same Z, so they are the same element. They differ in neutron count: one has zero neutrons and the other has two. These are isotopes."
               },
@@ -1309,7 +1309,7 @@
           ],
           "feedbackCorrect": "All electromagnetic waves travel at the same speed in a vacuum. Higher frequencies have more energy per photon and shorter wavelengths. Lower frequencies have the opposite relationship.",
           "feedbackIncorrect": "Use v = f \u00d7 λ and E = h \u00d7 f along with the order of the spectrum. X-rays have higher frequencies than visible light, and infrared has lower frequencies.",
-          "help": "In the order of the spectrum, X-rays come after visible light and infrared comes before. Does the speed in vacuum change throughout the spectrum?",
+          "help": "In the order of the spectrum, x-rays come after visible light and infrared comes before. Does the speed in a vacuum change across the spectrum?",
           "sourceIds": [
             "openstax-up1-ondas",
             "openstax-up3-fotons"
@@ -1320,10 +1320,10 @@
           "type": "case-decision",
           "role": "transfer",
           "context": "Duda is making an electromagnetic spectrum chart with a classmate. She puts ultrasound between radio waves and microwaves. Her reasoning is that ultrasound transducers use megahertz, the same kind of unit as the rest of the chart.",
-          "prompt": "What do you point out when you look at the board with her?",
+          "prompt": "What do you point out when you review the chart with her?",
           "options": [
             {
-              "label": "The place is right: megahertz defines the range of the frame",
+              "label": "The placement is right: megahertz defines the band on the chart",
               "correct": false,
               "feedback": "Hertz measures how fast something oscillates. What is oscillating in ultrasound?"
             },
@@ -1352,7 +1352,7 @@
       ],
       "closing": {
         "title": "Read the spectrum by frequency",
-        "body": "You use v = f \u00d7 λ to predict how frequency and wavelength are related, order the spectral bands, compare the energy of photons, and separate electromagnetic waves from mechanical waves.",
+        "body": "You use v = f \u00d7 λ to predict how frequency and wavelength offset each other, order the spectral bands, compare photon energies, and distinguish electromagnetic waves from mechanical waves.",
         "line": {
           "speaker": "caio",
           "text": "Same family of waves, different frequencies. Ultrasound is the exception in our examples: it's sound."
@@ -1373,14 +1373,14 @@
               "feedback": "Photon energy increases with frequency. X-rays are much higher in frequency than visible light."
             },
             {
-              "label": "The two have the same energy, because the speed is the same.",
+              "label": "The two have the same energy, because the speed is the same",
               "correct": false,
-              "feedback": "The speed in vacuum is the same, but the energy of the photon depends on the frequency. Check the relationship again."
+              "feedback": "The speed in a vacuum is the same, but the energy of the photon depends on the frequency. Check the relationship again."
             },
             {
               "label": "The x-ray photon because it travels faster in a vacuum",
               "correct": false,
-              "feedback": "The choice of the photon is correct, but the reason is not: in vacuum, all electromagnetic waves have the same speed."
+              "feedback": "You chose the right photon for the wrong reason. In a vacuum, all electromagnetic waves travel at the same speed."
             }
           ],
           "sourceIds": [
@@ -1404,12 +1404,12 @@
             {
               "label": "5 m/s",
               "correct": false,
-              "feedback": "Adding different quantities does not give speed. Check again the relationship between the three."
+              "feedback": "Adding different quantities does not give speed. Check the relationship between the three again."
             },
             {
               "label": "0.67 m/s",
               "correct": false,
-              "feedback": "Here the frequency was divided by the wavelength. The relation asks for the product of the two values."
+              "feedback": "Here the frequency was divided by the wavelength. The equation calls for the product of the two values."
             }
           ],
           "sourceIds": [
@@ -1424,19 +1424,19 @@
             "prompt": "Microwaves have a higher frequency than radio waves. In a vacuum, what does this say about the wavelength of microwaves?",
             "options": [
               {
-                "label": "It is bigger than that of radio waves",
+                "label": "It is longer than that of radio waves",
                 "correct": false,
                 "feedback": "If both increased, the speed would change. In a vacuum the speed is fixed. Use the product f \u00d7 λ."
               },
               {
                 "label": "It's the same as for radio waves",
                 "correct": false,
-                "feedback": "With the same speed and different frequencies, the wavelengths cannot coincide. Check again."
+                "feedback": "With the same speed and different frequencies, the wavelengths cannot be the same. Check again."
               },
               {
                 "label": "It's shorter than for radio waves",
                 "correct": true,
-                "feedback": "The product f \u00d7 λ is fixed in vacuum. Since the microwave frequency is higher, the wavelength is shorter."
+                "feedback": "The product f \u00d7 λ is fixed in a vacuum. Since the microwave frequency is higher, the wavelength is shorter."
               },
               {
                 "label": "It has no relation to the frequency",
@@ -1461,7 +1461,7 @@
               {
                 "label": "The frequency of each of the photons doubles",
                 "correct": false,
-                "feedback": "If the frequency doubled, the color would change. The statement says that the color remained the same: check again."
+                "feedback": "If the frequency doubled, the color would change. The question says the color stays the same. Check again."
               },
               {
                 "label": "The speed of the photons doubles",
@@ -1528,25 +1528,25 @@
             {
               "label": "X-rays",
               "correct": false,
-              "feedback": "X-rays are at the high-frequency end of the spectrum. Let's go back to order: which band opens the list?"
+              "feedback": "X-rays are at the high-frequency end of the spectrum. Go back to the spectrum order: which band comes first?"
             },
             {
-              "label": "ultraviolet rays",
+              "label": "Ultraviolet rays",
               "correct": false,
-              "feedback": "Ultraviolet light comes right after visible light, already in the upper part. Check out the low-frequency end again."
+              "feedback": "Ultraviolet light comes right after visible light, toward the higher-frequency end. Check the low-frequency end again."
             },
             {
               "label": "Radio waves",
               "correct": true,
-              "feedback": "Radio waves open the spectrum, with the lowest frequency. Magnetic resonance uses radiofrequency pulses."
+              "feedback": "Radio waves open the spectrum, with the lowest frequency. MRI uses radiofrequency pulses."
             },
             {
               "label": "Visible light",
               "correct": false,
-              "feedback": "Visible light is in the middle of the spectrum. Resonance works in a much lower frequency range."
+              "feedback": "Visible light is in the middle of the spectrum. MRI works in a much lower frequency range."
             }
           ],
-          "help": "Remember the two ends of the spectrum you covered in last class.",
+          "help": "Remember the two ends of the spectrum you covered in the last lesson.",
           "sourceIds": [
             "openstax-up2-espectro",
             "nibib-rm"
@@ -1556,16 +1556,16 @@
           "id": "i2",
           "type": "cloze",
           "role": "practice",
-          "prompt": "Complete the sentence about electric and magnetic units with the bank.",
+          "prompt": "Complete the sentence about electric and magnetic units with the words from the bank.",
           "text": "Voltage is energy per unit charge, measured in {{1}}. Magnetic field strength is measured in {{2}}.",
           "answers": [
-            "volt",
-            "tesla"
+            "volts",
+            "teslas"
           ],
           "distractors": [
-            "ampere",
-            "coulomb",
-            "joule"
+            "amperes",
+            "coulombs",
+            "joules"
           ],
           "feedbackCorrect": "One volt is one joule per coulomb. Magnetic field is measured in teslas. Amperes measure current, and coulombs measure charge.",
           "feedbackIncorrect": "Check which unit goes with each quantity. Volts measure energy per unit charge, and teslas measure magnetic field.",
@@ -1604,7 +1604,7 @@
               "feedback": "An electron gains 1 eV across 1 V. Across 80 kV it gains 80 keV. The kilo prefix carries over."
             }
           ],
-          "help": "How much does an electron gain when it is accelerated by 1 volt?",
+          "help": "How much energy does an electron gain when it is accelerated through 1 volt?",
           "sourceIds": [
             "openstax-up2-potencial",
             "openstax-cp-raios-x"
@@ -1664,17 +1664,17 @@
             {
               "text": "With the magnet stationary inside the coil, the meter reads zero.",
               "correct": true,
-              "feedback": "Correct: without variation of the field passing through the coil, there is no induced voltage."
+              "feedback": "Yes. If the field through the coil doesn't change, no voltage is induced."
             },
             {
               "text": "While the magnet moves, the magnetic field in the coil changes and a voltage is induced.",
               "correct": true,
-              "feedback": "Right: the voltage only appears when the field that passes through the coil changes."
+              "feedback": "Right: voltage appears only while the field through the coil is changing."
             }
           ],
           "feedbackCorrect": "Voltage is induced while the field through the coil changes. With the magnet still, the meter reads zero.",
-          "feedbackIncorrect": "Some statement assumed that the presence of the field was enough. Compare the two moments: in which of them is the field inside the coil changing?",
-          "help": "Compare the two moments: in which of them is the field inside the coil changing?",
+          "feedbackIncorrect": "At least one answer assumed that a steady field was enough. Compare the two moments: when is the field inside the coil changing?",
+          "help": "Compare the two moments. When is the field inside the coil changing?",
           "sourceIds": [
             "openstax-up2-faraday"
           ]
@@ -1682,10 +1682,10 @@
       ],
       "closing": {
         "title": "Connect physics to the equipment",
-        "body": "Distinguish voltage, current, charge, and magnetic field. Link kV to electron energy, mAs to charge, and a changing magnetic field to induced voltage. At the MRI room, pause if a metal object could enter.",
+        "body": "Distinguish voltage, current, charge, and magnetic field. Link kV to electron energy, mAs to charge, and a changing magnetic field to induced voltage. Stop outside the MRI room door if you're carrying a metal object.",
         "line": {
           "speaker": "lia",
-          "text": "In the next class, there is no new relationship. There is the choice: which one does the situation ask for."
+          "text": "In the next lesson, there are no new relationships. You'll just choose which one the situation calls for."
         }
       },
       "checkpoint": [
@@ -1703,14 +1703,14 @@
               "feedback": "Multiply 200 mA by 0.5 s to get 100 mAs. Current is charge per second, so current times seconds gives charge."
             },
             {
-              "label": "1000 mAs",
+              "label": "1,000 mAs",
               "correct": false,
-              "feedback": "That uses 5 s. The table says 0.5 s, which is half a second."
+              "feedback": "That uses 5 s. The exposure time is 0.5 s, which is half a second."
             },
             {
               "label": "10 mAs",
               "correct": false,
-              "feedback": "That uses 0.05 s. Check the decimal place in the time shown on the table."
+              "feedback": "That uses 0.05 s. Check the decimal place in the given exposure time."
             }
           ],
           "sourceIds": [
@@ -1739,7 +1739,7 @@
             {
               "label": "40 V",
               "correct": false,
-              "feedback": "Doubling would require four times more breaths. The ratio of the statement is two to one."
+              "feedback": "Quadrupling the voltage would require four times as many turns. The turns ratio here is two to one."
             }
           ],
           "sourceIds": [
@@ -1751,7 +1751,7 @@
         "guided": {
           "hook": "Finish the sentence: an electron gains the same number of electronvolts as the potential difference in volts. Across 60 kV it gains …",
           "item": {
-            "prompt": "In a circuit, an electron is accelerated by a potential difference of 60 kV. What energy does it gain?",
+            "prompt": "In a diagram, an electron is accelerated through a potential difference of 60 kV. How much energy does it gain?",
             "options": [
               {
                 "label": "60 keV",
@@ -1786,12 +1786,12 @@
               {
                 "label": "About 60 times",
                 "correct": false,
-                "feedback": "This value lost three digits in the division. Write the Earth's field as 50 µT and redo the comparison."
+                "feedback": "That's off by three orders of magnitude. Write Earth's field as 50 µT and redo the comparison."
               },
               {
                 "label": "About 600 times",
                 "correct": false,
-                "feedback": "There are still two orders of magnitude left. Check how many decimal places there are in 0.00005."
+                "feedback": "That's still short by two orders of magnitude. Check how many decimal places are in 0.00005."
               },
               {
                 "label": "About 6,000 times",
@@ -1934,9 +1934,9 @@
           "prompt": "Two visible-light photons travel in a vacuum. One has a wavelength of 400 nm, and the other has a wavelength of 700 nm. Decide whether each statement is true.",
           "statements": [
             {
-              "text": "The one with 400 nm has a higher frequency, because the speed is fixed.",
+              "text": "The 400 nm photon has a higher frequency, because the speed is fixed.",
               "correct": true,
-              "feedback": "Correct: with fixed speed in vacuum, shorter wavelength comes with higher frequency."
+              "feedback": "Yes. With the speed fixed in a vacuum, a shorter wavelength means a higher frequency."
             },
             {
               "text": "The two have the same energy, because they travel at the same speed.",
@@ -1951,7 +1951,7 @@
             {
               "text": "The 400 nm photon carries less energy than the 700 nm one.",
               "correct": false,
-              "feedback": "Wrong: E = h \u00d7 f, and the one at 400 nm has a higher frequency, so it carries more energy."
+              "feedback": "E = h \u00d7 f, and the 400 nm photon has a higher frequency, so it carries more energy."
             }
           ],
           "feedbackCorrect": "Use two relationships in order. A shorter wavelength means higher frequency. A higher frequency means more energy per photon.",
@@ -2001,7 +2001,7 @@
         "body": "List what's given and what's needed. Choose the relationship that connects those quantities, then check the unit and size of the result. Explain the limit of the model you used.",
         "line": {
           "speaker": "pixel",
-          "text": "These relationships come back in the next unit, when the radiation encounters matter."
+          "text": "These relationships come back in the next unit, when radiation meets matter."
         }
       },
       "checkpoint": [
@@ -2047,7 +2047,7 @@
               "feedback": "An average doesn't tell you how many times as large one value is. Look for a ratio instead."
             },
             {
-              "label": "Replace the tesla with volt in both values",
+              "label": "Replace teslas with volts in both values",
               "correct": false,
               "feedback": "Volts measure voltage, a different quantity. You can change the prefix while keeping the same kind of unit."
             },
@@ -2072,12 +2072,12 @@
               {
                 "label": "v = f \u00d7 λ",
                 "correct": false,
-                "feedback": "This relationship refers to speed, frequency, and wavelength. None of them appear in the situation."
+                "feedback": "This relationship refers to speed, frequency, and wavelength. None of them appear in this problem."
               },
               {
                 "label": "E = h \u00d7 f",
                 "correct": false,
-                "feedback": "Here the quantities are the energy of the photon and frequency. Recall: the situation mentions current and time."
+                "feedback": "This relationship uses photon energy and frequency. The problem gives current and time."
               },
               {
                 "label": "Inverse-square law",
@@ -2098,7 +2098,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A test speaker emits sound at 500 Hz. Its wavelength in the room air is 0.7 m. Which equation gives the speed of sound in this kit, and what is the speed?",
+            "prompt": "A test speaker emits sound at 500 Hz, and the kit's table lists a wavelength of 0.7 m in the room air. Which equation gives the speed of sound in this kit, and what is the speed?",
             "options": [
               {
                 "label": "v = f \u00d7 λ, which gives 350 m/s.",
@@ -2118,7 +2118,7 @@
               {
                 "label": "v = f + λ, which gives 500.7 m/s.",
                 "correct": false,
-                "feedback": "Adding hertz with meter mixes different quantities. The relationship between the three is a product."
+                "feedback": "Adding hertz and meters mixes different quantities. The relationship between the three is a product."
               }
             ],
             "sourceIds": [

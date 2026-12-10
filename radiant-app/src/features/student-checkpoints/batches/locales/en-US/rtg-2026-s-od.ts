@@ -7,10 +7,10 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-od",
   "contentVersion": "rtg-2026-s-od-v1",
   "locale": "en-US",
-  "materialSha256": "b6d89cf25890e1f66a9551be984095dc2e99bcca9714141aec508b5787b85edc",
+  "materialSha256": "7cfbeb6214248f87c682c1182cf824e1216d38f1dd50195e1b222f633d37e49a",
   "presentation": {
     "title": "Dental Radiography",
-    "description": "Teeth and dental arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and protection, always within what a trainee is allowed to do.",
+    "description": "Teeth and arches, equipment, intraoral radiography, panoramic imaging, cone-beam CT, and radiation protection within the scope of a trainee.",
     "unitTitle": "Dental Radiography",
     "reward": {
       "title": "Unit complete",
@@ -465,7 +465,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:s-od:aula-03:i3": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: The mock order asks for an image of the surfaces between two neighboring back teeth. Which type serves this purpose?",
-        "help": "Look for the word between.",
+        "help": "Think of the view used for the touching surfaces of the back teeth.",
         "feedback": {
           "correct": "Yes: it shows the surfaces between neighboring teeth.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -521,7 +521,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "The mock order says bitewing, but the patient points to a root that's bothering her. What do you do?",
-        "context": "In the simulation, Ms. Marta, a mock patient, arrives with an order for a bitewing radiograph. As she sits down, she says the root of one tooth is bothering her.",
+        "context": "In the simulation, Ms. Marta, a fictional patient, arrives with an order for a bitewing radiograph. As she sits down, she says the root of one tooth is bothering her.",
         "options": {
           "option:rtg-2026:s-od:aula-03:i5:a": {
             "label": "I switch to a periapical, since she pointed to the root.",
@@ -649,7 +649,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "The mock image shows the palate shadow over the roots of the upper teeth. What do you do?",
-        "context": "In the simulation, a mock patient's panoramic image comes up on the screen. Over the roots of the upper teeth there's a light band, like a shadow.",
+        "context": "In the simulation, a fictional patient's panoramic image comes up on the screen. Over the roots of the upper teeth there's a light band, like a shadow.",
         "options": {
           "option:rtg-2026:s-od:aula-04:i3:a": {
             "label": "I describe what I see and notify the team.",
@@ -870,7 +870,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "That exposes more tissue than the order calls for. Take your doubt to the supervisor."
           },
           "option:rtg-2026:s-od:aula-05:i4:c": {
-            "label": "I run the scan and raise my doubt with her later.",
+            "label": "I run the scan and raise my doubt with the supervisor later.",
             "explanation": "Doubts come before the exposure, because afterward it can't be undone."
           },
           "option:rtg-2026:s-od:aula-05:i4:d": {
@@ -943,7 +943,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-od:aula-06:conceito": {
         "kind": "presentation",
         "title": "Justify, Limit, Protect",
-        "body": "Every procedure calls for justification, optimization, and dose limitation. Unjustified exposure shouldn't happen, including exposing a classmate for practice. Guidance on lead aprons and thyroid shields varies: follow the facility's protocol and, if in doubt, call the team. In intraoral imaging, the patient holds the receptor, with a holder when possible; the operator doesn't hold it. To keep a patient still, use an immobilization device; failing that, an instructed, protected, willing adult, never a pregnant person. Avoid a child if someone else can help. This lesson's check: order on file, patient shielding, collimation to the receptor, the exposure position set by the facility, and exposure with the supervisor present.",
+        "body": "Every procedure calls for justification, optimization, and dose limitation. Unjustified exposure shouldn't happen, including exposing a classmate for practice. Guidance on lead aprons and thyroid shields varies: follow the facility's protocol and, if in doubt, call the team. In intraoral imaging, the patient holds the receptor, with a holder when possible; the operator doesn't hold it. To keep a patient still, use an immobilization device; failing that, an instructed, protected, willing adult, never a pregnant person. Avoid a child if someone else can help. This lesson's check: order on file, patient shielding, collimation to the receptor, moving to the facility's exposure position, and exposure with the supervisor present.",
         "keyPoints": [
           "An exposure without justification shouldn't happen, not even for practice.",
           "Patient shielding: follow the facility's protocol.",
@@ -1004,7 +1004,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Ms. Marta asks, \"At the other office they used a shield on my neck. Aren't you going to use one here?\" Which answer is the most appropriate?",
-        "context": "In the simulation, Ms. Marta, a mock patient, compares this facility with another one she went to before.",
+        "context": "In the simulation, Ms. Marta, a fictional patient, compares this facility with another one she went to before.",
         "options": {
           "option:rtg-2026:s-od:aula-06:i3:a": {
             "label": "Say the shield is always required, everywhere you go.",
@@ -1033,7 +1033,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "In the simulation, a child's pregnant mother offers to hold her son during the radiograph. What do you do?",
-        "context": "In the simulation, a mock child patient needs help to stay still. The mother, who says she's pregnant, wants to hold the child.",
+        "context": "In the simulation, a fictional child patient needs help to stay still. The mother, who says she's pregnant, wants to hold the child.",
         "options": {
           "option:rtg-2026:s-od:aula-06:i4:a": {
             "label": "I let her, because she offered to help herself.",
@@ -1107,7 +1107,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulated dental radiography room",
           "lines": [
             {
-              "text": "Today is a complete simulated appointment. Ms. Marta, a mock patient, has an order for a periapical radiograph."
+              "text": "Today is a complete simulated appointment. Ms. Marta, a fictional patient, has an order for a periapical radiograph."
             },
             {
               "text": "And what if something odd comes up partway through?"
@@ -1215,7 +1215,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "A classmate suggests, \"Let me be the patient, just to see if your positioning is good.\" What do you do?",
-        "context": "In the simulation, before you call in the mock patient, a classmate suggests rehearsing the technique on him.",
+        "context": "In the simulation, before you call in the fictional patient, a classmate suggests rehearsing the technique on themselves.",
         "options": {
           "option:rtg-2026:s-od:aula-07:i4:a": {
             "label": "I agree, because it's quick.",
@@ -1237,16 +1237,16 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-od:aula-07:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: The cone-beam CT order has a large field, and the mock patient asks whether it can be smaller. What do you do?",
+        "accessibilityLabel": "Multiple choice: The cone-beam CT order has a large field, and the fictional patient asks whether it can be smaller. What do you do?",
         "help": "The field is part of the facility's protocol.",
         "feedback": {
           "correct": "Yes: the facility sets the field, and the question reached the person who decides.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "The cone-beam CT order has a large field, and the mock patient asks whether it can be smaller. What do you do?",
+        "prompt": "The cone-beam CT order has a large field, and the fictional patient asks whether it can be smaller. What do you do?",
         "options": {
           "option:rtg-2026:s-od:aula-07:i5:a": {
-            "label": "I reduce the field, because she asked me to.",
+            "label": "I reduce the field, because the patient asked me to.",
             "explanation": "Changing the protocol at the patient's request isn't your role."
           },
           "option:rtg-2026:s-od:aula-07:i5:b": {
@@ -1422,7 +1422,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:s-od:aula-06:c2": {
-      "prompt": "A mock patient asks whether they'll wear a thyroid shield. Which answer fits this lesson?",
+      "prompt": "A fictional patient asks whether they'll wear a thyroid shield. Which answer fits this lesson?",
       "options": {
         "option:rtg-2026:s-od:aula-06:c2:a": "We always use one, because it's a general rule for every facility.",
         "option:rtg-2026:s-od:aula-06:c2:b": "We never use one, because it's a general rule for every facility.",
@@ -1536,9 +1536,9 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A classmate asks you to change the type of radiograph on the order because she thinks another is better. What do you do?",
+        "prompt": "A classmate asks you to change the type of radiograph on the order because they think another is better. What do you do?",
         "options": {
-          "option:rtg-2026:s-od:aula-03:rt:a": "I change it, because she has more time in the room.",
+          "option:rtg-2026:s-od:aula-03:rt:a": "I change it, because they have more time in the room.",
           "option:rtg-2026:s-od:aula-03:rt:b": "I take both, to please my classmate.",
           "option:rtg-2026:s-od:aula-03:rt:c": "I ignore the suggestion and say nothing.",
           "option:rtg-2026:s-od:aula-03:rt:d": "I follow the order and take the suggestion to the dentist."
@@ -1613,12 +1613,12 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "According to the lesson, who can't act as a helper to hold a patient still?",
         "options": {
           "option:rtg-2026:s-od:aula-06:rg:a": "The adult father, who volunteered",
-          "option:rtg-2026:s-od:aula-06:rg:b": "A pregnant person, even if she offers",
+          "option:rtg-2026:s-od:aula-06:rg:b": "A pregnant person, even if they offer",
           "option:rtg-2026:s-od:aula-06:rg:c": "The adult grandmother, by choice",
           "option:rtg-2026:s-od:aula-06:rg:d": "An adult uncle, not at work"
         },
         "feedback": {
-          "correct": "Yes: a pregnant person doesn't take on this role, even if she offers.",
+          "correct": "Yes: a pregnant person doesn't take on this role, even if they offer.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
@@ -1626,7 +1626,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "A classmate offers to be exposed a little, just to adjust the beam. What do you do?",
         "options": {
           "option:rtg-2026:s-od:aula-06:rt:a": "I agree, because it's quick.",
-          "option:rtg-2026:s-od:aula-06:rt:b": "I agree, if he wears an apron.",
+          "option:rtg-2026:s-od:aula-06:rt:b": "I agree, if they wear an apron.",
           "option:rtg-2026:s-od:aula-06:rt:c": "I agree, if it's just once.",
           "option:rtg-2026:s-od:aula-06:rt:d": "I refuse and tell the supervisor."
         },
@@ -1639,7 +1639,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:s-od:aula-07": {
       "hook": "Complete the sentence: anything that requires a decision, I take to the…",
       "guided": {
-        "prompt": "The detail on the chart doesn't match what the mock patient says. What should you do?",
+        "prompt": "The detail on the chart doesn't match what the fictional patient says. What should you do?",
         "options": {
           "option:rtg-2026:s-od:aula-07:rg:a": "Go with the detail on the chart",
           "option:rtg-2026:s-od:aula-07:rg:b": "Go with what the patient said",
@@ -1652,7 +1652,7 @@ export const RTG_2026_S_OD_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A mock patient asks whether they can skip the shield. What do you do?",
+        "prompt": "A fictional patient asks whether they can skip the shield. What do you do?",
         "options": {
           "option:rtg-2026:s-od:aula-07:rt:a": "I tell them they can skip the shield",
           "option:rtg-2026:s-od:aula-07:rt:b": "I take the question to the team, per protocol.",

@@ -138,7 +138,7 @@
       },
       "concept": {
         "title": "Whose right?",
-        "body": "Anatomy uses a standard reference called anatomic position. Stand upright, face forward, and hold your arms at your sides with your palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
+        "body": "Anatomy uses a standard reference called anatomic position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
         "keyPoints": [
           "Use anatomic position as the reference in any posture.",
           "Right and left belong to the body you're describing.",
@@ -205,7 +205,7 @@
               "feedback": "Your writing hand makes no difference. Use Duda's side and the direction she's facing."
             }
           ],
-          "feedbackCorrect": "You used the view to orient yourself. Your sides reverse when you're face-to-face and line up when you look from behind. It's her hand in your field of view.",
+          "feedbackCorrect": "You used the view to orient yourself. Your sides reverse when you're face-to-face and line up when you look from behind. The hand is hers; the field of view is yours.",
           "feedbackIncorrect": "Check the view again. From the front, the person's right is on your left. From behind, the sides line up. Handedness makes no difference.",
           "help": "Picture shaking someone's right hand while they face you. Which way do you reach?",
           "sourceIds": [
@@ -309,7 +309,7 @@
             {
               "label": "In the middle of the screen.",
               "correct": false,
-              "feedback": "The center marks the middle of the body. Check which side the stated view puts on either side of it."
+              "feedback": "The center marks the middle of the body, not one of its sides. Check which view the diagram gives you."
             },
             {
               "label": "On the right of the screen.",
@@ -463,17 +463,17 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "Review the previous lesson. In a frontal diagram, on which side of the screen does the character's right hand appear?",
+          "prompt": "Review the previous lesson. In a diagram from the front, on which side of the screen does the person's right hand appear?",
           "options": [
             {
-              "label": "To the right of the screen.",
+              "label": "On the right of the screen.",
               "correct": false,
-              "feedback": "This would be the position in the back view. From the front, the sides are reversed each other. Review the view."
+              "feedback": "That's where it would appear in a view from behind. From the front, the sides are reversed. Check the view again."
             },
             {
-              "label": "To the left of the screen.",
+              "label": "On the left of the screen.",
               "correct": true,
-              "feedback": "From the front, the character's right appears to the left of the observer. It is the basis for verifying markers."
+              "feedback": "From the front, the person's right appears on the viewer's left. That's the basis for checking markers."
             },
             {
               "label": "In the upper half of the screen.",
@@ -486,7 +486,7 @@
               "feedback": "The zoom changes the size, not the side. The relationship comes from the stated view."
             }
           ],
-          "help": "Remember the handshake with someone who is facing you.",
+          "help": "Think back to shaking hands with someone who is facing you.",
           "sourceIds": [
             "openstax-ap-1-6",
             "radiopaedia-posicao-anatomica"
@@ -531,30 +531,30 @@
           "id": "i3",
           "type": "multiple-choice",
           "role": "practice",
-          "prompt": "Two diagrams show the same frontal figure. In diagram A, R is to the left of the screen. In diagram B, R is to the right of the screen. Which one places R on the right side of the body?",
+          "prompt": "Two diagrams show the same person from the front. In diagram A, the R is on the left of the screen. In diagram B, the R is on the right of the screen. Which one places the R on the right side of the body?",
           "options": [
             {
               "label": "Diagram B.",
               "correct": false,
-              "feedback": "In B, the R is to the right of the screen. From the front, the left side of the body is there. First locate the right of the character."
+              "feedback": "In B, the R is on the right of the screen. From the front, that's where the left side of the body appears. Find the person's right first."
             },
             {
-              "label": "The two diagrams.",
+              "label": "Both diagrams.",
               "correct": false,
               "feedback": "In the same view, the right side of the body only appears in one place on the screen. Double-check which one it is."
             },
             {
-              "label": "Neither of the two.",
+              "label": "Neither diagram.",
               "correct": false,
-              "feedback": "One of them is consistent. Re-examine: from the front, where is the right of the character?"
+              "feedback": "One of them is consistent. Think again: from the front, where is the person's right?"
             },
             {
               "label": "Diagram A.",
               "correct": true,
-              "feedback": "From the front, the right of the character is to the left of the screen, which is where the R from Diagram A is."
+              "feedback": "From the front, the person's right is on the left of the screen, which is where diagram A has the R."
             }
           ],
-          "help": "First locate the right of the character and then look for the R.",
+          "help": "Find the person's right first, and then look for the R.",
           "sourceIds": [
             "chung-2020-marcadores",
             "openstax-ap-1-6"
@@ -569,9 +569,9 @@
           "prompt": "What should you do about the mismatch?",
           "options": [
             {
-              "label": "I change the R to L on the screen and continue with the queue.",
+              "label": "Change the R to L on the screen and keep the line moving.",
               "correct": false,
-              "feedback": "Changing the letter hides the discrepancy and alters the image information. In this exercise, you do not correct on your own."
+              "feedback": "Changing the letter hides the discrepancy and alters the information in the image. In this exercise, you don't fix it on your own."
             },
             {
               "label": "Pause, describe the discrepancy, and call Prof. Lia.",
@@ -579,12 +579,12 @@
               "feedback": "You reported the mismatch and asked for help. A mislabeled side can lead to a wrong-side error. The team decides what to do next."
             },
             {
-              "label": "I proceed because the two wrists look alike.",
+              "label": "Proceed, because the two wrists look alike.",
               "correct": false,
-              "feedback": "Proceeding leaves an image with a questionable side in the flow. Re-examine: the order and marker do not match."
+              "feedback": "Proceeding sends an image with a questionable side down the workflow. Think again: the order and the marker don't match."
             },
             {
-              "label": "I erase the marker and leave the image without a letter.",
+              "label": "Erase the marker and leave the image without a letter.",
               "correct": false,
               "feedback": "Without a marker, no one can check the side afterward. What does the team need to know?"
             }
@@ -601,29 +601,29 @@
           "prompt": "Mr. Jorge is lying on his back. You look from his feet, and the L marker is on the right of the screen. Decide whether each statement is true.",
           "statements": [
             {
-              "text": "To verify the L, it's the side of the screen, not the side of the patient's body.",
+              "text": "To verify the L, use the side of the screen, not the side of the patient's body.",
               "correct": false,
-              "feedback": "Wrong: the marker talks about the body. Use the view and the body side, not the screen side."
+              "feedback": "Wrong: the marker identifies the patient's body side. Use the view and the body side, not the screen side."
             },
             {
-              "text": "From the feet view, his left appears to the right of the screen, so the L is consistent.",
+              "text": "Viewed from his feet, his left appears on the right of the screen, so the L is consistent.",
               "correct": true,
               "feedback": "Yes. From the feet of someone lying faceup, the sides are reversed from yours. His left appears on the right of the screen."
             },
             {
               "text": "The radiopaque marker is annotated on the image after the exposure.",
               "correct": false,
-              "feedback": "Wrong: the radiopaque marker is a piece placed in the field before the exposure; the digital annotation comes later, on the image."
+              "feedback": "Wrong: the radiopaque marker is a physical marker placed in the field before the exposure; the digital annotation is added afterward, on the image."
             },
             {
-              "text": "Lying down, the patient loses the side, and the marker loses its meaning.",
+              "text": "When the patient lies down, the body no longer has a right or left side, and the marker loses its meaning.",
               "correct": false,
-              "feedback": "Wrong: the marker continues indicating a body side in any posture. Check the view."
+              "feedback": "Wrong: the marker still identifies a side of the body in any posture. Check the view."
             }
           ],
-          "feedbackCorrect": "You checked the marker from the body side and the viewing position, not from the screen side.",
+          "feedbackCorrect": "You checked the marker against the body side and the viewing position, not the screen side.",
           "feedbackIncorrect": "A marker identifies a side in any posture. When you look from the feet of someone lying faceup, their sides are reversed from yours.",
-          "help": "Before looking at the letter, say where the left of the body is in this viewing position.",
+          "help": "Before you look at the letter, say where the body's left is from this viewing position.",
           "sourceIds": [
             "chung-2020-marcadores",
             "burbridge-mah-tc"
@@ -632,7 +632,7 @@
       ],
       "closing": {
         "title": "Report a marker mismatch",
-        "body": "Now you can link the marker to the body side in the stated view and recognize when it's missing or doesn't match. In that case, you describe and hand it to the team, without altering the image.",
+        "body": "Now you can link the marker to the body side in the stated view and recognize when it's missing or doesn't match. In that case, you describe the problem and report it to the team, without altering the image.",
         "line": {
           "speaker": "caio",
           "text": "Small letter, big check. It's worth the ten seconds."
@@ -645,22 +645,22 @@
             {
               "label": "Yes: the left side of the body is there.",
               "correct": true,
-              "feedback": "Front view: the left side of the body appears to the right of the screen, where L is located."
+              "feedback": "From the front, the left side of the body appears on the right of the screen, where the L is."
             },
             {
-              "label": "No: L should be to the left of the screen.",
+              "label": "No: the L should be on the left of the screen.",
               "correct": false,
-              "feedback": "This response looks at the screen side, not the body side in the frontal view."
+              "feedback": "This answer goes by the screen side, not the body side in the front view."
             },
             {
-              "label": "No: only the marker R can be used.",
+              "label": "No: only an R marker can be used.",
               "correct": false,
               "feedback": "L is also a side marker: it indicates the left side of the body."
             },
             {
               "label": "Yes: the screen defines the body side.",
               "correct": false,
-              "feedback": "The conclusion matches, but the reason does not: who defines it is the body in the stated view."
+              "feedback": "The conclusion matches, but the reason doesn't: the body in the stated view defines the side."
             }
           ],
           "sourceIds": [
@@ -669,7 +669,7 @@
           ]
         },
         {
-          "prompt": "In the simulation, a simulated image arrives without any side marker. What to do in this situation?",
+          "prompt": "In the simulation, a practice image arrives without any side marker. What should you do in this situation?",
           "options": [
             {
               "label": "Add a letter that seems correct.",
@@ -677,7 +677,7 @@
               "feedback": "Adding a letter by assumption creates information that no one has verified."
             },
             {
-              "label": "Describe the absence and alert the team.",
+              "label": "Describe what's missing and alert the team.",
               "correct": true,
               "feedback": "You documented what was missing and reported it to the decision-maker, without adding information on your own."
             },
@@ -689,7 +689,7 @@
             {
               "label": "Proceed, because the image looks good.",
               "correct": false,
-              "feedback": "The image appearance does not indicate the body side. Reconsider: what is missing in it?"
+              "feedback": "How the image looks doesn't tell you the body side. Reconsider: what is missing from it?"
             }
           ],
           "sourceIds": [
@@ -700,7 +700,7 @@
       ],
       "recovery": {
         "guided": {
-          "hook": "Finish the sentence: R identifies the person's … side, which appears on the … of the screen.",
+          "hook": "Finish the sentence: R identifies the person's … side, not the … side of the screen.",
           "item": {
             "prompt": "A person faces you. A classmate says the R marker is in the right place because it appears on the right of the screen. What should you check?",
             "options": [
@@ -712,7 +712,7 @@
               {
                 "label": "The size of the R in relation to the drawing.",
                 "correct": false,
-                "feedback": "The letter size does not indicate the body side. Reconsider the character's view."
+                "feedback": "The letter size doesn't indicate the body side. Check the person's view again."
               },
               {
                 "label": "The usual position of an organ.",
@@ -733,22 +733,22 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In another simulation, the character is facing backward and the R appears to the right of the screen. Is the marker consistent?",
+            "prompt": "In another simulation, the person is shown from behind and the R appears on the right of the screen. Is the marker consistent?",
             "options": [
               {
                 "label": "Yes. From behind, the sides line up.",
                 "correct": true,
-                "feedback": "From the back, the right side of the body appears to the right of the screen, where the R is."
+                "feedback": "From behind, the right side of the body appears on the right of the screen, where the R is."
               },
               {
                 "label": "No: the R always stays to the left.",
                 "correct": false,
-                "feedback": "To the left of the screen would only be consistent from the front view. Recheck the view."
+                "feedback": "On the left of the screen, it would only be consistent in a view from the front. Check the view again."
               },
               {
                 "label": "No: from the back, it loses its meaning.",
                 "correct": false,
-                "feedback": "The marker continues indicating the body side in any view."
+                "feedback": "The marker still identifies the body side in any view."
               },
               {
                 "label": "Yes: any position works for the R.",
@@ -776,11 +776,11 @@
         "Tronco esquem\u00e1tico com uma fatia transversal destacada e puxada para fora, mostrando as bordas direita, esquerda, anterior e posterior."
       ],
       "scene": {
-        "setting": "Teaching lab with a removable torso model",
+        "setting": "Teaching lab with a dissectible torso model",
         "lines": [
           {
             "speaker": "pixel",
-            "text": "Imagine a loaf of bread. It can be sliced in three different ways, and each slice shows something."
+            "text": "Imagine a loaf of bread. It can be sliced in three different ways, and each slice shows something different."
           },
           {
             "speaker": "duda",
@@ -849,17 +849,17 @@
             {
               "text": "The coronal, or frontal, plane is the one that separates the upper part of the body from the lower part.",
               "correct": false,
-              "feedback": "Incorrect: the coronal is vertical and separates anterior from posterior. Top and bottom are separated by the transverse."
+              "feedback": "Incorrect: the coronal plane is vertical and separates anterior from posterior. The transverse plane separates top from bottom."
             },
             {
               "text": "The transverse plane is horizontal and separates top from bottom.",
               "correct": true,
-              "feedback": "Correct: the transverse, or axial, is horizontal and separates the upper from the lower."
+              "feedback": "Correct: the transverse, or axial, plane is horizontal and separates the upper part from the lower part."
             },
             {
               "text": "A sagittal plane is vertical and separates the right side from the left.",
               "correct": true,
-              "feedback": "Correct: the sagittal is vertical and divides the body into right and left sides."
+              "feedback": "Correct: the sagittal plane is vertical and divides the body into right and left sides."
             }
           ],
           "feedbackCorrect": "Sagittal planes separate right from left, with the midsagittal plane at the midline. The coronal plane separates front from back, and the transverse plane separates top from bottom.",
@@ -907,7 +907,7 @@
             }
           ],
           "feedbackCorrect": "The sagittal and midsagittal planes separate left from right. Coronal and frontal are two names for the plane that separates anterior from posterior. Transverse and axial both separate superior from inferior.",
-          "feedbackIncorrect": "Double-check: in each plane, ask what is on each side of it. The two vertical planes are the easiest to switch.",
+          "feedbackIncorrect": "Double-check: for each plane, ask what lies on either side of it. The two vertical planes are the easiest to mix up.",
           "help": "Two planes are vertical and one is horizontal. Start with the horizontal.",
           "sourceIds": [
             "openstax-ap-1-6",
@@ -928,7 +928,7 @@
           ],
           "feedbackCorrect": "Transverse slices form a stack from top to bottom. Each slice lies inferior to the one before it.",
           "feedbackIncorrect": "Think about the direction of the stack. Superior is toward the head. Inferior is toward the feet.",
-          "help": "Start from the region closest to the top of the head and descend.",
+          "help": "Start with the region closest to the top of the head and work your way down.",
           "sourceIds": [
             "openstax-ap-1-6"
           ]
@@ -998,7 +998,7 @@
             {
               "label": "The coronal plane.",
               "correct": true,
-              "feedback": "The coronal, or frontal, is the vertical plane that separates anterior from posterior."
+              "feedback": "The coronal, or frontal, plane is the vertical plane that separates anterior from posterior."
             }
           ],
           "sourceIds": [
@@ -1022,12 +1022,12 @@
             {
               "label": "Anterior from posterior.",
               "correct": false,
-              "feedback": "This is the separation made by the coronal plane, or frontal."
+              "feedback": "This is the separation made by the coronal, or frontal, plane."
             },
             {
               "label": "Superficial from deep.",
               "correct": false,
-              "feedback": "Superficial and deep describe the distance to the body surface, and none of the three planes separate this."
+              "feedback": "Superficial and deep describe the distance to the body surface, and none of the three planes makes this separation."
             }
           ],
           "sourceIds": [
@@ -1071,7 +1071,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In another exercise, a horizontal slice of an abdomen model separates what is above it from what is below. What name does this plane receive?",
+            "prompt": "In another exercise, a horizontal slice of an abdomen model separates what is above it from what is below. What is this plane called?",
             "options": [
               {
                 "label": "Sagittal or midsagittal.",
@@ -1435,7 +1435,7 @@
           {
             "speaker": "paciente",
             "name": "Ms. Marta",
-            "text": "The paper says ‘right lower leg,’ but it hurts up here in my thigh."
+            "text": "The paper says “right lower leg,” but it hurts up here in my thigh."
           },
           {
             "speaker": "caio",
@@ -1471,7 +1471,7 @@
             {
               "label": "Medial and lateral.",
               "correct": false,
-              "feedback": "This pair measures the distance to the midline of the body. Revisit the upper and lower pair."
+              "feedback": "This pair measures the distance to the midline of the body. Look for the pair that describes higher and lower."
             },
             {
               "label": "Anterior and posterior.",
@@ -1535,7 +1535,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, Ms. Marta's order says ‘right lower leg.’ She points to her right thigh and says that's where it hurts. You've verified her identity. Duda says, ‘Isn't that all just the leg?’ and suggests going ahead.",
+          "context": "In the simulation, Ms. Marta's order says “right lower leg.” She points to her right thigh and says that's where it hurts. You've verified her identity. Duda says, “Isn't that all just the leg?” and suggests going ahead.",
           "prompt": "How should you handle the mismatch?",
           "options": [
             {
@@ -1546,7 +1546,7 @@
             {
               "label": "I switch to the thigh, where she feels the pain.",
               "correct": false,
-              "feedback": "Switching regions would change the exam on your own. Bring the discrepancy to the team in this exercise."
+              "feedback": "Switching regions means deciding the exam on your own. In this exercise, the discrepancy goes to the team."
             },
             {
               "label": "I image both regions to cover everything.",
@@ -1568,22 +1568,22 @@
           "id": "i5",
           "type": "true-false",
           "role": "transfer",
-          "prompt": "A script mentions the upper right quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
+          "prompt": "A script mentions the right upper quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
           "statements": [
             {
-              "text": "Facing you, the patient's right side appears to your right.",
+              "text": "When the patient faces you, the patient's right side appears on your right.",
               "correct": false,
-              "feedback": "Wrong: facing you, the sides are reversed, and the patient's right appears to your left."
+              "feedback": "Wrong: when the patient faces you, the sides are reversed, and the patient's right appears on your left."
             },
             {
-              "text": "The upper right quadrant is above the umbilicus line.",
+              "text": "The right upper quadrant is above the line through the umbilicus.",
               "correct": true,
-              "feedback": "Right: the abdomen is divided by two lines that cross at the umbilicus, and superior is the part above."
+              "feedback": "Correct: the abdomen is divided by two lines that cross at the umbilicus, and superior is the part above."
             },
             {
-              "text": "Facing you, the upper right is above the umbilicus, to your left.",
+              "text": "If the patient faces you, the right upper quadrant is above the umbilicus, on your left.",
               "correct": true,
-              "feedback": "Right: above the umbilicus in the upper quadrant, and to your left because the patient's right side, facing you, crosses with yours."
+              "feedback": "Correct: above the umbilicus in the upper quadrant, and on your left because when the patient faces you, their right side is reversed from yours."
             },
             {
               "text": "The quadrant side is the patient's side, not the viewer's.",
@@ -1591,8 +1591,8 @@
               "feedback": "Correct: the side is always the patient's side, and that is why the view must be verified."
             }
           ],
-          "feedbackCorrect": "You combined the two clues: superior is above the umbilicus line, and the side is the patient's side, which from the front appears to the left.",
-          "feedbackIncorrect": "Review the two clues, height and side: the quadrant side is the patient's side, and from the front the sides are reversed with theirs.",
+          "feedbackCorrect": "You combined the two clues: superior is above the line through the umbilicus, and the side is the patient's side, which appears on your left from the front.",
+          "feedbackIncorrect": "Review the two clues, height and side: the quadrant side is the patient's side, and from the front, the patient's sides are reversed from yours.",
           "help": "Solve in two steps: first above or below the umbilicus, then the patient's side.",
           "sourceIds": [
             "openstax-ap-1-6"
@@ -1619,7 +1619,7 @@
             {
               "label": "Foot.",
               "correct": false,
-              "feedback": "The foot is after the ankle, at the end of the limb."
+              "feedback": "The foot is beyond the ankle, at the end of the limb."
             },
             {
               "label": "Lower extremity.",
@@ -1642,7 +1642,7 @@
             {
               "label": "Proximal.",
               "correct": false,
-              "feedback": "Proximal means closer to the trunk. The wrist is farther than the elbow."
+              "feedback": "Proximal means closer to the trunk. The wrist is farther from the trunk than the elbow."
             },
             {
               "label": "Distal.",
@@ -1700,7 +1700,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In a frontal view diagram of the abdomen, an arrow marks the area below the navel, to the right of the screen. Which quadrant is this?",
+            "prompt": "In a diagram of the abdomen viewed from the front, an arrow marks the area below the navel, on the right of the screen. Which quadrant is this?",
             "options": [
               {
                 "label": "Left lower quadrant.",
@@ -1782,7 +1782,7 @@
             {
               "label": "Arm.",
               "correct": true,
-              "feedback": "Arm is just the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image."
+              "feedback": "The arm is only the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image."
             },
             {
               "label": "Upper extremity.",
@@ -1795,7 +1795,7 @@
               "feedback": "The wrist is between the forearm and the hand, much more distal."
             }
           ],
-          "help": "In anatomical use, the everyday name only applies to one segment.",
+          "help": "In anatomy, the everyday name applies to only one segment.",
           "sourceIds": [
             "openstax-ap-1-6"
           ]
@@ -1848,7 +1848,7 @@
             }
           ],
           "feedbackCorrect": "R and L identify the patient's right and left. A and P identify the front and back.",
-          "feedbackIncorrect": "Double check: two letters indicate patient sides, and two indicate front or back.",
+          "feedbackIncorrect": "Double-check: two letters indicate the patient's sides, and two indicate front or back.",
           "help": "Two letters come from right and left. The other two, from anterior and posterior.",
           "sourceIds": [
             "burbridge-mah-tc",
@@ -1874,9 +1874,9 @@
               "feedback": "Assuming the marker is wrong means picking a side without confirmation. Revisit: who resolves the discrepancy?"
             },
             {
-              "label": "I ignore the text and stick only with the arrow.",
+              "label": "I ignore the text and go with the arrow.",
               "correct": false,
-              "feedback": "Choosing one piece of information does not resolve the difference between them. Double check what the team needs to know."
+              "feedback": "Picking one clue doesn't resolve the conflict between them. Double-check what the team needs to know."
             },
             {
               "label": "I stop and describe the discrepancy to the team.",
@@ -1894,7 +1894,7 @@
           "id": "i5",
           "type": "cloze",
           "role": "transfer",
-          "prompt": "Complete the sentence that gives the patient's side from the marker L and the edge of the screen, using the word bank.",
+          "prompt": "Use the word bank to complete the sentence that finds the patient's side from the L marker and the edge of the screen.",
           "text": "The L is on the right edge of the screen, so the structure on the left edge is on the {{1}} side of the patient.",
           "answers": [
             "right"
@@ -1914,7 +1914,7 @@
       ],
       "closing": {
         "title": "Orient the Image Before Reading It",
-        "body": "Now you can receive a new image and orient it with three questions: view, plane, and marker. When the answers don't match, you describe the discrepancy and ask for help.",
+        "body": "Now you can take an unfamiliar image and orient it with three questions: view, plane, and marker. When the answers don't match, you describe the discrepancy and ask for help.",
         "line": {
           "speaker": "lia",
           "text": "You've got a set of questions to use on the next image you see."
@@ -1922,7 +1922,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "A new image from the training shows a character from the back, with the R to the left of the screen. Does the marker match the view?",
+          "prompt": "A new practice image shows a person from behind, with the R on the left of the screen. Does the marker match the view?",
           "options": [
             {
               "label": "Yes: the R always stays on the left of the screen.",
@@ -1932,7 +1932,7 @@
             {
               "label": "Yes: from the back, the sides reverse.",
               "correct": false,
-              "feedback": "The reversal happens from the front. From the back, you and the patient look in the same direction."
+              "feedback": "The reversal happens from the front. From behind, you and the person face the same direction."
             },
             {
               "label": "No: from the back, the right side stays on the right.",
@@ -1969,7 +1969,7 @@
               "feedback": "Picture yourself at the foot of the table. The patient's right appears on the left of the screen."
             },
             {
-              "label": "From above, looking at his face.",
+              "label": "From above, looking at their face.",
               "correct": false,
               "feedback": "From above, you would see the front of the entire body, not a horizontal slice."
             }
@@ -1982,7 +1982,7 @@
       ],
       "recovery": {
         "guided": {
-          "hook": "Complete the phrase: first I see the…, then the… and finally the…",
+          "hook": "Complete the sentence: first I check the…, then the…, and finally the…",
           "item": {
             "prompt": "Duda looks for the heart to work out the side of a new image. Which of the three questions should she start with?",
             "options": [
@@ -1992,17 +1992,17 @@
                 "feedback": "The viewing position gives you a reference for the plane and markers."
               },
               {
-                "label": "Based on the usual position of the organs.",
+                "label": "Where the organs usually sit.",
                 "correct": false,
                 "feedback": "The heart is usually more to the left, but there are exceptions. Use the view and marker to check the side."
               },
               {
-                "label": "Based on the size of the image on the screen.",
+                "label": "How large the image looks on screen.",
                 "correct": false,
-                "feedback": "Size does not guide the image. Return to the first of the three questions."
+                "feedback": "Size doesn't tell you how to orient the image. Return to the first of the three questions."
               },
               {
-                "label": "Based on the letter that is larger.",
+                "label": "Which letter is larger.",
                 "correct": false,
                 "feedback": "Markers are the third question, and letter size does not change what it indicates."
               }
@@ -2015,7 +2015,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In another simulation, a diagram shows the patient lying on their back, as you would see from the feet of the table, looking toward their head. The R appears to the right of the screen. Is the marker consistent?",
+            "prompt": "In another simulation, a diagram shows the patient lying on their back, as you would view them from the foot of the table, looking toward their head. The R appears on the right of the screen. Is the marker consistent?",
             "options": [
               {
                 "label": "Yes: lying down, the sides match.",
@@ -2033,7 +2033,7 @@
                 "feedback": "The conclusion matches, but the reason does not: body sides apply in any position."
               },
               {
-                "label": "No. Right appears on the left.",
+                "label": "No: from there, their right is on the left.",
                 "correct": true,
                 "feedback": "Looking from the feet puts the patient's right on the left of the screen. An R on the right doesn't match."
               }
