@@ -276,7 +276,7 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A10p | A | A9 | **aceita como parcial** em 2026-12-10 (PR 122, rascunho, entregue em 2026-12-05): acabamento do inglês com guarda de grafia, cinco telas restantes percorridas, idioma pelo aparelho medido, arquivo StoreKit de teste dos EUA e seis capturas de loja em `docs/store/assets/en-US/`; falta a tela de planos com preço em dólar, que pede build Debug atual aberto pelo Xcode à mão |
 | EUA-B11p | B | B10 | **aceita** em 2026-12-10 (PR 123, rascunho, aberta pelo controlador; entregue em 2026-12-05): lista final de lançamento com a ordem de merge das PRs, plano de reversão em cinco camadas, guia de publicação das páginas legais, dez respostas de suporte e acompanhamento de duas semanas |
 | Merge | controlador | ordem do dono | **feito em 2026-12-10**: PRs 100 a 123 mescladas, a 100 na `main` em `594cb9b0` com a verificação automática verde antes e depois |
-| EUA-A11n | A | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` no app em inglês, idioma padrão e `CFBundleLocalizations` |
+| EUA-A11n | A | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` no app em inglês, passa o idioma padrão a inglês para aparelho sem português nem inglês (decisão do dono de 2026-12-10) e confere `CFBundleLocalizations` |
 | EUA-B11n | B | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` na ficha de loja, nos documentos legais, nos roteiros e nos pacotes |
 | Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
