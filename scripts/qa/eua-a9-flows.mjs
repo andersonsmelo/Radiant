@@ -77,12 +77,13 @@ function localize(commands, shot) {
   return out;
 }
 
+/** Os prazos de abertura são folgados (4 min): com a máquina carregada, a primeira abertura depois de limpar o estado passou de 3 min em 2026-12-05; a espera sai assim que a tela aparece. */
 /** Abre o app no idioma pedido. Limpando o estado, o menu do dev client sobe por cima da apresentação depois de o pacote carregar: espere por ele. */
 const launch = (locale, clearState) => [
   `- launchApp:\n    arguments:\n      radiantReduceMotion: '1'\n      radiantLocale: '${locale}'\n      '--initialUrl': 'http://127.0.0.1:8081'\n    clearState: ${clearState}\n    permissions:\n      all: deny`,
-  "- extendedWaitUntil:\n    visible: 'This is the developer menu\\. .*'\n    timeout: " + (clearState ? 90000 : 8000) + '\n    optional: true',
+  "- extendedWaitUntil:\n    visible: 'This is the developer menu\\. .*'\n    timeout: " + (clearState ? 240000 : 8000) + '\n    optional: true',
   '- runFlow: ../subflows/dismiss-dev-client.yaml',
-  "- extendedWaitUntil:\n    visible:\n      id: 'welcome-skip|journey-trail'\n    timeout: 60000",
+  "- extendedWaitUntil:\n    visible:\n      id: 'welcome-skip|journey-trail'\n    timeout: 240000",
   '- runFlow: ../subflows/dismiss-first-run.yaml',
   '- assertVisible:\n    id: journey-trail',
 ];
@@ -99,6 +100,8 @@ export async function renderQaFlows() {
   const enImages = images.map(image => ({ ...image, alt: locale.imageAlts?.[image.id] ?? '' }));
   const ptDocs = new Map((await readRtgSources()).map(({ doc }) => [doc.unit.id, doc]));
   const files = new Map();
+  // EUA-A10p: as partes do roteiro das capturas de loja, juntadas depois do laço.
+  const store = {};
   // O laboratório lê unidades e rótulos do idioma ativo; o roteiro toca "Increase <rótulo>".
   setActiveLocale('en-US');
   try {
@@ -113,6 +116,9 @@ export async function renderQaFlows() {
       files.set(`${lessonId}.yaml`, flow(`${lessonId} em en-US até o resumo`, launch('en-US', true), lesson));
 
       if (lessonId === 'm01-01') {
+        store.lesson = localize(lessonCommands(activity), 'loja-aula');
+        const next = batch.activities.find(candidate => candidate.id.endsWith(':aula-02'));
+        store.next = openLink(link('learn', { blockId: next.id, nodeId: `node:${next.id}` }));
         // O passeio pelas telas: primeira abertura, aula, avaliação, resultado, revisão e as telas de conta.
         const competency = activity.competencyIds[0];
         const items = batch.checkpoint.items.filter(item => item.competencyIds[0] === competency);
@@ -166,11 +172,25 @@ export async function renderQaFlows() {
           `- extendedWaitUntil:\n    visible: ${quote(`${escapeMaestro(lessonTitle(ptDocs.get(unit)))}\\. ${escapeMaestro(catalogs['pt-BR'].journeyCompleted)}\\.`)}\n    timeout: 30000`, '- takeScreenshot: progresso-pt-br']));
       }
       if (lessonId === 'm28-06') {
+        // Até a comparação de tomografias reais conferida (passo 4), a tela de "formatos" da ficha.
+        const formats = localize(lessonCommands(activity), 'loja-formatos');
+        // O primeiro "Continue" confere a escolha e o segundo avança: o corte tira o segundo.
+        const untilFeedback = formats.join('\n').split("- assertVisible: 'Step 5 of ")[0].trimEnd().split('\n').slice(0, -1).join('\n');
+        store.formats = [...openLink(link('learn', { blockId: activity.id, nodeId: `node:${activity.id}` })), untilFeedback, '- waitForAnimationToEnd:\n    timeout: 5000', '- takeScreenshot: loja-04-formats'];
         // Para na comparação com imagem real (passo 4), para ler a árvore de acessibilidade com `maestro hierarchy`.
         files.set('a11y-m28-06.yaml', flow('m28-06 em en-US parada na comparação com imagem real', launch('en-US', true),
           [...openLink(link('learn', { blockId: activity.id, nodeId: `node:${activity.id}` })), ...localize(lessonCommands(activity, new Map([[4, []]])), 'a11y-m28-06').slice(0, -1)]));
       }
     }
+    // As seis telas da ficha en-US (roteiro do App Store Connect, § 4). Quem escolhe e renomeia os arquivos é scripts/qa/eua-a10p-capturas-de-loja.sh.
+    const seenId = id => `- assertVisible:\n    id: ${id}`;
+    files.set('loja.yaml', flow('capturas de loja em en-US', [...launch('en-US', true).slice(0, -2), '- tapOn:\n    id: welcome-continue'], [
+      ...store.lesson, '- tapOn:\n    id: lesson-summary-continue', seenId('journey-trail'), '- waitForAnimationToEnd:\n    timeout: 5000', '- takeScreenshot: loja-01-path',
+      ...store.next, "- assertVisible: 'Step 1 of .*'", '- takeScreenshot: loja-02-lesson',
+      ...store.formats,
+      // Por link, sem relançar: relançado, o dev client cobre o topo com a faixa "Downloading 100%".
+      ...openLink('radiantapp://profile'), seenId('profile-identity-text'), '- waitForAnimationToEnd:\n    timeout: 5000', '- takeScreenshot: loja-06-profile',
+    ]));
   } finally { setActiveLocale('pt-BR'); }
   return files;
 }

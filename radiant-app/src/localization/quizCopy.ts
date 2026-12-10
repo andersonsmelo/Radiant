@@ -65,7 +65,7 @@ export const quizEnUS: Record<keyof typeof quizPtBR, string> = {
   quizDailyGoalCompleted: 'This attempt completed your daily goal.',
   quizQuestionCounter: 'Question {current} of {total}',
   quizNext: 'Next',
-  quizTopBarCloseA11y: 'Close quiz',
+  quizTopBarCloseA11y: 'Close lesson',
   quizTopBarUnlimitedLivesA11y: 'Unlimited lives',
   quizOptionLockedHint: 'Answer locked after submission.',
   quizOptionSelectHint: 'Selects this answer.',
@@ -111,5 +111,5 @@ export const quizEnUS: Record<keyof typeof quizPtBR, string> = {
   lessonSummaryRateButtonA11y: 'Rate this lesson {rating} out of 5',
   lessonSummaryRatedGiven: 'You rated this lesson {rating} out of 5',
   lessonSummaryContinue: 'Continue',
-  lessonSummaryRetry: 'Try again',
+  lessonSummaryRetry: 'Try Again',
 };

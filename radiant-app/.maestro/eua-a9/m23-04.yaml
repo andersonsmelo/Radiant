@@ -16,13 +16,13 @@ tags:
       all: deny
 - extendedWaitUntil:
     visible: 'This is the developer menu\. .*'
-    timeout: 90000
+    timeout: 240000
     optional: true
 - runFlow: ../subflows/dismiss-dev-client.yaml
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - runFlow: ../subflows/dismiss-first-run.yaml
 - assertVisible:
     id: journey-trail
@@ -50,7 +50,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m23:aula-04:i1:d'
 - takeScreenshot: m23-04-03-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m23-04-03-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 4 of 8'
@@ -68,7 +68,7 @@ tags:
 - tapOn: 'Decrease Tube current-time product'
 - tapOn: 'Decrease Tube current-time product'
 - takeScreenshot: m23-04-04-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m23-04-04-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 5 of 8'
@@ -98,7 +98,7 @@ tags:
 - tapOn:
     id: 'true-false-errado'
 - takeScreenshot: m23-04-05-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m23-04-05-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 6 of 8'
@@ -115,7 +115,7 @@ tags:
 - tapOn:
     id: 'cloze-token-manufacturer'
 - takeScreenshot: m23-04-06-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m23-04-06-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 7 of 8'
@@ -140,7 +140,7 @@ tags:
 - tapOn:
     id: 'multi-select-If image A is rejected, the team decides on a repeat'
 - takeScreenshot: m23-04-07-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: m23-04-07-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 8 of 8'

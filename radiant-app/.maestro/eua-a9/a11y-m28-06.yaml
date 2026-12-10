@@ -16,13 +16,13 @@ tags:
       all: deny
 - extendedWaitUntil:
     visible: 'This is the developer menu\. .*'
-    timeout: 90000
+    timeout: 240000
     optional: true
 - runFlow: ../subflows/dismiss-dev-client.yaml
 - extendedWaitUntil:
     visible:
       id: 'welcome-skip|journey-trail'
-    timeout: 60000
+    timeout: 240000
 - runFlow: ../subflows/dismiss-first-run.yaml
 - assertVisible:
     id: journey-trail
@@ -49,7 +49,7 @@ tags:
 - tapOn:
     id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:a'
 - takeScreenshot: a11y-m28-06-03-02-answered
-- tapOn: 'Check answer'
+- tapOn: 'Check Answer'
 - takeScreenshot: a11y-m28-06-03-03-feedback
 - tapOn: 'Continue'
 - assertVisible: 'Step 4 of 8'
