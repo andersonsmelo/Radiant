@@ -2,6 +2,9 @@ import React, { useCallback, useState } from 'react';
 import { Pressable, StyleSheet, Text } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 
+import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
+import { formatCount, formatRank } from '../../../localization/formats';
+import { useLocale } from '../../../localization/localization';
 import { AppConfig } from '../../../config';
 import { LABEL_MAX_FONT_SCALE } from '../../../ui/accessibility/useLargeTextLayout';
 import { space, typography } from '../../../ui/styles';
@@ -11,10 +14,12 @@ import { LeagueService, type LeagueNotice } from '../LeagueService';
 type LeagueNoticeRowProps = { onPress: () => void; enabled?: boolean };
 
 /** Texto do aviso: informa e convida, sem culpa. */
-export function noticeText(notice: LeagueNotice): string {
+export function noticeText(notice: LeagueNotice, locale: AppLocale = defaultLocale): string {
+  const t = copyFor(locale);
+  const rank = formatRank(notice.rank, locale);
   return notice.kind === 'summary'
-    ? `Semana encerrada: você terminou em ${notice.rank}º de ${notice.totalPlayers}, com ${notice.xp} XP.`
-    : `Alguém passou você na liga. Agora você está em ${notice.rank}º.`;
+    ? t('leagueNoticeSummary', { rank, total: formatCount(notice.totalPlayers, locale), xp: formatCount(notice.xp, locale) })
+    : t('leagueNoticePassed', { rank });
 }
 
 /**
@@ -24,6 +29,8 @@ export function noticeText(notice: LeagueNotice): string {
  * desligada, não lê nada.
  */
 export function LeagueNoticeRow({ onPress, enabled = AppConfig.ENABLE_LEAGUE }: LeagueNoticeRowProps): React.ReactElement | null {
+  const locale = useLocale();
+  const t = copyFor(locale);
   const [notice, setNotice] = useState<LeagueNotice | null>(null);
 
   useFocusEffect(useCallback(() => {
@@ -35,12 +42,12 @@ export function LeagueNoticeRow({ onPress, enabled = AppConfig.ENABLE_LEAGUE }: 
   }, [enabled]));
 
   if (!enabled || !notice) return null;
-  const text = noticeText(notice);
+  const text = noticeText(notice, locale);
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`${text} Ver liga.`} onPress={onPress} style={styles.row}
+    <Pressable accessibilityRole="button" accessibilityLabel={t('leagueNoticeLabel', { notice: text })} onPress={onPress} style={styles.row}
       testID="league-notice-row">
       <Text style={styles.text} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{text}</Text>
-      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>Ver liga</Text>
+      <Text style={styles.action} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>{t('leagueView')}</Text>
     </Pressable>
   );
 }

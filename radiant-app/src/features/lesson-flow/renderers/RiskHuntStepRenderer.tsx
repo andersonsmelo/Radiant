@@ -10,6 +10,7 @@ import type { InteractionImageResolver } from './InteractionImageSource';
 import { decodeInteractionIdSequence, encodeInteractionIdSequence } from './InteractionAnswerValue';
 import { badgeBoxes, badgeStyle, touchSlop } from './hotspotTouch';
 import { EnterView, TapChip, f2Styles } from './TapChip';
+import { useCopy } from '../../../localization/localization';
 
 type Props = {
     payload: RiskHuntPayload;
@@ -31,8 +32,10 @@ const place = (region: NormalizedRegion) => ({
  * caixa de seleção sobre a figura e, equivalente, uma ficha na lista abaixo.
  * Depois de conferir, cada região diz se faltou marcar ou se foi marcada a mais.
  */
-export function RiskHuntStepRenderer({ payload, accessibilityLabel, value, onChange, resolveImageSource, submitted = false, confirmationLabel = 'Conferir resposta' }: Props) {
-    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>Imagem indisponível para esta atividade.</Text>;
+export function RiskHuntStepRenderer({ payload, accessibilityLabel, value, onChange, resolveImageSource, submitted = false, confirmationLabel }: Props) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonCheckAnswer');
+    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>{t('lessonImageUnavailableActivity')}</Text>;
 
     const regionIds = new Set(payload.regions.map(region => region.id));
     const chosen = decodeInteractionIdSequence(value).filter((id, index, all) => regionIds.has(id) && all.indexOf(id) === index);
@@ -43,14 +46,14 @@ export function RiskHuntStepRenderer({ payload, accessibilityLabel, value, onCha
     const isRisk = (id: string) => payload.riskRegionIds.includes(id);
     // Só há veredito onde o aluno marcou ou onde havia risco: a situação correta deixada em branco não pede marca.
     const verdictOf = (id: string) => (submitted && (chosen.includes(id) || isRisk(id)) ? (chosen.includes(id) === isRisk(id) ? 'correct' : 'incorrect') : undefined);
-    const spokenState = (id: string) => (!submitted ? '' : isRisk(id) && chosen.includes(id) ? ', marcada, certo' : isRisk(id) ? ', faltou marcar, errado'
-        : chosen.includes(id) ? ', marcou a mais, errado' : ', não marcada, certo');
-    const note = (id: string) => (!submitted ? '' : isRisk(id) && !chosen.includes(id) ? ' (faltou marcar)' : !isRisk(id) && chosen.includes(id) ? ' (marcou a mais)' : '');
+    const spokenState = (id: string) => (!submitted ? '' : isRisk(id) && chosen.includes(id) ? t('lessonOptionMarkedCorrectA11y') : isRisk(id) ? t('lessonOptionMissedWrongA11y')
+        : chosen.includes(id) ? t('lessonOptionExtraWrongA11y') : t('lessonOptionUnmarkedCorrectA11y'));
+    const note = (id: string) => (!submitted ? '' : isRisk(id) && !chosen.includes(id) ? t('lessonOptionMissedNote') : !isRisk(id) && chosen.includes(id) ? t('lessonOptionExtraNote') : '');
 
     return (
         <EnterView>
             <Text style={f2Styles.prompt}>{payload.prompt}</Text>
-            <Text style={f2Styles.secondary}>Pode haver mais de uma. Toque na figura ou na lista.</Text>
+            <Text style={f2Styles.secondary}>{t('lessonRiskHuntHint')}</Text>
             <InteractionFigure
                 imageRef={payload.imageRef}
                 // O rótulo da interação vale também para o diagrama: a descrição dele nomearia as situações.
@@ -98,15 +101,15 @@ export function RiskHuntStepRenderer({ payload, accessibilityLabel, value, onCha
                 }}
             </InteractionFigure>
 
-            <Text accessibilityLiveRegion="polite" style={f2Styles.gold}>{chosen.length === 1 ? '1 marcada' : `${chosen.length} marcadas`}</Text>
+            <Text accessibilityLiveRegion="polite" style={f2Styles.gold}>{chosen.length === 1 ? t('lessonRiskHuntOneMarked') : t('lessonRiskHuntManyMarked', { count: chosen.length })}</Text>
 
             <View style={f2Styles.column}>
-                <Text style={f2Styles.section}>Situações da cena</Text>
+                <Text style={f2Styles.section}>{t('lessonRiskHuntListTitle')}</Text>
                 {payload.regions.map(region => (
                     <TapChip key={region.id} role="checkbox" testID={`risk-hunt-${region.label}`} label={`${region.label}${note(region.id)}`}
                         selected={chosen.includes(region.id)} disabled={submitted} onPress={() => toggle(region.id)}
                         accessibilityLabel={`${region.label}${spokenState(region.id)}`}
-                        accessibilityHint={submitted ? undefined : `Marca ou desmarca. Você confirma em ${confirmationLabel}.`}
+                        accessibilityHint={submitted ? undefined : t('lessonToggleOptionHint', { confirm })}
                         verdict={verdictOf(region.id)} />
                 ))}
             </View>

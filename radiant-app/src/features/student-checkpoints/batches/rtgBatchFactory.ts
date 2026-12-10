@@ -84,10 +84,19 @@ export const RTG_REVIEW = {
 } as const;
 const PROMOTION = { promotedAt: RTG_REVIEW.decidedAt, promotionRef: 'ADR-2026-11-05-delegacao-de-decisao-e-producao-ampla' };
 // A conferência e a recuperação não têm retorno por alternativa no contrato do item.
-const TRY_AGAIN = 'Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula.';
+const TRY_AGAIN_BY_LOCALE = {
+    'pt-BR': 'Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula.',
+    'en-US': 'Not yet. Reread the question and compare each option with the lesson concept.',
+} as const;
 export const FAMILY_LABEL = { comparison: 'Comparação', 'multiple-choice': 'Múltipla escolha', 'case-decision': 'Caso com decisão', ordering: 'Ordenação', matching: 'Associação',
     cloze: 'Completar a frase', 'true-false': 'Certo ou errado', categorize: 'Classificação', 'multi-select': 'Marque todas as corretas',
     hotspot: 'Toque na imagem', label: 'Rotular a imagem', 'risk-hunt': 'Encontre os riscos', conversation: 'Conversa', blitz: 'Rodada rápida', bench: 'Bancada', 'parameter-lab': 'Ajuste o controle' } as const;
+export const FAMILY_LABEL_EN_US: Readonly<Record<keyof typeof FAMILY_LABEL, string>> = {
+    comparison: 'Comparison', 'multiple-choice': 'Multiple choice', 'case-decision': 'Case decision', ordering: 'Ordering', matching: 'Matching',
+    cloze: 'Fill in the blank', 'true-false': 'True or false', categorize: 'Categorize', 'multi-select': 'Select all that apply',
+    hotspot: 'Tap the image', label: 'Label the image', 'risk-hunt': 'Spot the risks', conversation: 'Conversation', blitz: 'Rapid round', bench: 'Exposure bench', 'parameter-lab': 'Adjust the control',
+};
+export type RtgBatchLocale = 'pt-BR' | 'en-US';
 const EVIDENCE: Record<RtgInteractionBase['role'], EvidenceKind> = {
     prerequisite: 'independent-recall', prediction: 'guided-practice', practice: 'guided-practice',
     safety: 'guided-practice', transfer: 'applied-transfer',
@@ -147,7 +156,14 @@ export function labelBankOrder<T extends { id: string }>(labels: readonly T[], a
     throw new Error(`rtg-label-order:${seed}`);
 }
 
-export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLicensedImageV1[] = []): RtgBatchBuild {
+export function buildRtgBatch(
+    doc: RtgUnitSource,
+    images: readonly EditorialLicensedImageV1[] = [],
+    options: Readonly<{ locale?: RtgBatchLocale }> = {},
+): RtgBatchBuild {
+    const locale: RtgBatchLocale = options.locale ?? 'pt-BR';
+    const tryAgain = TRY_AGAIN_BY_LOCALE[locale];
+    const familyLabel = locale === 'en-US' ? FAMILY_LABEL_EN_US : FAMILY_LABEL;
     const unit = doc.unit.id;
     if (!(RTG_UNIT_ORDER as readonly string[]).includes(unit)) throw new Error(`rtg-batch-unknown-unit:${unit}`);
     const id = (kind: string, ...parts: string[]) => [kind, 'rtg-2026', unit, ...parts].join(':');
@@ -165,7 +181,7 @@ export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLice
             : { claimId: option.id, claimKind: 'distractor', provenanceKind: 'authorial-distractor', sourceIds: [] }));
         for (const kind of ['correct', 'incorrect']) claims.push({ claimId: `${itemId}:feedback:${kind}`, claimKind: 'feedback', provenanceKind: 'source-backed', sourceIds });
         return { id: itemId, competencyIds: [competencyId], prompt: source.prompt, options, correctOptionId: options[correct]?.id ?? '',
-            feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: TRY_AGAIN }, sourceIds };
+            feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: tryAgain }, sourceIds };
     };
 
     const activities: LearningActivityV2[] = [];
@@ -191,7 +207,7 @@ export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLice
             const base = {
                 id: interactionId, competencyIds: [competencyId], evidenceKind: EVIDENCE[source.role],
                 completionRule: 'confirmed' as const, criticalSafety: source.criticalSafety === true,
-                accessibility: { label: `${FAMILY_LABEL[source.type]}: ${source.prompt}` }, help: source.help,
+                accessibility: { label: `${familyLabel[source.type]}: ${source.prompt}` }, help: source.help,
             };
             let interaction: LearningInteractionV2;
             if (source.type === 'multiple-choice' || source.type === 'case-decision') {
@@ -199,7 +215,7 @@ export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLice
                     id: id('option', slug, source.id, LETTERS[index]), label: option.label, explanation: option.feedback,
                 }));
                 const correct = source.options.findIndex(option => option.correct);
-                const feedback = { correct: source.options[correct]?.feedback ?? '', incorrect: TRY_AGAIN };
+                const feedback = { correct: source.options[correct]?.feedback ?? '', incorrect: tryAgain };
                 const correctOptionId = options[correct]?.id ?? '';
                 interaction = source.type === 'case-decision'
                     ? { ...base, type: 'case-decision', feedback, payload: { context: source.context, prompt: source.prompt, options, correctOptionId } }
@@ -210,7 +226,7 @@ export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLice
                     imageRef: option.imageId, imageAlt: licensedImage(option.imageId).alt,
                 }));
                 const correct = source.options.findIndex(option => option.correct);
-                interaction = { ...base, type: 'comparison', feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: TRY_AGAIN },
+                interaction = { ...base, type: 'comparison', feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: tryAgain },
                     payload: { prompt: source.prompt, options, correctOptionId: options[correct]?.id ?? '' } };
             } else if (source.type === 'ordering') {
                 const items = source.items.map((label, index) => ({ id: id('item', slug, source.id, String(index + 1)), label }));
@@ -347,7 +363,9 @@ export function buildRtgBatch(doc: RtgUnitSource, images: readonly EditorialLice
         batch,
         presentation: {
             slug: `rtg-2026-${unit}`, title: doc.unit.title, description: doc.unit.summary, unitTitle: doc.unit.title,
-            reward: { id: `node:reward:rtg-2026:${unit}`, title: 'Unidade concluída', description: `Você concluiu a unidade ${doc.unit.title}.` },
+            reward: locale === 'en-US'
+                ? { id: `node:reward:rtg-2026:${unit}`, title: 'Unit complete', description: `You completed the unit ${doc.unit.title}.` }
+                : { id: `node:reward:rtg-2026:${unit}`, title: 'Unidade concluída', description: `Você concluiu a unidade ${doc.unit.title}.` },
         },
     };
 }

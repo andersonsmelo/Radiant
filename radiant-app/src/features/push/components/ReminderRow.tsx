@@ -1,6 +1,7 @@
 import React, { useCallback, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Switch, Text, View, useWindowDimensions } from 'react-native';
 import { useFocusEffect } from 'expo-router';
+import { useCopy } from '../../../localization/localization';
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
 import { isLargeTextScale } from '../../../ui/accessibility/useLargeTextLayout';
@@ -10,10 +11,11 @@ type ReminderRowProps = { /** O consumidor decide a visibilidade; não muda a el
 
 /** Porta manual da preferência; o serviço escolhe a hora na janela existente. */
 export function ReminderRow({ visible }: ReminderRowProps): React.ReactElement | null {
+  const t = useCopy();
   const { fontScale } = useWindowDimensions();
   const [enabled, setEnabled] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<'pushReadError' | 'pushUpdateError' | null>(null);
   const [settled, setSettled] = useState(false);
   const generation = useRef(0);
   const busyRef = useRef(false);
@@ -30,7 +32,7 @@ export function ReminderRow({ visible }: ReminderRowProps): React.ReactElement |
     void pending.current.then(() => PushService.getOptIn()).then(decision => {
       if (active()) setEnabled(decision === true);
     }, () => {
-      if (active()) { setEnabled(null); setError('Não foi possível consultar o lembrete.'); }
+      if (active()) { setEnabled(null); setError('pushReadError'); }
     }).finally(() => { if (active()) { setSettled(true); setBusy(false); } });
     return () => { generation.current++; };
   }, [visible]));
@@ -49,7 +51,7 @@ export function ReminderRow({ visible }: ReminderRowProps): React.ReactElement |
         if (active()) setEnabled(decision === true);
       } catch (cause) {
         console.error('[ReminderRow] Falha ao atualizar o lembrete:', cause);
-        if (active()) setError('Não foi possível atualizar o lembrete.');
+        if (active()) setError('pushUpdateError');
         try {
           const decision = await PushService.getOptIn();
           if (active()) setEnabled(decision === true);
@@ -72,23 +74,23 @@ export function ReminderRow({ visible }: ReminderRowProps): React.ReactElement |
     const active = () => generation.current === ownGeneration;
     pending.current = PushService.getOptIn().then(decision => {
       if (active()) { setEnabled(decision === true); setError(null); }
-    }, () => { if (active()) setError('Não foi possível consultar o lembrete.'); }).finally(() => {
+    }, () => { if (active()) setError('pushReadError'); }).finally(() => {
       busyRef.current = false;
       if (active()) setBusy(false);
     });
   }, []);
 
   if (!visible) return null;
-  if (!settled) return <Text key={`loading-${fontScale}`} style={styles.message}>Carregando lembrete…</Text>;
+  if (!settled) return <Text key={`loading-${fontScale}`} style={styles.message}>{t('pushLoading')}</Text>;
   return <View>
     <View style={[styles.row, isLargeTextScale(fontScale) && styles.stacked]}>
-      <Text key={`label-${fontScale}`} style={styles.text}>Lembrete diário</Text>
-      {enabled !== null ? <Switch accessibilityLabel="Lembrete diário" value={enabled} onValueChange={handleChange} disabled={busy}
+      <Text key={`label-${fontScale}`} style={styles.text}>{t('pushDaily')}</Text>
+      {enabled !== null ? <Switch accessibilityLabel={t('pushDaily')} value={enabled} onValueChange={handleChange} disabled={busy}
         trackColor={{ true: galaxyColors.nodeCompletedAccent, false: galaxyColors.surfaceActive }} /> : null}
     </View>
-    {error ? <Text key={`error-${fontScale}`} accessibilityRole="alert" style={styles.message}>{error}</Text> : null}
+    {error ? <Text key={`error-${fontScale}`} accessibilityRole="alert" style={styles.message}>{t(error)}</Text> : null}
     {enabled === null ? <Pressable accessibilityRole="button" disabled={busy} onPress={retryRead} style={styles.retry}>
-      <Text key={`retry-${fontScale}`} style={styles.text}>Tentar novamente</Text>
+      <Text key={`retry-${fontScale}`} style={styles.text}>{t('appTryAgain')}</Text>
     </Pressable> : null}
   </View>;
 }

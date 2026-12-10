@@ -71,6 +71,7 @@ const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
 export interface AppButtonProps {
   label?: string;
+  testID?: string;
   /** @deprecated Use label instead */
   children?: React.ReactNode;
   onPress?: () => void;
@@ -87,6 +88,7 @@ export interface AppButtonProps {
 
 export function AppButton({
   label,
+  testID = 'app-button-face',
   children,
   onPress,
   variant = 'primary',
@@ -178,7 +180,7 @@ export function AppButton({
 
   const face = (
     <AnimatedPressable
-      testID="app-button-face"
+      testID={testID}
       onPress={handlePress}
       onPressIn={onPressIn}
       onPressOut={onPressOut}

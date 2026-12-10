@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, StyleSheet, Text, View } from 'react-native';
+import { useCopy } from '../../../localization/localization';
 import { AppButton } from '../../../components/ui/AppButton';
 import { ChoiceOption } from '../../../components/ui/ChoiceOption';
 import { useCardEnter } from '../../../ui/motion';
@@ -11,7 +12,7 @@ import { LABEL_MAX_FONT_SCALE } from '../../../ui/accessibility/useLargeTextLayo
 const galaxy = semanticColors.galaxy;
 export type ReviewAnswerFeedback = { correct: boolean; assisted: boolean };
 const feedbackLabel = (feedback: ReviewAnswerFeedback) =>
-  feedback.assisted ? 'Resposta consultada' : feedback.correct ? 'Resposta correta' : 'Vamos revisar este ponto';
+  feedback.assisted ? 'reviewFeedbackAssisted' : feedback.correct ? 'reviewFeedbackCorrect' : 'reviewFeedbackRetry';
 interface ReviewCardProps {
   question: QuizQuestion;
   onAnswer: (answerIndex: number | null) => void | Promise<void>;
@@ -20,6 +21,7 @@ interface ReviewCardProps {
   saving: boolean;
 }
 export function ReviewCard({ question, onAnswer, onContinue, feedback, saving }: ReviewCardProps) {
+  const t = useCopy();
   const [selected, setSelected] = useState<number | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const locked = useRef(false);
@@ -34,9 +36,13 @@ export function ReviewCard({ question, onAnswer, onContinue, feedback, saving }:
     if (!feedback || announcedFor.current === question.id) return;
     announcedFor.current = question.id;
     AccessibilityInfo.announceForAccessibility(
-      `${feedbackLabel(feedback)}. Resposta certa: ${question.options[question.correctAnswerIndex]?.label}. ${question.explanation}`,
+      t('reviewFeedbackAnnouncement', {
+        feedback: t(feedbackLabel(feedback)),
+        answer: question.options[question.correctAnswerIndex]?.label ?? '',
+        explanation: question.explanation,
+      }),
     );
-  }, [feedback, question]);
+  }, [feedback, question, t]);
   const confirm = (index: number | null) => {
     if (locked.current || saving || feedback) return;
     locked.current = true;
@@ -74,17 +80,17 @@ export function ReviewCard({ question, onAnswer, onContinue, feedback, saving }:
                   : styles.answerLabelIncorrect,
             ]}
           >
-            {feedbackLabel(feedback)}
+            {t(feedbackLabel(feedback))}
           </Text>
           <Text style={styles.answerText}>{question.options[question.correctAnswerIndex]?.label}</Text>
           <Text style={styles.explanation}>{question.explanation}</Text>
         </View>}
         <View style={styles.footer}>
-          {feedback ? <AppButton onPress={() => { void onContinue(); }} disabled={saving}>Continuar</AppButton> : <>
-            <AppButton onPress={() => { if (selected !== null) confirm(selected); }} disabled={selected === null || saving}>
-              {saving ? 'Salvando resposta…' : 'Confirmar resposta'}
+          {feedback ? <AppButton onPress={() => { void onContinue(); }} disabled={saving} testID="review-continue">{t('welcomeContinue')}</AppButton> : <>
+            <AppButton onPress={() => { if (selected !== null) confirm(selected); }} disabled={selected === null || saving} testID="review-confirm">
+              {t(saving ? 'reviewSavingAnswer' : 'reviewConfirm')}
             </AppButton>
-            <AppButton variant="secondary" onPress={() => confirm(null)} disabled={submitted || saving}>Ver resposta com ajuda</AppButton>
+            <AppButton variant="secondary" onPress={() => confirm(null)} disabled={submitted || saving} testID="review-show-answer">{t('reviewShowAnswer')}</AppButton>
           </>}
         </View>
       </View>

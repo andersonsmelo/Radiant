@@ -1,0 +1,2307 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m32",
+    "code": "M32",
+    "title": "Equipment Quality Control and DRLs",
+    "summary": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for."
+  },
+  "sources": [
+    {
+      "id": "acpsem-2024-qa-radiografia-digital",
+      "title": "ACPSEM position paper: recommendations for a digital general X-ray quality assurance program",
+      "publisher": "Physical and Engineering Sciences in Medicine (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11408574/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "aapm-tg150-testes-de-detector",
+      "title": "Evaluation of cassette-based digital radiography detectors using standardized image quality metrics: AAPM TG-150 Draft Image Detector Tests",
+      "publisher": "Journal of Applied Clinical Medical Physics (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5874089/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "icrp-135-niveis-de-referencia",
+      "title": "ICRP Publication 135: Diagnostic Reference Levels in Medical Imaging",
+      "publisher": "ICRP",
+      "url": "https://www.icrp.org/publication.asp?id=icrp+publication+135",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional aberta (resumo e pontos-chave); consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "icrpaedia-sistema-de-protecao-2",
+      "title": "System of radiation protection module 2",
+      "publisher": "ICRPaedia, ICRP",
+      "url": "https://icrpaedia.org/System_of_radiation_protection_module_2",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional aberta; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "pmc-nrd-radiografia-torax-abdome",
+      "title": "Typical and Local Diagnostic Reference Levels for Chest and Abdomen Radiography Examinations in Dubai Health Sector",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11766229/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "jacmp-2026-camada-semirredutora",
+      "title": "Beam quality assessment: Evaluating aluminum purity's effects",
+      "publisher": "Journal of Applied Clinical Medical Physics (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758990/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto (CC BY 4.0); consultado para a definição e a medida da camada semirredutora, sem reprodução de texto."
+    },
+    {
+      "id": "pmc-kap-definicao",
+      "title": "Reference air kerma and kerma-area product as estimators of peak skin dose for fluoroscopically guided interventions",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145218/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para a definição do produto dose-área, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m32-01",
+      "code": "M32.01",
+      "title": "Accept, Monitor, Repair",
+      "objective": "Today you will be able to tell which question each equipment lifecycle test answers: acceptance, constancy, and post-maintenance.",
+      "competency": "Distinguir o teste de aceitação, o de constância e o de depois de manutenção pela pergunta que cada um responde.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room with a newly installed unit",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The new x-ray unit for room 2 just arrived. Tomorrow's schedule already has patients booked on it."
+          },
+          {
+            "speaker": "lia",
+            "text": "It still needs to pass testing before the first patient. And testing does not stop after installation."
+          },
+          {
+            "speaker": "duda",
+            "text": "Wait, if it was tested once, why repeat it? I would only test it again if something broke."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three stages, three questions",
+        "body": "On the timeline, the large marker is the acceptance test, done before clinical use to verify that the installed unit meets specifications and is safe. Baseline values are also set before the first patient. The small markers are constancy tests, which repeat measurements and compare them against the baseline. The wrench marks maintenance, and the medium marker after it is the test that confirms the issue was resolved.",
+        "keyPoints": [
+          "Acceptance: before clinical use, when baseline values are also set.",
+          "Constancy: repeats measurements and compares them against the baseline.",
+          "After maintenance: confirms whether the issue was resolved."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit M14.01. A quality control result falls outside facility standards. Who performs the corrective action?",
+          "options": [
+            {
+              "label": "Whoever ran the test, adjusting the unit until the value returns",
+              "correct": false,
+              "feedback": "Tweaking settings until the number comes back hides the cause, and the person testing reports rather than repairs."
+            },
+            {
+              "label": "Whoever is in the room, logging a better number on the sheet",
+              "correct": false,
+              "feedback": "Recording a number that was never measured falsifies the log and fixes nothing."
+            },
+            {
+              "label": "The responsible team, which investigates the cause and fixes it",
+              "correct": true,
+              "feedback": "That is it: corrective action addresses the root cause, and the responsible team carries it out."
+            },
+            {
+              "label": "Nobody: the next scheduled test will cancel out the drift",
+              "correct": false,
+              "feedback": "Drift does not fix itself: without corrective action, it keeps affecting patient exams."
+            }
+          ],
+          "help": "Who addresses the root cause of an out-of-range result?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four stages on the equipment timeline by tapping a chip and then the matching point.",
+          "diagramId": "ciclo-de-testes",
+          "points": [
+            {
+              "label": "Acceptance",
+              "x": 0.15,
+              "y": 0.5417,
+              "where": "on the left, the large yellow circle with a checkmark"
+            },
+            {
+              "label": "Constancy",
+              "x": 0.325,
+              "y": 0.5417,
+              "where": "the first small blue dot after the large circle"
+            },
+            {
+              "label": "Maintenance",
+              "x": 0.6938,
+              "y": 0.275,
+              "where": "top right, the wrench tool positioned above the line"
+            },
+            {
+              "label": "After maintenance",
+              "x": 0.8188,
+              "y": 0.5417,
+              "where": "at the end of the line, the medium cyan circle"
+            }
+          ],
+          "distractors": [
+            "Equipment retirement"
+          ],
+          "feedbackCorrect": "Nice work: the large marker starts the unit's lifecycle, the small dots track it, and the cyan marker follows repair.",
+          "feedbackIncorrect": "At least one label is misplaced: marker size matches the scope of the check, and the cyan circle comes after the wrench.",
+          "help": "Start with the marker that opens the timeline, before any patient exam.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Which stage calls for a test in each situation? Sort each card.",
+          "categories": [
+            "Acceptance",
+            "Constancy",
+            "After maintenance"
+          ],
+          "items": [
+            {
+              "label": "Unit newly installed, no patients imaged yet",
+              "category": "Acceptance"
+            },
+            {
+              "label": "Baseline values to establish before first clinical use",
+              "category": "Acceptance"
+            },
+            {
+              "label": "Repeating the same measurements at set intervals",
+              "category": "Constancy"
+            },
+            {
+              "label": "Comparing today's value against the baseline",
+              "category": "Constancy"
+            },
+            {
+              "label": "Detector recalibrated by the service team",
+              "category": "After maintenance"
+            },
+            {
+              "label": "Fault repaired, and the facility checks if it worked",
+              "category": "After maintenance"
+            }
+          ],
+          "feedbackCorrect": "You cleanly separated the test that opens the unit's lifecycle, the routine checks that track it, and the test that confirms a repair.",
+          "feedbackIncorrect": "Ask yourself for each card: is the unit brand new, in routine clinical use, or just repaired?",
+          "help": "Focus on what each situation needs to verify: initial specs, drift over time, or a completed repair.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about testing across an equipment's lifecycle.",
+          "statements": [
+            {
+              "text": "A constancy test compares today's reading against the baseline values.",
+              "correct": true,
+              "feedback": "True: without a baseline there is nothing to compare against, and constancy starts from it."
+            },
+            {
+              "text": "Once a unit passes acceptance testing, future tests are no longer needed.",
+              "correct": false,
+              "feedback": "False: performance can drift with use, which is why measurements are repeated."
+            },
+            {
+              "text": "After maintenance, a test confirms whether the issue was resolved.",
+              "correct": true,
+              "feedback": "True: a repair is only closed once testing confirms the problem is gone."
+            },
+            {
+              "text": "Whoever assists with the test may adjust the unit until the value returns.",
+              "correct": false,
+              "feedback": "False: adjustments belong to the responsible team; observers record and report."
+            }
+          ],
+          "feedbackCorrect": "You sorted out when each test applies and who handles what.",
+          "feedbackIncorrect": "Revisit the concept: each test answers a distinct question, and students do not adjust equipment.",
+          "help": "Think about the specific question each test is meant to answer.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Simulation, radiography department. Today's constancy reading matches last week's reading, but it sits far from the baseline value. A classmate says matching last week is good enough.",
+          "prompt": "How do you read this situation?",
+          "options": [
+            {
+              "label": "The comparison that counts is the baseline: describe and notify the team",
+              "correct": true,
+              "feedback": "Exactly: constancy compares against the baseline, and a reading far from it goes to the responsible team."
+            },
+            {
+              "label": "Matching last week is good enough: log it and continue the shift",
+              "correct": false,
+              "feedback": "Last week's reading may already have drifted from baseline, and constancy checks against the baseline."
+            },
+            {
+              "label": "Repeat the test until a reading lands closer to the baseline",
+              "correct": false,
+              "feedback": "Repeating until a convenient number appears hides the drift and leaves the cause unaddressed."
+            },
+            {
+              "label": "Adjust the unit myself until the reading reaches the baseline",
+              "correct": false,
+              "feedback": "Adjusting equipment is outside a student's role: describe the drift and let the team address it."
+            }
+          ],
+          "help": "What does a constancy test compare today's reading against?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can tell which question each test answers: acceptance checks a new unit before use and establishes the baseline, constancy compares routine readings against it, and post-maintenance testing confirms a repair.",
+        "line": {
+          "speaker": "lia",
+          "text": "Accept, monitor, repair: three stages, and one baseline that ties all three together."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A facility wants to know whether an x-ray unit's performance has changed since it was accepted. Which test answers that question?",
+          "options": [
+            {
+              "label": "An acceptance test, repeated on every shift",
+              "correct": false,
+              "feedback": "Acceptance opens the unit's lifecycle and is not repeated every shift."
+            },
+            {
+              "label": "A constancy test, compared against the baseline",
+              "correct": true,
+              "feedback": "Exactly: constancy repeats measurements and compares them against the initial baseline."
+            },
+            {
+              "label": "A post-maintenance test, run every month",
+              "correct": false,
+              "feedback": "Post-maintenance testing follows a repair, not a routine monitoring calendar."
+            },
+            {
+              "label": "None: without complaints, performance is assumed unchanged",
+              "correct": false,
+              "feedback": "Assuming is not measuring: performance can only be tracked through testing."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "Service just recalibrated the detector in a simulation room. What question does the test run now answer?",
+          "options": [
+            {
+              "label": "Is the unit brand new and safe for first clinical use?",
+              "correct": false,
+              "feedback": "That is the acceptance question, answered before the unit ever images a patient."
+            },
+            {
+              "label": "Does the baseline value need to be swapped for a new one?",
+              "correct": false,
+              "feedback": "Replacing the baseline is not the test's purpose; the test compares and verifies."
+            },
+            {
+              "label": "Is the quality control spreadsheet completely filled out?",
+              "correct": false,
+              "feedback": "The log stores results, but that is not what the test itself measures."
+            },
+            {
+              "label": "Was the issue that triggered the service call resolved?",
+              "correct": true,
+              "feedback": "Exactly: post-maintenance testing confirms whether the problem has been fixed."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: baseline values are established before...",
+          "item": {
+            "prompt": "Where do the baseline values used by later tests come from?",
+            "options": [
+              {
+                "label": "The start, before the first clinical use",
+                "correct": true,
+                "feedback": "Right: before the first patient, initial readings are set as the benchmark for later checks."
+              },
+              {
+                "label": "Constancy testing, from the most recent week",
+                "correct": false,
+                "feedback": "Constancy uses the baseline rather than creating it."
+              },
+              {
+                "label": "Maintenance, right after service leaves",
+                "correct": false,
+                "feedback": "Maintenance may call for retesting, but the baseline is set earlier."
+              },
+              {
+                "label": "Whichever entry happens to be oldest on the log",
+                "correct": false,
+                "feedback": "A baseline comes from formal initial testing, not just any older row on a sheet."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulation's mammography room, the team repeats the same measurements every month and compares them with day-one values. Which test is this?",
+            "options": [
+              {
+                "label": "Acceptance",
+                "correct": false,
+                "feedback": "Acceptance is performed once, before clinical use."
+              },
+              {
+                "label": "Post-maintenance test",
+                "correct": false,
+                "feedback": "That test follows a repair rather than a monthly schedule."
+              },
+              {
+                "label": "Constancy",
+                "correct": true,
+                "feedback": "Exactly: repeating the same measurements and comparing them against baseline is constancy testing."
+              },
+              {
+                "label": "Corrective action",
+                "correct": false,
+                "feedback": "Corrective action fixes a cause, and no deviation has appeared here."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-02",
+      "code": "M32.02",
+      "title": "Testing the Beam",
+      "objective": "Today you will be able to explain what tube voltage, exposure time, radiation output, and filtration tests check in the x-ray beam.",
+      "competency": "Associar tensão, tempo, rendimento e filtração ao que cada teste verifica no feixe.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, with medical physics",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today the medical physicist is here to measure the beam in room 2. Let's observe and take notes."
+          },
+          {
+            "speaker": "duda",
+            "text": "Measure the beam? The control panel already shows the values we pick."
+          },
+          {
+            "speaker": "caio",
+            "text": "The panel shows what was requested. The test tells us what actually came out of the tube."
+          }
+        ]
+      },
+      "concept": {
+        "title": "What you request vs. what the tube delivers",
+        "body": "In the diagram, the x-ray beam travels down from the tube, passes through filter sheets, and reaches a meter on the table connected to a display. Each test compares what was requested with what the tube delivered. Voltage: delivered voltage must match the selected value. Time: measured exposure time must match the set time. Output: radiation emitted for a fixed load. Filtration: the half-value layer (HVL), the thickness of aluminum that cuts the reading in half, shows whether filtration is sufficient. Filter sheets added to the beam are used to find it. Too little filtration increases patient exposure.",
+        "keyPoints": [
+          "The control panel shows what was requested; the meter shows what the tube delivered.",
+          "Voltage, time, output, and filtration: one test for each.",
+          "Measurements are performed by the medical physicist or whoever the facility designates."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit M21.05. In this simplified setup, what does one half-value layer (HVL) do to the beam passing through it?",
+          "options": [
+            {
+              "label": "Lets half of the incoming beam pass through",
+              "correct": true,
+              "feedback": "Exactly: in this simplified model, each half-value layer transmits half the incoming beam."
+            },
+            {
+              "label": "Lets a quarter of the incoming beam pass",
+              "correct": false,
+              "feedback": "A quarter is what remains after two half-value layers, not one."
+            },
+            {
+              "label": "Lets the entire beam pass without changing it",
+              "correct": false,
+              "feedback": "Without attenuating the beam, the layer could not be used to check filtration."
+            },
+            {
+              "label": "Blocks the entire x-ray beam completely",
+              "correct": false,
+              "feedback": "One half-value layer cuts the beam in half rather than stopping it completely."
+            }
+          ],
+          "help": "How much of the beam remains after one layer in this model?",
+          "sourceIds": [
+            "jacmp-2026-camada-semirredutora"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the parts of the beam-testing diagram by tapping a chip and then the matching point.",
+          "diagramId": "teste-de-feixe",
+          "points": [
+            {
+              "label": "X-ray tube",
+              "x": 0.4797,
+              "y": 0.1437,
+              "where": "at the top, the box with a yellow dot inside",
+              "alvo": "Tubo de raios X"
+            },
+            {
+              "label": "Collimator",
+              "x": 0.4813,
+              "y": 0.3563,
+              "where": "just below the top box, where the beam fans out",
+              "alvo": "Colimador"
+            },
+            {
+              "label": "Filter sheets",
+              "x": 0.4234,
+              "y": 0.5687,
+              "where": "midway along the beam path, three thin strips in a holder",
+              "alvo": "Lâminas de filtro"
+            },
+            {
+              "label": "Meter",
+              "x": 0.4266,
+              "y": 0.7917,
+              "where": "on the table, the low device hit by the beam",
+              "alvo": "Medidor"
+            },
+            {
+              "label": "Display",
+              "x": 0.6453,
+              "y": 0.6792,
+              "where": "on the right, the screen with three bars of varied heights",
+              "alvo": "Mostrador"
+            }
+          ],
+          "distractors": [
+            "Image receptor"
+          ],
+          "feedbackCorrect": "Spot on: the beam leaves the tube, passes through the filter sheets, and hits the meter, which feeds the display.",
+          "feedbackIncorrect": "Trace the beam from top to bottom: what emits it, what shapes it, what attenuates it, and what measures it.",
+          "help": "Start at the top and follow the beam downward.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each beam test to what it checks.",
+          "pairs": [
+            {
+              "left": "Voltage test",
+              "right": "Delivered voltage matches the selected value"
+            },
+            {
+              "left": "Time test",
+              "right": "Measured exposure time matches the set time"
+            },
+            {
+              "left": "Output test",
+              "right": "Radiation emitted for a fixed load"
+            },
+            {
+              "left": "Filtration test",
+              "right": "Half-value layer (HVL), showing whether filtration is enough"
+            }
+          ],
+          "feedbackCorrect": "Each test connects a setting you request to what the tube actually delivers.",
+          "feedbackIncorrect": "Revisit the concept: voltage and time compare delivered vs. requested values, output measures emitted radiation, and filtration uses HVL.",
+          "help": "Two tests compare delivered against requested settings; the other two check beam output and quality.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "jacmp-2026-camada-semirredutora"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Judge each statement about your role during a beam test.",
+          "statements": [
+            {
+              "text": "The panel shows what was requested, and the meter shows what the tube delivered.",
+              "correct": true,
+              "feedback": "True: those are two separate readings, and the test exists to compare them."
+            },
+            {
+              "text": "If the control panel shows the expected value, the voltage test can be skipped.",
+              "correct": false,
+              "feedback": "False: the panel only shows what was requested; only measurement shows what left the tube."
+            },
+            {
+              "text": "The student observes the test and records what the facility requires.",
+              "correct": true,
+              "feedback": "True: observing and logging fit the student role, while measurement belongs to designated staff."
+            },
+            {
+              "text": "The student may tweak the tube settings until the meter hits the target value.",
+              "correct": false,
+              "feedback": "False: adjusting equipment is outside a student's role; describe what you see and report it."
+            }
+          ],
+          "feedbackCorrect": "You separated measuring from adjusting and kept each role clear.",
+          "feedbackIncorrect": "Revisit the concept: the panel cannot replace measurement, and students never adjust equipment.",
+          "help": "Ask who measures and who adjusts.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "In room 5, the control panel shows what was {{1}}, and the meter on the table reads what the tube {{2}}.",
+          "answers": [
+            "requested",
+            "delivered"
+          ],
+          "distractors": [
+            "archived",
+            "calibrated",
+            "powered off"
+          ],
+          "feedbackCorrect": "Exactly: the panel displays the request, and the meter reads what actually came out of the tube.",
+          "feedbackIncorrect": "Think about what each readout shows: the panel reflects what was chosen, and the meter reflects what the tube produced.",
+          "help": "One reading is what was chosen; the other is what actually happened.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can tell what each beam test verifies and why the control panel cannot replace direct measurement. Measuring and adjusting belong to medical physics or whoever the facility designates.",
+        "line": {
+          "speaker": "caio",
+          "text": "The panel tells you what we asked for. The measurement tells you what the tube actually did."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which test checks whether the actual exposure duration matches the time selected on the console?",
+          "options": [
+            {
+              "label": "The time test",
+              "correct": true,
+              "feedback": "Exactly: the time test compares measured exposure time with the set time."
+            },
+            {
+              "label": "The voltage test",
+              "correct": false,
+              "feedback": "The voltage test checks delivered vs. selected tube voltage, not exposure time."
+            },
+            {
+              "label": "The output test",
+              "correct": false,
+              "feedback": "The output test measures radiation emitted for a fixed load."
+            },
+            {
+              "label": "The filtration test",
+              "correct": false,
+              "feedback": "The filtration test uses HVL, not exposure duration."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "A classmate says that if the control panel displays the right number, filtration testing is unnecessary. How do you respond?",
+          "options": [
+            {
+              "label": "They are right: the panel already summarizes everything about the beam",
+              "correct": false,
+              "feedback": "The panel shows what was requested; it does not summarize beam quality."
+            },
+            {
+              "label": "Filtration only affects image look and does not matter to the patient",
+              "correct": false,
+              "feedback": "Too little filtration can increase patient exposure, not just change the image."
+            },
+            {
+              "label": "The panel does not show filtration; only direct measurement checks it",
+              "correct": true,
+              "feedback": "Exactly: filtration is not read off the panel, and insufficient filtration increases patient exposure."
+            },
+            {
+              "label": "Filtration testing only matters when an x-ray unit is brand new",
+              "correct": false,
+              "feedback": "Filtration is monitored over the life of the unit, not only at installation."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: the panel shows what was requested, and the meter shows...",
+          "item": {
+            "prompt": "In this diagram, what does the meter on the table show?",
+            "options": [
+              {
+                "label": "What the panel requested",
+                "correct": false,
+                "feedback": "That is shown on the panel; the meter reads the beam itself, not the request."
+              },
+              {
+                "label": "What the tube delivered",
+                "correct": true,
+                "feedback": "Exactly: the meter measures the x-ray beam that actually reaches it."
+              },
+              {
+                "label": "What the patient received",
+                "correct": false,
+                "feedback": "There is no patient in this setup; the meter reads the beam on the table."
+              },
+              {
+                "label": "What the collimator selected",
+                "correct": false,
+                "feedback": "The collimator shapes the field, while the meter measures the incoming radiation."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another simulation room, the medical physicist measures the beam's half-value layer (HVL). Which question does this test help answer?",
+            "options": [
+              {
+                "label": "Whether the console displays the true exposure time",
+                "correct": false,
+                "feedback": "Exposure time has its own test; HVL evaluates beam filtration."
+              },
+              {
+                "label": "Whether the detector has a defective pixel line",
+                "correct": false,
+                "feedback": "A detector line shows up on a uniformity test, not a beam HVL test."
+              },
+              {
+                "label": "Whether the patient is positioned properly",
+                "correct": false,
+                "feedback": "Patient positioning is not what HVL measures."
+              },
+              {
+                "label": "Whether the beam has enough filtration",
+                "correct": true,
+                "feedback": "Exactly: the half-value layer shows whether beam filtration is sufficient."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "jacmp-2026-camada-semirredutora"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-03",
+      "code": "M32.03",
+      "title": "Do the Light and Beam Match?",
+      "objective": "Today you will be able to recognize when the light field and radiation field do not coincide, and know whom to notify.",
+      "competency": "Reconhecer o desalinhamento entre o campo de luz e o campo de radiação e levá-lo à equipe responsável.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, collimator test",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Look at the rectangle of light on the image receptor: that is the area the team intends to irradiate."
+          },
+          {
+            "speaker": "duda",
+            "text": "What if the beam lands a bit off to the side? Nobody would notice by eye."
+          },
+          {
+            "speaker": "caio",
+            "text": "That is why we run an alignment test: the light and the radiation have to land in the same spot."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Light and radiation in the same spot",
+        "body": "The light field shows the area you intend to irradiate. The radiation field is the area the x-ray beam actually hits. An alignment test checks whether both fields and the image receptor line up. In the diagram, the yellow outline is the light field, the blue rectangle is the radiation field, and white markers show the corners and center of the light. When the beam is shifted, one strip is lit without radiation, so anatomy can be cut off, while another strip is irradiated outside the light unnecessarily. Students describe what they see and notify the team.",
+        "keyPoints": [
+          "Light field: where you intend to irradiate.",
+          "Radiation field: where the beam actually hits.",
+          "Misalignment: describe and notify, without adjusting."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, beam tests compared what was requested with something else. With what?",
+          "options": [
+            {
+              "label": "With what the image looked like on the monitor",
+              "correct": false,
+              "feedback": "Display appearance is not what beam tests measure."
+            },
+            {
+              "label": "With what the patient felt during the exam",
+              "correct": false,
+              "feedback": "Patient sensation is not what a radiation meter reads."
+            },
+            {
+              "label": "With what the tube actually delivered, measured",
+              "correct": true,
+              "feedback": "Exactly: the test compares what was requested against what the tube delivered."
+            },
+            {
+              "label": "With what the manufacturer printed in the manual",
+              "correct": false,
+              "feedback": "The manual gives specifications, but the test compares against direct measurement."
+            }
+          ],
+          "help": "The meter on the table reads something. What is it?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "The radiation field shifted away from the light field. Tap the strip where light shows the area, but radiation does not reach.",
+          "diagramId": "coincidencia-de-campo",
+          "regions": [
+            {
+              "label": "Yellowish strip on the left",
+              "x": 0.2,
+              "y": 0.3167,
+              "width": 0.1625,
+              "height": 0.375,
+              "correct": true
+            },
+            {
+              "label": "Dark area at top right",
+              "x": 0.6438,
+              "y": 0.125,
+              "width": 0.225,
+              "height": 0.1667
+            },
+            {
+              "label": "Blue area in the center",
+              "x": 0.3781,
+              "y": 0.3167,
+              "width": 0.2438,
+              "height": 0.375
+            },
+            {
+              "label": "Blue strip on the right",
+              "x": 0.6375,
+              "y": 0.3167,
+              "width": 0.1625,
+              "height": 0.375
+            },
+            {
+              "label": "Dark area at bottom left",
+              "x": 0.1313,
+              "y": 0.7333,
+              "width": 0.2313,
+              "height": 0.1417
+            }
+          ],
+          "feedbackCorrect": "Spot on: light marks that strip as inside the field, yet the beam never reaches it.",
+          "feedbackIncorrect": "Not that region: look for the strip that has light without the beam, not beam without light.",
+          "help": "Compare strip by strip where the light falls and where radiation falls.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about what the diagram shows.",
+          "statements": [
+            {
+              "text": "The light field shows the area intended to be irradiated.",
+              "correct": true,
+              "feedback": "True: it is the team's visual guide for where the beam should fall."
+            },
+            {
+              "text": "With a shifted radiation field, part of the ordered region can miss the beam.",
+              "correct": true,
+              "feedback": "True: where light appears without the beam, anatomy can be cut off the image."
+            },
+            {
+              "text": "Misalignment only matters if the light field is smaller than the image receptor.",
+              "correct": false,
+              "feedback": "False: any shift separates light and radiation regardless of overall field size."
+            },
+            {
+              "text": "In the diagram, the beam hits a strip that the light does not show.",
+              "correct": true,
+              "feedback": "True: on the right, radiation falls outside the yellow outline where nobody expected it."
+            }
+          ],
+          "feedbackCorrect": "You read the diagram clearly: separating light and radiation changes what gets exposed.",
+          "feedbackIncorrect": "Revisit the concept: the light field is what you intend, and the radiation field is what the beam hits.",
+          "help": "Compare the yellow outline against the blue rectangle in the diagram.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "When misalignment shows up, sort each action: does it belong to the student or the responsible team?",
+          "categories": [
+            "Student's role",
+            "Responsible team's role"
+          ],
+          "items": [
+            {
+              "label": "Describe which side and strip fail to match",
+              "category": "Student's role"
+            },
+            {
+              "label": "Notify your supervisor about what you saw",
+              "category": "Student's role"
+            },
+            {
+              "label": "Log the finding as the facility requires",
+              "category": "Student's role"
+            },
+            {
+              "label": "Adjust the collimator until the edges line up",
+              "category": "Responsible team's role"
+            },
+            {
+              "label": "Investigate what caused the shift",
+              "category": "Responsible team's role"
+            },
+            {
+              "label": "Decide whether the room stays in service",
+              "category": "Responsible team's role"
+            }
+          ],
+          "feedbackCorrect": "You kept describing, notifying, and logging with the student, and adjusting, investigating, and deciding with the team.",
+          "feedbackIncorrect": "Ask of each action: does it document what was seen, or does it alter equipment and decide room status?",
+          "help": "Students observe and escalate; adjusting equipment and clearing rooms belong to designated staff.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "In another simulation room, Duda looks over an alignment test image with you. Help her interpret it and act.",
+          "turns": [
+            {
+              "line": "The light corner markers are in one place, and the exposed rectangle landed off to the side of them. What does that mean?",
+              "options": [
+                {
+                  "label": "The beam landed off the lit area: the two do not match.",
+                  "correct": true,
+                  "reply": "So one side got irradiated outside the light, and the other side missed the beam."
+                },
+                {
+                  "label": "Nothing: the exposed rectangle usually comes out a bit larger than the light.",
+                  "correct": false,
+                  "reply": "Hmm, but it didn't get bigger. The whole rectangle shifted to one side."
+                },
+                {
+                  "label": "It is a detector fault, since a test image is supposed to look completely smooth.",
+                  "correct": false,
+                  "reply": "I don't see any line or spot, though, just the rectangle sitting off-center."
+                }
+              ]
+            },
+            {
+              "line": "What now? The next person on the schedule is coming into this room soon.",
+              "options": [
+                {
+                  "label": "Keep going with the schedule: a small shift like that will not affect the exam.",
+                  "correct": false,
+                  "reply": "Still, a whole strip got irradiated where nobody could see it in the light."
+                },
+                {
+                  "label": "Log what I saw and notify the supervisor before bringing anyone in.",
+                  "correct": true,
+                  "reply": "I will come with you and bring the test image so we can show it."
+                },
+                {
+                  "label": "Adjust the collimator quickly before the next person walks into the room.",
+                  "correct": false,
+                  "reply": "Wait, I have never touched that calibration. Do you know how to do it?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nice work: you identified the shift as light-to-beam misalignment and escalated to the supervisor without touching the equipment.",
+          "feedbackIncorrect": "Review the turns: an exposed rectangle shifted off the markers means misalignment, and students log and report without adjusting.",
+          "help": "Compare where the light fell with where the beam landed, and remember who adjusts equipment.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can spot light-to-radiation misalignment in the diagram: one strip is lit without radiation, and another is irradiated outside the light. You describe it, notify the team, and leave adjustments to them.",
+        "line": {
+          "speaker": "caio",
+          "text": "The light promises an area. The test checks whether the beam keeps that promise."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In an alignment test, what does the light field represent?",
+          "options": [
+            {
+              "label": "The area the x-ray beam actually hit",
+              "correct": false,
+              "feedback": "That is the radiation field, which the test compares against the light."
+            },
+            {
+              "label": "The area of the detector that stores the image",
+              "correct": false,
+              "feedback": "The image receptor is a separate component checked for alignment."
+            },
+            {
+              "label": "The area intended to be irradiated",
+              "correct": true,
+              "feedback": "Exactly: it is the team's guide for where the beam should land."
+            },
+            {
+              "label": "The dose that the patient receives",
+              "correct": false,
+              "feedback": "A light field is an area, not a radiation dose."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "In the diagram, the radiation field is shifted relative to the light field. Which consequence matches what is shown?",
+          "options": [
+            {
+              "label": "Part of the ordered area can miss the beam, and part falls outside the light",
+              "correct": true,
+              "feedback": "Exactly: the shift leaves one strip only lit and another strip irradiated outside the light."
+            },
+            {
+              "label": "The image always looks better, because the wider field captures more anatomy",
+              "correct": false,
+              "feedback": "The field did not grow wider; it shifted, so anatomy can be cut off."
+            },
+            {
+              "label": "Nothing changes, because both fields still have the exact same dimensions",
+              "correct": false,
+              "feedback": "Matching size is not enough: once shifted, the beam lands in the wrong place."
+            },
+            {
+              "label": "Scatter radiation stops occurring in the exam room during the exposure",
+              "correct": false,
+              "feedback": "A field shift does not eliminate scatter, and that is not the consequence."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: the light field shows the area you intend to...",
+          "item": {
+            "prompt": "Which field shows where the x-ray beam actually hits?",
+            "options": [
+              {
+                "label": "The light field",
+                "correct": false,
+                "feedback": "The light field shows where you intend to aim, not where the beam actually landed."
+              },
+              {
+                "label": "The radiation field",
+                "correct": true,
+                "feedback": "Exactly: it is the area the x-ray beam actually hits."
+              },
+              {
+                "label": "The corner marker",
+                "correct": false,
+                "feedback": "The marker only outlines the corner of the light field."
+              },
+              {
+                "label": "The image receptor",
+                "correct": false,
+                "feedback": "The receptor captures the image; it is not the name of the exposed field."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another simulation room, a technologist notices the beam seems to land farther to one side than the light. What should be done?",
+            "options": [
+              {
+                "label": "Turn the collimator until the light lines up",
+                "correct": false,
+                "feedback": "Adjusting the collimator is not a student task."
+              },
+              {
+                "label": "Open the field wider just to play it safe",
+                "correct": false,
+                "feedback": "Opening the field exposes extra tissue unnecessarily and hides the misalignment."
+              },
+              {
+                "label": "Keep imaging patients, since the light looks fine",
+                "correct": false,
+                "feedback": "The light can look normal while the beam lands elsewhere; that is what needs reporting."
+              },
+              {
+                "label": "Describe what was seen and notify the responsible team",
+                "correct": true,
+                "feedback": "Exactly: observing and reporting belong to the student, and adjustment belongs to the team."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-04",
+      "code": "M32.04",
+      "title": "The Detector and the Monitor",
+      "objective": "Today you will be able to spot what breaks uniformity on a detector test image and check a monitor test pattern without calibrating it.",
+      "competency": "Reconhecer uma falha de uniformidade do detector e conferir um padrão de teste do monitor, relatando sem calibrar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, routine QC check",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "I am running the detector test: a uniform x-ray beam with no patient in front of it."
+          },
+          {
+            "speaker": "duda",
+            "text": "No patient? Won't that just produce a blank image?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Blank, yes, and smooth. That is the point: anything that is not smooth comes from the equipment."
+          }
+        ]
+      },
+      "concept": {
+        "title": "A smooth image and a legible pattern",
+        "body": "A uniformity test exposes the detector to a uniform x-ray beam with no patient in the way; at most, a flat uniform plate is placed in the beam. The image should look smooth and even throughout. Any line, band, or spot is not anatomy, and nonuniformity can mimic or hide a clinical finding. Results are compared against the baseline. On a display monitor, a test pattern checks whether grayscale extremes stay distinct, black and white edges stay sharp without blur, and text stays legible under proper lighting. You observe and report; calibration belongs to whoever the facility designates.",
+        "keyPoints": [
+          "Uniformity: uniform beam, no patient, smooth image.",
+          "Any mark left on a uniform image comes from the equipment.",
+          "Monitor: inspect the pattern, report issues, never calibrate."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, the radiation field shifted away from the light field. Who adjusts the collimator?",
+          "options": [
+            {
+              "label": "The student, until the edges line up again",
+              "correct": false,
+              "feedback": "Adjusting the collimator is not a student task; students describe what they see."
+            },
+            {
+              "label": "The team responsible for the equipment",
+              "correct": true,
+              "feedback": "Exactly: the student describes and notifies, and the responsible team handles the adjustment."
+            },
+            {
+              "label": "The patient, by shifting their position",
+              "correct": false,
+              "feedback": "Repositioning the patient does not fix where the beam lands."
+            },
+            {
+              "label": "Nobody: cropping the image fixes it later",
+              "correct": false,
+              "feedback": "Cropping after the exposure does not change where the beam already landed."
+            }
+          ],
+          "help": "Who adjusts equipment, and who observes and reports?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "This chest diagram includes three equipment marks. On a uniformity test with no patient, anatomy is absent. Tap the region that belongs to the body, not the equipment.",
+          "diagramId": "artefatos-do-detector",
+          "regions": [
+            {
+              "label": "Thin line at top right",
+              "x": 0.7415,
+              "y": 0.06,
+              "width": 0.08,
+              "height": 0.2
+            },
+            {
+              "label": "Bright bands along the left edge",
+              "x": 0.138,
+              "y": 0.042,
+              "width": 0.09,
+              "height": 0.917
+            },
+            {
+              "label": "Dark area in the middle, on the right",
+              "x": 0.609,
+              "y": 0.292,
+              "width": 0.125,
+              "height": 0.25,
+              "correct": true
+            },
+            {
+              "label": "Faint outline at bottom right",
+              "x": 0.584,
+              "y": 0.671,
+              "width": 0.169,
+              "height": 0.308
+            }
+          ],
+          "feedbackCorrect": "Spot on: that dark region is lung, which disappears without a patient; the other marks do not come from the body.",
+          "feedbackIncorrect": "That mark does not depend on a patient: look for the region that only exists when a body is in the beam.",
+          "help": "Which feature appears only when a body is in the path of the beam?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select everything that fits a detector uniformity test.",
+          "options": [
+            {
+              "label": "Leave a key or other object on the detector during exposure",
+              "correct": false,
+              "feedback": "An object in the beam breaks smoothness on its own and spoils the test."
+            },
+            {
+              "label": "Expose the detector to a uniform beam with no patient",
+              "correct": true,
+              "feedback": "The test needs an even beam so the image stays smooth when the detector is healthy."
+            },
+            {
+              "label": "Expect a smooth image that looks even across the field",
+              "correct": true,
+              "feedback": "A uniform exposure should produce a very even image from edge to edge."
+            },
+            {
+              "label": "Delete the image if a band appears so it stays off the log",
+              "correct": false,
+              "feedback": "Deleting hides the fault: any band should be described, logged, and reported."
+            },
+            {
+              "label": "Compare the result against the baseline",
+              "correct": true,
+              "feedback": "Comparing against the baseline reveals whether the detector has changed over time."
+            },
+            {
+              "label": "Recalibrate the detector yourself when a spot shows up",
+              "correct": false,
+              "feedback": "Adjusting the detector is outside a student's role: describe the spot and notify the team."
+            }
+          ],
+          "feedbackCorrect": "You picked the three pillars of the test and left out everything that ruins it or falls outside your role.",
+          "feedbackIncorrect": "Revisit the concept: use a uniform beam with no patient, expect a smooth image, compare with baseline, and never adjust equipment.",
+          "help": "Think about what lets a detector fault stand out, and what falls outside a student's role.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "Caio is running routine QC checks with you. Help him handle the reporting.",
+          "turns": [
+            {
+              "line": "On the uniformity image, a brighter band runs down one side. I bet it's just dust. What should we do?",
+              "options": [
+                {
+                  "label": "Describe where the band is and notify the medical physicist.",
+                  "correct": true,
+                  "reply": "I will note the side and shape of the band and contact the medical physicist now."
+                },
+                {
+                  "label": "Wipe the detector down with a cloth and repeat the exposure immediately.",
+                  "correct": false,
+                  "reply": "Grabbing a cloth then, and we will see if the band vanishes on the next shot."
+                },
+                {
+                  "label": "Delete the image: with dust on the detector, this test does not even count.",
+                  "correct": false,
+                  "reply": "Deleting it then, and we will move on without logging a thing about it."
+                }
+              ]
+            },
+            {
+              "line": "On the monitor test pattern, the edges between black and white look blurry. Can I still review an image on it?",
+              "options": [
+                {
+                  "label": "Turn up the monitor brightness until the blur vanishes from the screen.",
+                  "correct": false,
+                  "reply": "I will adjust the brightness knob now and see if that clears it up."
+                },
+                {
+                  "label": "Keep reading as is and compensate by adjusting windowing at the station.",
+                  "correct": false,
+                  "reply": "Okay, I will keep using it and tweak window width and level as needed."
+                },
+                {
+                  "label": "Describe what I saw and notify whoever the facility designates.",
+                  "correct": true,
+                  "reply": "I will note the edge blur and call the person designated for monitor support."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nice work: you described and reported in both cases without wiping, deleting, or calibrating.",
+          "feedbackIncorrect": "Review the turns: neither the band nor the blur should be handled solo; describe what you saw and notify.",
+          "help": "In both situations, the student's job is to describe and notify.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In another simulation room, judge each statement about the monitor test pattern.",
+          "statements": [
+            {
+              "text": "The pattern checks whether black and white edges separate cleanly without blur.",
+              "correct": true,
+              "feedback": "True: blurred transitions between black and white are a reportable pattern finding."
+            },
+            {
+              "text": "The text in the test pattern should remain legible on the screen.",
+              "correct": true,
+              "feedback": "True: illegible text indicates the display is not rendering detail as required."
+            },
+            {
+              "text": "If the test pattern fails, the student calibrates the monitor on the spot.",
+              "correct": false,
+              "feedback": "False: calibration belongs to whoever the facility designates; students observe and report."
+            },
+            {
+              "text": "If the near-black square blends into the black background, the pattern failed.",
+              "correct": true,
+              "feedback": "True: the pattern checks whether grayscale extremes stay distinct, and that dark step vanished."
+            }
+          ],
+          "feedbackCorrect": "You kept the monitor check focused on observation and reporting, with no calibration.",
+          "feedbackIncorrect": "Revisit the concept: the pattern checks grayscale extremes, sharp edges, and legible text, while someone else calibrates.",
+          "help": "What does the test pattern check, and who performs calibration?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You know that without an object in the beam, a detector test image should be smooth, and any mark left on it comes from the equipment. On a monitor, you inspect the test pattern, report what fails, and leave calibration to designated staff.",
+        "line": {
+          "speaker": "lia",
+          "text": "A smooth image and a legible pattern. Anything outside that, you describe and escalate."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What should a detector uniformity test image look like?",
+          "options": [
+            {
+              "label": "The lungs and ribs of a standard adult patient",
+              "correct": false,
+              "feedback": "No patient is present during the test, so no anatomy appears."
+            },
+            {
+              "label": "A bright band repeating down every column of pixels",
+              "correct": false,
+              "feedback": "Bands are faults, not the expected result from a healthy detector."
+            },
+            {
+              "label": "A smooth gradient fading from the center to the edges",
+              "correct": false,
+              "feedback": "A gradient would be a uniformity failure, not the expected test image."
+            },
+            {
+              "label": "A smooth image that looks even across the whole area",
+              "correct": true,
+              "feedback": "Exactly: with no object in the path, the image should look even everywhere."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "prompt": "Why does a bright band on a uniformity image deserve attention even when no patient was imaged?",
+          "options": [
+            {
+              "label": "Because the test only passes if the final image looks pleasing",
+              "correct": false,
+              "feedback": "The test looks for faults, not cosmetic appearance."
+            },
+            {
+              "label": "Because it could mimic or hide a real clinical finding",
+              "correct": true,
+              "feedback": "Exactly: that same mark overlaid on a patient image could interfere with interpretation."
+            },
+            {
+              "label": "Because the band raises radiation dose for the next patient",
+              "correct": false,
+              "feedback": "The band is an image defect; it does not directly raise the next exam's dose."
+            },
+            {
+              "label": "Because without a patient, no mark actually matters in practice",
+              "correct": false,
+              "feedback": "Precisely because there is no patient, any mark proves the equipment has an issue."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: in a uniformity test, the detector is exposed with no...",
+          "item": {
+            "prompt": "What is allowed in the beam path during a uniformity test?",
+            "options": [
+              {
+                "label": "At most a flat plate that is uniform throughout",
+                "correct": true,
+                "feedback": "Exactly: with a uniform beam, a healthy detector produces a smooth image."
+              },
+              {
+                "label": "A simulated patient placed in standard position",
+                "correct": false,
+                "feedback": "A patient would show anatomy rather than testing detector uniformity."
+              },
+              {
+                "label": "A small metal object placed there for comparison",
+                "correct": false,
+                "feedback": "An object would cast a shadow that the test is not designed to evaluate."
+              },
+              {
+                "label": "A lead glove resting over the center of the panel",
+                "correct": false,
+                "feedback": "Covering only the center blocks the beam there and ruins uniformity."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "aapm-tg150-testes-de-detector"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Medical physics compares today's uniformity image against the baseline image. What is the purpose of that comparison?",
+            "options": [
+              {
+                "label": "To pick technical factors for the next patient",
+                "correct": false,
+                "feedback": "Patient technique is not chosen from an equipment QC test."
+              },
+              {
+                "label": "To skip the next scheduled constancy test",
+                "correct": false,
+                "feedback": "Comparison is part of constancy testing, not a substitute for it."
+              },
+              {
+                "label": "To see whether the detector changed from baseline",
+                "correct": true,
+                "feedback": "Exactly: comparing against baseline reveals drift or new faults over time."
+              },
+              {
+                "label": "To decide which detector looks the cleanest",
+                "correct": false,
+                "feedback": "The test checks for performance change, not looks."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "aapm-tg150-testes-de-detector"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-05",
+      "code": "M32.05",
+      "title": "Diagnostic Reference Levels",
+      "objective": "Today you will be able to explain what a diagnostic reference level (DRL) is and what it is not.",
+      "competency": "Dizer o que é e o que não é um nível de referência de diagnóstico, e com que valor ele se compara.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Department meeting room, with the medical physicist",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "The department compared each room's typical value for the same exam. Take a look at the chart."
+          },
+          {
+            "speaker": "duda",
+            "text": "So the tallest bar is the room doing it wrong? And what about a patient who went over the line?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Hold on, Duda. Let's look at what this chart answers, and what it does not answer."
+          }
+        ]
+      },
+      "concept": {
+        "title": "A benchmark for comparing rooms",
+        "body": "A diagnostic reference level (DRL) helps optimize radiation protection in medical imaging. You compare a room's or facility's typical value, its median, for a standard exam against the DRL, never a single patient's dose. A DRL is not a dose limit and does not divide good practice from bad practice. In a radiography survey, each facility's typical value was its median dose-area product (DAP). In the chart, each bar represents a room and its height shows the typical value. The dashed line places three-quarters of the rooms below it, and values above it trigger an investigation into the causes.",
+        "keyPoints": [
+          "Compares a room's typical value, never a single patient's dose.",
+          "It is not a dose limit.",
+          "Above the line: investigate the causes without placing blame."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit M21.04. Which equipment indicator multiplies beam radiation by the irradiated field area?",
+          "options": [
+            {
+              "label": "The control dosimeter",
+              "correct": false,
+              "feedback": "A control dosimeter tracks background radiation, not the x-ray field."
+            },
+            {
+              "label": "The half-value layer",
+              "correct": false,
+              "feedback": "Half-value layer reflects beam filtration, not field area."
+            },
+            {
+              "label": "The pixel value",
+              "correct": false,
+              "feedback": "Pixel values belong to the digital image, not the beam."
+            },
+            {
+              "label": "The dose-area product",
+              "correct": true,
+              "feedback": "Exactly: dose-area product (DAP) combines beam radiation with irradiated field area."
+            }
+          ],
+          "help": "Which equipment dose indicator includes field area in its calculation?",
+          "sourceIds": [
+            "pmc-kap-definicao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the chart: each bar is one room's typical value. Tap a chip and then the matching point.",
+          "diagramId": "nivel-de-referencia",
+          "points": [
+            {
+              "label": "Reference level",
+              "x": 0.3125,
+              "y": 0.375,
+              "where": "the dashed line running horizontally across the chart"
+            },
+            {
+              "label": "Rooms above level",
+              "x": 0.8594,
+              "y": 0.175,
+              "where": "the three yellow bars on the right side"
+            },
+            {
+              "label": "Rooms below level",
+              "x": 0.4219,
+              "y": 0.625,
+              "where": "the middle blue bars under the dashed line"
+            },
+            {
+              "label": "Lowest typical value",
+              "x": 0.1656,
+              "y": 0.775,
+              "where": "the first bar on the left, the shortest one"
+            }
+          ],
+          "distractors": [
+            "Dose limit",
+            "Single patient dose"
+          ],
+          "feedbackCorrect": "Spot on: the line is the reference level, and the bars are rooms, not individual patients or a dose limit.",
+          "feedbackIncorrect": "At least one label is misplaced: the line is a comparison benchmark, and each bar represents one room.",
+          "help": "Start with the dashed line and the color of the bars rising past it.",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about a diagnostic reference level (DRL).",
+          "statements": [
+            {
+              "text": "A DRL is a strict dose limit that no room is ever allowed to exceed.",
+              "correct": false,
+              "feedback": "False: it is not a dose limit; it is a benchmark for investigation and optimization."
+            },
+            {
+              "text": "The value compared is a room's typical value for a standard exam.",
+              "correct": true,
+              "feedback": "True: you compare the median of a room or facility, not an individual patient's value."
+            },
+            {
+              "text": "A DRL is used to judge whether one individual patient's dose was appropriate.",
+              "correct": false,
+              "feedback": "False: a DRL does not apply to an individual patient."
+            },
+            {
+              "text": "A room sitting above the line is a signal to investigate the causes.",
+              "correct": true,
+              "feedback": "True: above the line, the team investigates what explains the value without assuming fault."
+            }
+          ],
+          "feedbackCorrect": "You kept the DRL clear as a room-level benchmark, not a limit or an individual patient judgment.",
+          "feedbackIncorrect": "Revisit the concept: a DRL compares typical room values, is not a dose limit, and does not apply to one patient.",
+          "help": "What gets compared against the line: one patient or a room?",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Mark true or false for each statement about diagnostic reference levels.",
+          "statements": [
+            {
+              "text": "A DRL helps optimize radiation protection in medical exposure.",
+              "correct": true,
+              "feedback": "It is a tool that supports optimization, not an end in itself."
+            },
+            {
+              "text": "Every individual patient must stay below the diagnostic reference level.",
+              "correct": false,
+              "feedback": "A DRL does not apply to individual patients; it compares typical room values."
+            },
+            {
+              "text": "In this chart, the line places three-quarters of the rooms below it.",
+              "correct": true,
+              "feedback": "Nine of the twelve bars fall below the line: three-quarters of the group."
+            },
+            {
+              "text": "Staying below the line proves a facility delivers good imaging quality.",
+              "correct": false,
+              "feedback": "A DRL does not separate good from bad practice; below the line is not proof of quality."
+            },
+            {
+              "text": "The line is used to decide whether a patient needs a repeat exam.",
+              "correct": false,
+              "feedback": "The line is a department benchmark and never decides an individual exam."
+            },
+            {
+              "text": "Above the line, the facility investigates what causes the difference.",
+              "correct": true,
+              "feedback": "A DRL works as an investigation level: exceeding it prompts a look into causes."
+            },
+            {
+              "text": "Each room's value is the median of many exams, not a single exposure.",
+              "correct": true,
+              "feedback": "Using the median of many exams resists distortion from a few very high or very low readings."
+            }
+          ],
+          "feedbackCorrect": "Nice pace: you separated what a DRL is from what it is not throughout the round.",
+          "feedbackIncorrect": "Review the statements: a DRL compares rooms, is not a dose limit, and does not apply to a single patient.",
+          "help": "Read each statement closely: is it talking about rooms or one patient?",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda saw the department chart and came back full of questions. Help guide the conversation.",
+          "turns": [
+            {
+              "line": "My room ended up above the line for this exam. Does that mean I'm doing something wrong?",
+              "options": [
+                {
+                  "label": "Not necessarily: above the line, the team investigates the causes.",
+                  "correct": true,
+                  "reply": "Oh, so the goal is to find out what explains the value, not point fingers."
+                },
+                {
+                  "label": "Yes: above the line means the room broke a limit and has to shut down.",
+                  "correct": false,
+                  "reply": "Whoa, so should I tell everyone the room is banned from running exams?"
+                },
+                {
+                  "label": "No: the line only applies to larger patients, not to your exam room.",
+                  "correct": false,
+                  "reply": "Hmm, so the line is just about the body size of the people we image?"
+                }
+              ]
+            },
+            {
+              "line": "A family member asked whether today's patient went over the reference level. What do I tell her?",
+              "options": [
+                {
+                  "label": "That it went over, since the entire room sits above the line for this exam.",
+                  "correct": false,
+                  "reply": "I will tell her that today's patient exceeded the level, then."
+                },
+                {
+                  "label": "That the level does not apply to one patient, and the team can answer her.",
+                  "correct": true,
+                  "reply": "Got it: the level is for the department, and I will pass her question to the team."
+                },
+                {
+                  "label": "That it stayed under, since today's patient is standard size and that is enough.",
+                  "correct": false,
+                  "reply": "So I can reassure her based on the patient's body size alone?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nice work: values above the line trigger investigation, and a DRL never answers for an individual patient.",
+          "feedbackIncorrect": "Review the turns: a DRL is not a limit, does not prove error, and does not apply to a single patient.",
+          "help": "Think about what a DRL compares and what it cannot tell you.",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can explain that a diagnostic reference level helps optimize protection by comparing one room's typical value with others, and that it is neither a dose limit nor a rule for an individual patient. Above the line, the team investigates.",
+        "line": {
+          "speaker": "lia",
+          "text": "The line compares rooms. It says nothing about today's individual patient."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What value is compared against a diagnostic reference level (DRL)?",
+          "options": [
+            {
+              "label": "A room's typical value for a standard exam",
+              "correct": true,
+              "feedback": "Exactly: you compare the median of a room or facility, never a single patient's dose."
+            },
+            {
+              "label": "The highest dose ever measured on a patient at the facility",
+              "correct": false,
+              "feedback": "A DRL uses the typical value, not the single highest outlier."
+            },
+            {
+              "label": "The dose of every individual patient imaged in the room",
+              "correct": false,
+              "feedback": "A DRL does not apply to individual patients."
+            },
+            {
+              "label": "The occupational dose limit for facility staff",
+              "correct": false,
+              "feedback": "Occupational dose limits are a separate concept and do not apply here."
+            }
+          ],
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "prompt": "A classmate calls the DRL the patient's dose limit. How do you respond?",
+          "options": [
+            {
+              "label": "It is a limit, though only for pediatric and young patients",
+              "correct": false,
+              "feedback": "A DRL is never a dose limit, at any age."
+            },
+            {
+              "label": "It is a limit, and any room above it must shut down immediately",
+              "correct": false,
+              "feedback": "Even above the line, a DRL is not a limit and does not take a room out of service by itself."
+            },
+            {
+              "label": "It means nothing: it only decorates the annual report",
+              "correct": false,
+              "feedback": "A DRL has a real job: it helps optimize radiation protection."
+            },
+            {
+              "label": "It is not a limit: it is an investigation level across rooms",
+              "correct": true,
+              "feedback": "Exactly: a DRL supports optimization and does not set a patient dose limit."
+            }
+          ],
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: a diagnostic reference level is not a dose...",
+          "item": {
+            "prompt": "What is a diagnostic reference level NOT?",
+            "options": [
+              {
+                "label": "An optimization tool",
+                "correct": false,
+                "feedback": "It actually is a tool designed to help optimize radiation protection."
+              },
+              {
+                "label": "A dose limit",
+                "correct": true,
+                "feedback": "Exactly: it helps teams investigate and optimize rather than setting a dose limit."
+              },
+              {
+                "label": "A benchmark for comparing rooms",
+                "correct": false,
+                "feedback": "Comparing typical room values is precisely its job."
+              },
+              {
+                "label": "An investigation level",
+                "correct": false,
+                "feedback": "It works as an investigation level: exceeding it prompts a review of causes."
+              }
+            ],
+            "sourceIds": [
+              "icrp-135-niveis-de-referencia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulation's CT room, the room's typical value sits above the facility's DRL line. What is the appropriate takeaway?",
+            "options": [
+              {
+                "label": "The room broke a dose limit and must stop operating",
+                "correct": false,
+                "feedback": "A DRL is not a dose limit."
+              },
+              {
+                "label": "Every patient scanned in that room received an improper dose",
+                "correct": false,
+                "feedback": "A DRL says nothing about individual patients."
+              },
+              {
+                "label": "It signals the team to investigate causes, without proving error",
+                "correct": true,
+                "feedback": "Exactly: being above the line prompts investigation rather than automatically proving error."
+              },
+              {
+                "label": "The student should adjust the scanner to bring the line down",
+                "correct": false,
+                "feedback": "Adjusting a scanner does not move the reference line, and students do not adjust equipment."
+              }
+            ],
+            "sourceIds": [
+              "icrp-135-niveis-de-referencia",
+              "pmc-nrd-radiografia-torax-abdome"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-06",
+      "code": "M32.06",
+      "title": "When a Test Fails",
+      "objective": "Today you will be able to log an out-of-range test, notify the team, and follow facility rules without touching equipment adjustments.",
+      "competency": "Registrar um teste que saiu do padrão, avisar a equipe e seguir a regra do serviço, sem ajustar o equipamento nem liberar a sala.",
+      "minutes": 5,
+      "scene": {
+        "setting": "X-ray room, start of shift",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Today's constancy test came back outside the range on the log sheet. The first patient on the schedule is already here."
+          },
+          {
+            "speaker": "duda",
+            "text": "Should I just repeat the test until it passes so we stay on schedule?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Think about what each person here is allowed to decide, and what only you can report."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Log, notify, follow the policy",
+        "body": "When a test falls outside specifications, document what you observed in the facility's required log: which test was run, the measured value, the baseline value, and the date. Next, notify your supervisor or the person responsible for the unit. The facility defines whether and when a unit is taken out of service and who makes that call; students never clear a room or adjust equipment. The responsible team investigates the cause, and service fixes it. After repair, the test is repeated and logged. Whenever anything seems uncertain, pause and ask for support.",
+        "keyPoints": [
+          "Log what you saw and notify; repairs belong to the team.",
+          "The facility sets the rule on taking a unit out of service.",
+          "Repeating the test after repair closes the loop."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Revisit the beam-testing lesson. The control panel requested one value, but the meter showed another. What does that suggest?",
+          "options": [
+            {
+              "label": "The meter is always slightly off, so only the panel counts",
+              "correct": false,
+              "feedback": "The panel shows the request, while the measurement shows what left the tube."
+            },
+            {
+              "label": "The tube delivered something different, and the team should know",
+              "correct": true,
+              "feedback": "Exactly: the test compares request vs. delivery, and any mismatch goes to the team."
+            },
+            {
+              "label": "The next patient will receive the average of those two values",
+              "correct": false,
+              "feedback": "There is no averaging of request and output: what matters is what the tube actually delivers."
+            },
+            {
+              "label": "Nothing: mismatched values are routine and do not need logging",
+              "correct": false,
+              "feedback": "A gap between request and delivery is exactly what the test is meant to catch and log."
+            }
+          ],
+          "help": "What two things does the test compare: the panel and what else?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Service used the wrench today to repair the unit. Tap the test marker that confirms whether the repair fixed the issue.",
+          "diagramId": "ciclo-de-testes",
+          "regions": [
+            {
+              "label": "Large yellow circle",
+              "x": 0.0906,
+              "y": 0.4625,
+              "width": 0.1188,
+              "height": 0.1583
+            },
+            {
+              "label": "Small blue circles",
+              "x": 0.2813,
+              "y": 0.4875,
+              "width": 0.35,
+              "height": 0.1083
+            },
+            {
+              "label": "Wrench",
+              "x": 0.6219,
+              "y": 0.1792,
+              "width": 0.1438,
+              "height": 0.1917
+            },
+            {
+              "label": "Medium cyan circle",
+              "x": 0.7766,
+              "y": 0.4854,
+              "width": 0.0844,
+              "height": 0.1125,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Spot on: the marker right after the wrench is the test that verifies the issue is resolved.",
+          "feedbackIncorrect": "That is not the post-repair check: look for the marker immediately after the wrench.",
+          "help": "Find the marker that sits right after the repair on the timeline.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select everything that belongs in the log of an out-of-range test.",
+          "options": [
+            {
+              "label": "An adjusted value tweaked to fit inside the range",
+              "correct": false,
+              "feedback": "Logging a value that was never measured falsifies the record and erases the drift."
+            },
+            {
+              "label": "Which test was performed and when",
+              "correct": true,
+              "feedback": "Without the test name and date, the team cannot place the deviation in time."
+            },
+            {
+              "label": "The measured value and the baseline value",
+              "correct": true,
+              "feedback": "Seeing both numbers side by side shows the team how large the deviation is."
+            },
+            {
+              "label": "Your best guess at the cause, written down as fact",
+              "correct": false,
+              "feedback": "The team investigates the cause; recording a guess as fact creates confusion."
+            },
+            {
+              "label": "What you observed and whom you notified",
+              "correct": true,
+              "feedback": "Logging who was notified confirms the finding reached the decision-makers."
+            },
+            {
+              "label": "The repeat test after repair, once completed",
+              "correct": true,
+              "feedback": "The post-repair test closes the loop and confirms the issue was resolved."
+            }
+          ],
+          "feedbackCorrect": "You logged what was measured, seen, and reported, while leaving out guesswork and altered numbers.",
+          "feedbackIncorrect": "Revisit the concept: log what was actually measured and observed, never tweaked numbers or guessed causes.",
+          "help": "What does the team need in a log to understand the deviation without inventing facts?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "You and Caio have an out-of-range test and a patient waiting. Help him handle the steps.",
+          "turns": [
+            {
+              "line": "The supervisor stepped out and is not answering her phone. The first patient is already here. Can I bring them in?",
+              "options": [
+                {
+                  "label": "Call them in: with the supervisor gone, the two of us make the call.",
+                  "correct": false,
+                  "reply": "Okay then, I'll call them in and we'll keep the schedule moving."
+                },
+                {
+                  "label": "First, find out who covers the room while she is away.",
+                  "correct": true,
+                  "reply": "Makes sense: there must be someone designated. I'll check the shift roster."
+                },
+                {
+                  "label": "Repeat the test until the reading falls back in range, then call them.",
+                  "correct": false,
+                  "reply": "So I can keep retesting until a better number shows up?"
+                }
+              ]
+            },
+            {
+              "line": "The supervisor requested a service call. What should I write in the log?",
+              "options": [
+                {
+                  "label": "Only the expected reading, so the QC spreadsheet stays clean and tidy.",
+                  "correct": false,
+                  "reply": "I will write down the expected reading then and leave the actual one out."
+                },
+                {
+                  "label": "Just note that the test passed on the second try, and leave out the rest.",
+                  "correct": false,
+                  "reply": "I will log that it passed on the repeat then and close the sheet."
+                },
+                {
+                  "label": "The test, reading, baseline, date, and who was notified.",
+                  "correct": true,
+                  "reply": "I will write all of that down now and leave room for the post-repair test."
+                }
+              ]
+            },
+            {
+              "line": "Service finished the repair. Can the unit start taking patients now?",
+              "options": [
+                {
+                  "label": "Yes, as long as the equipment looks normal to the naked eye, like before.",
+                  "correct": false,
+                  "reply": "I will bring in the first patient then, since everything looks normal."
+                },
+                {
+                  "label": "Only after the confirmation test and the facility's clearance.",
+                  "correct": true,
+                  "reply": "Agreed: I will wait for the test and clearance from whoever the facility designates."
+                },
+                {
+                  "label": "Yes, because the service team already came by and finished their work.",
+                  "correct": false,
+                  "reply": "I will open the room back up then, since service has already been here."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nice work: find the designated backup, log the actual readings, and wait for confirmation testing and facility clearance.",
+          "feedbackIncorrect": "Review the turns: students do not repeat until it passes, alter logs, or clear rooms for use.",
+          "help": "At all three steps, deciding on room status is not the student's call.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In another department of the simulation, judge each statement about a failed test.",
+          "statements": [
+            {
+              "text": "If the reading looks close to the spec, the student may clear the room.",
+              "correct": false,
+              "feedback": "False: clearing a room belongs to whoever the facility designates, no matter how close the number looks."
+            },
+            {
+              "text": "After repair, the test is repeated and the result goes into the log.",
+              "correct": true,
+              "feedback": "True: repeating the test confirms the issue is fixed and stays in the record."
+            },
+            {
+              "text": "Whoever the facility designates decides whether a unit comes out of service.",
+              "correct": true,
+              "feedback": "True: the facility sets the policy and names the decision-maker; students notify."
+            },
+            {
+              "text": "A classmate may delete an out-of-range reading because it was just an off day.",
+              "correct": false,
+              "feedback": "False: the reading stays in the log, and the team analyzes it rather than the person who measured it."
+            }
+          ],
+          "feedbackCorrect": "You kept student, facility, and team roles distinct in a new setting.",
+          "feedbackIncorrect": "Revisit the concept: students log and notify, while designated staff make decisions about the room.",
+          "help": "What can the student do, and what can only the designated team decide?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can document an out-of-range test with what was measured, seen, and reported, and follow facility policy. Clearing the room and adjusting equipment belong to designated staff, and repeating the test closes the loop.",
+        "line": {
+          "speaker": "lia",
+          "text": "Log, notify, and wait for the decision: that is how testing does its job of protecting patients."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "After an equipment repair in the simulation, what closes the failure loop in the QC log?",
+          "options": [
+            {
+              "label": "A hallway chat with the service engineer",
+              "correct": false,
+              "feedback": "A casual conversation does not replace documented confirmation."
+            },
+            {
+              "label": "The repeated test, with its result logged",
+              "correct": true,
+              "feedback": "Exactly: the post-repair test confirms the issue is fixed and stays on the record."
+            },
+            {
+              "label": "The student's own judgment that it looks fine",
+              "correct": false,
+              "feedback": "Students do not make that call, and eyeballing cannot replace testing."
+            },
+            {
+              "label": "Swapping the baseline value for the new reading",
+              "correct": false,
+              "feedback": "Changing the baseline to fit a drifted reading hides the problem."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "Who decides whether a unit with an out-of-range test is taken out of service?",
+          "options": [
+            {
+              "label": "The student who ran the test",
+              "correct": false,
+              "feedback": "The student observes, logs, and notifies, without making that decision."
+            },
+            {
+              "label": "The patient waiting for the exam",
+              "correct": false,
+              "feedback": "A waiting patient does not decide equipment status."
+            },
+            {
+              "label": "Whoever the facility designates, per policy",
+              "correct": true,
+              "feedback": "Exactly: both the policy and the decision belong to the facility, and students report."
+            },
+            {
+              "label": "Whoever has the fullest schedule that shift",
+              "correct": false,
+              "feedback": "Schedule pressure does not set the decision; facility policy does."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought: the reading that goes into the log is the value that was...",
+          "item": {
+            "prompt": "Today's test produced an out-of-range reading. Which value do you enter in the log?",
+            "options": [
+              {
+                "label": "The expected one, so the log sheet balances",
+                "correct": false,
+                "feedback": "Logging the expected number erases the deviation the team needs to see."
+              },
+              {
+                "label": "The average of the measured and expected values",
+                "correct": false,
+                "feedback": "Nobody measured an average, and it hides how far the reading drifted."
+              },
+              {
+                "label": "The measured value, beside the baseline",
+                "correct": true,
+                "feedback": "Exactly: logging the measured value next to the baseline shows the deviation clearly."
+              },
+              {
+                "label": "None, until the service team arrives",
+                "correct": false,
+                "feedback": "Leaving it blank makes the deviation disappear until someone tests again."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate suggests erasing an out-of-range reading from the spreadsheet because it was just an off day. How do you respond?",
+            "options": [
+              {
+                "label": "Fine by me, as long as you tell me first",
+                "correct": false,
+                "feedback": "Giving a heads-up does not make erasing a measured result acceptable."
+              },
+              {
+                "label": "Erase it, but jot down the cause you think fits best",
+                "correct": false,
+                "feedback": "Erasing the reading deprives the team of the data it needs."
+              },
+              {
+                "label": "Leave it alone until month-end and decide later",
+                "correct": false,
+                "feedback": "Waiting does not change the rule: the reading stays in the log and the team is notified."
+              },
+              {
+                "label": "The value stays in the log, and the team reviews it",
+                "correct": true,
+                "feedback": "Exactly: the log captures what was measured, and the team evaluates it."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

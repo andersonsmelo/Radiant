@@ -1,10 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import type { LessonFeedback } from '../../../ui/feedback/lessonFeedback';
 import { radius, space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
 import { levelFromXp } from '../services/levelFromXp';
+
+const levelTitles = ['profileLevelOne', 'profileLevelTwo', 'profileLevelThree', 'profileLevelFour', 'profileLevelFive', 'profileLevelSix', 'profileLevelSeven', 'profileLevelEight', 'profileLevelNine', 'profileLevelTen', 'profileLevelEleven', 'profileLevelTwelve'] as const;
 
 type LevelBadgeProps = {
   /** XP total; `null` enquanto não foi lido. Sem leitura não há nível nem subida. */
@@ -21,6 +25,8 @@ type LevelBadgeProps = {
  * Não anima; a subida aparece em texto, então "reduzir movimento" não muda nada.
  */
 export function LevelBadge({ xp, feedback }: LevelBadgeProps): React.ReactElement | null {
+  const t = useCopy();
+  const locale = useLocale();
   const known = typeof xp === 'number' && Number.isFinite(xp) && xp >= 0;
   const info = levelFromXp(known ? xp : 0);
   const lastLevel = useRef<number | null>(null);
@@ -38,20 +44,22 @@ export function LevelBadge({ xp, feedback }: LevelBadgeProps): React.ReactElemen
   }, [known, info.level]);
 
   if (!known) return null;
-  const progress = `${info.xpIntoLevel} de ${info.xpForNext} XP para o próximo nível`;
+  const level = t('profileLevel', { level: formatCount(info.level, locale) });
+  const title = t(levelTitles[Math.min(info.level, levelTitles.length) - 1]);
+  const progress = t('profileLevelProgress', { xp: formatCount(info.xpIntoLevel, locale), total: formatCount(info.xpForNext, locale) });
 
   return (
     <View style={styles.badge} accessible accessibilityRole="progressbar"
-      accessibilityLabel={`Nível ${info.level}, ${info.title}. ${progress}.`}
+      accessibilityLabel={t('profileLevelLabel', { level, title, progress })}
       accessibilityValue={{ min: 0, max: info.xpForNext, now: info.xpIntoLevel }}>
       <View style={styles.line}>
-        <Text style={styles.level}>Nível {info.level}</Text>
-        <Text style={styles.title} numberOfLines={1}>{info.title}</Text>
+        <Text style={styles.level}>{level}</Text>
+        <Text style={styles.title} numberOfLines={1}>{title}</Text>
       </View>
       <View testID="level-track" style={styles.track}>
         <View testID="level-fill" style={[styles.fill, { width: `${(info.xpIntoLevel / info.xpForNext) * 100}%` }]} />
       </View>
-      {leveledUp ? <Text style={styles.up} accessibilityLiveRegion="polite">Você subiu de nível</Text> : null}
+      {leveledUp ? <Text style={styles.up} accessibilityLiveRegion="polite">{t('profileLevelUp')}</Text> : null}
     </View>
   );
 }

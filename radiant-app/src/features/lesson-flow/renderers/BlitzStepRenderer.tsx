@@ -9,6 +9,7 @@ import { galaxyColors } from '../../../ui/theme';
 import { statementStem } from './TrueFalseStepRenderer';
 import { decodeBlitzValue } from './InteractionAnswerValue';
 import { EnterView, TapChip, f2Styles } from './TapChip';
+import { useCopy } from '../../../localization/localization';
 
 type Props = { payload: BlitzPayload; value?: string; onChange: (value: string) => void; submitted?: boolean };
 
@@ -25,6 +26,7 @@ export const BLITZ_ADVANCE_MS = 900;
  * Tempo esgotado conta como não respondida (`null`), nunca como acerto.
  */
 export function BlitzStepRenderer({ payload, value, onChange, submitted = false }: Props) {
+    const t = useCopy();
     const { statements } = payload;
     const answers = decodeBlitzValue(value).slice(0, statements.length);
     const reduced = useReducedMotionPreferenceState();
@@ -71,7 +73,9 @@ export function BlitzStepRenderer({ payload, value, onChange, submitted = false 
         answeredIndex.current = index;
         const hit = given === current.isTrue;
         const seguidas = hit ? streak + 1 : 0;
-        AccessibilityInfo.announceForAccessibility(`${given === null ? 'Tempo esgotado.' : hit ? 'Acertou.' : 'Não é isso.'} ${current.explanation} ${seguidas} ${seguidas === 1 ? 'seguida' : 'seguidas'}.`);
+        const verdictWord = given === null ? t('lessonBlitzTimeoutPeriod') : hit ? t('lessonHit') : t('lessonMiss');
+        const streakCopy = seguidas === 1 ? t('lessonBlitzStreakOne', { count: seguidas }) : t('lessonBlitzStreakMany', { count: seguidas });
+        AccessibilityInfo.announceForAccessibility(`${verdictWord} ${current.explanation} ${streakCopy}.`);
         onChange(JSON.stringify([...answers, given]));
         setRemaining(BLITZ_SECONDS);
         setMarking(true);
@@ -96,18 +100,22 @@ export function BlitzStepRenderer({ payload, value, onChange, submitted = false 
 
     const next = () => {
         setMarking(false);
-        if (current) AccessibilityInfo.announceForAccessibility(`Afirmação ${index + 1} de ${statements.length}: ${current.text}`);
+        if (current) AccessibilityInfo.announceForAccessibility(t('lessonBlitzNextAnnounce', { current: index + 1, total: statements.length, text: current.text }));
     };
 
     const shown = showingMark ? statements[lastIndex] : current;
     const given = answers[lastIndex];
     const hit = showingMark && given === statements[lastIndex].isTrue;
+    const trueLabel = t('lessonBlitzTrueLabel');
+    const falseLabel = t('lessonBlitzFalseLabel');
+    const trueLower = t('lessonBlitzTrueLower');
+    const falseLower = t('lessonBlitzFalseLower');
 
     return (
         <EnterView>
             <Text style={f2Styles.prompt}>{payload.prompt}</Text>
-            <Text style={f2Styles.secondary}>{`Afirmação ${showingMark ? lastIndex + 1 : Math.min(index + 1, statements.length)} de ${statements.length}`}</Text>
-            <Text testID="blitz-streak" style={f2Styles.gold}>{`${streak} ${streak === 1 ? 'seguida' : 'seguidas'}`}</Text>
+            <Text style={f2Styles.secondary}>{t('lessonStatementCounter', { current: showingMark ? lastIndex + 1 : Math.min(index + 1, statements.length), total: statements.length })}</Text>
+            <Text testID="blitz-streak" style={f2Styles.gold}>{streak === 1 ? t('lessonBlitzStreakOne', { count: streak }) : t('lessonBlitzStreakMany', { count: streak })}</Text>
 
             {shown ? <Text style={f2Styles.section}>{shown.text}</Text> : null}
 
@@ -115,21 +123,21 @@ export function BlitzStepRenderer({ payload, value, onChange, submitted = false 
                 <EnterView key={current.id}>
                     {timed ? (
                         <View style={f2Styles.column}>
-                            <View testID="blitz-time-bar" accessibilityRole="progressbar" accessibilityLabel="Tempo desta afirmação"
-                                accessibilityValue={{ min: 0, max: BLITZ_SECONDS, now: Math.max(remaining, 0), text: `${Math.max(remaining, 0)} segundos` }} style={styles.track}>
+                            <View testID="blitz-time-bar" accessibilityRole="progressbar" accessibilityLabel={t('lessonBlitzTimeBarA11y')}
+                                accessibilityValue={{ min: 0, max: BLITZ_SECONDS, now: Math.max(remaining, 0), text: t('lessonBlitzTimeBarValue', { seconds: Math.max(remaining, 0) }) }} style={styles.track}>
                                 <View style={[styles.fill, { width: `${(Math.max(remaining, 0) / BLITZ_SECONDS) * 100}%` }]} />
                             </View>
-                            <Text style={f2Styles.secondary}>{`Tempo: ${Math.max(remaining, 0)} s`}</Text>
+                            <Text style={f2Styles.secondary}>{t('lessonBlitzTimeLeft', { seconds: Math.max(remaining, 0) })}</Text>
                         </View>
-                    ) : <Text style={f2Styles.secondary}>Sem relógio nesta rodada.</Text>}
+                    ) : <Text style={f2Styles.secondary}>{t('lessonBlitzUntimed')}</Text>}
                     <View style={f2Styles.wrap}>
-                        <TapChip testID="blitz-verdadeiro" label="Verdadeiro" accessibilityLabel={`Verdadeiro: ${current.text}`}
-                            accessibilityHint="Responde esta afirmação. A resposta não pode ser trocada." onPress={() => answer(true)} />
-                        <TapChip testID="blitz-falso" label="Falso" accessibilityLabel={`Falso: ${current.text}`}
-                            accessibilityHint="Responde esta afirmação. A resposta não pode ser trocada." onPress={() => answer(false)} />
+                        <TapChip testID="blitz-verdadeiro" label={trueLabel} accessibilityLabel={`${trueLabel}: ${current.text}`}
+                            accessibilityHint={t('lessonBlitzAnswerHint')} onPress={() => answer(true)} />
+                        <TapChip testID="blitz-falso" label={falseLabel} accessibilityLabel={`${falseLabel}: ${current.text}`}
+                            accessibilityHint={t('lessonBlitzAnswerHint')} onPress={() => answer(false)} />
                         {timed ? (
-                            <TapChip testID="blitz-sem-tempo" label="Sem tempo" accessibilityLabel="Sem tempo"
-                                accessibilityHint="Desliga o relógio pelo resto desta rodada." onPress={() => setNoTime(true)} />
+                            <TapChip testID="blitz-sem-tempo" label={t('lessonBlitzNoTimeLabel')} accessibilityLabel={t('lessonBlitzNoTimeLabel')}
+                                accessibilityHint={t('lessonBlitzNoTimeHint')} onPress={() => setNoTime(true)} />
                         ) : null}
                     </View>
                 </EnterView>
@@ -137,17 +145,28 @@ export function BlitzStepRenderer({ payload, value, onChange, submitted = false 
 
             {showingMark ? (
                 <View style={f2Styles.column} accessible accessibilityLabel={
-                    `Afirmação ${lastIndex + 1}: ${statementStem(statements[lastIndex].text)}. ${given === null ? 'Tempo esgotado, sem resposta.'
-                        : `Você marcou ${given ? 'verdadeiro' : 'falso'}. ${hit ? 'Acertou.' : 'Não é isso.'}`} ${statements[lastIndex].explanation}`}>
-                    <TapChip label={given === null ? 'Tempo esgotado' : `${given ? 'Verdadeiro' : 'Falso'}: ${hit ? 'acertou' : 'não é isso'}`}
-                        accessibilityLabel={given === null ? 'Tempo esgotado' : `Você marcou ${given ? 'verdadeiro' : 'falso'}`} disabled selected
+                    given === null
+                        ? t('lessonBlitzTimeoutVerdictA11y', {
+                            index: lastIndex + 1,
+                            stem: statementStem(statements[lastIndex].text),
+                            explanation: statements[lastIndex].explanation,
+                        })
+                        : t('lessonTrueFalseVerdictA11y', {
+                            index: lastIndex + 1,
+                            stem: statementStem(statements[lastIndex].text),
+                            choice: given ? trueLower : falseLower,
+                            result: hit ? t('lessonHit') : t('lessonMiss'),
+                            explanation: statements[lastIndex].explanation,
+                        })}>
+                    <TapChip label={given === null ? t('lessonBlitzTimeout') : `${given ? trueLabel : falseLabel}: ${hit ? t('lessonHitShort') : t('lessonMissShort')}`}
+                        accessibilityLabel={given === null ? t('lessonBlitzTimeout') : t('lessonTrueFalseYouMarkedA11y', { choice: given ? trueLower : falseLower })} disabled selected
                         verdict={hit ? 'correct' : 'incorrect'} />
                     <Text style={f2Styles.secondary}>{statements[lastIndex].explanation}</Text>
                 </View>
             ) : null}
             {marking && screenReader === true && current && !submitted ? (
-                <TapChip testID="blitz-proxima" label="Próxima" accessibilityLabel="Próxima afirmação"
-                    accessibilityHint="Passa para a próxima afirmação da rodada." onPress={next} />
+                <TapChip testID="blitz-proxima" label={t('lessonBlitzNextLabel')} accessibilityLabel={t('lessonBlitzNextA11y')}
+                    accessibilityHint={t('lessonBlitzNextHint')} onPress={next} />
             ) : null}
         </EnterView>
     );

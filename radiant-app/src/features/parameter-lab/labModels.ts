@@ -1,5 +1,8 @@
 // Modelos puros do formato `parameter-lab`: o aluno move um controle e o
 // diagrama (dirigido por `progress`) e as leituras mostram o efeito.
+import { activeCopy, getActiveLocale } from '../../localization/activeLocale';
+
+type LabCopyKey = Parameters<ReturnType<typeof activeCopy>>[0];
 
 export const LAB_MODEL_IDS = ['inverse-square', 'shielding', 'decay'] as const;
 export type LabModelId = (typeof LAB_MODEL_IDS)[number];
@@ -12,40 +15,54 @@ type LabModel = {
   readouts(value: number): { label: string; value: string }[];
 };
 
-/** Vírgula decimal e no máximo uma casa: 100 -> "100%", 44,44 -> "44,4%". */
-const percent = (x: number) => `${String(Number(x.toFixed(1))).replace('.', ',')}%`;
+/** Separador decimal do idioma ativo: vírgula em pt-BR, ponto em en-US. */
+const num = (x: number) => (getActiveLocale() === 'pt-BR' ? String(x).replace('.', ',') : String(x));
 
+/** No máximo uma casa: 100 -> "100%", 44,44 -> "44,4%". */
+const percent = (x: number) => `${num(Number(x.toFixed(1)))}%`;
+
+/** Os textos do modelo são lidos do catálogo a cada uso, no idioma ativo. */
 function model(
-  parameter: LabModel['parameter'],
+  { label, unit, unitSingular, ...range }: { label: LabCopyKey; unit: LabCopyKey | 'm'; unitSingular: LabCopyKey | 'm'; min: number; max: number; step: number },
   diagramId: string,
-  readoutLabel: string,
+  readoutLabel: LabCopyKey,
   percentAt: (value: number) => number,
 ): LabModel {
+  const text = (key: LabCopyKey | 'm') => (key === 'm' ? key : activeCopy()(key as never));
+  // Sem espalhamento: o Babel copia o valor dos getters ao espalhar, e o texto ficaria preso ao idioma da carga.
+  const parameter: LabModel['parameter'] = {
+    min: range.min,
+    max: range.max,
+    step: range.step,
+    get label() { return text(label); },
+    get unit() { return text(unit); },
+    get unitSingular() { return text(unitSingular); },
+  };
   return {
     parameter,
     diagramId,
     progress: (value) => (value - parameter.min) / (parameter.max - parameter.min),
-    readouts: (value) => [{ label: readoutLabel, value: percent(percentAt(value)) }],
+    readouts: (value) => [{ label: text(readoutLabel), value: percent(percentAt(value)) }],
   };
 }
 
 export const LAB_MODELS: Record<LabModelId, LabModel> = {
   'inverse-square': model(
-    { label: 'Distância', unit: 'm', unitSingular: 'm', min: 1, max: 4, step: 0.5 },
+    { label: 'lessonLabDistance', unit: 'm', unitSingular: 'm', min: 1, max: 4, step: 0.5 },
     'inverso-do-quadrado',
-    'Intensidade relativa',
+    'lessonLabRelativeIntensity',
     (d) => 100 / (d * d),
   ),
   shielding: model(
-    { label: 'Camadas semirredutoras', unit: 'camadas', unitSingular: 'camada', min: 0, max: 5, step: 1 },
+    { label: 'lessonLabHalfValueLayers', unit: 'lessonLabLayerMany', unitSingular: 'lessonLabLayerOne', min: 0, max: 5, step: 1 },
     'blindagem-camadas',
-    'Radiação que passa',
+    'lessonLabRadiationThrough',
     (n) => 100 / 2 ** n,
   ),
   decay: model(
-    { label: 'Meias-vidas', unit: 'meias-vidas', unitSingular: 'meia-vida', min: 0, max: 6, step: 1 },
+    { label: 'lessonLabHalfLives', unit: 'lessonLabHalfLifeMany', unitSingular: 'lessonLabHalfLifeOne', min: 0, max: 6, step: 1 },
     'decaimento-radioativo',
-    'Atividade restante',
+    'lessonLabRemainingActivity',
     (n) => 100 / 2 ** n,
   ),
 };
@@ -59,16 +76,15 @@ export function isOnLabGrid(id: LabModelId, value: number): boolean {
   return Math.abs(steps - Math.round(steps)) < 1e-9;
 }
 
-const num = (x: number) => String(x).replace('.', ',');
-
 /** A meta em texto curto, com a unidade do modelo: "2 m ou mais", "até 1,5 m", "de 3 a 5 camadas", "1 camada ou mais". */
 export function labGoalText(id: LabModelId, goal: { atLeast?: number; atMost?: number }): string {
   if (!Object.hasOwn(LAB_MODELS, id)) return '';
   const { unit, unitSingular } = LAB_MODELS[id].parameter;
   const { atLeast, atMost } = goal;
+  const t = activeCopy();
   const withUnit = (x: number) => `${num(x)} ${x === 1 ? unitSingular : unit}`;
   if (atLeast !== undefined && atMost !== undefined) {
-    return atLeast === atMost ? withUnit(atLeast) : `de ${num(atLeast)} a ${withUnit(atMost)}`;
+    return atLeast === atMost ? withUnit(atLeast) : t('lessonLabGoalRange', { from: num(atLeast), to: withUnit(atMost) });
   }
-  return atLeast !== undefined ? `${withUnit(atLeast)} ou mais` : `até ${withUnit(atMost as number)}`;
+  return atLeast !== undefined ? t('lessonLabGoalAtLeast', { value: withUnit(atLeast) }) : t('lessonLabGoalAtMost', { value: withUnit(atMost as number) });
 }

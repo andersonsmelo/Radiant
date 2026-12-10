@@ -10,6 +10,7 @@ import {
     View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useCopy } from '../../../localization/localization';
 import { BetaService } from '../BetaService';
 import { AppButton } from '../../../components/ui/AppButton';
 import { space, typography, layout } from '../../../ui/styles';
@@ -29,6 +30,8 @@ interface Props {
 }
 
 export default function BetaGateScreen({ onUnlock }: Props) {
+    const t = useCopy();
+    const appName = t('appName');
     const [code, setCode] = useState('');
     const [error, setError] = useState(false);
     const [loading, setLoading] = useState(false);
@@ -68,7 +71,7 @@ export default function BetaGateScreen({ onUnlock }: Props) {
 
     const handleCopyInterest = () => {
         Share.share({
-            message: 'Radiant — quero participar da beta.',
+            message: t('betaShare', { appName }),
         })
             .then(() => {
                 setCopied(true);
@@ -87,28 +90,26 @@ export default function BetaGateScreen({ onUnlock }: Props) {
             >
                 <View style={[layout.container, layout.center, layout.stackMd, styles.content]}>
 
-                    <Text style={typography.h2}>Radiant está em Beta Fechada</Text>
+                    <Text style={typography.h2}>{t('betaTitle', { appName })}</Text>
 
                     <Text style={styles.bodyText}>
-                        Neste momento, o Radiant está sendo testado por um grupo pequeno de profissionais.{'\n\n'}
-                        Estamos focando em qualidade, ritmo e clareza antes de abrir para mais pessoas.
+                        {t('betaBody', { appName })}
                     </Text>
 
                     <Text style={styles.secondaryText}>
-                        Se você recebeu um convite, insira o código abaixo.{'\n'}
-                        Caso contrário, em breve abriremos novas vagas.
+                        {t('betaInvitation')}
                     </Text>
 
                     <View style={styles.inputContainer}>
                         <TextInput
                             style={[styles.input, error && styles.inputError]}
-                            placeholder="Código de acesso"
+                            placeholder={t('betaCode')}
                             placeholderTextColor="#555"
-                            accessibilityLabel="Código de acesso da beta"
-                            accessibilityHint="Digite o código recebido no convite para liberar o aplicativo"
+                            accessibilityLabel={t('betaAccessLabel')}
+                            accessibilityHint={t('betaAccessHint')}
                             value={code}
-                            onChangeText={(t) => {
-                                setCode(t);
+                            onChangeText={(value) => {
+                                setCode(value);
                                 setError(false);
                             }}
                             autoCapitalize="characters"
@@ -116,7 +117,7 @@ export default function BetaGateScreen({ onUnlock }: Props) {
                             returnKeyType="go"
                             onSubmitEditing={handleSubmit}
                         />
-                        {error && <Text style={styles.errorText}>Código inválido. Verifique e tente novamente.</Text>}
+                        {error && <Text style={styles.errorText}>{t('betaInvalidCode')}</Text>}
                     </View>
 
                     <AppButton
@@ -124,23 +125,23 @@ export default function BetaGateScreen({ onUnlock }: Props) {
                         style={styles.button}
                         disabled={loading || code.length === 0}
                     >
-                        {loading ? 'Verificando...' : 'Entrar no Beta'}
+                        {loading ? t('betaVerifying') : t('betaEnter')}
                     </AppButton>
 
                     <Pressable
-                        accessibilityHint="Compartilha uma mensagem de interesse com o app de mensagens do iPhone"
-                        accessibilityLabel="Quero ser avisado quando abrir"
+                        accessibilityHint={t('betaShareHint')}
+                        accessibilityLabel={t('betaShareLabel')}
                         accessibilityRole="button"
                         onPress={handleCopyInterest}
                         style={styles.linkContainer}
                     >
                         <Text style={styles.linkText}>
-                            {copied ? 'Mensagem pronta para compartilhar.' : 'Quero ser avisado quando abrir'}
+                            {copied ? t('betaShareReady') : t('betaShareLabel')}
                         </Text>
                     </Pressable>
 
                     <Text style={styles.footer}>
-                        Radiant Beta · dados armazenados apenas neste dispositivo
+                        {t('betaFooter', { appName })}
                     </Text>
 
                 </View>

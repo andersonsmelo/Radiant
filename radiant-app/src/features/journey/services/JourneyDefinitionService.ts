@@ -3,9 +3,9 @@ import type { ContentLesson, LearningTrack } from '../../content/content.types';
 import type { LessonBlock, LessonStepDefinition } from '../../../types/lessonFlow';
 import type { JourneyNodeDefinition, JourneyNodeType, JourneyTrackDefinition, JourneyUnitDefinition } from '../../../types/journey';
 import { ProductionCurriculumCatalog } from '../../student-checkpoints/ProductionCurriculumCatalog';
+import { activeCopy } from '../../../localization/activeLocale';
 
 const EMPTY_JOURNEY_ID = 'learning-road-v2';
-const JOURNEY_TITLE = 'Estrada de aprendizado';
 
 function slugSegment(value: string): string {
     return value.split('-').filter(Boolean).pop() ?? value;
@@ -53,9 +53,9 @@ function buildIntroBlock(track: LearningTrack, lesson: ContentLesson, lessonOrde
             retryRule: 'allow_continue', branching: 'none',
         },
         step: { type: 'context', payload: {
-            eyebrow: `Unidade ${lessonOrder}`, title: lesson.title,
+            eyebrow: activeCopy()('journeyDefinitionUnitEyebrow', { number: lessonOrder }), title: lesson.title,
             body: introCopy?.contextBody ??
-                `Agora você entra em ${lesson.title.toLowerCase()} dentro de ${track.title.toLowerCase()}.`,
+                activeCopy()('journeyDefinitionIntroBody', { lesson: lesson.title.toLowerCase(), track: track.title.toLowerCase() }),
         } },
     }];
     if (introCopy?.teachBody?.trim()) {
@@ -64,7 +64,7 @@ function buildIntroBlock(track: LearningTrack, lesson: ContentLesson, lessonOrde
                 id: `${lesson.id}-teach`, type: 'teach', completionRule: 'displayed',
                 retryRule: 'allow_continue', branching: 'none',
             },
-            step: { type: 'teach', payload: { title: 'Ideia-chave', body: introCopy.teachBody } },
+            step: { type: 'teach', payload: { title: activeCopy()('journeyDefinitionMainIdea'), body: introCopy.teachBody } },
         });
     }
     steps.push(...questionSteps(lesson, lesson.id));
@@ -87,9 +87,9 @@ function buildReviewBlock(lesson: ContentLesson): LessonBlock {
                 retryRule: 'allow_continue', branching: 'none',
             },
             step: { type: 'context', payload: {
-                eyebrow: 'Revisão', title: `Revisar ${lessonTitle}`,
+                eyebrow: activeCopy()('reviewTitle'), title: activeCopy()('homeReviewLessonTitle', { title: lessonTitle }),
                 body: lesson.journey?.review?.contextBody ??
-                    `Retome rapidamente o conceito central de ${lessonTitle.toLowerCase()} antes de avançar.`,
+                    activeCopy()('journeyDefinitionReviewBody', { lesson: lessonTitle.toLowerCase() }),
             } },
         }, ...questionSteps(lesson, `review-${lesson.id}`)],
     };
@@ -151,7 +151,7 @@ function buildUnit(track: LearningTrack, trackIndex: number, lessons: ContentLes
             id: `node:review:${lesson.id}`,
             unitId,
             type: 'review',
-            title: `Revisar ${lessonTitle}`,
+            title: activeCopy()('homeReviewLessonTitle', { title: lessonTitle }),
             lessonId: lesson.id,
             blockId: `block:review:${lesson.id}`,
             unlockRule: {
@@ -167,8 +167,8 @@ function buildUnit(track: LearningTrack, trackIndex: number, lessons: ContentLes
             id: rewardNodeId(track, lessons.length),
             unitId,
             type: 'reward',
-            title: lessons.length <= 2 ? 'Conquista inicial' : 'Conquista da unidade',
-            description: 'Marca a conclusão desta etapa da trilha.',
+            title: activeCopy()(lessons.length <= 2 ? 'journeyDefinitionRewardFirst' : 'journeyDefinitionRewardUnit'),
+            description: activeCopy()('journeyDefinitionRewardBody'),
             unlockRule: {
                 requiresNodeIds: [`node:${lastLesson.id}`],
             },
@@ -243,12 +243,12 @@ class JourneyDefinitionServiceImpl {
         if (!selectedEntry) {
             return {
                 id: trackId ?? EMPTY_JOURNEY_ID,
-                title: JOURNEY_TITLE,
+                title: activeCopy()('journeyDefinitionTitle'),
                 initialUnitId: 'unit-empty',
                 units: [
                     {
                         id: 'unit-empty',
-                        title: 'Sua trilha',
+                        title: activeCopy()('journeyYourPath'),
                         theme: 'base',
                         nodes: [],
                     },

@@ -2,6 +2,8 @@ import React, { useCallback, useState } from 'react';
 import { StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import { AuthService } from '../../auth/AuthService';
 import type { AuthSession } from '../../auth/types';
 import { SyncQueueService } from '../../sync/SyncQueueService';
@@ -40,6 +42,8 @@ const D = {
  * passaram aos tokens do design system, que o QA visual exige de arquivo novo.
  */
 export function AccountSyncCard() {
+    const t = useCopy();
+    const locale = useLocale();
     const remoteSyncAvailable = AppConfig.ENABLE_REMOTE_SYNC && isApiConfigured();
 
     const [authSession, setAuthSession] = useState<AuthSession | null>(null);
@@ -88,13 +92,13 @@ export function AccountSyncCard() {
     const handleAuthSubmit = async () => {
         const normalizedEmail = email.trim().toLowerCase();
         if (!normalizedEmail || !password) {
-            setFeedback('Preencha email e senha.', 'warning');
+            setFeedback(t('settingsAccountEmailRequired'), 'warning');
             return;
         }
 
         try {
             setSubmitting(true);
-            setFeedback(authMode === 'login' ? 'Entrando...' : 'Criando conta...');
+            setFeedback(authMode === 'login' ? t('settingsAccountLoggingIn') : t('settingsAccountRegistering'));
 
             const session =
                 authMode === 'login'
@@ -109,13 +113,13 @@ export function AccountSyncCard() {
             setPassword('');
             setFeedback(
                 authMode === 'login'
-                    ? 'Sessão autenticada e fila sincronizada.'
-                    : 'Conta criada e fila sincronizada.',
+                    ? t('settingsAccountLoggedIn')
+                    : t('settingsAccountRegistered'),
                 'success'
             );
         } catch (error) {
             console.error('[AccountSyncCard] Failed to authenticate:', error);
-            setFeedback(error instanceof Error ? error.message : 'Falha ao autenticar.', 'error');
+            setFeedback(locale === 'pt-BR' && error instanceof Error ? error.message : t('settingsAccountAuthFailed'), 'error');
         } finally {
             setSubmitting(false);
         }
@@ -124,30 +128,30 @@ export function AccountSyncCard() {
     const handlePasswordResetRequest = async () => {
         const normalizedEmail = email.trim().toLowerCase();
         if (!normalizedEmail) {
-            setFeedback('Informe o email da conta para solicitar o reset.', 'warning');
+            setFeedback(t('settingsAccountResetEmailRequired'), 'warning');
             return;
         }
 
         try {
             setSubmitting(true);
-            setFeedback('Solicitando reset de senha...');
+            setFeedback(t('settingsAccountRequestingReset'));
             const result = await AuthService.requestPasswordReset(normalizedEmail);
             if (result.resetToken) {
                 setResetToken(result.resetToken);
                 setFeedback(
-                    `Reset solicitado. Token de homologação disponível: ${result.resetToken}`,
+                    t('settingsAccountDebugResetToken', { token: result.resetToken }),
                     'success'
                 );
             } else {
                 setFeedback(
-                    'Se o email existir, um token de redefinição foi emitido para esse usuário.',
+                    t('settingsAccountResetRequested'),
                     'success'
                 );
             }
         } catch (error) {
             console.error('[AccountSyncCard] Failed to request password reset:', error);
             setFeedback(
-                error instanceof Error ? error.message : 'Falha ao solicitar reset de senha.',
+                locale === 'pt-BR' && error instanceof Error ? error.message : t('settingsAccountRequestResetFailed'),
                 'error'
             );
         } finally {
@@ -158,22 +162,22 @@ export function AccountSyncCard() {
     const handlePasswordResetConfirm = async () => {
         const normalizedEmail = email.trim().toLowerCase();
         if (!normalizedEmail || !resetToken.trim() || !password) {
-            setFeedback('Preencha email, token e nova senha.', 'warning');
+            setFeedback(t('settingsAccountConfirmResetRequired'), 'warning');
             return;
         }
 
         try {
             setSubmitting(true);
-            setFeedback('Redefinindo senha...');
+            setFeedback(t('settingsAccountResetting'));
             await AuthService.confirmPasswordReset(normalizedEmail, resetToken, password);
             setPassword('');
             setResetToken('');
             setAuthMode('login');
-            setFeedback('Senha redefinida. Você já pode entrar com a nova senha.', 'success');
+            setFeedback(t('settingsAccountResetDone'), 'success');
         } catch (error) {
             console.error('[AccountSyncCard] Failed to confirm password reset:', error);
             setFeedback(
-                error instanceof Error ? error.message : 'Falha ao redefinir a senha.',
+                locale === 'pt-BR' && error instanceof Error ? error.message : t('settingsAccountResetFailed'),
                 'error'
             );
         } finally {
@@ -186,10 +190,10 @@ export function AccountSyncCard() {
             setSubmitting(true);
             await AuthService.logout();
             setAuthSession(null);
-            setFeedback('Sessão removida deste dispositivo.', 'success');
+            setFeedback(t('settingsAccountLoggedOut'), 'success');
         } catch (error) {
             console.error('[AccountSyncCard] Failed to logout:', error);
-            setFeedback('Falha ao encerrar sessão.', 'error');
+            setFeedback(t('settingsAccountLogoutFailed'), 'error');
         } finally {
             setSubmitting(false);
         }
@@ -197,23 +201,23 @@ export function AccountSyncCard() {
 
     const handleFlushSync = async () => {
         if (!AuthService.hasAuthenticatedSession()) {
-            setFeedback('Entre com uma conta para enviar a fila pendente.', 'warning');
+            setFeedback(t('settingsAccountSyncAuthRequired'), 'warning');
             return;
         }
 
         try {
             setSyncing(true);
-            setFeedback('Sincronizando fila...');
+            setFeedback(t('settingsAccountSyncingQueue'));
             await SyncQueueService.flush();
             const queueSummary = await SyncQueueService.getSummary();
             setSyncQueueCount(queueSummary.pending);
             setSyncRetryingCount(queueSummary.retrying);
             const refreshedSession = await AuthService.hydrateUser();
             setAuthSession(refreshedSession);
-            setFeedback('Sincronização concluída.', 'success');
+            setFeedback(t('settingsAccountSyncDone'), 'success');
         } catch (error) {
             console.error('[AccountSyncCard] Failed to flush sync queue:', error);
-            setFeedback(error instanceof Error ? error.message : 'Falha ao sincronizar.', 'error');
+            setFeedback(locale === 'pt-BR' && error instanceof Error ? error.message : t('settingsAccountSyncFailed'), 'error');
         } finally {
             setSyncing(false);
         }
@@ -230,12 +234,12 @@ export function AccountSyncCard() {
 
     return (
         <GlassCard>
-            <CardTitle>Conta e sincronização</CardTitle>
-            <CardRow label="Modo" value="sync remoto disponível" />
-            <CardRow label="Pendentes" value={String(syncQueueCount)} />
-            <CardRow label="Em retry" value={String(syncRetryingCount)} />
+            <CardTitle>{t('settingsAccountTitle')}</CardTitle>
+            <CardRow label={t('settingsAccountMode')} value={t('settingsAccountModeRemote')} />
+            <CardRow label={t('settingsAccountPending')} value={formatCount(syncQueueCount, locale)} />
+            <CardRow label={t('settingsAccountRetrying')} value={formatCount(syncRetryingCount, locale)} />
             <Text style={styles.cardHint}>
-                O estudo continua funcionando localmente mesmo sem rede ou autenticação ativa.
+                {t('settingsAccountOffline')}
             </Text>
 
             {isAuthenticated ? (
@@ -245,10 +249,10 @@ export function AccountSyncCard() {
                         <Text style={styles.authBadgeText}>{authSession?.user.email}</Text>
                     </View>
                     <ActionButton onPress={handleFlushSync} disabled={syncing || submitting}>
-                        {syncing ? 'Sincronizando...' : 'Sincronizar agora'}
+                        {syncing ? t('settingsAccountSyncingButton') : t('settingsAccountSyncNow')}
                     </ActionButton>
                     <ActionButton onPress={handleLogout} disabled={submitting || syncing} variant="secondary">
-                        Sair
+                        {t('settingsAccountLogout')}
                     </ActionButton>
                 </View>
             ) : (
@@ -259,7 +263,7 @@ export function AccountSyncCard() {
                             style={[styles.modeTab, authMode === 'login' && styles.modeTabActive]}
                         >
                             <Text style={[styles.modeTabText, authMode === 'login' && styles.modeTabTextActive]}>
-                                Entrar
+                                {t('settingsAccountLogin')}
                             </Text>
                         </TouchableOpacity>
                         <TouchableOpacity
@@ -267,7 +271,7 @@ export function AccountSyncCard() {
                             style={[styles.modeTab, authMode === 'register' && styles.modeTabActive]}
                         >
                             <Text style={[styles.modeTabText, authMode === 'register' && styles.modeTabTextActive]}>
-                                Criar conta
+                                {t('settingsAccountRegister')}
                             </Text>
                         </TouchableOpacity>
                     </View>
@@ -275,7 +279,7 @@ export function AccountSyncCard() {
                         autoCapitalize="none"
                         autoCorrect={false}
                         keyboardType="email-address"
-                        placeholder="Email"
+                        placeholder={t('settingsAccountEmail')}
                         placeholderTextColor={D.textSec}
                         value={email}
                         onChangeText={setEmail}
@@ -283,7 +287,7 @@ export function AccountSyncCard() {
                     />
                     <TextInput
                         secureTextEntry
-                        placeholder="Senha ou nova senha"
+                        placeholder={t('settingsAccountPassword')}
                         placeholderTextColor={D.textSec}
                         value={password}
                         onChangeText={setPassword}
@@ -292,7 +296,7 @@ export function AccountSyncCard() {
                     <TextInput
                         autoCapitalize="none"
                         autoCorrect={false}
-                        placeholder="Token de reset (opcional até confirmar)"
+                        placeholder={t('settingsAccountToken')}
                         placeholderTextColor={D.textSec}
                         value={resetToken}
                         onChangeText={setResetToken}
@@ -301,21 +305,21 @@ export function AccountSyncCard() {
                     <ActionButton onPress={handleAuthSubmit} disabled={submitting || syncing}>
                         {submitting
                             ? authMode === 'login'
-                                ? 'Entrando...'
-                                : 'Criando conta...'
+                                ? t('settingsAccountLoggingIn')
+                                : t('settingsAccountRegistering')
                             : authMode === 'login'
-                              ? 'Entrar para sincronizar'
-                              : 'Criar conta e sincronizar'}
+                              ? t('settingsAccountLoginSync')
+                              : t('settingsAccountRegisterSync')}
                     </ActionButton>
                     <ActionButton onPress={handlePasswordResetRequest} disabled={submitting || syncing} variant="secondary">
-                        {submitting ? 'Processando...' : 'Solicitar reset de senha'}
+                        {submitting ? t('settingsAccountProcessing') : t('settingsAccountRequestReset')}
                     </ActionButton>
                     <ActionButton
                         onPress={handlePasswordResetConfirm}
                         disabled={submitting || syncing || !resetToken.trim()}
                         variant="ghost"
                     >
-                        Confirmar reset com token
+                        {t('settingsAccountConfirmReset')}
                     </ActionButton>
                 </View>
             )}

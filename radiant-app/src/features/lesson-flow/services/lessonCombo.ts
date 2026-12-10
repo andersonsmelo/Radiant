@@ -5,6 +5,8 @@
  * e 10 respostas certas seguidas; um erro zera. O marco só aparece na resposta
  * que o alcança, então a 4ª seguida não repete o selo da 3ª.
  */
+import { activeCopy } from '../../../localization/activeLocale';
+
 export type ComboMilestone = 3 | 5 | 10;
 
 export type ComboState = { count: number; milestone: ComboMilestone | null };
@@ -20,5 +22,5 @@ export function nextCombo(state: Pick<ComboState, 'count'>, correct: boolean): C
 
 /** O texto do selo, e o que o leitor de tela ouve junto do retorno. */
 export function comboLabel(milestone: ComboMilestone): string {
-    return `${milestone} seguidas`;
+    return activeCopy()('lessonComboBadge', { count: milestone });
 }

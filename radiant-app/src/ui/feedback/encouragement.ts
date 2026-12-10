@@ -1,3 +1,6 @@
+import { activeCopy } from '../../localization/activeLocale';
+import type { pixelPtBR } from '../../localization/pixelCopy';
+
 /**
  * Reforço curto nos marcos da aula (F3 da 1.6): sequência de acertos, acerto
  * logo depois de um erro e aula sem erro. Nunca pune: o erro já tem o seu
@@ -8,17 +11,19 @@ export type EncouragementMoment =
   | { kind: 'retomada' }
   | { kind: 'aula-sem-erro' };
 
-const SEQUENCIA: Readonly<Record<3 | 5 | 10, readonly string[]>> = {
-  3: ['Três seguidas. Você pegou o ritmo.', 'Três certas em sequência. Siga assim.'],
-  5: ['Cinco seguidas. Leitura firme.', 'Cinco certas em sequência. Isso é constância.'],
-  10: ['Dez seguidas. Que consistência.', 'Dez certas em sequência. O conteúdo está assentando.'],
+type EncouragementKey = keyof typeof pixelPtBR;
+
+const SEQUENCIA: Readonly<Record<3 | 5 | 10, readonly EncouragementKey[]>> = {
+  3: ['encouragementStreak3Rhythm', 'encouragementStreak3Keep'],
+  5: ['encouragementStreak5Reading', 'encouragementStreak5Constancy'],
+  10: ['encouragementStreak10Consistency', 'encouragementStreak10Settling'],
 };
 
-const RETOMADA = ['Isso. Você acertou o rumo.', 'Agora foi. Rever ajuda a fixar.', 'Boa retomada.'];
+const RETOMADA: readonly EncouragementKey[] = ['encouragementRecoveryCourse', 'encouragementRecoveryReview', 'encouragementRecoveryGood'];
 
-const AULA_SEM_ERRO = ['Aula sem nenhum erro.', 'Tudo certo nesta aula, do começo ao fim.', 'Nenhum erro nesta aula.'];
+const AULA_SEM_ERRO: readonly EncouragementKey[] = ['encouragementPerfectNoMistake', 'encouragementPerfectStartToFinish', 'encouragementPerfectNone'];
 
-function phrasesFor(moment: EncouragementMoment): readonly string[] {
+function phrasesFor(moment: EncouragementMoment): readonly EncouragementKey[] {
   if (moment.kind === 'sequencia') return SEQUENCIA[moment.milestone];
   return moment.kind === 'retomada' ? RETOMADA : AULA_SEM_ERRO;
 }
@@ -30,5 +35,5 @@ function phrasesFor(moment: EncouragementMoment): readonly string[] {
  */
 export function encouragementFor(moment: EncouragementMoment, turn: number): string {
   const phrases = phrasesFor(moment);
-  return phrases[Math.abs(Math.trunc(turn)) % phrases.length];
+  return activeCopy()(phrases[Math.abs(Math.trunc(turn)) % phrases.length]);
 }

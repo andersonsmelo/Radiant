@@ -4,14 +4,16 @@ import { PixelIllustration } from '../../../ui/characters/PixelIllustration';
 import { space, typography } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
 import { useLargeTextLayout } from '../../../ui/accessibility/useLargeTextLayout';
+import { useCopy } from '../../../localization/localization';
 
 /** A apresentação não agrupa os controles seguintes num único nó de acessibilidade. */
 export function WelcomeSlide() {
     const largeText = useLargeTextLayout();
+    const t = useCopy();
     return (
         <View style={[styles.introduction, largeText && styles.stacked]}>
-            <PixelIllustration state="happy" size="sm" accessibilityLabel="Pixel acenando" />
-            <Text style={[styles.greeting, largeText && styles.naturalText]}>Oi, eu sou o Pixel. Vamos conhecer o Radiant.</Text>
+            <PixelIllustration state="happy" size="sm" accessibilityLabel={t('welcomePixelLabel')} />
+            <Text style={[styles.greeting, largeText && styles.naturalText]}>{t('welcomeGreeting', { appName: t('appName') })}</Text>
         </View>
     );
 }

@@ -1,0 +1,222 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: m17-05 em en-US até o resumo'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am17%3Aaula-05&nodeId=node%3Aactivity%3Artg-2026%3Am17%3Aaula-05'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: m17-05-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: m17-05-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: m17-05-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m17:aula-05:i1:b'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m17:aula-05:i1:b'
+- takeScreenshot: m17-05-03-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m17-05-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: m17-05-04-01-step
+# interaction i2 label
+- scrollUntilVisible:
+    element:
+      text: 'Point 1, on the left, the tall opening with a yellow arrow above, unlabeled'
+    direction: UP
+    centerElement: true
+- tapOn: 'Point 1, on the left, the tall opening with a yellow arrow above, unlabeled'
+- scrollUntilVisible:
+    element:
+      id: 'label-chip-Exit door'
+- tapOn:
+    id: 'label-chip-Exit door'
+- scrollUntilVisible:
+    element:
+      text: 'Point 2, on the floor, wheeled drawers with a blue unit on top, unlabeled'
+    direction: UP
+    centerElement: true
+- tapOn: 'Point 2, on the floor, wheeled drawers with a blue unit on top, unlabeled'
+- scrollUntilVisible:
+    element:
+      id: 'label-chip-Crash cart'
+- tapOn:
+    id: 'label-chip-Crash cart'
+- scrollUntilVisible:
+    element:
+      text: 'Point 3, on the wall, the square panel with a green circle inside, unlabeled'
+    direction: UP
+    centerElement: true
+- tapOn: 'Point 3, on the wall, the square panel with a green circle inside, unlabeled'
+- scrollUntilVisible:
+    element:
+      id: 'label-chip-Oxygen outlet'
+- tapOn:
+    id: 'label-chip-Oxygen outlet'
+- scrollUntilVisible:
+    element:
+      text: 'Point 4, up high, the yellow disc with a hanging pull cord, unlabeled'
+    direction: UP
+    centerElement: true
+- tapOn: 'Point 4, up high, the yellow disc with a hanging pull cord, unlabeled'
+- scrollUntilVisible:
+    element:
+      id: 'label-chip-Call button'
+- tapOn:
+    id: 'label-chip-Call button'
+- scrollUntilVisible:
+    element:
+      text: 'Point 5, on the right, the wall-mounted keypad handset, unlabeled'
+    direction: UP
+    centerElement: true
+- tapOn: 'Point 5, on the right, the wall-mounted keypad handset, unlabeled'
+- scrollUntilVisible:
+    element:
+      id: 'label-chip-Telephone'
+- tapOn:
+    id: 'label-chip-Telephone'
+- takeScreenshot: m17-05-04-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m17-05-04-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: m17-05-05-01-step
+# interaction i3 blitz
+- runFlow:
+    when:
+      visible: 'No timer'
+    commands:
+      - tapOn: 'No timer'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-verdadeiro'
+- tapOn:
+    id: 'blitz-verdadeiro'
+- assertVisible: 'Statement 2 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-falso'
+- tapOn:
+    id: 'blitz-falso'
+- assertVisible: 'Statement 3 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-verdadeiro'
+- tapOn:
+    id: 'blitz-verdadeiro'
+- assertVisible: 'Statement 4 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-falso'
+- tapOn:
+    id: 'blitz-falso'
+- assertVisible: 'Statement 5 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-falso'
+- tapOn:
+    id: 'blitz-falso'
+- assertVisible: 'Statement 6 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-verdadeiro'
+- tapOn:
+    id: 'blitz-verdadeiro'
+- assertVisible: 'Statement 7 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-verdadeiro'
+- tapOn:
+    id: 'blitz-verdadeiro'
+- assertVisible: 'Statement 8 of 8'
+- scrollUntilVisible:
+    element:
+      id: 'blitz-falso'
+- tapOn:
+    id: 'blitz-falso'
+- takeScreenshot: m17-05-05-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m17-05-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: m17-05-06-01-step
+# interaction i4 conversation
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-I''ll stop the scan now and we''ll call the team\.'
+- tapOn:
+    id: 'conversation-option-I''ll stop the scan now and we''ll call the team\.'
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-What I saw, when it started, and which room we''re in\.'
+- tapOn:
+    id: 'conversation-option-What I saw, when it started, and which room we''re in\.'
+- takeScreenshot: m17-05-06-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m17-05-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: m17-05-07-01-step
+# interaction i5 multi-select
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Call the team through the facility channel'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Call the team through the facility channel'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Stay where you can see her and do not leave her alone'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Stay where you can see her and do not leave her alone'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Tell the team what you saw and when it began'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Tell the team what you saw and when it began'
+- takeScreenshot: m17-05-07-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m17-05-07-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: m17-05-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: m17-05-08-02-summary

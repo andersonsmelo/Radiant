@@ -1,0 +1,2186 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m20",
+    "code": "M20",
+    "title": "Body Systems at Work",
+    "summary": "How respiration, circulation, digestion, elimination, and nervous control work in ways that matter for image acquisition, without teaching disease or clinical care."
+  },
+  "sources": [
+    {
+      "id": "osx-respiracao",
+      "title": "Anatomy and Physiology 2e, 22.3 The process of breathing",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-coracao",
+      "title": "Anatomy and Physiology 2e, 19.1 Heart anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-digestorio-visao",
+      "title": "Anatomy and Physiology 2e, 23.1 Overview of the digestive system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-digestorio-processos",
+      "title": "Anatomy and Physiology 2e, 23.2 Digestive system processes and regulation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-esofago",
+      "title": "Anatomy and Physiology 2e, 23.3 The mouth, pharynx, and esophagus",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-estomago",
+      "title": "Anatomy and Physiology 2e, 23.4 The stomach",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-intestinos",
+      "title": "Anatomy and Physiology 2e, 23.5 The small and large intestines",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-acessorios",
+      "title": "Anatomy and Physiology 2e, 23.6 Accessory organs in digestion: the liver, pancreas, and gallbladder",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-urina",
+      "title": "Anatomy and Physiology 2e, 25.2 Gross anatomy of urine transport",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-nervoso",
+      "title": "Anatomy and Physiology 2e, 12.1 Basic structure and function of the nervous system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "osx-endocrino",
+      "title": "Anatomy and Physiology 2e, 17.1 An overview of the endocrine system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Safety in X-ray, interventional radiology and nuclear medicine procedures: contrast materials",
+      "publisher": "RadiologyInfo.org",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open institutional page consulted for facts; no text reproduction."
+    },
+    {
+      "id": "pmc-peristalse",
+      "title": "Variations of MRI-assessed peristaltic motions during radiation therapy (2018)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6201905",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for facts (abstract and introduction); no text reproduction."
+    },
+    {
+      "id": "osx-rim",
+      "title": "Anatomy and Physiology 2e, 25.3 Gross anatomy of the kidney",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consulted for facts, original wording; the book states a CC BY-NC-SA 4.0 license and no text was reproduced."
+    },
+    {
+      "id": "pmc-diafragma-us",
+      "title": "Ultrasound assessment of diaphragm function (Boussuges et al., World Journal of Clinical Cases, 2020)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7322428",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article consulted for facts; no text reproduction."
+    },
+    {
+      "id": "dovepress-contraste-renal",
+      "title": "Update on the renal toxicity of iodinated contrast drugs used in clinical medicine (Andreucci et al., 2017)",
+      "publisher": "Drug, Healthcare and Patient Safety (Dove Medical Press)",
+      "url": "https://www.dovepress.com/update-on-the-renal-toxicity-of-iodinated-contrast-drugs-used-in-clini-peer-reviewed-article-DHPS",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access article (CC BY-NC 3.0) consulted for facts; no text reproduction."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m20-01",
+      "code": "M20.01",
+      "title": "Breathing",
+      "objective": "Today you will learn to describe what the diaphragm and ribs do during inspiration and quiet expiration.",
+      "competency": "Describe what the diaphragm and ribs do during inspiration and quiet expiration, and explain why air flows in and out.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Anatomy lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I took a deep breath and felt my ribs lift up. What actually pulls the air in: the lungs or the chest?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Good question. The lungs do not have their own muscles for that. Look at what moves around them."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's compare the chest with air flowing in and with air flowing out. Watch what changes from one drawing to the next."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Space expands, air flows in",
+        "body": "During inspiration, the diaphragm contracts and moves down while the muscles between the ribs lift them upward and outward. The chest expands, the lungs follow, and pressure inside the lungs drops below outside air pressure, so air flows in. During quiet expiration, those muscles relax, the lungs return to their resting size, and air flows out. Compare the two drawings: the amber line of the diaphragm sits lower and flatter during inspiration.",
+        "keyPoints": [
+          "Inspiration: the diaphragm moves down and the ribs lift.",
+          "Quiet expiration: muscles relax and air flows out."
+        ],
+        "visual": "respiracao-diafragma"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the body organization path, you learned what each system does. Which one delivers oxygen to the blood and removes carbon dioxide from it?",
+          "options": [
+            {
+              "label": "The respiratory system",
+              "correct": true,
+              "feedback": "Yes: in the lungs, oxygen passes into the blood and carbon dioxide leaves."
+            },
+            {
+              "label": "The digestive system",
+              "correct": false,
+              "feedback": "The digestive system processes food; gas exchange is not its job."
+            },
+            {
+              "label": "The urinary system",
+              "correct": false,
+              "feedback": "The urinary system removes waste from blood in urine, not through air."
+            },
+            {
+              "label": "The skeletal system",
+              "correct": false,
+              "feedback": "The skeletal system supports the body and does not perform gas exchange."
+            }
+          ],
+          "help": "Think of the system that receives the air you inhale.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of inspiration in the order taught in this lesson.",
+          "items": [
+            "The breathing muscles contract",
+            "The diaphragm moves down and the ribs lift outward",
+            "The chest expands and the lungs follow",
+            "Pressure inside the lungs drops below outside air pressure",
+            "Air flows into the lungs"
+          ],
+          "feedbackCorrect": "Yes: the muscles contract, the chest expands, pressure drops, and only then does air flow in.",
+          "feedbackIncorrect": "Reread the concept: air flows in last, as a result of the drop in pressure.",
+          "help": "Start with the cause: what has to act before the chest changes size?",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the movements of breathing.",
+          "statements": [
+            {
+              "text": "During inspiration, the diaphragm contracts and moves down.",
+              "correct": true,
+              "feedback": "True: as it moves down, the diaphragm increases the space inside the chest."
+            },
+            {
+              "text": "During inspiration, the chest expands and the lungs follow.",
+              "correct": true,
+              "feedback": "True: the lungs expand with the chest, and air flows in."
+            },
+            {
+              "text": "During inspiration, muscles between the ribs lift them up and out.",
+              "correct": true,
+              "feedback": "True: that lifting motion widens the rib cage."
+            },
+            {
+              "text": "During quiet expiration, the diaphragm contracts forcefully to push air out.",
+              "correct": false,
+              "feedback": "False: during quiet expiration, the muscles relax and air flows out effortlessly."
+            }
+          ],
+          "feedbackCorrect": "You separated what contracts during inspiration from what simply relaxes during quiet expiration.",
+          "feedbackIncorrect": "Reread the concept: inspiration comes from muscle contraction, while quiet expiration comes from relaxation.",
+          "help": "Recall what each muscle does during inspiration and whether quiet expiration takes effort.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Compare both drawings and tap a structure moved by muscle action to expand the chest.",
+          "diagramId": "respiracao-diafragma",
+          "regions": [
+            {
+              "label": "Diaphragm",
+              "alvo": "Diafragma na expiração",
+              "x": 0.1,
+              "y": 0.53,
+              "width": 0.24,
+              "height": 0.21,
+              "correct": true
+            },
+            {
+              "label": "Patient's right lung",
+              "alvo": "Pulmão do lado direito do paciente",
+              "x": 0.572,
+              "y": 0.19,
+              "width": 0.13,
+              "height": 0.25
+            },
+            {
+              "label": "Patient's left lung",
+              "alvo": "Pulmão do lado esquerdo do paciente",
+              "x": 0.77,
+              "y": 0.19,
+              "width": 0.14,
+              "height": 0.25
+            },
+            {
+              "label": "Patient's right ribs",
+              "alvo": "Costelas do lado direito do paciente",
+              "x": 0.495,
+              "y": 0.64,
+              "width": 0.085,
+              "height": 0.2,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Yes: the diaphragm moves down and the ribs lift through muscle action, expanding the chest.",
+          "feedbackIncorrect": "That structure does not move with its own muscle: the lungs only follow the chest.",
+          "help": "Remember what Caio said about the lungs and look for what moves around them.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Ms. Marta, a simulated patient, asks why air flows out on its own when she relaxes after inhaling. What do you explain?",
+          "options": [
+            {
+              "label": "The diaphragm rises forcefully and squeezes the lungs to push air out.",
+              "correct": false,
+              "feedback": "During quiet expiration, the diaphragm relaxes; it does not squeeze forcefully."
+            },
+            {
+              "label": "The ribs lift upward and push the air back out of the chest.",
+              "correct": false,
+              "feedback": "The ribs lift during inspiration; during quiet expiration, they return to rest."
+            },
+            {
+              "label": "Lung pressure drops and pulls the air out from inside the chest.",
+              "correct": false,
+              "feedback": "It is the reverse: lung pressure rises above outside air pressure, and air flows out."
+            },
+            {
+              "label": "The breathing muscles relax and the lungs return to their resting size.",
+              "correct": true,
+              "feedback": "Yes: quiet expiration takes no effort, just muscle relaxation and lung recoil."
+            }
+          ],
+          "help": "Think about what happens to the muscles when the contraction ends.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can explain breathing",
+        "body": "Now you can describe what the diaphragm and ribs do during inspiration, why air flows in, and how air leaves during quiet expiration.",
+        "line": {
+          "speaker": "lia",
+          "text": "When a patient asks how breathing works, you now have the explanation in clear order."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "When the muscles between the ribs contract during inspiration, what happens to the ribs?",
+          "options": [
+            {
+              "label": "They lift upward and outward, widening the rib cage.",
+              "correct": true,
+              "feedback": "Yes: lifting the ribs increases the space inside the chest."
+            },
+            {
+              "label": "They move downward and inward, narrowing the rib cage.",
+              "correct": false,
+              "feedback": "Moving down and in would shrink the chest; during inspiration it expands."
+            },
+            {
+              "label": "They stay still while only the diaphragm expands the chest.",
+              "correct": false,
+              "feedback": "The ribs move too; the diaphragm does not work alone."
+            },
+            {
+              "label": "They rotate backward without changing the size of the chest.",
+              "correct": false,
+              "feedback": "Rib movement does change the size of the chest."
+            }
+          ],
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "prompt": "Why does air flow into the lungs during inspiration?",
+          "options": [
+            {
+              "label": "The lungs contract and pull air down the trachea.",
+              "correct": false,
+              "feedback": "The lungs follow the expanding chest; they do not contract to suck air in."
+            },
+            {
+              "label": "The diaphragm rises and pushes air into the lungs.",
+              "correct": false,
+              "feedback": "During inspiration, the diaphragm moves down, not up."
+            },
+            {
+              "label": "The chest expands and pressure inside the lungs drops.",
+              "correct": true,
+              "feedback": "Yes: air moves from higher pressure outside to lower pressure inside."
+            },
+            {
+              "label": "The ribs drop down and force air into the chest.",
+              "correct": false,
+              "feedback": "The ribs lift during inspiration rather than dropping down."
+            }
+          ],
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: when the diaphragm moves down, the space inside the chest ...",
+          "item": {
+            "prompt": "When the diaphragm contracts and moves down, the space inside the chest:",
+            "options": [
+              {
+                "label": "Shrinks.",
+                "correct": false,
+                "feedback": "Shrinking happens when the muscles relax during expiration."
+              },
+              {
+                "label": "Expands.",
+                "correct": true,
+                "feedback": "Yes: moving down increases the space inside the chest."
+              },
+              {
+                "label": "Stays the same.",
+                "correct": false,
+                "feedback": "It does change, and that change is why air flows in."
+              },
+              {
+                "label": "Changes only at the ribs.",
+                "correct": false,
+                "feedback": "The ribs help too, but the diaphragm expands chest space on its own."
+              }
+            ],
+            "sourceIds": [
+              "osx-respiracao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Mr. Jorge, a simulated patient, breathes calmly and then lets the air out effortlessly. Which description matches this expiration?",
+            "options": [
+              {
+                "label": "Muscles relaxed, lungs returning to resting size.",
+                "correct": true,
+                "feedback": "Yes: during quiet expiration, air leaves as the lungs recoil without effort."
+              },
+              {
+                "label": "Diaphragm contracting hard, lungs being squeezed.",
+                "correct": false,
+                "feedback": "Forceful contraction is not needed for quiet expiration."
+              },
+              {
+                "label": "Ribs lifting upward, chest expanding outward.",
+                "correct": false,
+                "feedback": "Lifting ribs and an expanding chest describe inspiration."
+              },
+              {
+                "label": "Diaphragm moving down, lung pressure dropping low.",
+                "correct": false,
+                "feedback": "A descending diaphragm and dropping pressure describe inspiration."
+              }
+            ],
+            "sourceIds": [
+              "osx-respiracao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-02",
+      "code": "M20.02",
+      "title": "Heart and Circulation",
+      "objective": "Today you will learn to trace blood through both loops of circulation and through the chambers of the heart.",
+      "competency": "Trace blood through the pulmonary and systemic loops, naming which chamber sends or receives each segment and what type of blood it carries.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Classroom with a heart diagram",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Is the heart one pump or two? This diagram shows two loops."
+          },
+          {
+            "speaker": "caio",
+            "text": "There are two loops, and the heart has one side for each. Follow the colors step by step."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which side sends blood to the lungs, and which sends it to the body? Let's trace it."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two loops, one heart",
+        "body": "The heart has four chambers: atria receive blood, and ventricles pump it out. The right side sends oxygen-poor blood to the lungs through the pulmonary artery, the smaller pulmonary loop. Oxygen-rich blood returns to the left side, which sends it to the body through the aorta, the larger systemic loop. From the body, blood returns to the right atrium. In the diagram, blue is oxygen-poor blood and yellow is oxygen-rich.",
+        "keyPoints": [
+          "Right side: lungs. Left side: body.",
+          "In the diagram, blue is oxygen-poor and yellow is oxygen-rich."
+        ],
+        "visual": "circulacao-dupla"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, air reached the lungs. What does blood pick up from air in the lungs?",
+          "options": [
+            {
+              "label": "Carbon dioxide",
+              "correct": false,
+              "feedback": "Carbon dioxide goes the other way: it leaves the blood into the air."
+            },
+            {
+              "label": "Nutrients",
+              "correct": false,
+              "feedback": "Nutrients enter the blood from the digestive system."
+            },
+            {
+              "label": "Oxygen",
+              "correct": true,
+              "feedback": "Yes: in the lungs, oxygen moves from the air into the blood."
+            },
+            {
+              "label": "Bile",
+              "correct": false,
+              "feedback": "Bile is made in the liver and does not come from air."
+            }
+          ],
+          "help": "Think of the gas the body needs to take in from the air.",
+          "sourceIds": [
+            "osx-respiracao",
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Trace blood in the order taught in this lesson, starting from the right ventricle.",
+          "items": [
+            "Right ventricle",
+            "Lungs",
+            "Left atrium",
+            "Left ventricle",
+            "Body"
+          ],
+          "feedbackCorrect": "Yes: right ventricle, lungs, left atrium, left ventricle, and body.",
+          "feedbackIncorrect": "Reread the concept: blood passes through the lungs before entering the left side.",
+          "help": "After the lungs, blood returns to the opposite side of the heart.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The {{1}} artery carries blood to the lungs, and the {{2}} carries blood to the body.",
+          "answers": [
+            "pulmonary",
+            "aorta"
+          ],
+          "distractors": [
+            "vena cava",
+            "femoral",
+            "renal"
+          ],
+          "feedbackCorrect": "Yes: the pulmonary artery carries blood to the lungs, and the aorta carries it to the body.",
+          "feedbackIncorrect": "Reread the concept: the smaller loop goes to the lungs, and the larger loop goes to the body through the aorta.",
+          "help": "One carries blood to the lungs, and the other carries blood to the body.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the organ that pumps blood through both loops.",
+          "diagramId": "circulacao-dupla",
+          "regions": [
+            {
+              "label": "Lungs",
+              "alvo": "Pulmões",
+              "x": 0.39,
+              "y": 0.02,
+              "width": 0.19,
+              "height": 0.22
+            },
+            {
+              "label": "Heart",
+              "alvo": "Coração",
+              "x": 0.4,
+              "y": 0.34,
+              "width": 0.2,
+              "height": 0.25,
+              "correct": true
+            },
+            {
+              "label": "Body",
+              "alvo": "Corpo",
+              "x": 0.41,
+              "y": 0.78,
+              "width": 0.17,
+              "height": 0.19
+            }
+          ],
+          "feedbackCorrect": "Yes: the heart pumps blood through both loops, one side for each loop.",
+          "feedbackIncorrect": "That is not the organ that pumps blood: it has four chambers and sits between both loops.",
+          "help": "Recall which organ contains atria and ventricles.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda traces a drop of blood returning from the body to the heart. What kind of blood is it, and which chamber does it enter?",
+          "options": [
+            {
+              "label": "Oxygen-rich, into the left atrium.",
+              "correct": false,
+              "feedback": "Oxygen-rich blood in the left atrium comes from the lungs, not from the body."
+            },
+            {
+              "label": "Oxygen-poor, into the right atrium.",
+              "correct": true,
+              "feedback": "Yes: blood returning from the body is oxygen-poor and enters the right atrium."
+            },
+            {
+              "label": "Oxygen-poor, into the left ventricle.",
+              "correct": false,
+              "feedback": "The left ventricle pumps blood to the body; it does not receive blood returning from it."
+            },
+            {
+              "label": "Oxygen-rich, into the right atrium.",
+              "correct": false,
+              "feedback": "After passing through the body, blood has delivered oxygen, so it is no longer oxygen-rich."
+            }
+          ],
+          "help": "Recall which atrium receives blood returning from the body.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can trace blood flow",
+        "body": "Now you can trace blood through both loops, name which chamber sends and receives each segment, and read the colors on the diagram.",
+        "line": {
+          "speaker": "lia",
+          "text": "On a diagram, start with the color and the side of the heart. Everything else falls into place."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What kind of blood does the pulmonary artery carry, and where does it go?",
+          "options": [
+            {
+              "label": "Oxygen-rich blood, to the body.",
+              "correct": false,
+              "feedback": "Oxygen-rich blood goes to the body through the aorta from the left side."
+            },
+            {
+              "label": "Oxygen-poor blood, to the lungs.",
+              "correct": true,
+              "feedback": "Yes: the pulmonary artery carries oxygen-poor blood from the right side to the lungs."
+            },
+            {
+              "label": "Oxygen-rich blood, to the lungs.",
+              "correct": false,
+              "feedback": "Blood becomes oxygen-rich after passing through the lungs, not before."
+            },
+            {
+              "label": "Oxygen-poor blood, to the body.",
+              "correct": false,
+              "feedback": "Oxygen-rich blood goes to the body via the aorta; oxygen-poor blood goes to the lungs."
+            }
+          ],
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "prompt": "Which heart chamber pumps blood to the body through the aorta?",
+          "options": [
+            {
+              "label": "The right ventricle",
+              "correct": false,
+              "feedback": "The right ventricle sends blood to the lungs."
+            },
+            {
+              "label": "The left atrium",
+              "correct": false,
+              "feedback": "The left atrium receives blood from the lungs and does not pump it to the body."
+            },
+            {
+              "label": "The right atrium",
+              "correct": false,
+              "feedback": "The right atrium receives blood returning from the body."
+            },
+            {
+              "label": "The left ventricle",
+              "correct": true,
+              "feedback": "Yes: the left ventricle pumps blood to the body through the aorta."
+            }
+          ],
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: blood passes through the lungs to pick up ...",
+          "item": {
+            "prompt": "Why does blood pass through the lungs?",
+            "options": [
+              {
+                "label": "To pick up oxygen and release carbon dioxide.",
+                "correct": true,
+                "feedback": "Yes: in the lungs, blood gains oxygen and releases carbon dioxide."
+              },
+              {
+                "label": "To pick up nutrients and release oxygen.",
+                "correct": false,
+                "feedback": "Nutrients come from the digestive system, not from the lungs."
+              },
+              {
+                "label": "To pick up carbon dioxide and release oxygen.",
+                "correct": false,
+                "feedback": "That is reversed: blood picks up oxygen and releases carbon dioxide."
+              },
+              {
+                "label": "To pick up bile and release nutrients.",
+                "correct": false,
+                "feedback": "Bile is made in the liver and plays no role in lung gas exchange."
+              }
+            ],
+            "sourceIds": [
+              "osx-coracao",
+              "osx-respiracao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda points to the smaller loop on another similar diagram. What does it connect the heart to?",
+            "options": [
+              {
+                "label": "The whole body.",
+                "correct": false,
+                "feedback": "The larger loop goes to the whole body through the aorta."
+              },
+              {
+                "label": "The stomach.",
+                "correct": false,
+                "feedback": "The stomach is not one of the two main loops in the diagram."
+              },
+              {
+                "label": "The lungs.",
+                "correct": true,
+                "feedback": "Yes: the smaller pulmonary loop connects the right side of the heart to the lungs."
+              },
+              {
+                "label": "The kidneys.",
+                "correct": false,
+                "feedback": "The kidneys receive blood through the larger systemic loop."
+              }
+            ],
+            "sourceIds": [
+              "osx-coracao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-03",
+      "code": "M20.03",
+      "title": "The Path of Food",
+      "objective": "Today you will learn to order the organs of the digestive tract and state the role of each one.",
+      "competency": "Order the organs of the digestive tract, state each organ's role, and separate organs food passes through from those that only send secretions.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Anatomy classroom",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does food pass through the liver? I always thought it did because the liver is so huge."
+          },
+          {
+            "speaker": "caio",
+            "text": "It is large, but it has a different job. It helps to separate the tube itself from the organs that assist it."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Shall we build the path and match each organ to its job?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A tube and its helpers",
+        "body": "Food moves through a continuous tube: esophagus, stomach, small intestine, large intestine, and anus. Muscular waves called peristalsis push it forward. The stomach stores and mixes food. Most nutrient absorption happens in the small intestine. The large intestine absorbs remaining water and forms stool. The liver and pancreas sit outside the digestive tract: the liver makes bile, which helps digest fats, and the pancreas makes digestive enzymes. Both send their secretions into the small intestine.",
+        "keyPoints": [
+          "Food moves through the tract, not through the liver or pancreas.",
+          "Nutrient absorption happens mainly in the small intestine."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "After digestion, nutrients enter the blood. Which system from the previous lesson delivers them to body tissues?",
+          "options": [
+            {
+              "label": "The respiratory system",
+              "correct": false,
+              "feedback": "The respiratory system brings oxygen into blood rather than distributing nutrients."
+            },
+            {
+              "label": "The urinary system",
+              "correct": false,
+              "feedback": "The urinary system removes waste from blood; it does not distribute nutrients."
+            },
+            {
+              "label": "The cardiovascular system",
+              "correct": true,
+              "feedback": "Yes: the heart and blood deliver nutrients and oxygen to body tissues."
+            },
+            {
+              "label": "The nervous system",
+              "correct": false,
+              "feedback": "The nervous system conducts signals, not nutrients."
+            }
+          ],
+          "help": "Think of the system that includes the heart and blood.",
+          "sourceIds": [
+            "osx-coracao",
+            "osx-digestorio-processos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the six parts of the digestive system by tapping each card and its matching point.",
+          "diagramId": "trato-digestivo",
+          "points": [
+            {
+              "label": "Esophagus",
+              "x": 0.513,
+              "y": 0.122,
+              "where": "narrow tube descending at the top center of the trunk",
+              "alvo": "Esôfago"
+            },
+            {
+              "label": "Liver",
+              "x": 0.405,
+              "y": 0.333,
+              "where": "large mass at the top, on the patient's right side",
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Stomach",
+              "x": 0.585,
+              "y": 0.34,
+              "where": "curved pouch at the top, on the patient's left side",
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Pancreas",
+              "x": 0.464,
+              "y": 0.552,
+              "where": "cyan organ tucked beneath the curved pouch",
+              "alvo": "Pâncreas"
+            },
+            {
+              "label": "Small intestine",
+              "x": 0.537,
+              "y": 0.781,
+              "where": "coiled loops in the center of the belly",
+              "alvo": "Intestino delgado"
+            },
+            {
+              "label": "Large intestine",
+              "x": 0.376,
+              "y": 0.781,
+              "where": "wide framing tube rising on the patient's right side",
+              "alvo": "Intestino grosso"
+            }
+          ],
+          "distractors": [
+            "Bladder"
+          ],
+          "feedbackCorrect": "Yes: you labeled the tract food passes through as well as the organs that only send secretions.",
+          "feedbackIncorrect": "At least one card is on the wrong spot: reread the concept and check each organ's position on the diagram.",
+          "help": "Start with the narrow tube at the top and follow the path of food downward.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-acessorios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the organs in the order taught in this lesson, following the path of food.",
+          "items": [
+            "Esophagus",
+            "Stomach",
+            "Small intestine",
+            "Large intestine",
+            "Anus"
+          ],
+          "feedbackCorrect": "Yes: esophagus, stomach, small intestine, large intestine, and anus.",
+          "feedbackIncorrect": "Reread the concept: food moves through the narrow tube, the pouch, and both intestines, in that order.",
+          "help": "Food enters from above through the narrowest tube.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-esofago"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each organ of the digestive tract to its role.",
+          "pairs": [
+            {
+              "left": "Esophagus",
+              "right": "Moves food to the stomach by muscular waves"
+            },
+            {
+              "left": "Stomach",
+              "right": "Stores and mixes food"
+            },
+            {
+              "left": "Small intestine",
+              "right": "Absorbs most nutrients"
+            },
+            {
+              "left": "Large intestine",
+              "right": "Absorbs remaining water and forms stool"
+            }
+          ],
+          "feedbackCorrect": "You matched every organ of the tract to what it does.",
+          "feedbackIncorrect": "Reread the concept: the esophagus carries, the stomach mixes, the small intestine absorbs nutrients, and the large intestine absorbs remaining water.",
+          "help": "Think about what happens at the start, middle, and end of the tract.",
+          "sourceIds": [
+            "osx-esofago",
+            "osx-estomago",
+            "osx-intestinos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Looking at a new diagram, Duda asks: does food pass through this organ, or does it only send secretions to the tract? Sort each organ.",
+          "categories": [
+            "Food passes through it",
+            "Only sends secretions"
+          ],
+          "items": [
+            {
+              "label": "Esophagus",
+              "category": "Food passes through it"
+            },
+            {
+              "label": "Liver",
+              "category": "Only sends secretions"
+            },
+            {
+              "label": "Stomach",
+              "category": "Food passes through it"
+            },
+            {
+              "label": "Pancreas",
+              "category": "Only sends secretions"
+            },
+            {
+              "label": "Large intestine",
+              "category": "Food passes through it"
+            }
+          ],
+          "feedbackCorrect": "You separated the tract food passes through from the organs that only send secretions.",
+          "feedbackIncorrect": "For each organ, ask: is it part of the tube food travels through, or does it sit alongside the tube?",
+          "help": "Remember which organs sit outside the continuous digestive tube.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-acessorios"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know the path",
+        "body": "Now you can order the organs of the digestive tract, state each organ's role, and separate the tube from the organs that only send secretions.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing which organs form the tube and which assist it prevents a lot of confusion on abdominal images."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What pushes food along the digestive tract?",
+          "options": [
+            {
+              "label": "Gravity, which pulls food straight down to the end of the tube.",
+              "correct": false,
+              "feedback": "Gravity does not explain the trip: muscular waves push food along."
+            },
+            {
+              "label": "Bile, which carries food all the way to the anus.",
+              "correct": false,
+              "feedback": "Bile helps digest fats; it does not push food forward."
+            },
+            {
+              "label": "Waves of contraction in the muscular wall of the tract.",
+              "correct": true,
+              "feedback": "Yes: peristalsis moves food forward even without help from gravity."
+            },
+            {
+              "label": "The pressure of swallowed air pushing food forward.",
+              "correct": false,
+              "feedback": "Swallowed air is not what moves food along the tract."
+            }
+          ],
+          "sourceIds": [
+            "osx-digestorio-processos",
+            "osx-esofago"
+          ]
+        },
+        {
+          "prompt": "Which organ sits outside the tract and sends digestive enzymes to the small intestine?",
+          "options": [
+            {
+              "label": "The pancreas",
+              "correct": true,
+              "feedback": "Yes: the pancreas makes enzymes and sends them to the small intestine."
+            },
+            {
+              "label": "The stomach",
+              "correct": false,
+              "feedback": "The stomach is part of the tract; food passes through it."
+            },
+            {
+              "label": "The esophagus",
+              "correct": false,
+              "feedback": "The esophagus is part of the tract and carries food to the stomach."
+            },
+            {
+              "label": "The large intestine",
+              "correct": false,
+              "feedback": "The large intestine is part of the tract and absorbs remaining water."
+            }
+          ],
+          "sourceIds": [
+            "osx-acessorios"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: food reaches the stomach from the ...",
+          "item": {
+            "prompt": "Which organ carries food from the throat to the stomach?",
+            "options": [
+              {
+                "label": "The small intestine",
+                "correct": false,
+                "feedback": "The small intestine comes after the stomach."
+              },
+              {
+                "label": "The esophagus",
+                "correct": true,
+                "feedback": "Yes: the esophagus is the tube connecting the throat to the stomach."
+              },
+              {
+                "label": "The liver",
+                "correct": false,
+                "feedback": "The liver sits outside the tract, and food does not pass through it."
+              },
+              {
+                "label": "The pancreas",
+                "correct": false,
+                "feedback": "The pancreas sits outside the tract and only sends enzymes."
+              }
+            ],
+            "sourceIds": [
+              "osx-esofago"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Mr. Jorge, a simulated patient, asks whether food passes through the liver. What do you explain?",
+            "options": [
+              {
+                "label": "Yes: the liver comes right after the stomach along the path.",
+                "correct": false,
+                "feedback": "The small intestine follows the stomach, not the liver."
+              },
+              {
+                "label": "Yes: the liver is where most nutrients are absorbed from food.",
+                "correct": false,
+                "feedback": "Most nutrients are absorbed in the small intestine."
+              },
+              {
+                "label": "No: the liver only stores food before sending it to the stomach.",
+                "correct": false,
+                "feedback": "The stomach stores and mixes food, not the liver."
+              },
+              {
+                "label": "No: it sits outside the tract and only sends bile to the small intestine.",
+                "correct": true,
+                "feedback": "Yes: the liver makes bile and sends it to the small intestine without food entering it."
+              }
+            ],
+            "sourceIds": [
+              "osx-acessorios",
+              "osx-digestorio-visao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-04",
+      "code": "M20.04",
+      "title": "Filtering and Elimination",
+      "objective": "Today you will learn to name the kidneys, ureters, bladder, and urethra and trace the path of urine.",
+      "competency": "Name the urinary system structures, state what each does, and trace the path of urine out of the body.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Anatomy lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "This diagram has two thin blue tubes leaving the kidneys. Where do they go?"
+          },
+          {
+            "speaker": "caio",
+            "text": "They connect to the next stop, and every part of the path has a name and a job. Start with what filters."
+          },
+          {
+            "speaker": "pixel",
+            "text": "How about we follow urine from start to finish and name each stretch?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From kidney to outside",
+        "body": "The kidneys filter blood and produce urine. From each kidney, urine travels down a ureter, a tube that pushes it along with muscular waves. The bladder stores urine until it leaves through the urethra. The path is kidney, ureter, bladder, urethra. Part of the contrast media injected into a vein leaves the body in urine: that is a normal kidney function, and questions about a specific patient belong to the care team. In most people, the right kidney sits slightly lower than the left; in this diagram, both are drawn at nearly the same height.",
+        "keyPoints": [
+          "Kidney, ureter, bladder, urethra: the path of urine.",
+          "Kidney filters, ureter carries, bladder stores, urethra eliminates."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Blood in the systemic loop reaches every organ. Which system receives part of that blood to remove waste and balance water?",
+          "options": [
+            {
+              "label": "The digestive system",
+              "correct": false,
+              "feedback": "The digestive system processes food; it does not filter blood."
+            },
+            {
+              "label": "The urinary system",
+              "correct": true,
+              "feedback": "Yes: the urinary system filters blood and removes waste in urine."
+            },
+            {
+              "label": "The respiratory system",
+              "correct": false,
+              "feedback": "The respiratory system exchanges gases rather than filtering waste from body water."
+            },
+            {
+              "label": "The nervous system",
+              "correct": false,
+              "feedback": "The nervous system conducts signals; it does not filter blood."
+            }
+          ],
+          "help": "Think of the system that produces urine.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three parts of the urinary system by tapping each card and its matching point.",
+          "diagramId": "sistema-urinario",
+          "points": [
+            {
+              "label": "Patient's right kidney",
+              "x": 0.36,
+              "y": 0.18,
+              "alvo": "Rim do lado direito do paciente",
+              "where": "viewer's left, whole bean-shaped organ (outside view)"
+            },
+            {
+              "label": "Patient's left ureter",
+              "x": 0.572,
+              "y": 0.5,
+              "alvo": "Ureter do lado esquerdo do paciente",
+              "where": "light-blue tube leaving the open kidney, viewer's right"
+            },
+            {
+              "label": "Bladder",
+              "x": 0.5,
+              "y": 0.77,
+              "alvo": "Bexiga",
+              "where": "wide open blue pouch at the bottom center of the pelvis"
+            }
+          ],
+          "feedbackCorrect": "Yes: you labeled what filters, what carries, and what stores urine.",
+          "feedbackIncorrect": "At least one card is on the wrong spot: reread the concept and follow the path of urine on the diagram.",
+          "help": "Follow the light-blue tube: it leaves a bean-shaped organ and ends in a pouch.",
+          "sourceIds": [
+            "osx-urina",
+            "osx-rim"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each structure to what it does.",
+          "pairs": [
+            {
+              "left": "Kidney",
+              "right": "Filters blood and produces urine"
+            },
+            {
+              "left": "Ureter",
+              "right": "Carries urine from the kidney to the bladder"
+            },
+            {
+              "left": "Bladder",
+              "right": "Stores urine until it leaves"
+            },
+            {
+              "left": "Urethra",
+              "right": "Carries urine out of the body"
+            }
+          ],
+          "feedbackCorrect": "You matched each structure to its role along the urinary path.",
+          "feedbackIncorrect": "Reread the concept: the kidney filters, the ureter carries to the bladder, the bladder stores, and the urethra eliminates.",
+          "help": "Four distinct jobs: filter, carry, store, and eliminate.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the path of urine in the order taught in this lesson.",
+          "items": [
+            "Kidney",
+            "Ureter",
+            "Bladder",
+            "Urethra",
+            "Outside the body"
+          ],
+          "feedbackCorrect": "Yes: kidney, ureter, bladder, urethra, and finally outside the body.",
+          "feedbackIncorrect": "Reread the concept: urine only enters the urethra after being stored in the bladder.",
+          "help": "It starts where blood is filtered and ends outside the body.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda explains the urinary system to a simulated patient. Judge each statement she makes.",
+          "statements": [
+            {
+              "text": "The kidneys filter blood, and part of injected contrast leaves in urine.",
+              "correct": true,
+              "feedback": "True: filtering blood and eliminating substances in urine are normal kidney functions."
+            },
+            {
+              "text": "Urine goes straight from the kidney to the urethra, skipping the bladder.",
+              "correct": false,
+              "feedback": "False: urine travels down the ureter and is stored in the bladder before the urethra."
+            },
+            {
+              "text": "Two ureters carry urine, one from each kidney, to the bladder.",
+              "correct": true,
+              "feedback": "True: each kidney has its own ureter, and both connect to the bladder."
+            },
+            {
+              "text": "The ureters filter blood and produce urine.",
+              "correct": false,
+              "feedback": "False: the kidney filters blood and makes urine; the ureter only carries it."
+            }
+          ],
+          "feedbackCorrect": "You separated what filters blood from what carries urine, and recognized the kidneys' role with contrast.",
+          "feedbackIncorrect": "Reread the concept: the kidney filters blood, and the ureters carry urine to the bladder.",
+          "help": "Separate what filters blood from what only transports urine.",
+          "sourceIds": [
+            "osx-urina",
+            "radiologyinfo-contraste",
+            "dovepress-contraste-renal"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can trace urine flow",
+        "body": "Now you can name the kidneys, ureters, bladder, and urethra, state what each does, and explain as a normal function why part of IV contrast leaves in urine.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explain the path calmly; anything specific to an individual patient's case belongs to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which structure stores urine until it is eliminated?",
+          "options": [
+            {
+              "label": "The kidney",
+              "correct": false,
+              "feedback": "The kidney filters blood and produces urine; another structure stores it."
+            },
+            {
+              "label": "The ureter",
+              "correct": false,
+              "feedback": "The ureter carries urine from the kidney to the bladder without storing it."
+            },
+            {
+              "label": "The urethra",
+              "correct": false,
+              "feedback": "The urethra carries urine out of the body without storing it."
+            },
+            {
+              "label": "The bladder",
+              "correct": true,
+              "feedback": "Yes: the bladder stores urine until it leaves through the urethra."
+            }
+          ],
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "prompt": "The kidney filters blood. What leaves it toward the bladder, and through which tube?",
+          "options": [
+            {
+              "label": "Filtered blood, through the urethra.",
+              "correct": false,
+              "feedback": "The urethra comes after the bladder, and urine leaves the kidney, not blood."
+            },
+            {
+              "label": "Urine, through the ureter.",
+              "correct": true,
+              "feedback": "Yes: urine travels down from each kidney through a ureter to the bladder."
+            },
+            {
+              "label": "Urine, through the urethra.",
+              "correct": false,
+              "feedback": "The urethra carries urine out from the bladder; from the kidney it travels down the ureter."
+            },
+            {
+              "label": "Filtered blood, through the ureter.",
+              "correct": false,
+              "feedback": "Filtered blood stays in circulation; urine travels down the ureter."
+            }
+          ],
+          "sourceIds": [
+            "osx-urina"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the kidney filters ... and produces urine.",
+          "item": {
+            "prompt": "What does the kidney filter to produce urine?",
+            "options": [
+              {
+                "label": "The blood",
+                "correct": true,
+                "feedback": "Yes: the kidney filters blood and produces urine."
+              },
+              {
+                "label": "The air",
+                "correct": false,
+                "feedback": "Air goes to the lungs, not to the kidneys."
+              },
+              {
+                "label": "The food",
+                "correct": false,
+                "feedback": "Food travels through the digestive tract, not the kidneys."
+              },
+              {
+                "label": "The bile",
+                "correct": false,
+                "feedback": "Bile is made in the liver and is not filtered by the kidneys."
+              }
+            ],
+            "sourceIds": [
+              "osx-urina"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda says the ureter connects the bladder to the outside of the body. What is the correction?",
+            "options": [
+              {
+                "label": "The ureter leads outside from the bladder, and the urethra links kidney to bladder.",
+                "correct": false,
+                "feedback": "That is reversed: the ureter descends from the kidney, and the urethra leaves the bladder."
+              },
+              {
+                "label": "The ureter connects the two kidneys, and the urethra connects the bladder to the anus.",
+                "correct": false,
+                "feedback": "Ureters do not link the kidneys together, and the urethra does not lead to the anus."
+              },
+              {
+                "label": "The urethra carries urine outside; the ureter connects the kidney to the bladder.",
+                "correct": true,
+                "feedback": "Yes: the ureter carries urine from kidney to bladder, and the urethra carries it outside."
+              },
+              {
+                "label": "No correction needed: ureter and urethra are two names for the same structure.",
+                "correct": false,
+                "feedback": "They are two different structures with different jobs."
+              }
+            ],
+            "sourceIds": [
+              "osx-urina"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-05",
+      "code": "M20.05",
+      "title": "Control and Regulation",
+      "objective": "Today you will learn to separate the central and peripheral nervous systems and distinguish nerve signals from hormones.",
+      "competency": "Separate the central and peripheral nervous systems, state what sensory and motor nerves do, and distinguish nerve signals from hormones.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Classroom with a body diagram",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If the brain controls everything, how does the command reach my arm? And is a hormone the same thing?"
+          },
+          {
+            "speaker": "caio",
+            "text": "They are two ways to send a message: one fast and one slower. Let's see which does what."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's separate central from peripheral first, and then compare the two kinds of messages."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Central, peripheral, and messengers",
+        "body": "The central nervous system includes the brain and spinal cord. The peripheral nervous system is the nerves linking the central system to the body. Sensory nerves carry information in; motor nerves carry the response, such as muscle contraction. During a response, skin detects a stimulus, a sensory nerve carries it to the central system for processing, and a motor nerve sends the command to the muscle. Nerve signals act in milliseconds and stop quickly. Hormones are chemical messengers from glands that travel through the blood and can take seconds to hours to act.",
+        "keyPoints": [
+          "Central: brain and spinal cord. Peripheral: nerves.",
+          "Nerve signals are fast; hormones travel through blood."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In this lesson, one messenger travels through blood. From the heart lesson, which side sends blood to the whole body, and through which vessel?",
+          "options": [
+            {
+              "label": "The left side, through the aorta",
+              "correct": true,
+              "feedback": "Yes: the left side sends blood to the body through the aorta, carrying hormones with it."
+            },
+            {
+              "label": "The right side, through the pulmonary artery",
+              "correct": false,
+              "feedback": "The right side sends blood to the lungs, not to the whole body."
+            },
+            {
+              "label": "The right side, through the aorta",
+              "correct": false,
+              "feedback": "The aorta leaves the left side; the right side sends blood to the lungs."
+            },
+            {
+              "label": "The left side, through the pulmonary artery",
+              "correct": false,
+              "feedback": "The pulmonary artery leaves the right side and goes to the lungs."
+            }
+          ],
+          "help": "Recall which loop carries blood from the lungs out to the body.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap a structure that belongs to the central nervous system.",
+          "diagramId": "sistema-nervoso",
+          "regions": [
+            {
+              "label": "Brain",
+              "x": 0.461,
+              "y": 0.0658,
+              "width": 0.08,
+              "height": 0.08,
+              "correct": true,
+              "alvo": "Encéfalo"
+            },
+            {
+              "label": "Nerves of the patient's right arm",
+              "x": 0.361,
+              "y": 0.4885,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Nervos do braço direito do paciente"
+            },
+            {
+              "label": "Nerves of the patient's right leg",
+              "x": 0.428,
+              "y": 0.6995,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Nervos da perna direita do paciente"
+            }
+          ],
+          "feedbackCorrect": "Yes: the brain and spinal cord make up the central nervous system.",
+          "feedbackIncorrect": "Nerves branching out to the arm and leg belong to the peripheral system: look for the brain.",
+          "help": "Think of what sits along the body's central axis versus what branches out to the limbs.",
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each feature: does it describe a nervous message or a hormonal message?",
+          "categories": [
+            "Nervous message",
+            "Hormonal message"
+          ],
+          "items": [
+            {
+              "label": "Arrives in milliseconds",
+              "category": "Nervous message"
+            },
+            {
+              "label": "Travels through blood to target cells",
+              "category": "Hormonal message"
+            },
+            {
+              "label": "Stops as soon as the signal ends",
+              "category": "Nervous message"
+            },
+            {
+              "label": "Comes from glands",
+              "category": "Hormonal message"
+            },
+            {
+              "label": "Uses nerves to reach its destination",
+              "category": "Nervous message"
+            },
+            {
+              "label": "Can take hours to take effect",
+              "category": "Hormonal message"
+            }
+          ],
+          "feedbackCorrect": "You separated the fast message that uses nerves from the chemical one carried by blood.",
+          "feedbackIncorrect": "For each feature, ask: does it mention nerves and speed, or blood and glands?",
+          "help": "Think about what carries the message and how long it takes to act.",
+          "sourceIds": [
+            "osx-nervoso",
+            "osx-endocrino"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about the nervous system and hormones.",
+          "statements": [
+            {
+              "text": "The brain and spinal cord form the central nervous system.",
+              "correct": true,
+              "feedback": "The central nervous system consists of the brain and spinal cord."
+            },
+            {
+              "text": "The nerves in the arm belong to the central nervous system.",
+              "correct": false,
+              "feedback": "Nerves belong to the peripheral system, which links the central system to the body."
+            },
+            {
+              "text": "Motor nerves carry the command for a muscle to contract.",
+              "correct": true,
+              "feedback": "Motor nerves carry the response, such as a muscle contraction."
+            },
+            {
+              "text": "Sensory nerves carry detected information to the central system.",
+              "correct": true,
+              "feedback": "Sensory nerves bring incoming information to the central system."
+            },
+            {
+              "text": "Hormones travel along nerves to reach their target cells.",
+              "correct": false,
+              "feedback": "Hormones travel through the blood, not along nerves."
+            },
+            {
+              "text": "A nerve signal usually takes hours to produce an effect.",
+              "correct": false,
+              "feedback": "Nerve signals act in milliseconds; hours are typical of hormones."
+            },
+            {
+              "text": "Hormones are chemical messengers carried through the blood.",
+              "correct": true,
+              "feedback": "Hormones are chemical messengers that blood carries throughout the body."
+            }
+          ],
+          "feedbackCorrect": "Yes: you separated central from peripheral and nerve signals from hormones.",
+          "feedbackIncorrect": "Review the statements: each one shows its own explanation.",
+          "help": "Read each statement carefully before choosing.",
+          "sourceIds": [
+            "osx-nervoso",
+            "osx-endocrino"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "Mr. Jorge, a simulated patient, feels the cold exam table under his hand and pulls away. Order the signal path as taught in this lesson.",
+          "items": [
+            "The skin detects the stimulus",
+            "A sensory nerve carries the information to the central system",
+            "The central system processes the information",
+            "A motor nerve carries the response to the muscle",
+            "The muscle contracts"
+          ],
+          "feedbackCorrect": "Yes: information travels up a sensory nerve, the central system processes it, and a motor nerve carries the response.",
+          "feedbackIncorrect": "Reread the concept: sensory nerves bring information to the central system, and motor nerves carry the response to the muscle.",
+          "help": "Information reaches the central system first; only then does the response go out.",
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can separate the messengers",
+        "body": "Now you can separate the central and peripheral nervous systems, explain what sensory and motor nerves do, and distinguish nerve signals from hormones.",
+        "line": {
+          "speaker": "lia",
+          "text": "On a diagram, find the central system first. Everything branching out from it is peripheral."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which pair of structures makes up the central nervous system?",
+          "options": [
+            {
+              "label": "The spinal cord and the arm nerves",
+              "correct": false,
+              "feedback": "Arm nerves are peripheral; only the spinal cord is central in that pair."
+            },
+            {
+              "label": "The brain and the leg nerves",
+              "correct": false,
+              "feedback": "Leg nerves are peripheral; only the brain is central in that pair."
+            },
+            {
+              "label": "Sensory nerves and motor nerves",
+              "correct": false,
+              "feedback": "Sensory and motor nerves belong to the peripheral system, not the central system."
+            },
+            {
+              "label": "The brain and the spinal cord",
+              "correct": true,
+              "feedback": "Yes: the brain and spinal cord form the central nervous system."
+            }
+          ],
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        },
+        {
+          "prompt": "Which messenger reaches target cells through the blood?",
+          "options": [
+            {
+              "label": "A nerve signal",
+              "correct": false,
+              "feedback": "A nerve signal travels along nerves, not through blood."
+            },
+            {
+              "label": "A hormone",
+              "correct": true,
+              "feedback": "Yes: a hormone is a chemical messenger carried by blood."
+            },
+            {
+              "label": "A motor nerve",
+              "correct": false,
+              "feedback": "A motor nerve carries commands to muscle rather than traveling in blood."
+            },
+            {
+              "label": "A sensory nerve",
+              "correct": false,
+              "feedback": "A sensory nerve carries information to the central system rather than using blood."
+            }
+          ],
+          "sourceIds": [
+            "osx-endocrino"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the nerves that carry the command to the muscle are ...",
+          "item": {
+            "prompt": "Which nerves carry the command for a muscle to contract?",
+            "options": [
+              {
+                "label": "Sensory nerves",
+                "correct": false,
+                "feedback": "Sensory nerves carry information toward the central system, in the opposite direction."
+              },
+              {
+                "label": "Hormones",
+                "correct": false,
+                "feedback": "Hormones travel through blood, not along nerves."
+              },
+              {
+                "label": "Motor nerves",
+                "correct": true,
+                "feedback": "Yes: motor nerves carry the response to the muscle."
+              },
+              {
+                "label": "The spinal cord",
+                "correct": false,
+                "feedback": "The spinal cord is part of the central system; nerves carry the command to the muscle."
+              }
+            ],
+            "sourceIds": [
+              "osx-nervoso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda says hormones and nerve signals are the same thing. What main difference do you point out?",
+            "options": [
+              {
+                "label": "A hormone travels through blood and acts slower than a nerve signal.",
+                "correct": true,
+                "feedback": "Yes: hormones travel in blood and act more slowly, while nerve signals are very fast."
+              },
+              {
+                "label": "A hormone travels through nerves and acts faster than a nerve signal.",
+                "correct": false,
+                "feedback": "It is the opposite: hormones travel through blood and act more slowly."
+              },
+              {
+                "label": "Both travel through blood, but a hormone produces a stronger effect.",
+                "correct": false,
+                "feedback": "Nerve signals travel along nerves, not through blood."
+              },
+              {
+                "label": "A nerve signal comes from glands, while a hormone comes from the brain.",
+                "correct": false,
+                "feedback": "Hormones come from glands, and nerve signals come from the nervous system."
+              }
+            ],
+            "sourceIds": [
+              "osx-nervoso",
+              "osx-endocrino"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-06",
+      "code": "M20.06",
+      "title": "Systems Together in an Exam",
+      "objective": "Today you will learn to link breathing, digestive tract motion, and exam prep to what changes during acquisition, without making clinical decisions.",
+      "competency": "Link breathing, digestive tract motion, and exam prep to what changes during acquisition, stating what the student explains and what the facility defines.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Clinical training site, before simulation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The patient lies completely still, yet an abdominal image can still come out blurry?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Still on the outside, moving on the inside. The body never stops: it breathes, and the digestive tract keeps working."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's put the lessons together and see what you explain versus what the facility defines."
+          }
+        ]
+      },
+      "concept": {
+        "title": "The body never stops during acquisition",
+        "body": "Even lying still, a patient breathes: the diaphragm rises and falls, moving organs just beneath it. The digestive tract also moves through waves in its own wall. That is why the facility sets the breathing instructions: you guide the patient and watch how they respond. Exam prep, such as fasting, is also set by the facility: you verify the chart. If something does not match, describe what you observed and ask for support.",
+        "keyPoints": [
+          "Breathing and digestive waves move abdominal organs.",
+          "Breathing instructions and fasting: the facility sets them."
+        ],
+        "visual": "trato-digestivo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the first lesson, air enters when the chest expands. Which diaphragm movement expands the chest?",
+          "options": [
+            {
+              "label": "It relaxes and rises.",
+              "correct": false,
+              "feedback": "Relaxing and rising happen during quiet expiration."
+            },
+            {
+              "label": "It contracts and moves down.",
+              "correct": true,
+              "feedback": "Yes: contracting and moving down expands the space inside the chest."
+            },
+            {
+              "label": "It stays still while the ribs drop.",
+              "correct": false,
+              "feedback": "Dropping ribs would shrink the chest."
+            },
+            {
+              "label": "It contracts and rises.",
+              "correct": false,
+              "feedback": "When the diaphragm contracts, it moves down, not up."
+            }
+          ],
+          "help": "Recall what the diaphragm does during inspiration.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the organ that sits outside the digestive tract and moves mainly with breathing, without its own wall waves.",
+          "diagramId": "trato-digestivo",
+          "regions": [
+            {
+              "label": "Stomach",
+              "x": 0.542,
+              "y": 0.36,
+              "width": 0.08,
+              "height": 0.14,
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Liver",
+              "x": 0.346,
+              "y": 0.245,
+              "width": 0.154,
+              "height": 0.21,
+              "correct": true,
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Small intestine",
+              "x": 0.471,
+              "y": 0.649,
+              "width": 0.138,
+              "height": 0.228,
+              "alvo": "Intestino delgado"
+            }
+          ],
+          "feedbackCorrect": "Yes: the liver sits outside the tract, has no wall waves of its own, and moves mainly with breathing.",
+          "feedbackIncorrect": "That organ is part of the tract and has muscular waves in its wall: look for the one outside the tract.",
+          "help": "Think back to the path of food lesson: which organs form the tube and which sit beside it?",
+          "sourceIds": [
+            "pmc-peristalse",
+            "osx-acessorios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "prompt": "Ms. Marta is a simulated patient preparing for an abdominal acquisition. Talk with her.",
+          "speaker": "paciente",
+          "name": "Ms. Marta",
+          "turns": [
+            {
+              "line": "They told me I'll have to hold my breath. I get mixed up. What should I do?",
+              "options": [
+                {
+                  "label": "Just breathe however feels comfortable, the image turns out the same either way, no need to worry.",
+                  "correct": false,
+                  "reply": "So I can just breathe however I want?"
+                },
+                {
+                  "label": "I will tell you when to start and stop, per facility protocol, and watch closely.",
+                  "correct": true,
+                  "reply": "Okay, then I will wait for your cue."
+                },
+                {
+                  "label": "Hold your breath as long as you possibly can, because the longer you hold, the sharper it looks.",
+                  "correct": false,
+                  "reply": "Hmm, I'll try to hold it a long time then."
+                }
+              ]
+            },
+            {
+              "line": "Last time I held completely still, and they still said the image had motion. How is that possible?",
+              "options": [
+                {
+                  "label": "Inside, your body keeps moving: breathing and bowel waves shift abdominal organs.",
+                  "correct": true,
+                  "reply": "Oh, so things still move even when I hold still. I didn't know that."
+                },
+                {
+                  "label": "It must have been a machine glitch, because nothing moves inside when someone stays totally still.",
+                  "correct": false,
+                  "reply": "So the issue was the machine, not me?"
+                },
+                {
+                  "label": "You must have moved without noticing; this time stay rigid and do not breathe at all for the scan.",
+                  "correct": false,
+                  "reply": "Don't breathe at all? I'm not sure I can do that."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Yes: you explained the facility's breathing instructions and why the abdomen moves on the inside.",
+          "feedbackIncorrect": "Review the conversation: the facility defines breathing instructions, you explain and observe, and internal motion continues even when still.",
+          "help": "Think about what you explain and what the body does even while a person holds still.",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about breathing, motion, and exam prep during an abdominal acquisition.",
+          "statements": [
+            {
+              "text": "The facility sets breathing instructions, and the student explains and observes.",
+              "correct": true,
+              "feedback": "True: the student tells the patient what to do and watches how they respond."
+            },
+            {
+              "text": "If a patient ate before the exam, the student decides whether to proceed.",
+              "correct": false,
+              "feedback": "False: the student reports what they heard, and the team decides what to do."
+            },
+            {
+              "text": "Breathing and digestive tract waves move abdominal organs.",
+              "correct": true,
+              "feedback": "True: both motions shift organs even while the patient lies flat."
+            },
+            {
+              "text": "When the patient lies still, no abdominal organ moves.",
+              "correct": false,
+              "feedback": "False: breathing and digestive tract waves continue during acquisition."
+            }
+          ],
+          "feedbackCorrect": "You separated what the student explains from what the facility defines.",
+          "feedbackIncorrect": "Reread the concept: breathing instructions and exam prep come from the facility, and you explain and observe.",
+          "help": "Separate what the student explains and observes from what the facility sets.",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, Mr. Jorge gets confused by the breathing cue and breathes out early. The image would come out blurry.",
+          "prompt": "What should you do now?",
+          "options": [
+            {
+              "label": "Ask him to hold his breath much longer on the next try until the image finishes.",
+              "correct": false,
+              "feedback": "Changing the breath-hold duration is a facility decision, not the student's."
+            },
+            {
+              "label": "Switch the protocol's breathing method to an easier one for him.",
+              "correct": false,
+              "feedback": "The breathing method comes from the protocol; changing it is outside the student's role."
+            },
+            {
+              "label": "Pause, describe what happened to your supervisor, and ask for guidance.",
+              "correct": true,
+              "feedback": "Yes: when something unexpected happens, you pause, describe it, and ask for guidance."
+            },
+            {
+              "label": "Continue the exam and let the team know only at the end of the shift.",
+              "correct": false,
+              "feedback": "Waiting until the end leaves the issue unresolved when it matters."
+            }
+          ],
+          "help": "When something does not go as the facility specified, what is the first step?",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You connect the systems",
+        "body": "Now you can explain why the abdomen moves during acquisition, deliver breathing instructions, and leave exam prep and clinical decisions to the facility.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explaining and observing are your role. Setting prep and clinical plans belongs to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Who defines an exam's breathing instructions and prep, such as fasting?",
+          "options": [
+            {
+              "label": "The student, based on experience.",
+              "correct": false,
+              "feedback": "The student explains and observes rather than defining instructions or prep."
+            },
+            {
+              "label": "The facility, through its protocol.",
+              "correct": true,
+              "feedback": "Yes: the facility sets the instructions and prep, and the student explains and verifies."
+            },
+            {
+              "label": "The patient, based on preference.",
+              "correct": false,
+              "feedback": "The patient receives guidance but does not define instructions or prep."
+            },
+            {
+              "label": "Any coworker who happens to be in the room.",
+              "correct": false,
+              "feedback": "A coworker does not define facility protocol."
+            }
+          ],
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "prompt": "Why can the abdomen move during acquisition even when the patient lies still?",
+          "options": [
+            {
+              "label": "Only the diaphragm moves, while everything else stays still.",
+              "correct": false,
+              "feedback": "The diaphragm moves organs, and the digestive tract moves too."
+            },
+            {
+              "label": "Only the digestive tract moves, and breathing does not matter.",
+              "correct": false,
+              "feedback": "Breathing also shifts abdominal organs."
+            },
+            {
+              "label": "Nothing moves: blur always comes from the imaging equipment.",
+              "correct": false,
+              "feedback": "The body keeps moving during acquisition, which can blur the image."
+            },
+            {
+              "label": "Breathing and digestive tract waves shift abdominal organs.",
+              "correct": true,
+              "feedback": "Yes: both breathing and digestive tract waves move abdominal organs."
+            }
+          ],
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: breathing shifts ... in the abdomen.",
+          "item": {
+            "prompt": "What does breathing move in the abdomen during acquisition?",
+            "options": [
+              {
+                "label": "Organs just beneath the diaphragm.",
+                "correct": true,
+                "feedback": "Yes: as the diaphragm rises and falls, organs just beneath it move along."
+              },
+              {
+                "label": "Only the food inside the stomach.",
+                "correct": false,
+                "feedback": "Breathing moves the organs themselves, not just food in the stomach."
+              },
+              {
+                "label": "Only urine inside the bladder.",
+                "correct": false,
+                "feedback": "Urine in the bladder is not what breathing moves."
+              },
+              {
+                "label": "Nothing, because the abdomen is fixed.",
+                "correct": false,
+                "feedback": "The abdomen is not fixed: it follows the motion of the diaphragm."
+              }
+            ],
+            "sourceIds": [
+              "pmc-peristalse",
+              "pmc-diafragma-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated exam, Duda sees bowel loops change shape between two images even though the patient did not move. Besides breathing, what explains this?",
+            "options": [
+              {
+                "label": "Bile pushing the bowel loops outward from inside.",
+                "correct": false,
+                "feedback": "Bile helps digest fats; it does not move bowel loops."
+              },
+              {
+                "label": "Muscular waves in the wall of the digestive tract.",
+                "correct": true,
+                "feedback": "Yes: the tract wall has its own waves that keep going even when a patient lies still."
+              },
+              {
+                "label": "The pancreas contracting and squeezing the bowel loops.",
+                "correct": false,
+                "feedback": "The pancreas sits outside the tract and sends enzymes; it does not move bowel loops."
+              },
+              {
+                "label": "An equipment glitch, because a still body cannot move.",
+                "correct": false,
+                "feedback": "The body moves internally even while still: breathing and digestive waves continue."
+              }
+            ],
+            "sourceIds": [
+              "pmc-peristalse",
+              "osx-digestorio-processos"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

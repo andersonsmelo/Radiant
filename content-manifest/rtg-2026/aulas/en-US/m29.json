@@ -1,0 +1,2165 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m29",
+    "code": "M29",
+    "title": "MRI Sequences, Contrast, and Basic Artifacts",
+    "summary": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team."
+  },
+  "sources": [
+    {
+      "id": "ridgway-2010-fisica-rm",
+      "title": "Cardiovascular magnetic resonance physics for clinicians: part I (J Cardiovasc Magn Reson, 2010)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016368/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para sinal da magnetização transversal, T1, T2, TR, TE, e brilho de gordura e líquido em T1 e T2, sem reprodução de texto."
+    },
+    {
+      "id": "krupa-2015-artefatos-rm",
+      "title": "MRI artifacts and their management (artigo de revisão, PMC4340093)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340093/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para movimento, metal, dobra e supressão de gordura imperfeita, sem reprodução de texto."
+    },
+    {
+      "id": "pmc-artefatos-de-metal-2024",
+      "title": "Managing hardware-related metal artifacts in MRI: current and evolving techniques (PMC11303499)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303499/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para vazio de sinal, acúmulo de sinal e distorção junto a metal, e para a falha da supressão de gordura por frequência quando o metal desnivela o campo, sem reprodução de texto."
+    },
+    {
+      "id": "ucsd-fmri-estrutural",
+      "title": "Structural MRI Imaging (3T How To), Center for Functional MRI",
+      "publisher": "Universidade da Califórnia, San Diego",
+      "url": "https://fmri.ucsd.edu/Howto/3T/structure.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para o brilho de líquido, gordura e substâncias branca e cinzenta em T1 e T2, sem reprodução de texto."
+    },
+    {
+      "id": "mrimaster-liquido-suprimido",
+      "title": "FLAIR MRI: como o líquido aparece na imagem com o líquido suprimido",
+      "publisher": "MRI Master",
+      "url": "https://mrimaster.com/characterise-image-flair/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para o líquido escuro e a substância cinzenta mais clara que a branca na imagem de base T2 com o líquido suprimido, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-rm-cabeca",
+      "title": "MRI of the Head (Brain): imagem de qualidade depende de ficar parado",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/mri-brain",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página para o público; consultada para a qualidade da imagem depender de ficar parado e para quem analisa e comunica o resultado, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-preparo-rm",
+      "title": "How to Prepare for Your MRI Exam",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/how-to-prepare-for-mri-exam",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página para o público; consultada para ruído e protetor auricular, campainha de chamada, intercomunicador, ficar parado e sensação de lugar fechado, sem reprodução de texto."
+    },
+    {
+      "id": "narai-2022-movimento-rm",
+      "title": "Movement-related artefacts (MR-ART) dataset of matched motion-corrupted and clean structural MRI brain scans",
+      "publisher": "Scientific Data",
+      "url": "https://doi.org/10.1038/s41597-022-01694-8",
+      "accessedAt": "2026-11-24",
+      "use": "factual-reference",
+      "licenseNote": "Artigo em CC BY 4.0. A figura 1 compara aquisições sem movimento e com movimento de cabeça, com os créditos dos recortes no registro de imagens."
+    },
+    {
+      "id": "santini-2007-dobramento-rm",
+      "title": "MRI Aliasing.jpg: duas aquisições de uma esfera de teste",
+      "publisher": "Francesco Santini, Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:MRI_Aliasing.jpg&oldid=1268911842",
+      "accessedAt": "2026-11-24",
+      "use": "factual-reference",
+      "licenseNote": "Exemplo de dobramento com campo reduzido. O autor dedicou a imagem ao domínio público e o crédito está no registro de imagens."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m29-01",
+      "code": "M29.01",
+      "title": "Two Curves, Two Tissues",
+      "objective": "Today you will learn to distinguish T1 recovery and T2 decay of two tissues on a graph.",
+      "competency": "Distinguir recuperação T1 e decaimento T2 em dois tecidos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "MRI department study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Our practice quiz had a graph with two yellow curves and two blue ones, and I read the whole thing backward."
+          },
+          {
+            "speaker": "caio",
+            "text": "It happens. Before doing any math, ask which way the curve goes: does it rise or does it drop?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "One rises and the other drops. What is each curve telling you about the tissue?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Rising and dropping, fast and slow",
+        "body": "After the RF pulse, two clocks run, with time along the horizontal axis. On the left graph, longitudinal magnetization recovers: that is T1, and the curve rises. On the right, transverse signal decays: that is T2, and the curve drops. In both graphs, the yellow curve represents a short-time tissue and the blue curve a long-time tissue, such as fluid. This diagram simplifies: both rise to the same plateau, which applies only to this drawing.",
+        "keyPoints": [
+          "Rising curve: recovery, T1. Dropping curve: signal loss, T2.",
+          "Short time: the curve gets there fast. Long time: it takes longer.",
+          "In the same interval, short T1 reaches the next pulse with more magnetization. Long T2 still has signal when the echo is read."
+        ],
+        "visual": "relaxacao-t1-t2"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the MRI fundamentals unit, magnetization splits into two parts after the RF pulse. Which part rotates and is picked up by the coil as signal?",
+          "options": [
+            {
+              "label": "Longitudinal magnetization, which recovers along the field",
+              "correct": false,
+              "feedback": "Longitudinal magnetization recovers along the main field and is not what the coil picks up. Revisit which component rotates."
+            },
+            {
+              "label": "The main magnet's field, which stays always on",
+              "correct": false,
+              "feedback": "The main magnet's field is steady and does not rotate, so it cannot induce signal in the coil. Revisit what rotates after the pulse."
+            },
+            {
+              "label": "Transverse magnetization, which rotates and induces voltage",
+              "correct": true,
+              "feedback": "Transverse magnetization rotates and induces voltage in the coil: that is the signal the scanner measures."
+            },
+            {
+              "label": "The liquid helium that cools the scanner coils",
+              "correct": false,
+              "feedback": "Liquid helium only cools the superconducting magnet and does not produce signal. Revisit what rotates after the RF pulse."
+            }
+          ],
+          "help": "Think of the component tipped by the pulse that rotates around the magnetic field.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label each curve on the diagram by the relaxation time it shows, tapping the tag and then the point.",
+          "diagramId": "relaxacao-t1-t2",
+          "points": [
+            {
+              "label": "Short T1",
+              "x": 0.0938,
+              "y": 0.6074,
+              "where": "on the left, the curve rising quickly to the top"
+            },
+            {
+              "label": "Long T1",
+              "x": 0.3344,
+              "y": 0.4065,
+              "where": "on the left, the curve rising slowly below the top"
+            },
+            {
+              "label": "Plateau",
+              "x": 0.1531,
+              "y": 0.2333,
+              "where": "on the left, the dashed line along the top"
+            },
+            {
+              "label": "Short T2",
+              "x": 0.5813,
+              "y": 0.4629,
+              "where": "on the right, the curve dropping quickly near zero"
+            },
+            {
+              "label": "Long T2",
+              "x": 0.7438,
+              "y": 0.5411,
+              "where": "on the right, the curve dropping slowly, ending higher"
+            }
+          ],
+          "feedbackCorrect": "That is it: the curve that reaches the plateau quickly is short T1, and the one that decays slowly is long T2.",
+          "feedbackIncorrect": "At least one label is out of place: check whether the curve rises or drops, and whether it moves fast or slowly.",
+          "help": "Check the graph first: rising curves show T1, dropping curves show T2. Then check the speed.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each relaxation time to what it means for the signal, as taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Short T1",
+              "right": "Reaches the next pulse with more magnetization"
+            },
+            {
+              "left": "Long T1",
+              "right": "Reaches the next pulse with less magnetization"
+            },
+            {
+              "left": "Short T2",
+              "right": "Has little signal left when the echo is read"
+            },
+            {
+              "left": "Long T2",
+              "right": "Still has signal when the echo is read"
+            }
+          ],
+          "feedbackCorrect": "That is it: T1 tells you how much magnetization recovers between pulses, and T2 tells you how much signal remains at readout.",
+          "feedbackIncorrect": "Check again: T1 describes recovery between pulses, while T2 describes how much signal remains when the echo is read.",
+          "help": "T1 is what rises between pulses. T2 is what drops until the echo is read.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the two graphs.",
+          "statements": [
+            {
+              "text": "The rising curve shows longitudinal magnetization recovering.",
+              "correct": true,
+              "feedback": "True: the rise represents longitudinal magnetization recovery, and its time constant is T1."
+            },
+            {
+              "text": "The dropping curve shows transverse magnetization signal loss.",
+              "correct": true,
+              "feedback": "True: the drop represents transverse signal loss, and its time constant is T2."
+            },
+            {
+              "text": "In a tissue with a long T2, the transverse signal lasts longer.",
+              "correct": true,
+              "feedback": "True: a long T2 means the curve drops slowly, so the signal remains longer."
+            },
+            {
+              "text": "The shared plateau of both curves is a rule that applies to all tissues.",
+              "correct": false,
+              "feedback": "False: the shared plateau is a simplification that applies only to this drawing."
+            }
+          ],
+          "feedbackCorrect": "You separated what rises from what drops and did not mistake the simplified drawing for a universal rule.",
+          "feedbackIncorrect": "Reread the concept: rising is T1, dropping is T2, and the shared plateau belongs only to the diagram.",
+          "help": "For each statement, check first whether it talks about rising or dropping.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda looked at the left graph and said, \"The blue curve shows the signal fading slowly.\" What needs correcting in her statement?",
+          "options": [
+            {
+              "label": "Nothing: every blue curve shows signal fading slowly",
+              "correct": false,
+              "feedback": "Color only separates the two tissues. Curve direction tells you recovery versus decay, and the left graph rises."
+            },
+            {
+              "label": "The left graph shows recovery: blue recovers slowly",
+              "correct": true,
+              "feedback": "On the left graph the curve rises, showing recovery, so the blue tissue recovers slowly. Signal loss is on the right graph."
+            },
+            {
+              "label": "Blue is the fast curve and yellow is the slow one",
+              "correct": false,
+              "feedback": "In both graphs, blue is slow and yellow is fast. The mistake is confusing rising recovery with signal loss."
+            },
+            {
+              "label": "The left graph shows T2 rather than T1",
+              "correct": false,
+              "feedback": "The left graph shows rising T1 recovery. T2 is the right graph, where the curves drop."
+            }
+          ],
+          "help": "Check the direction of the curve on the left before looking at its color.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read both curves",
+        "body": "Now you distinguish the rising curve (T1 recovery) from the dropping curve (T2 decay), and you can tell which tissue is fast and which is slow. Remember, the shared plateau is only for this drawing.",
+        "line": {
+          "speaker": "lia",
+          "text": "In the next lesson, those two clocks go onto a timeline."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the diagram, the blue tissue has the slow curve on both graphs: it rises slowly on the left and drops slowly on the right. Which pair of times matches it?",
+          "options": [
+            {
+              "label": "Long T1 and long T2",
+              "correct": true,
+              "feedback": "Rising slowly means long T1, and dropping slowly means long T2, matching fluid in the diagram."
+            },
+            {
+              "label": "Short T1 and short T2",
+              "correct": false,
+              "feedback": "Short times produce fast curves. The blue curves are the slow ones on both graphs."
+            },
+            {
+              "label": "Long T1 and short T2",
+              "correct": false,
+              "feedback": "A slow rise is long T1, but a slow drop is long T2, not short T2."
+            },
+            {
+              "label": "Short T1 and long T2",
+              "correct": false,
+              "feedback": "A slow drop is long T2, but a slow rise is long T1, not short T1."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "In the diagram, the yellow tissue reaches the plateau early on the left and loses signal early on the right. Which reading matches it?",
+          "options": [
+            {
+              "label": "Longer T1 and T2 than the blue tissue",
+              "correct": false,
+              "feedback": "Reaching the plateau early and losing signal early indicate short times, not long ones."
+            },
+            {
+              "label": "Shorter T1 and T2 than the blue tissue",
+              "correct": true,
+              "feedback": "Fast recovery means short T1 and fast decay means short T2, both shorter than the blue tissue."
+            },
+            {
+              "label": "Shorter T1 and longer T2 than the blue tissue",
+              "correct": false,
+              "feedback": "Short T1 is right, but signal that disappears early means short T2, not long T2."
+            },
+            {
+              "label": "Longer T1 and shorter T2 than the blue tissue",
+              "correct": false,
+              "feedback": "Short T2 is right, but reaching the plateau early means short T1, not long T1."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if the curve on the graph rises to the top, it shows ...",
+          "item": {
+            "prompt": "On a graph, the curve rises toward a plateau. What does it show?",
+            "options": [
+              {
+                "label": "Transverse signal loss, described by T2",
+                "correct": false,
+                "feedback": "Signal loss is the dropping curve. The rising curve shows recovery."
+              },
+              {
+                "label": "The frequency of the radiofrequency pulse",
+                "correct": false,
+                "feedback": "The graph plots magnetization over time, not pulse frequency."
+              },
+              {
+                "label": "The acoustic noise produced by gradient coils",
+                "correct": false,
+                "feedback": "Acoustic noise does not appear on these curves; they plot magnetization over time."
+              },
+              {
+                "label": "Recovery of longitudinal magnetization (T1)",
+                "correct": true,
+                "feedback": "A rising curve shows longitudinal magnetization recovery, whose time constant is T1."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An article claims, \"The longer the T2, the faster the signal disappears.\" Which correction aligns the sentence with this lesson?",
+            "options": [
+              {
+                "label": "The longer the T2, the faster the tissue recovers",
+                "correct": false,
+                "feedback": "Recovery belongs to T1. T2 describes how long transverse signal lasts."
+              },
+              {
+                "label": "The longer the T1, the faster the signal disappears",
+                "correct": false,
+                "feedback": "T1 describes recovery, not signal loss, so the statement is still wrong."
+              },
+              {
+                "label": "The longer the T2, the slower the signal disappears",
+                "correct": true,
+                "feedback": "A long T2 means a slow-dropping curve, so transverse signal lasts longer."
+              },
+              {
+                "label": "The sentence is accurate as written",
+                "correct": false,
+                "feedback": "The sentence reverses the relationship: a longer T2 means signal lasts longer, not disappears faster."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-02",
+      "code": "M29.02",
+      "title": "The Two Clocks: TR and TE",
+      "objective": "Today you will learn to identify what TR and TE mark on a pulse sequence timeline.",
+      "competency": "Dizer o que TR e TE marcam numa linha do tempo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "MRI department study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The handout timeline has two brackets, and I always mix up which one is which."
+          },
+          {
+            "speaker": "lia",
+            "text": "Mix them up less: each bracket starts at one point and ends at another. Where are those points?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Look at where each bracket starts and stops. That helps way more than memorizing their sizes."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two intervals timed from the pulse",
+        "body": "Each repetition begins with an excitation pulse, shown as the yellow bar. TE is the interval from the pulse to the center of the echo: the short bracket. TR is the interval from one pulse to the next: the long bracket. In order: excitation pulse, signal beginning to decay, center of the echo closing TE, and the next pulse closing TR. Both intervals are timed from the pulse. Time runs horizontally; intensity runs vertically.",
+        "keyPoints": [
+          "TE: from the pulse to the center of the echo. It is the short bracket.",
+          "TR: from one pulse to the next pulse. It is the long bracket."
+        ],
+        "visual": "linha-do-tempo-tr-te"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the fundamentals unit, which scanner component transmits the radiofrequency pulses that start each repetition?",
+          "options": [
+            {
+              "label": "The RF coil, which transmits the pulse and picks up signal",
+              "correct": true,
+              "feedback": "The RF coil transmits the excitation pulse and also detects the returning signal."
+            },
+            {
+              "label": "The gradient coils, which localize the signal in space",
+              "correct": false,
+              "feedback": "Gradient coils vary the magnetic field by position and make the knocking noise. The RF coil transmits the pulse."
+            },
+            {
+              "label": "The main magnet, which keeps the field constant",
+              "correct": false,
+              "feedback": "The main magnet only creates the strong, steady field. The RF coil transmits the excitation pulse."
+            },
+            {
+              "label": "The liquid helium, which cools the superconducting magnet",
+              "correct": false,
+              "feedback": "Liquid helium cools the magnet and does not transmit pulses. The RF coil does."
+            }
+          ],
+          "help": "Recall which coil transmits and receives radiofrequency energy.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the events of one repetition in the order taught in this lesson.",
+          "items": [
+            "Excitation pulse",
+            "Signal begins to decay",
+            "Center of the echo, closing TE",
+            "Next pulse, closing TR"
+          ],
+          "feedbackCorrect": "That is it: the pulse opens the repetition, the echo closes TE, and the next pulse closes TR.",
+          "feedbackIncorrect": "Review the timeline: TE ends at the center of the echo, and TR only ends at the next excitation pulse.",
+          "help": "Follow the timeline from left to right, starting with the first pulse.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the timeline.",
+          "statements": [
+            {
+              "text": "TE is timed from the excitation pulse to the center of the echo.",
+              "correct": true,
+              "feedback": "True: TE starts at the pulse and ends at the center of the echo."
+            },
+            {
+              "text": "TR is timed from the center of the echo to the next pulse.",
+              "correct": false,
+              "feedback": "False: TR starts at one pulse and runs all the way to the next pulse, spanning across the echo."
+            },
+            {
+              "text": "The long bracket marks the interval from one pulse to the next.",
+              "correct": true,
+              "feedback": "True: the long bracket spans pulse to pulse, and that interval is TR."
+            },
+            {
+              "text": "TR and TE are simply two different names for the same interval.",
+              "correct": false,
+              "feedback": "False: TE ends at the echo, whereas TR does not end until the next pulse."
+            }
+          ],
+          "feedbackCorrect": "You separated the echo interval from the pulse-to-pulse interval.",
+          "feedbackIncorrect": "Reread the concept: both intervals start at the pulse, but they end at different points.",
+          "help": "For each statement, check where the interval starts and where it ends.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Fill in the blanks using the terms from the bank.",
+          "text": "{{1}} runs from the pulse to the center of the echo, and {{2}} runs from one pulse to the next pulse.",
+          "answers": [
+            "TE",
+            "TR"
+          ],
+          "distractors": [
+            "T1",
+            "T2"
+          ],
+          "feedbackCorrect": "That is it: TE goes to the echo, and TR goes from pulse to pulse.",
+          "feedbackIncorrect": "T1 and T2 are tissue times. The timeline intervals are TE (to the echo) and TR (between pulses).",
+          "help": "Which interval is the short bracket and which is the long bracket on the diagram?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In a handout, timeline A has pulses spaced much farther apart than timeline B, while the echo sits at the same distance from the first pulse in both. What differs between A and B?",
+          "options": [
+            {
+              "label": "TR is longer in A, and TE is the same in both",
+              "correct": true,
+              "feedback": "Pulses spaced farther apart mean a longer TR, and an echo at the same distance means the same TE."
+            },
+            {
+              "label": "TE is longer in A, and TR is the same in both",
+              "correct": false,
+              "feedback": "The echo sits at the same distance from the pulse in both, so TE is equal. What changes is the pulse-to-pulse spacing, TR."
+            },
+            {
+              "label": "Both TR and TE are longer in timeline A",
+              "correct": false,
+              "feedback": "Only the spacing between pulses grows in A. The echo stays at the same distance, so TE does not change."
+            },
+            {
+              "label": "Nothing changes, because the echo is the same in both",
+              "correct": false,
+              "feedback": "An unchanged echo keeps only TE the same. Farther-spaced pulses change TR."
+            }
+          ],
+          "help": "Check what each spacing measures: pulse to echo versus pulse to pulse.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read TR and TE",
+        "body": "Now you can tell what each bracket on the timeline marks: TE runs from the pulse to the center of the echo, and TR runs from one pulse to the next. You only read these intervals; the protocol sets them.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the control room, that is the exact thing I check when the screen shows two timing values."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On the timeline, what does the bracket from the first pulse to the next pulse mark?",
+          "options": [
+            {
+              "label": "TE, the interval from the pulse to the echo",
+              "correct": false,
+              "feedback": "TE ends at the echo, well before the next pulse. The bracket reaching the next pulse is a different interval."
+            },
+            {
+              "label": "Tissue T1, the longitudinal recovery time",
+              "correct": false,
+              "feedback": "T1 is a tissue property and does not appear as a timeline bracket. This bracket is a protocol interval."
+            },
+            {
+              "label": "TR, the interval between two pulses",
+              "correct": true,
+              "feedback": "The bracket from one pulse to the next marks TR."
+            },
+            {
+              "label": "The echo duration, from its start to its end",
+              "correct": false,
+              "feedback": "This bracket does not measure echo width: it runs from one pulse to the next."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "On the diagram, Duda measured from the echo to the next pulse and called it TE. What is wrong with that?",
+          "options": [
+            {
+              "label": "Nothing: TE measures the time remaining after the echo",
+              "correct": false,
+              "feedback": "TE does not measure what happens after the echo. It runs from the pulse to the center of the echo."
+            },
+            {
+              "label": "That gap should be called T1, a tissue relaxation time",
+              "correct": false,
+              "feedback": "T1 is a tissue property, not a timeline interval. The mistake is where TE starts and ends."
+            },
+            {
+              "label": "TE should be measured pulse to pulse, just like TR",
+              "correct": false,
+              "feedback": "Pulse to pulse is TR. TE ends at the center of the echo."
+            },
+            {
+              "label": "TE starts at the pulse and ends at the echo center",
+              "correct": true,
+              "feedback": "TE begins at the excitation pulse and ends at the center of the echo, not after it."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: TE starts at the pulse and ends at the ...",
+          "item": {
+            "prompt": "Which point on the timeline closes TE?",
+            "options": [
+              {
+                "label": "The next excitation pulse",
+                "correct": false,
+                "feedback": "The next pulse closes TR, not TE."
+              },
+              {
+                "label": "The center of the echo",
+                "correct": true,
+                "feedback": "TE runs from the pulse to the center of the echo."
+              },
+              {
+                "label": "The first excitation pulse",
+                "correct": false,
+                "feedback": "The first pulse opens TE; it does not close it."
+              },
+              {
+                "label": "The end of the recovery plateau",
+                "correct": false,
+                "feedback": "The plateau belongs to the T1 graph, not to a point on this timeline."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says, \"If the echo arrives later after the pulse, the interval that increases is TR.\" Which correction fits?",
+            "options": [
+              {
+                "label": "TE increases; TR still spans pulse to pulse",
+                "correct": true,
+                "feedback": "A later echo lengthens the pulse-to-echo interval, TE. TR still runs from pulse to pulse."
+              },
+              {
+                "label": "Nothing: a later echo means TR increases",
+                "correct": false,
+                "feedback": "TR changes only when pulse spacing changes. A later echo changes TE."
+              },
+              {
+                "label": "T1 increases because tissue recovers more slowly",
+                "correct": false,
+                "feedback": "T1 is a tissue property and does not change with echo readout timing."
+              },
+              {
+                "label": "Both TE and TR increase by the exact same amount",
+                "correct": false,
+                "feedback": "Moving the echo later alone does not change pulse spacing. Only TE increases."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-03",
+      "code": "M29.03",
+      "title": "Recognizing the Weighting",
+      "objective": "Today you will learn to recognize a T1-weighted, a T2-weighted, and a fluid-suppressed image from fluid and fat brightness.",
+      "competency": "Reconhecer T1, T2 e uma imagem com líquido suprimido pelo brilho do líquido e da gordura.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Three images of the same head slice, and I have no idea which is which."
+          },
+          {
+            "speaker": "caio",
+            "text": "Don't look at everything at once. Pick one clue and compare it across all three images."
+          },
+          {
+            "speaker": "pixel",
+            "text": "The fluid inside the head and the fat around it change brightness. What else changes?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Brightness reveals the weighting",
+        "body": "In this activity, the same head slice appears in three MRI images. On the T1-weighted image, ventricular fluid is dark, fat is bright, and white matter is brighter than gray matter. On the T2-weighted image, fluid is bright and white matter is darker than gray matter. The third is a T2-based fluid-suppressed image: dark fluid, with white matter darker than gray matter. In this image, scalp fat is also dark due to an added technique, fat suppression, covered in the next lesson. You recognize the weighting; the team decides what the image means.",
+        "keyPoints": [
+          "T1: dark fluid, bright fat, white matter brighter than gray matter.",
+          "T2: bright fluid, white matter darker than gray matter.",
+          "T2-based fluid-suppressed: dark fluid and white matter darker than gray matter."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the fundamentals unit, you saw that one timing combination favors T2 weighting. Which one is it?",
+          "options": [
+            {
+              "label": "Short TR and short TE",
+              "correct": false,
+              "feedback": "Short TR and short TE favor T1 weighting. Revisit which combination makes fluid bright."
+            },
+            {
+              "label": "Long TR and short TE",
+              "correct": false,
+              "feedback": "Long TR with short TE is not the T2 combination taught: T2 also calls for a long TE."
+            },
+            {
+              "label": "Only the RF pulse sets the weighting",
+              "correct": false,
+              "feedback": "Weighting comes from TR and TE timing, not simply having an RF pulse. Revisit both intervals."
+            },
+            {
+              "label": "Long TR and long TE",
+              "correct": true,
+              "feedback": "Long TR and long TE favor T2 weighting, where fluid appears bright."
+            }
+          ],
+          "help": "Recall the two timing intervals and which weighting each pair favors.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the ventricles on the image where fluid is dark and white matter is darker than gray matter.",
+          "imageId": "image:rtg-2026:m29:rm-ponderacoes-encefalo-01",
+          "regions": [
+            {
+              "label": "Ventricles in the first image",
+              "x": 0.1233,
+              "y": 0.3137,
+              "width": 0.0867,
+              "height": 0.3467
+            },
+            {
+              "label": "Ventricles in the second image",
+              "x": 0.4708,
+              "y": 0.3066,
+              "width": 0.0892,
+              "height": 0.3538
+            },
+            {
+              "label": "Ventricles in the third image",
+              "x": 0.79,
+              "y": 0.3184,
+              "width": 0.0867,
+              "height": 0.342,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "That is it: dark fluid with white matter darker than gray matter identifies the fluid-suppressed image.",
+          "feedbackIncorrect": "Compare the two dark-fluid images: in one, white matter is brighter than gray matter; in the other, it is darker.",
+          "help": "Two images have dark fluid. Break the tie by comparing white matter to gray matter.",
+          "sourceIds": [
+            "ucsd-fmri-estrutural",
+            "mrimaster-liquido-suprimido"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each image description into the weighting group it matches.",
+          "categories": [
+            "T1-weighted",
+            "T2-weighted",
+            "Fluid-suppressed"
+          ],
+          "items": [
+            {
+              "label": "Dark fluid and bright fat",
+              "category": "T1-weighted"
+            },
+            {
+              "label": "White matter brighter than gray matter",
+              "category": "T1-weighted"
+            },
+            {
+              "label": "Bright, nearly white ventricles",
+              "category": "T2-weighted"
+            },
+            {
+              "label": "Bright fluid and gray matter brighter than white",
+              "category": "T2-weighted"
+            },
+            {
+              "label": "Dark fluid and white matter darker than gray",
+              "category": "Fluid-suppressed"
+            }
+          ],
+          "feedbackCorrect": "That is it: fluid brightness separates T2 from the others, and white matter separates T1 from fluid-suppressed.",
+          "feedbackIncorrect": "Check fluid first. If fluid is dark, compare white matter to gray matter.",
+          "help": "Bright fluid points to T2. Dark fluid needs a second clue.",
+          "sourceIds": [
+            "ucsd-fmri-estrutural",
+            "mrimaster-liquido-suprimido",
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select every action that belongs to you when a series on screen does not match the order.",
+          "options": [
+            {
+              "label": "Switch the weighting on screen to match the order",
+              "correct": false,
+              "feedback": "Switching the weighting changes the protocol, which is not a student task."
+            },
+            {
+              "label": "Describe the fluid brightness you see to the technologist",
+              "correct": true,
+              "feedback": "Describing what you see in plain words is exactly your role."
+            },
+            {
+              "label": "Record in the chart what the difference means clinically",
+              "correct": false,
+              "feedback": "Deciding what the image means belongs to the team, not the student. You describe."
+            },
+            {
+              "label": "Compare what you see against what the protocol sheet asks",
+              "correct": true,
+              "feedback": "Comparing the image to the order is a verification check, and any mismatch goes to the team."
+            },
+            {
+              "label": "Repeat the series on your own with a different setting",
+              "correct": false,
+              "feedback": "Deciding to repeat and changing settings is not up to the student: the team decides."
+            },
+            {
+              "label": "Wait for the team before starting any new series",
+              "correct": true,
+              "feedback": "Waiting for the team prevents running another series without authorization."
+            }
+          ],
+          "feedbackCorrect": "That is it: you describe, compare, and wait, without touching the protocol or interpreting the image.",
+          "feedbackIncorrect": "Review what belongs to a student: describe, compare, and wait. Switching, repeating, and interpreting belong to the team.",
+          "help": "Ask about each action: is it describing and checking, or deciding and interpreting?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In simulation, Ms. Celina undergoes a head series. The protocol sheet calls for a fluid-suppressed image, but on screen the ventricles appear bright. The technologist is in the control room.",
+          "prompt": "What do you do about this discrepancy?",
+          "options": [
+            {
+              "label": "Change the series on screen to fluid-suppressed yourself",
+              "correct": false,
+              "feedback": "Changing the series alters the protocol, which is not a student task."
+            },
+            {
+              "label": "Note the image as fine because the fluid is clearly visible",
+              "correct": false,
+              "feedback": "Seeing fluid does not mean the order was met: the order called for dark fluid."
+            },
+            {
+              "label": "Describe the difference to the technologist and wait",
+              "correct": true,
+              "feedback": "Describing the discrepancy and waiting keeps the decision with the team."
+            },
+            {
+              "label": "Assume the sheet is wrong and edit the order on your own",
+              "correct": false,
+              "feedback": "Changing the order on your own breaks the rule: when something does not match, describe it and ask for support."
+            }
+          ],
+          "help": "Compare what the protocol sheet requests with what the screen shows, and think about who decides.",
+          "sourceIds": [
+            "mrimaster-liquido-suprimido",
+            "ucsd-fmri-estrutural"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can recognize the weighting",
+        "body": "Now you recognize T1 by dark fluid and bright fat, T2 by bright fluid, and T2-based fluid-suppressed images by dark fluid with white matter darker than gray matter. You also know how to describe a mismatch to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describing clearly is half the job. The other half belongs to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On a head image, the ventricles are bright and white matter is darker than gray matter. Which weighting matches?",
+          "options": [
+            {
+              "label": "T1-weighted, because fluid appears bright",
+              "correct": false,
+              "feedback": "On T1, fluid is dark. Bright fluid points to another weighting."
+            },
+            {
+              "label": "T2-weighted, because fluid appears bright",
+              "correct": true,
+              "feedback": "Bright fluid with white matter darker than gray matter matches T2 weighting."
+            },
+            {
+              "label": "Fluid-suppressed, because white matter is dark",
+              "correct": false,
+              "feedback": "On a fluid-suppressed image, fluid is dark. Here it is bright."
+            },
+            {
+              "label": "None: only fat can tell you the weighting",
+              "correct": false,
+              "feedback": "Fluid brightness and white-to-gray matter contrast also reveal the weighting."
+            }
+          ],
+          "sourceIds": [
+            "ucsd-fmri-estrutural"
+          ]
+        },
+        {
+          "prompt": "On a head image, fluid is dark and scalp fat is bright. What else do you expect if it is T1-weighted?",
+          "options": [
+            {
+              "label": "Ventricles as bright as the scalp fat",
+              "correct": false,
+              "feedback": "On T1, fluid is dark. Bright ventricles would match T2."
+            },
+            {
+              "label": "White matter darker than gray matter",
+              "correct": false,
+              "feedback": "On T1, white matter is brighter than gray matter, not darker."
+            },
+            {
+              "label": "White matter brighter than gray matter",
+              "correct": true,
+              "feedback": "On T1-weighted images, white matter is brighter than gray matter."
+            },
+            {
+              "label": "Bright fluid throughout all regions",
+              "correct": false,
+              "feedback": "On T1, fluid appears dark, not bright."
+            }
+          ],
+          "sourceIds": [
+            "ucsd-fmri-estrutural"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: on a T2-weighted image, fluid in the ventricles appears ...",
+          "item": {
+            "prompt": "How does ventricular fluid appear on a T2-weighted image?",
+            "options": [
+              {
+                "label": "Bright, shining clearly",
+                "correct": true,
+                "feedback": "On a T2-weighted image, fluid appears bright."
+              },
+              {
+                "label": "Dark, just like on T1",
+                "correct": false,
+                "feedback": "Fluid is dark on T1. On T2 it is bright."
+              },
+              {
+                "label": "Missing from the image",
+                "correct": false,
+                "feedback": "Fluid is still in the image; only its brightness changes."
+              },
+              {
+                "label": "The same shade as gray matter",
+                "correct": false,
+                "feedback": "Fluid stands out from brain matter: on T2 it is bright."
+              }
+            ],
+            "sourceIds": [
+              "ucsd-fmri-estrutural"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a spine slice, fluid inside the spinal canal appears bright. Which weighting matches?",
+            "options": [
+              {
+                "label": "T1-weighted, which makes fluid bright",
+                "correct": false,
+                "feedback": "On T1, fluid is dark. Bright fluid points to T2."
+              },
+              {
+                "label": "Fluid-suppressed, which makes fluid bright",
+                "correct": false,
+                "feedback": "On a fluid-suppressed image, fluid appears dark."
+              },
+              {
+                "label": "Impossible to tell: each body region changes the rule",
+                "correct": false,
+                "feedback": "Fluid brightness helps identify weighting in any body region."
+              },
+              {
+                "label": "T2-weighted, which makes fluid bright",
+                "correct": true,
+                "feedback": "Bright fluid matches T2 weighting."
+              }
+            ],
+            "sourceIds": [
+              "ucsd-fmri-estrutural"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-04",
+      "code": "M29.04",
+      "title": "Turning Off Fat Signal",
+      "objective": "Today you will learn to explain what fat suppression changes on an image and what can interfere with it.",
+      "competency": "Dizer o que a supressão de gordura muda na imagem e o que a atrapalha.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Control room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "This series came out with all the fat dark. Did someone ruin the image?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Ruined it? I figured that was on purpose, though I don't know how you turn fat off."
+          },
+          {
+            "speaker": "lia",
+            "text": "Compare the two abdominal images and describe what changed. Then think about what can get in the way of that change."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Bright fat, nulled fat",
+        "body": "In this activity, two images of the same abdominal slice differ only by fat suppression. Without suppression, fat under the skin is bright. With fat suppression, the fat signal is nulled and turns dark. Frequency-based fat suppression relies on a very uniform magnetic field. Nearby metal distorts the field, so fat there can escape suppression, leaving a bright band next to the object. You describe the band and the object to the team; you do not repeat or adjust the series.",
+        "keyPoints": [
+          "Fat suppression: the fat signal is nulled and turns dark.",
+          "Nearby metal distorts the field, so suppression can fail there.",
+          "Bright band next to an object: describe it and alert the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, how did scalp fat and ventricular fluid appear on the T1-weighted image?",
+          "options": [
+            {
+              "label": "Dark fat and bright fluid",
+              "correct": false,
+              "feedback": "That flips T1: on T1, fat is bright and fluid is dark."
+            },
+            {
+              "label": "Bright fat and dark fluid",
+              "correct": true,
+              "feedback": "On a T1-weighted image, fat is bright and fluid is dark."
+            },
+            {
+              "label": "Bright fat and bright fluid",
+              "correct": false,
+              "feedback": "On T1, fluid is dark. Only fat is bright."
+            },
+            {
+              "label": "Dark fat and dark fluid",
+              "correct": false,
+              "feedback": "On T1, fat is bright. Revisit which tissue shows bright signal."
+            }
+          ],
+          "help": "Think back to the image where fluid was the dark part.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "ucsd-fmri-estrutural"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Fill in the blanks using the words from the bank.",
+          "text": "Fat suppression {{1}} the fat signal. Near metal, failed suppression leaves a {{2}} band of fat.",
+          "answers": [
+            "nulls",
+            "bright"
+          ],
+          "distractors": [
+            "boosts",
+            "dark",
+            "repeats"
+          ],
+          "feedbackCorrect": "That is it: suppression nulls the fat signal, and failure near metal leaves a bright band.",
+          "feedbackIncorrect": "Think about what suppression does to fat and what remains where it fails: fat that still gives off signal.",
+          "help": "If suppression fails, fat keeps its signal. How does it look on the image?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the fat under the skin on the image where fat suppression was used.",
+          "imageId": "image:rtg-2026:m29:rm-supressao-gordura-01",
+          "regions": [
+            {
+              "label": "Fat under the skin, image 1",
+              "x": 0.25,
+              "y": 0.09571,
+              "width": 0.4834,
+              "height": 0.08
+            },
+            {
+              "label": "Fat under the skin, image 2",
+              "x": 0.25,
+              "y": 0.59571,
+              "width": 0.4834,
+              "height": 0.08,
+              "correct": true
+            },
+            {
+              "label": "Spine, image 1",
+              "x": 0.425,
+              "y": 0.302558,
+              "width": 0.1666,
+              "height": 0.080467
+            },
+            {
+              "label": "Spine, image 2",
+              "x": 0.425,
+              "y": 0.802558,
+              "width": 0.1666,
+              "height": 0.080467
+            }
+          ],
+          "feedbackCorrect": "That is it: with fat suppression, the signal from fat under the skin is nulled and turns dark.",
+          "feedbackIncorrect": "Compare the fat under the skin on both images: where it stays bright, suppression was not used.",
+          "help": "Look for the image where the band of fat under the skin turned dark.",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Judge what you should do when a bright band of fat appears next to an object on a fat-suppressed series.",
+          "statements": [
+            {
+              "text": "You describe the bright band and the nearby object to the team.",
+              "correct": true,
+              "feedback": "True: describing the band and the object gives the team what it needs to evaluate."
+            },
+            {
+              "text": "You repeat the series with another setting until the band disappears.",
+              "correct": false,
+              "feedback": "False: adjusting and repeating the series is not a student task. The team decides."
+            },
+            {
+              "text": "You conclude the object is safe because the image looks readable.",
+              "correct": false,
+              "feedback": "False: a readable image does not prove an object is safe. Only the team evaluates safety."
+            },
+            {
+              "text": "Nearby metal is one possible reason fat suppression failed there.",
+              "correct": true,
+              "feedback": "True: metal distorts the magnetic field, which can cause fat suppression to fail nearby."
+            }
+          ],
+          "feedbackCorrect": "That is it: you describe the finding, consider nearby metal as a possibility, and leave the decision to the team.",
+          "feedbackIncorrect": "Reread the end of the concept: you describe the band and the object, without adjusting, repeating, or drawing conclusions.",
+          "help": "Ask about each statement: is it describing and alerting, or deciding on your own?",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "On a described fat-suppressed spine series for Mr. Otavio, a bright band of fat appears around a screw already documented in his chart. Select every statement that fits this lesson.",
+          "options": [
+            {
+              "label": "The bright band proves the screw has come loose",
+              "correct": false,
+              "feedback": "The bright band is unsuppressed fat and does not prove the screw came loose."
+            },
+            {
+              "label": "The screw can distort the field, causing suppression to fail",
+              "correct": true,
+              "feedback": "A screw is metallic, and fat suppression can fail near metal."
+            },
+            {
+              "label": "You adjust fat suppression until the bright band disappears",
+              "correct": false,
+              "feedback": "Adjusting suppression alters the protocol, which is not a student task."
+            },
+            {
+              "label": "You describe where the band sits and let the team evaluate",
+              "correct": true,
+              "feedback": "Describing the location and look of the band and waiting for the team is your role."
+            },
+            {
+              "label": "Since the chart lists the screw, no one needs to mention the band",
+              "correct": false,
+              "feedback": "Having the screw charted does not skip reporting: a new mark on the image goes to the team."
+            }
+          ],
+          "feedbackCorrect": "That is it: you connect the band to nearby metal and describe it, without adjusting or drawing conclusions.",
+          "feedbackIncorrect": "Check what you missed or extra items you picked: failure near metal and describing to the team are what fit.",
+          "help": "A screw is metal. What did this lesson say about metal near fat suppression?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read fat suppression",
+        "body": "Now you know what fat suppression changes, making fat under the skin dark, and you recognize a bright band near metal on a described series as possible failed suppression. You report it to the team without adjusting anything.",
+        "line": {
+          "speaker": "caio",
+          "text": "Bright band near metal: describe where it is, and call the technologist."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On a fat-suppressed image, the fat under the skin appears dark. What does this show?",
+          "options": [
+            {
+              "label": "The patient lacks body fat in that area",
+              "correct": false,
+              "feedback": "Dark fat here does not mean a lack of fat. It is the expected result of fat suppression."
+            },
+            {
+              "label": "Metal is sitting near the scanned region",
+              "correct": false,
+              "feedback": "Dark fat is the expected effect of suppression. Metal would do the opposite, leaving a bright band where it fails."
+            },
+            {
+              "label": "The patient moved during the acquisition",
+              "correct": false,
+              "feedback": "Motion causes faint repeated copies of structures, not dark fat."
+            },
+            {
+              "label": "The fat signal was nulled, as expected",
+              "correct": true,
+              "feedback": "Fat suppression nulls the fat signal, making fat appear dark."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "In which situation can fat suppression fail in a local area?",
+          "options": [
+            {
+              "label": "When nearby metal distorts the magnetic field",
+              "correct": true,
+              "feedback": "Nearby metal distorts the field, so fat suppression can fail in that area."
+            },
+            {
+              "label": "When the patient breathes slowly and calmly",
+              "correct": false,
+              "feedback": "Slow breathing does not make fat suppression fail. A field distorted by metal does."
+            },
+            {
+              "label": "When TE is lengthened too much",
+              "correct": false,
+              "feedback": "Changing TE alters weighting, not the field uniformity that fat suppression requires."
+            },
+            {
+              "label": "When the coil is well positioned on the patient",
+              "correct": false,
+              "feedback": "A well-positioned coil helps image quality. Failure comes from an uneven field, such as around metal."
+            }
+          ],
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: with fat suppression, fat under the skin turns ...",
+          "item": {
+            "prompt": "How does fat under the skin appear on a fat-suppressed image?",
+            "options": [
+              {
+                "label": "Brighter than on the unsuppressed image",
+                "correct": false,
+                "feedback": "Without suppression it is bright. With suppression it turns dark."
+              },
+              {
+                "label": "Duplicated on the opposite side of the image",
+                "correct": false,
+                "feedback": "Duplication points to motion or wrap-around, not fat suppression."
+              },
+              {
+                "label": "Dark, because its signal was nulled",
+                "correct": true,
+                "feedback": "Fat suppression nulls the fat signal, so fat turns dark."
+              },
+              {
+                "label": "Unchanged compared with the unsuppressed image",
+                "correct": false,
+                "feedback": "Suppression exists specifically to change fat signal so it turns dark."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In another body region, on a fat-suppressed series, a bright band of fat sits right next to a clip. What should you describe to the team?",
+            "options": [
+              {
+                "label": "That the patient gained fat in that area",
+                "correct": false,
+                "feedback": "A bright band is failed suppression, not extra fat, and students do not draw clinical conclusions."
+              },
+              {
+                "label": "The bright band, the clip, and possible failure",
+                "correct": true,
+                "feedback": "Describing the band, the clip, and the likely failed suppression gives the team what it needs."
+              },
+              {
+                "label": "That the clip is safe because the image came out",
+                "correct": false,
+                "feedback": "A readable image does not prove a clip is safe. The team evaluates safety."
+              },
+              {
+                "label": "That the series must be repeated with a new setting",
+                "correct": false,
+                "feedback": "Ordering or applying a new setting is the team's decision, not the student's."
+              }
+            ],
+            "sourceIds": [
+              "pmc-artefatos-de-metal-2024",
+              "krupa-2015-artefatos-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-05",
+      "code": "M29.05",
+      "title": "Three Common Artifacts",
+      "objective": "Today you will learn to recognize signs of motion, metal, and wrap-around artifacts, and know whom to alert.",
+      "competency": "Reconhecer movimento, metal e dobra e a quem avisar.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Three strange images popped up in practice, and I want to name each one right away."
+          },
+          {
+            "speaker": "caio",
+            "text": "Describe the artifact before naming it: where is it, and what does it look like?"
+          },
+          {
+            "speaker": "lia",
+            "text": "And when a mark shows up that nobody expected, what comes before any name?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three signs, three causes",
+        "body": "Motion can blur contours and leave faint repeated copies of a structure across the slice, called ghosting. Holding still helps reduce these artifacts. Metal leaves a black signal void with a bright, warped border around it. Wrap-around (aliasing) occurs when anatomy outside the field of view appears on the opposite side of the image. Unexpected metal on an image calls for stopping and alerting the team. You describe the artifact and its location; the team evaluates the cause and decides next steps. You never repeat the series on your own.",
+        "keyPoints": [
+          "Motion: blurred contours or faint repeated copies, called ghosting.",
+          "Metal: signal void with a bright, warped border. Stop and alert the team.",
+          "Wrap-around: anatomy outside the field of view appears on the opposite side."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson, what can happen to fat suppression near a metallic object?",
+          "options": [
+            {
+              "label": "It can also null the signal from adjacent bone",
+              "correct": false,
+              "feedback": "The lesson showed failed suppression leaving bright fat, not extra nulling."
+            },
+            {
+              "label": "It can fail and leave a bright band of fat",
+              "correct": true,
+              "feedback": "Near metal, the magnetic field distorts and fat suppression can fail, leaving bright fat."
+            },
+            {
+              "label": "It starts working even better, with stronger contrast",
+              "correct": false,
+              "feedback": "Metal interferes with suppression. The uneven field lets fat regain signal."
+            },
+            {
+              "label": "Nothing changes: metal does not affect suppression",
+              "correct": false,
+              "feedback": "Metal does interfere: it distorts the field, so suppression can fail nearby."
+            }
+          ],
+          "help": "Recall what the previous lesson said about bright fat next to metal.",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Which image shows a dark area of signal loss with very bright areas around it next to an implant?",
+          "options": [
+            {
+              "label": "Image A",
+              "imageId": "image:rtg-2026:m29:rm-artefato-movimento-axial-01",
+              "correct": false,
+              "feedback": "In Image A, motion blurred the contours. Look for signal loss with concentrated brightness around it."
+            },
+            {
+              "label": "Image B",
+              "imageId": "image:rtg-2026:m29:rm-artefato-metal-ombro-01",
+              "correct": true,
+              "feedback": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas."
+            },
+            {
+              "label": "Image C",
+              "imageId": "image:rtg-2026:m29:rm-artefato-dobramento-esfera-01",
+              "correct": false,
+              "feedback": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wrap-around."
+            }
+          ],
+          "help": "Compare how bright and dark areas are distributed and look at what appears around each one.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024",
+            "narai-2022-movimento-rm",
+            "santini-2007-dobramento-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each described artifact by the cause it is linked to.",
+          "categories": [
+            "Patient motion",
+            "Metallic object",
+            "Anatomy outside the FOV"
+          ],
+          "items": [
+            {
+              "label": "Faint copies of the arm repeated beyond the body",
+              "category": "Patient motion"
+            },
+            {
+              "label": "Black spot with a bright border next to a clip",
+              "category": "Metallic object"
+            },
+            {
+              "label": "Arm outline reappearing on the opposite side of chest",
+              "category": "Anatomy outside the FOV"
+            },
+            {
+              "label": "Bright fat band sitting right against a screw",
+              "category": "Metallic object"
+            },
+            {
+              "label": "Repeated copies of the head after a neck shift",
+              "category": "Patient motion"
+            }
+          ],
+          "feedbackCorrect": "That is it: repeated copies match motion, black spots or bright bands near objects match metal, and reappearing on the opposite side is wrap-around.",
+          "feedbackIncorrect": "Reread the three signs in the concept: faint copies, signal void with bright border or band near an object, and anatomy reappearing on the opposite side.",
+          "help": "Ask what produced each artifact: the patient moving, an object, or the field of view?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about the three artifacts.",
+          "statements": [
+            {
+              "text": "Faint repeated copies of a structure are a sign of motion.",
+              "correct": true,
+              "feedback": "Motion during acquisition creates faint repeated copies called ghosting."
+            },
+            {
+              "text": "Metal near the region can leave a black area with no signal.",
+              "correct": true,
+              "feedback": "Metal can leave a black signal void with distortion around it."
+            },
+            {
+              "text": "Wrap-around repeats anatomy that was already inside the FOV.",
+              "correct": false,
+              "feedback": "Wrap-around folds anatomy that sat outside the field of view onto the opposite side."
+            },
+            {
+              "text": "Holding still helps reduce ghosting artifacts from motion.",
+              "correct": true,
+              "feedback": "Keeping the patient still reduces motion ghosting."
+            },
+            {
+              "text": "Wrap-around is a sign that the patient moved during scanning.",
+              "correct": false,
+              "feedback": "Wrap-around comes from anatomy outside the field of view, not from patient motion."
+            },
+            {
+              "text": "If unexpected metal appears, repeat the series on your own.",
+              "correct": false,
+              "feedback": "With unexpected metal, you stop and alert the team. Repeating is not up to you."
+            },
+            {
+              "text": "An unexpected black spot with a bright rim means stop and alert.",
+              "correct": true,
+              "feedback": "An unexpected metal sign calls for stopping and alerting the team to evaluate."
+            }
+          ],
+          "feedbackCorrect": "That is it: you matched each artifact to its cause and know whom to alert.",
+          "feedbackIncorrect": "Review the statements: each one explains why in its feedback.",
+          "help": "Read each statement carefully before answering.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "On a described pelvic series for Ms. Zuleica, a black area with a bright border appears near her waist, and no object is listed in her chart. Select everything you do.",
+          "options": [
+            {
+              "label": "Repeat the series using a different field of view",
+              "correct": false,
+              "feedback": "Repeating the series or changing the field of view is not your task and will not fix a metal artifact."
+            },
+            {
+              "label": "Stop and describe the mark and site to the technologist",
+              "correct": true,
+              "feedback": "Stopping and describing gives the team both the appearance and exact location."
+            },
+            {
+              "label": "Chart \"metal\" as the confirmed cause right away",
+              "correct": false,
+              "feedback": "Documenting a confirmed cause belongs to the team, not the student."
+            },
+            {
+              "label": "Wait for the team to decide what happens next",
+              "correct": true,
+              "feedback": "Waiting prevents running another series before someone authorized decides."
+            },
+            {
+              "label": "Question the patient about hiding a metallic item",
+              "correct": false,
+              "feedback": "Interrogating the patient is not your role; safety screening belongs to the team."
+            }
+          ],
+          "feedbackCorrect": "That is it: you stop, describe, and wait, leaving the cause to the team.",
+          "feedbackIncorrect": "Check what you missed or extra items you picked: stopping, describing, and waiting are yours. Repeating, charting a cause, and questioning belong to the team.",
+          "help": "An unexpected black mark shows up: what is your first step?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can recognize three artifacts",
+        "body": "Now you recognize faint copies as motion, a signal void with a bright border as metal, and anatomy from the opposite side as wrap-around. You also know that unexpected metal calls for stopping and alerting the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Your job is to describe the mark. Naming the cause and deciding next steps belong to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On an abdominal series, a bright shape overlaps the edge of the body with the exact outline of the arm that sat outside the field of view on the other side. What do you describe to the technologist?",
+          "options": [
+            {
+              "label": "That the patient moved her arm during the series",
+              "correct": false,
+              "feedback": "Motion leaves faint repeated copies across the slice. Here there is a single outline matching the arm outside the field of view."
+            },
+            {
+              "label": "That a metallic object sits right against the body edge",
+              "correct": false,
+              "feedback": "Metal leaves a signal void with a bright border. Here anatomy reappears rather than a black void."
+            },
+            {
+              "label": "That the shape matches the outside arm on the far side",
+              "correct": true,
+              "feedback": "Describing the shape and where it comes from points the team to wrap-around; the team decides what to do with the series."
+            },
+            {
+              "label": "Nothing, because that shape is normal abdominal anatomy",
+              "correct": false,
+              "feedback": "The shape is not part of the abdomen: it matches the arm outside the field of view. Any artifact should be described to the team."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "prompt": "A series shows an unexpected black spot with a bright, warped border. What do you do first?",
+          "options": [
+            {
+              "label": "Repeat the series with a wider field of view",
+              "correct": false,
+              "feedback": "Repeating the series is not your role, and the field of view does not explain this mark."
+            },
+            {
+              "label": "Note \"motion artifact\" and continue the exam",
+              "correct": false,
+              "feedback": "A black spot with a bright border is not motion, and documenting a cause alone is not your role."
+            },
+            {
+              "label": "Ask the patient if they hid something metallic",
+              "correct": false,
+              "feedback": "Interrogating the patient is not your role. Screening belongs to the team."
+            },
+            {
+              "label": "Stop and describe the mark and location to the team",
+              "correct": true,
+              "feedback": "An unexpected metal sign calls for stopping and alerting the team."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: next to the signal void caused by metal, the border looks ...",
+          "item": {
+            "prompt": "Around a metal artifact, how does the border next to the signal void appear?",
+            "options": [
+              {
+                "label": "Dark and straight, matching the signal void",
+                "correct": false,
+                "feedback": "The void is black, but the border next to it turns bright and warped from piled-up signal."
+              },
+              {
+                "label": "Bright and warped, with signal pile-up",
+                "correct": true,
+                "feedback": "Metal removes signal in one spot and piles it up nearby, making the border bright and warped."
+              },
+              {
+                "label": "Repeated in faint copies across the slice",
+                "correct": false,
+                "feedback": "Repeated faint copies are a sign of motion, not the border of a metal artifact."
+              },
+              {
+                "label": "Shifted onto the opposite edge of the image",
+                "correct": false,
+                "feedback": "Appearing on the opposite side is wrap-around, not the border of a metal artifact."
+              }
+            ],
+            "sourceIds": [
+              "pmc-artefatos-de-metal-2024"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A handout says, \"Ghosting on an MRI means metal inside the patient's body.\" Which correction matches this lesson?",
+            "options": [
+              {
+                "label": "Nothing: ghosting and metal are the same artifact",
+                "correct": false,
+                "feedback": "They are different artifacts with different causes."
+              },
+              {
+                "label": "Ghosting matches wrap-around, rather than metal",
+                "correct": false,
+                "feedback": "Wrap-around is a different artifact: anatomy outside the field of view appearing on the opposite side."
+              },
+              {
+                "label": "Ghosting comes from motion; metal leaves a signal void",
+                "correct": true,
+                "feedback": "Ghosting comes from motion. Metal leaves a signal void with distortion."
+              },
+              {
+                "label": "Ghosting always proves the patient has an implant",
+                "correct": false,
+                "feedback": "Ghosting does not indicate an implant; it is linked to motion."
+              }
+            ],
+            "sourceIds": [
+              "krupa-2015-artefatos-rm",
+              "pmc-artefatos-de-metal-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-06",
+      "code": "M29.06",
+      "title": "Inside the Scanner Bore",
+      "objective": "Today you will learn to prepare patients for noise, scan time, and holding still, and relay their concerns to the team.",
+      "competency": "Preparar o paciente para ruído, tempo e imobilidade e comunicar o que vê.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Prep room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Zuleica",
+            "text": "Will I be in there a long time? I'm worried I won't be able to lie still."
+          },
+          {
+            "speaker": "duda",
+            "text": "I know the knocking noise can be rough, but I'm not sure what I'm allowed to tell her."
+          },
+          {
+            "speaker": "caio",
+            "text": "Share what the team has already instructed and never promise what isn't yours to promise. Everything else goes to the technologist."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Noise, holding still, and time",
+        "body": "Inside the scanner bore, three things weigh on the patient. The scanner makes loud knocking noises, so the team provides hearing protection. Moving blurs the image, which is why holding still matters. Some people feel closed in inside the bore; the technologist sees and hears the patient over the intercom, and the patient can summon the team with the call button. You explain only what the team has already instructed, without promising duration or results. Timing questions go to the technologist, and the medical team reviews and shares results.",
+        "keyPoints": [
+          "Loud noise: hearing protection is provided.",
+          "Holding still matters: moving blurs the image.",
+          "Scan time and images: you do not promise; the technologist answers."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the fundamentals unit, which item does the patient hold in their hand to summon the team during a series?",
+          "options": [
+            {
+              "label": "The implant card",
+              "correct": false,
+              "feedback": "The implant card is used during screening before entering the room, not to call the team."
+            },
+            {
+              "label": "The receiver coil",
+              "correct": false,
+              "feedback": "The coil picks up signal and sits near the scanned region; it is not used to call the team."
+            },
+            {
+              "label": "The earplugs",
+              "correct": false,
+              "feedback": "Earplugs reduce noise, but they do not alert the team. Revisit what goes in the patient's hand."
+            },
+            {
+              "label": "The call button",
+              "correct": true,
+              "feedback": "The call button stays in the patient's hand so they can summon the team."
+            }
+          ],
+          "help": "Think of the item placed within reach of the patient's hand.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Ms. Zuleica asks why she needs to lie still. On which image did motion make the contours less sharp?",
+          "options": [
+            {
+              "label": "Image A",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-referencia-01",
+              "correct": false,
+              "feedback": "Look closely at the brain outline on both images. On Image B it is more blurred."
+            },
+            {
+              "label": "Image B",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-artefato-01",
+              "correct": true,
+              "feedback": "That is it. On Image B, motion made the contours less sharp."
+            }
+          ],
+          "help": "Compare the sharpness of the borders and brain folds in both images.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "radiologyinfo-preparo-rm",
+            "narai-2022-movimento-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Ms. Zuleica",
+          "prompt": "Ms. Zuleica feels anxious before her exam. Help her without promising what is not yours to promise.",
+          "turns": [
+            {
+              "line": "Won't all that noise hurt my ears? People told me the machine is really loud.",
+              "options": [
+                {
+                  "label": "It is just a quiet hum you will barely notice, so stay calm.",
+                  "correct": false,
+                  "reply": "Barely notice it? Everyone told me it gets really loud."
+                },
+                {
+                  "label": "It can be loud, so the team provides hearing protection.",
+                  "correct": true,
+                  "reply": "Oh, so there are earplugs. That helps me feel calmer."
+                },
+                {
+                  "label": "You get used to it in a few minutes, just try to ignore it.",
+                  "correct": false,
+                  "reply": "A few minutes? I'm not sure I can get used to it."
+                }
+              ]
+            },
+            {
+              "line": "And how long will I have to lie still inside there?",
+              "options": [
+                {
+                  "label": "The technologist gives the time; I'll get her.",
+                  "correct": true,
+                  "reply": "Okay, I'd rather hear it directly from her."
+                },
+                {
+                  "label": "Just ten quick minutes, I promise it goes by fast.",
+                  "correct": false,
+                  "reply": "Only ten minutes? I really hope that is true."
+                },
+                {
+                  "label": "It depends on you: if you stay still, it ends sooner.",
+                  "correct": false,
+                  "reply": "It depends on me? Now I feel even more nervous."
+                }
+              ]
+            },
+            {
+              "line": "What if I can't stay still anymore?",
+              "options": [
+                {
+                  "label": "Hold on until the end, and we can talk afterward.",
+                  "correct": false,
+                  "reply": "Until the end? What if I start feeling sick?"
+                },
+                {
+                  "label": "You can move a little; the image fixes itself later.",
+                  "correct": false,
+                  "reply": "So I can move? I thought I had to stay completely still."
+                },
+                {
+                  "label": "Press the call button, and the team comes to you.",
+                  "correct": true,
+                  "reply": "Oh, there's a call button. I'll keep a good hold on it."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "That is it: you explained the noise and the call button, and left scan timing to the technologist.",
+          "feedbackIncorrect": "Review the conversation: share only what the team instructed, never promise timing or results, and remind her of the call button.",
+          "help": "Answer using what the team has already instructed, without promising what is not yours to promise.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each patient concern to what you do, as taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Worry about noise",
+              "right": "Explain that hearing protection is provided"
+            },
+            {
+              "left": "Question about scan time",
+              "right": "Bring the question to the technologist"
+            },
+            {
+              "left": "Fear of enclosed space",
+              "right": "Mention the call button and alert the team"
+            },
+            {
+              "left": "Wants to know what images show",
+              "right": "Say the responsible team discusses results"
+            }
+          ],
+          "feedbackCorrect": "That is it: you explain what the team already instructed, and everything else goes to the technologist.",
+          "feedbackIncorrect": "Check again: noise has hearing protection, timing belongs to the technologist, claustrophobia calls for the call button, and results belong to the team.",
+          "help": "Separate what you can explain from what needs to go to the team.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In simulation, Mr. Otavio says it is his first MRI and he felt anxious during a past exam. Judge each statement.",
+          "statements": [
+            {
+              "text": "You listen to his concern and tell the technologist before starting.",
+              "correct": true,
+              "feedback": "True: sharing his anxiety with the team before the series helps them prepare."
+            },
+            {
+              "text": "You guarantee he will not feel any discomfort this time.",
+              "correct": false,
+              "feedback": "False: promising zero discomfort is outside your role and may turn out untrue."
+            },
+            {
+              "text": "You remind him the call button alerts the team if he needs help.",
+              "correct": true,
+              "feedback": "True: the call button is how he summons the team during the series."
+            },
+            {
+              "text": "You tell him he can move freely because the image fixes itself.",
+              "correct": false,
+              "feedback": "False: moving blurs the image, and the scanner does not fix it automatically."
+            }
+          ],
+          "feedbackCorrect": "You listened, mentioned the call button, and avoided promises that are not yours to make.",
+          "feedbackIncorrect": "Reread the concept: share what the team instructed, bring concerns to the technologist, and avoid promises.",
+          "help": "Ask about each statement: is it relaying to the team or making a promise?",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm",
+            "radiologyinfo-rm-cabeca"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can prepare patients for the bore",
+        "body": "Now you know how to explain noise and hearing protection, why holding still matters, and how the call button works, without promising scan time or results. Anything beyond that goes to the technologist.",
+        "line": {
+          "speaker": "lia",
+          "text": "Preparing a patient means sharing what you know and passing along the rest."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A patient asks how long the series will take. Which response belongs to you?",
+          "options": [
+            {
+              "label": "Say the technologist gives the timing and call her",
+              "correct": true,
+              "feedback": "The technologist provides the scan timing, and you call her."
+            },
+            {
+              "label": "Give a rough time estimate to reassure the patient",
+              "correct": false,
+              "feedback": "Giving a time you do not know promises something outside your role and may be inaccurate."
+            },
+            {
+              "label": "Say it only depends on how still they lie inside",
+              "correct": false,
+              "feedback": "Scan time does not depend only on the patient, and that answer can raise anxiety."
+            },
+            {
+              "label": "Say it is better not to worry about the time",
+              "correct": false,
+              "feedback": "Brushing off the question does not help. Bring it to the technologist."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "prompt": "What does holding still help prevent on an MRI image?",
+          "options": [
+            {
+              "label": "The black signal void that metal typically leaves",
+              "correct": false,
+              "feedback": "A black signal void comes from metal. Holding still does not prevent it."
+            },
+            {
+              "label": "Blurring and faint ghosting copies from motion",
+              "correct": true,
+              "feedback": "Moving blurs the image and creates faint ghosting copies, and holding still helps prevent both."
+            },
+            {
+              "label": "Wrap-around from anatomy outside the field of view",
+              "correct": false,
+              "feedback": "Wrap-around comes from the field of view. Holding still does not prevent it."
+            },
+            {
+              "label": "The loud knocking noise made during the series",
+              "correct": false,
+              "feedback": "The noise comes from the scanner. Holding still does not reduce it, which is why hearing protection is provided."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-preparo-rm",
+            "radiologyinfo-rm-cabeca",
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if a patient feels uneasy in an enclosed space, they can summon the team using the ...",
+          "item": {
+            "prompt": "A patient says they feel anxious in tight spaces. How can they summon the team during the series?",
+            "options": [
+              {
+                "label": "The earplugs, which muffle the loud noise",
+                "correct": false,
+                "feedback": "Earplugs muffle the noise; they do not call the team."
+              },
+              {
+                "label": "The coil, which sits close to the body",
+                "correct": false,
+                "feedback": "The coil detects signal; it does not call the team."
+              },
+              {
+                "label": "The call button, kept right in their hand",
+                "correct": true,
+                "feedback": "The call button in the patient's hand summons the team."
+              },
+              {
+                "label": "The room door, which they can push open",
+                "correct": false,
+                "feedback": "The door is not how they call: inside the bore, the patient presses the call button."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-preparo-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In simulation, a child asks whether the MRI will hurt. Which response belongs to you?",
+            "options": [
+              {
+                "label": "Guarantee it will not hurt at all so they relax",
+                "correct": false,
+                "feedback": "Guaranteeing zero pain promises something outside your role."
+              },
+              {
+                "label": "Tell them they need to be brave and hold still",
+                "correct": false,
+                "feedback": "Asking them to be brave does not help or explain anything."
+              },
+              {
+                "label": "Reply that it depends on what their image shows",
+                "correct": false,
+                "feedback": "The image is not the issue here, and only the responsible team discusses results."
+              },
+              {
+                "label": "Share what you know and ask the technologist the rest",
+                "correct": true,
+                "feedback": "Sharing what you know and bringing the rest to the technologist is your role."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-preparo-rm"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

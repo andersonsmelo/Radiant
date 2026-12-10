@@ -6,6 +6,7 @@ import { galaxyColors } from '../../../ui/theme';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { radius, space, typography } from '../../../ui/styles';
 import { ChoiceOption } from '../../../components/ui/ChoiceOption';
+import { useCopy } from '../../../localization/localization';
 
 type ComparisonStepRendererProps = {
     payload: ComparisonPayload;
@@ -16,10 +17,12 @@ type ComparisonStepRendererProps = {
     confirmationLabel?: string;
 };
 
-export function ComparisonStepRenderer({ payload, selectedOptionId, onSelect, resolveImageSource, submitted = false, confirmationLabel = 'Continuar' }: ComparisonStepRendererProps) {
+export function ComparisonStepRenderer({ payload, selectedOptionId, onSelect, resolveImageSource, submitted = false, confirmationLabel }: ComparisonStepRendererProps) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonContinue');
     const images = payload.options.map(option => option.imageRef ? resolveImageSource?.(option.imageRef) : undefined);
     if (resolveImageSource && payload.options.some((option, index) => option.imageRef && !isResolvedInteractionImage(images[index])))
-        return <Text>Imagem indisponível para esta atividade.</Text>;
+        return <Text>{t('lessonImageUnavailableActivity')}</Text>;
     return (
         <View style={styles.activity}>
             <Text style={styles.prompt}>{payload.prompt}</Text>
@@ -35,7 +38,7 @@ export function ComparisonStepRenderer({ payload, selectedOptionId, onSelect, re
                             onPress={() => { if (!submitted) onSelect(option.id); }}
                             disabled={submitted}
                             accessibilityLabel={option.imageAlt ? `${option.label}. ${option.imageAlt}` : option.label}
-                            accessibilityHint={submitted ? 'Resposta já conferida. Leia o retorno e continue.' : `Seleciona esta comparação. Você confirma em ${confirmationLabel}.`}
+                            accessibilityHint={submitted ? t('lessonAnswerAlreadyCheckedHint') : t('lessonComparisonSelectHint', { confirm })}
                             media={option.imageRef ? (
                                 <Image
                                     source={images[index]?.source ?? { uri: option.imageRef }}
@@ -46,7 +49,7 @@ export function ComparisonStepRenderer({ payload, selectedOptionId, onSelect, re
                                 />
                             ) : (
                                 <View style={styles.visualPlaceholder} accessible={false}>
-                                    <Text style={styles.placeholderText}>Opção {index + 1}</Text>
+                                    <Text style={styles.placeholderText}>{t('lessonOptionNumber', { number: index + 1 })}</Text>
                                 </View>
                             )}
                         />

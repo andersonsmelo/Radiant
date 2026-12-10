@@ -1,3 +1,4 @@
+import { useCopy } from '../../../localization/localization';
 import React, { useEffect } from 'react';
 import { Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -82,6 +83,7 @@ type UnitCompleteCelebrationProps = {
  * não recebe toque e some sozinho com "reduzir movimento".
  */
 export function UnitCompleteCelebration({ unit, onContinue, feedback, conversion }: UnitCompleteCelebrationProps): React.ReactElement | null {
+  const t = useCopy();
   const reducedMotion = useReducedMotionPreference();
   const fixedFooter = useFixedFooter();
   // F8: convite opcional e discreto; "Continuar" segue como a ação principal.
@@ -99,7 +101,7 @@ export function UnitCompleteCelebration({ unit, onContinue, feedback, conversion
   if (!unit) return null;
   const medal = (
     <JourneyMedal node={{ id: unit.id, type: 'reward' }} theme={resolveNodeTheme({}, unit)} state="done" pulsing={false} size={68}
-      accessibilityLabel={`${unit.title}. Unidade concluída.`} />
+      accessibilityLabel={t('journeyCompletionLabel', { unit: unit.title })} />
   );
   return (
     <Modal visible transparent animationType={reducedMotion ? 'none' : 'fade'} onRequestClose={onContinue}>
@@ -109,11 +111,11 @@ export function UnitCompleteCelebration({ unit, onContinue, feedback, conversion
           {/* A Home deixa esta comemoração montada entre unidades: a chave pela
               unidade dá a cada uma a sua cunhagem. */}
           <SummaryHero>{rich ? <MintedMedal key={unit.id}>{medal}</MintedMedal> : medal}</SummaryHero>
-          <Text style={styles.title} accessibilityRole="header">Unidade concluída</Text>
-          <Text style={styles.line}>Você fechou {unit.title}. Cada aula e cada conferência dela contam no seu caminho.</Text>
+          <Text style={styles.title} accessibilityRole="header">{t('journeyCompletionTitle')}</Text>
+          <Text style={styles.line}>{t('journeyCompletionBody', { unit: unit.title })}</Text>
         </ScrollView>
         <View style={[styles.footer, fixedFooter.footerStyle]} testID="unit-celebration-footer">
-          <AppButton label="Continuar" variant="galaxy" onPress={onContinue} accessibilityLabel="Continuar" />
+          <AppButton label={t('welcomeContinue')} variant="galaxy" onPress={onContinue} accessibilityLabel={t('welcomeContinue')} />
           {invite ? (
             <ConversionInvite moment="unit-complete" sampleAvailable={false}
               onLearnMore={() => {

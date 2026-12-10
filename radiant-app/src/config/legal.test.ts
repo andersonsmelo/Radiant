@@ -1,4 +1,4 @@
-import { LEGAL_LINKS } from './legal';
+import { legalLinksFor, LEGAL_LINKS } from './legal';
 
 describe('LEGAL_LINKS', () => {
   it('keeps the approved public HTTPS destinations', () => {
@@ -13,6 +13,14 @@ describe('LEGAL_LINKS', () => {
       expect(new URL(link.href).protocol).toBe('https:');
     }
   });
+});
+
+test('en-US usa os destinos vigentes da B3 com rótulos e dicas em inglês', () => {
+  const links = legalLinksFor('en-US');
+  expect(links.privacy.href).toBe(LEGAL_LINKS.privacy.href);
+  expect(links.support.href).toBe(LEGAL_LINKS.support.href);
+  expect(links.terms.href).toBe(LEGAL_LINKS.terms.href);
+  expect(links.support.label).toBe('Support Center');
 });
 
 describe('LEGAL_LINKS.terms', () => {
