@@ -1,0 +1,17 @@
+Radiant
+Back to Settings
+image-credits-title | Image Credits
+Image Credits
+Radiograph 1
+Portrait grayscale chest radiograph. The upper corners show Dx on the viewer’s left and Sin on the right.
+Author: Mikael Häggström
+License: CC0 1.0
+Modification: Reduced in size.
+Open source page for radiograph 1
+Open license for radiograph 1
+Radiograph 2
+Portrait grayscale chest radiograph with no visible text markers.
+Open source page for radiograph 2
+Open license for radiograph 2
+Radiograph 3
+3:08 PM

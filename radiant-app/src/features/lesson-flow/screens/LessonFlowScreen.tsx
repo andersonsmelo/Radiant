@@ -12,6 +12,7 @@ import { useLearningActivity } from '../hooks/useLearningActivity';
 import { ActivityInteractionRenderer } from '../renderers/ActivityRendererRegistry';
 import { statementStem } from '../renderers/TrueFalseStepRenderer';
 import { resolveRtgImage } from '../../student-checkpoints/batches/rtgImages';
+import { localizeImageResolver } from '../../student-checkpoints/batches/rtgImageAlt';
 import type { LessonBlock } from '../../../types/lessonFlow';
 import type { LearningActivityV2, LearningInteractionV2 } from '../../../types/learningActivity';
 import { feedbackColors, galaxyColors } from '../../../ui/theme';
@@ -174,6 +175,7 @@ export default function LessonFlowScreen(props: LessonFlowScreenProps) {
 function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId, onRetry }: LessonFlowScreenProps & { onRetry: () => void }) {
     const t = useCopy();
     const heartLocale = useLocale();
+    const resolveImage = useMemo(() => localizeImageResolver(resolveRtgImage, heartLocale), [heartLocale]);
     const [block, setBlock] = useState<LessonBlock | null>(null);
     const [activity, setActivity] = useState<LearningActivityV2 | null>(null);
     const [loading, setLoading] = useState(true);
@@ -951,7 +953,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                                 onLayout={event => { answerLayout.current = event.nativeEvent.layout; }}>
                                 <ActivityInteractionRenderer
                                     interaction={currentInteraction}
-                                    resolveImageSource={resolveRtgImage}
+                                    resolveImageSource={resolveImage}
                                     value={player.value}
                                     confirmationLabel={confirmationLabel}
                                     submitted={player.showingFeedback}

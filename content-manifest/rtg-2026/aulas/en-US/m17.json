@@ -160,7 +160,7 @@
               "alvo": "Pedido impresso"
             },
             {
-              "label": "Screen record",
+              "label": "On-screen record",
               "x": 0.8581,
               "y": 0.3293,
               "where": "top right, the blue display mounted on a stand",
@@ -807,7 +807,7 @@
       "id": "m17-03",
       "code": "M17.03",
       "title": "Moving from Stretcher to Table",
-      "objective": "Today you will learn to order a team transfer while checking wheels, lines, and IV access.",
+      "objective": "Today you will learn to put the steps of a team transfer in order while checking wheels, lines, and IV access.",
       "competency": "Sequence a team patient transfer while protecting wheels, catheters, drains, and IV access without moving the patient alone.",
       "minutes": 6,
       "scene": {
@@ -829,7 +829,7 @@
       },
       "concept": {
         "title": "Transfers are teamwork",
-        "body": "Moving a patient from stretcher to table is a team effort: the facility defines the method and how many staff are needed. In the order taught here: explain what will happen and agree on the count, lock the stretcher wheels, verify with the team that IV lines and catheters are secure and clear, slide together on the cue, and check the patient's comfort afterward. When used, a transfer board bridges the gap between stretcher and table.",
+        "body": "Moving a patient from stretcher to table is a team effort: the facility defines the method and how many staff are needed. In the order taught here: explain what will happen and agree on the count, lock the stretcher wheels, verify with the team that IV lines and catheters are secure and clear, slide together on the count, and check the patient's comfort afterward. When used, a transfer board bridges the gap between stretcher and table.",
         "keyPoints": [
           "Never alone: the team moves the patient together.",
           "Wheels locked and lines secure before the slide."
@@ -876,13 +876,13 @@
           "role": "practice",
           "prompt": "Put the stretcher-to-table transfer steps in the order taught in this lesson.",
           "items": [
-            "Explain what will happen to the patient and agree on the cue with the team",
+            "Explain what will happen to the patient and agree on the count with the team",
             "Lock the stretcher wheels",
             "Check with the team that IV lines and catheters are secure and clear",
-            "Slide the patient together on the agreed cue",
+            "Slide the patient together on the agreed count",
             "Position the patient on the table and check their comfort"
           ],
-          "feedbackCorrect": "You got the sequence: explain and agree on the cue, lock wheels, check lines, slide together, and check comfort.",
+          "feedbackCorrect": "You got the sequence: explain and agree on the count, lock wheels, check lines, slide together, and check comfort.",
           "feedbackIncorrect": "Review the sequence: the slide happens only after explaining, locking wheels, and checking lines.",
           "help": "The slide can only happen once everything else is ready.",
           "sourceIds": [
@@ -1014,7 +1014,7 @@
       ],
       "closing": {
         "title": "You know the transfer sequence",
-        "body": "Now you order a team transfer, lock the wheels, check lines with the team before sliding, and call a pause whenever staff or equipment are not ready.",
+        "body": "Now you sequence a team transfer, lock the wheels, check lines with the team before sliding, and call a pause whenever staff or equipment are not ready.",
         "line": {
           "speaker": "lia",
           "text": "Rushing is not part of any step in a patient transfer."
@@ -1096,14 +1096,14 @@
                 "feedback": "That is the final step, not the first."
               },
               {
-                "label": "Explain what will happen and agree on the cue",
+                "label": "Explain what will happen and agree on the count",
                 "correct": true,
                 "feedback": "First the patient and team agree on what will happen and when."
               },
               {
                 "label": "Lock the wheels and check lines with the team",
                 "correct": false,
-                "feedback": "That comes after explaining and agreeing on the cue."
+                "feedback": "That comes after explaining and agreeing on the count."
               }
             ],
             "sourceIds": [
@@ -1412,7 +1412,7 @@
             {
               "label": "Only if there is visible dirt or smudges on the keys",
               "correct": false,
-              "feedback": "Contamination is rarely visible, and cleaning does not depend on seeing dirt."
+              "feedback": "Contamination is not always visible, and cleaning does not depend on seeing dirt."
             }
           ],
           "sourceIds": [
@@ -1782,7 +1782,7 @@
             }
           ],
           "feedbackCorrect": "You stayed within the student's role: recognize the sign, keep the patient in sight, and call the team.",
-          "feedbackIncorrect": "Reread the concept: you recognize, pause, and call, while assessment and clinical decisions stay with the team.",
+          "feedbackIncorrect": "Reread the concept: you recognize, stop, and call, while assessment and clinical decisions stay with the team.",
           "help": "Separate what helps the team respond from what is a clinical decision.",
           "sourceIds": [
             "ott-emergencia-radiologia-2011"
@@ -1945,10 +1945,10 @@
       },
       "concept": {
         "title": "Five habits, one mindset",
-        "body": "A safe shift combines everything from this unit. Once the room is scanned and cleared within your role, the patient arrives: verify who they are, transfer them to the table as a team, and monitor closely for warning signs. Between one patient and the next, clean contact surfaces according to facility protocol. At any point, if something does not match or a warning sign appears, the mindset is the same: recognize, pause, and call. Clinical decisions belong to the team.",
+        "body": "A safe shift combines everything from this unit. Once the room is scanned and cleared within your role, the patient arrives: verify who they are, transfer them to the table as a team, and monitor closely for warning signs. Between one patient and the next, clean contact surfaces according to facility protocol. At any point, if something does not match or a warning sign appears, the mindset is the same: recognize, stop, and call. Clinical decisions belong to the team.",
         "keyPoints": [
           "Scan the room, verify ID, transfer as a team, monitor, clean.",
-          "Recognize, pause, and call at every stage."
+          "Recognize, stop, and call at every stage."
         ]
       },
       "interactions": [
@@ -2160,7 +2160,7 @@
       ],
       "closing": {
         "title": "You bring every habit into one shift",
-        "body": "Now you scan the room, verify identity, transfer patients as a team, monitor closely, clean between patients, and recognize, pause, and call at any warning sign.",
+        "body": "Now you scan the room, verify identity, transfer patients as a team, monitor closely, clean between patients, and recognize, stop, and call at any warning sign.",
         "line": {
           "speaker": "lia",
           "text": "A safe shift is built out of small pauses at the right moments."

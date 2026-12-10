@@ -7,10 +7,10 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m11",
   "contentVersion": "rtg-2026-m11-v1",
   "locale": "en-US",
-  "materialSha256": "60b8b7a42759680ecac8b050ab29e6adc7a2582a12470559dc33b8fdf61bfccf",
+  "materialSha256": "bbc941d1fbe8af9ef143dbac0fc1fbb8b3d771bb004ada3a0c858110ab43c108",
   "presentation": {
     "title": "MRI Foundations",
-    "description": "Learn MRI safety before entering the scanner room. Explore magnetic fields, radiofrequency, signal, relaxation, weighting, coils, and artifacts. Pause and ask the team for help when needed.",
+    "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
@@ -260,7 +260,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "help": "Pick which field is steady, which varies, and which delivers a pulse.",
         "feedback": {
           "correct": "The main magnet creates the magnetization. RF perturbs it and receives the signal. The gradients tell us where the signal comes from.",
-          "incorrect": "Think again about who holds the field steady, who varies it with position, and who transmits and receives."
+          "incorrect": "Think again about which component holds the field steady, which varies it with position, and which transmits and receives."
         },
         "prompt": "Match each scanner component to its job, as taught in this lesson.",
         "pairs": {
@@ -903,8 +903,8 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
           },
           "option:rtg-2026:m11:aula-05:i5:c": {
-            "label": "Write 'artifact' in your notes and move on to the next series",
-            "explanation": "Writing it down and moving on treats a possible sign of metal in the field as a detail. Review what this mark suggests."
+            "label": "Write \"artifact\" in your notes and move on to the next series",
+            "explanation": "Writing it down and moving on treats a possible sign of metal in the field as a minor detail. Review what this mark suggests."
           },
           "option:rtg-2026:m11:aula-05:i5:d": {
             "label": "Go into the room and ask if the patient lied on their form",
@@ -949,7 +949,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m11:aula-06:conceito": {
         "kind": "presentation",
         "title": "Five Checks Before a Scan",
-        "body": "Check what's in front of you against what's planned, and stop when something doesn't match. Start with the patient's identity and exam order. Check that the team reviewed today's safety screening. Check that the patient has removed their belongings and is dressed for the scan. For positioning, check the coil, pads, hearing protection, and that the call button is within reach. Finally, check the planned series against the protocol. At each step you can say 'it matches,' 'it doesn't match,' or 'I'm not sure.' For the last two, stop, describe what you saw, and ask for help. Leave implant clearance, parameter changes, and record corrections to the team.",
+        "body": "Check what's in front of you against what's planned, and stop when something doesn't match. Start with the patient's identity and exam order. Check that the team reviewed today's safety screening. Check that the patient has removed their belongings and is dressed for the scan. For positioning, check the coil, pads, hearing protection, and that the call button is within reach. Finally, check the planned series against the protocol. At each step you can say \"it matches,\" \"it doesn't match,\" or \"I'm not sure.\" For the last two, stop, describe what you saw, and ask for help. Leave implant clearance, parameter changes, and record corrections to the team.",
         "keyPoints": [
           "Screen the patient again today. A previous scan doesn't clear them for this one.",
           "If something doesn't match or you're unsure, stop, describe it, and ask for help."
@@ -1009,7 +1009,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you tell the technologist before the table moves in?",
-        "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered 'no' to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
+        "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
         "options": {
           "option:rtg-2026:m11:aula-06:i3:a": {
             "label": "That you need to check his identity one more time",
@@ -1038,7 +1038,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do right away?",
-        "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, 'Last month they put a little device in my chest to watch my heart. It's so small you can't see it.' Today's form says 'no' to devices. The table is still outside the bore, and the technologist is at the door.",
+        "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the technologist is at the door.",
         "options": {
           "option:rtg-2026:m11:aula-06:i4:a": {
             "label": "Ask them to hold the table and tell the technologist what he said",
@@ -1053,7 +1053,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Looking up and judging compatibility yourself amounts to clearing the implant. That's the team's responsibility."
           },
           "option:rtg-2026:m11:aula-06:i4:d": {
-            "label": "Add a 'yes' to the form yourself and let the exam start",
+            "label": "Add a \"yes\" to the form yourself and let the exam start",
             "explanation": "Changing the record on your own and moving on hides the mismatch and leaves the risk unresolved. Stop until the team knows and can evaluate it."
           }
         }
@@ -1067,14 +1067,14 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when you notice this?",
-        "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says 'left knee.' The technologist is arranging pads beside the table.",
+        "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The technologist is arranging pads beside the table.",
         "options": {
           "option:rtg-2026:m11:aula-06:i5:a": {
             "label": "Move the knee coil yourself without interrupting anyone",
             "explanation": "Repositioning the coil yourself takes the side check away from the technologist. Think about who needs to hear about the mismatch."
           },
           "option:rtg-2026:m11:aula-06:i5:b": {
-            "label": "Switch the series to 'right knee' to match the coil",
+            "label": "Switch the series to \"right knee\" to match the coil",
             "explanation": "Changing the series to match the setup error leads to an exam of the wrong side. Check the order again."
           },
           "option:rtg-2026:m11:aula-06:i5:c": {
@@ -1212,7 +1212,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m11:aula-05:c1:a": "Motion ghosting from a hand tremor",
         "option:rtg-2026:m11:aula-05:c1:b": "Wraparound from anatomy outside the field of view",
         "option:rtg-2026:m11:aula-05:c1:c": "Metal distortion from a forgotten ring",
-        "option:rtg-2026:m11:aula-05:c1:d": "Signal loss from a coil far from the wrist"
+        "option:rtg-2026:m11:aula-05:c1:d": "Weak signal from a coil far from the wrist"
       },
       "feedback": {
         "correct": "Anatomy outside the field of view reappears on the opposite side. Increasing the field of view as specified by the protocol eliminates this mark.",
@@ -1233,7 +1233,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m11:aula-06:c1": {
-      "prompt": "In a simulated head scan, the identity and screening check out. During positioning, the patient asks if a medication patch on her shoulder 'will get in the way.' The form doesn't mention a patch. What do you do?",
+      "prompt": "In a simulated head scan, the identity and screening check out. During positioning, the patient asks if a medication patch on her shoulder \"will get in the way.\" The form doesn't mention a patch. What do you do?",
       "options": {
         "option:rtg-2026:m11:aula-06:c1:a": "Pause preparation and tell the team responsible for the exam",
         "option:rtg-2026:m11:aula-06:c1:b": "Remove the patch yourself and keep positioning the patient",
@@ -1421,7 +1421,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In a simulation, a maintenance technician arrives at the Zone IV door with a toolbox and says they're 'used to working around magnets.' There is no patient in the room. What do you do?",
+        "prompt": "In a simulation, a maintenance technician arrives at the Zone IV door with a toolbox and says they're \"used to working around magnets.\" There is no patient in the room. What do you do?",
         "options": {
           "option:rtg-2026:m11:aula-06:rt:a": "Let them in because there is no patient in the room",
           "option:rtg-2026:m11:aula-06:rt:b": "Pause entry and call the team responsible",

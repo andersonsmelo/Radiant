@@ -4,7 +4,7 @@
     "id": "m12",
     "code": "M12",
     "title": "Mammography and Bone Densitometry",
-    "summary": "Explore breast anatomy, patient communication, mammography equipment, CC and MLO coverage, documentation, and bone densitometry basics. Learn when to call the team and leave diagnosis to the physician."
+    "summary": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting."
   },
   "sources": [
     {
@@ -666,7 +666,7 @@
             {
               "label": "You can use it if you apply more compression",
               "correct": false,
-              "feedback": "More compression doesn't do the grid's job. Scattered radiation would still reach the detector."
+              "feedback": "More compression doesn't do the grid's job. Scatter radiation would still reach the detector."
             },
             {
               "label": "You can use it if the detector is digital",
@@ -814,9 +814,9 @@
               "feedback": "The abdomen lies below the inframammary fold, outside the breast."
             },
             {
-              "label": "The region between the shoulder blades",
+              "label": "The region between the scapulae",
               "correct": false,
-              "feedback": "The shoulder blades are in the back. Review which direction the gland extends."
+              "feedback": "The scapulae are in the back. Review which direction the gland extends."
             }
           ],
           "help": "Review the first lesson. Beyond the quadrants and central area, which way does the gland extend?",
@@ -1074,7 +1074,7 @@
                 "feedback": "Those are the MLO landmarks taught here. Use the list to check each one."
               },
               {
-                "label": "Collarbone, shoulder, elbow, wrist, and fingers",
+                "label": "Clavicle, shoulder, elbow, wrist, and fingers",
                 "correct": false,
                 "feedback": "Those are upper-limb landmarks. Review which landmarks show breast coverage."
               },
@@ -1225,7 +1225,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, you finish Ms. Celia's four views. One image has an area you can't explain. She sees you looking at it and asks, 'Did something show up? You can tell me. I can handle it.'",
+          "context": "In the simulation, you finish Ms. Celia's four views. One image has an area you can't explain. She sees you looking at it and asks, \"Did something show up? You can tell me. I can handle it.\"",
           "prompt": "Which response stays within your role?",
           "options": [
             {
@@ -1796,7 +1796,7 @@
             {
               "label": "Keep it to yourself and stay on schedule",
               "correct": false,
-              "feedback": "If you keep it to yourself, the person interpreting the exam won't know. Review what follows the image."
+              "feedback": "If you keep it to yourself, the person interpreting the exam won't know. Review what should accompany the image."
             },
             {
               "label": "Explain what the image shows to the patient",
@@ -1877,7 +1877,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulated DXA room, Mr. Raul has hip pain and can't keep his foot turned inward in the support. After two tries with breaks, his leg still turns outward. Duda suggests securing his foot more tightly so the scan 'comes out right.'",
+          "context": "In the simulated DXA room, Mr. Raul has hip pain and can't keep his foot turned inward in the support. After two tries with breaks, his leg still turns outward. Duda suggests securing his foot more tightly so the scan \"comes out right.\"",
           "prompt": "How do you respond to Duda's suggestion?",
           "options": [
             {
@@ -2014,7 +2014,7 @@
       ],
       "recovery": {
         "guided": {
-          "hook": "Finish the sentence: Mammography aims to show all breast tissue. DXA aims to measure the same...",
+          "hook": "Finish the sentence: Mammography aims to show all breast tissue. DXA aims to always measure in the same...",
           "item": {
             "prompt": "Which of these checks belongs to DXA?",
             "options": [

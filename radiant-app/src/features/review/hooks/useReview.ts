@@ -8,6 +8,7 @@ import { SyncQueueService } from '../../sync/SyncQueueService';
 import { OnboardingService } from '../../onboarding/OnboardingService';
 import { ItemReviewService, type ReviewItem } from '../../spaced-repetition/services/ItemReviewService';
 import type { ReviewAnswerFeedback } from '../components/ReviewCard';
+import { activeCopy } from '../../../localization/activeLocale';
 
 export type { ReviewItem } from '../../spaced-repetition/services/ItemReviewService';
 
@@ -67,7 +68,7 @@ export function useReview(options: UseReviewOptions = {}) {
             setState('start');
         } catch (error) {
             console.error('Error loading reviews:', error);
-            setPersistenceError('Não foi possível carregar sua revisão. Tente novamente.');
+            setPersistenceError(activeCopy()('reviewLoadFailure'));
             setState('start');
         }
     }, [options.resumeCursorId]);
@@ -147,7 +148,7 @@ export function useReview(options: UseReviewOptions = {}) {
                 setState('finished');
             }
         } catch {
-            setPersistenceError('Não foi possível salvar esta revisão. Tente novamente.');
+            setPersistenceError(activeCopy()('reviewSaveFailure'));
         } finally { busy.current = false; }
     }, [queue, currentIndex, recordLegacyLesson]);
 
@@ -177,7 +178,7 @@ export function useReview(options: UseReviewOptions = {}) {
                 } catch { /* Crédito best-effort; journal permanece confirmado. */ }
             }
             TelemetryService.track('review_item', { lessonId: item.lessonId, correct: committed.correct });
-        } catch { setPersistenceError('Não foi possível salvar esta revisão. Tente novamente.'); }
+        } catch { setPersistenceError(activeCopy()('reviewSaveFailure')); }
         finally { busy.current = false; setSaving(false); }
     }, [queue, currentIndex, answerFeedback, recordLegacyLesson]);
 
@@ -193,7 +194,7 @@ export function useReview(options: UseReviewOptions = {}) {
                 TelemetryService.track('review_complete', { itemsCount: queue.length, durationMs: TelemetryService.stopTimer('review') });
                 setState('finished');
             }
-        } catch { setPersistenceError('Não foi possível concluir esta revisão. Tente novamente.'); }
+        } catch { setPersistenceError(activeCopy()('reviewFinishFailure')); }
         finally { busy.current = false; setSaving(false); }
     }, [answerFeedback, currentIndex, queue.length]);
 

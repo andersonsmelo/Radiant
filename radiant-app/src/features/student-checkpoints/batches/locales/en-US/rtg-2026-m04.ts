@@ -7,14 +7,14 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m04",
   "contentVersion": "rtg-2026-m04-v1",
   "locale": "en-US",
-  "materialSha256": "239d150ba28675557bb6eb359628b0fef98078cb20bec2091d4774c1688cd197",
+  "materialSha256": "499fc5340ac5d954556eb57cf1bd5a0d94c6d51a88cb4726a0e9c0592109a6b3",
   "presentation": {
-    "title": "Radiation, Interactions, and Protection",
-    "description": "Follow x-rays from the tube to the detector. Learn how radiation interacts with matter and affects the body, then practice applying radiation protection principles and deciding when to pause and call the team.",
-    "unitTitle": "Radiation, Interactions, and Protection",
+    "title": "Radiation, Interaction, and Protection",
+    "description": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team.",
+    "unitTitle": "Radiation, Interaction, and Protection",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Radiation, Interactions, and Protection."
+      "description": "You completed the unit Radiation, Interaction, and Protection."
     }
   },
   "activities": {
@@ -41,7 +41,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m04:aula-01:conceito": {
         "kind": "presentation",
         "title": "From Filament to Detector",
-        "body": "In an x-ray tube, a heated filament at the cathode releases electrons. High voltage accelerates them toward the anode, where they strike a target usually made of tungsten. As the electrons slow down, they produce x-rays. Most of their energy becomes heat. The beam travels through the body, and the detector records what makes it through. In an indirect flat-panel detector, x-rays become light, then the light becomes electrical charge. The detector reads that charge pixel by pixel. This diagram shows the general sequence for x-ray imaging.",
+        "body": "In an x-ray tube, a heated filament at the cathode releases electrons. High voltage accelerates them toward the anode, where they strike a target usually made of tungsten. As the electrons slow down, they produce x-rays. Most of their energy becomes heat. The beam travels through the body, and the detector records what makes it through. In an indirect flat-panel detector, x-rays become light, and then the light becomes electrical charge. The detector reads that charge pixel by pixel. This diagram shows the general sequence for x-ray imaging.",
         "keyPoints": [
           "The filament releases electrons. High voltage accelerates them. X-rays form at the target.",
           "Less than 1% of the electrons' energy becomes x-rays. The rest becomes heat.",
@@ -67,7 +67,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Exactly. X-rays are higher-energy electromagnetic radiation, so they can pass through most objects, including the body."
           },
           "option:rtg-2026:m04:aula-01:i1:c": {
-            "label": "They need a material to travel through",
+            "label": "They need a medium to travel through",
             "explanation": "Electromagnetic waves can travel through a vacuum. Think about what changes from one end of the spectrum to the other."
           },
           "option:rtg-2026:m04:aula-01:i1:d": {
@@ -87,7 +87,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Put the steps of x-ray production inside the tube in order.",
         "items": {
           "item:rtg-2026:m04:aula-01:i2:4": "The electrons slow down at the target",
-          "item:rtg-2026:m04:aula-01:i2:1": "Heat the filament in the cathode",
+          "item:rtg-2026:m04:aula-01:i2:1": "The filament in the cathode is heated",
           "item:rtg-2026:m04:aula-01:i2:3": "High voltage accelerates the electrons toward the anode",
           "item:rtg-2026:m04:aula-01:i2:5": "The interaction produces x-rays and a lot of heat",
           "item:rtg-2026:m04:aula-01:i2:2": "The filament releases electrons"
@@ -481,7 +481,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Telling someone afterward can't prevent exposure. Scatter would reach Duda while the beam is on."
           },
           "option:rtg-2026:m04:aula-03:i4:b": {
-            "label": "Tell Caio to hold the exposure and call Duda out",
+            "label": "Tell Caio to hold the exposure and ask Duda to step out",
             "explanation": "Exactly. Speak up before the exposure. Only people who need to be there should stay in the room, and they need protection from scatter."
           },
           "option:rtg-2026:m04:aula-03:i4:c": {
@@ -560,11 +560,11 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m04:aula-04:conceito": {
         "kind": "presentation",
         "title": "Dose Thresholds and Probability",
-        "body": "Ionizing radiation can cause two types of effects. Tissue reactions, also called deterministic effects, occur above a dose threshold. Their severity increases with dose. Examples include skin burns and injury to the lens of the eye. Stochastic effects, including cancer and heritable effects, are described in terms of probability. For radiation protection, the model assumes no dose threshold. A higher dose raises the probability. Severity does not depend on dose. Even small doses are assumed to carry a small increase in risk. This describes populations. As a student, explain the general concept and refer questions about individual cases to the team.",
+        "body": "Ionizing radiation can cause two types of effects. Tissue reactions, also called deterministic effects, occur above a dose threshold. Their severity increases with dose. Examples include skin burns and injury to the lens of the eye. Stochastic effects, including cancer and hereditary effects, are described in terms of probability. For radiation protection, the model assumes no dose threshold. A higher dose raises the probability. Severity does not depend on dose. Even small doses are assumed to carry a small increase in risk. This describes populations, not what will happen to one individual. As a student, explain the general concept and refer questions about individual cases to the team.",
         "keyPoints": [
           "A tissue reaction has a threshold. Its severity increases with dose.",
           "For stochastic effects, the model assumes probability rises with dose, with no threshold.",
-          "Risk describes probability across a population."
+          "Risk describes probability across a population, not an individual prognosis."
         ]
       },
       "interaction:rtg-2026:m04:aula-04:i1": {
@@ -638,11 +638,11 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The guide describes a threshold and increasing severity. Look for those two clues."
           },
           "option:rtg-2026:m04:aula-04:i3:b": {
-            "label": "Heritable effect, because it passes to offspring",
-            "explanation": "Heritable effects are treated as stochastic. The radiation protection model assumes no threshold."
+            "label": "Hereditary effect, because it passes to offspring",
+            "explanation": "Hereditary effects are treated as stochastic. The radiation protection model assumes no threshold."
           },
           "option:rtg-2026:m04:aula-04:i3:c": {
-            "label": "Tissue reaction, with a threshold",
+            "label": "Tissue reaction, because of its threshold and severity",
             "explanation": "Exactly. A dose threshold and increasing severity are hallmarks of a tissue reaction."
           },
           "option:rtg-2026:m04:aula-04:i3:d": {
@@ -696,8 +696,8 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The case study links the effect to a high dose in one patch of skin. Think about the role of a dose threshold."
           },
           "option:rtg-2026:m04:aula-04:i5:b": {
-            "label": "Heritable effect, because it appeared days later",
-            "explanation": "Heritable means it can affect offspring. It says nothing about how long the effect takes to appear."
+            "label": "Hereditary effect, because it appeared days later",
+            "explanation": "Hereditary means it can affect offspring. It says nothing about how long the effect takes to appear."
           },
           "option:rtg-2026:m04:aula-04:i5:c": {
             "label": "No radiation effect, because there was no pain",
@@ -716,7 +716,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "You can explain the concept. Bring questions about what could happen to a particular patient to the team."
+              "text": "Explaining the concept is your role. Predicting any individual's future isn't anyone's role here."
             }
           ]
         }
@@ -745,9 +745,9 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m04:aula-05:conceito": {
         "kind": "presentation",
         "title": "Three Principles of Radiation Protection",
-        "body": "Radiation protection rests on three principles. Justification means an exposure should do more good than harm. Optimization means keeping doses as low as reasonably achievable while obtaining the information needed for the exam. Dose limits apply to occupational and public exposures. Patients' medical exposures follow justification and optimization. Accident prevention supports all three principles. Facility management provides resources and appoints a radiation safety officer. Staff follow procedures, wear their dosimeters, and report anything that increases risk. Depending on the facility, dosimeters are exchanged every one to three months.",
+        "body": "Radiation protection rests on three principles. Justification means an exposure should do more good than harm. Optimization means keeping doses as low as reasonably achievable while obtaining the information needed for the exam. Dose limits apply to occupational and public exposures, not to patients' medical exposures. Accident prevention supports all three principles. Facility management provides resources and appoints a radiation safety officer. Staff follow procedures, wear their dosimeters, and report anything that increases risk. Depending on the facility, dosimeters are exchanged every one to three months.",
         "keyPoints": [
-          "Patient exams require justification and optimization. Dose limits apply to workers and the public.",
+          "Dose limits do not apply to patients; justification and optimization do.",
           "Effective dose limits in ICRP 103 and IAEA GSR Part 3 are 20 mSv per year averaged over five years for workers, with a 50 mSv maximum in any one year. The public limit is 1 mSv per year.",
           "Facility management is accountable for radiation protection. Every staff member reports hazards."
         ]
@@ -836,16 +836,16 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and a technologist spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
         "options": {
           "option:rtg-2026:m04:aula-05:i4:a": {
-            "label": "Management provides resources and makes the appointment. The technologist reports the fault.",
+            "label": "Management provides resources and appoints the radiation safety officer. The technologist reports the fault.",
             "explanation": "Exactly. Management provides resources and appoints the radiation safety officer. Anyone who notices an increased risk should report it right away."
           },
           "option:rtg-2026:m04:aula-05:i4:b": {
-            "label": "The technologist provides resources and makes the appointment. The patient reports the fault.",
-            "explanation": "Management is responsible for resources and appointments. The staff member who spots the fault reports it."
+            "label": "The technologist provides resources and appoints the radiation safety officer. The patient reports the fault.",
+            "explanation": "Management is responsible for resources and for appointing the radiation safety officer. The staff member who spots the fault reports it."
           },
           "option:rtg-2026:m04:aula-05:i4:c": {
-            "label": "The patient provides resources. The student on shift makes the appointment and handles the fault.",
-            "explanation": "Facility management is accountable for the resources and appointments. Who noticed the fault?"
+            "label": "The patient provides resources. A student appoints the radiation safety officer and handles the fault.",
+            "explanation": "Facility management is accountable for resources and for appointing the radiation safety officer. Who noticed the fault?"
           },
           "option:rtg-2026:m04:aula-05:i4:d": {
             "label": "The radiation safety officer handles everything. Everyone else waits for instructions.",
@@ -865,7 +865,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "context": "During Mr. Jorge's simulated radiograph, his adult daughter wears protective apparel and helps him hold his position. Caio operates the equipment from the booth. Another person is in the waiting room.",
         "options": {
           "option:rtg-2026:m04:aula-05:i5:a": {
-            "label": "Mr. Jorge: medical. His daughter and Caio: occupational. The waiting person: public.",
+            "label": "Mr. Jorge: medical. His daughter and Caio: occupational. Person in the waiting room: public.",
             "explanation": "His daughter is volunteering to help the patient. Think about which category applies to her."
           },
           "option:rtg-2026:m04:aula-05:i5:b": {
@@ -873,11 +873,11 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The category depends on why each person is exposed."
           },
           "option:rtg-2026:m04:aula-05:i5:c": {
-            "label": "Mr. Jorge and his daughter: medical. Caio: occupational. The waiting person: public.",
+            "label": "Mr. Jorge and his daughter: medical. Caio: occupational. Person in the waiting room: public.",
             "explanation": "Exactly. The patient and the person volunteering to help him fall under medical exposure. Caio is working, and the person waiting is a member of the public."
           },
           "option:rtg-2026:m04:aula-05:i5:d": {
-            "label": "Mr. Jorge: medical. His daughter and the waiting person: public. Caio: occupational.",
+            "label": "Mr. Jorge: medical. His daughter and the person in the waiting room: public. Caio: occupational.",
             "explanation": "Close. The daughter volunteered to assist the patient, which places her exposure in the medical category."
           }
         }
@@ -885,7 +885,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m04:aula-05:fecho": {
         "kind": "presentation",
         "title": "Who Is Responsible?",
-        "body": "You can explain the three principles, identify who is subject to dose limits, and assign responsibility for resources, appointments, and reporting. You can also classify exposures as medical, occupational, or public.",
+        "body": "You can explain the three principles, identify who is subject to dose limits, and say who is responsible for resources, appointing a radiation safety officer, and reporting. You can also classify exposures as medical, occupational, or public.",
         "dialogue": {
           "lines": [
             {
@@ -918,7 +918,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m04:aula-06:conceito": {
         "kind": "presentation",
         "title": "Pause, Describe, and Call the Team",
-        "body": "Spot unsafe actions before exposure. Use time, distance, and shielding. Doubling the distance from a point source reduces dose to one-fourth. The simulated facility only allows a companion when essential. They must be a willing adult, informed of the risk, wearing protective apparel, and not pregnant. Avoid asking minors if someone else is available. Follow facility policy. Mechanical immobilizers are available. Outside intraoral dental radiography, nobody holds the image receptor by hand. Before exposing, confirm who stays, check their protection, and take a last look from the booth. When unsure, pause, describe what you see, and call the team.",
+        "body": "Spot unsafe actions before exposure. Use time, distance, and shielding. Doubling the distance from a point source reduces dose to one-fourth. A companion stays in the room only when essential. They must be a willing adult, informed of the risk, wearing protective apparel, and not pregnant. Avoid asking minors if someone else is available. Follow facility policy. Mechanical immobilizers are available. Outside intraoral dental radiography, nobody holds the image receptor by hand. Before exposing, confirm who stays, check their protection, and take a last look from the booth. When unsure, pause, describe what you see, and call the team.",
         "keyPoints": [
           "Use time, distance, and shielding.",
           "A companion stays only when essential. They must be a willing, informed adult with protection who isn't pregnant.",
@@ -1010,7 +1010,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m04:aula-06:i4:a": {
             "label": "Let the mother hold the child because it will be quick",
-            "explanation": "A short exposure doesn't change the facility's restrictions on who can help hold the child. The team still has to decide."
+            "explanation": "A short exposure doesn't change the rule. Someone helping to hold the child must not be pregnant, and the team still has to decide."
           },
           "option:rtg-2026:m04:aula-06:i4:b": {
             "label": "Hold the child yourself without telling anyone",
@@ -1039,7 +1039,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m04:aula-06:i5:a": {
             "label": "Wait and mention it afterward to avoid a delay",
-            "explanation": "Speaking up after the exposure comes too late to protect the person at the beam."
+            "explanation": "Speaking up after the exposure comes too late to protect the person in the beam."
           },
           "option:rtg-2026:m04:aula-06:i5:b": {
             "label": "Tell the technologist immediately what you saw",
@@ -1180,10 +1180,10 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m04:aula-05:c1:a": "The same 20 mSv limit that applies to a worker",
         "option:rtg-2026:m04:aula-05:c1:b": "The same 1 mSv limit that applies to the public",
         "option:rtg-2026:m04:aula-05:c1:c": "A limit the technologist sets for each exam",
-        "option:rtg-2026:m04:aula-05:c1:d": "Apply justification and optimization"
+        "option:rtg-2026:m04:aula-05:c1:d": "No dose limit: justification and optimization apply"
       },
       "feedback": {
-        "correct": "Exactly. Patient medical exposures must be justified and optimized.",
+        "correct": "Exactly. Dose limits do not apply to patients' medical exposures. Exams must be justified and optimized.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1196,7 +1196,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m04:aula-05:c2:d": "Ask a colleague to wear her dosimeter"
       },
       "feedback": {
-        "correct": "Exactly. In this scenario, notifying management enables a review of working conditions to protect the embryo or fetus.",
+        "correct": "Exactly. Notifying management is not grounds for removal from work. It lets the facility review and adapt working conditions to protect the embryo or fetus.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1323,7 +1323,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m04:aula-04:rg:a": "Stochastic effect",
           "option:rtg-2026:m04:aula-04:rg:b": "Photoelectric effect",
           "option:rtg-2026:m04:aula-04:rg:c": "Tissue reaction",
-          "option:rtg-2026:m04:aula-04:rg:d": "Heritable effect"
+          "option:rtg-2026:m04:aula-04:rg:d": "Hereditary effect"
         },
         "feedback": {
           "correct": "Exactly. A tissue reaction is also called a deterministic effect.",

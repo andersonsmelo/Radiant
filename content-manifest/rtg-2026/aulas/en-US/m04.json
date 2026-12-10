@@ -3,8 +3,8 @@
   "unit": {
     "id": "m04",
     "code": "M04",
-    "title": "Radiation, Interactions, and Protection",
-    "summary": "Follow x-rays from the tube to the detector. Learn how radiation interacts with matter and affects the body, then practice applying radiation protection principles and deciding when to pause and call the team."
+    "title": "Radiation, Interaction, and Protection",
+    "summary": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team."
   },
   "sources": [
     {
@@ -188,7 +188,7 @@
       },
       "concept": {
         "title": "From Filament to Detector",
-        "body": "In an x-ray tube, a heated filament at the cathode releases electrons. High voltage accelerates them toward the anode, where they strike a target usually made of tungsten. As the electrons slow down, they produce x-rays. Most of their energy becomes heat. The beam travels through the body, and the detector records what makes it through. In an indirect flat-panel detector, x-rays become light, then the light becomes electrical charge. The detector reads that charge pixel by pixel. This diagram shows the general sequence for x-ray imaging.",
+        "body": "In an x-ray tube, a heated filament at the cathode releases electrons. High voltage accelerates them toward the anode, where they strike a target usually made of tungsten. As the electrons slow down, they produce x-rays. Most of their energy becomes heat. The beam travels through the body, and the detector records what makes it through. In an indirect flat-panel detector, x-rays become light, and then the light becomes electrical charge. The detector reads that charge pixel by pixel. This diagram shows the general sequence for x-ray imaging.",
         "keyPoints": [
           "The filament releases electrons. High voltage accelerates them. X-rays form at the target.",
           "Less than 1% of the electrons' energy becomes x-rays. The rest becomes heat.",
@@ -213,7 +213,7 @@
               "feedback": "Exactly. X-rays are higher-energy electromagnetic radiation, so they can pass through most objects, including the body."
             },
             {
-              "label": "They need a material to travel through",
+              "label": "They need a medium to travel through",
               "correct": false,
               "feedback": "Electromagnetic waves can travel through a vacuum. Think about what changes from one end of the spectrum to the other."
             },
@@ -234,7 +234,7 @@
           "role": "practice",
           "prompt": "Put the steps of x-ray production inside the tube in order.",
           "items": [
-            "Heat the filament in the cathode",
+            "The filament in the cathode is heated",
             "The filament releases electrons",
             "High voltage accelerates the electrons toward the anode",
             "The electrons slow down at the target",
@@ -926,7 +926,7 @@
               "feedback": "Telling someone afterward can't prevent exposure. Scatter would reach Duda while the beam is on."
             },
             {
-              "label": "Tell Caio to hold the exposure and call Duda out",
+              "label": "Tell Caio to hold the exposure and ask Duda to step out",
               "correct": true,
               "feedback": "Exactly. Speak up before the exposure. Only people who need to be there should stay in the room, and they need protection from scatter."
             },
@@ -1142,11 +1142,11 @@
       },
       "concept": {
         "title": "Dose Thresholds and Probability",
-        "body": "Ionizing radiation can cause two types of effects. Tissue reactions, also called deterministic effects, occur above a dose threshold. Their severity increases with dose. Examples include skin burns and injury to the lens of the eye. Stochastic effects, including cancer and heritable effects, are described in terms of probability. For radiation protection, the model assumes no dose threshold. A higher dose raises the probability. Severity does not depend on dose. Even small doses are assumed to carry a small increase in risk. This describes populations. As a student, explain the general concept and refer questions about individual cases to the team.",
+        "body": "Ionizing radiation can cause two types of effects. Tissue reactions, also called deterministic effects, occur above a dose threshold. Their severity increases with dose. Examples include skin burns and injury to the lens of the eye. Stochastic effects, including cancer and hereditary effects, are described in terms of probability. For radiation protection, the model assumes no dose threshold. A higher dose raises the probability. Severity does not depend on dose. Even small doses are assumed to carry a small increase in risk. This describes populations, not what will happen to one individual. As a student, explain the general concept and refer questions about individual cases to the team.",
         "keyPoints": [
           "A tissue reaction has a threshold. Its severity increases with dose.",
           "For stochastic effects, the model assumes probability rises with dose, with no threshold.",
-          "Risk describes probability across a population."
+          "Risk describes probability across a population, not an individual prognosis."
         ]
       },
       "interactions": [
@@ -1225,12 +1225,12 @@
               "feedback": "The guide describes a threshold and increasing severity. Look for those two clues."
             },
             {
-              "label": "Heritable effect, because it passes to offspring",
+              "label": "Hereditary effect, because it passes to offspring",
               "correct": false,
-              "feedback": "Heritable effects are treated as stochastic. The radiation protection model assumes no threshold."
+              "feedback": "Hereditary effects are treated as stochastic. The radiation protection model assumes no threshold."
             },
             {
-              "label": "Tissue reaction, with a threshold",
+              "label": "Tissue reaction, because of its threshold and severity",
               "correct": true,
               "feedback": "Exactly. A dose threshold and increasing severity are hallmarks of a tissue reaction."
             },
@@ -1293,9 +1293,9 @@
               "feedback": "The case study links the effect to a high dose in one patch of skin. Think about the role of a dose threshold."
             },
             {
-              "label": "Heritable effect, because it appeared days later",
+              "label": "Hereditary effect, because it appeared days later",
               "correct": false,
-              "feedback": "Heritable means it can affect offspring. It says nothing about how long the effect takes to appear."
+              "feedback": "Hereditary means it can affect offspring. It says nothing about how long the effect takes to appear."
             },
             {
               "label": "No radiation effect, because there was no pain",
@@ -1319,7 +1319,7 @@
         "body": "You can distinguish tissue reactions from stochastic effects and explain risk as a probability in populations. If someone asks about an individual case, listen to the concern and call the team.",
         "line": {
           "speaker": "lia",
-          "text": "You can explain the concept. Bring questions about what could happen to a particular patient to the team."
+          "text": "Explaining the concept is your role. Predicting any individual's future isn't anyone's role here."
         }
       },
       "checkpoint": [
@@ -1402,9 +1402,9 @@
                 "feedback": "Exactly. A tissue reaction is also called a deterministic effect."
               },
               {
-                "label": "Heritable effect",
+                "label": "Hereditary effect",
                 "correct": false,
-                "feedback": "Heritable effects fall in the stochastic category."
+                "feedback": "Hereditary effects fall in the stochastic category."
               }
             ],
             "sourceIds": [
@@ -1475,9 +1475,9 @@
       },
       "concept": {
         "title": "Three Principles of Radiation Protection",
-        "body": "Radiation protection rests on three principles. Justification means an exposure should do more good than harm. Optimization means keeping doses as low as reasonably achievable while obtaining the information needed for the exam. Dose limits apply to occupational and public exposures. Patients' medical exposures follow justification and optimization. Accident prevention supports all three principles. Facility management provides resources and appoints a radiation safety officer. Staff follow procedures, wear their dosimeters, and report anything that increases risk. Depending on the facility, dosimeters are exchanged every one to three months.",
+        "body": "Radiation protection rests on three principles. Justification means an exposure should do more good than harm. Optimization means keeping doses as low as reasonably achievable while obtaining the information needed for the exam. Dose limits apply to occupational and public exposures, not to patients' medical exposures. Accident prevention supports all three principles. Facility management provides resources and appoints a radiation safety officer. Staff follow procedures, wear their dosimeters, and report anything that increases risk. Depending on the facility, dosimeters are exchanged every one to three months.",
         "keyPoints": [
-          "Patient exams require justification and optimization. Dose limits apply to workers and the public.",
+          "Dose limits do not apply to patients; justification and optimization do.",
           "Effective dose limits in ICRP 103 and IAEA GSR Part 3 are 20 mSv per year averaged over five years for workers, with a 50 mSv maximum in any one year. The public limit is 1 mSv per year.",
           "Facility management is accountable for radiation protection. Every staff member reports hazards."
         ]
@@ -1573,19 +1573,19 @@
           "prompt": "Who is responsible for each issue under good radiation protection practice?",
           "options": [
             {
-              "label": "Management provides resources and makes the appointment. The technologist reports the fault.",
+              "label": "Management provides resources and appoints the radiation safety officer. The technologist reports the fault.",
               "correct": true,
               "feedback": "Exactly. Management provides resources and appoints the radiation safety officer. Anyone who notices an increased risk should report it right away."
             },
             {
-              "label": "The technologist provides resources and makes the appointment. The patient reports the fault.",
+              "label": "The technologist provides resources and appoints the radiation safety officer. The patient reports the fault.",
               "correct": false,
-              "feedback": "Management is responsible for resources and appointments. The staff member who spots the fault reports it."
+              "feedback": "Management is responsible for resources and for appointing the radiation safety officer. The staff member who spots the fault reports it."
             },
             {
-              "label": "The patient provides resources. The student on shift makes the appointment and handles the fault.",
+              "label": "The patient provides resources. A student appoints the radiation safety officer and handles the fault.",
               "correct": false,
-              "feedback": "Facility management is accountable for the resources and appointments. Who noticed the fault?"
+              "feedback": "Facility management is accountable for resources and for appointing the radiation safety officer. Who noticed the fault?"
             },
             {
               "label": "The radiation safety officer handles everything. Everyone else waits for instructions.",
@@ -1606,7 +1606,7 @@
           "prompt": "What type of exposure applies to each of the four people?",
           "options": [
             {
-              "label": "Mr. Jorge: medical. His daughter and Caio: occupational. The waiting person: public.",
+              "label": "Mr. Jorge: medical. His daughter and Caio: occupational. Person in the waiting room: public.",
               "correct": false,
               "feedback": "His daughter is volunteering to help the patient. Think about which category applies to her."
             },
@@ -1616,12 +1616,12 @@
               "feedback": "The category depends on why each person is exposed."
             },
             {
-              "label": "Mr. Jorge and his daughter: medical. Caio: occupational. The waiting person: public.",
+              "label": "Mr. Jorge and his daughter: medical. Caio: occupational. Person in the waiting room: public.",
               "correct": true,
               "feedback": "Exactly. The patient and the person volunteering to help him fall under medical exposure. Caio is working, and the person waiting is a member of the public."
             },
             {
-              "label": "Mr. Jorge: medical. His daughter and the waiting person: public. Caio: occupational.",
+              "label": "Mr. Jorge: medical. His daughter and the person in the waiting room: public. Caio: occupational.",
               "correct": false,
               "feedback": "Close. The daughter volunteered to assist the patient, which places her exposure in the medical category."
             }
@@ -1635,7 +1635,7 @@
       ],
       "closing": {
         "title": "Who Is Responsible?",
-        "body": "You can explain the three principles, identify who is subject to dose limits, and assign responsibility for resources, appointments, and reporting. You can also classify exposures as medical, occupational, or public.",
+        "body": "You can explain the three principles, identify who is subject to dose limits, and say who is responsible for resources, appointing a radiation safety officer, and reporting. You can also classify exposures as medical, occupational, or public.",
         "line": {
           "speaker": "caio",
           "text": "Put the badge back on the rack. If something seems off, bring it up with the team."
@@ -1648,7 +1648,7 @@
             {
               "label": "The same 20 mSv limit that applies to a worker",
               "correct": false,
-              "feedback": "The 20 mSv value in the model is the occupational limit averaged over five years."
+              "feedback": "The 20 mSv value is the occupational limit averaged over five years, not a patient limit."
             },
             {
               "label": "The same 1 mSv limit that applies to the public",
@@ -1661,9 +1661,9 @@
               "feedback": "The technologist doesn't set dose limits. Which principles apply to patient exams?"
             },
             {
-              "label": "Apply justification and optimization",
+              "label": "No dose limit: justification and optimization apply",
               "correct": true,
-              "feedback": "Exactly. Patient medical exposures must be justified and optimized."
+              "feedback": "Exactly. Dose limits do not apply to patients' medical exposures. Exams must be justified and optimized."
             }
           ],
           "sourceIds": [
@@ -1677,7 +1677,7 @@
             {
               "label": "Notify facility management",
               "correct": true,
-              "feedback": "Exactly. In this scenario, notifying management enables a review of working conditions to protect the embryo or fetus."
+              "feedback": "Exactly. Notifying management is not grounds for removal from work. It lets the facility review and adapt working conditions to protect the embryo or fetus."
             },
             {
               "label": "Stop wearing her dosimeter until delivery",
@@ -1795,7 +1795,7 @@
       },
       "concept": {
         "title": "Pause, Describe, and Call the Team",
-        "body": "Spot unsafe actions before exposure. Use time, distance, and shielding. Doubling the distance from a point source reduces dose to one-fourth. The simulated facility only allows a companion when essential. They must be a willing adult, informed of the risk, wearing protective apparel, and not pregnant. Avoid asking minors if someone else is available. Follow facility policy. Mechanical immobilizers are available. Outside intraoral dental radiography, nobody holds the image receptor by hand. Before exposing, confirm who stays, check their protection, and take a last look from the booth. When unsure, pause, describe what you see, and call the team.",
+        "body": "Spot unsafe actions before exposure. Use time, distance, and shielding. Doubling the distance from a point source reduces dose to one-fourth. A companion stays in the room only when essential. They must be a willing adult, informed of the risk, wearing protective apparel, and not pregnant. Avoid asking minors if someone else is available. Follow facility policy. Mechanical immobilizers are available. Outside intraoral dental radiography, nobody holds the image receptor by hand. Before exposing, confirm who stays, check their protection, and take a last look from the booth. When unsure, pause, describe what you see, and call the team.",
         "keyPoints": [
           "Use time, distance, and shielding.",
           "A companion stays only when essential. They must be a willing, informed adult with protection who isn't pregnant.",
@@ -1896,7 +1896,7 @@
             {
               "label": "Let the mother hold the child because it will be quick",
               "correct": false,
-              "feedback": "A short exposure doesn't change the facility's restrictions on who can help hold the child. The team still has to decide."
+              "feedback": "A short exposure doesn't change the rule. Someone helping to hold the child must not be pregnant, and the team still has to decide."
             },
             {
               "label": "Hold the child yourself without telling anyone",
@@ -1930,7 +1930,7 @@
             {
               "label": "Wait and mention it afterward to avoid a delay",
               "correct": false,
-              "feedback": "Speaking up after the exposure comes too late to protect the person at the beam."
+              "feedback": "Speaking up after the exposure comes too late to protect the person in the beam."
             },
             {
               "label": "Tell the technologist immediately what you saw",
@@ -2008,7 +2008,7 @@
             {
               "label": "Hold the image receptor by hand",
               "correct": false,
-              "feedback": "In this exercise, he can comfort the child. Holding the image receptor by hand is prohibited."
+              "feedback": "Holding the image receptor by hand is prohibited. His role is to comfort the child, not hold the receptor."
             },
             {
               "label": "Sign the exam record for the technologist",

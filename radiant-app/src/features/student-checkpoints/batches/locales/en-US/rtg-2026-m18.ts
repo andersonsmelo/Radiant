@@ -7,7 +7,7 @@ export const RTG_2026_M18_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m18",
   "contentVersion": "rtg-2026-m18-v1",
   "locale": "en-US",
-  "materialSha256": "342ba46e7be38db247f4c0c79aacc245956d7984638d3591483207bd0b030461",
+  "materialSha256": "c1a55dce0cd13357bbe29252cdfa8e3cc16e24ba9f75c2e07b228ea835067c81",
   "presentation": {
     "title": "Skeleton, Joints, and Surface Landmarks",
     "description": "The skeletal names positioning relies on: axial and appendicular groups, long bones, spine regions, joints, and trunk and pelvis landmarks, announcing before touching.",
@@ -550,7 +550,7 @@ export const RTG_2026_M18_EN_US: RtgUnitLocaleOverlay = {
         "title": "Where bones meet",
         "body": "In a fibrous joint, fibrous tissue joins the bones, as in skull sutures. In a cartilaginous joint, cartilage binds them, like the pubic symphysis and intervertebral discs. In a synovial joint, like the shoulder and elbow, movement is free: a capsule encloses a fluid-filled cavity, the synovial membrane lines the capsule and produces fluid, and cartilage covers the bone ends. Ligaments connect bone to bone; tendons connect muscle to bone. Flexion decreases the angle; extension increases it. Abduction moves away from the midline; adduction moves closer. Rotation turns around an axis.",
         "keyPoints": [
-          "Fibrous and cartilaginous move little or none; synovial moves freely.",
+          "Fibrous and cartilaginous joints move little or not at all; synovial joints move freely.",
           "Ligaments link bone to bone; tendons link muscle to bone.",
           "Flexion and extension change the angle; abduction and adduction change midline distance."
         ]
@@ -669,7 +669,7 @@ export const RTG_2026_M18_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Abduction moves a limb away from the midline, like raising an arm out to the side."
           },
           "statement:rtg-2026:m18:aula-04:i5:2": {
-            "text": "Bending the knee and narrowing the angle between thigh and leg is extension.",
+            "text": "Bending the knee and narrowing the angle between the thigh and lower leg is extension.",
             "explanation": "Bending decreases the angle, which is flexion; extension straightens and increases the angle."
           },
           "statement:rtg-2026:m18:aula-04:i5:3": {
@@ -974,7 +974,7 @@ export const RTG_2026_M18_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "That puts me much more at ease. You can go ahead, just take it slow."
               },
               "option:rtg-2026:m18:aula-06:i3:2b": {
-                "label": "No need to feel embarrassed, it's just a bone, and I'm almost done anyway here.",
+                "label": "No need to feel embarrassed, it's just a bone, and I'm almost done anyway.",
                 "reply": "Even so, I still feel uncomfortable. Keep talking me through it, I'm listening."
               },
               "option:rtg-2026:m18:aula-06:i3:2c": {
@@ -1020,7 +1020,7 @@ export const RTG_2026_M18_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Without the patient's agreement, touching does not happen."
           },
           "option:rtg-2026:m18:aula-06:i5:c": {
-            "label": "Keep pushing until he agrees to finish the task",
+            "label": "Keep pushing until he agrees, so you can finish the task",
             "explanation": "Pushing pressures the patient: a refusal must be respected."
           },
           "option:rtg-2026:m18:aula-06:i5:d": {

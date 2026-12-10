@@ -188,7 +188,7 @@
               "category": "Tarsals"
             },
             {
-              "label": "Midfoot shaft, numbered 1 through 5",
+              "label": "Long shaft in the middle of the foot, numbered 1 through 5",
               "category": "Metatarsals"
             },
             {
@@ -200,7 +200,7 @@
               "category": "Tarsals"
             },
             {
-              "label": "Long midfoot bone leading to the great toe",
+              "label": "Long bone in the middle of the foot leading to the great toe",
               "category": "Metatarsals"
             },
             {
@@ -208,9 +208,9 @@
               "category": "Phalanges"
             }
           ],
-          "feedbackCorrect": "You separated the hindfoot bones, midfoot bones, and toe bones cleanly.",
+          "feedbackCorrect": "You separated the bones at the back, in the middle, and at the tips of the foot.",
           "feedbackIncorrect": "For each bone, ask where it sits: at the back, in the middle of the foot, or in the toes.",
-          "help": "Midfoot bones are numbered 1 to 5; the tips of the foot are the toe bones.",
+          "help": "The metatarsals are numbered; the phalanges are the toe bones.",
           "sourceIds": [
             "openstax-ap2e-membro-inferior"
           ]
@@ -321,7 +321,7 @@
             {
               "label": "First metatarsal",
               "correct": false,
-              "feedback": "The first metatarsal is one of the five midfoot bones, not a tarsal."
+              "feedback": "The first metatarsal is one of the five bones in the middle of the foot, not a tarsal."
             },
             {
               "label": "Navicular",
@@ -358,7 +358,7 @@
               {
                 "label": "Cuneiforms",
                 "correct": false,
-                "feedback": "The three cuneiforms are tarsals, not the five numbered midfoot bones."
+                "feedback": "The three cuneiforms are tarsals, not the five numbered bones in the middle of the foot."
               },
               {
                 "label": "Metatarsals",
@@ -2190,7 +2190,7 @@
               {
                 "label": "The metatarsals and phalanges",
                 "correct": false,
-                "feedback": "Those are midfoot and toe bones and do not form the ankle."
+                "feedback": "Those bones sit in the middle and at the tips of the foot and do not form the ankle."
               }
             ],
             "sourceIds": [
