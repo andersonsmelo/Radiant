@@ -36,7 +36,7 @@ o dono confirma ou troca até a porta indicada.
 | # | Decisão | Recomendação | Trava |
 | --- | --- | --- | --- |
 | D1 | Público e promessa nos EUA: traduzir a trilha atual ou alinhar ao exame ARRT | **Decidido em 2026-11-29:** traduzir e adaptar a terminologia, sem prometer preparo para o ARRT e sem as marcas ARRT e ASRT | EUA-B2, EUA-B4 |
-| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | **Decidido em 2026-11-29:** outro nome nos EUA. O nome em si está aberto: a EUA-B2 entrega candidatos com checagem de colisão e o dono escolhe na P2. Até lá o nome é um texto localizável, nunca fixo no código | EUA-B4, EUA-A3 |
+| D2 | Marca: "RadiAnt" é um visualizador DICOM conhecido no mesmo setor | **Decidido em 2026-12-10: o nome nos EUA é `RadCadence`** (subtítulo "Radiology Study & Review"), escolhido pelo dono entre os candidatos da EUA-B2. Reconferido no mesmo dia: nenhum app de título igual na App Store dos EUA e `radcadence.com` sem registro. A busca completa de marcas no USPTO segue com o advogado de marcas; até o parecer, não se compra domínio nem se registra marca, e o nome no app continua sendo um parâmetro só, fácil de trocar | EUA-B4, EUA-A3 |
 | D3 | Quem vende nos EUA: pessoa física ou empresa | **Decidido em 2026-11-29:** pessoa física agora; a conversão para a empresa fica para depois do lançamento. Formulário W-8BEN e controlador pessoa física nos documentos | EUA-B3, EUA-B10 |
 | D4 | Revisão jurídica por advogado dos EUA para Política e Termos | Contratar revisão pontual. IA redige; não substitui advogado | Porta P3 |
 | D5 | Revisão do conteúdo por tecnólogo registrado nos EUA | Revisão por amostra (piloto m01 e mais 10%) antes do volume; hoje o conteúdo foi revisado só por IA | Porta P2 |
@@ -275,6 +275,9 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B10 | B | B4, B4b | **aceita** em 2026-12-04 (PR 120, rascunho): ficha de loja conferida contra o código (23 afirmações, 2 corrigidas), roteiros do App Store Connect (13 passos, 10 bloqueados por decisão) e do Play Console, seção dos EUA em dados e classificação |
 | EUA-A10p | A | A9 | **aceita como parcial** em 2026-12-10 (PR 122, rascunho, entregue em 2026-12-05): acabamento do inglês com guarda de grafia, cinco telas restantes percorridas, idioma pelo aparelho medido, arquivo StoreKit de teste dos EUA e seis capturas de loja em `docs/store/assets/en-US/`; falta a tela de planos com preço em dólar, que pede build Debug atual aberto pelo Xcode à mão |
 | EUA-B11p | B | B10 | **aceita** em 2026-12-10 (PR 123, rascunho, aberta pelo controlador; entregue em 2026-12-05): lista final de lançamento com a ordem de merge das PRs, plano de reversão em cinco camadas, guia de publicação das páginas legais, dez respostas de suporte e acompanhamento de duas semanas |
+| Merge | controlador | ordem do dono | **feito em 2026-12-10**: PRs 100 a 123 mescladas, a 100 na `main` em `594cb9b0` com a verificação automática verde antes e depois |
+| EUA-A11n | A | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` no app em inglês, idioma padrão e `CFBundleLocalizations` |
+| EUA-B11n | B | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` na ficha de loja, nos documentos legais, nos roteiros e nos pacotes |
 | Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
