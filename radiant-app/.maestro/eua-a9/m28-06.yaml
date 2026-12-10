@@ -1,0 +1,115 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: m28-06 em en-US até o resumo'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am28%3Aaula-06&nodeId=node%3Aactivity%3Artg-2026%3Am28%3Aaula-06'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: m28-06-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: m28-06-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: m28-06-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:a'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:a'
+- takeScreenshot: m28-06-03-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m28-06-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: m28-06-04-01-step
+# interaction i2 comparison
+- scrollUntilVisible:
+    element:
+      text: 'Image B\. Grayscale CT image on a black background, in landscape format\. Two large dark areas flank a bright central region, and there is a letter P in the lower left corner\. There are no other text markers\.'
+- tapOn: 'Image B\. Grayscale CT image on a black background, in landscape format\. Two large dark areas flank a bright central region, and there is a letter P in the lower left corner\. There are no other text markers\.'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: m28-06-05-01-step
+# interaction i3 conversation
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-At the chest level: the dark areas are the lungs\.'
+- tapOn:
+    id: 'conversation-option-At the chest level: the dark areas are the lungs\.'
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-In the pelvis, below the abdomen\.'
+- tapOn:
+    id: 'conversation-option-In the pelvis, below the abdomen\.'
+- takeScreenshot: m28-06-05-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m28-06-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: m28-06-06-01-step
+# interaction i4 hotspot
+- scrollUntilVisible:
+    element:
+      text: 'Select Spleen on the image'
+- tapOn: 'Select Spleen on the image'
+- takeScreenshot: m28-06-06-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m28-06-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: m28-06-07-01-step
+# interaction i5 ordering
+- scrollUntilVisible:
+    element:
+      text: 'Move Chest: lungs as large dark areas up'
+- tapOn: 'Move Chest: lungs as large dark areas up'
+- scrollUntilVisible:
+    element:
+      text: 'Move Upper abdomen: liver, stomach, and spleen up'
+- tapOn: 'Move Upper abdomen: liver, stomach, and spleen up'
+- scrollUntilVisible:
+    element:
+      text: 'Select this order'
+    direction: DOWN
+    centerElement: true
+- tapOn: 'Select this order'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: m28-06-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: m28-06-08-02-summary

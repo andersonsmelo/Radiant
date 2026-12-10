@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m19",
+    "code": "M19",
+    "title": "Electricity, X-Ray Tube, and Generator",
+    "summary": "Look inside the unit: where high voltage comes from, what the filament and anode do inside the x-ray tube, what the spectrum shows, and how to care for the tube."
+  },
+  "sources": [
+    {
+      "id": "openstax-cp-raios-x",
+      "title": "College Physics 2e, 30.4 X Rays: Atomic Origins and Applications",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference on x-ray tube, spectrum, and characteristic peaks; original wording, no text reproduction."
+    },
+    {
+      "id": "openstax-up2-transformadores",
+      "title": "University Physics Volume 2, 15.6 Transformers",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference on turns ratio and transformer voltage; original wording, no text reproduction."
+    },
+    {
+      "id": "wikipedia-x-ray-tube",
+      "title": "X-ray tube",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-ray_tube",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference on filament, rotating anode, and heat; used alongside institutional sources, no text reproduction."
+    },
+    {
+      "id": "wikipedia-retificador",
+      "title": "Rectifier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rectifier",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference on diode bridge, ripple, and smoothing; original wording, no text reproduction."
+    },
+    {
+      "id": "wikibooks-fonte-raios-x",
+      "title": "Basic Physics of Digital Radiography/The Source",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Source",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference on rotating anode, heat, kV, mA, filtration, rectification, and ripple; used alongside OpenStax and Wikipedia, no text reproduction."
+    },
+    {
+      "id": "wikipedia-emissao-termionica",
+      "title": "Thermionic emission",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thermionic_emission",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference: electron emission increases with filament temperature; original wording."
+    },
+    {
+      "id": "spellman-falhas-de-tubo",
+      "title": "AN-02: Common X-Ray Tube Failure Modes",
+      "publisher": "Spellman High Voltage Electronics",
+      "url": "https://www.spellmanhv.com/en/Technical-Resources/Application-Notes-X-Ray-Generators/AN-02",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Manufacturer technical note consulted on tube warm-up recommended based on idle time and on arcing; original wording."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m19-01",
+      "code": "M19.01",
+      "title": "From Line Power to Tube",
+      "objective": "Today you will learn to name the generator blocks and explain what each one does between line power and the x-ray tube.",
+      "competency": "Name the generator blocks and the role of each one.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching equipment lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the generator diagram and it looks like a subway map. Where does the power even enter?"
+          },
+          {
+            "speaker": "caio",
+            "text": "From the main line, just like a wall outlet. Everything else prepares that power for the tube."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Want to follow the wire, block by block?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From line power to x-ray tube",
+        "body": "Line power delivers relatively low alternating voltage. The high-voltage transformer steps it up because its secondary coil has more turns than its primary. Next, the rectifier, a diode bridge, keeps current flowing in one direction only. Only then does high voltage reach the x-ray tube, between cathode and anode. A second, smaller transformer supplies the filament with the current that heats it. The sequence taught in this lesson is: line power, high-voltage transformer, rectifier, tube. This diagram is simplified: a real generator contains additional stages.",
+        "keyPoints": [
+          "The high-voltage transformer steps up alternating voltage.",
+          "The rectifier keeps current flowing in one direction.",
+          "A smaller transformer powers the filament."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M03 you saw that a transformer depends on a changing magnetic field. What kind of voltage must its primary coil receive?",
+          "options": [
+            {
+              "label": "Steady direct voltage, like the output of a battery",
+              "correct": false,
+              "feedback": "With steady voltage the magnetic field does not change, so no voltage is induced in the secondary."
+            },
+            {
+              "label": "Alternating voltage, which makes the field change",
+              "correct": true,
+              "feedback": "Exactly: alternating voltage changes continuously, and the changing field induces voltage in the secondary."
+            },
+            {
+              "label": "Any type of voltage, as long as it is high enough",
+              "correct": false,
+              "feedback": "Amplitude alone is not enough: inducing voltage in the secondary requires a changing field, not just high voltage."
+            },
+            {
+              "label": "Zero voltage, since the field does all the work",
+              "correct": false,
+              "feedback": "Without voltage on the primary there is no current or magnetic field, so nothing is induced in the secondary."
+            }
+          ],
+          "help": "Think about what makes the magnetic field change over time.",
+          "sourceIds": [
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the path of electrical power through the generator in the order taught in this lesson.",
+          "items": [
+            "Line power delivers low alternating voltage",
+            "The high-voltage transformer steps up the voltage",
+            "The rectifier keeps current flowing in one direction",
+            "The x-ray tube receives high voltage across cathode and anode"
+          ],
+          "feedbackCorrect": "That is it: from line power to the tube, each block prepares power for the next.",
+          "feedbackIncorrect": "Reread the concept: voltage is stepped up before it is rectified, and only then reaches the tube.",
+          "help": "Start with what enters the generator and end with the component that uses high voltage.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the five generator blocks by tapping a tag and then the matching point.",
+          "diagramId": "circuito-do-gerador",
+          "points": [
+            {
+              "label": "Line power",
+              "x": 0.094,
+              "y": 0.333,
+              "where": "on the left, the circle with a wave inside"
+            },
+            {
+              "label": "High-voltage transformer",
+              "x": 0.3,
+              "y": 0.45,
+              "where": "top left, two coils with more turns on the right"
+            },
+            {
+              "label": "Rectifier",
+              "x": 0.532,
+              "y": 0.334,
+              "where": "top center, the diamond with four arrows"
+            },
+            {
+              "label": "X-ray tube",
+              "x": 0.838,
+              "y": 0.334,
+              "where": "on the right, the capsule with a wavy line and plate"
+            },
+            {
+              "label": "Filament transformer",
+              "x": 0.422,
+              "y": 0.796,
+              "where": "at the bottom, the small pair of coils with few turns"
+            }
+          ],
+          "distractors": [
+            "Collimator"
+          ],
+          "feedbackCorrect": "Nice work: you identified all five generator blocks by their position in the diagram.",
+          "feedbackIncorrect": "At least one block is in the wrong spot: follow the path from line power to the tube and check the smaller block below.",
+          "help": "Follow the wire from line power, moving left to right.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each generator block to its job.",
+          "pairs": [
+            {
+              "left": "Line power",
+              "right": "Supplies the starting alternating voltage"
+            },
+            {
+              "left": "High-voltage transformer",
+              "right": "Steps up the alternating voltage"
+            },
+            {
+              "left": "Rectifier",
+              "right": "Keeps current flowing in one direction"
+            },
+            {
+              "left": "Filament transformer",
+              "right": "Supplies the filament with heating current"
+            }
+          ],
+          "feedbackCorrect": "Nicely matched: each block has one specific job, and together they power the tube.",
+          "feedbackIncorrect": "One or more pairs are swapped: recall which block steps up voltage, which controls direction, and which feeds the filament.",
+          "help": "Check which block comes first in the path and what it does to the voltage.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "In a teaching diagram, the generator has no rectifier. Judge each statement.",
+          "statements": [
+            {
+              "text": "Without the rectifier, voltage across the tube keeps reversing direction.",
+              "correct": true,
+              "feedback": "True: the transformer only steps up alternating voltage; the diode bridge is what keeps it in one direction."
+            },
+            {
+              "text": "The filament transformer takes over stepping up the tube voltage.",
+              "correct": false,
+              "feedback": "False: the smaller transformer only feeds the filament; the high-voltage transformer steps up tube voltage."
+            },
+            {
+              "text": "The filament is still supplied by the smaller transformer.",
+              "correct": true,
+              "feedback": "True: in this diagram the smaller transformer connects to line power and heats the filament without going through the rectifier."
+            },
+            {
+              "text": "Line power already delivers the high voltage the x-ray tube uses.",
+              "correct": false,
+              "feedback": "False: line power delivers much lower voltage; the high-voltage transformer steps it up before the tube."
+            }
+          ],
+          "feedbackCorrect": "Good job: you kept each block's role straight even with one block missing.",
+          "feedbackIncorrect": "Reread the concept: the high-voltage transformer steps up, the diode bridge rectifies, and the smaller transformer heats the filament.",
+          "help": "Recall which block controls current direction and which feeds only the filament.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read the generator",
+        "body": "You can now name the generator blocks in order (line power, high-voltage transformer, rectifier, and x-ray tube) and explain each one's role, including the smaller filament transformer.",
+        "line": {
+          "speaker": "lia",
+          "text": "This map will come back in every upcoming lesson. Keep the order in mind."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which generator block makes voltage flow in only one direction?",
+          "options": [
+            {
+              "label": "The rectifier, a diode bridge",
+              "correct": true,
+              "feedback": "Right: the diode bridge keeps current flowing in one direction before reaching the tube."
+            },
+            {
+              "label": "The high-voltage transformer",
+              "correct": false,
+              "feedback": "It steps up alternating voltage, but it does not change its direction."
+            },
+            {
+              "label": "The filament transformer",
+              "correct": false,
+              "feedback": "It only supplies the filament with the current that heats it."
+            },
+            {
+              "label": "The incoming line power",
+              "correct": false,
+              "feedback": "Line power is the source of alternating voltage; it does not rectify it."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "Which block delivers the current that heats the filament?",
+          "options": [
+            {
+              "label": "The diode bridge rectifier",
+              "correct": false,
+              "feedback": "It operates on the high-voltage side of the tube and does not power the filament."
+            },
+            {
+              "label": "The smaller filament transformer",
+              "correct": true,
+              "feedback": "Right: the smaller block at the bottom of the diagram feeds the filament."
+            },
+            {
+              "label": "The high-voltage transformer in the diagram",
+              "correct": false,
+              "feedback": "It steps up the tube voltage; the filament has its own power supply."
+            },
+            {
+              "label": "The x-ray tube itself",
+              "correct": false,
+              "feedback": "The filament sits inside the tube, but its heating current comes from outside."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: line power delivers alternating voltage, and the high-voltage transformer...",
+          "item": {
+            "prompt": "What is the role of the high-voltage transformer in the generator?",
+            "options": [
+              {
+                "label": "Keep current flowing in one direction",
+                "correct": false,
+                "feedback": "That is the job of the rectifier, which comes right after it."
+              },
+              {
+                "label": "Heat the tungsten cathode filament",
+                "correct": false,
+                "feedback": "The smaller filament transformer is what powers the filament."
+              },
+              {
+                "label": "Store voltage until the exposure starts",
+                "correct": false,
+                "feedback": "At this stage the generator does not store voltage: it steps it up and passes it along."
+              },
+              {
+                "label": "Step up alternating voltage from the line",
+                "correct": true,
+                "feedback": "Right: it steps up alternating voltage before the rectifier acts on it."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-transformadores"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate points to the smaller transformer on the diagram and says it steps up the tube voltage. How do you correct that?",
+            "options": [
+              {
+                "label": "It rectifies tube voltage, just like the diode bridge",
+                "correct": false,
+                "feedback": "Rectification is the diode bridge's job, not a transformer's."
+              },
+              {
+                "label": "It connects the tube directly to line power",
+                "correct": false,
+                "feedback": "The tube receives high voltage from the rectifier, not directly from line power."
+              },
+              {
+                "label": "It feeds the filament; the high-voltage one steps up",
+                "correct": true,
+                "feedback": "Right: the smaller transformer powers the filament, while the other steps up voltage."
+              },
+              {
+                "label": "They are right: both transformers step up tube voltage",
+                "correct": false,
+                "feedback": "Only the high-voltage transformer steps up the voltage applied across the tube."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-transformadores"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-02",
+      "code": "M19.02",
+      "title": "Step Up and Rectify",
+      "objective": "Today you will learn to explain why voltage is stepped up and rectified and what voltage ripple shows.",
+      "competency": "Explain why voltage is stepped up and rectified and what ripple means.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Lab bench with teaching oscilloscope",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The screen shows three stacked waveforms. Which one is the voltage that actually reaches the tube?"
+          },
+          {
+            "speaker": "caio",
+            "text": "It depends on the generator. Each trace shows one stage along the path, and the difference between them has a name."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Ready to read what each waveform is telling us?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Step up, rectify, and smooth",
+        "body": "A transformer works only with alternating voltage, which reverses direction every half-cycle, and steps it up using the turns ratio. The diode bridge rectifies it: it flips the inverted half-cycle so voltage flows one way, though it still drops to zero each half-cycle. Ripple measures how much voltage fluctuates between peaks and valleys. High-frequency generators reduce ripple, keeping voltage nearly constant. Time runs horizontally; voltage runs vertically.",
+        "keyPoints": [
+          "Rectification keeps voltage flowing in one direction.",
+          "Ripple is how much the voltage fluctuates.",
+          "High-frequency generator: very low ripple."
+        ],
+        "visual": "retificacao-de-onda"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, which generator block comes right before the rectifier?",
+          "options": [
+            {
+              "label": "The high-voltage transformer",
+              "correct": true,
+              "feedback": "Right: voltage is stepped up first and rectified right after."
+            },
+            {
+              "label": "The incoming line power",
+              "correct": false,
+              "feedback": "The high-voltage transformer sits between line power and the rectifier."
+            },
+            {
+              "label": "The x-ray tube assembly",
+              "correct": false,
+              "feedback": "The tube is the final block: it receives voltage that is already rectified."
+            },
+            {
+              "label": "The filament transformer",
+              "correct": false,
+              "feedback": "That smaller block feeds the filament and is not in the high-voltage path."
+            }
+          ],
+          "help": "Recall the order: line power, transformer, rectifier, tube.",
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about generator voltage using words from the bank.",
+          "text": "The diode bridge {{1}} alternating voltage, and {{2}} measures how much the voltage fluctuates.",
+          "answers": [
+            "rectifies",
+            "ripple"
+          ],
+          "distractors": [
+            "raises",
+            "windings",
+            "frequency"
+          ],
+          "feedbackCorrect": "Exactly: rectifying keeps one direction, and ripple measures the fluctuation.",
+          "feedbackIncorrect": "Think about what the diode bridge does to voltage direction and the term for how much voltage fluctuates.",
+          "help": "One word is about voltage direction, and the other is about how much it fluctuates.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the voltage reaching the x-ray tube.",
+          "statements": [
+            {
+              "text": "With high ripple, voltage swings more between peaks and valleys.",
+              "correct": true,
+              "feedback": "True: ripple is that exact fluctuation between peaks and valleys."
+            },
+            {
+              "text": "Full-wave rectification eliminates all voltage ripple completely.",
+              "correct": false,
+              "feedback": "False: flipping the negative half-cycle keeps one direction, but voltage still drops to zero each half-cycle."
+            },
+            {
+              "text": "The diode bridge steps up the alternating voltage from the line.",
+              "correct": false,
+              "feedback": "False: the transformer steps up voltage using its turns ratio; the diode bridge only keeps one direction."
+            },
+            {
+              "text": "Some generators deliver nearly constant voltage with low ripple.",
+              "correct": true,
+              "feedback": "True: high-frequency generators, for example, keep voltage nearly constant with small ripple."
+            }
+          ],
+          "feedbackCorrect": "Great job: you separated stepping up, rectifying, and reducing ripple.",
+          "feedbackIncorrect": "Reread the concept: the transformer steps up, the diode bridge rectifies, and the generator type determines how much ripple remains.",
+          "help": "For each statement, ask whether it describes voltage direction or how much voltage fluctuates.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each waveform or term to what it shows.",
+          "pairs": [
+            {
+              "left": "Alternating wave",
+              "right": "Reverses direction every half-cycle"
+            },
+            {
+              "left": "Full-wave rectified trace",
+              "right": "One direction only, dropping to zero each half-cycle"
+            },
+            {
+              "left": "Nearly constant voltage",
+              "right": "One direction with very small ripple"
+            },
+            {
+              "left": "Voltage ripple",
+              "right": "How much voltage fluctuates between peaks and valleys"
+            }
+          ],
+          "feedbackCorrect": "Spot on: you read what each waveform and term represents.",
+          "feedbackIncorrect": "One or more pairs are swapped: check which trace reverses direction and which drops to zero.",
+          "help": "Check voltage direction first, then whether the trace drops to zero.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two teaching generators have the same peak voltage. Generator A has high ripple and Generator B has low ripple. Which statement holds?",
+          "options": [
+            {
+              "label": "In A, voltage stays steadier throughout the exposure.",
+              "correct": false,
+              "feedback": "It is the opposite: high ripple means wider swings, so voltage is less steady."
+            },
+            {
+              "label": "Both have the same voltage at every instant since peaks match.",
+              "correct": false,
+              "feedback": "Matching peaks do not make the rest of the trace equal: swings between peaks and valleys differ."
+            },
+            {
+              "label": "In B, voltage stays closer to peak during the exposure.",
+              "correct": true,
+              "feedback": "Exactly: low ripple means voltage stays nearly constant, close to its peak value."
+            },
+            {
+              "label": "B has less ripple because its transformer has fewer turns.",
+              "correct": false,
+              "feedback": "The turns ratio sets the stepped-up voltage value, not ripple, which depends on rectification and generator design."
+            }
+          ],
+          "help": "Remember what low ripple looks like on the waveform.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can explain rectification",
+        "body": "You can now explain why voltage is stepped up and rectified, read all three waveforms, and describe what voltage ripple is and which generator design reduces it.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the exam room, that is what sets a heavily fluctuating generator apart from a steadier one."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why does stepped-up voltage pass through the rectifier before reaching the tube?",
+          "options": [
+            {
+              "label": "To step the voltage up even higher",
+              "correct": false,
+              "feedback": "The transformer steps up voltage; the rectifier only controls direction."
+            },
+            {
+              "label": "To reach the tube in one direction",
+              "correct": true,
+              "feedback": "Right: the rectifier keeps voltage flowing in one direction before the tube."
+            },
+            {
+              "label": "To heat the tungsten cathode filament",
+              "correct": false,
+              "feedback": "The filament uses the smaller transformer, outside this high-voltage path."
+            },
+            {
+              "label": "To drop the tube current down to zero",
+              "correct": false,
+              "feedback": "The rectifier does not zero out current: it keeps current flowing one way."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        },
+        {
+          "prompt": "A waveform stays in one direction but drops to zero every half-cycle. What is large in this trace?",
+          "options": [
+            {
+              "label": "The number of secondary coil windings",
+              "correct": false,
+              "feedback": "The number of turns sets the stepped-up voltage level, not the waveform shape."
+            },
+            {
+              "label": "The filament heating current",
+              "correct": false,
+              "feedback": "Filament current does not appear on the tube voltage waveform."
+            },
+            {
+              "label": "The tube electrical resistance",
+              "correct": false,
+              "feedback": "The trace shows voltage over time, not electrical resistance."
+            },
+            {
+              "label": "The ripple, since voltage swings wide",
+              "correct": true,
+              "feedback": "Right: dropping to zero every half-cycle means high voltage ripple."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: rectifying keeps voltage flowing in one...",
+          "item": {
+            "prompt": "What does the diode bridge do to alternating voltage?",
+            "options": [
+              {
+                "label": "Steps up voltage using its turns ratio",
+                "correct": false,
+                "feedback": "Stepping up voltage is the transformer's job, not the diode bridge's."
+              },
+              {
+                "label": "Heats the tungsten cathode filament",
+                "correct": false,
+                "feedback": "The filament is heated by current from the smaller transformer."
+              },
+              {
+                "label": "Keeps voltage flowing in one direction",
+                "correct": true,
+                "feedback": "Right: the bridge flips the inverted half-cycle so voltage stays one-way."
+              },
+              {
+                "label": "Stores voltage until the exposure begins",
+                "correct": false,
+                "feedback": "A diode bridge does not store voltage: it only controls direction."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-retificador"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A trace shows one-way, nearly constant voltage with very low ripple. Which generator design produces it?",
+            "options": [
+              {
+                "label": "A high-frequency generator",
+                "correct": true,
+                "feedback": "Right: a high-frequency generator keeps voltage nearly constant with low ripple."
+              },
+              {
+                "label": "A generator with a diode bridge alone",
+                "correct": false,
+                "feedback": "A diode bridge alone keeps one direction, but voltage still drops to zero each half-cycle."
+              },
+              {
+                "label": "A generator without any rectifier",
+                "correct": false,
+                "feedback": "Without a rectifier, voltage keeps reversing direction every half-cycle."
+              },
+              {
+                "label": "A generator with extra primary turns",
+                "correct": false,
+                "feedback": "Turns change voltage amplitude, not ripple."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-03",
+      "code": "M19.03",
+      "title": "The Cathode",
+      "objective": "Today you will learn to connect the heated filament to electron emission and x-ray tube current.",
+      "competency": "Connect filament heating, electron emission, and tube current.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If high voltage is what pushes the electrons, why does the tube even need a filament?"
+          },
+          {
+            "speaker": "caio",
+            "text": "High voltage can only push electrons that have already left the cathode. Something has to free them first."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What frees them, and how does that tie into tube current?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From filament to tube current",
+        "body": "The cathode contains a tungsten filament. Current from the filament transformer heats it, and the hot wire releases electrons through thermionic emission. High voltage between cathode and anode accelerates those electrons toward the target. Tube current, measured in mA, is this flow of electrons. A hotter filament releases more electrons, increasing tube current. Without a heated filament, high voltage has no electrons to accelerate.",
+        "keyPoints": [
+          "The heated filament releases the electrons.",
+          "High voltage accelerates the released electrons.",
+          "Hotter filament means higher tube current."
+        ],
+        "visual": "tubo-emitindo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the first lesson, you saw a smaller transformer connected to the filament. What does it deliver to the filament?",
+          "options": [
+            {
+              "label": "High voltage that accelerates electrons",
+              "correct": false,
+              "feedback": "High voltage across the tube comes from the high-voltage transformer and rectifier."
+            },
+            {
+              "label": "X-rays that exit through the window",
+              "correct": false,
+              "feedback": "X-rays are produced at the anode, not supplied by the filament transformer."
+            },
+            {
+              "label": "Current that heats the filament wire",
+              "correct": true,
+              "feedback": "Right: current from the smaller transformer heats the filament."
+            },
+            {
+              "label": "Alternating voltage stepped to maximum",
+              "correct": false,
+              "feedback": "The high-voltage transformer steps up voltage, not the smaller filament transformer."
+            }
+          ],
+          "help": "Think about what the smaller transformer powers.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the parts of the x-ray tube by tapping a tag and then the matching point.",
+          "diagramId": "tubo-raios-x",
+          "points": [
+            {
+              "label": "Cathode with filament",
+              "x": 0.339,
+              "y": 0.372,
+              "where": "on the left, the coil inside the cup",
+              "alvo": "Cátodo com filamento"
+            },
+            {
+              "label": "Anode",
+              "x": 0.58,
+              "y": 0.2,
+              "where": "on the right, the angled disk attached to a stem",
+              "alvo": "Ânodo"
+            },
+            {
+              "label": "Exit window",
+              "x": 0.537,
+              "y": 0.508,
+              "where": "at the bottom, the round opening where the beam exits",
+              "alvo": "Janela de saída"
+            },
+            {
+              "label": "Glass envelope",
+              "x": 0.35,
+              "y": 0.16,
+              "where": "the curved outer wall enclosing the entire assembly",
+              "alvo": "Ampola de vidro"
+            }
+          ],
+          "distractors": [
+            "Collimator"
+          ],
+          "feedbackCorrect": "Nice work: you located the cathode, anode, exit window, and glass envelope.",
+          "feedbackIncorrect": "At least one part is in the wrong spot: the cathode is where electrons leave, and the beam leaves through the exit window.",
+          "help": "Start with the part that releases the electrons.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each cathode-side quantity to what it is or does in the tube.",
+          "pairs": [
+            {
+              "left": "Filament current",
+              "right": "Comes from the smaller transformer and heats the wire"
+            },
+            {
+              "left": "Tube current, in mA",
+              "right": "Electrons crossing from cathode to anode"
+            },
+            {
+              "left": "Tube voltage, in kVp",
+              "right": "Comes from the high-voltage transformer and accelerates electrons"
+            },
+            {
+              "left": "Hotter filament",
+              "right": "More electrons released from the wire"
+            }
+          ],
+          "feedbackCorrect": "Well done: you separated the two currents, tube voltage, and the effect of a hotter filament.",
+          "feedbackIncorrect": "One or more pairs are swapped: filament current only heats the wire, while tube current is the electron stream to the anode.",
+          "help": "There are two currents here: ask where each one comes from and where it flows.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about the cathode.",
+          "statements": [
+            {
+              "text": "High voltage across the tube is what heats the cathode filament.",
+              "correct": false,
+              "feedback": "False: the filament is heated by current from the smaller transformer; high voltage only accelerates freed electrons."
+            },
+            {
+              "text": "A hotter filament frees more electrons, raising tube current.",
+              "correct": true,
+              "feedback": "True: more released electrons mean a larger electron stream from cathode to anode."
+            },
+            {
+              "text": "The filament releases electrons before high voltage accelerates them.",
+              "correct": true,
+              "feedback": "True: first the heated wire releases electrons, then high voltage accelerates them."
+            }
+          ],
+          "feedbackCorrect": "Spot on: you separated what heats, what releases, and what accelerates.",
+          "feedbackIncorrect": "Reread the concept: the filament heats using its own current, and high voltage pushes only already freed electrons.",
+          "help": "Ask which part does each job: heating, releasing, or accelerating.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In a schematic on paper, the filament transformer is turned off while high voltage stays applied. What does the schematic predict for tube current?",
+          "options": [
+            {
+              "label": "It rises, since high voltage alone controls electrons",
+              "correct": false,
+              "feedback": "High voltage accelerates electrons, but only a hot filament releases them."
+            },
+            {
+              "label": "It stays unchanged, since high voltage supplies electrons",
+              "correct": false,
+              "feedback": "High voltage does not create electrons: it accelerates the ones freed by the filament."
+            },
+            {
+              "label": "It reverses direction, as the anode acts as a cathode",
+              "correct": false,
+              "feedback": "The anode does not emit electrons: without a hot filament, tube current simply drops."
+            },
+            {
+              "label": "It drops, since a cold filament releases no electrons",
+              "correct": true,
+              "feedback": "Right: without freed electrons, high voltage has nothing to accelerate."
+            }
+          ],
+          "help": "Think about what releases electrons before they can be accelerated.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You linked filament and current",
+        "body": "You can now explain that the heated filament releases electrons, high voltage accelerates them, and tube current in mA is that flow of electrons between cathode and anode.",
+        "line": {
+          "speaker": "lia",
+          "text": "A hot filament and high voltage work as a pair. Without either one, the tube produces no beam."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which part of the x-ray tube releases electrons when heated?",
+          "options": [
+            {
+              "label": "The anode target",
+              "correct": false,
+              "feedback": "The target receives electrons and produces x-rays, rather than releasing electrons."
+            },
+            {
+              "label": "The heated filament",
+              "correct": true,
+              "feedback": "Right: the hot tungsten wire in the cathode is the source of electrons."
+            },
+            {
+              "label": "The exit window",
+              "correct": false,
+              "feedback": "The window only lets the x-ray beam leave the tube."
+            },
+            {
+              "label": "The glass envelope",
+              "correct": false,
+              "feedback": "The envelope encloses the assembly and holds the vacuum; it does not emit electrons."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "What does tube current, measured in mA, represent?",
+          "options": [
+            {
+              "label": "The energy of each emitted photon",
+              "correct": false,
+              "feedback": "Photon energy tracks tube voltage, not tube current."
+            },
+            {
+              "label": "The current heating the filament wire",
+              "correct": false,
+              "feedback": "Filament current is a separate current, supplied by the smaller transformer."
+            },
+            {
+              "label": "The electron stream from cathode to anode",
+              "correct": true,
+              "feedback": "Right: tube current is the flow of electrons between the two electrodes."
+            },
+            {
+              "label": "The voltage across cathode and anode",
+              "correct": false,
+              "feedback": "Tube voltage and tube current are separate quantities, in kVp and mA."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the hot wire inside the cathode releases...",
+          "item": {
+            "prompt": "What happens to electrons after the filament releases them?",
+            "options": [
+              {
+                "label": "High voltage accelerates them to the anode",
+                "correct": true,
+                "feedback": "Right: high voltage drives the electrons straight to the anode target."
+              },
+              {
+                "label": "They leave through the exit window as x-rays",
+                "correct": false,
+                "feedback": "X-rays are created when electrons slow down at the anode; electrons themselves do not exit as x-rays."
+              },
+              {
+                "label": "They return to the filament transformer",
+                "correct": false,
+                "feedback": "Electrons accelerate toward the anode rather than returning to the filament supply."
+              },
+              {
+                "label": "They heat up the outer glass envelope",
+                "correct": false,
+                "feedback": "The envelope encloses the tube; the electron stream heads to the anode target."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-raios-x"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A diagram shows a hotter filament with the same high voltage applied. What changes?",
+            "options": [
+              {
+                "label": "Maximum photon energy rises for the same reason",
+                "correct": false,
+                "feedback": "Maximum energy follows tube voltage, which stayed the same in this diagram."
+              },
+              {
+                "label": "Tube voltage immediately drops to zero",
+                "correct": false,
+                "feedback": "Voltage is a separate setting and remains unchanged here."
+              },
+              {
+                "label": "Electrons start leaving from the anode instead",
+                "correct": false,
+                "feedback": "The anode does not emit electrons; they still come from the cathode."
+              },
+              {
+                "label": "More electrons leave and tube current rises",
+                "correct": true,
+                "feedback": "Right: a hotter filament releases more electrons and raises tube current."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-raios-x",
+              "wikibooks-fonte-raios-x",
+              "wikipedia-emissao-termionica"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-04",
+      "code": "M19.04",
+      "title": "The Anode and Heat",
+      "objective": "Today you will learn to explain why the anode rotates and how focal spot size relates to heat.",
+      "competency": "Explain the rotating anode, the focal spot, and where the electron energy goes.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I saw in the drawing that the disk spins, even though the electron beam stays still. Why bother spinning it?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Think about what happens to a single tiny spot that takes heat nonstop."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Can we compare one fixed point with an entire ring?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The rotating disk and focal spot",
+        "body": "Electrons strike a ring-shaped focal track along the edge of a tungsten disk. Nearly all their energy turns into heat, and only a tiny fraction becomes x-rays. Because the disk rotates, fresh sections of the track pass under the beam, spreading heat around the ring instead of one spot. The impact zone is the focal spot. A smaller focal spot concentrates the same energy into a smaller area, increasing local heat.",
+        "keyPoints": [
+          "Nearly all electron energy turns into heat.",
+          "The disk rotates to spread heat around the ring.",
+          "Smaller focal spot means more concentrated heat."
+        ],
+        "visual": "anodo-giratorio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the cathode lesson, what accelerates electrons toward the anode?",
+          "options": [
+            {
+              "label": "The current that heats the filament",
+              "correct": false,
+              "feedback": "That current only heats the wire so it can release electrons."
+            },
+            {
+              "label": "The spinning of the anode disk",
+              "correct": false,
+              "feedback": "The disk spins to spread heat, not to accelerate electrons."
+            },
+            {
+              "label": "The voltage ripple in the circuit",
+              "correct": false,
+              "feedback": "Ripple is voltage fluctuation, not what drives electrons across the tube."
+            },
+            {
+              "label": "High voltage across cathode and anode",
+              "correct": true,
+              "feedback": "Right: high voltage accelerates the electrons released by the filament."
+            }
+          ],
+          "help": "Recall what pushes the electrons after they are released.",
+          "sourceIds": [
+            "openstax-cp-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each condition by what it does to heat on the anode track.",
+          "categories": [
+            "Spreads heat",
+            "Concentrates heat"
+          ],
+          "items": [
+            {
+              "label": "Anode disk spinning under the beam",
+              "category": "Spreads heat"
+            },
+            {
+              "label": "Smaller focal spot",
+              "category": "Concentrates heat"
+            },
+            {
+              "label": "Larger focal spot",
+              "category": "Spreads heat"
+            },
+            {
+              "label": "Electrons striking the same fixed spot on the track",
+              "category": "Concentrates heat"
+            }
+          ],
+          "feedbackCorrect": "Nicely sorted: spinning the disk and using a larger impact area spread heat; a smaller area or fixed point concentrates it.",
+          "feedbackIncorrect": "For each card, ask whether the energy lands on a larger or smaller area of the track.",
+          "help": "Think about the size of the track area receiving the same energy.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about the anode.",
+          "statements": [
+            {
+              "text": "The disk rotates to spread heat around a ring instead of one point.",
+              "correct": true,
+              "feedback": "True: fresh sections of the track pass under the beam, distributing heat around the ring."
+            },
+            {
+              "text": "The electron beam rotates right along with the anode disk.",
+              "correct": false,
+              "feedback": "False: the electron beam stays fixed inside the tube while the disk spins underneath it."
+            },
+            {
+              "text": "Nearly all the energy of electrons hitting the target becomes heat.",
+              "correct": true,
+              "feedback": "True: only a tiny fraction becomes x-rays; the rest heats the anode."
+            },
+            {
+              "text": "The focal spot is the area on the track where electrons strike.",
+              "correct": true,
+              "feedback": "True: that is where electrons brake and where the x-ray beam originates."
+            },
+            {
+              "text": "Most electron energy leaves through the exit window as x-rays.",
+              "correct": false,
+              "feedback": "False: most energy turns into heat at the anode; x-rays carry only a small fraction."
+            },
+            {
+              "text": "A smaller focal spot concentrates heat into a smaller area.",
+              "correct": true,
+              "feedback": "True: the same energy hits a smaller patch of the track, making heat more concentrated."
+            },
+            {
+              "text": "Once the disk rotates, tube heating no longer matters at all.",
+              "correct": false,
+              "feedback": "False: rotation spreads heat but does not remove it; tube warm-up and heat limits still follow manufacturer and facility rules."
+            }
+          ],
+          "feedbackCorrect": "Well done: you kept energy conversion, disk rotation, and focal spot size clear.",
+          "feedbackIncorrect": "Review the concept: nearly all energy turns into heat, the disk spreads it, and a smaller focal spot concentrates it.",
+          "help": "Read each statement carefully: ask if it is about energy, the disk, or the focal spot.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube",
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the anode using words from the bank.",
+          "text": "The anode disk {{1}} so heat spreads around a ring-shaped {{2}}.",
+          "answers": [
+            "rotates",
+            "track"
+          ],
+          "distractors": [
+            "rises",
+            "window",
+            "envelope"
+          ],
+          "feedbackCorrect": "Exactly: the disk rotates and heat spreads around the ring-shaped track.",
+          "feedbackIncorrect": "Think about how the disk moves and what the ring-shaped impact band is called.",
+          "help": "One word describes the disk's motion; the other names the band electrons hit.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "On a stove, the burner flame stays in one place. To avoid scorching a single spot on a wide pan, Duda slowly turns the pan over the flame. What part of the x-ray tube plays the role of that turning motion?",
+          "options": [
+            {
+              "label": "The heated cathode filament",
+              "correct": false,
+              "feedback": "The filament releases electrons; it does not change which part of the track absorbs heat."
+            },
+            {
+              "label": "The anode disk rotating under the beam",
+              "correct": true,
+              "feedback": "Right: the beam stays still like the flame, and the disk spins so heat does not build up in one spot."
+            },
+            {
+              "label": "The x-ray beam exit window",
+              "correct": false,
+              "feedback": "The exit window only lets x-rays out; it does not spread heat along the track."
+            },
+            {
+              "label": "The high-voltage step-up transformer",
+              "correct": false,
+              "feedback": "The transformer steps up voltage; heat is spread by rotating the anode disk."
+            }
+          ],
+          "help": "Inside the tube, what stays fixed like the flame, and what moves like the pan?",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can explain the disk and heat",
+        "body": "You can now explain that nearly all electron energy becomes heat at the anode, that the disk rotates to spread heat along the focal track, and that a smaller focal spot concentrates heat.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the exam room, respecting anode heat is part of everyday tube care."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why does the anode disk spin during an exposure?",
+          "options": [
+            {
+              "label": "To make the electron beam spin along with it",
+              "correct": false,
+              "feedback": "The electron beam stays fixed inside the tube; only the disk spins."
+            },
+            {
+              "label": "To release more electrons from the filament",
+              "correct": false,
+              "feedback": "The heated filament releases electrons, not the spinning disk."
+            },
+            {
+              "label": "To step up the tube voltage higher",
+              "correct": false,
+              "feedback": "Voltage comes from the generator, and disk rotation does not change it."
+            },
+            {
+              "label": "To spread heat all around the focal track",
+              "correct": true,
+              "feedback": "Right: rotation distributes heat around the ring rather than one point."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "prompt": "Two identical tubes receive the same energy at the target, but one has a smaller focal spot. What happens in that tube?",
+          "options": [
+            {
+              "label": "Heat becomes more concentrated on the track",
+              "correct": true,
+              "feedback": "Right: the same energy landing on a smaller area concentrates heat."
+            },
+            {
+              "label": "Heat spreads out wider across the track",
+              "correct": false,
+              "feedback": "A smaller area concentrates heat rather than spreading it."
+            },
+            {
+              "label": "More energy turns into x-rays than heat",
+              "correct": false,
+              "feedback": "Nearly all energy still turns into heat regardless of focal spot size."
+            },
+            {
+              "label": "The anode disk no longer needs to spin",
+              "correct": false,
+              "feedback": "With heat even more concentrated, rotation remains essential to spread it."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the area on the track where electrons strike is the focal...",
+          "item": {
+            "prompt": "What is the impact zone on the anode track called?",
+            "options": [
+              {
+                "label": "Filament focus",
+                "correct": false,
+                "feedback": "The filament releases electrons; the impact zone is on the anode."
+              },
+              {
+                "label": "Focal spot",
+                "correct": true,
+                "feedback": "Right: the focal spot is the region on the track where electrons hit."
+              },
+              {
+                "label": "Disk hub",
+                "correct": false,
+                "feedback": "The hub is the center the disk rotates around."
+              },
+              {
+                "label": "Exit window",
+                "correct": false,
+                "feedback": "The window sits in the tube wall and lets the x-ray beam exit."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-x-ray-tube"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Two identical tubes make the same exposure: in one the disk spins, and in the other it stays still. Where is heat more spread out?",
+            "options": [
+              {
+                "label": "In the stationary disk, across the whole ring",
+                "correct": false,
+                "feedback": "When stationary, heat stays in a single spot instead of spreading around the ring."
+              },
+              {
+                "label": "In both equally, since the focal spot matches",
+                "correct": false,
+                "feedback": "Even with the same focal spot size, only the spinning disk spreads heat."
+              },
+              {
+                "label": "In the spinning disk, across the whole ring",
+                "correct": true,
+                "feedback": "Right: rotation spreads heat around the entire focal track."
+              },
+              {
+                "label": "In neither, since heat leaves through the window",
+                "correct": false,
+                "feedback": "Heat builds up in the anode; the x-ray beam leaves through the window."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-x-ray-tube"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-05",
+      "code": "M19.05",
+      "title": "The X-Ray Beam Spectrum",
+      "objective": "Today you will learn to recognize the parts of the x-ray spectrum and predict, by direction only, how kVp, mAs, and filtration change it.",
+      "competency": "Distinguish bremsstrahlung and characteristic radiation and predict the effects of kVp, mAs, and filtration.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "This beam graph has no numbers on either axis. Can you actually read anything from it like that?"
+          },
+          {
+            "speaker": "caio",
+            "text": "You can: the shape tells you a lot. Where the curve ends, how high it rises, and where the spikes sit."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Shall we read the shape before worrying about numbers?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reading the shape of the spectrum",
+        "body": "An x-ray beam contains a mix of energies. On the spectrum graph, energy runs horizontally and photon count vertically. The broad curve is bremsstrahlung (braking) radiation from electrons slowing in the target; it ends at the maximum energy, set by kVp. The narrow spikes are characteristic radiation, whose positions depend on the target metal. Filtration removes low-energy photons, lowering beam quantity while raising average energy. Increasing mAs changes photon count, not energy. Increasing kVp raises both maximum energy and photon count. Focus only on direction here: up, down, or unchanged.",
+        "keyPoints": [
+          "kVp: both maximum energy and photon count rise.",
+          "mAs: only photon count changes.",
+          "Filtration: removes low energies and raises average energy."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the cathode lesson, tube current in mA is the flow of what?",
+          "options": [
+            {
+              "label": "Electrons from cathode to anode",
+              "correct": true,
+              "feedback": "Right: that electron stream between the electrodes determines beam quantity."
+            },
+            {
+              "label": "Photons leaving through the window",
+              "correct": false,
+              "feedback": "Photons make up the x-ray beam; tube current is the electron stream that produces it."
+            },
+            {
+              "label": "Alternating current from line power",
+              "correct": false,
+              "feedback": "Line power is the source; tube current is measured across cathode and anode."
+            },
+            {
+              "label": "Heat moving between disk and envelope",
+              "correct": false,
+              "feedback": "Heat is not electric current; tube current is a stream of electrons."
+            }
+          ],
+          "help": "Recall what travels from the cathode to the anode.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the four parts of the x-ray spectrum by tapping a tag and then the matching point.",
+          "diagramId": "espectro-de-raios-x",
+          "points": [
+            {
+              "label": "Bremsstrahlung radiation",
+              "x": 0.3966,
+              "y": 0.5838,
+              "where": "the wide curve that rises fast and drops slowly"
+            },
+            {
+              "label": "Characteristic radiation",
+              "x": 0.563,
+              "y": 0.65,
+              "where": "the two narrow spikes sitting on top of the curve"
+            },
+            {
+              "label": "Maximum energy",
+              "x": 0.813,
+              "y": 0.834,
+              "where": "where the wide curve meets the horizontal axis"
+            },
+            {
+              "label": "Portion removed by filtration",
+              "x": 0.223,
+              "y": 0.459,
+              "where": "on the left, the shaded band above the curve"
+            }
+          ],
+          "distractors": [
+            "Filament current"
+          ],
+          "feedbackCorrect": "Nice work: you identified all four parts of the spectrum by shape.",
+          "feedbackIncorrect": "At least one tag is misplaced: the broad curve is continuous, the spikes are narrow, and maximum energy closes the axis.",
+          "help": "Start with the broad curve, which holds most of the photons.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each prediction about the beam spectrum, focusing on direction only.",
+          "statements": [
+            {
+              "text": "Raising kVp shifts the beam's maximum energy to the right.",
+              "correct": true,
+              "feedback": "True: maximum energy tracks kVp, so it moves to the right on the graph."
+            },
+            {
+              "text": "Raising mAs shifts the beam's maximum energy to the right.",
+              "correct": false,
+              "feedback": "False: mAs changes photon count, while maximum energy is set by kVp."
+            },
+            {
+              "text": "Raising mAs adds photons without shifting maximum energy.",
+              "correct": true,
+              "feedback": "True: mAs lifts the entire curve, while maximum energy stays tied to kVp."
+            },
+            {
+              "text": "Adding filtration makes the beam's average energy lower.",
+              "correct": false,
+              "feedback": "False: filtration removes mostly low-energy photons, so average energy goes up."
+            }
+          ],
+          "feedbackCorrect": "Great job: you separated what kVp, mAs, and filtration each do.",
+          "feedbackIncorrect": "Reread the concept: kVp shifts maximum energy, mAs changes only count, and filtration removes low energies.",
+          "help": "For each adjustment, ask whether it changes energy, quantity, or both.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each adjustment to its directional effect on the beam.",
+          "pairs": [
+            {
+              "left": "Raise kVp",
+              "right": "Maximum energy rises and photon count rises too"
+            },
+            {
+              "left": "Raise mAs",
+              "right": "Photon count rises and photon energies stay the same"
+            },
+            {
+              "left": "Add filtration",
+              "right": "Removes low energies and raises average energy"
+            },
+            {
+              "left": "Change target metal",
+              "right": "Characteristic spikes shift to new positions"
+            }
+          ],
+          "feedbackCorrect": "Well matched: each adjustment leaves its own signature on the spectrum.",
+          "feedbackIncorrect": "One or more pairs are swapped: check which adjustment changes only count and which moves the spikes.",
+          "help": "Separate what changes energy from what changes only photon count.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "In a diagram, only kVp goes up. Sort each item by what happens to it.",
+          "categories": [
+            "Increases",
+            "Stays the same"
+          ],
+          "items": [
+            {
+              "label": "Maximum photon energy",
+              "category": "Increases"
+            },
+            {
+              "label": "Number of photons in the beam",
+              "category": "Increases"
+            },
+            {
+              "label": "Tube current, in mA",
+              "category": "Stays the same"
+            },
+            {
+              "label": "Anode target metal",
+              "category": "Stays the same"
+            }
+          ],
+          "feedbackCorrect": "Right: kVp drives up maximum energy and photon count without changing mA or the target metal.",
+          "feedbackIncorrect": "For each card, ask whether it depends on kVp or belongs to a different setting or tube component.",
+          "help": "Only kVp changed: other controls and physical parts stay as they were.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read the spectrum",
+        "body": "You can now recognize bremsstrahlung radiation, characteristic radiation, and maximum energy, and predict by direction how kVp, mAs, and filtration change the x-ray beam.",
+        "line": {
+          "speaker": "lia",
+          "text": "No numbers needed, just direction. That is already enough to understand what each control does."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does mAs change in the x-ray beam?",
+          "options": [
+            {
+              "label": "The maximum energy of the photons",
+              "correct": false,
+              "feedback": "Maximum energy follows kVp, not mAs."
+            },
+            {
+              "label": "The positions of characteristic spikes",
+              "correct": false,
+              "feedback": "Spike positions depend on the target metal, not mAs."
+            },
+            {
+              "label": "The photon count, not their energy",
+              "correct": true,
+              "feedback": "Right: mAs changes quantity, while energy follows kVp and filtration."
+            },
+            {
+              "label": "The portion removed by the filter",
+              "correct": false,
+              "feedback": "What the filter removes depends on filtration, not mAs."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "What does filtration do to the x-ray beam?",
+          "options": [
+            {
+              "label": "Raises maximum energy and beam quantity",
+              "correct": false,
+              "feedback": "Maximum energy tracks kVp, and filtration lowers photon count."
+            },
+            {
+              "label": "Removes low-energy photons, raising average energy",
+              "correct": true,
+              "feedback": "Right: the beam has fewer photons overall, but a higher average energy."
+            },
+            {
+              "label": "Removes high-energy photons, lowering average energy",
+              "correct": false,
+              "feedback": "It is the opposite: filtration absorbs the low-energy photons."
+            },
+            {
+              "label": "Changes the target metal and moves the spikes",
+              "correct": false,
+              "feedback": "Filtration does not change the target metal; characteristic spikes stay put."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: filtration removes photons with...",
+          "item": {
+            "prompt": "Which photons does filtration remove from the beam?",
+            "options": [
+              {
+                "label": "Maximum-energy photons",
+                "correct": false,
+                "feedback": "Maximum energy stays intact; the filter removes low energies."
+              },
+              {
+                "label": "Characteristic radiation",
+                "correct": false,
+                "feedback": "Characteristic spikes are not what filtration removes."
+              },
+              {
+                "label": "All photons leaving the window",
+                "correct": false,
+                "feedback": "All useful photons exit the window; the filter selectively absorbs lower energies."
+              },
+              {
+                "label": "Low-energy photons",
+                "correct": true,
+                "feedback": "Right: filtration mainly absorbs low-energy photons."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A diagram shows the same beam with added filtration. What happens?",
+            "options": [
+              {
+                "label": "Average energy rises and photon count drops",
+                "correct": true,
+                "feedback": "Right: removing low-energy photons leaves fewer photons with a higher average energy."
+              },
+              {
+                "label": "Average energy drops and photon count rises",
+                "correct": false,
+                "feedback": "Both directions are reversed: filtration removes photons."
+              },
+              {
+                "label": "Average energy rises and photon count rises too",
+                "correct": false,
+                "feedback": "Filtration absorbs photons, so the total count goes down."
+              },
+              {
+                "label": "Nothing changes, since only kVp affects the beam",
+                "correct": false,
+                "feedback": "Filtration also shapes the beam, as this lesson showed."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-06",
+      "code": "M19.06",
+      "title": "Caring for the Tube",
+      "objective": "Today you will learn to recognize signs of tube overload or failure, stop, and notify the team.",
+      "competency": "Recognize signs of tube overload or failure, stop, and report them.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching exam room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The control panel flashed a message about the tube and I barely glanced at it. Probably nothing big, right?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Hold on. Before deciding, what tube warning signs do you already know?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "And what is your very first step whenever something seems off?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Warning signs and what to do",
+        "body": "A struggling x-ray tube can give unusual warning signs: an unfamiliar noise, or an arcing or heat alert on the control panel. Tube warm-up before use follows manufacturer guidelines and facility protocol based on idle time. Whenever you notice anything unusual, stop, document what you saw or heard, and notify the team. As a student, never open the housing, clear a warning, or reboot the unit on your own.",
+        "keyPoints": [
+          "Unusual signs: a new noise, an arcing alert, or a heat alert.",
+          "Stop, note what you observed, and notify the team.",
+          "Warm-up, clearing alerts, and rebooting are not student decisions."
+        ],
+        "visual": "anodo-giratorio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the anode lesson, where does most of the energy of electrons hitting the target go?",
+          "options": [
+            {
+              "label": "It becomes x-rays exiting the window",
+              "correct": false,
+              "feedback": "X-rays carry only a tiny fraction of the energy; the rest stays in the anode."
+            },
+            {
+              "label": "It turns into heat in the anode",
+              "correct": true,
+              "feedback": "Right: nearly all the energy turns into anode heat, which is why tube heat needs careful attention."
+            },
+            {
+              "label": "It flows back to the cathode filament",
+              "correct": false,
+              "feedback": "Electrons travel from cathode to anode, and their energy lands where they strike."
+            },
+            {
+              "label": "It disappears as the disk rotates",
+              "correct": false,
+              "feedback": "Rotation spreads heat around the track, but it does not make the energy vanish."
+            }
+          ],
+          "help": "Remember what the anode lesson said about the fraction that becomes x-rays.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the part of the x-ray tube that absorbs the heat from electron impact.",
+          "diagramId": "tubo-raios-x",
+          "regions": [
+            {
+              "label": "Cathode with filament",
+              "x": 0.2188,
+              "y": 0.3083,
+              "width": 0.1437,
+              "height": 0.2417,
+              "alvo": "Cátodo com filamento"
+            },
+            {
+              "label": "Anode",
+              "x": 0.5094,
+              "y": 0.0854,
+              "width": 0.4578,
+              "height": 0.2646,
+              "correct": true,
+              "alvo": "Ânodo"
+            },
+            {
+              "label": "Exit window",
+              "x": 0.475,
+              "y": 0.4,
+              "width": 0.1453,
+              "height": 0.1167,
+              "alvo": "Janela de saída"
+            },
+            {
+              "label": "Glass envelope",
+              "x": 0.2578,
+              "y": 0.0625,
+              "width": 0.1875,
+              "height": 0.1979,
+              "alvo": "Ampola de vidro"
+            }
+          ],
+          "feedbackCorrect": "Right: electrons strike the anode, and that is where heat builds up.",
+          "feedbackIncorrect": "That part does not take the impact: look for where electrons from the cathode land.",
+          "help": "Look for where electrons go after leaving the filament.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda noticed warning signs from the tube during a simulated shift. Help her handle the situation.",
+          "turns": [
+            {
+              "line": "I'm hearing a humming sound from the tube that it never made before. What should I do now?",
+              "options": [
+                {
+                  "label": "Stop, note what you heard, and tell Caio.",
+                  "correct": true,
+                  "reply": "Got it, I'll stop and jot down the time to tell Caio."
+                },
+                {
+                  "label": "Keep going and report it only if the hum gets louder so we don't fall behind.",
+                  "correct": false,
+                  "reply": "Hmm, so I'll keep working and keep an ear on the noise."
+                },
+                {
+                  "label": "Open the tube housing and look inside to find the cause on your own.",
+                  "correct": false,
+                  "reply": "Open the housing? I'm not even sure what I'd be looking for."
+                }
+              ]
+            },
+            {
+              "line": "The control panel showed an arcing alert. Can I hit the clear button and keep going?",
+              "options": [
+                {
+                  "label": "Sure, clear it, and if the alert comes back, call someone.",
+                  "correct": false,
+                  "reply": "Okay, I'll clear it and see if it pops up again."
+                },
+                {
+                  "label": "Clear it and restart the unit, since that usually fixes it.",
+                  "correct": false,
+                  "reply": "Restarting everything feels like a big step, but if it usually helps..."
+                },
+                {
+                  "label": "Don't clear it: note the alert and call the team.",
+                  "correct": true,
+                  "reply": "Sounds good, I'll leave the alert as is and get the team."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Great job: when you hear an unusual noise or see an alert, stop, document what happened, and ask the team for support.",
+          "feedbackIncorrect": "Review the shift: a student does not open the housing, clear alerts, or reboot alone; stop, note what you saw, and report it.",
+          "help": "Think about what a student can decide alone versus what belongs to the team.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "During a simulated shift, the unit has been off since early morning, and the first exposure is scheduled. Duda suggests going straight into it without the facility's tube warm-up routine to save time. Caio is in another room.",
+          "prompt": "How do you respond to Duda's suggestion?",
+          "options": [
+            {
+              "label": "Stop, recall that warm-up follows manufacturer rules, and call Caio",
+              "correct": true,
+              "feedback": "Right: warm-up follows manufacturer guidelines and facility protocol, and any question goes to the team."
+            },
+            {
+              "label": "Go ahead with the exposure and note afterward that warm-up was skipped",
+              "correct": false,
+              "feedback": "Skipping the facility's warm-up routine ignores manufacturer guidance, and noting it later does not undo the exposure."
+            },
+            {
+              "label": "Take a quick test exposure on your own to warm up the x-ray tube",
+              "correct": false,
+              "feedback": "Warm-up follows manufacturer and facility protocol; improvising a test exposure is not a student decision."
+            },
+            {
+              "label": "Skip the warm-up just this once since it is only a simulation",
+              "correct": false,
+              "feedback": "Simulation trains the safe habit; skipping warm-up practices the wrong routine."
+            }
+          ],
+          "help": "Tube warm-up is set by the manufacturer and service team, not by the student.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "The tube on a simulated unit displays a heat warning on the control panel. Judge each student action.",
+          "statements": [
+            {
+              "text": "Write down the exact warning and time, and notify the team.",
+              "correct": true,
+              "feedback": "True: the exact message and time help whoever evaluates the tube, and the team needs to know."
+            },
+            {
+              "text": "Reboot the unit so the warning clears and keep the shift moving.",
+              "correct": false,
+              "feedback": "False: rebooting erases the warning without checking the cause, and that decision is not the student's."
+            },
+            {
+              "text": "Estimate on your own how much heat the tube can still take and continue.",
+              "correct": false,
+              "feedback": "False: tube limits are set by the manufacturer and facility, never by a student's guess."
+            },
+            {
+              "text": "Stop making exposures and wait for direction from the team.",
+              "correct": true,
+              "feedback": "True: stopping prevents overloading the tube while the team decides next steps."
+            }
+          ],
+          "feedbackCorrect": "Well done: you stopped, documented, and reported instead of making equipment decisions alone.",
+          "feedbackIncorrect": "Reread the concept: students stop, document, and notify; opening, clearing, and rebooting are off limits.",
+          "help": "For each action, ask whether it leaves the decision with the team.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know when to stop and report",
+        "body": "You can now recognize signs of tube overload or failure, stop, note what you observed, and notify the team without opening the housing, clearing alerts, or rebooting on your own.",
+        "line": {
+          "speaker": "lia",
+          "text": "Reporting early prevents bigger damage. That is the most valuable habit you can build."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which tube sign should you document and report to the team?",
+          "options": [
+            {
+              "label": "An arcing alert on the panel during exposure",
+              "correct": true,
+              "feedback": "Right: an arcing alert is abnormal, and the team needs to know right away."
+            },
+            {
+              "label": "The normal sound of the anode spinning before exposure",
+              "correct": false,
+              "feedback": "The familiar spin-up sound of the rotating anode is normal operation."
+            },
+            {
+              "label": "The filament warming up before an exposure",
+              "correct": false,
+              "feedback": "Filament heating is part of normal x-ray tube operation."
+            },
+            {
+              "label": "X-rays exiting through the tube window",
+              "correct": false,
+              "feedback": "The beam leaving through the window is expected operation."
+            }
+          ],
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "prompt": "Who defines the tube warm-up routine before use?",
+          "options": [
+            {
+              "label": "The student, based on how much time is left",
+              "correct": false,
+              "feedback": "Students never decide warm-up routines, regardless of schedule."
+            },
+            {
+              "label": "The patient scheduled for the exam",
+              "correct": false,
+              "feedback": "Patients do not make equipment maintenance decisions."
+            },
+            {
+              "label": "The most recent image taken on the unit",
+              "correct": false,
+              "feedback": "A previous image does not define how the tube should be warmed up."
+            },
+            {
+              "label": "The manufacturer and the facility",
+              "correct": true,
+              "feedback": "Right: warm-up follows manufacturer guidelines and facility protocol, not student discretion."
+            }
+          ],
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: when I notice a tube warning sign, I stop, document, and...",
+          "item": {
+            "prompt": "What is the next step after stopping and noting what you saw?",
+            "options": [
+              {
+                "label": "Reboot the x-ray unit",
+                "correct": false,
+                "feedback": "Rebooting clears the alert without evaluating the cause."
+              },
+              {
+                "label": "Notify the team",
+                "correct": true,
+                "feedback": "Right: after you stop and document, the team decides what to do next."
+              },
+              {
+                "label": "Open the tube housing",
+                "correct": false,
+                "feedback": "Opening equipment is never a student task."
+              },
+              {
+                "label": "Clear the panel alert",
+                "correct": false,
+                "feedback": "Clearing the alert hides the warning from the team."
+              }
+            ],
+            "sourceIds": [
+              "spellman-falhas-de-tubo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulation, after several back-to-back exposures, the control panel locks out the next exposure and shows a cooldown countdown. What should the student do?",
+            "options": [
+              {
+                "label": "Reboot the unit to unlock the next exposure",
+                "correct": false,
+                "feedback": "Rebooting wipes the safety signal without checking the cause, and it is not a student decision."
+              },
+              {
+                "label": "Dismiss the alert and finish the image series",
+                "correct": false,
+                "feedback": "Dismissing the alert hides a safety signal the team needs to see."
+              },
+              {
+                "label": "Wait without forcing it, document, and tell the team",
+                "correct": true,
+                "feedback": "Right: respect the lockout, note what you saw, and leave the next decision to the team."
+              },
+              {
+                "label": "Swap out the x-ray tube on your own",
+                "correct": false,
+                "feedback": "Replacing the tube is never a student task."
+              }
+            ],
+            "sourceIds": [
+              "spellman-falhas-de-tubo"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

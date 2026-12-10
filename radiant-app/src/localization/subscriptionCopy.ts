@@ -96,7 +96,7 @@ export const subscriptionEnUS = {
     subscriptionManageFailed: 'Apple’s subscription settings didn’t open. Try again later.',
     subscriptionUnavailableTitle: 'The store isn’t responding right now',
     subscriptionUnavailableBody: 'Your hearts still work as usual. Try again later.',
-    subscriptionRetry: 'Try again',
+    subscriptionRetry: 'Try Again',
     subscriptionExpired: 'Your subscription expired on {date}. Your hearts went back to {count} and keep refilling.',
     subscriptionIntro: 'Mistakes won’t cost you a heart.',
     subscriptionFreeWithComparison: 'Lessons, reviews, and assessments are still free.',

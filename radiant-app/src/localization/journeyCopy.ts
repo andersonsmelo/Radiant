@@ -48,6 +48,16 @@ export const journeyPtBR = {
     journeyCompletionTitle: "Unidade concluída",
     journeyCompletionLabel: "{unit}. Unidade concluída.",
     journeyCompletionBody: "Você fechou {unit}. Cada aula e cada conferência dela contam no seu caminho.",
+    journeyStageAssessmentTitle: "Avaliação {index} de {total}",
+    journeyStageAssessmentDescription: "{count} itens desta competência. A aprovação exige {percent}%.",
+    journeyDefinitionTitle: "Estrada de aprendizado",
+    journeyDefinitionUnitEyebrow: "Unidade {number}",
+    journeyDefinitionIntroBody: "Agora você entra em {lesson} dentro de {track}.",
+    journeyDefinitionMainIdea: "Ideia-chave",
+    journeyDefinitionReviewBody: "Retome rapidamente o conceito central de {lesson} antes de avançar.",
+    journeyDefinitionRewardFirst: "Conquista inicial",
+    journeyDefinitionRewardUnit: "Conquista da unidade",
+    journeyDefinitionRewardBody: "Marca a conclusão desta etapa da trilha.",
 } as const;
 
 export const journeyEnUS = {
@@ -100,4 +110,14 @@ export const journeyEnUS = {
     journeyCompletionTitle: "Unit Complete",
     journeyCompletionLabel: "{unit}. Unit complete.",
     journeyCompletionBody: "You finished {unit}. Each lesson and knowledge check counts toward your Study Path.",
+    journeyStageAssessmentTitle: "Assessment {index} of {total}",
+    journeyStageAssessmentDescription: "{count} items for this competency. Passing requires {percent}%.",
+    journeyDefinitionTitle: "Learning Road",
+    journeyDefinitionUnitEyebrow: "Unit {number}",
+    journeyDefinitionIntroBody: "Now you start {lesson} in {track}.",
+    journeyDefinitionMainIdea: "Key idea",
+    journeyDefinitionReviewBody: "Quickly revisit the core concept of {lesson} before moving on.",
+    journeyDefinitionRewardFirst: "First milestone",
+    journeyDefinitionRewardUnit: "Unit milestone",
+    journeyDefinitionRewardBody: "Marks the completion of this stage of the path.",
 } satisfies Record<keyof typeof journeyPtBR, string>;

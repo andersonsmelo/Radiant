@@ -1,4 +1,15 @@
 // Metadados de apresentação en-US. Autoria, URLs e IDs permanecem no registro gerado.
+/** Traduz apenas notas editoriais e conectores nossos em pt-BR no campo author, preservando nomes e títulos originais. */
+export function localizeCreditAuthorEnUS(author: string): string {
+    return author
+        .replace(/,\s*acervo próprio,\s*anonimizado\b/g, ', personal archive, anonymized')
+        .replace(/,\s*figura de /g, ', figure by ')
+        .replace(/\(derivada de ([^,]+), de /g, '(derived from $1, by ')
+        .replace(/\(crédito pedido pelo autor: /g, '(attribution requested by the author: ')
+        .replace(/\(edição\)/g, '(editing)')
+        .replace(/([A-Za-zÀ-ÿ0-9]) e (?=[A-ZÀ-Ÿ])/g, '$1 and ');
+}
+
 export const creditsMetadataEnUS: Readonly<Record<string, { alt: string; modification: string }>> = {
     "image:rtg-2026:m08:torax-pa-adulto-01": {
         "alt": "Portrait grayscale chest radiograph. The upper corners show Dx on the viewer’s left and Sin on the right.",

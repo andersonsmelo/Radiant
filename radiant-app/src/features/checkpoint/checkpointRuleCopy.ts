@@ -15,6 +15,8 @@
  * (`floor(10000 * acertos / itens) >= limiar`), e não uma aproximação por
  * porcentagem. Assim, o texto não promete um número que a avaliação não aplica.
  */
+import { copyFor, defaultLocale, type AppLocale } from '../../localization/catalog';
+
 export function requiredCorrectItems(itemCount: number, targetScoreBasisPoints: number): number {
     for (let correct = 0; correct <= itemCount; correct += 1) {
         if (Math.floor((10000 * correct) / itemCount) >= targetScoreBasisPoints) {
@@ -24,19 +26,28 @@ export function requiredCorrectItems(itemCount: number, targetScoreBasisPoints: 
     return itemCount;
 }
 
-function questions(count: number): string {
-    return count === 1 ? 'questão' : 'questões';
-}
-
-export function checkpointIntroCopy(itemCount: number, requiredCorrect: number): string {
+export function checkpointIntroCopy(
+    itemCount: number,
+    requiredCorrect: number,
+    locale: AppLocale = defaultLocale,
+): string {
+    const t = copyFor(locale);
     if (requiredCorrect >= itemCount) {
         return itemCount === 1
-            ? 'Responda a questão. Para avançar, acerte-a.'
-            : `Responda as ${itemCount} questões. Para avançar, acerte todas.`;
+            ? t('checkpointIntroSingleAll')
+            : t('checkpointIntroAll', { count: itemCount });
     }
-    return `Responda ${itemCount} ${questions(itemCount)}. Para avançar, acerte pelo menos ${requiredCorrect}.`;
+    return itemCount === 1
+        ? t('checkpointIntroThresholdOne', { count: itemCount, required: requiredCorrect })
+        : t('checkpointIntroThresholdMany', { count: itemCount, required: requiredCorrect });
 }
 
-export function checkpointRequirementCopy(requiredCorrect: number): string {
-    return `A aprovação exige ${requiredCorrect} ${requiredCorrect === 1 ? 'acerto' : 'acertos'}.`;
+export function checkpointRequirementCopy(
+    requiredCorrect: number,
+    locale: AppLocale = defaultLocale,
+): string {
+    const t = copyFor(locale);
+    return requiredCorrect === 1
+        ? t('checkpointRequirementOne', { required: requiredCorrect })
+        : t('checkpointRequirementMany', { required: requiredCorrect });
 }

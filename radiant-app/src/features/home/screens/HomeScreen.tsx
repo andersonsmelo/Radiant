@@ -30,6 +30,7 @@ import {
     STUDENT_CHECKPOINT_SHADOW_CONTENT_VERSION,
     useShadowCheckpoint,
 } from '../../student-checkpoints/useShadowCheckpoint';
+import { useCopy } from '../../../localization/localization';
 
 /**
  * **Contexto escuro, apesar do nome da variável.**
@@ -76,6 +77,7 @@ const ArrowRightIcon = () => (
 // ── Main Screen ─────────────────────────────────────────────────────────────
 
 export default function HomeScreen() {
+    const t = useCopy();
     // Esta tela é o fallback do kill switch `ENABLE_LEARNING_ROAD`. Ela consome
     // o mesmo hook que a Learning Road para que desligar a flag não volte a
     // mover a responsabilidade pela abertura de um lugar para outro.
@@ -206,9 +208,9 @@ export default function HomeScreen() {
                     <View style={styles.header}>
                         <View style={styles.headerLeft}>
                             <Text style={styles.headerDate}>
-                                {AppConfig.IS_BETA ? 'BETA · ' : ''}{dashboard?.dateLabel ?? '—'}
+                                {AppConfig.IS_BETA ? t('homeBetaTag') : ''}{dashboard?.dateLabel ?? '—'}
                             </Text>
-                            <Text style={styles.headerGreeting}>{dashboard?.greeting ?? 'Olá'}</Text>
+                            <Text style={styles.headerGreeting}>{dashboard?.greeting ?? t('homeGreeting')}</Text>
                         </View>
                         <View style={styles.avatarCircle}>
                             <Text style={styles.avatarInitials}>{dashboard?.avatarInitials ?? '—'}</Text>
@@ -248,13 +250,13 @@ export default function HomeScreen() {
                     >
                         <View style={styles.heroContent}>
                             <View style={{ flex: 1, gap: space.s1 }}>
-                                <Text style={styles.heroMicro}>MISSÃO DE HOJE</Text>
+                                <Text style={styles.heroMicro}>{t('homeTodayMission')}</Text>
                                 {/* TODO: Conectar à lição do dia resolvida pelo catálogo. */}
                                 <Text style={styles.heroTitle}>
-                                    {dashboard?.mission?.title ?? 'Nenhuma atividade elegível agora'}
+                                    {dashboard?.mission?.title ?? t('homeNoEligibleActivity')}
                                 </Text>
                                 <View style={styles.heroTags}>
-                                    {dashboard?.mission?.caseCount !== null && dashboard?.mission?.caseCount !== undefined ? <View style={styles.heroTag}><Text style={styles.heroTagText}>{dashboard.mission.caseCount} casos</Text></View> : null}
+                                    {dashboard?.mission?.caseCount !== null && dashboard?.mission?.caseCount !== undefined ? <View style={styles.heroTag}><Text style={styles.heroTagText}>{t('homeCasesTag', { count: dashboard.mission.caseCount })}</Text></View> : null}
                                     {dashboard?.mission?.durationMinutes !== null && dashboard?.mission?.durationMinutes !== undefined ? <View style={styles.heroTag}><Text style={styles.heroTagText}>~{dashboard.mission.durationMinutes} min</Text></View> : null}
                                     {dashboard?.mission?.xpReward !== null && dashboard?.mission?.xpReward !== undefined ? <View style={styles.heroTag}><Text style={styles.heroTagText}>+{dashboard.mission.xpReward} XP</Text></View> : null}
                                 </View>
@@ -264,7 +266,7 @@ export default function HomeScreen() {
                             </View>
                         </View>
                         <AppButton
-                            label={dashboard?.mission?.action.kind === 'review' ? 'Iniciar revisão' : 'Iniciar atividade'}
+                            label={dashboard?.mission?.action.kind === 'review' ? t('homeStartReview') : t('homeStartActivity')}
                             variant="primary"
                             onPress={handleContinueLearning}
                             disabled={!dashboard?.mission}
@@ -289,18 +291,18 @@ export default function HomeScreen() {
                             </ProgressRing>
 
                             <View style={styles.journeyInfo}>
-                                <Text style={styles.journeyMicro}>CONTINUE CHAPTER</Text>
+                                <Text style={styles.journeyMicro}>{t('homeContinueChapter')}</Text>
                                 {/* TODO: Wire to real chapter progress from LearningRoadService */}
-                                <Text style={styles.journeyTitle}>{dashboard?.mission?.title ?? 'Sua jornada'}</Text>
-                                <Text style={styles.journeyBody}>{dashboard ? `${dashboard.dailyGoal.completed} de ${dashboard.dailyGoal.target} atividades hoje` : 'Sem dados de progresso'}</Text>
+                                <Text style={styles.journeyTitle}>{dashboard?.mission?.title ?? t('homeYourJourney')}</Text>
+                                <Text style={styles.journeyBody}>{dashboard ? t('homeDailyActivitiesProgress', { completed: dashboard.dailyGoal.completed, target: dashboard.dailyGoal.target }) : t('homeNoProgressData')}</Text>
                             </View>
 
                             <Pressable
                                 style={styles.arrowButton}
                                 onPress={handleContinueLearning}
                                 accessibilityRole="button"
-                                accessibilityLabel="Continuar atividade"
-                                accessibilityHint="Abre a próxima atividade recomendada."
+                                accessibilityLabel={t('homeContinueActivityA11y')}
+                                accessibilityHint={t('homeContinueActivityHint')}
                             >
                                 <ArrowRightIcon />
                             </Pressable>
@@ -311,19 +313,19 @@ export default function HomeScreen() {
                     <View style={styles.statsTrio}>
                         {/* TODO: Wire mastered count and accuracy to GamificationService / StatsService */}
                         <View style={styles.statsTrioCard}>
-                            <Text style={styles.statsTrioMicro}>MASTERED</Text>
+                            <Text style={styles.statsTrioMicro}>{t('homeStatMastered')}</Text>
                             <Text style={styles.statsTrioValue}>{dashboard?.masteredCases ?? '—'}</Text>
-                            <Text style={styles.statsTrioSub}>cases</Text>
+                            <Text style={styles.statsTrioSub}>{t('homeStatCases')}</Text>
                         </View>
                         <View style={styles.statsTrioCard}>
-                            <Text style={styles.statsTrioMicro}>ACCURACY</Text>
+                            <Text style={styles.statsTrioMicro}>{t('homeStatAccuracy')}</Text>
                             <Text style={styles.statsTrioValue}>{dashboard?.accuracyPercent === null || dashboard?.accuracyPercent === undefined ? '—' : `${dashboard.accuracyPercent}%`}</Text>
-                            <Text style={styles.statsTrioSub}>avg score</Text>
+                            <Text style={styles.statsTrioSub}>{t('homeStatAvgScore')}</Text>
                         </View>
                         <View style={styles.statsTrioCard}>
-                            <Text style={styles.statsTrioMicro}>SESSIONS</Text>
+                            <Text style={styles.statsTrioMicro}>{t('homeStatSessions')}</Text>
                             <Text style={styles.statsTrioValue}>{dashboard?.streakDays ?? 0}</Text>
-                            <Text style={styles.statsTrioSub}>day streak</Text>
+                            <Text style={styles.statsTrioSub}>{t('homeStatDayStreak')}</Text>
                         </View>
                     </View>
 
@@ -358,7 +360,7 @@ export default function HomeScreen() {
                     {dashboard && dashboard.dailyGoal.completed >= dashboard.dailyGoal.target && (
                         <Animated.View style={goalBannerStyle}>
                             <View style={styles.goalCompletedBanner}>
-                                <Text style={styles.goalCompletedText}>🎯 Meta do dia concluída</Text>
+                                <Text style={styles.goalCompletedText}>{t('homeDailyGoalBanner')}</Text>
                             </View>
                         </Animated.View>
                     )}
@@ -383,7 +385,7 @@ export default function HomeScreen() {
                     <AppButton
                         onPress={handleContinueLearning}
                         variant="ghost"
-                        label="Continuar aprendendo"
+                        label={t('homeContinueLearning')}
                         style={styles.ghostButton}
                         textStyle={{ color: light.textSecondary }}
                     />
@@ -401,15 +403,16 @@ type IntroCardProps = {
 };
 
 function IntroCard({ onStart, onSkip }: IntroCardProps) {
+    const t = useCopy();
     return (
         <View style={styles.introCard}>
-            <Text style={styles.introTitle}>Bem-vindo ao Radiant</Text>
+            <Text style={styles.introTitle}>{t('homeIntroTitle')}</Text>
             <Text style={styles.introBody}>
-                Aprenda radiologia com revisões inteligentes e progresso real.
+                {t('homeIntroBody')}
             </Text>
-            <AppButton label="Começar" onPress={onStart} style={styles.fullWidthBtn} />
+            <AppButton label={t('homeIntroStart')} onPress={onStart} style={styles.fullWidthBtn} />
             <AppButton
-                label="Pular introdução"
+                label={t('homeIntroSkip')}
                 onPress={onSkip}
                 variant="ghost"
                 style={styles.fullWidthBtn}
@@ -424,13 +427,14 @@ type ClosureCardProps = {
 };
 
 function ClosureCard({ onDismiss }: ClosureCardProps) {
+    const t = useCopy();
     return (
         <View style={styles.closureCard}>
-            <Text style={styles.closureTitle}>Sua jornada começou 🚀</Text>
+            <Text style={styles.closureTitle}>{t('homeClosureTitle')}</Text>
             <Text style={styles.closureBody}>
-                Agora o Radiant se adapta ao seu ritmo. Continue revisando para manter suas chamas acesas.
+                {t('homeClosureBody')}
             </Text>
-            <AppButton label="Entendi" onPress={onDismiss} style={styles.fullWidthBtn} />
+            <AppButton label={t('homeClosureGotIt')} onPress={onDismiss} style={styles.fullWidthBtn} />
         </View>
     );
 }
@@ -442,12 +446,13 @@ type HealthSectionProps = {
 };
 
 function HealthSection({ healthScore, showHealthDetails, onToggleDetails }: HealthSectionProps) {
+    const t = useCopy();
     if (!healthScore) {
         return (
             <View style={styles.healthCard}>
-                <Text style={styles.healthTitle}>Ritmo</Text>
+                <Text style={styles.healthTitle}>{t('homeRhythmTitle')}</Text>
                 <Text style={styles.healthPlaceholder}>
-                    Use o Radiant por mais alguns dias para calcular seu ritmo.
+                    {t('homeRhythmPlaceholder')}
                 </Text>
             </View>
         );
@@ -456,9 +461,9 @@ function HealthSection({ healthScore, showHealthDetails, onToggleDetails }: Heal
     return (
         <View style={styles.healthCard}>
             <View style={styles.healthHeader}>
-                <Text style={styles.healthTitle}>Ritmo</Text>
+                <Text style={styles.healthTitle}>{t('homeRhythmTitle')}</Text>
                 <View style={[styles.healthBadge, getHealthBadgeStyle(healthScore.label)]}>
-                    <Text style={styles.healthBadgeText}>{getHealthLabelText(healthScore.label)}</Text>
+                    <Text style={styles.healthBadgeText}>{getHealthLabelText(healthScore.label, t)}</Text>
                 </View>
             </View>
 
@@ -468,7 +473,7 @@ function HealthSection({ healthScore, showHealthDetails, onToggleDetails }: Heal
             </View>
 
             <AppButton
-                label={showHealthDetails ? 'Ocultar detalhes' : 'Ver detalhes'}
+                label={showHealthDetails ? t('homeHideDetails') : t('homeShowDetails')}
                 onPress={onToggleDetails}
                 variant="ghost"
                 style={styles.healthDetailsBtn}
@@ -477,13 +482,13 @@ function HealthSection({ healthScore, showHealthDetails, onToggleDetails }: Heal
 
             {showHealthDetails ? (
                 <View style={styles.healthDetails}>
-                    {renderHealthRow('Consistência', healthScore.components.consistency, 35)}
-                    {renderHealthRow('Revisão', healthScore.components.reviewStickiness, 35)}
-                    {renderHealthRow('Equilíbrio', healthScore.components.balance, 20)}
-                    {renderHealthRow('Meta', healthScore.components.goalConsistency, 10)}
+                    {renderHealthRow(t('homeHealthConsistency'), healthScore.components.consistency, 35)}
+                    {renderHealthRow(t('homeHealthReview'), healthScore.components.reviewStickiness, 35)}
+                    {renderHealthRow(t('homeHealthBalance'), healthScore.components.balance, 20)}
+                    {renderHealthRow(t('homeHealthGoal'), healthScore.components.goalConsistency, 10)}
                     {healthScore.components.penalty > 0 ? (
                         <View style={styles.healthRow}>
-                            <Text style={[styles.healthRowLabel, styles.healthPenaltyText]}>Penalidade</Text>
+                            <Text style={[styles.healthRowLabel, styles.healthPenaltyText]}>{t('homeHealthPenalty')}</Text>
                             <Text style={[styles.healthRowValue, styles.healthPenaltyText]}>
                                 -{healthScore.components.penalty}
                             </Text>
@@ -523,17 +528,18 @@ type ReviewSectionProps = {
 };
 
 function ReviewSection({ dueCount, onboardingStage, onStartReview }: ReviewSectionProps) {
+    const t = useCopy();
     return (
         <View style={styles.reviewCard}>
-            <Text style={styles.reviewLabel}>Revisões pendentes</Text>
+            <Text style={styles.reviewLabel}>{t('homePendingReviews')}</Text>
             <Text style={styles.reviewCount}>{dueCount}</Text>
 
             {onboardingStage === 'review_guided' && dueCount > 0 ? (
-                <Text style={styles.inlineHelper}>Revisões rápidas mantêm o conhecimento vivo.</Text>
+                <Text style={styles.inlineHelper}>{t('homeReviewGuidedHelper')}</Text>
             ) : null}
 
             <AppButton
-                label="Iniciar revisão"
+                label={t('homeStartReview')}
                 onPress={onStartReview}
                 disabled={dueCount === 0}
                 style={styles.fullWidthBtn}
@@ -553,12 +559,12 @@ function getHealthBadgeStyle(label: string) {
     }
 }
 
-function getHealthLabelText(label: string) {
+function getHealthLabelText(label: string, t: ReturnType<typeof useCopy>) {
     const map: Record<string, string> = {
-        'excellent': 'Excelente',
-        'strong': 'Forte',
-        'consistent': 'Consistente',
-        'adjusting': 'Em ajuste'
+        'excellent': t('homeHealthExcellent'),
+        'strong': t('homeHealthStrong'),
+        'consistent': t('homeHealthConsistent'),
+        'adjusting': t('homeHealthAdjusting'),
     };
     return map[label] ?? label;
 }

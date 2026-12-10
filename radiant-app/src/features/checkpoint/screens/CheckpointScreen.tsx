@@ -30,7 +30,7 @@ import { checkpointIntroCopy, checkpointRequirementCopy, requiredCorrectItems } 
 import { checkpointChargeLedger } from '../checkpointChargeLedger';
 import type { ItemOutcomeV1 } from '../../student-checkpoints/contracts';
 import { heartsRepository } from '../../hearts/HeartsRepository';
-import { useLocale } from '../../../localization/localization';
+import { useCopy, useLocale } from '../../../localization/localization';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
 import { HeartsSheet } from '../../hearts/components/HeartsSheet';
@@ -48,7 +48,6 @@ const DEFAULT_HEARTS: HeartsSnapshot = {
   nextRefillAt: null,
   unlimitedUntil: null,
 };
-const HISTORY_LOAD_ERROR = 'Não foi possível carregar o histórico. Tente abrir a avaliação novamente.';
 
 interface CheckpointScreenProps {
   nodeId?: string;
@@ -66,39 +65,41 @@ function findFallbackCheckpoint(snapshot: JourneySnapshot | null): JourneyNode |
     .find((node) => node.type === 'checkpoint' && (node.status === 'available' || node.status === 'active')) ?? null;
 }
 
-function resolveNextAction(snapshot: JourneySnapshot | null) {
+function resolveNextAction(snapshot: JourneySnapshot | null, t: ReturnType<typeof useCopy>) {
   const nextNode = snapshot?.nextRecommendedNode;
 
   if (!nextNode) {
-    return { label: 'Voltar para a trilha', action: () => router.dismissTo('/(tabs)') };
+    return { label: t('checkpointBackToTrail'), action: () => router.dismissTo('/(tabs)') };
   }
 
   const href = getJourneyNodeHref(nextNode);
   if (!canOpenJourneyNode(nextNode) || !href) {
-    return { label: 'Voltar para a trilha', action: () => router.dismissTo('/(tabs)') };
+    return { label: t('checkpointBackToTrail'), action: () => router.dismissTo('/(tabs)') };
   }
 
   if (nextNode.type === 'review') {
-    return { label: 'Seguir para revisão', action: () => router.replace(href) };
+    return { label: t('checkpointContinueReview'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'lesson') {
-    return { label: 'Abrir próxima lição', action: () => router.replace(href) };
+    return { label: t('checkpointOpenNextLesson'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'reward') {
-    return { label: 'Receber conquista', action: () => router.replace(href) };
+    return { label: t('checkpointClaimReward'), action: () => router.replace(href) };
   }
 
   if (nextNode.type === 'checkpoint') {
-    return { label: 'Abrir avaliação', action: () => router.replace(href) };
+    return { label: t('checkpointOpenAssessment'), action: () => router.replace(href) };
   }
 
-  return { label: 'Voltar para a trilha', action: () => router.dismissTo('/(tabs)') };
+  return { label: t('checkpointBackToTrail'), action: () => router.dismissTo('/(tabs)') };
 }
 
 export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCursorId }: CheckpointScreenProps) {
-    const heartLocale = useLocale();
+  const t = useCopy();
+  const heartLocale = useLocale();
+  const historyLoadError = t('checkpointHistoryLoadError');
   const [snapshot, setSnapshot] = useState<JourneySnapshot | null>(null);
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -168,11 +169,11 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
       setSnapshot(nextSnapshot);
     } catch (cause) {
       console.error('[CheckpointScreen] Failed to load journey snapshot:', cause);
-      setError('Não foi possível carregar a avaliação.');
+      setError(t('checkpointLoadError'));
     } finally {
       setLoading(false);
     }
-  }, [nodeId]);
+  }, [nodeId, t]);
 
   useEffect(() => {
     void loadSnapshot();
@@ -277,14 +278,14 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
         pendingSubmission.current = null;
       }
       reinforcementBlocked.current = state.blocked;
-      setError(current => current === HISTORY_LOAD_ERROR ? null : current);
+      setError(current => current === historyLoadError ? null : current);
       setHistoryLoaded(true);
     }).catch(() => {
-      if (!cancelled) setError(HISTORY_LOAD_ERROR);
+      if (!cancelled) setError(historyLoadError);
     });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- O contador permite repetir a leitura no mesmo foco após falha.
-  }, [checkpointNode, checkpointValid, checkpointLocked, completionContext, historyReload, snapshot?.progress?.completedNodeIds]));
+  }, [checkpointNode, checkpointValid, checkpointLocked, completionContext, historyLoadError, historyReload, snapshot?.progress?.completedNodeIds]));
   const currentProductionItem = productionItems[checkpointItemIndex] ?? null;
   const productionRequiredCorrect = requiredCorrectItems(
     productionItems.length,
@@ -325,11 +326,11 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
   });
   const handleRestoreFallback = useCallback(() => {
     Alert.alert(
-      'Vamos continuar pela trilha',
-      'Não foi possível retomar esse ponto com segurança. Seu progresso confirmado foi preservado.',
+      t('checkpointRestoreFallbackTitle'),
+      t('checkpointRestoreFallbackBody'),
     );
     router.dismissTo('/(tabs)');
-  }, []);
+  }, [t]);
   const activeCheckpoint = useActiveCheckpoint({
     surface: 'unit-checkpoint',
     flowId: `unit-checkpoint:${checkpointNode?.id ?? nodeId ?? 'current'}`,
@@ -368,7 +369,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
     return activeUnit.nodes.filter((node) => node.type === 'review' && node.status === 'due-review').length;
   }, [activeUnit]);
 
-  const nextAction = useMemo(() => resolveNextAction(snapshot), [snapshot]);
+  const nextAction = useMemo(() => resolveNextAction(snapshot, t), [snapshot, t]);
 
   const handleComplete = useCallback(async () => {
     if (!checkpointNode || !activeUnit || checkpointLocked || !checkpointValid) {
@@ -390,7 +391,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
       // conquista é o snapshot que voltou, não o fato de a chamada ter
       // retornado.
       if (!nextSnapshot.progress.completedNodeIds.includes(checkpointNode.id)) {
-        setError('Não foi possível concluir a avaliação agora.');
+        setError(t('checkpointCompleteNowError'));
         return;
       }
 
@@ -398,11 +399,11 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
       setCompleted(true);
     } catch (cause) {
       console.error('[CheckpointScreen] Failed to complete checkpoint:', cause);
-      setError('Não foi possível concluir a avaliação agora.');
+      setError(t('checkpointCompleteNowError'));
     } finally {
       setSubmitting(false);
     }
-  }, [activeCheckpoint, activeUnit, checkpointNode, checkpointLocked, checkpointValid, unitNumber]);
+  }, [activeCheckpoint, activeUnit, checkpointNode, checkpointLocked, checkpointValid, t, unitNumber]);
 
   const applyEvaluation = useCallback(async (evaluation: UnitCheckpointEvaluation) => {
     if (!checkpointNode || checkpointLocked || !checkpointValid) return;
@@ -512,7 +513,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
       await applyEvaluation(evaluation);
     } catch (cause) {
       console.error('[CheckpointScreen] Failed to evaluate production checkpoint:', cause);
-      setError('Não foi possível registrar a avaliação agora. Suas respostas não foram presumidas como concluídas.');
+      setError(t('checkpointSubmitError'));
     } finally {
       setSubmitting(false);
       processingAnswer.current = false;
@@ -526,11 +527,13 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
     checkpointLocked,
     checkpointValid,
     currentProductionItem,
+    heartLocale,
     hearts,
     productionBatch,
     productionCheckpoint,
     productionItems,
     selectedOptionId,
+    t,
   ]);
 
   if (loading || (!checkpointValid && !completed && !error)) {
@@ -551,8 +554,8 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
         <SafeAreaView style={styles.centered}>
           <View style={styles.content}>
             <Text style={styles.errorText}>{error}</Text>
-            <AppButton onPress={() => void loadSnapshot()}>Tentar novamente</AppButton>
-            <AppButton onPress={() => router.dismissTo('/(tabs)')}>Voltar para a trilha</AppButton>
+            <AppButton onPress={() => void loadSnapshot()}>{t('checkpointRetry')}</AppButton>
+            <AppButton onPress={() => router.dismissTo('/(tabs)')}>{t('checkpointBackToTrail')}</AppButton>
           </View>
         </SafeAreaView>
       </View>
@@ -576,15 +579,15 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
               pulsing={false}
               size={56}
               unitNumber={presentation.unitNumber}
-              accessibilityLabel="Avaliação concluída. Medalha de prata."
+              accessibilityLabel={t('checkpointCompletedMedalA11y')}
             /> : null}
-            <Text style={styles.title} accessibilityRole="header">Avaliação concluída</Text>
+            <Text style={styles.title} accessibilityRole="header">{t('checkpointCompletedTitle')}</Text>
             <Text style={styles.context}>{presentation?.node.title}</Text>
-            <Text style={styles.body}>Seu progresso está salvo.</Text>
+            <Text style={styles.body}>{t('checkpointProgressSaved')}</Text>
             {xpAwarded != null && xpAwarded > 0 ? <Text style={styles.xpGain}>{`+${xpAwarded} XP`}</Text> : null}
             {gamification?.totalXp != null ? <View style={styles.xpBox}>
               <XpIcon size={22} value={gamification.totalXp} />
-              <Text style={styles.body}>XP total: {gamification.totalXp}</Text>
+              <Text style={styles.body}>{t('checkpointTotalXp', { xp: gamification.totalXp })}</Text>
             </View> : null}
             <AppButton label={nextAction.label} onPress={nextAction.action} style={styles.fullWidthButton} />
           </ScrollView>
@@ -608,46 +611,49 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
           hearts={hearts.count} maxHearts={5} heartsSnapshot={hearts} />
         <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
           <View style={styles.headerRow}>
-            <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Voltar" style={styles.iconButton}>
+            <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel={t('checkpointBack')} style={styles.iconButton}>
               <DecorativeIcon name="close" size={22} color={galaxyColors.textPrimary} />
             </Pressable>
-            <Text style={styles.headerLabel}>{answering ? checkpointNode.title : 'Avaliação'}</Text>
+            <Text style={styles.headerLabel}>{answering ? checkpointNode.title : t('checkpointHeaderLabel')}</Text>
             <View style={styles.iconSpacer} />
           </View>
           {answering ? null : <View style={styles.hero}>
             <JourneyMedal node={checkpointNode} theme={resolveNodeTheme(checkpointNode, activeUnit)}
               state={checkpointLocked ? 'locked' : 'next'} pulsing={false} size={56} unitNumber={unitNumber}
-              accessibilityLabel={`Avaliação da unidade ${unitNumber}. ${checkpointLocked ? 'Bloqueada' : 'Disponível'}.`} />
-            <Text style={styles.title} accessibilityRole="header">Avaliação da unidade {unitNumber}</Text>
+              accessibilityLabel={t('checkpointUnitMedalA11y', {
+                unit: unitNumber,
+                status: checkpointLocked ? t('checkpointStatusLocked') : t('checkpointStatusAvailable'),
+              })} />
+            <Text style={styles.title} accessibilityRole="header">{t('checkpointUnitTitle', { unit: unitNumber })}</Text>
             <Text style={styles.context}>{checkpointNode.title}</Text>
             <Text style={styles.body}>{checkpointLocked
-              ? `Abre depois das ${requiredLessons.length} aulas. Faltam ${missingLessonCount}.`
-              : checkpointIntroCopy(productionItems.length, productionRequiredCorrect)}</Text>
+              ? t('checkpointLockedHint', { required: requiredLessons.length, missing: missingLessonCount })
+              : checkpointIntroCopy(productionItems.length, productionRequiredCorrect, heartLocale)}</Text>
           </View>}
-          {checkpointLocked ? <AppButton onPress={() => router.dismissTo('/(tabs)')}>Voltar para a trilha</AppButton> : <>
+          {checkpointLocked ? <AppButton onPress={() => router.dismissTo('/(tabs)')}>{t('checkpointBackToTrail')}</AppButton> : <>
             {error ? <View style={styles.errorCard}>
               <Text style={styles.errorText}>{error}</Text>
-              {!historyLoaded ? <AppButton onPress={() => setHistoryReload(value => value + 1)}>Tentar carregar histórico</AppButton> : null}
+              {!historyLoaded ? <AppButton onPress={() => setHistoryReload(value => value + 1)}>{t('checkpointRetryLoadHistory')}</AppButton> : null}
             </View> : null}
           <View style={styles.actionCard}>
             {checkpointEvaluation?.attempt.passed ? (
               <>
-                <Text style={styles.actionTitle}>Avaliação registrada</Text>
-                <Text style={styles.actionBody}>Sua aprovação foi salva. Conclua esta etapa sem responder novamente.</Text>
+                <Text style={styles.actionTitle}>{t('checkpointRecordedTitle')}</Text>
+                <Text style={styles.actionBody}>{t('checkpointRecordedBody')}</Text>
                 <AppButton disabled={submitting} onPress={() => {
                   if (processingAnswer.current) return;
                   processingAnswer.current = true;
                   setSubmitting(true);
                   setError(null);
-                  void applyEvaluation(checkpointEvaluation).catch(() => setError('Não foi possível concluir a avaliação. Tente novamente.'))
+                  void applyEvaluation(checkpointEvaluation).catch(() => setError(t('checkpointCompleteRetryError')))
                     .finally(() => { processingAnswer.current = false; setSubmitting(false); });
-                }}>Concluir avaliação registrada</AppButton>
+                }}>{t('checkpointCompleteRecordedCta')}</AppButton>
               </>
             ) : productionBatch && checkpointStarted && currentProductionItem && !checkpointEvaluation ? (
               <>
                 <View style={styles.counterRow}>
                   <Text style={styles.checkpointCounter}>
-                    Questão {checkpointItemIndex + 1} de {productionItems.length}
+                    {t('checkpointQuestionCounter', { current: checkpointItemIndex + 1, total: productionItems.length })}
                   </Text>
                   {heartLossVisible ? <HeartLossNotice testID="checkpoint-heart-loss" /> : null}
                 </View>
@@ -682,20 +688,23 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
                   disabled={!selectedOptionId || submitting}
                   style={styles.fullWidthButton}
                 >
-                  {checkpointItemIndex === productionItems.length - 1 ? 'Enviar avaliação' : 'Próxima questão'}
+                  {checkpointItemIndex === productionItems.length - 1 ? t('checkpointSubmitCta') : t('checkpointNextQuestionCta')}
                 </AppButton>
               </>
             ) : productionBatch && checkpointEvaluation && !checkpointEvaluation.attempt.passed ? (
               <>
-                <Text style={styles.actionTitle}>Reforço necessário antes de tentar novamente</Text>
+                <Text style={styles.actionTitle}>{t('checkpointReinforcementTitle')}</Text>
                 <Text style={styles.actionBody}>
-                  Você acertou {checkpointEvaluation.attempt.correctItemCount} de {checkpointEvaluation.attempt.totalItemCount} questões.
-                  {' '}{checkpointRequirementCopy(productionRequiredCorrect)} A próxima tentativa só será liberada após revisar as competências frágeis.
+                  {t('checkpointReinforcementScore', {
+                    correct: checkpointEvaluation.attempt.correctItemCount,
+                    total: checkpointEvaluation.attempt.totalItemCount,
+                    requirement: checkpointRequirementCopy(productionRequiredCorrect, heartLocale),
+                  })}
                 </Text>
                 <Text style={styles.reinforcementLabel}>
                   {checkpointEvaluation.attempt.resultingSupportState === 'support-required'
-                    ? 'Você precisa de apoio antes de uma nova tentativa.'
-                    : `Ciclo ${checkpointEvaluation.reinforcementPlan?.reinforcementCycle}: conclua as atividades de reforço das competências frágeis.`}
+                    ? t('checkpointSupportRequired')
+                    : t('checkpointReinforcementCycle', { cycle: checkpointEvaluation.reinforcementPlan?.reinforcementCycle ?? 1 })}
                 </Text>
                 <AppButton
                   onPress={() => {
@@ -709,7 +718,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
                   }}
                   style={styles.fullWidthButton}
                 >
-                  Revisar competência frágil
+                  {t('checkpointReviewWeakSkillCta')}
                 </AppButton>
               </>
             ) : null}
@@ -727,7 +736,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
                 }}
                 style={styles.fullWidthButton}
               >
-                Começar avaliação
+                {t('checkpointStartCta')}
               </AppButton>
             ) : null}
           </View>

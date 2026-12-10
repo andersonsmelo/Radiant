@@ -11,6 +11,13 @@ import { missionsEnUS, missionsPtBR } from './missionsCopy';
 import { isSingularCount } from './formats';
 import { firstRunEnUS, firstRunPtBR } from './firstRunCopy';
 import { subscriptionEnUS, subscriptionPtBR } from './subscriptionCopy';
+import { lessonFlowEnUS, lessonFlowPtBR } from './lessonFlowCopy';
+import { checkpointEnUS, checkpointPtBR } from './checkpointCopy';
+import { homeEnUS, homePtBR } from './homeCopy';
+import { quizEnUS, quizPtBR } from './quizCopy';
+import { rewardsEnUS, rewardsPtBR } from './rewardsCopy';
+import { diagramEnUS, diagramPtBR } from './diagramCopy';
+import { pixelEnUS, pixelPtBR } from './pixelCopy';
 
 export type AppLocale = 'pt-BR' | 'en-US';
 export const defaultLocale: AppLocale = 'pt-BR';
@@ -30,6 +37,13 @@ const ptBR = {
     ...leaguePtBR,
     ...settingsPtBR,
     ...appPtBR,
+    ...lessonFlowPtBR,
+    ...checkpointPtBR,
+    ...homePtBR,
+    ...quizPtBR,
+    ...rewardsPtBR,
+    ...diagramPtBR,
+    ...pixelPtBR,
 } as const;
 
 type CopyKey = keyof typeof ptBR;
@@ -56,6 +70,13 @@ const enUS = {
     ...leagueEnUS,
     ...settingsEnUS,
     ...appEnUS,
+    ...lessonFlowEnUS,
+    ...checkpointEnUS,
+    ...homeEnUS,
+    ...quizEnUS,
+    ...rewardsEnUS,
+    ...diagramEnUS,
+    ...pixelEnUS,
 } satisfies Record<CopyKey, string>;
 
 export const catalogs: Record<AppLocale, Readonly<Record<CopyKey, string>>> = { 'pt-BR': ptBR, 'en-US': enUS };

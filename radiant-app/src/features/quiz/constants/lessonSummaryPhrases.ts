@@ -1,36 +1,23 @@
 import type { LessonStars } from '../services/resolveLessonStars';
+import type { quizPtBR } from '../../../localization/quizCopy';
 
-export const LESSON_SUMMARY_PHRASES: Record<LessonStars, readonly string[]> = {
-  0: [
-    'Desta vez não veio. Refazer agora é o caminho mais curto.',
-    'O erro mostra onde rever. A segunda passada costuma render.',
-    'Zero desta vez — rever agora fixa melhor do que seguir.',
-  ],
-  1: [
-    'Você conseguiu. Vamos continuar assim!',
-    'Passou! Dá para apertar o resultado repetindo.',
-    'Lição fechada. O próximo passo já está liberado.',
-  ],
-  2: [
-    'Muito bom. Faltou pouco para a marca cheia.',
-    'Resultado forte — quase tudo certo.',
-    'Você está perto do domínio completo desta lição.',
-  ],
-  3: [
-    'Perfeito. Nenhum erro nesta lição.',
-    'Marca cheia! Leitura impecável.',
-    'Três estrelas. Nada passou despercebido.',
-  ],
-};
+export const LESSON_SUMMARY_PHRASE_KEYS = {
+  0: ['lessonSummaryZeroStarsRetry', 'lessonSummaryZeroStarsMistakes', 'lessonSummaryZeroStarsReview'],
+  1: ['lessonSummaryOneStarKeepGoing', 'lessonSummaryOneStarImprove', 'lessonSummaryOneStarNext'],
+  2: ['lessonSummaryTwoStarsClose', 'lessonSummaryTwoStarsStrong', 'lessonSummaryTwoStarsMastery'],
+  3: ['lessonSummaryThreeStarsPerfect', 'lessonSummaryThreeStarsScore', 'lessonSummaryThreeStarsDetails'],
+} as const satisfies Record<LessonStars, readonly (keyof typeof quizPtBR)[]>;
 
-export function pickSummaryPhrase(
+export type LessonSummaryPhraseKey = typeof LESSON_SUMMARY_PHRASE_KEYS[LessonStars][number];
+
+export function pickSummaryPhraseKey(
   stars: LessonStars,
-  previous: string | null,
+  previous: LessonSummaryPhraseKey | null,
   pickIndex: (length: number) => number = (length) => Math.floor(Math.random() * length),
-): string {
-  const todas = LESSON_SUMMARY_PHRASES[stars];
-  const elegiveis = todas.filter((frase) => frase !== previous);
-  const pool = elegiveis.length > 0 ? elegiveis : todas;
+): LessonSummaryPhraseKey {
+  const all = LESSON_SUMMARY_PHRASE_KEYS[stars];
+  const eligible = all.filter((key) => key !== previous);
+  const pool = eligible.length > 0 ? eligible : all;
   const index = Math.min(Math.max(pickIndex(pool.length), 0), pool.length - 1);
   return pool[index];
 }

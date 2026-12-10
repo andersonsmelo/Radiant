@@ -1,0 +1,2077 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m13",
+    "code": "M13",
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
+    "summary": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support."
+  },
+  "sources": [
+    {
+      "id": "nibib-medicina-nuclear",
+      "title": "Nuclear Medicine",
+      "publisher": "NIBIB/NIH",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do NIH; consultada para a origem do sinal, radiofármacos, câmara gama e PET, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-medicina-nuclear",
+      "title": "General Nuclear Medicine",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/gennuclear",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para as etapas do exame, o papel da câmara gama e as orientações de saída, com redação própria."
+    },
+    {
+      "id": "cdc-contaminacao-exposicao",
+      "title": "Radiation Contamination Versus Exposure",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-emergencies/infographic/contamination-versus-exposure.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do governo dos Estados Unidos; consultada para a distinção entre exposição e contaminação, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-teleterapia",
+      "title": "External Beam Therapy (EBT)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/ebt",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para os papéis da equipe, a simulação e a conferência de posição antes da entrega, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-igrt",
+      "title": "Image-guided Radiation Therapy (IGRT)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/igrt",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para a comparação entre imagens do dia e imagens de referência, com redação própria."
+    },
+    {
+      "id": "nci-radioterapia-externa",
+      "title": "External Beam Radiation Therapy for Cancer",
+      "publisher": "National Cancer Institute (NIH)",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do NIH; consultada para simulação, marcas na pele, imobilizadores e observação do paciente durante a aplicação, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-angiografia",
+      "title": "Catheter Angiography",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/angiocath",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para equipamentos da sala, fluoroscopia, contraste e papéis no procedimento, com redação própria."
+    },
+    {
+      "id": "kjp-seguranca-radiacao",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto com licença CC BY-NC 4.0; consultado para fatos sobre espalhamento, barreiras e distância em fluoroscopia, com redação própria."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: papéis, acompanhantes, EPI, monitoração, sinalização, qualidade, rejeitos; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de proteção (justificação, otimização, limites, exposição médica, mulheres grávidas, área controlada, monitoração); consulta para fatos, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m13-01",
+      "code": "M13.01",
+      "title": "How Nuclear Medicine Works",
+      "objective": "Today you'll identify where the nuclear medicine signal comes from and put the steps of a visit in order.",
+      "competency": "Distinguir a origem do sinal e as etapas do serviço de medicina nuclear.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Nuclear medicine reception",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The camera gets really close to the patient, and there's no x-ray tube. Where does the radiation for the image come from?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Good question. Notice the sequence here, too. First comes the injection, then a wait, then imaging."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Keep Duda's question in mind. Where does the radiation come from, and what picks it up?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Signal Comes From Inside",
+        "body": "In radiography and CT, the tube emits x-rays. The detector records what passes through the body. In nuclear medicine, the patient receives a radiopharmaceutical, usually by injection into a vein. A radiopharmaceutical is a molecule labeled with a radioactive atom. It collects in the area of interest, emitting gamma radiation from inside the body. The gamma camera only detects that energy and turns it into an image. It does not emit radiation. The workflow includes verifying identity, administration by a qualified professional, waiting for uptake, imaging, and discharge instructions. The material loses activity and leaves the body over time. Drinking fluids helps the body clear it.",
+        "keyPoints": [
+          "In radiography, the tube is the source. In nuclear medicine, the radiopharmaceutical in the patient is the source.",
+          "The gamma camera detects radiation. It does not emit it.",
+          "Allow time for uptake between administration and imaging."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the radiography workflow you studied earlier, where does the radiation that forms the image come from?",
+          "options": [
+            {
+              "label": "The detector, which emits and records the radiation",
+              "correct": false,
+              "feedback": "The detector records what reaches it. Think about which component produces the beam on the other side of the patient."
+            },
+            {
+              "label": "The x-ray tube outside the patient",
+              "correct": true,
+              "feedback": "Right. The tube is the source, and the detector records what passes through the body. Keep that in mind for comparison."
+            },
+            {
+              "label": "The patient's body, which gives off radiation by itself",
+              "correct": false,
+              "feedback": "In radiography, the body attenuates a beam from outside. Trace the beam back to its source."
+            },
+            {
+              "label": "The exam table, which the generator heats",
+              "correct": false,
+              "feedback": "The table supports the patient. Start with the component that produces the beam."
+            }
+          ],
+          "help": "Think about what produces the beam before it reaches the patient.",
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of a nuclear medicine exam to its role.",
+          "pairs": [
+            {
+              "left": "Radiopharmaceutical",
+              "right": "Emits gamma radiation from inside the body"
+            },
+            {
+              "left": "Gamma camera",
+              "right": "Detects radiation and uses it to form an image"
+            },
+            {
+              "left": "Uptake time",
+              "right": "Lets the radiopharmaceutical collect in the area of interest"
+            },
+            {
+              "left": "Fluids after the exam",
+              "right": "Help the body clear the material"
+            }
+          ],
+          "feedbackCorrect": "The radiopharmaceutical emits, and the camera detects. Waiting allows for uptake, and fluids help clear the material.",
+          "feedbackIncorrect": "Start with the source inside the body and the equipment that detects its radiation.",
+          "help": "Match the source and detector first. Think about when the other two come into play.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of the nuclear medicine visit in the order taught in this lesson.",
+          "items": [
+            "Verify the patient's identity",
+            "A qualified professional administers the radiopharmaceutical",
+            "The patient waits for uptake",
+            "The gamma camera acquires the images",
+            "The patient receives discharge instructions"
+          ],
+          "feedbackCorrect": "Verify identity, administer, wait, acquire, and give instructions. The material needs time to collect before imaging.",
+          "feedbackIncorrect": "Verify identity before administration, then allow time for uptake before imaging.",
+          "help": "Ask yourself what needs to happen before each step.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge is lying under the gamma camera 40 minutes after his injection. The detector moves close to his chest. He asks Caio, \"Will I get a lot of radiation from the machine being so close?\"",
+          "prompt": "Which explanation fits what you learned?",
+          "options": [
+            {
+              "label": "The camera sends out a weak beam like an x-ray tube",
+              "correct": false,
+              "feedback": "That describes an x-ray tube. Think about whether the camera here emits radiation or detects it."
+            },
+            {
+              "label": "The camera sends out gamma rays and records what comes back",
+              "correct": false,
+              "feedback": "The gamma camera is a detector. Trace the radiation it records back to its source."
+            },
+            {
+              "label": "The camera picks up radiation from the material you received",
+              "correct": true,
+              "feedback": "Right. The gamma camera uses energy from the radiopharmaceutical to make an image. Moving the camera closer adds no radiation."
+            },
+            {
+              "label": "There's no radiation in this exam, so don't worry",
+              "correct": false,
+              "feedback": "There is radiation from the material the patient received. Give an accurate explanation when reassuring the patient."
+            }
+          ],
+          "help": "Think about where the radiation comes from and what the camera does.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "nibib-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A coworker asks, \"The patient got an injection and was told to wait two hours. Is something wrong with the scanner?\" What explains the wait?",
+          "options": [
+            {
+              "label": "It's part of the exam and gives the material time to collect",
+              "correct": true,
+              "feedback": "Right. The protocol sets the time between administration and imaging to allow for uptake. That time varies by exam."
+            },
+            {
+              "label": "The x-ray tube needs time to warm up before it can emit",
+              "correct": false,
+              "feedback": "There's no x-ray tube producing the signal here. Review where the signal comes from in nuclear medicine."
+            },
+            {
+              "label": "Radiation in the room needs time to clear before imaging",
+              "correct": false,
+              "feedback": "The wait is about what happens to the material inside the patient. Review what it does during that time."
+            },
+            {
+              "label": "The delay points to an equipment fault, so the exam needs rescheduling",
+              "correct": false,
+              "feedback": "A wait is a routine part of this exam. Review the sequence taught in the lesson."
+            }
+          ],
+          "help": "Think about what needs to happen inside the body before imaging.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The Source and the Detector",
+        "body": "In nuclear medicine, the signal comes from inside the patient and the camera picks it up. You can now order the steps from verifying identity through giving discharge instructions.",
+        "line": {
+          "speaker": "caio",
+          "text": "When you're new to an exam room, start by asking where the radiation comes from."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda compares two rooms. CT has a rotating tube, and the gamma camera has none. Where does the radiation come from during nuclear medicine imaging?",
+          "options": [
+            {
+              "label": "From the patient who received the radiopharmaceutical",
+              "correct": true,
+              "feedback": "That's right. The material emits inside the body, and the camera detects the radiation."
+            },
+            {
+              "label": "From inside the gamma camera, behind the detector",
+              "correct": false,
+              "feedback": "The gamma camera detects the radiation used to form the image. Think about where it comes from."
+            },
+            {
+              "label": "From an x-ray tube built into the exam table",
+              "correct": false,
+              "feedback": "An x-ray tube does not produce this image. Trace the signal to its source."
+            },
+            {
+              "label": "From behind the shielding in the exam room walls",
+              "correct": false,
+              "feedback": "Shielding limits where radiation can reach. Look for the source of the signal."
+            }
+          ],
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "prompt": "A patient whose identity has been verified has just received the radiopharmaceutical. What comes next in the workflow taught here?",
+          "options": [
+            {
+              "label": "Receive discharge instructions and leave",
+              "correct": false,
+              "feedback": "Discharge instructions come at the end. Two steps still come before them."
+            },
+            {
+              "label": "Verify the patient's identity and repeat the administration",
+              "correct": false,
+              "feedback": "Administration isn't routinely repeated. Think about what follows it in the sequence."
+            },
+            {
+              "label": "Wait for the material to collect in the area of interest",
+              "correct": true,
+              "feedback": "Right. The patient waits for uptake before the camera acquires the images."
+            },
+            {
+              "label": "Go straight to the gamma camera without waiting",
+              "correct": false,
+              "feedback": "The workflow taught here includes an interval before imaging. Think about why it's needed."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. In nuclear medicine, the camera detects radiation emitted by ...",
+          "item": {
+            "prompt": "What does the gamma camera do during image acquisition?",
+            "options": [
+              {
+                "label": "Sends gamma rays toward the patient",
+                "correct": false,
+                "feedback": "The material inside the body emits the radiation. The camera receives it."
+              },
+              {
+                "label": "Warms the radiopharmaceutical so it can emit",
+                "correct": false,
+                "feedback": "The material emits on its own, without heating. Review the camera's role."
+              },
+              {
+                "label": "Administers the material while taking images",
+                "correct": false,
+                "feedback": "A qualified professional administers the material before imaging. The camera records the signal."
+              },
+              {
+                "label": "Detects radiation coming from the patient",
+                "correct": true,
+                "feedback": "Exactly. It uses the energy emitted by the radiopharmaceutical to form the image."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-medicina-nuclear"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a PET exam, the patient also receives radioactive material before going to the scanner. What does PET have in common with the gamma camera exam from this lesson?",
+            "options": [
+              {
+                "label": "The scanner also sends out radiation from an x-ray tube",
+                "correct": false,
+                "feedback": "Neither exam uses a tube beam to form that image. Think about the source of the signal."
+              },
+              {
+                "label": "The signal also comes from inside the patient",
+                "correct": true,
+                "feedback": "Right. In both PET and gamma camera imaging, the material given to the patient emits and detectors record the signal."
+              },
+              {
+                "label": "The image is also taken before the material is administered",
+                "correct": false,
+                "feedback": "The material has to be in the body to produce a signal. Think about the order of the steps."
+              },
+              {
+                "label": "The detector also acts as the source of radiation",
+                "correct": false,
+                "feedback": "The detector records the signal. Review what emits the radiation in this procedure."
+              }
+            ],
+            "sourceIds": [
+              "nibib-medicina-nuclear"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois esquemas lado a lado: tubo emitindo através do paciente até o detector, e paciente emitindo para a câmara gama",
+        "Linha do tempo das cinco etapas do serviço, com a espera em destaque"
+      ]
+    },
+    {
+      "id": "m13-02",
+      "code": "M13.02",
+      "title": "Radiation Safety and Monitoring in Nuclear Medicine",
+      "objective": "Today you'll distinguish exposure from contamination and know when to stop and call the radiation safety officer.",
+      "competency": "Reconhecer contaminação, registro e necessidade de apoio em medicina nuclear.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Nuclear medicine hallway at the end of a shift",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Before I leave the controlled area, I survey my hands, lab coat, and workbench. I also do it whenever I suspect contamination and record the result."
+          },
+          {
+            "speaker": "duda",
+            "text": "But you wore gloves the whole time. And nobody does this in the x-ray room. Why is it different here?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Start by separating two things. Radiation can reach you, and radioactive material can end up where it shouldn't."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Exposure and Contamination",
+        "body": "Exposure occurs when radiation reaches the body, as during an x-ray. Contamination means radioactive material is where it shouldn't be, such as on skin, clothing, a surface, or inside the body. A stray drop of radiopharmaceutical is contamination. International guidance calls for disposable gloves, long-sleeved lab coats, and a separate waiting area for patients who received a radiopharmaceutical. Staff survey and record checks of people, clothing, and surfaces when leaving the controlled area or whenever contamination is suspected. Students stop, describe what they noticed, and call the radiation safety officer. Leave handling and cleanup to qualified staff.",
+        "keyPoints": [
+          "Exposure involves radiation reaching you. Contamination involves radioactive material where it shouldn't be.",
+          "Survey when leaving the controlled area and any time you suspect contamination. Document each result.",
+          "If you suspect contamination, keep your hands off, warn others, and call the radiation safety officer."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, where was the radiation source after the radiopharmaceutical had been administered?",
+          "options": [
+            {
+              "label": "In the gamma camera, which emits the signal",
+              "correct": false,
+              "feedback": "The camera detects the signal. Think about what emits after administration."
+            },
+            {
+              "label": "In the empty syringe, which no longer contains any activity",
+              "correct": false,
+              "feedback": "The material used for imaging is somewhere else after administration. Trace where it went."
+            },
+            {
+              "label": "In the monitor that displays the images",
+              "correct": false,
+              "feedback": "The monitor displays images. Think about where the signal originates in this modality."
+            },
+            {
+              "label": "In the patient, who now emits radiation",
+              "correct": true,
+              "feedback": "Right. Patients who have received a radiopharmaceutical often use a separate waiting area and restroom."
+            }
+          ],
+          "help": "Think about where the signal comes from in nuclear medicine compared with radiography.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each radiation safety measure to what it does.",
+          "pairs": [
+            {
+              "left": "Gloves and a long-sleeved lab coat",
+              "right": "Keep the material from touching skin or clothing"
+            },
+            {
+              "left": "Contamination survey meter",
+              "right": "Checks the body, clothes, and work surfaces"
+            },
+            {
+              "left": "Survey log",
+              "right": "Saves the readings so staff can look them up later"
+            },
+            {
+              "left": "Dedicated waiting room",
+              "right": "Keeps patients who received a radiopharmaceutical separate from the public"
+            }
+          ],
+          "feedbackCorrect": "These measures provide a barrier, check for contamination, save readings, and keep people apart.",
+          "feedbackIncorrect": "One measure prevents contact, one checks, one preserves the information, and one keeps people apart.",
+          "help": "Ask what each measure does. Does it prevent contact, check, record, or separate?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Duda spent about two minutes next to a patient who had received a radiopharmaceutical in the dedicated waiting room. She touched nothing. Later, she worries she was contaminated and asks if she should wash her clothes.",
+          "prompt": "How does the lesson classify what happened to Duda?",
+          "options": [
+            {
+              "label": "Exposure from radiation, with no transfer of material",
+              "correct": true,
+              "feedback": "Right. Contamination requires transfer of radioactive material. She can take questions about exposure to the radiation safety officer."
+            },
+            {
+              "label": "External contamination because radiation stuck to her clothes",
+              "correct": false,
+              "feedback": "External contamination requires radioactive material on the skin or clothes. Think about whether she came in contact with it."
+            },
+            {
+              "label": "Internal contamination from breathing in gamma radiation",
+              "correct": false,
+              "feedback": "Internal contamination requires material to enter the body, such as by swallowing or inhaling it. Standing nearby doesn't transfer material."
+            },
+            {
+              "label": "Neither, because a patient who gets an injection emits no radiation",
+              "correct": false,
+              "feedback": "The patient emits radiation after administration. Review what acts as the source here."
+            }
+          ],
+          "help": "Think about whether radioactive material could have reached her at any point.",
+          "sourceIds": [
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulation, you follow Caio through the department. Passing by the empty administration room, you see a drop of liquid on the floor near the workbench with the shielded syringes. A member of the cleaning staff is coming down the hallway with a cart.",
+          "prompt": "What's your next step?",
+          "options": [
+            {
+              "label": "Wipe it up with a paper towel so nobody slips",
+              "correct": false,
+              "feedback": "Wiping could spread the material and contaminate you. As a student, stop and ask for help."
+            },
+            {
+              "label": "Leave it, warn others, and call the radiation safety officer",
+              "correct": true,
+              "feedback": "Right. It could be contamination. Keep people from stepping in it and call the radiation safety officer, who will survey and decide what to do."
+            },
+            {
+              "label": "Step around it carefully and continue with the day's activities",
+              "correct": false,
+              "feedback": "Walking past leaves a risk for the next person. Think about who should hear about suspected contamination."
+            },
+            {
+              "label": "Ask the cleaner to wash the floor with plenty of water",
+              "correct": false,
+              "feedback": "Washing could spread the material and expose your coworker. Report it to the radiation safety officer first."
+            }
+          ],
+          "help": "You don't know what the liquid is. Who has the equipment and authority to check?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Staff line the floor and bed with plastic-backed absorbent material for an inpatient receiving radiopharmaceutical therapy. What principle explains that step?",
+          "options": [
+            {
+              "label": "The plastic blocks gamma radiation coming from the patient",
+              "correct": false,
+              "feedback": "Thin plastic is not adequate shielding. Think about what the barrier keeps from settling on the surface."
+            },
+            {
+              "label": "The plastic reduces the activity of the radiopharmaceutical",
+              "correct": false,
+              "feedback": "Covering a surface doesn't change the activity of the material. What does the covering keep off the floor?"
+            },
+            {
+              "label": "The barrier keeps material from reaching the floor",
+              "correct": true,
+              "feedback": "Right. The removable covering catches splashes before they reach the floor or bed. Staff still survey the room before the next patient."
+            },
+            {
+              "label": "The plastic makes it unnecessary to survey the room",
+              "correct": false,
+              "feedback": "Staff still need to survey the room after discharge. The barrier makes any contamination easier to remove."
+            }
+          ],
+          "help": "Think about whether the barrier is for radiation or for material that lands on a surface.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Radiation and Radioactive Material",
+        "body": "You can distinguish exposure from contamination, explain barriers and documented surveys, and act when you suspect contamination. Leave the area undisturbed, warn others, and call the radiation safety officer.",
+        "line": {
+          "speaker": "lia",
+          "text": "What you write down lets the next person trace where the material went."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Caio finishes his shift with no incidents. Does the department's policy still call for a check of his hands, coat, and workbench?",
+          "options": [
+            {
+              "label": "No. A survey is needed only if contamination is suspected",
+              "correct": false,
+              "feedback": "Suspected contamination is one reason to survey. Think about what the routine calls for when leaving the area."
+            },
+            {
+              "label": "Yes. Survey and record the result when leaving the area",
+              "correct": true,
+              "feedback": "That's right. Staff check people, clothing, and surfaces when leaving the controlled area and whenever contamination is suspected. They log every result."
+            },
+            {
+              "label": "No. A personal dosimeter already checks for contamination",
+              "correct": false,
+              "feedback": "A dosimeter tracks a worker's dose. A separate survey checks for radioactive material on surfaces."
+            },
+            {
+              "label": "Yes, but only record results that aren't normal",
+              "correct": false,
+              "feedback": "Log every result so others can trace what happened later."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "A student feels liquid splash onto her lab coat sleeve near the workbench. Nobody saw it. What should she do?",
+          "options": [
+            {
+              "label": "Rinse the sleeve in the nearest sink and keep working",
+              "correct": false,
+              "feedback": "Rinsing could spread material and remove evidence. Report the suspected contamination."
+            },
+            {
+              "label": "Wait until the end of the shift to see if the survey meter alerts",
+              "correct": false,
+              "feedback": "Waiting could carry the material around the department. Survey whenever contamination is suspected."
+            },
+            {
+              "label": "Change coats and say nothing because it was only a drop",
+              "correct": false,
+              "feedback": "A small amount can still contaminate. Without a report, there's no record or follow-up check."
+            },
+            {
+              "label": "Stop and notify the radiation safety officer",
+              "correct": true,
+              "feedback": "Right. The radiation safety officer can check suspected contamination with the appropriate meter and tell you what to do next."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the thought. Contamination occurs when radioactive material ...",
+          "item": {
+            "prompt": "Which situation involves radioactive contamination?",
+            "options": [
+              {
+                "label": "A drop of radiopharmaceutical on a glove",
+                "correct": true,
+                "feedback": "Right. Radioactive material is on a surface where it doesn't belong."
+              },
+              {
+                "label": "A minute next to a patient who received a radiopharmaceutical",
+                "correct": false,
+                "feedback": "Radiation can reach you there. Without transfer of material, this is exposure."
+              },
+              {
+                "label": "Getting a portable chest x-ray at the bedside",
+                "correct": false,
+                "feedback": "The beam exposes the patient to radiation, without any radioactive material being administered."
+              },
+              {
+                "label": "Walking past the door of the imaging room",
+                "correct": false,
+                "feedback": "Walking past the room doesn't deposit material on anyone. Think about what would make it contamination."
+              }
+            ],
+            "sourceIds": [
+              "cdc-contaminacao-exposicao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A package containing radioactive sources arrives damaged. On receipt, staff survey the outside of the package. What is the survey checking for?",
+            "options": [
+              {
+                "label": "The dose each patient is scheduled to receive that day",
+                "correct": false,
+                "feedback": "A qualified professional checks a patient's activity in a different step. This survey is of the package."
+              },
+              {
+                "label": "Whether the delivery person's dosimeter is still valid",
+                "correct": false,
+                "feedback": "This check targets the package. Think about what may be present on the outer surface."
+              },
+              {
+                "label": "Contamination on the outside of the package",
+                "correct": true,
+                "feedback": "Right. Material on the outside could transfer to the receiver's hands or a workbench. The result is recorded."
+              },
+              {
+                "label": "The name of the doctor who ordered the exams",
+                "correct": false,
+                "feedback": "The order is checked before administration. This survey is part of receiving the package."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Duas silhuetas: uma recebendo setas de energia (exposição) e outra com pontos de material na roupa e na pele (contaminação)",
+        "Planta simplificada do serviço com sala de espera exclusiva, sala de administração e ponto de monitoração na saída"
+      ]
+    },
+    {
+      "id": "m13-03",
+      "code": "M13.03",
+      "title": "Radiation Therapy in Cancer Care",
+      "objective": "Today you'll connect the purpose of radiation therapy with each team member's role and the checks before every treatment session.",
+      "competency": "Relacionar finalidade, equipe e verificações da radioterapia no cuidado oncológico.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Radiation therapy waiting room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Today is my tenth treatment. I come in every weekday. Doesn't that machine take pictures?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I thought it was an imaging exam too. What does the radiation do here?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Keep that question in mind. Watch how many people check the same thing before the machine starts."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Radiation as Treatment",
+        "body": "In radiation therapy, ionizing radiation treats the patient. It destroys tumor cells or stops them from multiplying to cure disease, control it, or relieve symptoms. External beam treatment comes from a machine outside the body, often on weekdays. In brachytherapy, the source is placed in or near the treatment area. The radiation oncologist prescribes treatment. Medical physicists calculate dose and check equipment quality. Radiation therapists position patients and operate the machine. Nurses explain care during treatment. Before each session, skin marks help the team check the planned position.",
+        "keyPoints": [
+          "Diagnostic imaging uses radiation to see inside the body. Radiation therapy uses it to treat disease.",
+          "The team divides responsibility for prescribing, calculating dose, and positioning.",
+          "The team verifies positioning before every treatment session."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the imaging exams you've studied so far, how does radiation protection guide the dose to the patient?",
+          "options": [
+            {
+              "label": "Use the highest dose possible to get the sharpest image",
+              "correct": false,
+              "feedback": "More dose is not the goal. Review the principle of optimization from the earlier lesson."
+            },
+            {
+              "label": "Use the same fixed dose for every patient",
+              "correct": false,
+              "feedback": "Exposure depends on the exam and the patient. Think about what you learned about optimization."
+            },
+            {
+              "label": "Use the lowest dose that meets the image quality needs",
+              "correct": true,
+              "feedback": "Right. For diagnostic imaging, use the lowest exposure that provides the needed image. Compare that with today's purpose."
+            },
+            {
+              "label": "Use no dose because imaging delivers no radiation",
+              "correct": false,
+              "feedback": "X-ray exams deliver dose. Review why exposure needs to be optimized."
+            }
+          ],
+          "help": "Think about what the radiation needs to accomplish in a diagnostic exam.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each radiation therapy team member to the role described in the lesson.",
+          "pairs": [
+            {
+              "left": "Radiation oncologist",
+              "right": "Determines the treatment and prescribes the dose"
+            },
+            {
+              "left": "Medical physicist",
+              "right": "Calculates dose and checks equipment quality"
+            },
+            {
+              "left": "Radiation therapist",
+              "right": "Positions the patient and operates the machine"
+            },
+            {
+              "left": "Nursing team",
+              "right": "Guides patient care during treatment"
+            }
+          ],
+          "feedbackCorrect": "Prescribing, calculating, positioning, and guiding care are distinct roles that check and support one another.",
+          "feedbackIncorrect": "Think about who makes the treatment decision, who calculates the dose, and who positions the patient.",
+          "help": "Start with the person who prescribes treatment. Then find who turns the prescription into a dose calculation.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Mr. Jorge's fictional chart says radiation therapy is intended to shrink a painful tumor, with no expectation of a cure. Which purpose of treatment does this illustrate?",
+          "options": [
+            {
+              "label": "Produce images to track the tumor closely during treatment",
+              "correct": false,
+              "feedback": "The treatment beam is used to affect the tumor cells. Think about what the team hopes to achieve."
+            },
+            {
+              "label": "Relieve symptoms and improve quality of life",
+              "correct": true,
+              "feedback": "Right. When a cure isn't possible, radiation therapy can still shrink a tumor and relieve pain and other symptoms."
+            },
+            {
+              "label": "Cure the disease, because all radiation therapy is intended to cure",
+              "correct": false,
+              "feedback": "Treatment can have different goals. Review the goals listed in this lesson."
+            },
+            {
+              "label": "Measure the radiation that the tumor itself gives off",
+              "correct": false,
+              "feedback": "The tumor isn't the source of radiation. Think about what radiation therapy does to tumor cells."
+            }
+          ],
+          "help": "The chart describes what the treatment aims to accomplish. Look for the goal that fits.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulation, you watch Ms. Marta being positioned for today's treatment. The skin marks on one side have nearly faded, and the radiation therapist was called to the control room. Ms. Marta says, \"Just line it up as best you can. It's only for today.\"",
+          "prompt": "What should you do next?",
+          "options": [
+            {
+              "label": "Redraw the marks with a pen to keep things moving",
+              "correct": false,
+              "feedback": "Redrawing a mark on your own could lock in the wrong position. The person responsible for positioning needs to check it."
+            },
+            {
+              "label": "Use the mark you can still see and finish the setup",
+              "correct": false,
+              "feedback": "An incomplete reference makes the setup uncertain. Review what needs to be checked before treatment."
+            },
+            {
+              "label": "Ask Ms. Marta to point out where the mark used to be",
+              "correct": false,
+              "feedback": "A patient's memory can't provide the reference used in the plan. Take the question to the radiation therapist."
+            },
+            {
+              "label": "Stop and tell the therapist before making any adjustments",
+              "correct": true,
+              "feedback": "Right. The marks guide positioning for every session. If they've faded, the treatment team checks the setup and decides how to proceed."
+            }
+          ],
+          "help": "Think about what the marks are for and who checks the setup before the beam turns on.",
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In brachytherapy, a medical physicist uses an image to calculate the dose after the applicator is placed. The physician checks before treatment begins. What principle does this illustrate?",
+          "options": [
+            {
+              "label": "The people who calculate and prescribe check before delivery",
+              "correct": true,
+              "feedback": "Right. In brachytherapy, too, more than one professional checks the dose before it is delivered."
+            },
+            {
+              "label": "The treatment radiation is used to image the applicator",
+              "correct": false,
+              "feedback": "The image supports dose calculation. Review what the treatment radiation itself is meant to do."
+            },
+            {
+              "label": "The person who positions the patient decides the dose alone",
+              "correct": false,
+              "feedback": "Dose decisions involve separate roles. Review who prescribes and who calculates the dose."
+            },
+            {
+              "label": "The dose needs to be checked only at the first treatment",
+              "correct": false,
+              "feedback": "Check the setup before every session. Review the last point in the lesson concept."
+            }
+          ],
+          "help": "Notice how many professionals are involved and what each one does with the dose.",
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "A Beam With a Treatment Goal",
+        "body": "You can now explain what radiation does in radiation therapy, identify each team member's role, and explain why the team checks positioning before every session.",
+        "line": {
+          "speaker": "lia",
+          "text": "Radiation therapy takes a team. If something doesn't match, ask who needs to know right now."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda sees the radiation therapy machine run for a few minutes, but it produces no image of the tumor during that time. Why is that expected?",
+          "options": [
+            {
+              "label": "The detector in the machine was out of order that day",
+              "correct": false,
+              "feedback": "The machine is working as intended. Think about what the treatment beam is for."
+            },
+            {
+              "label": "An image is only available after the last treatment session",
+              "correct": false,
+              "feedback": "The treatment session doesn't create an image for later. Consider the purpose of the beam."
+            },
+            {
+              "label": "The tumor absorbed all the radiation and erased the image",
+              "correct": false,
+              "feedback": "The treatment beam isn't trying to record an image. Review what it does to tumor cells."
+            },
+            {
+              "label": "The radiation is being used to treat the tumor",
+              "correct": true,
+              "feedback": "Right. The beam used for treatment acts on the tumor cells."
+            }
+          ],
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        },
+        {
+          "prompt": "In the simulation, a question comes up about the dose calculation for a treatment plan. Whose role is it to calculate the dose?",
+          "options": [
+            {
+              "label": "Medical physicists",
+              "correct": true,
+              "feedback": "Right. Medical physicists calculate the dose to match the prescription and check equipment quality."
+            },
+            {
+              "label": "The nursing team",
+              "correct": false,
+              "feedback": "Nurses guide patient care. Think about who turns the prescription into a dose calculation."
+            },
+            {
+              "label": "The person who positions the patient",
+              "correct": false,
+              "feedback": "The radiation therapist operates the machine and watches the patient. The calculation belongs to another role."
+            },
+            {
+              "label": "The radiation oncologist",
+              "correct": false,
+              "feedback": "The radiation oncologist determines the treatment and prescribes the dose. The calculation is a separate step."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought. Diagnostic imaging uses radiation to see inside the body. Radiation therapy uses it to ...",
+          "item": {
+            "prompt": "What is the purpose of radiation during a treatment session?",
+            "options": [
+              {
+                "label": "Produce a clear image of the tumor for the radiology report",
+                "correct": false,
+                "feedback": "Images for reports are part of diagnosis. Think about what the beam does when the goal is treatment."
+              },
+              {
+                "label": "Destroy tumor cells or stop them from multiplying",
+                "correct": true,
+                "feedback": "Right. This effect on the cells can cure disease, control it, or relieve symptoms."
+              },
+              {
+                "label": "Measure how much radiopharmaceutical collected in the tumor",
+                "correct": false,
+                "feedback": "That describes nuclear medicine. External beam radiation therapy does not use a radiopharmaceutical."
+              },
+              {
+                "label": "Warm the skin to prepare the site for surgery",
+                "correct": false,
+                "feedback": "Radiation therapy works through its effects on tumor cells rather than heating the skin."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta received a card with her treatment machine, doctor, dates, and times. She arrives without it after missing two sessions. What is within your role in the simulation?",
+            "options": [
+              {
+                "label": "Fit her in on the first treatment machine that is available",
+                "correct": false,
+                "feedback": "Her machine and appointment time are part of the plan. Ask who is responsible for checking the schedule."
+              },
+              {
+                "label": "Tell her that missing two sessions won't affect treatment",
+                "correct": false,
+                "feedback": "Missed sessions may affect treatment. Let the treatment team evaluate what the missed visits mean."
+              },
+              {
+                "label": "Ask the team to check her treatment schedule",
+                "correct": true,
+                "feedback": "Right. The team evaluates missed sessions and updates the schedule. Describe what happened and ask for help."
+              },
+              {
+                "label": "Suggest two sessions in one day to make up for the missed visits",
+                "correct": false,
+                "feedback": "The radiation oncologist decides whether to change the treatment schedule. Stay within your role."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quadro comparando diagnóstico (radiação para ver) e radioterapia (radiação para tratar)",
+        "Fluxo da equipe: prescrição, cálculo, posicionamento e orientação, com setas de conferência entre eles"
+      ]
+    },
+    {
+      "id": "m13-04",
+      "code": "M13.04",
+      "title": "Simulation and Positioning in Radiation Therapy",
+      "objective": "Learn to distinguish the images that verify the patient's position from the beam that delivers treatment.",
+      "competency": "Distinguir imagem de localização e entrega de tratamento na radioterapia externa.",
+      "minutes": 5,
+      "scene": {
+        "setting": "CT simulation room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A CT scan in radiation therapy? I thought they didn't do exams here."
+          },
+          {
+            "speaker": "caio",
+            "text": "These images help everyone on the team know how to position Ms. Marta for each treatment. They aren't for a diagnostic report."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So here's today's question. What can this image tell us, and what can't it tell us?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Images Verify Position, Beams Deliver Treatment",
+        "body": "Before the first treatment, the team runs a simulation. They set the treatment position, prepare immobilization devices such as a mask, mark the skin, and take a CT scan in that position. The images guide treatment planning. Each day, the team uses the same marks and devices, along with alignment lasers, to position the patient. They compare new images with the reference before delivering the dose. If the position differs, they adjust it and check again. Then the operator leaves the room and turns on the treatment beam. The setup image verifies position. It isn't used for diagnosis or treatment.",
+        "keyPoints": [
+          "Simulation establishes and records the treatment position.",
+          "A setup image shows how today's position compares with the reference.",
+          "Treatment starts once the position has been verified."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what did the radiation therapy team repeat before each treatment?",
+          "options": [
+            {
+              "label": "Verify the planned treatment position",
+              "correct": true,
+              "feedback": "That's right. Today you'll see how the team verifies position, from simulation through the image taken on treatment day."
+            },
+            {
+              "label": "Prescribe a new dose every treatment day",
+              "correct": false,
+              "feedback": "The radiation oncologist sets the prescription at the start. Think about what the team repeats each day."
+            },
+            {
+              "label": "Recalculate the entire treatment plan",
+              "correct": false,
+              "feedback": "Medical physics calculates the dose during planning. Review what happens at every treatment."
+            },
+            {
+              "label": "Choose a different machine for each treatment",
+              "correct": false,
+              "feedback": "The machine is part of the plan. Revisit the last point from the previous lesson."
+            }
+          ],
+          "help": "Think about what has to stay the same from one treatment to the next.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the patient's external beam radiation therapy steps in the order taught in this lesson.",
+          "items": [
+            "Simulation to set position, devices, and marks",
+            "Planning CT scan in the treatment position",
+            "Repositioning with marks and lasers on treatment day",
+            "Setup image compared with the reference",
+            "Delivery of the treatment beam"
+          ],
+          "feedbackCorrect": "That's the sequence: simulate, plan, reposition, verify, then treat.",
+          "feedbackIncorrect": "Review the order. Simulation gives the team its reference, and the beam comes after the treatment-day image comparison.",
+          "help": "Start by finding the step that establishes the reference and the step that depends on all the others.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each tool used in external beam radiation therapy to its role.",
+          "pairs": [
+            {
+              "left": "Mask or mold",
+              "right": "Limits movement during treatment"
+            },
+            {
+              "left": "Skin marks",
+              "right": "Guide alignment each day"
+            },
+            {
+              "left": "Simulation images",
+              "right": "Provide a reference for treatment planning"
+            },
+            {
+              "left": "Image taken on treatment day",
+              "right": "Shows whether the position matches the reference"
+            }
+          ],
+          "feedbackCorrect": "Holding, aligning, establishing a reference, and verifying. Each tool plays a different part in positioning.",
+          "feedbackIncorrect": "Review the concept. Two tools help with positioning, and the two types of images serve different purposes.",
+          "help": "Find what holds the patient still, what guides alignment, and what each image does.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "nci-radioterapia-externa",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge is lying on the treatment table with the immobilization devices in place. The machine takes an image, and the team overlays it on the simulation image. He asks, \"Am I getting the treatment now, or is this another test to see how the tumor is doing?\"",
+          "prompt": "Which answer describes what's happening right now?",
+          "options": [
+            {
+              "label": "You're receiving today's dose from this image",
+              "correct": false,
+              "feedback": "The treatment beam delivers the day's dose at a later step. Review the order of the steps."
+            },
+            {
+              "label": "We're checking your position before treatment",
+              "correct": true,
+              "feedback": "That's right. The team compares today's image with the reference and uses the treatment beam after that check."
+            },
+            {
+              "label": "We're checking whether the tumor is shrinking",
+              "correct": false,
+              "feedback": "This image isn't used to diagnose or assess treatment response. Review the question it answers."
+            },
+            {
+              "label": "We're testing the equipment, so you don't need to do anything",
+              "correct": false,
+              "feedback": "The image shows his position that day. Think about what the team learns by comparing the images."
+            }
+          ],
+          "help": "Pay attention to what the team does with the image on the screen.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "At another fictional clinic, the day's image shows the patient is out of position compared with the reference. The team is running behind, and someone in the control room says, \"Treat her anyway. She's barely off.\"",
+          "prompt": "Based on the lesson, what does the team do before delivering the dose?",
+          "options": [
+            {
+              "label": "Deliver the dose and document the shift at the end of the day",
+              "correct": false,
+              "feedback": "Documenting the shift later doesn't correct the position. Review what the team does before treatment if the images differ."
+            },
+            {
+              "label": "Repeat the entire treatment planning process",
+              "correct": false,
+              "feedback": "The team can correct a shift on treatment day by repositioning. Changing the plan is a separate decision for medical staff and medical physics."
+            },
+            {
+              "label": "Use a longer beam time to compensate for the shift",
+              "correct": false,
+              "feedback": "A longer beam time changes the dose. Think about what today's image was meant to check."
+            },
+            {
+              "label": "Adjust the position and verify it with a new image",
+              "correct": true,
+              "feedback": "That's right. If the patient is out of position, the team adjusts the position and takes another image before giving the dose."
+            }
+          ],
+          "help": "What would address the difference the team saw on today's image?",
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Check First, Then Treat",
+        "body": "You can now tell the three steps apart. Simulation establishes a reference, the setup image verifies the day's position, and treatment starts after that check.",
+        "line": {
+          "speaker": "caio",
+          "text": "The position check comes first, even on a busy day. If the images don't match, stop and check the position."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda sees a CT scan listed as \"simulation\" on the radiation therapy schedule. How does the team use these images?",
+          "options": [
+            {
+              "label": "To write the diagnostic report about the tumor",
+              "correct": false,
+              "feedback": "This CT scan isn't used for a diagnostic report. Review the purpose of simulation."
+            },
+            {
+              "label": "To deliver the patient's first dose of treatment",
+              "correct": false,
+              "feedback": "The simulation doesn't deliver treatment. Review which step uses the treatment beam."
+            },
+            {
+              "label": "As a reference for positioning and planning",
+              "correct": true,
+              "feedback": "That's right. The CT simulation captures the patient in treatment position and gives the team a reference for planning."
+            },
+            {
+              "label": "To measure radioactive contamination on the skin",
+              "correct": false,
+              "feedback": "Contamination is covered in nuclear medicine. The images here document the patient's position."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "prompt": "On treatment day, when can the team turn on the treatment beam?",
+          "options": [
+            {
+              "label": "As soon as the patient lies down on the treatment table",
+              "correct": false,
+              "feedback": "Lying down on the table is the start of positioning. Review what happens before the beam turns on."
+            },
+            {
+              "label": "After today's image confirms the reference position",
+              "correct": true,
+              "feedback": "That's right. The team verifies the position first, then delivers treatment with the operator outside the room."
+            },
+            {
+              "label": "Before positioning the patient, to save time",
+              "correct": false,
+              "feedback": "The team needs to position the patient before they have something to verify. Review the order of the steps."
+            },
+            {
+              "label": "While the team is still adjusting the immobilization devices",
+              "correct": false,
+              "feedback": "During adjustments, the team is still inside the room and hasn't verified the position. Review the order of the steps."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought. The setup image tells the team whether the patient is in the right...",
+          "item": {
+            "prompt": "What does the setup image help the team compare?",
+            "options": [
+              {
+                "label": "Today's dose with the dose from yesterday's treatment",
+                "correct": false,
+                "feedback": "The setup image doesn't measure the dose. Review the question it answers."
+              },
+              {
+                "label": "Today's view of the tumor with the previous diagnostic report",
+                "correct": false,
+                "feedback": "Tracking the tumor over time calls for diagnostic imaging. This comparison is about positioning."
+              },
+              {
+                "label": "Today's position with the reference from simulation",
+                "correct": true,
+                "feedback": "That's right. If the positions match, treatment can go ahead. If they differ, the team adjusts and checks again."
+              },
+              {
+                "label": "Today's machine with the one from last week",
+                "correct": false,
+                "feedback": "The team is checking how the patient is positioned. Review what the two images show."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "For treatment to the head, the patient wears a mask fixed to the treatment table. One day, the mask looks loose. What does this observation call into question?",
+            "options": [
+              {
+                "label": "Whether today's position matches the simulation position",
+                "correct": true,
+                "feedback": "That's right. The mask helps reproduce the position. Let the team know it's loose before they verify the position with imaging."
+              },
+              {
+                "label": "Whether the patient still needs to receive treatment",
+                "correct": false,
+                "feedback": "The radiation oncologist determines whether the patient needs treatment. Mask fit doesn't determine whether treatment is indicated."
+              },
+              {
+                "label": "Whether the prescription should call for a lower dose",
+                "correct": false,
+                "feedback": "The immobilization device doesn't determine the dose. Review what the mask is for."
+              },
+              {
+                "label": "Whether the simulation CT scan used a contrast agent",
+                "correct": false,
+                "feedback": "Whether contrast was used has no bearing on mask fit. Review the purpose of the immobilization device."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa",
+              "radiologyinfo-teleterapia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Linha do tempo com simulação, planejamento e o ciclo diário reposicionar, conferir e tratar",
+        "Duas imagens sobrepostas, a referência e a do dia, com um pequeno desvio em destaque"
+      ]
+    },
+    {
+      "id": "m13-05",
+      "code": "M13.05",
+      "title": "Inside the Interventional Radiology Suite",
+      "objective": "Recognize the equipment in an interventional suite, the shielding the team uses, and when to speak up.",
+      "competency": "Reconhecer equipamentos, barreiras e suporte técnico na sala intervencionista.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Interventional radiology suite before the procedure",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "A lot of the team stays by the patient while the beam is on. We can't wait outside the room."
+          },
+          {
+            "speaker": "duda",
+            "text": "That explains the apron. But the beam is aimed at the patient, away from us."
+          },
+          {
+            "speaker": "lia",
+            "text": "Right. So where does the radiation that reaches the team come from? Think back to scatter."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Live Imaging With the Team in the Room",
+        "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The radiologic technologist directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
+        "keyPoints": [
+          "The patient is the main source of scatter radiation for staff.",
+          "Use an apron, thyroid shield, lead glasses, a suspended shield, and distance together.",
+          "Only essential personnel enter a controlled area."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You learned that some of the beam changes direction as it interacts with the body. Where does that scatter radiation go?",
+          "options": [
+            {
+              "label": "Only forward, toward the detector",
+              "correct": false,
+              "feedback": "Scatter can travel outside the beam's path. Review scatter in the lesson on attenuation and scatter."
+            },
+            {
+              "label": "Only backward, into the x-ray tube",
+              "correct": false,
+              "feedback": "Scatter can travel in other directions as well. Review how it spreads."
+            },
+            {
+              "label": "Nowhere, because all of it is absorbed",
+              "correct": false,
+              "feedback": "Some of the beam is absorbed, and some scatters into the room. Review the lesson on scatter."
+            },
+            {
+              "label": "In all directions, including toward staff",
+              "correct": true,
+              "feedback": "That's right. Radiation scatters from the patient in all directions. In this suite, the team is right beside the patient."
+            }
+          ],
+          "help": "Think about why the team needs protection even outside the primary beam.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each item in the interventional radiology suite to its role.",
+          "pairs": [
+            {
+              "left": "X-ray tube",
+              "right": "Emits the beam that passes through the patient"
+            },
+            {
+              "left": "Detector",
+              "right": "Receives the beam and produces live images"
+            },
+            {
+              "left": "Monitor",
+              "right": "Displays images to guide the procedure"
+            },
+            {
+              "left": "Contrast media",
+              "right": "Make blood vessels visible on the image"
+            }
+          ],
+          "feedbackCorrect": "Emission, detection, display, and enhancement make up the fluoroscopy imaging chain in the room.",
+          "feedbackIncorrect": "Review the imaging chain. One item emits, one receives, one displays, and one makes vessels easier to see.",
+          "help": "Follow the beam from where it starts to what appears on the screen.",
+          "sourceIds": [
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "The tube is on one side of the patient and the detector is on the other. On which side does the lesson say staff receive more scatter?",
+          "options": [
+            {
+              "label": "On the image detector side",
+              "correct": false,
+              "feedback": "There is less scatter on the detector side. Review what the concept says about the tube side."
+            },
+            {
+              "label": "The same on both sides of the table",
+              "correct": false,
+              "feedback": "Scatter is unevenly distributed. Review what the concept says about the strength of scatter."
+            },
+            {
+              "label": "On the x-ray tube side",
+              "correct": true,
+              "feedback": "That's right. Scatter is stronger near the tube, so staff on that side are exposed to more than those on the opposite side."
+            },
+            {
+              "label": "Behind the monitors in the room",
+              "correct": false,
+              "feedback": "Monitor location doesn't determine where scatter is strongest. Review the position of the tube."
+            }
+          ],
+          "help": "Think about which side of the patient the beam reaches first.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In a simulation, you wear an apron and thyroid shield while watching a procedure from the spot Prof. Lia assigned. While fluoroscopy is running, a coworker from another department walks in without an apron to deliver supplies and stops beside the table.",
+          "prompt": "What do you do at this point?",
+          "options": [
+            {
+              "label": "Alert the team immediately that the coworker entered",
+              "correct": true,
+              "feedback": "That's right. The team can pause the exposure and give the coworker directions. Report this right away because the room is a controlled area."
+            },
+            {
+              "label": "Give the coworker your apron and stay without protection",
+              "correct": false,
+              "feedback": "Taking off your protection creates a second problem. Think about who can pause the exposure and give directions."
+            },
+            {
+              "label": "Wait for the procedure to end before bringing it up",
+              "correct": false,
+              "feedback": "The coworker would keep receiving scatter in the meantime. Review when you should report a safety issue."
+            },
+            {
+              "label": "Leave the room quietly to avoid interrupting the team",
+              "correct": false,
+              "feedback": "Leaving the room doesn't protect the coworker, and the team still doesn't know. Review what to do when you notice a risk."
+            }
+          ],
+          "help": "What does the person controlling the beam need to know right now?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "A mobile C-arm is brought into the operating room for orthopedic surgery. Some of the surgical staff have never worked with one and ask whether the interventional suite's rules apply here too.",
+          "prompt": "Which principle from the lesson also applies here?",
+          "options": [
+            {
+              "label": "Mobile fluoroscopy doesn't produce scatter in the room",
+              "correct": false,
+              "feedback": "The patient is the source of scatter with either type of machine. Review where staff exposure comes from."
+            },
+            {
+              "label": "The patient scatters radiation, so use shielding and distance",
+              "correct": true,
+              "feedback": "That's right. Staff near the patient receive scatter during fluoroscopy. The same protections apply according to facility protocol."
+            },
+            {
+              "label": "A lead apron is optional outside the interventional suite",
+              "correct": false,
+              "feedback": "The need for protection follows the exposure wherever it occurs. Review the protective measures in the lesson."
+            },
+            {
+              "label": "Only the person operating the machine is exposed to scatter",
+              "correct": false,
+              "feedback": "Scatter reaches everyone nearby. Review the directions in which it travels."
+            }
+          ],
+          "help": "The room changed. Consider whether the source of staff exposure changed too.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Staying Protected in the Room",
+        "body": "You can now name the equipment in an interventional suite, explain why staff receive scatter, and list the protective measures they combine. You also know to speak up immediately if someone enters who shouldn't.",
+        "line": {
+          "speaker": "caio",
+          "text": "Before I go in, I ask myself three questions. Do I need to be here? Am I protected? Do I know where to stand? If I can't say yes to all three, I stay out."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "During fluoroscopy, the beam is aimed at the patient. Where does most of the radiation that reaches staff come from?",
+          "options": [
+            {
+              "label": "Scatter from the patient",
+              "correct": true,
+              "feedback": "That's right. Radiation scattered by the patient and the table is the main source of staff exposure."
+            },
+            {
+              "label": "The monitor that displays the images",
+              "correct": false,
+              "feedback": "The monitor displays the live images. Review what happens when the beam interacts with the body."
+            },
+            {
+              "label": "The contrast media injected through the catheter",
+              "correct": false,
+              "feedback": "Contrast media help make vessels visible. Review what actually exposes the team to radiation."
+            },
+            {
+              "label": "The detector, which sends the beam back",
+              "correct": false,
+              "feedback": "The detector receives the beam. Review the source of scatter."
+            }
+          ],
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "prompt": "Which group contains only staff shielding mentioned in the lesson?",
+          "options": [
+            {
+              "label": "Surgical cap, mask, shoe covers, and latex gloves",
+              "correct": false,
+              "feedback": "These items serve a different purpose and don't block x-rays. Review the lead shielding in the lesson."
+            },
+            {
+              "label": "Catheter, contrast media, monitor, and procedure table",
+              "correct": false,
+              "feedback": "These items are used for the procedure. Review the items that shield the team."
+            },
+            {
+              "label": "Apron, thyroid shield, lead glasses, and suspended shield",
+              "correct": true,
+              "feedback": "That's right. They put a barrier between scatter and the body. Use them together with distance."
+            },
+            {
+              "label": "Dosimeter, ID badge, medical record, and room log",
+              "correct": false,
+              "feedback": "A dosimeter measures dose without reducing it. Review the barriers between the radiation and the body."
+            }
+          ],
+          "sourceIds": [
+            "kjp-seguranca-radiacao",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought. In the interventional suite, the beam goes toward the patient, and the team receives radiation that the patient...",
+          "item": {
+            "prompt": "Why do staff wear lead aprons if the beam isn't aimed at them?",
+            "options": [
+              {
+                "label": "Because the apron keeps the work area clean",
+                "correct": false,
+                "feedback": "The lead apron provides radiation shielding. Review where staff exposure comes from."
+              },
+              {
+                "label": "Because the detector emits radiation backward",
+                "correct": false,
+                "feedback": "The detector doesn't emit the beam. Review what happens when the beam reaches the patient."
+              },
+              {
+                "label": "Because contrast media make staff radioactive",
+                "correct": false,
+                "feedback": "Contrast media make vessels visible on the image. Review what causes radiation exposure to staff."
+              },
+              {
+                "label": "Because the patient scatters radiation into the room",
+                "correct": true,
+                "feedback": "That's right. The apron shields people beside the table from scatter radiation."
+              }
+            ],
+            "sourceIds": [
+              "kjp-seguranca-radiacao",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a long procedure, a colleague takes two steps back from the table whenever she isn't needed. Which protective measure is she using?",
+            "options": [
+              {
+                "label": "The ceiling-suspended shield",
+                "correct": false,
+                "feedback": "The shield is a physical barrier. Review which protective measure she uses when she steps away."
+              },
+              {
+                "label": "Distance from the patient",
+                "correct": true,
+                "feedback": "That's right. Radiation drops quickly as you move away from the source of scatter. This measure requires no equipment."
+              },
+              {
+                "label": "The thyroid shield",
+                "correct": false,
+                "feedback": "The shield stays on her neck wherever she stands. Focus on what changes when she steps away."
+              },
+              {
+                "label": "The personal dosimeter",
+                "correct": false,
+                "feedback": "The dosimeter measures exposure. Review what stepping away changes about the exposure itself."
+              }
+            ],
+            "sourceIds": [
+              "kjp-seguranca-radiacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Planta da sala com mesa, tubo, detector, monitores e anteparo suspenso, com setas de espalhamento saindo do paciente",
+        "Figura da equipe com avental, protetor de tireoide, óculos e dosímetro identificados"
+      ]
+    },
+    {
+      "id": "m13-06",
+      "code": "M13.06",
+      "title": "Choosing the Safe Next Step",
+      "objective": "Compare the three modalities by where radiation comes from, what to check, and who to call.",
+      "competency": "Distinguir papéis e verificações entre medicina nuclear, radioterapia e intervencionista.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room at the end of the rotation",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "Three departments in one week. If I dropped you in a hallway with no signs, how would you know which one you were in?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I'd start by asking where the radiation comes from in that room. That's as far as I'd get."
+          },
+          {
+            "speaker": "lia",
+            "text": "Good start. Add two more questions. What do they check there, and who do you call?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three Questions for Any Department",
+        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Technologists' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
+        "keyPoints": [
+          "Is the source in the patient, the treatment machine, or the tube?",
+          "What do we check first: records, position, or shielding?",
+          "If unsure, stop, describe what happened, and call the person in charge."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on radiation safety in nuclear medicine, what distinguished contamination from exposure?",
+          "options": [
+            {
+              "label": "Contamination always means a higher dose",
+              "correct": false,
+              "feedback": "Dose alone doesn't tell you whether there's contamination. Review what must be present for contamination to occur."
+            },
+            {
+              "label": "Contamination means material is out of place",
+              "correct": true,
+              "feedback": "That's right. Exposure means receiving radiation. Contamination means radioactive material is on skin, clothing, or surfaces, or inside the body."
+            },
+            {
+              "label": "Exposure makes the person emit radiation",
+              "correct": false,
+              "feedback": "Exposure alone doesn't make someone emit radiation. Review the definitions of the two situations."
+            },
+            {
+              "label": "Exposure means the material has entered the body",
+              "correct": false,
+              "feedback": "Radioactive material inside the body is internal contamination. Remember which situation involves material."
+            }
+          ],
+          "help": "One involves energy. The other involves material that can be carried from place to place.",
+          "sourceIds": [
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each modality to the location of the radiation source.",
+          "pairs": [
+            {
+              "left": "Nuclear medicine",
+              "right": "In the patient, after the radiopharmaceutical is administered"
+            },
+            {
+              "left": "External beam radiation therapy",
+              "right": "In the treatment machine, away from the patient"
+            },
+            {
+              "left": "Brachytherapy",
+              "right": "In contact with the area being treated"
+            },
+            {
+              "left": "Interventional radiology",
+              "right": "In the tube, with the team in the room"
+            }
+          ],
+          "feedbackCorrect": "You've found the source in all four cases: in the patient, in the treatment machine, near the treatment area, and in the tube.",
+          "feedbackIncorrect": "Review the lessons. Where is the source in the patient? Where does the team stay in the room with the x-ray tube?",
+          "help": "Start with the modality where the patient receives a substance before imaging.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Three checklists from the simulation get mixed up on Prof. Lia's desk. One reads, \"Before turning on the beam, compare today's image with the reference and reposition the patient if it differs.\"",
+          "prompt": "Which department uses this checklist?",
+          "options": [
+            {
+              "label": "Nuclear medicine",
+              "correct": false,
+              "feedback": "Key checks in nuclear medicine cover identification, records, and contamination. Think about who uses a reference to check position."
+            },
+            {
+              "label": "Interventional radiology department",
+              "correct": false,
+              "feedback": "In the interventional suite, live images guide the procedure. Review which team uses a simulation image as a positioning reference."
+            },
+            {
+              "label": "Bedside radiography",
+              "correct": false,
+              "feedback": "Radiography doesn't use a treatment beam. Remember which modality uses a beam to deliver a therapeutic dose."
+            },
+            {
+              "label": "External beam radiation therapy",
+              "correct": true,
+              "feedback": "That's right. The team compares today's image with the simulation reference before delivering the treatment."
+            }
+          ],
+          "help": "Find two phrases on the checklist that are specific to one modality.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV in place.",
+          "prompt": "What do you do at this point?",
+          "options": [
+            {
+              "label": "Give the injection slowly, since someone already checked his identity",
+              "correct": false,
+              "feedback": "Administering it is outside the student's role. The person administering it must verify the patient's identity beforehand. Review the limits of your role."
+            },
+            {
+              "label": "Hold the shielded syringe until the technologist comes back",
+              "correct": false,
+              "feedback": "Holding the syringe counts as handling radioactive material. Review which tasks are outside your role in this department."
+            },
+            {
+              "label": "Leave the syringe alone, say you can't, and call the supervisor",
+              "correct": true,
+              "feedback": "That's right. Handling and administering radiopharmaceuticals is outside a student's role. The person who gives it must check identity, product, and activity first. Saying no and calling for help protects the patient."
+            },
+            {
+              "label": "Ask Mr. Jorge to confirm the dose on the prescription",
+              "correct": false,
+              "feedback": "A qualified professional verifies the prescription before administration. This is outside the patient's role."
+            }
+          ],
+          "help": "Consider what the person carrying out the task must do and what you're allowed to do in the simulation.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In a PET/CT exam, the patient receives a radiopharmaceutical. The scanner also has an x-ray tube. Using the first question from the lesson, where are the sources?",
+          "options": [
+            {
+              "label": "In the patient and in the CT tube",
+              "correct": true,
+              "feedback": "That's right. The system combines two devices. One detects what the patient emits. The other emits x-rays from a tube."
+            },
+            {
+              "label": "Only in the tube, because the radiopharmaceutical doesn't emit radiation",
+              "correct": false,
+              "feedback": "The radiopharmaceutical provides emissions for the PET part of the exam. Review where the nuclear medicine signal comes from."
+            },
+            {
+              "label": "Only in the patient, because CT doesn't use radiation",
+              "correct": false,
+              "feedback": "CT uses x-rays emitted by the tube to make an image. Review how a CT scanner works."
+            },
+            {
+              "label": "There's no source, because a hybrid scanner only detects radiation",
+              "correct": false,
+              "feedback": "There are two sources in this exam. Ask where the source is for each part of the scanner."
+            }
+          ],
+          "help": "Ask where the source is twice, once for each part of the scanner.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Three Questions for a Safe Next Step",
+        "body": "In each of the three modalities, you can now say where the source is, what to check first, and who to call. You also know what falls outside your role as a student in each department.",
+        "line": {
+          "speaker": "pixel",
+          "text": "You've covered all three modalities. Take these three questions with you whenever you visit a new department."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You enter a room where staff wear lead aprons and stand beside the table while the physician guides a catheter by watching a monitor. Where is the radiation source?",
+          "options": [
+            {
+              "label": "In the catheter, which carries radioactive material",
+              "correct": false,
+              "feedback": "The catheter doesn't carry a source in this procedure. Review which equipment produces the beam in fluoroscopy."
+            },
+            {
+              "label": "In the patient, who received a radiopharmaceutical",
+              "correct": false,
+              "feedback": "That describes nuclear medicine. The catheter and lead aprons in this scene point to a different kind of room."
+            },
+            {
+              "label": "In the monitor, which emits radiation as it displays video",
+              "correct": false,
+              "feedback": "The monitor displays the images. Review where the beam comes from."
+            },
+            {
+              "label": "In the x-ray tube, with scatter in the room",
+              "correct": true,
+              "feedback": "That's right. In an interventional suite, the tube emits the beam, the patient scatters radiation, and staff use shielding."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "prompt": "When should you suspect contamination and call the radiation safety officer?",
+          "options": [
+            {
+              "label": "A radiation therapy mask fits loosely on the patient",
+              "correct": false,
+              "feedback": "This is a positioning concern for the treatment team. Review what counts as contamination."
+            },
+            {
+              "label": "Liquid on the floor near the radiopharmaceutical workbench",
+              "correct": true,
+              "feedback": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the radiation safety officer."
+            },
+            {
+              "label": "A patient feels anxious before the CT simulation",
+              "correct": false,
+              "feedback": "Support the patient and tell the team. Review what would make a situation a possible contamination issue."
+            },
+            {
+              "label": "A monitor in an interventional suite shows no image",
+              "correct": false,
+              "feedback": "Contact the room's technical support for a failed monitor. Review which situation may involve radioactive material outside its container."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "cdc-contaminacao-exposicao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the thought. In a new department, I ask where the source is, what to check, and...",
+          "item": {
+            "prompt": "In a simulation, you're assigned a task in an unfamiliar department. You don't know if it's part of a student's role. What do you do first?",
+            "options": [
+              {
+                "label": "Stop and ask the person in charge of the department",
+                "correct": true,
+                "feedback": "That's right. Asking before you act puts the third question from the lesson into practice."
+              },
+              {
+                "label": "Do it slowly and see how the team reacts",
+                "correct": false,
+                "feedback": "Working slowly still means acting before you know you're allowed to. Review the third question from the lesson."
+              },
+              {
+                "label": "Find a video and follow the steps it shows",
+                "correct": false,
+                "feedback": "A video can't tell you this facility's protocol or the limits of your role there."
+              },
+              {
+                "label": "Ask the patient to describe how the task is usually done",
+                "correct": false,
+                "feedback": "The department protocol is the team's responsibility. Review who you should ask if you're unsure."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the operating room, a physician uses a handheld radiation-sensitive probe to locate a structure in a patient who received a radiopharmaceutical. Based on the source, which service is responsible for radiation safety in this scenario?",
+            "options": [
+              {
+                "label": "Radiation therapy",
+                "correct": false,
+                "feedback": "This procedure doesn't use a treatment beam. Review where the source is."
+              },
+              {
+                "label": "Interventional radiology",
+                "correct": false,
+                "feedback": "This procedure doesn't use an x-ray tube. Check what the patient received."
+              },
+              {
+                "label": "Nuclear medicine",
+                "correct": true,
+                "feedback": "That's right. The radiopharmaceutical is in the patient, so in this scenario nuclear medicine is responsible for radiation safety even outside its department."
+              },
+              {
+                "label": "General radiography",
+                "correct": false,
+                "feedback": "Radiography requires an x-ray tube. There isn't one in use here. Review the first question from the lesson."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tabela de três colunas (medicina nuclear, radioterapia, intervencionista) e três linhas (fonte, verificação, quem chamar)"
+      ]
+    }
+  ]
+}
