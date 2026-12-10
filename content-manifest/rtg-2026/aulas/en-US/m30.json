@@ -132,7 +132,7 @@
               "label": "X-ray source",
               "x": 0.5217,
               "y": 0.776,
-              "where": "below, the blue block under the top, center of drawing",
+              "where": "below, blue block under the padded surface, at the center",
               "alvo": "Fonte de raios X (peça sob o tampo)"
             },
             {
@@ -818,7 +818,7 @@
       },
       "concept": {
         "title": "Every aid has a reason",
-        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: lie the patient supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
+        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
         "keyPoints": [
           "Leg block: flattens the lumbar curve.",
           "Foot positioner: rotates the hip inward.",
@@ -1434,7 +1434,7 @@
             {
               "label": "Exclude it so the reading does not come out wrong",
               "correct": false,
-              "feedback": "Excluding a vertebra is the team's decision, not the person positioning the patient."
+              "feedback": "Excluding a vertebra is the team's decision, not the decision of whoever positions the patient."
             },
             {
               "label": "Describe what you see and alert them: the team decides",
@@ -1613,13 +1613,13 @@
               "label": "Arm",
               "x": 0.088,
               "y": 0.235,
-              "where": "long upper limb left of the chest, left panel"
+              "where": "long shape left of the chest, left panel"
             },
             {
               "label": "Leg",
               "x": 0.15,
               "y": 0.68,
-              "where": "long lower limb below the V shape, left panel"
+              "where": "long shape at the bottom, below the V, left panel"
             }
           ],
           "distractors": [

@@ -7,7 +7,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m02",
   "contentVersion": "rtg-2026-m02-v1",
   "locale": "en-US",
-  "materialSha256": "1239c4f096aeef01b11b4f91089a413b6f614b52609b56182af0a7c187585491",
+  "materialSha256": "4c9b5dc2350819d5f659b6e0495aaf7ed5d6374f420aeacf70ec3b67784c164c",
   "presentation": {
     "title": "Body Orientation and Imaging Language",
     "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
@@ -41,7 +41,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m02:aula-01:conceito": {
         "kind": "presentation",
         "title": "Whose right?",
-        "body": "Anatomy uses a standard reference called anatomic position. Stand upright, face forward, and hold your arms at your sides with your palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
+        "body": "Anatomy uses a standard reference called anatomic position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
         "keyPoints": [
           "Use anatomic position as the reference in any posture.",
           "Right and left belong to the body you're describing.",
@@ -81,7 +81,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "True or false: Duda faces you and raises her right hand. Decide whether each statement about the view is true before you check.",
         "help": "Picture shaking someone's right hand while they face you. Which way do you reach?",
         "feedback": {
-          "correct": "You used the view to orient yourself. Your sides reverse when you're face-to-face and line up when you look from behind. It's her hand in your field of view.",
+          "correct": "You used the view to orient yourself. Your sides reverse when you're face-to-face and line up when you look from behind. The hand is hers; the field of view is yours.",
           "incorrect": "Check the view again. From the front, the person's right is on your left. From behind, the sides line up. Handedness makes no difference."
         },
         "prompt": "Duda faces you and raises her right hand. Decide whether each statement about the view is true before you check.",
@@ -216,21 +216,21 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-02:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Review the previous lesson. In a frontal diagram, on which side of the screen does the character's right hand appear?",
-        "help": "Remember the handshake with someone who is facing you.",
+        "accessibilityLabel": "Multiple choice: Review the previous lesson. In a diagram from the front, on which side of the screen does the person's right hand appear?",
+        "help": "Think back to shaking hands with someone who is facing you.",
         "feedback": {
-          "correct": "From the front, the character's right appears to the left of the observer. It is the basis for verifying markers.",
+          "correct": "From the front, the person's right appears on the viewer's left. That's the basis for checking markers.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Review the previous lesson. In a frontal diagram, on which side of the screen does the character's right hand appear?",
+        "prompt": "Review the previous lesson. In a diagram from the front, on which side of the screen does the person's right hand appear?",
         "options": {
           "option:rtg-2026:m02:aula-02:i1:a": {
-            "label": "To the right of the screen.",
-            "explanation": "This would be the position in the back view. From the front, the sides are reversed each other. Review the view."
+            "label": "On the right of the screen.",
+            "explanation": "That's where it would appear in a view from behind. From the front, the sides are reversed. Check the view again."
           },
           "option:rtg-2026:m02:aula-02:i1:b": {
-            "label": "To the left of the screen.",
-            "explanation": "From the front, the character's right appears to the left of the observer. It is the basis for verifying markers."
+            "label": "On the left of the screen.",
+            "explanation": "From the front, the person's right appears on the viewer's left. That's the basis for checking markers."
           },
           "option:rtg-2026:m02:aula-02:i1:c": {
             "label": "In the upper half of the screen.",
@@ -264,29 +264,29 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-02:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Two diagrams show the same frontal figure. In diagram A, R is to the left of the screen. In diagram B, R is to the right of the screen. Which one places R on the right side of the body?",
-        "help": "First locate the right of the character and then look for the R.",
+        "accessibilityLabel": "Multiple choice: Two diagrams show the same person from the front. In diagram A, the R is on the left of the screen. In diagram B, the R is on the right of the screen. Which one places the R on the right side of the body?",
+        "help": "Find the person's right first, and then look for the R.",
         "feedback": {
-          "correct": "From the front, the right of the character is to the left of the screen, which is where the R from Diagram A is.",
+          "correct": "From the front, the person's right is on the left of the screen, which is where diagram A has the R.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Two diagrams show the same frontal figure. In diagram A, R is to the left of the screen. In diagram B, R is to the right of the screen. Which one places R on the right side of the body?",
+        "prompt": "Two diagrams show the same person from the front. In diagram A, the R is on the left of the screen. In diagram B, the R is on the right of the screen. Which one places the R on the right side of the body?",
         "options": {
           "option:rtg-2026:m02:aula-02:i3:a": {
             "label": "Diagram B.",
-            "explanation": "In B, the R is to the right of the screen. From the front, the left side of the body is there. First locate the right of the character."
+            "explanation": "In B, the R is on the right of the screen. From the front, that's where the left side of the body appears. Find the person's right first."
           },
           "option:rtg-2026:m02:aula-02:i3:b": {
-            "label": "The two diagrams.",
+            "label": "Both diagrams.",
             "explanation": "In the same view, the right side of the body only appears in one place on the screen. Double-check which one it is."
           },
           "option:rtg-2026:m02:aula-02:i3:c": {
-            "label": "Neither of the two.",
-            "explanation": "One of them is consistent. Re-examine: from the front, where is the right of the character?"
+            "label": "Neither diagram.",
+            "explanation": "One of them is consistent. Think again: from the front, where is the person's right?"
           },
           "option:rtg-2026:m02:aula-02:i3:d": {
             "label": "Diagram A.",
-            "explanation": "From the front, the right of the character is to the left of the screen, which is where the R from Diagram A is."
+            "explanation": "From the front, the person's right is on the left of the screen, which is where diagram A has the R."
           }
         }
       },
@@ -302,19 +302,19 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "context": "In the simulation, the order says “left wrist.” The practice image shows a wrist with an R marker. The lab is backed up, and Duda suggests changing the letter on the screen to save time.",
         "options": {
           "option:rtg-2026:m02:aula-02:i4:a": {
-            "label": "I change the R to L on the screen and continue with the queue.",
-            "explanation": "Changing the letter hides the discrepancy and alters the image information. In this exercise, you do not correct on your own."
+            "label": "Change the R to L on the screen and keep the line moving.",
+            "explanation": "Changing the letter hides the discrepancy and alters the information in the image. In this exercise, you don't fix it on your own."
           },
           "option:rtg-2026:m02:aula-02:i4:b": {
             "label": "Pause, describe the discrepancy, and call Prof. Lia.",
             "explanation": "You reported the mismatch and asked for help. A mislabeled side can lead to a wrong-side error. The team decides what to do next."
           },
           "option:rtg-2026:m02:aula-02:i4:c": {
-            "label": "I proceed because the two wrists look alike.",
-            "explanation": "Proceeding leaves an image with a questionable side in the flow. Re-examine: the order and marker do not match."
+            "label": "Proceed, because the two wrists look alike.",
+            "explanation": "Proceeding sends an image with a questionable side down the workflow. Think again: the order and the marker don't match."
           },
           "option:rtg-2026:m02:aula-02:i4:d": {
-            "label": "I erase the marker and leave the image without a letter.",
+            "label": "Erase the marker and leave the image without a letter.",
             "explanation": "Without a marker, no one can check the side afterward. What does the team need to know?"
           }
         }
@@ -322,35 +322,35 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m02:aula-02:i5": {
         "kind": "interaction",
         "accessibilityLabel": "True or false: Mr. Jorge is lying on his back. You look from his feet, and the L marker is on the right of the screen. Decide whether each statement is true.",
-        "help": "Before looking at the letter, say where the left of the body is in this viewing position.",
+        "help": "Before you look at the letter, say where the body's left is from this viewing position.",
         "feedback": {
-          "correct": "You checked the marker from the body side and the viewing position, not from the screen side.",
+          "correct": "You checked the marker against the body side and the viewing position, not the screen side.",
           "incorrect": "A marker identifies a side in any posture. When you look from the feet of someone lying faceup, their sides are reversed from yours."
         },
         "prompt": "Mr. Jorge is lying on his back. You look from his feet, and the L marker is on the right of the screen. Decide whether each statement is true.",
         "statements": {
           "statement:rtg-2026:m02:aula-02:i5:1": {
-            "text": "To verify the L, it's the side of the screen, not the side of the patient's body.",
-            "explanation": "Wrong: the marker talks about the body. Use the view and the body side, not the screen side."
+            "text": "To verify the L, use the side of the screen, not the side of the patient's body.",
+            "explanation": "Wrong: the marker identifies the patient's body side. Use the view and the body side, not the screen side."
           },
           "statement:rtg-2026:m02:aula-02:i5:2": {
-            "text": "From the feet view, his left appears to the right of the screen, so the L is consistent.",
+            "text": "Viewed from his feet, his left appears on the right of the screen, so the L is consistent.",
             "explanation": "Yes. From the feet of someone lying faceup, the sides are reversed from yours. His left appears on the right of the screen."
           },
           "statement:rtg-2026:m02:aula-02:i5:3": {
             "text": "The radiopaque marker is annotated on the image after the exposure.",
-            "explanation": "Wrong: the radiopaque marker is a piece placed in the field before the exposure; the digital annotation comes later, on the image."
+            "explanation": "Wrong: the radiopaque marker is a physical marker placed in the field before the exposure; the digital annotation is added afterward, on the image."
           },
           "statement:rtg-2026:m02:aula-02:i5:4": {
-            "text": "Lying down, the patient loses the side, and the marker loses its meaning.",
-            "explanation": "Wrong: the marker continues indicating a body side in any posture. Check the view."
+            "text": "When the patient lies down, the body no longer has a right or left side, and the marker loses its meaning.",
+            "explanation": "Wrong: the marker still identifies a side of the body in any posture. Check the view."
           }
         }
       },
       "step:rtg-2026:m02:aula-02:fecho": {
         "kind": "presentation",
         "title": "Report a marker mismatch",
-        "body": "Now you can link the marker to the body side in the stated view and recognize when it's missing or doesn't match. In that case, you describe and hand it to the team, without altering the image.",
+        "body": "Now you can link the marker to the body side in the stated view and recognize when it's missing or doesn't match. In that case, you describe the problem and report it to the team, without altering the image.",
         "dialogue": {
           "lines": [
             {
@@ -366,10 +366,10 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "title": "Body Planes and Slices",
         "body": "By the end of the lesson, you'll be able to name the plane of a slice and say which parts of the body it separates.",
         "dialogue": {
-          "setting": "Teaching lab with a removable torso model",
+          "setting": "Teaching lab with a dissectible torso model",
           "lines": [
             {
-              "text": "Imagine a loaf of bread. It can be sliced in three different ways, and each slice shows something."
+              "text": "Imagine a loaf of bread. It can be sliced in three different ways, and each slice shows something different."
             },
             {
               "text": "In the body too? I always mix up coronal with sagittal."
@@ -434,15 +434,15 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "statement:rtg-2026:m02:aula-03:i2:2": {
             "text": "The coronal, or frontal, plane is the one that separates the upper part of the body from the lower part.",
-            "explanation": "Incorrect: the coronal is vertical and separates anterior from posterior. Top and bottom are separated by the transverse."
+            "explanation": "Incorrect: the coronal plane is vertical and separates anterior from posterior. The transverse plane separates top from bottom."
           },
           "statement:rtg-2026:m02:aula-03:i2:3": {
             "text": "The transverse plane is horizontal and separates top from bottom.",
-            "explanation": "Correct: the transverse, or axial, is horizontal and separates the upper from the lower."
+            "explanation": "Correct: the transverse, or axial, plane is horizontal and separates the upper part from the lower part."
           },
           "statement:rtg-2026:m02:aula-03:i2:4": {
             "text": "A sagittal plane is vertical and separates the right side from the left.",
-            "explanation": "Correct: the sagittal is vertical and divides the body into right and left sides."
+            "explanation": "Correct: the sagittal plane is vertical and divides the body into right and left sides."
           }
         }
       },
@@ -452,7 +452,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "help": "Two planes are vertical and one is horizontal. Start with the horizontal.",
         "feedback": {
           "correct": "The sagittal and midsagittal planes separate left from right. Coronal and frontal are two names for the plane that separates anterior from posterior. Transverse and axial both separate superior from inferior.",
-          "incorrect": "Double-check: in each plane, ask what is on each side of it. The two vertical planes are the easiest to switch."
+          "incorrect": "Double-check: for each plane, ask what lies on either side of it. The two vertical planes are the easiest to mix up."
         },
         "prompt": "Classify each plane by the pair of body parts it separates.",
         "categories": {
@@ -472,7 +472,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m02:aula-03:i4": {
         "kind": "interaction",
         "accessibilityLabel": "Ordering: An upright body model is shown in transverse slices from superior to inferior. Put the regions the slices pass through in order.",
-        "help": "Start from the region closest to the top of the head and descend.",
+        "help": "Start with the region closest to the top of the head and work your way down.",
         "feedback": {
           "correct": "Transverse slices form a stack from top to bottom. Each slice lies inferior to the one before it.",
           "incorrect": "Think about the direction of the stack. Superior is toward the head. Inferior is toward the feet."
@@ -704,7 +704,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Simulation lab reception",
           "lines": [
             {
-              "text": "The paper says ‘right lower leg,’ but it hurts up here in my thigh.",
+              "text": "The paper says “right lower leg,” but it hurts up here in my thigh.",
               "name": "Ms. Marta"
             },
             {
@@ -742,7 +742,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m02:aula-05:i1:b": {
             "label": "Medial and lateral.",
-            "explanation": "This pair measures the distance to the midline of the body. Revisit the upper and lower pair."
+            "explanation": "This pair measures the distance to the midline of the body. Look for the pair that describes higher and lower."
           },
           "option:rtg-2026:m02:aula-05:i1:c": {
             "label": "Anterior and posterior.",
@@ -801,7 +801,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How should you handle the mismatch?",
-        "context": "In the simulation, Ms. Marta's order says ‘right lower leg.’ She points to her right thigh and says that's where it hurts. You've verified her identity. Duda says, ‘Isn't that all just the leg?’ and suggests going ahead.",
+        "context": "In the simulation, Ms. Marta's order says “right lower leg.” She points to her right thigh and says that's where it hurts. You've verified her identity. Duda says, “Isn't that all just the leg?” and suggests going ahead.",
         "options": {
           "option:rtg-2026:m02:aula-05:i4:a": {
             "label": "I go ahead with the lower leg as ordered.",
@@ -809,7 +809,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m02:aula-05:i4:b": {
             "label": "I switch to the thigh, where she feels the pain.",
-            "explanation": "Switching regions would change the exam on your own. Bring the discrepancy to the team in this exercise."
+            "explanation": "Switching regions means deciding the exam on your own. In this exercise, the discrepancy goes to the team."
           },
           "option:rtg-2026:m02:aula-05:i4:c": {
             "label": "I image both regions to cover everything.",
@@ -823,25 +823,25 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-05:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "True or false: A script mentions the upper right quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
+        "accessibilityLabel": "True or false: A script mentions the right upper quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
         "help": "Solve in two steps: first above or below the umbilicus, then the patient's side.",
         "feedback": {
-          "correct": "You combined the two clues: superior is above the umbilicus line, and the side is the patient's side, which from the front appears to the left.",
-          "incorrect": "Review the two clues, height and side: the quadrant side is the patient's side, and from the front the sides are reversed with theirs."
+          "correct": "You combined the two clues: superior is above the line through the umbilicus, and the side is the patient's side, which appears on your left from the front.",
+          "incorrect": "Review the two clues, height and side: the quadrant side is the patient's side, and from the front, the patient's sides are reversed from yours."
         },
-        "prompt": "A script mentions the upper right quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
+        "prompt": "A script mentions the right upper quadrant of the abdomen, and the simulated patient is standing, facing you. Evaluate each statement.",
         "statements": {
           "statement:rtg-2026:m02:aula-05:i5:1": {
-            "text": "Facing you, the patient's right side appears to your right.",
-            "explanation": "Wrong: facing you, the sides are reversed, and the patient's right appears to your left."
+            "text": "When the patient faces you, the patient's right side appears on your right.",
+            "explanation": "Wrong: when the patient faces you, the sides are reversed, and the patient's right appears on your left."
           },
           "statement:rtg-2026:m02:aula-05:i5:2": {
-            "text": "The upper right quadrant is above the umbilicus line.",
-            "explanation": "Right: the abdomen is divided by two lines that cross at the umbilicus, and superior is the part above."
+            "text": "The right upper quadrant is above the line through the umbilicus.",
+            "explanation": "Correct: the abdomen is divided by two lines that cross at the umbilicus, and superior is the part above."
           },
           "statement:rtg-2026:m02:aula-05:i5:3": {
-            "text": "Facing you, the upper right is above the umbilicus, to your left.",
-            "explanation": "Right: above the umbilicus in the upper quadrant, and to your left because the patient's right side, facing you, crosses with yours."
+            "text": "If the patient faces you, the right upper quadrant is above the umbilicus, on your left.",
+            "explanation": "Correct: above the umbilicus in the upper quadrant, and on your left because when the patient faces you, their right side is reversed from yours."
           },
           "statement:rtg-2026:m02:aula-05:i5:4": {
             "text": "The quadrant side is the patient's side, not the viewer's.",
@@ -895,9 +895,9 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m02:aula-06:i1": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: Think back to the last lesson. What is the anatomic name for the segment between the shoulder and elbow?",
-        "help": "In anatomical use, the everyday name only applies to one segment.",
+        "help": "In anatomy, the everyday name applies to only one segment.",
         "feedback": {
-          "correct": "Arm is just the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image.",
+          "correct": "The arm is only the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Think back to the last lesson. What is the anatomic name for the segment between the shoulder and elbow?",
@@ -908,7 +908,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m02:aula-06:i1:b": {
             "label": "Arm.",
-            "explanation": "Arm is just the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image."
+            "explanation": "The arm is only the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image."
           },
           "option:rtg-2026:m02:aula-06:i1:c": {
             "label": "Upper extremity.",
@@ -942,7 +942,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "help": "Two letters come from right and left. The other two, from anterior and posterior.",
         "feedback": {
           "correct": "R and L identify the patient's right and left. A and P identify the front and back.",
-          "incorrect": "Double check: two letters indicate patient sides, and two indicate front or back."
+          "incorrect": "Double-check: two letters indicate the patient's sides, and two indicate front or back."
         },
         "prompt": "Sort the orientation letters by what they tell you about the image.",
         "categories": {
@@ -976,8 +976,8 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Assuming the marker is wrong means picking a side without confirmation. Revisit: who resolves the discrepancy?"
           },
           "option:rtg-2026:m02:aula-06:i4:c": {
-            "label": "I ignore the text and stick only with the arrow.",
-            "explanation": "Choosing one piece of information does not resolve the difference between them. Double check what the team needs to know."
+            "label": "I ignore the text and go with the arrow.",
+            "explanation": "Picking one clue doesn't resolve the conflict between them. Double-check what the team needs to know."
           },
           "option:rtg-2026:m02:aula-06:i4:d": {
             "label": "I stop and describe the discrepancy to the team.",
@@ -987,13 +987,13 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-06:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Fill in the blank: Complete the sentence that gives the patient's side from the marker L and the edge of the screen, using the word bank.",
+        "accessibilityLabel": "Fill in the blank: Use the word bank to complete the sentence that finds the patient's side from the L marker and the edge of the screen.",
         "help": "A marker on an edge also tells you what is on the opposite edge.",
         "feedback": {
           "correct": "L marks the patient's left. The opposite edge shows the patient's right.",
           "incorrect": "Double-check what the L says: it marks the left side of the patient. The structure on the opposite edge is on the other side of the body."
         },
-        "prompt": "Complete the sentence that gives the patient's side from the marker L and the edge of the screen, using the word bank.",
+        "prompt": "Use the word bank to complete the sentence that finds the patient's side from the L marker and the edge of the screen.",
         "segments": [
           "The L is on the right edge of the screen, so the structure on the left edge is on the ",
           " side of the patient."
@@ -1008,7 +1008,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m02:aula-06:fecho": {
         "kind": "presentation",
         "title": "Orient the Image Before Reading It",
-        "body": "Now you can receive a new image and orient it with three questions: view, plane, and marker. When the answers don't match, you describe the discrepancy and ask for help.",
+        "body": "Now you can take an unfamiliar image and orient it with three questions: view, plane, and marker. When the answers don't match, you describe the discrepancy and ask for help.",
         "dialogue": {
           "lines": [
             {
@@ -1050,20 +1050,20 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "A diagram shows a person from the front, with an L marker on the right of the screen. Does the marker match the body side it identifies?",
       "options": {
         "option:rtg-2026:m02:aula-02:c1:a": "Yes: the left side of the body is there.",
-        "option:rtg-2026:m02:aula-02:c1:b": "No: L should be to the left of the screen.",
-        "option:rtg-2026:m02:aula-02:c1:c": "No: only the marker R can be used.",
+        "option:rtg-2026:m02:aula-02:c1:b": "No: the L should be on the left of the screen.",
+        "option:rtg-2026:m02:aula-02:c1:c": "No: only an R marker can be used.",
         "option:rtg-2026:m02:aula-02:c1:d": "Yes: the screen defines the body side."
       },
       "feedback": {
-        "correct": "Front view: the left side of the body appears to the right of the screen, where L is located.",
+        "correct": "From the front, the left side of the body appears on the right of the screen, where the L is.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
     "checkpoint-item:rtg-2026:m02:aula-02:c2": {
-      "prompt": "In the simulation, a simulated image arrives without any side marker. What to do in this situation?",
+      "prompt": "In the simulation, a practice image arrives without any side marker. What should you do in this situation?",
       "options": {
         "option:rtg-2026:m02:aula-02:c2:a": "Add a letter that seems correct.",
-        "option:rtg-2026:m02:aula-02:c2:b": "Describe the absence and alert the team.",
+        "option:rtg-2026:m02:aula-02:c2:b": "Describe what's missing and alert the team.",
         "option:rtg-2026:m02:aula-02:c2:c": "Determine the side based on the position of an organ.",
         "option:rtg-2026:m02:aula-02:c2:d": "Proceed, because the image looks good."
       },
@@ -1081,7 +1081,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m02:aula-03:c1:d": "The coronal plane."
       },
       "feedback": {
-        "correct": "The coronal, or frontal, is the vertical plane that separates anterior from posterior.",
+        "correct": "The coronal, or frontal, plane is the vertical plane that separates anterior from posterior.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1151,7 +1151,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m02:aula-06:c1": {
-      "prompt": "A new image from the training shows a character from the back, with the R to the left of the screen. Does the marker match the view?",
+      "prompt": "A new practice image shows a person from behind, with the R on the left of the screen. Does the marker match the view?",
       "options": {
         "option:rtg-2026:m02:aula-06:c1:a": "Yes: the R always stays on the left of the screen.",
         "option:rtg-2026:m02:aula-06:c1:b": "Yes: from the back, the sides reverse.",
@@ -1169,7 +1169,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m02:aula-06:c2:a": "From the head, toward the feet.",
         "option:rtg-2026:m02:aula-06:c2:b": "From the right side of the table.",
         "option:rtg-2026:m02:aula-06:c2:c": "From the feet, toward the head.",
-        "option:rtg-2026:m02:aula-06:c2:d": "From above, looking at his face."
+        "option:rtg-2026:m02:aula-06:c2:d": "From above, looking at their face."
       },
       "feedback": {
         "correct": "Picture yourself at the foot of the table. The patient's right appears on the left of the screen.",
@@ -1208,7 +1208,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "competency:rtg-2026:m02:aula-02": {
-      "hook": "Finish the sentence: R identifies the person's … side, which appears on the … of the screen.",
+      "hook": "Finish the sentence: R identifies the person's … side, not the … side of the screen.",
       "guided": {
         "prompt": "A person faces you. A classmate says the R marker is in the right place because it appears on the right of the screen. What should you check?",
         "options": {
@@ -1223,7 +1223,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In another simulation, the character is facing backward and the R appears to the right of the screen. Is the marker consistent?",
+        "prompt": "In another simulation, the person is shown from behind and the R appears on the right of the screen. Is the marker consistent?",
         "options": {
           "option:rtg-2026:m02:aula-02:rt:a": "Yes. From behind, the sides line up.",
           "option:rtg-2026:m02:aula-02:rt:b": "No: the R always stays to the left.",
@@ -1231,7 +1231,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m02:aula-02:rt:d": "Yes: any position works for the R."
         },
         "feedback": {
-          "correct": "From the back, the right side of the body appears to the right of the screen, where the R is.",
+          "correct": "From behind, the right side of the body appears on the right of the screen, where the R is.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }
@@ -1252,7 +1252,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In another exercise, a horizontal slice of an abdomen model separates what is above it from what is below. What name does this plane receive?",
+        "prompt": "In another exercise, a horizontal slice of an abdomen model separates what is above it from what is below. What is this plane called?",
         "options": {
           "option:rtg-2026:m02:aula-03:rt:a": "Sagittal or midsagittal.",
           "option:rtg-2026:m02:aula-03:rt:b": "Transverse or axial.",
@@ -1310,7 +1310,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In a frontal view diagram of the abdomen, an arrow marks the area below the navel, to the right of the screen. Which quadrant is this?",
+        "prompt": "In a diagram of the abdomen viewed from the front, an arrow marks the area below the navel, on the right of the screen. Which quadrant is this?",
         "options": {
           "option:rtg-2026:m02:aula-05:rt:a": "Left lower quadrant.",
           "option:rtg-2026:m02:aula-05:rt:b": "Right lower quadrant.",
@@ -1324,14 +1324,14 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "competency:rtg-2026:m02:aula-06": {
-      "hook": "Complete the phrase: first I see the…, then the… and finally the…",
+      "hook": "Complete the sentence: first I check the…, then the…, and finally the…",
       "guided": {
         "prompt": "Duda looks for the heart to work out the side of a new image. Which of the three questions should she start with?",
         "options": {
           "option:rtg-2026:m02:aula-06:rg:a": "Where she's looking from.",
-          "option:rtg-2026:m02:aula-06:rg:b": "Based on the usual position of the organs.",
-          "option:rtg-2026:m02:aula-06:rg:c": "Based on the size of the image on the screen.",
-          "option:rtg-2026:m02:aula-06:rg:d": "Based on the letter that is larger."
+          "option:rtg-2026:m02:aula-06:rg:b": "Where the organs usually sit.",
+          "option:rtg-2026:m02:aula-06:rg:c": "How large the image looks on screen.",
+          "option:rtg-2026:m02:aula-06:rg:d": "Which letter is larger."
         },
         "feedback": {
           "correct": "The viewing position gives you a reference for the plane and markers.",
@@ -1339,12 +1339,12 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In another simulation, a diagram shows the patient lying on their back, as you would see from the feet of the table, looking toward their head. The R appears to the right of the screen. Is the marker consistent?",
+        "prompt": "In another simulation, a diagram shows the patient lying on their back, as you would view them from the foot of the table, looking toward their head. The R appears on the right of the screen. Is the marker consistent?",
         "options": {
           "option:rtg-2026:m02:aula-06:rt:a": "Yes: lying down, the sides match.",
           "option:rtg-2026:m02:aula-06:rt:b": "Yes: the R applies to any edge.",
           "option:rtg-2026:m02:aula-06:rt:c": "No, a patient lying down has no right side.",
-          "option:rtg-2026:m02:aula-06:rt:d": "No. Right appears on the left."
+          "option:rtg-2026:m02:aula-06:rt:d": "No: from there, their right is on the left."
         },
         "feedback": {
           "correct": "Looking from the feet puts the patient's right on the left of the screen. An R on the right doesn't match.",

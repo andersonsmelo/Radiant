@@ -3,7 +3,7 @@
   "unit": {
     "id": "s-mn",
     "code": "S-MN",
-    "title": "Nuclear Medicine in Depth",
+    "title": "Nuclear Medicine Deep Dive",
     "summary": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals."
   },
   "sources": [
@@ -170,7 +170,7 @@
       },
       "concept": {
         "title": "Unstable, Decays, Ionizes",
-        "body": "A radionuclide is an unstable atom: it breaks down spontaneously and releases its excess energy as ionizing radiation. Half-life is the time it takes for activity to drop by half through decay. Technetium-99m has 6 hours; fluorine-18, 110 minutes. Activity is measured in becquerels, one decay per second; absorbed dose, in grays; effective dose, in sieverts. In the cell, the action is direct when ionization occurs in the DNA or very close to it, and indirect when radiation acts on water and forms free radicals. Acute effects appear only above a threshold; long-term effects are not certain, but become more likely as dose increases.",
+        "body": "A radionuclide is an unstable atom: it breaks down spontaneously and releases its excess energy as ionizing radiation. Half-life is the time it takes for activity to drop by half through decay. Technetium-99m has a 6-hour half-life; fluorine-18, 110 minutes. Activity is measured in becquerels, one decay per second; absorbed dose, in grays; effective dose, in sieverts. In the cell, the action is direct when ionization occurs in the DNA or very close to it, and indirect when radiation acts on water and forms free radicals. Acute effects appear only above a threshold; long-term effects are not certain, but become more likely as dose increases.",
         "keyPoints": [
           "With each half-life, activity drops by half.",
           "Direct: in or near the DNA. Indirect: through water and free radicals.",
@@ -774,7 +774,7 @@
                 "feedback": "Time pressure doesn't change who is authorized. Check the student's role again."
               },
               {
-                "label": "It's fine if he wears gloves and a long lab coat",
+                "label": "It's fine if they wear gloves and a long lab coat",
                 "correct": false,
                 "feedback": "A barrier doesn't replace authorization. Review what the lesson says about each step of the path."
               }
@@ -1048,7 +1048,7 @@
             "prompt": "In which gamma camera component does the photon's energy become light?",
             "options": [
               {
-                "label": "The hole collimator",
+                "label": "The parallel-hole collimator",
                 "correct": false,
                 "feedback": "The collimator only selects angles. Review what comes right after it."
               },
@@ -1404,9 +1404,9 @@
             "prompt": "A fellow student says, \"This glove touched technetium-99m, but the half-life is short. I can toss it in the regular trash because it'll be gone anyway.\" What does the lesson support?",
             "options": [
               {
-                "label": "It's fine if he waits six hours first",
+                "label": "It's fine if they wait six hours first",
                 "correct": false,
-                "feedback": "One half-life doesn't clear it for release, and the decision isn't his. Review who sets the storage time."
+                "feedback": "One half-life doesn't clear it for release, and the decision isn't theirs. Review who sets the storage time."
               },
               {
                 "label": "It's fine, because a short half-life needs no control",
@@ -1419,7 +1419,7 @@
                 "feedback": "Yes. Segregation, storage time, and release follow the department's procedure, not an individual decision."
               },
               {
-                "label": "It's fine if he notes it on his own sheet",
+                "label": "It's fine if they note it on their own sheet",
                 "correct": false,
                 "feedback": "Writing it down doesn't make the disposal correct. Review where waste is logged and who is responsible for it."
               }
@@ -1595,25 +1595,25 @@
           "id": "i5",
           "type": "multiple-choice",
           "role": "transfer",
-          "prompt": "On the way out, a patient asks whether he can hold his 2-year-old son today, after the exam. What is the appropriate response?",
+          "prompt": "On the way out, a patient asks whether they can hold their 2-year-old son today, after the exam. What is the appropriate response?",
           "options": [
             {
-              "label": "Yes, the material will already be out of his body",
+              "label": "Yes, the material will already be out of their body",
               "correct": false,
               "feedback": "Clearance takes hours or days, and that answer belongs to the team. Review what to do with the question."
             },
             {
-              "label": "Take the question to the team, who will instruct him",
+              "label": "Take the question to the team, who will instruct them",
               "correct": true,
               "feedback": "Yes. The department gives instructions in writing and verbally, with special attention to children and pregnant women."
             },
             {
-              "label": "No, and he should avoid the child for a month",
+              "label": "No, and they should avoid the child for a month",
               "correct": false,
               "feedback": "You'd be making up a time frame and a rule the lesson didn't give. Check again who gives instructions."
             },
             {
-              "label": "Suggest he look up the answer online later",
+              "label": "Suggest they look up the answer online later",
               "correct": false,
               "feedback": "Giving instructions is the department's duty, not the patient's. Review where the instructions come from."
             }
@@ -1664,10 +1664,10 @@
           ]
         },
         {
-          "prompt": "During acquisition, the camera moves down very close to a patient's face, and he says he's short of breath from fear. How do you act, in the simulation?",
+          "prompt": "During acquisition, the camera moves down very close to a patient's face, and they say they're short of breath from fear. How do you act, in the simulation?",
           "options": [
             {
-              "label": "Ask him to hang on, since it's almost over",
+              "label": "Ask them to hang on, since it's almost over",
               "correct": false,
               "feedback": "Downplaying the fear leaves the technologist unaware. Review who this information goes to."
             },
@@ -1677,9 +1677,9 @@
               "feedback": "Operating the equipment isn't your task. Check again who runs the acquisition."
             },
             {
-              "label": "Tell him to get up and walk out",
+              "label": "Tell them to get up and walk out",
               "correct": false,
-              "feedback": "Stopping the exam on your own isn't your role. Review who needs to know what he's feeling."
+              "feedback": "Stopping the exam on your own isn't your role. Review who needs to know what they're feeling."
             },
             {
               "label": "Tell the technologist now and stay nearby",
@@ -1699,7 +1699,7 @@
             "prompt": "While filling out the form, a patient says she is breastfeeding her three-month-old. What is your part in this?",
             "options": [
               {
-                "label": "Pass it to the team, who instruct her",
+                "label": "Pass it to the team, which instructs her",
                 "correct": true,
                 "feedback": "Yes. The department must instruct the breastfeeding patient in writing and verbally, before, during, and after the procedure."
               },
@@ -1916,7 +1916,7 @@
               "feedback": "Yes. The result stays as it appeared, and the team and the radiation safety officer decide the next steps."
             },
             {
-              "label": "Open the schedule, since yesterday's result still counts",
+              "label": "Proceed with the schedule, since yesterday's result still counts",
               "correct": false,
               "feedback": "Yesterday's result doesn't vouch for today's camera. Review what to do when a test fails."
             }
@@ -2521,7 +2521,7 @@
               "right": "Package inspection"
             },
             {
-              "left": "Today's uniformity with no date or initials",
+              "left": "Today's uniformity with no date or person responsible",
               "right": "Camera quality tests"
             },
             {
@@ -2560,7 +2560,7 @@
               "feedback": "Yes. A suspected wrong patient is investigated by those responsible for the department, and the record stays as it is."
             },
             {
-              "label": "Find the patient and ask her to come back so you can check",
+              "label": "Find the patient and ask them to come back so you can check",
               "correct": false,
               "feedback": "Approaching the patient like this, on your own, bypasses the team. Check again who takes the lead."
             },

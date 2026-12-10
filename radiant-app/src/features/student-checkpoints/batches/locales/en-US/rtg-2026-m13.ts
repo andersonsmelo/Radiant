@@ -7,10 +7,10 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m13",
   "contentVersion": "rtg-2026-m13-v1",
   "locale": "en-US",
-  "materialSha256": "04ccab0d63d782230d6edee0a51cbc2aa7606fbeed8c1fd3321ff74fe81c972d",
+  "materialSha256": "a0bb41f6a8681adb337aa0ffca9ad8e60f0f7ec494eafbece4cee5178fdc1d3a",
   "presentation": {
     "title": "Nuclear Medicine, Radiation Therapy, and IR",
-    "description": "Explore nuclear medicine, radiation therapy, and interventional radiology. Learn where radiation comes from, how each service works, who does what, and when to pause and ask for help.",
+    "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
     "unitTitle": "Nuclear Medicine, Radiation Therapy, and IR",
     "reward": {
       "title": "Unit complete",
@@ -41,10 +41,10 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m13:aula-01:conceito": {
         "kind": "presentation",
         "title": "The Signal Comes From Inside",
-        "body": "In radiography and CT, the tube emits x-rays. The detector records what passes through the body. In nuclear medicine, the patient receives a radiopharmaceutical, usually by injection into a vein. A radiopharmaceutical is a molecule labeled with a radioactive atom. It collects in the area of interest, emitting gamma radiation from inside the body. The gamma camera detects that energy and turns it into an image. The workflow includes verifying identity, administration by a qualified professional, waiting for uptake, imaging, and discharge instructions. The material loses activity and leaves the body over time. Drinking fluids helps the body clear it.",
+        "body": "In radiography and CT, the tube emits x-rays. The detector records what passes through the body. In nuclear medicine, the patient receives a radiopharmaceutical, usually by injection into a vein. A radiopharmaceutical is a molecule labeled with a radioactive atom. It collects in the area of interest, emitting gamma radiation from inside the body. The gamma camera only detects that energy and turns it into an image. It does not emit radiation. The workflow includes verifying identity, administration by a qualified professional, waiting for uptake, imaging, and discharge instructions. The material loses activity and leaves the body over time. Drinking fluids helps the body clear it.",
         "keyPoints": [
           "In radiography, the tube is the source. In nuclear medicine, the radiopharmaceutical in the patient is the source.",
-          "The gamma camera detects radiation from the patient.",
+          "The gamma camera detects radiation. It does not emit it.",
           "Allow time for uptake between administration and imaging."
         ]
       },
@@ -214,7 +214,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m13:aula-02:conceito": {
         "kind": "presentation",
         "title": "Exposure and Contamination",
-        "body": "Exposure occurs when radiation reaches the body, as during an x-ray. Contamination means radioactive material is where it shouldn't be, such as on skin, clothing, a surface, or inside the body. A stray drop of radiopharmaceutical is contamination. International guidance calls for disposable gloves, long-sleeved lab coats, and a separate waiting area for patients who received a radiopharmaceutical. The service surveys and records checks of people, clothing, and surfaces when leaving the controlled area or whenever contamination is suspected. Students stop, describe what they noticed, and call the radiation safety officer. Leave handling and cleanup to qualified staff.",
+        "body": "Exposure occurs when radiation reaches the body, as during an x-ray. Contamination means radioactive material is where it shouldn't be, such as on skin, clothing, a surface, or inside the body. A stray drop of radiopharmaceutical is contamination. International guidance calls for disposable gloves, long-sleeved lab coats, and a separate waiting area for patients who received a radiopharmaceutical. Staff survey and record checks of people, clothing, and surfaces when leaving the controlled area or whenever contamination is suspected. Students stop, describe what they noticed, and call the radiation safety officer. Leave handling and cleanup to qualified staff.",
         "keyPoints": [
           "Exposure involves radiation reaching you. Contamination involves radioactive material where it shouldn't be.",
           "Survey when leaving the controlled area and any time you suspect contamination. Document each result.",
@@ -315,7 +315,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What's your next step?",
-        "context": "In a simulation, you follow Caio through the department. Outside the empty administration room, you see a drop of liquid on the floor near the bench with shielded syringes. A member of the cleaning staff is coming down the hallway with a cart.",
+        "context": "In a simulation, you follow Caio through the department. Passing by the empty administration room, you see a drop of liquid on the floor near the workbench with the shielded syringes. A member of the cleaning staff is coming down the hallway with a cart.",
         "options": {
           "option:rtg-2026:m13:aula-02:i4:a": {
             "label": "Wipe it up with a paper towel so nobody slips",
@@ -337,13 +337,13 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m13:aula-02:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: The service lines the floor and bed with plastic-backed absorbent material for an inpatient receiving radiopharmaceutical therapy. What principle explains that step?",
+        "accessibilityLabel": "Multiple choice: Staff line the floor and bed with plastic-backed absorbent material for an inpatient receiving radiopharmaceutical therapy. What principle explains that step?",
         "help": "Think about whether the barrier is for radiation or for material that lands on a surface.",
         "feedback": {
           "correct": "Right. The removable covering catches splashes before they reach the floor or bed. Staff still survey the room before the next patient.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "The service lines the floor and bed with plastic-backed absorbent material for an inpatient receiving radiopharmaceutical therapy. What principle explains that step?",
+        "prompt": "Staff line the floor and bed with plastic-backed absorbent material for an inpatient receiving radiopharmaceutical therapy. What principle explains that step?",
         "options": {
           "option:rtg-2026:m13:aula-02:i5:a": {
             "label": "The plastic blocks gamma radiation coming from the patient",
@@ -459,7 +459,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m13:aula-03:i2:4": {
             "left": "Nursing team",
-            "right": "Explains how to care for yourself during treatment"
+            "right": "Guides patient care during treatment"
           }
         }
       },
@@ -710,7 +710,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m13:aula-04:i5:b": {
             "label": "Repeat the entire treatment planning process",
-            "explanation": "The team can correct a shift on the day by repositioning. Changing the plan is a separate decision for medical staff and medical physics."
+            "explanation": "The team can correct a shift on treatment day by repositioning. Changing the plan is a separate decision for medical staff and medical physics."
           },
           "option:rtg-2026:m13:aula-04:i5:c": {
             "label": "Use a longer beam time to compensate for the shift",
@@ -760,20 +760,20 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "title": "Live Imaging With the Team in the Room",
         "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The radiologic technologist directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
         "keyPoints": [
-          "The patient is the main source of scattered radiation for staff.",
+          "The patient is the main source of scatter radiation for staff.",
           "Use an apron, thyroid shield, lead glasses, a suspended shield, and distance together.",
           "Only essential personnel enter a controlled area."
         ]
       },
       "interaction:rtg-2026:m13:aula-05:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: You learned that some of the beam changes direction as it interacts with the body. Where does that scattered radiation go?",
+        "accessibilityLabel": "Multiple choice: You learned that some of the beam changes direction as it interacts with the body. Where does that scatter radiation go?",
         "help": "Think about why the team needs protection even outside the primary beam.",
         "feedback": {
           "correct": "That's right. Radiation scatters from the patient in all directions. In this suite, the team is right beside the patient.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "You learned that some of the beam changes direction as it interacts with the body. Where does that scattered radiation go?",
+        "prompt": "You learned that some of the beam changes direction as it interacts with the body. Where does that scatter radiation go?",
         "options": {
           "option:rtg-2026:m13:aula-05:i1:a": {
             "label": "Only forward, toward the detector",
@@ -943,7 +943,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m13:aula-06:conceito": {
         "kind": "presentation",
         "title": "Three Questions for Any Department",
-        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the person responsible for radiation safety. Technologists' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
+        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Technologists' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
         "keyPoints": [
           "Is the source in the patient, the treatment machine, or the tube?",
           "What do we check first: records, position, or shielding?",
@@ -1142,7 +1142,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m13:aula-02:c1:d": "Yes, but only record results that aren't normal"
       },
       "feedback": {
-        "correct": "That's right. The service checks people, clothing, and surfaces when leaving the controlled area and whenever contamination is suspected. It logs every result.",
+        "correct": "That's right. Staff check people, clothing, and surfaces when leaving the controlled area and whenever contamination is suspected. They log every result.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1251,7 +1251,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m13:aula-06:c2": {
-      "prompt": "When should you suspect contamination and call the person in charge of radiation safety?",
+      "prompt": "When should you suspect contamination and call the radiation safety officer?",
       "options": {
         "option:rtg-2026:m13:aula-06:c2:a": "A radiation therapy mask fits loosely on the patient",
         "option:rtg-2026:m13:aula-06:c2:b": "Liquid on the floor near the radiopharmaceutical workbench",
@@ -1259,7 +1259,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m13:aula-06:c2:d": "A monitor in an interventional suite shows no image"
       },
       "feedback": {
-        "correct": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the person in charge.",
+        "correct": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the radiation safety officer.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     }
@@ -1310,7 +1310,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A package containing radioactive sources arrives damaged. The service surveys the outside of the package. What is it checking for?",
+        "prompt": "A package containing radioactive sources arrives damaged. On receipt, staff survey the outside of the package. What is the survey checking for?",
         "options": {
           "option:rtg-2026:m13:aula-02:rt:a": "The dose each patient is scheduled to receive that day",
           "option:rtg-2026:m13:aula-02:rt:b": "Whether the delivery person's dosimeter is still valid",
@@ -1392,7 +1392,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m13:aula-05:rg:d": "Because the patient scatters radiation into the room"
         },
         "feedback": {
-          "correct": "That's right. The apron shields people beside the table from scattered radiation.",
+          "correct": "That's right. The apron shields people beside the table from scatter radiation.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },

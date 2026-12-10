@@ -4,7 +4,7 @@
     "id": "m22",
     "code": "M22",
     "title": "Image Processing, Display, and Informatics",
-    "summary": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits."
+    "summary": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure."
   },
   "sources": [
     {
@@ -982,7 +982,7 @@
                   "reply": "Okay, I'll push the brightness up and see if it pops out."
                 },
                 {
-                  "label": "Describe what I saw and alert the display lead.",
+                  "label": "Describe what I saw and call the person responsible for the monitor.",
                   "correct": true,
                   "reply": "Got it. I'll write down what you saw and contact the person in charge."
                 },
@@ -1647,7 +1647,7 @@
             "lossy"
           ],
           "distractors": [
-            "irreversible",
+            "manual",
             "double",
             "automatic"
           ],
@@ -2062,7 +2062,7 @@
                 {
                   "label": "Tell her the exam is canceled because of the outage.",
                   "correct": false,
-                  "reply": "That'll worry her, though I suppose it's one way to handle it."
+                  "reply": "That'll worry her, but it's what I know right now."
                 },
                 {
                   "label": "Promise her it will be five minutes flat, so just sit tight.",
@@ -2070,7 +2070,7 @@
                   "reply": "Five minutes is awfully tight; I hope we can actually keep that."
                 },
                 {
-                  "label": "Explain the system is down and I'll update her soon.",
+                  "label": "The system is down, and I'll update her when I know more.",
                   "correct": true,
                   "reply": "I'll let her know just like that and come back with an update."
                 }

@@ -3,7 +3,7 @@
   "unit": {
     "id": "m16",
     "code": "M16",
-    "title": "The Patient's Condition During Image Acquisition",
+    "title": "Patient Condition During Acquisition",
     "summary": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure."
   },
   "sources": [
@@ -372,17 +372,17 @@
         },
         "transfer": {
           "item": {
-            "prompt": "A CT order lists \"abdominal pain for two days.\" The patient asks you to tell her what's wrong. How do you respond?",
+            "prompt": "A CT order lists \"abdominal pain for two days.\" The patient asks you to tell them what's wrong. How do you respond?",
             "options": [
               {
-                "label": "Tell her it's probably something minor.",
+                "label": "Tell the patient it's probably something minor.",
                 "correct": false,
                 "feedback": "Saying that it's something minor amounts to offering a diagnosis. Review the concept."
               },
               {
-                "label": "Acknowledge her concern and refer her to her doctor.",
+                "label": "Acknowledge their concern and refer them to their doctor.",
                 "correct": true,
-                "feedback": "Right. Acknowledge her concern and refer the conversation to the clinician responsible."
+                "feedback": "Right. Acknowledge their concern and refer the conversation to the clinician responsible."
               },
               {
                 "label": "Suggest substituting a different exam for the CT.",
@@ -390,9 +390,9 @@
                 "feedback": "Changing the exam is outside your role. Review who makes that decision."
               },
               {
-                "label": "Say you can't tell her anything and turn away.",
+                "label": "Say you can't tell the patient anything and turn away.",
                 "correct": false,
-                "feedback": "You can still acknowledge her concern. Review the appropriate response."
+                "feedback": "You can still acknowledge their concern. Review the appropriate response."
               }
             ],
             "sourceIds": [
@@ -936,7 +936,7 @@
             "radiologyinfo-torax",
             "radiologyinfo-osso"
           ],
-          "help": "Where do you record the position you used?"
+          "help": "Should the position you used stay only in your memory?"
         }
       ],
       "closing": {
@@ -962,7 +962,7 @@
               "feedback": "Following the textbook alone ignores the patient. Ask and check the protocol."
             },
             {
-              "label": "Ask where they breathe most easily and check the protocol.",
+              "label": "Ask which position makes breathing easiest and check the protocol.",
               "correct": true,
               "feedback": "Right. Listen to the patient and check the protocol."
             },
@@ -1518,9 +1518,9 @@
               "category": "Airborne"
             }
           ],
-          "feedbackCorrect": "You matched the protective equipment to the corresponding precautions.",
-          "feedbackIncorrect": "Think about how it spreads: by touch, by droplets, or through the air. Each route calls for different protective equipment.",
-          "help": "Touch, droplets, or air: which protective equipment fits?",
+          "feedbackCorrect": "You matched each protective measure to the corresponding precautions.",
+          "feedbackIncorrect": "Think about how it spreads: by touch, by droplets, or through the air. Each route calls for different protective measures.",
+          "help": "Touch, droplets, or air: which protective measure fits?",
           "sourceIds": [
             "cdc-precaucoes-transmissao"
           ]
@@ -1861,7 +1861,7 @@
               "feedback": "True. Leave casts and splints in place unless the team directs otherwise. Follow the protocol for technique adjustments."
             },
             {
-              "text": "Your role includes identifying the cause of a difference seen on the image.",
+              "text": "Your role includes interpreting or diagnosing what a different-looking image shows.",
               "correct": false,
               "feedback": "False. The radiologist interprets the image. You describe what you observed."
             }

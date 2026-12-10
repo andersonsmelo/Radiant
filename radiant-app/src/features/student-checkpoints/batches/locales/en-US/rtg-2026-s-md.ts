@@ -7,14 +7,14 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-md",
   "contentVersion": "rtg-2026-s-md-v1",
   "locale": "en-US",
-  "materialSha256": "e9ba5f6df3e46f9fdd6fcfea9fbfa81c73b984580beaa8a5ffac9dc640c37b1d",
+  "materialSha256": "374773cf387df2badc11abdcd9db1ffc91b52a5954a248a09918457e3d036d02",
   "presentation": {
-    "title": "Advanced Mammography and Bone Densitometry",
-    "description": "Builds on breast anatomy, physics, positioning, image criteria, technologies, and bone densitometry in supervised simulation. Trains coverage and documentation, without interpretation, and doesn't certify real operation.",
-    "unitTitle": "Advanced Mammography and Bone Densitometry",
+    "title": "Mammography and Densitometry Deep Dive",
+    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
+    "unitTitle": "Mammography and Densitometry Deep Dive",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Advanced Mammography and Bone Densitometry."
+      "description": "You completed the unit Mammography and Densitometry Deep Dive."
     }
   },
   "activities": {
@@ -323,7 +323,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "A damaged paddle can't be used, and being careful doesn't change that. The routine is to stop and report it."
           },
           "option:rtg-2026:s-md:aula-02:i4:b": {
-            "label": "Stop using the paddle and tell the supervisor",
+            "label": "Don't use the paddle and tell the supervisor",
             "explanation": "The mammography unit's safety checklist includes cracks in the compression paddle. You stop and report it."
           },
           "option:rtg-2026:s-md:aula-02:i4:c": {
@@ -1116,7 +1116,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-md:aula-07:conceito": {
         "kind": "presentation",
         "title": "Measure the Same Way to Compare",
-        "body": "Preparation: remove metal, jewelry, and glasses; ask about possible pregnancy, calcium in the past 24 hours, and recent contrast, barium, or radioisotope exams, which may require waiting. Doubts go to the team. Spine order taught: prepare, lay the patient down, legs on the block, ask for stillness, document limitations. For the femur, the foot goes into the support that rotates the hip inward. Comparison requires the same scanner or cross-calibration; without it, no numerical comparison, only a new baseline. The report states which study and site it compares and omits change below the facility's least significant change. Outside exam: note manufacturer and model. Deformity, spine surgery, or fracture: document it.",
+        "body": "Preparation: remove metal, jewelry, and glasses; ask about possible pregnancy, calcium in the past 24 hours, and recent contrast, barium, or radioisotope exams, which may require waiting. Doubts go to the team. Spine order taught: prepare, have the patient lie down, legs on the block, ask for stillness, document limitations. For the femur, the foot goes into the support that rotates the hip inward. Comparison requires the same scanner or cross-calibration; without it, no numerical comparison, only a new baseline. The report names the study and site compared and omits change below the facility's least significant change. Outside exam: note manufacturer and model. Deformity, spine surgery, or fracture: document it.",
         "keyPoints": [
           "Metal, calcium, contrast, and possible pregnancy are part of preparation.",
           "Legs on the block for the spine; foot in the support for the femur.",
@@ -1208,7 +1208,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "context": "In the simulation, Ms. Neide shows you the printout from the other clinic, points to a number, and asks, \"Compared with today's, have I lost bone? Is it osteoporosis?\" Today's value is visible on the screen.",
         "options": {
           "option:rtg-2026:s-md:aula-07:i4:a": {
-            "label": "The physician gives the result; I document the exam",
+            "label": "The physician compares and reports; I document the exam",
             "explanation": "You don't read scores or classify. You document the prior exam, including the scanner if known, and take the question to the team."
           },
           "option:rtg-2026:s-md:aula-07:i4:b": {
@@ -1409,7 +1409,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you take to the team?",
-        "context": "On another simulation day, Mr. Rui has both exams. On the MLO of his right side, the inframammary fold was left out. On the bone densitometry scan, a belt with a metal buckle was over the hip area. He's already dressed and waiting in reception.",
+        "context": "On another simulation day, Mr. Rui has both exams. On the MLO of his right side, the inframammary fold was left out. On the bone densitometry scan, a belt with a metal buckle was over the hip area. He's already dressed and waiting in the waiting room.",
         "options": {
           "option:rtg-2026:s-md:aula-08:i5:a": {
             "label": "Both deviations, with the side and what was done",
@@ -1786,7 +1786,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A coworker says breast ultrasound and MRI also expose the patient to x-rays. How do you correct her?",
+        "prompt": "A coworker says breast ultrasound and MRI also expose the patient to x-rays. How do you correct this?",
         "options": {
           "option:rtg-2026:s-md:aula-05:rt:a": "Only MRI uses x-rays",
           "option:rtg-2026:s-md:aula-05:rt:b": "Neither uses ionizing radiation",

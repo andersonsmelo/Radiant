@@ -7,10 +7,10 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m10",
   "contentVersion": "rtg-2026-m10-v1",
   "locale": "en-US",
-  "materialSha256": "347020fef7d552a7d66a931ed102faa47e9a5055163284bc3ae124b32f3d5893",
+  "materialSha256": "b03bd0e9f2557a9557d91e7921c7c87a66de5224027f2608d70154654b0ee1b8",
   "presentation": {
     "title": "Cross-Sectional Anatomy and CT Basics",
-    "description": "Orient an axial slice and follow CT from the scout image to the reconstructed series. Learn how windowing and slice thickness affect the image and how dose indicators describe scanner output.",
+    "description": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output.",
     "unitTitle": "Cross-Sectional Anatomy and CT Basics",
     "reward": {
       "title": "Unit complete",
@@ -41,7 +41,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m10:aula-01:conceito": {
         "kind": "presentation",
         "title": "Find the level and read the markers",
-        "body": "A CT axial series is a stack of slices from head to feet. Scroll through the stack by image number and position. To find your level, look for landmarks in this order: the heart between the lungs, the liver just below the diaphragm, the kidneys beside the spine, and the aortic bifurcation near L4. Axial images are usually displayed as though you're looking from the patient's feet toward their head. The patient's right appears on the left of the screen. When the patient is lying faceup, the anterior side is at the top. Check the R, L, A, and P markers.",
+        "body": "A CT axial series is a stack of slices from head to feet. Scroll through the stack by image number and position. To find your level, look for landmarks in this order: the heart between the lungs, the liver just below the diaphragm, the kidneys beside the spine, and the aortic bifurcation near L4. Axial images are usually displayed as though you're looking from the patient's feet toward their head. The patient's right appears on the left of the screen. When the patient is supine, the anterior side is at the top. Check the R, L, A, and P markers.",
         "keyPoints": [
           "An axial series is a stack of slices from head to feet.",
           "Anatomic landmarks help you tell where a slice is in the body.",
@@ -50,13 +50,13 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m10:aula-01:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: In M02 you learned the usual axial CT display convention. From where do you view the patient lying faceup?",
+        "accessibilityLabel": "Multiple choice: In M02 you learned the usual axial CT display convention. From where do you view the patient lying supine?",
         "help": "Where would you stand so that the patient's right is on your left?",
         "feedback": {
           "correct": "Yes. Picture yourself at the foot of the table. The patient's right is on your left.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "In M02 you learned the usual axial CT display convention. From where do you view the patient lying faceup?",
+        "prompt": "In M02 you learned the usual axial CT display convention. From where do you view the patient lying supine?",
         "options": {
           "option:rtg-2026:m10:aula-01:i1:a": {
             "label": "From the head toward the feet",
@@ -94,13 +94,13 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m10:aula-01:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Matching: A patient is lying faceup in an axial image displayed conventionally. Match each screen edge to the part of the body it shows.",
+        "accessibilityLabel": "Matching: A patient is lying supine in an axial image displayed conventionally. Match each screen edge to the part of the body it shows.",
         "help": "Stand at the foot of the table in your mind. Where is the patient's sternum? Where is their right hand?",
         "feedback": {
           "correct": "The patient's right and left are reversed from yours. The front is at the top and the back is at the bottom. Check R, L, A, and P in each series.",
-          "incorrect": "Picture yourself at the foot of the table, looking toward the head of a patient lying faceup. Where are the patient's right side and the front of their body?"
+          "incorrect": "Picture yourself at the foot of the table, looking toward the head of a patient lying supine. Where are the patient's right side and the front of their body?"
         },
-        "prompt": "A patient is lying faceup in an axial image displayed conventionally. Match each screen edge to the part of the body it shows.",
+        "prompt": "A patient is lying supine in an axial image displayed conventionally. Match each screen edge to the part of the body it shows.",
         "pairs": {
           "pair:rtg-2026:m10:aula-01:i3:1": {
             "left": "Left edge of the screen",
@@ -250,13 +250,13 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m10:aula-02:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Before opening a slice at the level of the heart, predict which structure will appear just in front of the heart near the top when the patient is lying faceup.",
+        "accessibilityLabel": "Multiple choice: Before opening a slice at the level of the heart, predict which structure will appear just in front of the heart near the top when the patient is supine.",
         "help": "One bony structure is in front of the heart and another is behind it. Which is anterior?",
         "feedback": {
           "correct": "Yes. The front surface of the heart lies just behind the sternum and costal cartilage.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Before opening a slice at the level of the heart, predict which structure will appear just in front of the heart near the top when the patient is lying faceup.",
+        "prompt": "Before opening a slice at the level of the heart, predict which structure will appear just in front of the heart near the top when the patient is supine.",
         "options": {
           "option:rtg-2026:m10:aula-02:i2:a": {
             "label": "The sternum",
@@ -399,7 +399,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "title": "From the scout to the reconstructed slice",
         "body": "In CT, the x-ray tube and detectors face each other inside the gantry and rotate around the patient. After positioning, the first image is a scout radiograph, also called a localizer or topogram. Use it to mark where the scan starts and ends. In helical scanning, the table moves continuously while the assembly rotates. In axial scanning, the table stays still during each acquisition and moves between them. The detectors measure the beam that passes through the body at many angles. The computer uses those measurements to reconstruct slices. Each pixel represents a small volume of tissue called a voxel.",
         "keyPoints": [
-          "The tube and detectors rotate together while the table positions the patient.",
+          "The tube and detectors rotate together while the table moves the patient through the gantry.",
           "The scout shows where to start and end the scan.",
           "The computer reconstructs slices from the measured data."
         ]
@@ -939,7 +939,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m10:aula-06:conceito": {
         "kind": "presentation",
         "title": "Four Steps for Checking a Series",
-        "body": "A CT series is technically consistent when all the pieces match. Check it in four steps. First, match the identification and region on the exam order to the console. Second, confirm the range marked on the localizer covers the requested region without unnecessary coverage. Scan length affects DLP. Third, check that the series is complete and in sequence and that the orientation letters match the expected anatomy. Fourth, confirm that the required reconstructions and dose report were generated and archived. If something doesn't match, stop, describe what you found, and ask the team for help.",
+        "body": "A CT series is technically consistent when all the pieces match. Check it in four steps. First, match the identification and region on the exam order to the console. Second, confirm the range marked on the scout radiograph covers the requested region without unnecessary coverage. Scan length affects DLP. Third, check that the series is complete and in sequence and that the orientation letters match the expected anatomy. Fourth, confirm that the required reconstructions and dose report were generated and archived. If something doesn't match, stop, describe what you found, and ask the team for help.",
         "keyPoints": [
           "Check the order, scan range, series, and records.",
           "Judge the series by whether it matches the order. Appearance alone won't tell you.",
@@ -984,7 +984,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Put the steps for checking a CT series in the order taught in this lesson.",
         "items": {
-          "item:rtg-2026:m10:aula-06:i2:2": "Check that the range on the localizer covers the ordered region",
+          "item:rtg-2026:m10:aula-06:i2:2": "Check that the range on the scout covers the ordered region",
           "item:rtg-2026:m10:aula-06:i2:3": "Check the slice sequence and orientation letters",
           "item:rtg-2026:m10:aula-06:i2:4": "Check the required reconstructions and dose report",
           "item:rtg-2026:m10:aula-06:i2:1": "Match the identification and ordered region to the console"
@@ -993,13 +993,13 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m10:aula-06:i3": {
         "kind": "interaction",
         "accessibilityLabel": "Case decision: What should Duda do before acquiring any images?",
-        "help": "Compare the ordered region with the area marked on the localizer. Who should review the mismatch?",
+        "help": "Compare the ordered region with the area marked on the scout. Who should review the mismatch?",
         "feedback": {
           "correct": "Exactly. The scan range doesn't match the ordered region. Describe the mismatch and check it with the team before acquiring any images.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do before acquiring any images?",
-        "context": "In an abdominal CT simulation, the mock exam order calls for the upper abdomen. On the localizer, Duda sees that a colleague marked a range from above the diaphragm down to the simulator's knees. The scan hasn't started yet.",
+        "context": "In an abdominal CT simulation, the mock exam order calls for the upper abdomen. On the scout, Duda sees that a colleague marked a range from above the diaphragm down to the simulated patient's knees. The scan hasn't started yet.",
         "options": {
           "option:rtg-2026:m10:aula-06:i3:a": {
             "label": "Start the scan as planned because extra coverage can't hurt",
@@ -1053,7 +1053,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What's missing from the protocol checklist, and how can it be produced?",
         "help": "Compare each item in the protocol with the archive. Does the missing item require a new scan?",
         "feedback": {
-          "correct": "Exactly. The requested coronal view is missing from the archive. It can be reconstructed from the same volume without another exposure. Let the team know so they can generate it.",
+          "correct": "Exactly. The requested coronal reformat is missing from the archive. It can be reconstructed from the same volume without another exposure. Let the team know so they can generate it.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What's missing from the protocol checklist, and how can it be produced?",
@@ -1064,8 +1064,8 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The dose report is already in the archive. It's generated as part of the acquisition and doesn't need a separate scan."
           },
           "option:rtg-2026:m10:aula-06:i5:b": {
-            "label": "The localizer, which requires repositioning the simulator",
-            "explanation": "The localizer was used to mark the scan range, which has already been checked. The missing item is something else, and it doesn't require a new acquisition."
+            "label": "The scout, which requires repositioning the simulated patient",
+            "explanation": "The scout was used to mark the scan range, which has already been checked. The missing item is something else, and it doesn't require a new acquisition."
           },
           "option:rtg-2026:m10:aula-06:i5:c": {
             "label": "Nothing is missing because axial slices are enough for any protocol",
@@ -1073,7 +1073,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m10:aula-06:i5:d": {
             "label": "The coronal reformat, made from the existing data",
-            "explanation": "Exactly. The requested coronal view is missing from the archive. It can be reconstructed from the same volume without another exposure. Let the team know so they can generate it."
+            "explanation": "Exactly. The requested coronal reformat is missing from the archive. It can be reconstructed from the same volume without another exposure. Let the team know so they can generate it."
           }
         }
       },
@@ -1215,7 +1215,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m10:aula-05:c2:a": "Nothing. A narrow window reduces noise in the stored data",
         "option:rtg-2026:m10:aula-05:c2:b": "Nothing. A narrow window lowers the recorded CTDIvol",
         "option:rtg-2026:m10:aula-05:c2:c": "The window should be wider so the scan can repeat",
-        "option:rtg-2026:m10:aula-05:c2:d": "Windowing changes the display after acquisition"
+        "option:rtg-2026:m10:aula-05:c2:d": "Windowing changes only the display, not the acquisition"
       },
       "feedback": {
         "correct": "Yes. It's a display adjustment. Data noise and the recorded dose indicators stay the same.",
@@ -1226,12 +1226,12 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "When you check a CT series, what shows that the scan range matches the exam order?",
       "options": {
         "option:rtg-2026:m10:aula-06:c1:a": "The images look sharp at any window setting",
-        "option:rtg-2026:m10:aula-06:c1:b": "The marked range on the localizer covers the ordered region",
+        "option:rtg-2026:m10:aula-06:c1:b": "The marked range on the scout covers the ordered region",
         "option:rtg-2026:m10:aula-06:c1:c": "The CTDIvol is the same as it was on the previous exam",
         "option:rtg-2026:m10:aula-06:c1:d": "The reconstructed series has more than 100 images"
       },
       "feedback": {
-        "correct": "Right. Check the scan range on the localizer. It should cover the ordered region without unnecessary coverage.",
+        "correct": "Right. Check the scan range on the scout. It should cover the ordered region without unnecessary coverage.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },

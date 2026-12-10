@@ -1719,7 +1719,7 @@
                   "reply": "Oh, then I guess I don't need to worry about anything at all."
                 },
                 {
-                  "label": "I'll get team support: beam aimed away, and you kept back.",
+                  "label": "I'll get the team: we'll aim the beam away and keep you at a distance.",
                   "correct": true,
                   "reply": "Got it, so the team will take care of how the unit is positioned."
                 },
@@ -1923,7 +1923,7 @@
       },
       "concept": {
         "title": "Move the equipment, not the patient",
-        "body": "In trauma, the medical team coordinates care and clears when the patient may be moved. The cervical collar and backboard stay in place: you do not remove them, and the image is acquired through them. Instead of turning the patient, you move the equipment: the tube sits on one side with a horizontal beam, and the detector stands upright on the other, beside the shoulder. The diagram shows the supine patient in perspective: the collar is the light ring around the neck, and the backboard lies underneath. Before exposing, call out loudly so nonessential people step away.",
+        "body": "In trauma, the medical team coordinates care and decides when the patient may be moved. The cervical collar and backboard stay in place: you do not remove them, and the image is acquired through them. Instead of turning the patient, you move the equipment: the tube sits on one side with a horizontal beam, and the detector stands upright on the other, beside the shoulder. The diagram shows the supine patient in perspective: the collar is the light ring around the neck, and the backboard lies underneath. Before exposing, call out loudly so nonessential people step away.",
         "keyPoints": [
           "The team decides when the patient may be moved.",
           "The cervical collar and backboard stay in place.",

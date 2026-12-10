@@ -975,12 +975,12 @@
                 {
                   "label": "Nothing: the exposed rectangle usually comes out a bit larger than the light.",
                   "correct": false,
-                  "reply": "Hmm, it did not just grow larger. The whole rectangle shifted to one side."
+                  "reply": "Hmm, but it didn't get bigger. The whole rectangle shifted to one side."
                 },
                 {
                   "label": "It is a detector fault, since a test image is supposed to look completely smooth.",
                   "correct": false,
-                  "reply": "I do not see any line or spot, though, just the rectangle sitting off-center."
+                  "reply": "I don't see any line or spot, though, just the rectangle sitting off-center."
                 }
               ]
             },
@@ -1308,7 +1308,7 @@
           "prompt": "Caio is running routine QC checks with you. Help him handle the reporting.",
           "turns": [
             {
-              "line": "On the uniformity image, a brighter band runs down one side. I bet it is just dust. What should we do?",
+              "line": "On the uniformity image, a brighter band runs down one side. I bet it's just dust. What should we do?",
               "options": [
                 {
                   "label": "Describe where the band is and notify the medical physicist.",
@@ -1726,7 +1726,7 @@
           "prompt": "Duda saw the department chart and came back full of questions. Help guide the conversation.",
           "turns": [
             {
-              "line": "My room ended up above the line for this exam. Does that mean I am doing something wrong?",
+              "line": "My room ended up above the line for this exam. Does that mean I'm doing something wrong?",
               "options": [
                 {
                   "label": "Not necessarily: above the line, the team investigates the causes.",
@@ -2076,12 +2076,12 @@
                 {
                   "label": "Call them in: with the supervisor gone, the two of us make the call.",
                   "correct": false,
-                  "reply": "Okay then, I will call them in and we will keep the schedule moving."
+                  "reply": "Okay then, I'll call them in and we'll keep the schedule moving."
                 },
                 {
                   "label": "First, find out who covers the room while she is away.",
                   "correct": true,
-                  "reply": "Makes sense: someone has to be designated. I will check the shift roster."
+                  "reply": "Makes sense: there must be someone designated. I'll check the shift roster."
                 },
                 {
                   "label": "Repeat the test until the reading falls back in range, then call them.",

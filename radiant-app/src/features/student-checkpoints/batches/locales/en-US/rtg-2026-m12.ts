@@ -7,10 +7,10 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m12",
   "contentVersion": "rtg-2026-m12-v1",
   "locale": "en-US",
-  "materialSha256": "6fd9fa9912368d62702e5ae79bb8d60c32d16365eaf7f88a9c718f26c4b53fb1",
+  "materialSha256": "5eef62eee067718a6bb1c1683290e582096a0af491b0b5a365514e578ecb0c24",
   "presentation": {
     "title": "Mammography and Bone Densitometry",
-    "description": "Explore breast anatomy, patient communication, mammography equipment, CC and MLO coverage, documentation, and bone densitometry basics. Learn when to call the team and leave diagnosis to the physician.",
+    "description": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting.",
     "unitTitle": "Mammography and Bone Densitometry",
     "reward": {
       "title": "Unit complete",
@@ -418,8 +418,8 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The abdomen lies below the inframammary fold, outside the breast."
           },
           "option:rtg-2026:m12:aula-03:i1:d": {
-            "label": "The region between the shoulder blades",
-            "explanation": "The shoulder blades are in the back. Review which direction the gland extends."
+            "label": "The region between the scapulae",
+            "explanation": "The scapulae are in the back. Review which direction the gland extends."
           }
         }
       },
@@ -661,7 +661,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which response stays within your role?",
-        "context": "In the simulation, you finish Ms. Celia's four views. One image has an area you can't explain. She sees you looking at it and asks, 'Did something show up? You can tell me. I can handle it.'",
+        "context": "In the simulation, you finish Ms. Celia's four views. One image has an area you can't explain. She sees you looking at it and asks, \"Did something show up? You can tell me. I can handle it.\"",
         "options": {
           "option:rtg-2026:m12:aula-04:i4:a": {
             "label": "Say that a suspicious area appeared on one of the images",
@@ -938,7 +938,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m12:aula-06:i1:a": {
             "label": "Keep it to yourself and stay on schedule",
-            "explanation": "If you keep it to yourself, the person interpreting the exam won't know. Review what follows the image."
+            "explanation": "If you keep it to yourself, the person interpreting the exam won't know. Review what should accompany the image."
           },
           "option:rtg-2026:m12:aula-06:i1:b": {
             "label": "Explain what the image shows to the patient",
@@ -1008,7 +1008,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How do you respond to Duda's suggestion?",
-        "context": "In the simulated DXA room, Mr. Raul has hip pain and can't keep his foot turned inward in the support. After two tries with breaks, his leg still turns outward. Duda suggests securing his foot more tightly so the scan 'comes out right.'",
+        "context": "In the simulated DXA room, Mr. Raul has hip pain and can't keep his foot turned inward in the support. After two tries with breaks, his leg still turns outward. Duda suggests securing his foot more tightly so the scan \"comes out right.\"",
         "options": {
           "option:rtg-2026:m12:aula-06:i4:a": {
             "label": "Secure his foot tightly until the measurement is complete",
@@ -1307,7 +1307,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "A colleague at another department will describe a left MLO view for you to check. Before you hear the description, what landmarks will you look for?",
         "options": {
           "option:rtg-2026:m12:aula-03:rt:a": "Pectoral muscle, axilla, inframammary fold, and nipple",
-          "option:rtg-2026:m12:aula-03:rt:b": "Collarbone, shoulder, elbow, wrist, and fingers",
+          "option:rtg-2026:m12:aula-03:rt:b": "Clavicle, shoulder, elbow, wrist, and fingers",
           "option:rtg-2026:m12:aula-03:rt:c": "Only the nipple because it represents the rest",
           "option:rtg-2026:m12:aula-03:rt:d": "Heart, lungs, ribs, and sternum"
         },
@@ -1376,7 +1376,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "competency:rtg-2026:m12:aula-06": {
-      "hook": "Finish the sentence: Mammography aims to show all breast tissue. DXA aims to measure the same...",
+      "hook": "Finish the sentence: Mammography aims to show all breast tissue. DXA aims to always measure in the same...",
       "guided": {
         "prompt": "Which of these checks belongs to DXA?",
         "options": {

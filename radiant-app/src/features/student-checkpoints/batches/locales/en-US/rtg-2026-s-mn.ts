@@ -7,14 +7,14 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-mn",
   "contentVersion": "rtg-2026-s-mn-v1",
   "locale": "en-US",
-  "materialSha256": "70624fa38855c908b97a1de391c26016ca1d1169693a7028b868ba43a807166f",
+  "materialSha256": "2ed7bbe197fa8bc8322dcbc6573e6ee373831292914e34fcf30be8532172cc73",
   "presentation": {
-    "title": "Nuclear Medicine in Depth",
+    "title": "Nuclear Medicine Deep Dive",
     "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
-    "unitTitle": "Nuclear Medicine in Depth",
+    "unitTitle": "Nuclear Medicine Deep Dive",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Nuclear Medicine in Depth."
+      "description": "You completed the unit Nuclear Medicine Deep Dive."
     }
   },
   "activities": {
@@ -41,7 +41,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-mn:aula-01:conceito": {
         "kind": "presentation",
         "title": "Unstable, Decays, Ionizes",
-        "body": "A radionuclide is an unstable atom: it breaks down spontaneously and releases its excess energy as ionizing radiation. Half-life is the time it takes for activity to drop by half through decay. Technetium-99m has 6 hours; fluorine-18, 110 minutes. Activity is measured in becquerels, one decay per second; absorbed dose, in grays; effective dose, in sieverts. In the cell, the action is direct when ionization occurs in the DNA or very close to it, and indirect when radiation acts on water and forms free radicals. Acute effects appear only above a threshold; long-term effects are not certain, but become more likely as dose increases.",
+        "body": "A radionuclide is an unstable atom: it breaks down spontaneously and releases its excess energy as ionizing radiation. Half-life is the time it takes for activity to drop by half through decay. Technetium-99m has a 6-hour half-life; fluorine-18, 110 minutes. Activity is measured in becquerels, one decay per second; absorbed dose, in grays; effective dose, in sieverts. In the cell, the action is direct when ionization occurs in the DNA or very close to it, and indirect when radiation acts on water and forms free radicals. Acute effects appear only above a threshold; long-term effects are not certain, but become more likely as dose increases.",
         "keyPoints": [
           "With each half-life, activity drops by half.",
           "Direct: in or near the DNA. Indirect: through water and free radicals.",
@@ -855,28 +855,28 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-mn:aula-05:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: On the way out, a patient asks whether he can hold his 2-year-old son today, after the exam. What is the appropriate response?",
+        "accessibilityLabel": "Multiple choice: On the way out, a patient asks whether they can hold their 2-year-old son today, after the exam. What is the appropriate response?",
         "help": "Ask yourself who has the duty to give instructions about precautions with family members.",
         "feedback": {
           "correct": "Yes. The department gives instructions in writing and verbally, with special attention to children and pregnant women.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "On the way out, a patient asks whether he can hold his 2-year-old son today, after the exam. What is the appropriate response?",
+        "prompt": "On the way out, a patient asks whether they can hold their 2-year-old son today, after the exam. What is the appropriate response?",
         "options": {
           "option:rtg-2026:s-mn:aula-05:i5:a": {
-            "label": "Yes, the material will already be out of his body",
+            "label": "Yes, the material will already be out of their body",
             "explanation": "Clearance takes hours or days, and that answer belongs to the team. Review what to do with the question."
           },
           "option:rtg-2026:s-mn:aula-05:i5:b": {
-            "label": "Take the question to the team, who will instruct him",
+            "label": "Take the question to the team, who will instruct them",
             "explanation": "Yes. The department gives instructions in writing and verbally, with special attention to children and pregnant women."
           },
           "option:rtg-2026:s-mn:aula-05:i5:c": {
-            "label": "No, and he should avoid the child for a month",
+            "label": "No, and they should avoid the child for a month",
             "explanation": "You'd be making up a time frame and a rule the lesson didn't give. Check again who gives instructions."
           },
           "option:rtg-2026:s-mn:aula-05:i5:d": {
-            "label": "Suggest he look up the answer online later",
+            "label": "Suggest they look up the answer online later",
             "explanation": "Giving instructions is the department's duty, not the patient's. Review where the instructions come from."
           }
         }
@@ -1032,7 +1032,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Yes. The result stays as it appeared, and the team and the radiation safety officer decide the next steps."
           },
           "option:rtg-2026:s-mn:aula-06:i4:d": {
-            "label": "Open the schedule, since yesterday's result still counts",
+            "label": "Proceed with the schedule, since yesterday's result still counts",
             "explanation": "Yesterday's result doesn't vouch for today's camera. Review what to do when a test fails."
           }
         }
@@ -1343,7 +1343,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
             "right": "Package inspection"
           },
           "pair:rtg-2026:s-mn:aula-08:i3:2": {
-            "left": "Today's uniformity with no date or initials",
+            "left": "Today's uniformity with no date or person responsible",
             "right": "Camera quality tests"
           },
           "pair:rtg-2026:s-mn:aula-08:i3:3": {
@@ -1376,7 +1376,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Yes. A suspected wrong patient is investigated by those responsible for the department, and the record stays as it is."
           },
           "option:rtg-2026:s-mn:aula-08:i4:c": {
-            "label": "Find the patient and ask her to come back so you can check",
+            "label": "Find the patient and ask them to come back so you can check",
             "explanation": "Approaching the patient like this, on your own, bypasses the team. Check again who takes the lead."
           },
           "option:rtg-2026:s-mn:aula-08:i4:d": {
@@ -1547,11 +1547,11 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:s-mn:aula-05:c2": {
-      "prompt": "During acquisition, the camera moves down very close to a patient's face, and he says he's short of breath from fear. How do you act, in the simulation?",
+      "prompt": "During acquisition, the camera moves down very close to a patient's face, and they say they're short of breath from fear. How do you act, in the simulation?",
       "options": {
-        "option:rtg-2026:s-mn:aula-05:c2:a": "Ask him to hang on, since it's almost over",
+        "option:rtg-2026:s-mn:aula-05:c2:a": "Ask them to hang on, since it's almost over",
         "option:rtg-2026:s-mn:aula-05:c2:b": "Move the camera away with your own hands",
-        "option:rtg-2026:s-mn:aula-05:c2:c": "Tell him to get up and walk out",
+        "option:rtg-2026:s-mn:aula-05:c2:c": "Tell them to get up and walk out",
         "option:rtg-2026:s-mn:aula-05:c2:d": "Tell the technologist now and stay nearby"
       },
       "feedback": {
@@ -1689,7 +1689,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-mn:aula-02:rt:a": "It's fine, as long as another student watches",
           "option:rtg-2026:s-mn:aula-02:rt:b": "Only trained, authorized staff handle sources",
           "option:rtg-2026:s-mn:aula-02:rt:c": "It's fine if the shift is really running late",
-          "option:rtg-2026:s-mn:aula-02:rt:d": "It's fine if he wears gloves and a long lab coat"
+          "option:rtg-2026:s-mn:aula-02:rt:d": "It's fine if they wear gloves and a long lab coat"
         },
         "feedback": {
           "correct": "Yes. The department must ensure that only trained, authorized staff handle sources. Tell the team about the suggestion.",
@@ -1702,7 +1702,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "guided": {
         "prompt": "In which gamma camera component does the photon's energy become light?",
         "options": {
-          "option:rtg-2026:s-mn:aula-03:rg:a": "The hole collimator",
+          "option:rtg-2026:s-mn:aula-03:rg:a": "The parallel-hole collimator",
           "option:rtg-2026:s-mn:aula-03:rg:b": "The energy window",
           "option:rtg-2026:s-mn:aula-03:rg:c": "The scintillation crystal",
           "option:rtg-2026:s-mn:aula-03:rg:d": "The patient exam table"
@@ -1744,10 +1744,10 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "transfer": {
         "prompt": "A fellow student says, \"This glove touched technetium-99m, but the half-life is short. I can toss it in the regular trash because it'll be gone anyway.\" What does the lesson support?",
         "options": {
-          "option:rtg-2026:s-mn:aula-04:rt:a": "It's fine if he waits six hours first",
+          "option:rtg-2026:s-mn:aula-04:rt:a": "It's fine if they wait six hours first",
           "option:rtg-2026:s-mn:aula-04:rt:b": "It's fine, because a short half-life needs no control",
           "option:rtg-2026:s-mn:aula-04:rt:c": "Disposal follows the plan; tell the team",
-          "option:rtg-2026:s-mn:aula-04:rt:d": "It's fine if he notes it on his own sheet"
+          "option:rtg-2026:s-mn:aula-04:rt:d": "It's fine if they note it on their own sheet"
         },
         "feedback": {
           "correct": "Yes. Segregation, storage time, and release follow the department's procedure, not an individual decision.",
@@ -1760,7 +1760,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "guided": {
         "prompt": "While filling out the form, a patient says she is breastfeeding her three-month-old. What is your part in this?",
         "options": {
-          "option:rtg-2026:s-mn:aula-05:rg:a": "Pass it to the team, who instruct her",
+          "option:rtg-2026:s-mn:aula-05:rg:a": "Pass it to the team, which instructs her",
           "option:rtg-2026:s-mn:aula-05:rg:b": "Tell her how many days to pause breastfeeding",
           "option:rtg-2026:s-mn:aula-05:rg:c": "Tell her to pump and store milk now",
           "option:rtg-2026:s-mn:aula-05:rg:d": "Not note it, since breastfeeding changes nothing"
