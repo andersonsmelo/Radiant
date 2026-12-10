@@ -164,7 +164,8 @@ para o advogado estão listadas; nada publicado.
 **EUA-A4 · Conteúdo por idioma e piloto da m01.** Estender esquema, gerador,
 validadores e seleção em tempo de execução para aulas por idioma, com os mesmos
 identificadores. Traduzir a m01 inteira pelo glossário e levá-la até o
-simulador. Medir o peso do bundle.
+simulador. Medir o peso do bundle. Leva também a interface do fluxo de aula
+que a EUA-A3 deixou e os nomes das 40 unidades.
 *Pronto:* validadores de conteúdo verdes nos dois idiomas; progresso feito em
 um idioma aparece no outro; capturas da m01 em inglês na evidência.
 
@@ -240,10 +241,12 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B1 | B | — | **aceita com ressalvas** em 2026-11-29 (PR #102); adendo na EUA-B2 |
 | EUA-A2 | A | A1, P1 | **aceita com ressalvas** em 2026-11-29 (PR #103, rascunho); copy pt-BR da tela de planos espera o dono |
 | EUA-B2 | B | P1 (D1) | **aceita com ressalvas** em 2026-11-29 (PR #104); adendo na EUA-B3 |
-| EUA-A3 | A | A2, B2 | prompt enviado em 2026-11-29 |
-| EUA-B3 | B | B1, D3, D9 | prompt enviado em 2026-11-29; D9 aberta, e-mail entra como marcador |
-| EUA-A4 | A | A2, B2 | não iniciada |
-| EUA-B4 | B | B1, B2 | não iniciada |
+| EUA-A3 | A | A2, B2 | **aceita como parcial** em 2026-11-29 (PR #106, rascunho); o saldo de textos segue na EUA-A4 e na EUA-A9 |
+| EUA-B3 | B | B1, D3, D9 | **aceita com ressalvas** em 2026-11-29 (PR #105); rascunhos esperam o advogado (P3) e as mudanças em pt-BR esperam o dono |
+| EUA-A4 | A | A3, B3 | **aceita como parcial** em 2026-11-29 (PR #108, rascunho); faltam só as capturas da m01 em inglês, por disco cheio |
+| EUA-A4b | A | A4 | prompt enviado em 2026-11-29; capturas, fluxos pt-BR ao vivo e caderno lado a lado da m01 para a porta P2 |
+| EUA-B4 | B | B1, B3 | **aceita com ressalvas** em 2026-11-29 (PR #107); preço (D6) e nome (D2) esperam o dono |
+| EUA-B4b | B | B3, B4 | prompt enviado em 2026-11-29; pacotes para advogado, advogado de marcas, contador e tecnólogo, enquanto a EUA-A4 corre |
 | EUA-A5 a A7, EUA-B5 a B7a | A e B | A4, P2 | não iniciadas |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
@@ -275,6 +278,36 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | A cobertura "218 de 218" do glossário mede uma lista escolhida pelo autor, não o corpus | controlador | EUA-B3 (adendo) |
 | `resultCount: 0` da App Store não se repete (refiz três nomes: 2, 1 e 5 resultados, nenhum título igual) | controlador | EUA-B3 (adendo) |
 | Compilação local do iOS pediu `IPHONEOS_DEPLOYMENT_TARGET=17.0` por causa de Pods | EUA-A2 | EUA-A10 |
+
+### Achados da rodada 3 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Sobram 965 ocorrências candidatas de texto em 165 arquivos, congeladas em `copyBoundaryPending.json` | EUA-A3 | fluxo de aula (aula, quiz, checkpoint, Home, recompensas, progresso) na EUA-A4; rótulos do currículo no canal de conteúdo da EUA-A4; o resto na EUA-A9 |
+| Console de desenvolvimento, rotas de desenvolvimento, prévia editorial e telemetria entram na contagem sem serem texto de usuário | controlador | EUA-A4 classifica: o que não chega ao usuário vira exceção com motivo na guarda |
+| Migrar 2.680 seletores do Maestro para `testID` não é necessário: os fluxos em pt-BR seguem por texto com o idioma fixado, e o inglês usa roteiros por ID | controlador | decisão do controlador em 2026-11-29; a EUA-A4 fixa o idioma nos fluxos |
+| Títulos do currículo aparecem em pt-BR ao lado de controles em inglês | EUA-A3 | EUA-A4 |
+| Aula, sessão de revisão ativa, placar autenticado e widget instalado sem prova nativa em inglês | EUA-A3 | EUA-A4 (aula) e EUA-A9 (os demais) |
+| Texto novo em pt-BR na tela de licença ("Licenças de código aberto e fontes", "Fonte Sora", "A licença original está em inglês.") | EUA-A3 | dono |
+| Os rascunhos legais trazem anotações "(Matriz: …)" no corpo; a versão publicada sai sem elas | controlador | EUA-B10 |
+| A classificação "técnico ou não" das 300 palavras do corpus é julgamento do executor (121 técnicas) | controlador | revisão cruzada da rodada 8 |
+| Termos próprios recomendados no lugar do EULA padrão da Apple; lei aplicável e foro ficam para o advogado | EUA-B3 | P3 (D4) |
+| Textos do placar em inglês para cadastro no App Store Connect | EUA-A3 | EUA-B4 |
+
+### Achados da rodada 4 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| A ficha en-US afirma 40 unidades e 253 aulas; só vale depois da tradução completa | EUA-B4 | EUA-B10 |
+| `textos-loja-pt-BR.md` ainda diz 24 unidades e 157 aulas | EUA-B4 | EUA-B11 |
+| "Exam room" na ficha pode ser lido como prova, num app que não promete preparo para exame | controlador | tecnólogo dos EUA (D5), no pacote da EUA-B4b |
+| Concorrentes cobram de US$ 8,99 a US$ 49,99 por mês; a recomendação é US$ 4,99 e US$ 39,99 por ano | EUA-B4 | dono (D6), depois do contador |
+| Período grátis de sete concorrentes não aparece na página da loja | EUA-B4 | não verificado |
+| O disco do Mac chegou a 171 MiB livres e derrubou o Maestro; em seguida havia 7,1 GiB | EUA-A4 | dono libera espaço; EUA-A4b confere antes de subir o simulador |
+| Cada unidade traduzida acrescenta de 85 a 95 KiB ao bundle; as 39 restantes somam cerca de 3,5 MiB | EUA-A4 | aceito; reavaliar na EUA-A10 |
+| Sobram 141 textos alcançáveis em produção, 90 deles descrições de diagramas | EUA-A4 | EUA-A7 (diagramas) e EUA-A9 (o resto) |
+| A faixa B entrega só o JSON traduzido; quem regenera `locales/en-US/` é a faixa A | EUA-A4 | regra das rodadas 5 a 7 |
+| Seis dúvidas de termo da m01 (exam order, radiology report, medical record, companion e outras) | EUA-A4 | glossário, na EUA-B5, e tecnólogo (D5) |
 
 ## 6. O que o pedido não citava e entrou no plano
 
