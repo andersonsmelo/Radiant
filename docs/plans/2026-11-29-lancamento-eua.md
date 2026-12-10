@@ -273,8 +273,9 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-B9c | B | A8 | **aceita** em 2026-12-04 (PR 119, rascunho, aberta pelo controlador): 96 achados com destino (81 aplicados, 14 com outra redação, 1 recusado) e 6 textos alternativos de imagem corrigidos |
 | EUA-A9 | A | A9c, B9c | **aceita com ressalvas** em 2026-12-04 (PR 121, rascunho): correções juntadas, mapa igual à aula nas 40 unidades com guarda no gerador, saldo de textos da interface em zero, QA no simulador com 147 telas em inglês sem português; a tela de planos não mostra produto nem preço, e a liga só foi vista sem Game Center |
 | EUA-B10 | B | B4, B4b | **aceita** em 2026-12-04 (PR 120, rascunho): ficha de loja conferida contra o código (23 afirmações, 2 corrigidas), roteiros do App Store Connect (13 passos, 10 bloqueados por decisão) e do Play Console, seção dos EUA em dados e classificação |
-| EUA-A10p | A | A9 | prompt enviado em 2026-12-04; acabamento do app em inglês, telas não percorridas, idioma pelo aparelho, StoreKit de teste dos EUA e capturas de loja em inglês; sem build |
-| EUA-B11p | B | B10 | prompt enviado em 2026-12-04; lista final de lançamento, plano de reversão, páginas legais em inglês prontas para publicar e acompanhamento das duas primeiras semanas; só documentos |
+| EUA-A10p | A | A9 | **aceita como parcial** em 2026-12-10 (PR 122, rascunho, entregue em 2026-12-05): acabamento do inglês com guarda de grafia, cinco telas restantes percorridas, idioma pelo aparelho medido, arquivo StoreKit de teste dos EUA e seis capturas de loja em `docs/store/assets/en-US/`; falta a tela de planos com preço em dólar, que pede build Debug atual aberto pelo Xcode à mão |
+| EUA-B11p | B | B10 | **aceita** em 2026-12-10 (PR 123, rascunho, aberta pelo controlador; entregue em 2026-12-05): lista final de lançamento com a ordem de merge das PRs, plano de reversão em cinco camadas, guia de publicação das páginas legais, dez respostas de suporte e acompanhamento de duas semanas |
+| Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
 | EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
@@ -427,6 +428,19 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | A revisão sem item devido mostra "Content Updated", nos dois idiomas | EUA-A4c, EUA-A9 | muda o português; decisão do dono |
 | Título da m09 usa "Exam Prep", expressão que a D1 tirou da loja | EUA-B10 | tecnólogo (D5), junto com "exam room" |
 | O repositório passou a ser aberto em `/Volumes/Conteudo/Developer/Radiant`, e a worktree da faixa B é `.claude/worktrees/eua-b` | EUA-B10 | prompts usam os caminhos novos |
+
+### Achados da rodada 10 e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| Aparelho só em espanhol abre o app em português: o idioma padrão é pt-BR quando não há português nem inglês na lista | EUA-A10p | decisão do dono; muda a ADR de idiomas |
+| A tela de planos com preço em dólar não saiu por automação: o StoreKit de teste só vale com o app lançado pela janela do Xcode, e o build Debug guardado é de setembro | EUA-A10p | passo manual depois do preço (D6) |
+| A tela de conquista bloqueada diz "Unit complete" e "Locked until the unit is complete" ao mesmo tempo; as 20 falas do Pixel não aparecem em tela nenhuma; o lembrete seguiu desligado depois de permitir | EUA-A10p | defeitos do app atual, nos dois idiomas; fila do dono |
+| A seta dos links legais caía para a linha de baixo nos dois idiomas; corrigida, com mudança visível também no português | EUA-A10p | aceito: é conserto de leiaute |
+| Sentry desligado em produção e nenhum analytics remoto: falhas e conversão só aparecem pelos relatórios da Apple | EUA-B11p | registrado no acompanhamento; ligar é decisão do dono |
+| `CFBundleLocalizations` não está declarado em `app.json`; sem ele a App Store pode não listar o inglês | EUA-B11p | conferir no prebuild da versão candidata (EUA-A10) |
+| Oito defeitos do português reunidos com arquivo e correção sugerida | EUA-B11p | `EUA-B11p-retorno.md`; o dono decide a entrada na fila |
+| As duas IAs receberam o mesmo prompt de novo em 2026-12-10 e pararam ao ver a task pronta, sem refazer | controlador | comportamento certo; nada a corrigir |
 
 ## 6. O que o pedido não citava e entrou no plano
 
