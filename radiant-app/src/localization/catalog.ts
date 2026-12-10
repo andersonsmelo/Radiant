@@ -16,6 +16,8 @@ import { checkpointEnUS, checkpointPtBR } from './checkpointCopy';
 import { homeEnUS, homePtBR } from './homeCopy';
 import { quizEnUS, quizPtBR } from './quizCopy';
 import { rewardsEnUS, rewardsPtBR } from './rewardsCopy';
+import { diagramEnUS, diagramPtBR } from './diagramCopy';
+import { pixelEnUS, pixelPtBR } from './pixelCopy';
 
 export type AppLocale = 'pt-BR' | 'en-US';
 export const defaultLocale: AppLocale = 'pt-BR';
@@ -40,6 +42,8 @@ const ptBR = {
     ...homePtBR,
     ...quizPtBR,
     ...rewardsPtBR,
+    ...diagramPtBR,
+    ...pixelPtBR,
 } as const;
 
 type CopyKey = keyof typeof ptBR;
@@ -71,6 +75,8 @@ const enUS = {
     ...homeEnUS,
     ...quizEnUS,
     ...rewardsEnUS,
+    ...diagramEnUS,
+    ...pixelEnUS,
 } satisfies Record<CopyKey, string>;
 
 export const catalogs: Record<AppLocale, Readonly<Record<CopyKey, string>>> = { 'pt-BR': ptBR, 'en-US': enUS };

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, StyleSheet, Text, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { ExternalLink } from '../../../../components/external-link';
 import { IconSymbol } from '../../../../components/ui/icon-symbol';
 import { useCopy, useLocale } from '../../../localization/localization';
@@ -17,10 +17,12 @@ export function LegalLinksCard({ footer }: LegalLinksCardProps = {}) {
   const { fontScale } = useWindowDimensions();
   return <GroupedList>
     {settingsLinks.map(link => <ExternalLink key={link.href} href={link.href} asChild>
-      <Pressable accessibilityRole="link" accessibilityLabel={link.label} accessibilityHint={link.accessibilityHint}
-        style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
-        <Text key={`label-${fontScale}`} style={styles.label}>{link.label}</Text>
-        <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
+      {/* O Link com asChild descarta estilo em função: a linha fica numa View, senão a seta cai para baixo do rótulo. */}
+      <Pressable accessibilityRole="link" accessibilityLabel={link.label} accessibilityHint={link.accessibilityHint}>
+        {({ pressed }) => <View testID="legal-link-row" style={[styles.row, pressed && styles.pressed]}>
+          <Text key={`label-${fontScale}`} style={styles.label}>{link.label}</Text>
+          <IconSymbol name="chevron.right" size={20} color={galaxyColors.textSecondary} />
+        </View>}
       </Pressable>
     </ExternalLink>)}
     {footer}

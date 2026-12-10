@@ -7,10 +7,10 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m07",
   "contentVersion": "rtg-2026-m07-v1",
   "locale": "en-US",
-  "materialSha256": "35c443670648c36aa19e6d2e11c7752713e2d4598a8a6c51d13cd0116302bd34",
+  "materialSha256": "8937a41fed2bbcde171169b3b07884ab11d42cb45b8fd6004b537665e1ed04b1",
   "presentation": {
     "title": "Musculoskeletal Positioning",
-    "description": "Connect bony landmarks of the limbs, shoulder and pelvic girdles, and spine to basic projections. Check alignment and coverage, and adapt safely to patient limitations.",
+    "description": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations.",
     "unitTitle": "Musculoskeletal Positioning",
     "reward": {
       "title": "Unit complete",
@@ -96,7 +96,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m07:aula-01:i2:3": {
             "left": "Medial epicondyle",
-            "right": "Distal humerus on the medial side"
+            "right": "Distal humerus on the inner side"
           },
           "pair:rtg-2026:m07:aula-01:i2:4": {
             "left": "Greater tubercle",
@@ -138,7 +138,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m07:aula-01:i4:b": {
             "label": "Palm against the image receptor",
-            "explanation": "The reference PA position uses the palm against the detector. Look for what's missing from the field."
+            "explanation": "The reference PA projection starts with the palm against the image receptor. Look for what's missing from the field."
           },
           "option:rtg-2026:m07:aula-01:i4:c": {
             "label": "Olecranon visible in profile",
@@ -181,7 +181,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m07:aula-01:fecho": {
         "kind": "presentation",
         "title": "From landmarks to projections",
-        "body": "Locate the radius, ulna, olecranon, and carpals to describe what the PA hand, lateral wrist, and lateral elbow projections should show. If a criterion fails, describe what you saw to your supervisor.",
+        "body": "Locate the radius, ulna, olecranon, and carpals, and describe what the PA hand, lateral wrist, and lateral elbow projections should show. If a criterion fails, describe what you saw to your supervisor.",
         "dialogue": {
           "lines": [
             {
@@ -325,13 +325,13 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m07:aula-02:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: On a scapular Y described in class, the humeral head appears anterior to the scapular body, away from the base of the Y. What should you do as a student?",
+        "accessibilityLabel": "Multiple choice: On a scapular Y described in class, the humeral head appears anterior to the scapular body, away from the center of the Y. What should you do as a student?",
         "help": "Describe what you see before anyone interprets what it means.",
         "feedback": {
-          "correct": "Report that the humeral head does not overlie the base of the Y. The responsible team handles interpretation and next steps.",
+          "correct": "Report that the humeral head does not overlie the center of the Y. The responsible team handles interpretation and next steps.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "On a scapular Y described in class, the humeral head appears anterior to the scapular body, away from the base of the Y. What should you do as a student?",
+        "prompt": "On a scapular Y described in class, the humeral head appears anterior to the scapular body, away from the center of the Y. What should you do as a student?",
         "options": {
           "option:rtg-2026:m07:aula-02:i5:a": {
             "label": "Record a diagnosis of dislocation",
@@ -347,14 +347,14 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m07:aula-02:i5:d": {
             "label": "Describe the alignment and tell your supervisor",
-            "explanation": "Report that the humeral head does not overlie the base of the Y. The responsible team handles interpretation and next steps."
+            "explanation": "Report that the humeral head does not overlie the center of the Y. The responsible team handles interpretation and next steps."
           }
         }
       },
       "step:rtg-2026:m07:aula-02:fecho": {
         "kind": "presentation",
         "title": "Compare the projections before drawing conclusions",
-        "body": "Identify the three shoulder girdle joints, check coverage on the AP shoulder, and find where the humeral head overlaps the base of the Y. If the alignment differs, describe it and tell your supervisor.",
+        "body": "Identify the three shoulder girdle joints, check coverage on the AP shoulder, and find where the humeral head overlaps the center of the Y. If the alignment differs, describe it and tell your supervisor.",
         "dialogue": {
           "lines": [
             {
@@ -373,7 +373,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Radiography room in the simulation lab",
           "lines": [
             {
-              "text": "I twisted my foot getting off the bus. It hurts right here, on the outside of my ankle.",
+              "text": "I twisted my foot getting off the bus. It hurts right here, on this bony bump on the outside of my ankle.",
               "name": "Mr. Jorge"
             },
             {
@@ -388,7 +388,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m07:aula-03:conceito": {
         "kind": "presentation",
         "title": "Use medial and lateral landmarks",
-        "body": "The femur has a lateral greater trochanter and ends in two condyles. The patella articulates only with the femur. The tibia is medial and bears weight. The fibula is slender and lateral. The tibia forms the medial malleolus and the fibula the lateral malleolus. The talus fits between them. In the reference AP knee, the condyles are symmetric and the patella overlies the distal femur. The lateral knee uses about 30° of flexion and shows superimposed femoral condyles. The AP mortise projection uses 15° to 20° of medial rotation from the hip and shows a uniform joint space.",
+        "body": "The femur has a lateral greater trochanter and ends in two condyles. The patella articulates only with the femur. The tibia is medial and bears weight. The fibula is slender and lateral. The tibia forms the medial malleolus and the fibula the lateral malleolus. The talus fits between them. In the reference AP knee, the condyles are symmetric and the patella overlies the distal femur. The lateral knee uses about 30° of flexion and shows superimposed femoral condyles. The AP ankle mortise projection uses 15° to 20° of medial rotation from the hip and shows a uniform joint space.",
         "keyPoints": [
           "The tibia and its malleolus are medial. The fibula and its malleolus are lateral.",
           "The femoral condyles overlap on the lateral knee.",
@@ -426,7 +426,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m07:aula-03:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Matching: Match each projection to the image criterion from the reference.",
-        "help": "Complete overlap of paired structures often comes from a side-on projection.",
+        "help": "Complete overlap of paired structures often comes from a projection from the side.",
         "feedback": {
           "correct": "Each criterion uses landmarks you've located: condyles, patella, malleoli, and phalanges.",
           "incorrect": "For each criterion, ask whether you're looking from the front or side and which joint you're checking."
@@ -661,7 +661,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m07:aula-04:i4:c": {
             "label": "Rotate only the leg without pain and take the image",
-            "explanation": "Moving only the painless leg would still mean deciding alone. Pause and describe the situation to the team first."
+            "explanation": "Moving only the unaffected leg would still mean deciding alone. Pause and describe the situation to the team first."
           },
           "option:rtg-2026:m07:aula-04:i4:d": {
             "label": "Ask her to turn her right leg in herself",
@@ -743,7 +743,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m07:aula-05:i1": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: You used the iliac crest to check AP pelvis coverage. Where would you palpate it on a classmate?",
-        "help": "Look for the highest part of the bony pelvis you can feel below the skin.",
+        "help": "Look for the highest part of the bony pelvis you can feel under the skin.",
         "feedback": {
           "correct": "The iliac crest is the curved upper border of the ilium. You can feel it with your hands on your waist.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -853,7 +853,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "A lateral lumbar image shows L2 through L5. It misses T12-L1 and the sacrum. What do you report?",
         "options": {
           "option:rtg-2026:m07:aula-05:i5:a": {
-            "label": "Complete coverage of most lumbar levels",
+            "label": "Complete coverage, since most lumbar levels are shown",
             "explanation": "The criterion calls for the entire region, including the upper and lower boundaries."
           },
           "option:rtg-2026:m07:aula-05:i5:b": {
@@ -872,12 +872,12 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m07:aula-05:fecho": {
         "kind": "presentation",
-        "title": "Read the spine by region",
+        "title": "Check the spine by region",
         "body": "Count the vertebrae in each region. Recognize the atlas, axis, and C7, use the iliac crests as lumbar landmarks, and look for the C7-T1 junction on a lateral cervical projection. Report incomplete coverage to your supervisor.",
         "dialogue": {
           "lines": [
             {
-              "text": "Almost everything isn't a criterion. I'll count the vertebrae before I judge coverage."
+              "text": "\"Almost everything\" isn't a criterion. I'll count the vertebrae before I judge coverage."
             }
           ]
         }
@@ -910,7 +910,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m07:aula-06:conceito": {
         "kind": "presentation",
         "title": "Work around the patient",
-        "body": "Severe pain or suspected injury can rule out standard positioning. The reference describes a horizontal-beam lateral with the patient supine. The beam passes from the side with little or no movement. For the hip, leave the affected leg in place and adjust the stretcher or mattress. For suspected spinal injury, keep the patient supine. The team manages any movement under facility protocol. If a 90° projection is impossible, a different angle can still add information. In this exercise, pause, describe the limitation, agree on an adaptation, adjust the equipment, and check the resulting image.",
+        "body": "Severe pain or suspected injury can rule out standard positioning. The reference describes a horizontal-beam lateral with the patient supine. The beam passes from the side with little or no patient movement. For the hip, leave the affected leg in place and adjust the stretcher or mattress. For suspected spinal injury, keep the patient supine. The team manages any movement under facility protocol. If a 90° projection is impossible, a different angle can still add information. In this exercise, pause, describe the limitation, agree on an adaptation, adjust the equipment, and check the resulting image.",
         "keyPoints": [
           "Move the tube, detector, or stretcher as appropriate. Keep the injured limb in place.",
           "A horizontal beam can produce a lateral projection with the patient supine.",
@@ -1194,7 +1194,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m07:aula-06:c1": {
-      "prompt": "How does the reference make fine position adjustments for a horizontal-beam lateral hip?",
+      "prompt": "According to the reference, how should you adjust the position for a horizontal-beam lateral hip?",
       "options": {
         "option:rtg-2026:m07:aula-06:c1:a": "Raise and support the affected leg",
         "option:rtg-2026:m07:aula-06:c1:b": "Adjust the stretcher or mattress",
@@ -1361,7 +1361,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m07:aula-05:rt:d": "The bony ring of the atlas (C1)"
         },
         "feedback": {
-          "correct": "C7 has a long spinous process that can be felt below the skin at the base of the neck.",
+          "correct": "C7 has a long spinous process that can be felt under the skin at the base of the neck.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }
@@ -1374,7 +1374,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m07:aula-06:rg:a": "Describe the limitation to the team",
           "option:rtg-2026:m07:aula-06:rg:b": "Finish positioning quickly",
           "option:rtg-2026:m07:aula-06:rg:c": "Choose another projection on your own",
-          "option:rtg-2026:m07:aula-06:rg:d": "Discharge the patient without the image"
+          "option:rtg-2026:m07:aula-06:rg:d": "Let the patient leave without the image"
         },
         "feedback": {
           "correct": "Explain what you observed and what the patient can tolerate. Agree on any adaptation with your supervisor.",

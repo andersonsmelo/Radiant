@@ -1,0 +1,140 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A10p: folha de vidas em en-US, errando até acabar'
+tags:
+  - explicit
+  - localization
+  - eua-a10p
+---
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+# Um erro leva ao passo seguinte e reabrir a aula retoma do mesmo ponto: o roteiro erra a primeira pergunta de cinco aulas, e cada erro custa uma vida.
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am01%3Aaula-01&nodeId=node%3Aactivity%3Artg-2026%3Am01%3Aaula-01'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+# opção errada (a); a certa é a c
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:a'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m01:aula-01:i1:a'
+- tapOn: 'Check Answer'
+- takeScreenshot: vidas-erro-1
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am17%3Aaula-05&nodeId=node%3Aactivity%3Artg-2026%3Am17%3Aaula-05'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+# opção errada (a); a certa é a b
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m17:aula-05:i1:a'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m17:aula-05:i1:a'
+- tapOn: 'Check Answer'
+- takeScreenshot: vidas-erro-2
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am23%3Aaula-04&nodeId=node%3Aactivity%3Artg-2026%3Am23%3Aaula-04'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+# opção errada (a); a certa é a d
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m23:aula-04:i1:a'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m23:aula-04:i1:a'
+- tapOn: 'Check Answer'
+- takeScreenshot: vidas-erro-3
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am26%3Aaula-04&nodeId=node%3Aactivity%3Artg-2026%3Am26%3Aaula-04'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+# opção errada (b); a certa é a a
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m26:aula-04:i1:b'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m26:aula-04:i1:b'
+- tapOn: 'Check Answer'
+- takeScreenshot: vidas-erro-4
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am28%3Aaula-06&nodeId=node%3Aactivity%3Artg-2026%3Am28%3Aaula-06'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+# opção errada (b); a certa é a a
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:b'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m28:aula-06:i1:b'
+- tapOn: 'Check Answer'
+- takeScreenshot: vidas-erro-5
+# A folha sobe quando o retorno do quinto erro é fechado.
+- tapOn: 'Continue'
+- extendedWaitUntil:
+    visible: 'Out of hearts'
+    timeout: 10000
+- takeScreenshot: vidas-folha

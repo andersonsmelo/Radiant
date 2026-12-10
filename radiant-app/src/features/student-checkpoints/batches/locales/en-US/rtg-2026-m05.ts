@@ -7,10 +7,10 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m05",
   "contentVersion": "rtg-2026-m05-v1",
   "locale": "en-US",
-  "materialSha256": "dabc7cbb45bff1bd1b00286bc03cb58898483f3ffd56a73d9bc701f36810ba56",
+  "materialSha256": "095840ad09468e1ee350efb893402606d3a38a3b02b8f9f23f2b438e913cc635",
   "presentation": {
     "title": "Digital Image Formation",
-    "description": "Follow a digital image from the detector to an archive where it can be traced. Learn how images are acquired, sampled, processed, displayed, and stored, and why brightness on the screen doesn't reveal the dose.",
+    "description": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose.",
     "unitTitle": "Digital Image Formation",
     "reward": {
       "title": "Unit complete",
@@ -41,9 +41,9 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m05:aula-01:conceito": {
         "kind": "presentation",
         "title": "The Steps of Digital Imaging",
-        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for display. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
+        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for presentation. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
         "keyPoints": [
-          "Indirect conversion uses light before forming charge. Direct conversion forms charge from x-rays.",
+          "Indirect conversion uses light before forming charge. Direct conversion forms charge directly from x-rays.",
           "The signal is digitized, corrected, and processed before it appears on the screen.",
           "Acquisition, processing, and display are separate steps."
         ]
@@ -86,7 +86,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "In an indirect flat-panel detector, put the steps in order from incoming x-rays to an image ready to display.",
         "items": {
-          "item:rtg-2026:m05:aula-01:i2:5": "The system corrects and processes the data for display",
+          "item:rtg-2026:m05:aula-01:i2:5": "The system corrects and processes the data for presentation",
           "item:rtg-2026:m05:aula-01:i2:4": "The charge is read row by row and digitized",
           "item:rtg-2026:m05:aula-01:i2:3": "The photodiode converts light into electrical charge",
           "item:rtg-2026:m05:aula-01:i2:1": "X-rays pass through the body and reach the scintillator",
@@ -169,7 +169,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Both panels use a transistor array to pass charge from each element to the readout electronics."
           },
           "option:rtg-2026:m05:aula-01:i5:c": {
-            "label": "Processing the image for display",
+            "label": "Processing the image for presentation",
             "explanation": "In both detector types, the data are processed after digitization. The difference comes earlier, during conversion."
           },
           "option:rtg-2026:m05:aula-01:i5:d": {
@@ -291,19 +291,19 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Match each setup to its pixel size in this simplified square grid.",
         "pairs": {
           "pair:rtg-2026:m05:aula-02:i3:1": {
-            "left": "20 cm field, 500-pixel matrix",
+            "left": "20 cm field, 500 × 500 matrix",
             "right": "0.4 mm per pixel"
           },
           "pair:rtg-2026:m05:aula-02:i3:2": {
-            "left": "20 cm field, 1,000-pixel matrix",
+            "left": "20 cm field, 1,000 × 1,000 matrix",
             "right": "0.2 mm per pixel"
           },
           "pair:rtg-2026:m05:aula-02:i3:3": {
-            "left": "20 cm field, 2,000-pixel matrix",
+            "left": "20 cm field, 2,000 × 2,000 matrix",
             "right": "0.1 mm per pixel"
           },
           "pair:rtg-2026:m05:aula-02:i3:4": {
-            "left": "30 cm field, 1,000-pixel matrix",
+            "left": "30 cm field, 1,000 × 1,000 matrix",
             "right": "0.3 mm per pixel"
           }
         }
@@ -333,7 +333,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which statement is supported by the data sheet?",
-        "context": "Caio shows two images of the same test object. Image A uses a small image receptor and has 0.1 mm pixels. Image B uses a large receptor and has 0.18 mm pixels. Duda thinks the larger image has better resolution.",
+        "context": "Caio shows two images of the same test object, described on a lab data sheet. Image A uses a small image receptor and has 0.1 mm pixels. Image B uses a large receptor and has 0.18 mm pixels. Duda thinks the larger image has better resolution.",
         "options": {
           "option:rtg-2026:m05:aula-02:i5:a": {
             "label": "Image B shows finer details because it covers more area",
@@ -427,7 +427,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m05:aula-03:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: Two images of the same phantom use the same tube voltage. The second uses half the tube current-time product (mAs). In this lab model, what do you expect in the second image?",
-        "help": "The mAs affects the number of photons. Which property depends on how many reach the detector?",
+        "help": "The mAs controls the number of photons. Which property depends on how many reach the detector?",
         "feedback": {
           "correct": "Exactly. With half as many photons, random variation is more noticeable and the image looks grainier. Brightness may stay the same.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -557,7 +557,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "title": "Processing and Presentation",
         "body": "Tell which information comes from the detector and which changes are display adjustments.",
         "dialogue": {
-          "setting": "Display workstation in the teaching lab",
+          "setting": "Viewing workstation in the teaching lab",
           "lines": [
             {
               "text": "I moved the mouse and the whole image got darker. Did I ruin the practice exam?"
@@ -689,7 +689,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Describe the area where information appears to be missing so the team knows what the image can and cannot show."
           },
           "option:rtg-2026:m05:aula-04:i4:d": {
-            "label": "Pause, describe the area, and call your supervisor",
+            "label": "Pause, describe the area, and call her supervisor",
             "explanation": "Exactly. An area where no window setting reveals detail suggests saturation. Describe what you see and let the team decide what to do."
           }
         }
@@ -703,7 +703,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What changed between the two versions?",
-        "context": "Caio processes one acquisition of a practice hand with two protocols. First he selects “Hand,” then deliberately selects “Chest.” The bones stand out less in the second version. There was only one exposure.",
+        "context": "Caio processes one acquisition of a hand phantom with two protocols. First he selects “Hand,” then deliberately selects “Chest.” The bones stand out less in the second version. There was only one exposure.",
         "options": {
           "option:rtg-2026:m05:aula-04:i5:a": {
             "label": "The amount of radiation reaching the detector",
@@ -848,7 +848,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do?",
-        "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different birthday. No exposure has been made. A classmate suggests editing the name afterward.",
+        "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different date of birth. No exposure has been made. A classmate suggests editing the name afterward.",
         "options": {
           "option:rtg-2026:m05:aula-05:i4:a": {
             "label": "Take the image and edit the header later",
@@ -881,7 +881,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m05:aula-05:i5:a": {
             "label": "Repeat the exposure because it's faster than searching",
-            "explanation": "That means exposing again when the issue might be a missing search result. Look for the existing file first."
+            "explanation": "That means exposing again when the only problem may be finding the file. Look for the existing file first."
           },
           "option:rtg-2026:m05:aula-05:i5:b": {
             "label": "Reprocess another image of the same mannequin",
@@ -919,7 +919,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Teaching lab image review",
           "lines": [
             {
-              "text": "Time to play detective. Four practice images have problems. We're here to figure out when the problem started."
+              "text": "Time to play detective. Four practice images have problems. We're not looking for someone to blame. We're finding the stage where each problem appeared."
             },
             {
               "text": "This one looks light. Does that mean it got less radiation?"
@@ -1023,7 +1023,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do before the next image?",
-        "context": "Three images of the abdominal phantom look smooth. In this system, the exposure index rises as more radiation reaches the detector. All three readings are well above the exam target. A classmate says, “They look great. Keep the same settings.”",
+        "context": "Three images of the abdominal phantom look smooth. In this system, the exposure index rises as more radiation reaches the detector. Duda notices that all three readings are well above the exam target. A classmate says, “They look great. Keep the same settings.”",
         "options": {
           "option:rtg-2026:m05:aula-06:i4:a": {
             "label": "Keep the same technique settings because the images look good",
@@ -1090,10 +1090,10 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m05:aula-01:c1": {
       "prompt": "In an indirect detector, what does the photodiode receive and what does it produce?",
       "options": {
-        "option:rtg-2026:m05:aula-01:c1:a": "It takes in light and produces electrical charge",
-        "option:rtg-2026:m05:aula-01:c1:b": "It takes in x-rays and produces visible light",
-        "option:rtg-2026:m05:aula-01:c1:c": "It takes in electrical charge and produces digital values",
-        "option:rtg-2026:m05:aula-01:c1:d": "It takes in digital values and produces shades of gray"
+        "option:rtg-2026:m05:aula-01:c1:a": "Receives light and produces electrical charge",
+        "option:rtg-2026:m05:aula-01:c1:b": "Receives x-rays and produces visible light",
+        "option:rtg-2026:m05:aula-01:c1:c": "Receives electrical charge and produces digital values",
+        "option:rtg-2026:m05:aula-01:c1:d": "Receives digital values and produces shades of gray"
       },
       "feedback": {
         "correct": "Exactly. The photodiode converts light from the scintillator into charge. The charge is then read and digitized.",
@@ -1197,7 +1197,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m05:aula-05:c1:a": "The same unique instance identifier",
         "option:rtg-2026:m05:aula-05:c1:b": "Different patients imaged on the same day",
         "option:rtg-2026:m05:aula-05:c1:c": "The same display window fixed in the file",
-        "option:rtg-2026:m05:aula-05:c1:d": "One study, the same equipment and modality"
+        "option:rtg-2026:m05:aula-05:c1:d": "The same study, equipment, and modality"
       },
       "feedback": {
         "correct": "Exactly. A series groups images of one study made on the same equipment with the same modality.",
@@ -1377,7 +1377,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "A classmate wants to know which exposure settings were used for a test image from a direct digital system. Its appearance doesn't help. Where should they look first?",
+        "prompt": "A classmate wants to know which exposure settings were used for a test image from a digital radiography (DR) system. Its appearance doesn't help. Where should they look first?",
         "options": {
           "option:rtg-2026:m05:aula-05:rt:a": "At the overall brightness of the image",
           "option:rtg-2026:m05:aula-05:rt:b": "At the size of the file",
@@ -1385,7 +1385,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m05:aula-05:rt:d": "In the name of the folder on the computer"
         },
         "feedback": {
-          "correct": "Exactly. In direct digital systems, exposure parameters are usually recorded in the DICOM header.",
+          "correct": "Exactly. In DR systems, exposure parameters are usually recorded in the DICOM header.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

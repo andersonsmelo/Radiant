@@ -63,7 +63,7 @@ export const checkpointEnUS: Record<keyof typeof checkpointPtBR, string> = {
   checkpointCompleteNowError: 'Could not complete the assessment right now.',
   checkpointCompleteRetryError: 'Could not complete the assessment. Try again.',
   checkpointSubmitError: 'Could not record the assessment right now. Your answers were not assumed complete.',
-  checkpointRetry: 'Try again',
+  checkpointRetry: 'Try Again',
   checkpointCompletedMedalA11y: 'Assessment completed. Silver medal.',
   checkpointCompletedTitle: 'Assessment completed',
   checkpointProgressSaved: 'Your progress is saved.',
@@ -87,5 +87,5 @@ export const checkpointEnUS: Record<keyof typeof checkpointPtBR, string> = {
   checkpointSupportRequired: 'You need reinforcement before another attempt.',
   checkpointReinforcementCycle: 'Cycle {cycle}: complete the reinforcement activities for the weak skills.',
   checkpointReviewWeakSkillCta: 'Review weak skill',
-  checkpointStartCta: 'Start assessment',
+  checkpointStartCta: 'Start Assessment',
 };

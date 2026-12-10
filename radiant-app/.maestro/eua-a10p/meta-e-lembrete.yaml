@@ -1,0 +1,60 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A10p: escolha da meta diária e lembrete diário em en-US'
+tags:
+  - explicit
+  - localization
+  - eua-a10p
+---
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://settings'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible:
+    id: settings-title
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: lembrete-desligado
+# O Switch nativo não aciona com toque sintético curto (AGENTS.md, 2026-09-28).
+- longPressOn:
+    point: '81%,60%'
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: lembrete-ligando
+# O alerta de permissão é do sistema e o Maestro não o acha pelo texto: o toque vai no ponto do botão Allow. No simulador o lembrete seguiu desligado depois do toque (2026-12-05).
+- tapOn:
+    point: '68%,59%'
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: lembrete-ligado
+- scrollUntilVisible:
+    element: 'Progress'
+    direction: DOWN
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: meta-fechada
+- tapOn: '.*Get Started.*'
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: meta-aberta

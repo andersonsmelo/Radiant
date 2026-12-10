@@ -159,14 +159,21 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         }
     });
 
-    test.each(['m02', 'm03', 'm04', 'm05', 'm06', 'm07', 'm08', 'm09'])(
-        'carrega as seis aulas da %s em en-US com os mesmos IDs de pt-BR', (unit) => {
+    test.each([
+        ...[
+            'm02', 'm03', 'm04', 'm05', 'm06', 'm07', 'm08', 'm09',
+            'm10', 'm11', 'm12', 'm13', 'm14', 'm15', 'm16',
+        ].map(unit => [unit, 6] as const),
+        ['s-ir', 8], ['s-md', 8], ['s-mn', 8], ['s-od', 7],
+        ['s-rm', 8], ['s-rt', 8], ['s-tc', 8], ['s-us', 6],
+    ] as const)(
+        'carrega as aulas da %s (%i) em en-US com os mesmos IDs de pt-BR', (unit, lessonCount) => {
             const pt = getProductionCurriculumCatalog('pt-BR');
             const en = getProductionCurriculumCatalog('en-US');
             const trackId = `track:rtg-2026:${unit}`;
             const ptLessons = pt.listTracks().find(track => track.id === trackId)!.lessonIds;
             const enLessons = en.listTracks().find(track => track.id === trackId)!.lessonIds;
-            expect(ptLessons).toHaveLength(6);
+            expect(ptLessons).toHaveLength(lessonCount);
             expect(enLessons).toEqual(ptLessons);
             for (const lessonId of ptLessons) {
                 const ptOpening = pt.getActivityById(lessonId)?.steps[0];

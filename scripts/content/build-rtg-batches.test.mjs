@@ -133,6 +133,27 @@ test('os lotes versionados no app estão em dia com as aulas-fonte do repositór
   assert.deepEqual(await staleRtgFiles(files), []);
 });
 
+test('o lote en-US usa o texto alternativo do idioma e o lote pt-BR não muda um byte', async () => {
+  const source = name => readFile(new URL(`../../content-manifest/rtg-2026/aulas/${name}`, import.meta.url), 'utf8').then(JSON.parse);
+  const images = await readRtgImages();
+  const figuras = await readFiguras();
+  const pt = [{ file: 'm28.json', doc: await source('m28.json') }];
+  const en = imageAlts => ({ 'en-US': { units: [{ file: 'm28.json', doc: structuredClone(enDoc) }], presentations: {}, imageAlts } });
+  const enDoc = await source('en-US/m28.json');
+  const imageAlts = Object.fromEntries(images.map(image => [image.id, `EN ${image.id}`]));
+
+  const built = renderRtgBatches(pt, images, figuras, en(imageAlts));
+  const enLot = built.files.get('locales/en-US/rtg-2026-m28.ts');
+  const used = [...enLot.matchAll(/"imageAlt": "([^"]*)"/g)].map(match => match[1]);
+  assert.equal(used.length, 7);
+  assert.deepEqual(used.filter(alt => !alt.startsWith('EN image:rtg-2026:m28:')), []);
+  assert.equal(built.files.get('rtg-2026-m28.ts'), renderRtgBatches(pt, images, figuras).files.get('rtg-2026-m28.ts'));
+  assert.equal(built.files.get('rtgImages.ts'), renderRtgBatches(pt, images, figuras).files.get('rtgImages.ts'));
+
+  // Imagem usada sem texto em inglês reprova a unidade: nunca cai no português.
+  assert.throws(() => renderRtgBatches(pt, images, figuras, en({})), /rtg-contract-en-US:m28\.json/);
+});
+
 test('gera overlays en-US, valida paridade e recusa divergência de gabarito', () => {
   const ptDoc = fixture();
   const enDoc = fixture();
@@ -148,6 +169,13 @@ test('gera overlays en-US, valida paridade e recusa divergência de gabarito', (
   assert.ok(built.files.has('locales/en-US/rtg-2026-m01.ts'));
   assert.ok(built.files.has('locales/en-US/presentations.ts'));
   assert.ok(built.files.has('locales/en-US/index.ts'));
+
+  // Mapa da trilha diferente da aula reprova, no título e no resumo; igual, passa.
+  const withMap = label => () => renderRtgBatches([{ file: 'm01.json', doc: ptDoc }], [], [], { 'en-US': { units: [{ file: 'm01.json', doc: enDoc }], presentations: { m01: label } } });
+  assert.doesNotThrow(withMap({ title: enDoc.unit.title, summary: enDoc.unit.summary }));
+  assert.throws(withMap({ title: 'Entering', summary: enDoc.unit.summary }), /rtg-en-US-unit-label-mismatch:m01:title/);
+  assert.throws(withMap({ title: enDoc.unit.title, summary: `${enDoc.unit.summary} More.` }), /rtg-en-US-unit-label-mismatch:m01:summary/);
+  assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc: ptDoc }], [], [], { 'en-US': { units: [{ file: 'm01.json', doc: enDoc }], presentations: { m02: { title: 'x', summary: 'y' } } } }), /rtg-en-US-unit-label-mismatch:m01:title/);
 
   // Quebrar o gabarito em en-US precisa falhar na paridade
   const broken = fixture();

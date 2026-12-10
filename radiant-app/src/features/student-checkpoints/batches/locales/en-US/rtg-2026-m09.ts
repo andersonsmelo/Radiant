@@ -9,12 +9,12 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
   "locale": "en-US",
   "materialSha256": "d6d42fe226c5b4192601aead544cfc2e1e1fb66e58e301cccbf593fe1a76674c",
   "presentation": {
-    "title": "Exam Prep, Contrast, and Patient Support",
-    "description": "Check exam prep against the facility protocol, report risks, and recognize a possible contrast reaction. Prescribing, selecting, and administering contrast stay with the team.",
-    "unitTitle": "Exam Prep, Contrast, and Patient Support",
+    "title": "Exam Prep, Contrast Media, and Extended Care",
+    "description": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
+    "unitTitle": "Exam Prep, Contrast Media, and Extended Care",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Exam Prep, Contrast, and Patient Support."
+      "description": "You completed the unit Exam Prep, Contrast Media, and Extended Care."
     }
   },
   "activities": {

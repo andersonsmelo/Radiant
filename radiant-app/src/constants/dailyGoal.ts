@@ -14,10 +14,10 @@ export const DAILY_GOAL_STORAGE_KEY = 'radiant:daily-goal:v1';
  * Default daily goal value
  */
 export const DAILY_GOAL_TIERS = [
-  { id: 'start', label: 'Começar', xp: 10 },
-  { id: 'rhythm', label: 'Ritmo', xp: 20 },
-  { id: 'focus', label: 'Foco', xp: 35 },
-  { id: 'challenge', label: 'Desafio', xp: 50 },
+  { id: 'start', xp: 10 },
+  { id: 'rhythm', xp: 20 },
+  { id: 'focus', xp: 35 },
+  { id: 'challenge', xp: 50 },
 ] as const;
 
 export type DailyGoalTierId = (typeof DAILY_GOAL_TIERS)[number]['id'];
