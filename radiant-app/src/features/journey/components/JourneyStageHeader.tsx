@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount } from '../../../localization/formats';
 import React, { useState } from 'react';
 import { StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 
@@ -26,6 +28,9 @@ type JourneyStageHeaderProps = {
  * diferentes, e por isso os dois convivem.
  */
 export function JourneyStageHeader({ title, completed, total }: JourneyStageHeaderProps) {
+  const t = useCopy();
+  const locale = useLocale();
+  const progress = { completed: formatCount(completed, locale), total: formatCount(total, locale) };
   // Estágio ainda sem etapas divide por zero, e `NaN%` é largura inválida no
   // React Native. Contagem inconsistente não pode transbordar a barra.
   const ratio = total > 0 ? Math.min(completed / total, 1) : 0;
@@ -50,7 +55,7 @@ export function JourneyStageHeader({ title, completed, total }: JourneyStageHead
       // a contagem — para uma informação só.
       accessible
       accessibilityRole="header"
-      accessibilityLabel={`${title}. ${completed} de ${total} etapas concluídas.`}
+      accessibilityLabel={t('journeyStageLabel', { title, ...progress })}
     >
       <Text style={styles.title} numberOfLines={largeText ? undefined : 2} maxFontSizeMultiplier={LABEL_MAX_FONT_SCALE}>
         {title}
@@ -77,7 +82,7 @@ export function JourneyStageHeader({ title, completed, total }: JourneyStageHead
           onLayout={(event: LayoutChangeEvent) => {
             const { x, width } = event.nativeEvent.layout;
             setCountBounds(previous => previous?.x === x && previous.width === width ? previous : { x, width });
-          }}>{`${completed} de ${total}`}</Text>
+          }}>{t('journeyProgressFraction', progress)}</Text>
       </View>
     </View>
   );

@@ -1,0 +1,2097 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m10",
+    "code": "M10",
+    "title": "Cross-Sectional Anatomy and CT Basics",
+    "summary": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output."
+  },
+  "sources": [
+    {
+      "id": "nibib-tc",
+      "title": "Computed Tomography (CT)",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "burbridge-mah-tc",
+      "title": "Undergraduate Diagnostic Imaging Fundamentals, 3.06: Computed Tomography (CT)",
+      "publisher": "Burbridge e Mah, University of Saskatchewan / LibreTexts",
+      "url": "https://med.libretexts.org/Bookshelves/Allied_Health/Undergraduate_Diagnostic_Imaging_Fundamentals_(Burbridge_and_Mah)/03%3A_Principles_of_Imaging_Techniques/3.06%3A_Computed_Tomography_(CT)",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto com licença CC BY-NC-SA 4.0; consultado para fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "aapm-lexico-tc",
+      "title": "AAPM CT Lexicon, version 2.0 (2022-03-08)",
+      "publisher": "American Association of Physicists in Medicine (AAPM)",
+      "url": "https://www.aapm.org/pubs/CTProtocols/documents/CTTerminologyLexicon.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Documento público da AAPM; consultado para as definições de localizador, modo axial e modo helicoidal, sem reprodução de texto."
+    },
+    {
+      "id": "aapm-relatorio-204",
+      "title": "Size-Specific Dose Estimates (SSDE) in Pediatric and Adult Body CT Examinations (AAPM Report No. 204, 2011)",
+      "publisher": "American Association of Physicists in Medicine (AAPM)",
+      "url": "https://www.aapm.org/pubs/reports/detail.asp?docid=143",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página pública do relatório da AAPM; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-hounsfield",
+      "title": "Hounsfield unit",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hounsfield-unit",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de consulta com licença restrita; usado para conferir fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-janelas",
+      "title": "Windowing (CT)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/windowing-ct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de consulta com licença restrita; usado para conferir fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiopaedia-ctdi",
+      "title": "CT dose index",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ct-dose-index-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de consulta com licença restrita; usado para conferir fatos, ao lado do relatório da AAPM, sem reprodução de texto."
+    },
+    {
+      "id": "openstax-ap-19-1",
+      "title": "Anatomy and Physiology 2e, 19.1 Heart Anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto usado só como consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-ap-25-3",
+      "title": "Anatomy and Physiology 2e, 25.3 Gross Anatomy of the Kidney",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto usado só como consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-ap-23-6",
+      "title": "Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto usado só como consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-ap-20-5",
+      "title": "Anatomy and Physiology 2e, 20.5 Circulatory Pathways",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto usado só como consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "monnin-2017-espessura",
+      "title": "Optimal slice thickness for object detection with longitudinal partial volume effects in computed tomography (J Appl Clin Med Phys, 2017)",
+      "publisher": "Journal of Applied Clinical Medical Physics / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689876",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto no PMC; consultado pelo resumo devolvido na busca, para a relação entre espessura, volume parcial e ruído, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m10-01",
+      "code": "M10.01",
+      "title": "Navigating Axial Slices",
+      "objective": "Locate an axial slice in the stack and identify which side of the patient each edge of the screen shows.",
+      "competency": "Relacionar a sequência espacial dos cortes com a orientação exibida na tela.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Practice workstation in the imaging lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the practice series and saw more than a hundred similar images. I scroll and things shift a little. How do I know where I am in the body?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Picture a stack of slices. Each image has its own place in the stack. Scroll to move from one end to the other."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Two questions, then. What level is this slice at, and which side of the patient does each edge show?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Find the level and read the markers",
+        "body": "A CT axial series is a stack of slices from head to feet. Scroll through the stack by image number and position. To find your level, look for landmarks in this order: the heart between the lungs, the liver just below the diaphragm, the kidneys beside the spine, and the aortic bifurcation near L4. Axial images are usually displayed as though you're looking from the patient's feet toward their head. The patient's right appears on the left of the screen. When the patient is supine, the anterior side is at the top. Check the R, L, A, and P markers.",
+        "keyPoints": [
+          "An axial series is a stack of slices from head to feet.",
+          "Anatomic landmarks help you tell where a slice is in the body.",
+          "The patient's right appears on screen left. Verify it with the markers."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M02 you learned the usual axial CT display convention. From where do you view the patient lying supine?",
+          "options": [
+            {
+              "label": "From the head toward the feet",
+              "correct": false,
+              "feedback": "From the head, your sides would line up with the patient's. For the usual display, picture yourself at the foot of the table."
+            },
+            {
+              "label": "From the feet toward the head",
+              "correct": true,
+              "feedback": "Yes. Picture yourself at the foot of the table. The patient's right is on your left."
+            },
+            {
+              "label": "From above, looking down at the patient's face",
+              "correct": false,
+              "feedback": "That would give you a front view of the whole body. For an axial slice, imagine looking along the length of the body."
+            },
+            {
+              "label": "From the patient's right side",
+              "correct": false,
+              "feedback": "From the side, you'd see front and back, as in a sagittal slice. An axial slice is displayed along the body's long axis."
+            }
+          ],
+          "help": "Where would you stand so that the patient's right is on your left?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Scroll through a practice axial series from head to feet. Put the landmarks in the order shown in this simplified model.",
+          "items": [
+            "Heart between the lungs",
+            "Dome of the liver just below the diaphragm",
+            "Kidneys on either side of the spine",
+            "Aorta dividing into the common iliac arteries"
+          ],
+          "feedbackCorrect": "You started in the chest, passed the diaphragm into the abdomen, and reached the aortic bifurcation. These landmarks locate the slice without its number.",
+          "feedbackIncorrect": "Check the level of each landmark. The heart is in the chest, the liver sits against the diaphragm, the kidneys lie lower, and the aorta divides near L4.",
+          "help": "Start above the diaphragm and finish closer to the pelvis.",
+          "sourceIds": [
+            "openstax-ap-19-1",
+            "openstax-ap-23-6",
+            "openstax-ap-25-3",
+            "openstax-ap-20-5"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "A patient is lying supine in an axial image displayed conventionally. Match each screen edge to the part of the body it shows.",
+          "pairs": [
+            {
+              "left": "Left edge of the screen",
+              "right": "Right side of the patient"
+            },
+            {
+              "left": "Right edge of the screen",
+              "right": "Left side of the patient"
+            },
+            {
+              "left": "Top edge of the screen",
+              "right": "Anterior side of the body"
+            },
+            {
+              "left": "Bottom edge of the screen",
+              "right": "Posterior side, against the table"
+            }
+          ],
+          "feedbackCorrect": "The patient's right and left are reversed from yours. The front is at the top and the back is at the bottom. Check R, L, A, and P in each series.",
+          "feedbackIncorrect": "Picture yourself at the foot of the table, looking toward the head of a patient lying supine. Where are the patient's right side and the front of their body?",
+          "help": "Stand at the foot of the table in your mind. Where is the patient's sternum? Where is their right hand?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Duda stops at a practice axial slice showing both lungs and the heart between them. She wants to see the kidneys. In this series, image numbers increase as you move toward the feet.",
+          "prompt": "How should Duda scroll to reach the kidneys?",
+          "options": [
+            {
+              "label": "Go back to lower image numbers, toward the neck",
+              "correct": false,
+              "feedback": "Lower image numbers lead toward the neck in this series. The kidneys are below the diaphragm. Check which way the stack runs."
+            },
+            {
+              "label": "Stay on this slice and change the display brightness",
+              "correct": false,
+              "feedback": "Brightness changes how the current slice looks. Scroll through the stack to reach another level of the body."
+            },
+            {
+              "label": "Look for the kidneys near the top of this slice",
+              "correct": false,
+              "feedback": "The kidneys aren't at the level of the heart. Look lower in the stack, beside the spine."
+            },
+            {
+              "label": "Go to higher image numbers past the diaphragm",
+              "correct": true,
+              "feedback": "Yes. The kidneys are in the abdomen below the diaphragm. Higher image numbers move you toward the feet in this series."
+            }
+          ],
+          "help": "Decide whether the kidneys are above or below the heart. Then check which direction the numbers go.",
+          "sourceIds": [
+            "openstax-ap-25-3",
+            "openstax-ap-19-1"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "R is at the left edge and A is at the top of a practice axial slice. You see a structure in the lower right of the screen. Where is it on the patient?",
+          "options": [
+            {
+              "label": "Anterior, on the patient's right side",
+              "correct": false,
+              "feedback": "Anterior is near the A at the top. The R is on the other edge. Check both markers before describing the location."
+            },
+            {
+              "label": "Anterior, on the patient's left side",
+              "correct": false,
+              "feedback": "You have the correct side. The structure is at the bottom, away from A. Which edge shows the patient's back?"
+            },
+            {
+              "label": "Posterior, on the patient's left side",
+              "correct": true,
+              "feedback": "Yes. The bottom is opposite A, so it's posterior. The right edge is opposite R, so it shows the patient's left."
+            },
+            {
+              "label": "Posterior, on the patient's right side",
+              "correct": false,
+              "feedback": "Posterior is correct. R marks the screen's left edge, and the right edge shows the patient's left."
+            }
+          ],
+          "help": "Use one marker at a time. First decide front or back, then the patient's right or left.",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Locating yourself in a CT series",
+        "body": "Use landmarks to identify an axial slice's level and decide which way to scroll. Check the markers to describe a structure relative to the patient.",
+        "line": {
+          "speaker": "lia",
+          "text": "Before describing a slice, find your level and locate the patient's right and front."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You scroll an axial series from head to feet and reach the aortic bifurcation. Which way do you go to see the liver again?",
+          "options": [
+            {
+              "label": "Back toward the head",
+              "correct": true,
+              "feedback": "Yes. The liver sits just below the diaphragm, well above the point where the aorta divides."
+            },
+            {
+              "label": "Forward toward the feet",
+              "correct": false,
+              "feedback": "Forward takes you toward the pelvis. The liver lies higher, near the diaphragm."
+            },
+            {
+              "label": "Stay on this slice and look for it here",
+              "correct": false,
+              "feedback": "The aorta divides near L4. The liver is higher up, near the diaphragm."
+            },
+            {
+              "label": "Switch series because the liver doesn't show on axial images",
+              "correct": false,
+              "feedback": "You can see the liver on axial slices of the upper abdomen. Scroll back to the level of the diaphragm."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-20-5"
+          ]
+        },
+        {
+          "prompt": "On a conventionally displayed axial slice that hasn't been flipped, a structure is at the left edge. Where is it on the patient?",
+          "options": [
+            {
+              "label": "At the front of the body",
+              "correct": false,
+              "feedback": "Top and bottom show anterior and posterior. The left edge shows one of the patient's sides."
+            },
+            {
+              "label": "On the patient's left side",
+              "correct": false,
+              "feedback": "The usual convention reverses the sides from your perspective. Picture yourself at the foot of the table."
+            },
+            {
+              "label": "On the patient's right side",
+              "correct": true,
+              "feedback": "Yes. Looking from the feet toward the head places the patient's right on the left of the screen."
+            },
+            {
+              "label": "Closer to the head than to the feet",
+              "correct": false,
+              "feedback": "The slice's position in the stack gives its level. The screen edge gives a direction within that slice."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: in an axial slice viewed from the feet, the patient's right appears on the … of the screen.",
+          "item": {
+            "prompt": "On a conventionally displayed axial slice, which screen edge shows the patient's right?",
+            "options": [
+              {
+                "label": "At the left edge",
+                "correct": true,
+                "feedback": "Yes. From the foot of the table, the patient's right is on your left."
+              },
+              {
+                "label": "At the right edge",
+                "correct": false,
+                "feedback": "That would be true from the head of the table. The usual convention is the opposite."
+              },
+              {
+                "label": "At the top edge",
+                "correct": false,
+                "feedback": "The top shows the anterior side when the patient is supine."
+              },
+              {
+                "label": "At the bottom edge",
+                "correct": false,
+                "feedback": "The bottom shows the posterior side against the table. Patient right and left are at the side edges."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Floor plans are stacked from the top floor down to the ground floor. You're on the fifth-floor plan and need the second-floor plan. How is that like scrolling an axial series?",
+            "options": [
+              {
+                "label": "In both cases, you only need to change the brightness",
+                "correct": false,
+                "feedback": "Brightness changes the appearance of the current page. To reach another floor or body level, move through the stack."
+              },
+              {
+                "label": "In both cases, the order of the pages doesn't matter",
+                "correct": false,
+                "feedback": "The order tells you where you are and which way to go next."
+              },
+              {
+                "label": "In both cases, each page shows the whole building",
+                "correct": false,
+                "feedback": "One plan shows one floor, just as one slice shows one level of the body. The stack gives you the whole picture."
+              },
+              {
+                "label": "In both cases, move through the stack in the correct direction",
+                "correct": true,
+                "feedback": "Yes. Each page has a place in the stack. Its order tells you which way to go through the building or the body."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Pilha de fatias ao lado de um corpo deitado, com quatro referências marcadas: coração, fígado, rins e divisão da aorta.",
+        "Corte axial esquemático com as letras R, L, A e P nas bordas e um observador desenhado ao pé da mesa."
+      ]
+    },
+    {
+      "id": "m10-02",
+      "code": "M10.02",
+      "title": "Chest and Abdomen in Cross-Section",
+      "objective": "Locate chest and abdominal structures on an axial slice and find them again in another plane.",
+      "competency": "Localizar estruturas do tórax e do abdome em vistas correspondentes.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room with an anatomy atlas open",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I can find the heart on the chest slice. When Caio switches to coronal, it looks like a different body."
+          },
+          {
+            "speaker": "caio",
+            "text": "It's the same volume from another angle. The structures at the back on axial images stay at the back. Different screen edges show them."
+          },
+          {
+            "speaker": "lia",
+            "text": "Before you change planes, describe where the structure is in the patient. Which side is it on? What's in front of, behind, above, or below it?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Anatomic relationships stay the same",
+        "body": "The heart lies in the mediastinum between the lungs, behind the sternum and in front of the spine. Its apex points toward the patient's left. The descending aorta runs beside the spine on the left. The liver occupies the right upper abdomen just below the diaphragm. The kidneys sit posteriorly on either side of the spine, with the right kidney a little lower. The inferior vena cava runs up on the patient's right, to the right of the aorta. These relationships hold in axial, coronal, and sagittal planes. This is a simplified guide, and anatomy varies among patients.",
+        "keyPoints": [
+          "The heart sits between the lungs and behind the sternum. Its apex points toward the patient's left.",
+          "The liver is on the right. The kidneys lie posteriorly beside the spine. The aorta is on the left, and the inferior vena cava is on the right.",
+          "The relationship between neighboring structures holds in every plane."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In a conventional axial display, where on the screen does the liver normally appear, given that it's on the patient's right?",
+          "options": [
+            {
+              "label": "At the right edge of the screen",
+              "correct": false,
+              "feedback": "The usual convention reverses the sides from your perspective. The patient's right appears on the left of the screen."
+            },
+            {
+              "label": "At the top of the screen",
+              "correct": false,
+              "feedback": "The top shows anterior anatomy. Look to the side edges for right and left."
+            },
+            {
+              "label": "At the left edge of the screen",
+              "correct": true,
+              "feedback": "Yes. The liver is on the patient's right, which appears on the left of the screen."
+            },
+            {
+              "label": "At the bottom of the screen",
+              "correct": false,
+              "feedback": "The bottom shows the posterior side against the table. Which edges show right and left?"
+            }
+          ],
+          "help": "Picture the viewer at the foot of the table. Which side shows the patient's right?",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Before opening a slice at the level of the heart, predict which structure will appear just in front of the heart near the top when the patient is supine.",
+          "options": [
+            {
+              "label": "The sternum",
+              "correct": true,
+              "feedback": "Yes. The front surface of the heart lies just behind the sternum and costal cartilage."
+            },
+            {
+              "label": "The spine",
+              "correct": false,
+              "feedback": "The spine lies behind the heart, near the bottom of the screen. Look for another bony structure in front of it."
+            },
+            {
+              "label": "The liver",
+              "correct": false,
+              "feedback": "The liver lies below the diaphragm. Look for it on lower slices rather than using it at the level of the heart."
+            },
+            {
+              "label": "The kidneys",
+              "correct": false,
+              "feedback": "The kidneys lie behind other abdominal structures, next to the spine. They are below the level of the heart."
+            }
+          ],
+          "help": "One bony structure is in front of the heart and another is behind it. Which is anterior?",
+          "sourceIds": [
+            "openstax-ap-19-1"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each structure to its expected location on a conventional axial slice of the upper abdomen.",
+          "pairs": [
+            {
+              "left": "Liver",
+              "right": "On the left of the screen, on the patient's right"
+            },
+            {
+              "left": "Kidneys",
+              "right": "Toward the bottom, one on either side of the spine"
+            },
+            {
+              "left": "Aorta",
+              "right": "Beside the spine on the patient's left"
+            },
+            {
+              "left": "Inferior vena cava",
+              "right": "Beside the spine on the patient's right"
+            }
+          ],
+          "feedbackCorrect": "The liver is on the patient's right, and the kidneys are posterior. Beside the spine, the aorta is on the patient's left and the inferior vena cava is on the right.",
+          "feedbackIncorrect": "First name the side of the patient, then match it to the screen. The aorta lies to the patient's left and the inferior vena cava to the right.",
+          "help": "Locate each structure on the patient before looking at the screen. Remember that the sides appear reversed.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-25-3",
+            "openstax-ap-20-5",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Duda opens an axial series of the upper abdomen. The liver appears near the edge marked L. The practice record doesn't explain it. Caio is next door.",
+          "prompt": "What should Duda do about the discrepancy?",
+          "options": [
+            {
+              "label": "Swap the image markers so the liver is on the R side",
+              "correct": false,
+              "feedback": "Changing a marker on your own removes a clue and could record the wrong side. Ask the team to verify it."
+            },
+            {
+              "label": "Pause, describe the issue, and ask Caio to check",
+              "correct": true,
+              "feedback": "Yes. A liver on the side marked left could reflect an orientation error or an anatomic variant. The team verifies the series and decides."
+            },
+            {
+              "label": "Continue because the letter doesn't change the anatomy shown",
+              "correct": false,
+              "feedback": "The marker connects the image to the patient's side. Continuing would carry an unresolved laterality question into the next steps."
+            },
+            {
+              "label": "Write in the chart that the patient has reversed organs",
+              "correct": false,
+              "feedback": "That would be drawing a conclusion beyond the student's role. The orientation may be wrong. Describe what you see and ask for help."
+            }
+          ],
+          "help": "What do you expect on the patient's right? Who can decide what to do when the image shows something different?",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "On a practice coronal slice, markers place the patient's right on screen left and the head at the top. The slice passes through the back of the abdomen. Where would you expect the kidneys?",
+          "options": [
+            {
+              "label": "One above the other, both on screen right",
+              "correct": false,
+              "feedback": "The kidneys are a pair, one on each side of the spine."
+            },
+            {
+              "label": "At the top of the screen, above the diaphragm",
+              "correct": false,
+              "feedback": "The chest is above the diaphragm. The kidneys are below it in the abdomen."
+            },
+            {
+              "label": "Only one, because the coronal plane separates right from left",
+              "correct": false,
+              "feedback": "The sagittal plane separates right from left. The coronal plane separates front from back and shows both sides together."
+            },
+            {
+              "label": "Below the diaphragm, one on each side of the spine",
+              "correct": true,
+              "feedback": "Yes. The kidneys lie beside the spine in the posterior abdomen. Any plane that passes through both shows that relationship."
+            }
+          ],
+          "help": "Locate the kidneys on the patient. Then think about which sides a coronal slice shows.",
+          "sourceIds": [
+            "openstax-ap-25-3",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Follow a structure across planes",
+        "body": "Use the position in the patient to find the heart, liver, kidneys, aorta, or inferior vena cava on an axial slice. Use that same relationship to find it in another plane.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the exam room I start by describing where the structure is in the patient. Then I match it to the screen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a conventional axial chest image, which side of the screen does the apex of the heart point toward?",
+          "options": [
+            {
+              "label": "Screen left, the patient's right",
+              "correct": false,
+              "feedback": "The heart's apex points toward the patient's left, which appears on the other side of the screen."
+            },
+            {
+              "label": "Screen right, the patient's left",
+              "correct": true,
+              "feedback": "Yes. The apex points toward the patient's left, which appears on screen right."
+            },
+            {
+              "label": "Up toward the sternum at the top of the screen",
+              "correct": false,
+              "feedback": "The sternum is anterior to the heart. The apex points toward one side of the patient. Which one?"
+            },
+            {
+              "label": "Down toward the spine at the bottom of the screen",
+              "correct": false,
+              "feedback": "The spine is behind the heart. The apex points off to one side instead of straight back."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-19-1",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "prompt": "On an axial abdominal slice, which relationship would you expect near the spine?",
+          "options": [
+            {
+              "label": "The aorta lies to the patient's right of the inferior vena cava",
+              "correct": false,
+              "feedback": "Check the sides again. The aorta is on the patient's left, with the inferior vena cava to its right."
+            },
+            {
+              "label": "The aorta and inferior vena cava are in front of the sternum",
+              "correct": false,
+              "feedback": "The sternum is at the front of the chest. These vessels run by the spine at the back of the abdomen."
+            },
+            {
+              "label": "The aorta lies inside the liver, and the vena cava is in the left kidney",
+              "correct": false,
+              "feedback": "Both vessels run beside the spine, outside those organs. Check the position of each relative to the spine."
+            },
+            {
+              "label": "The aorta is left of the inferior vena cava on the patient",
+              "correct": true,
+              "feedback": "Yes. The aorta descends on the patient's left. The inferior vena cava is to its right."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-20-5"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the liver is in the upper abdomen on the patient's … side, just below the diaphragm.",
+          "item": {
+            "prompt": "On which side of the patient's upper abdomen is the liver?",
+            "options": [
+              {
+                "label": "On the patient's left",
+                "correct": false,
+                "feedback": "The liver lies on the other side of the upper abdomen, just below the diaphragm."
+              },
+              {
+                "label": "On the patient's right",
+                "correct": true,
+                "feedback": "Yes. The liver occupies the right upper abdomen next to the diaphragm."
+              },
+              {
+                "label": "Behind the spine",
+                "correct": false,
+                "feedback": "Abdominal organs are in front of the spine. Find the liver off to one side just below the diaphragm."
+              },
+              {
+                "label": "In the chest, above the diaphragm",
+                "correct": false,
+                "feedback": "The lungs and heart lie above the diaphragm. The liver is just below it in the abdomen."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A practice sagittal slice passes through the middle of the chest, with A and P at opposite edges. Between which structures would you expect to see the heart?",
+            "options": [
+              {
+                "label": "Between the right and left lungs",
+                "correct": false,
+                "feedback": "That relationship is visible on axial or coronal images. A midsagittal slice shows the front and back in the same image."
+              },
+              {
+                "label": "Between the liver and kidneys",
+                "correct": false,
+                "feedback": "The liver and kidneys are below the diaphragm. The heart lies above it in the chest."
+              },
+              {
+                "label": "Between the sternum and the spine",
+                "correct": true,
+                "feedback": "Yes. On the sagittal image, the heart lies behind the sternum and in front of the spine."
+              },
+              {
+                "label": "Between the abdominal aorta and inferior vena cava",
+                "correct": false,
+                "feedback": "Those vessels are close to the spine in the abdomen. The heart lies between two bony structures in the chest."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-19-1"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte axial esquemático do tórax na altura do coração, com esterno, coração, pulmões, aorta descendente e coluna rotulados.",
+        "Corte axial esquemático do abdome superior ao lado de um corte coronal do mesmo volume, com fígado, rins, aorta e veia cava inferior ligados por linhas de correspondência."
+      ]
+    },
+    {
+      "id": "m10-03",
+      "code": "M10.03",
+      "title": "How CT Acquires an Image",
+      "objective": "Put the steps of a CT scan in order, from the scout image to reconstructed slices.",
+      "competency": "Ordenar movimento, aquisição e reconstrução na cadeia da tomografia computadorizada.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated CT control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "For a radiograph, we make one exposure. Here the table moves, the ring makes noise, and hundreds of images appear. What does each part do?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The tube and detectors rotate together inside the ring. The table moves the patient through the opening. Then the computer uses the measurements."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So the detector doesn't give you a finished image. What happens between the measurements and the slice on screen?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From the scout to the reconstructed slice",
+        "body": "In CT, the x-ray tube and detectors face each other inside the gantry and rotate around the patient. After positioning, the first image is a scout radiograph, also called a localizer or topogram. Use it to mark where the scan starts and ends. In helical scanning, the table moves continuously while the assembly rotates. In axial scanning, the table stays still during each acquisition and moves between them. The detectors measure the beam that passes through the body at many angles. The computer uses those measurements to reconstruct slices. Each pixel represents a small volume of tissue called a voxel.",
+        "keyPoints": [
+          "The tube and detectors rotate together while the table moves the patient through the gantry.",
+          "The scout shows where to start and end the scan.",
+          "The computer reconstructs slices from the measured data."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "M05 separated acquisition, processing, and display. Which stage changes when you adjust the window on screen?",
+          "options": [
+            {
+              "label": "Acquisition, because the detector measures again",
+              "correct": false,
+              "feedback": "Changing the window leaves the detector measurements as they were."
+            },
+            {
+              "label": "Processing, because the stored data are recalculated",
+              "correct": false,
+              "feedback": "The stored values stay the same. The window changes how they appear as shades of gray."
+            },
+            {
+              "label": "All three, because one stage changes the others",
+              "correct": false,
+              "feedback": "The stages are separate. An adjustment to the display does not change what the detector measured."
+            },
+            {
+              "label": "Display only, with stored values unchanged",
+              "correct": true,
+              "feedback": "Yes. Windowing changes the display while the acquired data stay the same. CT uses that same separation."
+            }
+          ],
+          "help": "Does the adjustment change what was measured, what was stored, or what appears on screen?",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "radiopaedia-janelas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of a helical CT scan in the order taught in this lesson.",
+          "items": [
+            "Verify the patient's details and position them on the table",
+            "Acquire the scout radiograph",
+            "Mark the start and end of the scan on the scout",
+            "Rotate the tube and detectors while the table advances",
+            "Reconstruct the slices on the computer"
+          ],
+          "feedbackCorrect": "First verify and position the patient. Then acquire the scout, set the scan range, acquire the helical data, and reconstruct the slices.",
+          "feedbackIncorrect": "The scout comes before the scan because it shows where to start and end. Reconstruction is the last step.",
+          "help": "What do you need to see before marking the start and end of a scan?",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of the CT scanner to what it does during acquisition.",
+          "pairs": [
+            {
+              "left": "Gantry",
+              "right": "Ring that houses the tube and detectors"
+            },
+            {
+              "left": "X-ray tube",
+              "right": "Produces the beam as it rotates around the patient"
+            },
+            {
+              "left": "Detectors",
+              "right": "Measure what passed through the body from opposite the tube"
+            },
+            {
+              "left": "Patient table",
+              "right": "Moves the patient through the gantry opening"
+            }
+          ],
+          "feedbackCorrect": "The gantry houses the components, the tube emits the beam, the detectors measure it, and the table moves the patient. The computer then reconstructs the slices.",
+          "feedbackIncorrect": "Which components rotate inside the ring? Which measure the beam from opposite the tube? What moves the patient through the opening?",
+          "help": "Separate the parts that produce the beam, measure it, and move the patient.",
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Ms. Marta is on the table for a CT with IV contrast. While Duda adjusts her head support, Ms. Marta says she has a kidney problem and hasn't been asked about it. The practice chart doesn't mention it. Caio is in the control room.",
+          "prompt": "What should Duda do with this new information?",
+          "options": [
+            {
+              "label": "Pause prep and tell Caio before proceeding",
+              "correct": true,
+              "feedback": "Yes. The team assesses kidney function before contrast. A student pauses, reports what the patient said, and waits for the team."
+            },
+            {
+              "label": "Proceed with the exam because the chart takes priority",
+              "correct": false,
+              "feedback": "The chart may be incomplete. Continuing before the team evaluates the new information would take away its chance to decide."
+            },
+            {
+              "label": "Tell Ms. Marta that the exam will be done without contrast",
+              "correct": false,
+              "feedback": "Changing the exam is the team's decision. A student shouldn't promise the patient a different exam."
+            },
+            {
+              "label": "Ask Ms. Marta about medications and decide whether to inject",
+              "correct": false,
+              "feedback": "Listening to the patient helps, but evaluating and clearing contrast is the team's responsibility."
+            }
+          ],
+          "help": "The chart is missing this information. Who needs to know before an injection?",
+          "sourceIds": [
+            "nibib-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A protocol says the table stays still during each acquisition and moves before the next one begins. Which scan mode is this?",
+          "options": [
+            {
+              "label": "Helical acquisition",
+              "correct": false,
+              "feedback": "In helical mode, the table advances as the tube rotates. Here it stays still during each acquisition."
+            },
+            {
+              "label": "Axial acquisition",
+              "correct": true,
+              "feedback": "Yes. In axial mode, the table stays still during each acquisition and advances between them."
+            },
+            {
+              "label": "Scout radiograph",
+              "correct": false,
+              "feedback": "The scout is one planning image used to mark the range. This protocol describes a series of acquisitions."
+            },
+            {
+              "label": "Slice reconstruction",
+              "correct": false,
+              "feedback": "Reconstruction is a calculation. The protocol describes the table during acquisition."
+            }
+          ],
+          "help": "Compare the two modes by looking only at what the table does while the tube rotates.",
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Follow the acquisition steps",
+        "body": "Put CT in order from positioning to reconstruction. Identify the roles of the gantry, tube, detectors, table, and computer, and use table motion to tell axial and helical scans apart.",
+        "line": {
+          "speaker": "pixel",
+          "text": "When slices appear on screen, remember what came first: rotation, measurement, and reconstruction."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why do you acquire a scout radiograph at the start of a CT scan?",
+          "options": [
+            {
+              "label": "To replace the slices if the patient moves",
+              "correct": false,
+              "feedback": "The scout is a projection image. It cannot replace the scan that produces slices."
+            },
+            {
+              "label": "To measure the dose the patient received",
+              "correct": false,
+              "feedback": "The scout is a planning image taken before the scan. It does not measure patient dose."
+            },
+            {
+              "label": "To mark the start and end of the scan",
+              "correct": true,
+              "feedback": "Yes. Mark the body region the scan will cover on the scout."
+            },
+            {
+              "label": "To choose the display window for each slice",
+              "correct": false,
+              "feedback": "Windowing is a display adjustment made on reconstructed slices. The scout comes before the scan."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        },
+        {
+          "prompt": "In helical mode, what does the table do while the tube and detectors rotate?",
+          "options": [
+            {
+              "label": "Moves continuously through the gantry",
+              "correct": true,
+              "feedback": "Yes. The table moves while the assembly rotates, without pauses."
+            },
+            {
+              "label": "Stays still and advances only between rotations",
+              "correct": false,
+              "feedback": "That's axial mode. In helical mode, the table moves while the assembly rotates."
+            },
+            {
+              "label": "Rotates with the tube in the opposite direction",
+              "correct": false,
+              "feedback": "The tube and detectors rotate within the gantry. The table does not rotate."
+            },
+            {
+              "label": "Moves up and down to bring the patient closer to the tube",
+              "correct": false,
+              "feedback": "Table height is adjusted while positioning the patient. During a helical scan, the table moves along the length of the body."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the detectors measure the beam, and the … turns those measurements into slices.",
+          "item": {
+            "prompt": "Which part of CT turns detector measurements into slices?",
+            "options": [
+              {
+                "label": "The table as it advances through the opening",
+                "correct": false,
+                "feedback": "The table moves the patient. It does not calculate images."
+              },
+              {
+                "label": "The tube as it turns around the patient",
+                "correct": false,
+                "feedback": "The tube emits the beam. The detectors measure it, and the measurements become slices in a later step."
+              },
+              {
+                "label": "The computer during reconstruction",
+                "correct": true,
+                "feedback": "Yes. The computer calculates each slice from measurements made at many angles."
+              },
+              {
+                "label": "The monitor as it displays the series",
+                "correct": false,
+                "feedback": "The monitor shows slices that have already been reconstructed. Reconstruction comes before display."
+              }
+            ],
+            "sourceIds": [
+              "nibib-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "One label printer feeds the tape continuously while printing. Another prints on stationary tape, then advances it. Which is like a helical scan, and why?",
+            "options": [
+              {
+                "label": "The first, because the tape moves while it prints",
+                "correct": true,
+                "feedback": "Yes. In helical CT, the table advances while the tube rotates and the detectors collect measurements."
+              },
+              {
+                "label": "The second, because the tape moves only between prints",
+                "correct": false,
+                "feedback": "Moving between steps is how axial scanning works. A helical scan advances without those pauses."
+              },
+              {
+                "label": "Both, because the timing of movement makes no difference",
+                "correct": false,
+                "feedback": "The timing of movement is what distinguishes the modes. Check when the table moves in each one."
+              },
+              {
+                "label": "Neither, because the table never moves during CT",
+                "correct": false,
+                "feedback": "The table moves in both modes. It advances during a helical acquisition and between axial acquisitions."
+              }
+            ],
+            "sourceIds": [
+              "aapm-lexico-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema do gantry visto de frente: tubo de um lado, arco de detectores do lado oposto, seta de giro e paciente no centro.",
+        "Linha do tempo com cinco caixas: posicionamento, localizador, faixa de varredura, aquisição helicoidal e reconstrução; abaixo, comparação do movimento da mesa no modo helicoidal e no modo axial."
+      ]
+    },
+    {
+      "id": "m10-04",
+      "code": "M10.04",
+      "title": "Reconstruction and Display",
+      "objective": "Predict how slice thickness, plane, and windowing change what you see while keeping the acquisition data the same.",
+      "competency": "Comparar espessura de corte, planos de reconstrução e janelas em séries descritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Viewing workstation in the imaging lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the same chest series twice. One shows the lung vessels, and almost everything else is white. In the other, the lungs are black. Were there two scans?"
+          },
+          {
+            "speaker": "caio",
+            "text": "One scan. The same numbers appear in different windows. Each window maps a range of values to shades of gray."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If the numbers are the same, what does the window select? What happens to values outside the range?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From CT numbers to the image you see",
+        "body": "Each pixel has a value in Hounsfield units (HU). Water is 0 HU, and air is −1,000 HU. Air-filled lungs are well below zero. Fat is near −100 HU, soft tissue is tens of units above zero, and compact bone is hundreds or higher. Window level sets the center of the displayed range, and width sets its size. Values above the range appear white. Values below it appear black. Thin slices mix less tissue within a voxel but show more noise. Thick slices do the reverse. The same volume can produce coronal and sagittal images without another exposure.",
+        "keyPoints": [
+          "Water is 0 HU. Air is −1,000 HU.",
+          "Window level is the center. Window width is the size of the range.",
+          "Thin slices mix less tissue and show more noise. Other planes can come from the same volume."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Each pixel on a slice represents a small volume of tissue. What is that volume called?",
+          "options": [
+            {
+              "label": "Voxel",
+              "correct": true,
+              "feedback": "Yes. A voxel is a pixel with thickness. It represents the bit of tissue shown by a point on the slice."
+            },
+            {
+              "label": "Gantry",
+              "correct": false,
+              "feedback": "The gantry is the ring housing the tube and detectors. The volume represented by a pixel has a different name."
+            },
+            {
+              "label": "Matrix",
+              "correct": false,
+              "feedback": "The matrix is the grid of pixel rows and columns across a slice. This question asks about the volume represented by one pixel."
+            },
+            {
+              "label": "Window",
+              "correct": false,
+              "feedback": "A window selects the range of values shown on screen. The question asks about a volume of tissue."
+            }
+          ],
+          "help": "Think of the pixel in three dimensions by adding the thickness of the slice.",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "A window has a level of 40 and a width of 400. Which values are shown as shades of gray between black and white?",
+          "options": [
+            {
+              "label": "40 to 400",
+              "correct": false,
+              "feedback": "The level is the center, not one of the endpoints. Put half the width on either side of it."
+            },
+            {
+              "label": "−400 to 400",
+              "correct": false,
+              "feedback": "That range is 800 units wide and centered at zero. The width is the full span around the window level."
+            },
+            {
+              "label": "−160 to 240",
+              "correct": true,
+              "feedback": "Yes. Subtract 200 from 40 for the low end and add 200 for the high end. Below −160 is black. Above 240 is white."
+            },
+            {
+              "label": "−360 to 440",
+              "correct": false,
+              "feedback": "That adds and subtracts the entire width. Put half the width on each side of the level."
+            }
+          ],
+          "help": "The level is in the middle. How much of the width goes on each side?",
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each material to its place on the Hounsfield scale used in this lesson.",
+          "pairs": [
+            {
+              "left": "Air",
+              "right": "−1,000, the low end of this example"
+            },
+            {
+              "left": "Water",
+              "right": "0, the reference point"
+            },
+            {
+              "left": "Fat",
+              "right": "Near −100, a little below water"
+            },
+            {
+              "left": "Compact bone",
+              "right": "Hundreds of units above zero or more"
+            }
+          ],
+          "feedbackCorrect": "Air is at the low end, fat is below water, water is zero, and bone is well above it. Windowing displays a range on this scale.",
+          "feedbackIncorrect": "Start with water and air. Then place fat a little below water and bone well above it.",
+          "help": "Start with the two fixed reference values. Greater attenuation corresponds to a higher number.",
+          "sourceIds": [
+            "radiopaedia-hounsfield",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "One practice chest acquisition was reconstructed as two series: one with 1 mm slices and one with 5 mm slices. Duda views both with the same window. One series shows a small detail more clearly, with a grainier background.",
+          "prompt": "Which series shows the detail more clearly and has a grainier background, and why?",
+          "options": [
+            {
+              "label": "The 5 mm series because thick slices show more noise",
+              "correct": false,
+              "feedback": "A thick slice combines more signal and shows less noise. It loses fine detail by averaging different tissues."
+            },
+            {
+              "label": "The 5 mm series because it uses more radiation than the 1 mm series",
+              "correct": false,
+              "feedback": "Both series come from the same acquisition. Changing reconstruction thickness does not change the exposure that already happened."
+            },
+            {
+              "label": "The 1 mm series because it uses a narrower window",
+              "correct": false,
+              "feedback": "Both series use the same window. The difference comes from slice thickness."
+            },
+            {
+              "label": "The 1 mm series because each voxel mixes less tissue",
+              "correct": true,
+              "feedback": "Yes. A thin slice averages less tissue per voxel and preserves smaller details, with more noise."
+            }
+          ],
+          "help": "Compare a thin and a thick voxel. How much tissue and signal does each include?",
+          "sourceIds": [
+            "monnin-2017-espessura",
+            "nibib-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On a practice axial chest series, the lungs are black. You can make out only the heart, larger vessels, and chest wall. Lia asks to see the vessels within the lungs. The series is already archived, and the simulated patient is off the table.",
+          "prompt": "What can you do to show the lung vessels?",
+          "options": [
+            {
+              "label": "Schedule another acquisition with more radiation",
+              "correct": false,
+              "feedback": "The lung values are already in the series. This is a display adjustment, so repeating the scan would add unnecessary exposure."
+            },
+            {
+              "label": "Open the same series with a wide window and low level",
+              "correct": true,
+              "feedback": "Yes. A wide window with a low negative level displays lung values as shades of gray from the existing acquisition."
+            },
+            {
+              "label": "Narrow the window and raise the level until bone brightens",
+              "correct": false,
+              "feedback": "That shifts the range to higher values. The lungs remain black because their values are strongly negative."
+            },
+            {
+              "label": "Reconstruct the series with much thicker slices",
+              "correct": false,
+              "feedback": "Thickness affects detail and noise. It leaves the display range in place, so the lung values would still fall outside it."
+            }
+          ],
+          "help": "Lung values are well below zero. Where should the display range sit to include them?",
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "radiopaedia-hounsfield",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Decide which adjustment you need",
+        "body": "Use width and level to calculate the displayed range. Place air, fat, water, and bone on the Hounsfield scale. Predict how slice thickness changes detail and noise, and use the same volume for other planes and windows.",
+        "line": {
+          "speaker": "lia",
+          "text": "Before asking for a new scan, check whether the details are already in the data and just need a different display."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The window level is 50 and the width is 350. How does a pixel with a value of 300 appear?",
+          "options": [
+            {
+              "label": "Medium gray because it's close to the level",
+              "correct": false,
+              "feedback": "Values near 50 are medium gray. A value of 300 is far from the center."
+            },
+            {
+              "label": "Black because it's below the range",
+              "correct": false,
+              "feedback": "The range is −125 to 225. Check which end a value of 300 falls beyond."
+            },
+            {
+              "label": "Dark gray because it's within the range",
+              "correct": false,
+              "feedback": "The range ends at 225, half the width above the level. A value of 300 is past that endpoint."
+            },
+            {
+              "label": "White because it's above the range",
+              "correct": true,
+              "feedback": "Yes. The range is −125 to 225. All values above the upper limit appear white."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "prompt": "The team generates coronal images from a CT volume already acquired. What does that require from the patient?",
+          "options": [
+            {
+              "label": "A new scan with the patient lying on their side",
+              "correct": false,
+              "feedback": "The coronal images use the acquired data and require no repositioning or new scan."
+            },
+            {
+              "label": "Nothing. The new plane uses the acquired data",
+              "correct": true,
+              "feedback": "Yes. Reformatting in another plane uses the same volume without another exposure."
+            },
+            {
+              "label": "A new, longer scout radiograph",
+              "correct": false,
+              "feedback": "The scout is for planning the scan. Reformatting uses existing slices afterward."
+            },
+            {
+              "label": "A second injection of IV contrast",
+              "correct": false,
+              "feedback": "Reformatting is a computer operation on the stored volume. It requires neither contrast nor a new acquisition."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the window level is the … of the displayed range, and width is its size.",
+          "item": {
+            "prompt": "What does the window level identify in the displayed range?",
+            "options": [
+              {
+                "label": "The highest value in the range",
+                "correct": false,
+                "feedback": "The highest value is the level plus half the width. The level alone is somewhere else in the range."
+              },
+              {
+                "label": "The lowest value in the range",
+                "correct": false,
+                "feedback": "The lowest value is the level minus half the width. The level is not an endpoint."
+              },
+              {
+                "label": "The full size of the range",
+                "correct": false,
+                "feedback": "Width sets the size. Level places the range on the scale."
+              },
+              {
+                "label": "The center of the range",
+                "correct": true,
+                "feedback": "Yes. Half of the width lies above the level, and half lies below it."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-janelas",
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A photo is printed in 1 cm blocks and then in 5 cm blocks. Each block uses the average color of the area it covers. Which comparison with CT slice thickness is correct?",
+            "options": [
+              {
+                "label": "Larger blocks show sharper edges",
+                "correct": false,
+                "feedback": "A larger block averages more of the picture and blurs fine edges. A thick slice does the same."
+              },
+              {
+                "label": "Block size leaves the image unchanged",
+                "correct": false,
+                "feedback": "Block size matters. A larger block averages more separate details into one value."
+              },
+              {
+                "label": "Larger blocks average more detail together",
+                "correct": true,
+                "feedback": "Yes. Like a thick slice, a large block combines more information into one value and hides small details."
+              },
+              {
+                "label": "Smaller blocks average more detail together",
+                "correct": false,
+                "feedback": "A smaller block covers less area and mixes less information, like a thin slice."
+              }
+            ],
+            "sourceIds": [
+              "monnin-2017-espessura"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Régua vertical da escala Hounsfield com ar, pulmão, gordura, água, tecidos moles e osso, e duas faixas coloridas: uma janela larga de nível baixo e uma janela estreita de nível próximo de zero.",
+        "Mesmo volume visto em três planos (axial, coronal e sagital) e, ao lado, um voxel fino e um voxel espesso atravessando a borda entre dois tecidos."
+      ]
+    },
+    {
+      "id": "m10-05",
+      "code": "M10.05",
+      "title": "Image Quality and Dose Indicators",
+      "objective": "Explain what CTDIvol and DLP describe and distinguish them from measures of image quality.",
+      "competency": "Distinguir indicadores de dose e qualidade da imagem, sem estimar risco individual.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Control room at the end of a simulation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The console shows CTDIvol and DLP. Is that the dose the simulated patient received?"
+          },
+          {
+            "speaker": "caio",
+            "text": "They describe scanner output for the protocol using a standard reference. They help us compare protocols and monitor our practice."
+          },
+          {
+            "speaker": "lia",
+            "text": "Those numbers can't tell you whether the image is good enough. What terms do we use for image quality?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Scanner output, image quality, and display",
+        "body": "CT dose reports include two indicators. CTDIvol, in mGy, describes scanner output under a protocol using a standard phantom. It does not account for patient size or give the dose a patient received. DLP, in mGy·cm, is CTDIvol multiplied by scan length. Noise, contrast, and resolution describe image quality. Less radiation reaching the detectors tends to increase noise. Optimization means getting an image that is adequate for the exam. Windowing leaves both dose indicators unchanged.",
+        "keyPoints": [
+          "CTDIvol is scanner output in mGy. It does not give the patient's dose.",
+          "DLP is CTDIvol times scan length, in mGy·cm.",
+          "Noise, contrast, and resolution describe image quality. Windowing leaves dose indicators unchanged."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In M05 you learned that display brightness doesn't measure exposure. What happened to the data when you changed the window in the last lesson?",
+          "options": [
+            {
+              "label": "The scanner reacquired the data with a different technique",
+              "correct": false,
+              "feedback": "Changing the window doesn't turn on the x-ray tube. The acquisition is already finished when the series is displayed."
+            },
+            {
+              "label": "The data stayed the same and only the display changed",
+              "correct": true,
+              "feedback": "Yes. Windowing selects the values shown as shades of gray. The stored numbers stay the same."
+            },
+            {
+              "label": "The data lost the values outside the window range",
+              "correct": false,
+              "feedback": "Values outside the range appear black or white but stay in the file. Change the window to see them again."
+            },
+            {
+              "label": "The stored data were filtered and had less noise",
+              "correct": false,
+              "feedback": "The window doesn't filter the data. The same noise may be more or less noticeable on screen."
+            }
+          ],
+          "help": "Think about the difference between the data in the file and what the monitor shows.",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "radiopaedia-janelas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term you see at the end of the exam to what it describes.",
+          "pairs": [
+            {
+              "left": "CTDIvol",
+              "right": "Scanner output for the protocol, in mGy"
+            },
+            {
+              "left": "DLP",
+              "right": "CTDIvol times scan length, in mGy·cm"
+            },
+            {
+              "left": "Noise",
+              "right": "Random graininess that makes subtle differences harder to see"
+            },
+            {
+              "left": "Window",
+              "right": "Range of values displayed as shades of gray"
+            }
+          ],
+          "feedbackCorrect": "Two terms describe scanner output, one describes image quality, and one describes display. Keeping them separate helps you draw the right conclusions.",
+          "feedbackIncorrect": "CTDIvol and DLP are dose indicators. Noise is a property of the image, and windowing is a display adjustment. Check the units: only DLP includes length.",
+          "help": "Which one has centimeters in its units? Does each term describe the scanner, the image, or the display?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204",
+            "radiopaedia-janelas",
+            "monnin-2017-espessura"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Two practice protocols have the same CTDIvol. One covers only the chest, and the other covers the chest and abdomen. How should the DLP compare?",
+          "options": [
+            {
+              "label": "The same in both because CTDIvol is the same",
+              "correct": false,
+              "feedback": "DLP depends on CTDIvol and how much of the body is scanned."
+            },
+            {
+              "label": "Lower in the second because the output spreads out",
+              "correct": false,
+              "feedback": "The CTDIvol stays the same. Scanning a greater length makes the product larger."
+            },
+            {
+              "label": "Impossible to tell without the display window",
+              "correct": false,
+              "feedback": "The window is a display setting. The scan length is the quantity that changes here."
+            },
+            {
+              "label": "Greater in the second because the scan is longer",
+              "correct": true,
+              "feedback": "Yes. At the same CTDIvol, a longer scan gives a higher DLP. That's why scan range matters."
+            }
+          ],
+          "help": "DLP combines two quantities. Which one changed between the protocols?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "At the end of a simulated CT, Mr. Jorge looks over Duda's shoulder at the console. He points to the DLP and asks, “Is that how much radiation I got? Could that number mean I'll get cancer?” Caio and Lia are next door.",
+          "prompt": "How should Duda respond as a student?",
+          "options": [
+            {
+              "label": "Say the value is low and he has no risk at all",
+              "correct": false,
+              "feedback": "A student can't guarantee that an individual patient has no risk. The number on the console isn't his dose."
+            },
+            {
+              "label": "Convert the DLP to a dose and give a risk percentage",
+              "correct": false,
+              "feedback": "Estimating someone's dose and risk is outside the student's role. DLP describes scanner output."
+            },
+            {
+              "label": "Explain what DLP measures and ask the team to help",
+              "correct": true,
+              "feedback": "Yes. DLP describes scanner output. Mr. Jorge's question about personal risk goes to the responsible team."
+            },
+            {
+              "label": "Hide the screen and say the information is confidential",
+              "correct": false,
+              "feedback": "It's a reasonable question for someone who can answer it. Hiding the screen undermines trust and leaves the question unresolved."
+            }
+          ],
+          "help": "Does the number describe the person or the scanner? Who can discuss individual risk with the patient?",
+          "sourceIds": [
+            "aapm-relatorio-204",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two practice series of the same phantom look alike on screen. The second has a much higher CTDIvol. What can you conclude from that alone?",
+          "options": [
+            {
+              "label": "The scanner output was higher in the second series",
+              "correct": true,
+              "feedback": "Yes. CTDIvol describes scanner output. If the first image was adequate, bring the comparison to the team."
+            },
+            {
+              "label": "The second series definitely has better image quality",
+              "correct": false,
+              "feedback": "Noise, contrast, and resolution describe quality. The two series looked similar on the display."
+            },
+            {
+              "label": "The second series used a wider window",
+              "correct": false,
+              "feedback": "Windowing isn't part of CTDIvol. The scanner records it during acquisition, and display adjustments leave it unchanged."
+            },
+            {
+              "label": "The second series used a much larger phantom",
+              "correct": false,
+              "feedback": "CTDIvol doesn't account for the size of the patient or phantom on the table. Both series used the same phantom."
+            }
+          ],
+          "help": "Separate what the indicator measures from what you can see in the image.",
+          "sourceIds": [
+            "aapm-relatorio-204",
+            "radiopaedia-ctdi"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Read the dose report in context",
+        "body": "CTDIvol and DLP describe scanner output, and DLP increases with scan length. Noise, contrast, and resolution describe image quality. Bring questions about personal risk to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "A number on the console is not a person's dose. Remember that when someone asks about their scan."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does the CTDIvol recorded for a CT scan describe?",
+          "options": [
+            {
+              "label": "Scanner output for the protocol",
+              "correct": true,
+              "feedback": "Yes. It's a standardized indicator of scanner output based on a standard phantom."
+            },
+            {
+              "label": "The dose the patient received",
+              "correct": false,
+              "feedback": "CTDIvol describes scanner output without accounting for patient size. It doesn't tell you the patient's dose."
+            },
+            {
+              "label": "The cancer risk of the scan",
+              "correct": false,
+              "feedback": "Console indicators do not estimate individual risk. CTDIvol describes scanner output."
+            },
+            {
+              "label": "The amount of noise in the slices",
+              "correct": false,
+              "feedback": "Noise is an image property. CTDIvol is a dose indicator recorded during acquisition."
+            }
+          ],
+          "sourceIds": [
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "prompt": "A series looks noisy. A classmate suggests narrowing the window to improve the acquisition. What's wrong with that idea?",
+          "options": [
+            {
+              "label": "Nothing. A narrow window reduces noise in the stored data",
+              "correct": false,
+              "feedback": "Windowing leaves the stored data unchanged, including their noise."
+            },
+            {
+              "label": "Nothing. A narrow window lowers the recorded CTDIvol",
+              "correct": false,
+              "feedback": "The scanner records CTDIvol during acquisition. A display adjustment cannot change it."
+            },
+            {
+              "label": "The window should be wider so the scan can repeat",
+              "correct": false,
+              "feedback": "Window settings cannot repeat an acquisition. Width and level only change how existing data look."
+            },
+            {
+              "label": "Windowing changes only the display, not the acquisition",
+              "correct": true,
+              "feedback": "Yes. It's a display adjustment. Data noise and the recorded dose indicators stay the same."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: DLP is CTDIvol multiplied by scan …",
+          "item": {
+            "prompt": "What scan measurement does DLP combine with CTDIvol?",
+            "options": [
+              {
+                "label": "The window level used",
+                "correct": false,
+                "feedback": "Windowing only affects display. Look for the quantity in the DLP units that is measured in centimeters."
+              },
+              {
+                "label": "The scan length",
+                "correct": true,
+                "feedback": "Yes. DLP in mGy·cm is CTDIvol multiplied by scan length."
+              },
+              {
+                "label": "The patient's weight",
+                "correct": false,
+                "feedback": "The dose indicators don't account for patient size. DLP uses a measurement from the scan."
+              },
+              {
+                "label": "The number of images",
+                "correct": false,
+                "feedback": "The image count depends on reconstruction. DLP uses the length of the body that was scanned."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-ctdi",
+              "aapm-relatorio-204"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A car dashboard shows the engine's average fuel use for a trip. How is that like CTDIvol?",
+            "options": [
+              {
+                "label": "Both tell you what each passenger felt during the trip",
+                "correct": false,
+                "feedback": "The dashboard gives information about the engine. Similarly, CTDIvol doesn't measure the individual patient."
+              },
+              {
+                "label": "Both tell you whether the ride was enjoyable",
+                "correct": false,
+                "feedback": "How enjoyable the ride was is a separate quality question. The dashboard reports how much fuel the engine used."
+              },
+              {
+                "label": "Both change when you adjust the display brightness",
+                "correct": false,
+                "feedback": "Brightness affects what you see. Fuel use and CTDIvol stay the same when you adjust the screen."
+              },
+              {
+                "label": "Both describe what the machine did",
+                "correct": true,
+                "feedback": "Yes. The dashboard reports engine use, and CTDIvol reports CT scanner output. Neither measures the person."
+              }
+            ],
+            "sourceIds": [
+              "aapm-relatorio-204"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tela de relatório de dose esquemática com dois campos destacados, CTDIvol (mGy) e DLP (mGy·cm), e uma seta ligando o DLP ao comprimento varrido marcado no localizador.",
+        "Três gavetas rotuladas: indicadores de dose, qualidade da imagem e exibição, com os termos da aula distribuídos entre elas."
+      ]
+    },
+    {
+      "id": "m10-06",
+      "code": "M10.06",
+      "title": "Checking a CT Series",
+      "objective": "Today you'll learn to check a practice CT series in four steps and recognize when to stop and ask for help.",
+      "competency": "Resolver caso introdutório de aquisição e conferência de uma série de tomografia.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Control room, abdominal CT simulation",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The series is ready. Before sending it, I always check four things. Your turn today."
+          },
+          {
+            "speaker": "duda",
+            "text": "The order, scan range, series, and records. If anything doesn't match, I'll stop and get you."
+          },
+          {
+            "speaker": "pixel",
+            "text": "A series can look great and still be wrong. Every part has to match the rest and the exam order."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Four Steps for Checking a Series",
+        "body": "A CT series is technically consistent when all the pieces match. Check it in four steps. First, match the identification and region on the exam order to the console. Second, confirm the range marked on the scout radiograph covers the requested region without unnecessary coverage. Scan length affects DLP. Third, check that the series is complete and in sequence and that the orientation letters match the expected anatomy. Fourth, confirm that the required reconstructions and dose report were generated and archived. If something doesn't match, stop, describe what you found, and ask the team for help.",
+        "keyPoints": [
+          "Check the order, scan range, series, and records.",
+          "Judge the series by whether it matches the order. Appearance alone won't tell you.",
+          "If something doesn't match, stop, describe it, and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the previous lesson. A scan covers more of the body than necessary, with the same CTDIvol. Which value increases as a result?",
+          "options": [
+            {
+              "label": "Window level",
+              "correct": false,
+              "feedback": "The window level is a display setting. It doesn't describe the acquisition or depend on scan length."
+            },
+            {
+              "label": "The Hounsfield value for water",
+              "correct": false,
+              "feedback": "Water is defined as zero on the scale. Scan length doesn't change that value."
+            },
+            {
+              "label": "DLP",
+              "correct": true,
+              "feedback": "Exactly. DLP equals CTDIvol times scan length. A longer scan means a higher DLP."
+            },
+            {
+              "label": "Slice thickness",
+              "correct": false,
+              "feedback": "Slice thickness is selected at reconstruction. A longer scan doesn't make the slices thicker."
+            }
+          ],
+          "help": "Think about how each value is calculated. Which one includes scan length?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for checking a CT series in the order taught in this lesson.",
+          "items": [
+            "Match the identification and ordered region to the console",
+            "Check that the range on the scout covers the ordered region",
+            "Check the slice sequence and orientation letters",
+            "Check the required reconstructions and dose report"
+          ],
+          "feedbackCorrect": "That's the order: exam order, scan range, series, and records. Each step builds on the previous one. Checking the series won't help if the order doesn't match.",
+          "feedbackIncorrect": "Think back to the four steps. Start with what comes before the images, the exam order, and end with what gets archived.",
+          "help": "Follow the order in which things happen: the exam order, planning, imaging, and recordkeeping.",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "burbridge-mah-tc",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In an abdominal CT simulation, the mock exam order calls for the upper abdomen. On the scout, Duda sees that a colleague marked a range from above the diaphragm down to the simulated patient's knees. The scan hasn't started yet.",
+          "prompt": "What should Duda do before acquiring any images?",
+          "options": [
+            {
+              "label": "Start the scan as planned because extra coverage can't hurt",
+              "correct": false,
+              "feedback": "Extra coverage increases the scan length and DLP unnecessarily. The range also needs to match the order."
+            },
+            {
+              "label": "Point out the mismatch to Caio and ask him to check the range",
+              "correct": true,
+              "feedback": "Exactly. The scan range doesn't match the ordered region. Describe the mismatch and check it with the team before acquiring any images."
+            },
+            {
+              "label": "Shorten the scan range independently and start the scan",
+              "correct": false,
+              "feedback": "Duda is right to question the range, but changing it and scanning alone skips the review. The team needs to decide on the range."
+            },
+            {
+              "label": "Change the order on the console to say \"whole body\"",
+              "correct": false,
+              "feedback": "The range has to follow the order. Changing the order to match the range gets that backward. Don't change the record on your own."
+            }
+          ],
+          "help": "Compare the ordered region with the area marked on the scout. Who should review the mismatch?",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "While checking the abdomen series, Duda notices that the numbering jumps from image 40 to image 61. Part of the abdomen is missing. While Caio is on the phone, a colleague suggests repeating the whole scan \"just to be safe.\"",
+          "prompt": "How should Duda handle the missing part of the series?",
+          "options": [
+            {
+              "label": "Tell Caio about the gap and wait for a decision",
+              "correct": true,
+              "feedback": "Right. A repeat means another exposure. Before repeating anything, the team checks what caused the gap and decides what to do."
+            },
+            {
+              "label": "Repeat the whole scan because an incomplete series isn't usable",
+              "correct": false,
+              "feedback": "Repeating the scan without knowing why may cause an unnecessary second exposure. The team decides whether a repeat is needed after finding out what happened."
+            },
+            {
+              "label": "Send the series as is and mention the gap only if someone asks",
+              "correct": false,
+              "feedback": "Sending a series with an undocumented gap passes the problem along. Describe the gap now."
+            },
+            {
+              "label": "Renumber the images to make the sequence look continuous",
+              "correct": false,
+              "feedback": "Renumbering hides the gap and changes the record without review. Part of the series would still be missing."
+            }
+          ],
+          "help": "Repeating a scan means another exposure. What does the team need to know before making that decision?",
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In a chest CT simulation, the order and scan range match, the series is complete, and the letters match the expected anatomy. The mock site's protocol calls for thin and thick axial slices, a coronal reformat, and a dose report. Duda finds both sets of axial slices and the dose report in the archive.",
+          "prompt": "What's missing from the protocol checklist, and how can it be produced?",
+          "options": [
+            {
+              "label": "The dose report, which requires another scan",
+              "correct": false,
+              "feedback": "The dose report is already in the archive. It's generated as part of the acquisition and doesn't need a separate scan."
+            },
+            {
+              "label": "The scout, which requires repositioning the simulated patient",
+              "correct": false,
+              "feedback": "The scout was used to mark the scan range, which has already been checked. The missing item is something else, and it doesn't require a new acquisition."
+            },
+            {
+              "label": "Nothing is missing because axial slices are enough for any protocol",
+              "correct": false,
+              "feedback": "The series needs to match the site's protocol, which calls for one more item. Compare the list with the archive again."
+            },
+            {
+              "label": "The coronal reformat, made from the existing data",
+              "correct": true,
+              "feedback": "Exactly. The requested coronal reformat is missing from the archive. It can be reconstructed from the same volume without another exposure. Let the team know so they can generate it."
+            }
+          ],
+          "help": "Compare each item in the protocol with the archive. Does the missing item require a new scan?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What You Can Do Now",
+        "body": "You can check a practice series in four steps: the order, scan range, series, and records. You can point to what doesn't match and tell which issues can be resolved with the existing data and which need a team decision.",
+        "line": {
+          "speaker": "caio",
+          "text": "If everything checks out, you can explain it step by step. Stuck on one of them? Stop and get me."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "When you check a CT series, what shows that the scan range matches the exam order?",
+          "options": [
+            {
+              "label": "The images look sharp at any window setting",
+              "correct": false,
+              "feedback": "Sharpness is an aspect of image quality. It doesn't tell you whether the scan covered the right region."
+            },
+            {
+              "label": "The marked range on the scout covers the ordered region",
+              "correct": true,
+              "feedback": "Right. Check the scan range on the scout. It should cover the ordered region without unnecessary coverage."
+            },
+            {
+              "label": "The CTDIvol is the same as it was on the previous exam",
+              "correct": false,
+              "feedback": "CTDIvol describes scanner output. It doesn't tell you which part of the body was scanned."
+            },
+            {
+              "label": "The reconstructed series has more than 100 images",
+              "correct": false,
+              "feedback": "Image count depends on slice thickness and scan length. The count alone doesn't tell you whether the scan covered the ordered region."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        },
+        {
+          "prompt": "Something doesn't match during one of the checks, and you don't know why. What should you do as a student?",
+          "options": [
+            {
+              "label": "Correct the record and continue with the series",
+              "correct": false,
+              "feedback": "Changing the record yourself could erase a clue or introduce an error. Describe the mismatch and let the team handle it."
+            },
+            {
+              "label": "Repeat the acquisition to get a new series",
+              "correct": false,
+              "feedback": "A repeat means another exposure, and you don't know the cause yet. That's a decision for the team."
+            },
+            {
+              "label": "Stop, describe what you found, and ask for help",
+              "correct": true,
+              "feedback": "Exactly. If something doesn't match at any step, stop, describe it, and ask the team for help."
+            },
+            {
+              "label": "Send the series and make a note about the concern later",
+              "correct": false,
+              "feedback": "Sending it first passes the uncertainty along without warning anyone. Describe the issue before sending the series."
+            }
+          ],
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: each part of the series should match the others and the...",
+          "item": {
+            "prompt": "According to this lesson, what does a technically consistent series need to match?",
+            "options": [
+              {
+                "label": "The exam order and the required protocol",
+                "correct": true,
+                "feedback": "Right. The identification, region, range, orientation, and records should all line up with the order and protocol."
+              },
+              {
+                "label": "The best-looking series ever made at the site",
+                "correct": false,
+                "feedback": "Appearance isn't a criterion. A series can look good and still fail to cover the ordered region."
+              },
+              {
+                "label": "The lowest CTDIvol ever recorded",
+                "correct": false,
+                "feedback": "CTDIvol describes scanner output. A low value doesn't guarantee the series meets the order."
+              },
+              {
+                "label": "The reviewer's preferred window setting",
+                "correct": false,
+                "feedback": "The window is a display setting that can be changed later. Check the series against the order and protocol."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc",
+              "radiopaedia-ctdi"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A package arrives with the right label, but the packing slip lists four items and the box has three. You don't know why. What does this have in common with checking a CT series?",
+            "options": [
+              {
+                "label": "In both cases, you can just complete the list yourself",
+                "correct": false,
+                "feedback": "Filling in the list hides the mismatch. For a scan or a package, tell the person who can decide what to do about the discrepancy."
+              },
+              {
+                "label": "In both cases, you report the mismatch to the person who can decide",
+                "correct": true,
+                "feedback": "Right. Whether it's a package or a scan, you check what was expected against what you received and report any difference."
+              },
+              {
+                "label": "In both cases, the correct label means you can skip the other checks",
+                "correct": false,
+                "feedback": "The right identification is just the first step. The contents of the package and the CT series still need to match what was expected."
+              },
+              {
+                "label": "In both cases, it's best to send everything back and start over",
+                "correct": false,
+                "feedback": "Starting over without knowing why wastes resources for a package and causes another exposure for a CT scan. Report the mismatch first."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista de conferência com quatro caixas em sequência: pedido, faixa no localizador, série e registro, com um desvio lateral rotulado 'parar, descrever, pedir apoio'.",
+        "Localizador esquemático com duas faixas marcadas: uma que cobre só o abdome superior e outra longa demais, para comparação."
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import { checkpoint, FIXED_NOW } from '../../student-checkpoints/testFixtures';
 import { STUDENT_CHECKPOINT_SHADOW_CONTENT_VERSION } from '../../student-checkpoints/useShadowCheckpoint';
 import { AppConfig } from '../../../config';
 import WelcomeFlowScreen from './WelcomeFlowScreen';
+import { AppLocaleContext } from '../../../localization/localization';
 
 jest.mock('../../../ui/accessibility/motionLaunchArgument', () => ({ isReduceMotionForcedByLaunchArgument: () => true }));
 
@@ -32,6 +33,17 @@ const LEGAL = 'Radiant é um app educacional. Não substitui avaliação, diagn�
 
 // Regressões: conteúdo retirado, navegação idempotente, acesso e compatibilidade legada.
 describe('WelcomeFlowScreen — apresentação sem aulas', () => {
+    it('mostra a apresentação e o skip acessível em inglês americano', () => {
+        renderWithProviders(<AppLocaleContext.Provider value="en-US">
+            <WelcomeFlowScreen onFinish={jest.fn()} />
+        </AppLocaleContext.Provider>);
+        expect(screen.getByLabelText('Skip introduction')).toBeTruthy();
+        expect(screen.getByLabelText('Continue')).toBeTruthy();
+        expect(screen.getByText(/radiologic technologist/)).toBeTruthy();
+        expect(screen.getByText(/educational app/)).toBeTruthy();
+        expect(screen.queryByText('Pular')).toBeNull();
+    });
+
     it('não oferece exercício de exposição no conteúdo retirado', () => {
         const onFinish = jest.fn();
         renderWithProviders(<WelcomeFlowScreen onFinish={onFinish} />);

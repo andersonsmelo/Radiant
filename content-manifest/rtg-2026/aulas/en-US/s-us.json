@@ -1,0 +1,2017 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-us",
+    "code": "S-US",
+    "title": "Ultrasound for the Technologist",
+    "summary": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities."
+  },
+  "sources": [
+    {
+      "id": "nibib-us",
+      "title": "Ultrasound",
+      "publisher": "NIBIB, National Institutes of Health",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do NIBIB; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "fda-us",
+      "title": "Ultrasound Imaging",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional da FDA; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "radiologyinfo-us",
+      "title": "General Ultrasound",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/genus",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página de informação ao paciente; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "aium-alara",
+      "title": "As Low As Reasonably Achievable (ALARA) Principle",
+      "publisher": "American Institute of Ultrasound in Medicine (AIUM)",
+      "url": "https://www.aium.org/resources/official-statements/view/as-low-as-reasonably-achievable-(alara)-principle",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declaração oficial da AIUM; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "acep-physics",
+      "title": "Ultrasound Physics, SonoGuide",
+      "publisher": "American College of Emergency Physicians (ACEP)",
+      "url": "https://acep.org/sonoguide/physics.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página educacional; consultada para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology e European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-05",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribuição: ESR e EFRS (2019). Síntese e atividades originais em português; não é tradução; sem endosso dos autores."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-us-01",
+      "code": "S-US.01",
+      "title": "Sound, Frequency, and Echo",
+      "objective": "Today you will learn to connect frequency, wavelength, and echo to what an ultrasound unit measures.",
+      "competency": "Relacionar frequência, comprimento de onda e eco ao que o aparelho mede.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated ultrasound room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "No x-ray beam here. The unit sends sound waves into the body and listens for what comes back."
+          },
+          {
+            "speaker": "duda",
+            "text": "Listening for what? Sound can't take a picture of anyone."
+          },
+          {
+            "speaker": "pixel",
+            "text": "If it only receives echoes, what does it need to measure to tell how far away something is?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Sound that comes back",
+        "body": "Ultrasound is sound with a frequency above human hearing, over 20 kHz, and most transducers operate in the megahertz range. It is a mechanical wave and uses no ionizing radiation. When a sound pulse hits a boundary between two tissues, part of it bounces back as an echo. The unit measures the return time and, using the speed of sound in soft tissue, about 1540 m/s, estimates the distance. From v = f × λ, with speed held constant, doubling the frequency cuts the wavelength in half.",
+        "keyPoints": [
+          "Ultrasound is sound above 20 kHz, usually in the megahertz range.",
+          "An echo forms at a boundary between tissues; return time gives the distance.",
+          "At a fixed speed, higher frequency means shorter wavelength."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the same medium, wave speed is fixed. If the frequency is cut in half, what happens to the wavelength?",
+          "options": [
+            {
+              "label": "It doubles",
+              "correct": true,
+              "feedback": "With v = f × λ and fixed v, what frequency loses, wavelength gains: it doubles."
+            },
+            {
+              "label": "It is cut in half",
+              "correct": false,
+              "feedback": "Dropping together would be direct proportion, and f × λ would no longer stay constant. Revisit the equation."
+            },
+            {
+              "label": "It stays the same",
+              "correct": false,
+              "feedback": "If λ stayed the same while f dropped, speed would drop too. Check the condition given in the prompt."
+            },
+            {
+              "label": "It drops to one-fourth",
+              "correct": false,
+              "feedback": "One-fourth belongs to the inverse-square law, which does not apply here. Both sides change by the same factor."
+            }
+          ],
+          "help": "Try it with numbers: pick two values whose product is 12.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Complete the sentence using words from the word bank.",
+          "text": "Ultrasound has a frequency {{1}} the range of human hearing, and most transducers operate in the {{2}} range.",
+          "answers": [
+            "above",
+            "megahertz"
+          ],
+          "distractors": [
+            "below",
+            "kilohertz",
+            "gigahertz"
+          ],
+          "feedbackCorrect": "That is right: ultrasound is sound above 20 kHz, and typical transducers operate in the megahertz range.",
+          "feedbackIncorrect": "Think about the prefix: ultra means beyond audible sound, and transducers use millions of hertz, not thousands or billions.",
+          "help": "Ultra means beyond. How many hertz are in one megahertz?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about sound and echoes.",
+          "statements": [
+            {
+              "text": "The unit estimates distance from the echo's return time.",
+              "correct": true,
+              "feedback": "True: it measures each echo's return time and uses the speed of sound in tissue."
+            },
+            {
+              "text": "Ultrasound is an electromagnetic wave, just like x-rays.",
+              "correct": false,
+              "feedback": "False: ultrasound is sound, a mechanical wave that needs matter to travel."
+            },
+            {
+              "text": "In the same medium, higher frequency gives a longer wavelength.",
+              "correct": false,
+              "feedback": "False: at a fixed speed, f × λ stays constant, so higher frequency shortens the wavelength."
+            },
+            {
+              "text": "Diagnostic ultrasound does not use ionizing radiation.",
+              "correct": true,
+              "feedback": "True: ultrasound uses sound waves and produces no ionizing radiation like x-rays do."
+            }
+          ],
+          "feedbackCorrect": "You separated what the unit measures from the nature of the wave.",
+          "feedbackIncorrect": "Revisit the concept: ultrasound is sound, and the echo's return time is what turns into distance.",
+          "help": "Ask yourself: what kind of wave is this, and what returns to the unit?",
+          "sourceIds": [
+            "nibib-us",
+            "fda-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Where along the pulse's path does the echo that the unit uses form?",
+          "options": [
+            {
+              "label": "Inside the transducer itself",
+              "correct": false,
+              "feedback": "The transducer sends and receives, but the echo comes from outside it, inside the tissue."
+            },
+            {
+              "label": "At a boundary between different tissues",
+              "correct": true,
+              "feedback": "The pulse partially reflects where the tissue changes, and that reflection is the echo."
+            },
+            {
+              "label": "On the skin, only when gel is present",
+              "correct": false,
+              "feedback": "Gel helps the sound wave enter the body, but it is not what creates the echo."
+            },
+            {
+              "label": "At any point, with no change in medium",
+              "correct": false,
+              "feedback": "With no change in medium, almost nothing bounces back. Revisit: an echo needs a boundary."
+            }
+          ],
+          "help": "Think about what the sound pulse encounters along its path.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On the simulation screen, a single pulse produced two echoes along the same line: the first returned quickly, and the second returned much later.",
+          "prompt": "What does the unit conclude about the boundary that produced the second echo?",
+          "options": [
+            {
+              "label": "It is closer to the transducer",
+              "correct": false,
+              "feedback": "A closer boundary would send the echo back sooner, like the first one."
+            },
+            {
+              "label": "It belongs to a stiffer tissue",
+              "correct": false,
+              "feedback": "Return time measures distance; by itself, it does not tell you tissue stiffness."
+            },
+            {
+              "label": "It is farther from the transducer",
+              "correct": true,
+              "feedback": "The longer the return time, the farther the sound wave had to travel."
+            },
+            {
+              "label": "It is at the same distance as the first",
+              "correct": false,
+              "feedback": "Equal distances would produce the same return time."
+            }
+          ],
+          "help": "Which quantity does the unit measure for each echo?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What the unit measures",
+        "body": "You know that ultrasound is sound above 20 kHz, that echoes form at boundaries between tissues, and that return time becomes distance. At a fixed speed, higher frequency shortens the wavelength.",
+        "line": {
+          "speaker": "lia",
+          "text": "Whenever the image feels like magic, come back to one question: what return time did the unit measure?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which property distinguishes ultrasound from sound that humans can hear?",
+          "options": [
+            {
+              "label": "Frequency above 20 kHz",
+              "correct": true,
+              "feedback": "Right: ultra means beyond the audible range, above 20 kHz."
+            },
+            {
+              "label": "Lower speed in air",
+              "correct": false,
+              "feedback": "Speed in air is not what defines ultrasound. Check the frequency range."
+            },
+            {
+              "label": "Electromagnetic nature",
+              "correct": false,
+              "feedback": "Ultrasound is sound, which is a mechanical wave."
+            },
+            {
+              "label": "Need for ionizing radiation",
+              "correct": false,
+              "feedback": "Diagnostic ultrasound does not use ionizing radiation."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "prompt": "With the speed of sound fixed at 1540 m/s, which frequency produces the shortest wavelength?",
+          "options": [
+            {
+              "label": "1 MHz",
+              "correct": false,
+              "feedback": "That is the lowest frequency listed, so it gives the longest wavelength."
+            },
+            {
+              "label": "2 MHz",
+              "correct": false,
+              "feedback": "There is still a higher frequency in the list. Revisit v = f × λ."
+            },
+            {
+              "label": "5 MHz",
+              "correct": true,
+              "feedback": "Higher frequency at a fixed speed shortens the wavelength."
+            },
+            {
+              "label": "3 MHz",
+              "correct": false,
+              "feedback": "There is a higher frequency option, so this does not give the shortest λ."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the unit measures the return time of the ____.",
+          "item": {
+            "prompt": "What does the unit measure for each echo to estimate distance?",
+            "options": [
+              {
+                "label": "The color of the tissue",
+                "correct": false,
+                "feedback": "The unit does not measure color; it measures echo return time and strength."
+              },
+              {
+                "label": "The return time",
+                "correct": true,
+                "feedback": "Combined with the speed of sound in tissue, return time becomes distance."
+              },
+              {
+                "label": "The radiation dose received",
+                "correct": false,
+                "feedback": "There is no ionizing radiation dose involved in ultrasound."
+              },
+              {
+                "label": "The weight of the organ",
+                "correct": false,
+                "feedback": "Organ weight cannot be measured from an echo."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "One echo returns twice as late as another along the same line. What does that indicate?",
+            "options": [
+              {
+                "label": "Its boundary is closer",
+                "correct": false,
+                "feedback": "A closer boundary would return the echo sooner."
+              },
+              {
+                "label": "Its tissue is warmer",
+                "correct": false,
+                "feedback": "Echo return time does not measure temperature."
+              },
+              {
+                "label": "The pulse changed wave type",
+                "correct": false,
+                "feedback": "The pulse remains a sound wave the entire time."
+              },
+              {
+                "label": "Its boundary is farther away",
+                "correct": true,
+                "feedback": "A longer return time means a greater distance traveled."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us",
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-02",
+      "code": "S-US.02",
+      "title": "The Transducer",
+      "objective": "Today you will learn to explain the piezoelectric effect and why ultrasound gel is used.",
+      "competency": "Explicar o efeito piezoelétrico e para que serve o gel.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated ultrasound room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does this unit have both a speaker and a microphone inside the transducer?"
+          },
+          {
+            "speaker": "caio",
+            "text": "It uses special crystals. The same crystals do both jobs."
+          },
+          {
+            "speaker": "lia",
+            "text": "What property lets a single material both send and receive sound?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A crystal that speaks and listens",
+        "body": "The active elements in a transducer are usually piezoelectric ceramic crystals. When an electric field is applied, they produce sound: that is the outgoing pulse. When an echo returns, the same crystal generates an electric field that the unit reads. Between the skin and the transducer, ultrasound gel eliminates air pockets, because air blocks sound waves. The pathway, in the order taught in this lesson, is: electric signal to the crystal, sound pulse, reflection at a boundary, echo back to the crystal, and distance calculation.",
+        "keyPoints": [
+          "A piezoelectric crystal converts an electric field into sound and sound into an electric field.",
+          "Ultrasound gel eliminates air pockets, which block sound waves.",
+          "Sending and receiving are handled by the same element."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: what does the unit measure in each echo to calculate distance?",
+          "options": [
+            {
+              "label": "The absorbed radiation",
+              "correct": false,
+              "feedback": "Ultrasound does not use ionizing radiation."
+            },
+            {
+              "label": "The return time",
+              "correct": true,
+              "feedback": "Using the speed of sound, return time becomes distance."
+            },
+            {
+              "label": "The color of the tissue",
+              "correct": false,
+              "feedback": "Color is not part of what an echo conveys."
+            },
+            {
+              "label": "The crystal's temperature",
+              "correct": false,
+              "feedback": "Crystal temperature is not used to calculate distance."
+            }
+          ],
+          "help": "Recall what each echo brings back to the unit.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the pathway from pulse to echo in the order taught in this lesson.",
+          "items": [
+            "The unit applies an electric signal to the crystal",
+            "The crystal produces the sound pulse",
+            "The pulse reflects at a boundary between tissues",
+            "The echo returns and the crystal generates an electric signal",
+            "The unit calculates distance from the return time"
+          ],
+          "feedbackCorrect": "That is right: from electric signal to sound, from returning echo back to signal, and then to distance.",
+          "feedbackIncorrect": "Start with what makes the crystal vibrate and end with the calculation; the echo only exists after reflection.",
+          "help": "The crystal acts twice: once on the way out and once on the way back.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the piezoelectric crystal.",
+          "text": "In a piezoelectric crystal, an applied electric field produces {{1}}, and incoming sound produces {{2}}.",
+          "answers": [
+            "sound",
+            "an electric field"
+          ],
+          "distractors": [
+            "heat",
+            "visible light",
+            "ionizing radiation"
+          ],
+          "feedbackCorrect": "Right: the crystal converts in both directions, which is why it can both send and receive.",
+          "feedbackIncorrect": "Revisit what goes out and what comes back: in both directions the crystal converts between electricity and sound, not light or radiation.",
+          "help": "The conversion works in both directions.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Why is ultrasound gel placed between the skin and the transducer?",
+          "options": [
+            {
+              "label": "To eliminate air pockets along the path",
+              "correct": true,
+              "feedback": "Air blocks ultrasound waves, and the gel fills that gap."
+            },
+            {
+              "label": "To heat the crystal and make more echoes",
+              "correct": false,
+              "feedback": "Gel does not heat the crystal, and echoes come from the tissues."
+            },
+            {
+              "label": "To shield the patient from radiation",
+              "correct": false,
+              "feedback": "No ionizing radiation is used here, and gel does not act as shielding."
+            },
+            {
+              "label": "To make the skin look brighter on screen",
+              "correct": false,
+              "feedback": "Skin color does not appear on an ultrasound image."
+            }
+          ],
+          "help": "What does air do to ultrasound waves?",
+          "sourceIds": [
+            "nibib-us",
+            "fda-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda sketches a transducer with two separate parts: a speaker that sends sound and a microphone that receives it. Lia asks if that matches what you studied.",
+          "prompt": "What do you tell Duda?",
+          "options": [
+            {
+              "label": "Yes, they are always two separate, unrelated devices",
+              "correct": false,
+              "feedback": "Here a single material handles the conversion in both directions."
+            },
+            {
+              "label": "No, the transducer only transmits and skin reads echoes",
+              "correct": false,
+              "feedback": "The returning echo is read by the crystal itself, not by the skin."
+            },
+            {
+              "label": "Yes, because the gel performs the microphone's job",
+              "correct": false,
+              "feedback": "Gel only eliminates air pockets; it does not detect sound."
+            },
+            {
+              "label": "Usually the same crystal performs both conversions",
+              "correct": true,
+              "feedback": "The piezoelectric crystal produces sound and also generates an electric field when the echo arrives."
+            }
+          ],
+          "help": "How many times does the crystal participate in the pulse's path?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The crystal and the gel",
+        "body": "You know that a piezoelectric crystal converts an electric field into sound and sound into an electric field, and that gel eliminates air pockets. You can trace the pathway from outgoing pulse to distance.",
+        "line": {
+          "speaker": "caio",
+          "text": "In the exam room, when a strip of the image drops out, trapped air is usually the first suspect."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does ultrasound gel eliminate between the skin and the transducer?",
+          "options": [
+            {
+              "label": "Electric shock to the crystal",
+              "correct": false,
+              "feedback": "Gel is not there to protect the crystal; it fills the space where air would sit."
+            },
+            {
+              "label": "Scatter radiation in the room",
+              "correct": false,
+              "feedback": "Ultrasound does not use ionizing radiation."
+            },
+            {
+              "label": "Audible noise in the exam room",
+              "correct": false,
+              "feedback": "Ultrasound is above the range of human hearing."
+            },
+            {
+              "label": "Air pockets along the sound path",
+              "correct": true,
+              "feedback": "Air blocks ultrasound waves; without it, the waves enter the body."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us",
+            "fda-us"
+          ]
+        },
+        {
+          "prompt": "What does the piezoelectric crystal produce when an echo reaches it?",
+          "options": [
+            {
+              "label": "A new sound pulse matching the echo",
+              "correct": false,
+              "feedback": "That would be re-emitting sound; instead, it converts sound into electricity."
+            },
+            {
+              "label": "An electric field read by the unit",
+              "correct": true,
+              "feedback": "The piezoelectric conversion works in both directions."
+            },
+            {
+              "label": "Heat that warms the patient's skin",
+              "correct": false,
+              "feedback": "The crystal is not meant to act as a heater."
+            },
+            {
+              "label": "Light that builds the final image",
+              "correct": false,
+              "feedback": "The image is built from electrical signals, not light."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: the crystal converts an electric field into ____ and sound into an electric field.",
+          "item": {
+            "prompt": "Which step happens right before the unit calculates distance?",
+            "options": [
+              {
+                "label": "The crystal emits the sound pulse",
+                "correct": false,
+                "feedback": "That step happens before reflection occurs."
+              },
+              {
+                "label": "Ultrasound gel is applied to skin",
+                "correct": false,
+                "feedback": "Applying gel is preparation before the pulse pathway begins."
+              },
+              {
+                "label": "The echo returns as an electric signal",
+                "correct": true,
+                "feedback": "Only after receiving the returning echo does the unit have a time to measure."
+              },
+              {
+                "label": "The pulse reflects at a tissue boundary",
+                "correct": false,
+                "feedback": "The echo still needs to return to the crystal and be converted."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a diagram, the echo returns to the crystal and nothing happens. What is missing from the diagram?",
+            "options": [
+              {
+                "label": "Converting sound into ionizing radiation",
+                "correct": false,
+                "feedback": "Sound is never converted into ionizing radiation."
+              },
+              {
+                "label": "Converting sound into an electric signal",
+                "correct": true,
+                "feedback": "Without that conversion, the unit cannot read the returning echo."
+              },
+              {
+                "label": "Heat released by the ultrasound gel",
+                "correct": false,
+                "feedback": "Ultrasound gel does not release heat along the pulse path."
+              },
+              {
+                "label": "A change in the color of the tissue",
+                "correct": false,
+                "feedback": "Tissue color is not part of the echo pathway."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-03",
+      "code": "S-US.03",
+      "title": "Frequency and Depth",
+      "objective": "Today you will learn to predict that higher frequency improves detail while reducing penetration depth.",
+      "competency": "Prever que frequência alta melhora detalhe e perde profundidade.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Imaging teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If higher frequency gives sharper detail, why not just use the highest frequency every time?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Because everything has a trade-off. That finer wave runs out of steam sooner."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What is the trade-off? Think about what happens to a sound wave as it travels through tissue."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Detail versus reach",
+        "body": "Diagnostic transducers generally operate between 2 and 20 MHz. Higher frequency shows finer detail, but with less penetration: the waves lose more energy through attenuation over distance. Lower frequency reaches deeper, with less detail. That is why transducer choice depends on the target. A high-frequency linear transducer suits shallow structures and blood vessels. Lower-frequency curvilinear and phased-array transducers reach deeper structures in the abdomen or between the ribs. Here you learn the physical principle, not how to select an exam.",
+        "keyPoints": [
+          "Higher frequency: more detail, less depth.",
+          "Lower frequency: more depth, less detail.",
+          "This trade-off explains why different transducers exist."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: the active element of a transducer converts electric fields into sound and back. What is it made of?",
+          "options": [
+            {
+              "label": "Conductive ultrasound gel",
+              "correct": false,
+              "feedback": "Gel only eliminates air pockets between the skin and the transducer."
+            },
+            {
+              "label": "Layered lead shielding",
+              "correct": false,
+              "feedback": "Lead shields against ionizing radiation, which is not involved here."
+            },
+            {
+              "label": "Optical fiber bundle",
+              "correct": false,
+              "feedback": "Optical fibers carry light; they do not convert electricity into sound."
+            },
+            {
+              "label": "A ceramic crystal",
+              "correct": true,
+              "feedback": "The crystal's piezoelectric property handles the conversion in both directions."
+            }
+          ],
+          "help": "Recall the name of the crystal's special property.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Compare two transducers: one at 3 MHz and one at 12 MHz. Which one gives sharper detail but reaches less depth?",
+          "options": [
+            {
+              "label": "The 3 MHz transducer",
+              "correct": false,
+              "feedback": "Lower frequency penetrates deeper, but shows less detail."
+            },
+            {
+              "label": "Both give the same detail",
+              "correct": false,
+              "feedback": "Frequency changes resolution, so the two transducers differ."
+            },
+            {
+              "label": "The 12 MHz transducer",
+              "correct": true,
+              "feedback": "Higher frequency brings sharper detail and loses penetration."
+            },
+            {
+              "label": "Neither; depth does not depend on frequency",
+              "correct": false,
+              "feedback": "Higher frequencies attenuate faster, so depth directly depends on frequency."
+            }
+          ],
+          "help": "Which of the two frequencies attenuates faster in tissue?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each item into the frequency group it belongs to.",
+          "categories": [
+            "Higher frequency",
+            "Lower frequency"
+          ],
+          "items": [
+            {
+              "label": "Linear transducer",
+              "category": "Higher frequency"
+            },
+            {
+              "label": "Shallow structure under the skin",
+              "category": "Higher frequency"
+            },
+            {
+              "label": "Curvilinear transducer",
+              "category": "Lower frequency"
+            },
+            {
+              "label": "Phased-array transducer",
+              "category": "Lower frequency"
+            },
+            {
+              "label": "Deep target in the abdomen",
+              "category": "Lower frequency"
+            }
+          ],
+          "feedbackCorrect": "You matched detail and shallow targets to higher frequencies, and reach and deep targets to lower frequencies.",
+          "feedbackIncorrect": "Ask about each item: is the target shallow and in need of detail, or deep and in need of reach?",
+          "help": "Is the target close to the skin or deep inside the body?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In simulation, a deep structure disappeared from the screen after switching to a higher-frequency transducer. Duda thinks the unit broke.",
+          "prompt": "Which physical explanation do you offer first?",
+          "options": [
+            {
+              "label": "Higher frequency attenuates more and penetrates less",
+              "correct": true,
+              "feedback": "Higher-frequency waves weaken before reaching deep tissue, so the echo does not return."
+            },
+            {
+              "label": "The gel stopped working at high frequencies",
+              "correct": false,
+              "feedback": "Gel eliminates air pockets; its job does not depend on frequency."
+            },
+            {
+              "label": "The return time became a negative number",
+              "correct": false,
+              "feedback": "Return time cannot be negative; the echo simply became too weak."
+            },
+            {
+              "label": "The unit can only display shallow structures",
+              "correct": false,
+              "feedback": "Nothing stops the unit from showing deep structures with a lower frequency."
+            }
+          ],
+          "help": "What does higher frequency do to the sound wave over distance?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Judge each statement about frequency and depth.",
+          "statements": [
+            {
+              "text": "Lower frequency penetrates deeper, but shows less detail.",
+              "correct": true,
+              "feedback": "True: gaining depth comes with a loss in resolution."
+            },
+            {
+              "text": "Raising frequency always improves the image at any depth.",
+              "correct": false,
+              "feedback": "False: gaining detail costs penetration, so deep structures drop out."
+            },
+            {
+              "text": "Diagnostic transducers generally operate from 2 to 20 MHz.",
+              "correct": true,
+              "feedback": "True: that is the typical frequency range of diagnostic transducers."
+            }
+          ],
+          "feedbackCorrect": "You kept the trade-off between detail and reach clear.",
+          "feedbackIncorrect": "Revisit the concept: higher frequency gains detail and loses depth; lower frequency does the reverse.",
+          "help": "Every gain on one side comes with a trade-off on the other.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Detail versus reach",
+        "body": "You can predict that higher frequency improves detail while losing depth, and match linear, curvilinear, and phased-array transducers to shallow or deep targets without selecting exams.",
+        "line": {
+          "speaker": "lia",
+          "text": "When deep structures fade out, think first about frequency and attenuation."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What effect does increasing the transducer frequency have?",
+          "options": [
+            {
+              "label": "Less detail and more penetration",
+              "correct": false,
+              "feedback": "That is the effect of lowering frequency."
+            },
+            {
+              "label": "More detail and more penetration",
+              "correct": false,
+              "feedback": "Gaining one comes at the cost of the other."
+            },
+            {
+              "label": "More detail and less penetration",
+              "correct": true,
+              "feedback": "Higher frequency attenuates more, but produces a sharper image."
+            },
+            {
+              "label": "No change in image detail at all",
+              "correct": false,
+              "feedback": "Frequency directly affects image resolution."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "prompt": "Which description fits a low-frequency transducer?",
+          "options": [
+            {
+              "label": "Reaches deeper, with less detail",
+              "correct": true,
+              "feedback": "Lower frequency penetrates deeper, at the cost of lower resolution."
+            },
+            {
+              "label": "Shows shallow tissue in fine detail",
+              "correct": false,
+              "feedback": "That describes a high-frequency transducer."
+            },
+            {
+              "label": "Cannot penetrate beyond the skin",
+              "correct": false,
+              "feedback": "A low-frequency transducer penetrates deeper, not less."
+            },
+            {
+              "label": "Only works with tinted ultrasound gel",
+              "correct": false,
+              "feedback": "Gel color has nothing to do with transducer frequency."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: higher frequency gives more ____, but less depth.",
+          "item": {
+            "prompt": "Which pair correctly links frequency and reach?",
+            "options": [
+              {
+                "label": "High frequency and deep target",
+                "correct": false,
+                "feedback": "Higher frequency loses penetration depth."
+              },
+              {
+                "label": "Low frequency and deep target",
+                "correct": true,
+                "feedback": "Lower frequency reaches deeper structures."
+              },
+              {
+                "label": "High frequency and zero return time",
+                "correct": false,
+                "feedback": "Every returning echo has a measurable return time."
+              },
+              {
+                "label": "Low frequency and finest detail",
+                "correct": false,
+                "feedback": "Lower frequency produces less detail."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A shallow structure requires fine detail. Which frequency range fits best?",
+            "options": [
+              {
+                "label": "Lower frequency",
+                "correct": false,
+                "feedback": "Lower frequency would give less detail than needed."
+              },
+              {
+                "label": "Any frequency, with no difference",
+                "correct": false,
+                "feedback": "Image detail depends directly on frequency."
+              },
+              {
+                "label": "Zero frequency",
+                "correct": false,
+                "feedback": "Without frequency, there is no sound wave."
+              },
+              {
+                "label": "Higher frequency",
+                "correct": true,
+                "feedback": "Shallow and detailed: higher frequency fits, and the loss of depth matters little."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-04",
+      "code": "S-US.04",
+      "title": "Modes and Display",
+      "objective": "Today you will learn to distinguish B-mode, M-mode, and Doppler by what each one displays.",
+      "competency": "Distinguir modo B, modo M e Doppler pelo que mostram.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated ultrasound room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The unit has buttons for B-mode, M-mode, and Doppler. Are they all the same image?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Same transducer, different ways of displaying the echoes."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What does each mode put on screen? Think about brightness, time, and blood flow."
+          }
+        ]
+      },
+      "concept": {
+        "title": "One echo, different ways to display it",
+        "body": "B-mode, short for brightness mode, produces the grayscale structural image: the stronger the echo, the brighter the dot. M-mode, short for motion mode, tracks the echoes along a single B-mode line over time, showing how structures along that line move. Doppler measures and displays flow, such as blood flow, with speed and direction; color Doppler adds a color map. Elastography, another feature, displays relative tissue stiffness. Here you simply distinguish what each mode shows.",
+        "keyPoints": [
+          "B-mode: structural image in grayscale.",
+          "M-mode: a single B-mode line tracked over time.",
+          "Doppler: flow, showing speed and direction."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: what increases when you raise the frequency?",
+          "options": [
+            {
+              "label": "Depth, with a loss of detail",
+              "correct": false,
+              "feedback": "It is the reverse: higher frequency penetrates less."
+            },
+            {
+              "label": "Both detail and depth together",
+              "correct": false,
+              "feedback": "There is a trade-off between detail and depth."
+            },
+            {
+              "label": "Detail, with a loss of depth",
+              "correct": true,
+              "feedback": "Higher frequency improves resolution while penetrating less."
+            },
+            {
+              "label": "Nothing; the image stays identical",
+              "correct": false,
+              "feedback": "Frequency changes both resolution and reach."
+            }
+          ],
+          "help": "Think about the trade-off between detail and reach.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each ultrasound feature to what it displays.",
+          "pairs": [
+            {
+              "left": "B-mode",
+              "right": "Grayscale image based on echo strength"
+            },
+            {
+              "left": "M-mode",
+              "right": "A single echo line tracked over time"
+            },
+            {
+              "left": "Color Doppler",
+              "right": "Color map of flow showing speed and direction"
+            },
+            {
+              "left": "Elastography",
+              "right": "Relative stiffness of tissue"
+            }
+          ],
+          "feedbackCorrect": "Each feature pulls different information from the same sound waves.",
+          "feedbackIncorrect": "Revisit the concept: check which one shows brightness, motion along a line, flow, or stiffness.",
+          "help": "For each name, ask: does it show structure, motion on one line, flow, or stiffness?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about ultrasound modes.",
+          "statements": [
+            {
+              "text": "In B-mode, each dot's brightness reflects echo strength.",
+              "correct": true,
+              "feedback": "True: B-mode converts echo amplitude into shades of gray."
+            },
+            {
+              "text": "M-mode displays the complete structural image with no link to time.",
+              "correct": false,
+              "feedback": "False: M-mode tracks a single B-mode line over time."
+            },
+            {
+              "text": "Doppler measures flow, like blood, with speed and direction.",
+              "correct": true,
+              "feedback": "True: Doppler is the ultrasound feature built to evaluate flow."
+            },
+            {
+              "text": "Elastography measures how fast blood is flowing.",
+              "correct": false,
+              "feedback": "False: elastography displays relative tissue stiffness, not blood flow."
+            }
+          ],
+          "feedbackCorrect": "You separated structure, motion, flow, and stiffness.",
+          "feedbackIncorrect": "Revisit the concept: each feature displays a different type of information.",
+          "help": "What does each mode put on the screen?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Which mode shows how structures move along a single line over time?",
+          "options": [
+            {
+              "label": "B-mode",
+              "correct": false,
+              "feedback": "B-mode produces the structural image without a time axis."
+            },
+            {
+              "label": "Elastography",
+              "correct": false,
+              "feedback": "Elastography displays tissue stiffness, not motion."
+            },
+            {
+              "label": "3D imaging",
+              "correct": false,
+              "feedback": "3D imaging displays volume, not a single line tracked over time."
+            },
+            {
+              "label": "M-mode",
+              "correct": true,
+              "feedback": "M-mode records a single B-mode line over time."
+            }
+          ],
+          "help": "The M in M-mode stands for motion.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Complete the sentence about a simulated scan of an arm artery.",
+          "text": "In an arm artery, color Doppler shows the direction and {{1}} of blood flow.",
+          "answers": [
+            "speed"
+          ],
+          "distractors": [
+            "thickness",
+            "temperature",
+            "density"
+          ],
+          "feedbackCorrect": "Right: in an arm artery, as in any blood vessel, Doppler shows which way and how fast blood is flowing.",
+          "feedbackIncorrect": "Think about what you measure in a moving flow, not static tissue traits like thickness or density.",
+          "help": "Besides direction, what else describes a moving flow?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What each mode shows",
+        "body": "You can distinguish B-mode, M-mode, and Doppler by what each one displays, and recall that elastography displays relative tissue stiffness.",
+        "line": {
+          "speaker": "caio",
+          "text": "Same sound waves, different information: the mode is the question you ask the echo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What information does B-mode display?",
+          "options": [
+            {
+              "label": "Flow speed shown in color",
+              "correct": false,
+              "feedback": "That is color Doppler, not B-mode."
+            },
+            {
+              "label": "A structural grayscale image",
+              "correct": true,
+              "feedback": "Dot brightness follows the strength of each returning echo."
+            },
+            {
+              "label": "One line tracked over time",
+              "correct": false,
+              "feedback": "That is M-mode, which tracks a single line over time."
+            },
+            {
+              "label": "Relative stiffness of tissue",
+              "correct": false,
+              "feedback": "That is elastography, which shows relative tissue stiffness."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "prompt": "Which feature displays the speed and direction of blood flow?",
+          "options": [
+            {
+              "label": "B-mode",
+              "correct": false,
+              "feedback": "B-mode produces the structural grayscale image."
+            },
+            {
+              "label": "M-mode",
+              "correct": false,
+              "feedback": "M-mode tracks a single line over time."
+            },
+            {
+              "label": "Elastography",
+              "correct": false,
+              "feedback": "Elastography displays relative tissue stiffness, not flow."
+            },
+            {
+              "label": "Doppler",
+              "correct": true,
+              "feedback": "Doppler measures and visualizes blood flow."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: M-mode tracks a single ____ from B-mode over time.",
+          "item": {
+            "prompt": "Which feature displays a color map of blood flow?",
+            "options": [
+              {
+                "label": "M-mode",
+                "correct": false,
+                "feedback": "M-mode records one line over time and does not color-code flow."
+              },
+              {
+                "label": "B-mode",
+                "correct": false,
+                "feedback": "B-mode displays a grayscale image, not a color flow map."
+              },
+              {
+                "label": "Color Doppler",
+                "correct": true,
+                "feedback": "The colors encode flow speed and direction."
+              },
+              {
+                "label": "High frequency",
+                "correct": false,
+                "feedback": "Frequency is a wave property, not a display mode."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A display tracks the echoes along a single line over time. Which mode is this?",
+            "options": [
+              {
+                "label": "M-mode",
+                "correct": true,
+                "feedback": "Tracking one B-mode line over time is M-mode."
+              },
+              {
+                "label": "B-mode",
+                "correct": false,
+                "feedback": "B-mode produces the full grayscale structural image."
+              },
+              {
+                "label": "Color Doppler",
+                "correct": false,
+                "feedback": "Color Doppler displays a color map of flow."
+              },
+              {
+                "label": "Elastography",
+                "correct": false,
+                "feedback": "Elastography displays relative tissue stiffness, not a line over time."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-05",
+      "code": "S-US.05",
+      "title": "Artifacts and Safety",
+      "objective": "Today you will learn to recognize shadowing and enhancement as physical phenomena and apply the ALARA principle.",
+      "competency": "Reconhecer sombra e reforço como fenômenos físicos e aplicar o princípio de exposição mínima.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated ultrasound room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Behind that bright spot, the image turned dark. Did something go wrong?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Not necessarily. What sound phenomenon could cause that?"
+          },
+          {
+            "speaker": "caio",
+            "text": "And one more thing: ultrasound uses no ionizing radiation, but it is still not unlimited."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Shadowing, enhancement, and ALARA",
+        "body": "Acoustic shadowing appears behind strong reflectors, such as air, stones, or bone, because sound is reflected or absorbed and almost none passes through. Posterior acoustic enhancement appears behind a fluid-filled, echo-free structure: sound loses little energy there, so the region behind it looks brighter. Both are physical sound phenomena, not diagnoses. On safety: ultrasound uses no ionizing radiation, but its energy can slightly warm tissues and cause cavitation. The ALARA principle applies (As Low As Reasonably Achievable): use only the exposure needed for a diagnostic image.",
+        "keyPoints": [
+          "Shadowing: behind a strong reflector; enhancement: behind echo-free fluid.",
+          "Both result from how sound is reflected or attenuated.",
+          "ALARA principle: use only the exposure needed for the image."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From Lesson 2: why is ultrasound gel placed between the skin and the transducer?",
+          "options": [
+            {
+              "label": "To cool down the piezoelectric crystal",
+              "correct": false,
+              "feedback": "Ultrasound gel does not regulate the crystal's temperature."
+            },
+            {
+              "label": "To filter radiation from the exam room",
+              "correct": false,
+              "feedback": "No ionizing radiation is involved in ultrasound."
+            },
+            {
+              "label": "To eliminate air pockets along the path",
+              "correct": true,
+              "feedback": "Air blocks ultrasound waves; without it, the wave enters the body."
+            },
+            {
+              "label": "To increase the sound pulse frequency",
+              "correct": false,
+              "feedback": "Gel does not change the frequency of the sound pulse."
+            }
+          ],
+          "help": "Recall what air does to ultrasound waves.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all true statements about acoustic shadowing and enhancement.",
+          "options": [
+            {
+              "label": "Shadowing happens when an echo returns stronger than expected",
+              "correct": false,
+              "feedback": "In shadowing, a much weaker signal returns from behind the reflector."
+            },
+            {
+              "label": "Shadowing appears behind strong reflectors, like air or bone",
+              "correct": true,
+              "feedback": "True: sound is reflected or absorbed, so almost none passes through."
+            },
+            {
+              "label": "Enhancement appears behind solid, dense structures",
+              "correct": false,
+              "feedback": "Enhancement appears behind a fluid-filled structure, not a dense solid one."
+            },
+            {
+              "label": "Enhancement appears behind a fluid-filled structure",
+              "correct": true,
+              "feedback": "True: fluid causes little attenuation, making the region behind look brighter."
+            },
+            {
+              "label": "Both phenomena come from how sound reflects or attenuates",
+              "correct": true,
+              "feedback": "True: both are physical effects of sound traveling through tissue."
+            }
+          ],
+          "feedbackCorrect": "You selected the three statements that describe the physics of both phenomena.",
+          "feedbackIncorrect": "Reread the concept: shadowing behind a strong reflector, enhancement behind fluid, both physical effects of sound.",
+          "help": "Ask: behind what does little sound pass, and behind what does it pass with minimal loss?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement about ultrasound safety.",
+          "statements": [
+            {
+              "text": "The ALARA principle keeps exposure to what is needed for the image.",
+              "correct": true,
+              "feedback": "True: both the FDA and the AIUM call for the lowest exposure that still yields diagnostic information."
+            },
+            {
+              "text": "With no ionizing radiation, ultrasound needs no care with time or power.",
+              "correct": false,
+              "feedback": "False: ultrasound energy can slightly warm tissues, so exposure time should stay limited to what is needed."
+            },
+            {
+              "text": "Ultrasound energy can slightly warm body tissues.",
+              "correct": true,
+              "feedback": "True: slight tissue heating and cavitation are possible bioeffects."
+            },
+            {
+              "text": "Recording keepsake ultrasound videos without medical need is recommended.",
+              "correct": false,
+              "feedback": "False: nonmedical use, such as keepsake imaging, is discouraged."
+            }
+          ],
+          "feedbackCorrect": "You separated having no ionizing radiation from needing no safety care.",
+          "feedbackIncorrect": "Revisit: no ionizing radiation does not mean zero bioeffects; keep exposure limited to what is needed.",
+          "help": "What does the absence of ionizing radiation guarantee, and what does it not guarantee?",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara",
+            "radiologyinfo-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "context": "During simulation training, a classmate suggests holding the transducer still on one spot for several minutes to record a keepsake video. The exam order does not include that.",
+          "prompt": "How do you respond in this situation?",
+          "options": [
+            {
+              "label": "Agree, since ultrasound does not use ionizing radiation",
+              "correct": false,
+              "feedback": "Even without ionizing radiation, slight tissue heating and cavitation remain possible."
+            },
+            {
+              "label": "Remind them of ALARA and ask the team for guidance",
+              "correct": true,
+              "feedback": "Extra unnecessary scan time goes against ALARA; the clinical team makes that call."
+            },
+            {
+              "label": "Agree if output power is raised to make the video sharp",
+              "correct": false,
+              "feedback": "Raising output power directly goes against the ALARA principle."
+            },
+            {
+              "label": "Stay quiet and say nothing to avoid awkwardness",
+              "correct": false,
+              "feedback": "Staying silent does not fix the issue; describe your concern and ask the team for support."
+            }
+          ],
+          "help": "What is covered by the exam order, and what falls outside it?",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In simulation, the region behind a fluid-filled bladder looks brighter than the area next to it. Which physical phenomenon explains this?",
+          "options": [
+            {
+              "label": "Acoustic shadowing, because fluid reflects everything",
+              "correct": false,
+              "feedback": "Shadowing comes from a strong reflector, whereas fluid lets sound pass through."
+            },
+            {
+              "label": "A gel defect that brightens deep tissue",
+              "correct": false,
+              "feedback": "Ultrasound gel does not brighten deep regions."
+            },
+            {
+              "label": "Lower frequency brightening the deep image",
+              "correct": false,
+              "feedback": "Frequency alone does not explain a bright band directly behind fluid."
+            },
+            {
+              "label": "Posterior enhancement, because fluid attenuates little",
+              "correct": true,
+              "feedback": "Low attenuation in fluid leaves the region behind it looking brighter."
+            }
+          ],
+          "help": "Does echo-free fluid attenuate sound heavily or very little?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Phenomena and exposure",
+        "body": "You recognize shadowing and enhancement as physical effects of sound and apply the ALARA principle: use only the exposure needed for a diagnostic image, and bring any doubt to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "You describe a physical phenomenon. What to do with it is up to the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What does the ALARA principle call for in ultrasound?",
+          "options": [
+            {
+              "label": "Keep exposure to what is needed for the image",
+              "correct": true,
+              "feedback": "Less than that loses diagnostic quality; more than that adds exposure without benefit."
+            },
+            {
+              "label": "Cut scan time down to zero",
+              "correct": false,
+              "feedback": "With zero scan time there is no image. ALARA means the lowest amount needed."
+            },
+            {
+              "label": "Raise output power to finish the exam faster",
+              "correct": false,
+              "feedback": "Raising output power moves away from the minimum needed."
+            },
+            {
+              "label": "Skip precautions since there is no radiation",
+              "correct": false,
+              "feedback": "Slight tissue heating and cavitation are still possible effects."
+            }
+          ],
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ]
+        },
+        {
+          "prompt": "What appears behind a strong reflector such as bone?",
+          "options": [
+            {
+              "label": "Posterior acoustic enhancement",
+              "correct": false,
+              "feedback": "Enhancement appears behind fluid-filled structures, not bone."
+            },
+            {
+              "label": "An increase in sound frequency",
+              "correct": false,
+              "feedback": "Frequency is set by the transducer, not by bone."
+            },
+            {
+              "label": "Acoustic shadowing",
+              "correct": true,
+              "feedback": "Almost no sound passes through, leaving the region behind dark."
+            },
+            {
+              "label": "Greater brightness in B-mode",
+              "correct": false,
+              "feedback": "Behind a strong reflector, the returning signal is very weak."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: behind a strong reflector, almost no sound passes through and ____ appears.",
+          "item": {
+            "prompt": "Which statement about ultrasound safety is true?",
+            "options": [
+              {
+                "label": "It emits ionizing radiation",
+                "correct": false,
+                "feedback": "Ultrasound does not use ionizing radiation."
+              },
+              {
+                "label": "It can slightly warm tissues",
+                "correct": true,
+                "feedback": "That is why exposure is limited to what is needed."
+              },
+              {
+                "label": "Exposure time does not matter",
+                "correct": false,
+                "feedback": "Exposure time should be kept to what is needed for the image."
+              },
+              {
+                "label": "Keepsake videos are always recommended",
+                "correct": false,
+                "feedback": "Nonmedical keepsake ultrasound is discouraged."
+              }
+            ],
+            "sourceIds": [
+              "fda-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Behind a fluid-filled cyst, the image looks brighter. What is this phenomenon called?",
+            "options": [
+              {
+                "label": "Acoustic shadowing",
+                "correct": false,
+                "feedback": "Acoustic shadowing darkens the region behind a structure."
+              },
+              {
+                "label": "The Doppler effect",
+                "correct": false,
+                "feedback": "Doppler shows flow; this phenomenon is caused by low attenuation."
+              },
+              {
+                "label": "M-mode time display",
+                "correct": false,
+                "feedback": "M-mode is a display of one line over time."
+              },
+              {
+                "label": "Posterior enhancement",
+                "correct": true,
+                "feedback": "Low attenuation through fluid makes the region behind it look brighter."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-06",
+      "code": "S-US.06",
+      "title": "Where the Technologist Fits In",
+      "objective": "Today you will learn to separate universal support tasks from what you confirm with supervision and what is never a student's role.",
+      "competency": "Separar o apoio que o estudante pode dar do alcance que a supervisão informa e da interpretação, que não é dele.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated ultrasound room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If the unit is this straightforward to understand, can I already run the exam?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Understanding the physics does not credential anyone. Who preps, who scans, and who signs the report varies from facility to facility."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What applies in every exam room, and what should you ask before acting?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Your role on the team",
+        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
+        "keyPoints": [
+          "Scope of each role (prep, scanning, reporting) varies by facility; ask and follow local policy.",
+          "Everywhere, students support: room setup, transducer cleaning, greeting, and documentation.",
+          "Interpreting, giving results, and deciding care are never a student's role."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: which principle limits ultrasound exposure to what is needed for the image?",
+          "options": [
+            {
+              "label": "The maximum frequency principle",
+              "correct": false,
+              "feedback": "Maximum frequency loses depth and is not a safety principle."
+            },
+            {
+              "label": "The ALARA principle",
+              "correct": true,
+              "feedback": "ALARA calls for using only the exposure needed for a diagnostic image."
+            },
+            {
+              "label": "The mandatory gel principle",
+              "correct": false,
+              "feedback": "Gel is a coupling medium, not an exposure safety principle."
+            },
+            {
+              "label": "The 3D imaging principle",
+              "correct": false,
+              "feedback": "There is no such principle; 3D is simply a display option."
+            }
+          ],
+          "help": "Think about using the lowest exposure reasonably achievable.",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Judge each statement against what the source supports.",
+          "statements": [
+            {
+              "text": "Who preps, scans, and signs the report varies by facility and local rules.",
+              "correct": true,
+              "feedback": "True: that is why a student asks and follows the policy of the facility."
+            },
+            {
+              "text": "At any site, students can assist with room prep and transducer cleaning.",
+              "correct": true,
+              "feedback": "True: room prep, cleaning, patient greeting, and documentation apply everywhere."
+            },
+            {
+              "text": "Understanding ultrasound physics alone defines who performs exams at a site.",
+              "correct": false,
+              "feedback": "False: who performs exams depends on facility policy, not coursework; check with supervision."
+            },
+            {
+              "text": "When noticing something on screen, a student may log their own interpretation.",
+              "correct": false,
+              "feedback": "False: interpretation belongs in the report; describe what you saw and ask the team for support."
+            }
+          ],
+          "feedbackCorrect": "You separated what varies by facility from what applies in every room.",
+          "feedbackIncorrect": "Revisit: scope varies by facility, and interpreting images is never a student's role.",
+          "help": "Does the statement apply everywhere, or does it depend on the facility?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each item into the group supported by the source or course scope.",
+          "categories": [
+            "Prep support",
+            "Never a student's role",
+            "Ask the facility"
+          ],
+          "items": [
+            {
+              "label": "Remind the patient to remove jewelry",
+              "category": "Prep support"
+            },
+            {
+              "label": "Set up the room and gel before the patient arrives",
+              "category": "Prep support"
+            },
+            {
+              "label": "Interpret the ultrasound image on your own",
+              "category": "Never a student's role"
+            },
+            {
+              "label": "Define who performs scans at each clinic",
+              "category": "Ask the facility"
+            },
+            {
+              "label": "Decide whether a student may scan independently",
+              "category": "Ask the facility"
+            }
+          ],
+          "feedbackCorrect": "You separated prep support, interpretation outside your role, and what to confirm with the facility.",
+          "feedbackIncorrect": "Ask about each item: is it prep support, never a student's role, or something to ask the facility?",
+          "help": "Is each item prep support, interpretation, or something to confirm with supervision?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiologyinfo-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "context": "During a simulated clinical rotation, Ms. Marta looks at the screen and asks: \"What did you see? Is everything okay with me?\"",
+          "prompt": "How do you respond in this situation?",
+          "options": [
+            {
+              "label": "Tell her everything looks normal to reassure her",
+              "correct": false,
+              "feedback": "Any informal opinion acts like a report, which is outside your role."
+            },
+            {
+              "label": "Explain that results come from the team and call them",
+              "correct": true,
+              "feedback": "Interpreting and giving results are not a student's role; the team guides the patient."
+            },
+            {
+              "label": "Describe what looks like a finding on the screen",
+              "correct": false,
+              "feedback": "Describing the image as a clinical opinion is interpretation, which is not a student's role."
+            },
+            {
+              "label": "Turn the monitor away and give her no answer",
+              "correct": false,
+              "feedback": "Cold silence does not support the patient; explain kindly and bring in the team."
+            }
+          ],
+          "help": "Who interprets the exam and shares the results?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "At a new clinical site, it is unclear whether a student may perform a scan alone. What should the student do?",
+          "options": [
+            {
+              "label": "Scan alone, since they understood the physics",
+              "correct": false,
+              "feedback": "Understanding the physics does not credential anyone."
+            },
+            {
+              "label": "Ask a classmate who also does not know",
+              "correct": false,
+              "feedback": "A classmate without that information cannot speak for the facility."
+            },
+            {
+              "label": "Ask the team before performing any scan",
+              "correct": true,
+              "feedback": "When in doubt, ask supervision what falls within your role."
+            },
+            {
+              "label": "Wait silently until someone calls on them",
+              "correct": false,
+              "feedback": "Staying silent leaves the doubt unresolved; speak up and ask for support."
+            }
+          ],
+          "help": "Who should you ask about what belongs to your role?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What belongs to the team",
+        "body": "You can separate the support that applies in any room from what you confirm with supervision and what is never a student's role: interpreting and sharing results. This course does not credential anyone; when in doubt, describe and ask the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing where your role ends is part of learning well."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "At a new facility, which task counts as student support anywhere, following local protocol?",
+          "options": [
+            {
+              "label": "Interpreting the image for the patient",
+              "correct": false,
+              "feedback": "Interpreting and sharing results are never a student's role."
+            },
+            {
+              "label": "Deciding clinical management for the case",
+              "correct": false,
+              "feedback": "Clinical management is never a student's role at any facility."
+            },
+            {
+              "label": "Performing the ultrasound scan alone",
+              "correct": false,
+              "feedback": "Who performs scans depends on the facility; always ask first."
+            },
+            {
+              "label": "Cleaning the transducer and prepping the room",
+              "correct": true,
+              "feedback": "Prep and cleaning, following site protocol, are support tasks everywhere."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "A student arrives at a site where a different role performs scans than at their previous site. What should they do first?",
+          "options": [
+            {
+              "label": "Repeat what they did at the previous site",
+              "correct": false,
+              "feedback": "Each facility divides roles differently; what applied before may not apply here."
+            },
+            {
+              "label": "Ask supervision what their role covers here",
+              "correct": true,
+              "feedback": "Supervision clarifies what falls within the student's scope at that site."
+            },
+            {
+              "label": "Copy whatever a fellow student is doing",
+              "correct": false,
+              "feedback": "A fellow student does not define policy for the facility."
+            },
+            {
+              "label": "Decide based on whichever task looks easiest",
+              "correct": false,
+              "feedback": "How easy a task looks does not define a student's scope."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence: when unsure who performs the scan, you ____ supervision.",
+          "item": {
+            "prompt": "When unsure what falls within your role during an exam, what is the right step?",
+            "options": [
+              {
+                "label": "Act however you think is best",
+                "correct": false,
+                "feedback": "Acting on your own crosses your scope boundary."
+              },
+              {
+                "label": "Wait for someone else to notice",
+                "correct": false,
+                "feedback": "Uncertainties need to be spoken aloud, not left hidden."
+              },
+              {
+                "label": "Describe it and ask for support",
+                "correct": true,
+                "feedback": "Any doubt goes straight to the team."
+              },
+              {
+                "label": "Edit the exam record on your own",
+                "correct": false,
+                "feedback": "No one edits a record without the team's involvement."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Which item is prep support rather than interpretation?",
+            "options": [
+              {
+                "label": "Remind the patient to remove jewelry",
+                "correct": true,
+                "feedback": "That is prep support carried out before the scan begins."
+              },
+              {
+                "label": "Interpret the image and sign the report",
+                "correct": false,
+                "feedback": "Interpreting and signing reports are not student support."
+              },
+              {
+                "label": "Decide whether a student runs the exam",
+                "correct": false,
+                "feedback": "That decision belongs to the facility, not the student."
+              },
+              {
+                "label": "Interpret the image for the patient",
+                "correct": false,
+                "feedback": "Interpretation is never a student's role."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-us"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

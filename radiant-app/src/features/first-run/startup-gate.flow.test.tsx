@@ -23,6 +23,13 @@ import { StorageMigrationService } from '../storage-migration/StorageMigrationSe
 // primeiro microtask.
 const FIRST_RENDER_TIMEOUT_MS = 4000;
 
+// Esta suíte usa as mensagens de abertura em pt-BR, qualquer que seja
+// o locale do processo que hospeda o Jest.
+jest.mock('expo-localization', () => ({
+  useLocales: () => [{ languageTag: 'pt-BR' }],
+  getLocales: () => [{ languageTag: 'pt-BR' }],
+}));
+
 jest.mock('@expo-google-fonts/sora', () => ({
   useFonts: () => [true],
   Sora_400Regular: 'Sora_400Regular',

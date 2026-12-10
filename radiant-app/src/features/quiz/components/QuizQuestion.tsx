@@ -8,6 +8,7 @@ import { useCardEnter } from '../../../ui/motion';
 import { feedbackColors, galaxyColors } from '../../../ui/theme';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { radius, space, typography } from '../../../ui/styles';
+import { useCopy } from '../../../localization/localization';
 
 const galaxy = semanticColors.galaxy;
 
@@ -26,6 +27,7 @@ export function QuizQuestion({
   isAnswered,
   onSelectAnswer,
 }: QuizQuestionProps) {
+  const t = useCopy();
   const cardEnter = useCardEnter();
 
   useEffect(() => {
@@ -56,7 +58,7 @@ export function QuizQuestion({
                 disabled={isAnswered}
                 accessibilityRole="button"
                 accessibilityLabel={option.label}
-                accessibilityHint={isAnswered ? 'Resposta bloqueada após o envio.' : 'Seleciona esta resposta.'}
+                accessibilityHint={isAnswered ? t('quizOptionLockedHint') : t('quizOptionSelectHint')}
                 accessibilityState={{ selected: isSelectedOption, disabled: isAnswered }}
                 style={({ pressed }) => [
                   styles.optionButton,

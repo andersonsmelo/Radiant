@@ -9,6 +9,8 @@ import { galaxyColors } from '../theme';
 import { useScreenFocused } from '../useScreenFocused';
 import { diagramSvgAt, groupLayers, layerFrameSvg } from './diagramMotion';
 import { DIAGRAMS } from './diagramRegistry';
+import { diagramAlt } from '../../localization/diagramCopy';
+import { useCopy, useLocale } from '../../localization/localization';
 
 type DiagramViewProps = {
     id: string;
@@ -23,12 +25,14 @@ const hidden = { accessible: false, accessibilityElementsHidden: true, important
 /** O diagrama em código sobre o painel escuro, no mesmo quadro das imagens do tocador. */
 export function DiagramView({ id, progress, decorative = false }: DiagramViewProps) {
     const spec = DIAGRAMS[id];
+    const locale = useLocale();
+    const t = useCopy();
     const preference = useReducedMotionPreferenceState();
     const loop = useLoopProgress(spec?.periodMs, progress === undefined);
     const focused = useScreenFocused();
     // Fora de foco o laço pausa, e o quadro parado é o pôster, não onde ele parou.
     const animated = !!spec?.periodMs && progress === undefined && preference.resolved && !preference.reducedMotionEnabled && focused;
-    const a11y = decorative ? hidden : { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel: spec?.alt ?? 'Figura indisponível' };
+    const a11y = decorative ? hidden : { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel: spec ? diagramAlt(spec, locale) : t('diagramUnavailable') };
 
     if (!spec) return <View testID="diagram-missing" style={[styles.frame, { aspectRatio: 4 / 3 }]} {...a11y} />;
 

@@ -3,9 +3,10 @@
  */
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { copyFor } from '../../../localization/catalog';
 import { PushConfig } from '../../../config/push';
 import { AppConfig } from '../../../config';
-import { schedulePersonalizedReminder } from '../personalized/scheduleReminder';
+import { prepareStudyChannel, readNotificationLocale, schedulePersonalizedReminder } from '../personalized/scheduleReminder';
 import { TelemetryService } from '../../telemetry/TelemetryService';
 import { SpacedRepetitionService } from '../../spaced-repetition/services/SpacedRepetitionService';
 import { DailyGoalService } from '../../daily-goal/services/DailyGoalService';
@@ -139,6 +140,7 @@ class PushServiceImpl {
 
         try {
             const Notifications = await getNotifications();
+            await prepareStudyChannel(Notifications);
             const { status: existingStatus } = await Notifications.getPermissionsAsync();
             status = existingStatus;
 
@@ -193,7 +195,10 @@ class PushServiceImpl {
         // F6 (ADR 2026-11-15): com a flag, o conteúdo e o horário vêm do contexto do
         // aluno, e aceite ou permissão ausentes cancelam o pendente. Desligada, nada muda.
         if (AppConfig.ENABLE_PERSONALIZED_NOTIFICATIONS) {
-            const outcome = await schedulePersonalizedReminder(await getNotifications(), { optedIn: (await this.getOptInUnlocked()) === true });
+            const notifications = await getNotifications();
+            const optedIn = (await this.getOptInUnlocked()) === true;
+            const channelId = optedIn ? await prepareStudyChannel(notifications) : undefined;
+            const outcome = await schedulePersonalizedReminder(notifications, { optedIn, channelId });
             await this.logDecision(context.reason, `personalized_${outcome}`);
             return;
         }
@@ -284,21 +289,16 @@ class PushServiceImpl {
         // Copy Rotation Logic (Day of month modulo 3)
         const variantIndex = new Date().getDate() % 3;
 
-        const REVIEW_VARIANTS = [
-            { title: "Revisões pendentes", body: "Você tem algumas revisões pendentes. Quando fizer sentido, elas estão te esperando." }, // Variant A (Neutral)
-            { title: "Um lembrete tranquilo", body: "Algumas revisões ficaram para hoje. Sem pressa." }, // Variant B (Human)
-            { title: "Suas revisões", body: "Há revisões pendentes para hoje. Se quiser, é só abrir." } // Variant C (Objective)
-        ];
-
-        const GOAL_VARIANTS = [
-            { title: "Meta do dia", body: "Se quiser, hoje ainda dá tempo de fechar sua meta." }, // Variant A (Standard)
-            { title: "Só um lembrete", body: "Caso queira estudar hoje, sua meta ainda está aberta." }, // Variant B (Lighter)
-            { title: "Quando fizer sentido", body: "Sua meta do dia segue disponível. Sem obrigação." } // Variant C (Human)
-        ];
-
-        const copy = type === 'review'
-            ? REVIEW_VARIANTS[variantIndex]
-            : GOAL_VARIANTS[variantIndex];
+        const t = copyFor(readNotificationLocale());
+        const copy = (type === 'review' ? [
+            { title: t('pushLegacyReviewTitle'), body: t('pushLegacyReviewBody') },
+            { title: t('pushLegacyReviewTitleTwo'), body: t('pushLegacyReviewBodyTwo') },
+            { title: t('pushLegacyReviewTitleThree'), body: t('pushLegacyReviewBodyThree') },
+        ] : [
+            { title: t('pushTopicGoal'), body: t('pushLegacyGoalBody') },
+            { title: t('pushLegacyGoalTitleTwo'), body: t('pushLegacyGoalBodyTwo') },
+            { title: t('pushLegacyGoalTitleThree'), body: t('pushLegacyGoalBodyThree') },
+        ])[variantIndex];
 
         if (PushConfig.PUSH_SHADOW_MODE) {
             console.log(`[PushService] Shadow Mode: Would schedule ${type} at ${targetTime.toLocaleTimeString()}`);
@@ -309,7 +309,12 @@ class PushServiceImpl {
             // Formato de 0.32: um `Date` cru é recusado em tempo de execução
             // ("needs to contain a `type` or `channelId` entry"). Este ramo
             // nunca tinha rodado até sair do modo sombra, em 2026-10-16.
-            const trigger = { type: Notifications.SchedulableTriggerInputTypes.DATE, date: targetTime } as const;
+            const channelId = await prepareStudyChannel(Notifications);
+            const trigger = {
+                type: Notifications.SchedulableTriggerInputTypes.DATE,
+                date: targetTime,
+                ...(channelId ? { channelId } : {}),
+            } as const;
             // Real Schedule
             await Notifications.cancelAllScheduledNotificationsAsync(); // Enforce 1 pending max
             await Notifications.scheduleNotificationAsync({

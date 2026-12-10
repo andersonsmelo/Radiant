@@ -1,0 +1,32 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: relança em pt-BR sem limpar e confere a aula concluída em en-US'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'pt-BR'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- extendedWaitUntil:
+    visible: 'O trabalho do tecnólogo\. Concluído\.'
+    timeout: 30000
+- takeScreenshot: progresso-pt-br

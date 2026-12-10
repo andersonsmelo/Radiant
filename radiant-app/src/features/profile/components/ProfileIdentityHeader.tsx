@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { decorationText } from '../../decorations/catalog';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { IconSymbol } from '../../../../components/ui/icon-symbol';
@@ -17,17 +19,19 @@ type ProfileIdentityHeaderProps = {
 
 /** O avatar identifica o aluno, sem misturá-lo com o Pixel ou inventar perfil social. */
 export function ProfileIdentityHeader({ email, onOpenSettings, decorations }: ProfileIdentityHeaderProps) {
+  const t = useCopy();
+  const locale = useLocale();
   const { fontScale } = useWindowDimensions();
   const largeText = isLargeTextScale(fontScale);
-  const displayName = email ? email.split('@')[0] : 'Estudante';
+  const displayName = email ? email.split('@')[0] : t('profileStudent');
   const identity = <View testID="profile-identity-text" style={[styles.identityText, largeText && styles.identityStacked]}>
     {decorations?.selo ? <View style={styles.nameRow}>
       <Text key={`name-${fontScale}`} style={styles.name} accessibilityRole="header">{displayName}</Text>
-      <View accessible accessibilityRole="image" accessibilityLabel={`Selo ${decorations.selo.name}`}>
+      <View accessible accessibilityRole="image" accessibilityLabel={t('profileEquippedBadge', { name: decorationText(decorations.selo, locale).name })}>
         <DecorationBadge item={decorations.selo} size={Math.round(22 * Math.min(fontScale, 2))} />
       </View>
     </View> : <Text key={`name-${fontScale}`} style={styles.name} accessibilityRole="header">{displayName}</Text>}
-    <Text key={`account-${fontScale}`} style={styles.account}>{email ?? 'Estudo local, sem conta'}</Text>
+    <Text key={`account-${fontScale}`} style={styles.account}>{email ?? t('profileLocalAccount')}</Text>
   </View>;
   const avatar = <View style={styles.avatar} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
     <Text key={`avatar-${fontScale}`} style={styles.avatarInitial}>{displayName.charAt(0).toUpperCase()}</Text>
@@ -40,8 +44,8 @@ export function ProfileIdentityHeader({ email, onOpenSettings, decorations }: Pr
         <View testID={frame.inner ? 'profile-avatar-frame-inner' : undefined} style={frame.inner}>{avatar}</View>
       </View> : avatar}
       {!largeText ? identity : <View style={styles.spacer} />}
-      {onOpenSettings ? <Pressable onPress={onOpenSettings} accessibilityRole="button" accessibilityLabel="Ajustes"
-        accessibilityHint="Assinatura, meta diária, lembrete, backup, sons e vibração, ajuda." hitSlop={space.s1}
+      {onOpenSettings ? <Pressable onPress={onOpenSettings} accessibilityRole="button" accessibilityLabel={t('settingsTitle')} testID="profile-settings"
+        accessibilityHint={t('profileSettingsHint')} hitSlop={space.s1}
         style={({ pressed }) => [styles.settingsButton, pressed && styles.settingsButtonPressed]}>
         <IconSymbol name="gearshape.fill" size={22} color={galaxyColors.textSecondary} />
       </Pressable> : null}

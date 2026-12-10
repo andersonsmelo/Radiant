@@ -54,7 +54,7 @@ test('every launchApp carries the reduce-motion argument', () => {
   for (const [name, content] of render()) {
     const launches = commandsOf(content).filter(command => 'launchApp' in command);
     assert.equal(launches.length, 1, `${name}: exactly one launchApp`);
-    assert.deepEqual(launches[0].launchApp.arguments, { radiantReduceMotion: '1' }, name);
+    assert.deepEqual(launches[0].launchApp.arguments, { radiantReduceMotion: '1', radiantLocale: 'pt-BR' }, name);
   }
 });
 

@@ -3,6 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import type { ReinforcePayload } from '../../../types/lessonFlow';
 import { feedbackColors, galaxyColors } from '../../../ui/theme';
 import { radius, space, typography } from '../../../ui/styles';
+import { useCopy } from '../../../localization/localization';
 
 type ReinforceStepRendererProps = {
     payload: ReinforcePayload;
@@ -15,6 +16,7 @@ export function ReinforceStepRenderer({
     answeredCorrectly,
     explanation,
 }: ReinforceStepRendererProps) {
+    const t = useCopy();
     // Superfícies opacas: acerto na superfície verde; reforço em âmbar, que não
     // tem superfície própria, vai no grafite ativo com a borda na cor cheia.
     const backgroundColor =
@@ -36,21 +38,21 @@ export function ReinforceStepRenderer({
         <View style={[styles.card, { backgroundColor, borderColor }]}>
             <Text style={styles.title}>
                 {answeredCorrectly === true
-                    ? 'Resposta correta'
+                    ? t('lessonFeedbackCorrectTitle')
                     : answeredCorrectly === false
-                        ? 'Vamos reforçar'
+                        ? t('lessonFeedbackIncorrectTitle')
                         : payload.title}
             </Text>
             {hasQuestionContext ? (
                 <View testID="reinforce-question-context" style={styles.recapBox}>
                     {payload.prompt ? (
                         <Text testID="reinforce-question-recap" style={styles.recapPrompt}>
-                            {`Pergunta: ${payload.prompt}`}
+                            {t('lessonReinforcePromptLine', { prompt: payload.prompt })}
                         </Text>
                     ) : null}
                     {payload.correctAnswerLabel ? (
                         <Text testID="reinforce-correct-answer" style={styles.recapAnswer}>
-                            {`Gabarito: ${payload.correctAnswerLabel}`}
+                            {t('lessonReinforceAnswerLine', { answer: payload.correctAnswerLabel })}
                         </Text>
                     ) : null}
                 </View>

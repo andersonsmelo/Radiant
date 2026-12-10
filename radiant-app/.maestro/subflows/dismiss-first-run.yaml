@@ -5,6 +5,8 @@ name: Dispensa a apresentação de primeiro uso
 # veem a apresentação, e um tapOn incondicional falharia neles.
 - runFlow:
     when:
-      visible: 'Pular apresentação'
+      visible:
+        id: welcome-skip
     commands:
-      - tapOn: 'Pular apresentação'
+      - tapOn:
+          id: welcome-skip

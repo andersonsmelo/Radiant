@@ -9,7 +9,7 @@ module.exports = (config) => ({
     type: 'widget',
     // Não pode se chamar RadiantWidgets: o módulo Swift do pod de mesmo nome colide com o do alvo.
     name: 'RadiantHomeWidgets',
-    displayName: 'Radiant',
+    displayName: config.name,
     bundleIdentifier: '.widgets',
     // containerBackground e o .widgetURL que o widget usa pedem iOS 17.
     deploymentTarget: '17.0',

@@ -15,6 +15,7 @@ import type { PixelExpression } from './pixelExpressions';
 import { poseForState } from './pixelPoses';
 import { PIXEL_FRAME_RATIO, PIXEL_IMAGE_RATIO } from './pixelScreenGeometry';
 import { useReducedMotionPreferenceState } from '../accessibility/useReducedMotionPreference';
+import { useCopy } from '../../localization/localization';
 
 /**
  * Largura renderizada de cada tamanho. Exportado porque quem coloca o Pixel
@@ -101,10 +102,12 @@ function layoutFor(size: CharacterSize, variant: PixelVariant) {
 export function PixelIllustration({
   state = 'guide',
   size = 'md',
-  accessibilityLabel = 'Mascote Pixel',
+  accessibilityLabel: labelOverride,
   expression = 'neutro',
   variant = 'full',
 }: PixelIllustrationProps) {
+  const t = useCopy();
+  const accessibilityLabel = labelOverride ?? t('pixelMascotLabel');
   const { frameWidth, frameHeight, imageWidth, imageHeight, offsetLeft, offsetTop } = layoutFor(size, variant);
   const isHead = variant === 'head';
 

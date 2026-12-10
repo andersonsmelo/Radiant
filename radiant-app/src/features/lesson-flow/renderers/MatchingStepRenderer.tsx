@@ -5,6 +5,7 @@ import { semanticColors } from '../../../ui/semantic-colors';
 import { radius, space, typography } from '../../../ui/styles';
 import { ChoiceOption } from '../../../components/ui/ChoiceOption';
 import { decodeInteractionIdSequence, encodeInteractionIdSequence } from './InteractionAnswerValue';
+import { useCopy } from '../../../localization/localization';
 
 type MatchingStepRendererProps = {
     payload: MatchingPayload;
@@ -31,6 +32,7 @@ export function matchingDisplayOrder(pairs: MatchingPayload['pairs']): MatchingP
 }
 
 export function MatchingStepRenderer({ payload, value, onChange }: MatchingStepRendererProps) {
+    const t = useCopy();
     const validIds = new Set(payload.pairs.map((pair) => pair.id));
     const selectedRightIds = decodeInteractionIdSequence(value)
         .filter((id, index, all) => validIds.has(id) && all.indexOf(id) === index)
@@ -57,7 +59,7 @@ export function MatchingStepRenderer({ payload, value, onChange }: MatchingStepR
 
             {selectedRightIds.length > 0 ? (
                 <View style={styles.completedList}>
-                    <Text style={styles.sectionTitle}>Associações escolhidas</Text>
+                    <Text style={styles.sectionTitle}>{t('lessonMatchingChosenTitle')}</Text>
                     {selectedRightIds.map((rightId, index) => {
                         const left = payload.pairs[index];
                         const right = payload.pairs.find((pair) => pair.id === rightId);
@@ -72,30 +74,30 @@ export function MatchingStepRenderer({ payload, value, onChange }: MatchingStepR
 
             {currentLeft ? (
                 <View style={styles.currentPair}>
-                    <Text style={styles.sectionTitle}>Agora associe: {currentLeft.left}</Text>
+                    <Text style={styles.sectionTitle}>{t('lessonMatchingNowMatch', { left: currentLeft.left })}</Text>
                     {matchingDisplayOrder(payload.pairs).filter((pair) => !usedIds.has(pair.id)).map((right) => (
                         <ChoiceOption
                             key={right.id}
                             label={right.right}
                             state="idle"
                             onPress={() => choose(right.id)}
-                            accessibilityLabel={`Associar ${currentLeft.left} a ${right.right}`}
-                            accessibilityHint="Forma este par sem arrastar. Você confirma a atividade em Continuar."
+                            accessibilityLabel={t('lessonMatchingPairA11y', { left: currentLeft.left, right: right.right })}
+                            accessibilityHint={t('lessonMatchingPairHint')}
                         />
                     ))}
                 </View>
             ) : (
-                <Text style={styles.completeMessage}>Todas as associações foram selecionadas.</Text>
+                <Text style={styles.completeMessage}>{t('lessonMatchingAllSelected')}</Text>
             )}
 
             {selectedRightIds.length > 0 ? (
                 <Pressable
                     onPress={undo}
                     accessibilityRole="button"
-                    accessibilityLabel="Desfazer última associação"
+                    accessibilityLabel={t('lessonMatchingUndo')}
                     style={styles.undoButton}
                 >
-                    <Text style={styles.undoLabel}>Desfazer última associação</Text>
+                    <Text style={styles.undoLabel}>{t('lessonMatchingUndo')}</Text>
                 </Pressable>
             ) : null}
         </View>

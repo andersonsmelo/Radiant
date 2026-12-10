@@ -4,6 +4,7 @@
 
 import React, { useState } from 'react';
 import { Text, StyleSheet, TouchableOpacity, useWindowDimensions } from 'react-native';
+import { useCopy } from '../../../localization/localization';
 import { Card } from '../../../components/ui/Card';
 import { PrimaryButton } from '../../../components/ui/PrimaryButton';
 import { PushService } from '../services/PushService';
@@ -16,6 +17,7 @@ interface Props {
 }
 
 export const PushOptInCard = ({ onDismiss }: Props) => {
+    const t = useCopy();
     const [loading, setLoading] = useState(false);
     const { fontScale } = useWindowDimensions();
 
@@ -46,9 +48,9 @@ export const PushOptInCard = ({ onDismiss }: Props) => {
     // Remount only native text after a scale change; keep an in-flight opt-in intact.
     return (
         <Card style={styles.card}>
-            <Text key={`title-${fontScale}`} style={styles.title}>Quer um lembrete suave?</Text>
+            <Text key={`title-${fontScale}`} style={styles.title}>{t('pushOptInTitle')}</Text>
             <Text key={`body-${fontScale}`} style={styles.body}>
-                Podemos te avisar em dias em que você decidir estudar. Sem pressão. Sem cobrança.
+                {t('pushOptInBody')}
             </Text>
 
             <PrimaryButton
@@ -56,11 +58,11 @@ export const PushOptInCard = ({ onDismiss }: Props) => {
                 style={styles.primaryBtn}
                 disabled={loading}
             >
-                {loading ? 'Ativando...' : 'Ativar lembretes'}
+                {loading ? t('pushEnabling') : t('pushEnable')}
             </PrimaryButton>
 
             <TouchableOpacity onPress={handleDismiss} style={styles.secondaryBtn} accessibilityRole="button">
-                <Text key={`secondary-${fontScale}`} style={styles.secondaryText}>Agora não</Text>
+                <Text key={`secondary-${fontScale}`} style={styles.secondaryText}>{t('pushNotNow')}</Text>
             </TouchableOpacity>
         </Card>
     );

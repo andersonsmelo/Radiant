@@ -3,6 +3,7 @@ import type { LearningTrack, LessonCatalogSummary } from '../content/content.typ
 import type { JourneyNodeDefinition, JourneyTrackDefinition } from '../../types/journey';
 import type { LearningActivityV2 } from '../../types/learningActivity';
 import type { ProductionBatchV1 } from './ProductionBatch';
+import { copyFor, defaultLocale, type AppLocale } from '../../localization/catalog';
 
 export type ProductionCatalogEntry = Readonly<{
     batch: ProductionBatchV1;
@@ -100,7 +101,8 @@ function stageCheckpoints(batch: ProductionBatchV1): ProductionCheckpoint[] {
     return competencyStages(batch).map((competencyId) => checkpointForStage(batch, competencyId));
 }
 
-function journeyFor(batch: ProductionBatchV1, presentation: ProductionCatalogEntry['presentation']): JourneyTrackDefinition {
+function journeyFor(batch: ProductionBatchV1, presentation: ProductionCatalogEntry['presentation'], locale: AppLocale): JourneyTrackDefinition {
+    const t = copyFor(locale);
     const stages = competencyStages(batch);
     const nodes: JourneyNodeDefinition[] = [];
     /** O nó que a próxima atividade precisa ter concluído — a avaliação do estágio anterior. */
@@ -133,8 +135,8 @@ function journeyFor(batch: ProductionBatchV1, presentation: ProductionCatalogEnt
             id: checkpointNodeId,
             unitId: batch.unitId,
             type: 'checkpoint',
-            title: `Avaliação ${stageIndex + 1} de ${stages.length}`,
-            description: `${checkpoint.items.length} itens desta competência. A aprovação exige ${checkpoint.targetScoreBasisPoints / 100}%.`,
+            title: t('journeyStageAssessmentTitle', { index: stageIndex + 1, total: stages.length }),
+            description: t('journeyStageAssessmentDescription', { count: checkpoint.items.length, percent: checkpoint.targetScoreBasisPoints / 100 }),
             ...(lastActivity ? { unlockRule: { requiresNodeIds: [`node:${lastActivity.id}`] } } : {}),
         });
 
@@ -162,7 +164,11 @@ function journeyFor(batch: ProductionBatchV1, presentation: ProductionCatalogEnt
  * Não promove conteúdo, não migra progresso e não registra fixtures em produção.
  * IDs persistidos são explícitos; colisões impedem compor o catálogo.
  */
-export function createProductionCurriculumCatalog(input: readonly ProductionCatalogEntry[], compositions: readonly ProductionTrackComposition[] = []) {
+export function createProductionCurriculumCatalog(
+    input: readonly ProductionCatalogEntry[],
+    compositions: readonly ProductionTrackComposition[] = [],
+    locale: AppLocale = defaultLocale,
+) {
     const entries = cloneAndFreeze(input);
     const compositionByTrack = new Map<string, ProductionTrackComposition>();
     for (const composition of compositions) {
@@ -229,7 +235,7 @@ export function createProductionCurriculumCatalog(input: readonly ProductionCata
             checkpoints.set(`node:${checkpoint.id}`, cloneAndFreeze(checkpoint));
             checkpointBatches.set(`node:${checkpoint.id}`, batch);
         }
-        const journey = journeyFor(batch, presentation);
+        const journey = journeyFor(batch, presentation, locale);
         journey.units.flatMap(unit => unit.nodes).forEach(node => claim(node.id));
         unitJourneys.set(batch.unitId, journey);
     }
