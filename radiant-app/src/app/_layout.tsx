@@ -35,7 +35,8 @@ import {
   wrapRootWithObservability,
 } from '../features/telemetry/bootstrap';
 import { AppConfig } from '../config';
-import { LocalizationProvider } from '../localization/localization';
+import { LocalizationProvider, useCopy, useLocale } from '../localization/localization';
+import { readLocaleLaunchArgument } from '../localization/localeLaunchArgument';
 import { AppButton } from '../components/ui/AppButton';
 import { SurfaceCard } from '../components/ui/SurfaceCard';
 import { galaxyColors, navigationTheme } from '../ui/theme';
@@ -73,6 +74,8 @@ function registrarAberturaDoBackup(evento: EventoDeAbertura): void {
 }
 
 function RootLayout() {
+  const t = useCopy();
+  const locale = useLocale();
   const [fontsLoaded] = useFonts({
     'Sora-Regular': Sora_400Regular,
     'Sora-Medium': Sora_500Medium,
@@ -90,7 +93,7 @@ function RootLayout() {
   const [startupPhase, setStartupPhase] = useState<'loading' | 'ready' | 'error'>('loading');
   const [startupError, setStartupError] = useState<string | null>(null);
   const [showMigrationProgress, setShowMigrationProgress] = useState(false);
-  const [migrationNotice, setMigrationNotice] = useState<string | null>(null);
+  const [migrationNotice, setMigrationNotice] = useState<'appProgressRestored' | 'appProgressRestarted' | null>(null);
   const [bootstrapAttempt, setBootstrapAttempt] = useState(0);
   const [showWelcome, setShowWelcome] = useState(false);
   const [pendingWelcomeHref, setPendingWelcomeHref] = useState<Href | null>(null);
@@ -180,7 +183,8 @@ function RootLayout() {
         clearTimeout(migrationProgressTimer);
         migrationProgressTimer = undefined;
         if (!active) return;
-        setMigrationNotice(migrationResult.warning ?? null);
+        setMigrationNotice(migrationResult.status === 'restored-backup' ? 'appProgressRestored'
+          : migrationResult.status === 'started-clean-with-warning' ? 'appProgressRestarted' : null);
 
         // O nativo escuta `Transaction.updates` desde a criação do módulo
         // (renovação, reembolso, Ask to Buy aprovado); aqui o aviso só passa a
@@ -335,7 +339,7 @@ function RootLayout() {
           phase: 'root_layout_bootstrap',
           betaGateEnabled: shouldEnforceBetaGate,
         });
-        setStartupError(error instanceof Error ? error.message : 'Falha ao iniciar o aplicativo.');
+        setStartupError(error instanceof Error ? error.message : null);
         setStartupPhase('error');
       }
     };
@@ -418,8 +422,8 @@ function RootLayout() {
     return (
       <ThemeProvider value={navigationTheme}>
         <StartupScreen
-          title="Preparando o Radiant"
-          body="Carregando seu progresso local e validando o estado do aplicativo."
+          title={t('appPreparing', { appName: t('appName') })}
+          body={t('appLoadingProgress')}
           tone="loading"
           showDetailedProgress={showMigrationProgress}
         />
@@ -432,8 +436,8 @@ function RootLayout() {
     return (
       <ThemeProvider value={navigationTheme}>
         <StartupScreen
-          title="Não foi possível iniciar"
-          body={startupError ?? 'Tente novamente para restaurar o bootstrap do aplicativo.'}
+          title={t('appStartupFailure')}
+          body={locale === 'pt-BR' ? startupError ?? t('appStartFailedBody') : t('appRetryStartup')}
           tone="error"
           onRetry={() => {
             setStartupPhase('loading');
@@ -501,13 +505,14 @@ function RootLayout() {
     <ThemeProvider value={navigationTheme}>
       {migrationNotice ? (
         <View accessibilityRole="alert" style={styles.migrationNotice}>
-          <Text style={styles.migrationNoticeText}>Pixel: {migrationNotice}</Text>
+          <Text style={styles.migrationNoticeText}>{t('appProgressNotice', { notice: migrationNotice === 'appProgressRestored'
+            ? t(migrationNotice) : t(migrationNotice, { appName: t('appName') }) })}</Text>
           <AppButton
-            accessibilityLabel="Fechar aviso de progresso"
+            accessibilityLabel={t('appCloseProgressNotice')}
             onPress={() => setMigrationNotice(null)}
             variant="secondary"
           >
-            Entendi
+            {t('appAcknowledge')}
           </AppButton>
         </View>
       ) : null}
@@ -525,6 +530,7 @@ function RootLayout() {
         <Stack.Screen name="checkpoint" />
         <Stack.Screen name="reward" />
         <Stack.Screen name="creditos-imagens" />
+        <Stack.Screen name="licencas" />
         <Stack.Screen name="quiz" />
         <Stack.Screen name="review" />
         <Stack.Screen name="subscription" />
@@ -542,7 +548,9 @@ function RootLayout() {
 
 function LocalizedRootLayout() {
   const locales = useLocales();
-  return <LocalizationProvider locales={locales}><RootLayout /></LocalizationProvider>;
+  const launchLocale = readLocaleLaunchArgument();
+  const effectiveLocales = launchLocale ? [{ languageTag: launchLocale }] : locales;
+  return <LocalizationProvider locales={effectiveLocales}><RootLayout /></LocalizationProvider>;
 }
 
 export default wrapRootWithObservability(LocalizedRootLayout);
@@ -564,6 +572,7 @@ function CheckpointResumeScreen({
   onResume: () => void;
   onHome: () => void;
 }) {
+  const t = useCopy();
   return (
     <SafeAreaView style={styles.appRoot}>
       {/*
@@ -584,16 +593,16 @@ function CheckpointResumeScreen({
       >
         <SurfaceCard contentStyle={styles.cardContent} variant="galaxy" style={styles.card}>
           <Text style={styles.title} accessibilityRole="header">
-            {canResume ? 'Continuar de onde você parou?' : 'Vamos continuar pela jornada'}
+            {canResume ? t('appResumePrompt') : t('appResumeAtPath')}
           </Text>
           <Text style={styles.body}>
             {canResume
-              ? 'Há uma etapa salva neste aparelho. Você escolhe se quer retomá-la agora.'
-              : 'Não foi possível retomar esse ponto com segurança. Seu progresso confirmado foi preservado.'}
+              ? t('appSavedStep')
+              : t('appResumeFallback')}
           </Text>
           {canResume ? (
-            <AppButton onPress={onResume} style={styles.button} accessibilityLabel="Retomar estudo">
-              Retomar estudo
+            <AppButton onPress={onResume} style={styles.button} accessibilityLabel={t('appResumeStudy')}>
+              {t('appResumeStudy')}
             </AppButton>
           ) : null}
           <AppButton
@@ -601,9 +610,9 @@ function CheckpointResumeScreen({
             style={styles.secondaryButton}
             textStyle={styles.secondaryButtonText}
             variant="secondary"
-            accessibilityLabel="Ir para a jornada"
+            accessibilityLabel={t('appGoToPath')}
           >
-            Ir para a jornada
+            {t('appGoToPath')}
           </AppButton>
         </SurfaceCard>
       </ScrollView>
@@ -612,6 +621,7 @@ function CheckpointResumeScreen({
 }
 
 function StartupScreen({ title, body, tone, onRetry, showDetailedProgress = false }: StartupScreenProps) {
+  const t = useCopy();
   return (
     <SafeAreaView style={styles.appRoot}>
       <View style={[layout.container, layout.center, styles.content]}>
@@ -622,16 +632,16 @@ function StartupScreen({ title, body, tone, onRetry, showDetailedProgress = fals
           {tone === 'loading' && showDetailedProgress ? (
             <View
               accessibilityRole="progressbar"
-              accessibilityLabel="Organizando seu progresso"
+              accessibilityLabel={t('appOrganizing')}
               style={styles.migrationProgressTrack}
             >
               <View style={styles.migrationProgressFill} />
-              <Text style={styles.migrationProgressText}>Organizando seu progresso…</Text>
+              <Text style={styles.migrationProgressText}>{t('appOrganizingBusy')}</Text>
             </View>
           ) : null}
           {tone === 'error' && onRetry ? (
             <AppButton onPress={onRetry} style={styles.button}>
-              Tentar novamente
+              {t('appTryAgain')}
             </AppButton>
           ) : null}
           {tone === 'error' && AppConfig.SHOW_DEV_TOOLS ? (
@@ -641,7 +651,7 @@ function StartupScreen({ title, body, tone, onRetry, showDetailedProgress = fals
               textStyle={styles.secondaryButtonText}
               variant="secondary"
             >
-              Continuar em modo local
+              {t('appContinueLocal')}
             </AppButton>
           ) : null}
         </SurfaceCard>

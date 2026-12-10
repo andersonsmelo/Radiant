@@ -1,0 +1,2086 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m11",
+    "code": "M11",
+    "title": "MRI Foundations",
+    "summary": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team."
+  },
+  "sources": [
+    {
+      "id": "fda-rm-beneficios-riscos",
+      "title": "MRI (Magnetic Resonance Imaging): Benefits and Risks",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional da FDA; consultada para riscos do campo, da radiofrequência e dos gradientes e para os rótulos de segurança, sem reprodução de texto."
+    },
+    {
+      "id": "nibib-rm",
+      "title": "Magnetic Resonance Imaging (MRI)",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional do NIBIB/NIH; consultada para o funcionamento básico, o efeito do contraste e os avisos de segurança, sem reprodução de texto."
+    },
+    {
+      "id": "maglab-rm-visita",
+      "title": "MRI: A Guided Tour",
+      "publisher": "National High Magnetic Field Laboratory (MagLab)",
+      "url": "https://nationalmaglab.org/magnet-academy/read-science-stories/science-simplified/mri-a-guided-tour/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa do MagLab; consultada para os componentes, o ímã supercondutor e os números do campo, sem reprodução de texto."
+    },
+    {
+      "id": "acr-manual-mr-safety-2024",
+      "title": "ACR Manual on MR Safety (2024)",
+      "publisher": "American College of Radiology (ACR)",
+      "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Radiology-Safety/Manual-on-MR-Safety.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Zonas de segurança em RM, porta da sala do ímã, acompanhantes, proteção auditiva e gestantes; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "shah-aran-2023-seguranca-rm",
+      "title": "A Review of Magnetic Resonance (MR) Safety: The Essentials to Patient Safety",
+      "publisher": "Cureus (Shah A, Aran S; 2023;15(10):e47345)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10657250/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto com licença Creative Commons Atribuição; consultado para zonas, etapas da triagem e rótulos, com redação própria e sem reprodução de texto."
+    },
+    {
+      "id": "krupa-2015-artefatos-rm",
+      "title": "Artifacts in Magnetic Resonance Imaging",
+      "publisher": "Polish Journal of Radiology (Krupa K, Bekiesińska-Figatowska M; 2015;80:93-106)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340093/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto, com uso não comercial permitido mediante citação; consultado para as marcas de movimento, metal e dobra, sem reprodução de texto nem de figura."
+    },
+    {
+      "id": "baker-2024-queimaduras-rf",
+      "title": "Systematic review of MRI safety literature in relation to radiofrequency thermal injury prevention",
+      "publisher": "Journal of Medical Radiation Sciences (Baker C e colaboradores; 2024;71(3):445-460)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11569411/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto com licença CC BY-NC-ND 4.0; consultado para as medidas de prevenção de queimadura por radiofrequência, sem reprodução de texto."
+    },
+    {
+      "id": "statpearls-fisica-rm",
+      "title": "Magnetic Resonance Imaging Physics",
+      "publisher": "StatPearls Publishing (NCBI Bookshelf, NBK564320)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK564320/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Capítulo de acesso aberto; consultado apenas pelo trecho indexado na busca, para os valores típicos de TR e TE, porque a página pediu verificação de navegador. Sem reprodução de texto."
+    },
+    {
+      "id": "mriquestions-bobinas-recepcao",
+      "title": "Receive-only MR coils",
+      "publisher": "Questions and Answers in MRI (A. D. Elster)",
+      "url": "https://mriquestions.com/receive-only-coils.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Site educativo usado só como consulta, pelo trecho indexado na busca, para a queda do sinal da bobina com a distância; sem reprodução de texto nem de questões."
+    },
+    {
+      "id": "cwru-rm-basico",
+      "title": "MRI Basics",
+      "publisher": "Case Western Reserve University School of Medicine",
+      "url": "https://case.edu/med/neurology/NR/MRI%20Basics.htm",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de ensino; consultada para definições de TR e TE, valores de exemplo e aparência de líquido e gordura, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m11-01",
+      "code": "M11.01",
+      "title": "Safety Before Entry",
+      "objective": "Today you'll learn which screening findings should stop someone from entering the MRI room and how to report them to the team.",
+      "competency": "Identificar informação que impede prosseguir sem avaliação.",
+      "minutes": 6,
+      "scene": {
+        "setting": "MRI reception area (simulation)",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I already took my watch off. Do I really need to answer all these questions again?"
+          },
+          {
+            "speaker": "duda",
+            "text": "It's just an MRI. There's no ionizing radiation. What could go wrong before we even go in?"
+          },
+          {
+            "speaker": "caio",
+            "text": "The magnet stays on day and night, even when no scan is running. That's why we start the safety checks out here."
+          },
+          {
+            "speaker": "lia",
+            "text": "Here's our question for today. What would make you pause and call the team?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Risk begins outside the scanner room",
+        "body": "The MRI magnet produces a strong field even between scans. The field can turn ferromagnetic objects into projectiles, move implants, and disrupt electronics. Some implants can heat during scanning. MRI areas have four zones. Zone I is open to the public. Zone II is for reception, screening, and preparation. Zone III has restricted access. Zone IV houses the scanner. Screen patients, anyone accompanying them, and staff. Any implant, device, possible metal fragment, pregnancy, tattoo, or medication patch calls for a pause while the team assesses it. The team checks labels for MR Safe, MR Conditional (safe only under specified conditions), or MR Unsafe. Treat unidentified items as unsafe until evaluated.",
+        "keyPoints": [
+          "The magnetic field is present even when no scan is running.",
+          "Follow the screening questionnaire, staff review, preparation, metal detection, and room entry in order.",
+          "New screening information means pausing for the team to assess it."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the lesson on electricity and magnetism, what did you do when you found metal in your pocket at the MRI room door?",
+          "options": [
+            {
+              "label": "Hurry inside and stay away from the scanner",
+              "correct": false,
+              "feedback": "The field extends beyond the scanner. Think back to what you did outside the door."
+            },
+            {
+              "label": "Hold on tightly to the object during the visit",
+              "correct": false,
+              "feedback": "Holding an iron object won't stop the magnetic field from pulling on it. Think about where to take action."
+            },
+            {
+              "label": "Stop at the door, notify the team, and wait",
+              "correct": true,
+              "feedback": "Stopping outside keeps the object from moving closer to the magnet. The screening team can check what you found."
+            },
+            {
+              "label": "Leave the object on the hallway floor and go in",
+              "correct": false,
+              "feedback": "That skips the team's check for other objects. Review the order of the safety steps."
+            }
+          ],
+          "help": "Think about where the magnetic field extends and who checks belongings.",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each MRI zone to its role, as described in this lesson.",
+          "pairs": [
+            {
+              "left": "Zone I",
+              "right": "Public access, such as a general reception area"
+            },
+            {
+              "left": "Zone II",
+              "right": "Reception, screening questionnaire, and preparation"
+            },
+            {
+              "left": "Zone III",
+              "right": "Restricted area next to the scanner room"
+            },
+            {
+              "left": "Zone IV",
+              "right": "Room that houses the MRI scanner"
+            }
+          ],
+          "feedbackCorrect": "Access becomes more restricted with each zone. Screening starts in Zone II to keep incompatible people and objects from reaching Zones III and IV.",
+          "feedbackIncorrect": "Review the route from public access to the scanner room. Each zone is more restricted than the last.",
+          "help": "Walk from the public hallway to the magnet in your mind. What changes at each step?",
+          "sourceIds": [
+            "acr-manual-mr-safety-2024",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the entry steps in the order taught in this lesson, from arrival to the scanner room.",
+          "items": [
+            "Check in and complete the screening questionnaire in Zone II",
+            "Have the screening team review the answers",
+            "Change clothes and remove belongings",
+            "Go through metal detection",
+            "Enter Zone IV with the team"
+          ],
+          "feedbackCorrect": "Screening information comes first. Metal detection is the final check before the scanner room, and earlier checks still matter.",
+          "feedbackIncorrect": "Start with the screening information and the team's review. Preparation, detection, and room entry follow.",
+          "help": "Think about what each step depends on.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In this simulation, you're helping screen Ms. Marta in Zone II. She marked \"no\" for implants. As she puts away her earrings, she mentions surgery for a brain aneurysm years ago. \"They put in a little clip.\" The radiologic technologist overseeing screening is just steps away in the control room.",
+          "prompt": "What do you do with that information?",
+          "options": [
+            {
+              "label": "Pause preparation and tell the technologist what she said",
+              "correct": true,
+              "feedback": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the technologist can identify the device."
+            },
+            {
+              "label": "Continue preparation because she signed the form",
+              "correct": false,
+              "feedback": "New information still matters after signing. Treat an unidentified implant as unsafe until the team can evaluate it."
+            },
+            {
+              "label": "Ask for the clip model and decide if it's compatible",
+              "correct": false,
+              "feedback": "The team evaluates implant safety. A patient's memory alone can't verify the device."
+            },
+            {
+              "label": "Note it on the back of the form and continue to avoid a delay",
+              "correct": false,
+              "feedback": "The patient would be moving toward the magnet while the information sits on the form. Pause and tell the team."
+            }
+          ],
+          "help": "Compare what she checked on the form with what she just told you.",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Mr. Jorge is on the scanner table in Zone IV, ready to start. A new patient transporter wheels a standard oxygen cylinder to the door at the ward's request. From the Zone III hallway, you hear him ask if he can take it in and leave it by the patient.",
+          "prompt": "What do you do at that moment?",
+          "options": [
+            {
+              "label": "Open the door and ask him to leave the cylinder just inside",
+              "correct": false,
+              "feedback": "The field extends to the doorway. The magnet could pull a standard cylinder from his hands and turn it into a projectile."
+            },
+            {
+              "label": "Carry the cylinder in yourself, slowly and carefully",
+              "correct": false,
+              "feedback": "Moving carefully won't reduce the pull on a steel cylinder. It could become a projectile while the patient is on the table."
+            },
+            {
+              "label": "Say you don't know and go back to what you were doing",
+              "correct": false,
+              "feedback": "He might enter if you leave him at the door. Ask him to stop and call the team."
+            },
+            {
+              "label": "Ask him to stop outside and call the team in charge",
+              "correct": true,
+              "feedback": "Keeping the cylinder out of Zone IV prevents a projectile incident. The team controls entry and knows which equipment can go in."
+            }
+          ],
+          "help": "Who needs screening before entering? Think about the effect of the field on steel.",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "acr-manual-mr-safety-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can identify the four zones and follow the screening steps. Pause for an implant, a device, a metal object, or a statement that conflicts with the form. Describe what you found and call the team.",
+        "line": {
+          "speaker": "caio",
+          "text": "When in doubt, keep the door closed. You can reschedule a scan. You can't undo a projectile incident."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In Zone II, an adult accompanying a child plans to stay during the scan. She mentions an insulin pump clipped to her waist. What does that information call for?",
+          "options": [
+            {
+              "label": "Nothing, since only the person being scanned needs screening",
+              "correct": false,
+              "feedback": "Everyone who enters needs screening. Think about who is exposed to the field inside the room."
+            },
+            {
+              "label": "Pause and tell the team before anyone enters",
+              "correct": true,
+              "feedback": "A device can malfunction or be pulled by the field. The team must assess the person accompanying the child before she enters."
+            },
+            {
+              "label": "Ask her to stand in the corner, away from the scanner",
+              "correct": false,
+              "feedback": "The field reaches throughout the room and can affect the device at a distance. The team needs to assess it outside."
+            },
+            {
+              "label": "Tell her to turn off the pump and go in",
+              "correct": false,
+              "feedback": "A student shouldn't advise turning off a treatment device. Switching it off also leaves its metal parts exposed to the field."
+            }
+          ],
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "nibib-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "prompt": "A patient shows you an implant card labeled \"MR Conditional.\" What does that label mean for screening?",
+          "options": [
+            {
+              "label": "It clears the implant for use with any MRI scanner",
+              "correct": false,
+              "feedback": "\"MR Safe\" applies across MR environments. \"MR Conditional\" specifies conditions the team needs to check."
+            },
+            {
+              "label": "It rules out the implant in every MR environment",
+              "correct": false,
+              "feedback": "\"MR Unsafe\" rules it out entirely. Here the team needs to check the specified conditions."
+            },
+            {
+              "label": "The card provides nothing the team can use",
+              "correct": false,
+              "feedback": "The card identifies the device and gives the team the information it needs to evaluate it."
+            },
+            {
+              "label": "The implant is safe only under the stated conditions",
+              "correct": true,
+              "feedback": "The team compares the device's specified conditions with the MRI equipment before proceeding."
+            }
+          ],
+          "sourceIds": [
+            "fda-rm-beneficios-riscos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. When new information conflicts with the screening form, the next step is to...",
+          "item": {
+            "prompt": "A patient in a gown in Zone II marked \"no\" for metal objects. He now remembers years of metalwork and says, \"A metal shaving got in my eye once.\" What happens next?",
+            "options": [
+              {
+                "label": "Stop there and tell the team what the patient said",
+                "correct": true,
+                "feedback": "A possible metal fragment stops the screening pathway. The team decides how to investigate it before entry."
+              },
+              {
+                "label": "Continue because the signed form is the official record",
+                "correct": false,
+                "feedback": "The form reflects what was reported earlier. The new information calls for a pause regardless of the signature."
+              },
+              {
+                "label": "Continue after telling the patient to keep both eyes shut",
+                "correct": false,
+                "feedback": "Closing the eyes won't protect a metal fragment from the magnetic field. Think again about what stops entry."
+              },
+              {
+                "label": "Stop only if the metal detector sounds as the patient passes",
+                "correct": false,
+                "feedback": "Metal detection is the final check. The report of a possible fragment matters before the patient reaches it."
+              }
+            ],
+            "sourceIds": [
+              "shah-aran-2023-seguranca-rm",
+              "fda-rm-beneficios-riscos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The MRI room is empty at the end of the workday. A cleaner new to the department is about to enter Zone IV with a floor polisher. What does the situation call for?",
+            "options": [
+              {
+                "label": "Nothing, because without a scan the magnet won't pull objects",
+                "correct": false,
+                "feedback": "The field remains present between scans. Think about what actually changes when imaging ends."
+              },
+              {
+                "label": "Have the cleaner hurry in before the field rises again",
+                "correct": false,
+                "feedback": "The field stays on between scans. Its strength doesn't cycle with the schedule."
+              },
+              {
+                "label": "Keep the cleaner outside and call the team",
+                "correct": true,
+                "feedback": "The polisher contains iron parts, and the field is present in an empty room. The team controls who and what enters Zone IV."
+              },
+              {
+                "label": "Have the cleaner unplug the polisher inside the room",
+                "correct": false,
+                "feedback": "The polisher's metal is the hazard. Unplugging it doesn't change the magnet's pull."
+              }
+            ],
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "acr-manual-mr-safety-2024"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Planta esquemática do setor com as zonas I a IV em faixas, a porta sinalizada da sala e o detector de metais antes da zona III.",
+        "Cartão com os três rótulos de segurança (MR Safe, MR Conditional, MR Unsafe) e o que cada um pede da equipe."
+      ]
+    },
+    {
+      "id": "m11-02",
+      "code": "M11.02",
+      "title": "Magnetic Fields, RF, and Scanner Components",
+      "objective": "Today you'll learn what the main magnet, gradients, and RF coil do and how to explain them accurately.",
+      "competency": "Relacionar funções sem metáforas fisicamente falsas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "MRI control room (simulation)",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "So the magnet pulls the water in your body and the scanner takes a picture? Is the noise the magnet spinning?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Nothing spins inside this scanner, and the patient's water stays in place."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Three sets of coils, three jobs. Which one makes the noise?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three fields and what they do",
+        "body": "The main magnet is superconducting. Liquid helium cools its coils to about −269 °C so they can maintain a strong, steady field. Hydrogen nuclei act like tiny magnets. Slightly more point with the field than against it, with a net excess of about 9 per 2,000,000 at 1.5 T. That excess creates the magnetization MRI measures. Saying \"the protons align\" is shorthand for this effect. The radiofrequency (RF) coil sends pulses that disturb the magnetization and receives the returning signal. Weaker gradient coils vary the field with position to locate the signal. Rapid switching makes the noise.",
+        "keyPoints": [
+          "The main magnet maintains a strong, steady field that is always present.",
+          "The RF coil sends the pulse and receives the signal. RF transfers energy and can cause heating.",
+          "Gradient coils locate the signal and produce the noise during the scan."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In electricity and magnetism, you matched measurements to their units. The MRI door sign mentions tesla. What does it measure?",
+          "options": [
+            {
+              "label": "The voltage between the tube electrodes",
+              "correct": false,
+              "feedback": "Voltage is measured in volts. Think back to the measurement that went with tesla."
+            },
+            {
+              "label": "The strength of the magnetic field",
+              "correct": true,
+              "feedback": "Tesla measures the magnetic field. An MRI magnet produces a field tens of thousands of times as strong as Earth's."
+            },
+            {
+              "label": "The charge that passes through the circuit",
+              "correct": false,
+              "feedback": "Charge is measured in coulombs. Revisit the pairs from that lesson."
+            },
+            {
+              "label": "The current flowing through the coil",
+              "correct": false,
+              "feedback": "Current is measured in amperes. The door sign refers to another measurement."
+            }
+          ],
+          "help": "Think back to the lesson. Each unit matched a different measurement.",
+          "sourceIds": [
+            "maglab-rm-visita"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each scanner component to its job, as taught in this lesson.",
+          "pairs": [
+            {
+              "left": "Main magnet",
+              "right": "Maintains the strong, steady field"
+            },
+            {
+              "left": "Gradient coils",
+              "right": "Vary the field with position to locate the signal"
+            },
+            {
+              "left": "RF coil",
+              "right": "Sends radiofrequency pulses and receives the signal"
+            },
+            {
+              "left": "Liquid helium",
+              "right": "Keeps the magnet's superconducting coils cold"
+            }
+          ],
+          "feedbackCorrect": "The main magnet creates the magnetization. RF perturbs it and receives the signal. The gradients tell us where the signal comes from.",
+          "feedbackIncorrect": "Think again about which component holds the field steady, which varies it with position, and which transmits and receives.",
+          "help": "Pick which field is steady, which varies, and which delivers a pulse.",
+          "sourceIds": [
+            "maglab-rm-visita",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Duda wrote four statements in her notebook. Which explains where the magnetization measured in MRI comes from?",
+          "options": [
+            {
+              "label": "The magnet drags water in the body to the center of the bore",
+              "correct": false,
+              "feedback": "The field orients hydrogen nuclei while the water stays in place. Think back to what the field does."
+            },
+            {
+              "label": "All hydrogen nuclei point in the same direction",
+              "correct": false,
+              "feedback": "Almost half point against the field. Think about the size of the excess that points with it."
+            },
+            {
+              "label": "Radiofrequency creates new nuclei, which emit the signal",
+              "correct": false,
+              "feedback": "RF perturbs the magnetization the field has already created. Review which component acts first."
+            },
+            {
+              "label": "A small net excess of nuclei aligns with the field",
+              "correct": true,
+              "feedback": "At 1.5 T, the excess is about 9 in 2,000,000 nuclei. Added across the tissue, it creates the magnetization we measure."
+            }
+          ],
+          "help": "Does the field move matter or orient nuclei? How many point with it?",
+          "sourceIds": [
+            "maglab-rm-visita"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In this simulation, Mr. Jorge is on the table while the technologist gets the coil. He asks why he needs hearing protection \"if it's just a magnet sitting there.\" The protection bothers him, and he'd rather go without it. The scan hasn't started.",
+          "prompt": "How do you handle his request?",
+          "options": [
+            {
+              "label": "Agree and put the protection away because he's an adult",
+              "correct": false,
+              "feedback": "Gradient noise can damage hearing. Tell the technologist about the request before making any change."
+            },
+            {
+              "label": "Say the magnet is spinning and the noise will pass soon",
+              "correct": false,
+              "feedback": "The gradients switch rapidly and make the noise. Saying the magnet spins gives a false explanation and leaves his request unanswered."
+            },
+            {
+              "label": "Explain the noise and relay the request to the technologist",
+              "correct": true,
+              "feedback": "Explain in plain language that rapid gradient switching makes noise that can damage hearing. Tell the team so they can address the discomfort and protect his hearing."
+            },
+            {
+              "label": "Insist he wear the protection without telling the team",
+              "correct": false,
+              "feedback": "That leaves the discomfort unresolved, and the team never hears his concern. Think about who can adjust his hearing protection."
+            }
+          ],
+          "help": "What makes the noise, and who oversees hearing protection for the patient?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "nibib-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A student in another class asks why MRI can warm the body a little during a long scan. Which explanation is physically accurate?",
+          "options": [
+            {
+              "label": "Radiofrequency pulses transfer energy to tissue",
+              "correct": true,
+              "feedback": "RF pulses transfer energy to the body. Some becomes heat. The risk increases during long scans, which is why the team monitors heating."
+            },
+            {
+              "label": "The main magnet heats blood by attracting the iron in it",
+              "correct": false,
+              "feedback": "The steady field leaves the blood in place and doesn't heat the body. Which component sends energy during the scan?"
+            },
+            {
+              "label": "Liquid helium heats the bore where the patient lies",
+              "correct": false,
+              "feedback": "Helium cools the magnet coils and stays isolated from the patient. Think again about the source of the energy."
+            },
+            {
+              "label": "Friction from the gradient coils warms the air in the room",
+              "correct": false,
+              "feedback": "Gradients produce the scan noise. Look to another component for the energy transferred to tissue."
+            }
+          ],
+          "help": "Review the jobs of the components. Which sends energy toward the body during scanning?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can explain each job. The magnet holds the main field steady. RF perturbs the magnetization and receives the signal. Gradients locate the signal and make the noise. You can explain why nothing spins and the water stays in place.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Next we'll see what the coil picks up after the pulse."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "The practice screen says \"signal reception failed.\" Which component does the alert refer to?",
+          "options": [
+            {
+              "label": "The RF coil that receives the magnetization signal",
+              "correct": true,
+              "feedback": "The RF coil sends pulses and receives the returning signal. This alert points to its receiving function."
+            },
+            {
+              "label": "The main magnet that captures signal in the steady field",
+              "correct": false,
+              "feedback": "The main magnet maintains the field. Which component both sends pulses and receives the signal?"
+            },
+            {
+              "label": "The gradient coils that pick up the sound of the scan",
+              "correct": false,
+              "feedback": "The gradient coils make noise and locate the signal. Think back to which component receives it."
+            },
+            {
+              "label": "The liquid helium that carries the signal to the computer",
+              "correct": false,
+              "feedback": "Helium keeps the magnet coils cold. Look for a different component to receive the signal."
+            }
+          ],
+          "sourceIds": [
+            "maglab-rm-visita"
+          ]
+        },
+        {
+          "prompt": "A patient asks why MRI is so loud. Which explanation accurately describes the sound?",
+          "options": [
+            {
+              "label": "The main magnet spins quickly inside the bore",
+              "correct": false,
+              "feedback": "Nothing spins during MRI, and the main magnet stays steady. Which coils switch on and off?"
+            },
+            {
+              "label": "Liquid helium boils hard with every RF pulse",
+              "correct": false,
+              "feedback": "Helium stays isolated while it cools the magnet. Think again about where the noise starts."
+            },
+            {
+              "label": "Gradient coils are switched on and off rapidly",
+              "correct": true,
+              "feedback": "Rapid gradient switching causes noise that can be intense. That's why the exam includes hearing protection."
+            },
+            {
+              "label": "Hydrogen nuclei crack as they move back into place",
+              "correct": false,
+              "feedback": "The nuclei stay in place and make no sound. The coil picks up an electrical signal, and the noise has a different source."
+            }
+          ],
+          "sourceIds": [
+            "maglab-rm-visita",
+            "fda-rm-beneficios-riscos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. The main magnet supplies the steady field. The field that switches rapidly comes from...",
+          "item": {
+            "prompt": "In a scanner diagram, one set of coils is labeled \"switches rapidly and varies the field with position.\" Which set is this?",
+            "options": [
+              {
+                "label": "The superconducting main magnet",
+                "correct": false,
+                "feedback": "The main magnet keeps the field steady during the scan. Revisit what the label says about switching."
+              },
+              {
+                "label": "The gradient coils",
+                "correct": true,
+                "feedback": "Gradients vary the field with position and switch rapidly. Both clues point to these coils."
+              },
+              {
+                "label": "The liquid helium reservoir",
+                "correct": false,
+                "feedback": "Liquid helium cools the magnet. The label describes a component that changes the field."
+              },
+              {
+                "label": "The radiofrequency coil",
+                "correct": false,
+                "feedback": "The RF coil sends pulses and receives the signal. Think again about which coils vary the field with position."
+              }
+            ],
+            "sourceIds": [
+              "maglab-rm-visita"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An article says \"during MRI, all atoms in the body line up with the magnet.\" What change makes the statement accurate?",
+            "options": [
+              {
+                "label": "Replace \"line up\" with \"are pulled into the magnet\"",
+                "correct": false,
+                "feedback": "The field changes the orientation of nuclei while matter stays in place. Review how many nuclei align with the field."
+              },
+              {
+                "label": "Replace \"all atoms\" with \"all electrons\"",
+                "correct": false,
+                "feedback": "MRI uses hydrogen nuclei. Check the word \"all\" against what you learned about the proportion that aligns with the field."
+              },
+              {
+                "label": "Replace \"with the magnet\" with \"with radio waves\"",
+                "correct": false,
+                "feedback": "The steady field orients the nuclei first. RF perturbs the magnetization afterward. The quantity needs correcting."
+              },
+              {
+                "label": "Replace \"all atoms\" with \"a small net excess of nuclei\"",
+                "correct": true,
+                "feedback": "Only a small net excess of hydrogen nuclei lines up with the field. That excess creates the magnetization MRI measures."
+              }
+            ],
+            "sourceIds": [
+              "maglab-rm-visita"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte esquemático do equipamento com três camadas rotuladas (ímã principal, gradientes, bobina de RF) e a tarefa de cada uma.",
+        "Dois milhões de núcleos representados por blocos, com os 9 excedentes a favor do campo destacados, para 1,5 T."
+      ]
+    },
+    {
+      "id": "m11-03",
+      "code": "M11.03",
+      "title": "Signal and Relaxation",
+      "objective": "Today you'll learn to read a schematic of signal over time and explain what T1 and T2 describe for each tissue.",
+      "competency": "Interpretar uma evolução esquemática revisada.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "The RF pulse is over. Now the coil just listens. What does it pick up, and for how long?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I read that protons \"stand back up\" and release energy. Is that what makes the image?"
+          },
+          {
+            "speaker": "lia",
+            "text": "That's a helpful picture up to a point. Watch the magnetization of the whole tissue. A single proton can't tell the whole story."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Two clocks after the pulse",
+        "body": "An RF pulse tips the magnetization away from the main field. The transverse component rotates and induces a voltage in the coil. That's the signal. Two processes happen together after the pulse. Transverse magnetization decays as the nuclei stop rotating together, and the signal fades. Its characteristic time is T2. The longitudinal magnetization along the main field recovers by exchanging energy with its surroundings. Its characteristic time is T1. In tissues, T2 is shorter than T1, and each tissue has its own pair of values. Smooth curves model the average behavior of many nuclei.",
+        "keyPoints": [
+          "Rotating transverse magnetization induces a voltage in the coil, creating the signal.",
+          "T2 describes how quickly the signal decays. T1 describes how quickly longitudinal magnetization recovers.",
+          "A shorter T1 means faster recovery. A longer T2 means the signal lasts longer."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the electricity and magnetism lab kit, when did the meter connected to the coil register a voltage?",
+          "options": [
+            {
+              "label": "While the field through the coil was changing",
+              "correct": true,
+              "feedback": "A changing field induces voltage. The same principle lets rotating magnetization produce a signal in the MRI coil."
+            },
+            {
+              "label": "Whenever a strong magnet sat still inside the coil",
+              "correct": false,
+              "feedback": "A strong, steady field produces no voltage. Think back to what had to happen to the field in the lab kit."
+            },
+            {
+              "label": "Only when a battery was connected to the circuit",
+              "correct": false,
+              "feedback": "A changing field can produce voltage by induction without a battery. Compare the two moments in the lab demonstration."
+            },
+            {
+              "label": "Only when the coil was far from the magnet",
+              "correct": false,
+              "feedback": "Far from the magnet, the field through the coil is weak. What matters for induction is a change in the field over time."
+            }
+          ],
+          "help": "Compare the magnet at rest with the magnet in motion. When did the field through the coil change?",
+          "sourceIds": [
+            "maglab-rm-visita"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the changes in tissue magnetization in the order taught in this lesson for one measurement cycle.",
+          "items": [
+            "Magnetization rests along the main field",
+            "An RF pulse tips the magnetization",
+            "Transverse magnetization rotates and induces a signal in the coil",
+            "The signal decays at the rate described by T2",
+            "Longitudinal magnetization finishes recovering at the rate described by T1"
+          ],
+          "feedbackCorrect": "The signal lasts only as long as transverse magnetization rotates. T2 is shorter than T1, so the signal fades before recovery finishes.",
+          "feedbackIncorrect": "Check what causes each step. The pulse creates transverse magnetization, and that magnetization creates the signal that later decays.",
+          "help": "For each step, ask what must happen first.",
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "These numbers are for illustration only. At 500 ms, longitudinal magnetization has recovered to 80% in tissue A and 40% in tissue B. At 2,000 ms, A is at 100% and B at 85%. What do the values show?",
+          "options": [
+            {
+              "label": "Tissue B has a shorter T1 because it ends below A",
+              "correct": false,
+              "feedback": "A lower value at the same time point means slower recovery. Think back to what a shorter T1 means."
+            },
+            {
+              "label": "Both tissues have the same T1 because both recover",
+              "correct": false,
+              "feedback": "Both recover at different rates. Compare their values at 500 ms."
+            },
+            {
+              "label": "Tissue A has a shorter T1 because it recovers sooner",
+              "correct": true,
+              "feedback": "At 500 ms, A has recovered twice as much as B. Faster recovery means a shorter T1."
+            },
+            {
+              "label": "Tissue A loses signal sooner because it has a shorter T2",
+              "correct": false,
+              "feedback": "These values describe longitudinal recovery, which is governed by T1. They don't tell you about T2."
+            }
+          ],
+          "help": "Compare both tissues at the same time point. Which has recovered more?",
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term to what it describes in this lesson.",
+          "pairs": [
+            {
+              "left": "Transverse magnetization",
+              "right": "The tipped component that rotates and induces the signal"
+            },
+            {
+              "left": "Longitudinal magnetization",
+              "right": "The component along the field, which recovers after the pulse"
+            },
+            {
+              "left": "T1",
+              "right": "Characteristic time for longitudinal recovery"
+            },
+            {
+              "left": "T2",
+              "right": "Characteristic time for signal decay"
+            }
+          ],
+          "feedbackCorrect": "The coil detects transverse magnetization, which decays with T2. Longitudinal magnetization recovers with T1.",
+          "feedbackIncorrect": "Check which time constant describes a fading signal and which describes recovery.",
+          "help": "First identify the two components of magnetization. Then assign each its own clock.",
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Another illustrative example shows two tissue signals after the pulse. At 80 ms, tissue C retains 70% of its initial signal and tissue D retains 20%. What can you conclude?",
+          "options": [
+            {
+              "label": "Tissue D has a longer T2 because it lost more signal",
+              "correct": false,
+              "feedback": "At the same time point, losing more signal means faster decay. Think again about what a longer T2 does."
+            },
+            {
+              "label": "Tissue C has a longer T2 because its signal lasts longer",
+              "correct": true,
+              "feedback": "C retains more signal than D at the same time point. Transverse magnetization lasting longer means a longer T2."
+            },
+            {
+              "label": "Tissue C has a shorter T1 because it's further along",
+              "correct": false,
+              "feedback": "These values show the signal fading, which T2 describes. They don't tell you about T1."
+            },
+            {
+              "label": "Both tissues have the same T2 because both lose signal",
+              "correct": false,
+              "feedback": "Both signals decay, but at different rates: 70% versus 20% remaining at the same time. Review the comparison."
+            }
+          ],
+          "help": "Are you measuring recovery or decay? How fast does it happen in each tissue?",
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can explain where the signal comes from, separate transverse decay (T2) from longitudinal recovery (T1), and use a model to compare tissues. The curves describe how each process evolves.",
+        "line": {
+          "speaker": "lia",
+          "text": "Remember the two clocks. Next, the scanner will choose when to check each one."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "An illustrative longitudinal recovery curve shows tissue E reaching 90% at 600 ms and tissue F reaching 90% at 2,400 ms. Which interpretation is correct?",
+          "options": [
+            {
+              "label": "Tissue F has a shorter T2 than tissue E",
+              "correct": false,
+              "feedback": "The curve describes longitudinal recovery. Which time constant describes recovery?"
+            },
+            {
+              "label": "Tissue E has a longer T1 than tissue F",
+              "correct": false,
+              "feedback": "Reaching the same level sooner means recovering faster. What does that tell you about E's T1?"
+            },
+            {
+              "label": "Tissues E and F have the same T1",
+              "correct": false,
+              "feedback": "With the same T1, both tissues would reach 90% at the same time. The times shown differ."
+            },
+            {
+              "label": "Tissue E has a shorter T1 than tissue F",
+              "correct": true,
+              "feedback": "E reaches the same level in one fourth of the time. A shorter T1 means faster recovery."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "Just after the RF pulse, the coil detects a signal that fades. What must be present in the tissue to produce that signal?",
+          "options": [
+            {
+              "label": "Fully recovered longitudinal magnetization",
+              "correct": false,
+              "feedback": "The component along the field won't induce a voltage by itself. Think about which component the coil detects."
+            },
+            {
+              "label": "Transverse magnetization rotating in sync",
+              "correct": true,
+              "feedback": "Rotating transverse magnetization induces a voltage in the coil. The signal fades when the nuclei stop rotating together."
+            },
+            {
+              "label": "Hydrogen nuclei moving through the tissue",
+              "correct": false,
+              "feedback": "Matter stays in place while the magnetization rotates. Think again about what induces the voltage."
+            },
+            {
+              "label": "Liquid helium touching the area being scanned",
+              "correct": false,
+              "feedback": "Helium remains isolated in the magnet. The coil detects a signal produced in the tissue itself."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "maglab-rm-visita"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. A tissue that recovers faster after the pulse has a...",
+          "item": {
+            "prompt": "In an illustrative example at 400 ms, tissue G has recovered 75% of its longitudinal magnetization and tissue H has recovered 30%. Which has the shorter T1?",
+            "options": [
+              {
+                "label": "Tissue H, because it has more left to recover",
+                "correct": false,
+                "feedback": "More left to recover at the same time means slower recovery and a longer T1. Compare the values again."
+              },
+              {
+                "label": "Neither one, because the example only shows T2",
+                "correct": false,
+                "feedback": "T1 describes longitudinal recovery. Check what the example is measuring."
+              },
+              {
+                "label": "Tissue G, because it recovered faster",
+                "correct": true,
+                "feedback": "G has recovered more at the same time point. Faster recovery means a shorter T1."
+              },
+              {
+                "label": "Both equally, because they received the same pulse",
+                "correct": false,
+                "feedback": "They received the same pulse, but recovered at different rates: 75% and 30%. Look at the values again."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A study guide says a gadolinium-based contrast agent speeds up the realignment of magnetization in the tissues it reaches. What does it change there?",
+            "options": [
+              {
+                "label": "It shortens T1 in the tissues it reaches",
+                "correct": true,
+                "feedback": "Faster realignment means that longitudinal magnetization takes less time to recover. T1 is shorter in those tissues."
+              },
+              {
+                "label": "It increases the number of hydrogen nuclei in the tissue",
+                "correct": false,
+                "feedback": "Contrast changes the speed of recovery. Which time constant describes how fast it happens?"
+              },
+              {
+                "label": "It strengthens the main magnet's steady field in that area",
+                "correct": false,
+                "feedback": "Contrast leaves the main magnetic field unchanged. Think again about what \"speeds up realignment\" describes."
+              },
+              {
+                "label": "It switches off the gradients while it circulates in the blood",
+                "correct": false,
+                "feedback": "Gradient coils are part of the scanner and work independently of contrast. The change occurs in the tissue's recovery."
+              }
+            ],
+            "sourceIds": [
+              "nibib-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Duas curvas no mesmo gráfico: sinal transversal caindo (T2) e magnetização longitudinal subindo (T1), com a escala de tempo mostrando que a primeira termina antes.",
+        "Curvas de recuperação de dois tecidos com T1 diferentes e uma linha vertical num instante fixo para comparar os níveis."
+      ]
+    },
+    {
+      "id": "m11-04",
+      "code": "M11.04",
+      "title": "Sequences and Weighting",
+      "objective": "Today you'll learn how TR and TE affect image contrast and how to check a series against the protocol.",
+      "competency": "Comparar contraste de imagem e parâmetros introdutórios.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Control room (simulation)",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Same slice, two series. The cerebrospinal fluid is dark in one and bright in the other. The patient hasn't changed."
+          },
+          {
+            "speaker": "duda",
+            "text": "Then what did change? Same magnet, same coil."
+          },
+          {
+            "speaker": "lia",
+            "text": "The scanner looked at a different time. Look for two settings on the screen: TR and TE."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Timing changes what you see",
+        "body": "Repetition time (TR) is the interval between excitation pulses. Echo time (TE) is the interval from excitation to signal readout. At a short TR, tissues with a short T1 recover more between pulses and produce more signal. This yields T1 weighting, with dark fluid and bright fat. At a long TR and long TE, tissues with a long T2 retain signal. This yields T2 weighting, with bright fluid. In a spin-echo example at 1.5 T, TR/TE are 500/20 ms for T1 and 2,000/80 ms for T2. Every image mixes contributions. Weighting makes one stand out. Use the department protocol for clinical settings.",
+        "keyPoints": [
+          "A sequence is a pattern of pulses and readouts with timing such as TR and TE.",
+          "T1 weighting uses short TR and TE. T2 weighting uses long TR and TE.",
+          "Fluid has a long T1 and T2. It appears dark on T1-weighted images and bright on T2-weighted images."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last lesson, you identified two processes after the pulse. Which one does T1 describe?",
+          "options": [
+            {
+              "label": "The decay of the signal received by the coil",
+              "correct": false,
+              "feedback": "T2 describes signal decay. Think back to which time constant describes recovery."
+            },
+            {
+              "label": "The duration of each radiofrequency pulse",
+              "correct": false,
+              "feedback": "Pulse duration is a scanner setting. Review the two time constants that describe tissue."
+            },
+            {
+              "label": "Rapid switching of the current in the gradients",
+              "correct": false,
+              "feedback": "Gradient switching explains noise and signal location. T1 describes a property of tissue."
+            },
+            {
+              "label": "Recovery of longitudinal magnetization",
+              "correct": true,
+              "feedback": "T1 describes recovery along the main field. A short TR draws out that difference between tissues."
+            }
+          ],
+          "help": "One time constant tracks something fading. The other tracks something coming back.",
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Two tissues receive repeated pulses close together. Tissue A has a short T1 and tissue B has a long T1. Which will have recovered more magnetization by the next pulse?",
+          "options": [
+            {
+              "label": "Tissue B, because a long T1 preserves more magnetization",
+              "correct": false,
+              "feedback": "A long T1 means slow recovery. B recovers little in a short interval. Review what T1 describes."
+            },
+            {
+              "label": "Tissue A, because it recovers more in the same interval",
+              "correct": true,
+              "feedback": "With a short T1, A recovers more between pulses and produces more signal. A short TR distinguishes tissues by T1."
+            },
+            {
+              "label": "Both equally, because the interval is the same",
+              "correct": false,
+              "feedback": "Both get the same interval, but their recovery rates differ. Think again about what separates A from B."
+            },
+            {
+              "label": "Neither, because a short interval wipes out the signal",
+              "correct": false,
+              "feedback": "A short interval limits recovery. The tissue with the shorter T1 still has time to recover more."
+            }
+          ],
+          "help": "Both tissues wait the same amount of time. Think about how quickly each recovers.",
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term with its meaning in this lesson.",
+          "pairs": [
+            {
+              "left": "TR",
+              "right": "Time between excitation pulses"
+            },
+            {
+              "left": "TE",
+              "right": "Time from excitation to signal readout"
+            },
+            {
+              "left": "T1 weighting",
+              "right": "Short TR and TE, with dark fluid"
+            },
+            {
+              "left": "T2 weighting",
+              "right": "Long TR and TE, with bright fluid"
+            }
+          ],
+          "feedbackCorrect": "TR controls how much each tissue recovers. TE controls how much signal remains at readout. Together they determine which contribution stands out.",
+          "feedbackIncorrect": "Review what the two time settings highlight. Short times emphasize T1 differences, and long times emphasize T2 differences in this example.",
+          "help": "Start with the two timing abbreviations. The weighting follows from them.",
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "cwru-rm-basico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In this simulation, the department's printed protocol calls for T2 weighting in series 3. On the console, series 3 shows a TR of 500 ms and a TE of 20 ms, the training example for T1. The technologist is on the phone in the same room. The scan hasn't started.",
+          "prompt": "What do you do when you notice the difference?",
+          "options": [
+            {
+              "label": "Hold the scan, tell the technologist what you see, and wait",
+              "correct": true,
+              "feedback": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the technologist in charge can resolve it."
+            },
+            {
+              "label": "Change the values to 2,000 ms and 80 ms and start the series",
+              "correct": false,
+              "feedback": "The values are from a training example. Choosing the settings yourself means departing from the protocol. Think about who can make the adjustment."
+            },
+            {
+              "label": "Start anyway because you can repeat the series later",
+              "correct": false,
+              "feedback": "A series outside the protocol spends the patient's time in the scanner and may be unusable. Check what the console shows."
+            },
+            {
+              "label": "Cross out the printed protocol so it matches the console",
+              "correct": false,
+              "feedback": "Changing the record to fit the console hides the mismatch. You need the team to resolve it."
+            }
+          ],
+          "help": "Compare the timing on the console with the lesson example. Who resolves a protocol mismatch?",
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Two series show the same slice of a knee. In series X the joint fluid appears bright. In series Y it appears dark and the fat appears bright. Which description fits the lesson?",
+          "options": [
+            {
+              "label": "X is T1-weighted and Y is T2-weighted",
+              "correct": false,
+              "feedback": "Bright fluid appears with long TR and TE in this example. Think about which weighting shows dark fluid."
+            },
+            {
+              "label": "Both are T1-weighted with different brightness settings",
+              "correct": false,
+              "feedback": "Display brightness doesn't reverse how fluid appears relative to other tissues. Review what changes with weighting."
+            },
+            {
+              "label": "X is T2-weighted and Y is T1-weighted",
+              "correct": true,
+              "feedback": "Bright fluid suggests T2 weighting. Dark fluid with bright fat suggests T1 weighting. You're describing image appearance here."
+            },
+            {
+              "label": "Both are T2-weighted but acquired at different times",
+              "correct": false,
+              "feedback": "Fluid is bright on a T2-weighted image in this example. Check the appearance of fluid in series Y."
+            }
+          ],
+          "help": "Use the fluid as a reference and compare the two descriptions.",
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "maglab-rm-visita",
+            "cwru-rm-basico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can explain TR and TE, why short times emphasize T1 and long times emphasize T2 in this example, and how fluid can help identify weighting. Pause and ask the team if the settings don't match the protocol.",
+        "line": {
+          "speaker": "caio",
+          "text": "The department sets the protocol. If the console shows something different, talk to the team before you press Start."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A training console shows a spin-echo series at 1.5 T with a TR of 2,000 ms and a TE of 80 ms. How should fluid appear in the lesson's example?",
+          "options": [
+            {
+              "label": "Dark, because long times bring out T1 differences",
+              "correct": false,
+              "feedback": "Long times emphasize T2 in this example. Think back to which pair of times shows dark fluid."
+            },
+            {
+              "label": "Absent, because fluid contains no hydrogen nuclei",
+              "correct": false,
+              "feedback": "Fluid is rich in water and therefore in hydrogen. What do long times do for tissues with a long T2?"
+            },
+            {
+              "label": "Bright, because long times bring out T2 differences",
+              "correct": true,
+              "feedback": "Long TR and TE give T2 weighting. Fluid has a long T2, so it retains signal at readout and appears bright."
+            },
+            {
+              "label": "Like other tissues, because a long TE erases contrast",
+              "correct": false,
+              "feedback": "A long TE separates tissues that still have signal from those that have lost it. Review the role of TE."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-fisica-rm",
+            "cwru-rm-basico"
+          ]
+        },
+        {
+          "prompt": "A classmate wants to make differences in tissue T1 easier to see. According to the lesson, what change to the interval between excitation pulses would help?",
+          "options": [
+            {
+              "label": "Use a shorter TR to emphasize recovery differences",
+              "correct": true,
+              "feedback": "At a short TR, tissue with a short T1 recovers more than tissue with a long T1. The difference shows up in the signal. Follow the protocol in clinical practice."
+            },
+            {
+              "label": "Use a longer TR so every tissue can recover fully",
+              "correct": false,
+              "feedback": "With complete recovery in all tissues, T1 differences no longer show in the signal. Review what a short TR does."
+            },
+            {
+              "label": "Use a longer TE so all the tissues lose signal",
+              "correct": false,
+              "feedback": "TE measures time to the echo. A longer TE highlights T2. Check which interval the question asks about."
+            },
+            {
+              "label": "Set TR to zero so the pulse and readout happen together",
+              "correct": false,
+              "feedback": "Without time between pulses, there is no recovery and no useful signal. Shorten the interval while leaving time to recover."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. Short times emphasize T1. Long times emphasize...",
+          "item": {
+            "prompt": "An example table shows series P at TR 500 ms and TE 20 ms and series Q at TR 2,000 ms and TE 80 ms. What is the weighting of each in this lesson?",
+            "options": [
+              {
+                "label": "P is T2-weighted and Q is T1-weighted",
+                "correct": false,
+                "feedback": "The series with short times is T1-weighted. Review the timing for each weighting."
+              },
+              {
+                "label": "Both are T1-weighted",
+                "correct": false,
+                "feedback": "Series Q has long times, which emphasize T2. Check the values for Q again."
+              },
+              {
+                "label": "Both are T2-weighted",
+                "correct": false,
+                "feedback": "Series P has short times, which emphasize T1. Recheck the values for P."
+              },
+              {
+                "label": "P is T1-weighted and Q is T2-weighted",
+                "correct": true,
+                "feedback": "Short times yield T1 weighting and long times yield T2 weighting in this example. These are the same settings used in the lesson."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-fisica-rm",
+              "cwru-rm-basico"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a clinical training report, Duda wrote, \"The T1-weighted series shows only the T1 of the tissues.\" Which edit reflects what the lesson taught?",
+            "options": [
+              {
+                "label": "Change \"only the T1\" to \"only the T2\"",
+                "correct": false,
+                "feedback": "That creates another error. A T1-weighted series still mixes contributions. Review what \"weighting\" means."
+              },
+              {
+                "label": "Change \"only the T1\" to \"mainly differences in T1\"",
+                "correct": true,
+                "feedback": "Every image mixes contributions. Weighting makes one stand out while the others still contribute."
+              },
+              {
+                "label": "Change \"of the tissues\" to \"of the scanner used\"",
+                "correct": false,
+                "feedback": "T1 is a tissue property. Check which part of the sentence overstates what the series shows."
+              },
+              {
+                "label": "Keep it because it already describes weighting",
+                "correct": false,
+                "feedback": "The word \"only\" overstates it. Any series carries contributions from more than one process."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-fisica-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Linha do tempo de uma sequência com dois pulsos de excitação, marcando TR entre eles e TE entre o pulso e a leitura.",
+        "Quadro de TR (curto ou longo) por TE (curto ou longo) com a ponderação resultante e a aparência do líquido em cada quadrante."
+      ]
+    },
+    {
+      "id": "m11-05",
+      "code": "M11.05",
+      "title": "Coils, Positioning, and Artifacts",
+      "objective": "Today you'll connect coil choice, positioning, and motion to image quality and recognize three artifacts.",
+      "competency": "Reconhecer relações com aquisição e qualidade.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Exam room with the magnet in the background (simulation)",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "We're scanning Mr. Jorge's right knee. Which coil do you grab, the large coil built into the scanner or the knee coil?"
+          },
+          {
+            "speaker": "duda",
+            "text": "The knee coil. It sits close to the area. But why does distance matter so much?"
+          },
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Can I cross my hands over my stomach? That's more comfortable for me."
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question for this lesson. Position affects both image quality and safety."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Stay Close, Stay Still, Avoid Loops",
+        "body": "A receive coil picks up more signal nearby. A good fit gives stronger signal and a less grainy image. That's why there are coils for the knee, head, and spine. Three artifacts tell you what happened during the scan. Motion causes ghosting and blurring. Comfort, clear instructions, and support help reduce it. Metal causes signal loss and distortion. Wraparound occurs when anatomy outside the field of view appears on the opposite side of the image. Positioning also protects the patient. Skin-to-skin contact or a cable loop against the body can create a path for RF heating. Insulating pads keep skin away from other skin, cables, and the bore wall.",
+        "keyPoints": [
+          "A coil that fits close to the area picks up more signal.",
+          "Motion, metal, and wraparound leave different marks on the image.",
+          "Avoid skin-to-skin contact and cable loops. Use pads to lower the risk of burns."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the scanner components lesson, what did the RF coil do after sending the pulse?",
+          "options": [
+            {
+              "label": "Keep the main magnet's field steady",
+              "correct": false,
+              "feedback": "The main magnet keeps the field steady. Recall what the RF coil does after it transmits."
+            },
+            {
+              "label": "Vary the field by position in the body",
+              "correct": false,
+              "feedback": "The gradients vary the field by position. Review the three jobs."
+            },
+            {
+              "label": "Pick up the signal from the magnetization",
+              "correct": true,
+              "feedback": "The RF coil also listens. Today you'll see why the coil that listens should sit close to the area being scanned."
+            },
+            {
+              "label": "Cool the coils with liquid helium",
+              "correct": false,
+              "feedback": "Cooling is part of the magnet system. Recall which component transmits and what it does next."
+            }
+          ],
+          "help": "Remember the three jobs: hold steady, vary, and send. What comes after sending?",
+          "sourceIds": [
+            "maglab-rm-visita"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation during the scan with the mark it leaves on the image.",
+          "pairs": [
+            {
+              "left": "The patient moves during the series",
+              "right": "Ghosting and blurring"
+            },
+            {
+              "left": "A metal object is in the area",
+              "right": "Signal loss with distortion around it"
+            },
+            {
+              "left": "Anatomy outside the field of view",
+              "right": "A body part appears on the opposite side"
+            },
+            {
+              "left": "The coil is far from the area",
+              "right": "Weak signal and a grainy image"
+            }
+          ],
+          "feedbackCorrect": "Each mark points to a cause during the scan. Recognizing the mark is the first step in describing the problem to the team.",
+          "feedbackIncorrect": "Two marks are matched to the wrong causes. What blurs, what erases signal and distorts, what wraps around, and what weakens signal?",
+          "help": "Think about what happens in each case. Something moves, disrupts the field, lies outside it, or sits too far away.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "mriquestions-bobinas-recepcao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "In the simulation, Mr. Jorge's first knee series shows ghosting and blurring. He says he couldn't keep his leg still. Which step addresses the cause of the artifact?",
+          "options": [
+            {
+              "label": "Check comfort and support with the team, then ask him to hold still",
+              "correct": true,
+              "feedback": "Motion causes ghosting and blurring. Comfort, support, and clear instructions help reduce motion before the series is repeated."
+            },
+            {
+              "label": "Trade the knee coil for the larger coil that's built into the scanner",
+              "correct": false,
+              "feedback": "Moving the coil farther away weakens the signal and won't keep the leg still. Review what caused the mark."
+            },
+            {
+              "label": "Use a larger field of view so that more anatomy fits in the image",
+              "correct": false,
+              "feedback": "A larger field of view addresses wraparound. Look at what the first series showed."
+            },
+            {
+              "label": "Check for metal in his clothing since the mark points to an iron object",
+              "correct": false,
+              "feedback": "Metal causes signal loss with distortion. The patient already told you what happened. Think back to what he said."
+            }
+          ],
+          "help": "What did the patient say was the cause, and what would reduce it?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Ms. Marta is positioned for an abdominal scan. Before the table moves in, you notice three things. Her hands are crossed over her stomach, the coil cable loops against her arm, and her elbow touches the bore wall. The technologist in charge has their back to you while adjusting her hearing protection.",
+          "prompt": "What do you do before the table moves in?",
+          "options": [
+            {
+              "label": "Leave her as she is because she said she's comfortable that way",
+              "correct": false,
+              "feedback": "Comfort matters, but skin-to-skin contact and cable loops can create a path for RF heating. Review what the lesson said about loops."
+            },
+            {
+              "label": "Move the cable and uncross her arms yourself without saying anything",
+              "correct": false,
+              "feedback": "Repositioning her without telling anyone takes the final check away from the technologist. Think about who needs to know."
+            },
+            {
+              "label": "Wait for the first series to see if she feels any heat",
+              "correct": false,
+              "feedback": "By the time she feels heat, an injury could already be starting. Prevent RF burns before scanning. Now is the time to speak up."
+            },
+            {
+              "label": "Tell the technologist and describe the three things you observed",
+              "correct": true,
+              "feedback": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use insulating pads."
+            }
+          ],
+          "help": "Think about the contact points: skin, cable, and bore wall. Who is responsible for repositioning the patient?",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows unexpected signal loss with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
+          "prompt": "What do you do when you see this image?",
+          "options": [
+            {
+              "label": "Repeat the series with a different field of view to remove the mark",
+              "correct": false,
+              "feedback": "A larger field of view addresses wraparound. This is a different artifact. Repeating without understanding the cause leaves the patient in the scanner with an unresolved risk."
+            },
+            {
+              "label": "Point out the mark to the technologist before starting another series",
+              "correct": true,
+              "feedback": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
+            },
+            {
+              "label": "Write \"artifact\" in your notes and move on to the next series",
+              "correct": false,
+              "feedback": "Writing it down and moving on treats a possible sign of metal in the field as a minor detail. Review what this mark suggests."
+            },
+            {
+              "label": "Go into the room and ask if the patient lied on their form",
+              "correct": false,
+              "feedback": "Entering without coordinating with the team and accusing the patient won't resolve the issue safely. Bring the mark to the technologist in charge first."
+            }
+          ],
+          "help": "What usually causes this mark, and what would that mean inside the magnet?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "baker-2024-queimaduras-rf"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What You Can Do Now",
+        "body": "You can explain why the coil sits close to the area, recognize signs of motion, metal, and wraparound, and check positioning for loops and contact that could cause heating. Describe unexpected marks or positioning to the team before continuing.",
+        "line": {
+          "speaker": "lia",
+          "text": "A poor image tells you what happened during the scan. Your job is to read the image and tell the person who makes the decision."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On a wrist series, the fingertips appear on the opposite side of the image, overlapping the forearm. From this lesson, what is the artifact?",
+          "options": [
+            {
+              "label": "Motion ghosting from a hand tremor",
+              "correct": false,
+              "feedback": "Motion creates ghosting and blurs the image. It doesn't move anatomy from outside the image to the opposite side. Review the description."
+            },
+            {
+              "label": "Wraparound from anatomy outside the field of view",
+              "correct": true,
+              "feedback": "Anatomy outside the field of view reappears on the opposite side. Increasing the field of view as specified by the protocol eliminates this mark."
+            },
+            {
+              "label": "Metal distortion from a forgotten ring",
+              "correct": false,
+              "feedback": "Metal causes signal loss and distortion around it. It doesn't move an entire body part. Look at what appeared in the image."
+            },
+            {
+              "label": "Weak signal from a coil far from the wrist",
+              "correct": false,
+              "feedback": "A distant coil makes the entire image weak and grainy. Here a body part appears in the wrong place."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "prompt": "Before a shoulder scan, the coil cable forms a loop on the simulated patient's chest. Why does this need to be corrected before scanning?",
+          "options": [
+            {
+              "label": "The loop in the cable causes wraparound in the field of view",
+              "correct": false,
+              "feedback": "Wraparound comes from anatomy outside the field of view. Recall what RF can do when a conductive loop is present."
+            },
+            {
+              "label": "The cable's weight causes ghosting from the patient's movements",
+              "correct": false,
+              "feedback": "Ghosting comes from patient motion. Review the risk associated with loops."
+            },
+            {
+              "label": "The cable loop against the skin can heat up from the RF",
+              "correct": true,
+              "feedback": "A cable loop touching the body provides a path for RF heating and can cause a burn. The team corrects it by straightening the cable and using a pad."
+            },
+            {
+              "label": "The coiled cable weakens the field of the scanner's main magnet",
+              "correct": false,
+              "feedback": "The main magnet's field doesn't depend on the coil cable. The issue here is heating."
+            }
+          ],
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "fda-rm-beneficios-riscos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: The receive coil picks up more signal when it sits...",
+          "item": {
+            "prompt": "The diagram shows two options for an ankle scan. One is the built-in coil, which is farther away. The other is a fitted ankle coil. What would you expect with the second option?",
+            "options": [
+              {
+                "label": "More signal because it's close to the area being scanned",
+                "correct": true,
+                "feedback": "The coil receives signal better at close range. A coil fitted to the area picks up more signal and produces a less grainy image."
+              },
+              {
+                "label": "Less signal because it covers a smaller area of the body",
+                "correct": false,
+                "feedback": "Covering less anatomy doesn't reduce the signal from that area. Getting closer increases it. Review how distance affects reception."
+              },
+              {
+                "label": "The same signal because it depends only on the main magnet",
+                "correct": false,
+                "feedback": "The magnet creates the magnetization. The coil picks up the signal, so the distance matters. Review the main idea."
+              },
+              {
+                "label": "More sound because the coil sits closer to the gradients",
+                "correct": false,
+                "feedback": "The gradients make the scanner noise, regardless of the coil chosen. Think about what being closer actually changes."
+              }
+            ],
+            "sourceIds": [
+              "mriquestions-bobinas-recepcao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated head scan, the series shows signal loss and distortion near the mouth. The chart lists fixed braces, which the team evaluated before the scan. How should you interpret the mark?",
+            "options": [
+              {
+                "label": "As wraparound because the mouth is outside the field of view",
+                "correct": false,
+                "feedback": "With wraparound, anatomy appears on the opposite side. It doesn't cause signal loss. Review what the mark looks like."
+              },
+              {
+                "label": "As motion because the patient was breathing during the scan",
+                "correct": false,
+                "feedback": "Motion causes blurring and ghosting. It doesn't create a patch of signal loss with distortion. Check what the chart says."
+              },
+              {
+                "label": "As coil failure because the coil sits too far from the mouth",
+                "correct": false,
+                "feedback": "A distant coil weakens the whole image. It doesn't cause distortion in one spot. The chart gives a more direct explanation."
+              },
+              {
+                "label": "As a metal artifact consistent with the chart",
+                "correct": true,
+                "feedback": "Metal disrupts the surrounding field, causing signal loss and distortion. Here the mark fits a known item that the team already checked."
+              }
+            ],
+            "sourceIds": [
+              "krupa-2015-artefatos-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Três miniaturas esquemáticas lado a lado: fantasmas de movimento, área sem sinal por metal e dobra de anatomia fora do campo de visão.",
+        "Paciente em vista superior com pontos de atenção marcados (mãos cruzadas, cabo em laço, contato com a parede do tubo) e a versão corrigida com almofadas."
+      ]
+    },
+    {
+      "id": "m11-06",
+      "code": "M11.06",
+      "title": "Safety and Technique Checks",
+      "objective": "Today you'll work through a simulated scan, check that it's safe and technically appropriate, and stop when something doesn't add up.",
+      "competency": "Integrar segurança e adequação técnica em caso novo.",
+      "minutes": 7,
+      "scene": {
+        "setting": "MRI department at the start of a shift (simulation)",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today you'll follow a scan from start to finish. Your job is to check each step and bring decisions to the team."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "It's my spine again. Everything went fine last time. We can go straight in."
+          },
+          {
+            "speaker": "caio",
+            "text": "Every exam needs a new screening. He's the only one who can tell us what's changed since last time."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five Checks Before a Scan",
+        "body": "Check what's in front of you against what's planned, and stop when something doesn't match. Start with the patient's identity and exam order. Check that the team reviewed today's safety screening. Check that the patient has removed their belongings and is dressed for the scan. For positioning, check the coil, pads, hearing protection, and that the call button is within reach. Finally, check the planned series against the protocol. At each step you can say \"it matches,\" \"it doesn't match,\" or \"I'm not sure.\" For the last two, stop, describe what you saw, and ask for help. Leave implant clearance, parameter changes, and record corrections to the team.",
+        "keyPoints": [
+          "Screen the patient again today. A previous scan doesn't clear them for this one.",
+          "If something doesn't match or you're unsure, stop, describe it, and ask for help."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the first lesson in this unit, how should you treat a device the patient reports that no one has been able to identify?",
+          "options": [
+            {
+              "label": "Treat it as safe if the patient has been scanned before",
+              "correct": false,
+              "feedback": "A prior exam doesn't identify the device or tell you today's conditions. Review the rule for unidentified devices."
+            },
+            {
+              "label": "Treat it as unsafe until the team identifies and evaluates it",
+              "correct": true,
+              "feedback": "Treat an unidentified device as unsafe. The team responsible evaluates it with the documentation in hand."
+            },
+            {
+              "label": "Treat it as conditional as long as you shorten the exam",
+              "correct": false,
+              "feedback": "MR Conditional requires conditions documented for the device. Making up a change doesn't meet them. Think about what information is missing."
+            },
+            {
+              "label": "Treat it as irrelevant if the metal detector doesn't go off",
+              "correct": false,
+              "feedback": "The detector is a final safeguard. The device still needs to be identified. Remember who evaluates it."
+            }
+          ],
+          "help": "What does the team need before it can evaluate the device?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the five checks in the order you learned in this lesson.",
+          "items": [
+            "The patient's identity and exam order",
+            "Today's safety screening, reviewed by the team",
+            "Preparation: belongings removed and appropriate clothing",
+            "Positioning: coil, pads, hearing protection, and call button",
+            "Series checked against the department protocol"
+          ],
+          "feedbackCorrect": "The order goes from the patient to the scanner. Start with who the patient is and what can come in. Then check how they lie on the table and what the scanner will acquire.",
+          "feedbackIncorrect": "A technical step came ahead of safety. Identity and screening come before preparation or any series.",
+          "help": "Start with who the patient is and finish with what the scanner will acquire.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "baker-2024-queimaduras-rf",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
+          "prompt": "What do you tell the technologist before the table moves in?",
+          "options": [
+            {
+              "label": "That you need to check his identity one more time",
+              "correct": false,
+              "feedback": "His identity already matches the order. Repeating that check doesn't address what you see on the table. Review the positioning check."
+            },
+            {
+              "label": "That the series should be replaced with a faster one",
+              "correct": false,
+              "feedback": "Choosing or changing the series is the technologist's responsibility. Look again at what's missing on the table."
+            },
+            {
+              "label": "That the pads are missing and the call button is out of reach",
+              "correct": true,
+              "feedback": "An arm against the bore wall creates a heating risk. Without the call button, he can't alert the team. Both are part of the positioning check."
+            },
+            {
+              "label": "That everything is fine because the spine coil is in place",
+              "correct": false,
+              "feedback": "The coil is one part of positioning. Review the list. What protects his skin and lets him communicate with the team?"
+            }
+          ],
+          "help": "Look at the table and go through the positioning checklist one item at a time.",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "nibib-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the technologist is at the door.",
+          "prompt": "What do you do right away?",
+          "options": [
+            {
+              "label": "Ask them to hold the table and tell the technologist what he said",
+              "correct": true,
+              "feedback": "An unidentified cardiac device stops the exam. Speaking up right away keeps him out of the bore while the team identifies and evaluates it."
+            },
+            {
+              "label": "Let the exam go ahead because the team reviewed today's form",
+              "correct": false,
+              "feedback": "The form reflects what he said earlier. What he just said contradicts it. Review the rule for unidentified devices."
+            },
+            {
+              "label": "Ask for the device brand and look it up online yourself",
+              "correct": false,
+              "feedback": "Looking up and judging compatibility yourself amounts to clearing the implant. That's the team's responsibility."
+            },
+            {
+              "label": "Add a \"yes\" to the form yourself and let the exam start",
+              "correct": false,
+              "feedback": "Changing the record on your own and moving on hides the mismatch and leaves the risk unresolved. Stop until the team knows and can evaluate it."
+            }
+          ],
+          "help": "Compare what he just said with today's form. Where is the patient right now?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "nibib-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The technologist is arranging pads beside the table.",
+          "prompt": "What do you do when you notice this?",
+          "options": [
+            {
+              "label": "Move the knee coil yourself without interrupting anyone",
+              "correct": false,
+              "feedback": "Repositioning the coil yourself takes the side check away from the technologist. Think about who needs to hear about the mismatch."
+            },
+            {
+              "label": "Switch the series to \"right knee\" to match the coil",
+              "correct": false,
+              "feedback": "Changing the series to match the setup error leads to an exam of the wrong side. Check the order again."
+            },
+            {
+              "label": "Wait for the first image to see which knee shows up",
+              "correct": false,
+              "feedback": "Waiting for the image keeps the patient in the scanner when an error is already visible. The mismatch is in front of you now."
+            },
+            {
+              "label": "Tell the technologist that the coil and order show different sides",
+              "correct": true,
+              "feedback": "The order and screen say left knee, but the coil is on the right knee. Reporting the mismatch lets the team correct it before scanning."
+            }
+          ],
+          "help": "Compare the order, the screen, and where the coil is placed.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "acr-manual-mr-safety-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What You Can Do Now",
+        "body": "You can check identity, screening, preparation, positioning, and the series against the plan. When something doesn't match or you're unsure, stop, describe what you saw, and ask for help. Leave clearance, adjustments, and corrections to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "A good check means noticing when something doesn't add up and speaking up in time."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In a simulated head scan, the identity and screening check out. During positioning, the patient asks if a medication patch on her shoulder \"will get in the way.\" The form doesn't mention a patch. What do you do?",
+          "options": [
+            {
+              "label": "Pause preparation and tell the team responsible for the exam",
+              "correct": true,
+              "feedback": "A medication patch is relevant screening information missing from the form. The team evaluates it and follows the department protocol."
+            },
+            {
+              "label": "Remove the patch yourself and keep positioning the patient",
+              "correct": false,
+              "feedback": "Removing a medication in use is outside the student's role. Think about who needs the new information."
+            },
+            {
+              "label": "Tell her the patch is fine because this is a head scan",
+              "correct": false,
+              "feedback": "Answering without evaluation amounts to clearing it yourself. Review what kind of new information requires a pause."
+            },
+            {
+              "label": "Cover the patch with a pad and start the series",
+              "correct": false,
+              "feedback": "An improvised barrier can't replace the team's assessment. Pause until the team decides."
+            }
+          ],
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "prompt": "On the training screen, the spine series shows a TR of 2,000 ms and a TE of 80 ms. The printed protocol calls for T1 weighting. What does the check tell you?",
+          "options": [
+            {
+              "label": "It matches because long times correspond to T1 weighting",
+              "correct": false,
+              "feedback": "Long times emphasize T2. Review the teaching example that compares the two types of weighting."
+            },
+            {
+              "label": "It matches because a TE of 80 ms is short, as T1 weighting requires",
+              "correct": false,
+              "feedback": "In the example, the short TE was 20 ms and the long TE was 80 ms. Review both pairs of values."
+            },
+            {
+              "label": "You can't tell because TR and TE don't indicate weighting",
+              "correct": false,
+              "feedback": "TR and TE help determine what stands out in the image. Review what each one does."
+            },
+            {
+              "label": "It doesn't match because long times are consistent with T2 weighting",
+              "correct": true,
+              "feedback": "The long times are consistent with T2, and the protocol calls for T1. Handle the mismatch as you would any other: stop, describe it, and ask for help."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: When a step doesn't match or you're unsure, stop, describe what you noticed, and...",
+          "item": {
+            "prompt": "During a simulated exam check, you aren't sure whether the hearing protection offered to the patient is the model used in the department. What should you do?",
+            "options": [
+              {
+                "label": "Go ahead because a small doubt doesn't justify a delay",
+                "correct": false,
+                "feedback": "Respond to uncertainty the same way you'd respond to a mismatch. Review the three possible outcomes of each check."
+              },
+              {
+                "label": "Swap it for another kind of hearing protection from a drawer",
+                "correct": false,
+                "feedback": "Swapping equipment on your own is improvising. Review what to do when you're unsure."
+              },
+              {
+                "label": "Stop, explain what you're unsure of, and ask the team for help",
+                "correct": true,
+                "feedback": "Hearing protection is part of positioning. Raising the question lets someone familiar with the equipment make the check."
+              },
+              {
+                "label": "Ask the patient whether the hearing protection seems suitable",
+                "correct": false,
+                "feedback": "The patient can't evaluate the department's equipment. Bring the question to the team responsible for the scan."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-mr-safety-2024",
+              "fda-rm-beneficios-riscos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulation, a maintenance technician arrives at the Zone IV door with a toolbox and says they're \"used to working around magnets.\" There is no patient in the room. What do you do?",
+            "options": [
+              {
+                "label": "Let them in because there is no patient in the room",
+                "correct": false,
+                "feedback": "The field is present even when there's no patient. An ordinary tool can become a projectile. Review who needs to be screened."
+              },
+              {
+                "label": "Pause entry and call the team responsible",
+                "correct": true,
+                "feedback": "Screening applies to every person and object. The team checks that the tools are appropriate for the environment before anyone goes in."
+              },
+              {
+                "label": "Ask them to leave only the heavy tools outside",
+                "correct": false,
+                "feedback": "Sorting tools by weight is judging their compatibility yourself. Remember who makes that check."
+              },
+              {
+                "label": "Trust their experience and watch from a distance",
+                "correct": false,
+                "feedback": "Someone's experience doesn't replace the team's access check. Familiarity doesn't change how strong the field is."
+              }
+            ],
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "acr-manual-mr-safety-2024"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista de conferência em cinco cartões (identidade, triagem, preparo, posicionamento, série), cada um com três saídas: confere, não confere, não sei.",
+        "Fluxo simples em que 'não confere' e 'não sei' convergem para a mesma caixa: parar, descrever, pedir apoio."
+      ]
+    }
+  ]
+}

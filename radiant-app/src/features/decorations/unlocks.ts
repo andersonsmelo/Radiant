@@ -3,6 +3,8 @@
  * atual zera e as missões só guardam o dia): `newlyEarned` diz o que passou a
  * valer agora, e o serviço o grava em silêncio, sem celebração.
  */
+import { copyFor, defaultLocale, type AppLocale } from '../../localization/catalog';
+import { formatCount, isSingularCount } from '../../localization/formats';
 import { DECORATIONS, type Decoration, type DecorationSlot, type UnlockRule } from './catalog';
 
 export type DecorationProgress = {
@@ -42,13 +44,14 @@ export function resolveEquipped(equipped: EquippedIds, available: ReadonlySet<st
     return { moldura: pick('moldura'), selo: pick('selo'), cartao: pick('cartao') };
 }
 
-export function howToEarn(rule: UnlockRule): string {
+export function howToEarn(rule: UnlockRule, locale: AppLocale = defaultLocale): string {
+    const t = copyFor(locale);
     switch (rule.kind) {
-        case 'aulas': return rule.count === 1 ? 'Conclua sua primeira aula' : `Conclua ${rule.count} aulas`;
-        case 'unidades': return rule.count === 1 ? 'Conclua uma unidade inteira' : `Conclua ${rule.count} unidades`;
-        case 'sequencia': return `Estude ${rule.days} dias seguidos`;
-        case 'missoes-do-dia': return 'Conclua as três missões de um dia';
-        case 'nivel': return `Chegue ao nível ${rule.level}`;
-        case 'assinante': return 'Exclusivo do Radiant Ilimitado';
+        case 'aulas': return isSingularCount(rule.count, locale) ? t('decorationFirstLesson') : t('decorationLessons', { count: formatCount(rule.count, locale) });
+        case 'unidades': return isSingularCount(rule.count, locale) ? t('decorationFirstUnit') : t('decorationUnits', { count: formatCount(rule.count, locale) });
+        case 'sequencia': return t('decorationStreak', { days: formatCount(rule.days, locale) });
+        case 'missoes-do-dia': return t('decorationMissions');
+        case 'nivel': return t('decorationLevel', { level: formatCount(rule.level, locale) });
+        case 'assinante': return t('decorationSubscriber', { name: t('subscriptionName', { appName: t('appName') }) });
     }
 }

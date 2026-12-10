@@ -12,6 +12,7 @@ import { ExposureImage } from '../../bench/ExposureImage';
 import { REFERENCE_EXPOSURE, type ExposureInput } from '../../bench/exposureModel';
 import type { InteractionRendererProps } from './ActivityRendererRegistry';
 import { decodeBenchValue, encodeBenchValue, isCorrectInteractionValue, type BenchValues } from './InteractionAnswerValue';
+import { useCopy } from '../../../localization/localization';
 
 /** Largura da imagem sozinha, no máximo, e a largura de partida até a tela medir o espaço. */
 const MAX_SINGLE_WIDTH = 240;
@@ -62,6 +63,7 @@ function BenchScreen({
   submitted: boolean;
   explanation?: string;
 }) {
+  const t = useCopy();
   const { controls, goal, mode } = payload;
   const values = decodeBenchValue(value, controls);
   const canonical = encodeBenchValue(values);
@@ -111,8 +113,8 @@ function BenchScreen({
         <View style={styles.images}>
           {referenceExposure ? (
             <View style={styles.imageColumn}>
-              <ExposureImage input={referenceExposure} size={imageSize} label="Imagem de referência" />
-              <Text style={styles.caption}>Referência</Text>
+              <ExposureImage input={referenceExposure} size={imageSize} label={t('lessonBenchReferenceA11y')} />
+              <Text style={styles.caption}>{t('lessonBenchReferenceCaption')}</Text>
             </View>
           ) : null}
           <View style={styles.imageColumn}>
@@ -120,16 +122,16 @@ function BenchScreen({
               <CollimationImage
                 field={fieldFrom(live)}
                 size={imageSize}
-                label={`${payload.phantomLabel}: campo de ${fieldText(fieldFrom(values))}`}
+                label={t('lessonBenchCollimationA11y', { phantom: payload.phantomLabel, field: fieldText(fieldFrom(values)) })}
               />
             ) : (
               <ExposureImage
                 input={studentExposure}
                 size={imageSize}
-                label={`${payload.phantomLabel}: ${studentExposure.kv} kV e ${studentExposure.mas} mAs`}
+                label={t('lessonBenchExposureA11y', { phantom: payload.phantomLabel, kv: studentExposure.kv, mas: studentExposure.mas })}
               />
             )}
-            <Text style={styles.caption}>{referenceExposure ? 'Sua imagem' : payload.phantomLabel}</Text>
+            <Text style={styles.caption}>{referenceExposure ? t('lessonBenchYourImageCaption') : payload.phantomLabel}</Text>
           </View>
         </View>
         {referenceExposure ? <Text style={styles.caption}>{payload.phantomLabel}</Text> : null}

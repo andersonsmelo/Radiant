@@ -1,4 +1,5 @@
 import type { LearningInteractionV2 } from '../../../types/learningActivity';
+import { activeCopy } from '../../../localization/activeLocale';
 import { benchDirection, labDirection, decodeBlitzValue, decodeCategorizeValue, decodeInteractionIdSequence } from '../renderers/InteractionAnswerValue';
 
 function filled(text: string | undefined): text is string {
@@ -17,7 +18,8 @@ function markedFeedback(entries: { id: string; label: string; explanation?: stri
     const extra = entries.filter(entry => !correct.has(entry.id) && chosen.has(entry.id));
     const list = (found: typeof entries) => found.map(entry => entry.label).join('; ');
     const first = entries.find(entry => missing.includes(entry) || extra.includes(entry));
-    return [missing.length ? `Faltou marcar: ${list(missing)}.` : '', extra.length ? `Marcou a mais: ${list(extra)}.` : '',
+    const t = activeCopy();
+    return [missing.length ? t('lessonFeedbackMissed', { list: list(missing) }) : '', extra.length ? t('lessonFeedbackExtra', { list: list(extra) }) : '',
         filled(first?.explanation) ? first.explanation : fallback].filter(Boolean).join(' ');
 }
 
@@ -70,7 +72,7 @@ export function feedbackFor(
             const { statements, passCount } = interaction.payload;
             const hits = statements.filter((statement, index) => given[index] === statement.isTrue).length;
             const missed = statements.find((statement, index) => given[index] !== statement.isTrue);
-            return `${interaction.feedback.incorrect} Você acertou ${hits} de ${statements.length}; para passar eram ${passCount}.${filled(missed?.explanation) ? ` ${missed.explanation}` : ''}`;
+            return `${interaction.feedback.incorrect} ${activeCopy()('lessonFeedbackBlitzScore', { hits, total: statements.length, pass: passCount })}${filled(missed?.explanation) ? ` ${missed.explanation}` : ''}`;
         }
         case 'conversation': {
             // O primeiro turno errado, na ordem da conversa, diz qual resposta cabia.
@@ -78,7 +80,7 @@ export function feedbackFor(
             const { turns } = interaction.payload;
             const at = turns.findIndex((turn, index) => ids[index] !== turn.correctOptionId);
             const right = turns[at]?.options.find(option => option.id === turns[at].correctOptionId)?.label;
-            return at >= 0 && filled(right) ? `${interaction.feedback.incorrect} No turno ${at + 1}, a resposta era: ${right}` : interaction.feedback.incorrect;
+            return at >= 0 && filled(right) ? `${interaction.feedback.incorrect} ${activeCopy()('lessonFeedbackConversationTurn', { turn: at + 1, answer: right })}` : interaction.feedback.incorrect;
         }
         case 'label': {
             // O primeiro ponto errado, na ordem dos pontos, diz qual era o rótulo certo.
@@ -86,7 +88,7 @@ export function feedbackFor(
             const { points, labels } = interaction.payload;
             const at = points.findIndex(point => assigned[point.id] !== point.correctLabelId);
             const right = labels.find(entry => entry.id === points[at]?.correctLabelId)?.label;
-            return at >= 0 && filled(right) ? `${interaction.feedback.incorrect} Ponto ${at + 1} é ${right}.` : interaction.feedback.incorrect;
+            return at >= 0 && filled(right) ? `${interaction.feedback.incorrect} ${activeCopy()('lessonFeedbackLabelPoint', { point: at + 1, label: right })}` : interaction.feedback.incorrect;
         }
         default:
             return interaction.feedback.incorrect;

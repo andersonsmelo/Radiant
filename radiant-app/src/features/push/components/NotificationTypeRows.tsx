@@ -1,6 +1,7 @@
 import React, { useCallback, useRef, useState } from 'react';
 import { StyleSheet, Switch, Text, View, useWindowDimensions } from 'react-native';
 import { useFocusEffect } from 'expo-router';
+import { useCopy } from '../../../localization/localization';
 import { AppConfig } from '../../../config';
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
@@ -9,16 +10,17 @@ import type { NotificationPreferences, ReminderPreferenceId } from '../personali
 import { readNotificationPreferences, setNotificationPreference } from '../personalized/notificationPreferences';
 import { PushService } from '../services/PushService';
 
-const ROWS: readonly { id: ReminderPreferenceId; label: string }[] = [
-  { id: 'sequencia', label: 'Sequência de estudo' },
-  { id: 'revisao', label: 'Revisões devidas' },
-  { id: 'aula', label: 'Próxima aula e retorno' },
-  { id: 'meta', label: 'Meta do dia' },
-  { id: 'liga', label: 'Liga da semana' },
-];
+const ROWS = [
+  { id: 'sequencia', label: 'pushTopicStreak' },
+  { id: 'revisao', label: 'pushTopicReview' },
+  { id: 'aula', label: 'pushTopicLesson' },
+  { id: 'meta', label: 'pushTopicGoal' },
+  { id: 'liga', label: 'leagueTitle' },
+ ] as const satisfies readonly { id: ReminderPreferenceId; label: string }[];
 
 /** Do que o lembrete pode falar (F6). O liga-desliga geral continua no `ReminderRow`. */
 export function NotificationTypeRows(): React.ReactElement | null {
+  const t = useCopy();
   const enabled = AppConfig.ENABLE_PERSONALIZED_NOTIFICATIONS;
   const { fontScale } = useWindowDimensions();
   const [prefs, setPrefs] = useState<NotificationPreferences | null>(null);
@@ -42,10 +44,10 @@ export function NotificationTypeRows(): React.ReactElement | null {
 
   if (!enabled || prefs === null) return null;
   return <View>
-    <Text key={`caption-${fontScale}`} style={styles.caption}>Do que o lembrete pode falar</Text>
+    <Text key={`caption-${fontScale}`} style={styles.caption}>{t('pushTopics')}</Text>
     {ROWS.map(row => <View key={row.id} style={[styles.row, isLargeTextScale(fontScale) && styles.stacked]}>
-      <Text key={`${row.id}-${fontScale}`} style={styles.text}>{row.label}</Text>
-      <Switch accessibilityLabel={row.label} value={prefs[row.id]} onValueChange={value => change(row.id, value)}
+      <Text key={`${row.id}-${fontScale}`} style={styles.text}>{t(row.label)}</Text>
+      <Switch accessibilityLabel={t(row.label)} value={prefs[row.id]} onValueChange={value => change(row.id, value)}
         trackColor={{ true: galaxyColors.nodeCompletedAccent, false: galaxyColors.surfaceActive }} />
     </View>)}
   </View>;

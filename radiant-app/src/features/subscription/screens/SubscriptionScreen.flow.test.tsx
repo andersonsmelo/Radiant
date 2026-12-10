@@ -89,7 +89,7 @@ describe('SubscriptionScreen — estados', () => {
         const annual = await screen.findByRole('radio', { name: 'Annual, $22.99, per year, $1.92 per month' });
         expect(annual.props.accessibilityState.selected).toBe(true);
         const benefits = within(screen.getByTestId('subscription-benefits'));
-        for (const label of ['Unlimited lives', '3 exclusive profile decorations', 'Gold Frame', 'Comet Badge', 'Gold Card']) {
+        for (const label of ['Unlimited Hearts', '3 exclusive profile decorations', 'Gold Frame', 'Comet Badge', 'Gold Card']) {
             expect(benefits.getByText(label)).toBeTruthy();
         }
         const purchase = within(screen.getByTestId('subscription-purchase'));

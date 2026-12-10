@@ -1,3 +1,5 @@
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount, isSingularCount } from '../../../localization/formats';
 import React from 'react';
 import { StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
@@ -16,8 +18,7 @@ type StreakWeekProps = {
   /** Proteções de sequência guardadas. Ausente não mostra a linha. `max` e `everyDays` seguem na API para quem monta a tela. */
   freezes?: { stored: number; max: number; everyDays: number } | null;
 };
-const DAY_NAMES = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'];
-const DAY_INITIALS = ['S', 'T', 'Q', 'Q', 'S', 'S', 'D'];
+const DAY_NAMES = ['profileMonday', 'profileTuesday', 'profileWednesday', 'profileThursday', 'profileFriday', 'profileSaturday', 'profileSunday'] as const;
 
 /** A chave é calendário local, nunca um timestamp UTC. Não normaliza dias impossíveis. */
 function validDateKey(value: string | null): boolean {
@@ -29,6 +30,8 @@ function validDateKey(value: string | null): boolean {
 
 /** O agregado e a única data do serviço são fatos independentes, inclusive após restauração. */
 export function StreakWeek({ lastActiveDate, streakDays, today, loading = false, freezes = null }: StreakWeekProps): React.ReactElement {
+  const t = useCopy();
+  const locale = useLocale();
   const { fontScale } = useWindowDimensions();
   const largeText = isLargeTextScale(fontScale);
   const circleSize = Math.max(30, Math.ceil(12 * fontScale + 16));
@@ -42,29 +45,30 @@ export function StreakWeek({ lastActiveDate, streakDays, today, loading = false,
   });
   const countKnown = typeof streakDays === 'number' && Number.isFinite(streakDays) && streakDays >= 0;
   const states = streakWeekDays({ weekDays: keys, todayKey, lastActiveDate: validDateKey(lastActiveDate) ? lastActiveDate : null, streak: countKnown ? streakDays : 0 });
-  const days = DAY_NAMES.map((name, index) => ({ name, initial: DAY_INITIALS[index], key: keys[index], state: states[index] }));
+  const days = DAY_NAMES.map((key, index) => ({ name: t(key), initial: t(key)[0], key: keys[index], state: states[index] }));
   const rows = largeText ? [days.slice(0, 4), days.slice(4)] : [days];
 
   const freezeLine = freezes && Number.isInteger(freezes.stored) && freezes.stored >= 0
-    ? freezes.stored === 0 ? 'Nenhuma proteção guardada' : `${freezes.stored} ${freezes.stored === 1 ? 'proteção guardada' : 'proteções guardadas'}` : null;
+    ? freezes.stored === 0 ? t('profileFreezeNone')
+      : t(isSingularCount(freezes.stored, locale) ? 'profileFreezeOne' : 'profileFreezeMany', { count: formatCount(freezes.stored, locale) }) : null;
 
   return <View style={styles.section}>
     {loading || !countKnown ? <Text key={`heading-${fontScale}`} accessibilityRole="header" style={styles.detail}>
-      {loading ? 'Carregando sequência…' : 'Sequência indisponível'}
-    </Text> : <View accessible accessibilityRole="header" accessibilityLabel={`Contador de sequência: ${streakDays}`} style={styles.count}>
+      {t(loading ? 'profileStreakLoading' : 'profileStreakUnavailable')}
+    </Text> : <View accessible accessibilityRole="header" accessibilityLabel={t('profileStreakLabel', { count: formatCount(streakDays, locale) })} style={styles.count}>
       <View testID="streak-flame" accessibilityElementsHidden importantForAccessibility="no-hide-descendants"><StreakIcon size={40} /></View>
-      <Text key={`count-${fontScale}`} style={styles.number}>{String(streakDays)}</Text>
-      <Text key={`unit-${fontScale}`} style={styles.detail}>{streakDays === 1 ? 'dia' : 'dias'}</Text>
+      <Text key={`count-${fontScale}`} style={styles.number}>{formatCount(streakDays, locale)}</Text>
+      <Text key={`unit-${fontScale}`} style={styles.detail}>{t(isSingularCount(streakDays, locale) ? 'profileDayOne' : 'profileDays')}</Text>
     </View>}
     {!loading ? <>
       <View style={styles.calendar}>
         {rows.map((row, rowIndex) => <View key={rowIndex} testID={`week-row-${rowIndex}`} style={styles.weekRow}>
           {row.map(day => {
             const isToday = day.key === todayKey;
-            const description = day.state === 'inStreak' ? 'na sequência' : day.state === 'today' ? 'ainda sem estudo'
-              : day.state === 'future' ? 'ainda não chegou' : 'sem registro';
+            const description = t(day.state === 'inStreak' ? 'profileStreakIn' : day.state === 'today' ? 'profileStreakNotYet'
+              : day.state === 'future' ? 'profileStreakFuture' : 'profileStreakUnknown');
             return <View key={day.key} accessible accessibilityRole="text"
-              accessibilityLabel={`${day.name}${isToday ? ', hoje' : ''}, ${description}`}
+              accessibilityLabel={t(isToday ? 'profileStreakTodayLabel' : 'profileStreakDayLabel', { day: day.name, state: description })}
               style={styles.day}>
               <Text key={`day-${fontScale}`} style={styles.dayName}>{day.initial}</Text>
               {day.state === 'unknown'

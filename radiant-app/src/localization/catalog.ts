@@ -1,5 +1,23 @@
+import { heartsEnUS, heartsPtBR } from './heartsCopy';
+import { appEnUS, appPtBR } from './appCopy';
+import { settingsEnUS, settingsPtBR } from './settingsCopy';
+import { leagueEnUS, leaguePtBR } from './leagueCopy';
+import { pushEnUS, pushPtBR } from './pushCopy';
+import { creditsEnUS, creditsPtBR } from './creditsCopy';
+import { profileEnUS, profilePtBR } from './profileCopy';
+import { reviewEnUS, reviewPtBR } from './reviewCopy';
+import { journeyEnUS, journeyPtBR } from './journeyCopy';
+import { missionsEnUS, missionsPtBR } from './missionsCopy';
+import { isSingularCount } from './formats';
 import { firstRunEnUS, firstRunPtBR } from './firstRunCopy';
 import { subscriptionEnUS, subscriptionPtBR } from './subscriptionCopy';
+import { lessonFlowEnUS, lessonFlowPtBR } from './lessonFlowCopy';
+import { checkpointEnUS, checkpointPtBR } from './checkpointCopy';
+import { homeEnUS, homePtBR } from './homeCopy';
+import { quizEnUS, quizPtBR } from './quizCopy';
+import { rewardsEnUS, rewardsPtBR } from './rewardsCopy';
+import { diagramEnUS, diagramPtBR } from './diagramCopy';
+import { pixelEnUS, pixelPtBR } from './pixelCopy';
 
 export type AppLocale = 'pt-BR' | 'en-US';
 export const defaultLocale: AppLocale = 'pt-BR';
@@ -9,6 +27,23 @@ const ptBR = {
     studyChannelName: 'Lembretes de estudo',
     ...firstRunPtBR,
     ...subscriptionPtBR,
+    ...heartsPtBR,
+    ...missionsPtBR,
+    ...journeyPtBR,
+    ...reviewPtBR,
+    ...profilePtBR,
+    ...creditsPtBR,
+    ...pushPtBR,
+    ...leaguePtBR,
+    ...settingsPtBR,
+    ...appPtBR,
+    ...lessonFlowPtBR,
+    ...checkpointPtBR,
+    ...homePtBR,
+    ...quizPtBR,
+    ...rewardsPtBR,
+    ...diagramPtBR,
+    ...pixelPtBR,
 } as const;
 
 type CopyKey = keyof typeof ptBR;
@@ -25,6 +60,23 @@ const enUS = {
     studyChannelName: 'Study reminders',
     ...firstRunEnUS,
     ...subscriptionEnUS,
+    ...heartsEnUS,
+    ...missionsEnUS,
+    ...journeyEnUS,
+    ...reviewEnUS,
+    ...profileEnUS,
+    ...creditsEnUS,
+    ...pushEnUS,
+    ...leagueEnUS,
+    ...settingsEnUS,
+    ...appEnUS,
+    ...lessonFlowEnUS,
+    ...checkpointEnUS,
+    ...homeEnUS,
+    ...quizEnUS,
+    ...rewardsEnUS,
+    ...diagramEnUS,
+    ...pixelEnUS,
 } satisfies Record<CopyKey, string>;
 
 export const catalogs: Record<AppLocale, Readonly<Record<CopyKey, string>>> = { 'pt-BR': ptBR, 'en-US': enUS };
@@ -54,11 +106,6 @@ export function formatShortDate(iso: string, locale: AppLocale): string {
 
 export function formatDecorationHeading(count: number, locale: AppLocale): string {
     const t = copyFor(locale);
-    // O Hermes do piloto iOS tem NumberFormat, mas pode não ter PluralRules.
-    // Para a contagem inteira de decorações, singular é 1 nos dois idiomas.
-    const singular = count > 0 && (typeof Intl.PluralRules === 'function'
-        ? new Intl.PluralRules(locale).select(count) === 'one'
-        : count === 1);
     const number = new Intl.NumberFormat(locale).format(count);
-    return t(singular ? 'subscriptionDecorationOne' : 'subscriptionDecorations', { count: number });
+    return t(isSingularCount(count, locale) ? 'subscriptionDecorationOne' : 'subscriptionDecorations', { count: number });
 }

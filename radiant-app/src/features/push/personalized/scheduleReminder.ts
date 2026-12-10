@@ -7,7 +7,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
 import type * as ExpoNotifications from 'expo-notifications';
 import { Platform } from 'react-native';
-import { copyFor, resolveLocale } from '../../../localization/catalog';
+import { copyFor, resolveLocale, type AppLocale } from '../../../localization/catalog';
 import { planReminder, type ReminderContext } from './composeReminder';
 import { LAST_SCHEDULED_KEY, gatherReminderContext } from './reminderContext';
 
@@ -15,10 +15,14 @@ export const PERSONALIZED_REMINDER_ID = 'radiant.lembrete.personalizado';
 
 const STUDY_CHANNEL_ID = 'study-reminders';
 
+export function readNotificationLocale(): AppLocale {
+    return resolveLocale(getLocales() ?? []);
+}
+
 export async function prepareStudyChannel(notifications: Pick<typeof ExpoNotifications, 'setNotificationChannelAsync' | 'AndroidImportance'>) {
     if (Platform.OS !== 'android') return undefined;
     await notifications.setNotificationChannelAsync(STUDY_CHANNEL_ID, {
-        name: copyFor(resolveLocale(getLocales()))('studyChannelName'),
+        name: copyFor(readNotificationLocale())('studyChannelName'),
         importance: notifications.AndroidImportance.DEFAULT,
     });
     return STUDY_CHANNEL_ID;
@@ -45,7 +49,7 @@ export async function schedulePersonalizedReminder(
     if (status !== 'granted') return cancel('cancelled_no_permission');
 
     const now = (deps.now ?? (() => new Date()))();
-    const decision = planReminder(await (deps.gather ?? gatherReminderContext)(now));
+    const decision = planReminder(await (deps.gather ?? gatherReminderContext)(now), readNotificationLocale());
     if ('skip' in decision) return cancel('cancelled_nothing_to_say');
 
     await notifications.cancelAllScheduledNotificationsAsync();

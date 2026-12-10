@@ -1,0 +1,2094 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m04",
+    "code": "M04",
+    "title": "Radiation, Interaction, and Protection",
+    "summary": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team."
+  },
+  "sources": [
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de prote\u00e7\u00e3o (justifica\u00e7\u00e3o, otimiza\u00e7\u00e3o, limites, exposi\u00e7\u00e3o m\u00e9dica, mulheres gr\u00e1vidas, \u00e1rea controlada, monitora\u00e7\u00e3o); consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de seguran\u00e7a para radiologia, medicina nuclear e radioterapia: pap\u00e9is, acompanhantes, EPI, monitora\u00e7\u00e3o, sinaliza\u00e7\u00e3o, qualidade, rejeitos; consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "icrpaedia-dose-limits",
+      "title": "Dose limits (ICRPaedia)",
+      "publisher": "International Commission on Radiological Protection (ICRP)",
+      "url": "https://icrpaedia.org/Dose_limits",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Valores dos limites de dose e a exclus\u00e3o da exposi\u00e7\u00e3o m\u00e9dica; consulta para fatos, sem reprodu\u00e7\u00e3o de texto."
+    },
+    {
+      "id": "icrpaedia-principios",
+      "title": "Fundamental Principles of Radiological Protection",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Fundamental_Principles_of_Radiological_Protection",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da ICRP; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "icrpaedia-efeitos",
+      "title": "Effects of Exposure",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Effects_of_Exposure",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da ICRP; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "icrpaedia-categorias",
+      "title": "Exposure Categories and Situations",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Exposure_Categories_and_Situations",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da ICRP; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "nibib-raios-x",
+      "title": "Medical X-rays",
+      "publisher": "NIBIB/NIH",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/medical-x-rays",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do NIH; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "openstax-raios-x",
+      "title": "College Physics 2e, se\u00e7\u00e3o 30.4: X Rays, Atomic Origins and Applications",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Livro aberto; usado s\u00f3 para conferir fatos, com reda\u00e7\u00e3o pr\u00f3pria e sem reprodu\u00e7\u00e3o de trechos ou figuras."
+    },
+    {
+      "id": "radiopaedia-producao",
+      "title": "X-ray production",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/x-ray-production-2",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-fotoeletrico",
+      "title": "Photoelectric effect",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/photoelectric-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-compton",
+      "title": "Compton effect",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/compton-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-contraste",
+      "title": "Radiographic contrast",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/radiographic-contrast",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-detector",
+      "title": "Flat panel detector",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/flat-panel-detector",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "radiopaedia-inverso-quadrado",
+      "title": "Inverse square law",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/inverse-square-law",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso gratuito com licen\u00e7a restrita; consultado para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "cdc-alara",
+      "title": "ALARA: As Low As Reasonably Achievable",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-health/safety/alara.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional do governo dos EUA; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "iaea-rpop-equipe",
+      "title": "Radiation protection of medical staff in interventional procedures",
+      "publisher": "IAEA (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/interventional-procedures/radiation-protection-of-medical-staff-in-interventional-fluoroscopy",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "P\u00e1gina institucional da IAEA; consultada para fatos, com reda\u00e7\u00e3o pr\u00f3pria."
+    },
+    {
+      "id": "kjp-seguranca-radiacao",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de revis\u00e3o em acesso aberto; consultado para fatos, sem reprodu\u00e7\u00e3o de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m04-01",
+      "code": "M04.01",
+      "title": "X-ray Production and Detection",
+      "objective": "Put the steps in order from the x-ray tube's filament to the detector.",
+      "competency": "Ordenar a cadeia f\u00edsica da produ\u00e7\u00e3o \u00e0 detec\u00e7\u00e3o num esquema validado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab with the control panel off",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I press the button and an image pops up. What happens in between?"
+          },
+          {
+            "speaker": "caio",
+            "text": "A lot in a fraction of a second. It starts at a hot filament and ends at the detector."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's follow the steps. Where do you think the electrons gain energy?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From Filament to Detector",
+        "body": "In an x-ray tube, a heated filament at the cathode releases electrons. High voltage accelerates them toward the anode, where they strike a target usually made of tungsten. As the electrons slow down, they produce x-rays. Most of their energy becomes heat. The beam travels through the body, and the detector records what makes it through. In an indirect flat-panel detector, x-rays become light, and then the light becomes electrical charge. The detector reads that charge pixel by pixel. This diagram shows the general sequence for x-ray imaging.",
+        "keyPoints": [
+          "The filament releases electrons. High voltage accelerates them. X-rays form at the target.",
+          "Less than 1% of the electrons' energy becomes x-rays. The rest becomes heat.",
+          "The detector records the radiation that makes it through the body."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You compared visible light and x-rays when you studied waves and the spectrum. How do x-rays differ from visible light?",
+          "options": [
+            {
+              "label": "They're particles with mass, like electrons",
+              "correct": false,
+              "feedback": "X-rays are electromagnetic radiation, just like light. Think about where each falls on the spectrum."
+            },
+            {
+              "label": "They carry more energy than visible light",
+              "correct": true,
+              "feedback": "Exactly. X-rays are higher-energy electromagnetic radiation, so they can pass through most objects, including the body."
+            },
+            {
+              "label": "They need a medium to travel through",
+              "correct": false,
+              "feedback": "Electromagnetic waves can travel through a vacuum. Think about what changes from one end of the spectrum to the other."
+            },
+            {
+              "label": "They have less energy than radio waves",
+              "correct": false,
+              "feedback": "Radio waves are at the low-energy end of the spectrum."
+            }
+          ],
+          "help": "Which end of the spectrum has enough energy to get through the body?",
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of x-ray production inside the tube in order.",
+          "items": [
+            "The filament in the cathode is heated",
+            "The filament releases electrons",
+            "High voltage accelerates the electrons toward the anode",
+            "The electrons slow down at the target",
+            "The interaction produces x-rays and a lot of heat"
+          ],
+          "feedbackCorrect": "You followed the sequence. Each step depends on the one before it.",
+          "feedbackIncorrect": "Start with the filament. Heat releases electrons, and high voltage gives them the energy they lose at the target.",
+          "help": "Start with what has to heat up. End with what comes out of the tube.",
+          "sourceIds": [
+            "radiopaedia-producao",
+            "openstax-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of the diagram to its role.",
+          "pairs": [
+            {
+              "left": "Filament (cathode)",
+              "right": "Releases electrons when heated"
+            },
+            {
+              "left": "High voltage",
+              "right": "Accelerates electrons toward the target"
+            },
+            {
+              "left": "Target (anode)",
+              "right": "Slows the electrons and produces x-rays"
+            },
+            {
+              "left": "Detector",
+              "right": "Records radiation that passes through the body"
+            }
+          ],
+          "feedbackCorrect": "You matched each job to its part of the system, from releasing electrons to recording the beam.",
+          "feedbackIncorrect": "Follow the beam from where it starts to where it arrives. Each part has a different job.",
+          "help": "Which part releases electrons, accelerates them, converts their energy, or records the beam?",
+          "sourceIds": [
+            "radiopaedia-producao",
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In the lab, Prof. Lia shows an indirect flat-panel detector with a scintillator, a photodiode array, and a readout array. She asks Duda what happens first when x-rays reach it.",
+          "prompt": "What is the first conversion in this indirect detector?",
+          "options": [
+            {
+              "label": "Electrical charge is read pixel by pixel",
+              "correct": false,
+              "feedback": "Readout is the final step. Two conversions happen before it."
+            },
+            {
+              "label": "Photodiodes convert light into charge",
+              "correct": false,
+              "feedback": "That's the second conversion. Where does the light reaching the photodiodes come from?"
+            },
+            {
+              "label": "X-rays turn straight into charge",
+              "correct": false,
+              "feedback": "That's how a direct detector works. An indirect detector starts with a light-producing step."
+            },
+            {
+              "label": "The scintillator converts x-rays into light",
+              "correct": true,
+              "feedback": "Exactly. The scintillator converts x-rays to light. Photodiodes turn the light into charge, and the readout array reads each pixel."
+            }
+          ],
+          "help": "The word “indirect” tells you there's an intermediate step at the start.",
+          "sourceIds": [
+            "radiopaedia-detector"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In a simplified model, the tube voltage increases from 60 kV to 100 kV. What happens to the beam's maximum photon energy?",
+          "options": [
+            {
+              "label": "It rises with the applied voltage",
+              "correct": true,
+              "feedback": "Exactly. An electron accelerated through 100 kV can transfer up to 100 keV to one photon. This model illustrates the physics of the tube."
+            },
+            {
+              "label": "It falls because faster electrons slow down less",
+              "correct": false,
+              "feedback": "Higher-energy electrons can produce higher-energy photons. Think about what the voltage does to the electrons."
+            },
+            {
+              "label": "It stays the same because only current changes energy",
+              "correct": false,
+              "feedback": "Maximum energy depends on how much energy each electron gains. Voltage is what accelerates the electrons."
+            },
+            {
+              "label": "It stays the same because only the filament matters",
+              "correct": false,
+              "feedback": "The filament releases electrons. The voltage determines how much energy they have when they hit the target."
+            }
+          ],
+          "help": "Think about how much energy each electron gains as it accelerates.",
+          "sourceIds": [
+            "openstax-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The Full Sequence",
+        "body": "A hot filament releases electrons. They accelerate and slow down at the target. The x-ray beam passes through the body and reaches the detector. You can now name the stage where most energy becomes heat.",
+        "line": {
+          "speaker": "lia",
+          "text": "If something goes wrong with an image, first ask where you are in the sequence."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda says almost all the electrons' energy becomes x-rays at the target. What does the lesson's diagram show?",
+          "options": [
+            {
+              "label": "Half becomes x-rays and half becomes visible light",
+              "correct": false,
+              "feedback": "Check how much energy becomes heat and how much becomes x-rays."
+            },
+            {
+              "label": "High voltage turns all the energy into x-rays",
+              "correct": false,
+              "feedback": "Most of the energy still becomes heat, even at high voltage."
+            },
+            {
+              "label": "More than 99% becomes heat and less than 1% becomes x-rays",
+              "correct": true,
+              "feedback": "Exactly. X-ray production is inefficient, and the target has to withstand a lot of heat."
+            },
+            {
+              "label": "The filament stores the energy",
+              "correct": false,
+              "feedback": "The filament releases electrons. They give up their energy when they slow down at the target."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-producao"
+          ]
+        },
+        {
+          "prompt": "In a diagram, the beam has left the tube and passed through the body. What happens next?",
+          "options": [
+            {
+              "label": "The filament heats up and releases electrons",
+              "correct": false,
+              "feedback": "That's the first step, before the beam exists."
+            },
+            {
+              "label": "The detector records the radiation that reaches it",
+              "correct": true,
+              "feedback": "Exactly. The detector records what remains of the beam after it passes through the body."
+            },
+            {
+              "label": "High voltage accelerates electrons toward the target",
+              "correct": false,
+              "feedback": "Acceleration takes place inside the tube before x-rays are produced."
+            },
+            {
+              "label": "The electrons slow down at the tungsten target",
+              "correct": false,
+              "feedback": "The beam forms when electrons slow down at the target and then leaves the tube."
+            }
+          ],
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What gives the electrons energy on their way to the target?",
+          "item": {
+            "prompt": "What accelerates electrons from the cathode to the anode?",
+            "options": [
+              {
+                "label": "The high voltage between the cathode and anode",
+                "correct": true,
+                "feedback": "Exactly. The voltage difference accelerates electrons from the filament toward the target."
+              },
+              {
+                "label": "Heat that builds up at the tungsten target",
+                "correct": false,
+                "feedback": "Heat forms when the electrons slow down. Voltage accelerates them."
+              },
+              {
+                "label": "Light from the scintillator in the detector",
+                "correct": false,
+                "feedback": "The scintillator is in the detector, after the beam has gone through the body."
+              },
+              {
+                "label": "The patient's body in the path of the beam",
+                "correct": false,
+                "feedback": "The body encounters the beam after the tube has already produced it."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-producao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A direct flat-panel detector has no scintillator. How does that change the conversion sequence?",
+            "options": [
+              {
+                "label": "X-rays turn into light twice in a row",
+                "correct": false,
+                "feedback": "Without a scintillator there is no light step. Which steps remain?"
+              },
+              {
+                "label": "The pixel-by-pixel readout goes away",
+                "correct": false,
+                "feedback": "Both types of detector still have a readout array."
+              },
+              {
+                "label": "The detector starts producing x-rays",
+                "correct": false,
+                "feedback": "The tube produces x-rays. The detector records them."
+              },
+              {
+                "label": "X-rays turn into charge without a light step",
+                "correct": true,
+                "feedback": "Exactly. A photoconductive layer converts x-rays directly into charge, which the detector then reads."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-detector"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema do tubo com c\u00e1todo, \u00e2nodo e setas numeradas para cada etapa da cadeia",
+        "Corte das camadas do detector indireto: cintilador, fotodiodos e malha de leitura"
+      ]
+    },
+    {
+      "id": "m04-02",
+      "code": "M04.02",
+      "title": "Interactions With Matter",
+      "objective": "Compare the photoelectric effect and Compton scattering by how they affect the image.",
+      "competency": "Comparar efeitos relevantes para a forma\u00e7\u00e3o da imagem.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If the beam goes through the body, why does bone look so different from muscle?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Some photons get absorbed, and others change direction. How does each affect the image?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Two interactions account for most of what happens at diagnostic energies. Let's compare them."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Absorption or Scatter",
+        "body": "Two interactions dominate at diagnostic energies. In the photoelectric effect, an inner-shell electron absorbs the photon. This is much more likely in materials with high atomic numbers and less likely at higher photon energies. That helps distinguish bone from soft tissue. In Compton scattering, a photon interacts with a loosely bound electron, loses some energy, and changes direction. This interaction depends little on atomic number and is the main source of scatter radiation. In soft tissue, photoelectric absorption dominates up to about 30 keV. Compton scattering dominates above that range.",
+        "keyPoints": [
+          "Photoelectric absorption removes the photon and depends strongly on atomic number.",
+          "Compton scattering changes the photon's direction and produces scatter radiation.",
+          "Higher energy favors Compton scattering over photoelectric absorption."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Last lesson, you followed the beam from the tube to the detector. What does the detector record?",
+          "options": [
+            {
+              "label": "The energy that became heat at the target",
+              "correct": false,
+              "feedback": "The heat stays in the tube. Think about what reaches the other side of the body."
+            },
+            {
+              "label": "The electrons accelerated by the high voltage",
+              "correct": false,
+              "feedback": "The electrons stop at the target. X-rays leave the tube."
+            },
+            {
+              "label": "The radiation that passed through the body",
+              "correct": true,
+              "feedback": "Exactly. The image comes from what remains of the beam after it passes through the body."
+            },
+            {
+              "label": "Visible light reflected by the skin",
+              "correct": false,
+              "feedback": "That describes a photograph. A radiograph records the part of the x-ray beam that gets through."
+            }
+          ],
+          "help": "Which side of the patient is the detector on?",
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each interaction to what happens to the photon and which type of electron is involved.",
+          "pairs": [
+            {
+              "left": "Photoelectric effect: photon",
+              "right": "Is absorbed completely"
+            },
+            {
+              "left": "Compton scattering: photon",
+              "right": "Loses some energy and changes direction"
+            },
+            {
+              "left": "Photoelectric effect: electron",
+              "right": "Is tightly bound in an inner shell"
+            },
+            {
+              "left": "Compton scattering: electron",
+              "right": "Is free or loosely bound to the atom"
+            }
+          ],
+          "feedbackCorrect": "You've compared the two interactions. One absorbs the photon and the other scatters it. Each involves a different type of electron.",
+          "feedbackIncorrect": "Ask whether the photon disappears or travels in another direction. Then think about which electron it interacts with.",
+          "help": "Complete absorption involves an electron that's tightly bound to the atom.",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico",
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of a photoelectric interaction in order.",
+          "items": [
+            "The photon reaches an inner-shell electron",
+            "The photon is absorbed and the electron is ejected",
+            "An electron from an outer shell fills the vacancy",
+            "The atom releases the energy from the transition"
+          ],
+          "feedbackCorrect": "You followed the sequence from the photon's arrival through absorption, ejection, and the release of energy.",
+          "feedbackIncorrect": "The vacancy opens when the inner electron is ejected. Then another electron can fill it.",
+          "help": "One electron has to leave before another can take its place.",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "In a teaching model, the same low-energy beam hits two blocks of equal thickness. One has a high atomic number and the other a low one. Caio asks which absorbs more photons through the photoelectric effect.",
+          "prompt": "What do you tell Caio about the blocks?",
+          "options": [
+            {
+              "label": "The one with the higher atomic number. Photoelectric absorption is more likely there.",
+              "correct": true,
+              "feedback": "Exactly. A higher atomic number makes photoelectric absorption much more likely."
+            },
+            {
+              "label": "The one with the lower atomic number. Its electrons are more loosely bound.",
+              "correct": false,
+              "feedback": "Loosely bound electrons are involved in Compton scattering. Photoelectric absorption involves inner-shell electrons."
+            },
+            {
+              "label": "Both the same, because they're equally thick",
+              "correct": false,
+              "feedback": "The blocks have the same thickness but are made of different materials. Which property matters most for photoelectric absorption?"
+            },
+            {
+              "label": "Neither, because the beam has low energy",
+              "correct": false,
+              "feedback": "Lower photon energies favor photoelectric absorption."
+            }
+          ],
+          "help": "Which property of the material makes complete absorption more likely?",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In a diagram of barium contrast in the GI tract, the filled structure stands out from the surrounding tissue. What explains this?",
+          "options": [
+            {
+              "label": "Barium scatters the photons without absorbing any",
+              "correct": false,
+              "feedback": "Scatter alone wouldn't explain why the structure stands out. Think about atomic number."
+            },
+            {
+              "label": "Barium emits its own x-rays during the exam",
+              "correct": false,
+              "feedback": "Barium changes how much of the beam is absorbed. The tube is still the source of the x-rays."
+            },
+            {
+              "label": "Barium is less dense than soft tissue",
+              "correct": false,
+              "feedback": "In this example, a less dense material would absorb less. What makes barium absorb more?"
+            },
+            {
+              "label": "Barium has a high atomic number and absorbs more photons",
+              "correct": true,
+              "feedback": "Exactly. Contrast agents with high atomic numbers absorb more photons and make the structures they fill stand out."
+            }
+          ],
+          "help": "What happens differently as the beam passes through barium and the surrounding tissue?",
+          "sourceIds": [
+            "openstax-raios-x",
+            "radiopaedia-fotoeletrico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Two Interactions, Two Outcomes",
+        "body": "Photoelectric absorption removes photons from the beam and helps distinguish materials. Compton scattering changes the photons' direction and produces scatter radiation. You can also explain how beam energy shifts the balance between them.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Absorbed or scattered? Keep that question in mind for the next lesson."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A photon interacts with tissue, loses some energy, and travels in a different direction. Which interaction is this?",
+          "options": [
+            {
+              "label": "Photoelectric effect, with complete absorption",
+              "correct": false,
+              "feedback": "Photoelectric absorption removes the photon entirely."
+            },
+            {
+              "label": "Compton scattering, with a scattered photon",
+              "correct": true,
+              "feedback": "Exactly. In Compton scattering, the photon loses energy and changes direction."
+            },
+            {
+              "label": "Bremsstrahlung at the tube target",
+              "correct": false,
+              "feedback": "Bremsstrahlung happens when electrons slow down inside the tube. This question is about photons in tissue."
+            },
+            {
+              "label": "Light emission from the detector's scintillator",
+              "correct": false,
+              "feedback": "That takes place in an indirect detector after the beam leaves the body."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "prompt": "In a soft-tissue model, the photon energy increases substantially. What happens to the probability of photoelectric absorption?",
+          "options": [
+            {
+              "label": "It rises because higher-energy photons are absorbed more readily",
+              "correct": false,
+              "feedback": "It's an inverse relationship. Think again about how energy affects complete absorption."
+            },
+            {
+              "label": "It stays the same because only atomic number matters",
+              "correct": false,
+              "feedback": "Atomic number matters a lot. Photon energy also changes the probability."
+            },
+            {
+              "label": "It falls as photon energy rises",
+              "correct": true,
+              "feedback": "Exactly. As energy rises, photoelectric absorption becomes less likely and Compton scattering starts to dominate."
+            },
+            {
+              "label": "It drops to zero above 30 keV",
+              "correct": false,
+              "feedback": "In soft tissue, Compton scattering dominates above about 30 keV. Photoelectric absorption can still occur."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What do we call the interaction where an inner-shell electron absorbs the photon completely?",
+          "item": {
+            "prompt": "In which interaction does an atom absorb the entire photon?",
+            "options": [
+              {
+                "label": "Compton scattering",
+                "correct": false,
+                "feedback": "After Compton scattering, the photon still exists. It has less energy and a different direction."
+              },
+              {
+                "label": "Scattering at the grid",
+                "correct": false,
+                "feedback": "A grid is an accessory in the imaging system. Which interaction involves a photon and an atom?"
+              },
+              {
+                "label": "Electrons slowing down at the anode",
+                "correct": false,
+                "feedback": "Electrons slowing down in the tube produce x-rays. Here you're tracking what happens to a photon in tissue."
+              },
+              {
+                "label": "Photoelectric effect",
+                "correct": true,
+                "feedback": "Exactly. An inner-shell electron absorbs the photon completely."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-fotoeletrico"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate sees more scatter radiation in a model with higher tube voltage. Which interaction mainly produces that scatter?",
+            "options": [
+              {
+                "label": "Compton scattering, the main source of scatter",
+                "correct": true,
+                "feedback": "Exactly. Compton scattering changes the direction of photons. It's the main source of scatter radiation in a material."
+              },
+              {
+                "label": "Photoelectric absorption, which absorbs the entire photon",
+                "correct": false,
+                "feedback": "An absorbed photon can't scatter. Which interaction changes the photon's direction?"
+              },
+              {
+                "label": "Target heating, which uses up the beam's energy",
+                "correct": false,
+                "feedback": "Heat stays at the target inside the tube. Scatter forms in the object in the beam."
+              },
+              {
+                "label": "Detector readout, which combines the signals",
+                "correct": false,
+                "feedback": "The detector can record scatter that reaches it. The scatter was produced before it got there."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-compton",
+              "radiopaedia-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois pain\u00e9is lado a lado: f\u00f3ton absorvido por el\u00e9tron interno e f\u00f3ton desviado por el\u00e9tron externo",
+        "Gr\u00e1fico qualitativo de predomin\u00e2ncia dos dois efeitos conforme a energia sobe"
+      ]
+    },
+    {
+      "id": "m04-03",
+      "code": "M04.03",
+      "title": "Attenuation and Scatter",
+      "objective": "Use a model to predict how object thickness, field size, and a grid affect attenuation and scatter.",
+      "competency": "Prever mudan\u00e7a qualitativa em modelo com limites claros.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated exam room with a phantom",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Today our patient is a phantom. I'll open the field wider than we need. What do you expect?"
+          },
+          {
+            "speaker": "duda",
+            "text": "A larger area gets exposed. Does that mean more scatter?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Before we check, where do you think the scatter radiation goes?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Where the Beam Loses Intensity",
+        "body": "Attenuation is the loss of beam intensity as radiation passes through matter. Both absorption and scatter contribute. Thicker or denser material attenuates more, creating differences in the image. Scatter radiation travels in all directions and reduces contrast. Scatter increases with irradiated tissue volume, field size, and tube voltage. Tighter collimation reduces scatter. A grid blocks some scatter before it reaches the detector. It also absorbs some primary radiation, increasing patient dose. In fluoroscopy, scatter from the patient is the main source of staff dose. These relationships describe general trends and do not specify technique settings.",
+        "keyPoints": [
+          "Thicker or denser material increases attenuation.",
+          "A larger field produces more scatter and reduces contrast.",
+          "Scatter travels in all directions, including toward the staff."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the last lesson, which interaction did you identify as the main source of scatter radiation?",
+          "options": [
+            {
+              "label": "The photoelectric effect, because it absorbs the photon",
+              "correct": false,
+              "feedback": "An absorbed photon can't scatter. Which interaction changes the photon's direction?"
+            },
+            {
+              "label": "Electrons slowing down at the tube target",
+              "correct": false,
+              "feedback": "Electrons slowing down produce the beam inside the tube. Scatter occurs in the object the beam hits."
+            },
+            {
+              "label": "Light turning into charge in the detector",
+              "correct": false,
+              "feedback": "That conversion is part of detector readout. Think about what happens while the beam is in the body."
+            },
+            {
+              "label": "Compton scattering, because it redirects the photon",
+              "correct": true,
+              "feedback": "Exactly. Compton scattering redirects photons, producing scatter radiation."
+            }
+          ],
+          "help": "Ask whether the photon is absorbed or redirected.",
+          "sourceIds": [
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "prediction",
+          "prompt": "Before checking the results, match each change in the model to its expected effect.",
+          "pairs": [
+            {
+              "left": "Open the field wider",
+              "right": "More scatter and lower contrast"
+            },
+            {
+              "left": "Collimate more tightly",
+              "right": "Less scatter in the image"
+            },
+            {
+              "left": "Increase object thickness",
+              "right": "More beam attenuation"
+            },
+            {
+              "left": "Use a grid",
+              "right": "Less scatter, with a higher patient dose"
+            }
+          ],
+          "feedbackCorrect": "Larger fields and volumes produce more scatter. Collimation and a grid reduce scatter at the detector. A grid also increases patient dose.",
+          "feedbackIncorrect": "Take one change at a time. Does it change the irradiated volume, remove scatter, or put more material in the beam's path?",
+          "help": "For each change, ask whether more or less tissue is inside the beam.",
+          "sourceIds": [
+            "radiopaedia-contraste",
+            "openstax-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps in the path of scatter radiation in order using the phantom model.",
+          "items": [
+            "The primary beam enters the phantom",
+            "Some of the photons change direction inside it",
+            "Scatter radiation leaves in all directions",
+            "Some reaches the detector and reduces contrast"
+          ],
+          "feedbackCorrect": "You traced the beam into the phantom and followed scatter out in all directions, including toward the detector.",
+          "feedbackIncorrect": "Scatter is produced when the beam encounters the object. Only then can it reach the detector.",
+          "help": "Follow a photon from the moment it enters the phantom to wherever it might end up.",
+          "sourceIds": [
+            "radiopaedia-contraste",
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "During a simulated exposure with a phantom, Caio is about to expose from the control booth. Duda is still next to the table without protective apparel. Caio is looking at the panel and hasn't seen her.",
+          "prompt": "You're in the booth with Caio. What do you do?",
+          "options": [
+            {
+              "label": "Wait for the exposure and tell Prof. Lia afterward",
+              "correct": false,
+              "feedback": "Telling someone afterward can't prevent exposure. Scatter would reach Duda while the beam is on."
+            },
+            {
+              "label": "Tell Caio to hold the exposure and ask Duda to step out",
+              "correct": true,
+              "feedback": "Exactly. Speak up before the exposure. Only people who need to be there should stay in the room, and they need protection from scatter."
+            },
+            {
+              "label": "Go into the room and stand next to Duda during exposure",
+              "correct": false,
+              "feedback": "That would expose two people unnecessarily. Think about who needs to be in the room."
+            },
+            {
+              "label": "Have Duda take just one step back",
+              "correct": false,
+              "feedback": "Scatter travels in all directions. A step back cannot replace leaving the room or using the required protection."
+            }
+          ],
+          "help": "Who needs to be in the room when the exposure is made?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In a simulated ward, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
+          "prompt": "What should you tell the team before the exposure?",
+          "options": [
+            {
+              "label": "There's no barrier at the next bed, and a visitor is nearby",
+              "correct": true,
+              "feedback": "Exactly. Report both. The team decides how to use a barrier or distance for the other patients and how far away the visitor needs to be."
+            },
+            {
+              "label": "Nothing. The beam points only at the patient being imaged.",
+              "correct": false,
+              "feedback": "The primary beam is directed at that patient. Scatter travels in all directions."
+            },
+            {
+              "label": "The visitor could hold the detector in place",
+              "correct": false,
+              "feedback": "That would put the visitor next to the beam. In this exercise, nobody should hold the image receptor by hand during exposure."
+            },
+            {
+              "label": "The patient in the next bed can just turn away",
+              "correct": false,
+              "feedback": "Turning away doesn't provide shielding. Think about what protects people who can't leave the room."
+            }
+          ],
+          "help": "Who else is in the room besides the patient who's being imaged?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Predict the Effect Before Exposing",
+        "body": "You can use a model to predict how thickness, field size, and a grid affect attenuation and scatter. Scatter can reach both the detector and people nearby.",
+        "line": {
+          "speaker": "caio",
+          "text": "Keep the field tight to the area you need. That helps the image and the people in the room."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the model, the field is narrowed to cover only the area of interest. What do you expect to see in the image?",
+          "options": [
+            {
+              "label": "More scatter because the beam is concentrated",
+              "correct": false,
+              "feedback": "A smaller field irradiates less tissue. What produces scatter in the first place?"
+            },
+            {
+              "label": "No change because the field doesn't affect scatter",
+              "correct": false,
+              "feedback": "Field size affects how much scatter reaches the detector."
+            },
+            {
+              "label": "Less scatter and better contrast",
+              "correct": true,
+              "feedback": "Exactly. Irradiating a smaller volume produces less scatter that can reach the detector."
+            },
+            {
+              "label": "Less attenuation because the object gets thinner",
+              "correct": false,
+              "feedback": "Collimation changes the area the beam covers. Object thickness stays the same."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-contraste"
+          ]
+        },
+        {
+          "prompt": "In the model, a grid is placed between the phantom and detector. What trade-off does that introduce?",
+          "options": [
+            {
+              "label": "The grid absorbs part of the primary beam, increasing dose",
+              "correct": true,
+              "feedback": "Exactly. The grid removes some scatter and also attenuates the primary beam, which increases patient dose."
+            },
+            {
+              "label": "More scatter reaches the detector",
+              "correct": false,
+              "feedback": "The grid reduces the scatter that reaches the detector."
+            },
+            {
+              "label": "Bone attenuates less relative to muscle",
+              "correct": false,
+              "feedback": "The grid acts after the beam leaves the object. It doesn't change how tissues attenuate the beam."
+            },
+            {
+              "label": "The grid completely blocks the primary beam from the detector",
+              "correct": false,
+              "feedback": "Some of the primary beam is absorbed, and the rest still reaches the detector."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-contraste"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "As more tissue lies inside the beam, what type of radiation increases?",
+          "item": {
+            "prompt": "What increases when the field covers more tissue than necessary?",
+            "options": [
+              {
+                "label": "The beam's maximum photon energy",
+                "correct": false,
+                "feedback": "Maximum photon energy depends on tube voltage. Field size controls how much tissue gets exposed."
+              },
+              {
+                "label": "Scatter radiation in the model",
+                "correct": true,
+                "feedback": "Exactly. Exposing a larger volume gives more photons a chance to scatter."
+              },
+              {
+                "label": "Flat-panel detector resolution",
+                "correct": false,
+                "feedback": "Changing field size changes what reaches the detector. Its resolution stays the same."
+              },
+              {
+                "label": "The temperature of the cathode filament",
+                "correct": false,
+                "feedback": "The filament is inside the tube. Its temperature doesn't depend on the area being exposed."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a fluoroscopy model, a staff member stands beside the patient during exposure. What accounts for most of their dose?",
+            "options": [
+              {
+                "label": "The primary beam directly from the tube",
+                "correct": false,
+                "feedback": "The primary beam is aimed at the patient. What leaves the patient in all directions?"
+              },
+              {
+                "label": "The detector sending the beam back into the room",
+                "correct": false,
+                "feedback": "The detector records the beam that reaches it."
+              },
+              {
+                "label": "Scatter from the patient",
+                "correct": true,
+                "feedback": "Exactly. In fluoroscopy, scatter from the patient is the main source of staff dose."
+              },
+              {
+                "label": "Heat that builds up in the tube anode",
+                "correct": false,
+                "feedback": "Heat at the anode doesn't account for the staff member's ionizing radiation dose."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-equipe",
+              "kjp-seguranca-radiacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Fantoma com campo aberto e campo colimado, com setas de espalhamento em quantidades diferentes",
+        "Vista de cima da sala com o espalhamento saindo do paciente em todas as dire\u00e7\u00f5es"
+      ]
+    },
+    {
+      "id": "m04-04",
+      "code": "M04.04",
+      "title": "Biological Effects",
+      "objective": "Distinguish tissue reactions from stochastic effects and explain what risk means for a population.",
+      "competency": "Distinguir conceitos de efeito e risco sem progn\u00f3stico individual.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated waiting room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "Is this x-ray going to make me sick?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I… I'm not sure what I'm allowed to say."
+          },
+          {
+            "speaker": "lia",
+            "text": "You can't predict what will happen to her. You can explain risk and call the technologist. How is a possible effect different from a sure thing?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dose Thresholds and Probability",
+        "body": "Ionizing radiation can cause two types of effects. Tissue reactions, also called deterministic effects, occur above a dose threshold. Their severity increases with dose. Examples include skin burns and injury to the lens of the eye. Stochastic effects, including cancer and hereditary effects, are described in terms of probability. For radiation protection, the model assumes no dose threshold. A higher dose raises the probability. Severity does not depend on dose. Even small doses are assumed to carry a small increase in risk. This describes populations, not what will happen to one individual. As a student, explain the general concept and refer questions about individual cases to the team.",
+        "keyPoints": [
+          "A tissue reaction has a threshold. Its severity increases with dose.",
+          "For stochastic effects, the model assumes probability rises with dose, with no threshold.",
+          "Risk describes probability across a population, not an individual prognosis."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "At the start of the study path, you separated technical tasks from clinical decisions. Which action is a clinical decision outside your role in the simulation?",
+          "options": [
+            {
+              "label": "Decide if the patient needs the exam",
+              "correct": true,
+              "feedback": "Exactly. Deciding whether an exam is appropriate is a clinical decision. Call the team if someone asks you this."
+            },
+            {
+              "label": "Tell the team what you observed",
+              "correct": false,
+              "feedback": "Describing what you saw is part of your role as a student."
+            },
+            {
+              "label": "Speak up before an unsafe exposure",
+              "correct": false,
+              "feedback": "Speaking up protects people and is part of your role. Which decision belongs to the clinical team?"
+            },
+            {
+              "label": "Explain a concept in general terms",
+              "correct": false,
+              "feedback": "You can explain a general concept. Send questions about an individual case to the team."
+            }
+          ],
+          "help": "Look for the action that makes a decision about someone's care.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term to its description or example.",
+          "pairs": [
+            {
+              "left": "Tissue reaction",
+              "right": "Has a threshold, with severity rising as dose increases"
+            },
+            {
+              "left": "Stochastic effect",
+              "right": "Probability rises with dose, with no threshold in the model"
+            },
+            {
+              "left": "Skin burn",
+              "right": "Example of a tissue reaction"
+            },
+            {
+              "left": "Cancer",
+              "right": "Example of a stochastic effect"
+            }
+          ],
+          "feedbackCorrect": "You separated threshold and severity from probability in a model without a threshold.",
+          "feedbackIncorrect": "Ask whether there is a dose below which the effect doesn't occur.",
+          "help": "One type is about how severe an effect can get. The other is about how likely it is.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A study guide says, “The effect doesn't occur below a certain dose. Above that dose, severity rises as dose increases.” Which type of effect is it describing?",
+          "options": [
+            {
+              "label": "Stochastic effect, because it's about probability",
+              "correct": false,
+              "feedback": "The guide describes a threshold and increasing severity. Look for those two clues."
+            },
+            {
+              "label": "Hereditary effect, because it passes to offspring",
+              "correct": false,
+              "feedback": "Hereditary effects are treated as stochastic. The radiation protection model assumes no threshold."
+            },
+            {
+              "label": "Tissue reaction, because of its threshold and severity",
+              "correct": true,
+              "feedback": "Exactly. A dose threshold and increasing severity are hallmarks of a tissue reaction."
+            },
+            {
+              "label": "Compton scattering, because it involves scatter",
+              "correct": false,
+              "feedback": "Compton scattering is a physical interaction between a photon and matter."
+            }
+          ],
+          "help": "Look for wording that tells you the effect has a threshold and can become more severe.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Ms. Marta is waiting for a chest radiograph in a simulation. A neighbor told her x-rays cause cancer. She asks whether today's exam will make her sick. The technologist is in the next room.",
+          "prompt": "Which response stays within your role as a student?",
+          "options": [
+            {
+              "label": "Guarantee that today's exam carries zero risk",
+              "correct": false,
+              "feedback": "You can't guarantee zero risk. That answer also cuts off her chance to speak with the team."
+            },
+            {
+              "label": "Listen and call the technologist",
+              "correct": true,
+              "feedback": "Exactly. You heard her concern and brought it to the person responsible for the exam."
+            },
+            {
+              "label": "Estimate her risk from the number of exams she's had",
+              "correct": false,
+              "feedback": "Estimating individual risk is outside the student's role. Recall what the lesson said about populations."
+            },
+            {
+              "label": "Tell her the neighbor is right and suggest canceling",
+              "correct": false,
+              "feedback": "That could scare her and interfere with a decision that belongs to the clinical team."
+            }
+          ],
+          "help": "Are you explaining a general idea or predicting what will happen to Ms. Marta?",
+          "sourceIds": [
+            "icrpaedia-efeitos",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "A case study describes a long interventional procedure with fluoroscopy over the same patch of skin. The fictional patient had redness there days later. A classmate says that's just “bad luck.”",
+          "prompt": "Which concept from the lesson fits the effect described in the case study?",
+          "options": [
+            {
+              "label": "Stochastic effect, because it comes down to chance",
+              "correct": false,
+              "feedback": "The case study links the effect to a high dose in one patch of skin. Think about the role of a dose threshold."
+            },
+            {
+              "label": "Hereditary effect, because it appeared days later",
+              "correct": false,
+              "feedback": "Hereditary means it can affect offspring. It says nothing about how long the effect takes to appear."
+            },
+            {
+              "label": "No radiation effect, because there was no pain",
+              "correct": false,
+              "feedback": "Pain isn't the criterion. Recall the example of a tissue reaction from the lesson."
+            },
+            {
+              "label": "Tissue reaction, because of the high dose in that area",
+              "correct": true,
+              "feedback": "Exactly. Skin injury from a high dose is a tissue reaction. It's rare, but it can occur in complex medical procedures."
+            }
+          ],
+          "help": "Does the case focus on probability or on dose building up in one place?",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "How to Explain Effects and Risk",
+        "body": "You can distinguish tissue reactions from stochastic effects and explain risk as a probability in populations. If someone asks about an individual case, listen to the concern and call the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explaining the concept is your role. Predicting any individual's future isn't anyone's role here."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You're reviewing a classmate's notes. Which statement about stochastic effects is accurate?",
+          "options": [
+            {
+              "label": "They only occur above a dose threshold",
+              "correct": false,
+              "feedback": "A threshold is a feature of a tissue reaction."
+            },
+            {
+              "label": "Their severity increases as dose goes up",
+              "correct": false,
+              "feedback": "For stochastic effects, dose changes the probability. Severity is independent of dose."
+            },
+            {
+              "label": "They always appear within hours of exposure",
+              "correct": false,
+              "feedback": "The definition gives no fixed time. “Always” conflicts with the idea of a probability."
+            },
+            {
+              "label": "Probability rises with dose without a threshold",
+              "correct": true,
+              "feedback": "Exactly. In the model, probability increases as dose rises. Severity does not depend on dose."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "prompt": "A handout says, “For radiation protection, even low doses are assumed to carry a small increase in risk.” What does that mean?",
+          "options": [
+            {
+              "label": "Every exam causes a case of cancer",
+              "correct": false,
+              "feedback": "The handout describes a small increase in probability. It makes no prediction about an individual outcome."
+            },
+            {
+              "label": "Below a certain dose, the risk is zero",
+              "correct": false,
+              "feedback": "The radiation protection model assumes there is no threshold for this kind of effect."
+            },
+            {
+              "label": "It's a precaution that helps guide protection",
+              "correct": true,
+              "feedback": "Exactly. It's a precaution for radiation protection. It doesn't predict an individual outcome."
+            },
+            {
+              "label": "A low dose causes a more severe effect than a high dose",
+              "correct": false,
+              "feedback": "The handout describes probability. It makes no comparison about severity."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What kind of reaction occurs only above a certain dose and gets more severe as the dose increases?",
+          "item": {
+            "prompt": "Which type of effect has a dose threshold and increasing severity?",
+            "options": [
+              {
+                "label": "Stochastic effect",
+                "correct": false,
+                "feedback": "The model assumes no threshold for stochastic effects. Their severity doesn't depend on dose."
+              },
+              {
+                "label": "Photoelectric effect",
+                "correct": false,
+                "feedback": "The photoelectric effect is a physical interaction involving a photon. You studied it two lessons ago."
+              },
+              {
+                "label": "Tissue reaction",
+                "correct": true,
+                "feedback": "Exactly. A tissue reaction is also called a deterministic effect."
+              },
+              {
+                "label": "Hereditary effect",
+                "correct": false,
+                "feedback": "Hereditary effects fall in the stochastic category."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-efeitos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At a simulated reception desk, a family member asks how many exams his mother “can have in a year without getting sick.” What do you do?",
+            "options": [
+              {
+                "label": "Tell him how many exams per year are safe",
+                "correct": false,
+                "feedback": "Giving a fixed number would imply you can predict what will happen to his mother."
+              },
+              {
+                "label": "Explain that it's outside your role and call the team",
+                "correct": true,
+                "feedback": "Exactly. It's a reasonable concern. Bring it to the people responsible for her care."
+              },
+              {
+                "label": "Tell him imaging exams never carry any risk",
+                "correct": false,
+                "feedback": "Radiation protection assumes a small increase in risk even at low doses."
+              },
+              {
+                "label": "Recommend switching to a different imaging method",
+                "correct": false,
+                "feedback": "Choosing the exam is a clinical decision outside your role."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-efeitos",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dois gr\u00e1ficos qualitativos lado a lado: gravidade com limiar e probabilidade sem limiar",
+        "Quadro de frases 'posso dizer' e 'levo \u00e0 equipe' para perguntas de pacientes"
+      ]
+    },
+    {
+      "id": "m04-05",
+      "code": "M04.05",
+      "title": "Justification, Optimization, and Monitoring",
+      "objective": "Explain who is responsible for radiation protection and which principles apply to different types of exposure.",
+      "competency": "Separar responsabilidades e contextos de exposi\u00e7\u00e3o.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Meeting room at the simulated facility",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Here's your dosimeter. It's assigned to you at this site. Put it back on the rack when you leave."
+          },
+          {
+            "speaker": "duda",
+            "text": "So there's a dose limit for me. What's the limit for the patient?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Before you answer, ask yourself why you and the patient are in the room."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three Principles of Radiation Protection",
+        "body": "Radiation protection rests on three principles. Justification means an exposure should do more good than harm. Optimization means keeping doses as low as reasonably achievable while obtaining the information needed for the exam. Dose limits apply to occupational and public exposures, not to patients' medical exposures. Accident prevention supports all three principles. Facility management provides resources and appoints a radiation safety officer. Staff follow procedures, wear their dosimeters, and report anything that increases risk. Depending on the facility, dosimeters are exchanged every one to three months.",
+        "keyPoints": [
+          "Dose limits do not apply to patients; justification and optimization do.",
+          "Effective dose limits in ICRP 103 and IAEA GSR Part 3 are 20 mSv per year averaged over five years for workers, with a 50 mSv maximum in any one year. The public limit is 1 mSv per year.",
+          "Facility management is accountable for radiation protection. Every staff member reports hazards."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, how did the radiation protection model treat small doses?",
+          "options": [
+            {
+              "label": "As harmless below a fixed threshold",
+              "correct": false,
+              "feedback": "Thresholds apply to tissue reactions. For stochastic effects, the radiation protection model assumes no threshold."
+            },
+            {
+              "label": "As a small increase in risk",
+              "correct": true,
+              "feedback": "Exactly. This precaution is one reason to justify and optimize every exposure."
+            },
+            {
+              "label": "As certain to cause a tissue reaction",
+              "correct": false,
+              "feedback": "A tissue reaction requires a dose above a threshold. A small dose doesn't guarantee an effect."
+            },
+            {
+              "label": "As a benefit to the tissue that's exposed",
+              "correct": false,
+              "feedback": "Think again about what the radiation protection model assumes about low doses."
+            }
+          ],
+          "help": "Think about the precaution used in the model for low doses.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each radiation protection principle or measure to the question it answers.",
+          "pairs": [
+            {
+              "left": "Justification",
+              "right": "Does this exposure do more good than harm?"
+            },
+            {
+              "left": "Optimization",
+              "right": "Is the dose as low as reasonably achievable for the task?"
+            },
+            {
+              "left": "Dose limitation",
+              "right": "Is the worker's or public dose within the limit?"
+            },
+            {
+              "left": "Accident prevention",
+              "right": "What could go wrong, and how can we prevent it?"
+            }
+          ],
+          "feedbackCorrect": "You matched each idea to its purpose: weigh the benefit, minimize the dose, observe the limits, and plan for what could go wrong.",
+          "feedbackIncorrect": "Which question is about benefit? Which is about minimizing dose? Which is about a maximum dose for workers or the public?",
+          "help": "Only one principle sets a numerical cap on dose.",
+          "sourceIds": [
+            "icrpaedia-principios",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps for using your personal dosimeter in order for a simulated shift.",
+          "items": [
+            "Pick up your dosimeter from the rack in the unrestricted area",
+            "Wear it where the dosimetry service directs",
+            "Keep it on during the shift and in controlled areas",
+            "Return it to the rack beside the control dosimeter"
+          ],
+          "feedbackCorrect": "You followed the routine from pickup and placement to wearing it during the shift and returning it to the rack.",
+          "feedbackIncorrect": "Pick up the dosimeter before the shift. When you're done, return it to the rack with the control dosimeter.",
+          "help": "Think about where the dosimeter stays when you aren't wearing it.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and a technologist spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
+          "prompt": "Who is responsible for each issue under good radiation protection practice?",
+          "options": [
+            {
+              "label": "Management provides resources and appoints the radiation safety officer. The technologist reports the fault.",
+              "correct": true,
+              "feedback": "Exactly. Management provides resources and appoints the radiation safety officer. Anyone who notices an increased risk should report it right away."
+            },
+            {
+              "label": "The technologist provides resources and appoints the radiation safety officer. The patient reports the fault.",
+              "correct": false,
+              "feedback": "Management is responsible for resources and for appointing the radiation safety officer. The staff member who spots the fault reports it."
+            },
+            {
+              "label": "The patient provides resources. A student appoints the radiation safety officer and handles the fault.",
+              "correct": false,
+              "feedback": "Facility management is accountable for resources and for appointing the radiation safety officer. Who noticed the fault?"
+            },
+            {
+              "label": "The radiation safety officer handles everything. Everyone else waits for instructions.",
+              "correct": false,
+              "feedback": "Management appoints the officer. Each staff member is responsible for reporting issues they notice."
+            }
+          ],
+          "help": "Who has the authority to provide resources? Who is close enough to notice the fault?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "During Mr. Jorge's simulated radiograph, his adult daughter wears protective apparel and helps him hold his position. Caio operates the equipment from the booth. Another person is in the waiting room.",
+          "prompt": "What type of exposure applies to each of the four people?",
+          "options": [
+            {
+              "label": "Mr. Jorge: medical. His daughter and Caio: occupational. Person in the waiting room: public.",
+              "correct": false,
+              "feedback": "His daughter is volunteering to help the patient. Think about which category applies to her."
+            },
+            {
+              "label": "All four: medical, because it's a healthcare procedure.",
+              "correct": false,
+              "feedback": "The category depends on why each person is exposed."
+            },
+            {
+              "label": "Mr. Jorge and his daughter: medical. Caio: occupational. Person in the waiting room: public.",
+              "correct": true,
+              "feedback": "Exactly. The patient and the person volunteering to help him fall under medical exposure. Caio is working, and the person waiting is a member of the public."
+            },
+            {
+              "label": "Mr. Jorge: medical. His daughter and the person in the waiting room: public. Caio: occupational.",
+              "correct": false,
+              "feedback": "Close. The daughter volunteered to assist the patient, which places her exposure in the medical category."
+            }
+          ],
+          "help": "Why is each person near the radiation?",
+          "sourceIds": [
+            "icrpaedia-categorias",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Who Is Responsible?",
+        "body": "You can explain the three principles, identify who is subject to dose limits, and say who is responsible for resources, appointing a radiation safety officer, and reporting. You can also classify exposures as medical, occupational, or public.",
+        "line": {
+          "speaker": "caio",
+          "text": "Put the badge back on the rack. If something seems off, bring it up with the team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda asks what annual dose limit applies to the patient. What do radiation protection principles say?",
+          "options": [
+            {
+              "label": "The same 20 mSv limit that applies to a worker",
+              "correct": false,
+              "feedback": "The 20 mSv value is the occupational limit averaged over five years, not a patient limit."
+            },
+            {
+              "label": "The same 1 mSv limit that applies to the public",
+              "correct": false,
+              "feedback": "That value applies to members of the public. The patient falls into a different exposure category."
+            },
+            {
+              "label": "A limit the technologist sets for each exam",
+              "correct": false,
+              "feedback": "The technologist doesn't set dose limits. Which principles apply to patient exams?"
+            },
+            {
+              "label": "No dose limit: justification and optimization apply",
+              "correct": true,
+              "feedback": "Exactly. Dose limits do not apply to patients' medical exposures. Exams must be justified and optimized."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "icrpaedia-dose-limits"
+          ]
+        },
+        {
+          "prompt": "A technologist at the simulated facility learns she is pregnant. Which step lets the facility review her working conditions?",
+          "options": [
+            {
+              "label": "Notify facility management",
+              "correct": true,
+              "feedback": "Exactly. Notifying management is not grounds for removal from work. It lets the facility review and adapt working conditions to protect the embryo or fetus."
+            },
+            {
+              "label": "Stop wearing her dosimeter until delivery",
+              "correct": false,
+              "feedback": "Individual monitoring still applies to her work with radiation."
+            },
+            {
+              "label": "Keep working as usual without telling anyone",
+              "correct": false,
+              "feedback": "The facility needs to know about the pregnancy before it can review her working conditions."
+            },
+            {
+              "label": "Ask a colleague to wear her dosimeter",
+              "correct": false,
+              "feedback": "Each dosimeter is assigned to one person. What information does the facility need first?"
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "What is the principle that asks whether the exposure does more good than harm?",
+          "item": {
+            "prompt": "Which principle weighs the benefit of an exposure against the harm?",
+            "options": [
+              {
+                "label": "Optimization",
+                "correct": false,
+                "feedback": "Optimization follows that decision. It aims to keep dose as low as reasonably achievable."
+              },
+              {
+                "label": "Dose limitation",
+                "correct": false,
+                "feedback": "Dose limits set a maximum for workers and the public."
+              },
+              {
+                "label": "Individual monitoring",
+                "correct": false,
+                "feedback": "Monitoring tracks exposure as part of radiation protection."
+              },
+              {
+                "label": "Justification",
+                "correct": true,
+                "feedback": "Exactly. The expected benefit has to outweigh the harm before an exposure is justified."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-principios"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the simulated facility, you notice a colleague's dosimeter spent the weekend in a lab coat pocket inside the exam room. What do you do?",
+            "options": [
+              {
+                "label": "Put it back on the rack and say nothing to avoid a conflict",
+                "correct": false,
+                "feedback": "That omits information that could affect how the reading is interpreted. Remember the responsibility to report."
+              },
+              {
+                "label": "Wear your colleague's dosimeter instead of your own that week",
+                "correct": false,
+                "feedback": "Each dosimeter is assigned to one person. Don't swap them."
+              },
+              {
+                "label": "Tell the person responsible and leave the record as it is",
+                "correct": true,
+                "feedback": "Exactly. Tell the person who oversees the dosimeters what you saw. The team can assess the record."
+              },
+              {
+                "label": "Enter a dose of zero in the log on your own",
+                "correct": false,
+                "feedback": "Leave the record as it is and let the responsible team assess what happened."
+              }
+            ],
+            "sourceIds": [
+              "iaea-gsr-part3-2014",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mapa de tr\u00eas colunas (m\u00e9dica, ocupacional, p\u00fablico) com os personagens de uma sala de exame",
+        "Linha de responsabilidades: dire\u00e7\u00e3o do servi\u00e7o, respons\u00e1vel pela prote\u00e7\u00e3o radiol\u00f3gica e equipe"
+      ]
+    },
+    {
+      "id": "m04-06",
+      "code": "M04.06",
+      "title": "A Radiation Safety Decision",
+      "objective": "Spot an unsafe action before exposure and give the team a clear account of what you saw.",
+      "competency": "Reconhecer a\u00e7\u00e3o insegura e acionar apoio em caso novo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Simulated exam room on the night shift",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "A restless child, a worried mom, and a long line. That's when someone suggests a shortcut."
+          },
+          {
+            "speaker": "duda",
+            "text": "What if the shortcut seems harmless?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Tell us what you see before anyone makes the exposure. What do you look for first?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Pause, Describe, and Call the Team",
+        "body": "Spot unsafe actions before exposure. Use time, distance, and shielding. Doubling the distance from a point source reduces dose to one-fourth. A companion stays in the room only when essential. They must be a willing adult, informed of the risk, wearing protective apparel, and not pregnant. Avoid asking minors if someone else is available. Follow facility policy. Mechanical immobilizers are available. Outside intraoral dental radiography, nobody holds the image receptor by hand. Before exposing, confirm who stays, check their protection, and take a last look from the booth. When unsure, pause, describe what you see, and call the team.",
+        "keyPoints": [
+          "Use time, distance, and shielding.",
+          "A companion stays only when essential. They must be a willing, informed adult with protection who isn't pregnant.",
+          "When in doubt, pause, say what you see, and call the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, who was responsible for reporting something that could increase risk?",
+          "options": [
+            {
+              "label": "Facility management alone",
+              "correct": false,
+              "feedback": "Management has overall responsibility. Staff also report issues they notice."
+            },
+            {
+              "label": "Only the patient who spots the problem",
+              "correct": false,
+              "feedback": "A patient can speak up, and the team remains responsible for reporting the problem."
+            },
+            {
+              "label": "Any team member who notices it",
+              "correct": true,
+              "feedback": "Exactly. Whoever notices a problem reports it right away. You'll practice that today."
+            },
+            {
+              "label": "Only an outside inspector who's visiting",
+              "correct": false,
+              "feedback": "An inspection doesn't replace immediate reporting within the facility."
+            }
+          ],
+          "help": "Who is close enough to spot the problem first?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the pre-exposure checks in the order taught in this lesson.",
+          "items": [
+            "Confirm who needs to stay in the room",
+            "Check the protective apparel of anyone staying",
+            "Go to the control booth",
+            "Look at the patient and room through the viewing window"
+          ],
+          "feedbackCorrect": "You checked who stays, checked their protection, stepped into the booth, and took a final look. Facility policy requires protection. The sequence here is a study guide.",
+          "feedbackIncorrect": "Confirm who needs to stay before checking their protection. Then go to the booth for the final look.",
+          "help": "Start by checking who's in the room. End with one last look before the exposure.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the protective measure that addresses it.",
+          "pairs": [
+            {
+              "left": "Standing farther from the source",
+              "right": "Distance: dose falls with the inverse square of the distance"
+            },
+            {
+              "left": "Spending less time near the source",
+              "right": "Time: less exposure accumulates"
+            },
+            {
+              "left": "Using a barrier or lead apparel",
+              "right": "Shielding: material between you and the source"
+            },
+            {
+              "left": "A patient who can't hold their position",
+              "right": "The facility's mechanical immobilization devices"
+            }
+          ],
+          "feedbackCorrect": "You matched each situation to distance, time, shielding, or mechanical immobilization.",
+          "feedbackIncorrect": "Does the measure move you away, shorten exposure, put material in the beam's path, or help the patient stay still?",
+          "help": "Three measures protect people nearby. One helps avoid having someone hold the patient.",
+          "sourceIds": [
+            "cdc-alara",
+            "radiopaedia-inverso-quadrado",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "During a simulated shift, a 4-year-old can't stay still for a radiograph. The child's mother is visibly pregnant and offers to hold them. A classmate says, “Let her do it. It'll be quick.” The technologist is getting the detector from the next room.",
+          "prompt": "As a student, what do you do now?",
+          "options": [
+            {
+              "label": "Let the mother hold the child because it will be quick",
+              "correct": false,
+              "feedback": "A short exposure doesn't change the rule. Someone helping to hold the child must not be pregnant, and the team still has to decide."
+            },
+            {
+              "label": "Hold the child yourself without telling anyone",
+              "correct": false,
+              "feedback": "You'd expose yourself before the team could review the situation. What do you do when you're unsure?"
+            },
+            {
+              "label": "Ask the mother to hold only the detector",
+              "correct": false,
+              "feedback": "The facility prohibits holding the image receptor by hand during this exposure. The mother would still be exposed."
+            },
+            {
+              "label": "Pause, tell the technologist, and describe what you saw",
+              "correct": true,
+              "feedback": "Exactly. You stop the shortcut and explain that the child can't stay still and the pregnant mother offered to hold them. The team decides what to do."
+            }
+          ],
+          "help": "Who in this scenario should be kept out of the room during exposure?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In a simulated operating room, you're helping the technologist prepare a portable x-ray unit. A surgical team member without protective apparel rests a hand near the patient in the field and says they're staying there. The technologist hasn't noticed.",
+          "prompt": "What should you do before anyone makes an exposure?",
+          "options": [
+            {
+              "label": "Wait and mention it afterward to avoid a delay",
+              "correct": false,
+              "feedback": "Speaking up after the exposure comes too late to protect the person in the beam."
+            },
+            {
+              "label": "Tell the technologist immediately what you saw",
+              "correct": true,
+              "feedback": "Exactly. Explain that someone without protection has a hand near the beam. The technologist and team will decide what to do next."
+            },
+            {
+              "label": "Ask the team member to sign a risk waiver",
+              "correct": false,
+              "feedback": "A waiver provides no protection. Arranging one is outside your role."
+            },
+            {
+              "label": "Make the exposure yourself to save time",
+              "correct": false,
+              "feedback": "As a student, you don't make the exposure on your own, especially when someone near the field lacks protection."
+            }
+          ],
+          "help": "Compare what you see with the precautions for people near the beam.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Knowing When to Pause",
+        "body": "You can spot an unsafe action before exposure, use time, distance, and shielding to understand the risk, and tell the team exactly what you saw so they can decide what to do.",
+        "line": {
+          "speaker": "lia",
+          "text": "Speaking up before exposure helps protect the patient, the team, and you."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In the simulated room, which situation should make you pause and call the team before exposure?",
+          "options": [
+            {
+              "label": "A 16-year-old holds their younger sibling still",
+              "correct": true,
+              "feedback": "Exactly. A companion is an informed adult with appropriate protection. Avoid asking a minor when an adult is available. Pause, report what you saw, and let the team decide."
+            },
+            {
+              "label": "The technologist watches the patient through the viewing window",
+              "correct": false,
+              "feedback": "The operator should be in the booth with the patient in sight."
+            },
+            {
+              "label": "The patient is alone in the room with the door closed",
+              "correct": false,
+              "feedback": "Restricted access with only the patient in the room is the expected setup here."
+            },
+            {
+              "label": "A mechanical immobilizer helps the child stay still",
+              "correct": false,
+              "feedback": "The facility has mechanical immobilizers so a person doesn't need to hold the patient."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "An adult father needs to stay in the room to comfort his child during a simulated radiograph. What must he do during exposure?",
+          "options": [
+            {
+              "label": "Wear a personal dosimeter from the facility",
+              "correct": false,
+              "feedback": "Staff who work with radiation are the ones required to wear a dosimeter."
+            },
+            {
+              "label": "Wear appropriate protective apparel",
+              "correct": true,
+              "feedback": "Exactly. Anyone who needs to stay with the patient wears protective equipment appropriate for the procedure."
+            },
+            {
+              "label": "Hold the image receptor by hand",
+              "correct": false,
+              "feedback": "Holding the image receptor by hand is prohibited. His role is to comfort the child, not hold the receptor."
+            },
+            {
+              "label": "Sign the exam record for the technologist",
+              "correct": false,
+              "feedback": "The exam record is the team's responsibility."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "When you see an unsafe action, pause and explain what you saw. What comes next?",
+          "item": {
+            "prompt": "Once you've paused and described what you saw, what's the next step?",
+            "options": [
+              {
+                "label": "Change the record on your own",
+                "correct": false,
+                "feedback": "Leave the record as it is. The responsible team can assess it."
+              },
+              {
+                "label": "Make the exposure to avoid a delay",
+                "correct": false,
+                "feedback": "Once the exposure happens, it's too late to protect someone. Think back to the sequence you practiced."
+              },
+              {
+                "label": "Call the team",
+                "correct": true,
+                "feedback": "Exactly. Pause, say what you saw, and call the team so they can decide what to do."
+              },
+              {
+                "label": "Open the room to the public",
+                "correct": false,
+                "feedback": "Only people needed for the procedure may enter the room."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a simulated x-ray room, a family member offers to hold the image receptor behind the patient by hand. What do you do?",
+            "options": [
+              {
+                "label": "Pause and tell the technologist",
+                "correct": true,
+                "feedback": "Exactly. Under the simulated facility's policy, nobody holds the image receptor by hand during exposure outside intraoral dental radiography. The team finds another way to support it."
+              },
+              {
+                "label": "Let them hold it if they wear regular gloves",
+                "correct": false,
+                "feedback": "Regular gloves don't provide shielding. The facility's restriction still applies."
+              },
+              {
+                "label": "Let them hold it if the exposure is very short",
+                "correct": false,
+                "feedback": "Exposure time doesn't change the facility's restriction."
+              },
+              {
+                "label": "Hold it yourself to spare the family member",
+                "correct": false,
+                "feedback": "The restriction applies to everyone in the room, including you."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Planta simples da sala com posi\u00e7\u00f5es seguras e inseguras marcadas antes do disparo",
+        "Faixa de tr\u00eas passos: parar, descrever, chamar a equipe"
+      ]
+    }
+  ]
+}

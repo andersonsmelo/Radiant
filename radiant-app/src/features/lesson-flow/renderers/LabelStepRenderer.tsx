@@ -10,6 +10,7 @@ import type { InteractionImageResolver } from './InteractionImageSource';
 import { decodeCategorizeValue } from './InteractionAnswerValue';
 import { LABEL_DOT, badgeStyle, labelBadgeBoxes, touchRect } from './hotspotTouch';
 import { EnterView, TapChip, f2Styles } from './TapChip';
+import { useCopy } from '../../../localization/localization';
 
 type Props = {
     payload: LabelPayload;
@@ -29,9 +30,11 @@ type Focus = { kind: 'label' | 'point'; id: string } | null;
  * ficha. Tocar num ponto rotulado devolve a ficha ao banco. A resposta (o mapa
  * ponto → rótulo) sobe ao player; o foco fica aqui.
  */
-export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange, resolveImageSource, submitted = false, confirmationLabel = 'Conferir resposta' }: Props) {
+export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange, resolveImageSource, submitted = false, confirmationLabel }: Props) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonCheckAnswer');
     const [focus, setFocus] = useState<Focus>(null);
-    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>Imagem indisponível para esta atividade.</Text>;
+    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>{t('lessonImageUnavailableActivity')}</Text>;
 
     const pointIds = new Set(payload.points.map(point => point.id));
     const labelIds = new Set(payload.labels.map(entry => entry.id));
@@ -43,7 +46,7 @@ export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange
     // Grava o rótulo no ponto e o anuncia: quem ouve não vê a ficha cair no lugar.
     const put = (pointId: string, labelId: string) => {
         write({ ...assigned, [pointId]: labelId });
-        AccessibilityInfo.announceForAccessibility(`Ponto ${payload.points.findIndex(point => point.id === pointId) + 1}: ${textOf(labelId)}`);
+        AccessibilityInfo.announceForAccessibility(t('lessonLabelPointAnnounce', { index: payload.points.findIndex(point => point.id === pointId) + 1, label: textOf(labelId) }));
         setFocus(null);
     };
     const focusedPoint = focus?.kind === 'point' ? payload.points.findIndex(point => point.id === focus.id) + 1 : 0;
@@ -72,7 +75,7 @@ export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange
     return (
         <EnterView>
             <Text style={f2Styles.prompt}>{payload.prompt}</Text>
-            <Text style={f2Styles.secondary}>Toque numa ficha e depois no ponto, ou no ponto e depois na ficha.</Text>
+            <Text style={f2Styles.secondary}>{t('lessonLabelInstruction')}</Text>
             <InteractionFigure
                 imageRef={payload.imageRef}
                 // O rótulo da interação vale também para o diagrama: a descrição dele nomearia as partes e entregaria a resposta.
@@ -86,8 +89,11 @@ export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange
                     const verdict = verdictOf(point.id, point.correctLabelId);
                     const current = assigned[point.id];
                     const selected = focus?.kind === 'point' && focus.id === point.id;
-                    const spoken = `Ponto ${index + 1}, ${point.where}, ${current ? `rótulo ${textOf(current)}` : 'sem rótulo'}`
-                        + (verdict === 'correct' ? ', certo' : verdict === 'incorrect' ? `, errado; o rótulo certo é ${textOf(point.correctLabelId)}` : '');
+                    const spoken = t('lessonLabelPointA11y', {
+                        index: index + 1,
+                        where: point.where,
+                        value: current ? t('lessonLabelWithValue', { label: textOf(current) }) : t('lessonLabelEmpty'),
+                    }) + (verdict === 'correct' ? t('lessonCategorizeItemCorrectSuffix') : verdict === 'incorrect' ? t('lessonLabelPointWrongSuffix', { correct: textOf(point.correctLabelId) }) : '');
                     return (
                         <Pressable
                             key={point.id}
@@ -96,7 +102,7 @@ export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange
                             disabled={submitted}
                             accessibilityRole="button"
                             accessibilityLabel={spoken}
-                            accessibilityHint={submitted ? 'Resposta já conferida. Leia o retorno e continue.' : current ? 'Toque para devolver a ficha.' : `Põe a ficha escolhida neste ponto. Você confirma em ${confirmationLabel}.`}
+                            accessibilityHint={submitted ? t('lessonAnswerAlreadyCheckedHint') : current ? t('lessonReturnTokenHint') : t('lessonLabelPlaceInPointHint', { confirm })}
                             accessibilityState={{ selected, ...(submitted ? { disabled: true } : {}) }}
                             // Alvo de 44 pt centrado no ponto: a mesma conta da régua do verificador.
                             style={[styles.target, touchRectStyle(point, frame)]}
@@ -132,18 +138,18 @@ export function LabelStepRenderer({ payload, accessibilityLabel, value, onChange
             {/* O que cada ponto leva, em texto; o leitor de tela já ouve isso no próprio ponto. */}
             <View style={f2Styles.column} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
                 {payload.points.map((point, index) => (
-                    <Text key={point.id} style={f2Styles.body}>{`${index + 1}. ${assigned[point.id] ? textOf(assigned[point.id]) : 'sem rótulo'}`}</Text>
+                    <Text key={point.id} style={f2Styles.body}>{`${index + 1}. ${assigned[point.id] ? textOf(assigned[point.id]) : t('lessonLabelEmpty')}`}</Text>
                 ))}
             </View>
 
             {bank.length && !submitted ? (
                 <View style={f2Styles.column}>
-                    <Text style={f2Styles.section}>Rótulos</Text>
+                    <Text style={f2Styles.section}>{t('lessonLabelBankTitle')}</Text>
                     <View style={f2Styles.wrap}>
                         {bank.map(entry => (
                             <TapChip key={entry.id} testID={`label-chip-${entry.label}`} label={entry.label} selected={focus?.kind === 'label' && focus.id === entry.id}
-                                accessibilityLabel={`Rótulo ${entry.label}`}
-                                accessibilityHint={focusedPoint ? `Põe esta ficha no ponto ${focusedPoint}. Você confirma em ${confirmationLabel}.` : `Escolhe esta ficha; depois toque no ponto. Você confirma em ${confirmationLabel}.`}
+                                accessibilityLabel={t('lessonLabelChipA11y', { label: entry.label })}
+                                accessibilityHint={focusedPoint ? t('lessonLabelChipFocusedHint', { point: focusedPoint, confirm }) : t('lessonLabelChipIdleHint', { confirm })}
                                 onPress={() => pressChip(entry.id)} />
                         ))}
                     </View>

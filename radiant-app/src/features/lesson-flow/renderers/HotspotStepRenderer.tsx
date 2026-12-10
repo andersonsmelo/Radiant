@@ -8,6 +8,7 @@ import { galaxyColors } from '../../../ui/theme';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { radius, space, typography } from '../../../ui/styles';
 import { CheckIcon } from '../../../ui/components/VerdictIcons';
+import { useCopy } from '../../../localization/localization';
 
 type HotspotStepRendererProps = {
     payload: HotspotPayload;
@@ -35,9 +36,11 @@ export function HotspotStepRenderer({
     onSelect,
     resolveImageSource,
     submitted = false,
-    confirmationLabel = 'Continuar',
+    confirmationLabel,
 }: HotspotStepRendererProps) {
-    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>Imagem indisponível para esta atividade.</Text>;
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonContinue');
+    if (!isFigureAvailable(payload.imageRef, resolveImageSource)) return <Text>{t('lessonImageUnavailableActivity')}</Text>;
     return (
         <View style={styles.activity}>
             <Text style={styles.prompt}>{payload.prompt}</Text>
@@ -61,8 +64,8 @@ export function HotspotStepRenderer({
                             // Alvo de 44 pt centrado na região: a parte visível continua sendo a região.
                             hitSlop={touchSlop(region, frame)}
                             accessibilityRole="button"
-                            accessibilityLabel={`Selecionar ${region.label} na imagem`}
-                            accessibilityHint={submitted ? 'Resposta já conferida. Leia o retorno e continue.' : `Seleciona esta região. Você confirma em ${confirmationLabel}.`}
+                            accessibilityLabel={t('lessonHotspotSelectImageA11y', { label: region.label })}
+                            accessibilityHint={submitted ? t('lessonAnswerAlreadyCheckedHint') : t('lessonHotspotSelectImageHint', { confirm })}
                             accessibilityState={{ selected, ...(submitted ? { disabled: true } : {}) }}
                             style={[
                                 styles.hotspot,
@@ -95,7 +98,7 @@ export function HotspotStepRenderer({
             </InteractionFigure>
 
             <View style={styles.textAlternatives}>
-                <Text style={styles.alternativeTitle}>Alternativa textual</Text>
+                <Text style={styles.alternativeTitle}>{t('lessonHotspotTextAlternatives')}</Text>
                 {payload.regions.map((region, index) => {
                     const selected = selectedRegionId === region.id;
                     return (
@@ -104,14 +107,14 @@ export function HotspotStepRenderer({
                             onPress={() => { if (!submitted) onSelect(region.id); }}
                             disabled={submitted}
                             accessibilityRole="button"
-                            accessibilityLabel={`Selecionar ${region.label} na lista`}
-                            accessibilityHint={submitted ? 'Resposta já conferida. Leia o retorno e continue.' : `Equivale a tocar a região na imagem. Você confirma em ${confirmationLabel}.`}
+                            accessibilityLabel={t('lessonHotspotSelectListA11y', { label: region.label })}
+                            accessibilityHint={submitted ? t('lessonAnswerAlreadyCheckedHint') : t('lessonHotspotSelectListHint', { confirm })}
                             accessibilityState={{ selected, ...(submitted ? { disabled: true } : {}) }}
                             style={[styles.textOption, selected && styles.selected]}
                         >
                             <Text style={styles.optionIndex}>{index + 1}</Text>
                             <Text style={styles.optionLabel}>{region.label}</Text>
-                            {selected ? <Text style={styles.selectedLabel}>Selecionada</Text> : null}
+                            {selected ? <Text style={styles.selectedLabel}>{t('lessonHotspotSelected')}</Text> : null}
                         </Pressable>
                     );
                 })}

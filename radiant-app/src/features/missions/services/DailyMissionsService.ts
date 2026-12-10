@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
 import { formatLocalDateKey } from '../../../constants/gamification';
 import { STORAGE_KEYS } from '../../../constants/storageKeys';
 import { rawHasUnknownSchemaVersion } from '../../../storage/schemaVersionGuard';
@@ -22,14 +23,19 @@ export type DailyMissionsResult = { missions: DailyMission[]; bonusXp: number };
 
 export const MISSION_BONUS_XP = 5;
 
-const TITLES: Readonly<Record<MissionId, string>> = {
-    'aula-1': 'Conclua 1 aula',
-    'aula-2': 'Conclua 2 aulas',
-    'seguidas-5': 'Acerte 5 seguidas',
-    'acertos-10': 'Acerte 10 questões',
-    revisao: 'Faça uma revisão',
-    meta: 'Bata a meta diária',
-};
+const TITLES = {
+    'aula-1': 'missionOneLesson',
+    'aula-2': 'missionTwoLessons',
+    'seguidas-5': 'missionFiveInRow',
+    'acertos-10': 'missionTenCorrect',
+    'revisao': 'missionReview',
+    'meta': 'missionDailyGoal',
+} as const satisfies Record<MissionId, string>;
+
+export function missionTitle(id: MissionId, locale: AppLocale = defaultLocale): string {
+    return copyFor(locale)(TITLES[id]);
+}
+
 const MISSION_IDS = Object.keys(TITLES) as MissionId[];
 /** Quatro famílias; uma fica de fora por dia, e as duas primeiras alternam a variante. */
 const FAMILIES: readonly (readonly MissionId[])[] = [['aula-1', 'aula-2'], ['seguidas-5', 'acertos-10'], ['revisao'], ['meta']];
@@ -158,7 +164,7 @@ export class DailyMissionsCoordinator {
         }
         return {
             bonusXp,
-            missions: state.map(mission => ({ ...mission, title: TITLES[mission.id], done: mission.progress >= mission.goal, rewarded: store.rewarded.includes(mission.id) })),
+            missions: state.map(mission => ({ ...mission, title: missionTitle(mission.id), done: mission.progress >= mission.goal, rewarded: store.rewarded.includes(mission.id) })),
         };
     }
 }

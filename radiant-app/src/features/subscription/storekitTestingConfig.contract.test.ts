@@ -44,3 +44,30 @@ describe('StoreKit Testing — RadiantIlimitado.storekit', () => {
         expect(doArquivo).toEqual(SUBSCRIPTION_PRODUCTS);
     });
 });
+
+/**
+ * EUA-A10p: loja de teste dos EUA, em arquivo à parte para não tocar a brasileira.
+ * PREÇO PROVISÓRIO: US$ 4.99 por mês e US$ 39.99 por ano não estão decididos (D6 do
+ * plano de lançamento nos EUA). Quando o dono decidir, troque aqui e no arquivo.
+ */
+describe('StoreKit Testing — RadiantUnlimited-US.storekit', () => {
+    const US = path.resolve(__dirname, '../../../modules/radiant-storekit/testing/RadiantUnlimited-US.storekit');
+    const us = JSON.parse(fs.readFileSync(US, 'utf8')) as {
+        settings: { _storefront: string; _locale: string };
+        subscriptionGroups: { subscriptions: (Assinatura & { displayPrice: string; localizations: { locale: string }[] })[] }[];
+    };
+    const planos = us.subscriptionGroups.flatMap((grupo) => grupo.subscriptions);
+
+    it('é a loja dos EUA em inglês, e a brasileira segue brasileira', () => {
+        const br = JSON.parse(fs.readFileSync(ARQUIVO, 'utf8')) as typeof us;
+
+        expect([us.settings._storefront, us.settings._locale]).toEqual(['USA', 'en_US']);
+        expect([br.settings._storefront, br.settings._locale]).toEqual(['BRA', 'pt_BR']);
+        expect(planos.flatMap((plano) => plano.localizations.map((l) => l.locale))).toEqual(['en_US', 'en_US']);
+    });
+
+    it('declara os mesmos produtos e períodos do app, com o preço provisório', () => {
+        expect(Object.fromEntries(planos.map((a) => [a.productID, PERIODO_DO_APP[a.recurringSubscriptionPeriod]]))).toEqual(SUBSCRIPTION_PRODUCTS);
+        expect(Object.fromEntries(planos.map((a) => [a.recurringSubscriptionPeriod, a.displayPrice]))).toEqual({ P1M: '4.99', P1Y: '39.99' });
+    });
+});

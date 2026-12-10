@@ -4,6 +4,7 @@ import type { CategorizePayload } from '../../../types/learningActivity';
 import { decodeCategorizeValue } from './InteractionAnswerValue';
 import { EnterView, TapChip, f2Styles } from './TapChip';
 import { GroupArea } from './GroupArea';
+import { useCopy } from '../../../localization/localization';
 
 type Props = { payload: CategorizePayload; value?: string; onChange: (value: string) => void; submitted?: boolean; confirmationLabel?: string };
 
@@ -19,7 +20,9 @@ export function categorizePendingCount(payload: CategorizePayload, value?: strin
  * só foco visual, não resposta, por isso fica em estado local; a resposta (o
  * mapa item → grupo) sobe ao player. Tocar num item já colocado o devolve.
  */
-export function CategorizeStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel = 'Conferir resposta' }: Props) {
+export function CategorizeStepRenderer({ payload, value, onChange, submitted = false, confirmationLabel }: Props) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonCheckAnswer');
     const assigned = decodeCategorizeValue(value);
     const groupIds = new Set(payload.categories.map(category => category.id));
     const pending = payload.items.filter(item => !groupIds.has(assigned[item.id]));
@@ -45,16 +48,16 @@ export function CategorizeStepRenderer({ payload, value, onChange, submitted = f
                     return (
                         <GroupArea key={category.id} testID={`categorize-group-${category.label}`} label={category.label}
                             ready={Boolean(active) && !submitted} empty={inside.length === 0}
-                            accessibilityLabel={active && !submitted ? `Colocar ${active.label} em ${category.label}` : `Grupo ${category.label}, ${inside.length === 1 ? '1 ficha' : `${inside.length} fichas`}`}
-                            accessibilityHint={active && !submitted ? `Você confirma em ${confirmationLabel}.` : submitted ? undefined : 'Toque numa ficha primeiro'}
+                            accessibilityLabel={active && !submitted ? t('lessonCategorizePlaceA11y', { item: active.label, group: category.label }) : inside.length === 1 ? t('lessonCategorizeGroupOneA11y', { group: category.label }) : t('lessonCategorizeGroupManyA11y', { group: category.label, count: inside.length })}
+                            accessibilityHint={active && !submitted ? t('lessonConfirmInHint', { confirm }) : submitted ? undefined : t('lessonCategorizePickFirstHint')}
                             onPress={active && !submitted ? () => put(category.id) : undefined}>
                             {inside.map(item => {
                                 const right = item.categoryId === category.id;
-                                const correctLabel = payload.categories.find(entry => entry.id === item.categoryId)?.label;
+                                const correctLabel = payload.categories.find(entry => entry.id === item.categoryId)?.label ?? '';
                                 return (
-                                    <TapChip key={item.id} label={submitted && !right ? `${item.label} (certo: ${correctLabel})` : item.label}
-                                        accessibilityLabel={`${item.label}, em ${category.label}${submitted ? (right ? ', certo' : `, errado; o grupo certo é ${correctLabel}`) : ''}`}
-                                        accessibilityHint={submitted ? undefined : 'Toque para devolver a ficha.'}
+                                    <TapChip key={item.id} label={submitted && !right ? t('lessonCategorizeWrongSuffix', { label: item.label, correct: correctLabel }) : item.label}
+                                        accessibilityLabel={`${t('lessonCategorizeItemInGroupA11y', { item: item.label, group: category.label })}${submitted ? (right ? t('lessonCategorizeItemCorrectSuffix') : t('lessonCategorizeItemWrongSuffix', { correct: correctLabel })) : ''}`}
+                                        accessibilityHint={submitted ? undefined : t('lessonReturnTokenHint')}
                                         disabled={submitted} onPress={() => unput(item.id)} verdict={submitted ? (right ? 'correct' : 'incorrect') : undefined} />
                                 );
                             })}
@@ -64,11 +67,11 @@ export function CategorizeStepRenderer({ payload, value, onChange, submitted = f
             </View>
             {pending.length && !submitted ? (
                 <View style={f2Styles.column}>
-                    <Text style={f2Styles.section}>Fichas para classificar</Text>
+                    <Text style={f2Styles.section}>{t('lessonCategorizeBankTitle')}</Text>
                     <View style={f2Styles.wrap}>
                         {pending.map(item => (
                             <TapChip key={item.id} testID={`categorize-item-${item.label}`} label={item.label} selected={item.id === active?.id}
-                                accessibilityLabel={`Item: ${item.label}`} accessibilityHint={`Escolhe esta ficha; depois toque no grupo. Você confirma em ${confirmationLabel}.`} onPress={() => setPicked(item.id)} />
+                                accessibilityLabel={t('lessonCategorizeItemA11y', { label: item.label })} accessibilityHint={t('lessonCategorizeItemHint', { confirm })} onPress={() => setPicked(item.id)} />
                         ))}
                     </View>
                 </View>

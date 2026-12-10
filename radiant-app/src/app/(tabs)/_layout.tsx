@@ -5,11 +5,13 @@ import { HapticTab } from '@/components/haptic-tab';
 import { ProfileTabIcon, StudyTabIcon } from '@/src/ui/components/TabIcons';
 import { radius, space, typography } from '@/src/ui/styles';
 import { galaxyColors } from '@/src/ui/theme';
+import { useCopy } from '@/src/localization/localization';
 import { useNotificationRouting } from '@/src/features/push/personalized/useNotificationRouting';
 
 export default function TabLayout() {
   // F6: toque no lembrete personalizado abre a rota dele (só com a flag ligada).
   useNotificationRouting();
+  const t = useCopy();
   return (
     <Tabs
       screenOptions={{
@@ -55,7 +57,8 @@ export default function TabLayout() {
           // dia e passou a ser a trilha inteira do currículo (2026-08-21). O
           // rótulo antigo prometia um lugar para onde voltar; o novo nomeia o
           // que se faz ali.
-          title: 'Estude',
+          title: t('appStudyTab'),
+          tabBarButtonTestID: 'tab-study',
           tabBarIcon: ({ focused }) => <StudyTabIcon focused={focused} />,
         }}
       />
@@ -65,7 +68,8 @@ export default function TabLayout() {
           // Progresso e Missões deixaram de ser abas em 2026-08-21 e passaram a
           // ser seções do Perfil, junto da identidade do aluno. A barra ficou com
           // duas abas: o que se faz (Estude) e quem faz (Perfil).
-          title: 'Perfil',
+          title: t('appProfileTab'),
+          tabBarButtonTestID: 'tab-profile',
           tabBarIcon: ({ focused }) => <ProfileTabIcon focused={focused} />,
         }}
       />

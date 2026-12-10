@@ -1,6 +1,7 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
+import { useCopy } from '../../../localization/localization';
 import { AppButton } from '../../../components/ui/AppButton';
 import { galaxyColors } from '../../../ui/theme';
 import { space, typography } from '../../../ui/styles';
@@ -15,31 +16,31 @@ type Props = {
     busy?: boolean;
 };
 
-const LEARN_MORE_HINT = 'Abre os planos e os preços da Apple. Nada é cobrado sem a sua confirmação.';
-
 /**
  * Convite de assinatura da F8 (ADR 2026-11-15): diz o que o aluno ganha, uma
  * vez, sem preço, prazo nem culpa. Quem o monta mantém a saída de sempre
  * ("Voltar", "Continuar") como ação principal; não há animação.
  */
 export function ConversionInvite({ moment, sampleAvailable, onLearnMore, onSample, busy }: Props) {
+    const t = useCopy();
+    const subscriptionName = t('subscriptionName', { appName: t('appName') });
     if (moment === 'unit-complete') {
         return (
             <View style={styles.box}>
-                <Text style={styles.body}>Na próxima unidade, com o Radiant Ilimitado, errar não gasta vida.</Text>
-                <AppButton label="Conhecer o Ilimitado" variant="ghost" onPress={onLearnMore} accessibilityHint={LEARN_MORE_HINT} />
+                <Text style={styles.body}>{t('previewNextUnit', { subscriptionName })}</Text>
+                <AppButton label={t('previewLearnMore')} variant="ghost" onPress={onLearnMore} accessibilityHint={t('previewLearnMoreHint')} />
             </View>
         );
     }
     return (
         <View style={styles.box}>
-            <Text style={styles.title}>Com o Radiant Ilimitado, errar não gasta vida.</Text>
-            <Text style={styles.body}>Você seguiria agora, sem esperar a próxima vida. As aulas são as mesmas nos dois planos.</Text>
-            <AppButton label="Conhecer o Ilimitado" variant="secondary" onPress={onLearnMore} accessibilityHint={LEARN_MORE_HINT} />
+            <Text style={styles.title}>{t('previewPitch', { subscriptionName })}</Text>
+            <Text style={styles.body}>{t('previewNoWait')}</Text>
+            <AppButton label={t('previewLearnMore')} variant="secondary" onPress={onLearnMore} accessibilityHint={t('previewLearnMoreHint')} />
             {sampleAvailable && onSample ? (
                 <>
-                    <AppButton label={`Experimentar ${SAMPLE_MINUTES} min sem gastar vidas`} variant="ghost" disabled={busy} onPress={onSample} />
-                    <Text style={styles.caption}>Só uma vez, sem custo. Depois, suas vidas voltam cheias.</Text>
+                    <AppButton label={t('previewStart', { minutes: SAMPLE_MINUTES })} variant="ghost" disabled={busy} onPress={onSample} />
+                    <Text style={styles.caption}>{t('previewNoCharge')}</Text>
                 </>
             ) : null}
         </View>

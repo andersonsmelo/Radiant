@@ -5,6 +5,7 @@ import type { ExposureReadingImage } from '../../../types/learningActivity';
 import type { MultipleChoicePayload } from '../../../types/lessonFlow';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { space, typography } from '../../../ui/styles';
+import { useCopy } from '../../../localization/localization';
 
 const galaxy = semanticColors.galaxy;
 
@@ -29,11 +30,13 @@ export function MultipleChoiceStepRenderer({
     exposureImage,
     selectedOptionId,
     onSelect,
-    confirmationLabel = 'Continuar',
+    confirmationLabel,
     submitted = false,
     correctOptionId = payload.correctOptionId,
     onChosenLayout,
 }: MultipleChoiceStepRendererProps) {
+    const t = useCopy();
+    const confirm = confirmationLabel ?? t('lessonContinue');
     // A lista e cada alternativa medem à parte; a escolhida soma as duas.
     const optionsY = useRef<number | null>(null);
     const optionLayouts = useRef(new Map<string, { y: number; height: number }>());
@@ -78,9 +81,9 @@ export function MultipleChoiceStepRenderer({
                                 if (selected) reportChosen();
                             }}
                             accessibilityHint={
-                                submitted ? 'Resposta já conferida. Leia o feedback e continue.' : selected
-                                    ? `Selecionada. Toque em outra alternativa para trocar antes de ${confirmationLabel}.`
-                                    : `Seleciona esta resposta. Você confirma em ${confirmationLabel}.`
+                                submitted ? t('lessonMcCheckedHint') : selected
+                                    ? t('lessonMcSelectedHint', { confirm })
+                                    : t('lessonMcSelectHint', { confirm })
                             }
                         />
                     );

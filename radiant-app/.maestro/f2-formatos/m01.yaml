@@ -9,6 +9,7 @@ tags:
 - launchApp:
     arguments:
       radiantReduceMotion: '1'
+      radiantLocale: 'pt-BR'
     clearState: true
     permissions:
       all: deny
@@ -91,6 +92,7 @@ tags:
 - launchApp:
     arguments:
       radiantReduceMotion: '1'
+      radiantLocale: 'pt-BR'
 # Quando o launcher não descobre o Metro, abre o dev client pela URL (AGENTS.md, 2026-10-09).
 - extendedWaitUntil:
     visible: 'DEVELOPMENT SERVERS|This is the developer menu\. .*|Pular apresentação'

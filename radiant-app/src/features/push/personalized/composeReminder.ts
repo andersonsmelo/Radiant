@@ -8,6 +8,8 @@
  * Duda fala na primeira pessoa e estuda junto. Nenhum texto cobra, ameaça perda
  * ou usa exclamação.
  */
+import { copyFor, defaultLocale, type AppLocale } from '../../../localization/catalog';
+import { formatCount, formatRank, isSingularCount } from '../../../localization/formats';
 import { formatLocalDateKey } from '../../../constants/gamification';
 
 export type ReminderPreferenceId = 'sequencia' | 'revisao' | 'aula' | 'meta' | 'liga';
@@ -62,45 +64,44 @@ function daysBetween(fromKey: string, to: Date): number {
 
 type Copy = { title: string; line: string };
 
-function copyFor(kind: ReminderKind, ctx: ReminderContext, variant: 0 | 1, today: boolean): Copy {
-    const lesson = ctx.nextLessonTitle;
+function reminderCopy(kind: ReminderKind, ctx: ReminderContext, variant: 0 | 1, today: boolean, locale: AppLocale): Copy {
+    const t = copyFor(locale);
     switch (kind) {
         case 'retorno':
             return [
-                { title: 'Sua trilha continua aqui', line: 'Vamos retomar do ponto onde você parou? Uma aula curta já põe o raciocínio em movimento.' },
-                { title: 'Quando quiser voltar', line: 'Que tal separar uma aula curta para recomeçar? Eu mostro por onde seguir.' },
+                { title: t('pushReturnTitle'), line: t('pushReturnBody') },
+                { title: t('pushReturnTitleTwo'), line: t('pushReturnBodyTwo') },
             ][variant];
-        case 'sequencia':
+        case 'sequencia': {
+            const days = formatCount(ctx.streakDays, locale);
             return [
-                { title: `Sequência de ${ctx.streakDays} dias`, line: 'Que tal uma aula curta hoje para seguir com ela? Eu separo o caminho.' },
-                { title: `${ctx.streakDays} dias seguidos de estudo`, line: 'Vamos manter o ritmo? Uma aula hoje já conta para a sequência.' },
+                { title: t('pushStreakTitle', { days }), line: t('pushStreakBody') },
+                { title: t('pushStreakTitleTwo', { days }), line: t('pushStreakBodyTwo') },
             ][variant];
+        }
         case 'revisao': {
-            // A contagem é de agora: para amanhã ela pode ter crescido, então o título não a cita.
-            const title = !today ? 'Revisões esperando por você'
-                : ctx.dueReviews === 1 ? '1 revisão para hoje' : `${ctx.dueReviews} revisões para hoje`;
-            return [
-                { title, line: 'Revise antes de avançar. Poucos minutos firmam o que você já viu.' },
-                { title, line: 'Separe cinco minutos para a revisão. Depois, siga para a próxima aula.' },
-            ][variant];
+            // A contagem é de agora: para amanhã, o título não cita um total.
+            const title = !today ? t('pushReviewTitle')
+                : isSingularCount(ctx.dueReviews, locale) ? t('pushReviewOne')
+                    : t('pushReviewMany', { count: formatCount(ctx.dueReviews, locale) });
+            return [{ title, line: t('pushReviewBody') }, { title, line: t('pushReviewBodyTwo') }][variant];
         }
         case 'liga': {
-            const where = `${ctx.league?.rank}º lugar de ${ctx.league?.totalPlayers}`;
-            return [
-                { title: 'Liga da semana', line: `Vi que você está em ${where}. Vou fazer uma aula agora, bora junto?` },
-                { title: 'Liga da semana', line: `Você está em ${where} na liga. Eu também vou estudar hoje.` },
-            ][variant];
+            const where = t('pushLeagueRank', {
+                rank: formatRank(ctx.league!.rank, locale),
+                total: formatCount(ctx.league!.totalPlayers, locale),
+            });
+            const title = t('leagueTitle');
+            return [{ title, line: t('pushLeagueBody', { where }) }, { title, line: t('pushLeagueBodyTwo', { where }) }][variant];
         }
-        case 'aula':
-            return [
-                { title: `Próxima aula: ${lesson}`, line: 'Quando der, a gente segue com essa aula. É curta e do jeito que acontece na sala.' },
-                { title: `Próxima aula: ${lesson}`, line: 'A gente continua daqui, com calma. A aula está pronta para você.' },
-            ][variant];
-        case 'meta':
-            return [
-                { title: 'Meta do dia', line: 'Eu ainda vou fazer minha aula de hoje. Bora junto?' },
-                { title: 'Meta do dia', line: 'Tenho uma aula curta para fechar a meta de hoje. Quer estudar comigo?' },
-            ][variant];
+        case 'aula': {
+            const title = t('pushLessonTitle', { lesson: ctx.nextLessonTitle! });
+            return [{ title, line: t('pushLessonBody') }, { title, line: t('pushLessonBodyTwo') }][variant];
+        }
+        case 'meta': {
+            const title = t('pushTopicGoal');
+            return [{ title, line: t('pushGoalBody') }, { title, line: t('pushGoalBodyTwo') }][variant];
+        }
     }
 }
 
@@ -108,7 +109,7 @@ const VOICE: Record<ReminderKind, ReminderVoice> = {
     retorno: 'Pixel', sequencia: 'Pixel', revisao: 'Profa. Lia', liga: 'Duda', aula: 'Caio', meta: 'Duda',
 };
 
-export function planReminder(ctx: ReminderContext): ReminderDecision {
+export function planReminder(ctx: ReminderContext, locale: AppLocale = defaultLocale): ReminderDecision {
     const hour = Math.min(QUIET_START_HOUR, Math.max(QUIET_END_HOUR, ctx.usualHour ?? DEFAULT_HOUR));
     const todayKey = formatLocalDateKey(ctx.now);
     const slotToday = new Date(ctx.now.getFullYear(), ctx.now.getMonth(), ctx.now.getDate(), hour);
@@ -129,8 +130,9 @@ export function planReminder(ctx: ReminderContext): ReminderDecision {
                                 : null;
     if (kind === null) return { skip: 'nada-a-dizer' };
 
-    const { title, line } = copyFor(kind, ctx, (target.getDate() % 2) as 0 | 1, today);
+    const { title, line } = reminderCopy(kind, ctx, (target.getDate() % 2) as 0 | 1, today, locale);
     const voice = VOICE[kind];
     const route: ReminderRoute = kind === 'revisao' ? '/review' : '/';
-    return { kind, voice, title, body: `${voice}: ${line}`, route, fireAt: target };
+    const t = copyFor(locale);
+    return { kind, voice, title, body: t('pushVoiceBody', { voice: kind === 'revisao' ? t('pushVoiceLia') : voice, line }), route, fireAt: target };
 }
