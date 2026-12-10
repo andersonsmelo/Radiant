@@ -1,5 +1,9 @@
 # Nomes Candidatos para o App nos EUA — Decisão D2 (Porta P2)
 
+> **Decisão do dono (`2026-12-10` — D2):** o nome escolhido para o app nos Estados Unidos é **`RadCadence`**, com o subtítulo de loja **`Radiology Study & Review`** (`24 / 30` caracteres).
+> - **Reconferência do controlador (`2026-12-10`):** nenhum app de título igual na App Store dos EUA; `radcadence.com` sem registro.
+> - **Situação jurídica:** trata-se da **escolha do dono, não de um nome liberado**. A busca completa de anterioridade no USPTO (Classes 9, 41 e 42) e em *common law* segue com o advogado de marcas ([`02-us-trademark-counsel-brief.md`](../../handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md)), mantendo **`RadCues`** e **`IsoTrail`** como nomes de reserva. Até o parecer, não se compra domínio nem se registra marca.
+
 > **Avisos obrigatórios:**
 > 1. **A escolha do nome é exclusiva do dono** (Decisão **D2** de [`docs/plans/2026-11-29-lancamento-eua.md`](../../plans/2026-11-29-lancamento-eua.md), Porta P2).
 > 2. **Este documento não constitui parecer jurídico e não conclui sobre risco de infração ou registrabilidade de marca.** A busca completa de anterioridade — incluindo busca fonética, classes correlatas, direitos *common law* estaduais e exame completo no banco oficial do USPTO — **é responsabilidade exclusiva de um advogado de marcas licenciado nos Estados Unidos** antes de registrar marca, comprar domínio ou publicar o app.

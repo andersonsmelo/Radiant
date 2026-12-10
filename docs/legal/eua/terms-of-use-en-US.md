@@ -1,6 +1,6 @@
-# Terms of Use & EULA Decision — [US APP NAME] (`en-US`)
+# Terms of Use & EULA Decision — RadCadence (`en-US`)
 
-> **Draft Notice (Not Legal Advice):** This document contains (Part I) an operational comparison and recommendation between Apple's Standard EULA and Custom Terms of Use, and (Part II) a ready-to-review draft of Custom Terms of Use (`en-US`) mapped to [`docs/legal/eua/matriz-de-conformidade.md`](./matriz-de-conformidade.md). **Must be reviewed by a licensed U.S. attorney (Decision D4 / Gate P3)** before publication. Do not publish while placeholders (`[US APP NAME]`, `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`) remain unreplaced.
+> **Draft Notice (Not Legal Advice):** This document contains (Part I) an operational comparison and recommendation between Apple's Standard EULA and Custom Terms of Use, and (Part II) a ready-to-review draft of Custom Terms of Use (`en-US`) mapped to [`docs/legal/eua/matriz-de-conformidade.md`](./matriz-de-conformidade.md). **Must be reviewed by a licensed U.S. attorney (Decision D4 / Gate P3)** before publication. Do not publish while placeholders (`RadCadence`, `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`) remain unreplaced.
 
 ---
 
@@ -13,12 +13,12 @@ In the Brazilian release, `radiant-app/src/config/legal.ts` currently links to A
 
 | Option | Pros | Cons |
 | --- | --- | --- |
-| **Option A — Apple Standard EULA only** (`apple.com/.../stdeula/`) | 1. Zero drafting/hosting work and immediately accepted by App Store Review for Guideline 3.1.2.<br>2. Already includes Apple's mandatory minimum license terms (third-party beneficiary clause for Apple, maintenance/warranty allocation, product claims, IP indemnity). | 1. **No FDA educational disclaimer:** does not state that the app is strictly for educational study and not medical advice, diagnosis, or clinical care.<br>2. **No U.S. subscription specifics:** does not explain `[US APP NAME] Unlimited` benefits (Unlimited Hearts + 3 exclusive decorations), auto-renewal summary, or that the one-time **30-Minute Preview** does not auto-convert to a paid plan (relevant to ROSCA / CA AB 2863).<br>3. **No radiology/trademark boundary:** lacks non-affiliation disclaimer regarding third-party certification/professional bodies and educational-image de-identification notice.<br>4. **No copyright / DMCA contact channel** and no reference to open-source / font licenses (`SIL OFL 1.1`, `CC BY 4.0`, `ISC`).<br>5. Does not carry over cleanly if Android / Google Play launches in a future wave. |
+| **Option A — Apple Standard EULA only** (`apple.com/.../stdeula/`) | 1. Zero drafting/hosting work and immediately accepted by App Store Review for Guideline 3.1.2.<br>2. Already includes Apple's mandatory minimum license terms (third-party beneficiary clause for Apple, maintenance/warranty allocation, product claims, IP indemnity). | 1. **No FDA educational disclaimer:** does not state that the app is strictly for educational study and not medical advice, diagnosis, or clinical care.<br>2. **No U.S. subscription specifics:** does not explain `RadCadence Unlimited` benefits (Unlimited Hearts + 3 exclusive decorations), auto-renewal summary, or that the one-time **30-Minute Preview** does not auto-convert to a paid plan (relevant to ROSCA / CA AB 2863).<br>3. **No radiology/trademark boundary:** lacks non-affiliation disclaimer regarding third-party certification/professional bodies and educational-image de-identification notice.<br>4. **No copyright / DMCA contact channel** and no reference to open-source / font licenses (`SIL OFL 1.1`, `CC BY 4.0`, `ISC`).<br>5. Does not carry over cleanly if Android / Google Play launches in a future wave. |
 | **Option B — Custom Terms of Use (incorporating Apple's mandatory EULA minimum terms)** | 1. Directly covers **FDA educational-only boundary**, **U.S. subscription/preview disclosures**, **IP/open licenses/de-identified images**, **copyright contact channel**, **non-affiliation disclaimer**, and **governing law / liability limits** in one durable URL.<br>2. Reusable across iOS (wave 1) and Android (future wave) with minimal adjustment.<br>3. Keeps a single consistent link in both the App Store description (Guideline 3.1.2) and `radiant-app/src/config/legal.ts`. | 1. Requires U.S. counsel review (Decision D4 — already planned for Gate P3 alongside Privacy Policy).<br>2. Must include Apple's mandatory *Instructions for Minimum Terms of Developer's End-User License Agreement* (Schedule 2 / Apple Developer Agreement) so App Store Review accepts it without rejection. |
 
 ### Recommendation (Without Deciding — Owner Confirms at Gate P3)
 
-**Recommend Option B (Custom Terms of Use incorporating Apple's mandatory minimum EULA terms)**, reviewed together with the Privacy Policy in the same U.S. counsel engagement (Decision D4). Because `[US APP NAME]` teaches healthcare/radiology topics with clinical images and sells an auto-renewing subscription in the U.S., relying solely on Apple's generic software EULA leaves critical domain-specific disclaimers (FDA educational boundary, non-converting 30-Minute Preview, copyright/open-license notices) outside the contract.
+**Recommend Option B (Custom Terms of Use incorporating Apple's mandatory minimum EULA terms)**, reviewed together with the Privacy Policy in the same U.S. counsel engagement (Decision D4). Because `RadCadence` teaches healthcare/radiology topics with clinical images and sells an auto-renewing subscription in the U.S., relying solely on Apple's generic software EULA leaves critical domain-specific disclaimers (FDA educational boundary, non-converting 30-Minute Preview, copyright/open-license notices) outside the contract.
 
 *Fallback path if counsel review is delayed:* Keep Apple's Standard EULA temporarily for App Store Guideline 3.1.2 **only** if counsel approves hosting a separate standalone Educational & Legal Notice page — but Option B is cleaner and safer.
 
@@ -27,18 +27,18 @@ In the Brazilian release, `radiant-app/src/config/legal.ts` currently links to A
 ## Part II — Draft Terms of Use (`en-US`)
 
 **Effective Date:** `[EFFECTIVE DATE]` *(Matriz: § 2.3 — Apple 3.1.2 / ROSCA)*  
-**Application:** `[US APP NAME]` (iOS) *(Decisões D2, D7)*  
+**Application:** `RadCadence` (iOS) *(Decisões D2, D7)*  
 **Provider:** `[SELLER NAME]` (individual developer based in Brazil) *(Decisão D3)*  
 **Contact:** `[CONTACT EMAIL]` *(Decisão D9)*
 
-By downloading, installing, or using `[US APP NAME]` (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
+By downloading, installing, or using `RadCadence` (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
 
 ---
 
 ### 1. Educational Purpose Only — Not Medical Advice
 *(Matriz: § 2.4 — FDA Non-Device Software Functions, `21 U.S.C. § 360j(o)`)*
 
-`[US APP NAME]` is an **educational study and self-review application** designed to help learners practice radiologic technology concepts, anatomy, positioning, physics, and radiation safety.
+`RadCadence` is an **educational study and self-review application** designed to help learners practice radiologic technology concepts, anatomy, positioning, physics, and radiation safety.
 
 - The App is **not** a medical device and is **not** intended for clinical diagnosis, treatment, patient care, or bedside decision support.
 - Nothing in the App constitutes medical advice, clinical protocol authorization, or a substitute for formal accredited education, institutional procedures, or licensed professional judgment.
@@ -65,11 +65,11 @@ You agree **not** to:
 
 ---
 
-### 4. Auto-Renewable Subscriptions, Billing, and Cancellation (`[US APP NAME] Unlimited`)
+### 4. Auto-Renewable Subscriptions, Billing, and Cancellation (`RadCadence Unlimited`)
 *(Matriz: § 2.3 — ROSCA `15 U.S.C. §§ 8401–8405`; Califórnia ARL `Cal. Bus. & Prof. Code §§ 17600–17606` / AB 2863; Apple Diretriz 3.1.2)*
 
 #### 4.1 Included Benefits
-All 40 curriculum units, lessons, reviews, and assessments are accessible in the free tier (with regenerating Hearts). `[US APP NAME] Unlimited` is an optional auto-renewable subscription (available on a **Monthly** or **Annual** billing cycle) that unlocks:
+All 40 curriculum units, lessons, reviews, and assessments are accessible in the free tier (with regenerating Hearts). `RadCadence Unlimited` is an optional auto-renewable subscription (available on a **Monthly** or **Annual** billing cycle) that unlocks:
 1. **Unlimited Hearts** (mistakes during lessons or assessments do not consume Hearts); and
 2. **Three (3) exclusive profile decorations** (`Gold Frame`, `Comet Badge`, and `Gold Card`).
 
@@ -89,7 +89,7 @@ All 40 curriculum units, lessons, reviews, and assessments are accessible in the
 ### 5. No Exam Pass Guarantee & Third-Party Independence
 *(Matriz: § 2.5 — Lanham Act; FTC § 5 / `16 CFR Part 465`; Decisão D1)*
 
-`[US APP NAME]` is an independent study tool. It is **not affiliated with, endorsed by, sponsored by, or approved by** any certification registry, licensing board, hospital system, or professional society. We make **no guarantee** of academic grades, exam scores, licensure, certification, or employment outcomes.
+`RadCadence` is an independent study tool. It is **not affiliated with, endorsed by, sponsored by, or approved by** any certification registry, licensing board, hospital system, or professional society. We make **no guarantee** of academic grades, exam scores, licensure, certification, or employment outcomes.
 
 ---
 

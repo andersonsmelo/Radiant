@@ -1,6 +1,6 @@
 # Publicação das páginas legais em inglês (`en-US`)
 
-> **EUA-B11p · Medido em 2026-12-05.** Nenhuma página foi publicada e nenhum texto legal foi editado. Os marcadores `[US APP NAME]`, `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`, `[EN-US PRIVACY URL]`, `[EN-US TERMS URL]` e `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` continuam nos arquivos até o fechamento de **D2**, **D4** e **D9**.
+> **EUA-B11n · Atualizado em 2026-12-10** *(base: EUA-B11p, 2026-12-05)*. Nenhuma página foi publicada e nenhum texto legal foi editado além da troca do marcador pelo nome escolhido pelo dono (**`RadCadence`**, decisão D2 de `2026-12-10`). Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`, `[EN-US PRIVACY URL]`, `[EN-US TERMS URL]` e `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` continuam nos arquivos até o fechamento do **parecer do advogado de marcas**, **D4** e **D9**.
 
 ---
 
@@ -16,24 +16,24 @@
 
 ## 2. Os quatro arquivos limpos em inglês nesta pasta
 
-| # | Arquivo em `docs/legal/eua/publicacao/` | Destino de publicação | URL proposta (`en-US`) | Caminho no servidor (`sd-hostgator`) |
+| # | Arquivo em `docs/legal/eua/publicacao/` | Destino de publicação | URL definida (`en-US`) | Caminho no servidor (`sd-hostgator`) |
 | ---: | --- | --- | --- | --- |
-| 1 | `privacy-policy-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/<slug-app>/en/privacy/` | `public_html/<slug-app>/en/privacy/index.html` |
-| 2 | `terms-of-use-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/<slug-app>/en/terms/` | `public_html/<slug-app>/en/terms/index.html` |
-| 3 | `support-page-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/<slug-app>/en/support/` | `public_html/<slug-app>/en/support/index.html` |
+| 1 | `privacy-policy-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/privacy/` | `public_html/radcadence/en/privacy/index.html` |
+| 2 | `terms-of-use-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/terms/` | `public_html/radcadence/en/terms/index.html` |
+| 3 | `support-page-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/support/` | `public_html/radcadence/en/support/index.html` |
 | 4 | `subscription-and-educational-notices-en-US.md` | **Não vira página web.** Vai para a tela de planos do app (`subscriptionCopy.ts`), avisos internos e bloco da descrição na App Store (`textos-loja-en-US.md`). | — | — |
 
-> **Atenção ao `<slug-app>` (decisão D2):** as páginas em português usam `/radiant/...`. Como a D2 decidiu usar **outro nome nos EUA** para evitar colisão com o visualizador DICOM *RadiAnt*, escolha o slug das URLs em inglês com base no nome aprovado na D2 (por exemplo, `https://saudediagnostica.com/<slug-us-app>/en/privacy/`, ou mantendo `/radiant/en/privacy/` apenas se o advogado de marcas confirmar que não há problema em manter o caminho sob o domínio `saudediagnostica.com`). **Não publique antes de fechar D2, D4 e D9.**
+> **Slug `/radcadence/en/...` (decisão D2 em `2026-12-10`):** as páginas em português continuam em `/radiant/privacidade/` e `/radiant/suporte/`. Para o lançamento nos EUA, o slug definido a partir do nome escolhido pelo dono é **`radcadence`** (`/radcadence/en/privacy/`, `/radcadence/en/terms/` e `/radcadence/en/support/`), evitando o uso de `/radiant/` nas URLs americanas. Como `RadCadence` ainda aguarda a busca completa de marcas, **não publique antes do parecer do advogado de marcas, de D4 e de D9** — se o parecer recomendar um nome de reserva (`RadCues` ou `IsoTrail`), o slug muda junto com o nome.
 
 ---
 
 ## 3. Pré-requisitos obrigatórios antes de gerar o HTML e publicar
 
-1. **D2 fechada:** nome definitivo nos EUA aprovado pelo dono e pelo advogado de marcas (`[US APP NAME]`) e slug de URL definido.
+1. **Parecer do advogado de marcas (D2):** liberação formal de `RadCadence` na busca completa do USPTO e *common law* (hoje é escolha do dono, não nome liberado).
 2. **D4 fechada (Porta P3):** parecer do advogado dos EUA incorporado aos quatro arquivos, incluindo a redação final de `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` em `terms-of-use-en-US.md:105`.
 3. **D9 fechada:** e-mail público do produto em inglês ativo (`[CONTACT EMAIL]`), diferente do e-mail pessoal do dono.
 4. **Data definida:** `[EFFECTIVE DATE]` preenchida com a data real da publicação.
-5. **Conferência de marcadores:** `grep -E '\[US APP NAME\]|\[SELLER NAME\]|\[CONTACT EMAIL\]|\[EFFECTIVE DATE\]|\[EN-US |\[GOVERNING LAW' docs/legal/eua/publicacao/*.md` deve retornar **zero ocorrências** após o preenchimento aprovado pelo dono.
+5. **Conferência de marcadores:** `grep -E '\[SELLER NAME\]|\[CONTACT EMAIL\]|\[EFFECTIVE DATE\]|\[EN-US |\[GOVERNING LAW' docs/legal/eua/publicacao/*.md` deve retornar **zero ocorrências** após o preenchimento aprovado pelo dono.
 
 ---
 
@@ -50,18 +50,18 @@
 3. **Subir os arquivos por SSH para `sd-hostgator`** (após ordem do dono):
    - Criar os diretórios:
      ```bash
-     ssh sd-hostgator "mkdir -p public_html/<slug-app>/en/privacy public_html/<slug-app>/en/terms public_html/<slug-app>/en/support"
+     ssh sd-hostgator "mkdir -p public_html/radcadence/en/privacy public_html/radcadence/en/terms public_html/radcadence/en/support"
      ```
    - Enviar cada arquivo como `index.html`:
      ```bash
-     scp docs/legal/eua/publicacao/privacy-policy-en-US.html sd-hostgator:public_html/<slug-app>/en/privacy/index.html
-     scp docs/legal/eua/publicacao/terms-of-use-en-US.html   sd-hostgator:public_html/<slug-app>/en/terms/index.html
-     scp docs/legal/eua/publicacao/support-page-en-US.html   sd-hostgator:public_html/<slug-app>/en/support/index.html
+     scp docs/legal/eua/publicacao/privacy-policy-en-US.html sd-hostgator:public_html/radcadence/en/privacy/index.html
+     scp docs/legal/eua/publicacao/terms-of-use-en-US.html   sd-hostgator:public_html/radcadence/en/terms/index.html
+     scp docs/legal/eua/publicacao/support-page-en-US.html   sd-hostgator:public_html/radcadence/en/support/index.html
      ```
 4. **Verificar de fora (anônimo, sem login e sem cookie):**
    ```bash
    for path in privacy terms support; do
-     curl -sS -o /dev/null -w "$path -> %{http_code} (redirects: %{num_redirects})\n" -L "https://saudediagnostica.com/<slug-app>/en/$path/"
+     curl -sS -o /dev/null -w "$path -> %{http_code} (redirects: %{num_redirects})\n" -L "https://saudediagnostica.com/radcadence/en/$path/"
    done
    ```
    Critérios de aceite (mesmos de `docs/legal/PROMPT_PUBLICACAO_PAGINAS.md`):
@@ -91,9 +91,9 @@ Após a publicação, a Faixa A substitui o bloco `'en-US'` por:
 const urlsByLocale: Record<AppLocale, Record<keyof typeof currentUrls, string>> = {
   'pt-BR': currentUrls,
   'en-US': {
-    privacy: 'https://saudediagnostica.com/<slug-app>/en/privacy/',
-    support: 'https://saudediagnostica.com/<slug-app>/en/support/',
-    terms: 'https://saudediagnostica.com/<slug-app>/en/terms/',
+    privacy: 'https://saudediagnostica.com/radcadence/en/privacy/',
+    support: 'https://saudediagnostica.com/radcadence/en/support/',
+    terms: 'https://saudediagnostica.com/radcadence/en/terms/',
   },
 };
 ```

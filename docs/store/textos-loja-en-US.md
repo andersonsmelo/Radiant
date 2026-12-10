@@ -1,9 +1,9 @@
 # Textos de Loja em Inglês Americano (`en-US`), Pesquisa de Preço (D6) e Roteiro de Capturas
 
-> **Status:** rascunho **conferido contra o código na EUA-B10 em 2026-12-04** (**nada foi cadastrado em console nem publicado**). A conferência afirmação por afirmação está na [Seção 7](#7-conferência-contra-o-código-eua-b10-2026-12-04); ela substitui a coluna de código da Seção 5. Os roteiros de cadastro estão em [`eua/roteiro-app-store-connect.md`](./eua/roteiro-app-store-connect.md) e [`eua/roteiro-play-console.md`](./eua/roteiro-play-console.md).  
+> **Status:** rascunho **conferido contra o código na EUA-B10 em 2026-12-04** e **atualizado com o nome `RadCadence` na EUA-B11n em 2026-12-10** (**nada foi cadastrado em console nem publicado**). A conferência afirmação por afirmação está na [Seção 7](#7-conferência-contra-o-código-eua-b10-2026-12-04); ela substitui a coluna de código da Seção 5. Os roteiros de cadastro estão em [`eua/roteiro-app-store-connect.md`](./eua/roteiro-app-store-connect.md) e [`eua/roteiro-play-console.md`](./eua/roteiro-play-console.md).  
 > **Decisões vigentes aplicadas (`docs/plans/2026-11-29-lancamento-eua.md`, § 2):**
 > - **D1:** traduzir e adaptar terminologia sem prometer preparo para exame de certificação e **sem usar marcas de terceiros** (`ARRT`, `ASRT`, `ACR`, `RSNA`, etc.) nos textos da loja, palavras-chave, assinaturas, placar ou capturas.
-> - **D2:** nome nos EUA ainda aberto — usado o marcador `[US APP NAME]`. Todos os limites de caracteres foram aferidos substituindo `[US APP NAME]` pelo candidato mais longo de [`docs/store/eua/nomes-candidatos.md`](./eua/nomes-candidatos.md): **`RadCadence` (10 caracteres)**.
+> - **D2 (escolha do dono em `2026-12-10`):** o nome do app nos EUA é **`RadCadence`** (10 caracteres), com subtítulo **`Radiology Study & Review`** (24 caracteres) e assinatura **`RadCadence Unlimited`**. A busca completa de anterioridade no USPTO e em *common law* segue com o advogado de marcas — trata-se da escolha do dono, **não de um nome liberado** até o parecer.
 > - **D3:** vendedor pessoa física (`IRS Form W-8BEN`; nenhum dado pessoal do dono aparece neste documento).
 > - **D7:** 1ª onda somente iOS (Google Play entra apenas com texto pronto, sem data de lançamento e sem recursos exclusivos do iOS).
 > - **Glossário aplicado (`docs/content/eua/glossario-pt-en.md`):** `Hearts`, `Streak`, `Weekly League`, `Path`, `Review`, `Assessment`, `Daily Goal`, `30-Minute Preview` (nunca *"Free Trial"*), `Apple Account`, `Gold Frame`, `Comet Badge`, `Gold Card`, `exam room`, `radiologic technologist`.
@@ -29,23 +29,23 @@
 ### 1.1 Nome do app (`≤ 30` chars)
 
 ```text
-[US APP NAME]
+RadCadence
 ```
-*(Com o candidato mais longo `RadCadence`: **10 / 30 caracteres**.)*
+*(**10 / 30 caracteres.** Escolha do dono em `2026-12-10`; busca formal no USPTO pendente com o advogado de marcas.)*
 
 ### 1.2 Subtítulo (`≤ 30` chars)
 
 ```text
-Radiology Study & Practice
+Radiology Study & Review
 ```
-*(**26 / 30 caracteres.** Compatível com qualquer candidato de `nomes-candidatos.md`; não repete palavras das keywords.)*
+*(**24 / 30 caracteres.** Escolha do dono em `2026-12-10`; não repete palavras do Nome nem das Keywords.)*
 
 ### 1.3 Palavras-chave / Keywords (`≤ 100` chars, sem espaços após vírgula)
 
 ```text
-radiography,x-ray,positioning,anatomy,ct,mri,fluoroscopy,dosimetry,ultrasound,alara,radiation,quiz
+radiography,x-ray,positioning,anatomy,ct,mri,fluoroscopy,practice,ultrasound,alara,radiation,quiz
 ```
-*(**98 / 100 caracteres.** Zero palavras repetidas do Nome (`RadCadence`) ou do Subtítulo (`Radiology`, `Study`, `Practice`); zero marcas de terceiros.)*
+*(**97 / 100 caracteres.** Ajustado em `2026-12-10`: `dosimetry` deu lugar a `practice`, porque `Practice` saiu do Subtítulo quando ele mudou de `Radiology Study & Practice` para `Radiology Study & Review`. Zero palavras repetidas do Nome (`RadCadence` — sem repetir `rad` nem `cadence`) ou do Subtítulo (`Radiology`, `Study`, `Review`); zero marcas de terceiros.)*
 
 ### 1.4 Texto promocional (`≤ 170` chars)
 
@@ -56,12 +56,12 @@ Short exam-room lessons for radiologic technology students. 40 units, spaced rev
 
 ### 1.5 Descrição — App Store (`≤ 4.000` chars, texto puro pronto para colar)
 
-> **Atenção antes de colar na EUA-B10:** substituir `[US APP NAME]`, `[EN-US PRIVACY URL]` e `[EN-US TERMS URL]` pelas URLs reais (HTTP 200) após D2 e P3. O texto abaixo já está **sem Markdown** e incorpora literalmente o **bloco de assinatura (§ 1.6)** e o **aviso educacional (§ 2.2)** de [`docs/legal/eua/subscription-and-educational-notices-en-US.md`](../legal/eua/subscription-and-educational-notices-en-US.md).
+> **Atenção antes de colar no App Store Connect:** substituir `[EN-US PRIVACY URL]` e `[EN-US TERMS URL]` pelas URLs reais (HTTP 200) após o parecer do advogado de marcas, P3 (D4) e D9 (`docs/legal/eua/publicacao/README.md`). O texto abaixo já está **sem Markdown** e incorpora literalmente o **bloco de assinatura (§ 1.6)** e o **aviso educacional (§ 2.2)** de [`docs/legal/eua/subscription-and-educational-notices-en-US.md`](../legal/eua/subscription-and-educational-notices-en-US.md).
 
 ```text
-[US APP NAME] is an educational study app for learning radiologic technology concepts one exam-room scenario at a time.
+RadCadence is an educational study app for learning radiologic technology concepts one exam-room scenario at a time.
 
-Instead of a wall of scattered flashcards, [US APP NAME] organizes your study into a guided Path: short lessons built around everyday scenarios from the exam room — verifying an order, adjusting technical factors, checking patient positioning, applying radiation protection, and comparing images. You answer, get immediate feedback that explains why, and move to the next step.
+Instead of a wall of scattered flashcards, RadCadence organizes your study into a guided Path: short lessons built around everyday scenarios from the exam room — verifying an order, adjusting technical factors, checking patient positioning, applying radiation protection, and comparing images. You answer, get immediate feedback that explains why, and move to the next step.
 
 WHAT YOU GET
 
@@ -88,9 +88,9 @@ Radiologic technology students and imaging learners who want structured daily pr
 
 EDUCATIONAL USE ONLY
 
-Educational Use Only: [US APP NAME] is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
+Educational Use Only: RadCadence is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
 
-[US APP NAME] UNLIMITED SUBSCRIPTION
+RADCADENCE UNLIMITED SUBSCRIPTION
 
 All 40 units, lessons, reviews, and assessments are accessible in the free tier using regenerating Hearts (plus an optional one-time 30-Minute Preview of Unlimited Hearts that never charges you).
 
@@ -99,35 +99,35 @@ Unlock Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet B
 Privacy Policy: [EN-US PRIVACY URL]
 Terms of Use: [EN-US TERMS URL]
 ```
-*(Com `RadCadence` e URLs exemplo de 34/32 chars: **3.056 / 4.000 caracteres** — conferido por script na Seção 6.)*
+*(Com as URLs planejadas `https://saudediagnostica.com/radcadence/en/privacy/` e `/terms/`: **3.090 / 4.000 caracteres** — conferido por script na Seção 6.)*
 
 ### 1.6 Novidades da versão — `1.8.0` (`≤ 4.000` chars)
 
 ```text
-Welcome to [US APP NAME] 1.8.0 — now available in American English (en-US).
+Welcome to RadCadence 1.8.0 — now available in American English (en-US).
 
 • Full 40-unit, 253-lesson guided Path covering radiologic technology fundamentals, positioning, physics, radiation safety, and imaging specialties.
 • Short exam-room scenarios with instant explanations and spaced Review.
 • Offline-first study with no account required and optional local Study Reminders.
 • Optional Weekly League on Apple Game Center and Home Screen Widgets for Streak, Daily Goal, and next lesson.
-• Optional [US APP NAME] Unlimited subscription unlocking Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card).
+• Optional RadCadence Unlimited subscription unlocking Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card).
 ```
-*(Com `RadCadence`: **639 / 4.000 caracteres**.)*
+*(**639 / 4.000 caracteres**.)*
 
 ### 1.7 Assinaturas e Grupo de Assinaturas (App Store Connect — `en-US`)
 
 > **Nota sobre imagens promocionais das assinaturas:** manter **sem imagem** (em branco) no App Store Connect, seguindo a lição da reprovação 2.3.2 da versão 1.4.0 (`textos-loja-pt-BR.md`).
 
-| Campo no App Store Connect | Texto (`en-US`) | Limite | Com `RadCadence` |
+| Campo no App Store Connect | Texto (`en-US`) | Limite | Caracteres |
 | --- | --- | :---: | :---: |
-| **Subscription Group — Reference Name** | `[US APP NAME] Unlimited` | 64 | 20 |
-| **Subscription Group — Display Name (`en-US`)** | `[US APP NAME] Unlimited` | 30 | 20 |
-| **Subscription Group — App Name (`en-US`)** | `[US APP NAME]` | 30 | 10 |
+| **Subscription Group — Reference Name** | `RadCadence Unlimited` | 64 | 20 |
+| **Subscription Group — Display Name (`en-US`)** | `RadCadence Unlimited` | 30 | 20 |
+| **Subscription Group — App Name (`en-US`)** | `RadCadence` | 30 | 10 |
 | **Monthly — Product ID (existente)** | *(ID mensal imutável já cadastrado em `RadiantIlimitado.storekit`)* | — | — |
-| **Monthly — Display Name (`en-US`)** | `[US APP NAME] Unlimited Monthly` | 30 | 28 |
+| **Monthly — Display Name (`en-US`)** | `RadCadence Unlimited Monthly` | 30 | 28 |
 | **Monthly — Description (`en-US`)** | `Unlimited Hearts and 3 exclusive profile decorations.` | 55 | 53 |
 | **Annual — Product ID (existente)** | *(ID anual imutável já cadastrado em `RadiantIlimitado.storekit`)* | — | — |
-| **Annual — Display Name (`en-US`)** | `[US APP NAME] Unlimited Annual` | 30 | 27 |
+| **Annual — Display Name (`en-US`)** | `RadCadence Unlimited Annual` | 30 | 27 |
 | **Annual — Description (`en-US`)** | `Unlimited Hearts and 3 exclusive profile decorations.` | 55 | 53 |
 
 ### 1.8 Placar do Game Center (`radiant.liga.semanal.xp` — `en-US`)
@@ -146,13 +146,13 @@ Partindo da proposta da EUA-A3 (`PR #106`, validada contra `https://developer.ap
 ### 1.9 Notas ao revisor da Apple (App Review Notes — `≤ 4.000` chars)
 
 ```text
-Thank you for reviewing [US APP NAME] 1.8.0 (en-US).
+Thank you for reviewing RadCadence 1.8.0 (en-US).
 
 1. No Account or Login Required
-[US APP NAME] is local-first and works offline without account creation or sign-in. Open the app, complete or skip the brief Pixel welcome screens, and tap Unit 1 on the Study Path to start a lesson immediately.
+RadCadence is local-first and works offline without account creation or sign-in. Open the app, complete or skip the brief Pixel welcome screens, and tap Unit 1 on the Study Path to start a lesson immediately.
 
 2. Testing Auto-Renewable Subscriptions & 3 exclusive decorations
-- Go to the Profile tab -> tap the Settings button at the top of the screen -> tap the [US APP NAME] Unlimited card.
+- Go to the Profile tab -> tap the Settings button at the top of the screen -> tap the RadCadence Unlimited card.
 - Monthly and Annual auto-renewable subscriptions are loaded live via StoreKit 2.
 - The screen displays total prices, renewal terms, cancellation instructions, Restore Purchases, Manage Subscription (when subscribed), and functional links to our Privacy Policy and Terms of Use.
 - Subscribing unlocks Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card), visible under Profile -> Decorations.
@@ -170,9 +170,9 @@ Thank you for reviewing [US APP NAME] 1.8.0 (en-US).
 - Home Screen Widgets display Streak, Daily Goal, and next lesson using local App Group data.
 
 6. Educational-Only Scope
-- [US APP NAME] is strictly an educational self-study app for radiologic technology concepts and is not a medical device or clinical diagnostic tool.
+- RadCadence is strictly an educational self-study app for radiologic technology concepts and is not a medical device or clinical diagnostic tool.
 ```
-*(Com `RadCadence`: **2.079 / 4.000 caracteres**.)*
+*(**2.142 / 4.000 caracteres**.)*
 
 ---
 
@@ -184,9 +184,9 @@ Thank you for reviewing [US APP NAME] 1.8.0 (en-US).
 ### 2.1 Título (`≤ 30` chars)
 
 ```text
-[US APP NAME]: Radiology Study
+RadCadence: Radiology Study
 ```
-*(Com `RadCadence`: `RadCadence: Radiology Study` = **27 / 30 caracteres**.)*
+*(**27 / 30 caracteres**.)*
 
 ### 2.2 Descrição curta (`≤ 80` chars)
 
@@ -198,9 +198,9 @@ Guided radiology study path with short lessons and review. Offline, no account.
 ### 2.3 Descrição longa (`≤ 4.000` chars, texto puro pronto para colar)
 
 ```text
-[US APP NAME] is an educational study app for learning radiologic technology concepts one exam-room scenario at a time.
+RadCadence is an educational study app for learning radiologic technology concepts one exam-room scenario at a time.
 
-Instead of scattered flashcards, [US APP NAME] organizes your study into a guided Path: short lessons built around everyday scenarios from the exam room — checking an imaging order, adjusting technical factors, verifying patient positioning, applying radiation protection, and comparing images. You answer, see immediate feedback that explains why, and continue along the Path.
+Instead of scattered flashcards, RadCadence organizes your study into a guided Path: short lessons built around everyday scenarios from the exam room — checking an imaging order, adjusting technical factors, verifying patient positioning, applying radiation protection, and comparing images. You answer, see immediate feedback that explains why, and continue along the Path.
 
 WHAT YOU GET
 
@@ -222,9 +222,9 @@ Radiologic technology students and imaging learners who want structured daily pr
 
 EDUCATIONAL USE ONLY
 
-Educational Use Only: [US APP NAME] is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
+Educational Use Only: RadCadence is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
 ```
-*(Com `RadCadence`: **2.049 / 4.000 caracteres**; zero menção a assinatura, EULA da Apple, Game Center ou widgets iOS.)*
+*(**2.049 / 4.000 caracteres**; zero menção a assinatura, EULA da Apple, Game Center ou widgets iOS.)*
 
 ---
 
@@ -269,7 +269,7 @@ Educational Use Only: [US APP NAME] is an independent educational study app for 
 | **Anual** | **`$39.99 / year`** (`$3.33/mo`, 33% de desconto) | `$29.99 / year` (`$2.50/mo`, 37% de desconto sobre `$3.99`) | `$49.99 / year` (`$4.17/mo`, 40% de desconto) |
 
 **Raciocínio da recomendação (`$4.99/month` e `$39.99/year`):**
-1. **Diferença de proposta frente aos bancos de questões de `$35–$50/mês`:** Prepry (`$49.99/mês`), StudyBucky (`$44.99/mês`), RadReady (`$39.99/mês`) e similares trancam o conteúdo atrás de paywall e vendem promessa de exame. No `[US APP NAME]`, **todas as 40 unidades e 253 aulas ficam abertas no plano gratuito** — a assinatura libera apenas **Unlimited Hearts + 3 decorações exclusivas**. Cobrar `$17–$40/mês` sem paywall de conteúdo provocaria baixa conversão e cancelamentos rápidos.
+1. **Diferença de proposta frente aos bancos de questões de `$35–$50/mês`:** Prepry (`$49.99/mês`), StudyBucky (`$44.99/mês`), RadReady (`$39.99/mês`) e similares trancam o conteúdo atrás de paywall e vendem promessa de exame. No `RadCadence`, **todas as 40 unidades e 253 aulas ficam abertas no plano gratuito** — a assinatura libera apenas **Unlimited Hearts + 3 decorações exclusivas**. Cobrar `$17–$40/mês` sem paywall de conteúdo provocaria baixa conversão e cancelamentos rápidos.
 2. **Posicionamento acessível abaixo de toda a concorrência de assinatura nos EUA:** a `$4.99/mês` e `$39.99/ano`, o app fica **44% a 90% abaixo** dos planos mensais dos concorrentes de assinatura observados (`$8.99`–`$49.99/mês`) e empata com o piso anual (`$39.99/ano`), preservando compra por impulso para estudantes universitários nos EUA.
 3. **Margem frente a impostos sem tratado Brasil–EUA:** com D3 = pessoa física (`W-8BEN`) e sem tratado de bitributação Brasil–EUA, o contador ainda precisa confirmar se a retenção na fonte americana sobre vendas na App Store EUA será `0%` ou `30%` (somada à comissão de 15% do Apple Small Business Program ou 30% padrão). Ficar em `$4.99 / $39.99` (em vez de `$3.99 / $27.99`) protege a receita líquida por assinante caso haja retenção de 30%. *(Se o contador confirmar retenção de `30%` e o dono quiser manter margem líquida próxima ao BR, avaliar a alternativa `$6.99 / $49.99` antes de fechar D6.)*
 
@@ -287,7 +287,7 @@ Educational Use Only: [US APP NAME] is an independent educational study app for 
 | **4** | `04-formats.png` | Exercício interativo variado | Tela de classificar, ordenar ou comparar imagem/figura (já traduzida) com resposta conferida. | `Active practice across 40 units` | `From x-ray positioning to CT, MRI, and ultrasound` |
 | **5** | `05-review.png` | Resumo da aula / fluxo de **Review** | Cartão de conclusão com estrelas, `+XP` e reforço da revisão espaçada. | `Spaced review that makes it stick` | `Revisit key concepts right before they fade` |
 | **6** | `06-profile.png` | Aba **Profile** | Medalha/Badge conquistada, sequência ativa, meta diária e entrada da `Weekly League` (iOS). | `Study offline, with no account` | `Track your streak, badges, and Weekly League` |
-| *(Extra revisão)* | `subscription-review.png` | Tela `[US APP NAME] Unlimited` *(só para App Review, não vai na galeria pública)* | Planos Mensal e Anual em **USD** via StoreKit Sandbox, mostrando Unlimited Hearts + 3 decorações, renovação, `Restore Purchases`, `Privacy Policy` e `Terms of Use`. | *(sem moldura — captura pura)* | *(sem moldura)* |
+| *(Extra revisão)* | `subscription-review.png` | Tela `RadCadence Unlimited` *(só para App Review, não vai na galeria pública)* | Planos Mensal e Anual em **USD** via StoreKit Sandbox, mostrando Unlimited Hearts + 3 decorações, renovação, `Restore Purchases`, `Privacy Policy` e `Terms of Use`. | *(sem moldura — captura pura)* | *(sem moldura)* |
 
 ---
 
@@ -314,20 +314,18 @@ Educational Use Only: [US APP NAME] is an independent educational study app for 
 
 ## 6. Script de conferência de limites, sobreposição de keywords e termos proibidos
 
-O comando abaixo confere automaticamente todos os limites de caracteres (substituindo `[US APP NAME]` por `RadCadence` — o candidato mais longo de `nomes-candidatos.md` — e as URLs por exemplos realistas de 35 chars), verifica **zero repetição de palavras** entre Nome+Subtítulo e Keywords, e garante **zero marcas de terceiros ou termos proibidos** em todo texto voltado à loja (Seções 1, 2 e 4):
+O comando abaixo confere automaticamente todos os limites de caracteres (já com `RadCadence` gravado e as URLs planejadas `https://saudediagnostica.com/radcadence/en/privacy/` e `/terms/`), verifica **zero repetição de palavras** entre Nome+Subtítulo e Keywords, garante **zero marcadores de nome provisório** e **zero marcas de terceiros ou termos proibidos** em todo texto voltado à loja (Seções 1, 2 e 4):
 
 ```bash
 python3 - <<'PY'
 import re
 
 text = open("docs/store/textos-loja-en-US.md").read()
-longest_name = "RadCadence" # 10 chars (mais longo em docs/store/eua/nomes-candidatos.md)
-sample_priv = "https://radcadence.com/privacy-us/"
-sample_terms = "https://radcadence.com/terms-us/"
+sample_priv = "https://saudediagnostica.com/radcadence/en/privacy/"
+sample_terms = "https://saudediagnostica.com/radcadence/en/terms/"
 
 def sub_placeholders(s):
-    return (s.replace("[US APP NAME]", longest_name)
-             .replace("[EN-US PRIVACY URL]", sample_priv)
+    return (s.replace("[EN-US PRIVACY URL]", sample_priv)
              .replace("[EN-US TERMS URL]", sample_terms))
 
 blocks = re.findall(r'```text\n(.*?)\n```', text, re.S)
@@ -345,10 +343,10 @@ specs = [
     ("Google Play Title", blocks[7], 30),
     ("Google Play Short Description", blocks[8], 80),
     ("Google Play Long Description", blocks[9], 4000),
-    ("Sub Group Display Name", "[US APP NAME] Unlimited", 30),
-    ("Sub Monthly Display Name", "[US APP NAME] Unlimited Monthly", 30),
+    ("Sub Group Display Name", "RadCadence Unlimited", 30),
+    ("Sub Monthly Display Name", "RadCadence Unlimited Monthly", 30),
     ("Sub Monthly Description", "Unlimited Hearts and 3 exclusive profile decorations.", 55),
-    ("Sub Annual Display Name", "[US APP NAME] Unlimited Annual", 30),
+    ("Sub Annual Display Name", "RadCadence Unlimited Annual", 30),
     ("Sub Annual Description", "Unlimited Hearts and 3 exclusive profile decorations.", 55),
     ("Game Center Leaderboard Name", "Weekly League", 30),
 ]
@@ -360,8 +358,11 @@ for label, raw, limit in specs:
     print(f"[{status}] {label:32s}: {n:4d} / {limit:4d}")
     assert n <= limit, f"Exceeded {label}: {n} > {limit}"
 
-# Keyword overlap check against Name + Subtitle (and all 10 candidate names)
-name_sub_words = set(re.findall(r"[a-z0-9]+", sub_placeholders(blocks[0] + " " + blocks[1]).lower()))
+# Keyword overlap check against Name + Subtitle (including camelCase parts of RadCadence)
+name_sub_raw = blocks[0] + " " + blocks[1]
+name_sub_words = set(re.findall(r"[a-z0-9]+", name_sub_raw.lower()))
+name_sub_parts = set(re.findall(r"[A-Z][a-z]+|[a-z0-9]+", name_sub_raw))
+name_sub_words |= {p.lower() for p in name_sub_parts}
 kw_tokens = [k.strip().lower() for k in blocks[2].strip().split(",")]
 overlap = [k for k in kw_tokens if k in name_sub_words]
 print(f"[{'OK' if not overlap else 'FAIL'}] Keyword overlap with Name+Subtitle: {overlap}")
@@ -369,6 +370,7 @@ assert not overlap
 
 # Forbidden terms / third-party trademarks check across all store-facing text (Sections 1, 2 and 4)
 store_facing = "\n".join(blocks) + "\n" + text.split("## 4. Roteiro", 1)[1].split("## 5. Tabela", 1)[0]
+assert ("[US " + "APP NAME]") not in store_facing, "Placeholder still present!"
 store_low = store_facing.lower()
 forbidden = [
     "arrt", "asrt", "acr", "rsna", "free trial", "exam prep", "prepare for the exam",
@@ -423,7 +425,7 @@ Resultado em 2026-12-04: `40 253`. O mesmo comando sobre `content-manifest/rtg-2
 | 18 | Brief Pixel welcome screens that can be skipped (§ 1.9) | Sustentada | `radiant-app/src/localization/firstRunCopy.ts:14` (`Skip`); `radiant-app/src/features/first-run/components/WelcomeSlide.tsx` |
 | 19 | Decorations under Profile -> Decorations (§ 1.9) | Sustentada | `radiant-app/src/features/profile/screens/ProfileScreen.tsx:23` |
 | 20 | Image Credits and Open-Source & Font Licenses in Settings (§ 1.9) | Sustentada | `radiant-app/src/features/settings/screens/SettingsScreen.tsx:168` e `:172`; rótulos em `radiant-app/src/localization/settingsCopy.ts` (`settingsCredits`, `settingsFontLicenses`) |
-| 21 | ~~Profile tab -> tap the [US APP NAME] Unlimited card (or Settings -> Subscription)~~ (§ 1.9) | **Não sustentada — corrigida nesta task** | O Perfil não tem cartão de assinatura; o cartão está em Ajustes (`radiant-app/src/features/settings/screens/SettingsScreen.tsx:139`), aberto pelo botão do Perfil (`ProfileScreen.tsx:81`). A nota agora diz *Profile tab -> Settings button -> Unlimited card* |
+| 21 | ~~Profile tab -> tap the RadCadence Unlimited card (or Settings -> Subscription)~~ (§ 1.9) | **Não sustentada — corrigida nesta task** | O Perfil não tem cartão de assinatura; o cartão está em Ajustes (`radiant-app/src/features/settings/screens/SettingsScreen.tsx:139`), aberto pelo botão do Perfil (`ProfileScreen.tsx:81`). A nota agora diz *Profile tab -> Settings button -> Unlimited card* |
 | 22 | ~~Settings -> Legal~~ (§ 1.9) | **Não sustentada — corrigida nesta task** | Não há item "Legal": Ajustes mostra um cartão com *Privacy*, *Terms of Use* e *Support Center* (`SettingsScreen.tsx:176`; `radiant-app/src/features/progress/components/LegalLinksCard.tsx:16`). A nota agora nomeia os três links |
 | 23 | Privacy Policy and Terms of Use reachable in the app, on the plans screen and in the description, em inglês (§ 1.5, 1.9) | **Sustentada no caminho, bloqueada no destino** | Os links existem (`SettingsScreen.tsx:176`, `SubscriptionScreen.tsx`), mas `radiant-app/src/config/legal.ts:12` ainda manda o en-US para a política e o suporte **em português** e os termos para o **EULA padrão da Apple**. Os Termos próprios de `docs/legal/eua/publicacao/terms-of-use-en-US.md` não estão publicados. Passo bloqueado nos roteiros até P3 (D4), publicação das páginas e troca de `legal.ts` pela faixa A |
 

@@ -1,7 +1,7 @@
 # U.S. Radiologic Technologist Review Guide & Open Questions (Decisions D5 & D8)
 
 **Prepared for:** U.S.-Registered Radiologic Technologist Reviewer (`R.T.(R)`)  
-**Product:** `[US APP NAME]` — Educational mobile app for radiologic technology students (40 units / 253 short lessons covering positioning, radiation physics, radiation protection, equipment, anatomy, and imaging modalities).  
+**Product:** `RadCadence` — Educational mobile app for radiologic technology students (40 units / 253 short lessons covering positioning, radiation physics, radiation protection, equipment, anatomy, and imaging modalities).  
 **Contact:** `[CONTACT EMAIL]`  
 **Date:** `2026-11-29`
 

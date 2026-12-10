@@ -2,7 +2,7 @@
 
 **Prepared for:** U.S. Legal Counsel  
 **Client / Operator:** `[SELLER NAME]` (individual developer residing in Brazil; seller and data controller for initial launch)  
-**Product:** `[US APP NAME]` (working title; final U.S. name pending separate trademark clearance under Decision D2)  
+**Product:** `RadCadence` (working title; final U.S. name pending separate trademark clearance under Decision D2)  
 **Initial U.S. Distribution:** Apple iOS App Store only (U.S. storefront, Category: **Education**, rated `13+` or `16+`). Android / Google Play is deferred to a future wave.  
 **Contact:** `[CONTACT EMAIL]`  
 **Date:** `2026-11-29`
@@ -19,11 +19,11 @@
 
 ## 1. Product & Data Architecture Summary (Verified in Production Build)
 
-- **What the app is:** `[US APP NAME]` is an interactive, mobile-first educational study app for radiologic technology students and learners covering 40 curriculum units (253 short lessons) on radiographic positioning, radiation physics, radiation protection, equipment, anatomy, and imaging modalities. It is strictly educational — no diagnosis, no treatment advice, no clinical decision support, no exam-pass promise, and **no use of `ARRT` or `ASRT` trademarks**.
+- **What the app is:** `RadCadence` is an interactive, mobile-first educational study app for radiologic technology students and learners covering 40 curriculum units (253 short lessons) on radiographic positioning, radiation physics, radiation protection, equipment, anatomy, and imaging modalities. It is strictly educational — no diagnosis, no treatment advice, no clinical decision support, no exam-pass promise, and **no use of `ARRT` or `ASRT` trademarks**.
 - **Local-first, zero backend user database:** No account creation, no login, and no remote cloud sync (`EXPO_PUBLIC_API_BASE_URL` unset; remote sync disabled). Study progress, preferences, achievements, and local subscription-prompt counters (`ConversionService`) stay in on-device iOS `AsyncStorage` (and in the user's private Apple iCloud Backup if enabled on iOS; the operator cannot read iCloud backups).
 - **Zero remote analytics / zero ads / zero UGC:** No third-party product analytics SDK is registered in production (enforced by AST unit tests). No advertising SDKs, no IDFA, no geolocation, no user-generated content (UGC), and no user health data collected.
 - **Active platform/infrastructure services in iOS production:**
-  1. **Apple StoreKit 2:** Optional auto-renewable subscription (`[US APP NAME] Unlimited`, Monthly and Annual) unlocking Unlimited Hearts and 3 exclusive profile decorations (`Gold Frame`, `Comet Badge`, `Gold Card`). All 40 units remain accessible in the free tier (5 regenerating Hearts). Eligible new users may activate a one-time **30-Minute Preview** of Unlimited Hearts without payment credentials; it expires automatically and never converts to a paid plan.
+  1. **Apple StoreKit 2:** Optional auto-renewable subscription (`RadCadence Unlimited`, Monthly and Annual) unlocking Unlimited Hearts and 3 exclusive profile decorations (`Gold Frame`, `Comet Badge`, `Gold Card`). All 40 units remain accessible in the free tier (5 regenerating Hearts). Eligible new users may activate a one-time **30-Minute Preview** of Unlimited Hearts without payment credentials; it expires automatically and never converts to a paid plan.
   2. **Apple Game Center (optional):** Weekly XP leaderboard (`radiant.liga.semanal.xp`) using Apple's scoped `GKLocalPlayer.local.gamePlayerID` (never legacy `playerID`), displaying only nickname, rank, and weekly XP (and friends' nicknames only if iOS permission is granted). No data is copied to any developer server.
   3. **Expo Updates (`u.expo.dev`):** Standard OTA update checks transmitting technical connection metadata (IP address, platform, app version).
   4. **Local Notifications:** 100% on-device local study reminders; zero push tokens registered.
@@ -53,7 +53,7 @@
      - (b) Please confirm that our one-time **30-Minute Preview** (no payment credentials, never auto-converts to paid) is cleanly outside *free-to-pay conversion* rules under ROSCA and AB 2863.
      - (c) Confirm cancellation steps and Apple refund link (`reportaproblem.apple.com`) in `terms-of-use-en-US.md` § 4 and `support-page-en-US.md` § 2.
 5. **Washington MHMDA (`RCW 19.373`) & Nevada SB 370 (`NRS Ch. 603A`) (`matriz` § 2.2):**
-   - **Question:** Because `[US APP NAME]` teaches radiology concepts but collects **zero** user health data, zero PII, and zero geolocation, can we rely on the explicit negative disclosure in `privacy-policy-en-US.md` § 4 without publishing a separate standalone "Consumer Health Data Privacy Policy" link?
+   - **Question:** Because `RadCadence` teaches radiology concepts but collects **zero** user health data, zero PII, and zero geolocation, can we rely on the explicit negative disclosure in `privacy-policy-en-US.md` § 4 without publishing a separate standalone "Consumer Health Data Privacy Policy" link?
 6. **CalOPPA, CCPA/CPRA, Multi-State Framing & FTC Section 5 (`matriz` § 2.2):**
    - **Questions:**
      - (a) Does `privacy-policy-en-US.md` satisfy CalOPPA (Effective Date, Do Not Track, third parties, material-change notice) and avoid inadvertently opting into CCPA statutory obligations while below thresholds?

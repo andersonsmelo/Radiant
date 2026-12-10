@@ -2,7 +2,7 @@
 
 **Prepared for:** Brazil–U.S. Tax Accountant / Cross-Border Tax Advisor  
 **Client / Seller:** `[SELLER NAME]` (individual tax resident in Brazil — **Decision D3: launching as an individual now; company conversion deferred until after initial U.S. launch**)  
-**Product:** `[US APP NAME]` — Educational iOS app sold on the **U.S. Apple App Store** (initial wave is iOS-only under Decision D7; auto-renewable Monthly and Annual subscriptions processed via Apple StoreKit 2, Apple Schedule 2).  
+**Product:** `RadCadence` — Educational iOS app sold on the **U.S. Apple App Store** (initial wave is iOS-only under Decision D7; auto-renewable Monthly and Annual subscriptions processed via Apple StoreKit 2, Apple Schedule 2).  
 **Contact:** `[CONTACT EMAIL]`  
 **Date:** `2026-11-29`
 
@@ -16,7 +16,7 @@
 
 ## 1. Three U.S. Pricing Scenarios Under Evaluation (from EUA-B4 Market Research)
 
-For reference, U.S. radiography exam-prep competitors on the U.S. App Store charge `$8.99`–`$49.99/month` and `$39.99`–`$199.99/year`, but lock content behind paywalls. Because `[US APP NAME]` keeps **all 40 units (253 lessons) open in the free tier** and monetizes only Unlimited Hearts + 3 exclusive profile decorations, we are evaluating three USD price pairs (Apple Small Business Program commission = `15%`; standard commission = `30%`):
+For reference, U.S. radiography exam-prep competitors on the U.S. App Store charge `$8.99`–`$49.99/month` and `$39.99`–`$199.99/year`, but lock content behind paywalls. Because `RadCadence` keeps **all 40 units (253 lessons) open in the free tier** and monetizes only Unlimited Hearts + 3 exclusive profile decorations, we are evaluating three USD price pairs (Apple Small Business Program commission = `15%`; standard commission = `30%`):
 
 | Scenario | Plan | Gross USD Price (ex-sales tax) | After `15%` Apple Fee (if `0%` U.S. WHT) | After `15%` Apple Fee **and** `30%` U.S. WHT *(illustrative — please verify base)* | After `30%` Apple Fee **and** `30%` U.S. WHT *(worst-case illustrative)* |
 | --- | --- | :---: | :---: | :---: | :---: |
