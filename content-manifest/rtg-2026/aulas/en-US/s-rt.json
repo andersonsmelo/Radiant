@@ -1,0 +1,2720 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-rt",
+    "code": "S-RT",
+    "title": "Radiation Therapy Deep Dive",
+    "summary": "Patient, team, physics, equipment, positioning, CT simulation, planning terms, and checks to spot discrepancies and report them to the team in supervised simulation."
+  },
+  "sources": [
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guia de segurança para radiologia, medicina nuclear e radioterapia: sala de tratamento, fonte selada, identificação, garantia da qualidade, auditoria e eventos; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de proteção (justificação, otimização, limites, exposição médica, mulheres grávidas, área controlada, monitoração); consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dois identificadores sem o número do quarto; consulta para fatos, sem reprodução de texto."
+    },
+    {
+      "id": "inca-radioterapia",
+      "title": "Radioterapia",
+      "publisher": "Instituto Nacional de Câncer (INCA)",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tratamento/radioterapia",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para finalidade, modalidades, equipe, cartão, marcações e rotina, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-intro-onco",
+      "title": "Introduction to Cancer Therapy (Radiation Oncology)",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/intro_onco",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para funções da equipe e simulação, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-linac",
+      "title": "Linear Accelerator",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/linac",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para produção do feixe, componentes, blindagem e verificações, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-ebt",
+      "title": "External Beam Therapy",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/ebt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para simulação, marcas, planejamento e rotina do dia, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-igrt",
+      "title": "Image-Guided Radiation Therapy (IGRT)",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/igrt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para imagem do dia, comparação com a referência e movimento do tumor, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-imrt",
+      "title": "Intensity-Modulated Radiation Therapy (IMRT)",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/imrt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para IMRT, VMAT, funções e verificação com fantoma, com redação própria."
+    },
+    {
+      "id": "radiologyinfo-brachy",
+      "title": "Brachytherapy",
+      "publisher": "RadiologyInfo.org (ACR e RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/brachy",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para alta e baixa taxa de dose, pós-carregamento e irídio-192, com redação própria."
+    },
+    {
+      "id": "burnet-2004-volumes",
+      "title": "Defining the tumour and target volumes for radiotherapy (Burnet e colaboradores, Cancer Imaging, 2004)",
+      "publisher": "PubMed Central, NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1434601/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado para as definições de GTV, CTV, PTV e órgãos de risco, com redação própria."
+    },
+    {
+      "id": "boustani-2019-radiobiologia",
+      "title": "The 6th R of Radiobiology: Reactivation of Anti-Tumor Immune Response (Boustani e colaboradores, Cancers, 2019)",
+      "publisher": "PubMed Central, NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627091/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artigo de acesso aberto; consultado na introdução para os cinco Rs, lesão no DNA e radicais da água, com redação própria."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-rt-01",
+      "code": "S-RT.01",
+      "title": "Patient and Team",
+      "objective": "Today you will learn who does what in the radiation therapy department and who should hear what a patient reports.",
+      "competency": "Relacionar funções da equipe de radioterapia e encaminhar à equipe o relato do paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Radiation therapy department reception",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "This is my first session. Can my daughter come into the room with me?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Prof. Lia, I froze up. I don't know what I can answer and what belongs to the team."
+          },
+          {
+            "speaker": "lia",
+            "text": "Start here: who does what in this department, and what changes when the question comes from the patient?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Each role covers a part of care",
+        "body": "In radiation therapy, the radiation oncologist consults with the patient and prescribes the treatment type and schedule. Medical physics calculates the dose and oversees equipment quality control. Radiation therapists position the patient and operate the machine. Nursing guides supportive care, such as skin care. With the beam on, only the patient remains in the treatment room while the team monitors and speaks with them from the control room via camera and intercom. As a student, you never evaluate or minimize what a patient shares. For any symptom, outcome question, or plan to miss sessions: listen, pause, and inform the team.",
+        "keyPoints": [
+          "Prescribing, calculating, and positioning are separate roles.",
+          "The patient stays alone in the room, seen and heard from the control room.",
+          "Any patient report goes to the team in the patient's own words."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling Unit M13: what is the role of radiation in radiation therapy?",
+          "options": [
+            {
+              "label": "To form the image sent for the radiology report",
+              "correct": false,
+              "feedback": "That describes radiation in diagnostic imaging. Revisit the difference between radiation used to see and radiation used to treat."
+            },
+            {
+              "label": "To mark the skin to guide daily alignment",
+              "correct": false,
+              "feedback": "Skin marks are made with ink or tattoos, not with the treatment beam. Check the purpose of the beam again."
+            },
+            {
+              "label": "To act directly on tumor cells themselves",
+              "correct": true,
+              "feedback": "Right. Here ionizing radiation is the treatment: it destroys tumor cells or keeps them from multiplying."
+            },
+            {
+              "label": "To measure how much the tumor changed in size",
+              "correct": false,
+              "feedback": "Measuring changes in tumor size is not the job of the treatment beam. Revisit what the radiation does to cells."
+            }
+          ],
+          "help": "Think about the difference between radiation used to image and radiation used to treat.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each radiation therapy team role to what it does.",
+          "pairs": [
+            {
+              "left": "Radiation oncologist",
+              "right": "Consults and defines the type and schedule of treatment"
+            },
+            {
+              "left": "Medical physics",
+              "right": "Calculates the dose and oversees equipment quality control"
+            },
+            {
+              "left": "Radiation therapist",
+              "right": "Positions the patient and operates the treatment machine"
+            },
+            {
+              "left": "Nursing",
+              "right": "Guides supportive patient care, such as skin care"
+            }
+          ],
+          "feedbackCorrect": "Defining, calculating, positioning, and guiding: knowing these roles tells you who should receive each question.",
+          "feedbackIncorrect": "Revisit the concept and look for the key action verb of each role. Pay close attention to who calculates and who operates.",
+          "help": "Look for the action verb that describes each role before matching the pairs.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "At the treatment room door, Ms. Marta asks, \"Can my daughter stay inside with me? I'm afraid of being alone.\" The radiation therapist is finishing couch prep, and you are observing as a student.",
+          "prompt": "What do you do in response to her request?",
+          "options": [
+            {
+              "label": "Say her daughter can come in until the beam turns on",
+              "correct": false,
+              "feedback": "With the beam on, only the patient stays in the room, and who enters beforehand is the radiation therapist's call. Revisit the room rule."
+            },
+            {
+              "label": "Say only the patient stays and call the therapist",
+              "correct": true,
+              "feedback": "Right. The rule applies, and her fear deserves attention from whoever leads the session: the therapist explains how she is seen and heard."
+            },
+            {
+              "label": "Say the fear will pass and she just needs to lie still",
+              "correct": false,
+              "feedback": "Minimizing her fear leaves the patient without support. Check again who should hear what she shared."
+            },
+            {
+              "label": "Bring her daughter to the control room to watch",
+              "correct": false,
+              "feedback": "Bringing someone into the control room is not a student's decision. Revisit who runs the session and call that person."
+            }
+          ],
+          "help": "Separate stating the room rule from addressing her fear, and think about who leads the session.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge is already on the treatment couch. While the radiation therapist checks the chart, he whispers to you, \"Since yesterday I've had a strange dizziness, but don't tell anyone or they'll stop my treatment.\"",
+          "prompt": "What is your action right now?",
+          "options": [
+            {
+              "label": "Keep his secret, since he asked and it is quick",
+              "correct": false,
+              "feedback": "Withholding the report leaves the team without vital information about the patient. Revisit: reported symptoms go to the team."
+            },
+            {
+              "label": "Tell him dizziness is common and reassure him",
+              "correct": false,
+              "feedback": "That is evaluating a symptom, which is outside a student's role. Revisit the right action when a patient reports a symptom."
+            },
+            {
+              "label": "Write it down to tell the team after your shift",
+              "correct": false,
+              "feedback": "Waiting until the end of the shift delivers the information after treatment. Check again when the team needs to know."
+            },
+            {
+              "label": "Alert the therapist now using his exact words",
+              "correct": true,
+              "feedback": "Right. You do not judge the symptom: you pause, relay the report as stated, and let the team decide what to do."
+            }
+          ],
+          "help": "Ask yourself who needs this information and at what moment.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In the hallway, another patient asks you, \"After all of this, I'm going to be cured, right?\" Which response respects your role?",
+          "options": [
+            {
+              "label": "Listen and refer her to the radiation oncologist",
+              "correct": true,
+              "feedback": "Right. You listen without making promises, and any discussion of outcomes belongs to the physician overseeing her treatment."
+            },
+            {
+              "label": "Reassure her that yes, she will, to lift her spirits",
+              "correct": false,
+              "feedback": "Promising an outcome is outside a student's role and may not hold true. Revisit who should receive that question."
+            },
+            {
+              "label": "Explain what usually happens in cases like hers",
+              "correct": false,
+              "feedback": "Discussing expected outcomes is giving a prognosis, which is not your role. Check again what to do with her question."
+            },
+            {
+              "label": "Say you cannot talk about it and keep walking",
+              "correct": false,
+              "feedback": "Walking away leaves the patient feeling dismissed. Revisit the rule: listen and bring the question to the team."
+            }
+          ],
+          "help": "Separate listening with empathy from making promises about outcomes.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know who should hear it",
+        "body": "You can now explain what each team role does and bring what a patient shares to the team without evaluating, minimizing, or making promises.",
+        "line": {
+          "speaker": "lia",
+          "text": "Listening well is real work, too. What you hear only helps when it reaches the people who can act."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A classmate asks who is responsible for equipment quality control in the department. What do you answer?",
+          "options": [
+            {
+              "label": "Nursing, which guides supportive care",
+              "correct": false,
+              "feedback": "Nursing guides patients on supportive care. Revisit which role oversees the machines."
+            },
+            {
+              "label": "Medical physics, which also calculates dose",
+              "correct": true,
+              "feedback": "Right. Calculating dose and overseeing equipment quality control are responsibilities of medical physics."
+            },
+            {
+              "label": "The radiation oncologist, who defines treatment",
+              "correct": false,
+              "feedback": "The radiation oncologist defines treatment type and schedule. Check again who oversees equipment quality."
+            },
+            {
+              "label": "The therapist, who positions the patient on the couch",
+              "correct": false,
+              "feedback": "The radiation therapist positions and operates, while equipment quality control belongs to another role. Revisit the concept."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "prompt": "During treatment delivery, the patient stays alone in the room. What must the team have to monitor her?",
+          "options": [
+            {
+              "label": "A trained companion staying inside the room",
+              "correct": false,
+              "feedback": "With the beam on, only the patient stays inside the room. Revisit where the team monitors the patient from."
+            },
+            {
+              "label": "A radiation therapist beside the couch during beam-on",
+              "correct": false,
+              "feedback": "The radiation therapist operates the machine from outside the room. Check again how they see and hear the patient."
+            },
+            {
+              "label": "Tools to see and speak with her from the control room",
+              "correct": true,
+              "feedback": "Right. The team needs camera and intercom systems to observe and speak with the patient from the control room."
+            },
+            {
+              "label": "A nursing visit during every treatment fraction",
+              "correct": false,
+              "feedback": "Brief visits do not monitor what happens while the beam is on. Revisit what the treatment room requires."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: when a patient tells me about a symptom, I do not evaluate it, I report it to...",
+          "item": {
+            "prompt": "On the treatment couch, Ms. Marta mentions a new pain. What do you do with that information?",
+            "options": [
+              {
+                "label": "Report it to the team now, in her exact words",
+                "correct": true,
+                "feedback": "Right. Any reported symptom goes to the team immediately and in the patient's own words."
+              },
+              {
+                "label": "Decide whether the pain is serious before telling anyone",
+                "correct": false,
+                "feedback": "Evaluating a symptom is not a student's role. Revisit the sentence: you report it, you do not judge it."
+              },
+              {
+                "label": "Suggest she bring it up at next week's visit",
+                "correct": false,
+                "feedback": "Delaying leaves the team without key information at treatment time. Check again when to speak up."
+              },
+              {
+                "label": "Tell her the pain is unrelated to the beam",
+                "correct": false,
+                "feedback": "That is a clinical judgment you are not authorized to make. Revisit what to do with a patient report."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A patient says he plans to skip next week's treatments because of work. What do you do?",
+            "options": [
+              {
+                "label": "Say skipping is fine because sessions can be moved",
+                "correct": false,
+                "feedback": "Missing sessions can compromise treatment, and excusing absences is not your role. Revisit who should hear what he said."
+              },
+              {
+                "label": "Mark him absent on the chart to save the team time",
+                "correct": false,
+                "feedback": "Logging it yourself solves nothing and alters a record that is not yours. Check again who needs to hear this."
+              },
+              {
+                "label": "Listen and relay what he said to the team",
+                "correct": true,
+                "feedback": "Right. Missing sessions can affect treatment, and the team is the one who talks it through with him."
+              },
+              {
+                "label": "Warn him he will be dropped if he misses a day",
+                "correct": false,
+                "feedback": "A threat does not support the patient and is not a rule taught here. Revisit what to do when a patient shares a concern."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quatro colunas: definir, calcular, posicionar e orientar, com a função de cada uma",
+        "Sala de tratamento e sala de comando ligadas por observação e fala"
+      ]
+    },
+    {
+      "id": "s-rt-02",
+      "code": "S-RT.02",
+      "title": "Physics, Radiobiology, and Protection",
+      "objective": "Today you will learn to order beam production, name the five Rs, and recognize treatment room safety barriers.",
+      "competency": "Reconhecer produção do feixe, vocabulário de radiobiologia e dispositivos de proteção da sala de radioterapia.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Hallway outside the linear accelerator vault",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "That wall is super thick. Why is it built like that?"
+          },
+          {
+            "speaker": "caio",
+            "text": "This beam is high-energy. And the door is part of the safety system, not just a regular door."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's trace the path: where does this beam come from, what does it do in the cell, and what protects everyone outside?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From waveguide to vault door",
+        "body": "In a linear accelerator, microwaves accelerate electrons down a waveguide. Striking a heavy-metal target produces high-energy x-rays, and the beam exits shaped to the target. Radiation damages DNA, including through reactive radicals formed from water. The five Rs name biological factors in the response to fractionated treatment. Protection layers multiple barriers: lead and concrete walls, a control room outside, a door interlock, and emergency stop buttons. Triggering a safety device stops irradiation immediately, and restart happens only from the console. With a sealed source, it retracts into the shielded head, including during a power outage.",
+        "keyPoints": [
+          "Repair: fixing DNA damage. Redistribution: shifting into a more sensitive cell-cycle phase.",
+          "Repopulation: cell growth between fractions. Reoxygenation: more oxygen raises sensitivity. Radiosensitivity: response varies.",
+          "Open door or pressed stop button: irradiation stops immediately."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling Unit M13: in external beam radiation therapy, where is the radiation source located?",
+          "options": [
+            {
+              "label": "Inside the patient, who received a radiopharmaceutical",
+              "correct": false,
+              "feedback": "That describes nuclear medicine. Revisit how the machine and the patient are arranged in external beam radiation therapy."
+            },
+            {
+              "label": "In the machine, positioned away from the patient",
+              "correct": true,
+              "feedback": "Right. In external beam therapy the machine stays away from the patient, and today you see how it generates the beam."
+            },
+            {
+              "label": "In the alignment marks placed on the patient's skin",
+              "correct": false,
+              "feedback": "Skin marks only guide positioning and do not emit radiation. Check again where the beam originates."
+            },
+            {
+              "label": "In applicators placed directly against the tumor",
+              "correct": false,
+              "feedback": "Applicators placed in contact with the target belong to brachytherapy. Revisit how external beam therapy works."
+            }
+          ],
+          "help": "Think about the name of the modality: external relative to whom?",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the steps of x-ray beam production in a linear accelerator in the order taught in this lesson.",
+          "items": [
+            "Microwaves enter the waveguide",
+            "Electrons are accelerated",
+            "Electrons strike the heavy-metal target",
+            "High-energy x-rays are produced",
+            "Beam is shaped as it exits the machine"
+          ],
+          "feedbackCorrect": "That is the chain: microwave energy accelerates electrons, the target produces x-rays, and the beam leaves shaped.",
+          "feedbackIncorrect": "Check again: x-rays exist only after electrons hit the target, and shaping the beam comes last.",
+          "help": "Find the step where the electron stops being the main particle in motion.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each of these radiobiology Rs to what it names.",
+          "pairs": [
+            {
+              "left": "Repair",
+              "right": "Ability to fix damage to DNA"
+            },
+            {
+              "left": "Redistribution",
+              "right": "Cells shift into a more sensitive phase of the cycle"
+            },
+            {
+              "left": "Repopulation",
+              "right": "Cell proliferation between treatment fractions"
+            },
+            {
+              "left": "Reoxygenation",
+              "right": "Greater sensitivity in well-oxygenated tissue"
+            }
+          ],
+          "feedbackCorrect": "That is the vocabulary. It names biological factors without prescribing any dose.",
+          "feedbackIncorrect": "Revisit the key points: each R points to its meaning right in its name. Start with the one you are sure of.",
+          "help": "Look at the root of each word: it already points to the biological process.",
+          "sourceIds": [
+            "boustani-2019-radiobiologia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Duda left her notebook inside the treatment room. The radiation therapist has already closed the door, and treatment is about to start. She asks, \"Can I pop it open real quick? If it opens, the machine stops on its own anyway.\"",
+          "prompt": "What do you answer her?",
+          "options": [
+            {
+              "label": "Open it, since the door interlock handles everything",
+              "correct": false,
+              "feedback": "The interlock stops irradiation if the door opens, but it is not a routine doorway. Revisit who controls room access."
+            },
+            {
+              "label": "Slip in quickly before the therapist notices",
+              "correct": false,
+              "feedback": "Entering without the radiation therapist knowing removes the core safety check. Check again who to tell about the notebook."
+            },
+            {
+              "label": "Leave the door shut and tell the therapist",
+              "correct": true,
+              "feedback": "Right. Whoever leads the session decides when the door opens. The notebook can wait, and a safety stop is never a shortcut."
+            },
+            {
+              "label": "Wait until the beam turns on, then open the door",
+              "correct": false,
+              "feedback": "Opening the door during beam-on interrupts the patient's treatment, and restart requires the console. Revisit the door's role."
+            }
+          ],
+          "help": "Think about what the door interlock is for and who controls the session.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "During a tour, you see a sealed-source teletherapy vault. The building loses power during treatment. What must happen to the source?",
+          "options": [
+            {
+              "label": "Stay exposed until the scheduled fraction finishes",
+              "correct": false,
+              "feedback": "The source cannot stay exposed during a power outage. Revisit what the shielded head is designed to do."
+            },
+            {
+              "label": "Be carried out of the room by on-duty staff",
+              "correct": false,
+              "feedback": "Nobody carries the source away during an outage. Check again where it returns automatically."
+            },
+            {
+              "label": "Be covered with a mobile shield inside the vault",
+              "correct": false,
+              "feedback": "Built-in protection does not rely on a mobile shield. Revisit where the source stays shielded."
+            },
+            {
+              "label": "Retract completely back into the shielded head",
+              "correct": true,
+              "feedback": "Right. Without power, the source retracts into the shielded head and only emerges from console restart, just as door interlocks and stop buttons halt irradiation."
+            }
+          ],
+          "help": "Think about where the unit's shielding keeps the source when the beam is off.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Beam, cell, and barriers",
+        "body": "You can now order beam production, name the five Rs as radiobiology vocabulary, and explain what happens when a safety device is triggered.",
+        "line": {
+          "speaker": "caio",
+          "text": "The door stops the beam, sure. What keeps the room safe is everyone respecting the door."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A classmate asks what the five Rs are used for in this lesson. What do you answer?",
+          "options": [
+            {
+              "label": "They name biological factors in treatment response",
+              "correct": true,
+              "feedback": "Right. They are vocabulary for the biological response to fractionated treatment, without setting any patient dose."
+            },
+            {
+              "label": "They tell you what dose to prescribe each patient",
+              "correct": false,
+              "feedback": "They do not let you set doses, and prescribing belongs to the radiation oncologist. Revisit what the Rs name."
+            },
+            {
+              "label": "They list the console steps to operate a LINAC",
+              "correct": false,
+              "feedback": "The five Rs describe cellular processes, not console operation. Check again what each term names."
+            },
+            {
+              "label": "They classify the shielding barriers of a vault",
+              "correct": false,
+              "feedback": "Barriers are walls, doors, and stop buttons. Revisit the five Rs, which are biological concepts."
+            }
+          ],
+          "sourceIds": [
+            "boustani-2019-radiobiologia"
+          ]
+        },
+        {
+          "prompt": "An emergency stop button is pressed inside the treatment room. What must happen to irradiation?",
+          "options": [
+            {
+              "label": "It continues until the programmed fraction ends",
+              "correct": false,
+              "feedback": "A triggered safety device never waits for a fraction to finish. Revisit what the emergency stop button does."
+            },
+            {
+              "label": "It lowers the dose rate and sounds a console alarm",
+              "correct": false,
+              "feedback": "The button does not merely lower the rate: irradiation stops completely. Check again."
+            },
+            {
+              "label": "It stops and restarts on its own after one minute",
+              "correct": false,
+              "feedback": "Stopping is right, but restart is never automatic. Revisit where restart must come from."
+            },
+            {
+              "label": "It stops at once and restarts only from the console",
+              "correct": true,
+              "feedback": "Right. Irradiation halts immediately, and restart can happen only from the control console."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: when the vault door opens during irradiation, the door interlock makes irradiation...",
+          "item": {
+            "prompt": "What does the door interlock do to irradiation when the vault door opens?",
+            "options": [
+              {
+                "label": "Keeps the beam on and lights a console warning",
+                "correct": false,
+                "feedback": "A warning light alone would not protect someone walking in. Revisit the word that finishes the sentence."
+              },
+              {
+                "label": "Stops irradiation at that exact moment",
+                "correct": true,
+                "feedback": "Right. Opening the door stops irradiation immediately, and restart depends on the control console."
+              },
+              {
+                "label": "Lowers the dose scheduled for the next fraction",
+                "correct": false,
+                "feedback": "The door does not alter what is scheduled for another day. Check its actual effect again."
+              },
+              {
+                "label": "Closes the door again after a few seconds",
+                "correct": false,
+                "feedback": "The interlock acts on irradiation, not on closing the door. Revisit the concept."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A student from another program asks if radiation damages DNA in only one way. What does this lesson support?",
+            "options": [
+              {
+                "label": "Also through reactive radicals formed from water",
+                "correct": true,
+                "feedback": "Right. Beyond direct DNA hits, radiation forms reactive radicals from water that also damage DNA."
+              },
+              {
+                "label": "Radiation cannot reach DNA, only the cell membrane",
+                "correct": false,
+                "feedback": "The lesson states the opposite: radiation damages DNA. Revisit what happens inside the cell."
+              },
+              {
+                "label": "Damage only happens in cells that are resting",
+                "correct": false,
+                "feedback": "The lesson makes no such restriction, and cell-cycle phases appear under another R. Check again."
+              },
+              {
+                "label": "DNA is damaged only when contrast media is used",
+                "correct": false,
+                "feedback": "Contrast media is unrelated to what this lesson taught about DNA damage. Revisit the role of water."
+              }
+            ],
+            "sourceIds": [
+              "boustani-2019-radiobiologia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cadeia do acelerador: micro-ondas, elétrons, alvo, raios X, feixe conformado",
+        "Planta da sala com paredes, porta, botões de emergência e comando, sem medidas"
+      ]
+    },
+    {
+      "id": "s-rt-03",
+      "code": "S-RT.03",
+      "title": "Equipment and Modalities",
+      "objective": "Today you will learn to name linear accelerator parts and distinguish teletherapy from brachytherapy.",
+      "competency": "Reconhecer componentes do acelerador linear e diferenciar as modalidades de radioterapia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Guided tour of the treatment rooms",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "In this room there's a huge arm that rotates. In the next one, a box connected to catheters. Both are radiation therapy."
+          },
+          {
+            "speaker": "duda",
+            "text": "How do I explain which is which to someone without getting tangled up?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Good question. Where is the radiation source relative to the patient in each room?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Away from the patient or next to the tumor",
+        "body": "In external beam therapy (teletherapy), the machine stays away from the patient. On a linear accelerator, the gantry rotates around the patient, the multileaf collimator in the head shapes the beam, and the couch moves while lasers aid alignment. Teletherapy can also use a sealed source in a shielded head. In brachytherapy, the source sits inside or next to the tumor. For high-dose-rate treatment, a remote afterloader stores an iridium-192 source and sends it into placed catheters while the patient stays alone, seen and heard by the team. After a temporary implant, the source is removed and the patient emits no radiation.",
+        "keyPoints": [
+          "Gantry rotates, multileaf collimator shapes, couch and lasers align.",
+          "Teletherapy: at a distance. Brachytherapy: inside or next to the tumor.",
+          "The treatment card lists unit, day, and time. If the schedule disagrees, call the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: what produces the x-rays inside a linear accelerator?",
+          "options": [
+            {
+              "label": "The gantry rotating around the patient",
+              "correct": false,
+              "feedback": "Rotation changes the beam direction without producing x-rays. Revisit the production chain from the last lesson."
+            },
+            {
+              "label": "The collimator leaves opening inside the head",
+              "correct": false,
+              "feedback": "The collimator shapes a beam that already exists. Check again where the x-rays are produced."
+            },
+            {
+              "label": "The alignment lasers mounted in the room",
+              "correct": false,
+              "feedback": "Lasers only assist with patient positioning. Revisit what happens after the waveguide."
+            },
+            {
+              "label": "Accelerated electrons striking a target",
+              "correct": true,
+              "feedback": "Right. Accelerated electrons strike a heavy-metal target, generating high-energy x-rays."
+            }
+          ],
+          "help": "Go back to the moment when the electron hits something heavy.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each part of the linear accelerator room to what it does.",
+          "pairs": [
+            {
+              "left": "Gantry",
+              "right": "Rotates around the patient, changing beam direction"
+            },
+            {
+              "left": "Multileaf collimator",
+              "right": "Shapes the beam to match the planned field"
+            },
+            {
+              "left": "Treatment couch",
+              "right": "Moves up, down, and side to side"
+            },
+            {
+              "left": "Alignment lasers",
+              "right": "Help verify patient alignment on the couch"
+            }
+          ],
+          "feedbackCorrect": "Each part has a clear verb: rotate, shape, move, and align.",
+          "feedbackIncorrect": "Revisit the concept: two parts act on the beam, and two act on patient positioning.",
+          "help": "Separate what acts on the beam from what acts on patient position.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A classmate says, \"After temporary-implant brachytherapy, the patient keeps emitting radiation at home.\" What does this lesson support?",
+          "options": [
+            {
+              "label": "She must stay isolated at home for months",
+              "correct": false,
+              "feedback": "No isolation is needed after a temporary implant because the source is gone. Revisit what happens at the end."
+            },
+            {
+              "label": "The source is removed and she emits no radiation",
+              "correct": true,
+              "feedback": "Right. Once a temporary implant ends, the source is removed and the patient does not give off radiation to others."
+            },
+            {
+              "label": "Only department staff may be near her afterward",
+              "correct": false,
+              "feedback": "No such restriction applies once the source has been removed. Check the end of treatment again."
+            },
+            {
+              "label": "The source stays inside until its activity decays",
+              "correct": false,
+              "feedback": "The word temporary already tells you the opposite: the source does not stay behind. Revisit the concept."
+            }
+          ],
+          "help": "Think about what the word temporary tells you about the source.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-brachy"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge shows his treatment card, which lists Unit 2. Today's schedule places him on Unit 1, and he is already standing up to walk to the room. The card lists the site, unit, physician, day, and time for each patient.",
+          "prompt": "What do you do about this mismatch between card and schedule?",
+          "options": [
+            {
+              "label": "Ask him to wait and alert the therapist to the mismatch",
+              "correct": true,
+              "feedback": "Right. The two records disagree, and choosing between them is not your call: pause and bring both to the team."
+            },
+            {
+              "label": "Walk him to Unit 1 because the schedule is newer",
+              "correct": false,
+              "feedback": "You cannot know which record is more current, and picking one is not your role. Revisit what to do with a discrepancy."
+            },
+            {
+              "label": "Walk him to Unit 2 because he holds the card",
+              "correct": false,
+              "feedback": "Being carried by the patient does not make the card the correct reference. Check again who resolves the mismatch."
+            },
+            {
+              "label": "Rewrite the card so it matches today's schedule",
+              "correct": false,
+              "feedback": "Changing the card hides the discrepancy from the team. Revisit: show both records without editing either one."
+            }
+          ],
+          "help": "Ask yourself whether you have any way to know which of the two records is right.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "While visiting another facility, you step into a room without a gantry. A unit connects by tubes to catheters, and a peer there tells you it stores an iridium-192 source.",
+          "prompt": "Based on what you learned, what equipment is this?",
+          "options": [
+            {
+              "label": "A low-energy linear accelerator",
+              "correct": false,
+              "feedback": "A linear accelerator produces a beam with electrons and does not store an iridium source. Revisit each modality."
+            },
+            {
+              "label": "A radiation therapy CT simulator",
+              "correct": false,
+              "feedback": "A CT simulator acquires planning images and does not send a source into catheters. Check the unit's role again."
+            },
+            {
+              "label": "A brachytherapy remote afterloader",
+              "correct": true,
+              "feedback": "Right. That unit stores the source and sends it into catheters already placed in the patient."
+            },
+            {
+              "label": "A shielded teletherapy treatment head",
+              "correct": false,
+              "feedback": "A teletherapy head stays at a distance from the patient without catheters. Revisit the concept."
+            }
+          ],
+          "help": "The catheters tell you where the source will sit relative to the tumor.",
+          "sourceIds": [
+            "radiologyinfo-brachy"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Two rooms, one question",
+        "body": "You can now name the linear accelerator parts, state where the source sits in each modality, and recognize that a card-and-schedule mismatch belongs to the team.",
+        "line": {
+          "speaker": "pixel",
+          "text": "When you're unsure about a room, come back to one question: where is the source relative to the patient?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "You are explaining the vault to a classmate. Which component in the treatment head shapes the beam to the planned field?",
+          "options": [
+            {
+              "label": "The rotating gantry",
+              "correct": false,
+              "feedback": "The gantry changes the angle the beam comes from. Revisit what sits inside the treatment head."
+            },
+            {
+              "label": "The room's treatment couch",
+              "correct": false,
+              "feedback": "The couch moves the patient, not the beam shape. Check again which component shapes the field."
+            },
+            {
+              "label": "The multileaf collimator",
+              "correct": true,
+              "feedback": "Right. The collimator leaves inside the treatment head shape the beam."
+            },
+            {
+              "label": "The alignment laser",
+              "correct": false,
+              "feedback": "Alignment lasers assist positioning and do not touch the treatment beam. Revisit the concept."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "prompt": "Which statement correctly separates teletherapy from brachytherapy?",
+          "options": [
+            {
+              "label": "One treats at a distance; the other, next to the tumor",
+              "correct": true,
+              "feedback": "Right. In teletherapy the machine stays away from the patient; in brachytherapy the source sits inside or next to the tumor."
+            },
+            {
+              "label": "One uses x-rays; the other uses only electrons",
+              "correct": false,
+              "feedback": "Both x-rays and electrons come from linear accelerators, while brachytherapy uses a radioactive source. Revisit the concept."
+            },
+            {
+              "label": "One uses a team; the other, only the oncologist",
+              "correct": false,
+              "feedback": "Both modalities involve a team including physics and therapists. Check again what separates them."
+            },
+            {
+              "label": "One has a control room; the other has none",
+              "correct": false,
+              "feedback": "In both modalities the team monitors from outside the room. Revisit where the source is placed."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-brachy"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: in high-dose-rate brachytherapy, the source is stored inside the...",
+          "item": {
+            "prompt": "Where is the iridium-192 source stored in high-dose-rate brachytherapy?",
+            "options": [
+              {
+                "label": "Inside the linear accelerator head",
+                "correct": false,
+                "feedback": "A linear accelerator does not store an iridium source. Revisit the brachytherapy device."
+              },
+              {
+                "label": "Inside the remote afterloader unit",
+                "correct": true,
+                "feedback": "Right. That unit stores the source and delivers it into the catheters during treatment."
+              },
+              {
+                "label": "Inside the catheters before arrival",
+                "correct": false,
+                "feedback": "Catheters are placed in the patient first and receive the source only during treatment. Check again."
+              },
+              {
+                "label": "On the couch beside the room lasers",
+                "correct": false,
+                "feedback": "The couch and lasers support patient positioning. Revisit the sentence you completed."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-brachy"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A high-dose-rate brachytherapy patient says he is afraid of being alone in the room. What is accurate to tell him?",
+            "options": [
+              {
+                "label": "A therapist stays beside him during delivery",
+                "correct": false,
+                "feedback": "The patient stays alone in the room during delivery. Revisit how the team monitors him."
+              },
+              {
+                "label": "Delivery is too quick to feel afraid at all",
+                "correct": false,
+                "feedback": "That minimizes his fear and does not answer his concern. Check again what the lesson taught."
+              },
+              {
+                "label": "Family can stay since there is no external beam",
+                "correct": false,
+                "feedback": "While treatment is underway, only the patient remains in the treatment room. Revisit how monitoring works."
+              },
+              {
+                "label": "The team sees and hears him, and he can talk",
+                "correct": true,
+                "feedback": "Right. He stays alone in the room, yet the team sees, hears, and speaks with him through the intercom."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-brachy",
+              "inca-radioterapia",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Acelerador em vista lateral: gantry, cabeçote com multilâminas, mesa e lasers",
+        "Dois esquemas lado a lado: aparelho afastado do paciente e fonte chegando por cateter"
+      ]
+    },
+    {
+      "id": "s-rt-04",
+      "code": "S-RT.04",
+      "title": "Positioning and Immobilization",
+      "objective": "Today you will learn how treatment positioning is reproduced and what to do when something does not match on the couch.",
+      "competency": "Reconhecer recursos de repetição da posição e levar à equipe divergências de marca, acessório ou posição.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Treatment room, before the patient enters",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "The goal here is the exact same position every day. Truly identical, not just close enough."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "Is this mask supposed to be this snug? It feels like it fits every little curve of my face."
+          },
+          {
+            "speaker": "duda",
+            "text": "And what if it doesn't fit right one day? Do I adjust it, or how does that work?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reproducing the exact same position",
+        "body": "Radiation therapy repeats the exact same position at every session. During CT simulation, the team records it: a mask or mold limits movement, small tattoos or ink marks mark the skin, and setup photos serve as references. Tattoos are permanent. Ink marks fade, so patients preserve them until treatment ends. On treatment day, in this lesson's order, the radiation therapist verifies patient identity, places the same immobilization devices, aligns skin marks with the lasers, and confirms the patient can stay still. Faded mark, poor mask fit, wrong accessory, or an unsustainable position: never adapt or redo it. Pause and report to the team.",
+        "keyPoints": [
+          "Immobilization devices, marks, lasers, and photos enable reproducibility.",
+          "Tattoos are permanent; ink marks fade and must be preserved.",
+          "Anything that disagrees on the couch goes to the team without student adjustments."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling Unit M13: what are a mask or body mold used for during treatment delivery?",
+          "options": [
+            {
+              "label": "To limit patient movement on the couch",
+              "correct": true,
+              "feedback": "Right. Today you see how these devices help reproduce the exact same position day after day."
+            },
+            {
+              "label": "To shield the face from the radiation beam",
+              "correct": false,
+              "feedback": "Immobilization devices are not shielding. Revisit what happens if the patient moves."
+            },
+            {
+              "label": "To acquire the daily reference image",
+              "correct": false,
+              "feedback": "Images come from the CT simulator or imaging system, not from the mask. Check its role again."
+            },
+            {
+              "label": "To display the daily dose to medical physics",
+              "correct": false,
+              "feedback": "A mask neither measures nor displays dose. Revisit why it is used."
+            }
+          ],
+          "help": "Think about what changes if the patient shifts out of position.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the steps you observe the radiation therapist perform at the couch, in the sequence taught here.",
+          "items": [
+            "Verify who the patient is",
+            "Place the same immobilization devices from simulation",
+            "Align the skin marks with the room lasers",
+            "Confirm the patient can hold still"
+          ],
+          "feedbackCorrect": "Who they are, with what devices, aligned where, and whether they can hold it: that is the taught sequence.",
+          "feedbackIncorrect": "Revisit the concept: identity comes first, then immobilization, then alignment, and finally confirming comfort and stillness.",
+          "help": "Ask what would make no sense to align before completing an earlier step.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each positioning aid to what this lesson says about it.",
+          "pairs": [
+            {
+              "left": "Mask or mold",
+              "right": "Limits movement of the body"
+            },
+            {
+              "left": "Small tattoo",
+              "right": "Permanent mark placed on the skin"
+            },
+            {
+              "left": "Ink skin mark",
+              "right": "Fades and must be preserved until treatment ends"
+            },
+            {
+              "left": "Setup photo",
+              "right": "Serves as a positioning reference for the team"
+            }
+          ],
+          "feedbackCorrect": "Each tool supports reproducibility in its own way, and all of them are documented during simulation.",
+          "feedbackIncorrect": "Revisit the concept: two skin marks last different lengths of time, and the other two aids hold or document the position.",
+          "help": "Start with the two skin marks: which one lasts permanently?",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "On the couch, the ink mark on Ms. Marta's chest has almost faded away. Duda whispers, \"I remember where it was. We can trace over it with a pen before the therapist gets back.\"",
+          "prompt": "What do you do in response to Duda's suggestion?",
+          "options": [
+            {
+              "label": "Trace over the mark carefully along the faint line",
+              "correct": false,
+              "feedback": "Redrawing a mark alters the positioning reference without the team knowing. Revisit: never redo it, report to the team."
+            },
+            {
+              "label": "Have Duda trace it since she remembers the spot",
+              "correct": false,
+              "feedback": "Handing the task to another student creates the exact same problem. Check again who handles faded marks."
+            },
+            {
+              "label": "Leave it untouched and tell the therapist",
+              "correct": true,
+              "feedback": "Right. The mark stays untouched, and the radiation therapist knows before proceeding. Only the team decides whether to remark."
+            },
+            {
+              "label": "Leave it untouched and say nothing to avoid delay",
+              "correct": false,
+              "feedback": "Staying quiet leaves the team unaware of a change in the reference mark. Revisit what to do with what you spotted."
+            }
+          ],
+          "help": "Ask who can verify where the mark belongs and using which reference record.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Mr. Jorge's treatment chart lists a knee support, and that support is missing from the room. Already lying down, he says, \"No worries, they didn't use it yesterday either, I think.\"",
+          "prompt": "What is your action regarding the missing accessory?",
+          "options": [
+            {
+              "label": "Grab a similar cushion from another room",
+              "correct": false,
+              "feedback": "Using a similar substitute is making your own adjustment to the documented setup. Revisit what to do when items disagree."
+            },
+            {
+              "label": "Go with what he recalls from yesterday",
+              "correct": false,
+              "feedback": "The patient cannot serve as the setup record, and he even says \"I think.\" Check again who resolves this."
+            },
+            {
+              "label": "Cross the support off the chart so it matches",
+              "correct": false,
+              "feedback": "Editing the chart erases the discrepancy, and the record is not yours to change. Revisit the right action."
+            },
+            {
+              "label": "Alert the therapist to the missing support",
+              "correct": true,
+              "feedback": "Right. Chart and room disagree, and the team resolves it. You describe the mismatch and wait."
+            }
+          ],
+          "help": "Compare what is documented with what is in the room, and think about who resolves it.",
+          "sourceIds": [
+            "radiologyinfo-ebt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The same every day",
+        "body": "You can now explain how each tool helps reproduce positioning and report any mismatch in marks, accessories, or posture to the team without adapting anything yourself.",
+        "line": {
+          "speaker": "caio",
+          "text": "Being sharp in the room means noticing what isn't identical and speaking up before beam-on."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A patient asks if he can scrub off the skin ink because it stains his shirt. What aligns with proper guidance?",
+          "options": [
+            {
+              "label": "Wash it off, since marks are redrawn every day",
+              "correct": false,
+              "feedback": "Skin marks should not be removed before treatment finishes. Revisit what the lesson says about ink marks."
+            },
+            {
+              "label": "Switch the ink for a tattoo later this same week",
+              "correct": false,
+              "feedback": "Choosing marking methods is not up to a student or the patient alone. Check the guidance again."
+            },
+            {
+              "label": "Apply lotion over the ink until the next checkup",
+              "correct": false,
+              "feedback": "The lesson did not teach that, and recommending skin products is not your role. Revisit the guidance."
+            },
+            {
+              "label": "Preserve the marks and refer his concern to the team",
+              "correct": true,
+              "feedback": "Right. Skin marks stay until treatment ends, and guidance on skin and clothing care comes from the team."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "prompt": "With his arm in the documented position, Mr. Jorge says his left shoulder hurts and he cannot stay still. What do you do?",
+          "options": [
+            {
+              "label": "Lower his arm until the shoulder pain eases",
+              "correct": false,
+              "feedback": "Moving him on your own changes the documented position. Revisit: his report goes straight to the team."
+            },
+            {
+              "label": "Alert the therapist without changing his position",
+              "correct": true,
+              "feedback": "Right. Both the pain and an unsustainable position belong to the team, and you report both right away."
+            },
+            {
+              "label": "Ask him to hang in there since delivery is quick",
+              "correct": false,
+              "feedback": "Asking him to tough it out minimizes what he reported. Check again what to do with his report."
+            },
+            {
+              "label": "Slide an extra cushion beneath his left shoulder",
+              "correct": false,
+              "feedback": "Adding an unrecorded accessory alters the setup without the team knowing. Revisit your role at the couch."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if the mask does not fit as it did in simulation, I do not adapt it, I...",
+          "item": {
+            "prompt": "Mr. Jorge's mask is not snapping shut the way it usually does. What is your action?",
+            "options": [
+              {
+                "label": "Press the latches harder until it clicks shut",
+                "correct": false,
+                "feedback": "Forcing the mask is adapting it on your own. Revisit the sentence you completed."
+              },
+              {
+                "label": "Loosen it slightly and move on with setup",
+                "correct": false,
+                "feedback": "Loosening it also alters what was documented in simulation. Check again what to do."
+              },
+              {
+                "label": "Pause and call the therapist to check it",
+                "correct": true,
+                "feedback": "Right. Anything that does not fit as documented in simulation goes to the team before any next step."
+              },
+              {
+                "label": "Ask him to hold his head extra still instead",
+                "correct": false,
+                "feedback": "Asking him to hold still neither fixes the fit nor alerts the team. Revisit the sentence."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-ebt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the CT simulation suite, a classmate asks why photos of Ms. Marta were taken in the treatment position. What do you answer?",
+            "options": [
+              {
+                "label": "The photos serve as a positioning reference",
+                "correct": true,
+                "feedback": "Right. Setup photos help the team reproduce the exact same position in future sessions."
+              },
+              {
+                "label": "The photos are needed for the CT scan report",
+                "correct": false,
+                "feedback": "Setup photos are not taken for a radiology report. Revisit what they document."
+              },
+              {
+                "label": "The photos track how much the tumor shrinks",
+                "correct": false,
+                "feedback": "An external photo cannot show changes inside the body. Check their purpose again."
+              },
+              {
+                "label": "The photos replace skin tattoos and ink marks",
+                "correct": false,
+                "feedback": "These tools work together rather than replacing one another. Revisit the concept."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-ebt"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Paciente na mesa com máscara, marcas e linhas de laser, sem referência a dose",
+        "Lista em quatro passos do preparo na mesa, com um desvio saindo para a equipe"
+      ]
+    },
+    {
+      "id": "s-rt-05",
+      "code": "S-RT.05",
+      "title": "Simulation, Localization, and Verification",
+      "objective": "Today you will learn to order daily verification and state who compares the images.",
+      "competency": "Situar a imagem do dia em relação à referência da simulação, sem aprovar imagem nem mover a mesa.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Linear accelerator control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Look: two images overlaid on the monitor. They look pretty identical. Good to turn the beam on, right?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Hold on. Looking closely is great, but the person responsible for that match isn't the student on rotation."
+          },
+          {
+            "speaker": "lia",
+            "text": "So tell me: where does each image come from, and who reviews them?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From reference scan to daily setup image",
+        "body": "CT simulation is acquired for planning in the treatment position and becomes the reference. Fiducial markers (marker seeds) help localize the target. On treatment day, in this lesson's order: the radiation therapist repositions with the same devices; therapists acquire the daily setup image; the team compares it with the reference (a U.S. guide cites physician and therapists; each facility defines responsibility); if needed, they reposition and repeat imaging; the therapist exits and delivers the beam from the console. Lung, liver, pancreas, and prostate tumors can move, so breath-hold may be used during imaging. You observe and report: never approve images or move the couch.",
+        "keyPoints": [
+          "CT simulation creates the reference. The daily setup image checks position.",
+          "The team compares images per facility policy. Students observe and report.",
+          "Spot a difference? State what you saw without drawing conclusions."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: why are photos taken during CT simulation?",
+          "options": [
+            {
+              "label": "To monitor changes in tumor size",
+              "correct": false,
+              "feedback": "An external photo does not track tumor size. Revisit what setup photos record."
+            },
+            {
+              "label": "To identify the patient on the final report",
+              "correct": false,
+              "feedback": "No radiology report is involved here. Check the purpose of setup photos again."
+            },
+            {
+              "label": "To serve as a positioning reference",
+              "correct": true,
+              "feedback": "Right. Today you see the other key reference created at simulation: the planning CT."
+            },
+            {
+              "label": "To give the patient a copy to take home",
+              "correct": false,
+              "feedback": "Setup photos are not patient keepsakes. Revisit why the team keeps them."
+            }
+          ],
+          "help": "Think about what the team needs to reproduce at every treatment session.",
+          "sourceIds": [
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the daily treatment-day verification steps in the sequence taught in this lesson.",
+          "items": [
+            "Reposition using the same immobilization, marks, and lasers",
+            "Acquire the daily setup image",
+            "Compare with the simulation reference image",
+            "Reposition and repeat imaging, if needed",
+            "Therapist exits and turns on the beam from the console"
+          ],
+          "feedbackCorrect": "That is the lesson sequence. Beam-on comes after every check, with the radiation therapist outside the room.",
+          "feedbackIncorrect": "Revisit the concept: comparison requires the daily setup image first, and beam-on is always the final step.",
+          "help": "Find the step that depends on all the others and the one that starts the workflow.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term to its role in this stage of treatment.",
+          "pairs": [
+            {
+              "left": "CT simulation",
+              "right": "Creates the planning reference in the treatment position"
+            },
+            {
+              "left": "Daily setup image",
+              "right": "Allows position verification right before beam-on"
+            },
+            {
+              "left": "Fiducial marker",
+              "right": "Helps localize the target on verification images"
+            },
+            {
+              "left": "Breath-hold",
+              "right": "May be requested while setup images are acquired"
+            }
+          ],
+          "feedbackCorrect": "Reference, verification, localization, and a breathing cue during imaging: each term has its own job.",
+          "feedbackIncorrect": "Revisit the concept. Two entries are images taken at different stages, and the other two support localization and acquisition.",
+          "help": "Start by separating what happens before treatment begins from what happens each day.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-ebt",
+            "radiologyinfo-intro-onco"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the control room, Ms. Marta's daily setup image appears over the reference scan. To your eyes, one contour looks shifted. The radiation therapist is looking at another screen and says, \"Turning the beam on in a minute.\"",
+          "prompt": "What do you do before the therapist turns on the beam?",
+          "options": [
+            {
+              "label": "State what you saw now and ask them to check",
+              "correct": true,
+              "feedback": "Right. You draw no conclusions about the image: you state what you noticed, and comparison stays with whoever is responsible."
+            },
+            {
+              "label": "Shift the couch a few millimeters from the console",
+              "correct": false,
+              "feedback": "Moving the couch alters patient position without authorization. Revisit what a student does when spotting a difference."
+            },
+            {
+              "label": "Stay quiet since image review is not your role",
+              "correct": false,
+              "feedback": "Not approving images does not mean staying silent. Check again: reporting what you noticed is your role."
+            },
+            {
+              "label": "Tell the therapist the setup position looks approved",
+              "correct": false,
+              "feedback": "Students never approve setup images, and here you actually spotted a question. Revisit who compares the images."
+            }
+          ],
+          "help": "Separate two actions: comparing to approve versus stating what you noticed.",
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "A peer from the CT department asks whether a CT simulation is the same as a routine diagnostic CT. What do you answer?",
+          "options": [
+            {
+              "label": "It is identical; only the exam order name differs",
+              "correct": false,
+              "feedback": "Both the purpose and the patient position differ. Revisit why CT simulation is performed."
+            },
+            {
+              "label": "It is a scan for the radiologist to measure tumor size",
+              "correct": false,
+              "feedback": "Simulation CT is not acquired for diagnostic follow-up. Check its purpose again."
+            },
+            {
+              "label": "It is performed without a patient, using only a phantom",
+              "correct": false,
+              "feedback": "The patient is on the table during simulation in the treatment position. Revisit the concept."
+            },
+            {
+              "label": "It is acquired for planning in the treatment position",
+              "correct": true,
+              "feedback": "Right. The difference lies in its purpose and position: it becomes the reference scan for treatment planning."
+            }
+          ],
+          "help": "Think about what happens to that scan right after it is acquired.",
+          "sourceIds": [
+            "radiologyinfo-intro-onco",
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Observing is part of the work",
+        "body": "You can now place CT simulation and daily setup imaging in context, order the verification workflow, and report what you noticed without approving images or moving the couch.",
+        "line": {
+          "speaker": "lia",
+          "text": "A good observation can be as simple as: \"I noticed this contour here, could you take a look?\""
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "According to the guide cited in this lesson, who compares the daily setup image with the simulation reference?",
+          "options": [
+            {
+              "label": "The physician and therapists, as a team",
+              "correct": true,
+              "feedback": "Right. The guide cites the physician and radiation therapists, and facility protocol defines who holds sign-off responsibility."
+            },
+            {
+              "label": "Nursing, right before the session starts",
+              "correct": false,
+              "feedback": "Nursing guides supportive care and does not compare setup images. Revisit the concept."
+            },
+            {
+              "label": "The student, to practice image reading",
+              "correct": false,
+              "feedback": "Observing is your role, not comparing to make a decision. Check again who performs image comparison."
+            },
+            {
+              "label": "Medical physics, during an external audit",
+              "correct": false,
+              "feedback": "Audits are separate periodic reviews, not daily checks before treatment. Revisit who works at the console."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "prompt": "Why does image verification matter so much for tumors in the lung, liver, pancreas, and prostate?",
+          "options": [
+            {
+              "label": "Because those sites always get the highest dose",
+              "correct": false,
+              "feedback": "The lesson does not say that; the reason relates to location, not dose level. Revisit the concept."
+            },
+            {
+              "label": "Because thermoplastic masks are used only there",
+              "correct": false,
+              "feedback": "Masks are not what defines this group of sites. Check again what these tumors can do."
+            },
+            {
+              "label": "Because those tumors can shift in position",
+              "correct": true,
+              "feedback": "Right. Those targets can move, and daily imaging helps track where they are before delivery."
+            },
+            {
+              "label": "Because no prior CT simulation is done for them",
+              "correct": false,
+              "feedback": "CT simulation is performed for these cases as well. Revisit what the daily image checks."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if I spot a difference on the daily setup image, I state what I saw and...",
+          "item": {
+            "prompt": "You notice a difference between the daily setup image and the reference scan. What completes your action?",
+            "options": [
+              {
+                "label": "Wait until the session ends to mention it",
+                "correct": false,
+                "feedback": "After beam delivery, your observation arrives too late. Revisit the sentence you completed."
+              },
+              {
+                "label": "Adjust the position from the control console",
+                "correct": false,
+                "feedback": "Adjusting patient position is not your role. Check again what finishes the sentence."
+              },
+              {
+                "label": "Ask the therapist to double-check the image",
+                "correct": true,
+                "feedback": "Right. You draw no conclusion: you report what you noticed, and verification stays with whoever is responsible."
+              },
+              {
+                "label": "Write on the chart that the image is wrong",
+                "correct": false,
+                "feedback": "Recording a judgment on the chart is not your role. Revisit what to do with what you spotted."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During daily imaging, the therapist asks the patient over the intercom to hold their breath. Duda asks why. What does this lesson support?",
+            "options": [
+              {
+                "label": "Breath-hold can be part of image acquisition",
+                "correct": true,
+                "feedback": "Right. Holding a breath may be requested while setup images are acquired, guided by the radiation therapist."
+              },
+              {
+                "label": "Holding a breath lowers the total prescribed dose",
+                "correct": false,
+                "feedback": "The lesson does not say that, and breath-hold does not change the prescribed dose. Revisit when this cue occurs."
+              },
+              {
+                "label": "It tests whether the patient can hear the intercom",
+                "correct": false,
+                "feedback": "Checking communication is separate from this imaging cue. Check the concept again."
+              },
+              {
+                "label": "It signals that treatment delivery has finished",
+                "correct": false,
+                "feedback": "The cue happens during setup imaging, before beam-on. Revisit the verification order."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Linha do tempo: simulação como referência e várias imagens do dia apontando para ela",
+        "Comando com duas telas e uma fala do estudante: notei isto, pode conferir?"
+      ]
+    },
+    {
+      "id": "s-rt-06",
+      "code": "S-RT.06",
+      "title": "Introduction to Planning and Dosimetry",
+      "objective": "Today you will learn treatment planning vocabulary and why each step exists, without performing any calculations.",
+      "competency": "Reconhecer termos e finalidades do planejamento e levar à equipe qualquer divergência de plano, sem calcular.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Medical physics room during a guided visit",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "GTV, CTV, PTV... sounds like alphabet soup. Do I have to know how to build these plans?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Build them, no. But you'll hear those terms all day long, so it helps to know what people mean."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So today's question is simpler: what does each name stand for?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Names and purposes, without math",
+        "body": "On the simulation CT, the tumor and normal structures are contoured. Medical physics creates or supervises the computerized plan, and a second person runs a double-check. In many facilities, a medical dosimetrist helps build the plan; for IMRT, physics verifies it on the machine with a phantom. Only then do treatments start. GTV is what is seen, felt, or shown on imaging. CTV adds a margin for microscopic disease. PTV adds a margin for uncertainties. An organ at risk is normal tissue whose sensitivity affects the plan. Dose is given in gray (Gy), divided into fractions. Never calculate patient doses.",
+        "keyPoints": [
+          "From GTV to PTV, each volume adds a margin for a specific reason.",
+          "Every treatment plan passes a check before the first fraction.",
+          "Conflicting numbers between records: show the team without choosing."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recalling the first lesson of this unit: which role defines the treatment type and schedule?",
+          "options": [
+            {
+              "label": "The therapist operating the machine",
+              "correct": false,
+              "feedback": "The radiation therapist positions and operates according to the plan. Revisit who defines the treatment."
+            },
+            {
+              "label": "The student working under supervision",
+              "correct": false,
+              "feedback": "That decision never belongs to a student. Check the team roles again."
+            },
+            {
+              "label": "Nursing after the initial consult",
+              "correct": false,
+              "feedback": "Nursing guides supportive patient care. Revisit which role consults and prescribes."
+            },
+            {
+              "label": "The department's radiation oncologist",
+              "correct": true,
+              "feedback": "Right. Today you see how that prescription becomes a treatment plan with medical physics."
+            }
+          ],
+          "help": "Go back to the verb define in the first lesson.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each term to what it names in treatment planning.",
+          "pairs": [
+            {
+              "left": "GTV",
+              "right": "What can be seen, palpated, or shown on imaging"
+            },
+            {
+              "left": "CTV",
+              "right": "Adds a margin for microscopic disease"
+            },
+            {
+              "left": "PTV",
+              "right": "Adds a margin for planning and delivery uncertainties"
+            },
+            {
+              "left": "Organ at risk",
+              "right": "Normal tissue whose sensitivity affects the plan"
+            }
+          ],
+          "feedbackCorrect": "That is the vocabulary: nested volumes expanding for distinct reasons, plus nearby normal tissues that shape the plan.",
+          "feedbackIncorrect": "Revisit the concept: target volumes expand from what is visible to what accounts for uncertainties, while an organ at risk is not a target.",
+          "help": "Order the three target volumes from smallest to largest before matching.",
+          "sourceIds": [
+            "burnet-2004-volumes"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order the steps leading up to the first treatment session, in the sequence taught in this lesson.",
+          "items": [
+            "CT simulation in the treatment position",
+            "Contouring of the tumor and normal structures",
+            "Computerized treatment plan creation",
+            "Independent double-check of the plan",
+            "Start of treatment sessions"
+          ],
+          "feedbackCorrect": "That is the sequence: scan, contour, plan, double-check, and only then begin treatments.",
+          "feedbackIncorrect": "Revisit the concept: you cannot contour without the scan, and no session starts before the plan is double-checked.",
+          "help": "Ask what each step needs in hand before it can happen.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "radiologyinfo-linac",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "During rotation, you notice Ms. Marta's printed sheet lists one number of fractions, while the console screen shows another. The radiation therapist is on the phone, and she has just checked in at reception.",
+          "prompt": "What do you do with the two conflicting numbers you spotted?",
+          "options": [
+            {
+              "label": "Follow the screen number since it is newer",
+              "correct": false,
+              "feedback": "You cannot know which record is right, and picking one is not your role. Revisit what to do with conflicting numbers."
+            },
+            {
+              "label": "Show the therapist both without choosing one",
+              "correct": true,
+              "feedback": "Right. Any plan discrepancy goes to the team exactly as found. Therapist, physics, and radiation oncologist resolve it."
+            },
+            {
+              "label": "Edit the printout in pen to match the screen",
+              "correct": false,
+              "feedback": "Altering the sheet erases the trail of the discrepancy. Check again: students report, never edit."
+            },
+            {
+              "label": "Calculate total dose to see which makes sense",
+              "correct": false,
+              "feedback": "Calculating patient doses is outside a student's role. Revisit the action for a plan mismatch."
+            }
+          ],
+          "help": "Ask who is authorized to determine which record is valid.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In the waiting area, a patient asks, \"Why does my neighbor have more sessions than me? Is my dose right?\" What do you do?",
+          "options": [
+            {
+              "label": "Explain that dose depends on a patient's age",
+              "correct": false,
+              "feedback": "This lesson did not teach that, and explaining an individual dose is not your role. Revisit who should hear his question."
+            },
+            {
+              "label": "Compare his chart against his neighbor's chart",
+              "correct": false,
+              "feedback": "Comparing charts breaches another patient's privacy and does not answer his concern. Check what to do instead."
+            },
+            {
+              "label": "Listen and bring his question to the team",
+              "correct": true,
+              "feedback": "Right. Questions about an individual treatment deserve answers from whoever prescribed it, and you pass them along."
+            },
+            {
+              "label": "Calculate his dose to prove it is accurate",
+              "correct": false,
+              "feedback": "Calculating a patient's dose is never your role under any circumstances. Revisit your boundaries."
+            }
+          ],
+          "help": "Think about who prescribed his treatment and what you can say without discussing anyone's chart.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-imrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can follow the conversation",
+        "body": "You can now recognize planning terms, explain why each step exists, and show the team any conflicting numbers without calculating or choosing.",
+        "line": {
+          "speaker": "caio",
+          "text": "Following the conversation already helps a lot. Doing the math belongs to the people accountable for it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "While reviewing, a classmate mixes up the margins. Which volume includes the margin for planning and delivery uncertainties?",
+          "options": [
+            {
+              "label": "The GTV volume",
+              "correct": false,
+              "feedback": "GTV is what can be seen, palpated, or shown on imaging, with no added margin. Revisit the volume sequence."
+            },
+            {
+              "label": "The PTV volume",
+              "correct": true,
+              "feedback": "Right. PTV adds a geometric margin around CTV to account for planning and delivery uncertainties."
+            },
+            {
+              "label": "The CTV volume",
+              "correct": false,
+              "feedback": "CTV adds a margin for microscopic disease, a different reason. Check the concept again."
+            },
+            {
+              "label": "The organ at risk",
+              "correct": false,
+              "feedback": "An organ at risk is normal tissue, not a target margin. Revisit the concept."
+            }
+          ],
+          "sourceIds": [
+            "burnet-2004-volumes"
+          ]
+        },
+        {
+          "prompt": "For an IMRT case, you see medical physics run the beam onto a phantom on the couch with no patient present. What is the purpose?",
+          "options": [
+            {
+              "label": "To train therapists on moving the couch",
+              "correct": false,
+              "feedback": "Training is not the reason for this measurement. Revisit where this step sits in planning."
+            },
+            {
+              "label": "To test the mask before CT simulation",
+              "correct": false,
+              "feedback": "Mask fitting happens during simulation with the patient. Check again what the phantom does."
+            },
+            {
+              "label": "To capture the daily verification image",
+              "correct": false,
+              "feedback": "Daily setup imaging happens with the patient on the couch. Revisit the phantom's purpose."
+            },
+            {
+              "label": "To verify the planned dose on the machine",
+              "correct": true,
+              "feedback": "Right. The phantom mimics the body and measures delivered output, verifying the plan before patient treatment."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: GTV is what is visible; CTV adds a margin for microscopic disease; PTV adds a margin for...",
+          "item": {
+            "prompt": "Which word completes the sentence about PTV?",
+            "options": [
+              {
+                "label": "Prescribed dose",
+                "correct": false,
+                "feedback": "Target volumes are anatomical regions, while dose is a separate concept. Revisit the sentence."
+              },
+              {
+                "label": "Uncertainties",
+                "correct": true,
+                "feedback": "Right. The PTV margin accounts for uncertainties in planning and treatment delivery."
+              },
+              {
+                "label": "Daily fractions",
+                "correct": false,
+                "feedback": "Fractions divide treatment over time rather than defining a geometric margin. Check the sentence again."
+              },
+              {
+                "label": "Follow-up scans",
+                "correct": false,
+                "feedback": "Imaging helps define volumes, but follow-up scans are not the reason for this margin. Revisit."
+              }
+            ],
+            "sourceIds": [
+              "burnet-2004-volumes"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate asks for help: \"Calculate Ms. Marta's total dose for me, it's just simple multiplication.\" What do you do?",
+            "options": [
+              {
+                "label": "Do the math since it is just multiplication",
+                "correct": false,
+                "feedback": "Even when it looks simple, calculating patient doses is outside a student's role. Revisit this lesson's boundary."
+              },
+              {
+                "label": "Do the math and cross-check it with them",
+                "correct": false,
+                "feedback": "Two students do not constitute a team verification check. Check again who handles dose questions."
+              },
+              {
+                "label": "Pull up her plan to inspect how it was built",
+                "correct": false,
+                "feedback": "Opening a patient's plan out of curiosity is not your task. Revisit how to respond to the request."
+              },
+              {
+                "label": "Decline and direct the question to physics",
+                "correct": true,
+                "feedback": "Right. Any dose question belongs to medical physics. Here you learn the terms without doing patient calculations."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Círculos concêntricos GTV, CTV e PTV, com o motivo de cada margem e um órgão de risco ao lado, sem números",
+        "Fluxo da simulação à primeira aplicação com a etapa de conferência destacada"
+      ]
+    },
+    {
+      "id": "s-rt-07",
+      "code": "S-RT.07",
+      "title": "Techniques, Quality Checks, and Deviations",
+      "objective": "Today you will learn to recognize techniques and quality checks and state what to do when a test fails.",
+      "competency": "Reconhecer nomes de técnicas, ritmo dos controles de qualidade e a ação diante de teste falho ou desvio.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Linear accelerator vault, before the first patient",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Before the first patient comes in, the machine takes a test. If it doesn't pass, the schedule waits."
+          },
+          {
+            "speaker": "duda",
+            "text": "Even if the waiting room is packed? Nobody makes an exception?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Great question for today. Who decides what happens when a quality check fails?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Checks have a schedule, failures have a path",
+        "body": "Techniques include 3D conformal, IMRT, and VMAT. In IMRT, beam intensity is modulated. In VMAT, collimator leaves move as the gantry rotates. Selecting the technique belongs to the radiation oncologist. The facility's quality program sets each check's schedule: source safety tests, absorbed dose to water in teletherapy, sealed-source head integrity, and independent audits. Out-of-tolerance test: stop and report. A safety defect or major deviation takes the unit out of service until repaired and released by physics. Any treatment differing from the plan is logged, investigated, and reported through the system; significant events go to the regulator, and the patient is informed.",
+        "keyPoints": [
+          "Technique names are vocabulary: choosing one is never a student's role.",
+          "Source safety, dose, head integrity, and audits form layered controls.",
+          "Out-of-tolerance test: stop and alert the therapist and medical physics."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: what happens to a treatment plan before sessions begin?",
+          "options": [
+            {
+              "label": "It undergoes an independent double-check",
+              "correct": true,
+              "feedback": "Right. Today you see that machines, just like plans, also go through regular quality checks."
+            },
+            {
+              "label": "The therapist rewrites it before each day",
+              "correct": false,
+              "feedback": "The radiation therapist follows the approved plan without rewriting it. Revisit the step before the first session."
+            },
+            {
+              "label": "It is sent home for the patient to approve",
+              "correct": false,
+              "feedback": "The lesson does not say that; plan verification belongs to the team. Check the verification step again."
+            },
+            {
+              "label": "It is replaced by the daily reference scan",
+              "correct": false,
+              "feedback": "Images and plans are separate and do not replace one another. Revisit the planning sequence."
+            }
+          ],
+          "help": "Go back to the next-to-last step before the first treatment session.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each quality check to what it verifies.",
+          "pairs": [
+            {
+              "left": "Safety test of every source",
+              "right": "Confirms before treatment that safety devices respond"
+            },
+            {
+              "left": "Absorbed dose to water in teletherapy",
+              "right": "Measures the output the beam delivers to patients"
+            },
+            {
+              "left": "Sealed-source head monitoring",
+              "right": "Checks that the housing stays intact and shielded"
+            },
+            {
+              "left": "Independent external audit",
+              "right": "Review performed by specialists outside the facility"
+            }
+          ],
+          "feedbackCorrect": "Those are the layers: session safety checks, dose verification, source containment, and an independent outside review.",
+          "feedbackIncorrect": "Revisit the concept: each check verifies a distinct aspect, on the schedule set by the facility's quality program.",
+          "help": "Start with the check that protects every session and the one that comes from outside.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "You observe a treatment whose chart lists VMAT. What matches what this lesson taught?",
+          "options": [
+            {
+              "label": "The couch spins around a stationary unit",
+              "correct": false,
+              "feedback": "The gantry rotates around the patient, not the couch spinning around the unit. Revisit the concept."
+            },
+            {
+              "label": "The collimator leaves are removed for it",
+              "correct": false,
+              "feedback": "Collimator leaves remain central to this technique. Check again how VMAT works."
+            },
+            {
+              "label": "The gantry rotates while the leaves move",
+              "correct": true,
+              "feedback": "Right. In VMAT, modulation happens continuously as the gantry rotates. You recognize it without recommending or changing anything."
+            },
+            {
+              "label": "The leaves stay locked throughout rotation",
+              "correct": false,
+              "feedback": "In VMAT the collimator leaves change position during rotation. Revisit what the lesson says about it."
+            }
+          ],
+          "help": "Revisit the concept for what changes between IMRT and VMAT.",
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Before the first patient, you help read out the daily quality check value. The reading falls outside the facility form's tolerance. Someone remarks, \"It was fine yesterday, let's get started before we fall behind.\"",
+          "prompt": "What do you do with this out-of-tolerance result?",
+          "options": [
+            {
+              "label": "Repeat the test until an acceptable value appears",
+              "correct": false,
+              "feedback": "Re-running tests to hunt for a passing number hides what happened. Revisit the path for a failed check."
+            },
+            {
+              "label": "Log yesterday's passing value to avoid delays",
+              "correct": false,
+              "feedback": "Recording a different value falsifies the log. Check again: results must be reported exactly as measured."
+            },
+            {
+              "label": "Call in the first patient since yesterday passed",
+              "correct": false,
+              "feedback": "Yesterday's reading does not vouch for the machine today. Revisit what a failed check requires."
+            },
+            {
+              "label": "Alert the therapist and physics, then wait",
+              "correct": true,
+              "feedback": "Right. A failed check means stop and report. Deciding what to do with the machine belongs to those responsible for it."
+            }
+          ],
+          "help": "Think about what today's reading means and who is accountable for the machine.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "At shift end while filing charts, you notice Mr. Jorge's chart lists an accessory you do not recall seeing on the couch today. He has already left, and his next session is tomorrow.",
+          "prompt": "What do you do about what you noticed on the chart?",
+          "options": [
+            {
+              "label": "Note on the chart that the accessory was used",
+              "correct": false,
+              "feedback": "Documenting something you did not witness creates a false record. Revisit what to do when a question arises later."
+            },
+            {
+              "label": "Tell the therapist today without editing the chart",
+              "correct": true,
+              "feedback": "Right. Without judging whether a deviation occurred, you report what you noticed. Any investigation belongs to the team."
+            },
+            {
+              "label": "Cross the accessory off the chart so it matches",
+              "correct": false,
+              "feedback": "Crossing it out erases the trail, and the chart is not yours to edit. Check the right action again."
+            },
+            {
+              "label": "Wait until tomorrow to see if it shows up",
+              "correct": false,
+              "feedback": "Waiting delays information the team may need today. Revisit when to report what you noticed."
+            }
+          ],
+          "help": "Separate what you know for sure from what you simply do not recall seeing.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "The schedule waits",
+        "body": "You can now recognize technique names, place quality checks in context, and report a failed test or possible deviation to the team without repeating or rewriting anything.",
+        "line": {
+          "speaker": "lia",
+          "text": "Calling out a failure right away is how a safe department works. Nobody ever loses points for speaking up."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A classmate asks whether you, as students, can recommend VMAT for a patient being seen today. What do you answer?",
+          "options": [
+            {
+              "label": "Students may recommend it if physics approves",
+              "correct": false,
+              "feedback": "Approval does not change the boundary: students do not select treatment techniques. Revisit whose role this is."
+            },
+            {
+              "label": "That belongs to the therapist running the unit",
+              "correct": false,
+              "feedback": "The radiation therapist delivers the planned treatment and does not prescribe techniques. Check again."
+            },
+            {
+              "label": "That belongs to whoever positions the patient",
+              "correct": false,
+              "feedback": "Positioning is a separate role unrelated to choosing techniques. Revisit the concept."
+            },
+            {
+              "label": "That belongs to the radiation oncologist",
+              "correct": true,
+              "feedback": "Right. Selecting the technique belongs to the radiation oncologist, while students use the names as vocabulary."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "prompt": "An incident caused a treatment to differ from the plan. What is expected of the facility afterward?",
+          "options": [
+            {
+              "label": "Investigate and report the deviation",
+              "correct": true,
+              "feedback": "Right. It is logged, investigated, and reported through facility channels; significant events go to the regulator per local rules, and the patient is informed."
+            },
+            {
+              "label": "Erase the log and repeat the fraction",
+              "correct": false,
+              "feedback": "Erasing a record is the exact opposite of what is expected. Revisit the path for a deviation."
+            },
+            {
+              "label": "Report it only at the next external audit",
+              "correct": false,
+              "feedback": "Waiting for an audit leaves the deviation uninvestigated right now. Check again."
+            },
+            {
+              "label": "Tell the patient nothing so they stay calm",
+              "correct": false,
+              "feedback": "The affected patient must be informed. Revisit what is expected of the facility."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a quality check that fails means stop and...",
+          "item": {
+            "prompt": "The daily safety check failed. What is your part in that moment?",
+            "options": [
+              {
+                "label": "Redo it until an acceptable number shows up",
+                "correct": false,
+                "feedback": "Re-running for a different reading informs no one. Revisit the sentence you completed."
+              },
+              {
+                "label": "Alert the therapist and medical physics",
+                "correct": true,
+                "feedback": "Right. Stop and report: whoever is accountable for the machine decides the next step."
+              },
+              {
+                "label": "Jot it down to mention at shift end",
+                "correct": false,
+                "feedback": "By shift end, patient treatments may already have taken place. Check again."
+              },
+              {
+                "label": "Clear the room for use after a short break",
+                "correct": false,
+                "feedback": "Clearing a treatment room is never a student's decision. Revisit the sentence."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a non-patient check, the therapist shows that one wall's emergency stop button failed to halt the unit. A peer says, \"There are other buttons, we can use the room.\" What does this lesson support?",
+            "options": [
+              {
+                "label": "The remaining buttons are enough until service",
+                "correct": false,
+                "feedback": "Equipment with a safety defect comes out of service until repaired. Revisit the rule."
+              },
+              {
+                "label": "Logging it is enough until the external audit",
+                "correct": false,
+                "feedback": "Audits are periodic, while the defect exists right now. Check again what the lesson supports."
+              },
+              {
+                "label": "It stays out of service until repaired",
+                "correct": true,
+                "feedback": "Right. A safety defect or major deviation takes the unit out of service until repaired and released by physics. The team leads that process."
+              },
+              {
+                "label": "The closed door makes up for the faulty button",
+                "correct": false,
+                "feedback": "The door is a separate barrier and does not replace a working stop button. Revisit the concept."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Quatro camadas de controle: segurança da fonte, dose, integridade do cabeçote e auditoria independente, com a frequência definida pelo serviço",
+        "Caminho do teste que falhou: parar, avisar, aguardar a decisão da equipe"
+      ]
+    },
+    {
+      "id": "s-rt-08",
+      "code": "S-RT.08",
+      "title": "Verification and Communication",
+      "objective": "Today you will learn to spot a discrepancy across records and report it to the team in the taught order.",
+      "competency": "Reconhecer divergência de identidade, plano, posição, acessório ou relato e escalar à equipe, sem corrigir nem julgar.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Control room, final day of the module",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today we put it all together. You'll see cases where something doesn't match, and your part stays the same every time."
+          },
+          {
+            "speaker": "duda",
+            "text": "Stop and alert, I've got that down. But what do I actually say? Sometimes I freeze when speaking to the therapist."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Then let's practice the phrasing along with the decision: what you saw, where it appeared, and what you need from the team."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five checks and one clear sequence",
+        "body": "In this lesson, five items are checked before every session: identity, plan, positioning, accessories, and patient report. The facility identifies patients with more than one independent method, such as name, date of birth, and a chart photo when available. If anything disagrees, communicate in this lesson's order: pause; call who runs the session; state the fact you saw without interpreting; state where it appeared; wait for the team's response. The team resolves it. You never edit records or choose between conflicting data. Staff working in the room notify the facility's radiation safety officer of any event that could affect exposure or risk.",
+        "keyPoints": [
+          "Identity, plan, positioning, accessories, and report: the five checks.",
+          "State the fact and where it appeared, without drawing conclusions.",
+          "The team resolves it. You show the discrepancy without editing."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson: what does a failed quality check require from you?",
+          "options": [
+            {
+              "label": "Repeat it until the reading looks better",
+              "correct": false,
+              "feedback": "Re-running tests for a better number hides what occurred. Revisit the rule from the last lesson."
+            },
+            {
+              "label": "Copy down the value from the day before",
+              "correct": false,
+              "feedback": "Copying an older number falsifies the record. Check again what to do."
+            },
+            {
+              "label": "Stop and alert whoever is responsible",
+              "correct": true,
+              "feedback": "Right. Today you bring that same habit to patient records and reports, and practice how to phrase it."
+            },
+            {
+              "label": "Wait until the next external audit",
+              "correct": false,
+              "feedback": "Audits are periodic and never replace reporting a failure right now. Revisit the rule."
+            }
+          ],
+          "help": "Go back to the response path for a failed check in the previous lesson.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each situation to the verification point it affects.",
+          "pairs": [
+            {
+              "left": "Console photo does not look like the patient",
+              "right": "Identity"
+            },
+            {
+              "left": "Chart and screen show different fraction counts",
+              "right": "Plan"
+            },
+            {
+              "left": "Skin marks do not line up with the lasers",
+              "right": "Positioning"
+            },
+            {
+              "left": "Support listed on the chart is not on the couch",
+              "right": "Accessories"
+            }
+          ],
+          "feedbackCorrect": "Naming the check helps you state the fact clearly, and in all four cases the action stays the same: bring it to the team.",
+          "feedbackIncorrect": "Revisit the five check points in the concept: for each situation, ask what exactly disagrees.",
+          "help": "For each situation, ask what does not match: the person, the number, the alignment, or the item?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Order how to report a discrepancy in the sequence taught in this lesson.",
+          "items": [
+            "Pause what you are doing",
+            "Call whoever is leading the session",
+            "State the fact you saw, without interpreting",
+            "State where the data appeared",
+            "Wait for the team's response"
+          ],
+          "feedbackCorrect": "That is the sequence practiced in this lesson: pause, call, fact, location, and wait.",
+          "feedbackIncorrect": "Revisit the concept: first pause and call, the team's response comes last, and the fact comes before where it appeared.",
+          "help": "Start and end with the two steps where you are not speaking.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Today's schedule includes two patients with similar names. Mr. Jorge is already on the couch. The console photo shows a different face, and the name on screen is nearly identical to his. The radiation therapist is preparing to turn on the beam.",
+          "prompt": "What do you do before the beam turns on?",
+          "options": [
+            {
+              "label": "Ask his name and continue if he confirms it",
+              "correct": false,
+              "feedback": "Similar names are the exact trap here, and proceeding is not your call. Revisit what to do about the photo."
+            },
+            {
+              "label": "Assume it is fine since the photo may be old",
+              "correct": false,
+              "feedback": "Explaining away the difference judges something you cannot verify. Check the right action again."
+            },
+            {
+              "label": "Switch to the other patient's chart on screen",
+              "correct": false,
+              "feedback": "Changing records yourself fixes it alone without knowing which is right. Revisit: you report, the team resolves."
+            },
+            {
+              "label": "Alert the therapist now about the different photo",
+              "correct": true,
+              "feedback": "Right. Before beam-on, an identity discrepancy is stated clearly, and the session does not proceed until the team resolves it."
+            }
+          ],
+          "help": "Think about which verification point is affected and when the therapist needs to know.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Treatment delivery is underway. Over the intercom, Ms. Marta says, \"I don't feel well.\" The radiation therapist is looking at another monitor and appears not to have heard her.",
+          "prompt": "What do you do as soon as you hear Ms. Marta?",
+          "options": [
+            {
+              "label": "Reply that it is almost done and tell her to relax",
+              "correct": false,
+              "feedback": "Telling her to relax without alerting anyone keeps a symptom from the team. Revisit who needs to hear her words."
+            },
+            {
+              "label": "Alert the therapist right now in her exact words",
+              "correct": true,
+              "feedback": "Right. You do not evaluate how she feels: you report what you heard immediately, and the therapist leads what comes next."
+            },
+            {
+              "label": "Wait until the beam finishes to tell the therapist",
+              "correct": false,
+              "feedback": "Waiting delays information the team needs right now. Check again when to speak up."
+            },
+            {
+              "label": "Tell her that feeling is common and passes quickly",
+              "correct": false,
+              "feedback": "Saying it is common evaluates a symptom, and this lesson does not support that reply. Revisit your role."
+            }
+          ],
+          "help": "Ask who is able to act right now and what they still need to know.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You know what to say",
+        "body": "You can now spot a discrepancy across the five check points and report it to the team in the trained sequence. This unit does not train you to plan, deliver treatment, or act as a dosimetrist: it trains you to notice and speak up.",
+        "line": {
+          "speaker": "lia",
+          "text": "Whoever pauses and speaks up protects the patient. That is your part in keeping this room safe."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Before beam-on, you notice the date of birth on the chart differs from the one on the patient's ID. What do you do?",
+          "options": [
+            {
+              "label": "Update the chart with the date from the ID",
+              "correct": false,
+              "feedback": "Editing a record yourself is outside your role, even with the ID in hand. Revisit what to do with both pieces of data."
+            },
+            {
+              "label": "Ask the patient which date is right and log it",
+              "correct": false,
+              "feedback": "Logging the answer still edits the record on your own. Check your part again."
+            },
+            {
+              "label": "Pause and show the therapist both records",
+              "correct": true,
+              "feedback": "Right. Any identity mismatch goes to the team with both records shown exactly as they stand."
+            },
+            {
+              "label": "Continue since the name and photo both match",
+              "correct": false,
+              "feedback": "Two matching items do not cancel out one that disagrees. Revisit the communication sequence."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "prompt": "When reporting a discrepancy to the therapist, which statement describes the fact without interpreting?",
+          "options": [
+            {
+              "label": "I think the system mixed up the patients",
+              "correct": false,
+              "feedback": "That statement adds an explanation you cannot confirm. Revisit: stick to what you saw."
+            },
+            {
+              "label": "The console photo does not match the patient",
+              "correct": true,
+              "feedback": "Right. That phrasing states what you observed and where it appeared, leaving the conclusion to the team."
+            },
+            {
+              "label": "His position is wrong and needs to be moved",
+              "correct": false,
+              "feedback": "That statement draws a conclusion and prescribes an action. Check again the difference between fact and opinion."
+            },
+            {
+              "label": "It is probably just a silly chart typo",
+              "correct": false,
+              "feedback": "That statement downplays the mismatch without basis. Revisit what clear reporting includes."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: if something does not match, I pause and call...",
+          "item": {
+            "prompt": "In the taught sequence, who do you call right after pausing?",
+            "options": [
+              {
+                "label": "Whoever is leading the session",
+                "correct": true,
+                "feedback": "Right. Whoever leads the session takes the report and brings in the rest of the team if needed."
+              },
+              {
+                "label": "Another classmate on rotation",
+                "correct": false,
+                "feedback": "A peer can help you think, but cannot resolve a discrepancy. Revisit the sentence."
+              },
+              {
+                "label": "The patient on the couch",
+                "correct": false,
+                "feedback": "The patient is not responsible for resolving conflicting records. Check the sentence again."
+              },
+              {
+                "label": "The department front desk",
+                "correct": false,
+                "feedback": "Reception does not run the treatment session. Revisit the taught sequence."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A peer asks you to sign off that you witnessed a check you did not see: \"It's just so the chart is complete.\" What do you do?",
+            "options": [
+              {
+                "label": "Sign it because you trust your peer's work",
+                "correct": false,
+                "feedback": "Signing for something you did not witness creates a false record, regardless of trust. Revisit your role."
+              },
+              {
+                "label": "Sign in pencil so it can be erased later",
+                "correct": false,
+                "feedback": "A temporary mark still attests to something you never witnessed. Check again what to do."
+              },
+              {
+                "label": "Ask your peer to sign on your behalf",
+                "correct": false,
+                "feedback": "Swapping signatures still leaves an unwitnessed check on the record. Revisit who should hear this request."
+              },
+              {
+                "label": "Refuse to sign and report it to the therapist",
+                "correct": true,
+                "feedback": "Right. You never record what you did not witness, and the request is brought clearly to whoever leads the shift."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista com os cinco pontos de conferência, cada um com um exemplo de divergência",
+        "Cartão de fala em cinco passos: parar, chamar, fato, lugar, esperar"
+      ]
+    }
+  ]
+}

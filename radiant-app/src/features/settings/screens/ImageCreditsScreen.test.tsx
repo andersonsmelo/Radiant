@@ -1,7 +1,7 @@
 import React from 'react';
 import { Linking } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { creditsMetadataEnUS } from '../../../localization/creditsMetadata';
+import { creditsMetadataEnUS, localizeCreditAuthorEnUS } from '../../../localization/creditsMetadata';
 import { AppLocaleContext } from '../../../localization/localization';
 import ImageCreditsScreen from './ImageCreditsScreen';
 import { RTG_FIGURE_CREDITS, RTG_IMAGES } from '../../student-checkpoints/batches/rtgImages';
@@ -21,6 +21,15 @@ test('covers every generated credit in en-US and keeps its source and license', 
     expect(screen.getAllByText('License: Public Domain').length).toBeGreaterThan(0);
     expect(screen.getAllByText(`Author: ${credits[0].author}`).length).toBeGreaterThan(0);
     expect(screen.getByText(creditsMetadataEnUS[credits[0].id].alt)).toBeTruthy();
+    const localizedAuthors = credits.map(credit => localizeCreditAuthorEnUS(credit.author));
+    for (const author of localizedAuthors) {
+        expect(author).not.toMatch(/acervo próprio|anonimizado|figura de|derivada de|crédito pedido pelo autor|\(edição\)/i);
+        expect(author).not.toMatch(/[A-Za-zÀ-ÿ0-9] e [A-ZÀ-Ÿ]/);
+        expect(screen.getAllByText(`Author: ${author}`).length).toBeGreaterThan(0);
+    }
+    expect(screen.getByText(/Patrick J\. Lynch, medical illustrator; C\. Carl Jaffe, MD, cardiologist/)).toBeTruthy();
+    expect(screen.getByText(/Human skeleton front/)).toBeTruthy();
+    expect(screen.getByText(/Radiologia Brasileira/)).toBeTruthy();
 });
 
 describe('ImageCreditsScreen', () => {
