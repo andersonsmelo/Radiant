@@ -1,0 +1,130 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: m26-04 em en-US até o resumo'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am26%3Aaula-04&nodeId=node%3Aactivity%3Artg-2026%3Am26%3Aaula-04'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: m26-04-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: m26-04-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: m26-04-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m26:aula-04:i1:a'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m26:aula-04:i1:a'
+- takeScreenshot: m26-04-03-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m26-04-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: m26-04-04-01-step
+# interaction i2 parameter-lab
+- scrollUntilVisible:
+    element:
+      text: 'Increase Distance'
+    centerElement: true
+- tapOn: 'Increase Distance'
+- takeScreenshot: m26-04-04-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m26-04-04-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: m26-04-05-01-step
+# interaction i3 risk-hunt
+- scrollUntilVisible:
+    element:
+      id: 'risk-hunt-Below the table on the tube side'
+- tapOn:
+    id: 'risk-hunt-Below the table on the tube side'
+- scrollUntilVisible:
+    element:
+      id: 'risk-hunt-Operator''s neck'
+- tapOn:
+    id: 'risk-hunt-Operator''s neck'
+- takeScreenshot: m26-04-05-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m26-04-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: m26-04-06-01-step
+# interaction i4 multi-select
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Increasing distance from the patient when supervision allows'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Increasing distance from the patient when supervision allows'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Wearing the lead apron and thyroid shield specified by the facility'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Wearing the lead apron and thyroid shield specified by the facility'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Standing behind the protective barrier when supervision directs'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Standing behind the protective barrier when supervision directs'
+- takeScreenshot: m26-04-06-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m26-04-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: m26-04-07-01-step
+# interaction i5 conversation
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-Let''s check where supervision directs us and use the facility''s barriers\.'
+- tapOn:
+    id: 'conversation-option-Let''s check where supervision directs us and use the facility''s barriers\.'
+- scrollUntilVisible:
+    element:
+      id: 'conversation-option-No: weaker is not zero, and facility policy sets the shield\.'
+- tapOn:
+    id: 'conversation-option-No: weaker is not zero, and facility policy sets the shield\.'
+- takeScreenshot: m26-04-07-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m26-04-07-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: m26-04-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: m26-04-08-02-summary

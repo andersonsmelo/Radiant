@@ -1,0 +1,2309 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m23",
+    "code": "M23",
+    "title": "Critical Image Reading and Repeat Analysis",
+    "summary": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images."
+  },
+  "sources": [
+    {
+      "id": "pmc-rejeicao-radiografia-digital",
+      "title": "Assessment of image rejection in digital radiography (radiographer survey)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10375339/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-lag-ghosting-painel",
+      "title": "Lag correction model and ghosting analysis for an indirect-conversion flat-panel imager",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5722609/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-tg150-detectores",
+      "title": "Evaluation of cassette-based digital radiography detectors using standardized image quality metrics: AAPM TG-150 Draft Image Detector Tests",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5874089/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "radiologyinfo-torax",
+      "title": "Chest X-ray (Radiography)",
+      "publisher": "RadiologyInfo.org",
+      "url": "https://www.radiologyinfo.org/en/info/chestrad",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "aapm-tg116-indicador",
+      "title": "An exposure indicator for digital radiography: AAPM Task Group 116",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-indices-de-exposicao",
+      "title": "Digital radiography exposure indices: A review",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175837/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-colimacao-eletronica",
+      "title": "Electronic collimation and radiation protection in paediatric digital radiography",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781259/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-marcador-de-lado",
+      "title": "A clinical audit of anatomical side marker use in a pediatric medical imaging department",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7685512/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-colimacao-torax-adulto",
+      "title": "Evaluation of X-ray Beam Collimation in Adult Chest Radiography",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11448963/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "applied-radiology-artefatos",
+      "title": "Artifacts and misadventures in digital radiography",
+      "publisher": "Applied Radiology",
+      "url": "https://appliedradiology.com/articles/artifacts-and-misadventures-in-digital-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "pmc-qa-detectores-cr-dr",
+      "title": "Artifacts found during quality assurance testing of computed radiography and digital radiography detectors",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3043706/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    },
+    {
+      "id": "esr-caso-tranca",
+      "title": "Caceres' Corner Case 254 (hair braid superimposed over the chest)",
+      "publisher": "European Board of Radiology (myEBR blog)",
+      "url": "https://blog.myebr.org/2021/03/08/caceres-corner-case-254/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open-access page consulted for facts; original wording, no text reproduction."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m23-01",
+      "code": "M23.01",
+      "title": "A Reading Routine",
+      "objective": "Today you will follow the technical review order on a chest radiograph and know where to look at each step.",
+      "competency": "Apply the prior unit's review sequence to a radiograph, stating where on the image or system each step is checked.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab reading room",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Today's chest radiograph is a real image with no visible patient name or ID number. It is here to train your eye."
+          },
+          {
+            "speaker": "duda",
+            "text": "I usually jump straight to the lungs because they catch my eye first. Is that a problem?"
+          },
+          {
+            "speaker": "caio",
+            "text": "It makes it easy to miss everything outside the lungs. That is why we always review in the same order."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Remember the checklist order from the last unit? Today it becomes a path for your eyes across the radiograph."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Five steps, always in the same order",
+        "body": "In the previous unit, you checked criteria in a fixed order. Now that order guides your eye across the radiograph: 1) identification and anatomical side marker in the corners; 2) coverage: when a bright border appears, it shows where the beam stopped, and the ordered region must fit inside; 3) positioning and alignment; 4) sharpness, graininess, and artifacts, marks not belonging to the body, checked across the entire image; 5) exposure index, found in the system outside the image. This lesson uses a real radiograph; upcoming lessons show equipment artifacts in diagrams.",
+        "keyPoints": [
+          "The order is fixed: do not jump straight to the lungs.",
+          "When a bright margin appears, it shows the beam border.",
+          "Reviewing technical quality is not diagnosing."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous unit, what did you do when a technical criterion failed on a practice image?",
+          "options": [
+            {
+              "label": "Repeat the image before telling anyone",
+              "correct": false,
+              "feedback": "Repeating means a new exposure, and the team decides that after you describe the criterion."
+            },
+            {
+              "label": "State what disease the image suggested",
+              "correct": false,
+              "feedback": "Interpreting an image is not checking technical quality, and students never diagnose."
+            },
+            {
+              "label": "Name the criterion and alert the team",
+              "correct": true,
+              "feedback": "Exactly: you name the criterion that failed, describe what you see, and bring it to supervision."
+            },
+            {
+              "label": "Edit the exam record on your own",
+              "correct": false,
+              "feedback": "Changing records alone is outside a student's role: bring any issue to supervision."
+            }
+          ],
+          "help": "Think back to what came right after spotting a criterion that did not pass.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the parts of the chest radiograph by matching each chip to its pin.",
+          "imageId": "image:rtg-2026:m23:torax-pa-roteiro-01",
+          "points": [
+            {
+              "label": "Side marker",
+              "x": 0.854,
+              "y": 0.1,
+              "where": "strip with a letter and circle in the top right corner"
+            },
+            {
+              "label": "Lung field",
+              "x": 0.283,
+              "y": 0.514,
+              "where": "dark area between the ribs on the viewer's left"
+            },
+            {
+              "label": "Diaphragm",
+              "x": 0.25,
+              "y": 0.84,
+              "where": "bright curve closing the base on the viewer's left"
+            }
+          ],
+          "distractors": [
+            "Identification label",
+            "Electrode with wire"
+          ],
+          "feedbackCorrect": "That is it: the marker placed for the exam and the anatomy sit in different parts of the radiograph. The letters beside the L are part of the same lead marker. The extra chips do not appear here.",
+          "feedbackIncorrect": "One or more chips are on the wrong pin. Separate the corner marker from the anatomy; some chips have no pin. The strip with the L is the marker: the letters next to it belong to that same lead piece, with no separate ID label.",
+          "help": "Start with what sits in the corners before looking at anatomy. The letters beside the L belong to the marker piece.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-marcador-de-lado"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each step of the reading routine to where you check it.",
+          "feedbackCorrect": "Nicely done: each step has its own spot for your eye, and the exposure index lives outside the image.",
+          "feedbackIncorrect": "Review the concept: markers sit in the corners, coverage at the edges, artifacts across the whole area, and the index in the system.",
+          "help": "For each step, ask: is it inside the image, along its border, or in the system?",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica",
+            "pmc-indices-de-exposicao"
+          ],
+          "pairs": [
+            {
+              "left": "Identification and side marker",
+              "right": "Exam markings placed in the upper corners"
+            },
+            {
+              "left": "Coverage of the ordered region",
+              "right": "Image edges and limits of the ordered anatomy"
+            },
+            {
+              "left": "Sharpness, graininess, and artifacts",
+              "right": "The entire area, including outside the lungs"
+            },
+            {
+              "left": "Exposure index",
+              "right": "The numeric value in the system, outside the image"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evaluate each statement about reading a radiograph with the routine.",
+          "statements": [
+            {
+              "text": "The review order stays the same on every image, even when it looks good.",
+              "correct": true,
+              "feedback": "True: the routine keeps you from relying on first impressions."
+            },
+            {
+              "text": "The bright border along a collimated image is part of the patient's body.",
+              "correct": false,
+              "feedback": "False: that bright border is the unexposed area outside the beam, showing the field used."
+            },
+            {
+              "text": "This lesson's radiograph is a real image with no visible patient name or number.",
+              "correct": true,
+              "feedback": "True: it is a real radiograph with no patient name or ID shown."
+            },
+            {
+              "text": "Following the reading routine includes stating which disease the image suggests.",
+              "correct": false,
+              "feedback": "False: technical review is not diagnosis, and interpretation belongs to authorized clinicians."
+            }
+          ],
+          "feedbackCorrect": "You separated technical image review from clinical interpretation.",
+          "feedbackIncorrect": "Reread the concept: the routine checks technical quality, and the bright border shows the beam field, not anatomy.",
+          "help": "Think about what the technical routine checks and what it leaves out.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda opened the radiograph and looked straight at the lungs. Help her get back to the routine.",
+          "turns": [
+            {
+              "line": "I jumped straight to the lungs and skipped everything else. Where should I restart?",
+              "options": [
+                {
+                  "label": "Start with ID and side marker, then follow the steps to the index.",
+                  "correct": true,
+                  "reply": "Got it, I will go back to the top of the checklist and move step by step."
+                },
+                {
+                  "label": "Start with whatever stands out most, since it is easiest to see on screen.",
+                  "correct": false,
+                  "reply": "Okay, I will stick with what catches my eye first and check the rest later."
+                },
+                {
+                  "label": "Start with the diaphragm since it shows breathing, and check the rest afterward.",
+                  "correct": false,
+                  "reply": "Understood, I will check breathing first then."
+                }
+              ]
+            },
+            {
+              "line": "And what do I tell Caio if I spot something unusual during the artifact step?",
+              "options": [
+                {
+                  "label": "Erase the mark in the software so it does not get in the way.",
+                  "correct": false,
+                  "reply": "Okay, I will erase it so the image looks clean."
+                },
+                {
+                  "label": "Tell him what condition the patient probably has from that mark.",
+                  "correct": false,
+                  "reply": "Hmm, I figured Caio wanted to hear that."
+                },
+                {
+                  "label": "Describe the mark and its location, then bring it to the team.",
+                  "correct": true,
+                  "reply": "Sounds good, I will describe it clearly and show him."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You brought the review back to the fixed order and left clinical decisions with the team.",
+          "feedbackIncorrect": "Review: the routine restarts at step one, and any unusual mark is described and brought to the team.",
+          "help": "Think about where the routine begins and who decides what to do about a mark.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can review a chest radiograph in the fixed checklist order, know where to look at each step, and recognize that a bright border shows the beam field. You describe what you see without diagnosing.",
+        "line": {
+          "speaker": "lia",
+          "text": "Reviewing in the same order every time keeps you from skipping steps. Rushing is what makes people miss things."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "In this lesson's routine, which question guides the coverage step?",
+          "options": [
+            {
+              "label": "Is the ordered region fully inside the field?",
+              "correct": true,
+              "feedback": "Yes: coverage checks whether all of the ordered anatomy fits inside the beam field."
+            },
+            {
+              "label": "Is the patient aligned without any rotation?",
+              "correct": false,
+              "feedback": "That question belongs to the positioning and alignment step."
+            },
+            {
+              "label": "Does the image show excessive graininess?",
+              "correct": false,
+              "feedback": "Graininess belongs to the fourth step, along with sharpness and artifacts."
+            },
+            {
+              "label": "Is the system exposure index within range?",
+              "correct": false,
+              "feedback": "The exposure index is the final step and is checked in the system."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "prompt": "Duda scanned the entire radiograph and found no issues, but she never opened the system value. Which step is missing?",
+          "options": [
+            {
+              "label": "Identification and side marker",
+              "correct": false,
+              "feedback": "Those sit in the corners of the image, which Duda already checked."
+            },
+            {
+              "label": "Coverage of the ordered region",
+              "correct": false,
+              "feedback": "Coverage is checked along the image borders, which Duda already reviewed."
+            },
+            {
+              "label": "Checking for artifacts",
+              "correct": false,
+              "feedback": "Artifacts appear on the image itself, and Duda already scanned it all."
+            },
+            {
+              "label": "The exposure index",
+              "correct": true,
+              "feedback": "Yes: the exposure index is the last step and lives in the system outside the image."
+            }
+          ],
+          "sourceIds": [
+            "pmc-indices-de-exposicao",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the first step of the reading routine checks the markings for...",
+          "item": {
+            "prompt": "Which step opens an image review in this routine?",
+            "options": [
+              {
+                "label": "System exposure index value",
+                "correct": false,
+                "feedback": "The exposure index is the final step, checked outside the image."
+              },
+              {
+                "label": "Identification and side marker",
+                "correct": true,
+                "feedback": "Yes: image identification and side markers come before any anatomy."
+              },
+              {
+                "label": "External artifacts on the image",
+                "correct": false,
+                "feedback": "Artifacts are checked in step four, with sharpness and graininess."
+              },
+              {
+                "label": "Patient positioning and alignment",
+                "correct": false,
+                "feedback": "Positioning is step three, right after coverage."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital",
+              "pmc-marcador-de-lado"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During a practice shift, a knee diagram comes up instead of a chest radiograph. Does this lesson's routine still apply?",
+            "options": [
+              {
+                "label": "No, this routine is only for chest exams",
+                "correct": false,
+                "feedback": "The steps do not depend on the body part: ID, field, and marks apply to every image."
+              },
+              {
+                "label": "Only the artifact checking step",
+                "correct": false,
+                "feedback": "The routine exists to keep you from skipping steps on any body part."
+              },
+              {
+                "label": "Only if the knee image looks poor",
+                "correct": false,
+                "feedback": "The routine never depends on first impressions: use it even on images that look good."
+              },
+              {
+                "label": "Yes, in the exact same order",
+                "correct": true,
+                "feedback": "Yes: the same order works for any body part, changing only the ordered anatomy."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-02",
+      "code": "M23.02",
+      "title": "What Does Not Belong to the Patient",
+      "objective": "Today you will spot an external artifact on a radiograph and state what belongs in pre-exam preparation.",
+      "competency": "Locate an external mark on a radiograph and describe its likely source.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room, radiograph on screen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "There is a bright mark near the top of this radiograph. How can I tell what belongs to the body?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Compare the shape and path of the mark with the anatomical structures you already studied."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So the question for every mark is: is this part of the patient, or did it come from outside?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Marks from outside the body",
+        "body": "An artifact is a mark on an image that does not correspond to the patient's body. External objects are among the artifacts cited as causes of repeat exposures. Jewelry, metallic items, and clothing that interfere with the image come off before exposure. A hair braid over the chest can mimic a shadow inside the lung. For a wire attached to the patient, such as an electrode lead, or hair over the field, describe it and alert the team so they decide how to handle it. On the radiograph, state where the mark is and its likely source.",
+        "keyPoints": [
+          "Artifact: a mark that does not belong to the body.",
+          "Jewelry and metal-trimmed clothing come off before exposure.",
+          "Wires or hair over the field: describe and alert the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, which step of the routine checks for marks that do not belong to the body?",
+          "options": [
+            {
+              "label": "Artifacts, the fourth step",
+              "correct": true,
+              "feedback": "Yes: step four checks the entire image for anything that does not belong to the body."
+            },
+            {
+              "label": "Coverage, the second step",
+              "correct": false,
+              "feedback": "Coverage checks whether the ordered region fits inside the field, not external marks."
+            },
+            {
+              "label": "Positioning, the third step",
+              "correct": false,
+              "feedback": "Positioning deals with patient alignment, not external objects."
+            },
+            {
+              "label": "Exposure index, the final step",
+              "correct": false,
+              "feedback": "The exposure index is a system value outside the image, not a mark on it."
+            }
+          ],
+          "help": "Think back to where artifacts sit in the five-step sequence.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the external mark that could have been prevented during exam prep.",
+          "imageId": "image:rtg-2026:m23:torax-artefato-colar-01",
+          "regions": [
+            {
+              "label": "Shoulder region",
+              "x": 0.07,
+              "y": 0.09,
+              "width": 0.16,
+              "height": 0.14
+            },
+            {
+              "label": "V-shaped mark at upper center",
+              "x": 0.36,
+              "y": 0.22,
+              "width": 0.16,
+              "height": 0.16,
+              "correct": true
+            },
+            {
+              "label": "Cardiac shadow",
+              "x": 0.51,
+              "y": 0.44,
+              "width": 0.17,
+              "height": 0.15
+            }
+          ],
+          "feedbackCorrect": "Spot on: the two bright lines meet at the necklace pendant. Removing jewelry before the exam prevents this mark.",
+          "feedbackIncorrect": "The shoulder and heart are part of the body. Look for the bright mark crossing the upper chest and meeting at the center.",
+          "help": "Compare the path of the mark with the shape of the bones and heart.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "radiologyinfo-torax",
+            "esr-caso-tranca"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each mark by its likely source.",
+          "categories": [
+            "Clothing or jewelry",
+            "Device attached to patient"
+          ],
+          "items": [
+            {
+              "label": "Necklace with pendant",
+              "category": "Clothing or jewelry"
+            },
+            {
+              "label": "Four-hole button",
+              "category": "Clothing or jewelry"
+            },
+            {
+              "label": "Hoop earring",
+              "category": "Clothing or jewelry"
+            },
+            {
+              "label": "Electrode with wire",
+              "category": "Device attached to patient"
+            },
+            {
+              "label": "Monitor cable",
+              "category": "Device attached to patient"
+            },
+            {
+              "label": "Finger sensor with cable",
+              "category": "Device attached to patient"
+            }
+          ],
+          "feedbackCorrect": "You separated what the patient wears from medical devices connected by wires or cables.",
+          "feedbackIncorrect": "Ask for each item: is it worn by the patient, or is it connected to them by a wire or cable?",
+          "help": "Think about who puts each item on and whether it has a wire.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "prompt": "Evaluate each statement about objects outside the body.",
+          "statements": [
+            {
+              "text": "Necklaces, metal buttons, and jewelry can cast shadows over the field.",
+              "correct": true,
+              "feedback": "True: jewelry, metal, and clothing that interfere with the image come off before exposure."
+            },
+            {
+              "text": "When spotting an object on an image, the student decides if it hides disease.",
+              "correct": false,
+              "feedback": "False: judging what an image hides is interpretation, and the team makes that call."
+            },
+            {
+              "text": "When finding an external object, you describe its location and likely source.",
+              "correct": true,
+              "feedback": "True: location and likely source are exactly what you report to the team."
+            },
+            {
+              "text": "The student pulls off any wire attached to the patient before exposing.",
+              "correct": false,
+              "feedback": "False: attached wires are part of patient care. Alert the team so they decide how to manage them."
+            }
+          ],
+          "feedbackCorrect": "You separated describing from deciding and left attached medical wires untouched.",
+          "feedbackIncorrect": "Reread the concept: jewelry and metal clothing come off before exposure, while wires and hair are reported to the team.",
+          "help": "Think about what falls within a student's role for each object.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "prompt": "Ms. Marta is ready for her exam. Guide the conversation before exposure.",
+          "turns": [
+            {
+              "line": "Can I keep my necklace on? It is a family piece and I never take it off.",
+              "options": [
+                {
+                  "label": "You can keep it on; we will just look around its shadow afterward.",
+                  "correct": false,
+                  "reply": "Oh good, that makes me feel much better."
+                },
+                {
+                  "label": "Please take it off for the exam; we will keep it in a safe place.",
+                  "correct": true,
+                  "reply": "Oh, okay. Please make sure it stays safe for me."
+                },
+                {
+                  "label": "If that necklace stays on, I am stopping the exam and sending you out.",
+                  "correct": false,
+                  "reply": "Goodness, there was no need to speak to me like that."
+                }
+              ]
+            },
+            {
+              "line": "What about this monitor wire on my chest? Should I pull it off?",
+              "options": [
+                {
+                  "label": "Go ahead and pull the wire off; it is just one lead and comes off easily.",
+                  "correct": false,
+                  "reply": "Okay, I will pull it off then."
+                },
+                {
+                  "label": "I will just tape the wire behind your neck and go ahead with the exam.",
+                  "correct": false,
+                  "reply": "Sure, put it wherever you think works best."
+                },
+                {
+                  "label": "Please leave it alone: the team will handle the wire first.",
+                  "correct": true,
+                  "reply": "Sounds good, I will wait for the team."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You asked her to remove jewelry respectfully before exposure and left the monitor wire to the team.",
+          "feedbackIncorrect": "Review: jewelry comes off before exposure with care, and any wire attached to the patient is handled by the team.",
+          "help": "Think about what exam prep requires and what belongs to clinical care.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ],
+          "name": "Ms. Marta"
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can spot the necklace on a chest radiograph, separate anatomy from external objects, and know when to describe other external marks to the team.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describing the mark clearly is already half the work. The team takes it from there."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On another radiograph, a row of bright links runs down from the top across the shoulder to a lung apex without following any bone. What is the likely source?",
+          "options": [
+            {
+              "label": "One of the patient's ribs",
+              "correct": false,
+              "feedback": "Ribs are curved bones crossing the chest sideways, not a row of links coming down from above."
+            },
+            {
+              "label": "A hair braid",
+              "correct": true,
+              "feedback": "Yes: a row of links coming down from the neck matches a hair braid outside the body."
+            },
+            {
+              "label": "A line of defective detector pixels",
+              "correct": false,
+              "feedback": "A detector defect creates a thin straight line, not a row of links."
+            },
+            {
+              "label": "The bright collimation border",
+              "correct": false,
+              "feedback": "A collimation border forms a regular band along the edge, not links over the lung."
+            }
+          ],
+          "sourceIds": [
+            "esr-caso-tranca",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "On another radiograph, a round shadow with four tiny holes appears over one lung. What is the likely source?",
+          "options": [
+            {
+              "label": "One of the patient's ribs",
+              "correct": false,
+              "feedback": "Ribs are long curved bones with no holes."
+            },
+            {
+              "label": "A detector pixel failure",
+              "correct": false,
+              "feedback": "Detector pixel failures leave straight lines or dots, not a round disk with holes."
+            },
+            {
+              "label": "A faint outline from a prior exposure",
+              "correct": false,
+              "feedback": "A ghost image faintly echoes a prior exposure rather than forming a small four-hole disk."
+            },
+            {
+              "label": "A clothing button",
+              "correct": true,
+              "feedback": "Yes: a round disk with four holes matches a clothing button outside the body."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a necklace over the field is an object from outside the...",
+          "item": {
+            "prompt": "A necklace shows up in the field of a radiograph. What kind of artifact is it?",
+            "options": [
+              {
+                "label": "A detector failure mark",
+                "correct": false,
+                "feedback": "Detector marks appear as straight lines or pixels, not a necklace shape."
+              },
+              {
+                "label": "An anatomical body structure",
+                "correct": false,
+                "feedback": "A necklace is metallic jewelry, not part of the body."
+              },
+              {
+                "label": "An external object on the patient",
+                "correct": true,
+                "feedback": "Yes: the necklace is jewelry from outside the body."
+              },
+              {
+                "label": "Grid cutoff along the side",
+                "correct": false,
+                "feedback": "Grid cutoff leaves pale bands along an edge, not a necklace shape."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On another radiograph, a small disk with a long wire appears over the left side of the patient's chest. What do you tell the team?",
+            "options": [
+              {
+                "label": "There is an electrode with a wire over the patient's left chest",
+                "correct": true,
+                "feedback": "Yes: you report location and likely source without deciding the next step."
+              },
+              {
+                "label": "That wire is for the heart and is part of today's x-ray exam",
+                "correct": false,
+                "feedback": "The wire belongs to a monitor, and interpreting its purpose is outside your role."
+              },
+              {
+                "label": "I pulled the electrode off, so we are clear to expose now",
+                "correct": false,
+                "feedback": "An electrode is attached to the patient, so the team decides how to handle it."
+              },
+              {
+                "label": "It does not matter because the wire is very thin",
+                "correct": false,
+                "feedback": "Even a thin mark should be described and reported to the team."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-03",
+      "code": "M23.03",
+      "title": "Equipment Marks",
+      "objective": "Today you will tell apart a dead pixel line, side bands, and a ghost outline on a diagram, and report each to the team.",
+      "competency": "Distinguish artifacts caused by the detector or a prior exposure and report them without tampering with equipment.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Control room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "There is a straight line running top to bottom across this diagram. Is that from the patient?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Definitely not the patient. That mark comes from the equipment. Still, servicing the detector is not your job."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Three equipment marks appear on today's diagram. Which is which, and what do you do about them?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lines, bands, and ghost outlines",
+        "body": "Some artifacts come from the imaging equipment. A thin straight line running top to bottom, matching no body structure, can come from a defective line of detector pixels: a dead pixel line. A misaligned antiscatter grid blocks part of the beam reaching the detector; on the diagram, this grid cutoff appears as lighter bands along one edge, and the team investigates its cause. A ghost image (residual image) is a faint signal from a prior exposure reappearing later. Describe the mark and location to the team. Calibrating, repairing, or opening the detector belongs to qualified staff and service engineers.",
+        "keyPoints": [
+          "Thin straight line: may indicate a detector defect.",
+          "Ghost image: faint signal from a prior exposure.",
+          "Describe and report; never open or recalibrate the detector."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what did the student do after spotting an external object on an image?",
+          "options": [
+            {
+              "label": "Described its location and alerted the team",
+              "correct": true,
+              "feedback": "Yes: describing location and likely source and alerting the team applies to every artifact."
+            },
+            {
+              "label": "Erased the object using the software",
+              "correct": false,
+              "feedback": "Erasing marks alters the image without documentation, which students never do."
+            },
+            {
+              "label": "Stated which disease the mark showed",
+              "correct": false,
+              "feedback": "Diagnosing disease is clinical interpretation and outside a student's role."
+            },
+            {
+              "label": "Repeated the exposure right away",
+              "correct": false,
+              "feedback": "Repeating means a new exposure, and that decision belongs to the team."
+            }
+          ],
+          "help": "Remember the rule from the last lesson whenever you spot an unexpected mark.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label the marks on the diagram by matching each chip to its pin.",
+          "diagramId": "artefatos-do-detector",
+          "points": [
+            {
+              "label": "Dead pixel line",
+              "x": 0.78,
+              "y": 0.167,
+              "where": "thin straight streak at the top on the viewer's right"
+            },
+            {
+              "label": "Grid cutoff",
+              "x": 0.2,
+              "y": 0.5,
+              "where": "bright vertical bands along the viewer's left edge"
+            },
+            {
+              "label": "Ghost image",
+              "x": 0.668,
+              "y": 0.825,
+              "where": "faint hand outline near the bottom right"
+            },
+            {
+              "label": "Lung field",
+              "x": 0.67,
+              "y": 0.417,
+              "where": "dark area between ribs on the viewer's right"
+            }
+          ],
+          "distractors": [
+            "Side marker"
+          ],
+          "feedbackCorrect": "Nicely done: the thin streak, side bands, and faint outline each have their own shape and place.",
+          "feedbackIncorrect": "One or more chips are on the wrong pin. Compare the shapes: a thin straight line, bands along the edge, and a faint outline.",
+          "help": "Start with the mark that cuts straight down the image as a thin streak.",
+          "sourceIds": [
+            "pmc-lag-ghosting-painel",
+            "pmc-qa-detectores-cr-dr",
+            "applied-radiology-artefatos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each mark on the diagram to its likely source.",
+          "pairs": [
+            {
+              "left": "Thin straight line from top to bottom",
+              "right": "Detector: defective row or column of pixels"
+            },
+            {
+              "left": "Faint hand outline near the bottom",
+              "right": "Prior exposure reappearing on the panel"
+            },
+            {
+              "left": "Bright vertical bands along one side",
+              "right": "Grid cutoff, cause to be investigated"
+            },
+            {
+              "left": "Chain with pendant over the neck",
+              "right": "External object on the patient"
+            }
+          ],
+          "feedbackCorrect": "Yes: three marks come from equipment or a prior exposure, and one comes from an external object.",
+          "feedbackIncorrect": "Compare each pattern: a straight line points to the detector, a faint outline to a prior exposure, and a chain to an external object.",
+          "help": "Ask whether each mark runs straight across, echoes a previous shape, or looks like a wearable item.",
+          "sourceIds": [
+            "pmc-qa-detectores-cr-dr",
+            "pmc-lag-ghosting-painel",
+            "applied-radiology-artefatos",
+            "radiologyinfo-torax"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Select everything a student should do when seeing a thin straight line on the diagram.",
+          "options": [
+            {
+              "label": "Point out the mark and state where it sits on the image",
+              "correct": true,
+              "feedback": "Yes: shape and location are exactly what the team needs to know."
+            },
+            {
+              "label": "Open the detector housing to clean the line off",
+              "correct": false,
+              "feedback": "Opening or cleaning inside a detector is never a student task: maintenance belongs to qualified staff."
+            },
+            {
+              "label": "Alert the team responsible for the equipment",
+              "correct": true,
+              "feedback": "Yes: the team calls service support if needed and decides the next step."
+            },
+            {
+              "label": "Recalibrate the detector until the line vanishes",
+              "correct": false,
+              "feedback": "Detector calibration belongs to technical staff and service engineers, not students."
+            },
+            {
+              "label": "Log the artifact according to facility policy",
+              "correct": true,
+              "feedback": "Yes: logging tracks recurring marks and helps the team pinpoint the cause."
+            }
+          ],
+          "feedbackCorrect": "You described, reported, and logged the mark without touching the detector.",
+          "feedbackIncorrect": "Reread the concept: students describe, alert, and log, but never open, clean, or recalibrate the detector.",
+          "help": "Separate what you observe and report from tasks reserved for technical staff.",
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "applied-radiology-artefatos",
+            "pmc-qa-detectores-cr-dr"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda spotted marks across several images. Help her handle them.",
+          "turns": [
+            {
+              "line": "Three images in a row have the same thin line in the exact same spot. Should I repeat until it clears?",
+              "options": [
+                {
+                  "label": "Describe all three images and alert the team.",
+                  "correct": true,
+                  "reply": "Okay, I will gather all three and tell the team."
+                },
+                {
+                  "label": "Repeat three more times since it might just be random.",
+                  "correct": false,
+                  "reply": "I guess I will repeat, though that makes six exposures."
+                },
+                {
+                  "label": "Adjust the mAs until the line becomes less visible.",
+                  "correct": false,
+                  "reply": "Okay, I will bump up the mAs and see what happens."
+                }
+              ]
+            },
+            {
+              "line": "And what about this faint hand outline on the current image? The previous exam was a wrist.",
+              "options": [
+                {
+                  "label": "Report it as a hand lesion on the patient based on that outline.",
+                  "correct": false,
+                  "reply": "Hmm, then I guess I should tell the patient about a lesion."
+                },
+                {
+                  "label": "Erase the outline in the software and send the image anyway.",
+                  "correct": false,
+                  "reply": "Could work, I will erase it and send it through."
+                },
+                {
+                  "label": "Note that it looks like a prior exposure and alert the team.",
+                  "correct": true,
+                  "reply": "Got it, I will log that note and let them know."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You documented the marks and let the team investigate instead of repeating on a hunch.",
+          "feedbackIncorrect": "Review: recurring marks are described and reported to the team, and a faint outline from a prior exam is noted as a possible ghost image.",
+          "help": "Think about your role when a mark repeats across exposures.",
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "pmc-lag-ghosting-painel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can distinguish a dead pixel line, side bands from grid cutoff, and a ghost outline on a diagram, describe each clearly, and alert the team without opening, cleaning inside, or recalibrating the detector.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describe and report. Taking care of the detector belongs to the service team."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "During a test, a detector received a very high exposure of an object. On the next few images, that object's shape shows up faintly. What mark is this?",
+          "options": [
+            {
+              "label": "Grid cutoff along one side",
+              "correct": false,
+              "feedback": "Grid cutoff produces pale bands along one edge, not the shape of a prior object."
+            },
+            {
+              "label": "A line of defective detector pixels",
+              "correct": false,
+              "feedback": "Pixel defects create straight lines or dots, not the outline of an object."
+            },
+            {
+              "label": "A ghost image from the prior exposure",
+              "correct": true,
+              "feedback": "Yes: residual signal from the previous exposure reappears faintly on later images."
+            },
+            {
+              "label": "An external object resting on the patient",
+              "correct": false,
+              "feedback": "The object is not present now: the faint shape carries over from the prior exposure."
+            }
+          ],
+          "sourceIds": [
+            "pmc-qa-detectores-cr-dr",
+            "pmc-lag-ghosting-painel"
+          ]
+        },
+        {
+          "prompt": "A thin straight line repeats across images from the same detector. Who addresses the cause?",
+          "options": [
+            {
+              "label": "Qualified staff, through calibration or service",
+              "correct": true,
+              "feedback": "Yes: detector calibration and service calls belong to the responsible technical team."
+            },
+            {
+              "label": "The student, by opening the detector panel",
+              "correct": false,
+              "feedback": "Students never open the detector housing."
+            },
+            {
+              "label": "The patient, by changing position next time",
+              "correct": false,
+              "feedback": "This mark comes from the equipment, so repositioning the patient will not fix it."
+            },
+            {
+              "label": "The student, by repeating until it disappears",
+              "correct": false,
+              "feedback": "Repeating on a guess adds unnecessary radiation and does not fix the cause."
+            }
+          ],
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "applied-radiology-artefatos",
+            "pmc-qa-detectores-cr-dr"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the thin straight line from top to bottom on the diagram comes from the...",
+          "item": {
+            "prompt": "Where does the thin straight line crossing the diagram come from?",
+            "options": [
+              {
+                "label": "One of the patient's ribs",
+                "correct": false,
+                "feedback": "Ribs are curved bones, whereas this line runs straight from top to bottom."
+              },
+              {
+                "label": "The detector, not the body",
+                "correct": true,
+                "feedback": "Yes: that straight line matches no anatomical structure in the patient."
+              },
+              {
+                "label": "A necklace over the field",
+                "correct": false,
+                "feedback": "A necklace looks like a chain and pendant, not a straight top-to-bottom line."
+              },
+              {
+                "label": "The patient's breathing motion",
+                "correct": false,
+                "feedback": "Breathing causes motion blur, not a sharp straight line across the full height."
+              }
+            ],
+            "sourceIds": [
+              "pmc-qa-detectores-cr-dr"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Bright bands appear along only one edge of the diagram. What do you do?",
+            "options": [
+              {
+                "label": "State that the cause was patient movement",
+                "correct": false,
+                "feedback": "You cannot confirm that cause, and patient motion blurs the entire image."
+              },
+              {
+                "label": "Open the detector to see if the grid shifted",
+                "correct": false,
+                "feedback": "Opening equipment is outside a student's scope."
+              },
+              {
+                "label": "Crop the affected edge off and send the image",
+                "correct": false,
+                "feedback": "Cropping hides the artifact and alters the image without documentation."
+              },
+              {
+                "label": "Describe the location and alert the team",
+                "correct": true,
+                "feedback": "Yes: you describe what you see, and the team investigates the cause."
+              }
+            ],
+            "sourceIds": [
+              "pmc-tg150-detectores",
+              "applied-radiology-artefatos"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-04",
+      "code": "M23.04",
+      "title": "Bright, Dark, or Noisy",
+      "objective": "Today you will link underexposure and overexposure to what you see on a digital image using the bench.",
+      "competency": "Connect radiation reaching the detector to image graininess without confusing it with brightness.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated exposure bench",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "In digital radiography, processing automatically adjusts brightness. Images can look similar even at very different exposures."
+          },
+          {
+            "speaker": "duda",
+            "text": "Then how can I tell if there was not enough radiation?"
+          },
+          {
+            "speaker": "caio",
+            "text": "First by what your eye catches: graininess. Then by the system's exposure index. Let's try it on the bench."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Change only the mAs and watch the image: what changes, and what stays the same?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Brightness adjusts, graininess remains",
+        "body": "In digital imaging, processing adjusts brightness automatically. The amount of radiation reaching the detector drives graininess (quantum noise), not brightness: too little radiation makes the image grainy. With too much radiation, the image can look smooth and sharp, so the system's exposure index is what alerts you. Manufacturers use different indices, and some scales rise with dose while others fall. On this bench, mAs controls graininess and kVp controls contrast. This bench applies only to the simulator: it does not set patient technique, which always follows facility charts and targets.",
+        "keyPoints": [
+          "Too little radiation: more graininess, while brightness auto-adjusts.",
+          "A smooth image does not prove proper exposure.",
+          "Exposure index scales vary across manufacturers."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "From the previous lesson, which mark comes from the equipment rather than the body or an external object?",
+          "options": [
+            {
+              "label": "Round shadow with four tiny holes",
+              "correct": false,
+              "feedback": "A round shadow with holes is a clothing button, an external object."
+            },
+            {
+              "label": "Necklace pendant over the field",
+              "correct": false,
+              "feedback": "A pendant is jewelry from outside the body."
+            },
+            {
+              "label": "Curved rib belonging to the patient",
+              "correct": false,
+              "feedback": "A rib is the patient's own bone, not an equipment mark."
+            },
+            {
+              "label": "Thin straight line from top to bottom",
+              "correct": true,
+              "feedback": "Yes: a thin straight top-to-bottom line comes from the detector."
+            }
+          ],
+          "help": "Look for the mark shaped like neither a wearable object nor a bone.",
+          "sourceIds": [
+            "pmc-tg150-detectores"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "bench",
+          "role": "practice",
+          "prompt": "Lower the mAs to 3 or less and compare the phantom's graininess with your starting point, without changing kVp.",
+          "simulator": "exposure",
+          "mode": "explore",
+          "controls": [
+            {
+              "id": "mas",
+              "label": "Tube current-time product",
+              "unit": "mAs",
+              "min": 1,
+              "max": 40,
+              "step": 1,
+              "initial": 10
+            }
+          ],
+          "goal": {
+            "kind": "reach",
+            "control": "mas",
+            "atMost": 3
+          },
+          "phantomLabel": "Simulated phantom, stylized knee",
+          "hints": {
+            "tooLow": "Below 3 mAs the graininess grows even stronger: compare it with your starting point.",
+            "tooHigh": "Still too much mAs: lower the control and watch graininess appear across the phantom."
+          },
+          "feedbackCorrect": "Yes: with low mAs the image becomes noticeably grainier, while brightness stays steady in this simulator.",
+          "feedbackIncorrect": "Not quite there yet: keep lowering the mAs and compare the phantom's graininess with where you started.",
+          "help": "Move slowly and watch the phantom's background: what changes in texture besides brightness?",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evaluate each statement about exposure on a digital image.",
+          "statements": [
+            {
+              "text": "In digital imaging, radiation reaching the detector sets graininess, not brightness.",
+              "correct": true,
+              "feedback": "True: radiation quantity determines noise level, while processing adjusts brightness."
+            },
+            {
+              "text": "A smooth, clean-looking image does not prove exposure hit the facility target.",
+              "correct": true,
+              "feedback": "True: overexposure or underexposure cannot be judged reliably by eye alone."
+            },
+            {
+              "text": "Different equipment manufacturers use exposure indices with different scales.",
+              "correct": true,
+              "feedback": "True: always read the index for the specific system against your facility's target."
+            },
+            {
+              "text": "Low exposure always makes a digital image look darker, even after processing.",
+              "correct": false,
+              "feedback": "False: low exposure increases graininess while processing re-adjusts display brightness."
+            }
+          ],
+          "feedbackCorrect": "You separated graininess from brightness and avoided trusting a smooth image at face value.",
+          "feedbackIncorrect": "Reread the concept: radiation quantity drives graininess, while display brightness is automatically adjusted.",
+          "help": "Check whether each statement refers to graininess or brightness.",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence using words from the bank.",
+          "text": "The exposure {{1}} alerts you when a smooth image misleads, and its scale varies by {{2}}.",
+          "answers": [
+            "index",
+            "manufacturer"
+          ],
+          "distractors": [
+            "protocol",
+            "radiologist",
+            "detector"
+          ],
+          "feedbackCorrect": "Yes: the exposure index reveals what the eye misses, and its scale depends on the manufacturer.",
+          "feedbackIncorrect": "Think about the numeric value the system displays for detector radiation and who sets its scale.",
+          "help": "What number appears outside the image, and who builds the imaging system?",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Two images from the same simulator: image A is grainy and image B is smooth. Select every statement you can support.",
+          "options": [
+            {
+              "label": "Image A has more noise than image B",
+              "correct": true,
+              "feedback": "Yes: the stronger graininess in image A is clearly visible."
+            },
+            {
+              "label": "Image B has proper exposure because it is smooth",
+              "correct": false,
+              "feedback": "A smooth image does not prove proper exposure: only the system's exposure index checks that."
+            },
+            {
+              "label": "Image A's graininess matches less radiation",
+              "correct": true,
+              "feedback": "Yes: less radiation reaching the detector increases noise."
+            },
+            {
+              "label": "Image A looks darker than image B due to mAs",
+              "correct": false,
+              "feedback": "mAs affects graininess, while processing adjusts brightness."
+            },
+            {
+              "label": "If image A is rejected, the team decides on a repeat",
+              "correct": true,
+              "feedback": "Yes: repeating is a new exposure, so the team makes that decision."
+            }
+          ],
+          "feedbackCorrect": "You claimed only what the images support and left the repeat decision with the team.",
+          "feedbackIncorrect": "Review: graininess reflects radiation at the detector, brightness auto-adjusts, and repeating belongs to the team.",
+          "help": "Separate what you can see (graininess) from what you cannot see (proper exposure).",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You connect low radiation to graininess, recognize that digital systems adjust brightness automatically, and check the exposure index before trusting a smooth-looking image.",
+        "line": {
+          "speaker": "lia",
+          "text": "A good-looking image is encouraging, not proof. The exposure index and facility target confirm it."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A practice image looks smooth and clean. Which check is still missing?",
+          "options": [
+            {
+              "label": "None, because a smooth image proves proper exposure",
+              "correct": false,
+              "feedback": "In digital radiography, smoothness never proves proper exposure."
+            },
+            {
+              "label": "Turn up monitor brightness until graininess appears",
+              "correct": false,
+              "feedback": "Screen brightness does not reveal the radiation exposure used."
+            },
+            {
+              "label": "Repeat the exposure so you can compare both images",
+              "correct": false,
+              "feedback": "Repeating means a new radiation exposure and is never done just to compare."
+            },
+            {
+              "label": "Check the system's exposure index value",
+              "correct": true,
+              "feedback": "Yes: the exposure index reveals exposure levels that the eye cannot judge."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "prompt": "On one manufacturer's system, the exposure index goes up as dose rises. Does every system work that way?",
+          "options": [
+            {
+              "label": "Yes, every exposure index rises with dose",
+              "correct": false,
+              "feedback": "Some manufacturers use scales that go down as dose rises."
+            },
+            {
+              "label": "No: the scale direction varies by vendor",
+              "correct": true,
+              "feedback": "Yes: some vendor scales rise with dose while others drop."
+            },
+            {
+              "label": "Yes, because all vendors share one single index",
+              "correct": false,
+              "feedback": "Different manufacturers use different exposure index scales."
+            },
+            {
+              "label": "No, because the index measures screen brightness",
+              "correct": false,
+              "feedback": "The index estimates radiation reaching the detector, not monitor brightness."
+            }
+          ],
+          "sourceIds": [
+            "pmc-indices-de-exposicao",
+            "aapm-tg116-indicador"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: with too little radiation at the detector, a digital image becomes more...",
+          "item": {
+            "prompt": "With too little radiation reaching the detector, what do you notice first on a digital image?",
+            "options": [
+              {
+                "label": "More graininess",
+                "correct": true,
+                "feedback": "Yes: less radiation at the detector increases noise while brightness adjusts."
+              },
+              {
+                "label": "Lower brightness every time",
+                "correct": false,
+                "feedback": "Processing automatically adjusts brightness in digital radiography."
+              },
+              {
+                "label": "Higher contrast between bone and soft tissue",
+                "correct": false,
+                "feedback": "Contrast depends more on kVp in this simulator."
+              },
+              {
+                "label": "A thin straight line top to bottom",
+                "correct": false,
+                "feedback": "A thin straight line is a detector defect, not an effect of radiation quantity."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg116-indicador"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A classmate says a bright image means high exposure. How do you respond?",
+            "options": [
+              {
+                "label": "I agree, higher brightness means higher exposure",
+                "correct": false,
+                "feedback": "In digital imaging, software processing readjusts display brightness."
+              },
+              {
+                "label": "I agree, so I can lower the kVp right away",
+                "correct": false,
+                "feedback": "Changing kVp does not answer exposure doubts, and technique follows facility protocol."
+              },
+              {
+                "label": "Brightness auto-adjusts; check the exposure index",
+                "correct": true,
+                "feedback": "Yes: brightness is adjusted by processing, so the exposure index is your reference."
+              },
+              {
+                "label": "I disagree, a bright image always has more noise",
+                "correct": false,
+                "feedback": "Brightness and noise are separate properties in digital radiography."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg116-indicador",
+              "pmc-indices-de-exposicao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-05",
+      "code": "M23.05",
+      "title": "Clipped or Too Wide",
+      "objective": "Today you will adjust field width on the bench and recognize when ordered anatomy is clipped on an image.",
+      "competency": "Adjust collimation width on the bench and recognize incomplete coverage or missing collimation borders.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Collimation bench and reading room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "When an image has a bright border around it, that border tells a story about the x-ray beam."
+          },
+          {
+            "speaker": "duda",
+            "text": "A bright border? I thought that was an error."
+          },
+          {
+            "speaker": "lia",
+            "text": "That is the area the beam never reached. It lets you see exactly how wide the field was."
+          },
+          {
+            "speaker": "pixel",
+            "text": "So what changes on the image if the field is too narrow, or if it is too wide?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The border tells the field",
+        "body": "The bright outer margin is the unexposed area outside the beam: it shows the collimated field used. On a chest radiograph, the ordered region runs from the lung apices at the top down past the lung bases; each lung base meets a bright curved border, the dome of the diaphragm. A field that is too narrow clips ordered anatomy, which cannot be recovered later. A field that is too wide exposes tissue unnecessarily. If electronic cropping removes the margin, you can no longer verify the true beam field. On the bench, the stylized knee and centered rectangle apply only to this simulator.",
+        "keyPoints": [
+          "Bright margin: shows the beam field actually used.",
+          "Chest coverage: from the apices down past the lung bases.",
+          "Without a margin, the true beam field cannot be verified."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the reading routine, which step checks whether the ordered region fits completely inside the field?",
+          "options": [
+            {
+              "label": "Coverage, the second step",
+              "correct": true,
+              "feedback": "Yes: coverage confirms that all of the ordered region fits inside the field."
+            },
+            {
+              "label": "Positioning, the third step",
+              "correct": false,
+              "feedback": "Positioning deals with patient alignment."
+            },
+            {
+              "label": "Exposure index, the final step",
+              "correct": false,
+              "feedback": "The exposure index is a system value and does not show field boundaries."
+            },
+            {
+              "label": "Artifacts, the fourth step",
+              "correct": false,
+              "feedback": "Artifacts deal with marks that do not belong to the body."
+            }
+          ],
+          "help": "Think of the step right after identification and side marker.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "bench",
+          "role": "practice",
+          "prompt": "Narrow the field width until only a small margin remains beside the stylized knee bones, without clipping the patella (the round bone on the right).",
+          "simulator": "collimation",
+          "mode": "explore",
+          "controls": [
+            {
+              "id": "fieldWidth",
+              "label": "Field width",
+              "unit": "cm",
+              "min": 8,
+              "max": 27,
+              "step": 1,
+              "initial": 27
+            }
+          ],
+          "goal": {
+            "kind": "reach",
+            "control": "fieldWidth",
+            "atLeast": 17,
+            "atMost": 19
+          },
+          "phantomLabel": "Simulated phantom, stylized knee",
+          "hints": {
+            "tooLow": "Too narrow: the patella, the round bone on the right, is leaving the field. Open the width slightly.",
+            "tooHigh": "Too much open field remains on both sides of the bones: narrow the width slowly and watch the patella."
+          },
+          "feedbackCorrect": "Yes: at this field width, the stylized knee bones fit cleanly with minimal extra margin in this simulator.",
+          "feedbackIncorrect": "Not quite there yet: narrow gradually and stop when the patella sits close to the field edge without getting clipped.",
+          "help": "Narrow by 1 cm at a time and watch which bone reaches the field edge first.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the region on the chest radiograph where you verify that the lung base is included in the field.",
+          "imageId": "image:rtg-2026:m23:torax-pa-roteiro-01",
+          "regions": [
+            {
+              "label": "Side marker",
+              "x": 0.814,
+              "y": 0.03,
+              "width": 0.08,
+              "height": 0.135
+            },
+            {
+              "label": "Lung field",
+              "x": 0.15,
+              "y": 0.3,
+              "width": 0.25,
+              "height": 0.32
+            },
+            {
+              "label": "Spine and mediastinum",
+              "x": 0.46,
+              "y": 0.15,
+              "width": 0.13,
+              "height": 0.45
+            },
+            {
+              "label": "Diaphragm",
+              "x": 0.12,
+              "y": 0.79,
+              "width": 0.28,
+              "height": 0.11,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Yes: the diaphragm forms the lower border of the lung base, showing whether the bottom of the chest was covered.",
+          "feedbackIncorrect": "That region does not show the lung base: look for the curved line closing the bottom of the lung.",
+          "help": "The lung base sits at the very bottom of the lung, along a bright curved dome.",
+          "sourceIds": [
+            "pmc-colimacao-torax-adulto",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each image appearance to what it tells you about the beam field.",
+          "pairs": [
+            {
+              "left": "Bright margin all around, full anatomy inside",
+              "right": "Properly collimated field with minimal waste"
+            },
+            {
+              "left": "Ordered anatomy stops right at the image edge",
+              "right": "Field too narrow: anatomy clipped"
+            },
+            {
+              "left": "Wide open exposure with small anatomy centered",
+              "right": "Field too wide, exposing extra tissue"
+            },
+            {
+              "left": "No bright margin: electronic cropping applied",
+              "right": "True collimated field cannot be verified"
+            }
+          ],
+          "feedbackCorrect": "Yes: the bright margin and anatomy borders reveal how the beam was collimated.",
+          "feedbackIncorrect": "Compare each clue with the margin: it shows the beam field, and electronic cropping erases that evidence.",
+          "help": "Check where the anatomy ends compared to the bright collimation margin.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "On a practice hand radiograph, the bright margin disappears on one side and a finger ends at the edge. Evaluate each statement.",
+          "statements": [
+            {
+              "text": "The part of the finger left outside the beam can be recovered later in processing.",
+              "correct": false,
+              "feedback": "False: whatever stayed outside the beam never hit the detector, so no adjustment can bring it back."
+            },
+            {
+              "text": "Without a margin on that side, part of the ordered region may have been clipped.",
+              "correct": true,
+              "feedback": "True: anatomy running straight off the edge without a margin suggests a field that was too narrow."
+            },
+            {
+              "text": "You describe where the margin is missing and let the team decide on repeating.",
+              "correct": true,
+              "feedback": "True: you report the coverage finding, and the team decides whether a new exposure is needed."
+            },
+            {
+              "text": "Opening the field and repeating right away is the best way to save time.",
+              "correct": false,
+              "feedback": "False: repeating without the team means giving a new radiation exposure on your own."
+            }
+          ],
+          "feedbackCorrect": "You applied margin reading to a new body part and left the repeat decision with the team.",
+          "feedbackIncorrect": "Reread the concept: missing margins warn of clipped anatomy, clipped parts cannot be recovered, and the team decides on repeats.",
+          "help": "Think about who reports coverage and who authorizes a repeat exposure.",
+          "sourceIds": [
+            "pmc-colimacao-torax-adulto",
+            "pmc-colimacao-eletronica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can adjust field width on the bench to fit the stylized knee bones, use bright margins to verify the collimated field, and spot when ordered anatomy has been clipped.",
+        "line": {
+          "speaker": "lia",
+          "text": "That border is a clue. Without it, you lose the ability to check the real beam field."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Why does a bright collimation margin help when reviewing an image?",
+          "options": [
+            {
+              "label": "It shows the actual field the x-ray beam covered",
+              "correct": true,
+              "feedback": "Yes: the unexposed border outlines the exact beam field used."
+            },
+            {
+              "label": "It outlines the patient's outer skin layer",
+              "correct": false,
+              "feedback": "The bright border frames the beam field, not the patient's skin."
+            },
+            {
+              "label": "It indicates the total physical detector size",
+              "correct": false,
+              "feedback": "The detector may be larger than the beam, and the margin marks the beam field."
+            },
+            {
+              "label": "It points out a detector defect along the edges",
+              "correct": false,
+              "feedback": "Detector defects appear as lines or spots, not a uniform collimation frame."
+            }
+          ],
+          "sourceIds": [
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "prompt": "On the bench, the field was too narrow and the patella (the round bone) fell outside the image. What does that mean?",
+          "options": [
+            {
+              "label": "The region was well protected, making a better image",
+              "correct": false,
+              "feedback": "A field that clips ordered anatomy leaves the exam incomplete."
+            },
+            {
+              "label": "Phantom brightness increased because of the clipping",
+              "correct": false,
+              "feedback": "Clipping changes which anatomy appears, not phantom brightness."
+            },
+            {
+              "label": "The detector has a line of dead unresponsive pixels",
+              "correct": false,
+              "feedback": "Missing the patella comes from field width, not from a detector fault."
+            },
+            {
+              "label": "Part of the ordered region is missing from the image",
+              "correct": true,
+              "feedback": "Yes: anatomy outside the field does not appear and cannot be recovered."
+            }
+          ],
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a field that is too narrow leaves part of the ordered region...",
+          "item": {
+            "prompt": "What is the risk of collimating a field too tightly?",
+            "options": [
+              {
+                "label": "Adding more graininess across the entire image",
+                "correct": false,
+                "feedback": "Graininess comes from low radiation exposure, not field width."
+              },
+              {
+                "label": "Cutting off part of the ordered anatomy",
+                "correct": true,
+                "feedback": "Yes: anatomy left outside the beam cannot be recovered later."
+              },
+              {
+                "label": "Removing the scale from the exposure index",
+                "correct": false,
+                "feedback": "The exposure index still exists: the risk here is incomplete coverage."
+              },
+              {
+                "label": "Making the side marker disappear automatically",
+                "correct": false,
+                "feedback": "Side markers are checked separately and are not the main coverage risk here."
+              }
+            ],
+            "sourceIds": [
+              "pmc-colimacao-eletronica",
+              "pmc-colimacao-torax-adulto"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An image was electronically cropped on screen so the bright border disappeared. What can you no longer do?",
+            "options": [
+              {
+                "label": "See graininess on the cropped image",
+                "correct": false,
+                "feedback": "Graininess remains visible even after cropping."
+              },
+              {
+                "label": "Check the anatomical side marker",
+                "correct": false,
+                "feedback": "An inside-field marker stays visible and does not depend on the border."
+              },
+              {
+                "label": "Verify the true beam field used",
+                "correct": true,
+                "feedback": "Yes: without the bright border, the real collimated field is no longer visible."
+              },
+              {
+                "label": "Read the exposure index in the system",
+                "correct": false,
+                "feedback": "The exposure index remains in the system after cropping."
+              }
+            ],
+            "sourceIds": [
+              "pmc-colimacao-eletronica"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-06",
+      "code": "M23.06",
+      "title": "Repeat or Not",
+      "objective": "Today you will log the cause of a rejected image objectively and leave the repeat decision to the team.",
+      "competency": "Log the likely cause of a rejected image based on what is seen and leave repeat decisions to the team.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Control room, end of shift",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Three rejected images today. Each one goes into the reject log with its cause."
+          },
+          {
+            "speaker": "duda",
+            "text": "What if I just repeat the shot and delete the first one? That is faster."
+          },
+          {
+            "speaker": "caio",
+            "text": "Faster, sure, and it disappears from the log. Then the department learns nothing."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What cause would you log for each image? And who decides whether to repeat?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Log the cause, not blame",
+        "body": "Rejecting an image is about describing what happened, not assigning blame. A reject log helps the department learn: logged causes turn into better routines and training. Name the cause from what you see: external object, positioning or motion, collimation, exposure, or equipment artifact. In a survey of radiographers, positioning was the most cited reason for repeats. Repeating means a new radiation exposure, and the team makes that call. Your job is to describe the mark, its location, and the likely cause, then log it per facility policy.",
+        "keyPoints": [
+          "Name the cause from what is actually visible.",
+          "The reject log exists for learning, not blaming.",
+          "Repeating is a new exposure: the team decides."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what did the bright margin on an image show?",
+          "options": [
+            {
+              "label": "The field the x-ray beam used",
+              "correct": true,
+              "feedback": "Yes: the unexposed border outlines the beam field."
+            },
+            {
+              "label": "The patient's outer skin",
+              "correct": false,
+              "feedback": "The bright border frames the x-ray field, not skin."
+            },
+            {
+              "label": "A detector malfunction",
+              "correct": false,
+              "feedback": "Detector faults leave lines or spots, not a regular frame."
+            },
+            {
+              "label": "The system exposure index",
+              "correct": false,
+              "feedback": "The exposure index is a system value, not a border on the image."
+            }
+          ],
+          "help": "Remember what the bright border tells you about the x-ray beam.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "You are filling out the reject log for a chest radiograph. Tap the mark that should be logged as an external object.",
+          "imageId": "image:rtg-2026:m23:torax-artefato-colar-01",
+          "regions": [
+            {
+              "label": "Shoulder region",
+              "x": 0.07,
+              "y": 0.09,
+              "width": 0.16,
+              "height": 0.14
+            },
+            {
+              "label": "V-shaped mark at upper center",
+              "x": 0.36,
+              "y": 0.22,
+              "width": 0.16,
+              "height": 0.16,
+              "correct": true
+            },
+            {
+              "label": "Cardiac shadow",
+              "x": 0.51,
+              "y": 0.44,
+              "width": 0.17,
+              "height": 0.15
+            }
+          ],
+          "feedbackCorrect": "Yes: the V-shaped mark is a necklace. Log it as an external object over the chest and let the team decide on repeating.",
+          "feedbackIncorrect": "The shoulder and heart are part of the body. Look for the mark crossing the upper chest without following anatomy.",
+          "help": "Ask whether the line follows anatomy or cuts across chest structures.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "caio",
+          "prompt": "Caio asks for the cause of a rejected image. Guide the log entry.",
+          "turns": [
+            {
+              "line": "The image came through with a necklace shadow over the field. How do you log the cause?",
+              "options": [
+                {
+                  "label": "External object, a necklace, over the field.",
+                  "correct": true,
+                  "reply": "Okay, that is what I need for the log."
+                },
+                {
+                  "label": "Patient refused to cooperate with exam preparation.",
+                  "correct": false,
+                  "reply": "Hmm, that puts blame on someone."
+                },
+                {
+                  "label": "Mistake made by a coworker on the last shift.",
+                  "correct": false,
+                  "reply": "Hmm, how would you even know that?"
+                }
+              ]
+            },
+            {
+              "line": "The patient is still here. Should we repeat it now?",
+              "options": [
+                {
+                  "label": "Repeat quickly and delete the first image from the log.",
+                  "correct": false,
+                  "reply": "Faster, maybe, but then this image vanishes from the log."
+                },
+                {
+                  "label": "Repeat without logging it so the reject rate stays low.",
+                  "correct": false,
+                  "reply": "Hmm, then the reject log misses this entry."
+                },
+                {
+                  "label": "Describe the cause and wait for the team's call.",
+                  "correct": true,
+                  "reply": "Agreed, the team makes the call."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "You logged the cause objectively from what you saw and left the repeat decision with the team.",
+          "feedbackIncorrect": "Review: log causes based on visible facts without blame, and leave repeat decisions to the team.",
+          "help": "Think about what the reject log needs and who authorizes a repeat.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about rejected images.",
+          "statements": [
+            {
+              "text": "The reject log helps the department learn rather than find someone to blame.",
+              "correct": true,
+              "feedback": "Logged causes guide workflow adjustments and department training."
+            },
+            {
+              "text": "An image with a necklace over the field gets repeated without asking, since it is simple.",
+              "correct": false,
+              "feedback": "Repeating means a new exposure, so the team decides after you describe the cause."
+            },
+            {
+              "text": "A thin straight top-to-bottom line is a reason for a student to open the detector.",
+              "correct": false,
+              "feedback": "Students never open the detector: describe the mark and alert the team."
+            },
+            {
+              "text": "Logged reject causes help improve training and exam room routines.",
+              "correct": true,
+              "feedback": "That is why causes go into the log, not to single out individuals."
+            },
+            {
+              "text": "The team decides whether to repeat after hearing the student's description.",
+              "correct": true,
+              "feedback": "The student describes the mark, location, and likely cause, and the team decides."
+            },
+            {
+              "text": "A smooth image removes the need to check the system's exposure index.",
+              "correct": false,
+              "feedback": "A smooth image never proves proper exposure: always check the exposure index."
+            },
+            {
+              "text": "Deleting a rejected image before repeating keeps the shift log more accurate.",
+              "correct": false,
+              "feedback": "Deleted images vanish from the log, hiding recurring issues the department could fix."
+            }
+          ],
+          "feedbackCorrect": "You stayed sharp under the pace, separating learning from blame and solo decisions.",
+          "feedbackIncorrect": "Review the statements: each one explains why in its feedback.",
+          "help": "Read each statement carefully before choosing.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-tg150-detectores",
+            "aapm-tg116-indicador"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Sort each rejection cause by how the department addresses it.",
+          "categories": [
+            "Patient preparation",
+            "Equipment"
+          ],
+          "items": [
+            {
+              "label": "Neck chain over the field",
+              "category": "Patient preparation"
+            },
+            {
+              "label": "Clothing button over the lung",
+              "category": "Patient preparation"
+            },
+            {
+              "label": "Thin straight line top to bottom",
+              "category": "Equipment"
+            },
+            {
+              "label": "Faint outline from a prior exposure",
+              "category": "Equipment"
+            }
+          ],
+          "feedbackCorrect": "You separated issues solved by exam prep from issues handled by technical service.",
+          "feedbackIncorrect": "Ask for each cause: does it come from what the patient wears, or from the imaging equipment?",
+          "help": "Think about who addresses each cause: pre-exam prep or the technical service team.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-tg150-detectores",
+            "pmc-lag-ghosting-painel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "What you can do now",
+        "body": "You can name the cause of a rejected image from what you see, log it according to facility policy, and leave the repeat decision to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "The reject log is a mirror for the department. It is there to help us improve, never to point fingers."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A rejected image shows lighter bands along one edge. Which log entry describes what is seen without blaming anyone?",
+          "options": [
+            {
+              "label": "Student positioned the grid poorly",
+              "correct": false,
+              "feedback": "That entry blames a person without knowing the cause and skips describing what is visible."
+            },
+            {
+              "label": "Patient moved during the exposure",
+              "correct": false,
+              "feedback": "Patient motion blurs the image rather than leaving lighter bands along one side."
+            },
+            {
+              "label": "Lighter bands on one edge, to investigate",
+              "correct": true,
+              "feedback": "Yes: the entry states what is visible and leaves root-cause investigation to the team."
+            },
+            {
+              "label": "External object placed over the field",
+              "correct": false,
+              "feedback": "External objects take an object's shape, not pale bands along one edge."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "applied-radiology-artefatos"
+          ]
+        },
+        {
+          "prompt": "Duda described the mark and likely cause on a rejected image. Who decides whether to repeat?",
+          "options": [
+            {
+              "label": "Duda herself, if the mark looks large",
+              "correct": false,
+              "feedback": "Repeating means a new exposure, and that decision belongs to the team."
+            },
+            {
+              "label": "The patient, if they ask for a clearer shot",
+              "correct": false,
+              "feedback": "The repeat decision belongs to the imaging team, not the patient."
+            },
+            {
+              "label": "The team, using her description",
+              "correct": true,
+              "feedback": "Yes: the student describes what is seen, and the team decides."
+            },
+            {
+              "label": "The system, which auto-repeats rejected shots",
+              "correct": false,
+              "feedback": "The system never repeats on its own: the team decides."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: reject analysis exists so the department can...",
+          "item": {
+            "prompt": "What is the purpose of a rejected-image log?",
+            "options": [
+              {
+                "label": "Help the department learn from causes",
+                "correct": true,
+                "feedback": "Yes: logged causes guide improvements in routines and training."
+              },
+              {
+                "label": "Single out who made the most mistakes",
+                "correct": false,
+                "feedback": "The reject log is never meant to blame individuals."
+              },
+              {
+                "label": "Let students decide when to repeat",
+                "correct": false,
+                "feedback": "The team decides when to repeat an exposure."
+              },
+              {
+                "label": "Archive poor images for storage only",
+                "correct": false,
+                "feedback": "The log is meant for learning from causes, not merely storing bad images."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A thin straight line shows up on consecutive images from the same detector. How should you log it?",
+            "options": [
+              {
+                "label": "Patient moved during every exposure",
+                "correct": false,
+                "feedback": "Motion would not produce the exact same straight line on every image."
+              },
+              {
+                "label": "External object on the patient over the field",
+                "correct": false,
+                "feedback": "External objects take an object's shape rather than a continuous straight line."
+              },
+              {
+                "label": "Student mistake when triggering exposure",
+                "correct": false,
+                "feedback": "The log is not for blaming people, and this artifact comes from the equipment."
+              },
+              {
+                "label": "Equipment artifact, reported to the team",
+                "correct": true,
+                "feedback": "Yes: the mark comes from the detector, and the team handles equipment issues."
+              }
+            ],
+            "sourceIds": [
+              "pmc-tg150-detectores",
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

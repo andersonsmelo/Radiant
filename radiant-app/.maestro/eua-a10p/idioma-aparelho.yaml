@@ -1,0 +1,38 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A10p: idioma pelo aparelho, sem o argumento radiantLocale'
+tags:
+  - explicit
+  - localization
+  - eua-a10p
+---
+# Rode uma vez para cada idioma do simulador, trocado antes por fora:
+#   xcrun simctl spawn <udid> defaults write -g AppleLanguages -array en-US   (depois pt-BR, depois es-MX)
+#   xcrun simctl spawn <udid> defaults write -g AppleLocale en_US             (pt_BR, es_MX)
+#   xcrun simctl shutdown <udid> && xcrun simctl boot <udid>
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 8000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: idioma-trilha
+- tapOn:
+    id: tab-profile
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: idioma-perfil

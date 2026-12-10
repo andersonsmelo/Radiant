@@ -5,7 +5,7 @@ import type { RtgPresentationOverlay } from '../../rtgLocaleOverlay';
 export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentationOverlay>> = {
   "batch:rtg-2026:m01": {
     "title": "Entering the Profession and Patient Care",
-    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, pause signals, privacy, and communication.",
+    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
     "unitTitle": "Entering the Profession and Patient Care",
     "reward": {
       "title": "Unit complete",
@@ -23,7 +23,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m02": {
     "title": "Body Orientation and Imaging Language",
-    "description": "Build spatial body language: anatomic position, laterality, side markers, planes, cavities, and regions, until you can orient a new image on your own.",
+    "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
     "unitTitle": "Body Orientation and Imaging Language",
     "reward": {
       "title": "Unit complete",
@@ -59,7 +59,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m15": {
     "title": "Cells, Tissues, and Body Functions",
-    "description": "From cell to system: cell parts, cell cycle, four tissue types, organization levels, and the conceptual basis of tissue radiosensitivity without individual prognosis.",
+    "description": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients.",
     "unitTitle": "Cells, Tissues, and Body Functions",
     "reward": {
       "title": "Unit complete",
@@ -104,7 +104,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m22": {
     "title": "Image Processing, Display, and Informatics",
-    "description": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits.",
+    "description": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure.",
     "unitTitle": "Image Processing, Display, and Informatics",
     "reward": {
       "title": "Unit complete",
@@ -149,7 +149,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m08": {
     "title": "Chest, Abdomen, and Head",
-    "description": "Connect chest, abdomen, and skull structures to introductory projections, inspiration, rotation, and coverage criteria, and safe adaptations from order to evaluation.",
+    "description": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review.",
     "unitTitle": "Chest, Abdomen, and Head",
     "reward": {
       "title": "Unit complete",
@@ -176,7 +176,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m26": {
     "title": "Contrast Studies and Fluoroscopy",
-    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, and follow GI and urinary exams.",
+    "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams.",
     "unitTitle": "Contrast Studies and Fluoroscopy",
     "reward": {
       "title": "Unit complete",
@@ -185,7 +185,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m16": {
     "title": "Patient Condition During Acquisition",
-    "description": "Pain, shortness of breath, pregnancy, isolation, and nonstandard images: adapt what the protocol allows and, when in doubt, pause and call the team.",
+    "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
     "unitTitle": "Patient Condition During Acquisition",
     "reward": {
       "title": "Unit complete",
@@ -194,7 +194,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m27": {
     "title": "Pediatric, Older Adult, and Pregnant Patients",
-    "description": "How the room adapts for three groups: children needing clear talk, gentle support, and tight collimation; older adults needing care; and pregnant patients.",
+    "description": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved.",
     "unitTitle": "Pediatric, Older Adult, and Pregnant Patients",
     "reward": {
       "title": "Unit complete",
@@ -212,7 +212,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m28": {
     "title": "Cross-Sectional Anatomy II: Body and Spine",
-    "description": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting.",
+    "description": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting.",
     "unitTitle": "Cross-Sectional Anatomy II: Body and Spine",
     "reward": {
       "title": "Unit complete",
@@ -221,7 +221,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:m11": {
     "title": "MRI Foundations",
-    "description": "Build MRI safety before entering the room along with magnetic field, RF, signal, relaxation, weighting, coils, and artifacts—always pausing to call the team.",
+    "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
     "unitTitle": "MRI Foundations",
     "reward": {
       "title": "Unit complete",
@@ -256,12 +256,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m13": {
-    "title": "Overview of NM, RT, and Interventional",
+    "title": "Nuclear Medicine, Radiation Therapy, and IR",
     "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
-    "unitTitle": "Overview of NM, RT, and Interventional",
+    "unitTitle": "Nuclear Medicine, Radiation Therapy, and IR",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Overview of NM, RT, and Interventional."
+      "description": "You completed the unit Nuclear Medicine, Radiation Therapy, and IR."
     }
   },
   "batch:rtg-2026:m31": {
@@ -311,7 +311,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:s-md": {
     "title": "Mammography and Densitometry Deep Dive",
-    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting.",
+    "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
     "unitTitle": "Mammography and Densitometry Deep Dive",
     "reward": {
       "title": "Unit complete",
@@ -320,7 +320,7 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
   },
   "batch:rtg-2026:s-mn": {
     "title": "Nuclear Medicine Deep Dive",
-    "description": "Physics, radiopharmaceutical pathway, detection, protection, prep, quality, hybrid imaging, and traceability in supervised simulation. Not for handling radiotracers.",
+    "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
     "unitTitle": "Nuclear Medicine Deep Dive",
     "reward": {
       "title": "Unit complete",

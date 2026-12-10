@@ -100,3 +100,61 @@ test.each([0, 1, 2, 1000])('a reserva de plural mantém contagens inteiras comun
         Object.defineProperty(Intl, 'PluralRules', descriptor);
     }
 });
+
+test('módulos fora da árvore React leem o catálogo do idioma ativo, e o português não muda', () => {
+    const { activeCopy, resetActiveLocale, setActiveLocale } = require('./activeLocale');
+    const { PIXEL_MOMENTS } = require('../features/pixel-mood/pixelPhrases');
+    const { encouragementFor } = require('../ui/feedback/encouragement');
+    const { LAB_MODELS, labGoalText } = require('../features/parameter-lab/labModels');
+    const { DEFAULT_JOURNEY_TRACK_DEFINITION } = require('../data/journey/defaultTrack');
+    try {
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases[0]).toBe('Olha só quem lembrou que radiologia existe.');
+        expect(encouragementFor({ kind: 'retomada' }, 2)).toBe('Boa retomada.');
+        expect(LAB_MODELS.shielding.readouts(1)).toEqual([{ label: 'Radiação que passa', value: '50%' }]);
+        expect(labGoalText('inverse-square', { atMost: 1.5 })).toBe('até 1,5 m');
+        expect(DEFAULT_JOURNEY_TRACK_DEFINITION.title).toBe('Sua trilha');
+
+        setActiveLocale('en-US');
+        expect(activeCopy()('reviewSaveFailure')).toBe(catalogs['en-US'].reviewSaveFailure);
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases).toHaveLength(5);
+        expect(PIXEL_MOMENTS['voltou-depois-de-sumir'].phrases[0]).toBe('Look who remembered radiology exists.');
+        expect(encouragementFor({ kind: 'retomada' }, 2)).toBe('Nice recovery.');
+        expect(LAB_MODELS.shielding.parameter).toMatchObject({ label: 'Half-value layers', unit: 'layers', unitSingular: 'layer' });
+        expect(LAB_MODELS['inverse-square'].readouts(1.5)).toEqual([{ label: 'Relative intensity', value: '44.4%' }]);
+        expect(labGoalText('inverse-square', { atMost: 1.5 })).toBe('up to 1.5 m');
+        expect(labGoalText('decay', { atLeast: 1, atMost: 3 })).toBe('1 to 3 half-lives');
+        expect(DEFAULT_JOURNEY_TRACK_DEFINITION.title).toBe('Your Study Path');
+    } finally {
+        resetActiveLocale();
+    }
+});
+
+test('retorno de conjunto marcado, elenco e valor da bancada seguem o idioma ativo', () => {
+    const { resetActiveLocale, setActiveLocale } = require('./activeLocale');
+    const { feedbackFor } = require('../features/lesson-flow/services/feedbackFor');
+    const { CAST, castSpeakerName } = require('../ui/characters/cast/castRegistry');
+    const { castAvatarLabel } = require('../ui/characters/cast/CastAvatar');
+    const { formatBenchValue } = require('../features/bench/BenchControlRow');
+    const { comboLabel } = require('../features/lesson-flow/services/lessonCombo');
+    const multiSelect = {
+        type: 'multi-select', feedback: { correct: 'ok', incorrect: 'fallback' },
+        payload: { options: [{ id: 'a', label: 'A' }, { id: 'b', label: 'B' }, { id: 'c', label: 'C' }], correctOptionIds: ['a', 'b'] },
+    };
+    try {
+        expect(feedbackFor(multiSelect, JSON.stringify(['a', 'c']), false)).toBe('Faltou marcar: B. Marcou a mais: C. fallback');
+        expect(castSpeakerName('lia')).toBe('Profa. Lia');
+        expect(castAvatarLabel('lia', undefined, 'feliz')).toBe('Profa. Lia, supervisora de estágio, sorrindo');
+        expect(formatBenchValue(1.5, 0.5)).toBe('1,5');
+        expect(comboLabel(3)).toBe('3 seguidas');
+
+        setActiveLocale('en-US');
+        expect(feedbackFor(multiSelect, JSON.stringify(['a', 'c']), false)).toBe('You missed: B. Marked by mistake: C. fallback');
+        expect(castSpeakerName('lia')).toBe('Prof. Lia');
+        expect(CAST.caio).toMatchObject({ displayName: 'Caio', role: 'technologist on shift' });
+        expect(castAvatarLabel('lia', undefined, 'feliz')).toBe('Prof. Lia, clinical instructor, smiling');
+        expect(formatBenchValue(1.5, 0.5)).toBe('1.5');
+        expect(comboLabel(3)).toBe('3 in a row');
+    } finally {
+        resetActiveLocale();
+    }
+});

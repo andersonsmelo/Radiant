@@ -1,0 +1,150 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A9: m23-04 em en-US até o resumo'
+tags:
+  - explicit
+  - localization
+  - eua-a9
+---
+# Gerado por scripts/qa/eua-a9-flows.mjs a partir da aula-fonte. Não edite à mão.
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: 'en-US'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*'
+    timeout: 240000
+    optional: true
+- runFlow: ../subflows/dismiss-dev-client.yaml
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://learn?blockId=activity%3Artg-2026%3Am23%3Aaula-04&nodeId=node%3Aactivity%3Artg-2026%3Am23%3Aaula-04'
+- runFlow:
+    when:
+      visible: 'Open'
+    commands:
+      - tapOn: 'Open'
+- assertVisible: 'Step 1 of 8'
+- takeScreenshot: m23-04-01-01-step
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- tapOn: 'Continue'
+- assertVisible: 'Step 2 of 8'
+- takeScreenshot: m23-04-02-01-step
+- tapOn: 'Continue'
+- assertVisible: 'Step 3 of 8'
+- takeScreenshot: m23-04-03-01-step
+# interaction i1 multiple-choice
+- scrollUntilVisible:
+    element:
+      id: 'lesson-option-option:rtg-2026:m23:aula-04:i1:d'
+- tapOn:
+    id: 'lesson-option-option:rtg-2026:m23:aula-04:i1:d'
+- takeScreenshot: m23-04-03-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m23-04-03-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 4 of 8'
+- takeScreenshot: m23-04-04-01-step
+# interaction i2 bench
+- scrollUntilVisible:
+    element:
+      text: 'Decrease Tube current-time product'
+    centerElement: true
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- tapOn: 'Decrease Tube current-time product'
+- takeScreenshot: m23-04-04-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m23-04-04-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 5 of 8'
+- takeScreenshot: m23-04-05-01-step
+# interaction i3 true-false
+- scrollUntilVisible:
+    element:
+      id: 'true-false-certo'
+- tapOn:
+    id: 'true-false-certo'
+- assertVisible: 'Statement 2 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-certo'
+- tapOn:
+    id: 'true-false-certo'
+- assertVisible: 'Statement 3 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-certo'
+- tapOn:
+    id: 'true-false-certo'
+- assertVisible: 'Statement 4 of 4'
+- scrollUntilVisible:
+    element:
+      id: 'true-false-errado'
+- tapOn:
+    id: 'true-false-errado'
+- takeScreenshot: m23-04-05-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m23-04-05-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 6 of 8'
+- takeScreenshot: m23-04-06-01-step
+# interaction i4 cloze
+- scrollUntilVisible:
+    element:
+      id: 'cloze-token-index'
+- tapOn:
+    id: 'cloze-token-index'
+- scrollUntilVisible:
+    element:
+      id: 'cloze-token-manufacturer'
+- tapOn:
+    id: 'cloze-token-manufacturer'
+- takeScreenshot: m23-04-06-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m23-04-06-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 7 of 8'
+- takeScreenshot: m23-04-07-01-step
+# interaction i5 multi-select
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Image A has more noise than image B'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Image A has more noise than image B'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-Image A''s graininess matches less radiation'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-Image A''s graininess matches less radiation'
+- scrollUntilVisible:
+    element:
+      id: 'multi-select-If image A is rejected, the team decides on a repeat'
+    centerElement: true
+- tapOn:
+    id: 'multi-select-If image A is rejected, the team decides on a repeat'
+- takeScreenshot: m23-04-07-02-answered
+- tapOn: 'Check Answer'
+- takeScreenshot: m23-04-07-03-feedback
+- tapOn: 'Continue'
+- assertVisible: 'Step 8 of 8'
+- takeScreenshot: m23-04-08-01-step
+- tapOn: 'Finish and return'
+- assertVisible: 'Lesson completed'
+- takeScreenshot: m23-04-08-02-summary

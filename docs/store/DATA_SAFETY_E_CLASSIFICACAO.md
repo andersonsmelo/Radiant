@@ -139,3 +139,56 @@ Só então muda a ficha (hoje **não** ligar):
   `https://saudediagnostica.com/radiant/privacidade/`.
 - **Suporte e contato:** página pública configurada; não bloqueiam mais o lado
   Apple. O preenchimento do Play continua independente.
+
+## 6. Estados Unidos (en-US) — o que muda para o público americano
+
+> **EUA-B10, 2026-12-04. Leitura de documento, não parecer jurídico.** Cada
+> resposta aponta a linha de
+> [`docs/legal/eua/matriz-de-conformidade.md`](../legal/eua/matriz-de-conformidade.md)
+> que a sustenta (o número é a linha do arquivo, na versão desta branch). O que
+> depende do advogado dos EUA (D4) fica como **pergunta**, não como resposta.
+> Nenhum formulário foi aberto nesta task; os passos de cadastro estão em
+> [`eua/roteiro-app-store-connect.md`](eua/roteiro-app-store-connect.md) e
+> [`eua/roteiro-play-console.md`](eua/roteiro-play-console.md) (segunda onda).
+
+### 6.1 Privacidade — App Store e Play
+
+| Resposta | Muda nos EUA? | Por quê | Linha da matriz |
+| --- | --- | --- | --- |
+| **App Store: "Dados não coletados"** | **Não muda.** As respostas são do app inteiro, não por país | O binário de produção continua sem coleta: telemetria só local, Sentry desligado, notificações locais, StoreKit sem servidor próprio, backup no iCloud privado do usuário. A liga usa só o `gamePlayerID` escopado do GameKit, sem servidor do Radiant | 57 (fichas de privacidade); 130 a 144 (auditoria do código, seção 3) |
+| **Game Center e "Dados não coletados"** | Não muda, **com conferência pendente** | A matriz marca a liga como tecnicamente compatível, mas pede a leitura do questionário vivo da Apple sobre conteúdo de jogo não vinculado à identidade | 143 |
+| **Play: "Nenhum dado coletado"** | Não muda (segunda onda) | Mesma base; o Android não tem liga nem assinatura | 57 |
+| **URL da política de privacidade** | **Muda:** a App Store aceita uma URL por idioma, e a en-US entra no lugar da pt-BR para o inglês. O Play aceita uma só por app | A política en-US existe só como rascunho (`docs/legal/eua/publicacao/privacy-policy-en-US.md`); nada publicado | 53 (CalOPPA: política conspícua, DNT, data de vigência); 56 (Seção 5 da FTC: paridade entre código, política e ficha) |
+| **CCPA/CPRA** | Não se aplica hoje | Abaixo dos três limiares; o app não vende nem compartilha dado pessoal | 52 |
+| **Outras leis estaduais abrangentes** | Não se aplicam hoje | Pisos de volume não atingidos | 54 |
+| **Dados de saúde do consumidor (Washington MHMDA, Nevada)** | Não se aplicam, **enquanto a fronteira se mantiver** | O app é educacional e não coleta dado de saúde do usuário nem localização. Piso zero: qualquer coleta futura de dado de saúde muda a resposta | 55 |
+| **Criptografia e exportação** | Não muda | `usesNonExemptEncryption: false` já declarado; só HTTPS/TLS do sistema | 126 |
+
+**Perguntas para o advogado (D4):**
+
+1. A política en-US precisa de seção própria de CalOPPA (resposta a *Do Not
+   Track*) mesmo com "Dados não coletados", dado que o Expo Updates recebe IP
+   técnico (linha 53)?
+2. Para o Play, que aceita uma URL só: uma página bilíngue atende a CalOPPA e à
+   lei brasileira ao mesmo tempo, ou cada público precisa da própria página?
+3. O Game Center precisa aparecer na ficha da Apple como dado coletado, ou basta
+   a menção na política (linhas 57 e 143)?
+
+### 6.2 Classificação etária
+
+| Resposta | Muda nos EUA? | Por quê | Linha da matriz |
+| --- | --- | --- | --- |
+| **App Store: questionário** | **Não por país:** o questionário é um só, e o resultado vale para os 175 países ou regiões, com exceção apenas para a Coreia do Sul | Hoje dá `13+` global (informação médica ou de tratamento "pouco frequente", atestada em 2026-08-05) | 43 |
+| **Competições entre usuários** | **Rever antes do envio en-US** | A liga semanal compara XP entre alunos. A matriz registra que *Frequent Contests* gera `13+`, já coberto pela faixa atual. A resposta "Não" da seção 3 foi dada antes da liga existir. Decisão do dono, que responde o questionário | 43; nota de 2026-11-16 na seção 3 deste documento |
+| **"Feito para crianças"** | Não marcar | O app é dirigido a estudantes adultos; marcar trava depois da aprovação | 36 (COPPA não se aplica diretamente; passaria a se aplicar se o app fosse dirigido a crianças) |
+| **Garantia de idade (leis do Texas, Utah, Louisiana e Califórnia)** | **Pergunta aberta (D11)** | O Texas SB 2420 está exigível desde a suspensão da liminar (2026-06-04; Suprema Corte negou o pedido em 2026-07-06). A Apple oferece `DeclaredAgeRange` e fluxos de consentimento; Utah, Louisiana e Califórnia têm datas em 2027 | 37, 38, 39, 40, 41 |
+| **Play: IARC** | Primeira resposta, segunda onda | Questionário independente da Apple; gera a classificação ESRB nos EUA. Responder sem liga nem assinatura, que o Android não tem | 44 |
+
+**Perguntas para o advogado (D4), sobre idade:**
+
+4. Um app educacional `13+`, sem conta e sem coleta, que vende assinatura pela
+   App Store, tem dever próprio de desenvolvedor pelo Texas SB 2420 (sinal de
+   faixa etária, consentimento parental e aviso de "mudança significativa"), ou
+   o dever recai só sobre a loja (linhas 37 e 41)?
+5. Se tiver, integrar `DeclaredAgeRange` antes do lançamento é exigência, ou
+   basta a classificação `13+` com a verificação da Apple (D11)?

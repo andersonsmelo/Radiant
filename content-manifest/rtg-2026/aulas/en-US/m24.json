@@ -1,0 +1,2204 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m24",
+    "code": "M24",
+    "title": "Lower Extremity, Pelvis, and Spine",
+    "summary": "Down to the bone: foot groups and ankle bones, knee parts, proximal femur, pelvis, and vertebra, plus reading the ordered region and asking for support."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap2e-membro-inferior",
+      "title": "Anatomy and Physiology 2e, 8.4 Bones of the Lower Limb",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook (CC BY-NC-SA 4.0); consulted for anatomical facts, original wording, no reproduction of text or figures."
+    },
+    {
+      "id": "openstax-ap2e-pelve",
+      "title": "Anatomy and Physiology 2e, 8.3 The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook (CC BY-NC-SA 4.0); consulted for anatomical facts, original wording, no reproduction of text or figures."
+    },
+    {
+      "id": "openstax-ap2e-coluna",
+      "title": "Anatomy and Physiology 2e, 7.3 The Vertebral Column",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook (CC BY-NC-SA 4.0); consulted for anatomical facts, original wording, no reproduction of text or figures."
+    },
+    {
+      "id": "openstax-ap2e-articulacoes",
+      "title": "Anatomy and Physiology 2e, 9.6 Anatomy of Selected Synovial Joints",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Open textbook (CC BY-NC-SA 4.0); consulted for anatomical facts, original wording, no reproduction of text or figures."
+    },
+    {
+      "id": "medlineplus-fratura",
+      "title": "Broken bone (first aid)",
+      "publisher": "MedlinePlus (National Library of Medicine)",
+      "url": "https://medlineplus.gov/ency/article/000001.htm",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Institutional first-aid page; consulted for facts, original wording, no reproduction of text."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m24-01",
+      "code": "M24.01",
+      "title": "Foot and Ankle",
+      "objective": "Today you will learn to name the three groups of foot bones and the bones that form the ankle.",
+      "competency": "Name the bone groups of the foot (tarsals, metatarsals, phalanges) and the bones of the ankle.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I picked up a model foot to study and got lost right away. There are so many little bones it looks like a jigsaw puzzle."
+          },
+          {
+            "speaker": "caio",
+            "text": "Think of it as a puzzle with three big sections: back, middle, and tips. Each section has a name and a set bone count."
+          },
+          {
+            "speaker": "pixel",
+            "text": "How many bones do you think fit in one foot? And which one locks into the ankle?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three bone groups in the foot",
+        "body": "The foot has 26 bones in three groups. In the back are seven tarsals: the calcaneus (the heel bone and largest foot bone), the talus, the navicular in front of the talus, the cuboid in front of the calcaneus, and three cuneiforms. In the middle sit five metatarsals, numbered 1 to 5 from the medial side. At the tips are 14 phalanges: two in the great toe and three in each other toe. The ankle joins the talus with the distal tibia and fibula, while the malleoli grip the talus on both sides.",
+        "keyPoints": [
+          "Seven tarsals, five metatarsals, and 14 phalanges: 26 bones total.",
+          "The talus fits between the tibia and fibula at the ankle."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to M18. The bones of the foot, like those of the other limbs, belong to which skeletal division?",
+          "options": [
+            {
+              "label": "The axial division, along with the spine",
+              "correct": false,
+              "feedback": "The axial skeleton forms the central axis: skull, spine, and rib cage. The foot sits at the end of a limb, not on that axis."
+            },
+            {
+              "label": "The appendicular division, the limb group",
+              "correct": true,
+              "feedback": "Yes: the foot is part of the lower extremity, so its bones belong to the appendicular skeleton."
+            },
+            {
+              "label": "The axial division, because they bear weight",
+              "correct": false,
+              "feedback": "Bearing weight does not define the division. The rule is central axis (axial) versus limbs and girdles (appendicular)."
+            },
+            {
+              "label": "Neither: foot bones form a separate division",
+              "correct": false,
+              "feedback": "Every bone in the skeleton fits into either the axial or the appendicular division, including the foot bones."
+            }
+          ],
+          "help": "Ask whether the foot is part of the body's central axis or part of a limb.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label five parts of a right foot seen from above by tapping the chip and the point. The heel is on the left and the toes are on the right.",
+          "diagramId": "ossos-do-pe",
+          "points": [
+            {
+              "label": "Calcaneus",
+              "x": 0.0875,
+              "y": 0.533,
+              "where": "at the far left, the largest white bone",
+              "alvo": "Calcâneo"
+            },
+            {
+              "label": "Talus",
+              "x": 0.25,
+              "y": 0.458,
+              "where": "above and ahead of the largest bone, rounded piece",
+              "alvo": "Tálus"
+            },
+            {
+              "label": "Cuboid",
+              "x": 0.4156,
+              "y": 0.55,
+              "where": "lower middle, nearly square light gray bone",
+              "alvo": "Cuboide"
+            },
+            {
+              "label": "Metatarsals",
+              "x": 0.6406,
+              "y": 0.525,
+              "where": "the five long blue shafts in the middle of the foot",
+              "alvo": "Metatarsais"
+            },
+            {
+              "label": "Phalanges",
+              "x": 0.828,
+              "y": 0.533,
+              "where": "the yellow bones lined up at the tips of the toes",
+              "alvo": "Falanges"
+            }
+          ],
+          "distractors": [
+            "Patella"
+          ],
+          "feedbackCorrect": "That is it: tarsals in the back, metatarsals in the middle, and phalanges at the tips.",
+          "feedbackIncorrect": "At least one label is off: review the position of each foot group from back to front.",
+          "help": "Start with the large heel bone on the left side of the diagram.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each bone into the foot group it belongs to.",
+          "categories": [
+            "Tarsals",
+            "Metatarsals",
+            "Phalanges"
+          ],
+          "items": [
+            {
+              "label": "Talus, which fits into the ankle",
+              "category": "Tarsals"
+            },
+            {
+              "label": "Long shaft in the middle of the foot, numbered 1 through 5",
+              "category": "Metatarsals"
+            },
+            {
+              "label": "The two bones of the great toe",
+              "category": "Phalanges"
+            },
+            {
+              "label": "Cuboid, in front of the calcaneus",
+              "category": "Tarsals"
+            },
+            {
+              "label": "Long bone in the middle of the foot leading to the great toe",
+              "category": "Metatarsals"
+            },
+            {
+              "label": "Middle bone of one of the other four toes",
+              "category": "Phalanges"
+            }
+          ],
+          "feedbackCorrect": "You separated the bones at the back, in the middle, and at the tips of the foot.",
+          "feedbackIncorrect": "For each bone, ask where it sits: at the back, in the middle of the foot, or in the toes.",
+          "help": "The metatarsals are numbered; the phalanges are the toe bones.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the ankle using words from the bank.",
+          "text": "The ankle brings together the {{1}}, which fits between the distal ends of the tibia and the {{2}}.",
+          "answers": [
+            "talus",
+            "fibula"
+          ],
+          "distractors": [
+            "calcaneus",
+            "patella",
+            "phalanx"
+          ],
+          "feedbackCorrect": "Yes: the talus sits between the tibia and fibula, and the malleoli grip it on both sides.",
+          "feedbackIncorrect": "Review the concept: the foot bone in the ankle is not the heel bone, and the other lower leg bone is not the kneecap.",
+          "help": "Think of the foot bone that sits snugly between the two malleoli.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "openstax-ap2e-articulacoes"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda assembles a model foot and counts the bones aloud. Judge each of her statements.",
+          "statements": [
+            {
+              "text": "One foot has 7 tarsals, 5 metatarsals, and 14 phalanges.",
+              "correct": true,
+              "feedback": "True: seven plus five plus fourteen equals 26 bones in each foot."
+            },
+            {
+              "text": "The great toe has three phalanges, just like the other toes.",
+              "correct": false,
+              "feedback": "False: the great toe has two phalanges, proximal and distal; the other four toes have three each."
+            },
+            {
+              "text": "The navicular sits in front of the talus.",
+              "correct": true,
+              "feedback": "True: the navicular lies directly in front of the talus in the midfoot."
+            },
+            {
+              "text": "The calcaneus is the smallest tarsal bone in the foot.",
+              "correct": false,
+              "feedback": "False: the calcaneus, the heel bone, is the largest bone in the foot."
+            }
+          ],
+          "feedbackCorrect": "You verified both the bone counts and each bone's position.",
+          "feedbackIncorrect": "Revisit the concept: the count for each group and the order of the tarsals are right there.",
+          "help": "Add up the three groups and recall which toe has two phalanges instead of three.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the foot and ankle",
+        "body": "Now you know the foot has tarsals, metatarsals, and phalanges, how many bones belong to each group, and that the talus forms the ankle with the tibia and fibula.",
+        "line": {
+          "speaker": "caio",
+          "text": "Hold up a model foot now, and you already know where every section belongs."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "How many phalanges are there in total in one foot?",
+          "options": [
+            {
+              "label": "Fourteen, with two in the great toe",
+              "correct": true,
+              "feedback": "Yes: two in the great toe and three in each of the other four toes total fourteen."
+            },
+            {
+              "label": "Fifteen, three in every single toe",
+              "correct": false,
+              "feedback": "Three per toe would make fifteen, but the great toe has only two phalanges."
+            },
+            {
+              "label": "Ten, two in every single toe",
+              "correct": false,
+              "feedback": "Only the great toe has two; each of the other four toes has three phalanges."
+            },
+            {
+              "label": "Sixteen, four in each toe",
+              "correct": false,
+              "feedback": "No toe has four phalanges: there are two in the great toe and three in the rest."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "Which of these bones belongs to the tarsal group?",
+          "options": [
+            {
+              "label": "Proximal phalanx of the great toe",
+              "correct": false,
+              "feedback": "The proximal phalanx of the great toe is a toe bone, part of the phalanges."
+            },
+            {
+              "label": "First metatarsal",
+              "correct": false,
+              "feedback": "The first metatarsal is one of the five bones in the middle of the foot, not a tarsal."
+            },
+            {
+              "label": "Navicular",
+              "correct": true,
+              "feedback": "Yes: the navicular is one of the seven tarsals, sitting in front of the talus."
+            },
+            {
+              "label": "Patella",
+              "correct": false,
+              "feedback": "The patella is a knee bone, not part of the foot."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: in the middle of the foot sit the bones numbered 1 to 5, the...",
+          "item": {
+            "prompt": "Which group of bones forms the middle of the foot, numbered 1 to 5 from the medial side?",
+            "options": [
+              {
+                "label": "Tarsals",
+                "correct": false,
+                "feedback": "There are seven tarsals, and they sit at the back in the heel and ankle."
+              },
+              {
+                "label": "Phalanges",
+                "correct": false,
+                "feedback": "The phalanges sit in the toes at the front tips of the foot."
+              },
+              {
+                "label": "Cuneiforms",
+                "correct": false,
+                "feedback": "The three cuneiforms are tarsals, not the five numbered bones in the middle of the foot."
+              },
+              {
+                "label": "Metatarsals",
+                "correct": true,
+                "feedback": "Yes: there are five metatarsals, numbered from the medial side."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a mock diagram, Caio points to the large heel bone. Which bone is it?",
+            "options": [
+              {
+                "label": "The calcaneus",
+                "correct": true,
+                "feedback": "Yes: the calcaneus is the heel bone and the largest bone in the foot."
+              },
+              {
+                "label": "The talus",
+                "correct": false,
+                "feedback": "The talus is the bone that fits into the ankle above the heel."
+              },
+              {
+                "label": "The navicular",
+                "correct": false,
+                "feedback": "The navicular sits in front of the talus in the midfoot."
+              },
+              {
+                "label": "The cuboid",
+                "correct": false,
+                "feedback": "The cuboid sits in front of the calcaneus on the lateral side of the foot."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m24-02",
+      "code": "M24.02",
+      "title": "Knee",
+      "objective": "Today you will learn to name the parts of the femur, tibia, fibula, and patella that make up the knee.",
+      "competency": "Name the parts of the distal femur, proximal tibia, fibula, and patella that form the knee.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Mr. Jorge",
+            "text": "I banged my knee on the corner of the table. It hurts right below that round bone in front."
+          },
+          {
+            "speaker": "caio",
+            "text": "That round bone has a name, and so do the bone ends around it. Knowing each one helps a lot."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which bones meet at the knee, and what parts of each can you already point out?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What meets at the knee",
+        "body": "The distal femur ends in two condyles, medial and lateral, with an anterior patellar groove where the patella glides. Below, the tibial condyles form a flat surface with the intercondylar eminence between them. Just below in front, the tibial tuberosity anchors the patellar tendon. The fibular head rests under the lateral tibial condyle, and the patella sits inside the quadriceps tendon. With severe pain or deformity, never move the knee: describe it and ask for support.",
+        "keyPoints": [
+          "Femur: condyles and patellar groove. Tibia: condyles, eminence, and tuberosity.",
+          "The fibular head rests against the tibia; the patella sits in the quadriceps tendon."
+        ],
+        "visual": "joelho-frente-e-perfil"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. At the ankle, the tibia and fibula grip which foot bone between their malleoli?",
+          "options": [
+            {
+              "label": "The calcaneus",
+              "correct": false,
+              "feedback": "The calcaneus sits lower in the heel and does not fit between the malleoli."
+            },
+            {
+              "label": "The navicular",
+              "correct": false,
+              "feedback": "The navicular sits in front of the talus in the middle of the tarsus."
+            },
+            {
+              "label": "The talus",
+              "correct": true,
+              "feedback": "Yes: the talus fits between the distal ends of the tibia and fibula at the ankle."
+            },
+            {
+              "label": "The cuboid",
+              "correct": false,
+              "feedback": "The cuboid sits in front of the calcaneus on the lateral side of the foot."
+            }
+          ],
+          "help": "Think of the uppermost tarsal bone resting on top of the calcaneus.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four parts of a right knee by tapping the chip and the point. The left view is frontal and the right view is lateral.",
+          "diagramId": "joelho-frente-e-perfil",
+          "points": [
+            {
+              "label": "Lateral femoral condyle",
+              "x": 0.137,
+              "y": 0.317,
+              "where": "frontal view, rounded outer knob at lower end of femur",
+              "alvo": "Côndilo lateral do fêmur, de frente"
+            },
+            {
+              "label": "Tibial condyles",
+              "x": 0.298,
+              "y": 0.539,
+              "where": "frontal view, wide flat top surface of the shinbone",
+              "alvo": "Côndilos da tíbia, de frente"
+            },
+            {
+              "label": "Fibular head",
+              "x": 0.085,
+              "y": 0.57,
+              "where": "frontal view, top end of thin bone left of the tibia",
+              "alvo": "Cabeça da fíbula, de frente"
+            },
+            {
+              "label": "Patella",
+              "x": 0.904,
+              "y": 0.198,
+              "where": "lateral view, narrow blue bone in front of the femur",
+              "alvo": "Patela, de perfil"
+            }
+          ],
+          "distractors": [
+            "Lateral malleolus"
+          ],
+          "feedbackCorrect": "Nicely done: you found the ends of the femur and tibia, the fibular head, and the patella.",
+          "feedbackIncorrect": "At least one label is in the wrong spot: separate femur end, tibia top, slender side bone, and front kneecap.",
+          "help": "Remember which bone sits in front inside the quadriceps tendon.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each knee landmark to its description.",
+          "pairs": [
+            {
+              "left": "Intercondylar eminence",
+              "right": "Ridge between the tibial condyles where two ligaments attach"
+            },
+            {
+              "left": "Tibial tuberosity",
+              "right": "Anterior bump on the tibia where the patellar tendon attaches"
+            },
+            {
+              "left": "Patellar groove",
+              "right": "Anterior groove between the femoral condyles where the patella glides"
+            },
+            {
+              "left": "Fibular head",
+              "right": "Upper end of the fibula resting under the lateral tibial condyle"
+            }
+          ],
+          "feedbackCorrect": "You matched every landmark to the right bone and location.",
+          "feedbackIncorrect": "Double-check which bone owns each landmark and what attaches or glides on it.",
+          "help": "Two landmarks belong to the tibia, one to the femur, and one to the fibula.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Mr. Jorge, a simulated patient, fell down the stairs. His right knee is swollen and visibly deformed, and he has severe pain. The imaging order is for a knee. Duda suggests bending it just slightly so the patella shows up better.",
+          "prompt": "What should you do right now?",
+          "options": [
+            {
+              "label": "Leave the leg still, describe what you see, and ask for support",
+              "correct": true,
+              "feedback": "Yes: with severe pain and deformity, do not move the limb. Describe what you observe and ask the team for support."
+            },
+            {
+              "label": "Bend the knee slowly and stop only if the pain gets worse",
+              "correct": false,
+              "feedback": "Bending the knee can worsen an injury. When a fracture is suspected, moving the limb is not your call."
+            },
+            {
+              "label": "Ask him to straighten and bend his own leg to test it",
+              "correct": false,
+              "feedback": "Testing movement is exactly what you avoid with a suspected fracture. Pause and call the team."
+            },
+            {
+              "label": "Hold the knee steady while Duda adjusts the leg position",
+              "correct": false,
+              "feedback": "Holding and repositioning still moves the limb. Even gently, that decision belongs to the clinical team."
+            }
+          ],
+          "help": "Severe pain with visible deformity means stopping before doing anything else.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "medlineplus-fratura"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "At the lab bench, Duda sorts parts of a model knee. Select every structure that belongs to the tibia.",
+          "options": [
+            {
+              "label": "Lateral condyle at the lower end of the femur",
+              "correct": false,
+              "feedback": "That lateral condyle belongs to the femur; the tibia has its own condyles below."
+            },
+            {
+              "label": "Condyles forming the flat upper surface",
+              "correct": true,
+              "feedback": "The tibial condyles form the flat plateau that receives the femoral condyles."
+            },
+            {
+              "label": "Head at the top end of the slender side bone",
+              "correct": false,
+              "feedback": "That head belongs to the fibula, which rests against the tibia as a separate bone."
+            },
+            {
+              "label": "Intercondylar eminence between the condyles",
+              "correct": true,
+              "feedback": "The intercondylar eminence rises between the condyles of the tibia."
+            },
+            {
+              "label": "Anterior groove where the patella glides",
+              "correct": false,
+              "feedback": "The groove where the patella glides is on the femur, not the tibia."
+            },
+            {
+              "label": "Tuberosity where the patellar tendon attaches",
+              "correct": true,
+              "feedback": "The tibial tuberosity is the anterior bump where the patellar tendon attaches."
+            }
+          ],
+          "feedbackCorrect": "You selected all three tibial structures and left out the ones from other bones.",
+          "feedbackIncorrect": "Revisit the concept: the lateral femoral condyle and patellar groove belong to the femur, and the slender bone head belongs to the fibula.",
+          "help": "Look for what sits on top of the tibia, between its condyles, and on its anterior shaft.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the parts of the knee",
+        "body": "Now you can point to the femoral and tibial condyles, intercondylar eminence, fibular head, and patella, and you know that with severe pain you never move the limb: you describe it and ask for support.",
+        "line": {
+          "speaker": "lia",
+          "text": "Good work. Naming the exact landmark is half of understanding what the imaging order asks for."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which bone sits inside the quadriceps tendon at the front of the knee?",
+          "options": [
+            {
+              "label": "The fibula, the thin bone beside the tibia",
+              "correct": false,
+              "feedback": "The fibula runs beside the tibia on the lateral side of the lower leg, not inside the tendon."
+            },
+            {
+              "label": "The patella, the largest sesamoid bone",
+              "correct": true,
+              "feedback": "Yes: the patella is a sesamoid bone embedded inside the quadriceps tendon."
+            },
+            {
+              "label": "The talus, the ankle bone in the foot",
+              "correct": false,
+              "feedback": "The talus belongs to the foot, at the ankle joint."
+            },
+            {
+              "label": "The calcaneus, the heel bone in the foot",
+              "correct": false,
+              "feedback": "The calcaneus is the heel bone in the foot."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "Against which part of the tibia does the fibular head rest?",
+          "options": [
+            {
+              "label": "The intercondylar eminence, in the center",
+              "correct": false,
+              "feedback": "The intercondylar eminence sits centrally between the condyles and does not articulate with the fibula."
+            },
+            {
+              "label": "The tuberosity, on the front of the tibia",
+              "correct": false,
+              "feedback": "The tibial tuberosity is the anterior bump where the patellar tendon attaches."
+            },
+            {
+              "label": "The medial malleolus, down at the ankle",
+              "correct": false,
+              "feedback": "The medial malleolus is the distal inner end of the tibia at the ankle."
+            },
+            {
+              "label": "The underside of the lateral condyle",
+              "correct": true,
+              "feedback": "Yes: the fibular head rests under the lateral condyle of the tibia."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the distal femur ends in two condyles, the medial and the...",
+          "item": {
+            "prompt": "What are the two condyles of the femur called?",
+            "options": [
+              {
+                "label": "Medial and lateral",
+                "correct": true,
+                "feedback": "Yes: one condyle sits on the medial side and the other on the lateral side."
+              },
+              {
+                "label": "Anterior and posterior",
+                "correct": false,
+                "feedback": "The condyles sit side by side, not front to back."
+              },
+              {
+                "label": "Proximal and distal",
+                "correct": false,
+                "feedback": "Proximal and distal describe distance from the trunk, not the two condyles."
+              },
+              {
+                "label": "Superior and inferior",
+                "correct": false,
+                "feedback": "Both condyles sit side by side at the distal end of the femur."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a leg model, Duda points to the bump on the front of the tibia just below the knee where the patellar tendon attaches. Which landmark is it?",
+            "options": [
+              {
+                "label": "The fibular head",
+                "correct": false,
+                "feedback": "The fibular head sits on the outer back side, not on the front."
+              },
+              {
+                "label": "The intercondylar eminence",
+                "correct": false,
+                "feedback": "The eminence sits on top between the condyles, not on the front of the tibia."
+              },
+              {
+                "label": "The tibial tuberosity",
+                "correct": true,
+                "feedback": "Yes: the patellar tendon attaches to the tibial tuberosity."
+              },
+              {
+                "label": "The lateral femoral condyle",
+                "correct": false,
+                "feedback": "The lateral condyle belongs to the femur, above the joint."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m24-03",
+      "code": "M24.03",
+      "title": "Proximal Femur and Hip",
+      "objective": "Today you will learn to name the femoral head, neck, trochanters, and acetabulum.",
+      "competency": "Name the head, neck, trochanters, and shaft of the femur and the acetabulum where the head fits.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "My grandson told me the hip is like a ball inside a cup. Is that really how it works?"
+          },
+          {
+            "speaker": "caio",
+            "text": "That is a great way to picture it. Both the ball and the cup have names, and the femur also has two bony bumps nearby."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which part is the ball, which part is the cup, and where do those two bumps sit?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The ball, the cup, and two landmarks",
+        "body": "At the hip, the round femoral head fits into the acetabulum, a deep socket in the hip bone. Below the head is the narrow femoral neck. Laterally, above the base of the neck, sits the greater trochanter; medially, just below the neck, sits the lesser trochanter. Next comes the femoral shaft (diaphysis). In the order taught here, top to bottom along the medial side: head, neck, lesser trochanter, shaft. The hip is a ball-and-socket joint with multiaxial motion. With a suspected fracture, never move or rotate the limb: ask for support.",
+        "keyPoints": [
+          "Head in the acetabulum; narrow neck directly below it.",
+          "Greater trochanter laterally; lesser trochanter medially below the neck."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. Which bone has the intercondylar eminence between its condyles?",
+          "options": [
+            {
+              "label": "The femur",
+              "correct": false,
+              "feedback": "The femur has the intercondylar fossa posteriorly, whereas the eminence belongs to the tibia."
+            },
+            {
+              "label": "The patella",
+              "correct": false,
+              "feedback": "The patella sits in front inside the quadriceps tendon and has no condyles."
+            },
+            {
+              "label": "The fibula",
+              "correct": false,
+              "feedback": "The fibula has a head resting against the tibia, not an intercondylar eminence."
+            },
+            {
+              "label": "The tibia",
+              "correct": true,
+              "feedback": "Yes: the intercondylar eminence rises between the tibial condyles."
+            }
+          ],
+          "help": "Remember which bone has the flat plateau receiving the femur.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label five parts of a right hip seen from the front by tapping the chip and the point. The lateral side is on the left.",
+          "diagramId": "femur-proximal-e-quadril",
+          "points": [
+            {
+              "label": "Femoral head",
+              "x": 0.47,
+              "y": 0.16,
+              "where": "the cyan ball at the top beside the blue hip bone",
+              "alvo": "Cabeça do fêmur"
+            },
+            {
+              "label": "Femoral neck",
+              "x": 0.3,
+              "y": 0.36,
+              "where": "the narrow angled bridge between the ball and shaft",
+              "alvo": "Colo do fêmur"
+            },
+            {
+              "label": "Greater trochanter",
+              "x": 0.14,
+              "y": 0.37,
+              "where": "the broad prominence on the outer left side",
+              "alvo": "Trocânter maior"
+            },
+            {
+              "label": "Lesser trochanter",
+              "x": 0.35,
+              "y": 0.665,
+              "where": "the small prominence on the right, below the bridge",
+              "alvo": "Trocânter menor"
+            },
+            {
+              "label": "Femoral shaft",
+              "x": 0.28,
+              "y": 0.89,
+              "where": "the long vertical cylinder descending at the bottom",
+              "alvo": "Diáfise do fêmur"
+            }
+          ],
+          "distractors": [
+            "Intercondylar eminence"
+          ],
+          "feedbackCorrect": "Spot on: head at the top, narrow neck, shaft below, and both trochanters in place.",
+          "feedbackIncorrect": "At least one label is off: follow the bone top to bottom and separate outer side from inner side.",
+          "help": "Start with the cyan ball at the top.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Complete the sentence about the hip socket using words from the bank.",
+          "text": "At the hip, the {{1}} of the femur fits into the {{2}}, a deep cavity in the hip bone.",
+          "answers": [
+            "head",
+            "acetabulum"
+          ],
+          "distractors": [
+            "neck",
+            "trochanter",
+            "condyle"
+          ],
+          "feedbackCorrect": "Yes: the femoral head fits into the acetabulum to form the hip joint.",
+          "feedbackIncorrect": "Revisit the concept: the round part of the femur fits in, and the socket belongs to the hip bone, not the knee.",
+          "help": "Which part of the femur is round, and what is the hip socket called?",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "openstax-ap2e-articulacoes"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put these landmarks in the order taught in this lesson, from top to bottom along the medial side of the femur.",
+          "items": [
+            "Femoral head",
+            "Femoral neck",
+            "Lesser trochanter",
+            "Femoral shaft"
+          ],
+          "feedbackCorrect": "Yes: head, neck, lesser trochanter, and then the shaft.",
+          "feedbackIncorrect": "Check the concept order: the neck sits right below the head, and the lesser trochanter sits right below the neck.",
+          "help": "Start with what fits into the acetabulum and work downward.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Ms. Marta fell and has severe hip pain. Duda states a few points while getting ready. Judge each one.",
+          "statements": [
+            {
+              "text": "Suspected hip fracture: do not rotate the limb and ask for support.",
+              "correct": true,
+              "feedback": "True: with a suspected fracture, never rotate or move the limb; ask the team for support."
+            },
+            {
+              "text": "The lesser trochanter sits laterally on the femur, above the neck.",
+              "correct": false,
+              "feedback": "False: the lesser trochanter sits medially just below the neck; the lateral one is the greater trochanter."
+            },
+            {
+              "text": "The femoral neck lies directly below the femoral head.",
+              "correct": true,
+              "feedback": "True: the neck is the narrow region directly below the head of the femur."
+            },
+            {
+              "text": "The acetabulum is a bony prominence on the proximal femur.",
+              "correct": false,
+              "feedback": "False: the acetabulum is the socket of the hip bone, not part of the femur."
+            }
+          ],
+          "feedbackCorrect": "You paired anatomy with safety: you named each landmark and kept the limb still.",
+          "feedbackIncorrect": "Review the concept and remember: with a suspected fracture, you do not move the limb.",
+          "help": "One statement is about patient safety, and the other three are about anatomy.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "medlineplus-fratura"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the proximal femur",
+        "body": "Now you know the femoral head fits into the acetabulum, the neck sits right below it, and where the greater and lesser trochanters lie. With a suspected fracture, never rotate the limb: ask for support.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ball, cup, and two landmarks: now every part of the hip has a clear address."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "On which side of the femur does the lesser trochanter sit?",
+          "options": [
+            {
+              "label": "On the lateral side, above the neck base",
+              "correct": false,
+              "feedback": "That describes the greater trochanter, the large lateral prominence."
+            },
+            {
+              "label": "On the anterior side, down by the knee",
+              "correct": false,
+              "feedback": "Near the knee sit the condyles and patellar groove, not the trochanters."
+            },
+            {
+              "label": "On the medial side, just below the neck",
+              "correct": true,
+              "feedback": "Yes: the lesser trochanter is the smaller medial prominence just below the neck."
+            },
+            {
+              "label": "Inside the acetabulum",
+              "correct": false,
+              "feedback": "The femoral head fits inside the acetabulum, not a trochanter."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "How is the hip joint classified, with the femoral head seated in a deep socket?",
+          "options": [
+            {
+              "label": "Ball-and-socket, allowing multiaxial motion",
+              "correct": true,
+              "feedback": "Yes: the hip is a ball-and-socket joint that moves across multiple axes."
+            },
+            {
+              "label": "Hinge joint, allowing motion in one axis",
+              "correct": false,
+              "feedback": "A hinge joint, like the ankle, bends in one axis; the hip moves in several."
+            },
+            {
+              "label": "Fibrous joint, with no movement",
+              "correct": false,
+              "feedback": "Fibrous joints unite bones with fibrous tissue, like skull sutures; the hip moves freely."
+            },
+            {
+              "label": "Cartilaginous joint, with slight motion",
+              "correct": false,
+              "feedback": "Cartilaginous joints, like the pubic symphysis, move very little; the hip has wide motion."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-articulacoes"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the large bump on the lateral side of the femur is the...",
+          "item": {
+            "prompt": "Which trochanter sits on the lateral side of the femur, above the base of the neck?",
+            "options": [
+              {
+                "label": "Neither: both sit on the medial side",
+                "correct": false,
+                "feedback": "Only the lesser trochanter sits medially; the greater trochanter is lateral."
+              },
+              {
+                "label": "The greater trochanter",
+                "correct": true,
+                "feedback": "Yes: the greater trochanter is the lateral prominence above the base of the neck."
+              },
+              {
+                "label": "The lesser trochanter",
+                "correct": false,
+                "feedback": "The lesser trochanter sits on the medial side, just below the neck."
+              },
+              {
+                "label": "The tibial tuberosity",
+                "correct": false,
+                "feedback": "The tibial tuberosity belongs to the tibia at the front of the knee, not the femur."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a model, Duda points to the round part of the femur resting inside the hip bone. Which part is it?",
+            "options": [
+              {
+                "label": "The greater trochanter",
+                "correct": false,
+                "feedback": "The greater trochanter is the lateral prominence outside the socket."
+              },
+              {
+                "label": "The femoral neck",
+                "correct": false,
+                "feedback": "The neck is the narrow region below the head, not the round part."
+              },
+              {
+                "label": "The femoral shaft",
+                "correct": false,
+                "feedback": "The shaft is the long central cylinder of the bone, away from the socket."
+              },
+              {
+                "label": "The femoral head",
+                "correct": true,
+                "feedback": "Yes: the femoral head is the round part that fits into the acetabulum."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m24-04",
+      "code": "M24.04",
+      "title": "Parts of the Pelvis",
+      "objective": "Today you will learn to name the ilium, ischium, pubis, and sacrum and the joints that unite the pelvis.",
+      "competency": "Name the parts of the hip bone, the sacrum, and the sacroiliac joint and pubic symphysis.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Each side of the pelvis has one hip bone, yet it starts out as three. Who wants to name them?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Ilium is the top flare. I always mix up the other two, and I still forget what links the pelvis to the spine."
+          },
+          {
+            "speaker": "caio",
+            "text": "Today we separate all three parts and look at what joins each side to the sacrum and to the opposite side."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Where does each part sit, and which joints hold the pelvis together?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Three parts, one bone, two joints",
+        "body": "Each hip bone combines three parts that fuse by late adolescence. The ilium is the wide, fan-shaped upper part. The ischium forms the lower posterior part that supports the body when sitting. The pubis sits anteriorly and joins the opposite pubis at the pubic symphysis. All three meet at the acetabulum. The obturator foramen is the opening between the ischium and pubis. The sacrum sits between the two hip bones and joins each ilium at the sacroiliac joint, which allows very little motion.",
+        "keyPoints": [
+          "Ilium on top, ischium low and posterior, pubis in front.",
+          "Sacroiliac joints link sacrum and ilium; pubic symphysis joins both pubic bones."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. Into which structure of the hip bone does the femoral head fit?",
+          "options": [
+            {
+              "label": "The acetabulum",
+              "correct": true,
+              "feedback": "Yes: the femoral head fits into the acetabulum to form the hip joint."
+            },
+            {
+              "label": "The obturator foramen",
+              "correct": false,
+              "feedback": "The obturator foramen is an opening in the hip bone; the femoral head does not fit there."
+            },
+            {
+              "label": "The pubic symphysis",
+              "correct": false,
+              "feedback": "The pubic symphysis unites the two pubic bones in front; it is not a socket for the femur."
+            },
+            {
+              "label": "The sacroiliac joint",
+              "correct": false,
+              "feedback": "The sacroiliac joint links the sacrum and ilium; it does not receive the femur."
+            }
+          ],
+          "help": "Think of the cup-shaped socket on the hip bone.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label three parts of the pelvis seen from the front by tapping the chip and the point. The patient's right side is on the left of the figure.",
+          "diagramId": "pelve-de-frente",
+          "points": [
+            {
+              "label": "Ilium",
+              "alvo": "Ílio, à esquerda da figura",
+              "x": 0.22,
+              "y": 0.3,
+              "where": "on the left of the figure, the wide upper wing"
+            },
+            {
+              "label": "Sacrum",
+              "alvo": "Sacro",
+              "x": 0.5,
+              "y": 0.555,
+              "where": "in the center, triangular bone with four pairs of holes"
+            },
+            {
+              "label": "Sacroiliac joint",
+              "alvo": "Sacroilíaca, à direita da figura",
+              "x": 0.645,
+              "y": 0.3,
+              "where": "on the right, line between the center bone and upper wing"
+            }
+          ],
+          "distractors": [
+            "Femoral head"
+          ],
+          "feedbackCorrect": "Nicely done: you found the ilium, the sacrum, and the sacroiliac joint.",
+          "feedbackIncorrect": "At least one label is off: separate the individual bones from the joint between them.",
+          "help": "Start with the central triangular bone with paired openings.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Tap the opening between the ischium and pubis on the patient's left side.",
+          "diagramId": "pelve-de-frente-recorte",
+          "regions": [
+            {
+              "label": "Obturator foramen, right side of figure",
+              "alvo": "Forame obturado, à direita da figura",
+              "x": 0.651,
+              "y": 0.436,
+              "width": 0.211,
+              "height": 0.267,
+              "correct": true
+            },
+            {
+              "label": "Obturator foramen, left side of figure",
+              "alvo": "Forame obturado, à esquerda da figura",
+              "x": 0.139,
+              "y": 0.436,
+              "width": 0.21,
+              "height": 0.267
+            },
+            {
+              "label": "Pubic symphysis",
+              "alvo": "Sínfise púbica",
+              "x": 0.46,
+              "y": 0.415,
+              "width": 0.08,
+              "height": 0.294
+            }
+          ],
+          "feedbackCorrect": "Yes: that is the obturator foramen, and the patient's left side appears on the viewer's right in a frontal view.",
+          "feedbackIncorrect": "Check both the opening and the side: the obturator foramen sits between the ischium and pubis, and the patient's left is on the right of the figure.",
+          "help": "In a frontal view, the patient faces you. Which side of the figure shows their left?",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each pelvic structure to its description.",
+          "pairs": [
+            {
+              "left": "Ilium",
+              "right": "Wide, fan-shaped upper part of the hip bone"
+            },
+            {
+              "left": "Ischium",
+              "right": "Lower posterior part that supports the body when sitting"
+            },
+            {
+              "left": "Pubis",
+              "right": "Anterior part that joins its partner from the other side"
+            },
+            {
+              "left": "Sacrum",
+              "right": "Central bone between the two hip bones, linked to the spine"
+            }
+          ],
+          "feedbackCorrect": "You matched each structure to its right place in the pelvis.",
+          "feedbackIncorrect": "Review each position: upper wing, lower back, front, and the central bone.",
+          "help": "The central bone is separate from the hip bone.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda assembles a model pelvis and describes what she sees. Judge each of her statements.",
+          "statements": [
+            {
+              "text": "The sacroiliac joint joins the sacrum to the ilium on each side.",
+              "correct": true,
+              "feedback": "True: the sacroiliac joint unites the sacrum and ilium and allows very little motion."
+            },
+            {
+              "text": "The pubic symphysis joins the sacrum to each ilium on both sides.",
+              "correct": false,
+              "feedback": "False: the pubic symphysis unites the two pubic bones in front; the sacroiliac joint links the sacrum and ilium."
+            },
+            {
+              "text": "The ischium forms the lower posterior part of the hip bone.",
+              "correct": true,
+              "feedback": "True: the ischium is the lower posterior part that supports you when sitting."
+            },
+            {
+              "text": "The obturator foramen lies between the ischium and the pubis.",
+              "correct": true,
+              "feedback": "True: the obturator foramen is the opening framed by the ischium and pubis."
+            }
+          ],
+          "feedbackCorrect": "You distinguished both joints and the position of each part.",
+          "feedbackIncorrect": "Revisit the concept: each joint connects two specific structures, and the foramen sits between the ischium and pubis.",
+          "help": "For each joint, ask which two bones it connects.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can name the parts of the pelvis",
+        "body": "Now you know where the ilium, ischium, and pubis sit, that the sacrum joins each ilium at the sacroiliac joint, and that both pubic bones meet at the pubic symphysis.",
+        "line": {
+          "speaker": "caio",
+          "text": "Three parts, one bone, two joints: the pelvis is no longer one giant mystery block."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which joint connects the sacrum to the ilium on each side?",
+          "options": [
+            {
+              "label": "The pubic symphysis, at the front",
+              "correct": false,
+              "feedback": "The pubic symphysis connects the two pubic bones, not the sacrum and ilium."
+            },
+            {
+              "label": "The hip joint, with the femur",
+              "correct": false,
+              "feedback": "The hip joint connects the femur to the acetabulum, away from the sacrum."
+            },
+            {
+              "label": "The joint with the ribs",
+              "correct": false,
+              "feedback": "Ribs articulate with thoracic vertebrae, far above the pelvis."
+            },
+            {
+              "label": "The sacroiliac joint, barely mobile",
+              "correct": true,
+              "feedback": "Yes: the sacroiliac joint connects the sacrum to the ilium and moves very little."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "prompt": "Which bones does the pubic symphysis unite?",
+          "options": [
+            {
+              "label": "Both ischia, low and posterior",
+              "correct": false,
+              "feedback": "The ischia sit low and posterior and do not form the pubic symphysis."
+            },
+            {
+              "label": "Both pubic bones, in front",
+              "correct": true,
+              "feedback": "Yes: the pubic symphysis unites the two pubic bones anteriorly at the midline."
+            },
+            {
+              "label": "The sacrum and ilium, posteriorly",
+              "correct": false,
+              "feedback": "The sacrum and ilium meet posteriorly at the sacroiliac joint."
+            },
+            {
+              "label": "Both ilia, across the top",
+              "correct": false,
+              "feedback": "The two ilia sit superiorly and join the sacrum, not each other."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: each hip bone is made of the ischium, the pubis, and the...",
+          "item": {
+            "prompt": "Which part of the hip bone is wide and fan-shaped at the top?",
+            "options": [
+              {
+                "label": "The pubis",
+                "correct": false,
+                "feedback": "The pubis sits anteriorly and joins its partner on the other side."
+              },
+              {
+                "label": "The ischium",
+                "correct": false,
+                "feedback": "The ischium forms the lower posterior part that supports you when sitting."
+              },
+              {
+                "label": "The ilium",
+                "correct": true,
+                "feedback": "Yes: the ilium is the wide, fan-shaped upper part of the hip bone."
+              },
+              {
+                "label": "The sacrum",
+                "correct": false,
+                "feedback": "The sacrum is a separate bone between the two hip bones."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-pelve"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a model, Duda turns the pelvis and points to the lower posterior part that supports the body when sitting. Which part is it?",
+            "options": [
+              {
+                "label": "The ischium",
+                "correct": true,
+                "feedback": "Yes: the ischium is the lower posterior part that bears weight when sitting."
+              },
+              {
+                "label": "The pubis",
+                "correct": false,
+                "feedback": "The pubis sits at the front of the hip bone."
+              },
+              {
+                "label": "The ilium",
+                "correct": false,
+                "feedback": "The ilium is the wide upper wing."
+              },
+              {
+                "label": "The sacrum",
+                "correct": false,
+                "feedback": "The sacrum sits centrally between the two hip bones, joined to the spine."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-pelve"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m24-05",
+      "code": "M24.05",
+      "title": "A Vertebra Up Close",
+      "objective": "Today you will learn to name the parts of a vertebra and tell how the regions of the spine differ.",
+      "competency": "Name the parts of a vertebra and link each spinal region to a distinguishing vertebral feature.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "On the model, every vertebra looks like a ring with spikes sticking out. I still do not know the name of each piece."
+          },
+          {
+            "speaker": "caio",
+            "text": "Pick up this lumbar one and look from above: a solid block in front, a ring behind, and three projections off the ring."
+          },
+          {
+            "speaker": "pixel",
+            "text": "What does each part do, and what changes from one spinal region to the next?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "The body, the arch, and the processes",
+        "body": "A vertebra has an anterior vertebral body that bears weight and a posterior arch made of two pedicles near the body and two laminae closing it behind. The opening between body and arch is the vertebral foramen; stacked together, these form the canal for the spinal cord. Transverse processes project laterally, and the spinous process points posteriorly. Cervical vertebrae have small bodies and a transverse foramen. Thoracic vertebrae have rib facets and a long, downward-sloping spinous process. Lumbar vertebrae have the largest bodies and a short spinous process.",
+        "keyPoints": [
+          "Body in front, arch behind; spinous process pointing posteriorly.",
+          "Cervical: small body, transverse foramen. Thoracic: rib facets. Lumbar: largest body."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. Which part of the hip bone supports the body when a person sits?",
+          "options": [
+            {
+              "label": "The ilium",
+              "correct": false,
+              "feedback": "The ilium is the wide, fan-shaped upper part of the hip bone."
+            },
+            {
+              "label": "The ischium",
+              "correct": true,
+              "feedback": "Yes: the ischium is the lower posterior part of the hip bone that supports you when sitting."
+            },
+            {
+              "label": "The pubis",
+              "correct": false,
+              "feedback": "The pubis sits anteriorly and joins its partner at the pubic symphysis."
+            },
+            {
+              "label": "The sacrum",
+              "correct": false,
+              "feedback": "The sacrum is the central bone linked to the spine, not part of the hip bone."
+            }
+          ],
+          "help": "Think of the lower posterior part of the hip bone.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Label four parts of a lumbar vertebra viewed from above by tapping the chip and the point. The anterior side is at the top of the figure.",
+          "diagramId": "vertebra-tipica",
+          "points": [
+            {
+              "label": "Vertebral body",
+              "x": 0.5,
+              "y": 0.2,
+              "where": "at the top of the figure, the large rounded block",
+              "alvo": "Corpo vertebral"
+            },
+            {
+              "label": "Pedicle",
+              "x": 0.37,
+              "y": 0.45,
+              "where": "left of the opening, short bridge linking block to ring",
+              "alvo": "Pedículo"
+            },
+            {
+              "label": "Transverse process",
+              "x": 0.79,
+              "y": 0.6,
+              "where": "long projection extending out to the right side",
+              "alvo": "Processo transverso"
+            },
+            {
+              "label": "Spinous process",
+              "x": 0.5,
+              "y": 0.8,
+              "where": "projection extending straight down toward the back",
+              "alvo": "Processo espinhoso"
+            }
+          ],
+          "distractors": [
+            "Intervertebral disc"
+          ],
+          "feedbackCorrect": "That is it: body in front, pedicle beside it, and projections to the sides and back.",
+          "feedbackIncorrect": "At least one label is off: the body sits in front, and the rest forms the ring behind it.",
+          "help": "Start with the large weight-bearing block at the top.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each feature into the spinal region where it appears.",
+          "categories": [
+            "Cervical",
+            "Thoracic",
+            "Lumbar"
+          ],
+          "items": [
+            {
+              "label": "Opening inside the transverse process",
+              "category": "Cervical"
+            },
+            {
+              "label": "Facet for articulating with a rib",
+              "category": "Thoracic"
+            },
+            {
+              "label": "Among the largest bodies in the spine",
+              "category": "Lumbar"
+            },
+            {
+              "label": "Among the smallest bodies in the spine",
+              "category": "Cervical"
+            },
+            {
+              "label": "Long spinous process sloping downward",
+              "category": "Thoracic"
+            },
+            {
+              "label": "Short spinous process with no rib facets",
+              "category": "Lumbar"
+            }
+          ],
+          "feedbackCorrect": "You matched every feature to its spinal region.",
+          "feedbackIncorrect": "For each feature, ask whether it involves ribs, a transverse foramen, or vertebral body size.",
+          "help": "Ribs attach to the vertebrae of the chest.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Answer true or false for each statement about a vertebra.",
+          "statements": [
+            {
+              "text": "The vertebral body sits in front and bears weight.",
+              "correct": true,
+              "feedback": "The body sits in front of the arch and bears weight."
+            },
+            {
+              "text": "The spinous process points toward the front of the body.",
+              "correct": false,
+              "feedback": "The spinous process points posteriorly along the midline of the back."
+            },
+            {
+              "text": "Stacked vertebral foramina form the canal for the spinal cord.",
+              "correct": true,
+              "feedback": "Aligned together, the foramina of all vertebrae form the canal housing the spinal cord."
+            },
+            {
+              "text": "Transverse processes project laterally from the arch.",
+              "correct": true,
+              "feedback": "Both transverse processes extend sideways and serve as muscle attachment sites."
+            },
+            {
+              "text": "A foramen in the transverse process is typical of lumbar vertebrae.",
+              "correct": false,
+              "feedback": "That foramen is typical of cervical vertebrae; lumbar vertebrae have the largest bodies and no rib facets."
+            },
+            {
+              "text": "Rib facets are typical of thoracic vertebrae.",
+              "correct": true,
+              "feedback": "Every thoracic vertebra has facets for articulating with the ribs."
+            },
+            {
+              "text": "Lumbar vertebrae have the smallest bodies in the spine.",
+              "correct": false,
+              "feedback": "It is the opposite: lumbar vertebrae have the largest bodies because they bear the most weight."
+            }
+          ],
+          "feedbackCorrect": "You kept every part and spinal region straight at full speed.",
+          "feedbackIncorrect": "Review the statements: each feedback line points out the exact part or region.",
+          "help": "Read each statement carefully before tapping.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Caio brings over an unlabeled model vertebra. Help him figure out which region it comes from.",
+          "turns": [
+            {
+              "line": "This one has a small hole in each transverse process. Which region does that point to?",
+              "options": [
+                {
+                  "label": "Lumbar, with its massive body.",
+                  "correct": false,
+                  "reply": "Hmm, lumbar? The body on this one is not nearly that big."
+                },
+                {
+                  "label": "Cervical.",
+                  "correct": true,
+                  "reply": "Cervical, then. I will pencil that onto the label."
+                },
+                {
+                  "label": "Thoracic, linked to the ribs.",
+                  "correct": false,
+                  "reply": "Thoracic? I would expect rib facets, and I do not see any."
+                }
+              ]
+            },
+            {
+              "line": "Another vertebra has rib facets and a long, downward-sloping spinous process. What about that one?",
+              "options": [
+                {
+                  "label": "Thoracic.",
+                  "correct": true,
+                  "reply": "Thoracic. Makes sense, since that is the rib region."
+                },
+                {
+                  "label": "Cervical, since it looks small and light.",
+                  "correct": false,
+                  "reply": "Cervical? Those rib facets throw me off then."
+                },
+                {
+                  "label": "Lumbar, because of the spinous process.",
+                  "correct": false,
+                  "reply": "Lumbar? Isn't the lumbar spinous process short? Now I am unsure."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nicely done: a transverse foramen points to cervical, and rib facets point to thoracic.",
+          "feedbackIncorrect": "Review the clues: transverse foramina mean cervical, while rib facets and a long downward spinous process mean thoracic.",
+          "help": "Match each defining clue to its spinal region.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read a vertebra up close",
+        "body": "Now you can name the vertebral body, pedicle, transverse processes, spinous process, and vertebral foramen, and link transverse foramina, rib facets, and large bodies to the cervical, thoracic, and lumbar regions.",
+        "line": {
+          "speaker": "lia",
+          "text": "Once you know the parts of one vertebra, you can read the entire spine."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A model vertebra has facets on its body and transverse processes for articulating with ribs. Which region is it from?",
+          "options": [
+            {
+              "label": "Thoracic",
+              "correct": true,
+              "feedback": "Yes: rib facets are a defining feature of thoracic vertebrae."
+            },
+            {
+              "label": "Cervical",
+              "correct": false,
+              "feedback": "Cervical vertebrae are identified by their transverse foramina, not rib facets."
+            },
+            {
+              "label": "Lumbar",
+              "correct": false,
+              "feedback": "Lumbar vertebrae have the largest bodies and no rib facets."
+            },
+            {
+              "label": "Sacral",
+              "correct": false,
+              "feedback": "The sacrum consists of fused vertebrae in one bone, not separate vertebrae with rib facets."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "prompt": "Which structure runs through the canal formed by stacked vertebral foramina?",
+          "options": [
+            {
+              "label": "The intervertebral disc",
+              "correct": false,
+              "feedback": "The disc sits between adjacent vertebral bodies, not inside the canal."
+            },
+            {
+              "label": "A rib",
+              "correct": false,
+              "feedback": "A rib articulates with the outside of a thoracic vertebra and never enters the canal."
+            },
+            {
+              "label": "The spinal cord",
+              "correct": true,
+              "feedback": "Yes: the canal formed by the stacked foramina houses the spinal cord."
+            },
+            {
+              "label": "The quadriceps tendon",
+              "correct": false,
+              "feedback": "The quadriceps tendon is at the knee, far from the spine."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the front block of a vertebra that bears weight is the...",
+          "item": {
+            "prompt": "Which part of a vertebra sits in front and bears weight?",
+            "options": [
+              {
+                "label": "The spinous process",
+                "correct": false,
+                "feedback": "The spinous process points posteriorly and is not the weight-bearing part."
+              },
+              {
+                "label": "The vertebral foramen",
+                "correct": false,
+                "feedback": "The foramen is the opening for the spinal cord canal, not a solid bone block."
+              },
+              {
+                "label": "The transverse process",
+                "correct": false,
+                "feedback": "Transverse processes extend sideways for muscle attachment."
+              },
+              {
+                "label": "The vertebral body",
+                "correct": true,
+                "feedback": "Yes: the vertebral body sits in front and bears weight."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-coluna"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the bench, Duda holds up a vertebra with a massive body, no rib facets, and no transverse foramen. Which region is it most likely from?",
+            "options": [
+              {
+                "label": "Cervical",
+                "correct": false,
+                "feedback": "A cervical vertebra would have a transverse foramen, which this one lacks."
+              },
+              {
+                "label": "Lumbar",
+                "correct": true,
+                "feedback": "Yes: a massive body with no rib facets or transverse foramen points to a lumbar vertebra."
+              },
+              {
+                "label": "Thoracic",
+                "correct": false,
+                "feedback": "A thoracic vertebra would have rib facets, which this one lacks."
+              },
+              {
+                "label": "Coccyx",
+                "correct": false,
+                "feedback": "The coccyx is made of tiny fused vertebrae, not a single massive body."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-coluna"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m24-06",
+      "code": "M24.06",
+      "title": "From Order to Region",
+      "objective": "Today you will learn to name which bones belong to an ordered region and ask for support when a patient cannot tolerate movement.",
+      "competency": "State which bony structures an ordered region includes and ask for support when facing severe pain or suspected fracture.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Exam room",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Today's order simply reads right knee. Which bones are included in that word?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Femur and tibia, I think. What about the patella or the fibula? I am not sure where the region stops."
+          },
+          {
+            "speaker": "caio",
+            "text": "And then there is the patient. With severe pain, the plan changes, and the team decides how."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Which bones does the ordered region include, and when do you stop and call for support?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "One region word names several bones",
+        "body": "The ordered region tells you which bones belong to it. The knee joint brings together the femur, tibia, and patella, while the fibula sits beside it. The pelvis includes the two hip bones, the sacrum, and the coccyx. If a simulated patient has severe pain or a suspected fracture, do not move the limb: pause, describe what you see, and ask the team for support. The figure shows frontal and lateral views of the knee.",
+        "keyPoints": [
+          "Knee: femur, tibia, and patella. Pelvis: hip bones, sacrum, and coccyx.",
+          "Severe pain or suspected fracture: do not move, describe, and ask for support."
+        ],
+        "visual": "joelho-frente-e-perfil"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recall the previous lesson. Which part of a vertebra points posteriorly along the middle of the back?",
+          "options": [
+            {
+              "label": "The vertebral body",
+              "correct": false,
+              "feedback": "The body sits anteriorly and bears weight, opposite the back."
+            },
+            {
+              "label": "The transverse process",
+              "correct": false,
+              "feedback": "Transverse processes project laterally, not straight back."
+            },
+            {
+              "label": "The spinous process",
+              "correct": true,
+              "feedback": "Yes: the spinous process points posteriorly along the midline of the back."
+            },
+            {
+              "label": "The vertebral foramen",
+              "correct": false,
+              "feedback": "The foramen is the central opening, not a projection pointing outward."
+            }
+          ],
+          "help": "Think of the bony bumps you can feel running down the middle of the back.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "The order is for a right knee. On the frontal view, tap the bone that sits beside the knee outside the joint itself.",
+          "diagramId": "joelho-frente-e-perfil",
+          "regions": [
+            {
+              "label": "Lateral femoral condyle, frontal view",
+              "x": 0.083,
+              "y": 0.181,
+              "width": 0.108,
+              "height": 0.24,
+              "alvo": "Côndilo lateral do fêmur, de frente"
+            },
+            {
+              "label": "Fibular head, frontal view",
+              "x": 0.046,
+              "y": 0.52,
+              "width": 0.084,
+              "height": 0.2,
+              "correct": true,
+              "alvo": "Cabeça da fíbula, de frente"
+            },
+            {
+              "label": "Tibial condyles, frontal view",
+              "x": 0.184,
+              "y": 0.464,
+              "width": 0.228,
+              "height": 0.15,
+              "alvo": "Côndilos da tíbia, de frente"
+            },
+            {
+              "label": "Patella, lateral view",
+              "x": 0.856,
+              "y": 0.064,
+              "width": 0.096,
+              "height": 0.267,
+              "alvo": "Patela, de perfil"
+            },
+            {
+              "label": "Tibia, lateral view",
+              "x": 0.681,
+              "y": 0.542,
+              "width": 0.158,
+              "height": 0.417,
+              "alvo": "Tíbia, de perfil"
+            }
+          ],
+          "feedbackCorrect": "Yes: the fibula sits beside the tibia and does not form the knee joint, which unites the femur, tibia, and patella.",
+          "feedbackIncorrect": "That structure is part of the knee joint: look for the slender bone beside the tibia that stays outside the joint.",
+          "help": "Recall the three bones forming the knee joint and pick the one left over.",
+          "sourceIds": [
+            "openstax-ap2e-articulacoes",
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each region on a mock order to the bones it brings together.",
+          "pairs": [
+            {
+              "left": "Foot",
+              "right": "Tarsals, metatarsals, and phalanges"
+            },
+            {
+              "left": "Knee",
+              "right": "Femur, tibia, and patella"
+            },
+            {
+              "left": "Pelvis",
+              "right": "Two hip bones, sacrum, and coccyx"
+            },
+            {
+              "left": "Ankle",
+              "right": "Talus with the tibia and fibula"
+            }
+          ],
+          "feedbackCorrect": "You matched every ordered region to the bones it includes.",
+          "feedbackIncorrect": "Check each region: foot has three groups, knee has the patella, pelvis has the sacrum, and ankle has the talus.",
+          "help": "Two regions share a foot or leg bone; spot the bone unique to just one of them.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "openstax-ap2e-pelve",
+            "openstax-ap2e-articulacoes"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "paciente",
+          "name": "Mr. Jorge",
+          "prompt": "Mr. Jorge, a simulated patient, fell and has severe pain in his right knee. Handle the conversation with care.",
+          "turns": [
+            {
+              "line": "I cannot move my leg, it hurts too much. The order is for my knee, so you have to bend it, don't you?",
+              "options": [
+                {
+                  "label": "I will bend it very slowly, and you tell me when it hurts.",
+                  "correct": false,
+                  "reply": "Okay, though even thinking about bending it hurts already."
+                },
+                {
+                  "label": "I will not move your leg. I am calling my supervisor now.",
+                  "correct": true,
+                  "reply": "That makes me feel much better. Okay, I will wait here."
+                },
+                {
+                  "label": "Try bending it yourself; if you cannot, we will just go ahead.",
+                  "correct": false,
+                  "reply": "Okay, I can try, though I make no promises."
+                }
+              ]
+            },
+            {
+              "line": "Your supervisor will ask what you saw. What are you going to tell her?",
+              "options": [
+                {
+                  "label": "I will share your symptoms and what I see, without guessing.",
+                  "correct": true,
+                  "reply": "Got it. I will confirm everything I told you too."
+                },
+                {
+                  "label": "I will say it is a fracture so the clinical team gets ready.",
+                  "correct": false,
+                  "reply": "A fracture? Oh, I do not know if it is that. It just hurts a lot."
+                },
+                {
+                  "label": "I will say it is just a sprain and that we can wait a little bit.",
+                  "correct": false,
+                  "reply": "A sprain? I hope so, because this pain is intense."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Nicely handled: with severe pain you do not move the limb, describe what you observe, and let the team decide.",
+          "feedbackIncorrect": "Review the exchange: with severe pain or a suspected fracture, pause, report objectively without diagnosing, and ask for support.",
+          "help": "Think about what you can decide on your own when a patient has severe pain.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "medlineplus-fratura"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda and Caio review what to do when receiving orders. Judge each statement.",
+          "statements": [
+            {
+              "text": "A pelvis order includes the hip bones, sacrum, and coccyx.",
+              "correct": true,
+              "feedback": "True: the pelvis brings together both hip bones, the sacrum, and the coccyx."
+            },
+            {
+              "text": "A knee order does not include the patella.",
+              "correct": false,
+              "feedback": "False: the patella is part of the knee joint along with the femur and tibia."
+            },
+            {
+              "text": "With severe pain, you describe what you see and ask for support.",
+              "correct": true,
+              "feedback": "True: with severe pain you pause, describe what you see, and ask the team for support."
+            },
+            {
+              "text": "With severe pain, you decide on your own how to adapt positioning.",
+              "correct": false,
+              "feedback": "False: adaptations are coordinated with the team, not chosen alone by a student."
+            }
+          ],
+          "feedbackCorrect": "You connected each region's anatomy with the habit of asking for support.",
+          "feedbackIncorrect": "Revisit the concept: the region name defines the bones, and with severe pain the team decides how to proceed.",
+          "help": "Two statements cover anatomy and two cover clinical safety.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior",
+            "openstax-ap2e-pelve",
+            "medlineplus-fratura"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "You can read the ordered region",
+        "body": "Now you know the knee brings together the femur, tibia, and patella, the pelvis includes the hip bones, sacrum, and coccyx, and with severe pain you leave the limb still and ask for support.",
+        "line": {
+          "speaker": "lia",
+          "text": "Reading the region and knowing when to pause: both are part of the job."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A mock order is for a foot. Which group of bones forms the back of the foot?",
+          "options": [
+            {
+              "label": "The metatarsals",
+              "correct": false,
+              "feedback": "The metatarsals sit in the middle of the foot, numbered 1 through 5."
+            },
+            {
+              "label": "The tarsals",
+              "correct": true,
+              "feedback": "Yes: the seven tarsals sit at the back, from the heel to the ankle."
+            },
+            {
+              "label": "The phalanges",
+              "correct": false,
+              "feedback": "The phalanges sit in the toes at the tips of the foot."
+            },
+            {
+              "label": "The condyles",
+              "correct": false,
+              "feedback": "Condyles are bone ends at the knee, not a group of foot bones."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "Besides the two hip bones, which other bones belong to the pelvis?",
+          "options": [
+            {
+              "label": "Both femurs",
+              "correct": false,
+              "feedback": "The femurs are thigh bones that fit into the acetabulum, not part of the pelvis."
+            },
+            {
+              "label": "All lumbar vertebrae",
+              "correct": false,
+              "feedback": "Lumbar vertebrae belong to the spine above the sacrum, not the pelvis."
+            },
+            {
+              "label": "Both patellae",
+              "correct": false,
+              "feedback": "The patellae are knee bones, far from the pelvis."
+            },
+            {
+              "label": "The sacrum and coccyx",
+              "correct": true,
+              "feedback": "Yes: the sacrum and coccyx, together with both hip bones, form the pelvis."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: when a patient has severe pain, I pause, describe what I see, and...",
+          "item": {
+            "prompt": "After you pause and describe what you see for a patient in severe pain, what do you do next?",
+            "options": [
+              {
+                "label": "Ask the team for support",
+                "correct": true,
+                "feedback": "Yes: after pausing and describing what you observe, you ask for support and let the team decide."
+              },
+              {
+                "label": "Move the limb slowly",
+                "correct": false,
+                "feedback": "Moving a limb with severe pain can worsen an injury, and that is not your decision."
+              },
+              {
+                "label": "Choose an adaptation alone",
+                "correct": false,
+                "feedback": "Adaptations are planned with the team, not chosen independently by a student."
+              },
+              {
+                "label": "Dismiss the patient without images",
+                "correct": false,
+                "feedback": "Dismissing the patient on your own does not solve the issue; bring the order to the team."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior",
+              "medlineplus-fratura"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ms. Marta, a simulated patient, has an ankle order. Which bones does that region bring together?",
+            "options": [
+              {
+                "label": "The patella and intercondylar eminence",
+                "correct": false,
+                "feedback": "The patella and intercondylar eminence belong to the knee, not the ankle."
+              },
+              {
+                "label": "The sacrum and both hip bones",
+                "correct": false,
+                "feedback": "Those structures make up the pelvis, not the ankle."
+              },
+              {
+                "label": "The talus, tibia, and fibula",
+                "correct": true,
+                "feedback": "Yes: the ankle brings together the talus and the distal ends of the tibia and fibula."
+              },
+              {
+                "label": "The metatarsals and phalanges",
+                "correct": false,
+                "feedback": "Those bones sit in the middle and at the tips of the foot and do not form the ankle."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

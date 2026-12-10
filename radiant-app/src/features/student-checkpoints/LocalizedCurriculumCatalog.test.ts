@@ -10,6 +10,7 @@ import { AssessmentAttemptRepository } from './AssessmentAttemptRepository';
 import { MemoryKeyValueStorage } from './storage';
 import { JourneyProgressService } from '../journey/services/JourneyProgressService';
 import { itemKey } from '../../types/itemReview';
+import { RTG_2026_EN_US_OVERLAYS } from './batches/locales/en-US';
 
 jest.mock('@react-native-async-storage/async-storage', () =>
     require('@react-native-async-storage/async-storage/jest/async-storage-mock'),
@@ -136,7 +137,7 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
             expect(enTracks[i].title).not.toMatch(/\b(?:ARRT|ASRT)\b/);
         }
 
-        // Em runtime, alternar idioma atualiza serviços e cai em pt-BR na m02 sem quebrar
+        // Em runtime, alternar o idioma também atualiza os serviços.
         setActiveLocale('en-US');
         expect(LessonCatalogService.listTracks().find(t => t.id === 'track:rtg-2026:m01')?.title)
             .toBe('Entering the Profession and Patient Care');
@@ -145,15 +146,47 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         expect(JourneyDefinitionService.getTrackDefinition('track:rtg-2026:m01').units[0].nodes[1].title)
             .toBe('Assessment 1 of 6');
 
-        // m02 tem nome da unidade em en-US, mas aula 01 cai em pt-BR
-        expect(LessonCatalogService.listTracks().find(t => t.id === 'track:rtg-2026:m02')?.title)
-            .toBe('Body Orientation and Imaging Language');
-        const m02En = LessonFlowService.getActivityById('activity:rtg-2026:m02:aula-01');
-        setActiveLocale('pt-BR');
-        const m02Pt = LessonFlowService.getActivityById('activity:rtg-2026:m02:aula-01');
-        expect(m02En).not.toBeNull();
-        expect(m02En?.steps[0]).toEqual(m02Pt?.steps[0]);
+        const untranslatedTrack = enTracks.find(track => !Object.hasOwn(
+            RTG_2026_EN_US_OVERLAYS, track.id.replace(/^track:/, 'batch:'),
+        ));
+        if (untranslatedTrack) {
+            const lessonId = untranslatedTrack.lessonIds[0];
+            const enLesson = LessonFlowService.getActivityById(lessonId);
+            setActiveLocale('pt-BR');
+            const ptLesson = LessonFlowService.getActivityById(lessonId);
+            expect(enLesson?.steps[0]).toBeDefined();
+            expect(enLesson?.steps[0]).toEqual(ptLesson?.steps[0]);
+        }
     });
+
+    test.each([
+        ...[
+            'm02', 'm03', 'm04', 'm05', 'm06', 'm07', 'm08', 'm09',
+            'm10', 'm11', 'm12', 'm13', 'm14', 'm15', 'm16',
+        ].map(unit => [unit, 6] as const),
+        ['s-ir', 8], ['s-md', 8], ['s-mn', 8], ['s-od', 7],
+        ['s-rm', 8], ['s-rt', 8], ['s-tc', 8], ['s-us', 6],
+    ] as const)(
+        'carrega as aulas da %s (%i) em en-US com os mesmos IDs de pt-BR', (unit, lessonCount) => {
+            const pt = getProductionCurriculumCatalog('pt-BR');
+            const en = getProductionCurriculumCatalog('en-US');
+            const trackId = `track:rtg-2026:${unit}`;
+            const ptLessons = pt.listTracks().find(track => track.id === trackId)!.lessonIds;
+            const enLessons = en.listTracks().find(track => track.id === trackId)!.lessonIds;
+            expect(ptLessons).toHaveLength(lessonCount);
+            expect(enLessons).toEqual(ptLessons);
+            for (const lessonId of ptLessons) {
+                const ptOpening = pt.getActivityById(lessonId)?.steps[0];
+                const enOpening = en.getActivityById(lessonId)?.steps[0];
+                expect(ptOpening?.kind).toBe('presentation');
+                expect(enOpening?.kind).toBe('presentation');
+                if (ptOpening?.kind === 'presentation' && enOpening?.kind === 'presentation') {
+                    expect(enOpening.id).toBe(ptOpening.id);
+                    expect(enOpening.payload.title).not.toBe(ptOpening.payload.title);
+                }
+            }
+        },
+    );
 
     test('progresso, revisão espaçada e recuperação de erros feitos em um idioma aparecem no outro', async () => {
         const lessonId = 'activity:rtg-2026:m01:aula-01';

@@ -4,6 +4,7 @@ import { CheckIcon, VerdictIcon } from '../../ui/components/VerdictIcons';
 import { MotionPressable, usePressDescend } from '../../ui/motion';
 import { PIECE_LIP, pieceRelief, radius, space, typography } from '../../ui/styles';
 import { feedbackColors, galaxyColors, medalColors } from '../../ui/theme';
+import { useCopy } from '../../localization/localization';
 
 export type ChoiceOptionState = 'idle' | 'selected' | 'correct' | 'incorrect' | 'dimmed';
 
@@ -42,6 +43,7 @@ const TONES: Record<ChoiceOptionState, { face: string; border: string; lip: stri
 
 
 export function ChoiceOption({ label, state, onPress, disabled = false, chosen, role, testID, accessibilityLabel, accessibilityHint, media, selectedMark = false, onLayout }: ChoiceOptionProps) {
+  const t = useCopy();
   const descend = usePressDescend(PRESSED_OFFSET, disabled);
   const tone = TONES[state];
   const selected = chosen ?? state === 'selected';
@@ -64,7 +66,7 @@ export function ChoiceOption({ label, state, onPress, disabled = false, chosen, 
         accessibilityLabel={accessibilityLabel ?? label}
         accessibilityHint={accessibilityHint}
         accessibilityState={role === 'checkbox' ? { checked: selected, disabled } : { selected, disabled }}
-        accessibilityValue={verdict ? { text: verdict === 'correct' ? 'certa' : 'errada' } : undefined}
+        accessibilityValue={verdict ? { text: t(verdict === 'correct' ? 'lessonChoiceVerdictCorrect' : 'lessonChoiceVerdictIncorrect') } : undefined}
         style={[media ? styles.faceStacked : styles.face, { backgroundColor: tone.face, borderColor: tone.border }, descend.style]}
       >
         {media}

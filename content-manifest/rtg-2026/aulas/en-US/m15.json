@@ -1,0 +1,2100 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m15",
+    "code": "M15",
+    "title": "Cells, Tissues, and Body Functions",
+    "summary": "Explore cell parts, cell division, the four basic tissues, levels of organization, and why tissues differ in radiation sensitivity, focusing on general concepts rather than predictions for individual patients."
+  },
+  "sources": [
+    {
+      "id": "seer-celulas",
+      "title": "Cells (SEER Training Modules, Anatomy and Physiology)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material do governo dos EUA; consultado para fatos, redação própria."
+    },
+    {
+      "id": "seer-estrutura",
+      "title": "Cell structure (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material do governo dos EUA; consultado para fatos, redação própria."
+    },
+    {
+      "id": "seer-funcao",
+      "title": "Cell function (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material do governo dos EUA; consultado para fatos, redação própria."
+    },
+    {
+      "id": "seer-corpo",
+      "title": "Body organization (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/body/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material do governo dos EUA; consultado para fatos, redação própria."
+    },
+    {
+      "id": "openstax-organelas",
+      "title": "Anatomy and Physiology 2e, 3.2 The cytoplasm and cellular organelles",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declarado CC BY-NC-SA 4.0; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-ciclo",
+      "title": "Anatomy and Physiology 2e, 3.5 Cell growth and division",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declarado CC BY-NC-SA 4.0; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-tecidos",
+      "title": "Anatomy and Physiology 2e, 4.1 Types of tissues",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declarado CC BY-NC-SA 4.0; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "openstax-organizacao",
+      "title": "Anatomy and Physiology 2e, 1.2 Structural organization of the human body",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declarado CC BY-NC-SA 4.0; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "bergonie-tribondeau-resumo",
+      "title": "The law of Bergonié and Tribondeau: a nice formula for a first approximation (resumo)",
+      "publisher": "Vogin e Foray, International Journal of Radiation Biology, 2013 (portal de pesquisa do LIH)",
+      "url": "https://researchportal.lih.lu/en/publications/the-law-of-bergoni%C3%A9-and-tribondeau-a-nice-formula-for-a-first-app/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Resumo de artigo consultado para fatos; redação própria."
+    },
+    {
+      "id": "cdc-sindrome-aguda",
+      "title": "Acute Radiation Syndrome: Information for Clinicians",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página do governo dos EUA; consultada para fatos, redação própria."
+    },
+    {
+      "id": "openstax-pele",
+      "title": "Anatomy and Physiology 2e, 5.1 Layers of the skin",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declarado CC BY-NC-SA 4.0; só consulta de fatos, sem aproveitar frase nem figura."
+    },
+    {
+      "id": "mcbride-schaue-2020",
+      "title": "Radiation-induced tissue damage and response (J Pathol, 2020)",
+      "publisher": "McBride e Schaue, The Journal of Pathology (PMC7216989)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7216989/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artigo CC BY 4.0; consultado para fatos, redação própria, sem reprodução de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m15-01",
+      "code": "M15.01",
+      "title": "The Cell and Its Parts",
+      "objective": "Match the nucleus, membrane, and organelles to their functions.",
+      "competency": "Relacionar núcleo, membrana e organelas à função de cada uma.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Microscopy lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Look at this slide. It's full of little circles, each with a dark spot inside."
+          },
+          {
+            "speaker": "caio",
+            "text": "Each circle is a cell, and the spot is the nucleus. There's a lot more going on inside."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Who does what in a cell? Let's name the parts and see what each one does."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Nucleus, Membrane, and Organelles",
+        "body": "The cell is the smallest living unit that can reproduce. The nucleus stores DNA and directs the cell's activities. The plasma membrane separates the inside from the outside and controls what passes through. The organelles in the cytoplasm each have a job. Mitochondria use energy from nutrients to make ATP, ribosomes build proteins, and lysosomes digest damaged or foreign material.",
+        "keyPoints": [
+          "The nucleus stores DNA and directs the cell's activities.",
+          "The plasma membrane controls what enters and leaves the cell.",
+          "Each organelle has a specific job."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the unit on structures and systems, you saw how the body is organized. Which description fits a body system?",
+          "options": [
+            {
+              "label": "A group of identical cells with no other parts",
+              "correct": false,
+              "feedback": "Similar cells working together form a tissue, a smaller level of organization. Think back to the order of the levels."
+            },
+            {
+              "label": "A group of organs that work together on a complex task",
+              "correct": true,
+              "feedback": "Right. A system brings organs together, as in the respiratory or digestive system."
+            },
+            {
+              "label": "A single cell specialized for contraction",
+              "correct": false,
+              "feedback": "A cell is the basic level. A system brings together several larger structures."
+            },
+            {
+              "label": "An isolated organ that works independently",
+              "correct": false,
+              "feedback": "A system is made up of organs working together. A single organ is one part of that group."
+            }
+          ],
+          "help": "Which has more parts: a cell, an organ, or a system?",
+          "sourceIds": [
+            "seer-corpo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each cell structure to its function.",
+          "pairs": [
+            {
+              "left": "Nucleus",
+              "right": "Stores DNA and directs cell activities"
+            },
+            {
+              "left": "Plasma membrane",
+              "right": "Separates the inside from the outside and controls what passes through"
+            },
+            {
+              "left": "Mitochondrion",
+              "right": "Uses energy from nutrients to make ATP"
+            },
+            {
+              "left": "Lysosome",
+              "right": "Digests damaged or foreign material"
+            }
+          ],
+          "feedbackCorrect": "Each part has its job: control, a boundary, energy, or digestion.",
+          "feedbackIncorrect": "Think about what each part does. Does it direct the cell, control what crosses the boundary, make ATP, or digest material?",
+          "help": "Start with the structure that has a role in energy.",
+          "sourceIds": [
+            "seer-estrutura",
+            "openstax-organelas"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Use the word bank to fill in the name of each structure.",
+          "text": "Uses energy from nutrients to make ATP: {{1}}. Stores DNA: {{2}}.",
+          "answers": [
+            "mitochondrion",
+            "nucleus"
+          ],
+          "distractors": [
+            "plasma membrane",
+            "ribosome",
+            "lysosome"
+          ],
+          "feedbackCorrect": "Yes. The mitochondrion makes ATP, and the nucleus stores DNA.",
+          "feedbackIncorrect": "Think of the two jobs separately. One structure makes ATP, and the cell's control center stores DNA.",
+          "help": "One blank is about energy. The other is about genetic information.",
+          "sourceIds": [
+            "seer-estrutura",
+            "openstax-organelas"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A cell can no longer control what enters or leaves it. Which part failed?",
+          "options": [
+            {
+              "label": "The nucleus, which stores DNA",
+              "correct": false,
+              "feedback": "The nucleus stores DNA and directs the cell. Look for the boundary that controls what passes through."
+            },
+            {
+              "label": "The mitochondrion, which makes ATP",
+              "correct": false,
+              "feedback": "The mitochondrion supplies ATP. Think about which structure forms the boundary of the cell."
+            },
+            {
+              "label": "The lysosome, which digests material",
+              "correct": false,
+              "feedback": "The lysosome digests damaged material inside the cell. Another structure controls what enters and leaves."
+            },
+            {
+              "label": "The plasma membrane",
+              "correct": true,
+              "feedback": "Yes. It separates the inside from the outside and controls what passes through."
+            }
+          ],
+          "help": "Look for the structure that forms the cell's boundary.",
+          "sourceIds": [
+            "seer-estrutura"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda compares the cell to a factory for a simulated patient. Decide whether each statement is true or false.",
+          "statements": [
+            {
+              "text": "Ribosomes build proteins.",
+              "correct": true,
+              "feedback": "Yes. This is where the cell assembles proteins."
+            },
+            {
+              "text": "The nucleus uses nutrients to make ATP.",
+              "correct": false,
+              "feedback": "Mitochondria make ATP from the energy in nutrients. The nucleus stores DNA."
+            },
+            {
+              "text": "Lysosomes digest damaged material.",
+              "correct": true,
+              "feedback": "Yes. They contain enzymes that break down damaged or foreign material."
+            },
+            {
+              "text": "The plasma membrane stores the cell's DNA.",
+              "correct": false,
+              "feedback": "The nucleus stores DNA. The plasma membrane forms the cell's boundary."
+            }
+          ],
+          "feedbackCorrect": "You matched each part to its job.",
+          "feedbackIncorrect": "Look at the concept again. For each statement, ask which structure does that job.",
+          "help": "Ask yourself which structure actually does each job.",
+          "sourceIds": [
+            "openstax-organelas",
+            "seer-estrutura"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Each Part Has a Job",
+        "body": "You can name the structures that direct the cell, control its boundary, make ATP and proteins, and digest material.",
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing what each part does gives you a starting point for tissues and radiation."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which cell structure uses enzymes to digest damaged or foreign material?",
+          "options": [
+            {
+              "label": "The nucleus",
+              "correct": false,
+              "feedback": "The nucleus stores DNA. Think about which organelle digests material."
+            },
+            {
+              "label": "Mitochondrion",
+              "correct": false,
+              "feedback": "The mitochondrion makes ATP. Look for the organelle that breaks down material."
+            },
+            {
+              "label": "The lysosome",
+              "correct": true,
+              "feedback": "Yes. It contains digestive enzymes."
+            },
+            {
+              "label": "The ribosome",
+              "correct": false,
+              "feedback": "The ribosome builds proteins."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organelas"
+          ]
+        },
+        {
+          "prompt": "Which cell structure makes proteins?",
+          "options": [
+            {
+              "label": "The ribosome",
+              "correct": true,
+              "feedback": "Yes. This is where the cell assembles proteins."
+            },
+            {
+              "label": "The plasma membrane",
+              "correct": false,
+              "feedback": "It separates the inside from the outside. Look for the structure that builds proteins."
+            },
+            {
+              "label": "The lysosome",
+              "correct": false,
+              "feedback": "It breaks down material. Look for the structure that builds proteins."
+            },
+            {
+              "label": "Mitochondrion",
+              "correct": false,
+              "feedback": "It uses energy to make ATP."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organelas"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: DNA is stored in the …",
+          "item": {
+            "prompt": "Which part of the cell stores DNA?",
+            "options": [
+              {
+                "label": "Mitochondrion",
+                "correct": false,
+                "feedback": "It makes ATP. Think about where the cell stores its genetic information."
+              },
+              {
+                "label": "The nucleus",
+                "correct": true,
+                "feedback": "Yes. The DNA is stored in the nucleus."
+              },
+              {
+                "label": "The lysosome",
+                "correct": false,
+                "feedback": "It digests material. Think back to the structures from the lesson."
+              },
+              {
+                "label": "The plasma membrane",
+                "correct": false,
+                "feedback": "It forms the boundary of the cell."
+              }
+            ],
+            "sourceIds": [
+              "seer-estrutura"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A cell needs a lot of energy for its work. Which organelle supplies ATP?",
+            "options": [
+              {
+                "label": "The ribosome",
+                "correct": false,
+                "feedback": "It builds proteins. Think about which organelle uses energy from nutrients."
+              },
+              {
+                "label": "The nucleus",
+                "correct": false,
+                "feedback": "It directs the cell's activities. Look for the organelle involved in energy conversion."
+              },
+              {
+                "label": "The lysosome",
+                "correct": false,
+                "feedback": "It digests material. Think back to the structures from the lesson."
+              },
+              {
+                "label": "Mitochondrion",
+                "correct": true,
+                "feedback": "Yes. It uses energy from nutrients to make ATP."
+              }
+            ],
+            "sourceIds": [
+              "openstax-organelas"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-02",
+      "code": "M15.02",
+      "title": "The Cell Cycle and Cell Division",
+      "objective": "Put the phases in order and identify when the cell copies its DNA.",
+      "competency": "Ordenar as fases do ciclo e dizer onde o DNA é copiado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Classroom",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The instructor said a cell copies its DNA before it divides. Where and when does that happen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Without that copy, each daughter cell would get only half of what it needs."
+          },
+          {
+            "speaker": "lia",
+            "text": "Each phase has a job. Which comes first, and what does each phase accomplish?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Interphase and Mitosis",
+        "body": "The cell cycle has two parts. During interphase, the cell grows and does its usual work. Its phases are G1, S, and G2, in that order. The cell copies its DNA in S phase. In mitosis, the nucleus divides in four stages: prophase, metaphase, anaphase, and telophase. Cytokinesis divides the cytoplasm and completes the separation into two cells. The resulting cells are genetically identical to the parent cell. This process supports growth, repair, and replacement. Some cells, including most neurons, rarely divide.",
+        "keyPoints": [
+          "Interphase includes G1, S, and G2. The cell copies its DNA in S phase.",
+          "Mitosis goes through prophase, metaphase, anaphase, and telophase.",
+          "Mitosis leads to two genetically identical cells."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Think back to the nucleus from the previous lesson. What does it contain?",
+          "options": [
+            {
+              "label": "The cell's DNA",
+              "correct": true,
+              "feedback": "Yes. The nucleus stores DNA and directs the cell's activities."
+            },
+            {
+              "label": "Energy in the form of ATP",
+              "correct": false,
+              "feedback": "Mitochondria supply ATP. Think about what the nucleus does."
+            },
+            {
+              "label": "Enzymes that digest material",
+              "correct": false,
+              "feedback": "Digestive enzymes are found in lysosomes."
+            },
+            {
+              "label": "The boundary between inside and outside",
+              "correct": false,
+              "feedback": "The plasma membrane forms that boundary."
+            }
+          ],
+          "help": "Think back to the cell's control center.",
+          "sourceIds": [
+            "seer-estrutura"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the stages of the cell cycle in the order taught in this lesson.",
+          "items": [
+            "G1: The cell grows and does its usual work",
+            "S: The cell copies its DNA",
+            "G2: The cell prepares to divide",
+            "Mitosis: The nucleus divides"
+          ],
+          "feedbackCorrect": "Yes. The cell copies its DNA before the nucleus divides.",
+          "feedbackIncorrect": "First the cell grows. It then copies its DNA and prepares to divide. The nucleus divides last.",
+          "help": "The cell copies its DNA before it divides.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about the cell cycle and mitosis is true or false.",
+          "statements": [
+            {
+              "text": "Mitosis produces two cells genetically identical to the parent.",
+              "correct": true,
+              "feedback": "Yes. Body cells divide by mitosis to produce two genetically identical cells."
+            },
+            {
+              "text": "The cell copies DNA during prophase, the first stage of mitosis.",
+              "correct": false,
+              "feedback": "The cell copies its DNA earlier, in the S phase of interphase."
+            },
+            {
+              "text": "S phase is part of interphase.",
+              "correct": true,
+              "feedback": "Yes. Interphase consists of G1, S, and G2 and comes before mitosis."
+            },
+            {
+              "text": "Most neurons rarely divide.",
+              "correct": true,
+              "feedback": "Yes. Different cells divide at different rates."
+            }
+          ],
+          "feedbackCorrect": "You separated the events of interphase and mitosis.",
+          "feedbackIncorrect": "The cell copies its DNA in S phase. The nucleus divides later, in mitosis.",
+          "help": "During which phase does the cell copy its DNA?",
+          "sourceIds": [
+            "openstax-ciclo",
+            "seer-funcao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "A cell has finished G2. What happens next?",
+          "options": [
+            {
+              "label": "S phase",
+              "correct": false,
+              "feedback": "S phase comes before G2. Check the order of the cycle."
+            },
+            {
+              "label": "G1 phase",
+              "correct": false,
+              "feedback": "G1 is the first phase after division ends."
+            },
+            {
+              "label": "Mitosis",
+              "correct": true,
+              "feedback": "Yes. After G2, the nucleus divides in mitosis."
+            },
+            {
+              "label": "DNA replication",
+              "correct": false,
+              "feedback": "The cell already copied its DNA in S phase."
+            }
+          ],
+          "help": "G2 prepares the cell to divide.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Surface cells need to be replaced at a wound. What must happen before one of those cells divides?",
+          "options": [
+            {
+              "label": "Chromatids separate during anaphase",
+              "correct": false,
+              "feedback": "That happens during mitosis, after DNA replication."
+            },
+            {
+              "label": "The cell copies its DNA in S phase",
+              "correct": true,
+              "feedback": "Yes. The cell must copy its DNA so each daughter cell gets a complete set."
+            },
+            {
+              "label": "Interphase ends before the cell copies its DNA",
+              "correct": false,
+              "feedback": "Interphase includes S phase, when the cell copies its DNA."
+            },
+            {
+              "label": "Two cells form during cytokinesis",
+              "correct": false,
+              "feedback": "Cytokinesis comes at the end of cell division."
+            }
+          ],
+          "help": "Each daughter cell needs a complete set of DNA.",
+          "sourceIds": [
+            "openstax-ciclo",
+            "seer-funcao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Copy, Then Divide",
+        "body": "You can put the phases in order and identify S phase as the time when the cell copies its DNA, before mitosis.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Copy first, divide second. That order holds throughout the cycle."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What is the result when a body cell divides by mitosis?",
+          "options": [
+            {
+              "label": "Four cells that differ from one another",
+              "correct": false,
+              "feedback": "Mitosis leads to two cells that are genetically identical to the parent cell."
+            },
+            {
+              "label": "Two cells genetically identical to the parent cell",
+              "correct": true,
+              "feedback": "Yes. Mitosis produces two identical cells for growth, repair, and replacement."
+            },
+            {
+              "label": "One cell with twice as much DNA",
+              "correct": false,
+              "feedback": "DNA doubles in S phase. Mitosis then separates the copies."
+            },
+            {
+              "label": "Two cells with half their usual organelles",
+              "correct": false,
+              "feedback": "The daughter cells are genetically identical to the parent cell."
+            }
+          ],
+          "sourceIds": [
+            "seer-funcao"
+          ]
+        },
+        {
+          "prompt": "Which of these cells rarely divides?",
+          "options": [
+            {
+              "label": "Cells in the intestinal lining",
+              "correct": false,
+              "feedback": "The body replaces them frequently."
+            },
+            {
+              "label": "Cells in the basal layer of the skin",
+              "correct": false,
+              "feedback": "They divide continually to replace cells at the skin's surface."
+            },
+            {
+              "label": "Cells in tissue undergoing repair",
+              "correct": false,
+              "feedback": "Tissue repair requires cell division."
+            },
+            {
+              "label": "Most neurons",
+              "correct": true,
+              "feedback": "Yes. Most neurons rarely divide or never divide at all."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ciclo",
+            "openstax-pele"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the cell copies DNA in …",
+          "item": {
+            "prompt": "During which phase does the cell copy its DNA?",
+            "options": [
+              {
+                "label": "Prophase",
+                "correct": false,
+                "feedback": "Prophase is a stage of mitosis. The DNA has already been copied."
+              },
+              {
+                "label": "Anaphase",
+                "correct": false,
+                "feedback": "Chromatids separate during anaphase. The copies have already been made."
+              },
+              {
+                "label": "S phase",
+                "correct": true,
+                "feedback": "Yes. The S stands for synthesis, the phase when the cell copies DNA."
+              },
+              {
+                "label": "Cytokinesis",
+                "correct": false,
+                "feedback": "Cytokinesis divides the cytoplasm."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ciclo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "What is a cell doing in G1?",
+            "options": [
+              {
+                "label": "Growing and doing its usual work",
+                "correct": true,
+                "feedback": "Yes. G1 is a phase of growth and normal activity."
+              },
+              {
+                "label": "Dividing its nucleus in two",
+                "correct": false,
+                "feedback": "That happens later, during mitosis."
+              },
+              {
+                "label": "Copying all its DNA",
+                "correct": false,
+                "feedback": "DNA replication comes later, in S phase."
+              },
+              {
+                "label": "Separating sister chromatids",
+                "correct": false,
+                "feedback": "That happens during anaphase in mitosis."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ciclo"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-03",
+      "code": "M15.03",
+      "title": "The Four Types of Tissue",
+      "objective": "Classify examples as epithelial, connective, muscle, or nervous tissue.",
+      "competency": "Classificar exemplos nos tecidos epitelial, conjuntivo, muscular e nervoso.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Histology lab",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "This slide looks like a mix of everything. How can I tell skin, bone, and muscle apart?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Look at the job the cells do together. A tissue is a group of cells that work together to perform a function."
+          },
+          {
+            "speaker": "pixel",
+            "text": "There are four basic tissue types. Let's see what each one does and where we can find it."
+          }
+        ]
+      },
+      "concept": {
+        "title": "The Four Basic Tissue Types",
+        "body": "Epithelial tissue covers surfaces, lines cavities, and forms glands. Examples include the epidermis and the intestinal lining. Connective tissue joins, supports, and protects structures. Bone, tendon, and fat are examples. Muscle tissue contracts to produce movement. Its three types are skeletal, smooth, and cardiac. Nervous tissue transmits electrochemical impulses. It makes up much of the brain, spinal cord, and nerves. Look at the job the cells do: covering, connecting, contracting, or signaling.",
+        "keyPoints": [
+          "Epithelial tissue covers surfaces and lines cavities.",
+          "Connective tissue joins and supports structures.",
+          "Muscle tissue contracts. Nervous tissue transmits impulses."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "You learned that the cell copies its DNA in a particular phase. Which phase is it?",
+          "options": [
+            {
+              "label": "S phase of interphase",
+              "correct": true,
+              "feedback": "Yes. The S stands for synthesis, when the cell copies DNA."
+            },
+            {
+              "label": "Anaphase of mitosis",
+              "correct": false,
+              "feedback": "Chromatids separate during anaphase. The copies are already made."
+            },
+            {
+              "label": "G1, the growth phase",
+              "correct": false,
+              "feedback": "G1 is when the cell grows and carries out its normal work."
+            },
+            {
+              "label": "Cytokinesis, at the end of division",
+              "correct": false,
+              "feedback": "Cytokinesis divides the cytoplasm."
+            }
+          ],
+          "help": "Think of the phase named for synthesis.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each structure by its tissue type.",
+          "categories": [
+            "Epithelial",
+            "Connective",
+            "Muscle"
+          ],
+          "items": [
+            {
+              "label": "Epidermis of the skin",
+              "category": "Epithelial"
+            },
+            {
+              "label": "Lining of the small intestine",
+              "category": "Epithelial"
+            },
+            {
+              "label": "Bone",
+              "category": "Connective"
+            },
+            {
+              "label": "Tendon",
+              "category": "Connective"
+            },
+            {
+              "label": "Contractile layer of the heart",
+              "category": "Muscle"
+            },
+            {
+              "label": "Biceps in the upper arm",
+              "category": "Muscle"
+            }
+          ],
+          "feedbackCorrect": "You sorted the structures by what they do: cover and line, join and support, or contract.",
+          "feedbackIncorrect": "Ask what each structure does. Does it cover or line, join and support, or contract?",
+          "help": "Think about the structure's job: covering, supporting, or contracting.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each tissue type to its main function.",
+          "pairs": [
+            {
+              "left": "Epithelial",
+              "right": "Covers surfaces, lines cavities, and forms glands"
+            },
+            {
+              "left": "Connective",
+              "right": "Joins, supports, and protects other parts"
+            },
+            {
+              "left": "Muscle",
+              "right": "Contracts to produce movement"
+            },
+            {
+              "left": "Nervous",
+              "right": "Transmits impulses between parts of the body"
+            }
+          ],
+          "feedbackCorrect": "You matched each tissue type to its function.",
+          "feedbackIncorrect": "Think back to the four jobs: covering, connecting, contracting, and transmitting signals.",
+          "help": "Start with the tissue that transmits impulses.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Which tissue type is found in the brain, spinal cord, and nerves?",
+          "options": [
+            {
+              "label": "Epithelial tissue",
+              "correct": false,
+              "feedback": "Epithelial tissue covers and lines. Think of the tissue that conducts impulses."
+            },
+            {
+              "label": "Connective tissue",
+              "correct": false,
+              "feedback": "Connective tissue joins and supports structures."
+            },
+            {
+              "label": "Muscle tissue",
+              "correct": false,
+              "feedback": "Muscle tissue contracts. Think about what function is shared by the brain, spinal cord, and nerves."
+            },
+            {
+              "label": "Nervous tissue",
+              "correct": true,
+              "feedback": "Yes. Nervous tissue carries impulses between parts of the body."
+            }
+          ],
+          "help": "Which tissue transmits electrochemical impulses?",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda labeled tissues in an imaging atlas. Decide whether each label is accurate.",
+          "statements": [
+            {
+              "text": "A tendon that attaches muscle to bone is muscle tissue.",
+              "correct": false,
+              "feedback": "A tendon attaches muscle to bone. It is connective tissue, which joins and supports structures."
+            },
+            {
+              "text": "The intestinal lining is epithelial tissue.",
+              "correct": true,
+              "feedback": "Yes. Epithelial tissue lines cavities, including the inside of the intestine."
+            },
+            {
+              "text": "The brain is made of epithelial tissue.",
+              "correct": false,
+              "feedback": "The brain contains nervous tissue. Epithelial tissue covers surfaces and lines cavities."
+            },
+            {
+              "text": "The spinal cord contains nervous tissue.",
+              "correct": true,
+              "feedback": "Yes. Nervous tissue in the brain, spinal cord, and nerves transmits impulses."
+            }
+          ],
+          "feedbackCorrect": "You matched the structures to the functions of their tissues. Nearby structures can contain different types of tissue.",
+          "feedbackIncorrect": "Ask what each structure does. Does it cover, connect, contract, or transmit signals? A tendon can be next to a muscle and still be a different tissue type.",
+          "help": "Look at what each example does.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Four Tissues, Four Functions",
+        "body": "You can use a structure's function to identify its tissue type.",
+        "line": {
+          "speaker": "lia",
+          "text": "When you look at an image, it helps to know what tissues make up the organs you see. This is where that starts."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "A tissue lines the inside of a hollow organ and forms glands. Which tissue is it?",
+          "options": [
+            {
+              "label": "Epithelial tissue",
+              "correct": true,
+              "feedback": "Yes. Epithelial tissue covers, lines, and forms glands."
+            },
+            {
+              "label": "Connective tissue",
+              "correct": false,
+              "feedback": "Connective tissue joins and supports structures."
+            },
+            {
+              "label": "Muscle tissue",
+              "correct": false,
+              "feedback": "Muscle tissue contracts. Think back to the four functions."
+            },
+            {
+              "label": "Nervous tissue",
+              "correct": false,
+              "feedback": "Nervous tissue carries impulses."
+            }
+          ],
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "prompt": "Which tissue type is the fat that cushions parts of the body?",
+          "options": [
+            {
+              "label": "Epithelial tissue",
+              "correct": false,
+              "feedback": "This tissue covers and lines surfaces."
+            },
+            {
+              "label": "Nervous tissue",
+              "correct": false,
+              "feedback": "This tissue conducts impulses. Think back to the four functions."
+            },
+            {
+              "label": "Connective tissue",
+              "correct": true,
+              "feedback": "Yes. Fat is connective tissue, as are bone and tendon."
+            },
+            {
+              "label": "Muscle tissue",
+              "correct": false,
+              "feedback": "This tissue contracts to produce movement. Fat does not contract."
+            }
+          ],
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: the tissue that contracts to produce movement is …",
+          "item": {
+            "prompt": "Which tissue contracts to produce movement?",
+            "options": [
+              {
+                "label": "Epithelial tissue",
+                "correct": false,
+                "feedback": "It covers and lines structures. Think back to the four functions."
+              },
+              {
+                "label": "Connective tissue",
+                "correct": false,
+                "feedback": "It joins and supports structures. Think back to the four functions."
+              },
+              {
+                "label": "Nervous tissue",
+                "correct": false,
+                "feedback": "It transmits impulses. Think of the tissue that contracts."
+              },
+              {
+                "label": "Muscle tissue",
+                "correct": true,
+                "feedback": "Yes. Muscle tissue responds to signals and contracts."
+              }
+            ],
+            "sourceIds": [
+              "openstax-tecidos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A tendon attaches muscle to bone and provides support. What type of tissue is it?",
+            "options": [
+              {
+                "label": "Muscle tissue",
+                "correct": false,
+                "feedback": "Though attached to muscle, a tendon joins and supports structures."
+              },
+              {
+                "label": "Connective tissue",
+                "correct": true,
+                "feedback": "Yes. Tendon is an example of connective tissue."
+              },
+              {
+                "label": "Epithelial tissue",
+                "correct": false,
+                "feedback": "Epithelial tissue covers and lines surfaces."
+              },
+              {
+                "label": "Nervous tissue",
+                "correct": false,
+                "feedback": "Nervous tissue conducts impulses."
+              }
+            ],
+            "sourceIds": [
+              "openstax-tecidos"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-04",
+      "code": "M15.04",
+      "title": "From Cells to Organ Systems",
+      "objective": "Place organs and organ systems at the right levels of body organization. Match each system to its function.",
+      "competency": "Situar órgão e sistema na organização do corpo e ligar sistema a função.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Anatomy classroom",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Is the stomach an organ or a system? What about the whole digestive system?"
+          },
+          {
+            "speaker": "caio",
+            "text": "They sit at different levels. The stomach is one part. The system includes the other parts that work with it."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's start with one cell, work up to the whole body, and see what each system does."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Levels of Organization and Organ Systems",
+        "body": "Cells make up tissues, tissues form organs, and organs work together in organ systems. All the systems together make up the organism. Each system has a job. The cardiovascular system delivers oxygen and nutrients to tissues. The respiratory system brings oxygen into the blood and removes carbon dioxide. The digestive system processes food. The urinary system regulates water and removes wastes from the blood. The skeletal system supports the body. The nervous system detects and processes information.",
+        "keyPoints": [
+          "The levels are cell, tissue, organ, organ system, and organism.",
+          "Tissues form an organ. Organs work together in an organ system.",
+          "Each organ system has a specific function."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Which tissue from the previous lesson joins, supports, and protects other structures?",
+          "options": [
+            {
+              "label": "Connective tissue",
+              "correct": true,
+              "feedback": "Yes. Bone, tendon, and fat are types of connective tissue."
+            },
+            {
+              "label": "Epithelial tissue",
+              "correct": false,
+              "feedback": "Epithelial tissue covers and lines surfaces."
+            },
+            {
+              "label": "Muscle tissue",
+              "correct": false,
+              "feedback": "Muscle tissue contracts. Think back to the function that joins and supports."
+            },
+            {
+              "label": "Nervous tissue",
+              "correct": false,
+              "feedback": "Nervous tissue transmits impulses."
+            }
+          ],
+          "help": "Think about bone, tendon, and fat.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Put the body's levels of organization in order, from smallest to largest.",
+          "items": [
+            "Cell",
+            "Tissue",
+            "Organ",
+            "Organ system",
+            "Organism"
+          ],
+          "feedbackCorrect": "Yes. Each level brings together parts from the level below it.",
+          "feedbackIncorrect": "Cells form tissues. Tissues form organs. Organs work together in systems, and all the systems make up the organism.",
+          "help": "Each level includes several parts from the level just below it.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Match each organ system to its function.",
+          "pairs": [
+            {
+              "left": "Cardiovascular",
+              "right": "Delivers oxygen and nutrients to tissues"
+            },
+            {
+              "left": "Respiratory",
+              "right": "Brings oxygen into the blood and removes carbon dioxide"
+            },
+            {
+              "left": "Digestive",
+              "right": "Processes food for the body to use"
+            },
+            {
+              "left": "Urinary",
+              "right": "Regulates water and removes wastes from the blood"
+            }
+          ],
+          "feedbackCorrect": "You matched each system to its function.",
+          "feedbackIncorrect": "Think about what each system does: transport, gas exchange, digestion, or filtering the blood.",
+          "help": "Start with the system that processes food.",
+          "sourceIds": [
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select all the true statements about the body's organization.",
+          "options": [
+            {
+              "label": "An organ consists of only one type of tissue",
+              "correct": false,
+              "feedback": "An organ contains several types of tissue."
+            },
+            {
+              "label": "An organ has tissues that perform a shared function",
+              "correct": true,
+              "feedback": "Yes. The different tissues that make up an organ work together to do a job."
+            },
+            {
+              "label": "An organ system is made of organs that work together",
+              "correct": true,
+              "feedback": "Yes. The organs in a system cooperate to carry out a complex function."
+            },
+            {
+              "label": "An organ system is a smaller level than a cell",
+              "correct": false,
+              "feedback": "An organ system is a larger level, made up of organs."
+            },
+            {
+              "label": "A tissue is a group of similar cells",
+              "correct": true,
+              "feedback": "Yes. Many similar cells are organized together in a tissue."
+            }
+          ],
+          "feedbackCorrect": "You selected the three true statements and left the two false ones unselected.",
+          "feedbackIncorrect": "Review the order: cell, tissue, organ, organ system. Each level combines parts from the one below it. An organ contains more than one type of tissue.",
+          "help": "Look for what comes together to form each level.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "The lungs and airways work together to bring oxygen into the blood. What level of organization do they form?",
+          "options": [
+            {
+              "label": "An organ system",
+              "correct": true,
+              "feedback": "Yes. Several organs working together form an organ system, in this case the respiratory system."
+            },
+            {
+              "label": "A tissue",
+              "correct": false,
+              "feedback": "A tissue is a group of similar cells. It is a much smaller level."
+            },
+            {
+              "label": "A cell",
+              "correct": false,
+              "feedback": "The cell is the most basic level."
+            },
+            {
+              "label": "A single organ",
+              "correct": false,
+              "feedback": "This group contains several organs working together."
+            }
+          ],
+          "help": "Notice how several organs are working toward the same function.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "How the Body Is Organized",
+        "body": "You can place a structure at the right level and match each organ system to its function.",
+        "line": {
+          "speaker": "lia",
+          "text": "When you see an organ on an image, you can identify the system it belongs to."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which level of organization comes immediately after tissue?",
+          "options": [
+            {
+              "label": "The cell",
+              "correct": false,
+              "feedback": "The cell comes before tissue."
+            },
+            {
+              "label": "The organ system",
+              "correct": false,
+              "feedback": "The organ system comes after the organ."
+            },
+            {
+              "label": "The organism",
+              "correct": false,
+              "feedback": "The organism is the last level."
+            },
+            {
+              "label": "The organ",
+              "correct": true,
+              "feedback": "Yes. An organ consists of several tissues."
+            }
+          ],
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "prompt": "Which system detects and processes sensory information and triggers responses in the body?",
+          "options": [
+            {
+              "label": "The digestive system",
+              "correct": false,
+              "feedback": "The digestive system processes food. Think back to the jobs of the other systems."
+            },
+            {
+              "label": "The nervous system",
+              "correct": true,
+              "feedback": "Yes. That is a function of the nervous system."
+            },
+            {
+              "label": "The urinary system",
+              "correct": false,
+              "feedback": "The urinary system regulates water and removes wastes from the blood."
+            },
+            {
+              "label": "The skeletal system",
+              "correct": false,
+              "feedback": "The skeletal system supports the body. Think back to the system that processes information."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organizacao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Finish the sentence: a group of organs working together forms an …",
+          "item": {
+            "prompt": "What is a group of organs working together to carry out a function called?",
+            "options": [
+              {
+                "label": "Tissue",
+                "correct": false,
+                "feedback": "A tissue is a group of similar cells."
+              },
+              {
+                "label": "Cell",
+                "correct": false,
+                "feedback": "The cell is the most basic level."
+              },
+              {
+                "label": "Organ system",
+                "correct": true,
+                "feedback": "Yes. An organ system brings together organs that work cooperatively."
+              },
+              {
+                "label": "A cell organelle",
+                "correct": false,
+                "feedback": "An organelle is a part inside a cell."
+              }
+            ],
+            "sourceIds": [
+              "seer-corpo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Which system delivers oxygen and nutrients to tissues?",
+            "options": [
+              {
+                "label": "Cardiovascular system",
+                "correct": true,
+                "feedback": "Yes. That is a function of the cardiovascular system."
+              },
+              {
+                "label": "The urinary system",
+                "correct": false,
+                "feedback": "The urinary system regulates water and removes wastes."
+              },
+              {
+                "label": "The digestive system",
+                "correct": false,
+                "feedback": "The digestive system processes food. Think back to the jobs of the other systems."
+              },
+              {
+                "label": "The skeletal system",
+                "correct": false,
+                "feedback": "The skeletal system supports the body. Review which system delivers oxygen and nutrients."
+              }
+            ],
+            "sourceIds": [
+              "openstax-organizacao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-05",
+      "code": "M15.05",
+      "title": "Why Tissues Respond Differently",
+      "objective": "Today you'll learn to explain why cells that divide often tend to be more sensitive to radiation.",
+      "competency": "Explicar, no nível de conceito, por que células que se dividem muito são mais sensíveis à radiação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Study room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If every tissue is made of cells, why doesn't radiation affect them all the same way?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question. What did you just learn about how tissues differ?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Remember the lesson on the cell cycle. Some cells divide more often than others."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cell division and radiosensitivity",
+        "body": "In 1906, Bergonie and Tribondeau linked a tissue's sensitivity to how often its cells divide. The more often the cells divide, the more sensitive the tissue tends to be. The rule has long been treated as a rough guide with many exceptions. High doses can damage bone marrow and the intestinal lining, both of which constantly replace cells. The main cause of these effects is the loss of the immature stem cells that replace them. Sensitivity also varies widely from person to person. The rule describes tissues in general and cannot predict an individual's response.",
+        "keyPoints": [
+          "Cells that divide more often tend to be more sensitive.",
+          "Treat the rule as a rough guide with exceptions.",
+          "The rule describes tissues and cannot predict an individual's response."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, you saw that a system includes several organs. What makes up an organ?",
+          "options": [
+            {
+              "label": "Several tissues working together",
+              "correct": true,
+              "feedback": "Right. An organ is made of several tissues."
+            },
+            {
+              "label": "Several cells of just one type",
+              "correct": false,
+              "feedback": "Similar cells form a tissue, one level below an organ."
+            },
+            {
+              "label": "Several systems of the body",
+              "correct": false,
+              "feedback": "Systems are made up of organs."
+            },
+            {
+              "label": "Only several organelles",
+              "correct": false,
+              "feedback": "Organelles are found inside a cell."
+            }
+          ],
+          "help": "An organ is the level between a tissue and a system.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "prediction",
+          "context": "Duda draws two hypothetical tissues on the board. Tissue A constantly replaces cells, like the intestinal lining. Tissue B has cells that rarely divide, like most neurons.",
+          "prompt": "According to the Bergonie and Tribondeau rule, which tissue tends to be more sensitive to radiation?",
+          "options": [
+            {
+              "label": "The one whose cells rarely divide",
+              "correct": false,
+              "feedback": "The rule points the other way. Cells that rarely divide tend to be less sensitive."
+            },
+            {
+              "label": "The one that constantly replaces cells",
+              "correct": true,
+              "feedback": "Right. According to the rule, more frequent cell division tends to mean greater sensitivity."
+            },
+            {
+              "label": "Both are equally sensitive",
+              "correct": false,
+              "feedback": "The rule links sensitivity to cell division, so the tissues tend to differ."
+            },
+            {
+              "label": "Neither is sensitive to radiation",
+              "correct": false,
+              "feedback": "The rule compares how sensitive tissues tend to be. Both tissues can be sensitive."
+            }
+          ],
+          "help": "The rule links sensitivity to how often cells divide.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "openstax-ciclo",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Select every trait that points to greater sensitivity under the rule.",
+          "options": [
+            {
+              "label": "Rarely divides, like most neurons",
+              "correct": false,
+              "feedback": "Less frequent cell division tends to mean lower sensitivity."
+            },
+            {
+              "label": "Has many cells that divide",
+              "correct": true,
+              "feedback": "Right. The rule links sensitivity to cell division."
+            },
+            {
+              "label": "Replaces cells quickly, like the intestinal lining",
+              "correct": true,
+              "feedback": "Right. High doses can affect tissues that replace cells quickly."
+            },
+            {
+              "label": "Has few dividing cells and a low rate of replacement",
+              "correct": false,
+              "feedback": "Infrequent division and replacement point to lower sensitivity."
+            },
+            {
+              "label": "Relies on immature stem cells to replace cells",
+              "correct": true,
+              "feedback": "Right. Loss of immature stem cells is the main cause of these high-dose effects."
+            }
+          ],
+          "feedbackCorrect": "You identified all three traits: cell division, rapid replacement, and reliance on stem cells.",
+          "feedbackIncorrect": "Review the concept. Look for frequent division and rapid cell replacement.",
+          "help": "Look for frequent cell division and replacement.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about tissue sensitivity is true or false.",
+          "statements": [
+            {
+              "text": "The Bergonie and Tribondeau rule links sensitivity to cell division.",
+              "correct": true,
+              "feedback": "True. The 1906 rule links sensitivity to cell proliferation."
+            },
+            {
+              "text": "The rule measures the exact sensitivity of each tissue under all conditions.",
+              "correct": false,
+              "feedback": "False. The rule has long been treated as a rough guide with exceptions."
+            },
+            {
+              "text": "High doses can affect stem cells in bone marrow.",
+              "correct": true,
+              "feedback": "True. Bone marrow stem cells are among the cells that die at high doses."
+            },
+            {
+              "text": "Sensitivity is exactly the same in all people exposed to a given dose.",
+              "correct": false,
+              "feedback": "False. Sensitivity varies widely from person to person, and children are especially sensitive."
+            }
+          ],
+          "feedbackCorrect": "You recognized that the rule describes a trend.",
+          "feedbackIncorrect": "Review the concept. The rule is a rough guide, and sensitivity varies from person to person.",
+          "help": "The rule describes a trend without giving a number.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "In the basal layer of the skin, cells divide and replace cells at the surface. Under the rule, does this layer tend to be more or less sensitive than tissue whose cells rarely divide?",
+          "options": [
+            {
+              "label": "More sensitive because its cells divide",
+              "correct": true,
+              "feedback": "Right. Cells divide in the basal layer, and the rule links division to sensitivity."
+            },
+            {
+              "label": "Less sensitive because skin is a surface",
+              "correct": false,
+              "feedback": "The important factor here is cell division. Being on the surface doesn't determine sensitivity."
+            },
+            {
+              "label": "Equally sensitive because all tissues respond alike",
+              "correct": false,
+              "feedback": "Tissues respond differently, and the rule describes that difference."
+            },
+            {
+              "label": "Unrelated to how often the cells divide",
+              "correct": false,
+              "feedback": "The rule directly links sensitivity to how often cells divide."
+            }
+          ],
+          "help": "Think about how many cells in the basal layer divide.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "openstax-pele"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "A trend with exceptions",
+        "body": "You can explain why tissues with frequent cell division tend to be more sensitive without predicting how one person will respond.",
+        "line": {
+          "speaker": "lia",
+          "text": "This sets you up to study biological effects: general concepts, not predictions for individual patients."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Under the rule, which tissue tends to be more sensitive?",
+          "options": [
+            {
+              "label": "The one with cells that hardly ever divide",
+              "correct": false,
+              "feedback": "Infrequent cell division points to lower sensitivity."
+            },
+            {
+              "label": "The one with many cells that divide",
+              "correct": true,
+              "feedback": "Right. More frequent cell division tends to mean greater sensitivity."
+            },
+            {
+              "label": "The one made up only of very large cells",
+              "correct": false,
+              "feedback": "The rule doesn't take cell size into account."
+            },
+            {
+              "label": "The one located deeper inside the body",
+              "correct": false,
+              "feedback": "The rule doesn't take depth into account."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "prompt": "How should you interpret the Bergonie and Tribondeau rule?",
+          "options": [
+            {
+              "label": "As an exact measure of each tissue's sensitivity to radiation",
+              "correct": false,
+              "feedback": "It describes a trend without giving an exact value."
+            },
+            {
+              "label": "As proof that every person responds the same way",
+              "correct": false,
+              "feedback": "The rule describes differences between tissues."
+            },
+            {
+              "label": "As a prediction of what will happen to one person",
+              "correct": false,
+              "feedback": "The rule describes tissues in general without predicting an individual's response."
+            },
+            {
+              "label": "As a rough guide with exceptions",
+              "correct": true,
+              "feedback": "Right. The literature treats it as a rough guide with many exceptions."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "mcbride-schaue-2020"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. Under the Bergonie and Tribondeau rule, sensitivity is linked to cell ...",
+          "item": {
+            "prompt": "Under the Bergonie and Tribondeau rule, what is tissue sensitivity linked to?",
+            "options": [
+              {
+                "label": "The color of its cells",
+                "correct": false,
+                "feedback": "The rule doesn't take color into account. Review the concept."
+              },
+              {
+                "label": "The name of the organ it's in",
+                "correct": false,
+                "feedback": "The organ's name doesn't determine sensitivity."
+              },
+              {
+                "label": "How much the person sleeps",
+                "correct": false,
+                "feedback": "Sleep is outside the scope of this rule."
+              },
+              {
+                "label": "How often its cells divide",
+                "correct": true,
+                "feedback": "Right. The rule links sensitivity to cell division."
+              }
+            ],
+            "sourceIds": [
+              "bergonie-tribondeau-resumo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The intestinal lining constantly replaces its cells. What does the rule suggest?",
+            "options": [
+              {
+                "label": "It tends to be less sensitive than neurons.",
+                "correct": false,
+                "feedback": "The rule points the other way."
+              },
+              {
+                "label": "Its cell replacement has nothing to do with radiation sensitivity.",
+                "correct": false,
+                "feedback": "The rule links cell division to sensitivity."
+              },
+              {
+                "label": "It tends to be more sensitive.",
+                "correct": true,
+                "feedback": "Right. Rapid cell replacement points to greater sensitivity."
+              },
+              {
+                "label": "Its sensitivity is exactly the same as bone tissue.",
+                "correct": false,
+                "feedback": "The rule describes a trend in how different tissues respond."
+              }
+            ],
+            "sourceIds": [
+              "bergonie-tribondeau-resumo",
+              "cdc-sindrome-aguda"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-06",
+      "code": "M15.06",
+      "title": "From Biology to Radiation Protection",
+      "objective": "Today you'll connect tissue sensitivity to your role as a student. You can explain the general concept and ask the team for help.",
+      "competency": "Ligar a sensibilidade dos tecidos às medidas de proteção que o tecnólogo aplica.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Simulated waiting room",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Ms. Marta",
+            "text": "I brought my 6-year-old grandson for his exam. I've heard kids are more sensitive. Is that true?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I understand the general idea, but I'm unsure what I can say about his case."
+          },
+          {
+            "speaker": "lia",
+            "text": "Good question. What can you explain, and what should you refer to the team?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "From concepts to practice",
+        "body": "Radiation sensitivity varies among tissues and from person to person. Children and infants are especially sensitive. You can explain this general concept. The team responsible for the exam assesses individual risk, decides whether to proceed or postpone, and addresses questions about possible effects. Follow the facility's radiation protection protocol. If new information comes up, such as a possible pregnancy, or you are unsure about a case, stop, describe what you learned, and ask the team for help.",
+        "keyPoints": [
+          "Explain the general concept without making predictions.",
+          "Follow the facility's radiation protection protocol.",
+          "If new information comes up or you're unsure, stop and ask the team."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "In the previous lesson, what did the rule link tissue sensitivity to?",
+          "options": [
+            {
+              "label": "How often its cells divide",
+              "correct": true,
+              "feedback": "Right. More frequent cell division tends to mean greater sensitivity."
+            },
+            {
+              "label": "How large its cells are",
+              "correct": false,
+              "feedback": "The rule doesn't take cell size into account."
+            },
+            {
+              "label": "Its color under a microscope",
+              "correct": false,
+              "feedback": "The rule doesn't take color into account. Review the concept."
+            },
+            {
+              "label": "Its depth in the body",
+              "correct": false,
+              "feedback": "The rule doesn't take depth into account."
+            }
+          ],
+          "help": "Remember the link to the cell cycle.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Sort each statement by what a student can explain and what goes to the team.",
+          "categories": [
+            "I can explain",
+            "Ask the team"
+          ],
+          "items": [
+            {
+              "label": "Tissues differ in their sensitivity.",
+              "category": "I can explain"
+            },
+            {
+              "label": "Children and infants are especially sensitive.",
+              "category": "I can explain"
+            },
+            {
+              "label": "This patient's individual risk",
+              "category": "Ask the team"
+            },
+            {
+              "label": "Whether to proceed with or postpone the exam",
+              "category": "Ask the team"
+            },
+            {
+              "label": "Whether this patient will experience an effect",
+              "category": "Ask the team"
+            }
+          ],
+          "feedbackCorrect": "You can explain the general concept. The team handles individual cases.",
+          "feedbackIncorrect": "Ask what each statement is about. Is it a general concept, a prediction, or a decision about a specific patient?",
+          "help": "Does this concern a general concept or a specific patient?",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "In the simulation, Ms. Marta brings her 6-year-old grandson Pedrinho for an exam and asks, \"Will the radiation hurt him?\"",
+          "prompt": "How do you respond to Ms. Marta?",
+          "options": [
+            {
+              "label": "Guarantee that the exam poses no risk to her grandson.",
+              "correct": false,
+              "feedback": "A student cannot guarantee that the exam poses no risk."
+            },
+            {
+              "label": "Tell her that he will have some kind of effect in a few years.",
+              "correct": false,
+              "feedback": "Predicting an effect for an individual patient is outside your role."
+            },
+            {
+              "label": "Explain the general concept and refer her to the team.",
+              "correct": true,
+              "feedback": "Right. You explain the general concept and leave the patient's case to the team."
+            },
+            {
+              "label": "Change the boy's exam on my own to protect him.",
+              "correct": false,
+              "feedback": "Changing the exam is the team's decision."
+            }
+          ],
+          "help": "You can explain the general concept. The team answers questions about a specific patient.",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide whether each statement about a student's role is true or false.",
+          "statements": [
+            {
+              "text": "A student should predict the effects of radiation on an individual patient.",
+              "correct": false,
+              "feedback": "False. Individual predictions are for the team to address."
+            },
+            {
+              "text": "Explaining that sensitivity varies among people is part of your role.",
+              "correct": true,
+              "feedback": "True. Variation from person to person is a general concept you can explain."
+            },
+            {
+              "text": "If you're unsure about a case, ask the team for help.",
+              "correct": true,
+              "feedback": "True. In the simulation, describe what you learned and ask the team for help."
+            },
+            {
+              "text": "The best way to reassure a patient is to say that nothing will happen.",
+              "correct": false,
+              "feedback": "False. Nobody can promise that there will be no effect."
+            }
+          ],
+          "feedbackCorrect": "You distinguished between explaining a concept and predicting an individual's response.",
+          "feedbackIncorrect": "Review the concept. You can explain general principles. The team handles decisions and predictions about specific cases.",
+          "help": "Does this explain a general principle or make a promise about an individual?",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "In a supervised simulation, just before the exposure, a simulated patient, Ms. Rita, says, \"I think I might be pregnant.\"",
+          "prompt": "How should you respond now?",
+          "options": [
+            {
+              "label": "Stop, relay what she said, and ask the team for help.",
+              "correct": true,
+              "feedback": "Right. Tell the team about new information. They will follow the facility's protocol."
+            },
+            {
+              "label": "Continue the exam and document the information afterward.",
+              "correct": false,
+              "feedback": "Continuing keeps the team from getting the information in time."
+            },
+            {
+              "label": "Decide by myself whether the exam should go ahead.",
+              "correct": false,
+              "feedback": "Deciding whether to proceed is outside a student's role."
+            },
+            {
+              "label": "Reassure her that everything is fine and go ahead.",
+              "correct": false,
+              "feedback": "Reassuring the patient without consulting the team leaves the question unresolved."
+            }
+          ],
+          "help": "New information about the patient changes the situation.",
+          "sourceIds": [
+            "cdc-sindrome-aguda"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explain the concept and involve the team",
+        "body": "You can explain radiation sensitivity in general terms and bring questions about individual patients to the team.",
+        "line": {
+          "speaker": "lia",
+          "text": "That's how you apply what you've learned about biology to safe practice."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "What should you do when you can't answer a question about a patient's specific case?",
+          "options": [
+            {
+              "label": "Estimate the patient's risk based on the tissues involved.",
+              "correct": false,
+              "feedback": "Estimating risk for an individual is a prediction."
+            },
+            {
+              "label": "Explain the general concept and ask the team.",
+              "correct": true,
+              "feedback": "Right. The team handles individual cases."
+            },
+            {
+              "label": "Say that there is no risk to the patient.",
+              "correct": false,
+              "feedback": "Nobody can make that promise."
+            },
+            {
+              "label": "Change the exam on my own.",
+              "correct": false,
+              "feedback": "Changing the exam is outside a student's role."
+            }
+          ],
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "prompt": "Which statement is a general concept a student can explain?",
+          "options": [
+            {
+              "label": "Sensitivity varies across tissues.",
+              "correct": true,
+              "feedback": "Right. That's a general concept about tissues. It doesn't predict what will happen to anyone."
+            },
+            {
+              "label": "This patient will have intestinal effects.",
+              "correct": false,
+              "feedback": "That predicts what will happen to a specific patient."
+            },
+            {
+              "label": "The risk to this boy is low.",
+              "correct": false,
+              "feedback": "That's a prediction about one person."
+            },
+            {
+              "label": "This exam needs to be canceled.",
+              "correct": false,
+              "feedback": "Canceling an exam is the team's decision."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Complete the sentence. If someone asks about their specific case, I explain the general concept and ...",
+          "item": {
+            "prompt": "Someone asks whether their exam will cause any effects. What do you do?",
+            "options": [
+              {
+                "label": "Predict what effect the exam will have on this patient.",
+                "correct": false,
+                "feedback": "That's a prediction about one person."
+              },
+              {
+                "label": "Promise that there won't be any effects for this patient.",
+                "correct": false,
+                "feedback": "Nobody can make that guarantee."
+              },
+              {
+                "label": "Explain the general concept and ask the team.",
+                "correct": true,
+                "feedback": "Right. Refer the individual case to the team."
+              },
+              {
+                "label": "Change the exam on my own to protect the patient.",
+                "correct": false,
+                "feedback": "That's outside a student's role."
+              }
+            ],
+            "sourceIds": [
+              "cdc-sindrome-aguda",
+              "bergonie-tribondeau-resumo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the simulation, a patient says they had an x-ray yesterday and asks whether they can have today's exam. What do you do?",
+            "options": [
+              {
+                "label": "Say yes because it was only one exam.",
+                "correct": false,
+                "feedback": "The team decides whether to proceed with the exam."
+              },
+              {
+                "label": "Tell the patient they need to wait a few days.",
+                "correct": false,
+                "feedback": "The team also decides whether to postpone the exam. Review the concept."
+              },
+              {
+                "label": "Make a note and tell the team at the end of the shift.",
+                "correct": false,
+                "feedback": "The team needs the information before the exam proceeds."
+              },
+              {
+                "label": "Stop, relay what the patient said, and ask for help.",
+                "correct": true,
+                "feedback": "Right. Tell the team about new information before proceeding."
+              }
+            ],
+            "sourceIds": [
+              "cdc-sindrome-aguda"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
