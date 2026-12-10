@@ -7,7 +7,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m19",
   "contentVersion": "rtg-2026-m19-v1",
   "locale": "en-US",
-  "materialSha256": "d047557c9deb55705240de8de6295886c732e046dabc60824df7ac78780fa01a",
+  "materialSha256": "9f0488a55ed60c3e8a1bee88fa9c969c83e4c7f345ed00c12c3c43faf2a785a5",
   "presentation": {
     "title": "Electricity, X-Ray Tube, and Generator",
     "description": "Look inside the unit: where high voltage comes from, what the filament and anode do inside the x-ray tube, what the spectrum shows, and how to care for the tube.",
@@ -40,7 +40,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m19:aula-01:conceito": {
         "kind": "presentation",
-        "title": "From wall line to x-ray tube",
+        "title": "From line power to x-ray tube",
         "body": "Line power delivers relatively low alternating voltage. The high-voltage transformer steps it up because its secondary coil has more turns than its primary. Next, the rectifier, a diode bridge, keeps current flowing in one direction only. Only then does high voltage reach the x-ray tube, between cathode and anode. A second, smaller transformer supplies the filament with the current that heats it. The sequence taught in this lesson is: line power, high-voltage transformer, rectifier, tube. This diagram is simplified: a real generator contains additional stages.",
         "keyPoints": [
           "The high-voltage transformer steps up alternating voltage.",
@@ -733,7 +733,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
               "text": "You can: the shape tells you a lot. Where the curve ends, how high it rises, and where the spikes sit."
             },
             {
-              "text": "Let's read the shape before worrying about numbers?"
+              "text": "Shall we read the shape before worrying about numbers?"
             }
           ]
         }
@@ -767,7 +767,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Photons make up the x-ray beam; tube current is the electron stream that produces it."
           },
           "option:rtg-2026:m19:aula-05:i1:c": {
-            "label": "Alternating current in the wall line",
+            "label": "Alternating current from line power",
             "explanation": "Line power is the source; tube current is measured across cathode and anode."
           },
           "option:rtg-2026:m19:aula-05:i1:d": {
@@ -794,7 +794,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
         "labels": {
           "label:rtg-2026:m19:aula-05:i2:1": "Bremsstrahlung radiation",
           "label:rtg-2026:m19:aula-05:i2:3": "Maximum energy",
-          "label:rtg-2026:m19:aula-05:i2:4": "Filtered portion",
+          "label:rtg-2026:m19:aula-05:i2:4": "Portion removed by filtration",
           "label:rtg-2026:m19:aula-05:i2:2": "Characteristic radiation",
           "label:rtg-2026:m19:aula-05:i2:5": "Filament current"
         }
@@ -911,7 +911,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m19:aula-06:conceito": {
         "kind": "presentation",
         "title": "Warning signs and what to do",
-        "body": "A struggling x-ray tube often gives warning signs: an unfamiliar noise, or an arcing or heat alert on the control panel. Tube warm-up before use follows manufacturer guidelines and facility protocol based on idle time. Whenever you notice anything unusual, stop, document what you saw or heard, and notify the team. As a student, never open the housing, clear a warning, or reboot the unit on your own.",
+        "body": "A struggling x-ray tube can give unusual warning signs: an unfamiliar noise, or an arcing or heat alert on the control panel. Tube warm-up before use follows manufacturer guidelines and facility protocol based on idle time. Whenever you notice anything unusual, stop, document what you saw or heard, and notify the team. As a student, never open the housing, clear a warning, or reboot the unit on your own.",
         "keyPoints": [
           "Unusual signs: a new noise, an arcing alert, or a heat alert.",
           "Stop, note what you observed, and notify the team.",
@@ -1257,7 +1257,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "A classmate points to the smaller transformer on the diagram and says it steps up the tube voltage. How do you correct that?",
         "options": {
           "option:rtg-2026:m19:aula-01:rt:a": "It rectifies tube voltage, just like the diode bridge",
-          "option:rtg-2026:m19:aula-01:rt:b": "It connects the tube directly to the wall line power",
+          "option:rtg-2026:m19:aula-01:rt:b": "It connects the tube directly to line power",
           "option:rtg-2026:m19:aula-01:rt:c": "It feeds the filament; the high-voltage one steps up",
           "option:rtg-2026:m19:aula-01:rt:d": "They are right: both transformers step up tube voltage"
         },

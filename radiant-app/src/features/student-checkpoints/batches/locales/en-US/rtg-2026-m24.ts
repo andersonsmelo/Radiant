@@ -7,7 +7,7 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m24",
   "contentVersion": "rtg-2026-m24-v1",
   "locale": "en-US",
-  "materialSha256": "0448e99a559863af6e57cc7b0abedf53c2bc8a949b9de3793b22177f11b0b1ab",
+  "materialSha256": "0e701a8971f471ed974ee249d3c7f914062f331bd930f6a8ca704ad43b19a03a",
   "presentation": {
     "title": "Lower Extremity, Pelvis, and Spine",
     "description": "Down to the bone: foot groups and ankle bones, knee parts, proximal femur, pelvis, and vertebra, plus reading the ordered region and asking for support.",
@@ -103,9 +103,9 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m24:aula-01:i3": {
         "kind": "interaction",
         "accessibilityLabel": "Categorize: Sort each bone into the foot group it belongs to.",
-        "help": "Midfoot bones are numbered 1 to 5; the tips of the foot are the toe bones.",
+        "help": "The metatarsals are numbered; the phalanges are the toe bones.",
         "feedback": {
-          "correct": "You separated the hindfoot bones, midfoot bones, and toe bones cleanly.",
+          "correct": "You separated the bones at the back, in the middle, and at the tips of the foot.",
           "incorrect": "For each bone, ask where it sits: at the back, in the middle of the foot, or in the toes."
         },
         "prompt": "Sort each bone into the foot group it belongs to.",
@@ -118,8 +118,8 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
           "item:rtg-2026:m24:aula-01:i3:4": "Cuboid, in front of the calcaneus",
           "item:rtg-2026:m24:aula-01:i3:3": "The two bones of the great toe",
           "item:rtg-2026:m24:aula-01:i3:6": "Middle bone of one of the other four toes",
-          "item:rtg-2026:m24:aula-01:i3:5": "Long midfoot bone leading to the great toe",
-          "item:rtg-2026:m24:aula-01:i3:2": "Midfoot shaft, numbered 1 through 5",
+          "item:rtg-2026:m24:aula-01:i3:5": "Long bone in the middle of the foot leading to the great toe",
+          "item:rtg-2026:m24:aula-01:i3:2": "Long shaft in the middle of the foot, numbered 1 through 5",
           "item:rtg-2026:m24:aula-01:i3:1": "Talus, which fits into the ankle"
         }
       },

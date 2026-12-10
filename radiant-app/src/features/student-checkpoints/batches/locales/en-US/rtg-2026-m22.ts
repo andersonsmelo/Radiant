@@ -7,10 +7,10 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m22",
   "contentVersion": "rtg-2026-m22-v1",
   "locale": "en-US",
-  "materialSha256": "3a1db975712da2fb29e417c40b6939b2bb204f0fb80ad59e6a168e8e4ae53058",
+  "materialSha256": "048f588032e00272ad424ea1ff369e91371d895f653adcda9bc435669561408a",
   "presentation": {
     "title": "Image Processing, Display, and Informatics",
-    "description": "What the system does before displaying an image, how the monitor shows it, and how exams travel to backup or downtime—staying within student limits.",
+    "description": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure.",
     "unitTitle": "Image Processing, Display, and Informatics",
     "reward": {
       "title": "Unit complete",
@@ -509,7 +509,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "Okay, I'll push the brightness up and see if it pops out."
               },
               "option:rtg-2026:m22:aula-03:i4:1b": {
-                "label": "Describe what I saw and alert the display lead.",
+                "label": "Describe what I saw and call the person responsible for the monitor.",
                 "reply": "Got it. I'll write down what you saw and contact the person in charge."
               },
               "option:rtg-2026:m22:aula-03:i4:1c": {
@@ -828,7 +828,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
         ],
         "tokens": {
           "token:rtg-2026:m22:aula-05:i2:1": "lossless",
-          "token:rtg-2026:m22:aula-05:i2:3": "irreversible",
+          "token:rtg-2026:m22:aula-05:i2:3": "manual",
           "token:rtg-2026:m22:aula-05:i2:2": "lossy",
           "token:rtg-2026:m22:aula-05:i2:5": "automatic",
           "token:rtg-2026:m22:aula-05:i2:4": "double"
@@ -1040,14 +1040,14 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
             "options": {
               "option:rtg-2026:m22:aula-06:i3:2a": {
                 "label": "Tell her the exam is canceled because of the outage.",
-                "reply": "That'll worry her, though I suppose it's one way to handle it."
+                "reply": "That'll worry her, but it's what I know right now."
               },
               "option:rtg-2026:m22:aula-06:i3:2b": {
                 "label": "Promise her it will be five minutes flat, so just sit tight.",
                 "reply": "Five minutes is awfully tight; I hope we can actually keep that."
               },
               "option:rtg-2026:m22:aula-06:i3:2c": {
-                "label": "Explain the system is down and I'll update her soon.",
+                "label": "The system is down, and I'll update her when I know more.",
                 "reply": "I'll let her know just like that and come back with an update."
               }
             }

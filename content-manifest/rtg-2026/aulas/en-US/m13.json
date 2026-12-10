@@ -1987,7 +1987,7 @@
             {
               "label": "Liquid on the floor near the radiopharmaceutical workbench",
               "correct": true,
-              "feedback": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the person in charge."
+              "feedback": "That's right. The liquid may be radioactive. Leave it alone, alert anyone approaching, and call the radiation safety officer."
             },
             {
               "label": "A patient feels anxious before the CT simulation",

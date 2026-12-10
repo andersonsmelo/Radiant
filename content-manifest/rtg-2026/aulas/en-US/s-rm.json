@@ -118,10 +118,22 @@
       "scene": {
         "setting": "Physics classroom, away from the scanner",
         "lines": [
-          { "speaker": "duda", "text": "I know the RF pulse tips the magnetization. But why won't it work at just any frequency?" },
-          { "speaker": "caio", "text": "On shift, the 1.5 T scanner and the 3 T scanner don't use the same RF. That's not just a vendor quirk." },
-          { "speaker": "lia", "text": "Let's build on what you already learned about T1 and T2. The new question is: what makes signal fade faster than T2 predicts?" },
-          { "speaker": "pixel", "text": "And here is my question: if the magnetic field shifts slightly from one spot to another, what shifts right along with it?" }
+          {
+            "speaker": "duda",
+            "text": "I know the RF pulse tips the magnetization. But why won't it work at just any frequency?"
+          },
+          {
+            "speaker": "caio",
+            "text": "On shift, the 1.5 T scanner and the 3 T scanner don't use the same RF. That's not just a vendor quirk."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's build on what you already learned about T1 and T2. The new question is: what makes signal fade faster than T2 predicts?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "And here is my question: if the magnetic field shifts slightly from one spot to another, what shifts right along with it?"
+          }
         ]
       },
       "concept": {
@@ -140,13 +152,31 @@
           "role": "prerequisite",
           "prompt": "In the MRI foundations unit, you learned where the signal detected by the coil comes from. What produces it?",
           "options": [
-            { "label": "Longitudinal magnetization standing still along the field", "correct": false, "feedback": "The longitudinal component stays aligned with the field and is not what the coil picks up as signal. Revisit what happens after tipping." },
-            { "label": "Transverse magnetization rotating near the receiver coil", "correct": true, "feedback": "The tipped component rotates in the transverse plane and creates the oscillating field that the receiver coil detects as signal." },
-            { "label": "Noise from the gradient coils switching on and off", "correct": false, "feedback": "That noise is acoustic sound made by the gradient coils, not the imaging signal. Check again what the receiver coil detects." },
-            { "label": "Heat that RF energy deposits in the patient's tissues", "correct": false, "feedback": "Heat is an RF safety effect to control, not the source of the signal. Revisit the role of tipped magnetization." }
+            {
+              "label": "Longitudinal magnetization standing still along the field",
+              "correct": false,
+              "feedback": "The longitudinal component stays aligned with the field and is not what the coil picks up as signal. Revisit what happens after tipping."
+            },
+            {
+              "label": "Transverse magnetization rotating near the receiver coil",
+              "correct": true,
+              "feedback": "The tipped component rotates in the transverse plane and creates the oscillating field that the receiver coil detects as signal."
+            },
+            {
+              "label": "Noise from the gradient coils switching on and off",
+              "correct": false,
+              "feedback": "That noise is acoustic sound made by the gradient coils, not the imaging signal. Check again what the receiver coil detects."
+            },
+            {
+              "label": "Heat that RF energy deposits in the patient's tissues",
+              "correct": false,
+              "feedback": "Heat is an RF safety effect to control, not the source of the signal. Revisit the role of tipped magnetization."
+            }
           ],
           "help": "Think about what has to be rotating in order to induce voltage in a coil.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i2",
@@ -154,13 +184,31 @@
           "role": "prediction",
           "prompt": "Comparing a 3 T scanner to a 1.5 T scanner, what do you predict for the Larmor frequency of protons?",
           "options": [
-            { "label": "It stays the same, at about 64 MHz", "correct": false, "feedback": "That value applies at 1.5 T. Frequency tracks field strength, so it cannot stay the same in a different field." },
-            { "label": "It drops by half, to about 32 MHz", "correct": false, "feedback": "That flips the relationship. A stronger field gives a higher frequency; check the direction of the proportion." },
-            { "label": "It rises slightly, to about 66 MHz", "correct": false, "feedback": "The proportion is direct, so doubling the field produces more than a tiny increase. Redo the math using 42.6 MHz per tesla." },
-            { "label": "It doubles, to about 128 MHz", "correct": true, "feedback": "Frequency is proportional to field strength: 42.6 MHz per tesla times 3 T gives about 128 MHz, double the value at 1.5 T." }
+            {
+              "label": "It stays the same, at about 64 MHz",
+              "correct": false,
+              "feedback": "That value applies at 1.5 T. Frequency tracks field strength, so it cannot stay the same in a different field."
+            },
+            {
+              "label": "It drops by half, to about 32 MHz",
+              "correct": false,
+              "feedback": "That flips the relationship. A stronger field gives a higher frequency; check the direction of the proportion."
+            },
+            {
+              "label": "It rises slightly, to about 66 MHz",
+              "correct": false,
+              "feedback": "The proportion is direct, so doubling the field produces more than a tiny increase. Redo the math using 42.6 MHz per tesla."
+            },
+            {
+              "label": "It doubles, to about 128 MHz",
+              "correct": true,
+              "feedback": "Frequency is proportional to field strength: 42.6 MHz per tesla times 3 T gives about 128 MHz, double the value at 1.5 T."
+            }
           ],
           "help": "Use the constant from this lesson: how many MHz does each tesla add?",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i3",
@@ -168,15 +216,29 @@
           "role": "practice",
           "prompt": "Match each quantity to what characterizes it, as taught in this lesson.",
           "pairs": [
-            { "left": "Larmor frequency", "right": "Proportional to field strength: 42.6 MHz per tesla" },
-            { "left": "Flip angle", "right": "Depends on the amplitude and duration of the RF pulse" },
-            { "left": "T1", "right": "Recovery of longitudinal magnetization" },
-            { "left": "T2*", "right": "Transverse decay that includes a nonuniform field" }
+            {
+              "left": "Larmor frequency",
+              "right": "Proportional to field strength: 42.6 MHz per tesla"
+            },
+            {
+              "left": "Flip angle",
+              "right": "Depends on the amplitude and duration of the RF pulse"
+            },
+            {
+              "left": "T1",
+              "right": "Recovery of longitudinal magnetization"
+            },
+            {
+              "left": "T2*",
+              "right": "Transverse decay that includes a nonuniform field"
+            }
           ],
           "feedbackCorrect": "Each quantity answers a distinct question: which frequency, how far it tips, how it recovers, and how signal actually fades.",
           "feedbackIncorrect": "At least one quantity is out of place. Separate what happens during the RF pulse from what happens after it ends.",
           "help": "Separate what happens during the pulse from what happens after it.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i4",
@@ -185,13 +247,31 @@
           "context": "At the physics bench, Duda uses a teaching simulator. She applies an RF pulse at a frequency far from the model's Larmor frequency, and the magnetization barely moves. She thinks the program froze.",
           "prompt": "Which explanation matches what this lesson taught?",
           "options": [
-            { "label": "Off the Larmor frequency, protons do not absorb energy", "correct": true, "feedback": "Resonance requires the right frequency. Without it, pulse energy is not absorbed and magnetization does not tip." },
-            { "label": "The simulator swapped T2 for T2*, erasing the flip angle", "correct": false, "feedback": "T2 and T2* describe decay after tipping, and here no tipping happened. Revisit what the pulse needs in order to act." },
-            { "label": "The model's T1 was too short and canceled the whole RF pulse", "correct": false, "feedback": "T1 measures recovery after the pulse and does not cancel the pulse itself. Check again what governs energy absorption." },
-            { "label": "The main magnetic field shuts off when frequency is wrong", "correct": false, "feedback": "The main field stays steady and does not depend on pulse frequency. What failed here was tuning the pulse." }
+            {
+              "label": "Off the Larmor frequency, protons do not absorb energy",
+              "correct": true,
+              "feedback": "Resonance requires the right frequency. Without it, pulse energy is not absorbed and magnetization does not tip."
+            },
+            {
+              "label": "The simulator swapped T2 for T2*, erasing the flip angle",
+              "correct": false,
+              "feedback": "T2 and T2* describe decay after tipping, and here no tipping happened. Revisit what the pulse needs in order to act."
+            },
+            {
+              "label": "The model's T1 was too short and canceled the whole RF pulse",
+              "correct": false,
+              "feedback": "T1 measures recovery after the pulse and does not cancel the pulse itself. Check again what governs energy absorption."
+            },
+            {
+              "label": "The main magnetic field shuts off when frequency is wrong",
+              "correct": false,
+              "feedback": "The main field stays steady and does not depend on pulse frequency. What failed here was tuning the pulse."
+            }
           ],
           "help": "Compare the frequency of the pulse with the frequency of the protons in that field.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i5",
@@ -199,40 +279,97 @@
           "role": "transfer",
           "prompt": "In a diagram, a gradient makes the magnetic field slightly stronger on the patient's right side than on the patient's left side. What happens to the protons?",
           "options": [
-            { "label": "Protons on the patient's right side precess more slowly", "correct": false, "feedback": "This option reverses the relationship. A stronger field gives a higher frequency; revisit the direction of the proportion." },
-            { "label": "Protons on the patient's right side precess faster", "correct": true, "feedback": "Frequency follows field strength. That turns position into a frequency difference, which is how gradients help localize signal." },
-            { "label": "All protons keep the same frequency, since gradients are weak", "correct": false, "feedback": "Even a small field difference shifts frequency with position. That is how a gradient helps localize the signal." },
-            { "label": "T1 on the patient's left side stops existing completely", "correct": false, "feedback": "A gradient does not erase T1, which is a recovery property of tissue. Check again what the gradient changes." }
+            {
+              "label": "Protons on the patient's right side precess more slowly",
+              "correct": false,
+              "feedback": "This option reverses the relationship. A stronger field gives a higher frequency; revisit the direction of the proportion."
+            },
+            {
+              "label": "Protons on the patient's right side precess faster",
+              "correct": true,
+              "feedback": "Frequency follows field strength. That turns position into a frequency difference, which is how gradients help localize signal."
+            },
+            {
+              "label": "All protons keep the same frequency, since gradients are weak",
+              "correct": false,
+              "feedback": "Even a small field difference shifts frequency with position. That is how a gradient helps localize the signal."
+            },
+            {
+              "label": "T1 on the patient's left side stops existing completely",
+              "correct": false,
+              "feedback": "A gradient does not erase T1, which is a recovery property of tissue. Check again what the gradient changes."
+            }
           ],
           "help": "The proportion from this lesson holds at every single point in the field.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You connect field strength and frequency, state what sets the flip angle, and separate T1, T2, and T2*. That sets up the next lesson on the scanner's magnetic fields and the precaution each one requires.",
-        "line": { "speaker": "pixel", "text": "Frequency follows the field. Keep that line handy: it comes back throughout this unit." }
+        "line": {
+          "speaker": "pixel",
+          "text": "Frequency follows the field. Keep that line handy: it comes back throughout this unit."
+        }
       },
       "checkpoint": [
         {
           "prompt": "In a diagram, the signal drops faster than T2 alone would predict. Which part of the signal loss accounts for that difference?",
           "options": [
-            { "label": "Longitudinal recovery of the tissue", "correct": false, "feedback": "Longitudinal recovery is T1, and it does not explain faster transverse signal decay. Revisit what T2* adds." },
-            { "label": "The 90° flip angle of the RF pulse", "correct": false, "feedback": "A 90° pulse creates maximum transverse signal; it is not what speeds up signal decay. Check the extra cause again." },
-            { "label": "Dephasing from a nonuniform magnetic field", "correct": true, "feedback": "T2* adds dephasing caused by magnetic field nonuniformity onto T2, which is why the signal drops faster." },
-            { "label": "Random interactions between nearby nuclei", "correct": false, "feedback": "Those random interactions are T2 itself. The question asks what goes beyond T2; revisit the difference between T2 and T2*." }
+            {
+              "label": "Longitudinal recovery of the tissue",
+              "correct": false,
+              "feedback": "Longitudinal recovery is T1, and it does not explain faster transverse signal decay. Revisit what T2* adds."
+            },
+            {
+              "label": "The 90° flip angle of the RF pulse",
+              "correct": false,
+              "feedback": "A 90° pulse creates maximum transverse signal; it is not what speeds up signal decay. Check the extra cause again."
+            },
+            {
+              "label": "Dephasing from a nonuniform magnetic field",
+              "correct": true,
+              "feedback": "T2* adds dephasing caused by magnetic field nonuniformity onto T2, which is why the signal drops faster."
+            },
+            {
+              "label": "Random interactions between nearby nuclei",
+              "correct": false,
+              "feedback": "Those random interactions are T2 itself. The question asks what goes beyond T2; revisit the difference between T2 and T2*."
+            }
           ],
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "prompt": "In a simulator, you want to see what sets how far the RF pulse tips the magnetization. What sets it?",
           "options": [
-            { "label": "The amplitude and duration of the RF pulse", "correct": true, "feedback": "The pulse switches off once the target angle is reached: amplitude and duration determine how far magnetization tips." },
-            { "label": "The tissue's T1 value in the simulator", "correct": false, "feedback": "T1 describes recovery after the pulse, not the tipping created by it. Revisit what happens during the pulse." },
-            { "label": "The slice thickness shown on the screen", "correct": false, "feedback": "Slice thickness relates to the excited region, not the flip angle. Check again which two pulse settings matter." },
-            { "label": "The loudness of the gradient coil noise", "correct": false, "feedback": "Gradient noise is an acoustic effect and does not change the flip angle. Revisit what the RF pulse itself controls." }
+            {
+              "label": "The amplitude and duration of the RF pulse",
+              "correct": true,
+              "feedback": "The pulse switches off once the target angle is reached: amplitude and duration determine how far magnetization tips."
+            },
+            {
+              "label": "The tissue's T1 value in the simulator",
+              "correct": false,
+              "feedback": "T1 describes recovery after the pulse, not the tipping created by it. Revisit what happens during the pulse."
+            },
+            {
+              "label": "The slice thickness shown on the screen",
+              "correct": false,
+              "feedback": "Slice thickness relates to the excited region, not the flip angle. Check again which two pulse settings matter."
+            },
+            {
+              "label": "The loudness of the gradient coil noise",
+              "correct": false,
+              "feedback": "Gradient noise is an acoustic effect and does not change the flip angle. Revisit what the RF pulse itself controls."
+            }
           ],
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         }
       ],
       "recovery": {
@@ -241,24 +378,60 @@
           "item": {
             "prompt": "At 1.5 T, near what frequency must the RF pulse be so that protons absorb its energy?",
             "options": [
-              { "label": "About 42 MHz", "correct": false, "feedback": "42.6 MHz is the rate per tesla, not the value at 1.5 T. You still need to multiply by the scanner's field strength." },
-              { "label": "About 128 MHz", "correct": false, "feedback": "That value matches 3 T, which is twice the field asked about here. Redo the calculation for 1.5 T." },
-              { "label": "About 64 MHz", "correct": true, "feedback": "42.6 MHz per tesla times 1.5 T gives about 64 MHz: that is the frequency where protons absorb pulse energy." },
-              { "label": "About 6 MHz", "correct": false, "feedback": "That value is far below the calculation from this lesson. Recall: 42.6 MHz for each tesla of field strength." }
+              {
+                "label": "About 42 MHz",
+                "correct": false,
+                "feedback": "42.6 MHz is the rate per tesla, not the value at 1.5 T. You still need to multiply by the scanner's field strength."
+              },
+              {
+                "label": "About 128 MHz",
+                "correct": false,
+                "feedback": "That value matches 3 T, which is twice the field asked about here. Redo the calculation for 1.5 T."
+              },
+              {
+                "label": "About 64 MHz",
+                "correct": true,
+                "feedback": "42.6 MHz per tesla times 1.5 T gives about 64 MHz: that is the frequency where protons absorb pulse energy."
+              },
+              {
+                "label": "About 6 MHz",
+                "correct": false,
+                "feedback": "That value is far below the calculation from this lesson. Recall: 42.6 MHz for each tesla of field strength."
+              }
             ],
-            "sourceIds": ["ridgway-2010-fisica-rm"]
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "A classmate says that all signal loss after the RF pulse can be reversed. What corrects that statement?",
             "options": [
-              { "label": "Only dephasing from a nonuniform field can be reversed", "correct": true, "feedback": "Dephasing from a nonuniform magnetic field can be reversed. The T2 portion comes from random interactions and is irreversible." },
-              { "label": "Only the T2 portion can be reversed, and the rest is lost", "correct": false, "feedback": "This option swaps the two parts. T2 is the irreversible portion; revisit which type of dephasing can be undone." },
-              { "label": "No part of signal loss can ever be reversed for any cause", "correct": false, "feedback": "Part of the signal loss can indeed be reversed. Check the difference between T2 and T2* again." },
-              { "label": "All loss reverses as long as the main field is stronger", "correct": false, "feedback": "A stronger field does not undo interactions between nuclei. Revisit what makes T2 irreversible." }
+              {
+                "label": "Only dephasing from a nonuniform field can be reversed",
+                "correct": true,
+                "feedback": "Dephasing from a nonuniform magnetic field can be reversed. The T2 portion comes from random interactions and is irreversible."
+              },
+              {
+                "label": "Only the T2 portion can be reversed, and the rest is lost",
+                "correct": false,
+                "feedback": "This option swaps the two parts. T2 is the irreversible portion; revisit which type of dephasing can be undone."
+              },
+              {
+                "label": "No part of signal loss can ever be reversed for any cause",
+                "correct": false,
+                "feedback": "Part of the signal loss can indeed be reversed. Check the difference between T2 and T2* again."
+              },
+              {
+                "label": "All loss reverses as long as the main field is stronger",
+                "correct": false,
+                "feedback": "A stronger field does not undo interactions between nuclei. Revisit what makes T2 irreversible."
+              }
             ],
-            "sourceIds": ["ridgway-2010-fisica-rm"]
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
           }
         }
       },
@@ -277,10 +450,22 @@
       "scene": {
         "setting": "Teaching lab with a scale model of the scanner",
         "lines": [
-          { "speaker": "pixel", "text": "This model opens in layers. Each layer creates a different field. What precaution does each one require?" },
-          { "speaker": "duda", "text": "And that pipe running from the scanner to the outside of the building? It looks like ordinary plumbing." },
-          { "speaker": "caio", "text": "Not plumbing at all: that's the helium vent path. You hope never to need it, but I know the emergency plan by heart." },
-          { "speaker": "lia", "text": "Today we stay at the model, with no exam room. Before any simulated entry, you need to know what sits behind the wall." }
+          {
+            "speaker": "pixel",
+            "text": "This model opens in layers. Each layer creates a different field. What precaution does each one require?"
+          },
+          {
+            "speaker": "duda",
+            "text": "And that pipe running from the scanner to the outside of the building? It looks like ordinary plumbing."
+          },
+          {
+            "speaker": "caio",
+            "text": "Not plumbing at all: that's the helium vent path. You hope never to need it, but I know the emergency plan by heart."
+          },
+          {
+            "speaker": "lia",
+            "text": "Today we stay at the model, with no exam room. Before any simulated entry, you need to know what sits behind the wall."
+          }
         ]
       },
       "concept": {
@@ -289,7 +474,7 @@
         "keyPoints": [
           "Main field: attraction. Gradients: noise and nerve stimulation. RF: heating.",
           "Helium in the room: exit, follow the facility plan, and return only when the team clears it.",
-          "The magnet room door stays closed and, when unmonitored, preferably locked, while opening from inside."
+          "The magnet room door stays closed and, when unmonitored, preferably locked, but it must open from the inside."
         ]
       },
       "interactions": [
@@ -299,13 +484,33 @@
           "role": "prerequisite",
           "prompt": "From the MRI foundations unit, which component localizes the signal and creates the loud knocking noise during a scan?",
           "options": [
-            { "label": "The main magnet, with its strong static field", "correct": false, "feedback": "The main magnet's field is constant: it neither makes the knocking noise nor localizes signal. Revisit what switches rapidly." },
-            { "label": "The receiver coil, placed next to the body part", "correct": false, "feedback": "That coil picks up signal, but it does not localize it or create the knocking sounds. Check the other coils again." },
-            { "label": "The gradient coils, switching rapidly on and off", "correct": true, "feedback": "Gradient coils vary the magnetic field by position to localize signal, and their rapid switching creates the knocking sounds." },
-            { "label": "The liquid helium circulating inside the magnet", "correct": false, "feedback": "Liquid helium cools the superconducting magnet; it is not the source of the knocking during a series. Revisit each part's role." }
+            {
+              "label": "The main magnet, with its strong static field",
+              "correct": false,
+              "feedback": "The main magnet's field is constant: it neither makes the knocking noise nor localizes signal. Revisit what switches rapidly."
+            },
+            {
+              "label": "The receiver coil, placed next to the body part",
+              "correct": false,
+              "feedback": "That coil picks up signal, but it does not localize it or create the knocking sounds. Check the other coils again."
+            },
+            {
+              "label": "The gradient coils, switching rapidly on and off",
+              "correct": true,
+              "feedback": "Gradient coils vary the magnetic field by position to localize signal, and their rapid switching creates the knocking sounds."
+            },
+            {
+              "label": "The liquid helium circulating inside the magnet",
+              "correct": false,
+              "feedback": "Liquid helium cools the superconducting magnet; it is not the source of the knocking during a series. Revisit each part's role."
+            }
           ],
           "help": "Look for the component that changes rapidly during the series.",
-          "sourceIds": ["fda-rm-beneficios-riscos", "ridgway-2010-fisica-rm", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "ridgway-2010-fisica-rm",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "id": "i2",
@@ -313,15 +518,30 @@
           "role": "practice",
           "prompt": "Match each part of the system to the effect it can cause, as taught in this lesson.",
           "pairs": [
-            { "left": "Constant main magnetic field", "right": "Attracts magnetic objects, which can become projectiles" },
-            { "left": "Rapidly switching gradients", "right": "Loud noise and peripheral nerve stimulation" },
-            { "left": "RF pulse", "right": "Body heating and thermal burns" },
-            { "left": "Helium escaping outside the vent pipe", "right": "Displaces oxygen in the room air" }
+            {
+              "left": "Constant main magnetic field",
+              "right": "Attracts magnetic objects, which can become projectiles"
+            },
+            {
+              "left": "Rapidly switching gradients",
+              "right": "Loud noise and peripheral nerve stimulation"
+            },
+            {
+              "left": "RF pulse",
+              "right": "Body heating and thermal burns"
+            },
+            {
+              "left": "Helium leaking into the room instead of the vent pipe",
+              "right": "Displaces oxygen in the room air"
+            }
           ],
           "feedbackCorrect": "Each part brings its own hazard. Knowing those sources explains why MRI barriers differ from one another.",
           "feedbackIncorrect": "At least one effect was matched to the wrong part. Recall: steady attracts, fast switching makes noise, and RF heats.",
           "help": "Ask of each part: is it steady, switching fast, or delivering RF energy?",
-          "sourceIds": ["fda-rm-beneficios-riscos", "fda-recall-quench-2018"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "fda-recall-quench-2018"
+          ]
         },
         {
           "id": "i3",
@@ -337,7 +557,10 @@
           "feedbackCorrect": "Gradient coils sit inside the magnet, and the transmit coil sits inside the gradients. The receiver coil sits as close to the anatomy as possible.",
           "feedbackIncorrect": "At least one layer is out of order. Picture the model: the largest shell encloses the others, and what detects signal sits next to the patient.",
           "help": "Picture opening the scale model layer by layer, starting from the outer shell.",
-          "sourceIds": ["ridgway-2010-fisica-rm", "mriquestions-bobinas-recepcao"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "mriquestions-bobinas-recepcao"
+          ]
         },
         {
           "id": "i4",
@@ -347,13 +570,32 @@
           "context": "During an emergency drill, the scenario describes helium leaking into the scanner room and the oxygen monitor alarming. The supervising technologist orders everyone out to follow the facility plan. You are just outside the door, and no one remains inside.",
           "prompt": "What is your action in the drill?",
           "options": [
-            { "label": "Step in briefly to shut off the room ventilation", "correct": false, "feedback": "Entering exposes you to low-oxygen air, and changing ventilation is not your decision. Revisit what the plan calls for." },
-            { "label": "Press the room's quench button on your own", "correct": false, "feedback": "Triggering a quench is not a student decision: follow the facility plan and ask the team for guidance. Check who leads." },
-            { "label": "Go back inside as soon as the alarm stops, just to check", "correct": false, "feedback": "A silent alarm does not clear anyone to re-enter. Only the team clears re-entry under the plan; revisit that point." },
-            { "label": "Follow the team and stay out until they clear re-entry", "correct": true, "feedback": "Staying outside protects you from oxygen-depleted air. The team leads the response and authorizes re-entry under the facility plan." }
+            {
+              "label": "Step in briefly to shut off the room ventilation",
+              "correct": false,
+              "feedback": "Entering exposes you to low-oxygen air, and changing ventilation is not your decision. Revisit what the plan calls for."
+            },
+            {
+              "label": "Press the room's quench button on your own",
+              "correct": false,
+              "feedback": "Triggering a quench is not a student decision: follow the facility plan and ask the team for guidance. Check who leads."
+            },
+            {
+              "label": "Go back inside as soon as the alarm stops, just to check",
+              "correct": false,
+              "feedback": "A silent alarm does not clear anyone to re-enter. Only the team clears re-entry under the plan; revisit that point."
+            },
+            {
+              "label": "Follow the team and stay out until they clear re-entry",
+              "correct": true,
+              "feedback": "Staying outside protects you from oxygen-depleted air. The team leads the response and authorizes re-entry under the facility plan."
+            }
           ],
           "help": "Think about who leads the emergency plan.",
-          "sourceIds": ["fda-recall-quench-2018", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-recall-quench-2018",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "id": "i5",
@@ -362,40 +604,100 @@
           "context": "During a clinical site tour, you notice the scanner room door stands open with no one watching the entrance and no warning barrier across it, while people walk past in the hallway. Your tour supervisor is nearby talking with department staff.",
           "prompt": "What do you do with this observation?",
           "options": [
-            { "label": "Treat it as normal, since the door is open just briefly", "correct": false, "feedback": "An unmonitored open door lets magnetic objects pass into the room. Revisit how the magnet room entrance is controlled." },
-            { "label": "Describe what you saw to the supervisor", "correct": true, "feedback": "An open door with no monitoring or barrier is an access control failure. Describing what you saw to the supervisor is your role." },
-            { "label": "Ignore it, because doors are not a safety concern", "correct": false, "feedback": "The magnet room entrance is the most critical access control point. Check again what is expected of that door." },
-            { "label": "Take over guarding the doorway on your own", "correct": false, "feedback": "Controlling room access belongs to department staff, not a visiting student. Your role is to describe it to the supervisor." }
+            {
+              "label": "Treat it as normal, since the door is open just briefly",
+              "correct": false,
+              "feedback": "An unmonitored open door lets magnetic objects pass into the room. Revisit how the magnet room entrance is controlled."
+            },
+            {
+              "label": "Describe what you saw to the supervisor",
+              "correct": true,
+              "feedback": "An open door with no monitoring or barrier is an access control failure. Describing what you saw to the supervisor is your role."
+            },
+            {
+              "label": "Ignore it, because doors are not a safety concern",
+              "correct": false,
+              "feedback": "The magnet room entrance is the most critical access control point. Check again what is expected of that door."
+            },
+            {
+              "label": "Take over guarding the doorway on your own",
+              "correct": false,
+              "feedback": "Controlling room access belongs to department staff, not a visiting student. Your role is to describe it to the supervisor."
+            }
           ],
           "help": "Recall how access to the magnet room doorway must be controlled.",
-          "sourceIds": ["acr-manual-mr-safety-2024", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "acr-manual-mr-safety-2024",
+            "shah-aran-2023-seguranca-rm"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You place the scanner layers in order, link each field to its hazard, and describe a quench and the danger of helium in the room. If the emergency plan is triggered, you follow the team. They make the decisions.",
-        "line": { "speaker": "caio", "text": "You read the emergency plan calmly ahead of time. When the moment comes, you just follow it." }
+        "line": {
+          "speaker": "caio",
+          "text": "You read the emergency plan calmly ahead of time. When the moment comes, you just follow it."
+        }
       },
       "checkpoint": [
         {
           "prompt": "In a simulation, a patient reports mild twitching in their legs during a series. In this lesson's model, which part of the system is linked to that sensation?",
           "options": [
-            { "label": "The constant main magnetic field", "correct": false, "feedback": "The steady main field attracts magnetic objects. That sensation comes from a field changing over time; revisit which part does that." },
-            { "label": "The rapidly switching gradient coils", "correct": true, "feedback": "Rapidly changing magnetic fields can stimulate peripheral nerves and muscles. You report the patient's sensation to the team." },
-            { "label": "The receiver coil over the body part", "correct": false, "feedback": "The receiver coil only detects signal and does not stimulate nerves. Check again which parts vary the field." },
-            { "label": "The liquid helium inside the magnet", "correct": false, "feedback": "Liquid helium cools the magnet and does not act on the patient's nerves. Revisit what each part of the system does." }
+            {
+              "label": "The constant main magnetic field",
+              "correct": false,
+              "feedback": "The steady main field attracts magnetic objects. That sensation comes from a field changing over time; revisit which part does that."
+            },
+            {
+              "label": "The rapidly switching gradient coils",
+              "correct": true,
+              "feedback": "Rapidly changing magnetic fields can stimulate peripheral nerves and muscles. You report the patient's sensation to the team."
+            },
+            {
+              "label": "The receiver coil over the body part",
+              "correct": false,
+              "feedback": "The receiver coil only detects signal and does not stimulate nerves. Check again which parts vary the field."
+            },
+            {
+              "label": "The liquid helium inside the magnet",
+              "correct": false,
+              "feedback": "Liquid helium cools the magnet and does not act on the patient's nerves. Revisit what each part of the system does."
+            }
           ],
-          "sourceIds": ["fda-rm-beneficios-riscos", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "prompt": "During a quench, when the vent path works as designed, what happens to the helium?",
           "options": [
-            { "label": "It stays sealed inside the magnet without leaving", "correct": false, "feedback": "During a quench, helium is vented rapidly. Revisit the path it takes when the vent works properly." },
-            { "label": "It enters the room to cool the air around the patient", "correct": false, "feedback": "Helium in the room is a failure, not the design: it displaces oxygen. Check the intended path again." },
-            { "label": "It disperses in the room air with no safety risk", "correct": false, "feedback": "Helium in the room creates an asphyxiation hazard by displacing oxygen. The design keeps it out of the room." },
-            { "label": "It vents rapidly through a pipe outside the building", "correct": true, "feedback": "The vent pipe carries the gas outside the building. If that vent fails, helium can enter the room and displace oxygen." }
+            {
+              "label": "It stays sealed inside the magnet without leaving",
+              "correct": false,
+              "feedback": "During a quench, helium is vented rapidly. Revisit the path it takes when the vent works properly."
+            },
+            {
+              "label": "It enters the room to cool the air around the patient",
+              "correct": false,
+              "feedback": "Helium in the room is a failure, not the design: it displaces oxygen. Check the intended path again."
+            },
+            {
+              "label": "It disperses in the room air with no safety risk",
+              "correct": false,
+              "feedback": "Helium in the room creates an asphyxiation hazard by displacing oxygen. The design keeps it out of the room."
+            },
+            {
+              "label": "It vents rapidly through a pipe outside the building",
+              "correct": true,
+              "feedback": "The vent pipe carries the gas outside the building. If that vent fails, helium can enter the room and displace oxygen."
+            }
           ],
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "fda-recall-quench-2018"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-recall-quench-2018"
+          ]
         }
       ],
       "recovery": {
@@ -404,24 +706,63 @@
           "item": {
             "prompt": "Which part of the scanner explains the loud knocking sounds a patient hears during a series?",
             "options": [
-              { "label": "Helium circulating inside the magnet", "correct": false, "feedback": "Helium cools the magnet, whereas the knocking starts during a series from another component. Revisit what switches rapidly." },
-              { "label": "The receiver coil warming up", "correct": false, "feedback": "That coil picks up signal and does not cause the knocking. Check again which coils rapidly vary the magnetic field." },
-              { "label": "The rapidly switching gradient coils", "correct": true, "feedback": "Switching rapidly on and off, the gradient coils produce the knocking noise, which is why hearing protection is used." },
-              { "label": "The main field turning on for each slice", "correct": false, "feedback": "The main magnetic field stays constant: it does not switch on per slice. Revisit the part that changes during acquisition." }
+              {
+                "label": "Helium circulating inside the magnet",
+                "correct": false,
+                "feedback": "Helium cools the magnet, whereas the knocking starts during a series from another component. Revisit what switches rapidly."
+              },
+              {
+                "label": "The receiver coil warming up",
+                "correct": false,
+                "feedback": "That coil picks up signal and does not cause the knocking. Check again which coils rapidly vary the magnetic field."
+              },
+              {
+                "label": "The rapidly switching gradient coils",
+                "correct": true,
+                "feedback": "Switching rapidly on and off, the gradient coils produce the knocking noise, which is why hearing protection is used."
+              },
+              {
+                "label": "The main field turning on for each slice",
+                "correct": false,
+                "feedback": "The main magnetic field stays constant: it does not switch on per slice. Revisit the part that changes during acquisition."
+              }
             ],
-            "sourceIds": ["fda-rm-beneficios-riscos", "shah-aran-2023-seguranca-rm"]
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "shah-aran-2023-seguranca-rm"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "At the scale model, a classmate asks: once a series ends and the knocking stops, does the main magnet stop attracting objects?",
             "options": [
-              { "label": "No: the main field is constant, and gradients make the noise", "correct": true, "feedback": "The knocking comes from the gradients, while the main magnetic field is always on. Silence does not mean attraction is gone." },
-              { "label": "Yes: once the knocking stops, attraction drops until the next scan", "correct": false, "feedback": "This option mixes two parts. The knocking comes from the gradients; revisit which part of the system stays always on." },
-              { "label": "Yes: attraction exists only while the RF pulse is turned on", "correct": false, "feedback": "RF is linked to heating, not attracting magnetic objects. Check again what each field does." },
-              { "label": "No: however, attraction affects only the patient on the table", "correct": false, "feedback": "Attraction acts on magnetic objects throughout the room, not only near the patient. Revisit who requires screening." }
+              {
+                "label": "No: the main field is constant, and gradients make the noise",
+                "correct": true,
+                "feedback": "The knocking comes from the gradients, while the main magnetic field is always on. Silence does not mean attraction is gone."
+              },
+              {
+                "label": "Yes: once the knocking stops, attraction drops until the next scan",
+                "correct": false,
+                "feedback": "This option mixes two parts. The knocking comes from the gradients; revisit which part of the system stays always on."
+              },
+              {
+                "label": "Yes: attraction exists only while the RF pulse is turned on",
+                "correct": false,
+                "feedback": "RF is linked to heating, not attracting magnetic objects. Check again what each field does."
+              },
+              {
+                "label": "No: however, attraction affects only the patient on the table",
+                "correct": false,
+                "feedback": "Attraction acts on magnetic objects throughout the room, not only near the patient. Revisit who requires screening."
+              }
             ],
-            "sourceIds": ["ridgway-2010-fisica-rm", "fda-rm-beneficios-riscos", "fda-recall-quench-2018"]
+            "sourceIds": [
+              "ridgway-2010-fisica-rm",
+              "fda-rm-beneficios-riscos",
+              "fda-recall-quench-2018"
+            ]
           }
         }
       },
@@ -440,10 +781,23 @@
       "scene": {
         "setting": "Zone II of the MRI department (simulation)",
         "lines": [
-          { "speaker": "paciente", "name": "Ms. Celia", "text": "I walked past the detector and it didn't beep. So everything is fine, right?" },
-          { "speaker": "duda", "text": "I was about to say yes. If the detector stayed quiet, what else is left?" },
-          { "speaker": "caio", "text": "A detector helps a lot, but it can't talk with the patient or read anyone's medical history." },
-          { "speaker": "lia", "text": "Before thinking about entry: what does each barrier catch, and what can slip past it?" }
+          {
+            "speaker": "paciente",
+            "name": "Ms. Celia",
+            "text": "I walked past the detector and it didn't beep. So everything is fine, right?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I was about to say yes. If the detector stayed quiet, what else is left?"
+          },
+          {
+            "speaker": "caio",
+            "text": "A detector helps a lot, but it can't talk with the patient or read anyone's medical history."
+          },
+          {
+            "speaker": "lia",
+            "text": "Before thinking about entry: what does each barrier catch, and what can slip past it?"
+          }
         ]
       },
       "concept": {
@@ -462,13 +816,31 @@
           "role": "prerequisite",
           "prompt": "In the foundations unit, you learned how to treat a device with no safety labeling. How is it treated?",
           "options": [
-            { "label": "As safe, if it is small and lightweight", "correct": false, "feedback": "Size does not determine safety in a magnetic field. Without labeling, a stricter rule applies; revisit the presumed label." },
-            { "label": "As conditional, inside any MRI scanner", "correct": false, "feedback": "Conditional requires specific, known operating conditions. Without labeling, there are no conditions to verify." },
-            { "label": "As safe, if the detector does not beep", "correct": false, "feedback": "A detector has limits and cannot identify a device. Check again what must be presumed when labeling is missing." },
-            { "label": "As unsafe, until the team evaluates it", "correct": true, "feedback": "Unknown status is treated as MR Unsafe. Evaluation belongs to the responsible team." }
+            {
+              "label": "As safe, if it is small and lightweight",
+              "correct": false,
+              "feedback": "Size does not determine safety in a magnetic field. Without labeling, a stricter rule applies; revisit the presumed label."
+            },
+            {
+              "label": "As conditional, inside any MRI scanner",
+              "correct": false,
+              "feedback": "Conditional requires specific, known operating conditions. Without labeling, there are no conditions to verify."
+            },
+            {
+              "label": "As safe, if the detector does not beep",
+              "correct": false,
+              "feedback": "A detector has limits and cannot identify a device. Check again what must be presumed when labeling is missing."
+            },
+            {
+              "label": "As unsafe, until the team evaluates it",
+              "correct": true,
+              "feedback": "Unknown status is treated as MR Unsafe. Evaluation belongs to the responsible team."
+            }
           ],
           "help": "Think about what is still unknown about that device.",
-          "sourceIds": ["fda-rm-beneficios-riscos"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos"
+          ]
         },
         {
           "id": "i2",
@@ -476,15 +848,31 @@
           "role": "practice",
           "prompt": "Match each barrier to what it does or to its limitation, as taught in this lesson.",
           "pairs": [
-            { "left": "Ferromagnetic detector", "right": "Helps, but may miss silver, copper, or carbon fiber" },
-            { "left": "History screening in Zone II", "right": "Gathers health history and raises safety questions" },
-            { "left": "Door signage", "right": "Warns of hazards and restricted entry with implants" },
-            { "left": "Scanner room door", "right": "Stays locked whenever it is not monitored" }
+            {
+              "left": "Ferromagnetic detector",
+              "right": "Helps, but may miss silver, copper, or carbon fiber"
+            },
+            {
+              "left": "History screening in Zone II",
+              "right": "Gathers health history and raises safety questions"
+            },
+            {
+              "left": "Door signage",
+              "right": "Warns of hazards and restricted entry with implants"
+            },
+            {
+              "left": "Scanner room door",
+              "right": "Stays locked whenever it is not monitored"
+            }
           ],
           "feedbackCorrect": "Each barrier covers part of the risk. Together they reduce gaps, but none replaces evaluation by the team.",
           "feedbackIncorrect": "At least one barrier got another barrier's role. Separate what asks questions, what warns, what locks, and what senses metal.",
           "help": "Ask of each barrier: does it interview, warn, lock, or detect?",
-          "sourceIds": ["acr-manual-mr-safety-2024", "shah-aran-2023-seguranca-rm", "baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "acr-manual-mr-safety-2024",
+            "shah-aran-2023-seguranca-rm",
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "id": "i3",
@@ -501,7 +889,10 @@
           "feedbackCorrect": "Stopping and keeping the person out come before any explanation. Then the full information reaches the people who can evaluate it.",
           "feedbackIncorrect": "At least one step came too early. First the person stays out of danger; only then come describing and calling the team.",
           "help": "What must be guaranteed before you even start explaining the situation?",
-          "sourceIds": ["fda-rm-beneficios-riscos", "acr-manual-mr-safety-2024"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "acr-manual-mr-safety-2024"
+          ]
         },
         {
           "id": "i4",
@@ -511,13 +902,32 @@
           "context": "In Zone II, Mr. Nelson hands over an implant card labeled 'MR Conditional' and says, 'I had an MRI with it last year and nothing happened.' Duda reads the card beside you and thinks the conditions match the department's scanner. The responsible team is in the next room.",
           "prompt": "What is your action right now?",
           "options": [
-            { "label": "Check the card with Duda and bring Mr. Nelson to Zone III", "correct": false, "feedback": "Checking conditions and clearing an implant is not a student role, even in pairs. Revisit who handles that evaluation." },
-            { "label": "Keep Mr. Nelson out and bring the card and quote to the team", "correct": true, "feedback": "The patient stays out, and the team receives both the card and his exact words. Evaluating the implant belongs to them, not you." },
-            { "label": "Accept last year's exam as proof and continue prep", "correct": false, "feedback": "A prior exam does not prove safety today: the scanner and conditions can differ. Check the rule again." },
-            { "label": "Have him sign the form, note the card, and move on", "correct": false, "feedback": "Signing and jotting notes do not evaluate the implant, and he would still head toward the room. Revisit your first step." }
+            {
+              "label": "Check the card with Duda and bring Mr. Nelson to Zone III",
+              "correct": false,
+              "feedback": "Checking conditions and clearing an implant is not a student role, even in pairs. Revisit who handles that evaluation."
+            },
+            {
+              "label": "Keep Mr. Nelson out and bring the card and quote to the team",
+              "correct": true,
+              "feedback": "The patient stays out, and the team receives both the card and his exact words. Evaluating the implant belongs to them, not you."
+            },
+            {
+              "label": "Accept last year's exam as proof and continue prep",
+              "correct": false,
+              "feedback": "A prior exam does not prove safety today: the scanner and conditions can differ. Check the rule again."
+            },
+            {
+              "label": "Have him sign the form, note the card, and move on",
+              "correct": false,
+              "feedback": "Signing and jotting notes do not evaluate the implant, and he would still head toward the room. Revisit your first step."
+            }
           ],
           "help": "'MR Conditional' lists specific conditions. Who verifies them?",
-          "sourceIds": ["fda-rm-beneficios-riscos", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "id": "i5",
@@ -526,40 +936,98 @@
           "context": "An 8-year-old child answered 'no' to every screening question in Zone II. When his mother arrives and the questions are repeated, she says he 'has a little plate in his arm from a surgery.' The child does not remember it and says he is in a hurry to finish.",
           "prompt": "What does this discrepancy require from you?",
           "options": [
-            { "label": "Go with the child's answer, since he is having the scan", "correct": false, "feedback": "The mother's detail may be the exact safety information missing from screening. Discrepancies are never solved by picking one side." },
-            { "label": "Go with the mother's word and continue with the arm covered", "correct": false, "feedback": "Covering the arm does not change how magnetic fields affect metal. Check again what to do for a possible implant." },
-            { "label": "Let the metal detector decide, then talk to the team", "correct": false, "feedback": "A detector does not replace team evaluation and has limits. Revisit the order: the team comes before any doorway." },
-            { "label": "Keep the child out and report both answers to the team", "correct": true, "feedback": "A possible implant and conflicting answers stop the workflow. The team receives both accounts without you choosing between them." }
+            {
+              "label": "Go with the child's answer, since he is having the scan",
+              "correct": false,
+              "feedback": "The mother's detail may be the exact safety information missing from screening. Discrepancies are never solved by picking one side."
+            },
+            {
+              "label": "Go with the mother's word and continue with the arm covered",
+              "correct": false,
+              "feedback": "Covering the arm does not change how magnetic fields affect metal. Check again what to do for a possible implant."
+            },
+            {
+              "label": "Let the metal detector decide, then talk to the team",
+              "correct": false,
+              "feedback": "A detector does not replace team evaluation and has limits. Revisit the order: the team comes before any doorway."
+            },
+            {
+              "label": "Keep the child out and report both answers to the team",
+              "correct": true,
+              "feedback": "A possible implant and conflicting answers stop the workflow. The team receives both accounts without you choosing between them."
+            }
           ],
           "help": "What happens to the workflow when two answers do not match?",
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "fda-rm-beneficios-riscos"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You state what each barrier covers and what it can miss. Whenever doubt arises, you stop, keep the person out, describe, and call the team. This unit is a simulation: it does not prove live operation or clear implants.",
-        "line": { "speaker": "lia", "text": "Your job when in doubt is getting the full facts to us. Evaluating them belongs to the team." }
+        "line": {
+          "speaker": "lia",
+          "text": "Your job when in doubt is getting the full facts to us. Evaluating them belongs to the team."
+        }
       },
       "checkpoint": [
         {
           "prompt": "The ferromagnetic detector stayed silent for a patient who says she is wearing a silver-containing dressing. What does that silence prove?",
           "options": [
-            { "label": "Nothing about silver: that detector may not catch it", "correct": true, "feedback": "Silver is nonferrous, so a ferromagnetic detector may miss it. Report the dressing to the team and keep her out until they answer." },
-            { "label": "That the dressing is safe to take into the scanner room", "correct": false, "feedback": "Silence tells you nothing about nonferrous conductors, which can still heat up. Revisit that barrier's limitation." },
-            { "label": "That the silver has already been removed from the dressing", "correct": false, "feedback": "The detector cannot tell what was removed and may not detect silver at all. Check again what it measures." },
-            { "label": "That the team has already cleared this dressing before", "correct": false, "feedback": "Walking past a detector is not a team evaluation. That information still needs to reach the team." }
+            {
+              "label": "Nothing about silver: that detector may not catch it",
+              "correct": true,
+              "feedback": "Silver is nonferrous, so a ferromagnetic detector may miss it. Report the dressing to the team and keep her out until they answer."
+            },
+            {
+              "label": "That the dressing is safe to take into the scanner room",
+              "correct": false,
+              "feedback": "Silence tells you nothing about nonferrous conductors, which can still heat up. Revisit that barrier's limitation."
+            },
+            {
+              "label": "That the silver has already been removed from the dressing",
+              "correct": false,
+              "feedback": "The detector cannot tell what was removed and may not detect silver at all. Check again what it measures."
+            },
+            {
+              "label": "That the team has already cleared this dressing before",
+              "correct": false,
+              "feedback": "Walking past a detector is not a team evaluation. That information still needs to reach the team."
+            }
           ],
-          "sourceIds": ["baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "prompt": "A fellow trainee tells you she is pregnant and noticed she is scheduled to stay inside Zone IV during a scan. What should happen?",
           "options": [
-            { "label": "She enters, because Zone IV is just another department room", "correct": false, "feedback": "Zone IV carries specific guidance for this situation. Revisit what this lesson stated about pregnant staff." },
-            { "label": "She enters only for the quieter series of that exam", "correct": false, "feedback": "The guidance does not depend on how loud each series is. Check again where she stays during scanning." },
-            { "label": "She stays outside Zone IV and brings the schedule to a supervisor", "correct": true, "feedback": "Pregnant staff stay outside Zone IV during scanning. Bringing the schedule to the supervisor resolves it with the right authority." },
-            { "label": "She swaps shifts on her own with another classmate", "correct": false, "feedback": "Swapping without telling anyone leaves supervisors unaware of the situation. Schedule changes go through supervision." }
+            {
+              "label": "She enters, because Zone IV is just another department room",
+              "correct": false,
+              "feedback": "Zone IV carries specific guidance for this situation. Revisit what this lesson stated about pregnant staff."
+            },
+            {
+              "label": "She enters only for the quieter series of that exam",
+              "correct": false,
+              "feedback": "The guidance does not depend on how loud each series is. Check again where she stays during scanning."
+            },
+            {
+              "label": "She stays outside Zone IV and brings the schedule to a supervisor",
+              "correct": true,
+              "feedback": "Pregnant staff stay outside Zone IV during scanning. Bringing the schedule to the supervisor resolves it with the right authority."
+            },
+            {
+              "label": "She swaps shifts on her own with another classmate",
+              "correct": false,
+              "feedback": "Swapping without telling anyone leaves supervisors unaware of the situation. Schedule changes go through supervision."
+            }
           ],
-          "sourceIds": ["shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm"
+          ]
         }
       ],
       "recovery": {
@@ -568,24 +1036,62 @@
           "item": {
             "prompt": "A patient wears a monitor stuck to her arm and does not know its model. How is this resolved?",
             "options": [
-              { "label": "She removes the monitor herself and proceeds to prep", "correct": false, "feedback": "Removing it without alerting anyone keeps device details from the team. Revisit who evaluates devices." },
-              { "label": "She stays out, and the team evaluates the device", "correct": true, "feedback": "An unknown device is treated as unsafe. The patient stays out while the team evaluates it." },
-              { "label": "You look up the model online and make the call", "correct": false, "feedback": "Evaluating a device is not a student role, even after searching online. Check again whom to alert." },
-              { "label": "She proceeds, since the monitor is small and on her arm", "correct": false, "feedback": "Size and location do not make a device safe. Revisit how unknown safety status is handled." }
+              {
+                "label": "She removes the monitor herself and proceeds to prep",
+                "correct": false,
+                "feedback": "Removing it without alerting anyone keeps device details from the team. Revisit who evaluates devices."
+              },
+              {
+                "label": "She stays out, and the team evaluates the device",
+                "correct": true,
+                "feedback": "An unknown device is treated as unsafe. The patient stays out while the team evaluates it."
+              },
+              {
+                "label": "You look up the model online and make the call",
+                "correct": false,
+                "feedback": "Evaluating a device is not a student role, even after searching online. Check again whom to alert."
+              },
+              {
+                "label": "She proceeds, since the monitor is small and on her arm",
+                "correct": false,
+                "feedback": "Size and location do not make a device safe. Revisit how unknown safety status is handled."
+              }
             ],
-            "sourceIds": ["fda-rm-beneficios-riscos", "baker-2024-queimaduras-rf"]
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "baker-2024-queimaduras-rf"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "The team evaluated the case and cleared a companion to stay in the scanner room during the series. What protection does good MR safety practice call for offering them?",
             "options": [
-              { "label": "A lead apron, just like in radiography", "correct": false, "feedback": "A lead apron is not the protection for the hazard in this lesson. Revisit what is offered to anyone staying in the room." },
-              { "label": "None, because the noise affects only the patient", "correct": false, "feedback": "The loud noise reaches everyone in the room, so protection is also indicated for companions. Check who receives it." },
-              { "label": "Hearing protection, just like the patient receives", "correct": true, "feedback": "Noise is intense, and protection must reduce it below 99 dB(A); good practice offers hearing protection to everyone staying in the room." },
-              { "label": "Insulated gloves, because of RF inside the room", "correct": false, "feedback": "Gloves are not the protection indicated for room companions. The hazard here is acoustic noise; revisit the matching protection." }
+              {
+                "label": "A lead apron, just like in radiography",
+                "correct": false,
+                "feedback": "A lead apron is not the protection for the hazard in this lesson. Revisit what is offered to anyone staying in the room."
+              },
+              {
+                "label": "None, because the noise affects only the patient",
+                "correct": false,
+                "feedback": "The loud noise reaches everyone in the room, so protection is also indicated for companions. Check who receives it."
+              },
+              {
+                "label": "Hearing protection, just like the patient receives",
+                "correct": true,
+                "feedback": "Noise is intense, and protection must reduce it below 99 dB(A); good practice offers hearing protection to everyone staying in the room."
+              },
+              {
+                "label": "Insulated gloves, because of RF inside the room",
+                "correct": false,
+                "feedback": "Gloves are not the protection indicated for room companions. The hazard here is acoustic noise; revisit the matching protection."
+              }
             ],
-            "sourceIds": ["acr-manual-mr-safety-2024", "shah-aran-2023-seguranca-rm"]
+            "sourceIds": [
+              "acr-manual-mr-safety-2024",
+              "shah-aran-2023-seguranca-rm"
+            ]
           }
         }
       },
@@ -604,17 +1110,29 @@
       "scene": {
         "setting": "Study station with text-described series",
         "lines": [
-          { "speaker": "duda", "text": "I know gradients localize the signal. But how does a pile of echoes turn into an image?" },
-          { "speaker": "caio", "text": "At the console, sequence names look totally unrelated. Still, most belong to the same families, or close." },
-          { "speaker": "lia", "text": "Let's take it step by step: how does each echo get an address, and what changes from one sequence family to another?" },
-          { "speaker": "pixel", "text": "And my question is: what changes when there is no 180° pulse?" }
+          {
+            "speaker": "duda",
+            "text": "I know gradients localize the signal. But how does a pile of echoes turn into an image?"
+          },
+          {
+            "speaker": "caio",
+            "text": "At the console, sequence names look totally unrelated. Still, most belong to the same families, or close."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's take it step by step: how does each echo get an address, and what changes from one sequence family to another?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "And my question is: what changes when there is no 180° pulse?"
+          }
         ]
       },
       "concept": {
         "title": "From echo to image",
         "body": "A gradient switched on during the RF pulse selects the slice. Next, phase encoding changes with each repetition, and the number of steps sets the pixels in that direction. Frequency encoding runs during echo readout. Data fill k-space: the center governs contrast, and the edges govern fine detail. The Fourier transform builds the image. In spin-echo, a 90° pulse and a 180° pulse reverse dephasing from a nonuniform field. In fast spin-echo, multiple 180° pulses generate an echo train, each echo filling a line. In gradient-echo, without a 180° pulse, the signal is sensitive to T2* and metal.",
         "keyPoints": [
-          "Slice, phase, frequency, k-space, transform: that is the acquisition sequence.",
+          "Slice, phase, frequency, k-space, transform: that is the order of acquisition.",
           "A FLAIR sequence resembles T2, with very long times and dark cerebrospinal fluid (CSF).",
           "Choosing a sequence belongs to the facility protocol, not the student."
         ]
@@ -626,13 +1144,31 @@
           "role": "prerequisite",
           "prompt": "In the first lesson of this unit, you saw which part of signal decay can be reversed. Which one is it?",
           "options": [
-            { "label": "Decay from interactions between nearby nuclei", "correct": false, "feedback": "That is the T2 portion, which is random and irreversible. Revisit what T2* adds on top of T2." },
-            { "label": "Longitudinal recovery of the tissue itself", "correct": false, "feedback": "Recovery is T1, not a transverse signal loss to be reversed. Check the difference again." },
-            { "label": "Dephasing caused by a nonuniform magnetic field", "correct": true, "feedback": "That dephasing can be reversed, and it is exactly what the 180° pulse you will study today acts upon." },
-            { "label": "Signal creation produced by the 90° pulse", "correct": false, "feedback": "The 90° pulse creates maximum transverse signal rather than a loss. Revisit what separates T2 from T2*." }
+            {
+              "label": "Decay from interactions between nearby nuclei",
+              "correct": false,
+              "feedback": "That is the T2 portion, which is random and irreversible. Revisit what T2* adds on top of T2."
+            },
+            {
+              "label": "Longitudinal recovery of the tissue itself",
+              "correct": false,
+              "feedback": "Recovery is T1, not a transverse signal loss to be reversed. Check the difference again."
+            },
+            {
+              "label": "Dephasing caused by a nonuniform magnetic field",
+              "correct": true,
+              "feedback": "That dephasing can be reversed, and it is exactly what the 180° pulse you will study today acts upon."
+            },
+            {
+              "label": "Signal creation produced by the 90° pulse",
+              "correct": false,
+              "feedback": "The 90° pulse creates maximum transverse signal rather than a loss. Revisit what separates T2 from T2*."
+            }
           ],
           "help": "Go back to the difference between T2 and T2*.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i2",
@@ -649,7 +1185,9 @@
           "feedbackCorrect": "First the slice is selected, then the signal receives spatial addresses. Data fill k-space, and the transform builds the image.",
           "feedbackIncorrect": "At least one step came too soon. No data can be stored before readout, and no image forms before data are stored.",
           "help": "Ask of each step: what must already have happened before it?",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i3",
@@ -657,15 +1195,30 @@
           "role": "practice",
           "prompt": "Match each sequence family to its defining feature, as taught in this lesson.",
           "pairs": [
-            { "left": "Spin-echo", "right": "90° pulse followed by a 180° pulse" },
-            { "left": "Fast spin-echo", "right": "Echo train, with each echo filling a line of k-space" },
-            { "left": "Gradient-echo", "right": "No 180° pulse, with sensitivity to T2*" },
-            { "left": "FLAIR sequence", "right": "Very long times, with dark CSF" }
+            {
+              "left": "Spin-echo",
+              "right": "90° pulse followed by a 180° pulse"
+            },
+            {
+              "left": "Fast spin-echo",
+              "right": "Echo train, with each echo filling a line of k-space"
+            },
+            {
+              "left": "Gradient-echo",
+              "right": "No 180° pulse, with sensitivity to T2*"
+            },
+            {
+              "left": "FLAIR sequence",
+              "right": "Very long times, with dark CSF"
+            }
           ],
           "feedbackCorrect": "What distinguishes each family is what happens between the pulse and readout, and that changes what the image shows.",
           "feedbackIncorrect": "At least one family got another's feature. Ask: is there a 180° pulse? Is there one or several?",
           "help": "Start each family with one question: what about the 180° pulse?",
-          "sourceIds": ["ridgway-2010-fisica-rm", "cwru-rm-basico"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "cwru-rm-basico"
+          ]
         },
         {
           "id": "i4",
@@ -674,13 +1227,31 @@
           "context": "At the study station, an exercise displays k-space for a teaching series. The program keeps only the central region and erases the outer edges. Duda bets the image will look the same because 'the center holds all the signal.'",
           "prompt": "What do you predict for the exercise image?",
           "options": [
-            { "label": "Sharper fine detail, with image contrast lost", "correct": false, "feedback": "The two roles are flipped here. Outer edges hold fine detail; revisit what the center governs." },
-            { "label": "An identical image, since edges hold no data", "correct": false, "feedback": "The edges do hold data: they govern fine detail. Check again what each region contributes." },
-            { "label": "No image at all, since the center holds no signal", "correct": false, "feedback": "The center holds the contrast information itself. Revisit what remains when only the center is kept." },
-            { "label": "Contrast preserved, with loss of fine detail", "correct": true, "feedback": "The center governs contrast, and the edges govern fine detail. Without the edges, contrast stays while fine definition fades." }
+            {
+              "label": "Sharper fine detail, with image contrast lost",
+              "correct": false,
+              "feedback": "The two roles are flipped here. Outer edges hold fine detail; revisit what the center governs."
+            },
+            {
+              "label": "An identical image, since edges hold no data",
+              "correct": false,
+              "feedback": "The edges do hold data: they govern fine detail. Check again what each region contributes."
+            },
+            {
+              "label": "No image at all, since the center holds no signal",
+              "correct": false,
+              "feedback": "The center holds the contrast information itself. Revisit what remains when only the center is kept."
+            },
+            {
+              "label": "Contrast preserved, with loss of fine detail",
+              "correct": true,
+              "feedback": "The center governs contrast, and the edges govern fine detail. Without the edges, contrast stays while fine definition fades."
+            }
           ],
           "help": "Recall what each region of k-space governs.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i5",
@@ -689,40 +1260,97 @@
           "context": "On a simulated study screen, the case protocol sheet calls for T2 fast spin-echo, yet the loaded series shows gradient-echo. Caio stepped away for a moment. Duda suggests swapping the sequence before he gets back to save time.",
           "prompt": "What is your action right now?",
           "options": [
-            { "label": "Do not swap it; show the discrepancy to the team", "correct": true, "feedback": "The sheet and the screen do not match. Resolving that belongs to the team, based on your description, not the student." },
-            { "label": "Swap the sequence, since the sheet is clear", "correct": false, "feedback": "Even with a clear sheet, changing a series is not a student task, and there may be a reason you do not know." },
-            { "label": "Run the loaded series and mention it afterward", "correct": false, "feedback": "Running a mismatched series pushes the problem until later. Revisit: discrepancies are reported before proceeding." },
-            { "label": "Adjust only TE to bring the image closer to T2", "correct": false, "feedback": "Changing a parameter to compensate still alters the protocol. Check again who handles adjustments." }
+            {
+              "label": "Do not swap it; show the discrepancy to the team",
+              "correct": true,
+              "feedback": "The sheet and the screen do not match. Resolving that belongs to the team, based on your description, not the student."
+            },
+            {
+              "label": "Swap the sequence, since the sheet is clear",
+              "correct": false,
+              "feedback": "Even with a clear sheet, changing a series is not a student task, and there may be a reason you do not know."
+            },
+            {
+              "label": "Run the loaded series and mention it afterward",
+              "correct": false,
+              "feedback": "Running a mismatched series pushes the problem until later. Revisit: discrepancies are reported before proceeding."
+            },
+            {
+              "label": "Adjust only TE to bring the image closer to T2",
+              "correct": false,
+              "feedback": "Changing a parameter to compensate still alters the protocol. Check again who handles adjustments."
+            }
           ],
           "help": "Do the sheet and the screen match? Who answers when they do not?",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You order slice acquisition, explain what the center and edges of k-space govern, and tell sequence families apart by the 180° pulse. When the screen does not match the protocol sheet, you describe it to the team.",
-        "line": { "speaker": "caio", "text": "Memorizing sequence names won't get you far. The underlying logic is what sticks." }
+        "line": {
+          "speaker": "caio",
+          "text": "Memorizing sequence names won't get you far. The underlying logic is what sticks."
+        }
       },
       "checkpoint": [
         {
           "prompt": "In a described exercise, a gradient-echo and a spin-echo series are acquired near a metallic clip. Which series tends to show a larger metal effect, and why?",
           "options": [
-            { "label": "Spin-echo, because it uses a 180° pulse", "correct": false, "feedback": "The 180° pulse reverses part of the dephasing and helps spin-echo. Revisit which family lacks that pulse." },
-            { "label": "Spin-echo, because the echo arrives later", "correct": false, "feedback": "Metal effects tie to unreversed dephasing, not simply a later echo. Check again what is absent in one family." },
-            { "label": "Gradient-echo, because its field is stronger", "correct": false, "feedback": "A sequence does not change the main magnetic field strength. Revisit what separates the two families." },
-            { "label": "Gradient-echo, because it has no 180° pulse", "correct": true, "feedback": "Without a 180° pulse, dephasing from a nonuniform field is not reversed, so gradient-echo is more sensitive to metal." }
+            {
+              "label": "Spin-echo, because it uses a 180° pulse",
+              "correct": false,
+              "feedback": "The 180° pulse reverses part of the dephasing and helps spin-echo. Revisit which family lacks that pulse."
+            },
+            {
+              "label": "Spin-echo, because the echo arrives later",
+              "correct": false,
+              "feedback": "Metal effects tie to unreversed dephasing, not simply a later echo. Check again what is absent in one family."
+            },
+            {
+              "label": "Gradient-echo, because its field is stronger",
+              "correct": false,
+              "feedback": "A sequence does not change the main magnetic field strength. Revisit what separates the two families."
+            },
+            {
+              "label": "Gradient-echo, because it has no 180° pulse",
+              "correct": true,
+              "feedback": "Without a 180° pulse, dephasing from a nonuniform field is not reversed, so gradient-echo is more sensitive to metal."
+            }
           ],
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "prompt": "In a teaching series, what sets the number of image pixels along the phase-encoding direction?",
           "options": [
-            { "label": "The duration of the 180° pulse", "correct": false, "feedback": "The 180° pulse reverses dephasing and does not set pixel count. Revisit what changes with each repetition." },
-            { "label": "The number of phase-encoding steps", "correct": true, "feedback": "Each repetition uses a different phase-encoding step, and the number of steps sets the pixels in that direction." },
-            { "label": "The magnet's Larmor frequency", "correct": false, "feedback": "Larmor frequency depends on field strength and does not set pixel count. Check the step tied to the phase direction." },
-            { "label": "The tissue's T2 relaxation value", "correct": false, "feedback": "T2 is a tissue property and does not set matrix size. Revisit what the acquisition controls." }
+            {
+              "label": "The duration of the 180° pulse",
+              "correct": false,
+              "feedback": "The 180° pulse reverses dephasing and does not set pixel count. Revisit what changes with each repetition."
+            },
+            {
+              "label": "The number of phase-encoding steps",
+              "correct": true,
+              "feedback": "Each repetition uses a different phase-encoding step, and the number of steps sets the pixels in that direction."
+            },
+            {
+              "label": "The magnet's Larmor frequency",
+              "correct": false,
+              "feedback": "Larmor frequency depends on field strength and does not set pixel count. Check the step tied to the phase direction."
+            },
+            {
+              "label": "The tissue's T2 relaxation value",
+              "correct": false,
+              "feedback": "T2 is a tissue property and does not set matrix size. Revisit what the acquisition controls."
+            }
           ],
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         }
       ],
       "recovery": {
@@ -731,24 +1359,60 @@
           "item": {
             "prompt": "Why does spin-echo recover part of the signal that gradient-echo loses?",
             "options": [
-              { "label": "The 180° pulse removes all signal loss from T2", "correct": false, "feedback": "T2 decay is random and cannot be reversed. Revisit which portion of dephasing the pulse undoes." },
-              { "label": "The 90° pulse prevents nuclei from ever dephasing", "correct": false, "feedback": "The 90° pulse tips magnetization but does not prevent dephasing. Check the role of the other pulse." },
-              { "label": "The 180° pulse reverses effects of a nonuniform field", "correct": true, "feedback": "The 180° pulse reverses dephasing from a nonuniform field, bringing nuclei back into phase at echo time." },
-              { "label": "The echo train increases the main magnetic field", "correct": false, "feedback": "An echo train saves time and does not strengthen the main field. Revisit what happens at echo time." }
+              {
+                "label": "The 180° pulse removes all signal loss from T2",
+                "correct": false,
+                "feedback": "T2 decay is random and cannot be reversed. Revisit which portion of dephasing the pulse undoes."
+              },
+              {
+                "label": "The 90° pulse prevents nuclei from ever dephasing",
+                "correct": false,
+                "feedback": "The 90° pulse tips magnetization but does not prevent dephasing. Check the role of the other pulse."
+              },
+              {
+                "label": "The 180° pulse reverses effects of a nonuniform field",
+                "correct": true,
+                "feedback": "The 180° pulse reverses dephasing from a nonuniform field, bringing nuclei back into phase at echo time."
+              },
+              {
+                "label": "The echo train increases the main magnetic field",
+                "correct": false,
+                "feedback": "An echo train saves time and does not strengthen the main field. Revisit what happens at echo time."
+              }
             ],
-            "sourceIds": ["ridgway-2010-fisica-rm"]
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "A classmate asks why fast spin-echo is usually shorter than conventional spin-echo in the same setup. What answers that?",
             "options": [
-              { "label": "Each repetition fills more than one line of k-space", "correct": true, "feedback": "In an echo train, each echo fills a different line. Filling multiple lines per repetition shortens total scan time." },
-              { "label": "It skips the 180° pulse during every repetition", "correct": false, "feedback": "It is the opposite: it uses several 180° pulses. Revisit what builds an echo train." },
-              { "label": "It raises the Larmor frequency during the series", "correct": false, "feedback": "Frequency depends on field strength, and a sequence does not change it. Check where the time savings come from." },
-              { "label": "It uses only the center of k-space and drops the edges", "correct": false, "feedback": "The edges hold fine detail and still get filled. Revisit how the lines are collected." }
+              {
+                "label": "Each repetition fills more than one line of k-space",
+                "correct": true,
+                "feedback": "In an echo train, each echo fills a different line. Filling multiple lines per repetition shortens total scan time."
+              },
+              {
+                "label": "It skips the 180° pulse during every repetition",
+                "correct": false,
+                "feedback": "It is the opposite: it uses several 180° pulses. Revisit what builds an echo train."
+              },
+              {
+                "label": "It raises the Larmor frequency during the series",
+                "correct": false,
+                "feedback": "Frequency depends on field strength, and a sequence does not change it. Check where the time savings come from."
+              },
+              {
+                "label": "It uses only the center of k-space and drops the edges",
+                "correct": false,
+                "feedback": "The edges hold fine detail and still get filled. Revisit how the lines are collected."
+              }
             ],
-            "sourceIds": ["ridgway-2010-fisica-rm"]
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
           }
         }
       },
@@ -767,10 +1431,22 @@
       "scene": {
         "setting": "Study station with a parameter tradeoff table",
         "lines": [
-          { "speaker": "pixel", "text": "Today's question isn't which number to pick. It's: when one setting goes up, what rises with it and what drops?" },
-          { "speaker": "duda", "text": "I want an image with sharp detail, strong signal, and a fast scan. Why can't we get all three at once?" },
-          { "speaker": "caio", "text": "If we could, nobody would spend half an hour in the scanner. The facility protocol is already a balance among those tradeoffs." },
-          { "speaker": "lia", "text": "So compare only the relationships. Actual values come from the approved protocol, and changing them is not a student task." }
+          {
+            "speaker": "pixel",
+            "text": "Today's question isn't which number to pick. It's: when one setting goes up, what rises with it and what drops?"
+          },
+          {
+            "speaker": "duda",
+            "text": "I want an image with sharp detail, strong signal, and a fast scan. Why can't we get all three at once?"
+          },
+          {
+            "speaker": "caio",
+            "text": "If we could, nobody would spend half an hour in the scanner. The facility protocol is already a balance among those tradeoffs."
+          },
+          {
+            "speaker": "lia",
+            "text": "So compare only the relationships. Actual values come from the approved protocol, and changing them is not a student task."
+          }
         ]
       },
       "concept": {
@@ -789,13 +1465,32 @@
           "role": "prerequisite",
           "prompt": "In the foundations unit, you saw the timing pair that produces T1 weighting. Which pair is it?",
           "options": [
-            { "label": "Short TR and short TE", "correct": true, "feedback": "Short times highlight T1. Today you will see how those same timings affect signal strength and series duration." },
-            { "label": "Long TR and long TE", "correct": false, "feedback": "That combination highlights T2. Revisit what happens to longitudinal recovery during a short TR." },
-            { "label": "Long TR and short TE", "correct": false, "feedback": "That is not the T1 combination taught, where both times are short. Check TR again." },
-            { "label": "Short TR and long TE", "correct": false, "feedback": "A long TE adds T2 weighting, so that mix is not the T1 weighting taught. Revisit both intervals." }
+            {
+              "label": "Short TR and short TE",
+              "correct": true,
+              "feedback": "Short times highlight T1. Today you will see how those same timings affect signal strength and series duration."
+            },
+            {
+              "label": "Long TR and long TE",
+              "correct": false,
+              "feedback": "That combination highlights T2. Revisit what happens to longitudinal recovery during a short TR."
+            },
+            {
+              "label": "Long TR and short TE",
+              "correct": false,
+              "feedback": "That is not the T1 combination taught, where both times are short. Check TR again."
+            },
+            {
+              "label": "Short TR and long TE",
+              "correct": false,
+              "feedback": "A long TE adds T2 weighting, so that mix is not the T1 weighting taught. Revisit both intervals."
+            }
           ],
           "help": "Recall how fluid looks and the spin-echo timing examples.",
-          "sourceIds": ["cwru-rm-basico", "ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "cwru-rm-basico",
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i2",
@@ -803,13 +1498,31 @@
           "role": "prediction",
           "prompt": "With a fixed field of view and all else equal, in the simple time model, what do you predict if phase-encoding steps double?",
           "options": [
-            { "label": "Time drops by half, and phase-direction detail drops", "correct": false, "feedback": "This option flips the relationship. More steps mean more repetitions; redo TR times phase-encoding steps." },
-            { "label": "Time stays unchanged, and phase-direction detail rises", "correct": false, "feedback": "Detail increases, but not for free: more steps require more repetitions. Revisit the model's formula." },
-            { "label": "Time doubles, and phase-direction detail rises", "correct": true, "feedback": "Time equals TR times steps in this model: doubling steps doubles time. In return, the phase direction gains detail." },
-            { "label": "Time doubles, and phase-direction detail drops", "correct": false, "feedback": "The time math is right, but detail does not fall: with a fixed field of view, more steps give finer detail." }
+            {
+              "label": "Time drops by half, and phase-direction detail drops",
+              "correct": false,
+              "feedback": "This option flips the relationship. More steps mean more repetitions; redo TR times phase-encoding steps."
+            },
+            {
+              "label": "Time stays unchanged, and phase-direction detail rises",
+              "correct": false,
+              "feedback": "Detail increases, but not for free: more steps require more repetitions. Revisit the model's formula."
+            },
+            {
+              "label": "Time doubles, and phase-direction detail rises",
+              "correct": true,
+              "feedback": "Time equals TR times steps in this model: doubling steps doubles time. In return, the phase direction gains detail."
+            },
+            {
+              "label": "Time doubles, and phase-direction detail drops",
+              "correct": false,
+              "feedback": "The time math is right, but detail does not fall: with a fixed field of view, more steps give finer detail."
+            }
           ],
           "help": "Write down the model's formula and double one of its terms.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i3",
@@ -817,15 +1530,30 @@
           "role": "practice",
           "prompt": "With all else equal, match each change to the effect taught in this lesson.",
           "pairs": [
-            { "left": "Thicker slice", "right": "More signal, with a larger voxel" },
-            { "left": "Longer TE", "right": "Less signal and more T2 weighting" },
-            { "left": "More signal averages", "right": "More signal, with a longer series" },
-            { "left": "Narrower bandwidth", "right": "Less noise during readout" }
+            {
+              "left": "Thicker slice",
+              "right": "More signal, with a larger voxel"
+            },
+            {
+              "left": "Longer TE",
+              "right": "Less signal and more T2 weighting"
+            },
+            {
+              "left": "More signal averages",
+              "right": "More signal, with a longer series"
+            },
+            {
+              "left": "Narrower bandwidth",
+              "right": "Less noise during readout"
+            }
           ],
           "feedbackCorrect": "You read each change by both its gain and its cost. That lens helps explain why protocols use the settings they do.",
           "feedbackIncorrect": "At least one change got another's effect. Revisit the lesson list one parameter at a time, all else equal.",
           "help": "Look at one parameter at a time: does it change signal, time, or noise?",
-          "sourceIds": ["radiopaedia-snr", "ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "radiopaedia-snr",
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i4",
@@ -834,13 +1562,31 @@
           "context": "On the simulated screen, Ms. Iara's series is running long, and she asks over the intercom how much longer it will take. Duda spots the number of signal averages on screen and suggests lowering it to finish sooner. The supervising technologist is right beside you checking another monitor.",
           "prompt": "What is your action right now?",
           "options": [
-            { "label": "Lower the averages, since it only saves scan time", "correct": false, "feedback": "Fewer averages also lower signal, and changing parameters is not a student role. Revisit the cost of that tradeoff." },
-            { "label": "Raise the averages to make up for the patient's wait", "correct": false, "feedback": "More averages make the series even longer. Besides, changing settings is not yours to do; check the direction." },
-            { "label": "Stop the series and tell Ms. Iara to get off the table", "correct": false, "feedback": "Stopping a series and moving the patient off the table is not a student decision. The team leads; revisit whom to tell." },
-            { "label": "Relay her question to the technologist without editing", "correct": true, "feedback": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters." }
+            {
+              "label": "Lower the averages, since it only saves scan time",
+              "correct": false,
+              "feedback": "Fewer averages also lower signal, and changing parameters is not a student role. Revisit the cost of that tradeoff."
+            },
+            {
+              "label": "Raise the averages to make up for the patient's wait",
+              "correct": false,
+              "feedback": "More averages make the series even longer. Besides, changing settings is not yours to do; check the direction."
+            },
+            {
+              "label": "Stop the series and tell Ms. Iara to get off the table",
+              "correct": false,
+              "feedback": "Stopping a series and moving the patient off the table is not a student decision. The team leads; revisit whom to tell."
+            },
+            {
+              "label": "Take her request to the technologist; do not change the series",
+              "correct": true,
+              "feedback": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
+            }
           ],
           "help": "Who is responsible for the series settings?",
-          "sourceIds": ["radiopaedia-snr"]
+          "sourceIds": [
+            "radiopaedia-snr"
+          ]
         },
         {
           "id": "i5",
@@ -848,40 +1594,99 @@
           "role": "transfer",
           "prompt": "In a study table, series A and B have the same matrix and slice thickness, while B has a wider field of view. All else equal, what do you expect from series B?",
           "options": [
-            { "label": "Less signal and more detail, in less scan time", "correct": false, "feedback": "A wider field of view enlarges the voxel, not the reverse. Also, the time formula does not include it; revisit both rules." },
-            { "label": "More signal and less detail, in the same scan time", "correct": true, "feedback": "With the same matrix, a wider field enlarges the voxel: more signal and less detail. TR and phase steps did not change, so time stays equal." },
-            { "label": "More signal and more detail, in the same scan time", "correct": false, "feedback": "Signal rises, but a larger voxel does not increase detail. Every gain carries a cost; check that relationship again." },
-            { "label": "More signal and less detail, in longer scan time", "correct": false, "feedback": "Signal and detail are right, yet scan time is TR times phase-encoding steps, and neither changed. Check that math again." }
+            {
+              "label": "Less signal and more detail, in less scan time",
+              "correct": false,
+              "feedback": "A wider field of view enlarges the voxel, not the reverse. Also, the time formula does not include it; revisit both rules."
+            },
+            {
+              "label": "More signal and less detail, in the same scan time",
+              "correct": true,
+              "feedback": "With the same matrix, a wider field enlarges the voxel: more signal and less detail. TR and phase steps did not change, so time stays equal."
+            },
+            {
+              "label": "More signal and more detail, in the same scan time",
+              "correct": false,
+              "feedback": "Signal rises, but a larger voxel does not increase detail. Every gain carries a cost; check that relationship again."
+            },
+            {
+              "label": "More signal and less detail, in longer scan time",
+              "correct": false,
+              "feedback": "Signal and detail are right, yet scan time is TR times phase-encoding steps, and neither changed. Check that math again."
+            }
           ],
           "help": "Walk through three checks: detail, signal, and time.",
-          "sourceIds": ["ridgway-2010-fisica-rm", "radiopaedia-snr"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "radiopaedia-snr"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You predict, in a model, how TR, TE, voxel size, phase-encoding steps, and signal averages affect contrast, signal, detail, and time. Actual values still come from the approved protocol, and you do not change them.",
-        "line": { "speaker": "lia", "text": "Understanding the tradeoff helps you describe a problem clearly. Changing a setting still belongs to the team." }
+        "line": {
+          "speaker": "lia",
+          "text": "Understanding the tradeoff helps you describe a problem clearly. Changing a setting still belongs to the team."
+        }
       },
       "checkpoint": [
         {
           "prompt": "In a study table, TR increases and nothing else changes. What happens to signal and series scan time?",
           "options": [
-            { "label": "Signal drops, and scan time also drops", "correct": false, "feedback": "Both relationships are reversed here. Revisit what a longer TR does to recovery and to the scan time formula." },
-            { "label": "Signal rises, and scan time drops", "correct": false, "feedback": "Signal is right, but TR multiplies directly into scan time. Redo that calculation." },
-            { "label": "Signal rises, and scan time also rises", "correct": true, "feedback": "A longer TR yields more signal, and scan time grows with TR. Here the signal gain is paid for in series duration." },
-            { "label": "Signal drops, and scan time rises", "correct": false, "feedback": "Scan time is right, but a longer TR does not reduce signal. Check that relationship again." }
+            {
+              "label": "Signal drops, and scan time also drops",
+              "correct": false,
+              "feedback": "Both relationships are reversed here. Revisit what a longer TR does to recovery and to the scan time formula."
+            },
+            {
+              "label": "Signal rises, and scan time drops",
+              "correct": false,
+              "feedback": "Signal is right, but TR multiplies directly into scan time. Redo that calculation."
+            },
+            {
+              "label": "Signal rises, and scan time also rises",
+              "correct": true,
+              "feedback": "A longer TR yields more signal, and scan time grows with TR. Here the signal gain is paid for in series duration."
+            },
+            {
+              "label": "Signal drops, and scan time rises",
+              "correct": false,
+              "feedback": "Scan time is right, but a longer TR does not reduce signal. Check that relationship again."
+            }
           ],
-          "sourceIds": ["radiopaedia-snr", "ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "radiopaedia-snr",
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "prompt": "A study protocol compares two series, and the second uses a thinner slice, all else equal. According to this lesson, what is the tradeoff?",
           "options": [
-            { "label": "Less signal, with finer detail", "correct": true, "feedback": "A thinner slice creates a smaller voxel: detail improves, while the smaller voxel collects less signal." },
-            { "label": "More signal, with finer detail", "correct": false, "feedback": "Detail improves, but not for free: a smaller voxel produces less signal. Check that cost again." },
-            { "label": "More signal, with less detail", "correct": false, "feedback": "This option describes a thicker slice, the opposite direction. Revisit what a thinner slice does to the voxel." },
-            { "label": "Less signal, with less detail", "correct": false, "feedback": "Signal does drop, yet a smaller voxel does not worsen detail. Check the second half of the tradeoff again." }
+            {
+              "label": "Less signal, with finer detail",
+              "correct": true,
+              "feedback": "A thinner slice creates a smaller voxel: detail improves, while the smaller voxel collects less signal."
+            },
+            {
+              "label": "More signal, with finer detail",
+              "correct": false,
+              "feedback": "Detail improves, but not for free: a smaller voxel produces less signal. Check that cost again."
+            },
+            {
+              "label": "More signal, with less detail",
+              "correct": false,
+              "feedback": "This option describes a thicker slice, the opposite direction. Revisit what a thinner slice does to the voxel."
+            },
+            {
+              "label": "Less signal, with less detail",
+              "correct": false,
+              "feedback": "Signal does drop, yet a smaller voxel does not worsen detail. Check the second half of the tradeoff again."
+            }
           ],
-          "sourceIds": ["radiopaedia-snr"]
+          "sourceIds": [
+            "radiopaedia-snr"
+          ]
         }
       ],
       "recovery": {
@@ -890,24 +1695,61 @@
           "item": {
             "prompt": "A study table compares two slice thicknesses, all else equal. What changes in the thicker-slice series?",
             "options": [
-              { "label": "Less signal, with a smaller voxel", "correct": false, "feedback": "Both directions are flipped: a thicker slice makes the voxel larger. Revisit what that does to signal." },
-              { "label": "More noise, with a larger voxel", "correct": false, "feedback": "The voxel does get larger, yet the gain is in signal. Check the effect on signal-to-noise ratio again." },
-              { "label": "The same signal, with an equal voxel", "correct": false, "feedback": "Slice thickness is one dimension of the voxel, so the voxel changes. Revisit the effect of a larger voxel." },
-              { "label": "More signal, with a larger voxel", "correct": true, "feedback": "A thicker slice enlarges the voxel, and a larger voxel gives more signal. Actual values still come from the protocol." }
+              {
+                "label": "Less signal, with a smaller voxel",
+                "correct": false,
+                "feedback": "Both directions are flipped: a thicker slice makes the voxel larger. Revisit what that does to signal."
+              },
+              {
+                "label": "More noise, with a larger voxel",
+                "correct": false,
+                "feedback": "The voxel does get larger, yet the gain is in signal. Check the effect on signal-to-noise ratio again."
+              },
+              {
+                "label": "The same signal, with an equal voxel",
+                "correct": false,
+                "feedback": "Slice thickness is one dimension of the voxel, so the voxel changes. Revisit the effect of a larger voxel."
+              },
+              {
+                "label": "More signal, with a larger voxel",
+                "correct": true,
+                "feedback": "A thicker slice enlarges the voxel, and a larger voxel gives more signal. Actual values still come from the protocol."
+              }
             ],
-            "sourceIds": ["radiopaedia-snr"]
+            "sourceIds": [
+              "radiopaedia-snr"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "Comparing two teaching series, only TE gets shorter. What should you expect for signal and T2 weighting?",
             "options": [
-              { "label": "Less signal and more T2 weighting", "correct": false, "feedback": "This option describes a longer TE. The question asks about a shorter TE; revisit both directions." },
-              { "label": "More signal and less T2 weighting", "correct": true, "feedback": "A shorter TE yields more signal, and because TE controls T2 weighting, T2 weighting decreases." },
-              { "label": "More signal and more T2 weighting", "correct": false, "feedback": "Signal rises, yet stronger T2 weighting requires a long TE. Check that second effect again." },
-              { "label": "Less signal and less T2 weighting", "correct": false, "feedback": "T2 weighting drops, yet a short TE does not lower signal. Check the first effect again." }
+              {
+                "label": "Less signal and more T2 weighting",
+                "correct": false,
+                "feedback": "This option describes a longer TE. The question asks about a shorter TE; revisit both directions."
+              },
+              {
+                "label": "More signal and less T2 weighting",
+                "correct": true,
+                "feedback": "A shorter TE yields more signal, and because TE controls T2 weighting, T2 weighting decreases."
+              },
+              {
+                "label": "More signal and more T2 weighting",
+                "correct": false,
+                "feedback": "Signal rises, yet stronger T2 weighting requires a long TE. Check that second effect again."
+              },
+              {
+                "label": "Less signal and less T2 weighting",
+                "correct": false,
+                "feedback": "T2 weighting drops, yet a short TE does not lower signal. Check the first effect again."
+              }
             ],
-            "sourceIds": ["radiopaedia-snr", "ridgway-2010-fisica-rm"]
+            "sourceIds": [
+              "radiopaedia-snr",
+              "ridgway-2010-fisica-rm"
+            ]
           }
         }
       },
@@ -926,10 +1768,22 @@
       "scene": {
         "setting": "Positioning lab with a manikin and no magnet",
         "lines": [
-          { "speaker": "lia", "text": "There's no magnet here, just a manikin and practice coils. In a real department, none of this starts until the team reviews screening." },
-          { "speaker": "duda", "text": "Knee coil, head coil, spine coil. Why not just use one big coil for everything?" },
-          { "speaker": "caio", "text": "I've seen poor images from a coil sitting too far away and patients feeling heat from a cable. Both start with positioning." },
-          { "speaker": "pixel", "text": "Let's test it: what happens to the signal as a coil moves farther away?" }
+          {
+            "speaker": "lia",
+            "text": "There's no magnet here, just a manikin and practice coils. In a real department, none of this starts until the team reviews screening."
+          },
+          {
+            "speaker": "duda",
+            "text": "Knee coil, head coil, spine coil. Why not just use one big coil for everything?"
+          },
+          {
+            "speaker": "caio",
+            "text": "I've seen poor images from a coil sitting too far away and patients feeling heat from a cable. Both start with positioning."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's test it: what happens to the signal as a coil moves farther away?"
+          }
         ]
       },
       "concept": {
@@ -948,13 +1802,32 @@
           "role": "prerequisite",
           "prompt": "From the barriers lesson in this unit, a doubt about an implant comes up during prep. What is your first action?",
           "options": [
-            { "label": "Finish prep and let the team know afterward", "correct": false, "feedback": "Telling them later leaves the person heading toward the room with an open doubt. Revisit the first step on the list." },
-            { "label": "Stop and keep the person outside the room", "correct": true, "feedback": "Stopping and keeping the person out comes first. That rule holds at every stage of positioning." },
-            { "label": "Look up the implant model on the implant card", "correct": false, "feedback": "Reading and judging the card is not your task. Check again what your first action is when doubt arises." },
-            { "label": "Walk the person past the metal detector first", "correct": false, "feedback": "A detector has limits and cannot evaluate an implant. Revisit what comes before any screening device." }
+            {
+              "label": "Finish prep and let the team know afterward",
+              "correct": false,
+              "feedback": "Telling them later leaves the person heading toward the room with an open doubt. Revisit the first step on the list."
+            },
+            {
+              "label": "Stop and keep the person outside the room",
+              "correct": true,
+              "feedback": "Stopping and keeping the person out comes first. That rule holds at every stage of positioning."
+            },
+            {
+              "label": "Look up the implant model on the implant card",
+              "correct": false,
+              "feedback": "Reading and judging the card is not your task. Check again what your first action is when doubt arises."
+            },
+            {
+              "label": "Walk the person past the metal detector first",
+              "correct": false,
+              "feedback": "A detector has limits and cannot evaluate an implant. Revisit what comes before any screening device."
+            }
           ],
           "help": "Where does the person stay while any doubt remains?",
-          "sourceIds": ["fda-rm-beneficios-riscos", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "id": "i2",
@@ -962,15 +1835,29 @@
           "role": "practice",
           "prompt": "Match each checklist item to the precaution taught in this lesson.",
           "pairs": [
-            { "left": "Coil cable", "right": "Runs down the bore center, unlooped and off the skin" },
-            { "left": "Padding", "right": "Stays dry and nonconductive between skin surfaces" },
-            { "left": "Call button", "right": "Stays in hand to report discomfort right away" },
-            { "left": "Damaged coil", "right": "Taken out of service until repaired" }
+            {
+              "left": "Coil cable",
+              "right": "Runs down the bore center, unlooped and off the skin"
+            },
+            {
+              "left": "Padding",
+              "right": "Stays dry and nonconductive between skin surfaces"
+            },
+            {
+              "left": "Call button",
+              "right": "Stays in hand to report discomfort right away"
+            },
+            {
+              "left": "Damaged coil",
+              "right": "Taken out of service until repaired"
+            }
           ],
           "feedbackCorrect": "Each step breaks a burn pathway or ensures an alert gets through. That is what you verify on the manikin.",
           "feedbackIncorrect": "At least one precaution landed on the wrong item. Recall: what runs down the center, what separates skin, what alerts, and what leaves service?",
           "help": "Ask of each item: does it conduct, insulate, alert, or have damage?",
-          "sourceIds": ["baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "id": "i3",
@@ -987,7 +1874,10 @@
           "feedbackCorrect": "Safety opens the check, and integrity comes before using a coil. Padding and communication complete the prep.",
           "feedbackIncorrect": "At least one step came too early. Nothing starts before team-reviewed screening, and no damaged coil goes into use.",
           "help": "What must be confirmed before you even touch the coil?",
-          "sourceIds": ["baker-2024-queimaduras-rf", "acr-manual-mr-safety-2024"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "acr-manual-mr-safety-2024"
+          ]
         },
         {
           "id": "i4",
@@ -997,13 +1887,31 @@
           "context": "At the positioning bench, you notice the outer jacket of a practice coil cable is cracked with bare wire showing. The scenario says the next simulated patient is already waiting. Duda suggests wrapping electrical tape around it so practice stays on schedule.",
           "prompt": "What do you do with this coil?",
           "options": [
-            { "label": "Wrap it with tape and proceed, since the crack is small", "correct": false, "feedback": "A damaged coil or insulation goes out of service until repaired, and tape does not fix it. Revisit the lesson rule." },
-            { "label": "Use the coil while keeping the cable off the patient", "correct": false, "feedback": "Moving the cable away does not repair the damage. Damaged equipment stays out of service; check the rule again." },
-            { "label": "Swap it for another fitting coil without telling anyone", "correct": false, "feedback": "Swapping quietly leaves the damaged coil waiting for the next person, and choosing coils is not your role." },
-            { "label": "Take it out of service and describe the damage now", "correct": true, "feedback": "Damaged equipment leaves service until repaired. Reporting the damage to the team keeps anyone else from grabbing it." }
+            {
+              "label": "Wrap it with tape and proceed, since the crack is small",
+              "correct": false,
+              "feedback": "A damaged coil or insulation goes out of service until repaired, and tape does not fix it. Revisit the lesson rule."
+            },
+            {
+              "label": "Use the coil while keeping the cable off the patient",
+              "correct": false,
+              "feedback": "Moving the cable away does not repair the damage. Damaged equipment stays out of service; check the rule again."
+            },
+            {
+              "label": "Swap it for another fitting coil without telling anyone",
+              "correct": false,
+              "feedback": "Swapping quietly leaves the damaged coil waiting for the next person, and choosing coils is not your role."
+            },
+            {
+              "label": "Take it out of service and describe the damage now",
+              "correct": true,
+              "feedback": "Damaged equipment leaves service until repaired. Reporting the damage to the team keeps anyone else from grabbing it."
+            }
           ],
           "help": "Does this hazard affect only your practice, or anyone who grabs the coil next?",
-          "sourceIds": ["baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "id": "i5",
@@ -1012,40 +1920,97 @@
           "context": "During practice with a classmate acting as the patient, she says she feels more comfortable with her legs touching and her hands resting on her thighs. The lab is warm, and she mentions she is sweating. No pads have been placed yet.",
           "prompt": "How do you handle this step in the practice?",
           "options": [
-            { "label": "Allow it, as long as she stays still during the series", "correct": false, "feedback": "Holding still does not break skin-to-skin contact, which can close a loop and heat up. Revisit what separates legs and hands." },
-            { "label": "Place a damp towel between her legs and under her hands", "correct": false, "feedback": "A damp towel can form a conductive path. The lesson teaches a different barrier; check what condition it must be in." },
-            { "label": "Explain the risk and ask the team for dry pads", "correct": true, "feedback": "Skin contact and sweat promote heating. Dry, nonconductive pads separate skin surfaces, placed with the team." },
-            { "label": "Allow it, because skin contact does not conduct RF", "correct": false, "feedback": "Skin-to-skin contact can form a conductive loop: it is a documented cause of burns. Revisit the mechanism." }
+            {
+              "label": "Allow it, as long as she stays still during the series",
+              "correct": false,
+              "feedback": "Holding still does not break skin-to-skin contact, which can close a loop and heat up. Revisit what separates legs and hands."
+            },
+            {
+              "label": "Place a damp towel between her legs and under her hands",
+              "correct": false,
+              "feedback": "A damp towel can form a conductive path. The lesson teaches a different barrier; check what condition it must be in."
+            },
+            {
+              "label": "Explain the risk and ask the team for dry pads",
+              "correct": true,
+              "feedback": "Skin contact and sweat promote heating. Dry, nonconductive pads separate skin surfaces, placed with the team."
+            },
+            {
+              "label": "Allow it, because skin contact does not conduct RF",
+              "correct": false,
+              "feedback": "Skin-to-skin contact can form a conductive loop: it is a documented cause of burns. Revisit the mechanism."
+            }
           ],
           "help": "Look for every spot where skin touches skin.",
-          "sourceIds": ["baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You explain why the coil sits close to the region, check cables, pads, and communication in a clear order, and know how to handle damaged gear. Anything that does not check out, you describe to the team.",
-        "line": { "speaker": "caio", "text": "Two minutes of careful positioning check can save an entire series, and sometimes prevent a burn." }
+        "line": {
+          "speaker": "caio",
+          "text": "Two minutes of careful positioning check can save an entire series, and sometimes prevent a burn."
+        }
       },
       "checkpoint": [
         {
           "prompt": "In a diagram, a single-loop receiver coil has a 20 cm diameter. Using this lesson's range, how deep does it typically reach? Applies only to this model.",
           "options": [
-            { "label": "About 2 to 4 cm", "correct": false, "feedback": "That sits well below the range. Calculate 50% and 75% of 20 cm and compare." },
-            { "label": "About 10 to 15 cm", "correct": true, "feedback": "50% to 75% of 20 cm is 10 to 15 cm. Deeper than that, sensitivity has already dropped sharply." },
-            { "label": "About 20 to 40 cm", "correct": false, "feedback": "That exceeds the coil's own diameter, while the lesson range stays below it. Redo the math." },
-            { "label": "About 5 to 7 cm", "correct": false, "feedback": "That is roughly 25% to 35% of the diameter, below the lesson range. Recalculate with 50% and 75%." }
+            {
+              "label": "About 2 to 4 cm",
+              "correct": false,
+              "feedback": "That sits well below the range. Calculate 50% and 75% of 20 cm and compare."
+            },
+            {
+              "label": "About 10 to 15 cm",
+              "correct": true,
+              "feedback": "50% to 75% of 20 cm is 10 to 15 cm. Deeper than that, sensitivity has already dropped sharply."
+            },
+            {
+              "label": "About 20 to 40 cm",
+              "correct": false,
+              "feedback": "That exceeds the coil's own diameter, while the lesson range stays below it. Redo the math."
+            },
+            {
+              "label": "About 5 to 7 cm",
+              "correct": false,
+              "feedback": "That is roughly 25% to 35% of the diameter, below the lesson range. Recalculate with 50% and 75%."
+            }
           ],
-          "sourceIds": ["mriquestions-bobinas-recepcao"]
+          "sourceIds": [
+            "mriquestions-bobinas-recepcao"
+          ]
         },
         {
           "prompt": "During practice, the call button ended up beside your classmate acting as the patient, and she cannot reach it with her hand. What matches this lesson?",
           "options": [
-            { "label": "Say the intercom alone is already enough", "correct": false, "feedback": "Communication requires the call button within reach: anyone feeling discomfort must be able to alert the team. Revisit this point." },
-            { "label": "Leave it there so she will not move her arm", "correct": false, "feedback": "Staying still matters, but never at the cost of losing the way to report heat or discomfort. Check again." },
-            { "label": "Clip the call button onto her patient gown", "correct": false, "feedback": "Clipped to her gown, the call button is still out of her hand. She needs to be able to press it; revisit the lesson." },
-            { "label": "Return the button to her hand and tell the team", "correct": true, "feedback": "Keeping the call button in hand ensures she can alert about heat or discomfort, and the team knows about the adjustment." }
+            {
+              "label": "Say the intercom alone is already enough",
+              "correct": false,
+              "feedback": "Communication requires the call button within reach: anyone feeling discomfort must be able to alert the team. Revisit this point."
+            },
+            {
+              "label": "Leave it there so she will not move her arm",
+              "correct": false,
+              "feedback": "Staying still matters, but never at the cost of losing the way to report heat or discomfort. Check again."
+            },
+            {
+              "label": "Clip the call button onto her patient gown",
+              "correct": false,
+              "feedback": "Clipped to her gown, the call button is still out of her hand. She needs to be able to press it; revisit the lesson."
+            },
+            {
+              "label": "Return the button to her hand and tell the team",
+              "correct": true,
+              "feedback": "Keeping the call button in hand ensures she can alert about heat or discomfort, and the team knows about the adjustment."
+            }
           ],
-          "sourceIds": ["baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
         }
       ],
       "recovery": {
@@ -1054,24 +2019,61 @@
           "item": {
             "prompt": "Why is the coil in a knee exercise placed right against the knee instead of farther away?",
             "options": [
-              { "label": "Sensitivity drops as distance from the coil increases", "correct": true, "feedback": "Sensitivity falls as distance grows. Placing the coil close to the anatomy captures more signal." },
-              { "label": "The main magnetic field exists only near the coil", "correct": false, "feedback": "The main field comes from the magnet, not the receiver coil. Revisit what a receiver coil does." },
-              { "label": "The coil needs to warm up in order to detect signal", "correct": false, "feedback": "Heat plays no part in detecting signal, and warming is a hazard to avoid. Check the reason again." },
-              { "label": "Gradient coil noise gets louder as distance grows", "correct": false, "feedback": "Gradient noise is acoustic sound and is not why coils sit close. Revisit the link to signal." }
+              {
+                "label": "Sensitivity drops as distance from the coil increases",
+                "correct": true,
+                "feedback": "Sensitivity falls as distance grows. Placing the coil close to the anatomy captures more signal."
+              },
+              {
+                "label": "The main magnetic field exists only near the coil",
+                "correct": false,
+                "feedback": "The main field comes from the magnet, not the receiver coil. Revisit what a receiver coil does."
+              },
+              {
+                "label": "The coil needs to warm up in order to detect signal",
+                "correct": false,
+                "feedback": "Heat plays no part in detecting signal, and warming is a hazard to avoid. Check the reason again."
+              },
+              {
+                "label": "Gradient coil noise gets louder as distance grows",
+                "correct": false,
+                "feedback": "Gradient noise is acoustic sound and is not why coils sit close. Revisit the link to signal."
+              }
             ],
-            "sourceIds": ["mriquestions-bobinas-recepcao"]
+            "sourceIds": [
+              "mriquestions-bobinas-recepcao"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "During practice, a monitoring cable appears with no MRI compatibility labeling. How must it be treated?",
             "options": [
-              { "label": "As safe, provided it does not form any loop", "correct": false, "feedback": "Avoiding loops is a separate precaution and does not identify the cable. Revisit how unverified gear is treated." },
-              { "label": "As safe, if routed down the center of the bore", "correct": false, "feedback": "Routing reduces risk, yet it does not make an unverified cable compatible. Check the starting rule again." },
-              { "label": "As unsafe, until the team verifies it", "correct": true, "feedback": "Monitoring gear is treated as unsafe until verified. Verification belongs to the team." },
-              { "label": "As conditional, inside any MRI scanner", "correct": false, "feedback": "Conditional requires known, written conditions, which are missing here. Revisit the rule for unknown gear." }
+              {
+                "label": "As safe, provided it does not form any loop",
+                "correct": false,
+                "feedback": "Avoiding loops is a separate precaution and does not identify the cable. Revisit how unverified gear is treated."
+              },
+              {
+                "label": "As safe, if routed down the center of the bore",
+                "correct": false,
+                "feedback": "Routing reduces risk, yet it does not make an unverified cable compatible. Check the starting rule again."
+              },
+              {
+                "label": "As unsafe, until the team verifies it",
+                "correct": true,
+                "feedback": "Monitoring gear is treated as unsafe until verified. Verification belongs to the team."
+              },
+              {
+                "label": "As conditional, inside any MRI scanner",
+                "correct": false,
+                "feedback": "Conditional requires known, written conditions, which are missing here. Revisit the rule for unknown gear."
+              }
             ],
-            "sourceIds": ["baker-2024-queimaduras-rf", "fda-rm-beneficios-riscos"]
+            "sourceIds": [
+              "baker-2024-queimaduras-rf",
+              "fda-rm-beneficios-riscos"
+            ]
           }
         }
       },
@@ -1083,21 +2085,33 @@
     {
       "id": "s-rm-07",
       "code": "S-RM.07",
-      "title": "Artifacts: Reading the Sign and Alerting",
-      "objective": "Today you will learn to describe an artifact's sign, connect it to a likely cause, and alert the team.",
+      "title": "Artifacts: Reading the Mark and Alerting",
+      "objective": "Today you will learn to describe an artifact's mark, connect it to a likely cause, and alert the team.",
       "competency": "Reconhecer pela descrição artefatos comuns e tratar marca inesperada como possível alerta de segurança.",
       "minutes": 6,
       "scene": {
         "setting": "Study station with text-described images",
         "lines": [
-          { "speaker": "caio", "text": "A black hole showed up on a shoulder series. Before any theory, my first question is: what was sitting right there?" },
-          { "speaker": "duda", "text": "Isn't an artifact just an image flaw? Repeat the series and move on, right?" },
-          { "speaker": "lia", "text": "The image tells you something about the acquisition. And sometimes about the safety of the person on the table." },
-          { "speaker": "pixel", "text": "Let's start with the easy part: what mark do you see, and where is it?" }
+          {
+            "speaker": "caio",
+            "text": "A black hole showed up on a shoulder series. Before any theory, my first question is: what was sitting right there?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Isn't an artifact just an image flaw? Repeat the series and move on, right?"
+          },
+          {
+            "speaker": "lia",
+            "text": "The image tells you something about the acquisition. And sometimes about the safety of the person on the table."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Let's start with the easy part: what mark do you see, and where is it?"
+          }
         ]
       },
       "concept": {
-        "title": "The sign points to the cause",
+        "title": "The mark points to the cause",
         "body": "Motion creates ghosting and blur. Wrap-around folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
         "keyPoints": [
           "An unexpected mark is a safety matter until the team says otherwise.",
@@ -1112,29 +2126,61 @@
           "role": "prerequisite",
           "prompt": "From the sequences lesson in this unit, which sequence family is most sensitive to metal?",
           "options": [
-            { "label": "Fast spin-echo, with its echo train", "correct": false, "feedback": "Fast spin-echo uses multiple 180° pulses. Revisit which family uses none at all." },
-            { "label": "Conventional spin-echo, with 90° and 180° pulses", "correct": false, "feedback": "Spin-echo includes a 180° pulse that reverses part of the dephasing. Check again which family lacks it." },
-            { "label": "A FLAIR sequence, with very long timings", "correct": false, "feedback": "What this unit taught about FLAIR was dark CSF, not that metal sensitivity. Revisit the absence of a 180° pulse." },
-            { "label": "Gradient-echo, with no 180° pulse", "correct": true, "feedback": "Without a 180° pulse, dephasing from a nonuniform field is not reversed. Today you will see the mark it leaves." }
+            {
+              "label": "Fast spin-echo, with its echo train",
+              "correct": false,
+              "feedback": "Fast spin-echo uses multiple 180° pulses. Revisit which family uses none at all."
+            },
+            {
+              "label": "Conventional spin-echo, with 90° and 180° pulses",
+              "correct": false,
+              "feedback": "Spin-echo includes a 180° pulse that reverses part of the dephasing. Check again which family lacks it."
+            },
+            {
+              "label": "A FLAIR sequence, with very long timings",
+              "correct": false,
+              "feedback": "What this unit taught about FLAIR was dark CSF, not that metal sensitivity. Revisit the absence of a 180° pulse."
+            },
+            {
+              "label": "Gradient-echo, with no 180° pulse",
+              "correct": true,
+              "feedback": "Without a 180° pulse, dephasing from a nonuniform field is not reversed. Today you will see the mark it leaves."
+            }
           ],
           "help": "Think of which family does not reverse dephasing from a nonuniform field.",
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         },
         {
           "id": "i2",
           "type": "matching",
           "role": "practice",
-          "prompt": "Match each artifact to the sign it leaves, as taught in this lesson.",
+          "prompt": "Match each artifact to the mark it leaves, as taught in this lesson.",
           "pairs": [
-            { "left": "Wrap-around", "right": "Anatomy outside the field of view appears on the opposite edge" },
-            { "left": "Chemical shift", "right": "Bands at the interface between fat and water" },
-            { "left": "Truncation", "right": "Alternating lines along a high-contrast border" },
-            { "left": "Spike noise", "right": "Checkerboard pattern across the image" }
+            {
+              "left": "Wrap-around",
+              "right": "Anatomy outside the field of view appears on the opposite edge"
+            },
+            {
+              "left": "Chemical shift",
+              "right": "Bands at the interface between fat and water"
+            },
+            {
+              "left": "Truncation",
+              "right": "Alternating lines along a high-contrast border"
+            },
+            {
+              "left": "Spike noise",
+              "right": "Checkerboard pattern across the image"
+            }
           ],
-          "feedbackCorrect": "You matched name and sign. That description, not just the label, is what helps the team figure out what happened.",
-          "feedbackIncorrect": "At least one sign landed on the wrong artifact. Review one sign at a time and ask where on the image it appears.",
-          "help": "Check where the sign appears: edge, interface, border, or whole image.",
-          "sourceIds": ["krupa-2015-artefatos-rm"]
+          "feedbackCorrect": "You matched name and mark. That description, not just the label, is what helps the team figure out what happened.",
+          "feedbackIncorrect": "At least one mark landed on the wrong artifact. Review one mark at a time and ask where on the image it appears.",
+          "help": "Check where the mark appears: edge, interface, border, or whole image.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
         },
         {
           "id": "i3",
@@ -1150,7 +2196,10 @@
           "feedbackCorrect": "Describing and locating before explaining prevents jumping to conclusions, and the team gets what you actually saw.",
           "feedbackIncorrect": "At least one step jumped ahead. First what you see and where; next the comparison; alerting the team closes the sequence.",
           "help": "What details do you need in hand to give a clear report?",
-          "sourceIds": ["baker-2024-queimaduras-rf", "krupa-2015-artefatos-rm"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "krupa-2015-artefatos-rm"
+          ]
         },
         {
           "id": "i4",
@@ -1160,80 +2209,192 @@
           "context": "In simulation, the scenario describes a knee series for Mr. Otavio showing a signal void and distortion in the thigh, away from the joint. His screening form says 'no metal.' He is still on the table, and the next series is already queued on screen.",
           "prompt": "What do you do right now?",
           "options": [
-            { "label": "Start the next series and write 'artifact' on the form", "correct": false, "feedback": "Continuing leaves a possible piece of metal unevaluated while the patient stays in the field. Revisit unexpected marks." },
-            { "label": "Alert the team now and hold the next series", "correct": true, "feedback": "A metal sign where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table." },
-            { "label": "Repeat the series, since he likely moved during it", "correct": false, "feedback": "Motion causes ghosting and blur, not a signal void with distortion. Repeating is also not a student decision." },
-            { "label": "Ask him about metal and edit the screening form yourself", "correct": false, "feedback": "Editing the record on your own is not a student role, and the team stays unaware. Check the proper action again." }
+            {
+              "label": "Start the next series and write 'artifact' on the form",
+              "correct": false,
+              "feedback": "Continuing leaves a possible piece of metal unevaluated while the patient stays in the field. Revisit unexpected marks."
+            },
+            {
+              "label": "Alert the team now and hold the next series",
+              "correct": true,
+              "feedback": "A metal mark where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table."
+            },
+            {
+              "label": "Repeat the series, since he likely moved during it",
+              "correct": false,
+              "feedback": "Motion causes ghosting and blur, not a signal void with distortion. Repeating is also not a student decision."
+            },
+            {
+              "label": "Ask him about metal and edit the screening form yourself",
+              "correct": false,
+              "feedback": "Editing the record on your own is not a student role, and the team stays unaware. Check the proper action again."
+            }
           ],
-          "help": "Do the image sign and the screening form tell the same story?",
-          "sourceIds": ["krupa-2015-artefatos-rm", "baker-2024-queimaduras-rf"]
+          "help": "Do the image mark and the screening form tell the same story?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "id": "i5",
           "type": "multiple-choice",
           "role": "transfer",
-          "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that sign?",
+          "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that mark?",
           "options": [
-            { "label": "Wrap-around, from anatomy outside the field of view", "correct": false, "feedback": "Wrap-around folds outside anatomy onto the opposite edge. Here the sign follows an interface; revisit that detail." },
-            { "label": "Truncation, from a sharp high-contrast border", "correct": false, "feedback": "Truncation creates multiple alternating lines, not a single band at a fat interface. Check the description again." },
-            { "label": "Chemical shift, from fat sitting next to water", "correct": true, "feedback": "Bright or dark bands at fat-water interfaces are the sign of chemical shift, and the bladder is a classic example." },
-            { "label": "Spike noise, from static electricity in clothing", "correct": false, "feedback": "Spike noise creates a checkerboard pattern across the image. The sign here is different; revisit what happens at interfaces." }
+            {
+              "label": "Wrap-around, from anatomy outside the field of view",
+              "correct": false,
+              "feedback": "Wrap-around folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
+            },
+            {
+              "label": "Truncation, from a sharp high-contrast border",
+              "correct": false,
+              "feedback": "Truncation creates multiple alternating lines, not a single band at a fat interface. Check the description again."
+            },
+            {
+              "label": "Chemical shift, from fat sitting next to water",
+              "correct": true,
+              "feedback": "Bright or dark bands at fat-water interfaces are the mark of chemical shift, and the bladder is a classic example."
+            },
+            {
+              "label": "Spike noise, from static electricity in clothing",
+              "correct": false,
+              "feedback": "Spike noise creates a checkerboard pattern across the image. The mark here is different; revisit what happens at interfaces."
+            }
           ],
           "help": "Look at what two tissues sit right against each other in that area.",
-          "sourceIds": ["krupa-2015-artefatos-rm"]
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
-        "body": "You describe each artifact's sign, connect it to a likely cause, and know an unexpected mark can be a safety concern. Interpreting images and deciding what to repeat still belong to the team.",
-        "line": { "speaker": "caio", "text": "A good alert states what, where, and since when. The team handles the rest with you right there." }
+        "body": "You describe each artifact's mark, connect it to a likely cause, and know an unexpected mark can be a safety concern. Interpreting images and deciding what to repeat still belong to the team.",
+        "line": {
+          "speaker": "caio",
+          "text": "A good alert states what, where, and since when. The team handles the rest with you right there."
+        }
       },
       "checkpoint": [
         {
-          "prompt": "On a described shoulder series, a body part that should not be in the image appears on the opposite edge. Which cause does this lesson link to that sign?",
+          "prompt": "On a described shoulder series, a body part that should not be in the image appears on the opposite edge. Which cause does this lesson link to that mark?",
           "options": [
-            { "label": "Anatomy outside the field of view", "correct": true, "feedback": "Wrap-around: anatomy lying outside the field of view folds onto the opposite edge of the image." },
-            { "label": "Metal close to the scanned region", "correct": false, "feedback": "Metal produces a signal void and distortion, not anatomy repeated on the far edge. Revisit each cause's sign." },
-            { "label": "Static from clothing or blankets", "correct": false, "feedback": "Static links to a checkerboard pattern. Check again which artifact brings outside anatomy onto the opposite edge." },
-            { "label": "An interface between fat and water", "correct": false, "feedback": "That interface produces bright or dark bands, not a repeated body part. Revisit the description." }
+            {
+              "label": "Anatomy outside the field of view",
+              "correct": true,
+              "feedback": "Wrap-around: anatomy lying outside the field of view folds onto the opposite edge of the image."
+            },
+            {
+              "label": "Metal close to the scanned region",
+              "correct": false,
+              "feedback": "Metal produces a signal void and distortion, not anatomy repeated on the far edge. Revisit each cause's mark."
+            },
+            {
+              "label": "Static from clothing or blankets",
+              "correct": false,
+              "feedback": "Static links to a checkerboard pattern. Check again which artifact brings outside anatomy onto the opposite edge."
+            },
+            {
+              "label": "An interface between fat and water",
+              "correct": false,
+              "feedback": "That interface produces bright or dark bands, not a repeated body part. Revisit the description."
+            }
           ],
-          "sourceIds": ["krupa-2015-artefatos-rm"]
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
         },
         {
           "prompt": "A classmate sees alternating lines next to the spinal cord on a described series and says, 'Looks like a lesion; I will write that in the chart.' What is the right action?",
           "options": [
-            { "label": "Write in the chart that there is a spinal cord lesion", "correct": false, "feedback": "Calling something a lesion is interpreting the image, and the sign may only be an artifact. That is not a student role." },
-            { "label": "Tell the patient that the scan found something abnormal", "correct": false, "feedback": "Sharing that with the patient steps outside a student's role and can cause needless fear." },
-            { "label": "Describe the sign to the team without interpreting it", "correct": true, "feedback": "Alternating lines along borders can be truncation and mimic a lesion. You describe, and the medical team interprets." },
-            { "label": "Delete the series to prevent confusion later on", "correct": false, "feedback": "Deleting data solves nothing and takes away what the team needs to review. Revisit this lesson's steps." }
+            {
+              "label": "Write in the chart that there is a spinal cord lesion",
+              "correct": false,
+              "feedback": "Calling something a lesion is interpreting the image, and the mark may only be an artifact. That is not a student role."
+            },
+            {
+              "label": "Tell the patient that the scan found something abnormal",
+              "correct": false,
+              "feedback": "Sharing that with the patient steps outside a student's role and can cause needless fear."
+            },
+            {
+              "label": "Describe the mark to the team without interpreting it",
+              "correct": true,
+              "feedback": "Alternating lines along borders can be truncation and mimic a lesion. You describe, and the medical team interprets."
+            },
+            {
+              "label": "Delete the series to prevent confusion later on",
+              "correct": false,
+              "feedback": "Deleting data solves nothing and takes away what the team needs to review. Revisit this lesson's steps."
+            }
           ],
-          "sourceIds": ["krupa-2015-artefatos-rm"]
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
         }
       ],
       "recovery": {
         "guided": {
           "hook": "Finish the sentence: metal typically leaves a signal void and ...",
           "item": {
-            "prompt": "Which description matches the sign of metal on a teaching series?",
+            "prompt": "Which description matches the mark of metal on a teaching series?",
             "options": [
-              { "label": "A checkerboard pattern across the whole image", "correct": false, "feedback": "That pattern links to spike noise and static. Revisit the metal sign, which includes a signal void." },
-              { "label": "A signal void with distortion around it", "correct": true, "feedback": "Metal wipes out signal and distorts the surrounding area, and the sign is usually larger on gradient-echo." },
-              { "label": "Bands appearing only along fat interfaces", "correct": false, "feedback": "Bands at fat-water interfaces are chemical shift. Check the sign of metal again." },
-              { "label": "Anatomy repeated along the opposite edge", "correct": false, "feedback": "That is wrap-around, linked to field of view. Revisit what metal does to the signal." }
+              {
+                "label": "A checkerboard pattern across the whole image",
+                "correct": false,
+                "feedback": "That pattern links to spike noise and static. Revisit the metal mark, which includes a signal void."
+              },
+              {
+                "label": "A signal void with distortion around it",
+                "correct": true,
+                "feedback": "Metal wipes out signal and distorts the surrounding area, and the mark is usually larger on gradient-echo."
+              },
+              {
+                "label": "Bands appearing only along fat interfaces",
+                "correct": false,
+                "feedback": "Bands at fat-water interfaces are chemical shift. Check the mark of metal again."
+              },
+              {
+                "label": "Anatomy repeated along the opposite edge",
+                "correct": false,
+                "feedback": "That is wrap-around, linked to field of view. Revisit what metal does to the signal."
+              }
             ],
-            "sourceIds": ["krupa-2015-artefatos-rm"]
+            "sourceIds": [
+              "krupa-2015-artefatos-rm"
+            ]
           }
         },
         "transfer": {
           "item": {
-            "prompt": "During a morning shift, two described series show a checkerboard pattern across the entire image. Which cause does this lesson link to that sign?",
+            "prompt": "During a morning shift, two described series show a checkerboard pattern across the entire image. Which cause does this lesson link to that mark?",
             "options": [
-              { "label": "Anatomy outside the field of view", "correct": false, "feedback": "Anatomy outside the field causes wrap-around on the opposite edge, not a checkerboard pattern. Revisit the sign." },
-              { "label": "Metal inside the patient's pocket", "correct": false, "feedback": "Metal causes a signal void and distortion, not a checkerboard pattern. Check the cause again." },
-              { "label": "Patient motion on the scanner table", "correct": false, "feedback": "Motion causes ghosting and blur. The sign here is different; revisit spike noise." },
-              { "label": "Static from clothing or blankets", "correct": true, "feedback": "A checkerboard pattern links to spike noise from static in clothing or blankets. Report what you saw to the team." }
+              {
+                "label": "Anatomy outside the field of view",
+                "correct": false,
+                "feedback": "Anatomy outside the field causes wrap-around on the opposite edge, not a checkerboard pattern. Revisit the mark."
+              },
+              {
+                "label": "Metal inside the patient's pocket",
+                "correct": false,
+                "feedback": "Metal causes a signal void and distortion, not a checkerboard pattern. Check the cause again."
+              },
+              {
+                "label": "Patient motion on the scanner table",
+                "correct": false,
+                "feedback": "Motion causes ghosting and blur. The mark here is different; revisit spike noise."
+              },
+              {
+                "label": "Static from clothing or blankets",
+                "correct": true,
+                "feedback": "A checkerboard pattern links to spike noise from static in clothing or blankets. Report what you saw to the team."
+              }
             ],
-            "sourceIds": ["krupa-2015-artefatos-rm"]
+            "sourceIds": [
+              "krupa-2015-artefatos-rm"
+            ]
           }
         }
       },
@@ -1252,10 +2413,23 @@
       "scene": {
         "setting": "Simulated MRI department with a study case guide",
         "lines": [
-          { "speaker": "paciente", "name": "Mr. Anselmo", "text": "I'm here for my knee MRI. They said it's quick, and I already answered all these questions last time." },
-          { "speaker": "duda", "text": "Today we bring it all together? Physics, coil, parameters, artifacts?" },
-          { "speaker": "lia", "text": "Yes, and the case starts before any doorway. Here, safety comes before any simulated entry." },
-          { "speaker": "caio", "text": "And here you can pause as many times as you need. In fact, you should." }
+          {
+            "speaker": "paciente",
+            "name": "Mr. Anselmo",
+            "text": "I'm here for my knee MRI. They said it's quick, and I already answered all these questions last time."
+          },
+          {
+            "speaker": "duda",
+            "text": "Today we bring it all together? Physics, coil, parameters, artifacts?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Yes, and the case starts before any doorway. Here, safety comes before any simulated entry."
+          },
+          {
+            "speaker": "caio",
+            "text": "And here you can pause as many times as you need. In fact, you should."
+          }
         ]
       },
       "concept": {
@@ -1274,13 +2448,32 @@
           "role": "prerequisite",
           "prompt": "From the barriers lesson in this unit, a patient shows an implant card labeled 'MR Conditional.' Who evaluates the case?",
           "options": [
-            { "label": "The responsible team, with the patient outside", "correct": true, "feedback": "'MR Conditional' lists specific conditions, and verifying them belongs to the team. Until then, the patient stays out." },
-            { "label": "The student, if the conditions look simple", "correct": false, "feedback": "Evaluating an implant is never a student role, no matter how simple the card looks. Revisit that rule." },
-            { "label": "The patient, who knows their own implant", "correct": false, "feedback": "The patient's account is valuable information, not an evaluation. Check again who is responsible for evaluating it." },
-            { "label": "The metal detector, when passing the doorway", "correct": false, "feedback": "A detector cannot read conditions or evaluate an implant. Revisit that barrier's limitation." }
+            {
+              "label": "The responsible team, with the patient outside",
+              "correct": true,
+              "feedback": "'MR Conditional' lists specific conditions, and verifying them belongs to the team. Until then, the patient stays out."
+            },
+            {
+              "label": "The student, if the conditions look simple",
+              "correct": false,
+              "feedback": "Evaluating an implant is never a student role, no matter how simple the card looks. Revisit that rule."
+            },
+            {
+              "label": "The patient, who knows their own implant",
+              "correct": false,
+              "feedback": "The patient's account is valuable information, not an evaluation. Check again who is responsible for evaluating it."
+            },
+            {
+              "label": "The metal detector, when passing the doorway",
+              "correct": false,
+              "feedback": "A detector cannot read conditions or evaluate an implant. Revisit that barrier's limitation."
+            }
           ],
           "help": "Who can match the card's conditions against the scanner?",
-          "sourceIds": ["fda-rm-beneficios-riscos", "shah-aran-2023-seguranca-rm"]
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
         },
         {
           "id": "i2",
@@ -1297,7 +2490,10 @@
           "feedbackCorrect": "Safety opens the workflow and returns at the end. Anything you notice during the series also goes straight to the team.",
           "feedbackIncorrect": "At least one step moved ahead of safety. No coil or series begins before today's screening is reviewed by the team.",
           "help": "Start with what must be settled before crossing any doorway.",
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "baker-2024-queimaduras-rf"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "baker-2024-queimaduras-rf"
+          ]
         },
         {
           "id": "i3",
@@ -1307,13 +2503,32 @@
           "context": "On today's screening form, Mr. Anselmo checks 'no' for implants. While taking off his watch, he mentions that last month 'they put a stimulator in my back for pain.' Duda remembers he has a prior exam in the system and says that should clear up the doubt.",
           "prompt": "What is your action right now?",
           "options": [
-            { "label": "Use the prior exam as proof that it is safe", "correct": false, "feedback": "A prior exam does not evaluate the device he just mentioned today. Revisit the action when doubt arises." },
-            { "label": "Ask the device brand and verify the conditions", "correct": false, "feedback": "Gathering the brand to judge on your own is evaluating an implant, which is not your role. Check whom to alert." },
-            { "label": "Keep Mr. Anselmo out and report his words to the team", "correct": true, "feedback": "His comment contradicts the form and points to a possible implant. He stays out, and the team receives the full account." },
-            { "label": "Go to the detector and alert the team if it beeps", "correct": false, "feedback": "The detector does not evaluate implants and comes after the interview. Revisit: his comment alone is enough to stop." }
+            {
+              "label": "Use the prior exam as proof that it is safe",
+              "correct": false,
+              "feedback": "A prior exam does not evaluate the device he just mentioned today. Revisit the action when doubt arises."
+            },
+            {
+              "label": "Ask the device brand and verify the conditions",
+              "correct": false,
+              "feedback": "Gathering the brand to judge on your own is evaluating an implant, which is not your role. Check whom to alert."
+            },
+            {
+              "label": "Keep Mr. Anselmo out and report his words to the team",
+              "correct": true,
+              "feedback": "His comment contradicts the form and points to a possible implant. He stays out, and the team receives the full account."
+            },
+            {
+              "label": "Go to the detector and alert the team if it beeps",
+              "correct": false,
+              "feedback": "The detector does not evaluate implants and comes after the interview. Revisit: his comment alone is enough to stop."
+            }
           ],
           "help": "Compare what he checked on the form with what he just said.",
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "fda-rm-beneficios-riscos"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
         },
         {
           "id": "i4",
@@ -1323,13 +2538,32 @@
           "context": "In another part of the scenario, the team runs a series for Ms. Rosa after clearing her. Over the intercom, Ms. Rosa says, 'My leg is starting to feel warm, though that's probably normal, right?' You are the one listening, and the technologist is two steps away.",
           "prompt": "What do you do right now?",
           "options": [
-            { "label": "Alert the technologist now, using Ms. Rosa's words", "correct": true, "feedback": "A complaint of warmth can signal a burn in progress. Passing her exact words to the technologist lets them act immediately." },
-            { "label": "Tell her it is normal and ask her to hold still", "correct": false, "feedback": "Dismissing the complaint is the exact error flagged in the literature: warnings have been ignored. Revisit what it calls for." },
-            { "label": "Wait for the series to finish so the image is saved", "correct": false, "feedback": "Waiting keeps exposure running while her leg heats up. An image can be repeated; a burn cannot." },
-            { "label": "Enter the scanner room alone to check her leg", "correct": false, "feedback": "Entering on your own bypasses the team and risks your safety. Check again who runs the series." }
+            {
+              "label": "Alert the technologist now, using Ms. Rosa's words",
+              "correct": true,
+              "feedback": "A complaint of warmth can signal a burn in progress. Passing her exact words to the technologist lets them act immediately."
+            },
+            {
+              "label": "Tell her it is normal and ask her to hold still",
+              "correct": false,
+              "feedback": "Dismissing the complaint is the exact error flagged in the literature: warnings have been ignored. Revisit what it calls for."
+            },
+            {
+              "label": "Wait for the series to finish so the image is saved",
+              "correct": false,
+              "feedback": "Waiting keeps exposure running while her leg heats up. An image can be repeated; a burn cannot."
+            },
+            {
+              "label": "Enter the scanner room alone to check her leg",
+              "correct": false,
+              "feedback": "Entering on your own bypasses the team and risks your safety. Check again who runs the series."
+            }
           ],
           "help": "Think about what happens to the patient while the series keeps running.",
-          "sourceIds": ["baker-2024-queimaduras-rf", "fda-rm-beneficios-riscos"]
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "fda-rm-beneficios-riscos"
+          ]
         },
         {
           "id": "i5",
@@ -1338,40 +2572,100 @@
           "context": "In an emergency plan drill, the scenario says the patient on the table stopped responding. The team has already been called and is on the way. A coworker from another unit rushes to the scanner room door with a standard stretcher and a standard oxygen cylinder, asking you to open the door.",
           "prompt": "What do you do in the drill?",
           "options": [
-            { "label": "Open the door, since the field does not matter now", "correct": false, "feedback": "The magnetic field is still on during an emergency, and standard stretchers or cylinders can become projectiles. Revisit what stays out." },
-            { "label": "Enter alone and start moving the patient yourself", "correct": false, "feedback": "Evacuation belongs to trained staff following the facility plan. Leading it alone is not your role." },
-            { "label": "Press the quench button so the gear can come inside", "correct": false, "feedback": "Triggering a quench is not a student decision: follow the facility plan and ask the team for support. Check your role again." },
-            { "label": "Keep the gear outside and follow the team's plan", "correct": true, "feedback": "Standard equipment stays out of Zone IV. The team moves the patient to a magnetically safe area under the facility plan." }
+            {
+              "label": "Open the door, since the field does not matter now",
+              "correct": false,
+              "feedback": "The magnetic field is still on during an emergency, and standard stretchers or cylinders can become projectiles. Revisit what stays out."
+            },
+            {
+              "label": "Enter alone and start moving the patient yourself",
+              "correct": false,
+              "feedback": "Evacuation belongs to trained staff following the facility plan. Leading it alone is not your role."
+            },
+            {
+              "label": "Press the quench button so the gear can come inside",
+              "correct": false,
+              "feedback": "Triggering a quench is not a student decision: follow the facility plan and ask the team for support. Check your role again."
+            },
+            {
+              "label": "Keep the gear outside and follow the team's plan",
+              "correct": true,
+              "feedback": "Standard equipment stays out of Zone IV. The team moves the patient to a magnetically safe area under the facility plan."
+            }
           ],
           "help": "Think about what the coworker is bringing and where the patient is.",
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "fda-rm-beneficios-riscos", "harvard-cbs-emergencias-rm"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos",
+            "harvard-cbs-emergencias-rm"
+          ]
         }
       ],
       "closing": {
         "title": "What you can do now",
         "body": "You work through a simulated case with safety first and know when to pause. This unit does not prove live operation or clear implants: in supervised clinical training and in practice, the team leads.",
-        "line": { "speaker": "lia", "text": "Knowing when to stop is also a technical skill. Carry that into your clinical rotation." }
+        "line": {
+          "speaker": "lia",
+          "text": "Knowing when to stop is also a technical skill. Carry that into your clinical rotation."
+        }
       },
       "checkpoint": [
         {
           "prompt": "Mr. Anselmo asks whether his exam will need contrast and mentions he has a 'kidney problem.' What do you do?",
           "options": [
-            { "label": "Say MRI contrast is always safe for everyone", "correct": false, "feedback": "Contrast carries risks too, and making that claim is not your role. Revisit how to handle his comment about kidney disease." },
-            { "label": "Say he cannot receive contrast with a kidney problem", "correct": false, "feedback": "Saying he cannot have it is deciding on contrast, which is not a student role. Check your role again." },
-            { "label": "Check the order and decide if contrast is needed", "correct": false, "feedback": "Deciding on contrast belongs to those responsible for the exam, not the student. Revisit whom to alert." },
-            { "label": "Bring his question and kidney history to the team", "correct": true, "feedback": "Kidney disease is part of what safety screening captures. Bringing both his question and his history to the team is your role." }
+            {
+              "label": "Say MRI contrast is always safe for everyone",
+              "correct": false,
+              "feedback": "Contrast carries risks too, and making that claim is not your role. Revisit how to handle his comment about kidney disease."
+            },
+            {
+              "label": "Say he cannot receive contrast with a kidney problem",
+              "correct": false,
+              "feedback": "Saying he cannot have it is deciding on contrast, which is not a student role. Check your role again."
+            },
+            {
+              "label": "Check the order and decide if contrast is needed",
+              "correct": false,
+              "feedback": "Deciding on contrast belongs to those responsible for the exam, not the student. Revisit whom to alert."
+            },
+            {
+              "label": "Bring his question and kidney history to the team",
+              "correct": true,
+              "feedback": "Kidney disease is part of what safety screening captures. Bringing both his question and his history to the team is your role."
+            }
           ],
-          "sourceIds": ["shah-aran-2023-seguranca-rm", "fda-rm-beneficios-riscos"]
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
         },
         {
           "prompt": "On the simulated screen, the case series shows TR and TE values that do not match the protocol sheet. What is your action?",
           "options": [
-            { "label": "Adjust TR and TE to match the sheet values", "correct": false, "feedback": "Changing parameters is not a student task, even with the sheet in hand. There may be a reason you do not know." },
-            { "label": "Do not edit them; show the mismatch to the team", "correct": true, "feedback": "You describe what the screen and sheet show, and the team decides. That is the same response for every discrepancy." },
-            { "label": "Run the series and ask to repeat if it looks poor", "correct": false, "feedback": "Running a mismatched series wastes the patient's time and delays the fix. Revisit: discrepancies are described first." },
-            { "label": "Adjust only TE, which is what changes contrast", "correct": false, "feedback": "TR also changes contrast, and editing either one still alters the protocol. Check your role again." }
+            {
+              "label": "Adjust TR and TE to match the sheet values",
+              "correct": false,
+              "feedback": "Changing parameters is not a student task, even with the sheet in hand. There may be a reason you do not know."
+            },
+            {
+              "label": "Do not edit them; show the mismatch to the team",
+              "correct": true,
+              "feedback": "You describe what the screen and sheet show, and the team decides. That is the same response for every discrepancy."
+            },
+            {
+              "label": "Run the series and ask to repeat if it looks poor",
+              "correct": false,
+              "feedback": "Running a mismatched series wastes the patient's time and delays the fix. Revisit: discrepancies are described first."
+            },
+            {
+              "label": "Adjust only TE, which is what changes contrast",
+              "correct": false,
+              "feedback": "TR also changes contrast, and editing either one still alters the protocol. Check your role again."
+            }
           ],
-          "sourceIds": ["ridgway-2010-fisica-rm"]
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
         }
       ],
       "recovery": {
@@ -1380,24 +2674,61 @@
           "item": {
             "prompt": "A patient remembers, already in a gown, that she might be pregnant. What does the right action call for?",
             "options": [
-              { "label": "She enters, because the form was already filled out", "correct": false, "feedback": "The form was completed before she remembered, and new safety information must reach the team. Revisit the rule." },
-              { "label": "You decide with her if the exam is safe today", "correct": false, "feedback": "That decision belongs to those responsible for the exam, not the student. Check whom to report it to." },
-              { "label": "She stays outside the room, and the team is alerted", "correct": true, "feedback": "Possible pregnancy must be reported to the team, who evaluate the exam. The patient stays out until they answer." },
-              { "label": "You jot down the weeks and continue with prep", "correct": false, "feedback": "Writing it down and continuing leaves the detail sitting on paper. Revisit: prep pauses until the team knows." }
+              {
+                "label": "She enters, because the form was already filled out",
+                "correct": false,
+                "feedback": "The form was completed before she remembered, and new safety information must reach the team. Revisit the rule."
+              },
+              {
+                "label": "You decide with her if the exam is safe today",
+                "correct": false,
+                "feedback": "That decision belongs to those responsible for the exam, not the student. Check whom to report it to."
+              },
+              {
+                "label": "She stays outside the room, and the team is alerted",
+                "correct": true,
+                "feedback": "Possible pregnancy must be reported to the team, who evaluate the exam. The patient stays out until they answer."
+              },
+              {
+                "label": "You jot down the weeks and continue with prep",
+                "correct": false,
+                "feedback": "Writing it down and continuing leaves the detail sitting on paper. Revisit: prep pauses until the team knows."
+              }
             ],
-            "sourceIds": ["shah-aran-2023-seguranca-rm"]
+            "sourceIds": [
+              "shah-aran-2023-seguranca-rm"
+            ]
           }
         },
         "transfer": {
           "item": {
             "prompt": "During an emergency plan drill, the oxygen monitor alarms and helium is in the room. Everyone has exited. Duda wants to turn off ventilation so the gas will not spread. What matches the quench lesson?",
             "options": [
-              { "label": "Do not touch ventilation and follow the team", "correct": true, "feedback": "Touching ventilation and deciding on re-entry are not student tasks. Stay outside and follow the facility plan with the team." },
-              { "label": "Turn off ventilation, just as Duda suggested", "correct": false, "feedback": "Shutting off ventilation is not a student decision: the facility plan specifies how it is handled. Revisit the helium lesson." },
-              { "label": "Open the door and step in to check oxygen levels", "correct": false, "feedback": "Stepping inside exposes you to oxygen-depleted air, and measuring is not a student task. Check the plan again." },
-              { "label": "Return to the room once the alarm stops sounding", "correct": false, "feedback": "A silent alarm does not authorize anyone to re-enter. Only the team clears re-entry under the facility plan." }
+              {
+                "label": "Do not touch ventilation and follow the team",
+                "correct": true,
+                "feedback": "Touching ventilation and deciding on re-entry are not student tasks. Stay outside and follow the facility plan with the team."
+              },
+              {
+                "label": "Turn off ventilation, just as Duda suggested",
+                "correct": false,
+                "feedback": "Shutting off ventilation is not a student decision: the facility plan specifies how it is handled. Revisit the helium lesson."
+              },
+              {
+                "label": "Open the door and step in to check oxygen levels",
+                "correct": false,
+                "feedback": "Stepping inside exposes you to oxygen-depleted air, and measuring is not a student task. Check the plan again."
+              },
+              {
+                "label": "Return to the room once the alarm stops sounding",
+                "correct": false,
+                "feedback": "A silent alarm does not authorize anyone to re-enter. Only the team clears re-entry under the facility plan."
+              }
             ],
-            "sourceIds": ["fda-recall-quench-2018", "harvard-cbs-emergencias-rm"]
+            "sourceIds": [
+              "fda-recall-quench-2018",
+              "harvard-cbs-emergencias-rm"
+            ]
           }
         }
       },

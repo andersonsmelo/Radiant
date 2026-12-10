@@ -7,7 +7,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-rt",
   "contentVersion": "rtg-2026-s-rt-v1",
   "locale": "en-US",
-  "materialSha256": "e381a15a8a5d5379864bbdbe2d1a7580322279a62f8c9e296142d33e52428062",
+  "materialSha256": "7271ff7ac72501fdf7c80540adf3122fc52f1fdfaf797ad1f2e101b8ad057a6d",
   "presentation": {
     "title": "Radiation Therapy Deep Dive",
     "description": "Patient, team, physics, equipment, positioning, CT simulation, planning terms, and checks to spot discrepancies and report them to the team in supervised simulation.",
@@ -174,7 +174,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In the hallway, another patient asks you, \"After all of this, I'm going to be cured, right?\" Which response respects your role?",
         "options": {
           "option:rtg-2026:s-rt:aula-01:i5:a": {
-            "label": "Listen and refer her to the radiation oncologist",
+            "label": "Listen and take her question to the radiation oncologist",
             "explanation": "Right. You listen without making promises, and any discussion of outcomes belongs to the physician overseeing her treatment."
           },
           "option:rtg-2026:s-rt:aula-01:i5:b": {
@@ -227,7 +227,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-rt:aula-02:conceito": {
         "kind": "presentation",
         "title": "From waveguide to vault door",
-        "body": "In a linear accelerator, microwaves accelerate electrons down a waveguide. Striking a heavy-metal target produces high-energy x-rays, and the beam exits shaped to the target. Radiation damages DNA, including through reactive radicals formed from water. The five Rs name biological factors in the response to fractionated treatment. Protection layers multiple barriers: lead and concrete walls, a control room outside, a door interlock, and emergency stop buttons. Triggering a safety device stops irradiation immediately, and restart happens only from the console. With a sealed source, it retracts into the shielded head, including during a power outage.",
+        "body": "In a linear accelerator, microwaves accelerate electrons down a waveguide. Striking a heavy-metal target produces high-energy x-rays, and the beam is shaped as it exits the machine. Radiation damages DNA, including through reactive radicals formed from water. The five Rs name biological factors in the response to fractionated treatment. Protection layers multiple barriers: lead and concrete walls, a control room outside, a door interlock, and emergency stop buttons. Triggering a safety device stops irradiation immediately, and restart happens only from the console. With a sealed source, it retracts into the shielded head, including during a power outage.",
         "keyPoints": [
           "Repair: fixing DNA damage. Redistribution: shifting into a more sensitive cell-cycle phase.",
           "Repopulation: cell growth between fractions. Reoxygenation: more oxygen raises sensitivity. Radiosensitivity: response varies.",
@@ -339,7 +339,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:s-rt:aula-02:i5": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: During a tour, you see a sealed-source teletherapy vault. The building loses power during treatment. What must happen to the source?",
-        "help": "Think about where the unit's shielding keeps the source when the beam is off.",
+        "help": "Think about what the unit's shielding does when there is no beam.",
         "feedback": {
           "correct": "Right. Without power, the source retracts into the shielded head and only emerges from console restart, just as door interlocks and stop buttons halt irradiation.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -422,7 +422,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Rotation changes the beam direction without producing x-rays. Revisit the production chain from the last lesson."
           },
           "option:rtg-2026:s-rt:aula-03:i1:b": {
-            "label": "The collimator leaves opening inside the head",
+            "label": "The collimator, when its leaves open",
             "explanation": "The collimator shapes a beam that already exists. Check again where the x-rays are produced."
           },
           "option:rtg-2026:s-rt:aula-03:i1:c": {
@@ -612,7 +612,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Immobilization devices are not shielding. Revisit what happens if the patient moves."
           },
           "option:rtg-2026:s-rt:aula-04:i1:c": {
-            "label": "To acquire the daily reference image",
+            "label": "To acquire the reference image",
             "explanation": "Images come from the CT simulator or imaging system, not from the mask. Check its role again."
           },
           "option:rtg-2026:s-rt:aula-04:i1:d": {
@@ -924,7 +924,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
               "text": "Build them, no. But you'll hear those terms all day long, so it helps to know what people mean."
             },
             {
-              "text": "So today's question is simpler: what does each name stand for?"
+              "text": "So today's question is a different one: what is each name for?"
             }
           ]
         }
@@ -1127,7 +1127,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Right. Today you see that machines, just like plans, also go through regular quality checks."
           },
           "option:rtg-2026:s-rt:aula-07:i1:b": {
-            "label": "The therapist rewrites it before each day",
+            "label": "The therapist rewrites it every day",
             "explanation": "The radiation therapist follows the approved plan without rewriting it. Revisit the step before the first session."
           },
           "option:rtg-2026:s-rt:aula-07:i1:c": {
@@ -1135,7 +1135,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The lesson does not say that; plan verification belongs to the team. Check the verification step again."
           },
           "option:rtg-2026:s-rt:aula-07:i1:d": {
-            "label": "It is replaced by the daily reference scan",
+            "label": "It is replaced by the reference scan",
             "explanation": "Images and plans are separate and do not replace one another. Revisit the planning sequence."
           }
         }

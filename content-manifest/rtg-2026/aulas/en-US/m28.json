@@ -4,7 +4,7 @@
     "id": "m28",
     "code": "M28",
     "title": "Cross-Sectional Anatomy II: Body and Spine",
-    "summary": "Complete axial slices with upper abdomen, pelvis, and neck on real CT scans plus a spine diagram, recognizing the three planes and slice level without interpreting."
+    "summary": "Completes the axial map with upper abdomen, pelvis, and neck on real CT scans and a spine diagram, teaching you to recognize planes and slice level without interpreting."
   },
   "sources": [
     {
@@ -848,7 +848,7 @@
       },
       "concept": {
         "title": "Using the trachea as a landmark",
-        "body": "On a real axial CT slice of the neck, viewed from the feet, the air-filled trachea sits anteriorly at the midline. The thyroid wraps around it like a butterfly: this slice shows both lobes, one on each side, while the isthmus connecting them in front sits at another neck level. The esophagus lies discreetly behind the trachea. On each side, the carotid artery and internal jugular vein run together. Posteriorly sit the vertebra and its spinal canal. Here, the artery is a smaller circle and the vein is a larger oval.",
+        "body": "On a real axial CT slice of the neck, viewed from the feet, the air-filled trachea sits anteriorly at the midline. The thyroid wraps around it like a butterfly: this slice shows both lobes, one on each side, while the isthmus connecting them in front sits at another neck level. The esophagus lies discreetly behind the trachea. On each side, the carotid artery and internal jugular vein run together. Posteriorly sit the vertebra and, inside its spinal canal, the spinal cord. Here, the artery is a smaller circle and the vein is a larger oval.",
         "keyPoints": [
           "Trachea at center; thyroid around it, esophagus behind.",
           "Carotid artery and internal jugular vein run together on each side.",
@@ -1291,7 +1291,7 @@
               "where": "bean-shaped light piece behind the cyan band"
             }
           ],
-          "feedbackCorrect": "Nice work: you located each part of the spine on the side slice.",
+          "feedbackCorrect": "Nice work: you located each part of the spine on the sagittal slice.",
           "feedbackIncorrect": "At least one tag is off: check what forms the stack, what sits between the blocks, and what runs behind.",
           "help": "Look at the stack from the side: large blocks, blue cushions between them, and the cyan path behind.",
           "sourceIds": [

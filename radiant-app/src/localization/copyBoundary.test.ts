@@ -90,7 +90,7 @@ const technicalCopy = [
 
 const nonCopyValues = [
     { file: 'features/push/personalized/composeReminder.ts', values: ['Profa. Lia', 'revisao'], reason: 'Stable voice and preference IDs. The displayed name comes from pushVoiceLia.' },
-    { file: 'features/settings/screens/ImageCreditsScreen.tsx', values: ['Domínio público', 'illustration', 'radiograph'], reason: 'Source-license discriminator and credit kinds. UI output comes from creditsCopy.' },
+    { file: 'features/settings/screens/ImageCreditsScreen.tsx', values: ['Domínio público', 'illustration', 'radiograph', 'e'], reason: 'Source-license discriminator, credit kinds, and the " e " delimiter that joins two source URLs in the generated registry. UI output comes from creditsCopy.' },
     { file: 'features/decorations/components/DecorationArt.tsx', values: ['cometa'], reason: 'Shape ID in the SVG renderer.' },
     { file: 'features/journey/components/JourneyMedal.tsx', values: ['checkpoint', 'lesson', 'review', 'reward'], reason: 'Node types used to choose icons and styles, not labels.' },
     { file: 'features/progress/components/AccountSyncCard.tsx', values: ['error', 'success', 'warning'], reason: 'Visual status tones for styling; displayed copy comes from useCopy().' },
@@ -155,7 +155,7 @@ function visibleLiterals(file: string, contents: string): string[] {
             const localProse = file === summaryPhraseModule || arrayProse
                 || /[\p{L}][\s.,!?;:]+[\p{L}]|[áéíóúãõçâêôà]/iu.test(text)
                 && (/\.tsx$/.test(file)
-                    || /(?:copy|messages|phrases|unlocks|reminder|state|titles|week)\.ts$/i.test(file));
+                    || /(?:copy|messages|phrases|unlocks|reminder|state|titles|week|feedbackFor|castRegistry|castExpressions|lessonCombo)\.ts$/i.test(file));
             const machineValue = ts.isTemplateExpression(node)
                 && /^(?:[a-z0-9.-]+-|\+[0-9]*|\(.*?)$/u.test(node.head.text)
                 && !/[\p{L}][\s.,!?;:]+[\p{L}]/u.test(text);

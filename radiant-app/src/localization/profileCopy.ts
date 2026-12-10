@@ -204,7 +204,7 @@ export const profileEnUS = {
     decorationMolduraOrbitaDescription: "Two rings, like a streak that keeps going.",
     decorationMolduraNebulosa: "Nebula",
     decorationMolduraNebulosaDescription: "A silver ring for completing multiple units.",
-    decorationMolduraOuro: "Gold",
+    decorationMolduraOuro: "Gold Frame",
     decorationMolduraOuroDescription: "A gold ring from {name}.",
     decorationSeloFaisca: "Spark",
     decorationSeloFaiscaDescription: "A lightning bolt next to your name.",
@@ -218,6 +218,6 @@ export const profileEnUS = {
     decorationCartaoNoiteDescription: "A glowing border at the top of your profile.",
     decorationCartaoCometa: "Blue Trail",
     decorationCartaoCometaDescription: "A card with a blue border.",
-    decorationCartaoDourado: "Golden",
+    decorationCartaoDourado: "Gold Card",
     decorationCartaoDouradoDescription: "A gold-bordered card from {name}.",
 } satisfies Record<keyof typeof profilePtBR, string>;

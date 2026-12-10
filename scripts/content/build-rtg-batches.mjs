@@ -99,6 +99,14 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
       if (!baseDocsByUnit.has(unit)) throw new Error(`rtg-locale-orphan:en-US:${unit}`);
       seenEn.add(unit);
 
+      // O mapa da trilha repete título e resumo da aula: os dois têm de ser iguais, e a aula é a fonte.
+      if (Object.keys(unitLabels).length) {
+        const label = unitLabels[unit];
+        for (const field of ['title', 'summary']) {
+          if (label?.[field] !== doc.unit[field]) throw new Error(`rtg-en-US-unit-label-mismatch:${unit}:${field}: unidades-en-US.json difere da aula`);
+        }
+      }
+
       const sourceParityErrors = validateSourceParity(baseDocsByUnit.get(unit), doc);
       if (sourceParityErrors.length) throw new Error(`rtg-parity-source:en-US:${file}\n${sourceParityErrors.map(error => `  - ${error}`).join('\n')}`);
 

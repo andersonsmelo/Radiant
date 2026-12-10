@@ -404,7 +404,7 @@
                 "feedback": "Right: the photon strikes cell water, forming the radical."
               },
               {
-                "label": "From the x-ray tube housing",
+                "label": "From the x-ray tube",
                 "correct": false,
                 "feedback": "The tube produces the beam, not radicals inside the cell."
               },
@@ -868,7 +868,7 @@
               "label": "Torso dosimeter",
               "x": 0.264,
               "y": 0.6021,
-              "where": "on the chest, front of the blue apron",
+              "where": "on the chest, in front of the blue apron",
               "alvo": "Peito (tronco, sobre o avental)"
             },
             {

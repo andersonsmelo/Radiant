@@ -7,7 +7,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m01",
   "contentVersion": "rtg-2026-m01-v1",
   "locale": "en-US",
-  "materialSha256": "b05e99db8fd5eba1d01cc8a2048b88cb0a58c0218337939b365eaafbc3c56a31",
+  "materialSha256": "c2a860e00d35151919a70578405444d6644a45ae91b54c919f67b89a36e3c60e",
   "presentation": {
     "title": "Entering the Profession and Patient Care",
     "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
@@ -1142,9 +1142,9 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "In a radiography simulation, the mock order is for the lumbar spine. Already in the room, the patient asks: \"if I'm pregnant, is that a problem?\" What is your action?",
       "options": {
         "option:rtg-2026:m01:aula-04:c1:a": "Pause and report the detail to the team.",
-        "option:rtg-2026:m01:aula-04:c1:b": "Reassure them: the dose is low, proceed.",
-        "option:rtg-2026:m01:aula-04:c1:c": "Cancel the exam and send them home.",
-        "option:rtg-2026:m01:aula-04:c1:d": "Have them sign a waiver and proceed."
+        "option:rtg-2026:m01:aula-04:c1:b": "Reassure her: the dose is low, proceed.",
+        "option:rtg-2026:m01:aula-04:c1:c": "Cancel the exam and send her home.",
+        "option:rtg-2026:m01:aula-04:c1:d": "Have her sign a waiver and proceed."
       },
       "feedback": {
         "correct": "The possibility of pregnancy reached the provider who weighs benefit and risk before any exposure.",
@@ -1321,11 +1321,11 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "At the simulated CT reception desk, while putting away their bag, a patient mentions a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
+        "prompt": "At the simulated CT reception desk, while putting away her bag, a patient mentions a positive pregnancy test yesterday. The mock order does not mention pregnancy. What is your role?",
         "options": {
-          "option:rtg-2026:m01:aula-04:rt:a": "Proceed, since they made no complaint.",
-          "option:rtg-2026:m01:aula-04:rt:b": "Place a lead apron on them and run the scan.",
-          "option:rtg-2026:m01:aula-04:rt:c": "Reschedule them yourself for another month.",
+          "option:rtg-2026:m01:aula-04:rt:a": "Proceed, since she made no complaint.",
+          "option:rtg-2026:m01:aula-04:rt:b": "Place a lead apron on her and run the scan.",
+          "option:rtg-2026:m01:aula-04:rt:c": "Reschedule her yourself for another month.",
           "option:rtg-2026:m01:aula-04:rt:d": "Alert the team before any step begins."
         },
         "feedback": {
@@ -1379,15 +1379,15 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In the simulated mammography room, the patient confirms their details and order. After hearing your explanation, they say: \"I don't understand why I need to remove my shirt.\" What comes next?",
+        "prompt": "In the simulated mammography room, the patient confirms her details and order. After hearing your explanation, she says: \"I don't understand why I need to remove my shirt.\" What comes next?",
         "options": {
-          "option:rtg-2026:m01:aula-06:rt:a": "Proceed, since their details and order matched.",
+          "option:rtg-2026:m01:aula-06:rt:a": "Proceed, since her details and order matched.",
           "option:rtg-2026:m01:aula-06:rt:b": "Call the next patient and leave this one to think it over.",
           "option:rtg-2026:m01:aula-06:rt:c": "Say it is policy and not up for discussion.",
           "option:rtg-2026:m01:aula-06:rt:d": "Explain again using different words."
         },
         "feedback": {
-          "correct": "You returned to the open step: without understanding, they cannot give informed consent.",
+          "correct": "You returned to the open step: without understanding, she cannot give informed consent.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

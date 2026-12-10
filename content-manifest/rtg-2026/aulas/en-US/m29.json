@@ -757,7 +757,7 @@
       },
       "concept": {
         "title": "Brightness reveals the weighting",
-        "body": "In this activity, the same head slice appears in three MRI images. On the T1-weighted image, ventricular fluid is dark, fat is bright, and white matter is brighter than gray matter. On the T2-weighted image, fluid is bright and white matter is darker than gray matter. The third is a T2-based fluid-suppressed image: dark fluid, with white matter darker than gray matter. In this image, scalp fat is also dark due to an added technique, fat suppression, covered next lesson. You recognize the weighting; the team decides what the image means.",
+        "body": "In this activity, the same head slice appears in three MRI images. On the T1-weighted image, ventricular fluid is dark, fat is bright, and white matter is brighter than gray matter. On the T2-weighted image, fluid is bright and white matter is darker than gray matter. The third is a T2-based fluid-suppressed image: dark fluid, with white matter darker than gray matter. In this image, scalp fat is also dark due to an added technique, fat suppression, covered in the next lesson. You recognize the weighting; the team decides what the image means.",
         "keyPoints": [
           "T1: dark fluid, bright fat, white matter brighter than gray matter.",
           "T2: bright fluid, white matter darker than gray matter.",
@@ -1350,7 +1350,7 @@
               "feedback": "Slow breathing does not make fat suppression fail. A field distorted by metal does."
             },
             {
-              "label": "When TE is lengthened slightly too much",
+              "label": "When TE is lengthened too much",
               "correct": false,
               "feedback": "Changing TE alters weighting, not the field uniformity that fat suppression requires."
             },
@@ -1633,7 +1633,7 @@
               "feedback": "Repeating the series or changing the field of view is not your task and will not fix a metal artifact."
             },
             {
-              "label": "Stop and describe the mark and location to the tech",
+              "label": "Stop and describe the mark and site to the technologist",
               "correct": true,
               "feedback": "Stopping and describing gives the team both the appearance and exact location."
             },
@@ -1911,7 +1911,7 @@
                 {
                   "label": "You get used to it in a few minutes, just try to ignore it.",
                   "correct": false,
-                  "reply": "A few minutes? I am not sure I can get used to it."
+                  "reply": "A few minutes? I'm not sure I can get used to it."
                 }
               ]
             },
@@ -1919,9 +1919,9 @@
               "line": "And how long will I have to lie still inside there?",
               "options": [
                 {
-                  "label": "The technologist gives the time; I will get her.",
+                  "label": "The technologist gives the time; I'll get her.",
                   "correct": true,
-                  "reply": "Okay, I would rather hear it directly from her."
+                  "reply": "Okay, I'd rather hear it directly from her."
                 },
                 {
                   "label": "Just ten quick minutes, I promise it goes by fast.",
@@ -1936,7 +1936,7 @@
               ]
             },
             {
-              "line": "What if I cannot stand lying still anymore?",
+              "line": "What if I can't stay still anymore?",
               "options": [
                 {
                   "label": "Hold on until the end, and we can talk afterward.",
@@ -1951,7 +1951,7 @@
                 {
                   "label": "Press the call button, and the team comes to you.",
                   "correct": true,
-                  "reply": "Oh, there is a call button. I will keep a good hold on it."
+                  "reply": "Oh, there's a call button. I'll keep a good hold on it."
                 }
               ]
             }
@@ -2139,7 +2139,7 @@
                 "feedback": "Guaranteeing zero pain promises something outside your role."
               },
               {
-                "label": "Tell them they need to be brave and stay quiet",
+                "label": "Tell them they need to be brave and hold still",
                 "correct": false,
                 "feedback": "Asking them to be brave does not help or explain anything."
               },
@@ -2149,7 +2149,7 @@
                 "feedback": "The image is not the issue here, and only the responsible team discusses results."
               },
               {
-                "label": "Share what you know and bring the rest to the tech",
+                "label": "Share what you know and ask the technologist the rest",
                 "correct": true,
                 "feedback": "Sharing what you know and bringing the rest to the technologist is your role."
               }

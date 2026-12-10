@@ -7,7 +7,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-rm",
   "contentVersion": "rtg-2026-s-rm-v1",
   "locale": "en-US",
-  "materialSha256": "a629e0d5c8ade8999642d0a65ce46cfb8757775fa78a59de3056723151a849a1",
+  "materialSha256": "92d334f2285bde06efc2e6b49e1b790d30fb386c0e245b36e77651e941a6192a",
   "presentation": {
     "title": "MRI Deep Dive",
     "description": "Deepen MRI physics, equipment, safety, sequences, parameters, positioning, and artifacts in supervised simulation. Does not clear implants or prove live operation.",
@@ -235,7 +235,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "keyPoints": [
           "Main field: attraction. Gradients: noise and nerve stimulation. RF: heating.",
           "Helium in the room: exit, follow the facility plan, and return only when the team clears it.",
-          "The magnet room door stays closed and, when unmonitored, preferably locked, while opening from inside."
+          "The magnet room door stays closed and, when unmonitored, preferably locked, but it must open from the inside."
         ]
       },
       "interaction:rtg-2026:s-rm:aula-02:i1": {
@@ -289,7 +289,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
             "right": "Body heating and thermal burns"
           },
           "pair:rtg-2026:s-rm:aula-02:i2:4": {
-            "left": "Helium escaping outside the vent pipe",
+            "left": "Helium leaking into the room instead of the vent pipe",
             "right": "Displaces oxygen in the room air"
           }
         }
@@ -587,7 +587,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "title": "From echo to image",
         "body": "A gradient switched on during the RF pulse selects the slice. Next, phase encoding changes with each repetition, and the number of steps sets the pixels in that direction. Frequency encoding runs during echo readout. Data fill k-space: the center governs contrast, and the edges govern fine detail. The Fourier transform builds the image. In spin-echo, a 90° pulse and a 180° pulse reverse dephasing from a nonuniform field. In fast spin-echo, multiple 180° pulses generate an echo train, each echo filling a line. In gradient-echo, without a 180° pulse, the signal is sensitive to T2* and metal.",
         "keyPoints": [
-          "Slice, phase, frequency, k-space, transform: that is the acquisition sequence.",
+          "Slice, phase, frequency, k-space, transform: that is the order of acquisition.",
           "A FLAIR sequence resembles T2, with very long times and dark cerebrospinal fluid (CSF).",
           "Choosing a sequence belongs to the facility protocol, not the student."
         ]
@@ -877,7 +877,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Stopping a series and moving the patient off the table is not a student decision. The team leads; revisit whom to tell."
           },
           "option:rtg-2026:s-rm:aula-05:i4:d": {
-            "label": "Relay her question to the technologist without editing",
+            "label": "Take her request to the technologist; do not change the series",
             "explanation": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
           }
         }
@@ -1103,8 +1103,8 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:s-rm:aula-07": {
       "step:rtg-2026:s-rm:aula-07:abertura": {
         "kind": "presentation",
-        "title": "Artifacts: Reading the Sign and Alerting",
-        "body": "Today you will learn to describe an artifact's sign, connect it to a likely cause, and alert the team.",
+        "title": "Artifacts: Reading the Mark and Alerting",
+        "body": "Today you will learn to describe an artifact's mark, connect it to a likely cause, and alert the team.",
         "dialogue": {
           "setting": "Study station with text-described images",
           "lines": [
@@ -1125,7 +1125,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:s-rm:aula-07:conceito": {
         "kind": "presentation",
-        "title": "The sign points to the cause",
+        "title": "The mark points to the cause",
         "body": "Motion creates ghosting and blur. Wrap-around folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
         "keyPoints": [
           "An unexpected mark is a safety matter until the team says otherwise.",
@@ -1163,13 +1163,13 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-rm:aula-07:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "Matching: Match each artifact to the sign it leaves, as taught in this lesson.",
-        "help": "Check where the sign appears: edge, interface, border, or whole image.",
+        "accessibilityLabel": "Matching: Match each artifact to the mark it leaves, as taught in this lesson.",
+        "help": "Check where the mark appears: edge, interface, border, or whole image.",
         "feedback": {
-          "correct": "You matched name and sign. That description, not just the label, is what helps the team figure out what happened.",
-          "incorrect": "At least one sign landed on the wrong artifact. Review one sign at a time and ask where on the image it appears."
+          "correct": "You matched name and mark. That description, not just the label, is what helps the team figure out what happened.",
+          "incorrect": "At least one mark landed on the wrong artifact. Review one mark at a time and ask where on the image it appears."
         },
-        "prompt": "Match each artifact to the sign it leaves, as taught in this lesson.",
+        "prompt": "Match each artifact to the mark it leaves, as taught in this lesson.",
         "pairs": {
           "pair:rtg-2026:s-rm:aula-07:i2:1": {
             "left": "Wrap-around",
@@ -1208,9 +1208,9 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:s-rm:aula-07:i4": {
         "kind": "interaction",
         "accessibilityLabel": "Case decision: What do you do right now?",
-        "help": "Do the image sign and the screening form tell the same story?",
+        "help": "Do the image mark and the screening form tell the same story?",
         "feedback": {
-          "correct": "A metal sign where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table.",
+          "correct": "A metal mark where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do right now?",
@@ -1222,7 +1222,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:s-rm:aula-07:i4:b": {
             "label": "Alert the team now and hold the next series",
-            "explanation": "A metal sign where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table."
+            "explanation": "A metal mark where the form says 'no metal' is a safety alert. The team needs to know now while the patient is still on the table."
           },
           "option:rtg-2026:s-rm:aula-07:i4:c": {
             "label": "Repeat the series, since he likely moved during it",
@@ -1236,17 +1236,17 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:s-rm:aula-07:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that sign?",
+        "accessibilityLabel": "Multiple choice: On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that mark?",
         "help": "Look at what two tissues sit right against each other in that area.",
         "feedback": {
-          "correct": "Bright or dark bands at fat-water interfaces are the sign of chemical shift, and the bladder is a classic example.",
+          "correct": "Bright or dark bands at fat-water interfaces are the mark of chemical shift, and the bladder is a classic example.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that sign?",
+        "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that mark?",
         "options": {
           "option:rtg-2026:s-rm:aula-07:i5:a": {
             "label": "Wrap-around, from anatomy outside the field of view",
-            "explanation": "Wrap-around folds outside anatomy onto the opposite edge. Here the sign follows an interface; revisit that detail."
+            "explanation": "Wrap-around folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
           },
           "option:rtg-2026:s-rm:aula-07:i5:b": {
             "label": "Truncation, from a sharp high-contrast border",
@@ -1254,18 +1254,18 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:s-rm:aula-07:i5:c": {
             "label": "Chemical shift, from fat sitting next to water",
-            "explanation": "Bright or dark bands at fat-water interfaces are the sign of chemical shift, and the bladder is a classic example."
+            "explanation": "Bright or dark bands at fat-water interfaces are the mark of chemical shift, and the bladder is a classic example."
           },
           "option:rtg-2026:s-rm:aula-07:i5:d": {
             "label": "Spike noise, from static electricity in clothing",
-            "explanation": "Spike noise creates a checkerboard pattern across the image. The sign here is different; revisit what happens at interfaces."
+            "explanation": "Spike noise creates a checkerboard pattern across the image. The mark here is different; revisit what happens at interfaces."
           }
         }
       },
       "step:rtg-2026:s-rm:aula-07:fecho": {
         "kind": "presentation",
         "title": "What you can do now",
-        "body": "You describe each artifact's sign, connect it to a likely cause, and know an unexpected mark can be a safety concern. Interpreting images and deciding what to repeat still belong to the team.",
+        "body": "You describe each artifact's mark, connect it to a likely cause, and know an unexpected mark can be a safety concern. Interpreting images and deciding what to repeat still belong to the team.",
         "dialogue": {
           "lines": [
             {
@@ -1613,7 +1613,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:s-rm:aula-07:c1": {
-      "prompt": "On a described shoulder series, a body part that should not be in the image appears on the opposite edge. Which cause does this lesson link to that sign?",
+      "prompt": "On a described shoulder series, a body part that should not be in the image appears on the opposite edge. Which cause does this lesson link to that mark?",
       "options": {
         "option:rtg-2026:s-rm:aula-07:c1:a": "Anatomy outside the field of view",
         "option:rtg-2026:s-rm:aula-07:c1:b": "Metal close to the scanned region",
@@ -1630,7 +1630,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:s-rm:aula-07:c2:a": "Write in the chart that there is a spinal cord lesion",
         "option:rtg-2026:s-rm:aula-07:c2:b": "Tell the patient that the scan found something abnormal",
-        "option:rtg-2026:s-rm:aula-07:c2:c": "Describe the sign to the team without interpreting it",
+        "option:rtg-2026:s-rm:aula-07:c2:c": "Describe the mark to the team without interpreting it",
         "option:rtg-2026:s-rm:aula-07:c2:d": "Delete the series to prevent confusion later on"
       },
       "feedback": {
@@ -1843,7 +1843,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:s-rm:aula-07": {
       "hook": "Finish the sentence: metal typically leaves a signal void and ...",
       "guided": {
-        "prompt": "Which description matches the sign of metal on a teaching series?",
+        "prompt": "Which description matches the mark of metal on a teaching series?",
         "options": {
           "option:rtg-2026:s-rm:aula-07:rg:a": "A checkerboard pattern across the whole image",
           "option:rtg-2026:s-rm:aula-07:rg:b": "A signal void with distortion around it",
@@ -1851,12 +1851,12 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-rm:aula-07:rg:d": "Anatomy repeated along the opposite edge"
         },
         "feedback": {
-          "correct": "Metal wipes out signal and distorts the surrounding area, and the sign is usually larger on gradient-echo.",
+          "correct": "Metal wipes out signal and distorts the surrounding area, and the mark is usually larger on gradient-echo.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },
       "transfer": {
-        "prompt": "During a morning shift, two described series show a checkerboard pattern across the entire image. Which cause does this lesson link to that sign?",
+        "prompt": "During a morning shift, two described series show a checkerboard pattern across the entire image. Which cause does this lesson link to that mark?",
         "options": {
           "option:rtg-2026:s-rm:aula-07:rt:a": "Anatomy outside the field of view",
           "option:rtg-2026:s-rm:aula-07:rt:b": "Metal inside the patient's pocket",

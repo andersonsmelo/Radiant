@@ -7,7 +7,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m31",
   "contentVersion": "rtg-2026-m31-v1",
   "locale": "en-US",
-  "materialSha256": "b482a945d81d48fa5922832c8bcb1a7cbad2c7514349a3f15e189828fdd4253f",
+  "materialSha256": "354cd1fffbfa5470447ad69017b3c9e6860d788c831ed4b0d798c27facab5f5a",
   "presentation": {
     "title": "Other Fields: Veterinary, Forensic, Research",
     "description": "The same technique for other purposes: animal imaging, images as evidence, human-subject research, and object radiography, and how your role changes.",
@@ -33,7 +33,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
               "text": "With positioning aids. And notice: sedating or restraining the animal is the veterinarian's decision, not ours."
             },
             {
-              "text": "Today: what keeps Thor in place, and what belongs to each person in the room?"
+              "text": "Today: what keeps Thor in place, and whose job is each part in the room?"
             }
           ]
         }
@@ -94,13 +94,13 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m31:aula-01:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Conversation: Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising what belongs to the team.",
+        "accessibilityLabel": "Conversation: Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
         "help": "Who decides how the animal is kept still, and what can a student promise?",
         "feedback": {
           "correct": "Well handled: you reassured the pet owner, left restraint to the veterinarian, and made no promises about results.",
           "incorrect": "Review the conversation: restraint and sedation belong to the veterinarian, and students do not promise outcomes to pet owners."
         },
-        "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising what belongs to the team.",
+        "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
         "name": "Ms. Vera",
         "turns": {
           "turn:rtg-2026:m31:aula-01:i3:1": {
@@ -207,7 +207,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:m31:aula-02": {
       "step:rtg-2026:m31:aula-02:abertura": {
         "kind": "presentation",
-        "title": "Protecting Anyone Who Holds",
+        "title": "Protecting Whoever Holds the Animal",
         "body": "Today you will learn to explain who may stay near an animal during exposure and how that person stays protected.",
         "dialogue": {
           "setting": "Veterinary radiography room",
@@ -431,7 +431,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Label the five links in the chain of custody by tapping a card and its matching spot.",
         "points": {
           "point:rtg-2026:m31:aula-03:i2:1": "top left, the closed box",
-          "point:rtg-2026:m31:aula-03:i2:2": "top center, the two shaking hands",
+          "point:rtg-2026:m31:aula-03:i2:2": "top center, the two hands in a handshake",
           "point:rtg-2026:m31:aula-03:i2:3": "top right, the amber frame with a line across it",
           "point:rtg-2026:m31:aula-03:i2:4": "bottom right, the notebook with a pen",
           "point:rtg-2026:m31:aula-03:i2:5": "bottom center, the folder with a padlock"
@@ -572,10 +572,10 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m31:aula-04:conceito": {
         "kind": "presentation",
         "title": "Record and preserve, do not conclude",
-        "body": "The person acquiring the image records and preserves: they log the date, time, who delivered the item, and what was done, and store the original unchanged. They do not interpret or draw conclusions about the cause, ownership, or age of what they see. Conclusions belong to the forensic team responsible for the investigation, who combine this image with other findings. If someone asks what the image shows, the student says the record goes to the team and does not comment on findings. Preserving the image lets the team review it later.",
+        "body": "The person acquiring the image records and preserves: they log the date, time, who delivered the item, and what was done, and store the original unchanged. They do not interpret or draw conclusions about the cause, who was responsible, or the age of what they see. Conclusions belong to the forensic team responsible for the investigation, who combine this image with other findings. If someone asks what the image shows, the student says the record goes to the team and does not comment on findings. Preserving the image lets the team review it later.",
         "keyPoints": [
           "The acquisition role records and preserves; it never interprets.",
-          "Cause, ownership, and age of a finding are forensic team conclusions.",
+          "Cause, who was responsible, and age of a finding are forensic team conclusions.",
           "If asked what the image shows: the record goes to the team."
         ]
       },

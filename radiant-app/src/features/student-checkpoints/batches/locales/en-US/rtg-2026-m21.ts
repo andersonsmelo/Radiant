@@ -7,7 +7,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "en-US",
-  "materialSha256": "e465c530e0fec1a2d6fedd4b8928c78628b34065fac27ae336039a1db472b263",
+  "materialSha256": "7c12f1ff0c55276582ab3b69d8539e282cf31850323090e5dcc633c2f8b3c99c",
   "presentation": {
     "title": "Radiobiology and Dosimetry",
     "description": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log.",
@@ -423,7 +423,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Label the dosimeters in the figure by tapping each tag and its spot.",
         "points": {
-          "point:rtg-2026:m21:aula-03:i2:1": "on the chest, front of the blue apron",
+          "point:rtg-2026:m21:aula-03:i2:1": "on the chest, in front of the blue apron",
           "point:rtg-2026:m21:aula-03:i2:2": "on the hand of the outstretched arm",
           "point:rtg-2026:m21:aula-03:i2:3": "on the head, clipped to the glasses temple",
           "point:rtg-2026:m21:aula-03:i2:4": "on the right, hanging on a wall board"
@@ -1246,7 +1246,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m21:aula-01:rg:a": "From the DNA strand itself",
           "option:rtg-2026:m21:aula-01:rg:b": "From cell water struck by the photon",
-          "option:rtg-2026:m21:aula-01:rg:c": "From the x-ray tube housing",
+          "option:rtg-2026:m21:aula-01:rg:c": "From the x-ray tube",
           "option:rtg-2026:m21:aula-01:rg:d": "From the tungsten target nucleus"
         },
         "feedback": {

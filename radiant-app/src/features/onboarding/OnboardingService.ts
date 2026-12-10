@@ -6,6 +6,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { OnboardingState, OnboardingStage } from './onboarding.types';
 import { TelemetryService } from '../telemetry/TelemetryService';
 import { resolveAppStoreProps } from '../telemetry/appStoreProps';
+import { activeCopy } from '../../localization/activeLocale';
 
 const STORE_KEY = '@radiant/onboarding';
 
@@ -150,11 +151,11 @@ class OnboardingServiceImpl {
         const stage = this.getStage();
 
         if (stage === 'quiz_guided' && this.state.firstQuizAt) {
-            return { message: "Esse XP constrói sua consistência.", type: 'consistency' };
+            return { message: activeCopy()('onboardingSummaryConsistency'), type: 'consistency' };
         }
 
         if (stage === 'habit_forming') {
-            return { message: "Você está criando uma rotina sólida.", type: 'habit' };
+            return { message: activeCopy()('onboardingSummaryHabit'), type: 'habit' };
         }
 
         return null;
