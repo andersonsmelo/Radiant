@@ -1,7 +1,7 @@
 {
   "ios": {
-    "CFBundleDisplayName": "Radiant",
-    "NSUserNotificationUsageDescription": "Radiant uses notifications to remind you about reviews and daily study goals."
+    "CFBundleDisplayName": "RadCadence",
+    "NSUserNotificationUsageDescription": "RadCadence uses notifications to remind you about reviews and daily study goals."
   },
-  "android": { "app_name": "Radiant", "study_reminders_channel_name": "Study reminders" }
+  "android": { "app_name": "RadCadence", "study_reminders_channel_name": "Study reminders" }
 }

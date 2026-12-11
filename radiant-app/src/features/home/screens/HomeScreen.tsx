@@ -406,7 +406,7 @@ function IntroCard({ onStart, onSkip }: IntroCardProps) {
     const t = useCopy();
     return (
         <View style={styles.introCard}>
-            <Text style={styles.introTitle}>{t('homeIntroTitle')}</Text>
+            <Text style={styles.introTitle}>{t('homeIntroTitle', { appName: t('appName') })}</Text>
             <Text style={styles.introBody}>
                 {t('homeIntroBody')}
             </Text>
@@ -432,7 +432,7 @@ function ClosureCard({ onDismiss }: ClosureCardProps) {
         <View style={styles.closureCard}>
             <Text style={styles.closureTitle}>{t('homeClosureTitle')}</Text>
             <Text style={styles.closureBody}>
-                {t('homeClosureBody')}
+                {t('homeClosureBody', { appName: t('appName') })}
             </Text>
             <AppButton label={t('homeClosureGotIt')} onPress={onDismiss} style={styles.fullWidthBtn} />
         </View>
@@ -452,7 +452,7 @@ function HealthSection({ healthScore, showHealthDetails, onToggleDetails }: Heal
             <View style={styles.healthCard}>
                 <Text style={styles.healthTitle}>{t('homeRhythmTitle')}</Text>
                 <Text style={styles.healthPlaceholder}>
-                    {t('homeRhythmPlaceholder')}
+                    {t('homeRhythmPlaceholder', { appName: t('appName') })}
                 </Text>
             </View>
         );

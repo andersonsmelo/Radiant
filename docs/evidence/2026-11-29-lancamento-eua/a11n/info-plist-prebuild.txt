@@ -1,0 +1,25 @@
+# EUA-A11n — Info.plist gerado pelo prebuild (2026-12-10)
+# Comando, numa cópia APFS de radiant-app fora do repositório, com o app.json e o native/en-US.json desta branch:
+#   npx expo prebuild -p ios --no-install   (Expo SDK 54.0.32, expo-localization 17.0.9)
+# app.json não foi alterado: o plugin expo-localization, com supportedLocales ['pt-BR','en-US'], já declara a chave.
+
+## PlistBuddy -c 'Print :CFBundleLocalizations' Radiant/Info.plist
+Array {
+    pt-BR
+    en-US
+}
+
+## Chaves de base, fora dos .lproj (valem quando o iOS não acha um idioma do app na lista do aparelho)
+CFBundleDevelopmentRegion = $(DEVELOPMENT_LANGUAGE)
+CFBundleDisplayName = Radiant
+NSUserNotificationUsageDescription = Radiant usa notificações para lembrar revisões e metas diárias de estudo.
+developmentRegion (project.pbxproj) = en
+
+## Supporting/pt-BR.lproj/InfoPlist.strings
+CFBundleDisplayName = "Radiant";
+NSUserNotificationUsageDescription = "Radiant usa notificações para lembrar revisões e metas diárias de estudo.";
+
+## Supporting/en-US.lproj/InfoPlist.strings
+CFBundleDisplayName = "RadCadence";
+NSUserNotificationUsageDescription = "RadCadence uses notifications to remind you about reviews and daily study goals.";
+

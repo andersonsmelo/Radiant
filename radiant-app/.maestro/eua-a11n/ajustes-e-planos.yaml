@@ -1,0 +1,93 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A11n: nome da assinatura nos ajustes e na tela de planos, no idioma do aparelho'
+tags:
+  - explicit
+  - localization
+  - eua-a11n
+---
+# Sem radiantLocale: vale o idioma do simulador (ver primeira-abertura.yaml).
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: false
+    permissions:
+      all: deny
+# Fechamento do dev client próprio deste roteiro: o X do menu é um símbolo do sistema e se chama
+# Close, Fechar ou Cerrar conforme o idioma do aparelho; a subflow comum só conhece "Close".
+- extendedWaitUntil:
+    visible: 'DEVELOPMENT SERVERS|This is the developer menu\. .*|(?i:connected to:?)'
+    timeout: 20000
+    optional: true
+- runFlow:
+    when:
+      visible: 'DEVELOPMENT SERVERS'
+    commands:
+      - tapOn: 'http://(localhost|127\.0\.0\.1):8081'
+      - extendedWaitUntil:
+          visible: 'This is the developer menu\. .*|(?i:connected to:?)'
+          timeout: 60000
+          optional: true
+- runFlow:
+    when:
+      visible: 'This is the developer menu\. .*'
+    commands:
+      - tapOn: Continue
+- runFlow:
+    when:
+      visible: '(?i:connected to:?)'
+    commands:
+      - tapOn: 'Close|Fechar|Cerrar'
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 240000
+    optional: true
+# Com a máquina carregada, a apresentação do dev client sobe depois do app, por cima dele.
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*|(?i:connected to:?)'
+    timeout: 10000
+    optional: true
+- runFlow:
+    when:
+      visible: 'This is the developer menu\. .*'
+    commands:
+      - tapOn: Continue
+- runFlow:
+    when:
+      visible: '(?i:connected to:?)'
+    commands:
+      - tapOn: 'Close|Fechar|Cerrar'
+- extendedWaitUntil:
+    visible:
+      id: 'welcome-skip|journey-trail'
+    timeout: 60000
+- runFlow: ../subflows/dismiss-first-run.yaml
+- assertVisible:
+    id: journey-trail
+- openLink: 'radiantapp://settings'
+- runFlow:
+    when:
+      visible: 'Open|Abrir|Abrir en'
+    commands:
+      - tapOn: 'Open|Abrir|Abrir en'
+- assertVisible:
+    id: settings-title
+# O cartão da assinatura é o primeiro dos ajustes. O Maestro não lê o título dele na árvore
+# (medido em 2026-12-11), então a prova do nome é a captura, conferida a olho no README da evidência.
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: ajustes-assinatura
+- openLink: 'radiantapp://subscription'
+- runFlow:
+    when:
+      visible: 'Open|Abrir|Abrir en'
+    commands:
+      - tapOn: 'Open|Abrir|Abrir en'
+- extendedWaitUntil:
+    visible:
+      id: subscription-benefits
+    timeout: 15000
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: planos

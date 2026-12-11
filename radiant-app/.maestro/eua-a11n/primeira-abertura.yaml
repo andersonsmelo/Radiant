@@ -1,0 +1,76 @@
+appId: com.ascendcreative.radiant
+name: 'EUA-A11n: primeira abertura no idioma do aparelho (nome do app no Pixel e no aviso)'
+tags:
+  - explicit
+  - localization
+  - eua-a11n
+---
+# Sem radiantLocale: vale o idioma do simulador, trocado antes por fora:
+#   xcrun simctl spawn <udid> defaults write -g AppleLanguages -array en-US   (pt-BR, es-MX)
+#   xcrun simctl spawn <udid> defaults write -g AppleLocale en_US             (pt_BR, es_MX)
+#   xcrun simctl shutdown <udid> && xcrun simctl boot <udid>
+# Para provar que o argumento de lançamento vence o aparelho: maestro test -e LOCALE=pt-BR …
+- launchApp:
+    arguments:
+      radiantReduceMotion: '1'
+      radiantLocale: "${typeof LOCALE === 'undefined' ? '' : LOCALE}"
+      '--initialUrl': 'http://127.0.0.1:8081'
+    clearState: true
+    permissions:
+      all: deny
+# Fechamento do dev client próprio deste roteiro: o X do menu é um símbolo do sistema e se chama
+# Close, Fechar ou Cerrar conforme o idioma do aparelho; a subflow comum só conhece "Close".
+- extendedWaitUntil:
+    visible: 'DEVELOPMENT SERVERS|This is the developer menu\. .*|(?i:connected to:?)'
+    timeout: 20000
+    optional: true
+- runFlow:
+    when:
+      visible: 'DEVELOPMENT SERVERS'
+    commands:
+      - tapOn: 'http://(localhost|127\.0\.0\.1):8081'
+      - extendedWaitUntil:
+          visible: 'This is the developer menu\. .*|(?i:connected to:?)'
+          timeout: 60000
+          optional: true
+- runFlow:
+    when:
+      visible: 'This is the developer menu\. .*'
+    commands:
+      - tapOn: Continue
+- runFlow:
+    when:
+      visible: '(?i:connected to:?)'
+    commands:
+      - tapOn: 'Close|Fechar|Cerrar'
+- extendedWaitUntil:
+    visible:
+      id: welcome-skip
+    timeout: 240000
+    optional: true
+# Com a máquina carregada, a apresentação do dev client sobe depois do app, por cima dele.
+- extendedWaitUntil:
+    visible: 'This is the developer menu\. .*|(?i:connected to:?)'
+    timeout: 10000
+    optional: true
+- runFlow:
+    when:
+      visible: 'This is the developer menu\. .*'
+    commands:
+      - tapOn: Continue
+- runFlow:
+    when:
+      visible: '(?i:connected to:?)'
+    commands:
+      - tapOn: 'Close|Fechar|Cerrar'
+- extendedWaitUntil:
+    visible:
+      id: welcome-skip
+    timeout: 60000
+# A faixa "Downloading 100%…" do dev client fica alguns segundos sobre o topo.
+- extendedWaitUntil:
+    notVisible: 'Downloading.*'
+    timeout: 60000
+- waitForAnimationToEnd:
+    timeout: 4000
+- takeScreenshot: primeira-abertura

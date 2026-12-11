@@ -213,7 +213,8 @@ describe('PushService — lembrete personalizado atrás de ENABLE_PERSONALIZED_N
 
   beforeEach(async () => {
     jest.clearAllMocks();
-    jest.mocked(getLocales).mockReturnValue([] as unknown as ReturnType<typeof getLocales>);
+    // Aparelho em pt-BR explícito: desde 2026-12-10 a lista vazia resolve em inglês (ADR de localização).
+    jest.mocked(getLocales).mockReturnValue([{ languageTag: 'pt-BR' }] as ReturnType<typeof getLocales>);
     storage.getItem.mockImplementation(originalRead); storage.setItem.mockImplementation(originalWrite);
     await AsyncStorage.clear();
     await AsyncStorage.setItem('push.optin.v1', 'true');

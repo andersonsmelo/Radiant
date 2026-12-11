@@ -19,14 +19,20 @@ function catalogIssues(reference: Record<string, string>, locale: Record<string,
         || tokens(reference[key]).join(',') !== tokens(locale[key]).join(','));
 }
 
+// Padrão em inglês para aparelho sem português nem inglês: decisão do dono em 2026-12-10 (EUA-A11n, ADR de localização).
 test.each([
+    [['pt-BR'], 'pt-BR'],
+    [['en-US'], 'en-US'],
+    [['pt-BR', 'en-US'], 'pt-BR'],
+    [['en-US', 'pt-BR'], 'en-US'],
+    [['es-MX'], 'en-US'],
+    [[], 'en-US'],
     [['fr-CA', 'en-GB', 'pt-BR'], 'en-US'],
     [['pt-PT', 'en-US'], 'pt-BR'],
     [['es-MX', 'pt-Latn-BR'], 'pt-BR'],
     [['en'], 'en-US'],
     [['EN_us'], 'en-US'],
-    [['fr-CA', 'ja-JP'], 'pt-BR'],
-    [[], 'pt-BR'],
+    [['fr-CA', 'ja-JP'], 'en-US'],
 ])('resolve a lista de preferências %j para %s', (tags, expected) => {
     expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
 });
