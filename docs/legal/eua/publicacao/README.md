@@ -1,6 +1,6 @@
 # Publicação das páginas legais em inglês (`en-US`)
 
-> **EUA-B11n · Atualizado em 2026-12-10** *(base: EUA-B11p, 2026-12-05)*. Nenhuma página foi publicada e nenhum texto legal foi editado além da troca do marcador pelo nome escolhido pelo dono (**`RadCadence`**, decisão D2 de `2026-12-10`). Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`, `[EN-US PRIVACY URL]`, `[EN-US TERMS URL]` e `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` continuam nos arquivos até o fechamento do **parecer do advogado de marcas**, **D4** e **D9**.
+> **EUA-B11n · Atualizado em 2026-12-10** *(base: EUA-B11p, 2026-12-05)*. Nenhuma página foi publicada e nenhum texto legal foi editado além da troca do marcador pelo nome escolhido pelo dono (**`RadTech Daily`**, decisão D2 de `2026-12-10`). Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`, `[EN-US PRIVACY URL]`, `[EN-US TERMS URL]` e `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` continuam nos arquivos até o fechamento do **parecer do advogado de marcas**, **D4** e **D9**.
 
 ---
 
@@ -18,18 +18,18 @@
 
 | # | Arquivo em `docs/legal/eua/publicacao/` | Destino de publicação | URL definida (`en-US`) | Caminho no servidor (`sd-hostgator`) |
 | ---: | --- | --- | --- | --- |
-| 1 | `privacy-policy-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/privacy/` | `public_html/radcadence/en/privacy/index.html` |
-| 2 | `terms-of-use-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/terms/` | `public_html/radcadence/en/terms/index.html` |
-| 3 | `support-page-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radcadence/en/support/` | `public_html/radcadence/en/support/index.html` |
+| 1 | `privacy-policy-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radtech-daily/en/privacy/` | `public_html/radtech-daily/en/privacy/index.html` |
+| 2 | `terms-of-use-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radtech-daily/en/terms/` | `public_html/radtech-daily/en/terms/index.html` |
+| 3 | `support-page-en-US.md` | Página HTML estática pública | `https://saudediagnostica.com/radtech-daily/en/support/` | `public_html/radtech-daily/en/support/index.html` |
 | 4 | `subscription-and-educational-notices-en-US.md` | **Não vira página web.** Vai para a tela de planos do app (`subscriptionCopy.ts`), avisos internos e bloco da descrição na App Store (`textos-loja-en-US.md`). | — | — |
 
-> **Slug `/radcadence/en/...` (decisão D2 em `2026-12-10`):** as páginas em português continuam em `/radiant/privacidade/` e `/radiant/suporte/`. Para o lançamento nos EUA, o slug definido a partir do nome escolhido pelo dono é **`radcadence`** (`/radcadence/en/privacy/`, `/radcadence/en/terms/` e `/radcadence/en/support/`), evitando o uso de `/radiant/` nas URLs americanas. Como `RadCadence` ainda aguarda a busca completa de marcas, **não publique antes do parecer do advogado de marcas, de D4 e de D9** — se o parecer recomendar um nome de reserva (`RadCues` ou `IsoTrail`), o slug muda junto com o nome.
+> **Slug `/radtech-daily/en/...` (decisão D2 em `2026-12-11`):** as páginas em português continuam em `/radiant/privacidade/` e `/radiant/suporte/`. Para o lançamento nos EUA, o slug vem do nome escolhido pelo dono, `RadTech Daily`: `/radtech-daily/en/privacy/`, `/radtech-daily/en/terms/` e `/radtech-daily/en/support/`, sem `/radiant/` nas URLs americanas. Não há advogado no projeto: a triagem de marcas é do controlador, e a publicação espera só a revisão dos textos (D4) e o e-mail público (D9). Se o nome mudar, o slug muda junto.
 
 ---
 
 ## 3. Pré-requisitos obrigatórios antes de gerar o HTML e publicar
 
-1. **Parecer do advogado de marcas (D2):** liberação formal de `RadCadence` na busca completa do USPTO e *common law* (hoje é escolha do dono, não nome liberado).
+1. **Parecer do advogado de marcas (D2):** liberação formal de `RadTech Daily` na busca completa do USPTO e *common law* (hoje é escolha do dono, não nome liberado).
 2. **D4 fechada (Porta P3):** parecer do advogado dos EUA incorporado aos quatro arquivos, incluindo a redação final de `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` em `terms-of-use-en-US.md:105`.
 3. **D9 fechada:** e-mail público do produto em inglês ativo (`[CONTACT EMAIL]`), diferente do e-mail pessoal do dono.
 4. **Data definida:** `[EFFECTIVE DATE]` preenchida com a data real da publicação.
@@ -50,18 +50,18 @@
 3. **Subir os arquivos por SSH para `sd-hostgator`** (após ordem do dono):
    - Criar os diretórios:
      ```bash
-     ssh sd-hostgator "mkdir -p public_html/radcadence/en/privacy public_html/radcadence/en/terms public_html/radcadence/en/support"
+     ssh sd-hostgator "mkdir -p public_html/radtech-daily/en/privacy public_html/radtech-daily/en/terms public_html/radtech-daily/en/support"
      ```
    - Enviar cada arquivo como `index.html`:
      ```bash
-     scp docs/legal/eua/publicacao/privacy-policy-en-US.html sd-hostgator:public_html/radcadence/en/privacy/index.html
-     scp docs/legal/eua/publicacao/terms-of-use-en-US.html   sd-hostgator:public_html/radcadence/en/terms/index.html
-     scp docs/legal/eua/publicacao/support-page-en-US.html   sd-hostgator:public_html/radcadence/en/support/index.html
+     scp docs/legal/eua/publicacao/privacy-policy-en-US.html sd-hostgator:public_html/radtech-daily/en/privacy/index.html
+     scp docs/legal/eua/publicacao/terms-of-use-en-US.html   sd-hostgator:public_html/radtech-daily/en/terms/index.html
+     scp docs/legal/eua/publicacao/support-page-en-US.html   sd-hostgator:public_html/radtech-daily/en/support/index.html
      ```
 4. **Verificar de fora (anônimo, sem login e sem cookie):**
    ```bash
    for path in privacy terms support; do
-     curl -sS -o /dev/null -w "$path -> %{http_code} (redirects: %{num_redirects})\n" -L "https://saudediagnostica.com/radcadence/en/$path/"
+     curl -sS -o /dev/null -w "$path -> %{http_code} (redirects: %{num_redirects})\n" -L "https://saudediagnostica.com/radtech-daily/en/$path/"
    done
    ```
    Critérios de aceite (mesmos de `docs/legal/PROMPT_PUBLICACAO_PAGINAS.md`):
@@ -91,9 +91,9 @@ Após a publicação, a Faixa A substitui o bloco `'en-US'` por:
 const urlsByLocale: Record<AppLocale, Record<keyof typeof currentUrls, string>> = {
   'pt-BR': currentUrls,
   'en-US': {
-    privacy: 'https://saudediagnostica.com/radcadence/en/privacy/',
-    support: 'https://saudediagnostica.com/radcadence/en/support/',
-    terms: 'https://saudediagnostica.com/radcadence/en/terms/',
+    privacy: 'https://saudediagnostica.com/radtech-daily/en/privacy/',
+    support: 'https://saudediagnostica.com/radtech-daily/en/support/',
+    terms: 'https://saudediagnostica.com/radtech-daily/en/terms/',
   },
 };
 ```

@@ -22,7 +22,7 @@
 
 ### Camada 1 — Tirar a disponibilidade nos Estados Unidos
 
-- **Onde se faz:** App Store Connect → **Apps** → `RadCadence` → **Preços e disponibilidade** (*Pricing and Availability*) → **Disponibilidade do app** (*App Availability*) → **Gerenciar / Editar** → desmarcar **Estados Unidos** → **Concluir / Salvar**. Manter **Brasil** marcado.
+- **Onde se faz:** App Store Connect → **Apps** → `RadTech Daily` → **Preços e disponibilidade** (*Pricing and Availability*) → **Disponibilidade do app** (*App Availability*) → **Gerenciar / Editar** → desmarcar **Estados Unidos** → **Concluir / Salvar**. Manter **Brasil** marcado.
 - **Quanto tempo leva para valer:** até **24 horas** segundo a documentação oficial da Apple (na prática costuma refletir em menos tempo, mas o prazo documentado é até 24 h).
 - **O que não volta atrás:**
   - Downloads já realizados nos EUA não são removidos dos aparelhos dos usuários.
@@ -37,7 +37,7 @@
 
 ### Camada 2 — Voltar preço em dólar das assinaturas
 
-- **Onde se faz:** App Store Connect → **Apps** → `RadCadence` → **Monetização → Assinaturas** → grupo `Radiant Ilimitado` → selecionar a assinatura (mensal e/ou anual) → **Preços da assinatura** (*Subscription Pricing*) → **Ver todos os preços** / **Planejar alteração de preço** → território **Estados Unidos**.
+- **Onde se faz:** App Store Connect → **Apps** → `RadTech Daily` → **Monetização → Assinaturas** → grupo `Radiant Ilimitado` → selecionar a assinatura (mensal e/ou anual) → **Preços da assinatura** (*Subscription Pricing*) → **Ver todos os preços** / **Planejar alteração de preço** → território **Estados Unidos**.
 - **Quanto tempo leva para valer:**
   - **Alteração ainda agendada (antes da data de início):** o cancelamento ou sobrescrita (agendar outra alteração substitui a anterior) vale imediatamente no console antes da vigência.
   - **Alteração já em vigor:** exige agendar uma **nova alteração de preço** para os Estados Unidos. O prazo mínimo de antecedência e o aviso prévio aos assinantes existentes em caso de aumento (consentimento / notificação da Apple) dependem da regra vigente da Apple para aumento de preço — **não verificado** o prazo exato em dias na página consultada em 2026-12-05.
@@ -54,7 +54,7 @@
 ### Camada 3 — Remover a localização `English (U.S.)` da ficha
 
 - **Onde se faz:**
-  - **Informações do app:** App Store Connect → **Apps** → `RadCadence` → **Informações do app** (*App Information*) → seção **Localizações da App Store** (*App Store Localizations*) → passar o cursor sobre **English (U.S.)** → clicar no botão **–** (remover) e confirmar. O idioma principal (`Português (Brasil)`) não é afetado e não pode ser removido sem antes trocar o idioma principal.
+  - **Informações do app:** App Store Connect → **Apps** → `RadTech Daily` → **Informações do app** (*App Information*) → seção **Localizações da App Store** (*App Store Localizations*) → passar o cursor sobre **English (U.S.)** → clicar no botão **–** (remover) e confirmar. O idioma principal (`Português (Brasil)`) não é afetado e não pode ser removido sem antes trocar o idioma principal.
   - **Assinaturas, grupo e placar:** remover ou editar a localização `English (U.S.)` em cada assinatura, no grupo de assinaturas e no placar `radiant.liga.semanal.xp` (Game Center).
 - **Quanto tempo leva para valer:**
   - Só pode ser editado quando o app está em **estado editável** (ou em nova versão).

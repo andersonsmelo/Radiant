@@ -40,7 +40,7 @@ depois de um upload se recarrega.
 | | |
 | --- | --- |
 | **Onde** | **Crescer usuários → Traduções → Fichas da loja e produtos** → adicionar **Inglês (Estados Unidos) – en-US**. Se a tela pedir, o idioma se acrescenta antes em "Idiomas → Adicionar ou remover idiomas" |
-| **O que colar** | Da [ficha, seção 2](../textos-loja-en-US.md): **Título** `RadCadence: Radiology Study` (27/30); **Descrição breve** (§ 2.2, 79/80); **Descrição completa** (§ 2.3, 2049/4000, já em texto puro). Usar a tradução própria; **não** pedir a tradução automática nem a paga do console |
+| **O que colar** | Da [ficha, seção 2](../textos-loja-en-US.md): **Título** `RadTech Daily: Radiology Study` (27/30); **Descrição breve** (§ 2.2, 79/80); **Descrição completa** (§ 2.3, 2049/4000, já em texto puro). Usar a tradução própria; **não** pedir a tradução automática nem a paga do console |
 | **O que o texto não tem, de propósito** | Assinatura, Game Center, liga, widgets e EULA da Apple: o Android não tem nenhum deles (ficha, § 2; script da § 6 confere) |
 | **Conferir depois** | Recarregar com en-US selecionado e ler os três campos; o título tem de bater com o `appName` en-US do app |
 | **Reversível?** | Sim; a tradução se edita ou se remove. Quem tem o Play em inglês e sem tradução vê a ficha principal traduzida automaticamente |
@@ -51,10 +51,10 @@ depois de um upload se recarrega.
 | | |
 | --- | --- |
 | **Onde** | Mesma ficha en-US → Recursos gráficos |
-| **O que subir** | **Ícone** 512×512 (`docs/store/assets/play-icon-512.png`, sem texto: serve como está). **Arte de destaque** 1024×500: a atual traz o nome "Radiant" desenhado (`scripts/assets/build-feature-graphic.py:72`), então a versão em inglês precisa ser refeita com o nome novo **`RadCadence`** quando o Android entrar na **segunda onda** (D7). **Capturas de telefone en-US**: seis em 1080×1920, as mesmas telas do iOS ([seção 4 do roteiro da Apple](roteiro-app-store-connect.md#4-capturas-em-inglês-necessárias)), com `normalize-screenshots.py --spec play` |
+| **O que subir** | **Ícone** 512×512 (`docs/store/assets/play-icon-512.png`, sem texto: serve como está). **Arte de destaque** 1024×500: a atual traz o nome "Radiant" desenhado (`scripts/assets/build-feature-graphic.py:72`), então a versão em inglês precisa ser refeita com o nome novo **`RadTech Daily`** quando o Android entrar na **segunda onda** (D7). **Capturas de telefone en-US**: seis em 1080×1920, as mesmas telas do iOS ([seção 4 do roteiro da Apple](roteiro-app-store-connect.md#4-capturas-em-inglês-necessárias)), com `normalize-screenshots.py --spec play` |
 | **Conferir depois** | Proporção ≤ 2:1 e lado entre 320 e 3840 (o normalizador recusa o resto) |
 | **Reversível?** | Sim |
-| **Estado** | Ícone **PRONTO**; arte de destaque **FORA DA 1ª ONDA (D7)** — precisa de versão en-US com `RadCadence` (e **BLOQUEADA por parecer do advogado de marcas**); capturas **BLOQUEADAS por CAP** (faixa A, depois do QA Android, que não está no plano desta onda) |
+| **Estado** | Ícone **PRONTO**; arte de destaque **FORA DA 1ª ONDA (D7)** — precisa de versão en-US com `RadTech Daily` (e **BLOQUEADA por parecer do advogado de marcas**); capturas **BLOQUEADAS por CAP** (faixa A, depois do QA Android, que não está no plano desta onda) |
 
 ### Passo 3 — Conteúdo do app: política, contato e público-alvo
 
@@ -118,7 +118,7 @@ depois de um upload se recarrega.
 | Passo | Estado |
 | --- | --- |
 | 1 Ficha en-US | BLOQUEADO (parecer do advogado de marcas, exam room) |
-| 2 Gráficos en-US | Ícone PRONTO; arte de destaque precisa de `RadCadence` na 2ª onda (D7 / parecer do advogado de marcas); capturas BLOQUEADAS (CAP) |
+| 2 Gráficos en-US | Ícone PRONTO; arte de destaque precisa de `RadTech Daily` na 2ª onda (D7 / parecer do advogado de marcas); capturas BLOQUEADAS (CAP) |
 | 3 Conteúdo do app | BLOQUEADO (URL-1, CONTATO, URL) |
 | 4 Classificação IARC | BLOQUEADO (IARC) |
 | 5 Segurança dos dados | PRONTO (sem ação) |

@@ -2,7 +2,7 @@
 
 > **EUA-B11n · Remedido em 2026-12-10** *(na `main` em `594cb9b0`, após o merge das PRs #100 a #123; base anterior: EUA-B11p, 2026-12-05)*. Nenhuma publicação, build ou alteração em console foi executada.
 >
-> **Regra de leitura:** cada linha tem o estado medido hoje na `main` (`594cb9b0`) e nos documentos desta branch (`eua/b11n-nome-nos-documentos`), com evidência verificável. Item sem evidência entra como **NÃO VERIFICADO**; item travado por decisão ou parecer externo entra como **BLOQUEADO por <pendência>** (`parecer do advogado de marcas`, `D4`, `D5`, `D6`, `D9`, `D10`, `D11`). Em `2026-12-10`, o dono escolheu **`RadCadence`** (subtítulo `Radiology Study & Review`) — o marcador foi trocado nos documentos, mas o nome ainda é escolha do dono e **não um nome liberado** até o parecer do advogado de marcas. Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]` e `[EFFECTIVE DATE]` permanecem até o fechamento das decisões.
+> **Regra de leitura:** cada linha tem o estado medido hoje na `main` (`594cb9b0`) e nos documentos desta branch (`eua/b11n-nome-nos-documentos`), com evidência verificável. Item sem evidência entra como **NÃO VERIFICADO**; item travado por decisão ou parecer externo entra como **BLOQUEADO por <pendência>** (`parecer do advogado de marcas`, `D4`, `D5`, `D6`, `D9`, `D10`, `D11`). Em `2026-12-10`, o dono escolheu **`RadTech Daily`** (subtítulo `Radiography Study & Review`) — o marcador foi trocado nos documentos, mas o nome ainda é escolha do dono e **não um nome liberado** até o parecer do advogado de marcas. Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]` e `[EFFECTIVE DATE]` permanecem até o fechamento das decisões.
 >
 > **Primeira onda:** somente iOS nos Estados Unidos (D7). O Android (Google Play) permanece na segunda onda por falta de acesso de produção (5 de 12 testadores no teste fechado, `docs/STATUS.md`).
 
@@ -12,7 +12,7 @@
 
 | Decisão / Bloqueio | O que trava | Quem destrava |
 | --- | --- | --- |
-| **Parecer do advogado de marcas** *(D2 — escolha feita em `2026-12-10`: `RadCadence`)* | Liberação jurídica definitiva de `RadCadence`, compra de `radcadence.com`, publicação das páginas legais em `/radcadence/en/...`, cadastro definitivo de nome/grupo/assinaturas no App Store Connect e arte de destaque do Play (2ª onda) | Advogado de marcas dos EUA (`docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`, reservas `RadCues` e `IsoTrail`) |
+| **Parecer do advogado de marcas** *(D2 — escolha feita em `2026-12-10`: `RadTech Daily`)* | Liberação jurídica definitiva de `RadTech Daily`, compra de `radtechdaily.com`, publicação das páginas legais em `/radtech-daily/en/...`, cadastro definitivo de nome/grupo/assinaturas no App Store Connect e arte de destaque do Play (2ª onda) | Advogado de marcas dos EUA (`docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`, reservas `RadCues` e `IsoTrail`) |
 | **D4** (Advogado EUA — Porta P3) | Publicação da Política de Privacidade, Termos de Uso e página de suporte em inglês; cláusula de lei aplicável/foro nos Termos; aviso da assinatura e amostra de 30 min; resposta de garantia de idade | Advogado dos EUA contratado pelo dono (`01-us-counsel-brief.md`) |
 | **D5** (Tecnólogo EUA — Porta P2) | Validação humana da amostra de conteúdo (`m01` + 10%); 23 divergências terminológicas entre faixas; escolha `exam room` vs. `imaging room`; título da `m09` (*Exam Prep*) | Tecnólogo registrado nos EUA (`04-us-radtech-reviewer-brief.md`) |
 | **D6** (Preço em dólar) | Preço mensal e anual nos EUA no App Store Connect; configuração StoreKit dos EUA com preço real; captura de revisão da assinatura | Dono, após parecer do contador sobre retenção na fonte Brasil–EUA (`03-us-br-tax-accountant-brief.md`) |
@@ -45,7 +45,7 @@
 | Acabamento de interface (`Gold Card`, maiúsculas, seta dos links legais, botão `Close quiz`) | **PRONTO** | Entregue na PR #122 (`EUA-A10p`, mesclada em `2026-12-10`), evidência em `docs/evidence/2026-11-29-lancamento-eua/a10p/decoracoes-e-planos-gold-card.jpg`, `ajustes-links-antes-depois.jpg` e `a11y-aula-fechar.txt`. |
 | Telas anteriormente não percorridas (folha de vidas, conquista, lembrete diário, falas do Pixel) | **PRONTO (parcial)** | Percorridas na PR #122 (`docs/evidence/2026-11-29-lancamento-eua/a10p/`). Liga com dados reais do Game Center e tela de planos com preço real em USD seguem **NÃO VERIFICADO**. |
 | Resolução automática de idioma pelo aparelho (sem `radiantLocale`) | **PRONTO** | Medido na PR #122 (`docs/evidence/2026-11-29-lancamento-eua/a10p/idioma-do-aparelho.jpg`). Ajuste de fallback para inglês em aparelhos sem PT nem EN em andamento na `EUA-A11n`. |
-| Nome do app em inglês (`appName` e `native/en-US.json`) | **EM ANDAMENTO (`EUA-A11n`) / BLOQUEADO por parecer do advogado de marcas** | Medido hoje em `main` (`594cb9b0`, `radiant-app/src/localization/catalog.ts:59`): ainda traz `'Radiant'`; a faixa A está aplicando `RadCadence` em paralelo na `EUA-A11n` (mantendo o nome como parâmetro único, fácil de trocar caso o parecer do advogado de marcas indique reserva). |
+| Nome do app em inglês (`appName` e `native/en-US.json`) | **EM ANDAMENTO (`EUA-A11n`) / BLOQUEADO por parecer do advogado de marcas** | Medido hoje em `main` (`594cb9b0`, `radiant-app/src/localization/catalog.ts:59`): ainda traz `'Radiant'`; a faixa A está aplicando `RadTech Daily` em paralelo na `EUA-A11n` (mantendo o nome como parâmetro único, fácil de trocar caso o parecer do advogado de marcas indique reserva). |
 
 ### 2.3 Acessibilidade
 
@@ -61,20 +61,20 @@
 
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
-| Ficha da loja `en-US` conferida contra o código | **PRONTO (aguarda parecer de marcas e D5)** | `docs/store/textos-loja-en-US.md` atualizado na `EUA-B11n` com `RadCadence`, subtítulo `Radiology Study & Review`, `RadCadence Unlimited` e keywords ajustadas (`97/100`), 16/16 limites `OK`, 0 termos proibidos. Publicação **BLOQUEADA por parecer do advogado de marcas** e pendência de `exam room` (D5). |
-| Roteiro do App Store Connect (13 passos) | **BLOQUEADO por parecer do advogado de marcas, D4, D6, D9, D10, D11** | `docs/store/eua/roteiro-app-store-connect.md` atualizado com `RadCadence`: 2 passos prontos (passos 1 e 8), 1 parcial (passo 3), 10 bloqueados. |
-| Capturas de tela `en-US` (6,5" e captura de revisão da assinatura em dólar) | **PARCIAL / BLOQUEADO por parecer do advogado de marcas, D6, D5** | 6 capturas em `docs/store/assets/en-US/01-path.png`–`06-profile.png` entregues na PR #122 (`EUA-A10p`, na `main`), porém tiradas antes de `RadCadence` (`EUA-A11n`); falta recapturar o que mostrar o nome antigo e gerar `subscription-review.png` com preço real em USD (D6). |
-| Roteiro do Google Play Console e arte de destaque (1024×500) | **FORA DA 1ª ONDA (D7)** | Documentado em `docs/store/eua/roteiro-play-console.md`. **Arte de destaque do Play:** a versão em inglês precisa ser refeita com o nome novo **`RadCadence`** (`scripts/assets/build-feature-graphic.py:72` ainda desenha "Radiant"); Android permanece na **segunda onda** (5/12 testadores). |
+| Ficha da loja `en-US` conferida contra o código | **PRONTO (aguarda parecer de marcas e D5)** | `docs/store/textos-loja-en-US.md` atualizado na `EUA-B11n` com `RadTech Daily`, subtítulo `Radiography Study & Review`, `RadTech Daily Unlimited` e keywords ajustadas (`97/100`), 16/16 limites `OK`, 0 termos proibidos. Publicação **BLOQUEADA por parecer do advogado de marcas** e pendência de `exam room` (D5). |
+| Roteiro do App Store Connect (13 passos) | **BLOQUEADO por parecer do advogado de marcas, D4, D6, D9, D10, D11** | `docs/store/eua/roteiro-app-store-connect.md` atualizado com `RadTech Daily`: 2 passos prontos (passos 1 e 8), 1 parcial (passo 3), 10 bloqueados. |
+| Capturas de tela `en-US` (6,5" e captura de revisão da assinatura em dólar) | **PARCIAL / BLOQUEADO por parecer do advogado de marcas, D6, D5** | 6 capturas em `docs/store/assets/en-US/01-path.png`–`06-profile.png` entregues na PR #122 (`EUA-A10p`, na `main`), porém tiradas antes de `RadTech Daily` (`EUA-A11n`); falta recapturar o que mostrar o nome antigo e gerar `subscription-review.png` com preço real em USD (D6). |
+| Roteiro do Google Play Console e arte de destaque (1024×500) | **FORA DA 1ª ONDA (D7)** | Documentado em `docs/store/eua/roteiro-play-console.md`. **Arte de destaque do Play:** a versão em inglês precisa ser refeita com o nome novo **`RadTech Daily`** (`scripts/assets/build-feature-graphic.py:72` ainda desenha "Radiant"); Android permanece na **segunda onda** (5/12 testadores). |
 
 ### 2.5 Legal
 
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
 | Matriz de conformidade dos EUA | **PRONTO** | `docs/legal/eua/matriz-de-conformidade.md` (na `main`), incluindo leis estaduais de idade, privacidade, ROSCA/ARL, FDA/HIPAA, FTC, ADA, IP e impostos. |
-| 4 textos legais limpos em inglês (Política, Termos, Suporte, Divulgação de Assinatura) | **PRONTO (rascunho com `RadCadence`)** | `docs/legal/eua/publicacao/*.md` atualizados com `RadCadence`; mantêm `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]` e cláusula de lei aplicável/foro pendente. |
-| Revisão jurídica por advogado dos EUA (Porta P3) | **BLOQUEADO por D4** | Pacote pronto em `docs/handoff/lancamento-eua/pacotes/01-us-counsel-brief.md` (atualizado com `RadCadence`); ainda não enviado. |
-| Publicação das páginas legais `en-US` com HTTP 200 | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Caminhos definidos em `docs/legal/eua/publicacao/README.md` (`https://saudediagnostica.com/radcadence/en/privacy/`, `/terms/`, `/support/`). Hoje apenas as páginas `pt-BR` respondem HTTP 200 (`/radiant/privacidade/` e `/suporte/`). |
-| Troca de URLs `en-US` em `radiant-app/src/config/legal.ts` | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Medido hoje em `main` (`radiant-app/src/config/legal.ts:12`): `'en-US': { ...currentUrls }` (aponta para páginas em português e EULA padrão da Apple). Snippet exato com `/radcadence/en/...` pronto para a faixa A em `docs/legal/eua/publicacao/README.md` § 5. |
+| 4 textos legais limpos em inglês (Política, Termos, Suporte, Divulgação de Assinatura) | **PRONTO (rascunho com `RadTech Daily`)** | `docs/legal/eua/publicacao/*.md` atualizados com `RadTech Daily`; mantêm `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]` e cláusula de lei aplicável/foro pendente. |
+| Revisão jurídica por advogado dos EUA (Porta P3) | **BLOQUEADO por D4** | Pacote pronto em `docs/handoff/lancamento-eua/pacotes/01-us-counsel-brief.md` (atualizado com `RadTech Daily`); ainda não enviado. |
+| Publicação das páginas legais `en-US` com HTTP 200 | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Caminhos definidos em `docs/legal/eua/publicacao/README.md` (`https://saudediagnostica.com/radtech-daily/en/privacy/`, `/terms/`, `/support/`). Hoje apenas as páginas `pt-BR` respondem HTTP 200 (`/radiant/privacidade/` e `/suporte/`). |
+| Troca de URLs `en-US` em `radiant-app/src/config/legal.ts` | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Medido hoje em `main` (`radiant-app/src/config/legal.ts:12`): `'en-US': { ...currentUrls }` (aponta para páginas em português e EULA padrão da Apple). Snippet exato com `/radtech-daily/en/...` pronto para a faixa A em `docs/legal/eua/publicacao/README.md` § 5. |
 
 ### 2.6 Preço e impostos
 
@@ -90,8 +90,8 @@
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
 | Checagem inicial de colisão ("RadiAnt" DICOM) e lista de candidatos | **PRONTO** | `docs/legal/eua/matriz-de-conformidade.md` e `docs/store/eua/nomes-candidatos.md`. |
-| Escolha do nome nos EUA pelo dono (D2) e reconferência preliminar | **PRONTO (escolha do dono)** | Em `2026-12-10`, o dono escolheu **`RadCadence`** (subtítulo `Radiology Study & Review`). Reconferido pelo controlador no mesmo dia: nenhum app de título igual na App Store dos EUA e `radcadence.com` sem registro (`docs/store/eua/nomes-candidatos.md`). |
-| Busca formal no USPTO (Classes 9, 41, 42) e *common law* — liberação da marca | **BLOQUEADO por parecer do advogado de marcas** | Pacote reescrito para **`RadCadence`** (com reservas `RadCues` e `IsoTrail`) em `docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`. Nenhum domínio comprado nem pedido de marca protocolado antes do parecer. |
+| Escolha do nome nos EUA pelo dono (D2) e reconferência preliminar | **PRONTO (escolha do dono)** | Em `2026-12-10`, o dono escolheu **`RadTech Daily`** (subtítulo `Radiography Study & Review`). Reconferido pelo controlador no mesmo dia: nenhum app de título igual na App Store dos EUA e `radtechdaily.com` sem registro (`docs/store/eua/nomes-candidatos.md`). |
+| Busca formal no USPTO (Classes 9, 41, 42) e *common law* — liberação da marca | **BLOQUEADO por parecer do advogado de marcas** | Pacote reescrito para **`RadTech Daily`** (com reservas `RadCues` e `IsoTrail`) em `docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`. Nenhum domínio comprado nem pedido de marca protocolado antes do parecer. |
 
 ### 2.8 Idade
 
@@ -120,8 +120,8 @@
 
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
-| Página de suporte limpa em inglês | **PRONTO (rascunho com `RadCadence`)** | `docs/legal/eua/publicacao/support-page-en-US.md` atualizado com `RadCadence`; aguarda parecer do advogado de marcas, D4, D9 e publicação. |
-| Banco de respostas às 10 dúvidas mais prováveis em inglês | **PRONTO (rascunho com `RadCadence`)** | `docs/store/eua/suporte-respostas-en-US.md` atualizado com `RadCadence`, cada resposta conferida contra código e documentos legais; aguarda D9 (`[CONTACT EMAIL]`) e parecer do advogado de marcas. |
+| Página de suporte limpa em inglês | **PRONTO (rascunho com `RadTech Daily`)** | `docs/legal/eua/publicacao/support-page-en-US.md` atualizado com `RadTech Daily`; aguarda parecer do advogado de marcas, D4, D9 e publicação. |
+| Banco de respostas às 10 dúvidas mais prováveis em inglês | **PRONTO (rascunho com `RadTech Daily`)** | `docs/store/eua/suporte-respostas-en-US.md` atualizado com `RadTech Daily`, cada resposta conferida contra código e documentos legais; aguarda D9 (`[CONTACT EMAIL]`) e parecer do advogado de marcas. |
 | Caixa de entrada pública `[CONTACT EMAIL]` operacional | **BLOQUEADO por D9 e parecer do advogado de marcas** | Endereço próprio do produto em inglês depende da liberação do domínio/nome e criação da caixa pelo dono. |
 
 ---
@@ -161,8 +161,8 @@
 
 ### 3.2 Branches novas sobre `main` (`594cb9b0`) após a decisão D2 (`2026-12-10`)
 
-- `claude/eua-d2-nome` — registro da decisão D2 (`RadCadence`) no plano `docs/plans/2026-11-29-lancamento-eua.md`.
-- `EUA-A11n` (Faixa A, em paralelo) — aplica `RadCadence` no app em inglês, ajusta idioma padrão para inglês quando o aparelho não está em português nem inglês, e confere `CFBundleLocalizations`.
-- `eua/b11n-nome-nos-documentos` (esta branch, PR em rascunho contra `main`) — aplica `RadCadence` nos documentos de loja, legais, pacotes, roteiros e nesta lista final.
+- `claude/eua-d2-nome` — registro da decisão D2 (`RadTech Daily`) no plano `docs/plans/2026-11-29-lancamento-eua.md`.
+- `EUA-A11n` (Faixa A, em paralelo) — aplica `RadTech Daily` no app em inglês, ajusta idioma padrão para inglês quando o aparelho não está em português nem inglês, e confere `CFBundleLocalizations`.
+- `eua/b11n-nome-nos-documentos` (esta branch, PR em rascunho contra `main`) — aplica `RadTech Daily` nos documentos de loja, legais, pacotes, roteiros e nesta lista final.
 
 As três branches saem diretamente de `main` (`594cb9b0`) sem arquivos em comum (plano × código × documentos de loja/legais/pacotes) e podem ser mescladas na `main` em qualquer ordem após a aceitação do controlador e ordem do dono. Conferência após cada merge: `git fetch origin && node scripts/qa/docs-contract.mjs` (e `(cd radiant-app && EXPO_NO_DOTENV=1 CI=1 npm run quality)` no Node 20 após a `EUA-A11n`).
