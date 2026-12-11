@@ -1,17 +1,17 @@
-# Terms of Use — [US APP NAME] (`en-US`)
+# Terms of Use — RadCadence (`en-US`)
 
 **Effective Date:** `[EFFECTIVE DATE]`  
-**Application:** `[US APP NAME]` (iOS)  
+**Application:** `RadCadence` (iOS)  
 **Provider:** `[SELLER NAME]` (individual developer based in Brazil)  
 **Contact:** `[CONTACT EMAIL]`
 
-By downloading, installing, or using `[US APP NAME]` (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
+By downloading, installing, or using `RadCadence` (the "App"), you agree to these Terms of Use ("Terms"). If you do not agree, do not use the App.
 
 ---
 
 ### 1. Educational Purpose Only — Not Medical Advice
 
-`[US APP NAME]` is an **educational study and self-review application** designed to help learners practice radiologic technology concepts, anatomy, positioning, physics, and radiation safety.
+`RadCadence` is an **educational study and self-review application** designed to help learners practice radiologic technology concepts, anatomy, positioning, physics, and radiation safety.
 
 - The App is **not** a medical device and is **not** intended for clinical diagnosis, treatment, patient care, or bedside decision support.
 - Nothing in the App constitutes medical advice, clinical protocol authorization, or a substitute for formal accredited education, institutional procedures, or licensed professional judgment.
@@ -36,10 +36,10 @@ You agree **not** to:
 
 ---
 
-### 4. Auto-Renewable Subscriptions, Billing, and Cancellation (`[US APP NAME] Unlimited`)
+### 4. Auto-Renewable Subscriptions, Billing, and Cancellation (`RadCadence Unlimited`)
 
 #### 4.1 Included Benefits
-All 40 curriculum units, lessons, reviews, and assessments are accessible in the free tier (with regenerating Hearts). `[US APP NAME] Unlimited` is an optional auto-renewable subscription (available on a **Monthly** or **Annual** billing cycle) that unlocks:
+All 40 curriculum units, lessons, reviews, and assessments are accessible in the free tier (with regenerating Hearts). `RadCadence Unlimited` is an optional auto-renewable subscription (available on a **Monthly** or **Annual** billing cycle) that unlocks:
 1. **Unlimited Hearts** (mistakes during lessons or assessments do not consume Hearts); and
 2. **Three (3) exclusive profile decorations** (`Gold Frame`, `Comet Badge`, and `Gold Card`).
 
@@ -58,7 +58,7 @@ All 40 curriculum units, lessons, reviews, and assessments are accessible in the
 
 ### 5. No Exam Pass Guarantee & Third-Party Independence
 
-`[US APP NAME]` is an independent study tool. It is **not affiliated with, endorsed by, sponsored by, or approved by** any certification registry, licensing board, hospital system, or professional society. We make **no guarantee** of academic grades, exam scores, licensure, certification, or employment outcomes.
+`RadCadence` is an independent study tool. It is **not affiliated with, endorsed by, sponsored by, or approved by** any certification registry, licensing board, hospital system, or professional society. We make **no guarantee** of academic grades, exam scores, licensure, certification, or employment outcomes.
 
 ---
 

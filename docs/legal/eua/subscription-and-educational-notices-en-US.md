@@ -1,6 +1,6 @@
 # Subscription Disclosure, Educational Notice & Legal Routes Spec (`en-US`)
 
-> **Draft Notice (Not Legal Advice):** This document provides (1) the exact `en-US` subscription disclosure copy for the in-app Plans screen, (2) the exact `en-US` educational ("not medical advice") notices for in-app and App Store placement, and (3) the **non-code specification of per-language routes and URLs** for Faixa A to implement in `radiant-app/src/config/legal.ts` (without modifying code in EUA-B3). **Must be reviewed by a licensed U.S. attorney (Decision D4 / Gate P3)** before publication. Placeholders `[US APP NAME]`, `[SELLER NAME]`, `[CONTACT EMAIL]`, and `[EFFECTIVE DATE]` must be resolved only after owner decisions **D2** and **D9**.
+> **Draft Notice (Not Legal Advice):** This document provides (1) the exact `en-US` subscription disclosure copy for the in-app Plans screen, (2) the exact `en-US` educational ("not medical advice") notices for in-app and App Store placement, and (3) the **non-code specification of per-language routes and URLs** for Faixa A to implement in `radiant-app/src/config/legal.ts` (without modifying code in EUA-B3). **Must be reviewed by a licensed U.S. attorney (Decision D4 / Gate P3)** before publication. Placeholders `RadCadence`, `[SELLER NAME]`, `[CONTACT EMAIL]`, and `[EFFECTIVE DATE]` must be resolved only after owner decisions **D2** and **D9**.
 
 ---
 
@@ -12,7 +12,7 @@
 ### 1.1 Pre-Purchase Benefit Summary (Displayed Above the Plan Cards)
 *(Matriz: § 2.2 — FTC Seção 5; § 2.3 — Apple Diretriz 3.1.2(c) — corrigindo a omissão das 3 decorações exclusivas)*
 
-- **Header:** `[US APP NAME] Unlimited`
+- **Header:** `RadCadence Unlimited`
 - **Headline:** `Mistakes won't cost you a Heart.`
 - **Subhead (free-tier clarity):** `All lessons, reviews, and assessments stay free.`
 - **What's included (bullet list):**
@@ -30,7 +30,7 @@
 *(Matriz: § 2.3 — ROSCA `15 U.S.C. § 8403`; Califórnia ARL AB 2863; Apple Diretriz 3.1.2(c); § 2.9 — US Sales Tax)*
 
 **Primary disclosure block (visible without scrolling past the legal card, directly below the purchase button):**
-> Your `[US APP NAME] Unlimited` subscription **automatically renews** at the same price and for the same period (Monthly or Annual) until you cancel. Payment is charged to your **Apple Account** when you confirm your purchase, and your Apple Account is charged for renewal within **24 hours before the end of the current period**. Applicable sales tax may be added by Apple depending on your location.
+> Your `RadCadence Unlimited` subscription **automatically renews** at the same price and for the same period (Monthly or Annual) until you cancel. Payment is charged to your **Apple Account** when you confirm your purchase, and your Apple Account is charged for renewal within **24 hours before the end of the current period**. Applicable sales tax may be added by Apple depending on your location.
 >
 > **To manage or cancel:** Open **iOS Settings → [Your Name] → Subscriptions** (or tap **Manage Subscription** inside the app) at least 24 hours before your renewal date.
 
@@ -56,7 +56,7 @@
 ### 1.6 App Store Description Subscription Block (Reference for EUA-B4)
 *(Matriz: § 2.3 — Apple Diretriz 3.1.2(c) — obrigatório na descrição da App Store para evitar nova reprovação como na 1.4.0)*
 
-> **`[US APP NAME] Unlimited` Subscription**  
+> **`RadCadence Unlimited` Subscription**  
 > Unlock Unlimited Hearts and 3 exclusive profile decorations (`Gold Frame`, `Comet Badge`, and `Gold Card`) with a Monthly or Annual auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in iOS Settings → [Your Name] → Subscriptions.  
 > Privacy Policy: `[EN-US PRIVACY URL]`  
 > Terms of Use: `[EN-US TERMS URL]`
@@ -68,10 +68,10 @@
 
 ### 2.1 Short Version (First-Run / Onboarding Screen & Settings Footer)
 *(Já prevista no piloto EUA-A2 `firstRunCopy.ts`, alinhada abaixo)*
-> `[US APP NAME]` is an educational study app. It does not provide medical advice, clinical diagnosis, or patient-care decision support.
+> `RadCadence` is an educational study app. It does not provide medical advice, clinical diagnosis, or patient-care decision support.
 
 ### 2.2 Expanded Version (App Store Description, Support Page & Terms of Use)
-> **Educational Use Only:** `[US APP NAME]` is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
+> **Educational Use Only:** `RadCadence` is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
 
 ---
 
@@ -122,5 +122,5 @@ Faixa A should expose a locale-aware selector — e.g. `getLegalLinks(locale: Ap
 
 1. **California ARL (AB 2863) Proximity & CTA Wording (§ 1.2–1.3):** Confirm whether placing the renewal disclosure directly under the `Subscribe` button satisfies "clear and conspicuous" visual proximity under `Cal. Bus. & Prof. Code § 17602`, or if a compact one-line summary should also appear directly **above** the button.
 2. **Non-Converting `30-Minute Preview` (§ 1.5):** Confirm that the wording cleanly distinguishes the one-time preview from a regulated *free-to-pay conversion* under CA AB 2863 and ROSCA.
-3. **Educational Notice (§ 2):** Confirm that both the short and expanded notices adequately keep `[US APP NAME]` within FDA's *Non-Device Software Functions* Appendix A boundary.
+3. **Educational Notice (§ 2):** Confirm that both the short and expanded notices adequately keep `RadCadence` within FDA's *Non-Device Software Functions* Appendix A boundary.
 4. **Domain Strategy (§ 3.2 — Owner Decision D2 + D9):** Once the owner selects the US app name (D2), confirm whether to host the `en-US` legal/support pages on the dedicated US `.com` domain (recommended for brand separation from `saudediagnostica.com`) or as a subpath.
