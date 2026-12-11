@@ -55,8 +55,9 @@ type CopyArguments<Key extends CopyKey> =
         : [values: Record<Placeholders<typeof ptBR[Key]>, string | number>];
 
 const enUS = {
-    // Provisório até a escolha do nome nos EUA na porta P2. Atualizar também os recursos nativos.
-    appName: 'Radiant',
+    // D2, decidido em 2026-12-10: o nome nos EUA é RadCadence. Único lugar do nome no catálogo en-US.
+    // native/en-US.json é conferido contra ele (localization.test.tsx); enUSBrandName.test.ts reprova "Radiant" à mão.
+    appName: 'RadCadence',
     studyChannelName: 'Study reminders',
     ...firstRunEnUS,
     ...subscriptionEnUS,
@@ -87,7 +88,9 @@ export function resolveLocale(locales: readonly { languageTag: string }[]): AppL
         if (language === 'pt') return 'pt-BR';
         if (language === 'en') return 'en-US';
     }
-    return defaultLocale;
+    // Sem português nem inglês na lista, vale o inglês (decisão do dono em 2026-12-10, ADR de localização).
+    // `defaultLocale` segue pt-BR: é o idioma-fonte do catálogo, não o do aparelho.
+    return 'en-US';
 }
 
 export function copyFor(locale: AppLocale) {

@@ -1,0 +1,99 @@
+# EUA-A11n — execução vermelha, antes da correção (2026-12-10)
+# Comando, em radiant-app, Node 20.20.2:
+#   npx jest src/localization/enUSBrandName.test.ts src/localization/localization.test.tsx
+# Catálogo, recursos nativos, StoreKit dos EUA e resolveLocale ainda como na main (594cb9b0).
+
+FAIL src/localization/enUSBrandName.test.ts
+  ● nenhum texto en-US visível escreve "Radiant" à mão
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   "catalog.homeIntroTitle: Welcome to Radiant",
+    +   "catalog.homeClosureBody: Radiant now adapts to your pace. Keep reviewing to maintain your streak.",
+    +   "catalog.homeRhythmPlaceholder: Use Radiant for a few more days to calculate your pace.",
+    +   "native.ios.CFBundleDisplayName: Radiant",
+    +   "native.ios.NSUserNotificationUsageDescription: Radiant uses notifications to remind you about reviews and daily study goals.",
+    +   "native.android.app_name: Radiant",
+    +   "storekitUS[0].displayName: Radiant Unlimited Monthly",
+    +   "storekitUS[1].displayName: Radiant Unlimited Annual",
+    + ]
+
+      45 |     const literal = Object.entries(sources).flatMap(([name, value]) =>
+      46 |         strings(value, name, []).filter(([, text]) => BRAND.test(withoutUrls(text))).map(([at, text]) => `${at}: ${text}`));
+    > 47 |     expect(literal).toEqual([]);
+         |                     ^
+      48 | });
+      49 |
+      50 | test('o nome em inglês é RadCadence, e o português segue Radiant', () => {
+
+
+  ● o nome em inglês é RadCadence, e o português segue Radiant
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "RadCadence"
+    Received: "Radiant"
+
+      49 |
+      50 | test('o nome em inglês é RadCadence, e o português segue Radiant', () => {
+    > 51 |     expect(catalogs['en-US'].appName).toBe('RadCadence');
+         |                                       ^
+      52 |     expect(catalogs['pt-BR'].appName).toBe('Radiant');
+      53 | });
+      54 |
+
+
+FAIL src/localization/localization.test.tsx (9.435 s)
+  ● resolve a lista de preferências ["es-MX"] para en-US
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "en-US"
+    Received: "pt-BR"
+
+      35 |     [['fr-CA', 'ja-JP'], 'en-US'],
+      36 | ])('resolve a lista de preferências %j para %s', (tags, expected) => {
+    > 37 |     expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
+         |                                                                       ^
+      38 | });
+      39 |
+      40 | test('o idioma do aparelho vale já na primeira renderização e acompanha a atualização da lista', () => {
+
+
+  ● resolve a lista de preferências [] para en-US
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "en-US"
+    Received: "pt-BR"
+
+      35 |     [['fr-CA', 'ja-JP'], 'en-US'],
+      36 | ])('resolve a lista de preferências %j para %s', (tags, expected) => {
+    > 37 |     expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
+         |                                                                       ^
+      38 | });
+      39 |
+      40 | test('o idioma do aparelho vale já na primeira renderização e acompanha a atualização da lista', () => {
+
+
+  ● resolve a lista de preferências ["fr-CA","ja-JP"] para en-US
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "en-US"
+    Received: "pt-BR"
+
+      35 |     [['fr-CA', 'ja-JP'], 'en-US'],
+      36 | ])('resolve a lista de preferências %j para %s', (tags, expected) => {
+    > 37 |     expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
+         |                                                                       ^
+      38 | });
+
+# Resumo da mesma execução:
+Test Suites: 2 failed, 2 total
+Tests:       5 failed, 23 passed, 28 total
