@@ -276,8 +276,8 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | EUA-A10p | A | A9 | **aceita como parcial** em 2026-12-10 (PR 122, rascunho, entregue em 2026-12-05): acabamento do inglês com guarda de grafia, cinco telas restantes percorridas, idioma pelo aparelho medido, arquivo StoreKit de teste dos EUA e seis capturas de loja em `docs/store/assets/en-US/`; falta a tela de planos com preço em dólar, que pede build Debug atual aberto pelo Xcode à mão |
 | EUA-B11p | B | B10 | **aceita** em 2026-12-10 (PR 123, rascunho, aberta pelo controlador; entregue em 2026-12-05): lista final de lançamento com a ordem de merge das PRs, plano de reversão em cinco camadas, guia de publicação das páginas legais, dez respostas de suporte e acompanhamento de duas semanas |
 | Merge | controlador | ordem do dono | **feito em 2026-12-10**: PRs 100 a 123 mescladas, a 100 na `main` em `594cb9b0` com a verificação automática verde antes e depois |
-| EUA-A11n | A | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` no app em inglês, passa o idioma padrão a inglês para aparelho sem português nem inglês (decisão do dono de 2026-12-10) e confere `CFBundleLocalizations` |
-| EUA-B11n | B | D2 | prompt enviado em 2026-12-10; aplica `RadCadence` na ficha de loja, nos documentos legais, nos roteiros e nos pacotes |
+| EUA-A11n | A | D2 | **aceita** em 2026-12-11 (PR 125, rascunho): o app em inglês se chama RadCadence e a assinatura RadCadence Unlimited, com guarda que reprova "Radiant" em texto en-US; português segue Radiant; aparelho sem português nem inglês abre em inglês, com a ADR atualizada; capturas em en-US, pt-BR e es-MX |
+| EUA-B11n | B | D2 | **aceita** em 2026-12-11 (PR 126, rascunho, aberta pelo controlador): RadCadence na ficha de loja, nos documentos legais, nos roteiros e nos pacotes; palavras-chave ajustadas; pacote do advogado de marcas pede a busca de RadCadence com RadCues e IsoTrail de reserva; caminhos das páginas legais definidos |
 | Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
@@ -444,6 +444,18 @@ verificados**; o que está abaixo é o que o e-mail afirma.
 | `CFBundleLocalizations` não está declarado em `app.json`; sem ele a App Store pode não listar o inglês | EUA-B11p | conferir no prebuild da versão candidata (EUA-A10) |
 | Oito defeitos do português reunidos com arquivo e correção sugerida | EUA-B11p | `EUA-B11p-retorno.md`; o dono decide a entrada na fila |
 | As duas IAs receberam o mesmo prompt de novo em 2026-12-10 e pararam ao ver a task pronta, sem refazer | controlador | comportamento certo; nada a corrigir |
+
+### Achados da rodada do nome e onde cada um entra
+
+| Achado | Origem | Destino |
+| --- | --- | --- |
+| A tela de planos em inglês mostra US$ 2.99 por mês e US$ 22.99 por ano, vindos da loja de teste da Apple e não do arquivo local; a origem não foi verificada, mas indica que as assinaturas já têm um preço em dólar atribuído pela Apple | EUA-A11n | dono confere no App Store Connect antes de decidir a D6 |
+| O Xcode 27.2 recusa dependências com alvo abaixo do iOS 15; o build local só passou com o alvo elevado numa cópia fora do repositório | EUA-A11n | resolver antes do build de produção (EUA-A10) |
+| O Info.plist base, usado quando o iOS não acha o idioma, ainda diz Radiant e tem o pedido de notificação em português; no simulador em espanhol o iOS usou o inglês e mostrou RadCadence | EUA-A11n | rever quando a marca sair do advogado |
+| Com a lista `[en-US, pt-BR]` o app abre em inglês: vale o primeiro idioma reconhecido; o texto do prompt sugeria o contrário e o executor seguiu a decisão registrada | EUA-A11n | controlador confirma: fica a ordem do aparelho |
+| O lembrete personalizado junta modelo em inglês com título de aula que pode vir em português; está desligado por padrão | EUA-A11n | tratar quando o lembrete for ligado |
+| A subflow comum do Maestro que fecha o menu do dev client só funciona com o aparelho em inglês | EUA-A11n | fila técnica; os roteiros novos fecham o menu por conta própria |
+| As páginas legais em inglês ficariam em `saudediagnostica.com/radcadence/en/…`, no mesmo servidor das de português | EUA-B11n | dono decide se o domínio serve para a marca nos EUA antes de publicar |
 
 ## 6. O que o pedido não citava e entrou no plano
 
