@@ -18,7 +18,7 @@
   **BLOQUEADO por <pendência>** (a pendência está na [tabela da seção 1](#1-pendências-que-travam-os-passos)).
   Passo que depende de pendência aberta não é pronto, mesmo que só falte colar.
 - **Texto a colar:** sempre de um arquivo do repositório. Se o roteiro divergir da
-  fonte, **a fonte vence**. O nome `RadCadence` já foi aplicado aos textos (escolha
+  fonte, **a fonte vence**. O nome `RadTech Daily` já foi aplicado aos textos (escolha
   do dono em 2026-12-10; ainda aguarda parecer do advogado de marcas). Os marcadores
   `[SELLER NAME]`, `[CONTACT EMAIL]` e `[EFFECTIVE DATE]` são trocados só quando a
   pendência que os define fechar; nunca cole um marcador no console.
@@ -35,7 +35,7 @@
 
 | Id | O que ainda não existe | Quem resolve | Passos que trava |
 | --- | --- | --- | --- |
-| **D2 / Marcas** | Nome escolhido pelo dono em `2026-12-10`: **`RadCadence`** (subtítulo `Radiology Study & Review`). A busca completa de marcas no USPTO e *common law* segue pendente com o advogado de marcas (`docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`, reservas `RadCues` e `IsoTrail`) | Advogado de marcas (parecer formal) | 2, 5, 6, 9, 10, 12; arte de destaque do Play |
+| **D2 / Marcas** | Nome escolhido pelo dono em `2026-12-10`: **`RadTech Daily`** (subtítulo `Radiography Study & Review`). A busca completa de marcas no USPTO e *common law* segue pendente com o advogado de marcas (`docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`, reservas `RadCues` e `IsoTrail`) | Advogado de marcas (parecer formal) | 2, 5, 6, 9, 10, 12; arte de destaque do Play |
 | **D9** | E-mail público do produto em inglês (`[CONTACT EMAIL]`) | Dono | 4 (página de suporte e política citam o contato), 9 |
 | **D6** | Preço em dólar do mensal e do anual. Recomendação da EUA-B4: US$ 4,99 e US$ 39,99 ([`textos-loja-en-US.md`](../textos-loja-en-US.md), seção 3.3); espera o contador confirmar a retenção na fonte | Dono, depois do contador (pacote `03-us-br-tax-accountant-brief.md`) | 7 |
 | **URL** | Política de privacidade, Termos de Uso e página de suporte **em inglês, publicadas e com HTTP 200**. Os textos limpos estão em `docs/legal/eua/publicacao/`; nada foi publicado. Depois de publicadas, a faixa A troca os destinos en-US em `radiant-app/src/config/legal.ts:12`, que hoje manda o inglês para as páginas em português e para o EULA padrão da Apple | Dono publica; faixa A troca `legal.ts` | 4, 9, 10 |
@@ -83,10 +83,10 @@ num estado editável.
 | | |
 | --- | --- |
 | **Onde** | Informações do app → seletor de idioma no alto, à direita → **+** → **English (U.S.)** |
-| **O que colar** | **Nome:** `RadCadence` ([ficha, § 1.1](../textos-loja-en-US.md)). **Subtítulo:** `Radiology Study & Review` (§ 1.2). **URL da política de privacidade:** `https://saudediagnostica.com/radcadence/en/privacy/` (após publicação) |
+| **O que colar** | **Nome:** `RadTech Daily` ([ficha, § 1.1](../textos-loja-en-US.md)). **Subtítulo:** `Radiography Study & Review` (§ 1.2). **URL da política de privacidade:** `https://saudediagnostica.com/radtech-daily/en/privacy/` (após publicação) |
 | **Conferir depois** | Recarregar a página com English (U.S.) selecionado e ler os três campos. O nome tem de ser idêntico ao `appName` en-US do app (`radiant-app/src/localization/native/en-US.json`, atualizado na `EUA-A11n`) |
 | **Reversível?** | Sim. A localização se apaga pelo **−** na lista de localizadas, e os países voltam ao idioma principal. Nome e URL de privacidade saem com a **próxima versão**, não na hora |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (liberação de `RadCadence`) **e URL** (política) |
+| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (liberação de `RadTech Daily`) **e URL** (política) |
 
 ### Passo 3 — Classificação etária: reler o questionário
 
@@ -114,10 +114,10 @@ num estado editável.
 | | |
 | --- | --- |
 | **Onde** | Barra lateral → **Monetização → Assinaturas** → grupo "Radiant Ilimitado" → **Nome de exibição e descrição** (localização do grupo) → **Adicionar** → English (U.S.) |
-| **O que colar** | Da [ficha, § 1.7](../textos-loja-en-US.md): **Nome de exibição do grupo** `RadCadence Unlimited`; **Nome do app** `RadCadence`. O nome de referência (interno) **não muda** |
+| **O que colar** | Da [ficha, § 1.7](../textos-loja-en-US.md): **Nome de exibição do grupo** `RadTech Daily Unlimited`; **Nome do app** `RadTech Daily`. O nome de referência (interno) **não muda** |
 | **Conferir depois** | Recarregar e ler os dois campos em English (U.S.) |
 | **Reversível?** | Sim, edita-se. Localização é revisada **à parte** da compra (ajuda da Apple), então entra no rascunho de envio do passo 11 |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (`RadCadence` escolhido pelo dono, ainda não liberado) |
+| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (`RadTech Daily` escolhido pelo dono, ainda não liberado) |
 
 ### Passo 6 — Cada assinatura: localização en-US
 
@@ -127,11 +127,11 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | | |
 | --- | --- |
 | **Onde** | Assinaturas → grupo → assinatura → **Localização** (Display Name and Description) → **Adicionar** → English (U.S.) |
-| **O que colar** | Mensal: nome `RadCadence Unlimited Monthly`, descrição `Unlimited Hearts and 3 exclusive profile decorations.` Anual: nome `RadCadence Unlimited Annual`, mesma descrição. Fonte: ficha, § 1.7 (limites 30 e 55, conferidos por script) |
+| **O que colar** | Mensal: nome `Unlimited Monthly`, descrição `Unlimited Hearts and 3 exclusive profile decorations.` Anual: nome `Unlimited Annual`, mesma descrição. Fonte: ficha, § 1.7 (limites 30 e 55, conferidos por script) |
 | **Imagem promocional** | **Deixar em branco.** A reprovação 2.3.2 da 1.4.0 veio da imagem (ficha, § 1.7). Enquanto a assinatura estiver numa submissão, o campo de imagem fica desativado (lição de 2026-10-10) |
 | **Conferir depois** | Recarregar e ler nome e descrição de cada uma |
 | **Reversível?** | Sim, edita-se; vai à revisão no passo 11 |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (o nome contém `RadCadence`); a descrição está pronta |
+| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (o nome contém `RadTech Daily`); a descrição está pronta |
 
 ### Passo 7 — Preço em dólar das duas assinaturas
 
@@ -243,9 +243,9 @@ resolução tem de vir do simulador certo.
 | `05-review.png` | Resumo da aula com estrelas e +XP | 1242×2688 | idem | Galeria |
 | `06-profile.png` | Aba **Profile** com medalha, semana e Weekly League | 1242×2688 | idem | Galeria |
 | As mesmas seis | Idem | 1290×2796 (6,7") | iPhone 16 Plus | **Só se** a ficha en-US tiver o conjunto de 6,7". Em 2026-11-18 a ficha pt-BR não tinha esse conjunto e só as de 6,5" subiram, no grupo "iPhone com Face ID (tela grande)" do Gerenciador de mídia; a tela média usa as mesmas reduzidas |
-| `subscription-review.png` | Tela `RadCadence Unlimited` com os dois planos **em dólar** (StoreKit de teste com a loja dos EUA), Restore Purchases, Privacy Policy e Terms of Use | 1206×2622, como a pt-BR (`docs/store/assets/assinatura-revisao.png`) | App lançado pelo Xcode, para o StoreKit carregar preços (lição de 2026-10-09) | Só para a revisão, no passo 10 |
+| `subscription-review.png` | Tela `RadTech Daily Unlimited` com os dois planos **em dólar** (StoreKit de teste com a loja dos EUA), Restore Purchases, Privacy Policy e Terms of Use | 1206×2622, como a pt-BR (`docs/store/assets/assinatura-revisao.png`) | App lançado pelo Xcode, para o StoreKit carregar preços (lição de 2026-10-09) | Só para a revisão, no passo 10 |
 
-*(Nota `2026-12-10`: as 6 capturas `01-path.png`–`06-profile.png` já existem em `docs/store/assets/en-US/` desde a PR #122 / `EUA-A10p`, mas foram tiradas antes da aplicação de `RadCadence` na `EUA-A11n`; recapturar o que exibir o nome antigo após a `EUA-A11n` e gerar `subscription-review.png` após D6.)*
+*(Nota `2026-12-10`: as 6 capturas `01-path.png`–`06-profile.png` já existem em `docs/store/assets/en-US/` desde a PR #122 / `EUA-A10p`, mas foram tiradas antes da aplicação de `RadTech Daily` na `EUA-A11n`; recapturar o que exibir o nome antigo após a `EUA-A11n` e gerar `subscription-review.png` após D6.)*
 
 As capturas mostram o nome do app e o texto da interface: dependem da **D2**
 (nome) e da decisão do **exam room**, se a alternativa B trocar texto do app.

@@ -26,7 +26,7 @@
           "localizations" : [
             {
               "description" : "Unlimited hearts, renews monthly.",
-              "displayName" : "RadCadence Unlimited Monthly",
+              "displayName" : "Unlimited Monthly",
               "locale" : "en_US"
             }
           ],
@@ -48,7 +48,7 @@
           "localizations" : [
             {
               "description" : "Unlimited hearts, renews annually.",
-              "displayName" : "RadCadence Unlimited Annual",
+              "displayName" : "Unlimited Annual",
               "locale" : "en_US"
             }
           ],

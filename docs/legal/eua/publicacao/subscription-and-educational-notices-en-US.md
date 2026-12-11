@@ -6,7 +6,7 @@
 
 ### 1.1 Pre-Purchase Benefit Summary (Displayed Above the Plan Cards)
 
-- **Header:** `RadCadence Unlimited`
+- **Header:** `RadTech Daily Unlimited`
 - **Headline:** `Mistakes won't cost you a Heart.`
 - **Subhead (free-tier clarity):** `All lessons, reviews, and assessments stay free.`
 - **What's included (bullet list):**
@@ -22,7 +22,7 @@
 ### 1.3 Auto-Renewal, Billing & Cancellation Disclosure (Placed Immediately Adjacent to the Purchase CTA)
 
 **Primary disclosure block (visible without scrolling past the legal card, directly below the purchase button):**
-> Your `RadCadence Unlimited` subscription **automatically renews** at the same price and for the same period (Monthly or Annual) until you cancel. Payment is charged to your **Apple Account** when you confirm your purchase, and your Apple Account is charged for renewal within **24 hours before the end of the current period**. Applicable sales tax may be added by Apple depending on your location.
+> Your `RadTech Daily Unlimited` subscription **automatically renews** at the same price and for the same period (Monthly or Annual) until you cancel. Payment is charged to your **Apple Account** when you confirm your purchase, and your Apple Account is charged for renewal within **24 hours before the end of the current period**. Applicable sales tax may be added by Apple depending on your location.
 >
 > **To manage or cancel:** Open **iOS Settings → [Your Name] → Subscriptions** (or tap **Manage Subscription** inside the app) at least 24 hours before your renewal date.
 
@@ -45,7 +45,7 @@
 
 ### 1.6 App Store Description Subscription Block
 
-> **`RadCadence Unlimited` Subscription**  
+> **`RadTech Daily Unlimited` Subscription**  
 > Unlock Unlimited Hearts and 3 exclusive profile decorations (`Gold Frame`, `Comet Badge`, and `Gold Card`) with a Monthly or Annual auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in iOS Settings → [Your Name] → Subscriptions.  
 > Privacy Policy: `[EN-US PRIVACY URL]`  
 > Terms of Use: `[EN-US TERMS URL]`
@@ -55,7 +55,7 @@
 ## 2. Educational Notice ("Not Medical Advice")
 
 ### 2.1 Short Version (First-Run / Onboarding Screen & Settings Footer)
-> `RadCadence` is an educational study app. It does not provide medical advice, clinical diagnosis, or patient-care decision support.
+> `RadTech Daily` is an educational study app. It does not provide medical advice, clinical diagnosis, or patient-care decision support.
 
 ### 2.2 Expanded Version (App Store Description, Support Page & Terms of Use)
-> **Educational Use Only:** `RadCadence` is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
+> **Educational Use Only:** `RadTech Daily` is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.

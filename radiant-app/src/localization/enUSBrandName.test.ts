@@ -48,12 +48,12 @@ test('nenhum texto en-US visível escreve "Radiant" à mão', () => {
     expect(literal).toEqual([]);
 });
 
-test('o nome em inglês é RadCadence, e o português segue Radiant', () => {
-    expect(catalogs['en-US'].appName).toBe('RadCadence');
+test('o nome em inglês é RadTech Daily, e o português segue Radiant', () => {
+    expect(catalogs['en-US'].appName).toBe('RadTech Daily');
     expect(catalogs['pt-BR'].appName).toBe('Radiant');
     const en = copyFor('en-US');
-    expect(en('subscriptionName', { appName: en('appName') })).toBe('RadCadence Unlimited');
-    expect(en('homeIntroTitle', { appName: en('appName') })).toBe('Welcome to RadCadence');
+    expect(en('subscriptionName', { appName: en('appName') })).toBe('RadTech Daily Unlimited');
+    expect(en('homeIntroTitle', { appName: en('appName') })).toBe('Welcome to RadTech Daily');
 });
 
 test('o português renderiza o mesmo texto de antes da troca do nome', () => {

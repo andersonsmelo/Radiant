@@ -1,8 +1,10 @@
 # Nomes Candidatos para o App nos EUA — Decisão D2 (Porta P2)
 
-> **Decisão do dono (`2026-12-10` — D2):** o nome escolhido para o app nos Estados Unidos é **`RadCadence`**, com o subtítulo de loja **`Radiology Study & Review`** (`24 / 30` caracteres).
-> - **Reconferência do controlador (`2026-12-10`):** nenhum app de título igual na App Store dos EUA; `radcadence.com` sem registro.
-> - **Situação jurídica:** trata-se da **escolha do dono, não de um nome liberado**. A busca completa de anterioridade no USPTO (Classes 9, 41 e 42) e em *common law* segue com o advogado de marcas ([`02-us-trademark-counsel-brief.md`](../../handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md)), mantendo **`RadCues`** e **`IsoTrail`** como nomes de reserva. Até o parecer, não se compra domínio nem se registra marca.
+> **Decisão do dono (`2026-12-11` — D2):** o nome do app nos Estados Unidos é **`RadTech Daily`**, com o subtítulo de loja **`Radiography Study & Review`** (`26 / 30` caracteres). Ele não está na tabela abaixo: o dono pediu um nome com associação direta a radiologia, para o app aparecer nas buscas.
+> - **Histórico:** em `2026-12-10` o dono tinha escolhido `RadCadence`. A busca no USPTO de `2026-12-11` achou 159 marcas vivas com "Cadence" nas classes do app e nas coordenadas, entre elas uma da Epic Systems em software (classe 9), e o nome foi trocado.
+> - **Triagem do controlador em `2026-12-11`, sem advogado** (não há advogado no projeto): na App Store dos EUA, nenhum app de título igual nem que contenha o nome; `radtechdaily.com` sem registro; no USPTO (`tmsearch.uspto.gov`, só marcas vivas), nenhuma marca com o composto. Achados que ficam registrados: a marca `RADTECH` (reg. 3405460, RadTech, LLC, classes 3, 9 e 21, acessórios e periféricos de computador); `RAD TECH TUTOR` (pendente, classe 41), `RAD TECH DESIGNS` e `RAD TECH ARTIST`; "rad tech" é termo comum da profissão, então a marca é fraca e o risco de conflito é baixo.
+> - **Descartados na mesma busca:** nomes com "Radiography" (a ASRT tem `RADIOGRAPHY ROADMAP` e outras em educação), com "X-Ray" (disputado em software) e `RadTech Coach` (perto de `RAD TECH TUTOR`). `RadTech Reps` e `RadTech Path` passaram limpos e ficam de reserva.
+> - **Limites:** é triagem, não parecer jurídico. Não cobre busca por som parecido, marcas usadas sem registro nem o Google Play.
 
 > **Avisos obrigatórios:**
 > 1. **A escolha do nome é exclusiva do dono** (Decisão **D2** de [`docs/plans/2026-11-29-lancamento-eua.md`](../../plans/2026-11-29-lancamento-eua.md), Porta P2).

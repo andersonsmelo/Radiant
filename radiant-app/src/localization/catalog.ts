@@ -55,9 +55,9 @@ type CopyArguments<Key extends CopyKey> =
         : [values: Record<Placeholders<typeof ptBR[Key]>, string | number>];
 
 const enUS = {
-    // D2, decidido em 2026-12-10: o nome nos EUA é RadCadence. Único lugar do nome no catálogo en-US.
+    // D2, decidido em 2026-12-11: o nome nos EUA é RadTech Daily. Único lugar do nome no catálogo en-US.
     // native/en-US.json é conferido contra ele (localization.test.tsx); enUSBrandName.test.ts reprova "Radiant" à mão.
-    appName: 'RadCadence',
+    appName: 'RadTech Daily',
     studyChannelName: 'Study reminders',
     ...firstRunEnUS,
     ...subscriptionEnUS,

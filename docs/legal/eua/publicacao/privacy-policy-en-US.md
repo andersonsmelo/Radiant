@@ -1,7 +1,7 @@
-# Privacy Policy — RadCadence (`en-US`)
+# Privacy Policy — RadTech Daily (`en-US`)
 
 **Effective Date:** `[EFFECTIVE DATE]`  
-**Application:** `RadCadence` — Educational Radiology Study App (iOS)  
+**Application:** `RadTech Daily` — Educational Radiology Study App (iOS)  
 **Controller / Operator:** `[SELLER NAME]` (individual developer based in Brazil)  
 **Privacy Contact:** `[CONTACT EMAIL]`
 
@@ -9,13 +9,13 @@
 
 ## 1. Plain-Language Summary
 
-`RadCadence` is a **local-first** educational app for studying radiologic technology concepts. You do not create an account or sign in to use it. Your study progress, preferences, and local usage counters stay on your iOS device (and, if enabled by you, in your private Apple iCloud backup). We **do not sell or share** your personal information, we **do not run ads or third-party marketing trackers**, and we **do not collect user health data**.
+`RadTech Daily` is a **local-first** educational app for studying radiologic technology concepts. You do not create an account or sign in to use it. Your study progress, preferences, and local usage counters stay on your iOS device (and, if enabled by you, in your private Apple iCloud backup). We **do not sell or share** your personal information, we **do not run ads or third-party marketing trackers**, and we **do not collect user health data**.
 
 ---
 
 ## 2. Scope and Who We Are
 
-This Privacy Policy describes how `[SELLER NAME]` ("we," "us," or "our") handles information in connection with the `RadCadence` iOS mobile application and its associated support and legal web pages (collectively, the "Service"). This Policy applies to users in the United States.
+This Privacy Policy describes how `[SELLER NAME]` ("we," "us," or "our") handles information in connection with the `RadTech Daily` iOS mobile application and its associated support and legal web pages (collectively, the "Service"). This Policy applies to users in the United States.
 
 ---
 
@@ -34,14 +34,14 @@ The following information is stored **only locally** inside the app's private iO
 
 ## 4. Information We Do Not Collect (Including Health Data & Tracking)
 
-In the current iOS release, `RadCadence` **does not collect**:
+In the current iOS release, `RadTech Daily` **does not collect**:
 
 - Your name, email address, phone number, mailing address, or account credentials (unless you voluntarily email `[CONTACT EMAIL]` for support);
 - Payment card numbers or billing details (all subscriptions are processed exclusively by Apple via the App Store);
 - Precise or approximate geolocation;
 - Contacts, photos, microphone, or camera data;
 - Advertising identifiers (IDFA) or cross-app/cross-site tracking data;
-- **Consumer Health Data:** Although `RadCadence` teaches radiology concepts using de-identified educational material, the app **does not collect, infer, or process any personal health data, medical records, symptoms, diagnoses, or healthcare-seeking behavior** about you, and does not perform geofencing around healthcare facilities.
+- **Consumer Health Data:** Although `RadTech Daily` teaches radiology concepts using de-identified educational material, the app **does not collect, infer, or process any personal health data, medical records, symptoms, diagnoses, or healthcare-seeking behavior** about you, and does not perform geofencing around healthcare facilities.
 
 ---
 
@@ -53,7 +53,7 @@ Because we do not operate a backend user database for this release, limited tech
 To deliver bug fixes and stability updates without requiring a full App Store reinstall, the app checks for updates via **Expo** (`u.expo.dev`). During that check, Expo may receive standard technical connection metadata (such as your IP address, iOS version, and app version). No study progress or personal profile data is sent.
 
 ### 5.2 Apple App Store & Subscriptions (StoreKit) — Active when You Subscribe
-If you purchase `RadCadence Unlimited`, the transaction is processed directly by **Apple** under Apple's Media Services Terms and Privacy Policy. We do not receive your payment details, Apple Account email, or billing address; the app reads only anonymous local entitlement status from StoreKit on your device.
+If you purchase `RadTech Daily Unlimited`, the transaction is processed directly by **Apple** under Apple's Media Services Terms and Privacy Policy. We do not receive your payment details, Apple Account email, or billing address; the app reads only anonymous local entitlement status from StoreKit on your device.
 
 ### 5.3 Apple Game Center Weekly League — Optional
 If you choose to sign in to **Apple Game Center** to participate in the optional weekly XP leaderboard:
@@ -73,20 +73,20 @@ The app occasionally displays Apple's native in-app rating prompt without asking
 ## 6. No Sale or Sharing of Personal Information & "Do Not Track" (CalOPPA / State Privacy)
 
 - **No Sale or Sharing:** We **do not sell** personal information and **do not share** personal information for cross-context behavioral advertising or targeted advertising.
-- **Do Not Track (DNT) Disclosure (CalOPPA):** `RadCadence` and its static legal/support pages do **not** track users over time and across third-party websites or mobile apps to provide targeted advertising, and therefore do not alter behavior in response to browser "Do Not Track" (DNT) signals. Third parties do not collect personally identifiable information about your online activities over time and across different websites or services through our app.
+- **Do Not Track (DNT) Disclosure (CalOPPA):** `RadTech Daily` and its static legal/support pages do **not** track users over time and across third-party websites or mobile apps to provide targeted advertising, and therefore do not alter behavior in response to browser "Do Not Track" (DNT) signals. Third parties do not collect personally identifiable information about your online activities over time and across different websites or services through our app.
 - **U.S. State Privacy Thresholds:** Based on our current small-scale, local-first operations, we do not meet the statutory business thresholds of the California Consumer Privacy Act / California Privacy Rights Act (CCPA/CPRA) or similar comprehensive state privacy laws, and we do not sell sensitive data under the Texas Data Privacy and Security Act (TDPSA). Regardless of your state of residence, you may exercise the rights described in Section 8 below.
 
 ---
 
 ## 7. Children's Privacy (COPPA & State Age Laws)
 
-`RadCadence` is an educational study tool designed for adult students and learners of radiologic technology and is **not directed to children under 13 years of age** (and is rated `13+` or higher on the App Store). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child under 13 has sent us personal information (for example, by emailing support), please contact `[CONTACT EMAIL]` and we will promptly delete it.
+`RadTech Daily` is an educational study tool designed for adult students and learners of radiologic technology and is **not directed to children under 13 years of age** (and is rated `13+` or higher on the App Store). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child under 13 has sent us personal information (for example, by emailing support), please contact `[CONTACT EMAIL]` and we will promptly delete it.
 
 ---
 
 ## 8. Data Retention, Deletion, and Your Privacy Rights
 
-- **On-Device Data:** Local study progress and settings remain on your device until you delete the app. To erase all local app data, delete `RadCadence` from your iPhone (and, if desired, disable or remove the app from your Apple iCloud Backup in iOS Settings).
+- **On-Device Data:** Local study progress and settings remain on your device until you delete the app. To erase all local app data, delete `RadTech Daily` from your iPhone (and, if desired, disable or remove the app from your Apple iCloud Backup in iOS Settings).
 - **Support Emails:** If you email `[CONTACT EMAIL]`, we retain your message only as long as reasonably needed to answer your request, resolve technical issues, or comply with legal obligations, and you may request deletion at any time.
 - **How to Exercise Rights:** You may request access to, correction of, or deletion of any personal information you have sent us (such as support emails) by writing to `[CONTACT EMAIL]`. We will not discriminate against you for making a privacy request.
 
@@ -115,4 +115,4 @@ For privacy questions, deletion requests, or children's privacy notices, contact
 
 ## 12. Educational Disclaimer (Non-Medical Notice)
 
-`RadCadence` is provided strictly for educational study and self-review. It does **not** provide medical advice, clinical diagnosis, treatment recommendations, or patient-care decision support.
+`RadTech Daily` is provided strictly for educational study and self-review. It does **not** provide medical advice, clinical diagnosis, treatment recommendations, or patient-care decision support.
