@@ -94,7 +94,7 @@ The app occasionally displays Apple's native in-app rating prompt without asking
 
 `RadTech Daily` is an educational study tool designed for adult students and learners of radiologic technology and is **not directed to children under 13 years of age** (and is rated `13+` or higher on the App Store). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child under 13 has sent us personal information (for example, by emailing support), please contact `[CONTACT EMAIL]` and we will promptly delete it.
 
-*(Note for U.S. Counsel / Decision D11: If the app integrates Apple's `DeclaredAgeRange` or `PermissionKit` APIs for Texas SB 2420 or California AB 1043, add a clause here explaining that age-range signals received from Apple are evaluated solely on device to apply required age restrictions and are never transmitted to or stored on our servers.)*
+**Age range from Apple (where the law requires it):** In places where the law requires apps to check a user's age category, such as Texas, the app asks Apple for your **declared age range** through Apple's own system screen (Apple's Declared Age Range feature, on iOS 26.2 or later). You choose whether to share it. The app receives only an age range, not your birth date, and uses it only for the current session: we do not store it, send it to any server, or use it for advertising. `RadTech Daily` has no age-restricted content, and purchases by minors go through Apple's own parental approval.
 
 ---
 
