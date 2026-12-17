@@ -7,7 +7,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m04",
   "contentVersion": "rtg-2026-m04-v1",
   "locale": "en-US",
-  "materialSha256": "499fc5340ac5d954556eb57cf1bd5a0d94c6d51a88cb4726a0e9c0592109a6b3",
+  "materialSha256": "92d4b67f4da9ef4197f4e43c51262a8ad69ae13595db525ab0a0e2c695e8ec2b",
   "presentation": {
     "title": "Radiation, Interaction, and Protection",
     "description": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team.",
@@ -152,13 +152,13 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m04:aula-01:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: In a simplified model, the tube voltage increases from 60 kV to 100 kV. What happens to the beam's maximum photon energy?",
+        "accessibilityLabel": "Multiple choice: In a simplified model, the tube voltage increases from 60 kVp to 100 kVp. What happens to the beam's maximum photon energy?",
         "help": "Think about how much energy each electron gains as it accelerates.",
         "feedback": {
           "correct": "Exactly. An electron accelerated through 100 kV can transfer up to 100 keV to one photon. This model illustrates the physics of the tube.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "In a simplified model, the tube voltage increases from 60 kV to 100 kV. What happens to the beam's maximum photon energy?",
+        "prompt": "In a simplified model, the tube voltage increases from 60 kVp to 100 kVp. What happens to the beam's maximum photon energy?",
         "options": {
           "option:rtg-2026:m04:aula-01:i5:a": {
             "label": "It rises with the applied voltage",
@@ -369,7 +369,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "title": "Attenuation and Scatter",
         "body": "Use a model to predict how object thickness, field size, and a grid affect attenuation and scatter.",
         "dialogue": {
-          "setting": "Simulated exam room with a phantom",
+          "setting": "Simulated imaging room with a phantom",
           "lines": [
             {
               "text": "Today our patient is a phantom. I'll open the field wider than we need. What do you expect?"
@@ -503,7 +503,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you tell the team before the exposure?",
-        "context": "In a simulated ward, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
+        "context": "In a simulated inpatient unit, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
         "options": {
           "option:rtg-2026:m04:aula-03:i5:a": {
             "label": "There's no barrier at the next bed, and a visitor is nearby",
@@ -901,7 +901,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "title": "A Radiation Safety Decision",
         "body": "Spot an unsafe action before exposure and give the team a clear account of what you saw.",
         "dialogue": {
-          "setting": "Simulated exam room on the night shift",
+          "setting": "Simulated imaging room on the night shift",
           "lines": [
             {
               "text": "A restless child, a worried mom, and a long line. That's when someone suggests a shortcut."
@@ -1360,7 +1360,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "At the simulated facility, you notice a colleague's dosimeter spent the weekend in a lab coat pocket inside the exam room. What do you do?",
+        "prompt": "At the simulated facility, you notice a colleague's dosimeter spent the weekend in a lab coat pocket inside the imaging room. What do you do?",
         "options": {
           "option:rtg-2026:m04:aula-05:rt:a": "Put it back on the rack and say nothing to avoid a conflict",
           "option:rtg-2026:m04:aula-05:rt:b": "Wear your colleague's dosimeter instead of your own that week",

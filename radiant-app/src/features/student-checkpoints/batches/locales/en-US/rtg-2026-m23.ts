@@ -7,14 +7,14 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m23",
   "contentVersion": "rtg-2026-m23-v1",
   "locale": "en-US",
-  "materialSha256": "020cf538b90efdc70aff0f8c942838f85744cd25191f64fbd4a53d5be3114f49",
+  "materialSha256": "f076844156649a7fe82f83f2e7b786a15f3da10d7cfb23f65f63953da56f32c2",
   "presentation": {
-    "title": "Critical Image Reading and Repeat Analysis",
+    "title": "Critical Image Reading and Reject Analysis",
     "description": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images.",
-    "unitTitle": "Critical Image Reading and Repeat Analysis",
+    "unitTitle": "Critical Image Reading and Reject Analysis",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Critical Image Reading and Repeat Analysis."
+      "description": "You completed the unit Critical Image Reading and Reject Analysis."
     }
   },
   "activities": {
@@ -222,7 +222,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
         "title": "What Does Not Belong to the Patient",
         "body": "Today you will spot an external artifact on a radiograph and state what belongs in pre-exam preparation.",
         "dialogue": {
-          "setting": "Exam room, radiograph on screen",
+          "setting": "Imaging room, radiograph on screen",
           "lines": [
             {
               "text": "There is a bright mark near the top of this radiograph. How can I tell what belongs to the body?"
@@ -1088,7 +1088,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Students never open the detector: describe the mark and alert the team."
           },
           "statement:rtg-2026:m23:aula-06:i4:4": {
-            "text": "Logged reject causes help improve training and exam room routines.",
+            "text": "Logged reject causes help improve training and imaging room routines.",
             "explanation": "That is why causes go into the log, not to single out individuals."
           },
           "statement:rtg-2026:m23:aula-06:i4:5": {

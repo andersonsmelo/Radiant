@@ -411,7 +411,7 @@
       "competency": "Name the parts of the distal femur, proximal tibia, fibula, and patella that form the knee.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room",
+        "setting": "Imaging room",
         "lines": [
           {
             "speaker": "paciente",
@@ -764,7 +764,7 @@
       "competency": "Name the head, neck, trochanters, and shaft of the femur and the acetabulum where the head fits.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room",
+        "setting": "Imaging room",
         "lines": [
           {
             "speaker": "paciente",
@@ -1823,7 +1823,7 @@
       "competency": "State which bony structures an ordered region includes and ask for support when facing severe pain or suspected fracture.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room",
+        "setting": "Imaging room",
         "lines": [
           {
             "speaker": "lia",

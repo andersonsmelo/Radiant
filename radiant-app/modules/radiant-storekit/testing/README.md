@@ -7,11 +7,11 @@ os períodos dos dois arquivos a `subscriptionProducts.ts`.
 | Arquivo | Loja | Idioma | Preço | Ask to Buy |
 | --- | --- | --- | --- | --- |
 | `RadiantIlimitado.storekit` | `BRA` | `pt_BR` | R$ 19,90 e R$ 149,90 | ligado |
-| `RadiantUnlimited-US.storekit` | `USA` | `en_US` | US$ 4.99 e US$ 39.99 | desligado |
+| `RadiantUnlimited-US.storekit` | `USA` | `en_US` | US$ 6.99 e US$ 49.99 | desligado |
 
-**O preço em dólar é provisório.** US$ 4.99 por mês e US$ 39.99 por ano não estão
-decididos: esperam a D6 do plano de lançamento nos EUA
-(`docs/plans/2026-11-29-lancamento-eua.md`). O arquivo `.storekit` é JSON e não
+**Preço decidido pelo dono em 2026-12-17 (D6):** US$ 6.99 por mês e US$ 49.99 por ano
+(`docs/plans/2026-11-29-lancamento-eua.md`). O preço que vale é o cadastrado no App Store
+Connect; este arquivo só o repete para o teste local. O arquivo `.storekit` é JSON e não
 aceita comentário, por isso o aviso mora aqui e na guarda.
 
 ## Como usar o arquivo dos EUA sem tocar o brasileiro

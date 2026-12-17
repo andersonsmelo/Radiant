@@ -7,14 +7,14 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m17",
   "contentVersion": "rtg-2026-m17-v1",
   "locale": "en-US",
-  "materialSha256": "a9ec6a59b2a32197323eb532489aa9f53c046d24aab1589faee42f5448048cff",
+  "materialSha256": "2fdc3d8665706f09b98063513bd4bcdf67d0682333e122fd5162162e3f168041",
   "presentation": {
-    "title": "Patient Safety in the Exam Room",
-    "description": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
-    "unitTitle": "Patient Safety in the Exam Room",
+    "title": "Patient Safety in the Imaging Room",
+    "description": "Bring safety into the imaging room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
+    "unitTitle": "Patient Safety in the Imaging Room",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Patient Safety in the Exam Room."
+      "description": "You completed the unit Patient Safety in the Imaging Room."
     }
   },
   "activities": {
@@ -210,9 +210,9 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-02:abertura": {
         "kind": "presentation",
         "title": "Before Anyone Falls",
-        "body": "Today you will learn to spot fall hazards in the exam room and fix what is within your role before moving the patient.",
+        "body": "Today you will learn to spot fall hazards in the imaging room and fix what is within your role before moving the patient.",
         "dialogue": {
-          "setting": "Exam room, before a transfer",
+          "setting": "Imaging room, before a transfer",
           "lines": [
             {
               "text": "Ms. Marta is moving from the stretcher to the table. I was about to ask her to get up."
@@ -395,7 +395,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
               "text": "Today the transfer team is you, Caio, and Duda. I will just observe."
             },
             {
-              "text": "Ms. Marta has an IV in her arm and wants to help scoot over. Who calls the count?"
+              "text": "Ms. Marta has an IV line in her arm and wants to help scoot over. Who calls the count?"
             },
             {
               "text": "Before anyone counts: what does each person check, and in what order?"
@@ -424,7 +424,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m17:aula-03:i1:a": {
             "label": "A locked stretcher wheel parked beside the exam table",
-            "explanation": "A locked wheel keeps the stretcher steady and does not tug on the IV."
+            "explanation": "A locked wheel keeps the stretcher steady and does not tug on the IV line."
           },
           "option:rtg-2026:m17:aula-03:i1:b": {
             "label": "An IV line stretched tight toward the patient's arm",
@@ -432,7 +432,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m17:aula-03:i1:c": {
             "label": "A transfer board stored upright against the pedestal",
-            "explanation": "A stored transfer board is not connected to the patient and does not affect the IV."
+            "explanation": "A stored transfer board is not connected to the patient and does not affect the IV line."
           },
           "option:rtg-2026:m17:aula-03:i1:d": {
             "label": "A lowered stretcher side rail next to the patient",
@@ -547,7 +547,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-04:abertura": {
         "kind": "presentation",
         "title": "Cleaning Between Patients",
-        "body": "Today you will learn to identify the exam room surfaces that cleaning between patients must cover.",
+        "body": "Today you will learn to identify the imaging room surfaces that cleaning between patients must cover.",
         "dialogue": {
           "setting": "X-ray room, between two patients",
           "lines": [
@@ -770,13 +770,13 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m17:aula-05:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "Label the image: Label the five resources along the exam room wall by tapping a tag and its spot.",
+        "accessibilityLabel": "Label the image: Label the five resources along the imaging room wall by tapping a tag and its spot.",
         "help": "Think about what each item does and how it typically appears on a hospital wall.",
         "feedback": {
           "correct": "Nicely done: you know how to summon help and where the team's emergency equipment is kept.",
           "incorrect": "One or more tags are misplaced: check what each item looks like and what it is used for."
         },
-        "prompt": "Label the five resources along the exam room wall by tapping a tag and its spot.",
+        "prompt": "Label the five resources along the imaging room wall by tapping a tag and its spot.",
         "points": {
           "point:rtg-2026:m17:aula-05:i2:1": "on the left, the tall opening with a yellow arrow above",
           "point:rtg-2026:m17:aula-05:i2:2": "on the floor, wheeled drawers with a blue unit on top",
@@ -936,9 +936,9 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m17:aula-06:abertura": {
         "kind": "presentation",
         "title": "A Safe Shift",
-        "body": "Today you will bring together ID checks, transfers, cleaning, and warning signs in a new exam room.",
+        "body": "Today you will bring together ID checks, transfers, cleaning, and warning signs in a new imaging room.",
         "dialogue": {
-          "setting": "Simulated shift, unfamiliar exam room",
+          "setting": "Simulated shift, unfamiliar imaging room",
           "lines": [
             {
               "text": "Today this room is brand new to you both. I will let the shift run."
@@ -947,7 +947,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
               "text": "Our first patient arrives in ten minutes. Check the room before checking the schedule."
             },
             {
-              "text": "Which question from each lesson comes into the exam room with you?"
+              "text": "Which question from each lesson comes into the imaging room with you?"
             }
           ]
         }
@@ -1235,7 +1235,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m17:aula-05:c2:a": "Anyone present in the room, using the posted number",
         "option:rtg-2026:m17:aula-05:c2:b": "Only the physician responsible for the exam underway",
-        "option:rtg-2026:m17:aula-05:c2:c": "Only the most senior technologist in the exam room",
+        "option:rtg-2026:m17:aula-05:c2:c": "Only the most senior technologist in the imaging room",
         "option:rtg-2026:m17:aula-05:c2:d": "Only someone trained to operate the room's crash cart"
       },
       "feedback": {
@@ -1257,7 +1257,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m17:aula-06:c2": {
-      "prompt": "When stepping into a new exam room, what do you do before the patient arrives?",
+      "prompt": "When stepping into a new imaging room, what do you do before the patient arrives?",
       "options": {
         "option:rtg-2026:m17:aula-06:c2:a": "Wait for the patient to arrive before looking around",
         "option:rtg-2026:m17:aula-06:c2:b": "Scan the room and fix what belongs to your role",

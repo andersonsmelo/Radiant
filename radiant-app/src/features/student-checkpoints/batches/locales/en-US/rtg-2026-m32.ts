@@ -7,7 +7,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
   "locale": "en-US",
-  "materialSha256": "7c3bd23284a61a330b76171e361e1daf42f2d5f5deaa40c9684e628ba3a3f3b3",
+  "materialSha256": "557fac8d61ad0b61542d64f50eec25bfe16e11a11cf2105b67e6f722b8ed621a",
   "presentation": {
     "title": "Equipment Quality Control and DRLs",
     "description": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for.",
@@ -919,7 +919,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "Whoa, so should I tell everyone the room is banned from running exams?"
               },
               "option:rtg-2026:m32:aula-05:i5:1c": {
-                "label": "No: the line only applies to larger patients, not to your exam room.",
+                "label": "No: the line only applies to larger patients, not to your imaging room.",
                 "reply": "Hmm, so the line is just about the body size of the people we image?"
               }
             }
@@ -1243,7 +1243,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m32:aula-03:c2:a": "Part of the ordered area can miss the beam, and part falls outside the light",
         "option:rtg-2026:m32:aula-03:c2:b": "The image always looks better, because the wider field captures more anatomy",
         "option:rtg-2026:m32:aula-03:c2:c": "Nothing changes, because both fields still have the exact same dimensions",
-        "option:rtg-2026:m32:aula-03:c2:d": "Scatter radiation stops occurring in the exam room during the exposure"
+        "option:rtg-2026:m32:aula-03:c2:d": "Scatter radiation stops occurring in the imaging room during the exposure"
       },
       "feedback": {
         "correct": "Exactly: the shift leaves one strip only lit and another strip irradiated outside the light.",

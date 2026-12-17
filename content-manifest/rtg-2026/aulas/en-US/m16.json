@@ -71,7 +71,7 @@
       "competency": "Separar o que a solicitação informa do que o tecnólogo decide.",
       "minutes": 5,
       "scene": {
-        "setting": "Radiography room at the teaching clinic",
+        "setting": "Radiography room at the clinical training site",
         "lines": [
           {
             "speaker": "paciente",
@@ -429,10 +429,10 @@
       },
       "concept": {
         "title": "Pain tells you when to adapt",
-        "body": "Severe pain or limited movement changes your approach. Avoid moving a limb against pain or when you suspect an injury, and leave any immobilization in place. Ask where it hurts and what the patient can move on their own. Explain each step and tell them before you touch them. Follow the facility's protocol when adjusting the stretcher, x-ray tube, detector, or positioning supports. If the standard position is impossible or the pain gets worse, stop and call the team. The team decides how to move the patient under the facility's protocol.",
+        "body": "Severe pain or limited movement changes your approach. Avoid moving a limb against pain or when you suspect an injury, and leave any immobilization in place. Ask where it hurts and what the patient can move on their own. Explain each step and tell them before you touch them. Follow the facility's protocol when adjusting the stretcher, x-ray tube, detector, or positioning aids. If the standard position is impossible or the pain gets worse, stop and call the team. The team decides how to move the patient under the facility's protocol.",
         "keyPoints": [
           "Avoid moving a limb against pain or removing immobilization on your own.",
-          "Adjust equipment and positioning supports as allowed by the protocol.",
+          "Adjust equipment and positioning aids as allowed by the protocol.",
           "If pain gets worse or the position is impossible, stop and call the team."
         ]
       },
@@ -740,7 +740,7 @@
       "competency": "Reconhecer quando a posição padrão não é possível e comunicar.",
       "minutes": 6,
       "scene": {
-        "setting": "Radiography room at the teaching clinic",
+        "setting": "Radiography room at the clinical training site",
         "lines": [
           {
             "speaker": "paciente",
@@ -1042,7 +1042,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "On the ward, a patient with shortness of breath is sitting up in bed for a bedside x-ray and asks to lie down. What do you do?",
+            "prompt": "On the inpatient unit, a patient with shortness of breath is sitting up in bed for a bedside x-ray and asks to lie down. What do you do?",
             "options": [
               {
                 "label": "Check with the team before changing the position.",
@@ -1320,7 +1320,7 @@
           "prompt": "Why do you pause before making any exposure?",
           "options": [
             {
-              "label": "The pause is part of getting the exam room ready.",
+              "label": "The pause is part of getting the imaging room ready.",
               "correct": false,
               "feedback": "The pause is for the team's assessment. Review the concept."
             },
@@ -1365,7 +1365,7 @@
               {
                 "label": "Ask the person with the patient if it's okay to go ahead.",
                 "correct": false,
-                "feedback": "The person accompanying the patient doesn't decide whether the exam proceeds. Tell the team."
+                "feedback": "The companion doesn't decide whether the exam proceeds. Tell the team."
               },
               {
                 "label": "Pause before making an exposure and tell the team.",

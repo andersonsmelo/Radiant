@@ -7,21 +7,21 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m09",
   "contentVersion": "rtg-2026-m09-v1",
   "locale": "en-US",
-  "materialSha256": "d6d42fe226c5b4192601aead544cfc2e1e1fb66e58e301cccbf593fe1a76674c",
+  "materialSha256": "53e34608784767e11af03af50f9f7798d65a3beb8ec2aa2c535419dc762a88f4",
   "presentation": {
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "description": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
-    "unitTitle": "Exam Prep, Contrast Media, and Extended Care",
+    "title": "Patient Prep, Contrast Media, and Extended Care",
+    "description": "Read the protocol, verify patient prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
+    "unitTitle": "Patient Prep, Contrast Media, and Extended Care",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Exam Prep, Contrast Media, and Extended Care."
+      "description": "You completed the unit Patient Prep, Contrast Media, and Extended Care."
     }
   },
   "activities": {
     "activity:rtg-2026:m09:aula-01": {
       "step:rtg-2026:m09:aula-01:abertura": {
         "kind": "presentation",
-        "title": "Checking Exam Prep Against the Protocol",
+        "title": "Checking Patient Prep Against the Protocol",
         "body": "Compare a patient's preparation with the facility protocol and ask the team to verify missing information.",
         "dialogue": {
           "setting": "CT prep room at the clinical training site",
@@ -330,7 +330,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you say and do?",
-        "context": "Caio is called to another room. A colleague says, \"Draw up the contrast and connect the syringe to the patient's IV. I'll be right back to inject it.\" The contrast order is in the folder.",
+        "context": "Caio is called to another room. A colleague says, \"Draw up the contrast and connect the syringe to the patient's IV line. I'll be right back to inject it.\" The contrast order is in the folder.",
         "options": {
           "option:rtg-2026:m09:aula-02:i4:a": {
             "label": "Explain that it's outside your role and tell Caio.",
@@ -342,7 +342,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m09:aula-02:i4:c": {
             "label": "Connect the syringe and wait for the colleague.",
-            "explanation": "Connecting a syringe to the IV is part of administration. Think about where your role ends."
+            "explanation": "Connecting a syringe to the IV line is part of administration. Think about where your role ends."
           },
           "option:rtg-2026:m09:aula-02:i4:d": {
             "label": "Do what they asked because there's an order.",
@@ -519,7 +519,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do after hearing this?",
-        "context": "Ms. Marta's screening form from reception says she has never had a contrast reaction. In the exam room, she says she had trouble breathing after an injection at another hospital. Her IV is ready, and the schedule is running late.",
+        "context": "Ms. Marta's screening form from reception says she has never had a contrast reaction. In the imaging room, she says she had trouble breathing after an injection at another hospital. Her IV access is ready, and the schedule is running late.",
         "options": {
           "option:rtg-2026:m09:aula-03:i4:a": {
             "label": "Proceed because the form was already signed.",
@@ -695,7 +695,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How do you respond to his request to leave?",
-        "context": "Mr. Jorge's contrast-enhanced CT is finished. He feels fine and says his bus leaves in ten minutes. The simulation protocol requires observation before discharge, and his IV is still in place. Caio is in the next room.",
+        "context": "Mr. Jorge's contrast-enhanced CT is finished. He feels fine and says his bus leaves in ten minutes. The simulation protocol requires observation before discharge, and his IV line is still in place. Caio is in the next room.",
         "options": {
           "option:rtg-2026:m09:aula-04:i4:a": {
             "label": "Explain the observation period and tell Caio.",
@@ -706,8 +706,8 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Feeling well now doesn't predict what happens in the next few minutes. Think about why the protocol requires observation."
           },
           "option:rtg-2026:m09:aula-04:i4:c": {
-            "label": "Remove his IV so he can catch the bus.",
-            "explanation": "An authorized staff member removes the IV at the end of observation. Think about who needs to hear his request."
+            "label": "Remove his IV line so he can catch the bus.",
+            "explanation": "An authorized staff member removes the IV line at the end of observation. Think about who needs to hear his request."
           },
           "option:rtg-2026:m09:aula-04:i4:d": {
             "label": "Ask him to wait without explaining why.",
@@ -868,11 +868,11 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What should you do now?",
         "help": "The person controlling the injection hasn't seen what you saw.",
         "feedback": {
-          "correct": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV in place.",
+          "correct": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV line in place.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you do now?",
-        "context": "Mr. Jorge is receiving contrast. He says his arm hurts, and you notice swelling near the IV. Caio is administering contrast and has turned to look at the monitor. The scan is seconds away.",
+        "context": "Mr. Jorge is receiving contrast. He says his arm hurts, and you notice swelling near the IV site. Caio is administering contrast and has turned to look at the monitor. The scan is seconds away.",
         "options": {
           "option:rtg-2026:m09:aula-05:i4:a": {
             "label": "Wait for the scan so the exam isn't wasted.",
@@ -880,15 +880,15 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m09:aula-05:i4:b": {
             "label": "Alert Caio to stop the injection.",
-            "explanation": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV in place."
+            "explanation": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV line in place."
           },
           "option:rtg-2026:m09:aula-05:i4:c": {
             "label": "Massage his arm to spread the fluid out.",
             "explanation": "Massaging the site would be treating it on your own. Think back to the first step."
           },
           "option:rtg-2026:m09:aula-05:i4:d": {
-            "label": "Remove the IV from his arm yourself.",
-            "explanation": "The team decides how to manage the IV. Who needs to hear what you saw first?"
+            "label": "Remove the IV line from his arm yourself.",
+            "explanation": "The team decides how to manage the IV line. Who needs to hear what you saw first?"
           }
         }
       },
@@ -1207,7 +1207,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "During injection, Ms. Marta reports warmth and a metallic taste, as explained before the exam. What do you do?",
       "options": {
         "option:rtg-2026:m09:aula-04:c1:a": "Ask her to stay quiet until the exam is over.",
-        "option:rtg-2026:m09:aula-04:c1:b": "Disconnect her IV immediately.",
+        "option:rtg-2026:m09:aula-04:c1:b": "Disconnect her IV line immediately.",
         "option:rtg-2026:m09:aula-04:c1:c": "Tell Caio what she said and keep observing.",
         "option:rtg-2026:m09:aula-04:c1:d": "Leave the room to bring her some water."
       },
@@ -1217,7 +1217,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m09:aula-04:c2": {
-      "prompt": "When do you ask the patient to report pain or swelling in the arm with the IV?",
+      "prompt": "When do you ask the patient to report pain or swelling in the arm with the IV line?",
       "options": {
         "option:rtg-2026:m09:aula-04:c2:a": "After the image is ready.",
         "option:rtg-2026:m09:aula-04:c2:b": "Before the injection starts.",

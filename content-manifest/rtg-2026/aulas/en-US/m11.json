@@ -261,7 +261,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "Mr. Jorge is on the scanner table in Zone IV, ready to start. A new patient transporter wheels a standard oxygen cylinder to the door at the ward's request. From the Zone III hallway, you hear him ask if he can take it in and leave it by the patient.",
+          "context": "Mr. Jorge is on the scanner table in Zone IV, ready to start. A new patient transporter wheels a standard oxygen cylinder to the door at the inpatient unit's request. From the Zone III hallway, you hear him ask if he can take it in and leave it by the patient.",
           "prompt": "What do you do at that moment?",
           "options": [
             {
@@ -312,7 +312,7 @@
             {
               "label": "Pause and tell the team before anyone enters",
               "correct": true,
-              "feedback": "A device can malfunction or be pulled by the field. The team must assess the person accompanying the child before she enters."
+              "feedback": "A device can malfunction or be pulled by the field. The team must assess the companion before she enters."
             },
             {
               "label": "Ask her to stand in the corner, away from the scanner",
@@ -1421,7 +1421,7 @@
       "competency": "Reconhecer relações com aquisição e qualidade.",
       "minutes": 7,
       "scene": {
-        "setting": "Exam room with the magnet in the background (simulation)",
+        "setting": "Imaging room with the magnet in the background (simulation)",
         "lines": [
           {
             "speaker": "caio",
@@ -1444,7 +1444,7 @@
       },
       "concept": {
         "title": "Stay Close, Stay Still, Avoid Loops",
-        "body": "A receive coil picks up more signal nearby. A good fit gives stronger signal and a less grainy image. That's why there are coils for the knee, head, and spine. Three artifacts tell you what happened during the scan. Motion causes ghosting and blurring. Comfort, clear instructions, and support help reduce it. Metal causes signal loss and distortion. Wraparound occurs when anatomy outside the field of view appears on the opposite side of the image. Positioning also protects the patient. Skin-to-skin contact or a cable loop against the body can create a path for RF heating. Insulating pads keep skin away from other skin, cables, and the bore wall.",
+        "body": "A receiver coil picks up more signal nearby. A good fit gives stronger signal and a less grainy image. That's why there are coils for the knee, head, and spine. Three artifacts tell you what happened during the scan. Motion causes ghosting and blurring. Comfort, clear instructions, and support help reduce it. Metal causes a signal void and distortion. Wraparound (aliasing) occurs when anatomy outside the field of view appears on the opposite side. Positioning also protects the patient. Skin-to-skin contact or a cable loop against the body can create a path for RF heating. Dry, nonconductive pads keep skin away from other skin, cables, and the bore wall.",
         "keyPoints": [
           "A coil that fits close to the area picks up more signal.",
           "Motion, metal, and wraparound leave different marks on the image.",
@@ -1496,7 +1496,7 @@
             },
             {
               "left": "A metal object is in the area",
-              "right": "Signal loss with distortion around it"
+              "right": "Signal void with distortion around it"
             },
             {
               "left": "Anatomy outside the field of view",
@@ -1539,7 +1539,7 @@
             {
               "label": "Check for metal in his clothing since the mark points to an iron object",
               "correct": false,
-              "feedback": "Metal causes signal loss with distortion. The patient already told you what happened. Think back to what he said."
+              "feedback": "Metal causes a signal void with distortion. The patient already told you what happened. Think back to what he said."
             }
           ],
           "help": "What did the patient say was the cause, and what would reduce it?",
@@ -1573,7 +1573,7 @@
             {
               "label": "Tell the technologist and describe the three things you observed",
               "correct": true,
-              "feedback": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use insulating pads."
+              "feedback": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use dry, nonconductive pads."
             }
           ],
           "help": "Think about the contact points: skin, cable, and bore wall. Who is responsible for repositioning the patient?",
@@ -1586,7 +1586,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows unexpected signal loss with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
+          "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
           "prompt": "What do you do when you see this image?",
           "options": [
             {
@@ -1597,7 +1597,7 @@
             {
               "label": "Point out the mark to the technologist before starting another series",
               "correct": true,
-              "feedback": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
+              "feedback": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
             },
             {
               "label": "Write \"artifact\" in your notes and move on to the next series",
@@ -1642,7 +1642,7 @@
             {
               "label": "Metal distortion from a forgotten ring",
               "correct": false,
-              "feedback": "Metal causes signal loss and distortion around it. It doesn't move an entire body part. Look at what appeared in the image."
+              "feedback": "Metal causes a signal void and distortion around it. It doesn't move an entire body part. Look at what appeared in the image."
             },
             {
               "label": "Weak signal from a coil far from the wrist",
@@ -1686,7 +1686,7 @@
       ],
       "recovery": {
         "guided": {
-          "hook": "Finish the sentence: The receive coil picks up more signal when it sits...",
+          "hook": "Finish the sentence: The receiver coil picks up more signal when it sits...",
           "item": {
             "prompt": "The diagram shows two options for an ankle scan. One is the built-in coil, which is farther away. The other is a fitted ankle coil. What would you expect with the second option?",
             "options": [
@@ -1718,17 +1718,17 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In a simulated head scan, the series shows signal loss and distortion near the mouth. The chart lists fixed braces, which the team evaluated before the scan. How should you interpret the mark?",
+            "prompt": "In a simulated head scan, the series shows a signal void and distortion near the mouth. The chart lists fixed braces, which the team evaluated before the scan. How should you interpret the mark?",
             "options": [
               {
                 "label": "As wraparound because the mouth is outside the field of view",
                 "correct": false,
-                "feedback": "With wraparound, anatomy appears on the opposite side. It doesn't cause signal loss. Review what the mark looks like."
+                "feedback": "With wraparound, anatomy appears on the opposite side. It doesn't cause a signal void. Review what the mark looks like."
               },
               {
                 "label": "As motion because the patient was breathing during the scan",
                 "correct": false,
-                "feedback": "Motion causes blurring and ghosting. It doesn't create a patch of signal loss with distortion. Check what the chart says."
+                "feedback": "Motion causes blurring and ghosting. It doesn't create a signal void with distortion. Check what the chart says."
               },
               {
                 "label": "As coil failure because the coil sits too far from the mouth",
@@ -1738,7 +1738,7 @@
               {
                 "label": "As a metal artifact consistent with the chart",
                 "correct": true,
-                "feedback": "Metal disrupts the surrounding field, causing signal loss and distortion. Here the mark fits a known item that the team already checked."
+                "feedback": "Metal disrupts the surrounding field, causing a signal void and distortion. Here the mark fits a known item that the team already checked."
               }
             ],
             "sourceIds": [

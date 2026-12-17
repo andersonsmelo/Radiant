@@ -83,7 +83,7 @@
         "Contorno do tórax com os quatro limites da mama marcados, sem imagem de pessoa real."
       ],
       "scene": {
-        "setting": "Mammography room in the teaching clinic",
+        "setting": "Mammography room at the clinical training site",
         "lines": [
           {
             "speaker": "duda",
@@ -405,7 +405,7 @@
         "Setas de causa e efeito: compressão, espessura, exposição, dose e borrão, sem valores numéricos."
       ],
       "scene": {
-        "setting": "Physics lab at the teaching clinic",
+        "setting": "Physics lab at the clinical training site",
         "lines": [
           {
             "speaker": "duda",
@@ -1052,7 +1052,7 @@
         "Esquema da medida do mamilo à parte posterior na CC e na MLO, com a regra de diferença."
       ],
       "scene": {
-        "setting": "Image review station in the teaching clinic",
+        "setting": "Image review station at the clinical training site",
         "lines": [
           {
             "speaker": "duda",
@@ -1710,7 +1710,7 @@
         "Gráfico de controle fictício com limite de ação do serviço, sem unidade nem valor de pessoa."
       ],
       "scene": {
-        "setting": "Bone densitometry room in the teaching clinic",
+        "setting": "Bone densitometry room at the clinical training site",
         "lines": [
           {
             "speaker": "caio",
@@ -1821,7 +1821,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "The teaching clinic is going to measure the team's precision. A coworker suggests using patients who came in for their exam and repeating the scan with repositioning, without telling them, \"because it's quick and the dose is low.\"",
+          "context": "The clinical training site is going to measure the team's precision. A coworker suggests using patients who came in for their exam and repeating the scan with repositioning, without telling them, \"because it's quick and the dose is low.\"",
           "prompt": "What do you say in the simulation?",
           "options": [
             {
@@ -2344,7 +2344,7 @@
         "Fluxo de cinco passos do caso, com a saída para a equipe em cada um."
       ],
       "scene": {
-        "setting": "Final simulation at the teaching clinic",
+        "setting": "Final simulation at the clinical training site",
         "lines": [
           {
             "speaker": "lia",

@@ -7,7 +7,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m19",
   "contentVersion": "rtg-2026-m19-v1",
   "locale": "en-US",
-  "materialSha256": "9f0488a55ed60c3e8a1bee88fa9c969c83e4c7f345ed00c12c3c43faf2a785a5",
+  "materialSha256": "a48cc6ae810c56744bf076a21539ccee0326585461a21a568785593328f0aa74",
   "presentation": {
     "title": "Electricity, X-Ray Tube, and Generator",
     "description": "Look inside the unit: where high voltage comes from, what the filament and anode do inside the x-ray tube, what the spectrum shows, and how to care for the tube.",
@@ -357,7 +357,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "In the exam room, that is what sets a heavily fluctuating generator apart from a steadier one."
+              "text": "In the imaging room, that is what sets a heavily fluctuating generator apart from a steadier one."
             }
           ]
         }
@@ -712,7 +712,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "In the exam room, respecting anode heat is part of everyday tube care."
+              "text": "In the imaging room, respecting anode heat is part of everyday tube care."
             }
           ]
         }
@@ -741,7 +741,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m19:aula-05:conceito": {
         "kind": "presentation",
         "title": "Reading the shape of the spectrum",
-        "body": "An x-ray beam contains a mix of energies. On the spectrum graph, energy runs horizontally and photon count vertically. The broad curve is bremsstrahlung (braking) radiation from electrons slowing in the target; it ends at the maximum energy, set by kVp. The narrow spikes are characteristic radiation, whose positions depend on the target metal. Filtration removes low-energy photons, lowering beam quantity while raising average energy. Increasing mAs changes photon count, not energy. Increasing kVp raises both maximum energy and photon count. Focus only on direction here: up, down, or unchanged.",
+        "body": "An x-ray beam contains a mix of energies. On the spectrum graph, energy runs horizontally and photon count vertically. The broad curve is bremsstrahlung (braking radiation) from electrons slowing in the target; it ends at the maximum energy, set by kVp. The narrow spikes are characteristic radiation, whose positions depend on the target metal. Filtration removes low-energy photons, lowering beam quantity while raising average energy. Increasing mAs changes photon count, not energy. Increasing kVp raises both maximum energy and photon count. Focus only on direction here: up, down, or unchanged.",
         "keyPoints": [
           "kVp: both maximum energy and photon count rise.",
           "mAs: only photon count changes.",
@@ -894,7 +894,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
         "title": "Caring for the Tube",
         "body": "Today you will learn to recognize signs of tube overload or failure, stop, and notify the team.",
         "dialogue": {
-          "setting": "Teaching exam room",
+          "setting": "Teaching imaging room",
           "lines": [
             {
               "text": "The control panel flashed a message about the tube and I barely glanced at it. Probably nothing big, right?"
@@ -1122,7 +1122,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m19:aula-02:c2": {
       "prompt": "A waveform stays in one direction but drops to zero every half-cycle. What is large in this trace?",
       "options": {
-        "option:rtg-2026:m19:aula-02:c2:a": "The number of secondary coil windings",
+        "option:rtg-2026:m19:aula-02:c2:a": "The number of secondary coil turns",
         "option:rtg-2026:m19:aula-02:c2:b": "The filament heating current",
         "option:rtg-2026:m19:aula-02:c2:c": "The tube electrical resistance",
         "option:rtg-2026:m19:aula-02:c2:d": "The ripple, since voltage swings wide"

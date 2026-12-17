@@ -1109,7 +1109,7 @@
         "Quadro de duas colunas: o que é técnico (você confere) e o que é achado (o médico interpreta)."
       ],
       "scene": {
-        "setting": "Image review station in the teaching clinic",
+        "setting": "Image review station at the clinical training site",
         "lines": [
           {
             "speaker": "caio",
@@ -1437,7 +1437,7 @@
         "Dois feixes de energias diferentes atravessando osso e tecido mole, com a subtração do tecido mole."
       ],
       "scene": {
-        "setting": "Bone densitometry room in the teaching clinic",
+        "setting": "Bone densitometry room at the clinical training site",
         "lines": [
           {
             "speaker": "paciente",
@@ -1912,7 +1912,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "It's morning in the teaching clinic. Ms. Clara's MLO view shows the pectoral muscle ending well above the nipple. In the DXA room, Mr. Paulo's scan was done with a metal belt buckle over his lower back. Lia asks you to name the criterion missed in each room.",
+          "context": "It's morning at the clinical training site. Ms. Clara's MLO view shows the pectoral muscle ending well above the nipple. In the DXA room, Mr. Paulo's scan was done with a metal belt buckle over his lower back. Lia asks you to name the criterion missed in each room.",
           "prompt": "Which pair of criteria explains the two issues?",
           "options": [
             {

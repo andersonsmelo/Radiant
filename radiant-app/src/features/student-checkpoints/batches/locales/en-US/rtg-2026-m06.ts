@@ -7,7 +7,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m06",
   "contentVersion": "rtg-2026-m06-v1",
   "locale": "en-US",
-  "materialSha256": "f422eb633bfb818cfe4625c1e0b28b01b5e36dc2b56dc52b769a2dfc2559e674",
+  "materialSha256": "0c52bde39a01b0b87d0721c5ac2c6bad9919f8ab9717b90ccab3e0e9897235fa",
   "presentation": {
     "title": "Geometry, Technique, and Image Quality",
     "description": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team.",
@@ -30,7 +30,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
               "text": "I raised the test block farther from the detector, and its shadow got bigger. The block itself didn't grow, did it?"
             },
             {
-              "text": "Same block. In the exam room, we keep track of where the tube, the object, and the detector are."
+              "text": "Same block. In the imaging room, we keep track of where the tube, the object, and the detector are."
             },
             {
               "text": "Three positions, two distances. Which one did you change, Duda?"
@@ -51,7 +51,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m06:aula-01:i1": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: In the last unit, you followed an image from detector to archive. At which stage is the geometry of the source, object, and detector set?",
-        "help": "At which stage are the tube and detector still involved in the exam room?",
+        "help": "At which stage are the tube and detector still involved in the imaging room?",
         "feedback": {
           "correct": "You set each position before exposure. Later stages work with the projection you already made.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -325,7 +325,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do before any exposure?",
-        "context": "In the simulation, the positioning guide calls for the mannequin's forearm to lie parallel to the detector. The elbow is fixed in flexion, so the forearm tilts. Duda suggests angling the tube until the beam is perpendicular to the forearm and taking the exposure.",
+        "context": "In the simulation, the positioning guide calls for the manikin's forearm to lie parallel to the detector. The elbow is fixed in flexion, so the forearm tilts. Duda suggests angling the tube until the beam is perpendicular to the forearm and taking the exposure.",
         "options": {
           "option:rtg-2026:m06:aula-02:i4:a": {
             "label": "Expose with the tube unangled and tell the team afterward",
@@ -509,7 +509,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do with that information?",
-        "context": "The simulated image of a mannequin looks excellent. The console's exposure index is well above the range specified in the protocol's technique chart. Duda says there's no need to mention it because the image looks good.",
+        "context": "The simulated image of a manikin looks excellent. The console's exposure index is well above the range specified in the protocol's technique chart. Duda says there's no need to mention it because the image looks good.",
         "options": {
           "option:rtg-2026:m06:aula-03:i4:a": {
             "label": "Describe what you found and notify your supervisor",

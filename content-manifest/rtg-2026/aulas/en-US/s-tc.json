@@ -419,12 +419,12 @@
         },
         "transfer": {
           "item": {
-            "prompt": "During a training scenario, another mock patient walks into the exam room to sit and wait while the first is on the table. What does the room rule require?",
+            "prompt": "During a training scenario, another mock patient walks into the imaging room to sit and wait while the first is on the table. What does the room rule require?",
             "options": [
               {
                 "label": "They can stay if they wear a protective apron",
                 "correct": false,
-                "feedback": "An apron does not change the rule. Only one patient stays in the exam room at a time."
+                "feedback": "An apron does not change the rule. Only one patient stays in the imaging room at a time."
               },
               {
                 "label": "They can stay if they sit far from the gantry",
@@ -1437,7 +1437,7 @@
     {
       "id": "s-tc-05",
       "code": "S-TC.05",
-      "title": "Exam Prep and Contrast Media",
+      "title": "Patient Prep and Contrast Media",
       "objective": "Today you will recognize what to report to the team during prep and contrast without deciding, prescribing, or administering.",
       "competency": "Reconhecer informações e sinais ligados ao preparo e ao contraste e transmiti-los à equipe na hora.",
       "minutes": 6,

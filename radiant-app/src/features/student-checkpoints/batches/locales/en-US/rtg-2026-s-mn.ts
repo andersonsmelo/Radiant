@@ -7,7 +7,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-mn",
   "contentVersion": "rtg-2026-s-mn-v1",
   "locale": "en-US",
-  "materialSha256": "2ed7bbe197fa8bc8322dcbc6573e6ee373831292914e34fcf30be8532172cc73",
+  "materialSha256": "71edba32622d448179f1d99f229bfb2ec8adaa5adccedfe6a8f75ddfc56d65dc",
   "presentation": {
     "title": "Nuclear Medicine Deep Dive",
     "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
@@ -63,7 +63,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "That's how radiography works. Review: in this modality the equipment only detects."
           },
           "option:rtg-2026:s-mn:aula-01:i1:b": {
-            "label": "From the shielded walls of the exam room",
+            "label": "From the shielded walls of the imaging room",
             "explanation": "Shielding contains radiation; it doesn't produce the signal. Check again where the radioactive material is."
           },
           "option:rtg-2026:s-mn:aula-01:i1:c": {
@@ -381,7 +381,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
         "title": "From Photon to Signal",
         "body": "Today you'll put the gamma camera's detection chain in order and tell apart the department's measuring instruments.",
         "dialogue": {
-          "setting": "Exam room, with the gamma camera in scheduled maintenance",
+          "setting": "Imaging room, with the gamma camera in scheduled maintenance",
           "lines": [
             {
               "text": "With the cover off you can see the layers of the detector head. Why so many parts, if it just records what arrives?"
@@ -900,7 +900,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
         "title": "Scintigraphy, SPECT, and Quality",
         "body": "Today you'll explain what each test is for, when the department's program calls for it, and what to do if a result is out of tolerance.",
         "dialogue": {
-          "setting": "Exam room, before the first patient",
+          "setting": "Imaging room, before the first patient",
           "lines": [
             {
               "text": "In this department, the daily test comes before the schedule. The first thing here is testing the camera."
@@ -1102,7 +1102,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-mn:aula-07:conceito": {
         "kind": "presentation",
         "title": "Two Series, One Alignment",
-        "body": "In PET, each positron meets an electron; the two annihilate and produce two gamma photons traveling in opposite directions, which the detectors record. In hybrid exams, CT does two jobs: attenuation correction and anatomic localization. The two series must line up: the department tests coregistration. Breathing can misalign them; metal, such as an implant, pacemaker, or chemotherapy catheter, can cause artifacts in the correction. For FDG PET, there is usually a 30- to 60-minute rest, avoiding movement and talking; the CT takes under 2 minutes and the PET, 20 to 30. Raised arms reduce truncation, when the body extends beyond the smaller CT field.",
+        "body": "In PET, each positron meets an electron; the two annihilate and produce two gamma photons traveling in opposite directions, which the detectors record. In hybrid exams, CT does two jobs: attenuation correction and anatomical localization. The two series must line up: the department tests coregistration. Breathing can misalign them; metal, such as an implant, pacemaker, or chemotherapy catheter, can cause artifacts in the correction. For FDG PET, there is usually a 30- to 60-minute rest, avoiding movement and talking; the CT takes under 2 minutes and the PET, 20 to 30. Raised arms reduce truncation, when the body extends beyond the smaller CT field.",
         "keyPoints": [
           "CT corrects for attenuation and places the signal in the anatomy.",
           "Breathing and metal can disrupt the hybrid exam.",
@@ -1169,7 +1169,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
             "right": "CT provides the basis for adjusting the PET or SPECT signal"
           },
           "pair:rtg-2026:s-mn:aula-07:i3:2": {
-            "left": "Anatomic localization",
+            "left": "Anatomical localization",
             "right": "Places the signal in the structures seen on CT"
           },
           "pair:rtg-2026:s-mn:aula-07:i3:3": {

@@ -7,7 +7,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m26",
   "contentVersion": "rtg-2026-m26-v1",
   "locale": "en-US",
-  "materialSha256": "40fe482d4b617e1f6c7a0fb25f29929704edb0d803362553279b969a17935dc9",
+  "materialSha256": "c6b41547f2697e56c18dafa8f189931831a1fa267874ac7ff90e446278155787",
   "presentation": {
     "title": "Contrast Studies and Fluoroscopy",
     "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams.",
@@ -716,7 +716,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
                 "reply": "Sounds good, I'll ask Prof. Lia where I should stand."
               },
               "option:rtg-2026:m26:aula-04:i5:1b": {
-                "label": "Go ahead, wearing a lead apron works the same anywhere in the exam room.",
+                "label": "Go ahead, wearing a lead apron works the same anywhere in the imaging room.",
                 "reply": "Then I'll just stay tight against the table."
               },
               "option:rtg-2026:m26:aula-04:i5:1c": {

@@ -13,17 +13,17 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m17": {
-    "title": "Patient Safety in the Exam Room",
-    "description": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
-    "unitTitle": "Patient Safety in the Exam Room",
+    "title": "Patient Safety in the Imaging Room",
+    "description": "Bring safety into the imaging room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
+    "unitTitle": "Patient Safety in the Imaging Room",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Patient Safety in the Exam Room."
+      "description": "You completed the unit Patient Safety in the Imaging Room."
     }
   },
   "batch:rtg-2026:m02": {
     "title": "Body Orientation and Imaging Language",
-    "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
+    "description": "Learn to use anatomical position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
     "unitTitle": "Body Orientation and Imaging Language",
     "reward": {
       "title": "Unit complete",
@@ -121,12 +121,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m23": {
-    "title": "Critical Image Reading and Repeat Analysis",
+    "title": "Critical Image Reading and Reject Analysis",
     "description": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images.",
-    "unitTitle": "Critical Image Reading and Repeat Analysis",
+    "unitTitle": "Critical Image Reading and Reject Analysis",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Critical Image Reading and Repeat Analysis."
+      "description": "You completed the unit Critical Image Reading and Reject Analysis."
     }
   },
   "batch:rtg-2026:m07": {
@@ -166,12 +166,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:m09": {
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "description": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
-    "unitTitle": "Exam Prep, Contrast Media, and Extended Care",
+    "title": "Patient Prep, Contrast Media, and Extended Care",
+    "description": "Read the protocol, verify patient prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
+    "unitTitle": "Patient Prep, Contrast Media, and Extended Care",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Exam Prep, Contrast Media, and Extended Care."
+      "description": "You completed the unit Patient Prep, Contrast Media, and Extended Care."
     }
   },
   "batch:rtg-2026:m26": {

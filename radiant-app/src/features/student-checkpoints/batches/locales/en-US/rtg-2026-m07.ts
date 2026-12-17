@@ -7,7 +7,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m07",
   "contentVersion": "rtg-2026-m07-v1",
   "locale": "en-US",
-  "materialSha256": "8937a41fed2bbcde171169b3b07884ab11d42cb45b8fd6004b537665e1ed04b1",
+  "materialSha256": "bfac003307b60417637fef6c93fd11d2a47781b4fc9aa0bf7ddbddc7b6b0f159",
   "presentation": {
     "title": "Musculoskeletal Positioning",
     "description": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations.",
@@ -30,7 +30,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
               "text": "PA hand, lateral wrist, lateral elbow. It all sounds like \"arm on the table\" to me. How can I tell whether each image came out right?"
             },
             {
-              "text": "In the exam room, we find the bone before we touch the controls. Each projection shows a landmark a particular way."
+              "text": "In the imaging room, we find the bone before we touch the controls. Each projection shows a landmark a particular way."
             },
             {
               "text": "Let's map it out. Which bone is on the thumb side, and what should each projection show?"
@@ -41,7 +41,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m07:aula-01:conceito": {
         "kind": "presentation",
         "title": "Landmarks guide the projection",
-        "body": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial. The olecranon, part of the ulna, forms the tip of the elbow. The wrist has eight carpals in two rows. The hand also has five metacarpals and 14 phalanges. In the reference PA hand, the palm rests on the image receptor, the fingers are evenly spaced, and coverage extends from the fingertips through the wrist. The lateral wrist shows superimposed radius and ulna. The lateral elbow shows the olecranon in profile with about 90° of flexion. Use these examples for study and follow local protocols in practice.",
+        "body": "In anatomical position, the radius is lateral on the thumb side and the ulna is medial. The olecranon, part of the ulna, forms the tip of the elbow. The wrist has eight carpals in two rows. The hand also has five metacarpals and 14 phalanges. In the reference PA hand, the palm rests on the image receptor, the fingers are evenly spaced, and coverage extends from the fingertips through the wrist. The lateral wrist shows superimposed radius and ulna. The lateral elbow shows the olecranon in profile with about 90° of flexion. Use these examples for study and follow local protocols in practice.",
         "keyPoints": [
           "The radius is on the thumb side. The ulna is on the little-finger side.",
           "Each projection has specific image criteria.",
@@ -50,17 +50,17 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m07:aula-01:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: You describe a classmate's forearm in anatomic position. Which way do their palms face?",
-        "help": "Picture a person standing in anatomic position before moving their forearms.",
+        "accessibilityLabel": "Multiple choice: You describe a classmate's forearm in anatomical position. Which way do their palms face?",
+        "help": "Picture a person standing in anatomical position before moving their forearms.",
         "feedback": {
           "correct": "With the palms forward, the thumb is lateral, on the same side as the radius.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "You describe a classmate's forearm in anatomic position. Which way do their palms face?",
+        "prompt": "You describe a classmate's forearm in anatomical position. Which way do their palms face?",
         "options": {
           "option:rtg-2026:m07:aula-01:i1:a": {
             "label": "Backward, with the thumbs toward the body",
-            "explanation": "Palms facing backward turn the thumbs inward. Think back to anatomic position."
+            "explanation": "Palms facing backward turn the thumbs inward. Think back to anatomical position."
           },
           "option:rtg-2026:m07:aula-01:i1:b": {
             "label": "Forward, with the thumbs pointing out",
@@ -130,7 +130,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which criterion from the reference did the image fail to meet?",
-        "context": "Prof. Lia describes a PA image of a mannequin's hand. The fingers are evenly spaced with no rotation. The field ends halfway through the metacarpals and leaves out the wrist.",
+        "context": "Prof. Lia describes a PA image of a manikin's hand. The fingers are evenly spaced with no rotation. The field ends halfway through the metacarpals and leaves out the wrist.",
         "options": {
           "option:rtg-2026:m07:aula-01:i4:a": {
             "label": "Evenly spaced fingers with no overlap",
@@ -822,7 +822,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How does this image compare with the coverage criterion?",
-        "context": "Caio describes a lateral cervical image of a mannequin. C1 through C6 are clear, but the shoulders obscure the lower levels. Duda suggests accepting it because almost everything is visible.",
+        "context": "Caio describes a lateral cervical image of a manikin. C1 through C6 are clear, but the shoulders obscure the lower levels. Duda suggests accepting it because almost everything is visible.",
         "options": {
           "option:rtg-2026:m07:aula-05:i4:a": {
             "label": "Incomplete: it doesn't show the C7-T1 junction",
@@ -1077,7 +1077,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m07:aula-01:c2": {
-      "prompt": "An AP image shows the forearm in anatomic position. Which bone is on the thumb side?",
+      "prompt": "An AP image shows the forearm in anatomical position. Which bone is on the thumb side?",
       "options": {
         "option:rtg-2026:m07:aula-01:c2:a": "Radius",
         "option:rtg-2026:m07:aula-01:c2:b": "Ulna",
@@ -1085,7 +1085,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m07:aula-01:c2:d": "Scaphoid"
       },
       "feedback": {
-        "correct": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial.",
+        "correct": "In anatomical position, the radius is lateral on the thumb side and the ulna is medial.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1324,7 +1324,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "An AP pelvis of a mannequin shows prominent lesser trochanters and the greater trochanters aren't in profile. What does that indicate about the lower extremities?",
+        "prompt": "An AP pelvis of a manikin shows prominent lesser trochanters and the greater trochanters aren't in profile. What does that indicate about the lower extremities?",
         "options": {
           "option:rtg-2026:m07:aula-04:rt:a": "They are in marked medial rotation",
           "option:rtg-2026:m07:aula-04:rt:b": "They are outside the collimated field",
@@ -1332,7 +1332,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m07:aula-04:rt:d": "They aren't in medial rotation"
         },
         "feedback": {
-          "correct": "Medial rotation puts the greater trochanters in profile and partly hides the lesser trochanters. The mannequin shows the opposite pattern.",
+          "correct": "Medial rotation puts the greater trochanters in profile and partly hides the lesser trochanters. The manikin shows the opposite pattern.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

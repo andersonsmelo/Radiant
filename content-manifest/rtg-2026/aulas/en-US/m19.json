@@ -600,7 +600,7 @@
         "body": "You can now explain why voltage is stepped up and rectified, read all three waveforms, and describe what voltage ripple is and which generator design reduces it.",
         "line": {
           "speaker": "caio",
-          "text": "In the exam room, that is what sets a heavily fluctuating generator apart from a steadier one."
+          "text": "In the imaging room, that is what sets a heavily fluctuating generator apart from a steadier one."
         }
       },
       "checkpoint": [
@@ -636,7 +636,7 @@
           "prompt": "A waveform stays in one direction but drops to zero every half-cycle. What is large in this trace?",
           "options": [
             {
-              "label": "The number of secondary coil windings",
+              "label": "The number of secondary coil turns",
               "correct": false,
               "feedback": "The number of turns sets the stepped-up voltage level, not the waveform shape."
             },
@@ -1287,7 +1287,7 @@
         "body": "You can now explain that nearly all electron energy becomes heat at the anode, that the disk rotates to spread heat along the focal track, and that a smaller focal spot concentrates heat.",
         "line": {
           "speaker": "caio",
-          "text": "In the exam room, respecting anode heat is part of everyday tube care."
+          "text": "In the imaging room, respecting anode heat is part of everyday tube care."
         }
       },
       "checkpoint": [
@@ -1440,7 +1440,7 @@
       },
       "concept": {
         "title": "Reading the shape of the spectrum",
-        "body": "An x-ray beam contains a mix of energies. On the spectrum graph, energy runs horizontally and photon count vertically. The broad curve is bremsstrahlung (braking) radiation from electrons slowing in the target; it ends at the maximum energy, set by kVp. The narrow spikes are characteristic radiation, whose positions depend on the target metal. Filtration removes low-energy photons, lowering beam quantity while raising average energy. Increasing mAs changes photon count, not energy. Increasing kVp raises both maximum energy and photon count. Focus only on direction here: up, down, or unchanged.",
+        "body": "An x-ray beam contains a mix of energies. On the spectrum graph, energy runs horizontally and photon count vertically. The broad curve is bremsstrahlung (braking radiation) from electrons slowing in the target; it ends at the maximum energy, set by kVp. The narrow spikes are characteristic radiation, whose positions depend on the target metal. Filtration removes low-energy photons, lowering beam quantity while raising average energy. Increasing mAs changes photon count, not energy. Increasing kVp raises both maximum energy and photon count. Focus only on direction here: up, down, or unchanged.",
         "keyPoints": [
           "kVp: both maximum energy and photon count rise.",
           "mAs: only photon count changes.",
@@ -1763,7 +1763,7 @@
       "competency": "Recognize signs of tube overload or failure, stop, and report them.",
       "minutes": 5,
       "scene": {
-        "setting": "Teaching exam room",
+        "setting": "Teaching imaging room",
         "lines": [
           {
             "speaker": "duda",

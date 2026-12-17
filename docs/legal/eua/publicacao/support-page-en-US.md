@@ -73,7 +73,7 @@ The Weekly League uses **Apple Game Center** to display weekly XP rankings. Part
 ## 3. Legal & Privacy Links
 
 - **Privacy Policy:** `[EN-US PRIVACY URL]`
-- **Terms of Use:** `[EN-US TERMS URL]`
+- **Terms of Use:** https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ (Apple Standard EULA)
 
 ---
 

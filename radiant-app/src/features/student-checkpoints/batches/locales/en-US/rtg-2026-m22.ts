@@ -7,7 +7,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m22",
   "contentVersion": "rtg-2026-m22-v1",
   "locale": "en-US",
-  "materialSha256": "048f588032e00272ad424ea1ff369e91371d895f653adcda9bc435669561408a",
+  "materialSha256": "5008275e52acd7b9f03734fd21882ee93fc760f3937e5fdf94e6254d5c65a1d0",
   "presentation": {
     "title": "Image Processing, Display, and Informatics",
     "description": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure.",
@@ -572,7 +572,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
         "title": "How an Order Travels",
         "body": "Today you will learn to order the path from registration to archived image and tell where each data handoff begins.",
         "dialogue": {
-          "setting": "Front desk and exam room",
+          "setting": "Front desk and imaging room",
           "lines": [
             {
               "text": "Excuse me, my provider ordered an x-ray and said the results stay in the system. How does that order make it to the machine?",
@@ -590,7 +590,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m22:aula-04:conceito": {
         "kind": "presentation",
         "title": "Five stages, four handoffs",
-        "body": "Registration and the imaging order record who the patient is and what exam was ordered. The worklist displays that order on the x-ray unit, without retyping. The unit adds acquisition data to the image and sends the DICOM file. The image archive, PACS, stores the study. The viewing workstation retrieves and displays it. Each arrow is a data handoff: the order arrives as registered, and the image carries those details in its DICOM header. That is why verification starts at the source.",
+        "body": "Registration and the imaging order record who the patient is and what exam was ordered. The Modality Worklist displays that order on the x-ray unit, without retyping. The unit adds acquisition data to the image and sends the DICOM file. The image archive, PACS, stores the study. The viewing workstation retrieves and displays it. Each arrow is a data handoff: the order arrives as registered, and the image carries those details in its DICOM header. That is why verification starts at the source.",
         "keyPoints": [
           "Registration, worklist, x-ray unit, archive, workstation.",
           "The DICOM header carries patient ID and acquisition data.",
@@ -697,13 +697,13 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m22:aula-04:i5": {
         "kind": "interaction",
-        "accessibilityLabel": "Conversation: Duda is in the exam room and needs help with a simulated patient who is missing from the worklist.",
+        "accessibilityLabel": "Conversation: Duda is in the imaging room and needs help with a simulated patient who is missing from the worklist.",
         "help": "Think about who can create or fix registration records, and what you must verify before exposing.",
         "feedback": {
           "correct": "You paused, reported the missing order, and still verified two patient identifiers before exposing.",
           "incorrect": "Review that turn: a missing worklist entry goes to the team, and verifying the patient against the screen still applies before exposure."
         },
-        "prompt": "Duda is in the exam room and needs help with a simulated patient who is missing from the worklist.",
+        "prompt": "Duda is in the imaging room and needs help with a simulated patient who is missing from the worklist.",
         "turns": {
           "turn:rtg-2026:m22:aula-04:i5:1": {
             "line": "The patient is here, but I don't see her name on the unit's worklist. Can I type in a new entry so we don't fall behind?",
@@ -940,7 +940,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
         "title": "When the System Goes Down",
         "body": "Today you will learn to follow the facility's downtime procedure without improvising patient identification.",
         "dialogue": {
-          "setting": "Exam room, late morning",
+          "setting": "Imaging room, late morning",
           "lines": [
             {
               "text": "The worklist just went down and the simulated patient is already waiting. If I type her info into the unit, we'll be done in a minute."

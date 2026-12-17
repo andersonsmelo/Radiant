@@ -7,7 +7,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-ir",
   "contentVersion": "rtg-2026-s-ir-v1",
   "locale": "en-US",
-  "materialSha256": "a195fbd0055d4eaa11c642b02de8ee1a78169fa429ff15f4e8bb169c1c3fdb44",
+  "materialSha256": "4bcf57126f46305f65c983da162afa78733586359f9780d01b2de18719075016",
   "presentation": {
     "title": "Interventional Radiology Deep Dive",
     "description": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures.",
@@ -601,7 +601,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Before shielding, a quick review: in the overview, you saw that the team receives radiation in the suite. Where does it come from?",
         "options": {
           "option:rtg-2026:s-ir:aula-04:i1:a": {
-            "label": "The image monitor in the exam room",
+            "label": "The image monitor in the imaging room",
             "explanation": "The monitor only displays video. Review what happens to the beam in the body."
           },
           "option:rtg-2026:s-ir:aula-04:i1:b": {

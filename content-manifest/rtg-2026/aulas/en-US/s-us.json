@@ -564,7 +564,7 @@
         "body": "You know that a piezoelectric crystal converts an electric field into sound and sound into an electric field, and that gel eliminates air pockets. You can trace the pathway from outgoing pulse to distance.",
         "line": {
           "speaker": "caio",
-          "text": "In the exam room, when a strip of the image drops out, trapped air is usually the first suspect."
+          "text": "In the imaging room, when a strip of the image drops out, trapped air is usually the first suspect."
         }
       },
       "checkpoint": [
@@ -582,7 +582,7 @@
               "feedback": "Ultrasound does not use ionizing radiation."
             },
             {
-              "label": "Audible noise in the exam room",
+              "label": "Audible noise in the imaging room",
               "correct": false,
               "feedback": "Ultrasound is above the range of human hearing."
             },
@@ -1381,7 +1381,7 @@
               "feedback": "Ultrasound gel does not regulate the crystal's temperature."
             },
             {
-              "label": "To filter radiation from the exam room",
+              "label": "To filter radiation from the imaging room",
               "correct": false,
               "feedback": "No ionizing radiation is involved in ultrasound."
             },
@@ -1695,7 +1695,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "What applies in every exam room, and what should you ask before acting?"
+            "text": "What applies in every imaging room, and what should you ask before acting?"
           }
         ]
       },
