@@ -81,7 +81,7 @@ export const pushEnUS = {
     pushLeagueBody: "I saw you’re in {where}. I’m about to do a lesson. Want to join me?",
     pushLeagueBodyTwo: "You’re in {where} in the league. I’m studying today, too.",
     pushLessonTitle: "Next Lesson: {lesson}",
-    pushLessonBody: "We can pick up with this lesson when you’re ready. It’s short and reflects what happens in the exam room.",
+    pushLessonBody: "We can pick up with this lesson when you’re ready. It’s short and reflects what happens in the imaging room.",
     pushLessonBodyTwo: "We can pick up right here. The lesson is ready whenever you are.",
     pushGoalBody: "I still have my lesson to do today. Want to join me?",
     pushGoalBodyTwo: "I have a short lesson left to hit today’s goal. Want to study with me?",

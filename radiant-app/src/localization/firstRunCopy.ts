@@ -18,6 +18,6 @@ export const firstRunEnUS = {
     welcomePrivacyOther: 'No account needed. Your progress stays on this device.',
     welcomePixelLabel: 'Pixel waving',
     welcomeGreeting: 'Hi, I’m Pixel. Let’s get to know {appName}.',
-    welcomeMessage: 'Practice the everyday work of a radiologic technologist with short lessons, scenarios from the exam room, and reviews when you need them.',
+    welcomeMessage: 'Practice the everyday work of a radiologic technologist with short lessons, scenarios from the imaging room, and reviews when you need them.',
     welcomeNotice: '{appName} is an educational app. It does not replace professional medical evaluation, diagnosis, or treatment.',
 } satisfies Record<keyof typeof firstRunPtBR, string>;

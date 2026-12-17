@@ -7,10 +7,10 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m02",
   "contentVersion": "rtg-2026-m02-v1",
   "locale": "en-US",
-  "materialSha256": "4c9b5dc2350819d5f659b6e0495aaf7ed5d6374f420aeacf70ec3b67784c164c",
+  "materialSha256": "5ab7fde127d792e3f093753b9cf1cb25fd5d668e0b9e5f6be9f46c02d9529a62",
   "presentation": {
     "title": "Body Orientation and Imaging Language",
-    "description": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
+    "description": "Learn to use anatomical position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own.",
     "unitTitle": "Body Orientation and Imaging Language",
     "reward": {
       "title": "Unit complete",
@@ -21,16 +21,16 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:m02:aula-01": {
       "step:rtg-2026:m02:aula-01:abertura": {
         "kind": "presentation",
-        "title": "Anatomic Position and Front and Back Views",
+        "title": "Anatomical Position and Front and Back Views",
         "body": "By the end, you'll know where each side of the body appears on the screen when viewed from the front or back.",
         "dialogue": {
-          "setting": "Teaching lab with an anatomy mannequin",
+          "setting": "Teaching lab with an anatomy manikin",
           "lines": [
             {
-              "text": "Lia, I raised the mannequin's right hand, but it's on my left. Whose right are we talking about?"
+              "text": "Lia, I raised the manikin's right hand, but it's on my left. Whose right are we talking about?"
             },
             {
-              "text": "Good question. First, is the mannequin facing you or facing away?"
+              "text": "Good question. First, is the manikin facing you or facing away?"
             },
             {
               "text": "Let's figure out whose right it is and what changes when you look from the other side."
@@ -41,9 +41,9 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m02:aula-01:conceito": {
         "kind": "presentation",
         "title": "Whose right?",
-        "body": "Anatomy uses a standard reference called anatomic position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
+        "body": "Anatomy uses a standard reference called anatomical position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
         "keyPoints": [
-          "Use anatomic position as the reference in any posture.",
+          "Use anatomical position as the reference in any posture.",
           "Right and left belong to the body you're describing.",
           "From the front, the sides are reversed from yours. From behind, they line up."
         ]
@@ -167,7 +167,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m02:aula-01:i5:d": {
             "label": "You can't tell with the patient lying down.",
-            "explanation": "The terms still apply when the patient is lying down. Use anatomic position as your reference and the stated viewpoint to locate his knee."
+            "explanation": "The terms still apply when the patient is lying down. Use anatomical position as your reference and the stated viewpoint to locate his knee."
           }
         }
       },
@@ -392,13 +392,13 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-03:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Think back to the start of the unit. In anatomic position, which direction do the palms face?",
+        "accessibilityLabel": "Multiple choice: Think back to the start of the unit. In anatomical position, which direction do the palms face?",
         "help": "Think about the reference posture used for all terms: where is the entire body facing?",
         "feedback": {
-          "correct": "In anatomic position, the person stands upright, faces forward, and turns their palms forward.",
+          "correct": "In anatomical position, the person stands upright, faces forward, and turns their palms forward.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Think back to the start of the unit. In anatomic position, which direction do the palms face?",
+        "prompt": "Think back to the start of the unit. In anatomical position, which direction do the palms face?",
         "options": {
           "option:rtg-2026:m02:aula-03:i1:a": {
             "label": "Backward.",
@@ -410,11 +410,11 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m02:aula-03:i1:c": {
             "label": "Forward.",
-            "explanation": "In anatomic position, the person stands upright, faces forward, and turns their palms forward."
+            "explanation": "In anatomical position, the person stands upright, faces forward, and turns their palms forward."
           },
           "option:rtg-2026:m02:aula-03:i1:d": {
             "label": "Upward.",
-            "explanation": "The arms rest at the sides in anatomic position. Check which way the palms face."
+            "explanation": "The arms rest at the sides in anatomical position. Check which way the palms face."
           }
         }
       },
@@ -540,7 +540,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
               "text": "I learned that the heart is in the middle of the chest. The middle of what, exactly?"
             },
             {
-              "text": "In the exam room, we describe its cavity, its body system, and the structures nearby."
+              "text": "In the imaging room, we describe its cavity, its body system, and the structures nearby."
             },
             {
               "text": "Three questions, then. Where is it, what does it work with, and what's next to it?"
@@ -610,13 +610,13 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-04:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Ordering: In anatomic position, order these structures from most superior to most inferior.",
+        "accessibilityLabel": "Ordering: In anatomical position, order these structures from most superior to most inferior.",
         "help": "Locate the diaphragm first. Then place the organs above or below it.",
         "feedback": {
           "correct": "You moved down from the cranial cavity to the thoracic cavity, then across the diaphragm into the abdominopelvic cavity.",
           "incorrect": "Use the diaphragm as a dividing line. Thoracic structures are above it, and abdominopelvic structures are below it."
         },
-        "prompt": "In anatomic position, order these structures from most superior to most inferior.",
+        "prompt": "In anatomical position, order these structures from most superior to most inferior.",
         "items": {
           "item:rtg-2026:m02:aula-04:i3:4": "Stomach",
           "item:rtg-2026:m02:aula-04:i3:3": "Diaphragm",
@@ -894,13 +894,13 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m02:aula-06:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: Think back to the last lesson. What is the anatomic name for the segment between the shoulder and elbow?",
+        "accessibilityLabel": "Multiple choice: Think back to the last lesson. What is the anatomical name for the segment between the shoulder and elbow?",
         "help": "In anatomy, the everyday name applies to only one segment.",
         "feedback": {
           "correct": "The arm is only the segment between the shoulder and the elbow. Naming the correct region is part of orienting an image.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Think back to the last lesson. What is the anatomic name for the segment between the shoulder and elbow?",
+        "prompt": "Think back to the last lesson. What is the anatomical name for the segment between the shoulder and elbow?",
         "options": {
           "option:rtg-2026:m02:aula-06:i1:a": {
             "label": "Forearm.",
@@ -1125,7 +1125,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m02:aula-05:c1": {
-      "prompt": "In a practice scenario, the area of interest is between the knee and ankle. What's the anatomic name for this segment?",
+      "prompt": "In a practice scenario, the area of interest is between the knee and ankle. What's the anatomical name for this segment?",
       "options": {
         "option:rtg-2026:m02:aula-05:c1:a": "Thigh.",
         "option:rtg-2026:m02:aula-05:c1:b": "Foot.",
@@ -1297,7 +1297,7 @@ export const RTG_2026_M02_EN_US: RtgUnitLocaleOverlay = {
     "competency:rtg-2026:m02:aula-05": {
       "hook": "Finish the sentence: the lower leg runs from the … to the …, and the forearm runs from the … to the ….",
       "guided": {
-        "prompt": "Mr. Jorge says he hurt his arm. He points between his elbow and wrist. What's the anatomic name for that area?",
+        "prompt": "Mr. Jorge says he hurt his arm. He points between his elbow and wrist. What's the anatomical name for that area?",
         "options": {
           "option:rtg-2026:m02:aula-05:rg:a": "Arm.",
           "option:rtg-2026:m02:aula-05:rg:b": "Wrist joint.",

@@ -1380,7 +1380,7 @@
               {
                 "label": "Duplicated on the opposite side of the image",
                 "correct": false,
-                "feedback": "Duplication points to motion or wrap-around, not fat suppression."
+                "feedback": "Duplication points to motion or wraparound, not fat suppression."
               },
               {
                 "label": "Dark, because its signal was nulled",
@@ -1435,7 +1435,7 @@
       "id": "m29-05",
       "code": "M29.05",
       "title": "Three Common Artifacts",
-      "objective": "Today you will learn to recognize signs of motion, metal, and wrap-around artifacts, and know whom to alert.",
+      "objective": "Today you will learn to recognize signs of motion, metal, and wraparound artifacts, and know whom to alert.",
       "competency": "Reconhecer movimento, metal e dobra e a quem avisar.",
       "minutes": 6,
       "scene": {
@@ -1457,11 +1457,11 @@
       },
       "concept": {
         "title": "Three signs, three causes",
-        "body": "Motion can blur contours and leave faint repeated copies of a structure across the slice, called ghosting. Holding still helps reduce these artifacts. Metal leaves a black signal void with a bright, warped border around it. Wrap-around (aliasing) occurs when anatomy outside the field of view appears on the opposite side of the image. Unexpected metal on an image calls for stopping and alerting the team. You describe the artifact and its location; the team evaluates the cause and decides next steps. You never repeat the series on your own.",
+        "body": "Motion can blur contours and leave faint repeated copies of a structure across the slice, called ghosting. Holding still helps reduce these artifacts. Metal leaves a black signal void with a bright, warped border around it. Wraparound (aliasing) occurs when anatomy outside the field of view appears on the opposite side of the image. Unexpected metal on an image calls for stopping and alerting the team. You describe the artifact and its location; the team evaluates the cause and decides next steps. You never repeat the series on your own.",
         "keyPoints": [
           "Motion: blurred contours or faint repeated copies, called ghosting.",
           "Metal: signal void with a bright, warped border. Stop and alert the team.",
-          "Wrap-around: anatomy outside the field of view appears on the opposite side."
+          "Wraparound: anatomy outside the field of view appears on the opposite side."
         ]
       },
       "interactions": [
@@ -1502,25 +1502,25 @@
           "id": "i2",
           "type": "comparison",
           "role": "practice",
-          "prompt": "Which image shows a dark area of signal loss with very bright areas around it next to an implant?",
+          "prompt": "Which image shows a dark signal void with very bright areas around it next to an implant?",
           "options": [
             {
               "label": "Image A",
               "imageId": "image:rtg-2026:m29:rm-artefato-movimento-axial-01",
               "correct": false,
-              "feedback": "In Image A, motion blurred the contours. Look for signal loss with concentrated brightness around it."
+              "feedback": "In Image A, motion blurred the contours. Look for a signal void with concentrated brightness around it."
             },
             {
               "label": "Image B",
               "imageId": "image:rtg-2026:m29:rm-artefato-metal-ombro-01",
               "correct": true,
-              "feedback": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas."
+              "feedback": "That is it. In Image B, metal in the implant distorts the image, with signal voids in dark areas and signal pile-up in bright areas."
             },
             {
               "label": "Image C",
               "imageId": "image:rtg-2026:m29:rm-artefato-dobramento-esfera-01",
               "correct": false,
-              "feedback": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wrap-around."
+              "feedback": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wraparound."
             }
           ],
           "help": "Compare how bright and dark areas are distributed and look at what appears around each one.",
@@ -1563,7 +1563,7 @@
               "category": "Patient motion"
             }
           ],
-          "feedbackCorrect": "That is it: repeated copies match motion, black spots or bright bands near objects match metal, and reappearing on the opposite side is wrap-around.",
+          "feedbackCorrect": "That is it: repeated copies match motion, black spots or bright bands near objects match metal, and reappearing on the opposite side is wraparound.",
           "feedbackIncorrect": "Reread the three signs in the concept: faint copies, signal void with bright border or band near an object, and anatomy reappearing on the opposite side.",
           "help": "Ask what produced each artifact: the patient moving, an object, or the field of view?",
           "sourceIds": [
@@ -1588,9 +1588,9 @@
               "feedback": "Metal can leave a black signal void with distortion around it."
             },
             {
-              "text": "Wrap-around repeats anatomy that was already inside the FOV.",
+              "text": "Wraparound repeats anatomy that was already inside the FOV.",
               "correct": false,
-              "feedback": "Wrap-around folds anatomy that sat outside the field of view onto the opposite side."
+              "feedback": "Wraparound folds anatomy that sat outside the field of view onto the opposite side."
             },
             {
               "text": "Holding still helps reduce ghosting artifacts from motion.",
@@ -1598,9 +1598,9 @@
               "feedback": "Keeping the patient still reduces motion ghosting."
             },
             {
-              "text": "Wrap-around is a sign that the patient moved during scanning.",
+              "text": "Wraparound is a sign that the patient moved during scanning.",
               "correct": false,
-              "feedback": "Wrap-around comes from anatomy outside the field of view, not from patient motion."
+              "feedback": "Wraparound comes from anatomy outside the field of view, not from patient motion."
             },
             {
               "text": "If unexpected metal appears, repeat the series on your own.",
@@ -1664,7 +1664,7 @@
       ],
       "closing": {
         "title": "You can recognize three artifacts",
-        "body": "Now you recognize faint copies as motion, a signal void with a bright border as metal, and anatomy from the opposite side as wrap-around. You also know that unexpected metal calls for stopping and alerting the team.",
+        "body": "Now you recognize faint copies as motion, a signal void with a bright border as metal, and anatomy from the opposite side as wraparound. You also know that unexpected metal calls for stopping and alerting the team.",
         "line": {
           "speaker": "lia",
           "text": "Your job is to describe the mark. Naming the cause and deciding next steps belong to the team."
@@ -1687,7 +1687,7 @@
             {
               "label": "That the shape matches the outside arm on the far side",
               "correct": true,
-              "feedback": "Describing the shape and where it comes from points the team to wrap-around; the team decides what to do with the series."
+              "feedback": "Describing the shape and where it comes from points the team to wraparound; the team decides what to do with the series."
             },
             {
               "label": "Nothing, because that shape is normal abdominal anatomy",
@@ -1753,7 +1753,7 @@
               {
                 "label": "Shifted onto the opposite edge of the image",
                 "correct": false,
-                "feedback": "Appearing on the opposite side is wrap-around, not the border of a metal artifact."
+                "feedback": "Appearing on the opposite side is wraparound, not the border of a metal artifact."
               }
             ],
             "sourceIds": [
@@ -1771,9 +1771,9 @@
                 "feedback": "They are different artifacts with different causes."
               },
               {
-                "label": "Ghosting matches wrap-around, rather than metal",
+                "label": "Ghosting matches wraparound, rather than metal",
                 "correct": false,
-                "feedback": "Wrap-around is a different artifact: anatomy outside the field of view appearing on the opposite side."
+                "feedback": "Wraparound is a different artifact: anatomy outside the field of view appearing on the opposite side."
               },
               {
                 "label": "Ghosting comes from motion; metal leaves a signal void",
@@ -2080,9 +2080,9 @@
               "feedback": "Moving blurs the image and creates faint ghosting copies, and holding still helps prevent both."
             },
             {
-              "label": "Wrap-around from anatomy outside the field of view",
+              "label": "Wraparound from anatomy outside the field of view",
               "correct": false,
-              "feedback": "Wrap-around comes from the field of view. Holding still does not prevent it."
+              "feedback": "Wraparound comes from the field of view. Holding still does not prevent it."
             },
             {
               "label": "The loud knocking noise made during the series",

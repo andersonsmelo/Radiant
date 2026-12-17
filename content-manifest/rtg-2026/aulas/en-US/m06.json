@@ -146,7 +146,7 @@
           },
           {
             "speaker": "caio",
-            "text": "Same block. In the exam room, we keep track of where the tube, the object, and the detector are."
+            "text": "Same block. In the imaging room, we keep track of where the tube, the object, and the detector are."
           },
           {
             "speaker": "pixel",
@@ -191,7 +191,7 @@
               "feedback": "Archiving stores and distributes the image. Think back to where the projection forms."
             }
           ],
-          "help": "At which stage are the tube and detector still involved in the exam room?",
+          "help": "At which stage are the tube and detector still involved in the imaging room?",
           "sourceIds": [
             "statpearls-image-production-procedures",
             "bomer-2013-electronic-collimation"
@@ -602,7 +602,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, the positioning guide calls for the mannequin's forearm to lie parallel to the detector. The elbow is fixed in flexion, so the forearm tilts. Duda suggests angling the tube until the beam is perpendicular to the forearm and taking the exposure.",
+          "context": "In the simulation, the positioning guide calls for the manikin's forearm to lie parallel to the detector. The elbow is fixed in flexion, so the forearm tilts. Duda suggests angling the tube until the beam is perpendicular to the forearm and taking the exposure.",
           "prompt": "What do you do before any exposure?",
           "options": [
             {
@@ -938,7 +938,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "The simulated image of a mannequin looks excellent. The console's exposure index is well above the range specified in the protocol's technique chart. Duda says there's no need to mention it because the image looks good.",
+          "context": "The simulated image of a manikin looks excellent. The console's exposure index is well above the range specified in the protocol's technique chart. Duda says there's no need to mention it because the image looks good.",
           "prompt": "What do you do with that information?",
           "options": [
             {

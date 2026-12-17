@@ -7,7 +7,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-us",
   "contentVersion": "rtg-2026-s-us-v1",
   "locale": "en-US",
-  "materialSha256": "4ad97524e92612532f55b110256f3a351dbe5fd750fa51a176716f318d3dc711",
+  "materialSha256": "669a9767be51bb55bb169ad865a5d851972b7e832b436d89e1f31b4ab0fc64ea",
   "presentation": {
     "title": "Ultrasound for the Technologist",
     "description": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities.",
@@ -357,7 +357,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "In the exam room, when a strip of the image drops out, trapped air is usually the first suspect."
+              "text": "In the imaging room, when a strip of the image drops out, trapped air is usually the first suspect."
             }
           ]
         }
@@ -756,7 +756,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Ultrasound gel does not regulate the crystal's temperature."
           },
           "option:rtg-2026:s-us:aula-05:i1:b": {
-            "label": "To filter radiation from the exam room",
+            "label": "To filter radiation from the imaging room",
             "explanation": "No ionizing radiation is involved in ultrasound."
           },
           "option:rtg-2026:s-us:aula-05:i1:c": {
@@ -914,7 +914,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
               "text": "Understanding the physics does not credential anyone. Who preps, who scans, and who signs the report varies from facility to facility."
             },
             {
-              "text": "What applies in every exam room, and what should you ask before acting?"
+              "text": "What applies in every imaging room, and what should you ask before acting?"
             }
           ]
         }
@@ -1110,7 +1110,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:s-us:aula-02:c1:a": "Electric shock to the crystal",
         "option:rtg-2026:s-us:aula-02:c1:b": "Scatter radiation in the room",
-        "option:rtg-2026:s-us:aula-02:c1:c": "Audible noise in the exam room",
+        "option:rtg-2026:s-us:aula-02:c1:c": "Audible noise in the imaging room",
         "option:rtg-2026:s-us:aula-02:c1:d": "Air pockets along the sound path"
       },
       "feedback": {

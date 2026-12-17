@@ -1531,7 +1531,7 @@
               "right": "May be requested while setup images are acquired"
             }
           ],
-          "feedbackCorrect": "Reference, verification, localization, and a breathing cue during imaging: each term has its own job.",
+          "feedbackCorrect": "Reference, verification, localization, and breathing instructions during imaging: each term has its own job.",
           "feedbackIncorrect": "Revisit the concept. Two entries are images taken at different stages, and the other two support localization and acquisition.",
           "help": "Start by separating what happens before treatment begins from what happens each day.",
           "sourceIds": [
@@ -2447,7 +2447,7 @@
             {
               "label": "Stop and alert whoever is responsible",
               "correct": true,
-              "feedback": "Right. Today you bring that same habit to patient records and reports, and practice how to phrase it."
+              "feedback": "Right. Today you bring that same habit to medical records and reports, and practice how to phrase it."
             },
             {
               "label": "Wait until the next external audit",

@@ -464,7 +464,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Today we stay at the model, with no exam room. Before any simulated entry, you need to know what sits behind the wall."
+            "text": "Today we stay at the model, with no imaging room. Before any simulated entry, you need to know what sits behind the wall."
           }
         ]
       },
@@ -2112,7 +2112,7 @@
       },
       "concept": {
         "title": "The mark points to the cause",
-        "body": "Motion creates ghosting and blur. Wrap-around folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
+        "body": "Motion creates ghosting and blur. Wraparound (aliasing) folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
         "keyPoints": [
           "An unexpected mark is a safety matter until the team says otherwise.",
           "An artifact can mimic a lesion. Interpreting images belongs to the medical team.",
@@ -2159,7 +2159,7 @@
           "prompt": "Match each artifact to the mark it leaves, as taught in this lesson.",
           "pairs": [
             {
-              "left": "Wrap-around",
+              "left": "Wraparound",
               "right": "Anatomy outside the field of view appears on the opposite edge"
             },
             {
@@ -2243,9 +2243,9 @@
           "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that mark?",
           "options": [
             {
-              "label": "Wrap-around, from anatomy outside the field of view",
+              "label": "Wraparound, from anatomy outside the field of view",
               "correct": false,
-              "feedback": "Wrap-around folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
+              "feedback": "Wraparound folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
             },
             {
               "label": "Truncation, from a sharp high-contrast border",
@@ -2284,7 +2284,7 @@
             {
               "label": "Anatomy outside the field of view",
               "correct": true,
-              "feedback": "Wrap-around: anatomy lying outside the field of view folds onto the opposite edge of the image."
+              "feedback": "Wraparound: anatomy lying outside the field of view folds onto the opposite edge of the image."
             },
             {
               "label": "Metal close to the scanned region",
@@ -2359,7 +2359,7 @@
               {
                 "label": "Anatomy repeated along the opposite edge",
                 "correct": false,
-                "feedback": "That is wrap-around, linked to field of view. Revisit what metal does to the signal."
+                "feedback": "That is wraparound, linked to field of view. Revisit what metal does to the signal."
               }
             ],
             "sourceIds": [
@@ -2374,7 +2374,7 @@
               {
                 "label": "Anatomy outside the field of view",
                 "correct": false,
-                "feedback": "Anatomy outside the field causes wrap-around on the opposite edge, not a checkerboard pattern. Revisit the mark."
+                "feedback": "Anatomy outside the field causes wraparound on the opposite edge, not a checkerboard pattern. Revisit the mark."
               },
               {
                 "label": "Metal inside the patient's pocket",

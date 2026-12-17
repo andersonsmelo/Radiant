@@ -7,7 +7,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m05",
   "contentVersion": "rtg-2026-m05-v1",
   "locale": "en-US",
-  "materialSha256": "095840ad09468e1ee350efb893402606d3a38a3b02b8f9f23f2b438e913cc635",
+  "materialSha256": "b66187f1c73feb49890d68a77d26bb36233d6784a1af8817562b677cb7b189a0",
   "presentation": {
     "title": "Digital Image Formation",
     "description": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose.",
@@ -41,7 +41,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m05:aula-01:conceito": {
         "kind": "presentation",
         "title": "The Steps of Digital Imaging",
-        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), a phosphor plate holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for presentation. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
+        "body": "After passing through the body, the x-ray beam reaches the detector at different intensities. In an indirect flat-panel detector, a scintillator converts x-rays to light. A photodiode converts the light to electrical charge. In direct conversion, a semiconductor such as amorphous selenium produces charge from x-rays without a light step. In computed radiography (CR), an imaging plate (IP), a photostimulable phosphor plate, holds the signal until a laser reads it. In all three systems, the signal is digitized, corrected, and processed for presentation. The image is then displayed and archived. Acquisition, processing, and display are separate steps.",
         "keyPoints": [
           "Indirect conversion uses light before forming charge. Direct conversion forms charge directly from x-rays.",
           "The signal is digitized, corrected, and processed before it appears on the screen.",
@@ -116,7 +116,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
             "right": "Converts x-rays directly into charge"
           },
           "pair:rtg-2026:m05:aula-01:i3:4": {
-            "left": "CR phosphor plate",
+            "left": "CR imaging plate",
             "right": "Stores the signal until a laser reads it"
           }
         }
@@ -126,11 +126,11 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What should Duda do before using that cassette in the simulation?",
         "help": "The plate stores the signal until it's read and erased. What happens if you expose it again before erasing it?",
         "feedback": {
-          "correct": "Exactly. An unerased plate could leave a residual signal on the new image. Checking it first avoids an exposure that would need to be repeated.",
+          "correct": "Exactly. An unerased plate could leave a ghost image on the new image. Checking it first avoids an exposure that would need to be repeated.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do before using that cassette in the simulation?",
-        "context": "In the lab, the class uses a cassette-based CR system. Caio explains that the reusable phosphor plate is erased after readout. Duda finds an unlabeled cassette and can't tell whether the plate was read and erased after the last use.",
+        "context": "In the lab, the class uses a cassette-based CR system. Caio explains that the reusable imaging plate is erased after readout. Duda finds an unlabeled cassette and can't tell whether the plate was read and erased after the last use.",
         "options": {
           "option:rtg-2026:m05:aula-01:i4:a": {
             "label": "Use it because the reader separates the new and old images automatically",
@@ -138,7 +138,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m05:aula-01:i4:b": {
             "label": "Tell Caio and ask him to check the plate before exposure",
-            "explanation": "Exactly. An unerased plate could leave a residual signal on the new image. Checking it first avoids an exposure that would need to be repeated."
+            "explanation": "Exactly. An unerased plate could leave a ghost image on the new image. Checking it first avoids an exposure that would need to be repeated."
           },
           "option:rtg-2026:m05:aula-01:i4:c": {
             "label": "Expose the plate twice so the new signal covers the old one",
@@ -760,7 +760,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m05:aula-05:conceito": {
         "kind": "presentation",
         "title": "How Images Are Identified and Stored",
-        "body": "DICOM is the international standard for medical images and their associated information. A DICOM file contains image data and a header with the patient name and ID, date, modality, and acquisition settings. The hierarchy is patient, study, series, and image. A study groups series, and a series groups images from the same equipment and modality. Studies, series, and images have unique identifiers. PACS, the picture archiving and communication system, stores and distributes the images. A modality worklist passes order data from the information system to the equipment without manual reentry.",
+        "body": "DICOM is the international standard for medical images and their associated information. A DICOM file contains image data and a header with the patient name and ID, date, modality, and acquisition settings. The hierarchy is patient, study, series, and image. A study groups series, and a series groups images from the same equipment and modality. Studies, series, and images have unique identifiers. PACS, the picture archiving and communication system, stores and distributes the images. A Modality Worklist passes order data from the information system to the equipment without manual reentry.",
         "keyPoints": [
           "The hierarchy is patient, study, series, and image.",
           "The DICOM header holds patient identification and acquisition data.",
@@ -848,7 +848,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do?",
-        "context": "Duda selects “Marta S. Lima” in the modality worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different date of birth. No exposure has been made. A classmate suggests editing the name afterward.",
+        "context": "Duda selects “Marta S. Lima” in the worklist. The simulated patient's wristband says “Marta S. Lins” and shows a different date of birth. No exposure has been made. A classmate suggests editing the name afterward.",
         "options": {
           "option:rtg-2026:m05:aula-05:i4:a": {
             "label": "Take the image and edit the header later",
@@ -860,7 +860,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m05:aula-05:i4:c": {
             "label": "Create a new record herself and carry on with the exam",
-            "explanation": "Creating a record on her own can duplicate or mix up patient records. Using the worklist avoids manual entry."
+            "explanation": "Creating a record on her own can duplicate or mix up medical records. Using the worklist avoids manual entry."
           },
           "option:rtg-2026:m05:aula-05:i4:d": {
             "label": "Pick the closest name on the list and continue",
@@ -877,14 +877,14 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Before considering any repeat, how should you trace the file?",
-        "context": "Days after a simulation, a mannequin wrist image is missing from the workstation. A classmate suggests a repeat exposure. Caio remembers that the image was sent to PACS that day.",
+        "context": "Days after a simulation, a manikin wrist image is missing from the workstation. A classmate suggests a repeat exposure. Caio remembers that the image was sent to PACS that day.",
         "options": {
           "option:rtg-2026:m05:aula-05:i5:a": {
             "label": "Repeat the exposure because it's faster than searching",
             "explanation": "That means exposing again when the only problem may be finding the file. Look for the existing file first."
           },
           "option:rtg-2026:m05:aula-05:i5:b": {
-            "label": "Reprocess another image of the same mannequin",
+            "label": "Reprocess another image of the same manikin",
             "explanation": "Another image can't replace the one that's missing. Trace the file that was sent."
           },
           "option:rtg-2026:m05:aula-05:i5:c": {
@@ -960,10 +960,10 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m05:aula-06:i2": {
         "kind": "interaction",
         "accessibilityLabel": "Matching: Match each clue to the stage where the problem probably began.",
-        "help": "Could the clue have started in the signal, the reader, the display, or the patient record?",
+        "help": "Could the clue have started in the signal, the reader, the display, or the medical record?",
         "feedback": {
           "correct": "You linked each clue to a likely stage. Describe what you see first, then trace where it came from.",
-          "incorrect": "Does the clue concern signal strength, readout, display, or patient records?"
+          "incorrect": "Does the clue concern signal strength, readout, display, or medical records?"
         },
         "prompt": "Match each clue to the stage where the problem probably began.",
         "pairs": {
@@ -1208,7 +1208,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "Which system stores the images and makes them available elsewhere on the network?",
       "options": {
         "option:rtg-2026:m05:aula-05:c2:a": "The PACS",
-        "option:rtg-2026:m05:aula-05:c2:b": "The modality worklist",
+        "option:rtg-2026:m05:aula-05:c2:b": "The worklist",
         "option:rtg-2026:m05:aula-05:c2:c": "The digital detector",
         "option:rtg-2026:m05:aula-05:c2:d": "The DICOM header"
       },
@@ -1266,7 +1266,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m05:aula-01:rt:a": "In the facility's archive, sent there by the cassette",
           "option:rtg-2026:m05:aula-01:rt:b": "On the workstation monitor, ready to open",
           "option:rtg-2026:m05:aula-01:rt:c": "In the x-ray tube, until the next exposure",
-          "option:rtg-2026:m05:aula-01:rt:d": "On the phosphor plate, waiting for readout"
+          "option:rtg-2026:m05:aula-01:rt:d": "On the imaging plate, waiting for readout"
         },
         "feedback": {
           "correct": "Exactly. The CR plate holds the signal until a laser scans it. Then the signal is digitized.",
@@ -1368,7 +1368,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m05:aula-05:rg:a": "The patient",
           "option:rtg-2026:m05:aula-05:rg:b": "The series",
-          "option:rtg-2026:m05:aula-05:rg:c": "The modality worklist",
+          "option:rtg-2026:m05:aula-05:rg:c": "The worklist",
           "option:rtg-2026:m05:aula-05:rg:d": "The PACS"
         },
         "feedback": {

@@ -7,7 +7,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m12",
   "contentVersion": "rtg-2026-m12-v1",
   "locale": "en-US",
-  "materialSha256": "5eef62eee067718a6bb1c1683290e582096a0af491b0b5a365514e578ecb0c24",
+  "materialSha256": "704f1463204fab8d77ab06e6707abbc41f00b064922d4ab69b792b0b87a8d176",
   "presentation": {
     "title": "Mammography and Bone Densitometry",
     "description": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting.",
@@ -556,7 +556,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
         "title": "Quality and Documentation",
         "body": "Today you'll decide when to correct a technical mammography issue, document it, or call the team.",
         "dialogue": {
-          "setting": "Image review station in the teaching clinic",
+          "setting": "Image review station at the clinical training site",
           "lines": [
             {
               "text": "Before I look at today's images, I ask the patient if they used deodorant, powder, or lotion."
@@ -728,7 +728,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
         "title": "Bone Densitometry Basics",
         "body": "Today you'll connect what bone densitometry measures to the positioning and preparation that make the measurement reliable.",
         "dialogue": {
-          "setting": "Bone densitometry room in the teaching clinic",
+          "setting": "Bone densitometry room at the clinical training site",
           "lines": [
             {
               "text": "I'm here to have my bones measured. Is it like a spine x-ray?",
@@ -1037,7 +1037,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which pair of criteria explains the two issues?",
-        "context": "It's morning in the teaching clinic. Ms. Clara's MLO view shows the pectoral muscle ending well above the nipple. In the DXA room, Mr. Paulo's scan was done with a metal belt buckle over his lower back. Lia asks you to name the criterion missed in each room.",
+        "context": "It's morning at the clinical training site. Ms. Clara's MLO view shows the pectoral muscle ending well above the nipple. In the DXA room, Mr. Paulo's scan was done with a metal belt buckle over his lower back. Lia asks you to name the criterion missed in each room.",
         "options": {
           "option:rtg-2026:m12:aula-06:i5:a": {
             "label": "MLO coverage and no metal over the measurement site",

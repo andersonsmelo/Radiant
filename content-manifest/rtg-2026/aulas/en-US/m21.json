@@ -932,7 +932,7 @@
               "feedback": "Right: with a lead apron, for example, facility policy sets the placement."
             },
             {
-              "label": "Leave it hanging in the exam room during the shift",
+              "label": "Leave it hanging in the imaging room during the shift",
               "correct": false,
               "feedback": "Hanging in the room records room radiation, not your own dose."
             },
@@ -991,7 +991,7 @@
           "type": "cloze",
           "role": "transfer",
           "prompt": "Complete the sentence about an exam done outside the x-ray room.",
-          "text": "During a bedside radiograph on the ward, the {{1}} dosimeter goes with the worker, and the control dosimeter stays {{2}}.",
+          "text": "During a bedside radiograph on the inpatient unit, the {{1}} dosimeter goes with the worker, and the control dosimeter stays {{2}}.",
           "answers": [
             "personal",
             "stored away"
@@ -1033,7 +1033,7 @@
               "feedback": "The eye lens is tracked by a badge near the eye or at the collar."
             },
             {
-              "label": "The exam room air",
+              "label": "The imaging room air",
               "correct": false,
               "feedback": "The ring stays on the wearer's hand and does not monitor the room."
             },
@@ -1114,7 +1114,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Your dosimeter fell onto the exam room floor during a shift and may have been exposed. What is the right action?",
+            "prompt": "Your dosimeter fell onto the imaging room floor during a shift and may have been exposed. What is the right action?",
             "options": [
               {
                 "label": "Keep wearing it without telling anyone what happened",

@@ -5,7 +5,7 @@
   },
   "m02": {
     "title": "Body Orientation and Imaging Language",
-    "summary": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
+    "summary": "Learn to use anatomical position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
   },
   "m03": {
     "title": "Quantitative and Physics Foundations",
@@ -32,8 +32,8 @@
     "summary": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review."
   },
   "m09": {
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "summary": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering."
+    "title": "Patient Prep, Contrast Media, and Extended Care",
+    "summary": "Read the protocol, verify patient prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering."
   },
   "m10": {
     "title": "Cross-Sectional Anatomy and CT Basics",
@@ -64,8 +64,8 @@
     "summary": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure."
   },
   "m17": {
-    "title": "Patient Safety in the Exam Room",
-    "summary": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
+    "title": "Patient Safety in the Imaging Room",
+    "summary": "Bring safety into the imaging room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
   },
   "m18": {
     "title": "Skeleton, Joints, and Surface Landmarks",
@@ -88,7 +88,7 @@
     "summary": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure."
   },
   "m23": {
-    "title": "Critical Image Reading and Repeat Analysis",
+    "title": "Critical Image Reading and Reject Analysis",
     "summary": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images."
   },
   "m24": {

@@ -7,7 +7,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m30",
   "contentVersion": "rtg-2026-m30-v1",
   "locale": "en-US",
-  "materialSha256": "e677d2dc6b91c97106aa8003454bac64668eeeb2924927e9cdd95f9d2de9a736",
+  "materialSha256": "ae98164cfb5761d9d5a455000e692328fdb8f4a91a7e1f2acce62b4118fb921d",
   "presentation": {
     "title": "Bone Densitometry and Body Composition",
     "description": "Explore DXA: dual energy levels, measured regions, repeatable positioning, what spoils measurements, whole-body scans, and serial comparison without interpreting.",
@@ -385,7 +385,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m30:aula-03:conceito": {
         "kind": "presentation",
         "title": "Every aid has a reason",
-        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
+        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded positioning block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
         "keyPoints": [
           "Leg block: flattens the lumbar curve.",
           "Foot positioner: rotates the hip inward.",
@@ -1218,7 +1218,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m30:aula-06:c1:a": "The measured region and the leg and foot position",
         "option:rtg-2026:m30:aula-06:c1:b": "The exact outfit the patient wore on exam day",
         "option:rtg-2026:m30:aula-06:c1:c": "The name of the person who scheduled the appointment",
-        "option:rtg-2026:m30:aula-06:c1:d": "The companion who came along to the exam room"
+        "option:rtg-2026:m30:aula-06:c1:d": "The companion who came along to the imaging room"
       },
       "feedback": {
         "correct": "That is right: region and position must repeat so the measurements can be compared.",

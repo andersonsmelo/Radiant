@@ -443,7 +443,7 @@
       "id": "m14-02",
       "code": "M14.02",
       "title": "Accurate Records and Patient Privacy",
-      "objective": "Verify a patient record and handle a mismatch while protecting the patient's information.",
+      "objective": "Verify a medical record and handle a mismatch while protecting the patient's information.",
       "competency": "Conferir registro e tratar inconsistência sem expor dados.",
       "minutes": 5,
       "scene": {
@@ -509,7 +509,7 @@
           "id": "i2",
           "type": "case-decision",
           "role": "practice",
-          "context": "In the simulation, the paper order says Marta Souza, born March 12, 1961. The workstation worklist says Marta Sousa, born March 12, 1967. The patient says her last name is spelled with a z and confirms she was born in 1961. You haven't started acquiring images.",
+          "context": "In the simulation, the paper order says Marta Souza, born March 12, 1961. The workstation Modality Worklist says Marta Sousa, born March 12, 1967. The patient says her last name is spelled with a z and confirms she was born in 1961. You haven't started acquiring images.",
           "prompt": "What do you do about the mismatch between the order and the screen?",
           "options": [
             {
@@ -1425,7 +1425,7 @@
       "competency": "Identificar destino e registro de materiais segundo o serviço.",
       "minutes": 5,
       "scene": {
-        "setting": "Contrast exam room after the procedure",
+        "setting": "Contrast imaging room after the procedure",
         "lines": [
           {
             "speaker": "duda",
@@ -1537,7 +1537,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In a simulated contrast CT room, Caio just finished placing an IV and is about to discard the needle. You see that the rigid sharps container is past the three-quarters line. There's no other container in the room. Duda suggests pushing down the contents with a gloved hand to fit one more needle.",
+          "context": "In a simulated contrast CT room, Caio just finished placing an IV line and is about to discard the needle. You see that the rigid sharps container is past the three-quarters line. There's no other container in the room. Duda suggests pushing down the contents with a gloved hand to fit one more needle.",
           "prompt": "What do you do about the full sharps container?",
           "options": [
             {
@@ -1906,7 +1906,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "During a simulated MRI with contrast, Ms. Marta's signed screening form is clear. While nursing staff prepare the IV, her daughter says quietly, \"She's seeing someone about her kidneys, but she felt embarrassed writing it down.\" Contrast hasn't been given yet.",
+          "context": "During a simulated MRI with contrast, Ms. Marta's signed screening form is clear. While nursing staff prepare the IV access, her daughter says quietly, \"She's seeing someone about her kidneys, but she felt embarrassed writing it down.\" Contrast hasn't been given yet.",
           "prompt": "How do you respond to what her daughter tells you?",
           "options": [
             {

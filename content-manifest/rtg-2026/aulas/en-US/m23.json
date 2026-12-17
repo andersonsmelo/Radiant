@@ -3,7 +3,7 @@
   "unit": {
     "id": "m23",
     "code": "M23",
-    "title": "Critical Image Reading and Repeat Analysis",
+    "title": "Critical Image Reading and Reject Analysis",
     "summary": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images."
   },
   "sources": [
@@ -490,7 +490,7 @@
       "competency": "Locate an external mark on a radiograph and describe its likely source.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room, radiograph on screen",
+        "setting": "Imaging room, radiograph on screen",
         "lines": [
           {
             "speaker": "duda",
@@ -2107,7 +2107,7 @@
               "feedback": "Students never open the detector: describe the mark and alert the team."
             },
             {
-              "text": "Logged reject causes help improve training and exam room routines.",
+              "text": "Logged reject causes help improve training and imaging room routines.",
               "correct": true,
               "feedback": "That is why causes go into the log, not to single out individuals."
             },

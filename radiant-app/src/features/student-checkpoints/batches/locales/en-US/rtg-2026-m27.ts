@@ -7,7 +7,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m27",
   "contentVersion": "rtg-2026-m27-v1",
   "locale": "en-US",
-  "materialSha256": "232d97cecb2dc3b17ad74f013a5ffe8cb2041893cd6f182de0539266cd1534c7",
+  "materialSha256": "7b7f3e5ee592adcbbdcb6e4edf6caafcca95c9026f3042fc3b6f5822ad16c286",
   "presentation": {
     "title": "Pediatric, Older Adult, and Pregnant Patients",
     "description": "How the room adapts for three groups: children (clear talk, gentle support, tight collimation), older adults (careful speech, skin, and floor safety), and pregnant patients whose exam the team approved.",
@@ -139,7 +139,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
             "line": "Teo won't lie down. Should I stay with him or step out? I'll do whatever you need.",
             "options": {
               "option:rtg-2026:m27:aula-01:i4:1a": {
-                "label": "Stay with him; a parent is always allowed inside the exam room.",
+                "label": "Stay with him; a parent is always allowed inside the imaging room.",
                 "reply": "Okay, then I'll stay beside him the whole time."
               },
               "option:rtg-2026:m27:aula-01:i4:1b": {
@@ -324,7 +324,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "items": {
           "item:rtg-2026:m27:aula-02:i3:4": "Tight strap fastened over the injured area",
           "item:rtg-2026:m27:aula-02:i3:3": "Willing adult in a lead apron holding the child",
-          "item:rtg-2026:m27:aula-02:i3:2": "Facility-approved positioning support or strap",
+          "item:rtg-2026:m27:aula-02:i3:2": "Facility-approved positioning aid or strap",
           "item:rtg-2026:m27:aula-02:i3:1": "Explain and calm the child beforehand",
           "item:rtg-2026:m27:aula-02:i3:6": "Having another patient hold the child",
           "item:rtg-2026:m27:aula-02:i3:5": "Leaving the child unattended in a support"
@@ -455,7 +455,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Tightening uses force; choose the gentlest support that works."
           },
           "option:rtg-2026:m27:aula-03:i1:c": {
-            "label": "Calling extra people into the exam room",
+            "label": "Calling extra people into the imaging room",
             "explanation": "Bringing more people in increases who gets exposed; start with the gentlest aid."
           },
           "option:rtg-2026:m27:aula-03:i1:d": {
@@ -642,7 +642,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Matching: Match each age-related change to the adaptation taught in this lesson.",
         "help": "Ask which sense or safety risk each adaptation addresses.",
         "feedback": {
-          "correct": "You turned each age-related change into a concrete action in the exam room.",
+          "correct": "You turned each age-related change into a concrete action in the imaging room.",
           "incorrect": "Reread the concept: hearing calls for facing them and slowing down, vision needs light, fragile skin needs gentle handling, and balance needs a clear walkway."
         },
         "prompt": "Match each age-related change to the adaptation taught in this lesson.",
@@ -797,7 +797,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m27:aula-05:abertura": {
         "kind": "presentation",
         "title": "The Pregnant Patient with an Approved Exam",
-        "body": "Today you will learn what changes in the exam room once the team approves imaging for a pregnant patient.",
+        "body": "Today you will learn what changes in the imaging room once the team approves imaging for a pregnant patient.",
         "dialogue": {
           "setting": "Simulated radiography room",
           "lines": [
@@ -1032,7 +1032,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m27:aula-06:conceito": {
         "kind": "presentation",
         "title": "Each patient, a tailored approach",
-        "body": "Each patient changes the exam room in a distinct way. For a child: adapt your speech to their age, use the gentlest support that works, never use force, and collimate to the region. For an older adult: face them and speak slowly, protect fragile skin, light the room well, and keep the walkway clear. For a pregnant patient: collimate tightly so the abdomen stays out of the beam. In all cases, the team decides whether to proceed, delay, or change the exam, the facility defines contact shielding, and when unsure you pause, describe, and ask for support.",
+        "body": "Each patient changes the imaging room in a distinct way. For a child: adapt your speech to their age, use the gentlest support that works, never use force, and collimate to the region. For an older adult: face them and speak slowly, protect fragile skin, light the room well, and keep the walkway clear. For a pregnant patient: collimate tightly so the abdomen stays out of the beam. In all cases, the team decides whether to proceed, delay, or change the exam, the facility defines contact shielding, and when unsure you pause, describe, and ask for support.",
         "keyPoints": [
           "Child: age-matched talk, gentle support, tight collimation.",
           "Older adult: face-to-face talk, fragile-skin care, clear walkway.",
@@ -1254,7 +1254,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m27:aula-03:c1:a": "Extra body parts are exposed unnecessarily",
         "option:rtg-2026:m27:aula-03:c1:b": "The image becomes sharper in the ordered region",
         "option:rtg-2026:m27:aula-03:c1:c": "The chance of repeating the image goes down",
-        "option:rtg-2026:m27:aula-03:c1:d": "Positioning support is no longer needed"
+        "option:rtg-2026:m27:aula-03:c1:d": "Positioning aids are no longer needed"
       },
       "feedback": {
         "correct": "Yes: a wide-open field exposes anatomy that the exam order does not include.",
@@ -1360,7 +1360,7 @@ export const RTG_2026_M27_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "With an infant, who do you talk to mainly, and how?",
         "options": {
           "option:rtg-2026:m27:aula-01:rg:a": "The infant, using long technical explanations",
-          "option:rtg-2026:m27:aula-01:rg:b": "Nobody, so the exam room stays completely quiet",
+          "option:rtg-2026:m27:aula-01:rg:b": "Nobody, so the imaging room stays completely quiet",
           "option:rtg-2026:m27:aula-01:rg:c": "The parent or guardian, explaining each step",
           "option:rtg-2026:m27:aula-01:rg:d": "The parent or guardian, but only at the end"
         },

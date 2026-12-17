@@ -7,7 +7,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m08",
   "contentVersion": "rtg-2026-m08-v1",
   "locale": "en-US",
-  "materialSha256": "5c3852d1ac7fd7ae35baa53978f7b4ba18746b2a05e6505474eb38f6d8861653",
+  "materialSha256": "40b8cc8286ce6d749018dcab590ed644abd4c98e64af6dd3dd9cf10dc8b6d27d",
   "presentation": {
     "title": "Chest, Abdomen, and Head",
     "description": "Connect chest, abdomen, and skull structures to introductory projections, to inspiration, rotation, and coverage criteria, and to safe adaptation, from the order to image review.",
@@ -50,13 +50,13 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m08:aula-01:i1": {
         "kind": "interaction",
-        "accessibilityLabel": "Multiple choice: You're setting up a PA chest projection on a mannequin. Where does the beam enter and exit?",
+        "accessibilityLabel": "Multiple choice: You're setting up a PA chest projection on a manikin. Where does the beam enter and exit?",
         "help": "Read the letters in order. The first tells you where the beam enters.",
         "feedback": {
           "correct": "PA stands for posteroanterior. The beam enters the back and exits through the front, where the chest rests against the receptor.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "You're setting up a PA chest projection on a mannequin. Where does the beam enter and exit?",
+        "prompt": "You're setting up a PA chest projection on a manikin. Where does the beam enter and exit?",
         "options": {
           "option:rtg-2026:m08:aula-01:i1:a": {
             "label": "It enters the front and exits the back",
@@ -100,13 +100,13 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m08:aula-01:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Ordering: Put the events following the breathing cue for a PA chest projection in order.",
+        "accessibilityLabel": "Ordering: Put the events following the breathing instructions for a PA chest projection in order.",
         "help": "What has to happen inside the chest for air to flow in?",
         "feedback": {
           "correct": "The cue comes first. The diaphragm descends and the lungs expand, then the patient holds their breath for the exposure.",
           "incorrect": "Start with what the patient hears and finish with the breath-hold."
         },
-        "prompt": "Put the events following the breathing cue for a PA chest projection in order.",
+        "prompt": "Put the events following the breathing instructions for a PA chest projection in order.",
         "items": {
           "item:rtg-2026:m08:aula-01:i3:4": "The patient holds their breath during exposure",
           "item:rtg-2026:m08:aula-01:i3:1": "The patient hears the cue and takes a deep breath",
@@ -123,7 +123,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which positioning step from the reference was missed?",
-        "context": "In the lab, Prof. Lia describes a PA chest image of a jointed mannequin. The apices and costophrenic angles are visible, but both scapulae overlap the outer lung fields.",
+        "context": "In the lab, Prof. Lia describes a PA chest image of a jointed manikin. The apices and costophrenic angles are visible, but both scapulae overlap the outer lung fields.",
         "options": {
           "option:rtg-2026:m08:aula-01:i4:a": {
             "label": "Raise the chin out of the field",
@@ -173,12 +173,12 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m08:aula-01:fecho": {
         "kind": "presentation",
-        "title": "From breathing cue to image",
+        "title": "From breathing instructions to image",
         "body": "You can now tell a PA chest image from a lateral, locate the apices and costophrenic angles, and explain the shoulder position and breath-hold in PA. If a criterion is missing, describe what you see and tell your supervisor.",
         "dialogue": {
           "lines": [
             {
-              "text": "The breathing cue is part of the exam. Say it calmly and check that the patient understands."
+              "text": "Breathing instructions are part of the exam. Give them calmly and check that the patient understands."
             }
           ]
         }
@@ -193,7 +193,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Image review station in the lab",
           "lines": [
             {
-              "text": "I have two chest images of the mannequin. In one, the clavicles look uneven relative to the spine. The other cuts off a corner of the lung."
+              "text": "I have two chest images of the manikin. In one, the clavicles look uneven relative to the spine. The other cuts off a corner of the lung."
             },
             {
               "text": "I'd call them both \"bad images,\" but that doesn't tell anyone what went wrong."
@@ -251,7 +251,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Before seeing the image, what do you expect to find at the clavicles?",
-        "context": "Prof. Lia prepares to show a PA chest image of a mannequin. The torso was rotated, with its right side farther from the receptor than its left.",
+        "context": "Prof. Lia prepares to show a PA chest image of a manikin. The torso was rotated, with its right side farther from the receptor than its left.",
         "options": {
           "option:rtg-2026:m08:aula-02:i2:a": {
             "label": "Unequal distances from the spinal midline",
@@ -259,7 +259,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m08:aula-02:i2:b": {
             "label": "Equal distances from the spinal midline",
-            "explanation": "Equal distances are expected when the torso is straight. Think back to how the mannequin was positioned."
+            "explanation": "Equal distances are expected when the torso is straight. Think back to how the manikin was positioned."
           },
           "option:rtg-2026:m08:aula-02:i2:c": {
             "label": "Both clavicles above the lung apices",
@@ -308,7 +308,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How would you describe each technical problem?",
-        "context": "Two PA chest images of the same mannequin sit side by side. In A, the clavicles are level and equally distant from the spine, but the apices are cut off. B includes the apices and costophrenic angles, but one clavicle is farther from the spine than the other.",
+        "context": "Two PA chest images of the same manikin sit side by side. In A, the clavicles are level and equally distant from the spine, but the apices are cut off. B includes the apices and costophrenic angles, but one clavicle is farther from the spine than the other.",
         "options": {
           "option:rtg-2026:m08:aula-02:i4:a": {
             "label": "A shows rotation, and B has incomplete coverage",
@@ -482,7 +482,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which reference criterion does this image fail to meet?",
-        "context": "In the lab, Prof. Lia describes an AP abdomen image of a mannequin. The iliac crests are symmetric, both lateral walls are included, and the diaphragm is visible. The field ends just below the iliac crests and cuts off the pubis.",
+        "context": "In the lab, Prof. Lia describes an AP abdomen image of a manikin. The iliac crests are symmetric, both lateral walls are included, and the diaphragm is visible. The field ends just below the iliac crests and cuts off the pubis.",
         "options": {
           "option:rtg-2026:m08:aula-03:i4:a": {
             "label": "Inferior coverage, including the pubis",
@@ -552,7 +552,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "setting": "Anatomy lab with a teaching skull",
           "lines": [
             {
-              "text": "PA skull, lateral skull. It looks easy on the mannequin, but I can never find the nasion."
+              "text": "PA skull, lateral skull. It looks easy on the manikin, but I can never find the nasion."
             },
             {
               "text": "Pick up the teaching skull. Find the bones and openings first. Once you know them, the centering point is easier to find."
@@ -654,7 +654,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What does this tell you about the position of the head?",
-        "context": "Prof. Lia describes a lateral skull image of a mannequin. The temporomandibular joints are separated, with one in front of the other, instead of being superimposed.",
+        "context": "Prof. Lia describes a lateral skull image of a manikin. The temporomandibular joints are separated, with one in front of the other, instead of being superimposed.",
         "options": {
           "option:rtg-2026:m08:aula-04:i4:a": {
             "label": "The forehead and nose weren't touching the receptor",
@@ -721,7 +721,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
         "title": "Adapting to the Patient and Setting",
         "body": "Choose safe ways to adapt positioning and communicate when the usual setup doesn't work for the patient.",
         "dialogue": {
-          "setting": "Simulated ward with a bed and portable x-ray unit",
+          "setting": "Simulated inpatient unit with a bed and portable x-ray unit",
           "lines": [
             {
               "text": "I can't stand today. And it makes me nervous when someone tells me to hold my breath.",
@@ -797,20 +797,20 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
             "right": "Two images to cover the whole abdomen"
           },
           "pair:rtg-2026:m08:aula-05:i2:4": {
-            "left": "The breathing cue makes the patient nervous",
-            "right": "Practice the cue first using plain language"
+            "left": "Breathing instructions make the patient nervous",
+            "right": "Practice the instructions first in plain language"
           }
         }
       },
       "interaction:rtg-2026:m08:aula-05:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Ordering: Put the steps for giving the breathing cue in the order taught in this lesson.",
+        "accessibilityLabel": "Ordering: Put the steps for giving breathing instructions in the order taught in this lesson.",
         "help": "Give the patient time to understand the cue before asking them to hold their breath.",
         "feedback": {
           "correct": "Explain and check understanding, then ask the patient to hold their breath for the exposure. Tell them when they can breathe again.",
           "incorrect": "Explain and check understanding before giving the cue. The instruction to breathe again comes last."
         },
-        "prompt": "Put the steps for giving the breathing cue in the order taught in this lesson.",
+        "prompt": "Put the steps for giving breathing instructions in the order taught in this lesson.",
         "items": {
           "item:rtg-2026:m08:aula-05:i3:5": "Tell the patient they can breathe again",
           "item:rtg-2026:m08:aula-05:i3:1": "Explain the exam in plain language",
@@ -828,7 +828,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you do now?",
-        "context": "In the simulation, Ms. Marta is seated in bed for an AP chest exam. Her chart lists her as 34. As Duda adjusts the pillows, Ms. Marta says, \"My period is late. Is that a problem?\" The equipment is already set up, and the ward is busy.",
+        "context": "In the simulation, Ms. Marta is seated in bed for an AP chest exam. Her chart lists her as 34. As Duda adjusts the pillows, Ms. Marta says, \"My period is late. Is that a problem?\" The equipment is already set up, and the unit is busy.",
         "options": {
           "option:rtg-2026:m08:aula-05:i4:a": {
             "label": "Proceed because the chest is far from the abdomen",
@@ -860,15 +860,15 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
         "context": "In the simulation, Mr. Jorge uses a hearing aid and a wheelchair and can't stand. The order is for a chest exam. Caio asks you to propose a position and a way to give the cue. The team will make the final decision.",
         "options": {
           "option:rtg-2026:m08:aula-05:i5:a": {
-            "label": "Seat him as upright as possible and practice the breathing cue first",
+            "label": "Seat him as upright as possible and practice the breathing instructions first",
             "explanation": "An upright seated position is the reference adaptation when the patient can't stand. Practicing the cue gives you time to check understanding. Share the proposal with the team."
           },
           "option:rtg-2026:m08:aula-05:i5:b": {
-            "label": "Have two colleagues hold him upright and give the cue very loudly",
+            "label": "Have two colleagues hold him upright and give the instructions very loudly",
             "explanation": "Standing with support would put him at risk of falling. Speaking louder alone doesn't ensure understanding. Think about the seated adaptation."
           },
           "option:rtg-2026:m08:aula-05:i5:c": {
-            "label": "Seat him and skip the breathing cue to avoid confusion",
+            "label": "Seat him and skip the breathing instructions to avoid confusion",
             "explanation": "The image calls for a breath-hold after inspiration. Adapt how you explain the cue so he can follow it."
           },
           "option:rtg-2026:m08:aula-05:i5:d": {
@@ -880,7 +880,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m08:aula-05:fecho": {
         "kind": "presentation",
         "title": "Adapt the plan and keep the patient safe",
-        "body": "You can now recognize when the usual setup won't work, explain why an AP chest projection magnifies the heart shadow, and adapt the breathing cue. If the patient mentions possible pregnancy or you're unsure, pause and tell the team.",
+        "body": "You can now recognize when the usual setup won't work, explain why an AP chest projection magnifies the heart shadow, and adapt the breathing instructions. If the patient mentions possible pregnancy or you're unsure, pause and tell the team.",
         "dialogue": {
           "lines": [
             {
@@ -913,7 +913,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m08:aula-06:conceito": {
         "kind": "presentation",
         "title": "Four checks from start to finish",
-        "body": "Start with the patient. Ask for their full name and date of birth, then compare both with the order and wristband. Have the patient state their information. A yes-or-no question such as \"Are you Mr. Jorge?\" can't verify identity. Next, check that the exam, body region, and side on the order match the person in front of you. Before imaging, confirm the position, side marker, and breathing cue. Finally, check image coverage, rotation, and inspiration. At any step, pause if something doesn't match. Describe the discrepancy and ask the team for help. Leave the record as it is.",
+        "body": "Start with the patient. Ask for their full name and date of birth, then compare both with the order and wristband. Have the patient state their information. A yes-or-no question such as \"Are you Mr. Jorge?\" can't verify identity. Next, check that the exam, body region, and side on the order match the person in front of you. Before imaging, confirm the position, side marker, and breathing instructions. Finally, check image coverage, rotation, and inspiration. At any step, pause if something doesn't match. Describe the discrepancy and ask the team for help. Leave the record as it is.",
         "keyPoints": [
           "Check the patient, the order, the setup, and the image.",
           "Have the patient state their full name and date of birth.",
@@ -1268,7 +1268,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "Duda describes a PA chest image of a mannequin in which both arms overlap the lateral chest walls. Which reference criterion does that description fail?",
+        "prompt": "Duda describes a PA chest image of a manikin in which both arms overlap the lateral chest walls. Which reference criterion does that description fail?",
         "options": {
           "option:rtg-2026:m08:aula-02:rt:a": "Rotation, checked with the clavicles",
           "option:rtg-2026:m08:aula-02:rt:b": "Inspiration, checked with the ribs",
@@ -1384,7 +1384,7 @@ export const RTG_2026_M08_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In the lab, the simulated order calls for a lateral skull projection. A classmate positions the mannequin with its forehead and nose against the receptor. When should you catch this, and what do you do?",
+        "prompt": "In the lab, the simulated order calls for a lateral skull projection. A classmate positions the manikin with its forehead and nose against the receptor. When should you catch this, and what do you do?",
         "options": {
           "option:rtg-2026:m08:aula-06:rt:a": "At image review, after exposure, then repeat it",
           "option:rtg-2026:m08:aula-06:rt:b": "At the identity check, then ask for another ID",

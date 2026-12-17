@@ -7,7 +7,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m25",
   "contentVersion": "rtg-2026-m25-v1",
   "locale": "en-US",
-  "materialSha256": "b437856af61191efeb9ec8ec9687e7859986a3bb66fe2578413c903646f889d1",
+  "materialSha256": "ae956849f2ff3e542178e6e44fd72b7bb7704a4daa6a7456a744356fae5f43d4",
   "presentation": {
     "title": "Skull, Facial Bones, Portable, and Trauma",
     "description": "Name skull bones, reference lines, and sinuses, distinguish frontal from lateral skull radiographs, and organize bedside and trauma exams with the team leading.",
@@ -340,7 +340,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
               },
               "option:rtg-2026:m25:aula-02:i5:1c": {
                 "label": "The orbitomeatal line, which stays perpendicular to the receptor on a lateral.",
-                "reply": "Okay, then I'll follow the line from the outer corner of the eye."
+                "reply": "Okay, then I'll follow the line from the outer canthus."
               }
             }
           },
@@ -688,14 +688,14 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
         "title": "Portable Radiography at the Bedside",
         "body": "Today you will be able to organize a bedside exam: who steps away, alignment, where you stand, and announcing exposure.",
         "dialogue": {
-          "setting": "Simulated hospital ward",
+          "setting": "Simulated inpatient unit",
           "lines": [
             {
               "text": "Excuse me, is that x-ray unit coming right up to my neighbor's bed? I can't leave mine.",
               "name": "Mr. Jorge"
             },
             {
-              "text": "It is, with no exam room or shielded wall. Out here, protection depends on the routine of the person running the exam."
+              "text": "It is, with no imaging room or shielded wall. Out here, protection depends on the routine of the person running the exam."
             },
             {
               "text": "Where do you start when the exam comes to the patient?"
@@ -706,7 +706,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m25:aula-05:conceito": {
         "kind": "presentation",
         "title": "At the bedside, you organize protection",
-        "body": "At the bedside, there is no exam room or shielded wall. First, ask visitors and nonessential staff to step away; anyone who must stay nearby wears the protection required by facility policy. Anyone who cannot leave stays as far away as possible, with the beam aimed elsewhere. Next, place the detector behind the patient and align the tube. Collimate the field to the ordered region. Step away from the unit and beam wearing required protection: about 2 m is a common distance, following facility policy. Finally, verify no one is in the beam and announce the exposure.",
+        "body": "At the bedside, there is no imaging room or shielded wall. First, ask visitors and nonessential staff to step away; anyone who must stay nearby wears the protection required by facility policy. Anyone who cannot leave stays as far away as possible, with the beam aimed elsewhere. Next, place the detector behind the patient and align the tube. Collimate the field to the ordered region. Step away from the unit and beam wearing required protection: about 2 m is a common distance, following facility policy. Finally, verify no one is in the beam and announce the exposure.",
         "keyPoints": [
           "Ask nonessential people to step away; protect anyone who cannot leave.",
           "Place the detector behind the patient, aligned with the tube.",
@@ -1363,7 +1363,7 @@ export const RTG_2026_M25_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m25:aula-05:rt:a": "Nothing, since a neighboring patient faces no risk",
           "option:rtg-2026:m25:aula-05:rt:b": "Ask them to turn their back toward the tube",
-          "option:rtg-2026:m25:aula-05:rt:c": "Rush the exposure without notifying ward staff",
+          "option:rtg-2026:m25:aula-05:rt:c": "Rush the exposure without notifying unit staff",
           "option:rtg-2026:m25:aula-05:rt:d": "Ask the team for help: aim away, keep distance"
         },
         "feedback": {

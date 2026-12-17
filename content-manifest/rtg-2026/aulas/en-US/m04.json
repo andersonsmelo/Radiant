@@ -316,7 +316,7 @@
           "id": "i5",
           "type": "multiple-choice",
           "role": "transfer",
-          "prompt": "In a simplified model, the tube voltage increases from 60 kV to 100 kV. What happens to the beam's maximum photon energy?",
+          "prompt": "In a simplified model, the tube voltage increases from 60 kVp to 100 kVp. What happens to the beam's maximum photon energy?",
           "options": [
             {
               "label": "It rises with the applied voltage",
@@ -686,7 +686,7 @@
             {
               "label": "Bremsstrahlung at the tube target",
               "correct": false,
-              "feedback": "Bremsstrahlung happens when electrons slow down inside the tube. This question is about photons in tissue."
+              "feedback": "Bremsstrahlung (braking radiation) happens when electrons slow down inside the tube. This question is about photons in tissue."
             },
             {
               "label": "Light emission from the detector's scintillator",
@@ -804,7 +804,7 @@
       "competency": "Prever mudan\u00e7a qualitativa em modelo com limites claros.",
       "minutes": 6,
       "scene": {
-        "setting": "Simulated exam room with a phantom",
+        "setting": "Simulated imaging room with a phantom",
         "lines": [
           {
             "speaker": "caio",
@@ -950,7 +950,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In a simulated ward, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
+          "context": "In a simulated inpatient unit, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
           "prompt": "What should you tell the team before the exposure?",
           "options": [
             {
@@ -1734,7 +1734,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "At the simulated facility, you notice a colleague's dosimeter spent the weekend in a lab coat pocket inside the exam room. What do you do?",
+            "prompt": "At the simulated facility, you notice a colleague's dosimeter spent the weekend in a lab coat pocket inside the imaging room. What do you do?",
             "options": [
               {
                 "label": "Put it back on the rack and say nothing to avoid a conflict",
@@ -1777,7 +1777,7 @@
       "competency": "Reconhecer a\u00e7\u00e3o insegura e acionar apoio em caso novo.",
       "minutes": 6,
       "scene": {
-        "setting": "Simulated exam room on the night shift",
+        "setting": "Simulated imaging room on the night shift",
         "lines": [
           {
             "speaker": "caio",

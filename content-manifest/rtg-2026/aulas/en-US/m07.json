@@ -223,7 +223,7 @@
           },
           {
             "speaker": "caio",
-            "text": "In the exam room, we find the bone before we touch the controls. Each projection shows a landmark a particular way."
+            "text": "In the imaging room, we find the bone before we touch the controls. Each projection shows a landmark a particular way."
           },
           {
             "speaker": "pixel",
@@ -233,7 +233,7 @@
       },
       "concept": {
         "title": "Landmarks guide the projection",
-        "body": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial. The olecranon, part of the ulna, forms the tip of the elbow. The wrist has eight carpals in two rows. The hand also has five metacarpals and 14 phalanges. In the reference PA hand, the palm rests on the image receptor, the fingers are evenly spaced, and coverage extends from the fingertips through the wrist. The lateral wrist shows superimposed radius and ulna. The lateral elbow shows the olecranon in profile with about 90° of flexion. Use these examples for study and follow local protocols in practice.",
+        "body": "In anatomical position, the radius is lateral on the thumb side and the ulna is medial. The olecranon, part of the ulna, forms the tip of the elbow. The wrist has eight carpals in two rows. The hand also has five metacarpals and 14 phalanges. In the reference PA hand, the palm rests on the image receptor, the fingers are evenly spaced, and coverage extends from the fingertips through the wrist. The lateral wrist shows superimposed radius and ulna. The lateral elbow shows the olecranon in profile with about 90° of flexion. Use these examples for study and follow local protocols in practice.",
         "keyPoints": [
           "The radius is on the thumb side. The ulna is on the little-finger side.",
           "Each projection has specific image criteria.",
@@ -245,12 +245,12 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "You describe a classmate's forearm in anatomic position. Which way do their palms face?",
+          "prompt": "You describe a classmate's forearm in anatomical position. Which way do their palms face?",
           "options": [
             {
               "label": "Backward, with the thumbs toward the body",
               "correct": false,
-              "feedback": "Palms facing backward turn the thumbs inward. Think back to anatomic position."
+              "feedback": "Palms facing backward turn the thumbs inward. Think back to anatomical position."
             },
             {
               "label": "Forward, with the thumbs pointing out",
@@ -268,7 +268,7 @@
               "feedback": "Flexing the elbows changes the position of the whole extremity. Think of the arms extended at the sides."
             }
           ],
-          "help": "Picture a person standing in anatomic position before moving their forearms.",
+          "help": "Picture a person standing in anatomical position before moving their forearms.",
           "sourceIds": [
             "openstax-ap2e-membro-superior"
           ]
@@ -326,7 +326,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "Prof. Lia describes a PA image of a mannequin's hand. The fingers are evenly spaced with no rotation. The field ends halfway through the metacarpals and leaves out the wrist.",
+          "context": "Prof. Lia describes a PA image of a manikin's hand. The fingers are evenly spaced with no rotation. The field ends halfway through the metacarpals and leaves out the wrist.",
           "prompt": "Which criterion from the reference did the image fail to meet?",
           "options": [
             {
@@ -427,17 +427,17 @@
           ]
         },
         {
-          "prompt": "An AP image shows the forearm in anatomic position. Which bone is on the thumb side?",
+          "prompt": "An AP image shows the forearm in anatomical position. Which bone is on the thumb side?",
           "options": [
             {
               "label": "Radius",
               "correct": true,
-              "feedback": "In anatomic position, the radius is lateral on the thumb side and the ulna is medial."
+              "feedback": "In anatomical position, the radius is lateral on the thumb side and the ulna is medial."
             },
             {
               "label": "Ulna",
               "correct": false,
-              "feedback": "The ulna is medial, on the little-finger side. Think back to anatomic position."
+              "feedback": "The ulna is medial, on the little-finger side. Think back to anatomical position."
             },
             {
               "label": "Humerus",
@@ -1441,7 +1441,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "An AP pelvis of a mannequin shows prominent lesser trochanters and the greater trochanters aren't in profile. What does that indicate about the lower extremities?",
+            "prompt": "An AP pelvis of a manikin shows prominent lesser trochanters and the greater trochanters aren't in profile. What does that indicate about the lower extremities?",
             "options": [
               {
                 "label": "They are in marked medial rotation",
@@ -1461,7 +1461,7 @@
               {
                 "label": "They aren't in medial rotation",
                 "correct": true,
-                "feedback": "Medial rotation puts the greater trochanters in profile and partly hides the lesser trochanters. The mannequin shows the opposite pattern."
+                "feedback": "Medial rotation puts the greater trochanters in profile and partly hides the lesser trochanters. The manikin shows the opposite pattern."
               }
             ],
             "sourceIds": [
@@ -1594,7 +1594,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "Caio describes a lateral cervical image of a mannequin. C1 through C6 are clear, but the shoulders obscure the lower levels. Duda suggests accepting it because almost everything is visible.",
+          "context": "Caio describes a lateral cervical image of a manikin. C1 through C6 are clear, but the shoulders obscure the lower levels. Duda suggests accepting it because almost everything is visible.",
           "prompt": "How does this image compare with the coverage criterion?",
           "options": [
             {

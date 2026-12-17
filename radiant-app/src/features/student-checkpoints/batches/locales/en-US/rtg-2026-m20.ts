@@ -7,7 +7,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m20",
   "contentVersion": "rtg-2026-m20-v1",
   "locale": "en-US",
-  "materialSha256": "5fe2f6c735aea147cd0ccbe4f0616c416555033eb599563efe570a6f6a74893a",
+  "materialSha256": "af6154ece878396d34f479e2a9028819143d62d7d2b10fe691608ee3d9b2462d",
   "presentation": {
     "title": "Body Systems at Work",
     "description": "How respiration, circulation, digestion, elimination, and nervous control work in ways that matter for image acquisition, without teaching disease or clinical care.",
@@ -975,7 +975,7 @@ export const RTG_2026_M20_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you do now?",
-        "context": "In the simulation, Mr. Jorge gets confused by the breathing cue and breathes out early. The image would come out blurry.",
+        "context": "In the simulation, Mr. Jorge gets confused by the breathing instructions and breathes out early. The image would come out blurry.",
         "options": {
           "option:rtg-2026:m20:aula-06:i5:a": {
             "label": "Ask him to hold his breath much longer on the next try until the image finishes.",

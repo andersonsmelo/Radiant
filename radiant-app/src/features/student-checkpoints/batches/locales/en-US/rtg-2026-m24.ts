@@ -7,7 +7,7 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m24",
   "contentVersion": "rtg-2026-m24-v1",
   "locale": "en-US",
-  "materialSha256": "0e701a8971f471ed974ee249d3c7f914062f331bd930f6a8ca704ad43b19a03a",
+  "materialSha256": "72262db8ae4b16940afcffa00c5b7d977a68f389408a8812487509bd68aa2c0c",
   "presentation": {
     "title": "Lower Extremity, Pelvis, and Spine",
     "description": "Down to the bone: foot groups and ankle bones, knee parts, proximal femur, pelvis, and vertebra, plus reading the ordered region and asking for support.",
@@ -192,7 +192,7 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
         "title": "Knee",
         "body": "Today you will learn to name the parts of the femur, tibia, fibula, and patella that make up the knee.",
         "dialogue": {
-          "setting": "Exam room",
+          "setting": "Imaging room",
           "lines": [
             {
               "text": "I banged my knee on the corner of the table. It hurts right below that round bone in front.",
@@ -379,7 +379,7 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
         "title": "Proximal Femur and Hip",
         "body": "Today you will learn to name the femoral head, neck, trochanters, and acetabulum.",
         "dialogue": {
-          "setting": "Exam room",
+          "setting": "Imaging room",
           "lines": [
             {
               "text": "My grandson told me the hip is like a ball inside a cup. Is that really how it works?",
@@ -908,7 +908,7 @@ export const RTG_2026_M24_EN_US: RtgUnitLocaleOverlay = {
         "title": "From Order to Region",
         "body": "Today you will learn to name which bones belong to an ordered region and ask for support when a patient cannot tolerate movement.",
         "dialogue": {
-          "setting": "Exam room",
+          "setting": "Imaging room",
           "lines": [
             {
               "text": "Today's order simply reads right knee. Which bones are included in that word?"
