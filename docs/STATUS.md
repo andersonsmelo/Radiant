@@ -633,7 +633,7 @@ real é **abril de 2027**, quando a Apple passa a exigir o SDK do iOS 27 em todo
 envio. O SDK 54 não tem suporte oficial a `UIScene`: a Expo o trouxe no SDK 58 e
 como opção no 57.0.23. **Decidido pelo dono em 2026-09-24**
 ([ADR](adr/ADR-2026-09-24-ios27-imagem-xcode-26.md)):
-- os perfis de iOS do `eas.json` fixam `macos-sequoia-15.6-xcode-26.2` desde 2026-12-17 (antes, `xcode-26.0`): a API de faixa etária da Apple exige o SDK do iOS 26.2. Nenhum build foi feito na imagem nova até essa data. Os 7
+- os perfis de iOS do `eas.json` fixam `macos-sequoia-15.6-xcode-26.2` desde 2026-12-17 (antes, `xcode-26.0`): a API de faixa etária da Apple exige o SDK do iOS 26.2. O primeiro build nela saiu verde no mesmo dia (seção "Lançamento nos EUA — build de teste"). Os 7
   perfis resolvem para ela, conferido com `npx eas config --profile <perfil>
   --platform ios`;
 - o `UIScene` entra pela atualização do SDK, depois da 1.4 e antes de abril de
@@ -1215,6 +1215,41 @@ aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar pa
 envio" com o mesmo texto. **Não verificado:** acordo de apps pagos e formulário
 fiscal (Negócios), a página da versão em inglês (não existe versão editável) e o
 preço em dólar na tela de planos do app depois de 2026-12-19.
+
+## Lançamento nos EUA — build de teste (medido em 2026-12-17)
+
+Build iOS no EAS, perfil `preview` (interno, ad hoc, sem cliente de
+desenvolvimento), da `main` em `90f7b315`, versão `1.7.0 (19)`. O perfil foi
+escolhido porque build de simulador não usa perfil de provisionamento e não
+provaria a assinatura.
+
+| Item | Estado | Medido em |
+| --- | --- | --- |
+| **Capacidade Declared Age Range** | Ligada no identificador `com.ascendcreative.radiant` no portal da Apple, com ordem do dono; lida de volta depois de recarregar. | 2026-12-17 |
+| **Primeiro build** (`99d1c5a7`) | **Falhou na assinatura**, sem compilar: o perfil ad hoc guardado no EAS era anterior à capacidade. Com `--non-interactive` o EAS não regenera o perfil. | 2026-12-17 |
+| **Segundo build** (`a892f0b9`) | **Verde**, interativo, com o login da Apple feito pelo dono no terminal; o EAS atualizou o perfil ad hoc. | 2026-12-17 |
+| **Imagem `macos-sequoia-15.6-xcode-26.2` com o SDK 54** | Compila. Log: Xcode 26.2 (17C52). `Info.plist` do pacote: `DTXcode 2620`, `iphoneos26.2`. | 2026-12-17 |
+| **Módulo `radiant-agerange`** | Compilou e está no binário, que liga `DeclaredAgeRange.framework` como fraco (`otool -L`). | 2026-12-17 |
+| **Assinatura com o entitlement** | `codesign -d --entitlements` no `.ipa` mostra `com.apple.developer.declared-age-range` verdadeiro. | 2026-12-17 |
+| **Nome sob o ícone** | `en-US.lproj` traz `RadTech Daily`; `pt-BR.lproj`, `Radiant`. Lido no pacote, **não visto no aparelho** (se cabe inteiro ou corta). | 2026-12-17 |
+| **Links legais em inglês** | O bundle traz `radtech-daily/en/privacy/` e `/support/`, e o contrato padrão da Apple; as três páginas respondem 200. **Não tocados no app.** | 2026-12-17 |
+
+**Efeito colateral, a desfazer no build de produção:** no login, o EAS
+sincronizou as capacidades do identificador com as do perfil `preview`, que não
+liga os widgets, e **desligou App Groups** no portal. A configuração de produção
+declara `group.com.ascendcreative.radiant.widgets`; o build de produção
+interativo religa. Confira no portal depois dele. Para um próximo build de
+teste, use `EXPO_NO_CAPABILITY_SYNC=1`.
+
+**O perfil de provisionamento de produção (App Store) também é anterior à
+capacidade.** O comando `--non-interactive` do AGENTS.md vai falhar na
+assinatura até o perfil ser regenerado: o build de produção da 1.8.0 precisa
+rodar interativo, com o login da Apple do dono.
+
+**Não verificado:** nenhuma tela no aparelho (nome sob o ícone, tela de planos
+com produto e preço, toque nos três links em Ajustes, folha de faixa etária da
+Apple). O iPhone do dono não estava ligado ao Mac, e o build ad hoc não roda em
+simulador. A versão 1.8.0 está na PR 133.
 
 ## Bloqueios abertos, por frente
 
