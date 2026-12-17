@@ -21,7 +21,8 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 
 | Frente | Estado | Medido em |
 | --- | --- | --- |
-| **App Store, aprovada e não lançada** | **`1.7.0` em "Liberação do desenvolvedor pendente"** (lançamento manual; versão criada em 2026-11-25, envio `1e82762c` concluído). No console, a 1.6.0 é a que está "Pronta para distribuição". **Enquanto a 1.7.0 não for lançada, ou o lançamento cancelado na página da versão, o App Store Connect não cria versão nova nem deixa editar nome, subtítulo, categoria ou URL de privacidade.** Lido no console pelo agente, com a sessão do dono. | 2026-12-17 |
+| **App Store, liberada** | **`1.7.0 (19)` liberada pelo dono em 2026-12-17**, para todos os usuários de uma vez, só no Brasil e em português. O console passou de "Liberação do desenvolvedor pendente" a "Pronto para distribuição" (clique do agente, com ordem do dono na conversa). **Não verificado:** a consulta pública da App Store brasileira depois da liberação; a Apple avisa que pode levar até 24 horas. | 2026-12-17 |
+| **App Store, em preparo** | **`1.8.0` criada em 2026-12-17, em "Preparar para envio", sem build.** É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-17 |
 | **App Store, aprovada** | **`1.6.0 (18)` aprovada pela Apple em 2026-11-18**, com o placar `radiant.liga.semanal.xp` no mesmo envio (`87cd4e73`); e-mail "Review of your submission is complete" recebido pelo dono às 14:53 (America/Bahia). Lançamento automático após a aprovação. **A consulta pública da App Store brasileira ainda devolvia a 1.5.0** na tarde de 2026-11-18; a Apple avisa que pode levar até 24 horas. | 2026-11-18 |
 | **App Store, no ar na última consulta** | **`1.5.0 (14)` aprovada e liberada em 2026-11-11.** A Apple mandou o e-mail de aprovação às 18h44 (America/Bahia), e a consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) mostrou a versão 1.5.0, liberada às 18h47, com as novidades aprovadas pelo dono, medido às 19h59. Envio `cf9045f1`, liberação automática para todos de uma vez. Build compilada do `6c11140`; a PR #69 entrou na `main` em `20dd593`. O agente montou a versão no App Store Connect a pedido do dono e conferiu tudo pela API interna. **A descrição da página continua a da 1.4.0** e cita "Fundamentos", "Tórax e Abdome" e estudantes de medicina. **Não verificado:** o app no aparelho pelo TestFlight e o estado interno do App Store Connect depois da aprovação; o conteúdo foi revisado só por IA. | 2026-11-11 |
 | **App Store, anterior** | **`1.4.0 (12)` aprovada e liberada em 2026-10-12, às 08:47 (America/Bahia), para o Brasil; "Pronto para distribuição" no App Store Connect.** Os dois produtos e o grupo "Radiant Ilimitado" também foram aprovados (submissão `a5e5a094`). Binário = `main` em `221e2ec`. A página pública brasileira já mostra **`1.4.0` às 08:50**, com mensal de R$ 19,90 e anual de R$ 149,90. [Evidência](evidence/2026-10-12-radiant-liberacao-1-4-0.md). | 2026-10-12 |
@@ -1206,15 +1207,19 @@ de volta depois de recarregar a página. O passo a passo está no
 | **Planos, inglês (EUA)** | Mensal `Unlimited Monthly`, anual `Unlimited Annual`; descrição das duas `Unlimited Hearts and 3 exclusive profile decorations.` Sem imagem. "Preparar para envio". | 2026-12-17 |
 | **Preço nos EUA** | Agendado para **2026-12-19**: mensal **US$ 6.99** (era US$ 2.99) e anual **US$ 49.99** (era US$ 22.99), os dois valores antigos calculados pela Apple. Só o território Estados Unidos mudou: cada plano tem 176 linhas de preço e uma única com data futura. Brasil segue em R$ 19,90 e R$ 149,90. Confirmado pelo dono na conversa antes de salvar. | 2026-12-17 |
 | **Placar `radiant.liga.semanal.xp`, inglês (EUA)** | `Weekly League`, números inteiros, sufixos ` XP`, descrição da ficha. "Preparar para envio". | 2026-12-17 |
-| **Nome, subtítulo e URL de privacidade em inglês** | **Não feitos: travados pela 1.7.0** (linha "aprovada e não lançada" da tabela de produção). | 2026-12-17 |
+| **Nome, subtítulo e URL de privacidade em inglês** | Nome `RadTech Daily`, subtítulo `Radiography Study & Review`, URL `https://saudediagnostica.com/radtech-daily/en/privacy/`. O console aceitou o nome. Os três saem com a 1.8.0. Em português nada mudou (`Radiant — Radiologia`). | 2026-12-17 |
+| **Página da versão 1.8.0, inglês (EUA)** | Texto promocional (169), descrição (3.134), novidades (648), palavras-chave (95) e URL de suporte `https://saudediagnostica.com/radtech-daily/en/support/`, copiados da [ficha](store/textos-loja-en-US.md). Notas ao revisor trocadas pelas da ficha (2.154; campo único por versão). A página em português da 1.8.0 ainda repete os textos da 1.7.0, inclusive as novidades. | 2026-12-17 |
+| **Capturas, inglês (EUA)** | As seis de `docs/store/assets/en-US/`, na ordem, no grupo obrigatório "iPhone com Dynamic Island (tela média)". **O grupo só aceita 1179×2556 ou 1206×2622, e as do repositório têm 1242×2688**: subiram cópias reduzidas com `sips -z 2556 1179`, que apertam a largura em 2 px (0,17%). Os grupos de tela grande usam essas mesmas. iPad sem capturas, como em português. | 2026-12-17 |
 | **Disponibilidade** | App e as duas assinaturas só no Brasil (1 de 175). **A disponibilidade da assinatura é uma lista separada da do app**; os EUA terão de entrar nas duas. Nenhuma foi aberta. | 2026-12-17 |
-| **Revisão** | Nada enviado. As sete submissões do app estão concluídas; não há rascunho aberto. | 2026-12-17 |
+| **Revisão** | Nada enviado. As sete submissões do app estão concluídas; não há rascunho aberto. A 1.8.0 não tem build anexado. | 2026-12-17 |
 
 Os textos em português do grupo, dos planos e do placar não mudaram e seguem
 aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar para
 envio" com o mesmo texto. **Não verificado:** acordo de apps pagos e formulário
-fiscal (Negócios), a página da versão em inglês (não existe versão editável) e o
-preço em dólar na tela de planos do app depois de 2026-12-19.
+fiscal (Negócios), a captura de revisão da assinatura em dólar (não existe) e o
+preço em dólar na tela de planos do app depois de 2026-12-19. Os avisos da Apple
+na página da versão (perguntas novas de classificação etária, com prazo em
+2027-01-15, e duas exigências da China continental) não foram tratados.
 
 ## Lançamento nos EUA — build de teste (medido em 2026-12-17)
 

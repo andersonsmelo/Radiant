@@ -28,7 +28,7 @@
 ---
 
 
-## Estado em 2026-12-17: páginas geradas, ainda não publicadas
+## Estado em 2026-12-17: páginas publicadas
 
 O dono confirmou em 2026-12-17 que os EUA usam o mesmo responsável e o mesmo
 e-mail das páginas em português. Nome, e-mail, data de vigência (December 17,
@@ -41,8 +41,11 @@ em HTML com o estilo das páginas em português:
 | `support-page-en-US.html` | `06354398495dc06517a457e2db770606a1f308c654c58060c71c29e394c77398` |
 
 Quem editar o `.md` precisa gerar o `.html` de novo e atualizar esta tabela.
-Falta só a ordem do dono para o envio por SSH (seção 4). Os itens da seção 3
-ficam como registro do que já foi cumprido.
+**Publicadas em 2026-12-17 por SSH, com ordem do dono:**
+`https://saudediagnostica.com/radtech-daily/en/privacy/` e `/support/` respondem
+200, sem redirecionar, com o mesmo SHA-256 da tabela. As duas URLs já estão no
+App Store Connect, na localização em inglês. O aviso do alto desta página e as
+seções 3 e 4 ficam como registro do que foi cumprido.
 
 ## 3. Pré-requisitos obrigatórios antes de gerar o HTML e publicar
 
