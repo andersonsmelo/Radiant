@@ -6,11 +6,11 @@
 > na [seção 3](#3-resumo-dos-estados). Nada foi enviado à revisão e a
 > disponibilidade nos EUA segue fechada.
 >
-> **Trava achada em 2026-12-17:** a **1.7.0 está aprovada e em "Liberação do
-> desenvolvedor pendente"**. Enquanto ela não for lançada, ou o lançamento
-> cancelado na página da versão, o console não cria versão nova nem deixa editar
-> nome, subtítulo, categoria ou URL de privacidade. Isso trava os passos 2, 4, 9
-> e 10. A versão em inglês precisa de número maior que 1.7.0.
+> **Trava de 2026-12-17, resolvida no mesmo dia:** a 1.7.0 estava aprovada e em
+> "Liberação do desenvolvedor pendente", e o console não criava versão nova nem
+> deixava editar nome, subtítulo ou URL de privacidade. O dono mandou liberar, a
+> 1.7.0 saiu no Brasil e a **1.8.0** foi criada. Os passos 2, 4, 9 e 10 foram
+> feitos em seguida, pelo navegador embutido do app do Claude.
 >
 > **Em 2026-12-17 os cliques do agente no console funcionaram** (extensão do
 > Chrome), ao contrário de 2026-10-10 e 11.
@@ -98,7 +98,7 @@ num estado editável.
 | **O que colar** | **Nome:** `RadTech Daily` ([ficha, § 1.1](../textos-loja-en-US.md)). **Subtítulo:** `Radiography Study & Review` (§ 1.2). **URL da política de privacidade:** `https://saudediagnostica.com/radtech-daily/en/privacy/` (após publicação) |
 | **Conferir depois** | Recarregar a página com English (U.S.) selecionado e ler os três campos. O nome tem de ser idêntico ao `appName` en-US do app (`radiant-app/src/localization/native/en-US.json`, atualizado na `EUA-A11n`) |
 | **Reversível?** | Sim. A localização se apaga pelo **−** na lista de localizadas, e os países voltam ao idioma principal. Nome e URL de privacidade saem com a **próxima versão**, não na hora |
-| **Estado** | **BLOQUEADO pela 1.7.0 em liberação pendente** (2026-12-17): os campos ficam cinza e a tela manda lançar o app e criar versão nova. Nome e URL já estão decididos e a URL responde 200 |
+| **Estado** | **FEITO em 2026-12-17**: nome e subtítulo salvos e lidos de volta; o console aceitou o nome. A localização já existia, criada junto com a da página da versão. A URL de privacidade fica no passo 4 |
 
 ### Passo 3 — Classificação etária: reler o questionário
 
@@ -119,7 +119,7 @@ num estado editável.
 | **O que colar** | URL en-US da política e, se houver, da página de escolhas de privacidade. **Respostas: não mudar.** "Dados não coletados" continua verdadeiro para o binário atual ([seção 6 do documento de dados](../DATA_SAFETY_E_CLASSIFICACAO.md)) |
 | **Conferir depois** | Selecionar English (U.S.) e ler a URL; abrir a URL no navegador e ver HTTP 200 com a página em inglês |
 | **Reversível?** | Sim. As **respostas** valem quando se clica em **Publicar**; a **URL** muda só com a próxima versão |
-| **Estado** | **BLOQUEADO por URL** (e, através dela, D4 e D9); as respostas estão **PRONTAS** e não precisam de ação |
+| **Estado** | **FEITO em 2026-12-17**: URL en-US salva e lida de volta depois de recarregar. Respostas sem mudança ("Dados não coletados") |
 
 ### Passo 5 — Grupo de assinaturas: localização en-US
 
@@ -184,7 +184,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Conferir antes de colar** | Lição de 2026-11-17 e 18: cada afirmação sobre o que o app faz ou cobra leva um `grep` antes de salvar. A conferência de 2026-12-04 está na [seção 7 da ficha](../textos-loja-en-US.md); se a build tiver mudado depois dela, refazer as linhas afetadas |
 | **Conferir depois** | Ler os campos de volta, recarregar, ler de novo. A descrição tem de conter os links de Privacy Policy e Terms of Use (diretriz 3.1.2; a 1.4.0 foi reprovada em 2026-10-10 pela falta do EULA na descrição) |
 | **Reversível?** | Sim até o envio; o texto promocional muda depois sem nova versão (ajuda da Apple); os demais campos só com nova versão |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas, D10, URL, D4, D9, exam room e CAP** |
+| **Estado** | **FEITO em 2026-12-17** na versão 1.8.0: os cinco campos e as seis capturas, lidos de volta depois de recarregar. As capturas subiram reduzidas para 1179×2556 ([seção 4](#4-capturas-em-inglês-necessárias)). **Falta o build** |
 
 ### Passo 10 — Informações para a revisão da Apple
 
@@ -195,7 +195,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Anexo** | Captura de revisão da assinatura en-US com preço em dólar ([seção 4](#4-capturas-em-inglês-necessárias)) |
 | **Conferir depois** | Ler as notas de volta depois de recarregar. Elas são **um campo só por versão**, não por idioma: o texto em inglês substitui o português nessa versão |
 | **Reversível?** | Sim; a seção se edita a qualquer momento (ajuda da Apple) |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas e D10** |
+| **Estado** | **Notas FEITAS em 2026-12-17** (2.154 caracteres). **Falta o anexo:** a captura de revisão da assinatura em dólar não existe. O contato da revisão ficou o que já estava no console |
 
 ### Passo 11 — Rascunho de envio: assinaturas primeiro, versão por último
 
@@ -233,17 +233,17 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | --- | --- |
 | 0 Negócios | BLOQUEADO (W-8BEN) |
 | 1 Idioma principal | PRONTO (não mexer) |
-| 2 Localização das informações do app | BLOQUEADO (1.7.0 em liberação pendente) |
+| 2 Localização das informações do app | **FEITO em 2026-12-17** |
 | 3 Classificação etária | PRONTO na linha de competições; BLOQUEADO (D11, D4) na garantia de idade |
-| 4 Privacidade do app | BLOQUEADO (URL); respostas sem mudança |
+| 4 Privacidade do app | **FEITO em 2026-12-17** (URL); respostas sem mudança |
 | 5 Grupo de assinaturas | **FEITO em 2026-12-17** |
 | 6 Localização das assinaturas | **FEITO em 2026-12-17** |
 | 7 Preço em dólar | **FEITO em 2026-12-17**: US$ 6.99 e US$ 49.99, valendo em 2026-12-19 |
 | 7b Disponibilidade das assinaturas nos EUA | ABERTO (ordem do dono) |
 | 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
-| 9 Página da versão en-US | BLOQUEADO (1.7.0 em liberação pendente; depois, versão nova com build de produção) |
-| 10 Notas ao revisor | BLOQUEADO (mesma trava do passo 9) |
-| 11 Rascunho de envio | BLOQUEADO (passos 5, 6, 7, 9, 10) |
+| 9 Página da versão en-US | **FEITO em 2026-12-17** na 1.8.0 (textos e capturas); falta anexar o build de produção |
+| 10 Notas ao revisor | **FEITO em 2026-12-17** (notas); falta a captura de revisão da assinatura em dólar |
+| 11 Rascunho de envio | ABERTO (falta o build de produção e a ordem do dono) |
 | 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
 
 ## 4. Capturas em inglês necessárias
@@ -268,6 +268,12 @@ resolução tem de vir do simulador certo.
 | `subscription-review.png` | Tela `RadTech Daily Unlimited` com os dois planos **em dólar** (StoreKit de teste com a loja dos EUA), Restore Purchases, Privacy Policy e Terms of Use | 1206×2622, como a pt-BR (`docs/store/assets/assinatura-revisao.png`) | App lançado pelo Xcode, para o StoreKit carregar preços (lição de 2026-10-09) | Só para a revisão, no passo 10 |
 
 *(Nota `2026-12-10`: as 6 capturas `01-path.png`–`06-profile.png` já existem em `docs/store/assets/en-US/` desde a PR #122 / `EUA-A10p`, mas foram tiradas antes da aplicação de `RadTech Daily` na `EUA-A11n`; recapturar o que exibir o nome antigo após a `EUA-A11n` e gerar `subscription-review.png` após D6.)*
+
+**Em 2026-12-17 o grupo obrigatório do console era "iPhone com Dynamic Island
+(tela média)", que só aceita 1179×2556 ou 1206×2622.** As seis capturas subiram
+como cópias reduzidas (`sips -z 2556 1179 <arquivo> --out <cópia>`), fora do
+repositório; a redução aperta a largura em 2 px. Os grupos de tela grande passam
+a usar essas mesmas. Quem recapturar deve tirar no tamanho do grupo obrigatório.
 
 As capturas mostram o nome do app e o texto da interface: dependem da **D2**
 (nome) e da decisão do **exam room**, se a alternativa B trocar texto do app.
