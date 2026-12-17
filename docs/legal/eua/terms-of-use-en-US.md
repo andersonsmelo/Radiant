@@ -1,5 +1,7 @@
 # Terms of Use & EULA Decision — RadTech Daily (`en-US`)
 
+> **NOT IN USE — do not publish.** Owner decision of 2026-12-17: in the United States the app uses **Apple's Standard End User License Agreement**, the same as in Brazil (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). Custom terms would require publishing the developer's name, address, telephone number and e-mail (Apple's minimum terms for a custom EULA) and choosing governing law and venue. This draft is kept only as a record.
+
 > **Draft Notice (Not Legal Advice):** This document contains (Part I) an operational comparison and recommendation between Apple's Standard EULA and Custom Terms of Use, and (Part II) a ready-to-review draft of Custom Terms of Use (`en-US`) mapped to [`docs/legal/eua/matriz-de-conformidade.md`](./matriz-de-conformidade.md). **Must be reviewed by a licensed U.S. attorney (Decision D4 / Gate P3)** before publication. Do not publish while placeholders (`RadTech Daily`, `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`) remain unreplaced.
 
 ---

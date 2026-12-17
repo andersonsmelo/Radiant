@@ -56,7 +56,7 @@ Short exam-room lessons for radiologic technology students. 40 units, spaced rev
 
 ### 1.5 Descrição — App Store (`≤ 4.000` chars, texto puro pronto para colar)
 
-> **Atenção antes de colar no App Store Connect:** substituir `[EN-US PRIVACY URL]` e `[EN-US TERMS URL]` pelas URLs reais (HTTP 200) após o parecer do advogado de marcas, P3 (D4) e D9 (`docs/legal/eua/publicacao/README.md`). O texto abaixo já está **sem Markdown** e incorpora literalmente o **bloco de assinatura (§ 1.6)** e o **aviso educacional (§ 2.2)** de [`docs/legal/eua/subscription-and-educational-notices-en-US.md`](../legal/eua/subscription-and-educational-notices-en-US.md).
+> **Atenção antes de colar no App Store Connect:** substituir `[EN-US PRIVACY URL]` pela URL real (HTTP 200); os termos são o contrato padrão da Apple, por decisão do dono em `2026-12-17`, após o parecer do advogado de marcas, P3 (D4) e D9 (`docs/legal/eua/publicacao/README.md`). O texto abaixo já está **sem Markdown** e incorpora literalmente o **bloco de assinatura (§ 1.6)** e o **aviso educacional (§ 2.2)** de [`docs/legal/eua/subscription-and-educational-notices-en-US.md`](../legal/eua/subscription-and-educational-notices-en-US.md).
 
 ```text
 RadTech Daily is an educational study app for learning radiologic technology concepts one exam-room scenario at a time.
@@ -97,9 +97,9 @@ All 40 units, lessons, reviews, and assessments are accessible in the free tier 
 Unlock Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card) with a Monthly or Annual auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in iOS Settings -> [Your Name] -> Subscriptions.
 
 Privacy Policy: [EN-US PRIVACY URL]
-Terms of Use: [EN-US TERMS URL]
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ```
-*(Com as URLs planejadas `https://saudediagnostica.com/radtech-daily/en/privacy/` e `/terms/`: **3.108 / 4.000 caracteres** — conferido por script na Seção 6.)*
+*(Com a URL planejada `https://saudediagnostica.com/radtech-daily/en/privacy/` e o contrato padrão da Apple nos termos: **3.128 / 4.000 caracteres** — conferido por script na Seção 6.)*
 
 ### 1.6 Novidades da versão — `1.8.0` (`≤ 4.000` chars)
 
@@ -112,7 +112,7 @@ Welcome to RadTech Daily 1.8.0 — now available in American English (en-US).
 • Optional Weekly League on Apple Game Center and Home Screen Widgets for Streak, Daily Goal, and next lesson.
 • Optional RadTech Daily Unlimited subscription unlocking Unlimited Hearts and 3 exclusive profile decorations (Gold Frame, Comet Badge, and Gold Card).
 ```
-*(**639 / 4.000 caracteres**.)*
+*(**645 / 4.000 caracteres**.)*
 
 ### 1.7 Assinaturas e Grupo de Assinaturas (App Store Connect — `en-US`)
 
@@ -172,7 +172,7 @@ RadTech Daily is local-first and works offline without account creation or sign-
 6. Educational-Only Scope
 - RadTech Daily is strictly an educational self-study app for radiologic technology concepts and is not a medical device or clinical diagnostic tool.
 ```
-*(**2.142 / 4.000 caracteres**.)*
+*(**2.154 / 4.000 caracteres**.)*
 
 ---
 
@@ -224,7 +224,7 @@ EDUCATIONAL USE ONLY
 
 Educational Use Only: RadTech Daily is an independent educational study app for learning radiologic technology concepts, anatomy, positioning, physics, and radiation safety. It is not a medical device, does not provide medical advice, clinical diagnosis, or treatment recommendations, and is not affiliated with or endorsed by any certification or licensing organization.
 ```
-*(**2.049 / 4.000 caracteres**; zero menção a assinatura, EULA da Apple, Game Center ou widgets iOS.)*
+*(**2.058 / 4.000 caracteres**; zero menção a assinatura, EULA da Apple, Game Center ou widgets iOS.)*
 
 ---
 
@@ -322,7 +322,7 @@ import re
 
 text = open("docs/store/textos-loja-en-US.md").read()
 sample_priv = "https://saudediagnostica.com/radtech-daily/en/privacy/"
-sample_terms = "https://saudediagnostica.com/radtech-daily/en/terms/"
+sample_terms = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 
 def sub_placeholders(s):
     return (s.replace("[EN-US PRIVACY URL]", sample_priv)

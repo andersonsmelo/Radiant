@@ -9,7 +9,7 @@
 
 ## 1. Plain-Language Summary
 
-`RadTech Daily` is a **local-first** educational app for studying radiologic technology concepts. You do not create an account or sign in to use it. Your study progress, preferences, and local usage counters stay on your iOS device (and, if enabled by you, in your private Apple iCloud backup). We **do not sell or share** your personal information, we **do not run ads or third-party marketing trackers**, and we **do not collect user health data**.
+`RadTech Daily` is a **local-first** educational app for studying radiologic technology concepts. You do not create an account or sign in to use it. Your study progress, preferences, and local usage counters stay on your iOS device (and, only if you turn it on, in your own private Apple iCloud account). We **do not sell or share** your personal information, we **do not run ads or third-party marketing trackers**, and we **do not collect user health data**.
 
 ---
 
@@ -28,7 +28,9 @@ The following information is stored **only locally** inside the app's private iO
 - **Local App Diagnostics & Funnel Counters:** on-device navigation events and local invitation/subscription prompt counters (such as when a subscription prompt or one-time 30-Minute Preview is shown). No remote product analytics SDK is active, and these counters never leave your device.
 - **Local Study Reminders:** reminder schedule and local notification preferences. Reminders are scheduled and triggered solely on your iPhone; the app does **not** register push tokens or send server-based push notifications.
 
-**Apple iCloud Backup:** If you enable iCloud Backup on your iOS device, iOS may back up the app's local storage to your **private Apple iCloud account** under Apple's privacy policy and terms. We cannot read or access your iCloud backups.
+**Optional iCloud Backup (Apple CloudKit):** In Settings, you can turn on **iCloud Backup**. It is optional. While it is on, the app saves a copy of your study progress to the **private database of your own Apple iCloud account**, using Apple CloudKit, so that you can restore it. You can turn it off at any time, and your progress stays on your device. Apple stores that copy under Apple's privacy policy and terms. **We cannot read or access the data in your private iCloud database**, and no copy is sent to any server operated by us. To delete the backup, open iOS Settings, tap your name, then iCloud, then manage your iCloud storage, and remove the app's data.
+
+**Apple device backup:** Separately, if you use Apple's device-wide iCloud Backup, iOS may include the app's local storage in it, under Apple's privacy policy and terms. We cannot read or access those backups either.
 
 ---
 
@@ -86,7 +88,7 @@ The app occasionally displays Apple's native in-app rating prompt without asking
 
 ## 8. Data Retention, Deletion, and Your Privacy Rights
 
-- **On-Device Data:** Local study progress and settings remain on your device until you delete the app. To erase all local app data, delete `RadTech Daily` from your iPhone (and, if desired, disable or remove the app from your Apple iCloud Backup in iOS Settings).
+- **On-Device Data:** Local study progress and settings remain on your device until you delete the app. To erase all local app data, delete `RadTech Daily` from your iPhone (and, if you turned on iCloud Backup, remove the app's data from your iCloud storage in iOS Settings, as described in Section 3).
 - **Support Emails:** If you email `[CONTACT EMAIL]`, we retain your message only as long as reasonably needed to answer your request, resolve technical issues, or comply with legal obligations, and you may request deletion at any time.
 - **How to Exercise Rights:** You may request access to, correction of, or deletion of any personal information you have sent us (such as support emails) by writing to `[CONTACT EMAIL]`. We will not discriminate against you for making a privacy request.
 
