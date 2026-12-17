@@ -19,7 +19,8 @@
         ],
         "com.apple.developer.icloud-services": [
           "CloudKit"
-        ]
+        ],
+        "com.apple.developer.declared-age-range": true
       },
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,

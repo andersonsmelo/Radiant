@@ -34,6 +34,7 @@ import {
   initializeObservability,
   wrapRootWithObservability,
 } from '../features/telemetry/bootstrap';
+import { AgeAssuranceService } from '../features/age-assurance/AgeAssuranceService';
 import { AppConfig } from '../config';
 import { LocalizationProvider, useCopy, useLocale } from '../localization/localization';
 import { readLocaleLaunchArgument } from '../localization/localeLaunchArgument';
@@ -162,6 +163,12 @@ function RootLayout() {
     });
     return () => subscription.remove();
   }, []);
+
+  // Faixa etária da Apple (Texas SB 2420): só depois da apresentação, para a folha do
+  // sistema não cobrir a primeira tela. O serviço pergunta uma vez por abertura.
+  useEffect(() => {
+    if (startupPhase === 'ready' && !showWelcome) void AgeAssuranceService.requestOnce();
+  }, [startupPhase, showWelcome]);
 
   useEffect(() => {
     let active = true;
