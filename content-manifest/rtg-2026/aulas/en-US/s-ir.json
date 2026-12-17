@@ -1114,7 +1114,7 @@
           "prompt": "Before shielding, a quick review: in the overview, you saw that the team receives radiation in the suite. Where does it come from?",
           "options": [
             {
-              "label": "The image monitor in the exam room",
+              "label": "The image monitor in the imaging room",
               "correct": false,
               "feedback": "The monitor only displays video. Review what happens to the beam in the body."
             },

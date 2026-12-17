@@ -289,7 +289,7 @@
         "body": "In nuclear medicine, the signal comes from inside the patient and the camera picks it up. You can now order the steps from verifying identity through giving discharge instructions.",
         "line": {
           "speaker": "caio",
-          "text": "When you're new to an exam room, start by asking where the radiation comes from."
+          "text": "When you're new to an imaging room, start by asking where the radiation comes from."
         }
       },
       "checkpoint": [
@@ -312,7 +312,7 @@
               "feedback": "An x-ray tube does not produce this image. Trace the signal to its source."
             },
             {
-              "label": "From behind the shielding in the exam room walls",
+              "label": "From behind the shielding in the imaging room walls",
               "correct": false,
               "feedback": "Shielding limits where radiation can reach. Look for the source of the signal."
             }
@@ -1875,7 +1875,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV in place.",
+          "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
           "prompt": "What do you do at this point?",
           "options": [
             {

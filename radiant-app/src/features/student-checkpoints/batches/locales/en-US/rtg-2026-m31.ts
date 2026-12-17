@@ -7,7 +7,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m31",
   "contentVersion": "rtg-2026-m31-v1",
   "locale": "en-US",
-  "materialSha256": "354cd1fffbfa5470447ad69017b3c9e6860d788c831ed4b0d798c27facab5f5a",
+  "materialSha256": "a8ec2213f2b3b47db5701c55df5822942fdd1aecefdb5bf7bbf322914252f0a9",
   "presentation": {
     "title": "Other Fields: Veterinary, Forensic, Research",
     "description": "The same technique for other purposes: animal imaging, images as evidence, human-subject research, and object radiography, and how your role changes.",
@@ -94,13 +94,13 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m31:aula-01:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Conversation: Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
+        "accessibilityLabel": "Conversation: Ms. Vera is Thor's owner and looks anxious at the imaging room door. Guide the conversation without promising anything that is the team's call.",
         "help": "Who decides how the animal is kept still, and what can a student promise?",
         "feedback": {
           "correct": "Well handled: you reassured the pet owner, left restraint to the veterinarian, and made no promises about results.",
           "incorrect": "Review the conversation: restraint and sedation belong to the veterinarian, and students do not promise outcomes to pet owners."
         },
-        "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
+        "prompt": "Ms. Vera is Thor's owner and looks anxious at the imaging room door. Guide the conversation without promising anything that is the team's call.",
         "name": "Ms. Vera",
         "turns": {
           "turn:rtg-2026:m31:aula-01:i3:1": {

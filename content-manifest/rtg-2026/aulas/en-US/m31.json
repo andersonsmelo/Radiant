@@ -237,7 +237,7 @@
           "type": "conversation",
           "role": "practice",
           "speaker": "paciente",
-          "prompt": "Ms. Vera is Thor's owner and looks anxious at the exam room door. Guide the conversation without promising anything that is the team's call.",
+          "prompt": "Ms. Vera is Thor's owner and looks anxious at the imaging room door. Guide the conversation without promising anything that is the team's call.",
           "turns": [
             {
               "line": "Can I stay and hold Thor? He is much calmer with me.",

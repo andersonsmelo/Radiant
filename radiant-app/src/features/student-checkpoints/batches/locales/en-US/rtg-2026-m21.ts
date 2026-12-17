@@ -7,7 +7,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "en-US",
-  "materialSha256": "7c12f1ff0c55276582ab3b69d8539e282cf31850323090e5dcc633c2f8b3c99c",
+  "materialSha256": "3d5283b63c27119081edcf77cf77b33a6a7d3ca5d0b8ed832e1a326db0f9151b",
   "presentation": {
     "title": "Radiobiology and Dosimetry",
     "description": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log.",
@@ -463,7 +463,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Right: with a lead apron, for example, facility policy sets the placement."
           },
           "option:rtg-2026:m21:aula-03:i3:e": {
-            "label": "Leave it hanging in the exam room during the shift",
+            "label": "Leave it hanging in the imaging room during the shift",
             "explanation": "Hanging in the room records room radiation, not your own dose."
           },
           "option:rtg-2026:m21:aula-03:i3:f": {
@@ -510,7 +510,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
         },
         "prompt": "Complete the sentence about an exam done outside the x-ray room.",
         "segments": [
-          "During a bedside radiograph on the ward, the ",
+          "During a bedside radiograph on the inpatient unit, the ",
           " dosimeter goes with the worker, and the control dosimeter stays ",
           "."
         ],
@@ -1138,7 +1138,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m21:aula-03:c1:a": "The whole body",
         "option:rtg-2026:m21:aula-03:c1:b": "The eye lens",
-        "option:rtg-2026:m21:aula-03:c1:c": "The exam room air",
+        "option:rtg-2026:m21:aula-03:c1:c": "The imaging room air",
         "option:rtg-2026:m21:aula-03:c1:d": "The wearer's hand"
       },
       "feedback": {
@@ -1313,7 +1313,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "Your dosimeter fell onto the exam room floor during a shift and may have been exposed. What is the right action?",
+        "prompt": "Your dosimeter fell onto the imaging room floor during a shift and may have been exposed. What is the right action?",
         "options": {
           "option:rtg-2026:m21:aula-03:rt:a": "Keep wearing it without telling anyone what happened",
           "option:rtg-2026:m21:aula-03:rt:b": "Swap it on your own for the control dosimeter",

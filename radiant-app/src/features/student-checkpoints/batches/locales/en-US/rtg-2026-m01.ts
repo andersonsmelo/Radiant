@@ -7,7 +7,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m01",
   "contentVersion": "rtg-2026-m01-v1",
   "locale": "en-US",
-  "materialSha256": "c2a860e00d35151919a70578405444d6644a45ae91b54c919f67b89a36e3c60e",
+  "materialSha256": "2a5ecd41b8ea88aee403ccf3b31289beb30a95a0d7af0026d89bc43c74322384",
   "presentation": {
     "title": "Entering the Profession and Patient Care",
     "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
@@ -30,7 +30,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
               "text": "First day. The simulated patient asked me if their exam will show anything wrong. What do I even say?"
             },
             {
-              "text": "Great question to start with. In the exam room, half the job is knowing what belongs to you and what belongs to someone else on the team."
+              "text": "Great question to start with. In the imaging room, half the job is knowing what belongs to you and what belongs to someone else on the team."
             },
             {
               "text": "So let's sort it out: what you do, what you don't decide, and what you bring to someone else?"
@@ -324,7 +324,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m01:aula-02:i5": {
         "kind": "interaction",
         "accessibilityLabel": "True or false: Ms. Marta is having her first chest x-ray and her identity is already verified. Judge each statement about explaining the step.",
-        "help": "Read each line as if you had never stepped into an exam room before.",
+        "help": "Read each line as if you had never stepped into an imaging room before.",
         "feedback": {
           "correct": "You separated plain-language explanations that verify understanding from jargon or commands that skip it.",
           "incorrect": "Reread each statement and ask: does the patient know these words, and does the phrase check understanding or just demand compliance?"
@@ -538,7 +538,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
         "title": "Safety Before the Image",
         "body": "Today you will learn to recognize a condition before acquisition that calls for a pause and team verification.",
         "dialogue": {
-          "setting": "Simulated exam room, before acquisition",
+          "setting": "Simulated imaging room, before acquisition",
           "lines": [
             {
               "text": "Excuse me, one quick thing: my period is late. Is it okay to have the x-ray today?",
@@ -1087,7 +1087,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m01:aula-02:c1": {
-      "prompt": "The mock chart shows the name Rui Prado. He is already seated in the simulated exam room. Which question verifies identity without suggesting the answer?",
+      "prompt": "The mock chart shows the name Rui Prado. He is already seated in the simulated imaging room. Which question verifies identity without suggesting the answer?",
       "options": {
         "option:rtg-2026:m01:aula-02:c1:a": "\"You're Rui Prado, right?\"",
         "option:rtg-2026:m01:aula-02:c1:b": "\"You came for room 2, correct?\"",

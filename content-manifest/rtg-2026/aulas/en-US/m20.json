@@ -2017,7 +2017,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In the simulation, Mr. Jorge gets confused by the breathing cue and breathes out early. The image would come out blurry.",
+          "context": "In the simulation, Mr. Jorge gets confused by the breathing instructions and breathes out early. The image would come out blurry.",
           "prompt": "What should you do now?",
           "options": [
             {

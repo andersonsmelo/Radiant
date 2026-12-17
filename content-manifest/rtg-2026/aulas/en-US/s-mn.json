@@ -190,7 +190,7 @@
               "feedback": "That's how radiography works. Review: in this modality the equipment only detects."
             },
             {
-              "label": "From the shielded walls of the exam room",
+              "label": "From the shielded walls of the imaging room",
               "correct": false,
               "feedback": "Shielding contains radiation; it doesn't produce the signal. Check again where the radioactive material is."
             },
@@ -798,7 +798,7 @@
       "competency": "Ordenar a cadeia de detecção e associar cada instrumento à sua pergunta.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room, with the gamma camera in scheduled maintenance",
+        "setting": "Imaging room, with the gamma camera in scheduled maintenance",
         "lines": [
           {
             "speaker": "duda",
@@ -1770,7 +1770,7 @@
       "competency": "Associar testes de qualidade à finalidade e ao momento que o programa do serviço define, e parar e avisar diante de falha.",
       "minutes": 6,
       "scene": {
-        "setting": "Exam room, before the first patient",
+        "setting": "Imaging room, before the first patient",
         "lines": [
           {
             "speaker": "caio",
@@ -2126,7 +2126,7 @@
       },
       "concept": {
         "title": "Two Series, One Alignment",
-        "body": "In PET, each positron meets an electron; the two annihilate and produce two gamma photons traveling in opposite directions, which the detectors record. In hybrid exams, CT does two jobs: attenuation correction and anatomic localization. The two series must line up: the department tests coregistration. Breathing can misalign them; metal, such as an implant, pacemaker, or chemotherapy catheter, can cause artifacts in the correction. For FDG PET, there is usually a 30- to 60-minute rest, avoiding movement and talking; the CT takes under 2 minutes and the PET, 20 to 30. Raised arms reduce truncation, when the body extends beyond the smaller CT field.",
+        "body": "In PET, each positron meets an electron; the two annihilate and produce two gamma photons traveling in opposite directions, which the detectors record. In hybrid exams, CT does two jobs: attenuation correction and anatomical localization. The two series must line up: the department tests coregistration. Breathing can misalign them; metal, such as an implant, pacemaker, or chemotherapy catheter, can cause artifacts in the correction. For FDG PET, there is usually a 30- to 60-minute rest, avoiding movement and talking; the CT takes under 2 minutes and the PET, 20 to 30. Raised arms reduce truncation, when the body extends beyond the smaller CT field.",
         "keyPoints": [
           "CT corrects for attenuation and places the signal in the anatomy.",
           "Breathing and metal can disrupt the hybrid exam.",
@@ -2197,7 +2197,7 @@
               "right": "CT provides the basis for adjusting the PET or SPECT signal"
             },
             {
-              "left": "Anatomic localization",
+              "left": "Anatomical localization",
               "right": "Places the signal in the structures seen on CT"
             },
             {

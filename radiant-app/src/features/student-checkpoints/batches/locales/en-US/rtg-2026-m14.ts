@@ -7,7 +7,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m14",
   "contentVersion": "rtg-2026-m14-v1",
   "locale": "en-US",
-  "materialSha256": "9ce4af6ecfd02df74aeeb793e20840a9d9e6db2c9bd178d970591f429d2c19d2",
+  "materialSha256": "6b99e3447527891292ff1d7d353ab8c7e2ff638ea228fb18aedf4236fbd2a0cd",
   "presentation": {
     "title": "Quality, Management, and Integration",
     "description": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases.",
@@ -195,7 +195,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m14:aula-02:abertura": {
         "kind": "presentation",
         "title": "Accurate Records and Patient Privacy",
-        "body": "Verify a patient record and handle a mismatch while protecting the patient's information.",
+        "body": "Verify a medical record and handle a mismatch while protecting the patient's information.",
         "dialogue": {
           "setting": "CT workstation",
           "lines": [
@@ -258,7 +258,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do about the mismatch between the order and the screen?",
-        "context": "In the simulation, the paper order says Marta Souza, born March 12, 1961. The workstation worklist says Marta Sousa, born March 12, 1967. The patient says her last name is spelled with a z and confirms she was born in 1961. You haven't started acquiring images.",
+        "context": "In the simulation, the paper order says Marta Souza, born March 12, 1961. The workstation Modality Worklist says Marta Sousa, born March 12, 1967. The patient says her last name is spelled with a z and confirms she was born in 1961. You haven't started acquiring images.",
         "options": {
           "option:rtg-2026:m14:aula-02:i2:a": {
             "label": "Change the name and year at the workstation and continue",
@@ -729,7 +729,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
         "title": "Quality and Environmental Responsibility",
         "body": "Use the facility's waste management plan to identify where each material goes and what to document.",
         "dialogue": {
-          "setting": "Contrast exam room after the procedure",
+          "setting": "Contrast imaging room after the procedure",
           "lines": [
             {
               "text": "That's the end of the procedure. The needle, glove, wrapper, vial... it all goes in the same bag, right?"
@@ -835,7 +835,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do about the full sharps container?",
-        "context": "In a simulated contrast CT room, Caio just finished placing an IV and is about to discard the needle. You see that the rigid sharps container is past the three-quarters line. There's no other container in the room. Duda suggests pushing down the contents with a gloved hand to fit one more needle.",
+        "context": "In a simulated contrast CT room, Caio just finished placing an IV line and is about to discard the needle. You see that the rigid sharps container is past the three-quarters line. There's no other container in the room. Duda suggests pushing down the contents with a gloved hand to fit one more needle.",
         "options": {
           "option:rtg-2026:m14:aula-05:i4:a": {
             "label": "Push the contents down carefully so the needle fits",
@@ -1049,7 +1049,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How do you respond to what her daughter tells you?",
-        "context": "During a simulated MRI with contrast, Ms. Marta's signed screening form is clear. While nursing staff prepare the IV, her daughter says quietly, \"She's seeing someone about her kidneys, but she felt embarrassed writing it down.\" Contrast hasn't been given yet.",
+        "context": "During a simulated MRI with contrast, Ms. Marta's signed screening form is clear. While nursing staff prepare the IV access, her daughter says quietly, \"She's seeing someone about her kidneys, but she felt embarrassed writing it down.\" Contrast hasn't been given yet.",
         "options": {
           "option:rtg-2026:m14:aula-06:i5:a": {
             "label": "Keep it to myself because the signed screening form takes priority",

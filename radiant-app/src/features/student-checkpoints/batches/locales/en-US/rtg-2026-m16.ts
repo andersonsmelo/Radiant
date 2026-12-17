@@ -7,7 +7,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m16",
   "contentVersion": "rtg-2026-m16-v1",
   "locale": "en-US",
-  "materialSha256": "e1bde67f937d20d8766d25e4ccc8b9ce3bf087478c01ba2b04c84a6682d8420c",
+  "materialSha256": "c2cebeb4160a25dd3d8f38719e53ba3c411021da04a7b03d1f598734f1c87004",
   "presentation": {
     "title": "Patient Condition During Acquisition",
     "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
@@ -24,7 +24,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
         "title": "Clinical History and Diagnosis",
         "body": "Today you'll learn to distinguish what an exam order tells you from what other professionals decide.",
         "dialogue": {
-          "setting": "Radiography room at the teaching clinic",
+          "setting": "Radiography room at the clinical training site",
           "lines": [
             {
               "text": "My doctor wrote that it's for my shoulder pain. So you know what's wrong with me, right?",
@@ -220,10 +220,10 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m16:aula-02:conceito": {
         "kind": "presentation",
         "title": "Pain tells you when to adapt",
-        "body": "Severe pain or limited movement changes your approach. Avoid moving a limb against pain or when you suspect an injury, and leave any immobilization in place. Ask where it hurts and what the patient can move on their own. Explain each step and tell them before you touch them. Follow the facility's protocol when adjusting the stretcher, x-ray tube, detector, or positioning supports. If the standard position is impossible or the pain gets worse, stop and call the team. The team decides how to move the patient under the facility's protocol.",
+        "body": "Severe pain or limited movement changes your approach. Avoid moving a limb against pain or when you suspect an injury, and leave any immobilization in place. Ask where it hurts and what the patient can move on their own. Explain each step and tell them before you touch them. Follow the facility's protocol when adjusting the stretcher, x-ray tube, detector, or positioning aids. If the standard position is impossible or the pain gets worse, stop and call the team. The team decides how to move the patient under the facility's protocol.",
         "keyPoints": [
           "Avoid moving a limb against pain or removing immobilization on your own.",
-          "Adjust equipment and positioning supports as allowed by the protocol.",
+          "Adjust equipment and positioning aids as allowed by the protocol.",
           "If pain gets worse or the position is impossible, stop and call the team."
         ]
       },
@@ -389,7 +389,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
         "title": "Shortness of Breath and Difficulty Lying Flat",
         "body": "Today you'll learn to recognize when shortness of breath makes the standard position impossible and tell the team.",
         "dialogue": {
-          "setting": "Radiography room at the teaching clinic",
+          "setting": "Radiography room at the clinical training site",
           "lines": [
             {
               "text": "I can't lie down. When I do, I feel like I can't catch my breath.",
@@ -1219,7 +1219,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m16:aula-04:c2": {
       "prompt": "Why do you pause before making any exposure?",
       "options": {
-        "option:rtg-2026:m16:aula-04:c2:a": "The pause is part of getting the exam room ready.",
+        "option:rtg-2026:m16:aula-04:c2:a": "The pause is part of getting the imaging room ready.",
         "option:rtg-2026:m16:aula-04:c2:b": "The team needs to assess before using radiation.",
         "option:rtg-2026:m16:aula-04:c2:c": "The patient needs to calm down before imaging.",
         "option:rtg-2026:m16:aula-04:c2:d": "The technologist must calculate the risk to the fetus."
@@ -1357,7 +1357,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "On the ward, a patient with shortness of breath is sitting up in bed for a bedside x-ray and asks to lie down. What do you do?",
+        "prompt": "On the inpatient unit, a patient with shortness of breath is sitting up in bed for a bedside x-ray and asks to lie down. What do you do?",
         "options": {
           "option:rtg-2026:m16:aula-03:rt:a": "Check with the team before changing the position.",
           "option:rtg-2026:m16:aula-03:rt:b": "Have the patient lie down and continue because they asked.",

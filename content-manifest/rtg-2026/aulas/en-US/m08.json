@@ -236,7 +236,7 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "You're setting up a PA chest projection on a mannequin. Where does the beam enter and exit?",
+          "prompt": "You're setting up a PA chest projection on a manikin. Where does the beam enter and exit?",
           "options": [
             {
               "label": "It enters the front and exits the back",
@@ -296,7 +296,7 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "prompt": "Put the events following the breathing cue for a PA chest projection in order.",
+          "prompt": "Put the events following the breathing instructions for a PA chest projection in order.",
           "items": [
             "The patient hears the cue and takes a deep breath",
             "The diaphragm contracts and descends",
@@ -315,7 +315,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "In the lab, Prof. Lia describes a PA chest image of a jointed mannequin. The apices and costophrenic angles are visible, but both scapulae overlap the outer lung fields.",
+          "context": "In the lab, Prof. Lia describes a PA chest image of a jointed manikin. The apices and costophrenic angles are visible, but both scapulae overlap the outer lung fields.",
           "prompt": "Which positioning step from the reference was missed?",
           "options": [
             {
@@ -380,11 +380,11 @@
         }
       ],
       "closing": {
-        "title": "From breathing cue to image",
+        "title": "From breathing instructions to image",
         "body": "You can now tell a PA chest image from a lateral, locate the apices and costophrenic angles, and explain the shoulder position and breath-hold in PA. If a criterion is missing, describe what you see and tell your supervisor.",
         "line": {
           "speaker": "caio",
-          "text": "The breathing cue is part of the exam. Say it calmly and check that the patient understands."
+          "text": "Breathing instructions are part of the exam. Give them calmly and check that the patient understands."
         }
       },
       "checkpoint": [
@@ -528,7 +528,7 @@
         "lines": [
           {
             "speaker": "lia",
-            "text": "I have two chest images of the mannequin. In one, the clavicles look uneven relative to the spine. The other cuts off a corner of the lung."
+            "text": "I have two chest images of the manikin. In one, the clavicles look uneven relative to the spine. The other cuts off a corner of the lung."
           },
           {
             "speaker": "duda",
@@ -586,7 +586,7 @@
           "id": "i2",
           "type": "case-decision",
           "role": "prediction",
-          "context": "Prof. Lia prepares to show a PA chest image of a mannequin. The torso was rotated, with its right side farther from the receptor than its left.",
+          "context": "Prof. Lia prepares to show a PA chest image of a manikin. The torso was rotated, with its right side farther from the receptor than its left.",
           "prompt": "Before seeing the image, what do you expect to find at the clavicles?",
           "options": [
             {
@@ -597,7 +597,7 @@
             {
               "label": "Equal distances from the spinal midline",
               "correct": false,
-              "feedback": "Equal distances are expected when the torso is straight. Think back to how the mannequin was positioned."
+              "feedback": "Equal distances are expected when the torso is straight. Think back to how the manikin was positioned."
             },
             {
               "label": "Both clavicles above the lung apices",
@@ -653,7 +653,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "Two PA chest images of the same mannequin sit side by side. In A, the clavicles are level and equally distant from the spine, but the apices are cut off. B includes the apices and costophrenic angles, but one clavicle is farther from the spine than the other.",
+          "context": "Two PA chest images of the same manikin sit side by side. In A, the clavicles are level and equally distant from the spine, but the apices are cut off. B includes the apices and costophrenic angles, but one clavicle is farther from the spine than the other.",
           "prompt": "How would you describe each technical problem?",
           "options": [
             {
@@ -820,7 +820,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Duda describes a PA chest image of a mannequin in which both arms overlap the lateral chest walls. Which reference criterion does that description fail?",
+            "prompt": "Duda describes a PA chest image of a manikin in which both arms overlap the lateral chest walls. Which reference criterion does that description fail?",
             "options": [
               {
                 "label": "Rotation, checked with the clavicles",
@@ -977,7 +977,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "In the lab, Prof. Lia describes an AP abdomen image of a mannequin. The iliac crests are symmetric, both lateral walls are included, and the diaphragm is visible. The field ends just below the iliac crests and cuts off the pubis.",
+          "context": "In the lab, Prof. Lia describes an AP abdomen image of a manikin. The iliac crests are symmetric, both lateral walls are included, and the diaphragm is visible. The field ends just below the iliac crests and cuts off the pubis.",
           "prompt": "Which reference criterion does this image fail to meet?",
           "options": [
             {
@@ -1186,7 +1186,7 @@
         "lines": [
           {
             "speaker": "duda",
-            "text": "PA skull, lateral skull. It looks easy on the mannequin, but I can never find the nasion."
+            "text": "PA skull, lateral skull. It looks easy on the manikin, but I can never find the nasion."
           },
           {
             "speaker": "lia",
@@ -1293,7 +1293,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "Prof. Lia describes a lateral skull image of a mannequin. The temporomandibular joints are separated, with one in front of the other, instead of being superimposed.",
+          "context": "Prof. Lia describes a lateral skull image of a manikin. The temporomandibular joints are separated, with one in front of the other, instead of being superimposed.",
           "prompt": "What does this tell you about the position of the head?",
           "options": [
             {
@@ -1414,7 +1414,7 @@
             {
               "label": "The outer corner of either eye",
               "correct": false,
-              "feedback": "The outer corner of the eye is at the front of the face, away from the center of a lateral skull image."
+              "feedback": "The outer canthus (outer corner of the eye) is at the front of the face, away from the center of a lateral skull image."
             }
           ],
           "sourceIds": [
@@ -1498,7 +1498,7 @@
       "competency": "Escolher comunica\u00e7\u00e3o e adapta\u00e7\u00e3o t\u00e9cnica segura diante de varia\u00e7\u00f5es de contexto e de paciente.",
       "minutes": 6,
       "scene": {
-        "setting": "Simulated ward with a bed and portable x-ray unit",
+        "setting": "Simulated inpatient unit with a bed and portable x-ray unit",
         "lines": [
           {
             "speaker": "paciente",
@@ -1576,8 +1576,8 @@
               "right": "Two images to cover the whole abdomen"
             },
             {
-              "left": "The breathing cue makes the patient nervous",
-              "right": "Practice the cue first using plain language"
+              "left": "Breathing instructions make the patient nervous",
+              "right": "Practice the instructions first in plain language"
             }
           ],
           "feedbackCorrect": "Each situation has an adaptation in the reference. Tell the team what you observed and what you propose. The team decides how to proceed.",
@@ -1593,7 +1593,7 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "prompt": "Put the steps for giving the breathing cue in the order taught in this lesson.",
+          "prompt": "Put the steps for giving breathing instructions in the order taught in this lesson.",
           "items": [
             "Explain the exam in plain language",
             "Check that the patient understands",
@@ -1614,7 +1614,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the simulation, Ms. Marta is seated in bed for an AP chest exam. Her chart lists her as 34. As Duda adjusts the pillows, Ms. Marta says, \"My period is late. Is that a problem?\" The equipment is already set up, and the ward is busy.",
+          "context": "In the simulation, Ms. Marta is seated in bed for an AP chest exam. Her chart lists her as 34. As Duda adjusts the pillows, Ms. Marta says, \"My period is late. Is that a problem?\" The equipment is already set up, and the unit is busy.",
           "prompt": "What should you do now?",
           "options": [
             {
@@ -1651,17 +1651,17 @@
           "prompt": "Which plan fits what you learned?",
           "options": [
             {
-              "label": "Seat him as upright as possible and practice the breathing cue first",
+              "label": "Seat him as upright as possible and practice the breathing instructions first",
               "correct": true,
               "feedback": "An upright seated position is the reference adaptation when the patient can't stand. Practicing the cue gives you time to check understanding. Share the proposal with the team."
             },
             {
-              "label": "Have two colleagues hold him upright and give the cue very loudly",
+              "label": "Have two colleagues hold him upright and give the instructions very loudly",
               "correct": false,
               "feedback": "Standing with support would put him at risk of falling. Speaking louder alone doesn't ensure understanding. Think about the seated adaptation."
             },
             {
-              "label": "Seat him and skip the breathing cue to avoid confusion",
+              "label": "Seat him and skip the breathing instructions to avoid confusion",
               "correct": false,
               "feedback": "The image calls for a breath-hold after inspiration. Adapt how you explain the cue so he can follow it."
             },
@@ -1680,7 +1680,7 @@
       ],
       "closing": {
         "title": "Adapt the plan and keep the patient safe",
-        "body": "You can now recognize when the usual setup won't work, explain why an AP chest projection magnifies the heart shadow, and adapt the breathing cue. If the patient mentions possible pregnancy or you're unsure, pause and tell the team.",
+        "body": "You can now recognize when the usual setup won't work, explain why an AP chest projection magnifies the heart shadow, and adapt the breathing instructions. If the patient mentions possible pregnancy or you're unsure, pause and tell the team.",
         "line": {
           "speaker": "caio",
           "text": "Adapting to the patient is part of the job. Ask first and keep the team informed."
@@ -1839,7 +1839,7 @@
       },
       "concept": {
         "title": "Four checks from start to finish",
-        "body": "Start with the patient. Ask for their full name and date of birth, then compare both with the order and wristband. Have the patient state their information. A yes-or-no question such as \"Are you Mr. Jorge?\" can't verify identity. Next, check that the exam, body region, and side on the order match the person in front of you. Before imaging, confirm the position, side marker, and breathing cue. Finally, check image coverage, rotation, and inspiration. At any step, pause if something doesn't match. Describe the discrepancy and ask the team for help. Leave the record as it is.",
+        "body": "Start with the patient. Ask for their full name and date of birth, then compare both with the order and wristband. Have the patient state their information. A yes-or-no question such as \"Are you Mr. Jorge?\" can't verify identity. Next, check that the exam, body region, and side on the order match the person in front of you. Before imaging, confirm the position, side marker, and breathing instructions. Finally, check image coverage, rotation, and inspiration. At any step, pause if something doesn't match. Describe the discrepancy and ask the team for help. Leave the record as it is.",
         "keyPoints": [
           "Check the patient, the order, the setup, and the image.",
           "Have the patient state their full name and date of birth.",
@@ -2102,7 +2102,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In the lab, the simulated order calls for a lateral skull projection. A classmate positions the mannequin with its forehead and nose against the receptor. When should you catch this, and what do you do?",
+            "prompt": "In the lab, the simulated order calls for a lateral skull projection. A classmate positions the manikin with its forehead and nose against the receptor. When should you catch this, and what do you do?",
             "options": [
               {
                 "label": "At image review, after exposure, then repeat it",

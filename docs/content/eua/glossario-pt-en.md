@@ -860,3 +860,35 @@ PY
 | Refletor forte / Cálculos / Cisto cheio de líquido / Reforço posterior (forma curta) | `strong reflector` / `stones` / `fluid-filled cyst` / `posterior enhancement` | `s-us` (`s-us-05`) | **RadInfo** (2026-11-29); ACEP SonoGuide; **a confirmar pelo tecnólogo** | `stones` preferido a `calculi` para clareza didática; `posterior enhancement` como forma curta de `posterior acoustic enhancement` (§ 5.2). |
 | Cavitação / Aquecimento tecidual / Bioefeitos / Potência de saída / Vídeo de lembrança / Uso não médico | `cavitation` / `tissue heating` / `bioeffects` / `output power` / `keepsake video` (`keepsake ultrasound`) / `nonmedical use` | `s-us` (`s-us-05`) | **FDA-US** (2026-11-29); AIUM ALARA | Segurança física e política contra ultrassom recreativo sem indicação clínica. |
 | Varredura (de ultrassom) / Ultrassonografista / Conduta clínica / Habilitar (profissionalmente) | `scan` (`perform the scan`) / `sonographer or technologist` / `clinical management` / `credential` | `s-us` (`s-us-06`) | **FDA-US** (2026-11-29); **ASRT-PS** (2026-11-29); **a confirmar pelo tecnólogo** | Fronteira de papel entre estudante, `sonographer`/`technologist` e médico. |
+
+### 5.11 Formas decididas pelo dono em `2026-12-17` (uniformização entre faixas)
+
+Decididas pelo dono em `2026-12-17`, sem tecnólogo dos EUA: a coluna *Recommended Form* de [`divergencias-entre-faixas.md`](../../handoff/lancamento-eua/revisao/divergencias-entre-faixas.md) foi aplicada nas 40 unidades `en-US`. **Esta seção prevalece** sobre as linhas anteriores deste glossário que registram a mesma divergência como "a confirmar pelo tecnólogo" (entre elas as de `exam room`, `anatomic position`, `breathing cue` e `teaching clinic`).
+
+| # | Termo-fonte (pt-BR) | Forma decidida (en-US) | Observação de uso |
+| ---: | --- | --- | --- |
+| — | Sala (de exame) | `imaging room` (`imaging-room scenario`) | Substitui `exam room` em aulas, interface e ficha de loja: o app não é preparo para prova. `exam` sozinho continua (`the exam`, `exam table`, `exam order`). |
+| — | Preparo (do paciente para o exame), em título | `Patient Prep` | Título da `m09`: *Patient Prep, Contrast Media, and Extended Care*; também nos títulos de `m09-01` e `s-tc-05`. No corpo das aulas, `exam prep` (preparo do exame) continua. |
+| 1 | Comando de respiração | `breathing instructions` | `breathing cue` só em fala casual com o paciente (`m08-05`, cena). |
+| 2 | Espiras / enrolamento | `turns` / `primary and secondary windings` / `turns ratio` | `turns` são as voltas do fio; `windings` são as bobinas. |
+| 3 | Radiação de freamento | `bremsstrahlung (braking radiation)` | Glosa na primeira menção (`m04-02`, `m19-05`). |
+| 4 | Placa de imagem (CR) | `imaging plate (IP)` | `photostimulable phosphor plate` na primeira explicação técnica (`m05-01`). |
+| 5 | Imagem residual / sinal residual | `ghost image` / `residual signal` | `ghost image` para o artefato visível; `residual signal` para a carga retida no detector. |
+| 6 | Lista de trabalho | `Modality Worklist`, depois `worklist` | Forma longa na primeira explicação da unidade (`m05-05`, `m14-02`, `m22-04`). |
+| 7 | Análise de rejeição | `reject analysis`; `reject log` para o registro | Título da `m23`: *Critical Image Reading and Reject Analysis*. |
+| 8 | Acesso (venoso) | `IV access` / `IV line` / `IV tubing` / `IV site` | Conforme o contexto; `IV` sozinho continua como via de administração (`given IV`). |
+| 9 | Tensão | `kVp` (ajuste em radiografia) / `kV` (TC e potencial elétrico em geral) | `tube voltage` continua como nome da grandeza. |
+| 10 | Canto externo do olho | `outer canthus` | Glosa `(outer corner of the eye)` na primeira menção (`m08-04`). |
+| 11 | Anatômico | `anatomical` | Em todas as unidades (`anatomical position`). |
+| 12 | Dobra (artefato de RM) | `wraparound` | Glosa `(aliasing)` na primeira menção de cada unidade. |
+| 13 | Bobina de recepção | `receiver coil` | |
+| 14 | Almofadas isolantes | `dry, nonconductive pads` | |
+| 15 | Vazio de sinal / perda de sinal | `signal void` / `signal loss` | `signal void` para a área escura junto a metal; `signal loss` para a queda de sinal em geral (decaimento T2). |
+| 16 | Bloco acolchoado (DXA) | `padded positioning block`, depois `padded block` | |
+| 17 | Aquisição / modo helicoidal | `helical scanning` / `helical mode` | Processo e modo de operação; sem mudança no texto. |
+| 18 | Serviço-escola | `clinical training site`; `teaching lab` / `simulation lab` para o laboratório | `teaching clinic` saiu. |
+| 19 | Acompanhante | `companion`; `family member` quando o parentesco é dito | |
+| 20 | Apoios de posicionamento | `positioning aids`; `foam support` para o dispositivo | |
+| 21 | Enfermaria | `inpatient unit` | Depois da primeira menção, `the unit` / `unit staff`. |
+| 22 | Cadastro / prontuário | `medical record`; `patient chart` em fala informal | |
+| 23 | Manequim | `manikin` | `phantom` continua para o objeto de teste radiográfico. |

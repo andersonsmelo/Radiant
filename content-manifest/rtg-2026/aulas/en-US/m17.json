@@ -3,8 +3,8 @@
   "unit": {
     "id": "m17",
     "code": "M17",
-    "title": "Patient Safety in the Exam Room",
-    "summary": "Bring safety into the exam room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
+    "title": "Patient Safety in the Imaging Room",
+    "summary": "Bring safety into the imaging room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team."
   },
   "sources": [
     {
@@ -448,11 +448,11 @@
       "id": "m17-02",
       "code": "M17.02",
       "title": "Before Anyone Falls",
-      "objective": "Today you will learn to spot fall hazards in the exam room and fix what is within your role before moving the patient.",
+      "objective": "Today you will learn to spot fall hazards in the imaging room and fix what is within your role before moving the patient.",
       "competency": "Recognize room hazards that contribute to falls and correct what falls within the student's role before moving the patient.",
       "minutes": 5,
       "scene": {
-        "setting": "Exam room, before a transfer",
+        "setting": "Imaging room, before a transfer",
         "lines": [
           {
             "speaker": "duda",
@@ -819,7 +819,7 @@
           },
           {
             "speaker": "caio",
-            "text": "Ms. Marta has an IV in her arm and wants to help scoot over. Who calls the count?"
+            "text": "Ms. Marta has an IV line in her arm and wants to help scoot over. Who calls the count?"
           },
           {
             "speaker": "pixel",
@@ -846,7 +846,7 @@
             {
               "label": "A locked stretcher wheel parked beside the exam table",
               "correct": false,
-              "feedback": "A locked wheel keeps the stretcher steady and does not tug on the IV."
+              "feedback": "A locked wheel keeps the stretcher steady and does not tug on the IV line."
             },
             {
               "label": "An IV line stretched tight toward the patient's arm",
@@ -856,7 +856,7 @@
             {
               "label": "A transfer board stored upright against the pedestal",
               "correct": false,
-              "feedback": "A stored transfer board is not connected to the patient and does not affect the IV."
+              "feedback": "A stored transfer board is not connected to the patient and does not affect the IV line."
             },
             {
               "label": "A lowered stretcher side rail next to the patient",
@@ -1149,7 +1149,7 @@
       "id": "m17-04",
       "code": "M17.04",
       "title": "Cleaning Between Patients",
-      "objective": "Today you will learn to identify the exam room surfaces that cleaning between patients must cover.",
+      "objective": "Today you will learn to identify the imaging room surfaces that cleaning between patients must cover.",
       "competency": "Identify room contact surfaces and follow between-patient cleaning principles using the disinfectant and contact time defined by the facility.",
       "minutes": 5,
       "scene": {
@@ -1582,7 +1582,7 @@
           "id": "i2",
           "type": "label",
           "role": "practice",
-          "prompt": "Label the five resources along the exam room wall by tapping a tag and its spot.",
+          "prompt": "Label the five resources along the imaging room wall by tapping a tag and its spot.",
           "diagramId": "itens-de-emergencia-da-sala",
           "points": [
             {
@@ -1840,7 +1840,7 @@
               "feedback": "Activating emergency help is not limited to physicians."
             },
             {
-              "label": "Only the most senior technologist in the exam room",
+              "label": "Only the most senior technologist in the imaging room",
               "correct": false,
               "feedback": "Calling for help never depends on seniority."
             },
@@ -1923,11 +1923,11 @@
       "id": "m17-06",
       "code": "M17.06",
       "title": "A Safe Shift",
-      "objective": "Today you will bring together ID checks, transfers, cleaning, and warning signs in a new exam room.",
+      "objective": "Today you will bring together ID checks, transfers, cleaning, and warning signs in a new imaging room.",
       "competency": "Integrate ID verification, room checks, team transfers, cleaning, and warning signs across an unfamiliar shift by recognizing, pausing, and calling.",
       "minutes": 6,
       "scene": {
-        "setting": "Simulated shift, unfamiliar exam room",
+        "setting": "Simulated shift, unfamiliar imaging room",
         "lines": [
           {
             "speaker": "lia",
@@ -1939,7 +1939,7 @@
           },
           {
             "speaker": "pixel",
-            "text": "Which question from each lesson comes into the exam room with you?"
+            "text": "Which question from each lesson comes into the imaging room with you?"
           }
         ]
       },
@@ -2197,7 +2197,7 @@
           ]
         },
         {
-          "prompt": "When stepping into a new exam room, what do you do before the patient arrives?",
+          "prompt": "When stepping into a new imaging room, what do you do before the patient arrives?",
           "options": [
             {
               "label": "Wait for the patient to arrive before looking around",

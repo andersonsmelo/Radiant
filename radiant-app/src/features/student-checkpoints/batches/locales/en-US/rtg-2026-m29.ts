@@ -7,7 +7,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "en-US",
-  "materialSha256": "4dd79b53da5fe9febd77053cd039de0e861ec71a2da41e9be990523c49153fc9",
+  "materialSha256": "c07546395d5300ef4385bf2dd1d624ff37eba4d249b0579c27fcb77f70372956",
   "presentation": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
     "description": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team.",
@@ -706,7 +706,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-05:abertura": {
         "kind": "presentation",
         "title": "Three Common Artifacts",
-        "body": "Today you will learn to recognize signs of motion, metal, and wrap-around artifacts, and know whom to alert.",
+        "body": "Today you will learn to recognize signs of motion, metal, and wraparound artifacts, and know whom to alert.",
         "dialogue": {
           "setting": "Control room",
           "lines": [
@@ -725,11 +725,11 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-05:conceito": {
         "kind": "presentation",
         "title": "Three signs, three causes",
-        "body": "Motion can blur contours and leave faint repeated copies of a structure across the slice, called ghosting. Holding still helps reduce these artifacts. Metal leaves a black signal void with a bright, warped border around it. Wrap-around (aliasing) occurs when anatomy outside the field of view appears on the opposite side of the image. Unexpected metal on an image calls for stopping and alerting the team. You describe the artifact and its location; the team evaluates the cause and decides next steps. You never repeat the series on your own.",
+        "body": "Motion can blur contours and leave faint repeated copies of a structure across the slice, called ghosting. Holding still helps reduce these artifacts. Metal leaves a black signal void with a bright, warped border around it. Wraparound (aliasing) occurs when anatomy outside the field of view appears on the opposite side of the image. Unexpected metal on an image calls for stopping and alerting the team. You describe the artifact and its location; the team evaluates the cause and decides next steps. You never repeat the series on your own.",
         "keyPoints": [
           "Motion: blurred contours or faint repeated copies, called ghosting.",
           "Metal: signal void with a bright, warped border. Stop and alert the team.",
-          "Wrap-around: anatomy outside the field of view appears on the opposite side."
+          "Wraparound: anatomy outside the field of view appears on the opposite side."
         ]
       },
       "interaction:rtg-2026:m29:aula-05:i1": {
@@ -762,27 +762,27 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m29:aula-05:i2": {
         "kind": "interaction",
-        "accessibilityLabel": "Comparison: Which image shows a dark area of signal loss with very bright areas around it next to an implant?",
+        "accessibilityLabel": "Comparison: Which image shows a dark signal void with very bright areas around it next to an implant?",
         "help": "Compare how bright and dark areas are distributed and look at what appears around each one.",
         "feedback": {
-          "correct": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas.",
+          "correct": "That is it. In Image B, metal in the implant distorts the image, with signal voids in dark areas and signal pile-up in bright areas.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "Which image shows a dark area of signal loss with very bright areas around it next to an implant?",
+        "prompt": "Which image shows a dark signal void with very bright areas around it next to an implant?",
         "options": {
           "option:rtg-2026:m29:aula-05:i2:a": {
             "label": "Image A",
-            "explanation": "In Image A, motion blurred the contours. Look for signal loss with concentrated brightness around it.",
+            "explanation": "In Image A, motion blurred the contours. Look for a signal void with concentrated brightness around it.",
             "imageAlt": "Axial slice of the brain in grayscale, with poorly defined internal outlines and diffuse bands."
           },
           "option:rtg-2026:m29:aula-05:i2:b": {
             "label": "Image B",
-            "explanation": "That is it. In Image B, metal in the implant distorts the image, with signal loss in dark areas and signal pile-up in bright areas.",
+            "explanation": "That is it. In Image B, metal in the implant distorts the image, with signal voids in dark areas and signal pile-up in bright areas.",
             "imageAlt": "Grayscale sagittal MRI slice of a shoulder showing bone, soft tissues, and localized regions of high contrast near the joint."
           },
           "option:rtg-2026:m29:aula-05:i2:c": {
             "label": "Image C",
-            "explanation": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wrap-around.",
+            "explanation": "In Image C, parts of the sphere project onto the opposite edge when the field of view is reduced. That is wraparound.",
             "imageAlt": "Two grayscale images of a test sphere. In the first, there is a single rounded outline. In the second, bright parts of the sphere appear at opposite edges."
           }
         }
@@ -792,7 +792,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Categorize: Sort each described artifact by the cause it is linked to.",
         "help": "Ask what produced each artifact: the patient moving, an object, or the field of view?",
         "feedback": {
-          "correct": "That is it: repeated copies match motion, black spots or bright bands near objects match metal, and reappearing on the opposite side is wrap-around.",
+          "correct": "That is it: repeated copies match motion, black spots or bright bands near objects match metal, and reappearing on the opposite side is wraparound.",
           "incorrect": "Reread the three signs in the concept: faint copies, signal void with bright border or band near an object, and anatomy reappearing on the opposite side."
         },
         "prompt": "Sort each described artifact by the cause it is linked to.",
@@ -828,16 +828,16 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Metal can leave a black signal void with distortion around it."
           },
           "statement:rtg-2026:m29:aula-05:i4:3": {
-            "text": "Wrap-around repeats anatomy that was already inside the FOV.",
-            "explanation": "Wrap-around folds anatomy that sat outside the field of view onto the opposite side."
+            "text": "Wraparound repeats anatomy that was already inside the FOV.",
+            "explanation": "Wraparound folds anatomy that sat outside the field of view onto the opposite side."
           },
           "statement:rtg-2026:m29:aula-05:i4:4": {
             "text": "Holding still helps reduce ghosting artifacts from motion.",
             "explanation": "Keeping the patient still reduces motion ghosting."
           },
           "statement:rtg-2026:m29:aula-05:i4:5": {
-            "text": "Wrap-around is a sign that the patient moved during scanning.",
-            "explanation": "Wrap-around comes from anatomy outside the field of view, not from patient motion."
+            "text": "Wraparound is a sign that the patient moved during scanning.",
+            "explanation": "Wraparound comes from anatomy outside the field of view, not from patient motion."
           },
           "statement:rtg-2026:m29:aula-05:i4:6": {
             "text": "If unexpected metal appears, repeat the series on your own.",
@@ -884,7 +884,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-05:fecho": {
         "kind": "presentation",
         "title": "You can recognize three artifacts",
-        "body": "Now you recognize faint copies as motion, a signal void with a bright border as metal, and anatomy from the opposite side as wrap-around. You also know that unexpected metal calls for stopping and alerting the team.",
+        "body": "Now you recognize faint copies as motion, a signal void with a bright border as metal, and anatomy from the opposite side as wraparound. You also know that unexpected metal calls for stopping and alerting the team.",
         "dialogue": {
           "lines": [
             {
@@ -1223,7 +1223,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m29:aula-05:c1:d": "Nothing, because that shape is normal abdominal anatomy"
       },
       "feedback": {
-        "correct": "Describing the shape and where it comes from points the team to wrap-around; the team decides what to do with the series.",
+        "correct": "Describing the shape and where it comes from points the team to wraparound; the team decides what to do with the series.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1258,7 +1258,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m29:aula-06:c2:a": "The black signal void that metal typically leaves",
         "option:rtg-2026:m29:aula-06:c2:b": "Blurring and faint ghosting copies from motion",
-        "option:rtg-2026:m29:aula-06:c2:c": "Wrap-around from anatomy outside the field of view",
+        "option:rtg-2026:m29:aula-06:c2:c": "Wraparound from anatomy outside the field of view",
         "option:rtg-2026:m29:aula-06:c2:d": "The loud knocking noise made during the series"
       },
       "feedback": {
@@ -1403,7 +1403,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "A handout says, \"Ghosting on an MRI means metal inside the patient's body.\" Which correction matches this lesson?",
         "options": {
           "option:rtg-2026:m29:aula-05:rt:a": "Nothing: ghosting and metal are the same artifact",
-          "option:rtg-2026:m29:aula-05:rt:b": "Ghosting matches wrap-around, rather than metal",
+          "option:rtg-2026:m29:aula-05:rt:b": "Ghosting matches wraparound, rather than metal",
           "option:rtg-2026:m29:aula-05:rt:c": "Ghosting comes from motion; metal leaves a signal void",
           "option:rtg-2026:m29:aula-05:rt:d": "Ghosting always proves the patient has an implant"
         },

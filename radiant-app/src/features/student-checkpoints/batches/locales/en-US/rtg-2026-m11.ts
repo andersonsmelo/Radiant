@@ -7,7 +7,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m11",
   "contentVersion": "rtg-2026-m11-v1",
   "locale": "en-US",
-  "materialSha256": "bbc941d1fbe8af9ef143dbac0fc1fbb8b3d771bb004ada3a0c858110ab43c108",
+  "materialSha256": "90d908352bc91e2344709f16d13cc0949441c96b5ae5820d3440bf44a53c4090",
   "presentation": {
     "title": "MRI Foundations",
     "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
@@ -163,7 +163,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do at that moment?",
-        "context": "Mr. Jorge is on the scanner table in Zone IV, ready to start. A new patient transporter wheels a standard oxygen cylinder to the door at the ward's request. From the Zone III hallway, you hear him ask if he can take it in and leave it by the patient.",
+        "context": "Mr. Jorge is on the scanner table in Zone IV, ready to start. A new patient transporter wheels a standard oxygen cylinder to the door at the inpatient unit's request. From the Zone III hallway, you hear him ask if he can take it in and leave it by the patient.",
         "options": {
           "option:rtg-2026:m11:aula-01:i5:a": {
             "label": "Open the door and ask him to leave the cylinder just inside",
@@ -742,7 +742,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "title": "Coils, Positioning, and Artifacts",
         "body": "Today you'll connect coil choice, positioning, and motion to image quality and recognize three artifacts.",
         "dialogue": {
-          "setting": "Exam room with the magnet in the background (simulation)",
+          "setting": "Imaging room with the magnet in the background (simulation)",
           "lines": [
             {
               "text": "We're scanning Mr. Jorge's right knee. Which coil do you grab, the large coil built into the scanner or the knee coil?"
@@ -763,7 +763,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m11:aula-05:conceito": {
         "kind": "presentation",
         "title": "Stay Close, Stay Still, Avoid Loops",
-        "body": "A receive coil picks up more signal nearby. A good fit gives stronger signal and a less grainy image. That's why there are coils for the knee, head, and spine. Three artifacts tell you what happened during the scan. Motion causes ghosting and blurring. Comfort, clear instructions, and support help reduce it. Metal causes signal loss and distortion. Wraparound occurs when anatomy outside the field of view appears on the opposite side of the image. Positioning also protects the patient. Skin-to-skin contact or a cable loop against the body can create a path for RF heating. Insulating pads keep skin away from other skin, cables, and the bore wall.",
+        "body": "A receiver coil picks up more signal nearby. A good fit gives stronger signal and a less grainy image. That's why there are coils for the knee, head, and spine. Three artifacts tell you what happened during the scan. Motion causes ghosting and blurring. Comfort, clear instructions, and support help reduce it. Metal causes a signal void and distortion. Wraparound (aliasing) occurs when anatomy outside the field of view appears on the opposite side. Positioning also protects the patient. Skin-to-skin contact or a cable loop against the body can create a path for RF heating. Dry, nonconductive pads keep skin away from other skin, cables, and the bore wall.",
         "keyPoints": [
           "A coil that fits close to the area picks up more signal.",
           "Motion, metal, and wraparound leave different marks on the image.",
@@ -814,7 +814,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m11:aula-05:i2:2": {
             "left": "A metal object is in the area",
-            "right": "Signal loss with distortion around it"
+            "right": "Signal void with distortion around it"
           },
           "pair:rtg-2026:m11:aula-05:i2:3": {
             "left": "Anatomy outside the field of view",
@@ -850,7 +850,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-05:i3:d": {
             "label": "Check for metal in his clothing since the mark points to an iron object",
-            "explanation": "Metal causes signal loss with distortion. The patient already told you what happened. Think back to what he said."
+            "explanation": "Metal causes a signal void with distortion. The patient already told you what happened. Think back to what he said."
           }
         }
       },
@@ -859,7 +859,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do before the table moves in?",
         "help": "Think about the contact points: skin, cable, and bore wall. Who is responsible for repositioning the patient?",
         "feedback": {
-          "correct": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use insulating pads.",
+          "correct": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use dry, nonconductive pads.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do before the table moves in?",
@@ -879,7 +879,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-05:i4:d": {
             "label": "Tell the technologist and describe the three things you observed",
-            "explanation": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use insulating pads."
+            "explanation": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use dry, nonconductive pads."
           }
         }
       },
@@ -888,11 +888,11 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do when you see this image?",
         "help": "What usually causes this mark, and what would that mean inside the magnet?",
         "feedback": {
-          "correct": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate.",
+          "correct": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when you see this image?",
-        "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows unexpected signal loss with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
+        "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
         "options": {
           "option:rtg-2026:m11:aula-05:i5:a": {
             "label": "Repeat the series with a different field of view to remove the mark",
@@ -900,7 +900,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-05:i5:b": {
             "label": "Point out the mark to the technologist before starting another series",
-            "explanation": "Signal loss with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
+            "explanation": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
           },
           "option:rtg-2026:m11:aula-05:i5:c": {
             "label": "Write \"artifact\" in your notes and move on to the next series",
@@ -1111,7 +1111,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m11:aula-01:c1:d": "Tell her to turn off the pump and go in"
       },
       "feedback": {
-        "correct": "A device can malfunction or be pulled by the field. The team must assess the person accompanying the child before she enters.",
+        "correct": "A device can malfunction or be pulled by the field. The team must assess the companion before she enters.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1377,7 +1377,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "competency:rtg-2026:m11:aula-05": {
-      "hook": "Finish the sentence: The receive coil picks up more signal when it sits...",
+      "hook": "Finish the sentence: The receiver coil picks up more signal when it sits...",
       "guided": {
         "prompt": "The diagram shows two options for an ankle scan. One is the built-in coil, which is farther away. The other is a fitted ankle coil. What would you expect with the second option?",
         "options": {
@@ -1392,7 +1392,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In a simulated head scan, the series shows signal loss and distortion near the mouth. The chart lists fixed braces, which the team evaluated before the scan. How should you interpret the mark?",
+        "prompt": "In a simulated head scan, the series shows a signal void and distortion near the mouth. The chart lists fixed braces, which the team evaluated before the scan. How should you interpret the mark?",
         "options": {
           "option:rtg-2026:m11:aula-05:rt:a": "As wraparound because the mouth is outside the field of view",
           "option:rtg-2026:m11:aula-05:rt:b": "As motion because the patient was breathing during the scan",
@@ -1400,7 +1400,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m11:aula-05:rt:d": "As a metal artifact consistent with the chart"
         },
         "feedback": {
-          "correct": "Metal disrupts the surrounding field, causing signal loss and distortion. Here the mark fits a known item that the team already checked.",
+          "correct": "Metal disrupts the surrounding field, causing a signal void and distortion. Here the mark fits a known item that the team already checked.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

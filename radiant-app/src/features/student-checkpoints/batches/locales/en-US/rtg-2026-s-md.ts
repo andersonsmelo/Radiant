@@ -7,7 +7,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-md",
   "contentVersion": "rtg-2026-s-md-v1",
   "locale": "en-US",
-  "materialSha256": "374773cf387df2badc11abdcd9db1ffc91b52a5954a248a09918457e3d036d02",
+  "materialSha256": "b93e089013f929a48a12a7b485e3e277aae546b49eac461b5b0f04b45f9f4c59",
   "presentation": {
     "title": "Mammography and Densitometry Deep Dive",
     "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
@@ -24,7 +24,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "title": "Breast Anatomy and Patient Communication",
         "body": "Today you'll locate the boundaries of the breast and start the exam with respect, consent, and an agreed way to pause.",
         "dialogue": {
-          "setting": "Mammography room in the teaching clinic",
+          "setting": "Mammography room at the clinical training site",
           "lines": [
             {
               "text": "I can point out the breast on an image. But when it came to touching someone, I froze, even with the manikin."
@@ -199,7 +199,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "title": "Equipment, Physics, and Radiation Protection",
         "body": "Today you'll predict how thickness, compression, and energy change dose and sharpness, and say when the equipment can't be used.",
         "dialogue": {
-          "setting": "Physics lab at the teaching clinic",
+          "setting": "Physics lab at the clinical training site",
           "lines": [
             {
               "text": "If I lower the energy to get more contrast, the dose goes down too, right? Less energy, less radiation."
@@ -557,7 +557,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "title": "Technical Criteria",
         "body": "Today you'll check a described CC and MLO against the criteria and say which one failed.",
         "dialogue": {
-          "setting": "Image review station in the teaching clinic",
+          "setting": "Image review station at the clinical training site",
           "lines": [
             {
               "text": "This CC doesn't show any pectoral muscle. So it fails, right?"
@@ -926,7 +926,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "title": "Bone Densitometry Principles and Instrumentation",
         "body": "Today you'll explain how scan sites, the phantom, and precision support a reliable bone densitometry measurement.",
         "dialogue": {
-          "setting": "Bone densitometry room in the teaching clinic",
+          "setting": "Bone densitometry room at the clinical training site",
           "lines": [
             {
               "text": "Monday morning, before anyone else: the phantom goes on the table. It's like checking a scale before you weigh someone."
@@ -1031,7 +1031,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you say in the simulation?",
-        "context": "The teaching clinic is going to measure the team's precision. A coworker suggests using patients who came in for their exam and repeating the scan with repositioning, without telling them, \"because it's quick and the dose is low.\"",
+        "context": "The clinical training site is going to measure the team's precision. A coworker suggests using patients who came in for their exam and repeating the scan with repositioning, without telling them, \"because it's quick and the dose is low.\"",
         "options": {
           "option:rtg-2026:s-md:aula-06:i4:a": {
             "label": "That's fine, since the dose really is very low",
@@ -1273,7 +1273,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "title": "Integrated Case",
         "body": "Today you'll evaluate technical coverage and documentation in a simulated case and take your questions to the team.",
         "dialogue": {
-          "setting": "Final simulation at the teaching clinic",
+          "setting": "Final simulation at the clinical training site",
           "lines": [
             {
               "text": "Today's file is for Ms. Ivone, a fictional patient, with orders for mammography and bone densitometry. You lead the reasoning."

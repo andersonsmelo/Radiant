@@ -7,7 +7,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-rt",
   "contentVersion": "rtg-2026-s-rt-v1",
   "locale": "en-US",
-  "materialSha256": "7271ff7ac72501fdf7c80540adf3122fc52f1fdfaf797ad1f2e101b8ad057a6d",
+  "materialSha256": "ff38a3967e0063f1adfee0805fb935bab24c69fc564baac8ff72f47f0da8a4e1",
   "presentation": {
     "title": "Radiation Therapy Deep Dive",
     "description": "Patient, team, physics, equipment, positioning, CT simulation, planning terms, and checks to spot discrepancies and report them to the team in supervised simulation.",
@@ -816,7 +816,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Matching: Match each term to its role in this stage of treatment.",
         "help": "Start by separating what happens before treatment begins from what happens each day.",
         "feedback": {
-          "correct": "Reference, verification, localization, and a breathing cue during imaging: each term has its own job.",
+          "correct": "Reference, verification, localization, and breathing instructions during imaging: each term has its own job.",
           "incorrect": "Revisit the concept. Two entries are images taken at different stages, and the other two support localization and acquisition."
         },
         "prompt": "Match each term to its role in this stage of treatment.",
@@ -1302,7 +1302,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Multiple choice: From the previous lesson: what does a failed quality check require from you?",
         "help": "Go back to the response path for a failed check in the previous lesson.",
         "feedback": {
-          "correct": "Right. Today you bring that same habit to patient records and reports, and practice how to phrase it.",
+          "correct": "Right. Today you bring that same habit to medical records and reports, and practice how to phrase it.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "From the previous lesson: what does a failed quality check require from you?",
@@ -1317,7 +1317,7 @@ export const RTG_2026_S_RT_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:s-rt:aula-08:i1:c": {
             "label": "Stop and alert whoever is responsible",
-            "explanation": "Right. Today you bring that same habit to patient records and reports, and practice how to phrase it."
+            "explanation": "Right. Today you bring that same habit to medical records and reports, and practice how to phrase it."
           },
           "option:rtg-2026:s-rt:aula-08:i1:d": {
             "label": "Wait until the next external audit",

@@ -1,8 +1,10 @@
 # Cross-Track Terminology Divergences for U.S. Technologist Review
 
+> **Decided by the owner on 2026-12-17, without a U.S. technologist: the Recommended Form column was applied across the curriculum.**
+
 This document consolidates **23 terminology divergences** identified across our 40-unit U.S. English (`en-US`) radiologic technology curriculum during two parallel translation passes (Track A: Units `m01`–`m16`, `s-ir`, `s-md`, `s-mn`, `s-od`; Track B: Units `m17`–`m32`, `s-rm`, `s-rt`, `s-tc`, `s-us`).
 
-**Status:** Recommendations only — **no changes have been applied yet**. Please review each row and indicate which form (Track A, Track B, or a preferred alternative) best matches standard U.S. clinical and educational usage so we can standardize the entire curriculum in a single pass.
+**Status:** Applied on 2026-12-17. The Recommended Form column is now the standard across the 40 units; the table is kept as the record of what was decided and why.
 
 ---
 

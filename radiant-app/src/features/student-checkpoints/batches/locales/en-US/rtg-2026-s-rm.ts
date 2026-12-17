@@ -7,7 +7,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-rm",
   "contentVersion": "rtg-2026-s-rm-v1",
   "locale": "en-US",
-  "materialSha256": "92d334f2285bde06efc2e6b49e1b790d30fb386c0e245b36e77651e941a6192a",
+  "materialSha256": "62ba2a10fec2ac09cb01eb0765c7999fd266cbc23c930b523cec1cf3e5504412",
   "presentation": {
     "title": "MRI Deep Dive",
     "description": "Deepen MRI physics, equipment, safety, sequences, parameters, positioning, and artifacts in supervised simulation. Does not clear implants or prove live operation.",
@@ -223,7 +223,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
               "text": "Not plumbing at all: that's the helium vent path. You hope never to need it, but I know the emergency plan by heart."
             },
             {
-              "text": "Today we stay at the model, with no exam room. Before any simulated entry, you need to know what sits behind the wall."
+              "text": "Today we stay at the model, with no imaging room. Before any simulated entry, you need to know what sits behind the wall."
             }
           ]
         }
@@ -1126,7 +1126,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-rm:aula-07:conceito": {
         "kind": "presentation",
         "title": "The mark points to the cause",
-        "body": "Motion creates ghosting and blur. Wrap-around folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
+        "body": "Motion creates ghosting and blur. Wraparound (aliasing) folds anatomy outside the field of view onto the opposite edge. Metal causes signal void and distortion, worse on gradient-echo than short-TE spin-echo. Chemical shift creates bright or dark bands at fat-water interfaces. Truncation creates alternating lines along high-contrast borders. Spike noise creates a checkerboard pattern linked to static from clothing and blankets. An unexpected mark can signal a foreign body, conductive material, or coil failure. Follow this lesson's order: describe the mark, locate it, compare with what is expected, and alert the team.",
         "keyPoints": [
           "An unexpected mark is a safety matter until the team says otherwise.",
           "An artifact can mimic a lesion. Interpreting images belongs to the medical team.",
@@ -1172,7 +1172,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Match each artifact to the mark it leaves, as taught in this lesson.",
         "pairs": {
           "pair:rtg-2026:s-rm:aula-07:i2:1": {
-            "left": "Wrap-around",
+            "left": "Wraparound",
             "right": "Anatomy outside the field of view appears on the opposite edge"
           },
           "pair:rtg-2026:s-rm:aula-07:i2:2": {
@@ -1245,8 +1245,8 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "On a teaching pelvic series, a dark band outlines part of the urinary bladder along the border between fat and fluid. Which artifact does this lesson link to that mark?",
         "options": {
           "option:rtg-2026:s-rm:aula-07:i5:a": {
-            "label": "Wrap-around, from anatomy outside the field of view",
-            "explanation": "Wrap-around folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
+            "label": "Wraparound, from anatomy outside the field of view",
+            "explanation": "Wraparound folds outside anatomy onto the opposite edge. Here the mark follows an interface; revisit that detail."
           },
           "option:rtg-2026:s-rm:aula-07:i5:b": {
             "label": "Truncation, from a sharp high-contrast border",
@@ -1621,7 +1621,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:s-rm:aula-07:c1:d": "An interface between fat and water"
       },
       "feedback": {
-        "correct": "Wrap-around: anatomy lying outside the field of view folds onto the opposite edge of the image.",
+        "correct": "Wraparound: anatomy lying outside the field of view folds onto the opposite edge of the image.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },

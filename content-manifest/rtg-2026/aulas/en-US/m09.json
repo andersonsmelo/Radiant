@@ -3,8 +3,8 @@
   "unit": {
     "id": "m09",
     "code": "M09",
-    "title": "Exam Prep, Contrast Media, and Extended Care",
-    "summary": "Read the protocol, verify exam prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering."
+    "title": "Patient Prep, Contrast Media, and Extended Care",
+    "summary": "Read the protocol, verify patient prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering."
   },
   "sources": [
     {
@@ -93,7 +93,7 @@
     {
       "id": "m09-01",
       "code": "M09.01",
-      "title": "Checking Exam Prep Against the Protocol",
+      "title": "Checking Patient Prep Against the Protocol",
       "objective": "Compare a patient's preparation with the facility protocol and ask the team to verify missing information.",
       "competency": "Identificar informa\u00e7\u00e3o faltante no preparo e solicitar confer\u00eancia \u00e0 equipe.",
       "minutes": 5,
@@ -564,7 +564,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Caio is called to another room. A colleague says, \"Draw up the contrast and connect the syringe to the patient's IV. I'll be right back to inject it.\" The contrast order is in the folder.",
+          "context": "Caio is called to another room. A colleague says, \"Draw up the contrast and connect the syringe to the patient's IV line. I'll be right back to inject it.\" The contrast order is in the folder.",
           "prompt": "What do you say and do?",
           "options": [
             {
@@ -580,7 +580,7 @@
             {
               "label": "Connect the syringe and wait for the colleague.",
               "correct": false,
-              "feedback": "Connecting a syringe to the IV is part of administration. Think about where your role ends."
+              "feedback": "Connecting a syringe to the IV line is part of administration. Think about where your role ends."
             },
             {
               "label": "Do what they asked because there's an order.",
@@ -902,7 +902,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Ms. Marta's screening form from reception says she has never had a contrast reaction. In the exam room, she says she had trouble breathing after an injection at another hospital. Her IV is ready, and the schedule is running late.",
+          "context": "Ms. Marta's screening form from reception says she has never had a contrast reaction. In the imaging room, she says she had trouble breathing after an injection at another hospital. Her IV access is ready, and the schedule is running late.",
           "prompt": "What do you do after hearing this?",
           "options": [
             {
@@ -1229,7 +1229,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Mr. Jorge's contrast-enhanced CT is finished. He feels fine and says his bus leaves in ten minutes. The simulation protocol requires observation before discharge, and his IV is still in place. Caio is in the next room.",
+          "context": "Mr. Jorge's contrast-enhanced CT is finished. He feels fine and says his bus leaves in ten minutes. The simulation protocol requires observation before discharge, and his IV line is still in place. Caio is in the next room.",
           "prompt": "How do you respond to his request to leave?",
           "options": [
             {
@@ -1243,9 +1243,9 @@
               "feedback": "Feeling well now doesn't predict what happens in the next few minutes. Think about why the protocol requires observation."
             },
             {
-              "label": "Remove his IV so he can catch the bus.",
+              "label": "Remove his IV line so he can catch the bus.",
               "correct": false,
-              "feedback": "An authorized staff member removes the IV at the end of observation. Think about who needs to hear his request."
+              "feedback": "An authorized staff member removes the IV line at the end of observation. Think about who needs to hear his request."
             },
             {
               "label": "Ask him to wait without explaining why.",
@@ -1311,7 +1311,7 @@
               "feedback": "She needs to be able to speak up. Keep observing and listening during the injection."
             },
             {
-              "label": "Disconnect her IV immediately.",
+              "label": "Disconnect her IV line immediately.",
               "correct": false,
               "feedback": "IV handling is outside your role in this simulation. Think about what you should do during the injection."
             },
@@ -1332,7 +1332,7 @@
           ]
         },
         {
-          "prompt": "When do you ask the patient to report pain or swelling in the arm with the IV?",
+          "prompt": "When do you ask the patient to report pain or swelling in the arm with the IV line?",
           "options": [
             {
               "label": "After the image is ready.",
@@ -1557,7 +1557,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Mr. Jorge is receiving contrast. He says his arm hurts, and you notice swelling near the IV. Caio is administering contrast and has turned to look at the monitor. The scan is seconds away.",
+          "context": "Mr. Jorge is receiving contrast. He says his arm hurts, and you notice swelling near the IV site. Caio is administering contrast and has turned to look at the monitor. The scan is seconds away.",
           "prompt": "What should you do now?",
           "options": [
             {
@@ -1568,7 +1568,7 @@
             {
               "label": "Alert Caio to stop the injection.",
               "correct": true,
-              "feedback": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV in place."
+              "feedback": "Pain or swelling at the site is a reason to stop. You told the person administering the injection and left the IV line in place."
             },
             {
               "label": "Massage his arm to spread the fluid out.",
@@ -1576,9 +1576,9 @@
               "feedback": "Massaging the site would be treating it on your own. Think back to the first step."
             },
             {
-              "label": "Remove the IV from his arm yourself.",
+              "label": "Remove the IV line from his arm yourself.",
               "correct": false,
-              "feedback": "The team decides how to manage the IV. Who needs to hear what you saw first?"
+              "feedback": "The team decides how to manage the IV line. Who needs to hear what you saw first?"
             }
           ],
           "help": "The person controlling the injection hasn't seen what you saw.",

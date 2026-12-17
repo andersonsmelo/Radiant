@@ -233,7 +233,7 @@
               "line": "Teo won't lie down. Should I stay with him or step out? I'll do whatever you need.",
               "options": [
                 {
-                  "label": "Stay with him; a parent is always allowed inside the exam room.",
+                  "label": "Stay with him; a parent is always allowed inside the imaging room.",
                   "correct": false,
                   "reply": "Okay, then I'll stay beside him the whole time."
                 },
@@ -410,7 +410,7 @@
                 "feedback": "An infant cannot follow the explanation, and technical jargon helps no one."
               },
               {
-                "label": "Nobody, so the exam room stays completely quiet",
+                "label": "Nobody, so the imaging room stays completely quiet",
                 "correct": false,
                 "feedback": "Silence explains nothing; the parent or guardian needs to know each step."
               },
@@ -605,7 +605,7 @@
               "category": "First choice"
             },
             {
-              "label": "Facility-approved positioning support or strap",
+              "label": "Facility-approved positioning aid or strap",
               "category": "First choice"
             },
             {
@@ -892,7 +892,7 @@
               "feedback": "Tightening uses force; choose the gentlest support that works."
             },
             {
-              "label": "Calling extra people into the exam room",
+              "label": "Calling extra people into the imaging room",
               "correct": false,
               "feedback": "Bringing more people in increases who gets exposed; start with the gentlest aid."
             },
@@ -1083,7 +1083,7 @@
               "feedback": "An oversized field does not prevent repeats; good support and calm cooperation do."
             },
             {
-              "label": "Positioning support is no longer needed",
+              "label": "Positioning aids are no longer needed",
               "correct": false,
               "feedback": "Whether a child needs support does not depend on field size."
             }
@@ -1280,7 +1280,7 @@
               "right": "Clear loose rugs and obstacles from the walkway"
             }
           ],
-          "feedbackCorrect": "You turned each age-related change into a concrete action in the exam room.",
+          "feedbackCorrect": "You turned each age-related change into a concrete action in the imaging room.",
           "feedbackIncorrect": "Reread the concept: hearing calls for facing them and slowing down, vision needs light, fragile skin needs gentle handling, and balance needs a clear walkway.",
           "help": "Ask which sense or safety risk each adaptation addresses.",
           "sourceIds": [
@@ -1593,7 +1593,7 @@
       "id": "m27-05",
       "code": "M27.05",
       "title": "The Pregnant Patient with an Approved Exam",
-      "objective": "Today you will learn what changes in the exam room once the team approves imaging for a pregnant patient.",
+      "objective": "Today you will learn what changes in the imaging room once the team approves imaging for a pregnant patient.",
       "competency": "Dizer o que muda na sala quando a equipe decidiu o exame da gestante: abdome fora do feixe, proteção de contato do serviço, conversa sem promessa.",
       "minutes": 5,
       "scene": {
@@ -1983,7 +1983,7 @@
       },
       "concept": {
         "title": "Each patient, a tailored approach",
-        "body": "Each patient changes the exam room in a distinct way. For a child: adapt your speech to their age, use the gentlest support that works, never use force, and collimate to the region. For an older adult: face them and speak slowly, protect fragile skin, light the room well, and keep the walkway clear. For a pregnant patient: collimate tightly so the abdomen stays out of the beam. In all cases, the team decides whether to proceed, delay, or change the exam, the facility defines contact shielding, and when unsure you pause, describe, and ask for support.",
+        "body": "Each patient changes the imaging room in a distinct way. For a child: adapt your speech to their age, use the gentlest support that works, never use force, and collimate to the region. For an older adult: face them and speak slowly, protect fragile skin, light the room well, and keep the walkway clear. For a pregnant patient: collimate tightly so the abdomen stays out of the beam. In all cases, the team decides whether to proceed, delay, or change the exam, the facility defines contact shielding, and when unsure you pause, describe, and ask for support.",
         "keyPoints": [
           "Child: age-matched talk, gentle support, tight collimation.",
           "Older adult: face-to-face talk, fragile-skin care, clear walkway.",

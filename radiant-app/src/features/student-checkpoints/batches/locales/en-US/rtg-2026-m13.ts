@@ -7,7 +7,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m13",
   "contentVersion": "rtg-2026-m13-v1",
   "locale": "en-US",
-  "materialSha256": "a0bb41f6a8681adb337aa0ffca9ad8e60f0f7ec494eafbece4cee5178fdc1d3a",
+  "materialSha256": "69a21e773a4487be11446d0a20758e93c4fcbc275326e4ba6c473e48bd9c9ae0",
   "presentation": {
     "title": "Nuclear Medicine, Radiation Therapy, and IR",
     "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
@@ -185,7 +185,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "When you're new to an exam room, start by asking where the radiation comes from."
+              "text": "When you're new to an imaging room, start by asking where the radiation comes from."
             }
           ]
         }
@@ -1044,7 +1044,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do at this point?",
-        "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV in place.",
+        "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
         "options": {
           "option:rtg-2026:m13:aula-06:i4:a": {
             "label": "Give the injection slowly, since someone already checked his identity",
@@ -1113,7 +1113,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m13:aula-01:c1:a": "From the patient who received the radiopharmaceutical",
         "option:rtg-2026:m13:aula-01:c1:b": "From inside the gamma camera, behind the detector",
         "option:rtg-2026:m13:aula-01:c1:c": "From an x-ray tube built into the exam table",
-        "option:rtg-2026:m13:aula-01:c1:d": "From behind the shielding in the exam room walls"
+        "option:rtg-2026:m13:aula-01:c1:d": "From behind the shielding in the imaging room walls"
       },
       "feedback": {
         "correct": "That's right. The material emits inside the body, and the camera detects the radiation.",

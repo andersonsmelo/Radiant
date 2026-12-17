@@ -818,7 +818,7 @@
       },
       "concept": {
         "title": "Every aid has a reason",
-        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
+        "body": "For the lumbar spine, the patient lies supine with hips and knees flexed and legs resting on a padded positioning block, which flattens the lower back. The spine stays straight down the center of the table. For the femur, the foot goes into a positioner that rotates the hip inward so the femoral neck lies parallel to the table. In this diagram, a strap secures the foot. Follow this femur sequence: have the patient lie supine, center the body, place the foot in the positioner, secure it, and ask them to hold still. Accurate measurements require repeatable positioning every time.",
         "keyPoints": [
           "Leg block: flattens the lumbar curve.",
           "Foot positioner: rotates the hip inward.",
@@ -2149,7 +2149,7 @@
               "feedback": "Who booked the scan does not affect the reading: region and position do."
             },
             {
-              "label": "The companion who came along to the exam room",
+              "label": "The companion who came along to the imaging room",
               "correct": false,
               "feedback": "Who accompanies the patient does not change the measurement; region and position do."
             }

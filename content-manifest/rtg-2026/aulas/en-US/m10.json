@@ -146,7 +146,7 @@
         "body": "A CT axial series is a stack of slices from head to feet. Scroll through the stack by image number and position. To find your level, look for landmarks in this order: the heart between the lungs, the liver just below the diaphragm, the kidneys beside the spine, and the aortic bifurcation near L4. Axial images are usually displayed as though you're looking from the patient's feet toward their head. The patient's right appears on the left of the screen. When the patient is supine, the anterior side is at the top. Check the R, L, A, and P markers.",
         "keyPoints": [
           "An axial series is a stack of slices from head to feet.",
-          "Anatomic landmarks help you tell where a slice is in the body.",
+          "Anatomical landmarks help you tell where a slice is in the body.",
           "The patient's right appears on screen left. Verify it with the markers."
         ]
       },
@@ -461,7 +461,7 @@
         ]
       },
       "concept": {
-        "title": "Anatomic relationships stay the same",
+        "title": "Anatomical relationships stay the same",
         "body": "The heart lies in the mediastinum between the lungs, behind the sternum and in front of the spine. Its apex points toward the patient's left. The descending aorta runs beside the spine on the left. The liver occupies the right upper abdomen just below the diaphragm. The kidneys sit posteriorly on either side of the spine, with the right kidney a little lower. The inferior vena cava runs up on the patient's right, to the right of the aorta. These relationships hold in axial, coronal, and sagittal planes. This is a simplified guide, and anatomy varies among patients.",
         "keyPoints": [
           "The heart sits between the lungs and behind the sternum. Its apex points toward the patient's left.",
@@ -584,7 +584,7 @@
             {
               "label": "Pause, describe the issue, and ask Caio to check",
               "correct": true,
-              "feedback": "Yes. A liver on the side marked left could reflect an orientation error or an anatomic variant. The team verifies the series and decides."
+              "feedback": "Yes. A liver on the side marked left could reflect an orientation error or an anatomical variant. The team verifies the series and decides."
             },
             {
               "label": "Continue because the letter doesn't change the anatomy shown",
@@ -642,7 +642,7 @@
         "body": "Use the position in the patient to find the heart, liver, kidneys, aorta, or inferior vena cava on an axial slice. Use that same relationship to find it in another plane.",
         "line": {
           "speaker": "caio",
-          "text": "In the exam room I start by describing where the structure is in the patient. Then I match it to the screen."
+          "text": "In the imaging room I start by describing where the structure is in the patient. Then I match it to the screen."
         }
       },
       "checkpoint": [

@@ -47,8 +47,8 @@ describe('StoreKit Testing — RadiantIlimitado.storekit', () => {
 
 /**
  * EUA-A10p: loja de teste dos EUA, em arquivo à parte para não tocar a brasileira.
- * PREÇO PROVISÓRIO: US$ 4.99 por mês e US$ 39.99 por ano não estão decididos (D6 do
- * plano de lançamento nos EUA). Quando o dono decidir, troque aqui e no arquivo.
+ * Preço decidido pelo dono em 2026-12-17 (D6 do plano de lançamento nos EUA):
+ * US$ 6.99 por mês e US$ 49.99 por ano. Se mudar, troque aqui e no arquivo.
  */
 describe('StoreKit Testing — RadiantUnlimited-US.storekit', () => {
     const US = path.resolve(__dirname, '../../../modules/radiant-storekit/testing/RadiantUnlimited-US.storekit');
@@ -66,8 +66,8 @@ describe('StoreKit Testing — RadiantUnlimited-US.storekit', () => {
         expect(planos.flatMap((plano) => plano.localizations.map((l) => l.locale))).toEqual(['en_US', 'en_US']);
     });
 
-    it('declara os mesmos produtos e períodos do app, com o preço provisório', () => {
+    it('declara os mesmos produtos e períodos do app, com o preço decidido', () => {
         expect(Object.fromEntries(planos.map((a) => [a.productID, PERIODO_DO_APP[a.recurringSubscriptionPeriod]]))).toEqual(SUBSCRIPTION_PRODUCTS);
-        expect(Object.fromEntries(planos.map((a) => [a.recurringSubscriptionPeriod, a.displayPrice]))).toEqual({ P1M: '4.99', P1Y: '39.99' });
+        expect(Object.fromEntries(planos.map((a) => [a.recurringSubscriptionPeriod, a.displayPrice]))).toEqual({ P1M: '6.99', P1Y: '49.99' });
     });
 });

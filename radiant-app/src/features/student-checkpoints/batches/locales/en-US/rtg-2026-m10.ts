@@ -7,7 +7,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m10",
   "contentVersion": "rtg-2026-m10-v1",
   "locale": "en-US",
-  "materialSha256": "b03bd0e9f2557a9557d91e7921c7c87a66de5224027f2608d70154654b0ee1b8",
+  "materialSha256": "2570580eef19d36635ba0cdc2cff2d8857672fbf4df9c6bcb185360d3bb59d8c",
   "presentation": {
     "title": "Cross-Sectional Anatomy and CT Basics",
     "description": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output.",
@@ -44,7 +44,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "body": "A CT axial series is a stack of slices from head to feet. Scroll through the stack by image number and position. To find your level, look for landmarks in this order: the heart between the lungs, the liver just below the diaphragm, the kidneys beside the spine, and the aortic bifurcation near L4. Axial images are usually displayed as though you're looking from the patient's feet toward their head. The patient's right appears on the left of the screen. When the patient is supine, the anterior side is at the top. Check the R, L, A, and P markers.",
         "keyPoints": [
           "An axial series is a stack of slices from head to feet.",
-          "Anatomic landmarks help you tell where a slice is in the body.",
+          "Anatomical landmarks help you tell where a slice is in the body.",
           "The patient's right appears on screen left. Verify it with the markers."
         ]
       },
@@ -212,7 +212,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
       },
       "step:rtg-2026:m10:aula-02:conceito": {
         "kind": "presentation",
-        "title": "Anatomic relationships stay the same",
+        "title": "Anatomical relationships stay the same",
         "body": "The heart lies in the mediastinum between the lungs, behind the sternum and in front of the spine. Its apex points toward the patient's left. The descending aorta runs beside the spine on the left. The liver occupies the right upper abdomen just below the diaphragm. The kidneys sit posteriorly on either side of the spine, with the right kidney a little lower. The inferior vena cava runs up on the patient's right, to the right of the aorta. These relationships hold in axial, coronal, and sagittal planes. This is a simplified guide, and anatomy varies among patients.",
         "keyPoints": [
           "The heart sits between the lungs and behind the sternum. Its apex points toward the patient's left.",
@@ -309,7 +309,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What should Duda do about the discrepancy?",
         "help": "What do you expect on the patient's right? Who can decide what to do when the image shows something different?",
         "feedback": {
-          "correct": "Yes. A liver on the side marked left could reflect an orientation error or an anatomic variant. The team verifies the series and decides.",
+          "correct": "Yes. A liver on the side marked left could reflect an orientation error or an anatomical variant. The team verifies the series and decides.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should Duda do about the discrepancy?",
@@ -321,7 +321,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m10:aula-02:i4:b": {
             "label": "Pause, describe the issue, and ask Caio to check",
-            "explanation": "Yes. A liver on the side marked left could reflect an orientation error or an anatomic variant. The team verifies the series and decides."
+            "explanation": "Yes. A liver on the side marked left could reflect an orientation error or an anatomical variant. The team verifies the series and decides."
           },
           "option:rtg-2026:m10:aula-02:i4:c": {
             "label": "Continue because the letter doesn't change the anatomy shown",
@@ -368,7 +368,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "In the exam room I start by describing where the structure is in the patient. Then I match it to the screen."
+              "text": "In the imaging room I start by describing where the structure is in the patient. Then I match it to the screen."
             }
           ]
         }

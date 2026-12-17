@@ -1069,7 +1069,7 @@
               "feedback": "Matching size is not enough: once shifted, the beam lands in the wrong place."
             },
             {
-              "label": "Scatter radiation stops occurring in the exam room during the exposure",
+              "label": "Scatter radiation stops occurring in the imaging room during the exposure",
               "correct": false,
               "feedback": "A field shift does not eliminate scatter, and that is not the consequence."
             }
@@ -1739,7 +1739,7 @@
                   "reply": "Whoa, so should I tell everyone the room is banned from running exams?"
                 },
                 {
-                  "label": "No: the line only applies to larger patients, not to your exam room.",
+                  "label": "No: the line only applies to larger patients, not to your imaging room.",
                   "correct": false,
                   "reply": "Hmm, so the line is just about the body size of the people we image?"
                 }

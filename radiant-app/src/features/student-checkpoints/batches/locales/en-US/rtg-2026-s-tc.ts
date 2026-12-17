@@ -7,7 +7,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-tc",
   "contentVersion": "rtg-2026-s-tc-v1",
   "locale": "en-US",
-  "materialSha256": "42034d052f1844426519916954ec0a52cb8e1cc335de99c142fbe7d10141a973",
+  "materialSha256": "c88c43d79cf8678bd12be6cad0b46bd8f708f01177d7462a2fd19af5c06b7c10",
   "presentation": {
     "title": "Computed Tomography Deep Dive",
     "description": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation.",
@@ -737,7 +737,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:s-tc:aula-05": {
       "step:rtg-2026:s-tc:aula-05:abertura": {
         "kind": "presentation",
-        "title": "Exam Prep and Contrast Media",
+        "title": "Patient Prep and Contrast Media",
         "body": "Today you will recognize what to report to the team during prep and contrast without deciding, prescribing, or administering.",
         "dialogue": {
           "setting": "Simulated prep room",
@@ -1683,7 +1683,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "During a training scenario, another mock patient walks into the exam room to sit and wait while the first is on the table. What does the room rule require?",
+        "prompt": "During a training scenario, another mock patient walks into the imaging room to sit and wait while the first is on the table. What does the room rule require?",
         "options": {
           "option:rtg-2026:s-tc:aula-01:rt:a": "They can stay if they wear a protective apron",
           "option:rtg-2026:s-tc:aula-01:rt:b": "They can stay if they sit far from the gantry",

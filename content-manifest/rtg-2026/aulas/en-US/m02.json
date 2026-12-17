@@ -4,7 +4,7 @@
     "id": "m02",
     "code": "M02",
     "title": "Body Orientation and Imaging Language",
-    "summary": "Learn to use anatomic position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
+    "summary": "Learn to use anatomical position, laterality, side markers, body planes, cavities, and regions so you can orient an unfamiliar image on your own."
   },
   "sources": [
     {
@@ -111,7 +111,7 @@
     {
       "id": "m02-01",
       "code": "M02.01",
-      "title": "Anatomic Position and Front and Back Views",
+      "title": "Anatomical Position and Front and Back Views",
       "objective": "By the end, you'll know where each side of the body appears on the screen when viewed from the front or back.",
       "competency": "Relacionar corpo, observador e vista sem trocar lados.",
       "minutes": 5,
@@ -120,15 +120,15 @@
         "Vista de cima de um observador aos p\u00e9s de um paciente deitado, com setas mostrando para onde cada um olha."
       ],
       "scene": {
-        "setting": "Teaching lab with an anatomy mannequin",
+        "setting": "Teaching lab with an anatomy manikin",
         "lines": [
           {
             "speaker": "duda",
-            "text": "Lia, I raised the mannequin's right hand, but it's on my left. Whose right are we talking about?"
+            "text": "Lia, I raised the manikin's right hand, but it's on my left. Whose right are we talking about?"
           },
           {
             "speaker": "lia",
-            "text": "Good question. First, is the mannequin facing you or facing away?"
+            "text": "Good question. First, is the manikin facing you or facing away?"
           },
           {
             "speaker": "pixel",
@@ -138,9 +138,9 @@
       },
       "concept": {
         "title": "Whose right?",
-        "body": "Anatomy uses a standard reference called anatomic position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
+        "body": "Anatomy uses a standard reference called anatomical position: standing upright, facing forward, with the arms at the sides and the palms facing forward. These terms still apply when the person is lying down. Right and left always belong to the body you're describing. Start by checking the view. From the front, the person's right appears on your left. From behind, you face the same direction as the person, so your sides line up.",
         "keyPoints": [
-          "Use anatomic position as the reference in any posture.",
+          "Use anatomical position as the reference in any posture.",
           "Right and left belong to the body you're describing.",
           "From the front, the sides are reversed from yours. From behind, they line up."
         ]
@@ -279,7 +279,7 @@
             {
               "label": "You can't tell with the patient lying down.",
               "correct": false,
-              "feedback": "The terms still apply when the patient is lying down. Use anatomic position as your reference and the stated viewpoint to locate his knee."
+              "feedback": "The terms still apply when the patient is lying down. Use anatomical position as your reference and the stated viewpoint to locate his knee."
             }
           ],
           "help": "His sides stay the same whether he's standing or lying down. Picture tipping the head of the table up until he stands. Would he face you or face away?",
@@ -806,7 +806,7 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "Think back to the start of the unit. In anatomic position, which direction do the palms face?",
+          "prompt": "Think back to the start of the unit. In anatomical position, which direction do the palms face?",
           "options": [
             {
               "label": "Backward.",
@@ -821,12 +821,12 @@
             {
               "label": "Forward.",
               "correct": true,
-              "feedback": "In anatomic position, the person stands upright, faces forward, and turns their palms forward."
+              "feedback": "In anatomical position, the person stands upright, faces forward, and turns their palms forward."
             },
             {
               "label": "Upward.",
               "correct": false,
-              "feedback": "The arms rest at the sides in anatomic position. Check which way the palms face."
+              "feedback": "The arms rest at the sides in anatomical position. Check which way the palms face."
             }
           ],
           "help": "Think about the reference posture used for all terms: where is the entire body facing?",
@@ -1122,7 +1122,7 @@
           },
           {
             "speaker": "caio",
-            "text": "In the exam room, we describe its cavity, its body system, and the structures nearby."
+            "text": "In the imaging room, we describe its cavity, its body system, and the structures nearby."
           },
           {
             "speaker": "pixel",
@@ -1199,7 +1199,7 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "prompt": "In anatomic position, order these structures from most superior to most inferior.",
+          "prompt": "In anatomical position, order these structures from most superior to most inferior.",
           "items": [
             "Brain",
             "Lungs",
@@ -1609,7 +1609,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "In a practice scenario, the area of interest is between the knee and ankle. What's the anatomic name for this segment?",
+          "prompt": "In a practice scenario, the area of interest is between the knee and ankle. What's the anatomical name for this segment?",
           "options": [
             {
               "label": "Thigh.",
@@ -1670,7 +1670,7 @@
         "guided": {
           "hook": "Finish the sentence: the lower leg runs from the … to the …, and the forearm runs from the … to the ….",
           "item": {
-            "prompt": "Mr. Jorge says he hurt his arm. He points between his elbow and wrist. What's the anatomic name for that area?",
+            "prompt": "Mr. Jorge says he hurt his arm. He points between his elbow and wrist. What's the anatomical name for that area?",
             "options": [
               {
                 "label": "Arm.",
@@ -1772,7 +1772,7 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "prompt": "Think back to the last lesson. What is the anatomic name for the segment between the shoulder and elbow?",
+          "prompt": "Think back to the last lesson. What is the anatomical name for the segment between the shoulder and elbow?",
           "options": [
             {
               "label": "Forearm.",
