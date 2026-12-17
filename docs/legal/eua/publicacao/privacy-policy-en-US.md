@@ -1,9 +1,9 @@
 # Privacy Policy — RadTech Daily (`en-US`)
 
-**Effective Date:** `[EFFECTIVE DATE]`  
+**Effective Date:** `December 17, 2026`  
 **Application:** `RadTech Daily` — Educational Radiology Study App (iOS)  
-**Controller / Operator:** `[SELLER NAME]` (individual developer based in Brazil)  
-**Privacy Contact:** `[CONTACT EMAIL]`
+**Controller / Operator:** `Anderson Melo` (individual developer based in Brazil)  
+**Privacy Contact:** `anderson.smelo94@gmail.com`
 
 ---
 
@@ -15,7 +15,7 @@
 
 ## 2. Scope and Who We Are
 
-This Privacy Policy describes how `[SELLER NAME]` ("we," "us," or "our") handles information in connection with the `RadTech Daily` iOS mobile application and its associated support and legal web pages (collectively, the "Service"). This Policy applies to users in the United States.
+This Privacy Policy describes how `Anderson Melo` ("we," "us," or "our") handles information in connection with the `RadTech Daily` iOS mobile application and its associated support and legal web pages (collectively, the "Service"). This Policy applies to users in the United States.
 
 ---
 
@@ -38,7 +38,7 @@ The following information is stored **only locally** inside the app's private iO
 
 In the current iOS release, `RadTech Daily` **does not collect**:
 
-- Your name, email address, phone number, mailing address, or account credentials (unless you voluntarily email `[CONTACT EMAIL]` for support);
+- Your name, email address, phone number, mailing address, or account credentials (unless you voluntarily email `anderson.smelo94@gmail.com` for support);
 - Payment card numbers or billing details (all subscriptions are processed exclusively by Apple via the App Store);
 - Precise or approximate geolocation;
 - Contacts, photos, microphone, or camera data;
@@ -82,7 +82,7 @@ The app occasionally displays Apple's native in-app rating prompt without asking
 
 ## 7. Children's Privacy (COPPA & State Age Laws)
 
-`RadTech Daily` is an educational study tool designed for adult students and learners of radiologic technology and is **not directed to children under 13 years of age** (and is rated `13+` or higher on the App Store). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child under 13 has sent us personal information (for example, by emailing support), please contact `[CONTACT EMAIL]` and we will promptly delete it.
+`RadTech Daily` is an educational study tool designed for adult students and learners of radiologic technology and is **not directed to children under 13 years of age** (and is rated `13+` or higher on the App Store). We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child under 13 has sent us personal information (for example, by emailing support), please contact `anderson.smelo94@gmail.com` and we will promptly delete it.
 
 **Age range from Apple (where the law requires it):** In places where the law requires apps to check a user's age category, such as Texas, the app asks Apple for your **declared age range** through Apple's own system screen (Apple's Declared Age Range feature, on iOS 26.2 or later). You choose whether to share it. The app receives only an age range, not your birth date, and uses it only for the current session: we do not store it, send it to any server, or use it for advertising. `RadTech Daily` has no age-restricted content, and purchases by minors go through Apple's own parental approval.
 
@@ -91,14 +91,14 @@ The app occasionally displays Apple's native in-app rating prompt without asking
 ## 8. Data Retention, Deletion, and Your Privacy Rights
 
 - **On-Device Data:** Local study progress and settings remain on your device until you delete the app. To erase all local app data, delete `RadTech Daily` from your iPhone (and, if you turned on iCloud Backup, remove the app's data from your iCloud storage in iOS Settings, as described in Section 3).
-- **Support Emails:** If you email `[CONTACT EMAIL]`, we retain your message only as long as reasonably needed to answer your request, resolve technical issues, or comply with legal obligations, and you may request deletion at any time.
-- **How to Exercise Rights:** You may request access to, correction of, or deletion of any personal information you have sent us (such as support emails) by writing to `[CONTACT EMAIL]`. We will not discriminate against you for making a privacy request.
+- **Support Emails:** If you email `anderson.smelo94@gmail.com`, we retain your message only as long as reasonably needed to answer your request, resolve technical issues, or comply with legal obligations, and you may request deletion at any time.
+- **How to Exercise Rights:** You may request access to, correction of, or deletion of any personal information you have sent us (such as support emails) by writing to `anderson.smelo94@gmail.com`. We will not discriminate against you for making a privacy request.
 
 ---
 
 ## 9. Data Security and International Processing
 
-Local app data is protected by iOS sandbox isolation. Technical network requests made by platform services (Section 5) use standard encrypted connections (HTTPS/TLS). Because the individual operator (`[SELLER NAME]`) is located in Brazil and infrastructure providers (Apple, Expo) operate servers in the United States and other jurisdictions, support emails or technical connection metadata may be processed outside your state or country.
+Local app data is protected by iOS sandbox isolation. Technical network requests made by platform services (Section 5) use standard encrypted connections (HTTPS/TLS). Because the individual operator (`Anderson Melo`) is located in Brazil and infrastructure providers (Apple, Expo) operate servers in the United States and other jurisdictions, support emails or technical connection metadata may be processed outside your state or country.
 
 ---
 
@@ -112,8 +112,8 @@ We may update this Privacy Policy to reflect changes in the app, platform requir
 
 For privacy questions, deletion requests, or children's privacy notices, contact:
 
-- **Operator:** `[SELLER NAME]`
-- **Email:** `[CONTACT EMAIL]`
+- **Operator:** `Anderson Melo`
+- **Email:** `anderson.smelo94@gmail.com`
 
 ---
 

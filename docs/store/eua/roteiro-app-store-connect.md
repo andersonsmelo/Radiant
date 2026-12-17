@@ -20,7 +20,7 @@
 - **Texto a colar:** sempre de um arquivo do repositório. Se o roteiro divergir da
   fonte, **a fonte vence**. O nome `RadTech Daily` já foi aplicado aos textos (escolha
   do dono em 2026-12-10; ainda aguarda parecer do advogado de marcas). Os marcadores
-  `[SELLER NAME]`, `[CONTACT EMAIL]` e `[EFFECTIVE DATE]` são trocados só quando a
+  `Anderson Melo`, `anderson.smelo94@gmail.com` e `December 17, 2026` são trocados só quando a
   pendência que os define fechar; nunca cole um marcador no console.
 - **Descrição da tela:** vem das páginas de ajuda da Apple lidas em 2026-12-04
   (lista na [seção 5](#5-fontes)). A Apple muda a tela sem avisar: onde este
@@ -36,7 +36,7 @@
 | Id | O que ainda não existe | Quem resolve | Passos que trava |
 | --- | --- | --- | --- |
 | **D2 / Marcas** | Nome escolhido pelo dono em `2026-12-10`: **`RadTech Daily`** (subtítulo `Radiography Study & Review`). A busca completa de marcas no USPTO e *common law* segue pendente com o advogado de marcas (`docs/handoff/lancamento-eua/pacotes/02-us-trademark-counsel-brief.md`, reservas `RadCues` e `IsoTrail`) | Advogado de marcas (parecer formal) | 2, 5, 6, 9, 10, 12; arte de destaque do Play |
-| **D9** | E-mail público do produto em inglês (`[CONTACT EMAIL]`) | Dono | 4 (página de suporte e política citam o contato), 9 |
+| **D9** | E-mail público do produto em inglês (`anderson.smelo94@gmail.com`) | Dono | 4 (página de suporte e política citam o contato), 9 |
 | **D6** | Preço em dólar do mensal e do anual. Recomendação da EUA-B4: US$ 4,99 e US$ 39,99 ([`textos-loja-en-US.md`](../textos-loja-en-US.md), seção 3.3); espera o contador confirmar a retenção na fonte | Dono, depois do contador (pacote `03-us-br-tax-accountant-brief.md`) | 7 |
 | **URL** | Política de privacidade, Termos de Uso e página de suporte **em inglês, publicadas e com HTTP 200**. Os textos limpos estão em `docs/legal/eua/publicacao/`; nada foi publicado. Depois de publicadas, a faixa A troca os destinos en-US em `radiant-app/src/config/legal.ts:12`, que hoje manda o inglês para as páginas em português e para o EULA padrão da Apple | Dono publica; faixa A troca `legal.ts` | 4, 9, 10 |
 | **D4** | Parecer do advogado dos EUA sobre Política, Termos, aviso da assinatura e a amostra de 30 minutos (porta P3) | Advogado, contratado pelo dono | URL (nada se publica antes), 3 (pergunta de garantia de idade), 9 (bloco da assinatura na descrição) |

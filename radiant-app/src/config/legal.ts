@@ -8,8 +8,12 @@ const currentUrls = {
 
 const urlsByLocale: Record<AppLocale, Record<keyof typeof currentUrls, string>> = {
   'pt-BR': currentUrls,
-  // EUA-B3: trocar os destinos quando as páginas en-US forem aprovadas e publicadas.
-  'en-US': { ...currentUrls },
+  // Termos: contrato padrão da Apple nos dois idiomas (decisão do dono em 2026-12-17).
+  'en-US': {
+    privacy: 'https://saudediagnostica.com/radtech-daily/en/privacy/',
+    support: 'https://saudediagnostica.com/radtech-daily/en/support/',
+    terms: currentUrls.terms,
+  },
 };
 
 export function legalLinksFor(locale: AppLocale) {

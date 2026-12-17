@@ -47,7 +47,7 @@
 
 > **`RadTech Daily Unlimited` Subscription**  
 > Unlock Unlimited Hearts and 3 exclusive profile decorations (`Gold Frame`, `Comet Badge`, and `Gold Card`) with a Monthly or Annual auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase. Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in iOS Settings → [Your Name] → Subscriptions.  
-> Privacy Policy: `[EN-US PRIVACY URL]`  
+> Privacy Policy: `https://saudediagnostica.com/radtech-daily/en/privacy/`  
 > Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ (Apple Standard EULA)
 
 ---

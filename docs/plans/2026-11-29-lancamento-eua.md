@@ -43,7 +43,7 @@ o dono confirma ou troca até a porta indicada.
 | D6 | Preço em dólar do mensal e do anual | **Decidido em 2026-12-17: US$ 6.99 por mês e US$ 49.99 por ano**, o cenário mais alto da pesquisa da EUA-B4, sem contador. A retenção de imposto nos EUA para pessoa física no Brasil não foi verificada | EUA-B7 |
 | D7 | Plataformas da 1ª onda | **Assumido em 2026-11-29, sem objeção do dono:** iOS primeiro, porque o Android segue sem acesso de produção | EUA-B10 |
 | D8 | Unidades e convenções: SI, convencionais (rad, rem, R) ou as duas; centímetro ou polegada na distância | Seguir o que a EUA-B2 medir nas referências dos EUA e registrar no glossário | EUA-A4 |
-| D9 | E-mail de contato público em inglês | **Decidido em 2026-12-17:** caixa nova no domínio que o dono já tem, onde as páginas do app estão hospedadas. O endereço exato espera o dono criar a caixa | EUA-B3 |
+| D9 | E-mail de contato público em inglês | **Decidido em 2026-12-17:** os EUA usam o mesmo responsável e o mesmo e-mail das páginas em português, já publicadas. Pode virar um endereço do produto depois, editando as duas páginas e a ficha | EUA-B3 |
 | D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A10 |
 | D11 | Texas SB 2420 está exigível (suspensão da liminar pelo 5º Circuito em 2026-06-04; Suprema Corte negou o pedido em 2026-07-06): integrar a API de faixa etária da Apple? | **Decidido em 2026-12-17: integrar a API de faixa etária da Apple antes de lançar**, para cumprir a lei do Texas sem depender de parecer. É trabalho de código nativo, ainda não feito | Porta P2 |
 
@@ -283,6 +283,7 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Faixa etária | controlador | D11 | **código feito em 2026-12-17**: módulo `radiant-agerange` pede a faixa etária à Apple quando a regra vale para o usuário (iOS 26.2), sem gravar nem enviar; cláusula na seção 7 da política. **Não compilado dentro do app nem visto em aparelho.** Falta o dono ligar a permissão Declared Age Range no identificador do app. A imagem do build iOS subiu do Xcode 26.0 para o 26.2 em 2026-12-17, porque a checagem de elegibilidade só existe no SDK 26.2; nenhum build foi feito nela. Ficam de fora, por não haver servidor: o aviso de revogação de consentimento e a API de mudança significativa |
 | Política em português | dono | — | **a decidir**: a política publicada em pt-BR também não descreve o backup opcional no iCloud |
 | Termos e preço | controlador | D5, D6 | **feito em 2026-12-17**: 23 termos uniformizados nas 40 unidades (cerca de 240 textos), "exam room" trocado por "imaging room", título da m09 sem "Exam Prep" e preço dos EUA no arquivo de teste |
+| Páginas em inglês | controlador | D4, D9 | **geradas em 2026-12-17**: política de privacidade e suporte em HTML, com nome, e-mail e data; links do app em inglês apontam para elas. **Não publicadas**: o envio ao servidor espera a ordem do dono, e até lá os links do app em inglês dariam erro |
 | Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
