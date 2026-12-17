@@ -632,7 +632,7 @@ real é **abril de 2027**, quando a Apple passa a exigir o SDK do iOS 27 em todo
 envio. O SDK 54 não tem suporte oficial a `UIScene`: a Expo o trouxe no SDK 58 e
 como opção no 57.0.23. **Decidido pelo dono em 2026-09-24**
 ([ADR](adr/ADR-2026-09-24-ios27-imagem-xcode-26.md)):
-- os perfis de iOS do `eas.json` fixam `macos-sequoia-15.6-xcode-26.0`. Os 7
+- os perfis de iOS do `eas.json` fixam `macos-sequoia-15.6-xcode-26.2` desde 2026-12-17 (antes, `xcode-26.0`): a API de faixa etária da Apple exige o SDK do iOS 26.2. Nenhum build foi feito na imagem nova até essa data. Os 7
   perfis resolvem para ela, conferido com `npx eas config --profile <perfil>
   --platform ios`;
 - o `UIScene` entra pela atualização do SDK, depois da 1.4 e antes de abril de

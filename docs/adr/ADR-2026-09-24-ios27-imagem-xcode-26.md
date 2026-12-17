@@ -63,3 +63,23 @@ Medido em 2026-09-24:
   - a App Store Connect deixar de aceitar envio feito com o Xcode 26.0;
   - chegar a hora da frente de atualização do SDK, com prazo até abril de
     2027. A linha `image` sai do `eas.json` nessa frente.
+
+## Alteração de 2026-12-17
+
+**Decisor:** Anderson Melo (dono do projeto), em 2026-12-17.
+
+Os três perfis-base de iOS passam a fixar `macos-sequoia-15.6-xcode-26.2`, no
+lugar de `macos-sequoia-15.6-xcode-26.0`. O motivo é a API de faixa etária da
+Apple, que o dono decidiu integrar antes do lançamento nos EUA (lei do Texas
+SB 2420): `AgeRangeService.isEligibleForAgeFeatures` só existe a partir do SDK
+do iOS 26.2, e com o SDK 26.0 o módulo `radiant-agerange` não compila.
+
+O que não muda: a imagem continua sendo Xcode 26, então o motivo original
+desta ADR segue valendo, porque o Xcode 27 ainda fecha o app na abertura. A
+imagem segue fixada, sem acompanhar o padrão da Expo.
+
+Não verificado em 2026-12-17: nenhum build foi feito na imagem nova. O nome da
+imagem vem da página de infraestrutura da Expo, onde ela aparece marcada para
+o SDK 55, e este projeto está no SDK 54. O primeiro build de `development` ou
+`preview` é a prova; se falhar, a volta é trocar as três linhas.
+
