@@ -1,7 +1,7 @@
 # Support — RadTech Daily (`en-US`)
 
 **App:** `RadTech Daily` — Educational Radiology Study App (iOS)  
-**Last Updated:** `[EFFECTIVE DATE]`
+**Last Updated:** `December 17, 2026`
 
 ---
 
@@ -9,8 +9,8 @@
 
 For questions, bug reports, subscription help, privacy inquiries, accessibility assistance, or copyright notices:
 
-- **Email:** `[CONTACT EMAIL]`
-- **Developer:** `[SELLER NAME]`
+- **Email:** `anderson.smelo94@gmail.com`
+- **Developer:** `Anderson Melo`
 
 When reporting a technical issue, please include your **iPhone model**, **iOS version**, **app version**, what you tapped, and what happened. Please **do not** include personal medical records or sensitive patient information in support emails.
 
@@ -27,13 +27,13 @@ No. `RadTech Daily` is **local-first** — there is no sign-up or login. Open th
 Yes. All 40 units, lessons, quizzes, and spaced reviews work **offline**. Internet access is only needed for checking software updates, managing App Store subscriptions, or using the optional Apple Game Center weekly league.
 
 **Where is my study progress stored?**  
-On **your iPhone**. Your progress is not sent to our servers. If **iCloud Backup** is turned on in your iOS Settings, Apple may include a copy in your private iCloud backup. See our Privacy Policy for details.
+On **your iPhone**. Your progress is not sent to our servers. If you turn on **iCloud Backup** in the app's Settings, the app also saves a copy to your own private iCloud account, which we cannot read. See our Privacy Policy for details.
 
 **How do I transfer my progress to a new iPhone?**  
-Set up your new iPhone from your Apple iCloud backup or encrypted computer backup. Because `RadTech Daily` does not sync progress to a cloud account, starting without a backup starts fresh.
+Turn on **iCloud Backup** in the app's Settings on your old iPhone, then open the app on the new iPhone signed in to the same Apple Account. You can also set up the new iPhone from an Apple device backup. Without either one, the app starts fresh.
 
 **How do I reset or delete my data?**  
-Delete `RadTech Daily` from your iPhone and reinstall it to start from zero. To also remove any backed-up copy, turn off `RadTech Daily` under iOS Settings → `[Your Name]` → iCloud → iCloud Backup.
+Delete `RadTech Daily` from your iPhone and reinstall it to start from zero. If you turned on iCloud Backup in the app, also remove the app's data from your iCloud storage in iOS Settings → [Your Name] → iCloud.
 
 ### Subscriptions & Hearts
 
@@ -62,17 +62,17 @@ The Weekly League uses **Apple Game Center** to display weekly XP rankings. Part
 
 ### Accessibility Support
 
-`RadTech Daily` is designed with **WCAG 2.1 Level AA** goals in mind, including VoiceOver labels, Dynamic Type / larger text support, Reduce Motion support, and minimum touch target sizes. If you encounter any accessibility barrier in the app or on our web pages, please email `[CONTACT EMAIL]` with **"Accessibility"** in the subject line so we can investigate and help.
+`RadTech Daily` is designed with **WCAG 2.1 Level AA** goals in mind, including VoiceOver labels, Dynamic Type / larger text support, Reduce Motion support, and minimum touch target sizes. If you encounter any accessibility barrier in the app or on our web pages, please email `anderson.smelo94@gmail.com` with **"Accessibility"** in the subject line so we can investigate and help.
 
 ### Copyright & Intellectual Property Notices
 
-`RadTech Daily` does not host user-generated content. Credits for third-party illustrations, de-identified clinical images, sounds, and open-source/font licenses (including the **SIL Open Font License 1.1** for the Sora typeface) are listed inside the app under **Settings → Image Credits** and **Open-Source & Font Licenses**. If you believe any content in the app infringes your intellectual property rights, email `[CONTACT EMAIL]` with **"Copyright Notice"** in the subject line.
+`RadTech Daily` does not host user-generated content. Credits for third-party illustrations, de-identified clinical images, sounds, and open-source/font licenses (including the **SIL Open Font License 1.1** for the Sora typeface) are listed inside the app under **Settings → Image Credits** and **Open-Source & Font Licenses**. If you believe any content in the app infringes your intellectual property rights, email `anderson.smelo94@gmail.com` with **"Copyright Notice"** in the subject line.
 
 ---
 
 ## 3. Legal & Privacy Links
 
-- **Privacy Policy:** `[EN-US PRIVACY URL]`
+- **Privacy Policy:** `https://saudediagnostica.com/radtech-daily/en/privacy/`
 - **Terms of Use:** https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ (Apple Standard EULA)
 
 ---

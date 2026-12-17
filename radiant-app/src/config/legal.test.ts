@@ -15,10 +15,10 @@ describe('LEGAL_LINKS', () => {
   });
 });
 
-test('en-US usa os destinos vigentes da B3 com rótulos e dicas em inglês', () => {
+test('en-US abre as páginas em inglês e o mesmo contrato padrão da Apple', () => {
   const links = legalLinksFor('en-US');
-  expect(links.privacy.href).toBe(LEGAL_LINKS.privacy.href);
-  expect(links.support.href).toBe(LEGAL_LINKS.support.href);
+  expect(links.privacy.href).toBe('https://saudediagnostica.com/radtech-daily/en/privacy/');
+  expect(links.support.href).toBe('https://saudediagnostica.com/radtech-daily/en/support/');
   expect(links.terms.href).toBe(LEGAL_LINKS.terms.href);
   expect(links.support.label).toBe('Support Center');
 });

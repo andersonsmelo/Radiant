@@ -2,7 +2,7 @@
 
 > **EUA-B11p · Drafted and verified against code and legal documents on 2026-12-05.**
 >
-> **Placeholders:** replace `RadTech Daily`, `[SELLER NAME]`, and `[CONTACT EMAIL]` only after decisions **D2**, **D4**, and **D9** close. Never send a reply containing raw brackets.
+> **Placeholders:** replace `RadTech Daily`, `Anderson Melo`, and `anderson.smelo94@gmail.com` only after decisions **D2**, **D4**, and **D9** close. Never send a reply containing raw brackets.
 >
 > **Scope:** iOS first wave (D7). Each template below cites the exact code file or legal document that backs every factual statement.
 
@@ -25,8 +25,8 @@
 > If you see the one-time **30-Minute Preview** of Unlimited Hearts, it requires no payment method, ends automatically after 30 minutes, and **never** converts into a paid subscription.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `radiant-app/src/features/hearts/HeartsService.ts:3-4` (`MAX_HEARTS = 5`, `REFILL_MIN = 30`, `REVIEW_REWARD`), `content-manifest/rtg-2026/aulas/en-US/*.json` (40 units / 253 lessons), `docs/legal/eua/publicacao/terms-of-use-en-US.md` §4.1–4.2, `docs/legal/eua/publicacao/subscription-and-educational-notices-en-US.md` §1.1 & §1.5.  
 *(Internal note for operator: before sending, confirm whether `Golden` in `profileCopy.ts:221` was unified to `Gold Card` in `EUA-A10p`.)*
@@ -47,8 +47,8 @@
 > Please cancel at least **24 hours before your renewal date** so you are not charged for the next billing period. After canceling, you keep Unlimited access through the end of the period you already paid for; once it expires, your account returns to the standard free tier with 5 regenerating Hearts and all of your study progress intact.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `radiant-app/src/features/settings/screens/SettingsScreen.tsx:139` (subscription card in Settings), `radiant-app/src/features/subscription/StoreKit2Adapter.ts` (`showManageSubscriptions`), `docs/legal/eua/publicacao/terms-of-use-en-US.md` §4.2–4.3, `docs/legal/eua/publicacao/support-page-en-US.md` §2 (*Subscriptions & Hearts*).
 
@@ -70,8 +70,8 @@
 > If you also want to stop future renewals, please make sure to cancel the subscription under **iOS Settings → [Your Name] → Subscriptions**.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/legal/eua/publicacao/terms-of-use-en-US.md` §4.3 & §9.3, `docs/legal/eua/publicacao/privacy-policy-en-US.md` §5.2, `docs/legal/eua/publicacao/support-page-en-US.md` §2 (*How do I request a refund?*).
 
@@ -91,8 +91,8 @@
 > If the restore does not recognize your subscription right away, please check **iOS Settings → [Your Name] → Subscriptions** to confirm the subscription is still active under that Apple Account, and let us know your iOS version and app version if the issue persists.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `radiant-app/src/features/subscription/StoreKit2Adapter.ts:124` (`restore()`), `radiant-app/src/features/subscription/SubscriptionService.ts` (`restore`), `docs/legal/eua/publicacao/terms-of-use-en-US.md` §4.3, `docs/legal/eua/publicacao/support-page-en-US.md` §2 (*How do I restore a purchase on another iPhone?*).
 
@@ -112,8 +112,8 @@
 > You can read the full details in our Privacy Policy inside the app under **Profile → Settings → Privacy**.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/legal/CONTRATO_TELEMETRIA.md` §1 & §5, `docs/legal/eua/publicacao/privacy-policy-en-US.md` §1, §3, §4 & §5, `radiant-app/eas.json` (`production` env: `EXPO_PUBLIC_ENABLE_REMOTE_SYNC: "false"`, no `SENTRY_DSN`).
 
@@ -133,8 +133,8 @@
 > If you would also like us to delete this support email thread from our inbox, just reply and let us know — we will delete it promptly.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/legal/eua/publicacao/privacy-policy-en-US.md` §8 (*Data Retention, Deletion, and Your Privacy Rights*), `docs/legal/eua/publicacao/support-page-en-US.md` §2 (*How do I reset or delete my data?*).
 
@@ -152,8 +152,8 @@
 > - The app is strictly for educational study and **does not provide medical advice, clinical diagnosis, or patient-care decision support**. Always follow your institution's approved protocols when caring for real patients.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/plans/2026-11-29-lancamento-eua.md` §2 (decision D1 — no ARRT/ASRT marks or exam prep promise), `docs/legal/eua/publicacao/terms-of-use-en-US.md` §1 & §5, `docs/legal/eua/publicacao/support-page-en-US.md` §4.
 
@@ -170,8 +170,8 @@
 > - Your study progress, completed lessons, XP, and streaks use the same internal identifiers in both languages, so switching languages preserves all of your progress.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `radiant-app/src/localization/catalog.ts:75-82` (`resolveLocale`: `pt` → `'pt-BR'`, `en` → `'en-US'`, fallback `'pt-BR'`), `radiant-app/src/localization/localization.tsx:9-15`, `docs/evidence/2026-11-29-lancamento-eua/a9/README.md` (*Troca de idioma com progresso*).
 
@@ -191,8 +191,8 @@
 > If you ran into a screen, button, or lesson that did not read clearly with VoiceOver, cut off at larger text sizes, or was hard to interact with, please reply with the **unit/lesson name** (or screen), your **iPhone model**, and your **iOS version**. We prioritize accessibility fixes and appreciate you flagging this.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/legal/eua/publicacao/support-page-en-US.md` §2 (*Accessibility Support*), `radiant-app/src/ui/accessibility/useReducedMotionPreference.ts`, `radiant-app/src/components/ui/AppButton.tsx:106,222`, `radiant-app/src/features/student-checkpoints/batches/rtgImageAlt.ts`, `radiant-app/src/localization/diagramCopy.ts`, `docs/evidence/2026-11-29-lancamento-eua/a9/a11y-*.txt`.
 
@@ -204,7 +204,7 @@
 
 > Hi there,
 >
-> Thanks for contacting `RadTech Daily` Support (`[CONTACT EMAIL]`).
+> Thanks for contacting `RadTech Daily` Support (`anderson.smelo94@gmail.com`).
 >
 > To help us investigate a technical issue or content question quickly, please share:
 > - Your **iPhone model** and **iOS version**;
@@ -216,7 +216,7 @@
 > If you are writing regarding a **copyright or intellectual property notice**, please include `"Copyright Notice"` in the subject line along with the specific material and screen location in the app so we can review and respond promptly.
 >
 > Best regards,  
-> `[SELLER NAME]`  
-> `RadTech Daily` Support (`[CONTACT EMAIL]`)
+> `Anderson Melo`  
+> `RadTech Daily` Support (`anderson.smelo94@gmail.com`)
 
 **Verified against:** `docs/legal/eua/publicacao/support-page-en-US.md` §1 & §2 (*Copyright & Intellectual Property Notices*), `docs/legal/eua/publicacao/terms-of-use-en-US.md` §6 & §11.

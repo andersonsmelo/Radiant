@@ -27,6 +27,23 @@
 
 ---
 
+
+## Estado em 2026-12-17: páginas geradas, ainda não publicadas
+
+O dono confirmou em 2026-12-17 que os EUA usam o mesmo responsável e o mesmo
+e-mail das páginas em português. Nome, e-mail, data de vigência (December 17,
+2026) e URL de privacidade estão preenchidos, e as duas páginas foram geradas
+em HTML com o estilo das páginas em português:
+
+| Arquivo | SHA-256 |
+| --- | --- |
+| `privacy-policy-en-US.html` | `fcc75939cdcd429a045d94e8467a984cf6661fb88e2db41a62bc29001201ed25` |
+| `support-page-en-US.html` | `06354398495dc06517a457e2db770606a1f308c654c58060c71c29e394c77398` |
+
+Quem editar o `.md` precisa gerar o `.html` de novo e atualizar esta tabela.
+Falta só a ordem do dono para o envio por SSH (seção 4). Os itens da seção 3
+ficam como registro do que já foi cumprido.
+
 ## 3. Pré-requisitos obrigatórios antes de gerar o HTML e publicar
 
 1. **Nome (D2):** `RadTech Daily`, escolhido pelo dono em `2026-12-11`, com triagem de marcas do controlador em `docs/store/eua/nomes-candidatos.md`. Não há advogado no projeto.

@@ -2,7 +2,7 @@
 
 > **EUA-B11n · Remedido em 2026-12-10** *(na `main` em `594cb9b0`, após o merge das PRs #100 a #123; base anterior: EUA-B11p, 2026-12-05)*. Nenhuma publicação, build ou alteração em console foi executada.
 >
-> **Regra de leitura:** cada linha tem o estado medido hoje na `main` (`594cb9b0`) e nos documentos desta branch (`eua/b11n-nome-nos-documentos`), com evidência verificável. Item sem evidência entra como **NÃO VERIFICADO**; item travado por decisão ou parecer externo entra como **BLOQUEADO por <pendência>** (`parecer do advogado de marcas`, `D4`, `D5`, `D6`, `D9`, `D10`, `D11`). Em `2026-12-10`, o dono escolheu **`RadTech Daily`** (subtítulo `Radiography Study & Review`) — o marcador foi trocado nos documentos, mas o nome ainda é escolha do dono e **não um nome liberado** até o parecer do advogado de marcas. Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]` e `[EFFECTIVE DATE]` permanecem até o fechamento das decisões.
+> **Regra de leitura:** cada linha tem o estado medido hoje na `main` (`594cb9b0`) e nos documentos desta branch (`eua/b11n-nome-nos-documentos`), com evidência verificável. Item sem evidência entra como **NÃO VERIFICADO**; item travado por decisão ou parecer externo entra como **BLOQUEADO por <pendência>** (`parecer do advogado de marcas`, `D4`, `D5`, `D6`, `D9`, `D10`, `D11`). Em `2026-12-10`, o dono escolheu **`RadTech Daily`** (subtítulo `Radiography Study & Review`) — o marcador foi trocado nos documentos, mas o nome ainda é escolha do dono e **não um nome liberado** até o parecer do advogado de marcas. Os marcadores `Anderson Melo`, `anderson.smelo94@gmail.com` e `December 17, 2026` permanecem até o fechamento das decisões.
 >
 > **Primeira onda:** somente iOS nos Estados Unidos (D7). O Android (Google Play) permanece na segunda onda por falta de acesso de produção (5 de 12 testadores no teste fechado, `docs/STATUS.md`).
 
@@ -16,7 +16,7 @@
 | **D4** (Advogado EUA — Porta P3) | Publicação da Política de Privacidade, Termos de Uso e página de suporte em inglês; cláusula de lei aplicável/foro nos Termos; aviso da assinatura e amostra de 30 min; resposta de garantia de idade | Advogado dos EUA contratado pelo dono (`01-us-counsel-brief.md`) |
 | **D5** (Tecnólogo EUA — Porta P2) | Validação humana da amostra de conteúdo (`m01` + 10%); 23 divergências terminológicas entre faixas; escolha `exam room` vs. `imaging room`; título da `m09` (*Exam Prep*) | Tecnólogo registrado nos EUA (`04-us-radtech-reviewer-brief.md`) |
 | **D6** (Preço em dólar) | Preço mensal e anual nos EUA no App Store Connect; configuração StoreKit dos EUA com preço real; captura de revisão da assinatura | Dono, após parecer do contador sobre retenção na fonte Brasil–EUA (`03-us-br-tax-accountant-brief.md`) |
-| **D9** (E-mail público en-US) | Contato público nas páginas legais, suporte e ficha da App Store (`[CONTACT EMAIL]`) | Dono |
+| **D9** (E-mail público en-US) | Contato público nas páginas legais, suporte e ficha da App Store (`anderson.smelo94@gmail.com`) | Dono |
 | **D10** (Versão e build) | Número da versão (`1.8.0` recomendado), build de produção no EAS, TestFlight e envio à revisão | Dono (ordem explícita) + Faixa A (EUA-A10) |
 | **D11** (Faixa etária / Texas SB 2420) | Decisão sobre integrar `DeclaredAgeRange` da Apple (Texas, Utah, Louisiana) e resposta de garantia de idade no questionário etário | Dono + advogado (D4) |
 
@@ -71,7 +71,7 @@
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
 | Matriz de conformidade dos EUA | **PRONTO** | `docs/legal/eua/matriz-de-conformidade.md` (na `main`), incluindo leis estaduais de idade, privacidade, ROSCA/ARL, FDA/HIPAA, FTC, ADA, IP e impostos. |
-| 4 textos legais limpos em inglês (Política, Termos, Suporte, Divulgação de Assinatura) | **PRONTO (rascunho com `RadTech Daily`)** | `docs/legal/eua/publicacao/*.md` atualizados com `RadTech Daily`; mantêm `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]` e cláusula de lei aplicável/foro pendente. |
+| 4 textos legais limpos em inglês (Política, Termos, Suporte, Divulgação de Assinatura) | **PRONTO (rascunho com `RadTech Daily`)** | `docs/legal/eua/publicacao/*.md` atualizados com `RadTech Daily`; mantêm `Anderson Melo`, `anderson.smelo94@gmail.com`, `December 17, 2026` e cláusula de lei aplicável/foro pendente. |
 | Revisão jurídica por advogado dos EUA (Porta P3) | **BLOQUEADO por D4** | Pacote pronto em `docs/handoff/lancamento-eua/pacotes/01-us-counsel-brief.md` (atualizado com `RadTech Daily`); ainda não enviado. |
 | Publicação das páginas legais `en-US` com HTTP 200 | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Caminhos definidos em `docs/legal/eua/publicacao/README.md` (`https://saudediagnostica.com/radtech-daily/en/privacy/`, `/terms/`, `/support/`). Hoje apenas as páginas `pt-BR` respondem HTTP 200 (`/radiant/privacidade/` e `/suporte/`). |
 | Troca de URLs `en-US` em `radiant-app/src/config/legal.ts` | **BLOQUEADO por parecer do advogado de marcas, D4, D9** | Medido hoje em `main` (`radiant-app/src/config/legal.ts:12`): `'en-US': { ...currentUrls }` (aponta para páginas em português e EULA padrão da Apple). Snippet exato com `/radtech-daily/en/...` pronto para a faixa A em `docs/legal/eua/publicacao/README.md` § 5. |
@@ -121,8 +121,8 @@
 | Item | Estado (2026-12-10) | Evidência / Observação |
 | --- | --- | --- |
 | Página de suporte limpa em inglês | **PRONTO (rascunho com `RadTech Daily`)** | `docs/legal/eua/publicacao/support-page-en-US.md` atualizado com `RadTech Daily`; aguarda parecer do advogado de marcas, D4, D9 e publicação. |
-| Banco de respostas às 10 dúvidas mais prováveis em inglês | **PRONTO (rascunho com `RadTech Daily`)** | `docs/store/eua/suporte-respostas-en-US.md` atualizado com `RadTech Daily`, cada resposta conferida contra código e documentos legais; aguarda D9 (`[CONTACT EMAIL]`) e parecer do advogado de marcas. |
-| Caixa de entrada pública `[CONTACT EMAIL]` operacional | **BLOQUEADO por D9 e parecer do advogado de marcas** | Endereço próprio do produto em inglês depende da liberação do domínio/nome e criação da caixa pelo dono. |
+| Banco de respostas às 10 dúvidas mais prováveis em inglês | **PRONTO (rascunho com `RadTech Daily`)** | `docs/store/eua/suporte-respostas-en-US.md` atualizado com `RadTech Daily`, cada resposta conferida contra código e documentos legais; aguarda D9 (`anderson.smelo94@gmail.com`) e parecer do advogado de marcas. |
+| Caixa de entrada pública `anderson.smelo94@gmail.com` operacional | **BLOQUEADO por D9 e parecer do advogado de marcas** | Endereço próprio do produto em inglês depende da liberação do domínio/nome e criação da caixa pelo dono. |
 
 ---
 

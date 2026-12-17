@@ -14,7 +14,7 @@
 | **App Store Connect — App Analytics (Crashes)** | **App Analytics** → `RadTech Daily` → **Métricas → Falhas** (*Crashes*), filtrado por território `Estados Unidos` e versão `1.8.0` | Contagem agregada de falhas por versão e aparelho | Só agrega usuários que **aceitaram compartilhar diagnóstico** com desenvolvedores e exige limiar mínimo (~5 usuários únicos) para exibir dados |
 | **Xcode Organizer (Crashes)** | Xcode → **Window → Organizer → Crashes** | Pilhas de execução simbolicadas (*stack traces*) das falhas reportadas pela Apple | Também depende do opt-in de diagnóstico do usuário no iOS |
 | **App Store Connect — App Analytics (Assinaturas) e Vendas e Tendências** | **App Analytics** → Assinaturas / **Vendas e Tendências** (*Sales and Trends*) → Assinaturas / **Relatórios financeiros** | Downloads nos EUA, novas assinaturas (`monthly` / `annual`), renovações, cancelamentos e reembolsos | Vendas e Tendências têm defasagem de ~24 h; reembolsos aparecem nos relatórios de vendas/financeiros com atraso adicional |
-| **Caixa de entrada de suporte (`[CONTACT EMAIL]`)** | E-mail público definido na D9 | Bugs relatados por usuários, problemas de restauração/cobrança, acessibilidade, pedidos de privacidade e avisos legais/de marca | Depende da leitura diária do dono; usar [`suporte-respostas-en-US.md`](suporte-respostas-en-US.md) |
+| **Caixa de entrada de suporte (`anderson.smelo94@gmail.com`)** | E-mail público definido na D9 | Bugs relatados por usuários, problemas de restauração/cobrança, acessibilidade, pedidos de privacidade e avisos legais/de marca | Depende da leitura diária do dono; usar [`suporte-respostas-en-US.md`](suporte-respostas-en-US.md) |
 
 ### 1.2 O que o projeto NÃO mede hoje (confirmado em `docs/legal/CONTRATO_TELEMETRIA.md` e `radiant-app/eas.json`)
 
@@ -31,11 +31,11 @@
 
 ### Dia 0 (dia da abertura nos EUA — após liberação da versão e Passo 12)
 - Confirmar no navegador a página pública da App Store dos EUA (`apps.apple.com/us/...`) com o nome definitivo (D2), textos `en-US` e preço em dólar (até 24 h).
-- Confirmar HTTP 200 nas três URLs legais `en-US` (`privacy`, `terms`, `support`) e que `[CONTACT EMAIL]` está recebendo e-mails de teste.
+- Confirmar HTTP 200 nas três URLs legais `en-US` (`privacy`, `terms`, `support`) e que `anderson.smelo94@gmail.com` está recebendo e-mails de teste.
 - Se a liberação for gradual (*Phased Release*), confirmar no App Store Connect que o lote do dia 1 iniciou sem alertas.
 
 ### Dias 1 a 3 — checagem diária (15 minutos, 2× ao dia se possível)
-1. **Caixa de suporte (`[CONTACT EMAIL]`):** ler todas as mensagens; priorizar qualquer relato de crash, compra cobrada sem desbloquear Unlimited, texto em português visível, erro clínico/factual ou aviso jurídico/de marca. Responder usando [`suporte-respostas-en-US.md`](suporte-respostas-en-US.md).
+1. **Caixa de suporte (`anderson.smelo94@gmail.com`):** ler todas as mensagens; priorizar qualquer relato de crash, compra cobrada sem desbloquear Unlimited, texto em português visível, erro clínico/factual ou aviso jurídico/de marca. Responder usando [`suporte-respostas-en-US.md`](suporte-respostas-en-US.md).
 2. **Avaliações e resenhas (filtro: `Estados Unidos`, versão `1.8.0`):** ler 100% das resenhas novas; anotar bugs citados e responder resenhas de 1–3 estrelas com clareza e sem promessas fora do escopo.
 3. **Falhas (App Analytics → Crashes + Xcode Organizer):** verificar se surgiu qualquer assinatura de crash nova na `1.8.0` (tanto nos EUA quanto no Brasil — para garantir zero regressão em `pt-BR`).
 4. **Assinaturas e downloads (Vendas e Tendências, território `Estados Unidos`):** conferir se compras `monthly` e `annual` estão registrando normalmente em dólar e se há reembolsos imediatos.
@@ -45,7 +45,7 @@
 - Ao fim do **Dia 7** (se estiver em *Phased Release*, fim da janela de 7 dias): consolidar a tabela da Semana 1 (downloads EUA, assinaturas ativas, reembolsos, nota média EUA, crashes, total de e-mails de suporte por categoria) e decidir se algum defeito pede hotfix `1.8.1`.
 
 ### Dias 8 a 14 — checagem a cada 2 dias (e diária no e-mail de suporte)
-- Manter leitura diária de `[CONTACT EMAIL]`.
+- Manter leitura diária de `anderson.smelo94@gmail.com`.
 - Conferir *Ratings and Reviews*, *Crashes* e *Sales and Trends* (incluindo cancelamentos antecipados de planos mensais e reembolsos defasados).
 - Ao fim do **Dia 14**: registrar o fechamento das duas semanas no `docs/STATUS.md` (em run próprio do Loop) e listar pendências para a `1.8.1` e para a 2ª onda (Google Play, D7).
 
@@ -57,10 +57,10 @@ Cada gatilho abaixo aponta diretamente para a ação correspondente em [`plano-d
 
 | Métrica / Sinal | Onde aparece | Limite que dispara ação | Ação no [`plano-de-reversao.md`](plano-de-reversao.md) |
 | --- | --- | --- | --- |
-| **Notificação jurídica, de marca (D2) ou regulatória** (cease & desist, aviso da Apple, reclamação formal de privacidade/idade) | `[CONTACT EMAIL]` ou App Store Connect (*Resolution Center*) | **Qualquer ocorrência (≥ 1)** | **Camada 1 imediata** (desmarcar Estados Unidos na disponibilidade) + acionar advogado (D4/D2). |
-| **Crash recorrente na `1.8.0`** (especialmente na abertura, na aula ou na tela de planos) | Xcode Organizer / App Analytics → Crashes / `[CONTACT EMAIL]` | **≥ 2 relatos independentes** no suporte ou **qualquer assinatura de crash acima de 1% das sessões opt-in** (ou ≥ 5 usuários únicos no Organizer) | Se em *Phased Release*, **Camada 4** (pausar liberação imediatamente). Se crash bloqueia abertura nos EUA, **Camada 1** + preparar hotfix `1.8.1`. |
-| **Defeito exclusivo do inglês** (texto em português vazando em fluxo principal, chave crua ou tela quebrada só em `en-US`, sem afetar `pt-BR`) | `[CONTACT EMAIL]` ou resenhas EUA | **≥ 2 relatos confirmados** ou **1 defeito bloqueante reproduzido** no simulador | Se corrigível em JS puro, preparar OTA corretiva (ou **Camada 5** + **Camada 1** se o defeito impedir uso nos EUA e o hotfix `en-US` não sair no mesmo dia). |
-| **Anomalia de preço ou cobrança em dólar** (valor exibido diverge do cobrado, ou Unlimited não desbloqueia após compra + Restore) | `[CONTACT EMAIL]`, resenhas EUA ou Vendas e Tendências | **≥ 2 relatos confirmados** de cobrança sem desbloqueio ou **qualquer erro no preço configurado** | **Camada 2** (se alteração agendada, cancelar; se já em vigor, agendar correção) + **Camada 1** se a compra estiver cobrando sem entregar acesso até sair hotfix `1.8.1`. |
+| **Notificação jurídica, de marca (D2) ou regulatória** (cease & desist, aviso da Apple, reclamação formal de privacidade/idade) | `anderson.smelo94@gmail.com` ou App Store Connect (*Resolution Center*) | **Qualquer ocorrência (≥ 1)** | **Camada 1 imediata** (desmarcar Estados Unidos na disponibilidade) + acionar advogado (D4/D2). |
+| **Crash recorrente na `1.8.0`** (especialmente na abertura, na aula ou na tela de planos) | Xcode Organizer / App Analytics → Crashes / `anderson.smelo94@gmail.com` | **≥ 2 relatos independentes** no suporte ou **qualquer assinatura de crash acima de 1% das sessões opt-in** (ou ≥ 5 usuários únicos no Organizer) | Se em *Phased Release*, **Camada 4** (pausar liberação imediatamente). Se crash bloqueia abertura nos EUA, **Camada 1** + preparar hotfix `1.8.1`. |
+| **Defeito exclusivo do inglês** (texto em português vazando em fluxo principal, chave crua ou tela quebrada só em `en-US`, sem afetar `pt-BR`) | `anderson.smelo94@gmail.com` ou resenhas EUA | **≥ 2 relatos confirmados** ou **1 defeito bloqueante reproduzido** no simulador | Se corrigível em JS puro, preparar OTA corretiva (ou **Camada 5** + **Camada 1** se o defeito impedir uso nos EUA e o hotfix `en-US` não sair no mesmo dia). |
+| **Anomalia de preço ou cobrança em dólar** (valor exibido diverge do cobrado, ou Unlimited não desbloqueia após compra + Restore) | `anderson.smelo94@gmail.com`, resenhas EUA ou Vendas e Tendências | **≥ 2 relatos confirmados** de cobrança sem desbloqueio ou **qualquer erro no preço configurado** | **Camada 2** (se alteração agendada, cancelar; se já em vigor, agendar correção) + **Camada 1** se a compra estiver cobrando sem entregar acesso até sair hotfix `1.8.1`. |
 | **Taxa anormal de reembolsos nos EUA** | App Store Connect → Vendas e Tendências / Relatórios financeiros | **≥ 3 reembolsos nos primeiros 7 dias** com taxa **> 15% das assinaturas novas dos EUA** (ou ≥ 2 acompanhados de reclamação de cobrança inesperada) | Auditar copy da tela de planos e descrição da loja; se houver falha de divulgação ou bug de compra, acionar **Camada 1** e corrigir antes de reabrir. |
 | **Queda brusca de avaliações nos EUA** | App Store Connect → Avaliações e resenhas (filtro EUA) | **Nota média < 3,5** com **≥ 5 avaliações** nos EUA, ou **≥ 3 resenhas de 1 estrela** citando o mesmo defeito técnico/clínico | Triar a causa raiz em até 24 h; se for bug bloqueante ou erro factual grave de conteúdo, pausar *Phased Release* (**Camada 4**) ou retirar dos EUA (**Camada 1**) até correção. |
 | **Páginas legais `en-US` fora do ar** (`privacy`, `terms` ou `support` != HTTP 200) | Conferência manual / relato de usuário | **Qualquer indisponibilidade > 1 h** | Restaurar o HTML estático em `sd-hostgator` (`docs/legal/eua/publicacao/README.md`). Não exige retirar o app da loja se restabelecido rapidamente. |
@@ -73,7 +73,7 @@ Cada gatilho abaixo aponta diretamente para a ação correspondente em [`plano-d
 ```text
 Data: YYYY-MM-DD (Dia N)
 - Avaliações EUA (1.8.0): total / média / novas resenhas
-- Suporte ([CONTACT EMAIL]): recebidas / respondidas / temas críticos
+- Suporte (anderson.smelo94@gmail.com): recebidas / respondidas / temas críticos
 - Crashes (App Analytics / Xcode Organizer): ocorrências novas (EUA / BR)
 - Assinaturas EUA (Vendas e Tendências): downloads / novas (M/A) / cancelamentos / reembolsos
 - URLs legais en-US (HTTP 200): ok / incidente

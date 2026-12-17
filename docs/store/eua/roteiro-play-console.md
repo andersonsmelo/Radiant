@@ -62,7 +62,7 @@ depois de um upload se recarrega.
 | --- | --- |
 | **Onde** | **Monitorar e melhorar → Políticas e programas → Conteúdo do app** |
 | **Política de privacidade** | Uma URL para o app inteiro (pendência **URL-1**) |
-| **Detalhes de contato da ficha** | E-mail `[CONTACT EMAIL]` (pendência **CONTATO**). O runbook atual traz o endereço pessoal do dono; ele não entra neste roteiro |
+| **Detalhes de contato da ficha** | E-mail `anderson.smelo94@gmail.com` (pendência **CONTATO**). O runbook atual traz o endereço pessoal do dono; ele não entra neste roteiro |
 | **Público-alvo** | Faixa de adultos; o app não é dirigido a crianças. Mesma premissa da matriz (`docs/legal/eua/matriz-de-conformidade.md`, linha 36, COPPA) |
 | **Anúncios** | Não contém anúncios |
 | **Reversível?** | Sim, edita-se |
