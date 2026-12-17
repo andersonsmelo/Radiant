@@ -21,6 +21,7 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 
 | Frente | Estado | Medido em |
 | --- | --- | --- |
+| **App Store, aprovada e não lançada** | **`1.7.0` em "Liberação do desenvolvedor pendente"** (lançamento manual; versão criada em 2026-11-25, envio `1e82762c` concluído). No console, a 1.6.0 é a que está "Pronta para distribuição". **Enquanto a 1.7.0 não for lançada, ou o lançamento cancelado na página da versão, o App Store Connect não cria versão nova nem deixa editar nome, subtítulo, categoria ou URL de privacidade.** Lido no console pelo agente, com a sessão do dono. | 2026-12-17 |
 | **App Store, aprovada** | **`1.6.0 (18)` aprovada pela Apple em 2026-11-18**, com o placar `radiant.liga.semanal.xp` no mesmo envio (`87cd4e73`); e-mail "Review of your submission is complete" recebido pelo dono às 14:53 (America/Bahia). Lançamento automático após a aprovação. **A consulta pública da App Store brasileira ainda devolvia a 1.5.0** na tarde de 2026-11-18; a Apple avisa que pode levar até 24 horas. | 2026-11-18 |
 | **App Store, no ar na última consulta** | **`1.5.0 (14)` aprovada e liberada em 2026-11-11.** A Apple mandou o e-mail de aprovação às 18h44 (America/Bahia), e a consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) mostrou a versão 1.5.0, liberada às 18h47, com as novidades aprovadas pelo dono, medido às 19h59. Envio `cf9045f1`, liberação automática para todos de uma vez. Build compilada do `6c11140`; a PR #69 entrou na `main` em `20dd593`. O agente montou a versão no App Store Connect a pedido do dono e conferiu tudo pela API interna. **A descrição da página continua a da 1.4.0** e cita "Fundamentos", "Tórax e Abdome" e estudantes de medicina. **Não verificado:** o app no aparelho pelo TestFlight e o estado interno do App Store Connect depois da aprovação; o conteúdo foi revisado só por IA. | 2026-11-11 |
 | **App Store, anterior** | **`1.4.0 (12)` aprovada e liberada em 2026-10-12, às 08:47 (America/Bahia), para o Brasil; "Pronto para distribuição" no App Store Connect.** Os dois produtos e o grupo "Radiant Ilimitado" também foram aprovados (submissão `a5e5a094`). Binário = `main` em `221e2ec`. A página pública brasileira já mostra **`1.4.0` às 08:50**, com mensal de R$ 19,90 e anual de R$ 149,90. [Evidência](evidence/2026-10-12-radiant-liberacao-1-4-0.md). | 2026-10-12 |
@@ -1192,6 +1193,28 @@ assinatura do Play (`5F:CE:13:…`) e o keystore Default do EAS (`49:CB:9C:2A:�
 que assina os builds de distribuição interna. Essa última foi adicionada em
 2026-09-24 e verificada no mesmo dia. Onde remedir: Play Console → Verificação
 de desenvolvedor Android → `com.ascendcreative.radiant`.
+
+## Lançamento nos EUA — App Store Connect (medido em 2026-12-17)
+
+Lido e alterado no console pelo agente, com a sessão do dono; cada campo foi lido
+de volta depois de recarregar a página. O passo a passo está no
+[roteiro](store/eua/roteiro-app-store-connect.md).
+
+| Item | Estado | Medido em |
+| --- | --- | --- |
+| **Grupo de assinaturas, inglês (EUA)** | Nome de exibição `RadTech Daily Unlimited`, nome do app personalizado `RadTech Daily`. "Preparar para envio". | 2026-12-17 |
+| **Planos, inglês (EUA)** | Mensal `Unlimited Monthly`, anual `Unlimited Annual`; descrição das duas `Unlimited Hearts and 3 exclusive profile decorations.` Sem imagem. "Preparar para envio". | 2026-12-17 |
+| **Preço nos EUA** | Agendado para **2026-12-19**: mensal **US$ 6.99** (era US$ 2.99) e anual **US$ 49.99** (era US$ 22.99), os dois valores antigos calculados pela Apple. Só o território Estados Unidos mudou: cada plano tem 176 linhas de preço e uma única com data futura. Brasil segue em R$ 19,90 e R$ 149,90. Confirmado pelo dono na conversa antes de salvar. | 2026-12-17 |
+| **Placar `radiant.liga.semanal.xp`, inglês (EUA)** | `Weekly League`, números inteiros, sufixos ` XP`, descrição da ficha. "Preparar para envio". | 2026-12-17 |
+| **Nome, subtítulo e URL de privacidade em inglês** | **Não feitos: travados pela 1.7.0** (linha "aprovada e não lançada" da tabela de produção). | 2026-12-17 |
+| **Disponibilidade** | App e as duas assinaturas só no Brasil (1 de 175). **A disponibilidade da assinatura é uma lista separada da do app**; os EUA terão de entrar nas duas. Nenhuma foi aberta. | 2026-12-17 |
+| **Revisão** | Nada enviado. As sete submissões do app estão concluídas; não há rascunho aberto. | 2026-12-17 |
+
+Os textos em português do grupo, dos planos e do placar não mudaram e seguem
+aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar para
+envio" com o mesmo texto. **Não verificado:** acordo de apps pagos e formulário
+fiscal (Negócios), a página da versão em inglês (não existe versão editável) e o
+preço em dólar na tela de planos do app depois de 2026-12-19.
 
 ## Bloqueios abertos, por frente
 

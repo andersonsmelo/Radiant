@@ -1,7 +1,19 @@
 # Roteiro do App Store Connect — lançamento nos EUA (en-US)
 
-> **EUA-B10, escrito em 2026-12-04. Roteiro, não registro:** nenhum passo daqui foi
-> executado. Nada foi clicado, salvo ou enviado em console nenhum.
+> **EUA-B10, escrito em 2026-12-04; execução parcial em 2026-12-17.** Os passos
+> 5, 6, 7 e 8 foram executados no console pelo agente, com a sessão e a ordem do
+> dono, e lidos de volta depois de recarregar. O que está feito e o que falta está
+> na [seção 3](#3-resumo-dos-estados). Nada foi enviado à revisão e a
+> disponibilidade nos EUA segue fechada.
+>
+> **Trava achada em 2026-12-17:** a **1.7.0 está aprovada e em "Liberação do
+> desenvolvedor pendente"**. Enquanto ela não for lançada, ou o lançamento
+> cancelado na página da versão, o console não cria versão nova nem deixa editar
+> nome, subtítulo, categoria ou URL de privacidade. Isso trava os passos 2, 4, 9
+> e 10. A versão em inglês precisa de número maior que 1.7.0.
+>
+> **Em 2026-12-17 os cliques do agente no console funcionaram** (extensão do
+> Chrome), ao contrário de 2026-10-10 e 11.
 >
 > **Quem executa:** o dono. No App Store Connect **quem edita é o dono, e o agente
 > confere** (`AGENTS.md`, lições de 2026-10-10 e 11): o classificador do modo
@@ -86,7 +98,7 @@ num estado editável.
 | **O que colar** | **Nome:** `RadTech Daily` ([ficha, § 1.1](../textos-loja-en-US.md)). **Subtítulo:** `Radiography Study & Review` (§ 1.2). **URL da política de privacidade:** `https://saudediagnostica.com/radtech-daily/en/privacy/` (após publicação) |
 | **Conferir depois** | Recarregar a página com English (U.S.) selecionado e ler os três campos. O nome tem de ser idêntico ao `appName` en-US do app (`radiant-app/src/localization/native/en-US.json`, atualizado na `EUA-A11n`) |
 | **Reversível?** | Sim. A localização se apaga pelo **−** na lista de localizadas, e os países voltam ao idioma principal. Nome e URL de privacidade saem com a **próxima versão**, não na hora |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (liberação de `RadTech Daily`) **e URL** (política) |
+| **Estado** | **BLOQUEADO pela 1.7.0 em liberação pendente** (2026-12-17): os campos ficam cinza e a tela manda lançar o app e criar versão nova. Nome e URL já estão decididos e a URL responde 200 |
 
 ### Passo 3 — Classificação etária: reler o questionário
 
@@ -117,7 +129,7 @@ num estado editável.
 | **O que colar** | Da [ficha, § 1.7](../textos-loja-en-US.md): **Nome de exibição do grupo** `RadTech Daily Unlimited`; **Nome do app** `RadTech Daily`. O nome de referência (interno) **não muda** |
 | **Conferir depois** | Recarregar e ler os dois campos em English (U.S.) |
 | **Reversível?** | Sim, edita-se. Localização é revisada **à parte** da compra (ajuda da Apple), então entra no rascunho de envio do passo 11 |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (`RadTech Daily` escolhido pelo dono, ainda não liberado) |
+| **Estado** | **FEITO em 2026-12-17.** Lido de volta: `RadTech Daily Unlimited` / nome personalizado `RadTech Daily`, "Preparar para envio". O limite do nome do grupo na tela é 35, não 30 |
 
 ### Passo 6 — Cada assinatura: localização en-US
 
@@ -131,7 +143,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Imagem promocional** | **Deixar em branco.** A reprovação 2.3.2 da 1.4.0 veio da imagem (ficha, § 1.7). Enquanto a assinatura estiver numa submissão, o campo de imagem fica desativado (lição de 2026-10-10) |
 | **Conferir depois** | Recarregar e ler nome e descrição de cada uma |
 | **Reversível?** | Sim, edita-se; vai à revisão no passo 11 |
-| **Estado** | **BLOQUEADO por parecer do advogado de marcas** (o nome contém `RadTech Daily`); a descrição está pronta |
+| **Estado** | **FEITO em 2026-12-17** nas duas. Lido de volta: `Unlimited Monthly` e `Unlimited Annual`, com a descrição acima, "Preparar para envio", sem imagem |
 
 ### Passo 7 — Preço em dólar das duas assinaturas
 
@@ -142,7 +154,16 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Assinantes existentes** | Nos EUA não há nenhum (o app não está à venda lá). A tela pede assim mesmo opção A (manter o preço de quem já assina) ou B; com zero assinantes no país, a escolha não muda nada. Escolher A |
 | **Conferir depois** | "Ver todos os preços" mostra o dólar novo nos EUA e **não mudou o Brasil**; data de início conferida. Na sandbox, a tela de planos do app mostra o preço em dólar (EUA-A9) |
 | **Reversível?** | **Não, depois de em vigor:** a ajuda da Apple diz que aumento ou redução não se desfaz depois de valer. Antes da data de início, a alteração agendada pode ser cancelada. Há uma alteração agendada por país e plano: agendar outra sobrescreve a anterior |
-| **Estado** | **BLOQUEADO por D6** |
+| **Estado** | **FEITO em 2026-12-17**, com confirmação do dono antes de salvar: mensal US$ 2.99 → **US$ 6.99**, anual US$ 22.99 → **US$ 49.99**, só Estados Unidos, início em **2026-12-19** (a data mais cedo que o calendário oferecia), opção "manter o preço para assinantes ativos". Na tela: **+** ao lado de "Preços da assinatura" → **Nenhum** → marcar Estados Unidos → data e preço → confirmar. O diálogo abre com os 175 países marcados |
+
+### Passo 7b — Disponibilidade das assinaturas nos EUA (achado em 2026-12-17)
+
+| | |
+| --- | --- |
+| **Onde** | Assinatura → **Disponibilidade** → **Editar** (mensal e anual, uma de cada vez) |
+| **O que fazer** | Marcar **Estados Unidos**. Em 2026-12-17 cada assinatura estava em "1 de 175 países ou regiões": só o Brasil. É uma lista **separada** da disponibilidade do app (passo 12) |
+| **Quando** | Não foi decidido. Sem o app disponível nos EUA a assinatura não aparece para ninguém lá, mas a ordem em relação à revisão não foi conferida na ajuda da Apple |
+| **Estado** | **ABERTO**, espera ordem do dono |
 
 ### Passo 8 — Placar do Game Center: localização en-US
 
@@ -152,7 +173,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **O que colar** | Da [ficha, § 1.8](../textos-loja-en-US.md): nome `Weekly League`; formato inteiro; sufixo singular e plural ` XP` (com espaço). Imagem: a mesma da localização pt-BR, se houver |
 | **Conferir depois** | Recarregar e ler nome e sufixo em English (U.S.); o ID do placar continua `radiant.liga.semanal.xp` (`radiant-app/src/config.ts:51`) |
 | **Reversível?** | Sim, edita-se. Placar enviado não se apaga (só se arquiva), mas aqui não se cria placar novo |
-| **Estado** | **PRONTO** no texto. Entra na submissão do passo 11 junto com a versão (componente do Game Center é aprovado antes de o jogador vê-lo) |
+| **Estado** | **FEITO em 2026-12-17.** Lido de volta: `Weekly League`, inteiro, sufixos ` XP`, com a descrição da ficha; "Preparar para envio". Em inglês a tela pede sufixo singular e plural em campos separados, e o diálogo se redesenha ao escolher o idioma: escolha o idioma antes de clicar nos campos. Entra na submissão do passo 11 junto com a versão |
 
 ### Passo 9 — Versão de lançamento: localização en-US da página da versão
 
@@ -212,15 +233,16 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | --- | --- |
 | 0 Negócios | BLOQUEADO (W-8BEN) |
 | 1 Idioma principal | PRONTO (não mexer) |
-| 2 Localização das informações do app | BLOQUEADO (parecer do advogado de marcas, URL) |
+| 2 Localização das informações do app | BLOQUEADO (1.7.0 em liberação pendente) |
 | 3 Classificação etária | PRONTO na linha de competições; BLOQUEADO (D11, D4) na garantia de idade |
 | 4 Privacidade do app | BLOQUEADO (URL); respostas sem mudança |
-| 5 Grupo de assinaturas | BLOQUEADO (parecer do advogado de marcas) |
-| 6 Localização das assinaturas | BLOQUEADO (parecer do advogado de marcas) |
-| 7 Preço em dólar | BLOQUEADO (D6) |
-| 8 Placar | PRONTO (vai com a versão) |
-| 9 Página da versão en-US | BLOQUEADO (parecer do advogado de marcas, D10, URL, D4, D9, exam room, CAP) |
-| 10 Notas ao revisor | BLOQUEADO (parecer do advogado de marcas, D10) |
+| 5 Grupo de assinaturas | **FEITO em 2026-12-17** |
+| 6 Localização das assinaturas | **FEITO em 2026-12-17** |
+| 7 Preço em dólar | **FEITO em 2026-12-17**: US$ 6.99 e US$ 49.99, valendo em 2026-12-19 |
+| 7b Disponibilidade das assinaturas nos EUA | ABERTO (ordem do dono) |
+| 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
+| 9 Página da versão en-US | BLOQUEADO (1.7.0 em liberação pendente; depois, versão nova com build de produção) |
+| 10 Notas ao revisor | BLOQUEADO (mesma trava do passo 9) |
 | 11 Rascunho de envio | BLOQUEADO (passos 5, 6, 7, 9, 10) |
 | 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
 
