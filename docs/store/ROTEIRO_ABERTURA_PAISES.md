@@ -1,0 +1,147 @@
+# Roteiro de abertura em outros países (App Store)
+
+Escrito em 2026-12-18. Parte do que o lançamento nos EUA já deixou pronto
+([plano](../plans/2026-11-29-lancamento-eua.md),
+[roteiro do console](eua/roteiro-app-store-connect.md)) e lista o que falta para
+abrir o app em países de língua inglesa e portuguesa. **Nada aqui foi alterado no
+console.** Cada abertura de território, mudança de preço ou de ficha depende de
+ordem do dono.
+
+Só iOS. O Android segue sem acesso de produção (D7 do plano dos EUA).
+
+## 1. Estado medido em 2026-12-18
+
+Lido pela API interna do App Store Connect, só com GET, na sessão do dono.
+
+| Item | Valor |
+| --- | --- |
+| Idioma principal do app na loja | `pt-BR` |
+| Fichas existentes | Português (Brasil) e Inglês (EUA) |
+| Territórios com o app disponível | 1 de 175 (Brasil) |
+| Territórios com as assinaturas disponíveis | Brasil e Estados Unidos |
+| Novos territórios entram sozinhos | não (`availableInNewTerritories: false`) |
+| Estado das duas assinaturas | `APPROVED` |
+
+A 1.8.0 (24) está na revisão da Apple desde 2026-12-18; o app ainda não abriu nos
+EUA. Este roteiro só começa depois disso.
+
+### Preços que a Apple calculou a partir do real
+
+São os que valeriam hoje se o território fosse aberto sem mexer no preço. Nos EUA
+era este o caso (US$ 2.99 e US$ 22.99) até o dono fixar US$ 6.99 e US$ 49.99, que
+valem a partir de 2026-12-19.
+
+| Território | Moeda | Mensal | Anual |
+| --- | --- | --- | --- |
+| Brasil (base) | BRL | 19,90 | 149,90 |
+| Estados Unidos (a partir de 2026-12-19) | USD | 6.99 | 49.99 |
+| Canadá | CAD | 3.99 | 29.99 |
+| Reino Unido | GBP | 2.99 | 22.99 |
+| Austrália | AUD | 4.99 | 39.99 |
+| Nova Zelândia | NZD | 4.99 | 39.99 |
+| Filipinas | PHP | 199 | 1490 |
+| Irlanda | EUR | 2.99 | 24.99 |
+| Portugal | EUR | 2.99 | 24.99 |
+| África do Sul | ZAR | 59.99 | 499.99 |
+| Angola | USD | 2.99 | 22.99 |
+| Moçambique | USD | 2.99 | 22.99 |
+| Índia | INR | 299 | 2299 |
+| Nigéria | NGN | 4900 | 39900 |
+
+Canadá, Reino Unido, Austrália e Nova Zelândia estão em menos da metade do preço
+americano novo. O preço por país é decisão do dono, como foi a D6.
+
+## 2. Qual ficha cada loja mostra
+
+Lido em 2026-12-18 na
+[referência de localizações da App Store](https://developer.apple.com/help/app-store-connect/reference/app-store-localizations/)
+e em
+[Localize app information](https://developer.apple.com/help/app-store-connect/manage-app-information/localize-app-information),
+por um subagente; as páginas vieram truncadas e a tabela abaixo é o resumo dele,
+não cópia literal.
+
+| Loja | Idioma padrão | Outro idioma aceito |
+| --- | --- | --- |
+| Canadá | Inglês (Canadá) | Francês (Canadá) |
+| Reino Unido | Inglês (Reino Unido) | — |
+| Austrália | Inglês (Austrália) | Inglês (Reino Unido) |
+| Nova Zelândia | Inglês (Austrália) | Inglês (Reino Unido) |
+| Filipinas, Irlanda, África do Sul, Angola, Moçambique | Inglês (Reino Unido) | — |
+| Portugal | Português (Portugal) | Inglês (Reino Unido) |
+
+**Nenhuma dessas lojas lista Inglês (EUA) nem Português (Brasil).** A documentação
+diz que, sem localização que case, "a próxima mais relevante" é usada, e que no
+resto dos casos a ficha aparece no idioma principal — que hoje é `pt-BR`. Ela
+**não diz** se Inglês (EUA) conta como "mais relevante" para uma loja de Inglês
+(Reino Unido), nem se Português (Brasil) serve a Portugal. Risco concreto: a loja
+do Reino Unido mostrar "Radiant — Radiologia" com descrição em português.
+
+Três saídas, da mais barata para a mais cara:
+
+1. **Medir com um país-sonda.** Abrir só a Nova Zelândia e ler a página pública
+   (`https://apps.apple.com/nz/app/id6797078156`). Se vier a ficha em inglês, o
+   problema não existe.
+2. **Trocar o idioma principal para Inglês (EUA).** Toda loja sem ficha própria
+   passa a cair no inglês; o Brasil continua com a ficha em português. Não foi
+   conferido se a troca pede versão nova.
+3. **Criar as fichas Inglês (Reino Unido), (Austrália) e (Canadá)** copiando a
+   americana. Texto de versão só entra com uma versão editável, ou seja, na
+   próxima depois da 1.8.0.
+
+## 3. Ordem recomendada
+
+| Onda | Países | O que falta |
+| --- | --- | --- |
+| 0 (sonda) | Nova Zelândia | Preço; ler a página pública depois de abrir |
+| 1 | Canadá, Filipinas | Preço. A profissão se chama "technologist" e, nas Filipinas, "RadTech", como no nome americano |
+| 1 | Reino Unido, Austrália | Preço. A profissão é "radiographer": nome e texto soam americanos, mas funcionam |
+| 2 | Irlanda, Portugal | União Europeia: ver seção 4. Em Portugal, também texto brasileiro e o nome "Radiant" |
+| Livre | Angola, Moçambique, África do Sul, Índia, Nigéria | Só preço. Mercados de Android; retorno pequeno no iOS |
+
+Tamanho de mercado e número de estudantes por país **não foram medidos**.
+
+O app em si não muda: o idioma segue o do aparelho, qualquer inglês abre em
+`en-US`, qualquer português em `pt-BR` e o resto cai em inglês
+([ADR de idiomas](../adr/ADR-2026-11-29-localizacao-radiant.md)). O conteúdo não
+cita lei nem conselho de um país desde a 1.7
+([ADR da trilha internacional](../adr/ADR-2026-11-18-trilha-internacional-e-dobrada.md)).
+
+## 4. Pendências que não são de console
+
+- **União Europeia, status de comerciante (DSA).** A
+  [página da Apple](https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/)
+  diz que quem se declara comerciante publica na ficha endereço ou caixa postal,
+  telefone e e-mail, e que receita do app é um dos critérios. Quem decide se é
+  comerciante é o próprio desenvolvedor. O dono evitou publicar endereço e
+  telefone nos EUA (D4); é a mesma escolha aqui, e por isso a União Europeia fica
+  na onda 2.
+- **Marca.** A triagem de `RadTech Daily` cobriu só o USPTO
+  ([nomes candidatos](eua/nomes-candidatos.md)). Nenhuma busca foi feita no Reino
+  Unido, Canadá, Austrália ou União Europeia. Em português o nome segue "Radiant",
+  e o visualizador RadiAnt é de empresa europeia: Portugal pede essa conferência.
+- **Quebec.** A loja do Canadá aceita francês e o app não tem. A exigência legal
+  de francês em Quebec para um app não foi verificada.
+- **Imposto.** A retenção para pessoa física no Brasil não foi verificada nem
+  para os EUA (D6); vale o mesmo para cada país novo.
+- **Suporte.** As páginas de privacidade e suporte em inglês já existem e servem
+  a qualquer país de língua inglesa.
+
+## 5. Passo a passo de um território
+
+O dono clica; o agente lê de volta pela API da página (lição de 2026-10-10 no
+`AGENTS.md`).
+
+1. **Preço.** Em cada assinatura, Preços da assinatura → alterar o território.
+   O console mostra o valor antes de salvar. Conferir depois:
+   `/iris/v1/subscriptions/<id>/prices?filter[territory]=<AAA>&include=subscriptionPricePoint`.
+   Mensal `6812298965`, anual `6812340573`.
+2. **Disponibilidade das assinaturas.** Nas duas, incluir o território. Conferir:
+   `/iris/v1/subscriptions/<id>/subscriptionAvailability?include=availableTerritories`.
+3. **Disponibilidade do app.** Preços e disponibilidade → incluir o território.
+   Conferir: `/iris/v2/appAvailabilities/6797078156?include=territoryAvailabilities`.
+4. **Página pública.** Abrir `https://apps.apple.com/<país>/app/id6797078156` e
+   conferir idioma da ficha, nome e preço exibido.
+5. **Registrar** em [`STATUS.md`](../STATUS.md) o território, o preço e a data.
+
+Para desfazer, tire o território da disponibilidade do app; o
+[plano de reversão dos EUA](eua/plano-de-reversao.md) descreve o resto.
