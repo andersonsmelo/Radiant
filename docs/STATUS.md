@@ -22,7 +22,7 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 | Frente | Estado | Medido em |
 | --- | --- | --- |
 | **App Store, liberada** | **`1.7.0 (19)` liberada pelo dono em 2026-12-17**, para todos os usuários de uma vez, só no Brasil e em português. O console passou de "Liberação do desenvolvedor pendente" a "Pronto para distribuição" (clique do agente, com ordem do dono na conversa). **Não verificado:** a consulta pública da App Store brasileira depois da liberação; a Apple avisa que pode levar até 24 horas. | 2026-12-17 |
-| **App Store, em preparo** | **`1.8.0` criada em 2026-12-17, em "Preparar para envio", sem build.** É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-17 |
+| **App Store, em preparo** | **`1.8.0` criada em 2026-12-17, em "Preparar para envio", sem build anexado; o build `1.8.0 (24)` está no TestFlight desde 2026-12-18.** É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-17 |
 | **App Store, aprovada** | **`1.6.0 (18)` aprovada pela Apple em 2026-11-18**, com o placar `radiant.liga.semanal.xp` no mesmo envio (`87cd4e73`); e-mail "Review of your submission is complete" recebido pelo dono às 14:53 (America/Bahia). Lançamento automático após a aprovação. **A consulta pública da App Store brasileira ainda devolvia a 1.5.0** na tarde de 2026-11-18; a Apple avisa que pode levar até 24 horas. | 2026-11-18 |
 | **App Store, no ar na última consulta** | **`1.5.0 (14)` aprovada e liberada em 2026-11-11.** A Apple mandou o e-mail de aprovação às 18h44 (America/Bahia), e a consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) mostrou a versão 1.5.0, liberada às 18h47, com as novidades aprovadas pelo dono, medido às 19h59. Envio `cf9045f1`, liberação automática para todos de uma vez. Build compilada do `6c11140`; a PR #69 entrou na `main` em `20dd593`. O agente montou a versão no App Store Connect a pedido do dono e conferiu tudo pela API interna. **A descrição da página continua a da 1.4.0** e cita "Fundamentos", "Tórax e Abdome" e estudantes de medicina. **Não verificado:** o app no aparelho pelo TestFlight e o estado interno do App Store Connect depois da aprovação; o conteúdo foi revisado só por IA. | 2026-11-11 |
 | **App Store, anterior** | **`1.4.0 (12)` aprovada e liberada em 2026-10-12, às 08:47 (America/Bahia), para o Brasil; "Pronto para distribuição" no App Store Connect.** Os dois produtos e o grupo "Radiant Ilimitado" também foram aprovados (submissão `a5e5a094`). Binário = `main` em `221e2ec`. A página pública brasileira já mostra **`1.4.0` às 08:50**, com mensal de R$ 19,90 e anual de R$ 149,90. [Evidência](evidence/2026-10-12-radiant-liberacao-1-4-0.md). | 2026-10-12 |
@@ -1254,7 +1254,26 @@ rodar interativo, com o login da Apple do dono.
 **Não verificado:** nenhuma tela no aparelho (nome sob o ícone, tela de planos
 com produto e preço, toque nos três links em Ajustes, folha de faixa etária da
 Apple). O iPhone do dono não estava ligado ao Mac, e o build ad hoc não roda em
-simulador. A versão 1.8.0 está na PR 133.
+simulador. A versão 1.8.0 entrou na `main` pela PR 133.
+
+## Lançamento nos EUA — build de produção (medido em 2026-12-18)
+
+| Item | Estado | Medido em |
+| --- | --- | --- |
+| **Build de produção** (`484f71f0`) | **Verde: `1.8.0 (24)`**, da `main` em `0c01a50a`, imagem do Xcode 26.2, interativo, com ordem do dono. Os números 20 a 23 foram gastos por tentativas que morreram antes de criar build. | 2026-12-18 |
+| **TestFlight** | Envio do EAS concluído (`bb7bb46b`). No App Store Connect: versão 1.8.0, compilação 24, "Pronta para envio", grupo Radiant Internal. **Não anexada à versão 1.8.0 da loja.** | 2026-12-18 |
+| **Capacidades do identificador** | App Groups, Declared Age Range, Game Center, iCloud, In-App Purchase e Push Notifications marcadas no portal da Apple, lidas depois do build. O build religou App Groups. | 2026-12-18 |
+| **Perfil App Store** | O do app (`9765A58UZ6`) foi atualizado pelo EAS no login; o dos widgets já era válido. | 2026-12-18 |
+
+**O `eas-cli` 24.8.0 do projeto não entra mais na Apple com senha.** Com a
+sessão salva expirada, ele falha em "Authentication with Apple Developer Portal
+failed" com `Received undefined`. O build saiu com
+`npx -y eas-cli@28.5.0 build --profile production --platform ios --auto-submit --no-wait`,
+sem mudar o `package.json`. O login é do dono, no terminal.
+
+**Não verificado:** nenhuma tela do build 24 no aparelho. Falta, para enviar à
+revisão: anexar o build à versão, a captura de revisão da assinatura em dólar e
+a disponibilidade das assinaturas nos EUA.
 
 ## Bloqueios abertos, por frente
 
