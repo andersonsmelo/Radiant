@@ -1210,13 +1210,13 @@ de volta depois de recarregar a página. O passo a passo está no
 | **Nome, subtítulo e URL de privacidade em inglês** | Nome `RadTech Daily`, subtítulo `Radiography Study & Review`, URL `https://saudediagnostica.com/radtech-daily/en/privacy/`. O console aceitou o nome. Os três saem com a 1.8.0. Em português nada mudou (`Radiant — Radiologia`). | 2026-12-17 |
 | **Página da versão 1.8.0, inglês (EUA)** | Texto promocional (169), descrição (3.134), novidades (648), palavras-chave (95) e URL de suporte `https://saudediagnostica.com/radtech-daily/en/support/`, copiados da [ficha](store/textos-loja-en-US.md). Notas ao revisor trocadas pelas da ficha (2.154; campo único por versão). A página em português da 1.8.0 ainda repete os textos da 1.7.0, inclusive as novidades. | 2026-12-17 |
 | **Capturas, inglês (EUA)** | As seis de `docs/store/assets/en-US/`, na ordem, no grupo obrigatório "iPhone com Dynamic Island (tela média)". **O grupo só aceita 1179×2556 ou 1206×2622, e as do repositório têm 1242×2688**: subiram cópias reduzidas com `sips -z 2556 1179`, que apertam a largura em 2 px (0,17%). Os grupos de tela grande usam essas mesmas. iPad sem capturas, como em português. | 2026-12-17 |
-| **Disponibilidade** | App e as duas assinaturas só no Brasil (1 de 175). **A disponibilidade da assinatura é uma lista separada da do app**; os EUA terão de entrar nas duas. Nenhuma foi aberta. | 2026-12-17 |
+| **Disponibilidade** | **Assinaturas abertas nos EUA em 2026-12-18**, com ordem do dono: mensal e anual em "2 de 175" (Brasil e Estados Unidos). Até 2026-12-19 o preço americano em vigor é o antigo (US$ 2.99 e US$ 22.99); a mudança agendada para US$ 6.99 e US$ 49.99 continua lá, lida pela API da página depois de abrir. **O app segue só no Brasil**, então ninguém nos EUA vê nem compra. | 2026-12-18 |
 | **Revisão** | Nada enviado. As sete submissões do app estão concluídas; não há rascunho aberto. A 1.8.0 tem o build 24 anexado desde 2026-12-18. | 2026-12-18 |
 
 Os textos em português do grupo, dos planos e do placar não mudaram e seguem
 aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar para
 envio" com o mesmo texto. **Não verificado:** acordo de apps pagos e formulário
-fiscal (Negócios), a captura de revisão da assinatura em dólar (não existe) e o
+fiscal (Negócios) e o
 preço em dólar na tela de planos do app depois de 2026-12-19. Os avisos da Apple
 na página da versão (perguntas novas de classificação etária, com prazo em
 2027-01-15, e duas exigências da China continental) não foram tratados.
@@ -1275,8 +1275,22 @@ sem mudar o `package.json`. O login é do dono, no terminal.
 nome sob o ícone, tela de planos e os três links ("Estão certas"). O agente não
 viu as telas. **Não verificado:** a folha de faixa etária da Apple e o preço em
 dólar, que não se espera ver numa conta do Brasil. Falta, para enviar à
-revisão: a captura de revisão da assinatura em dólar e a disponibilidade das
-assinaturas nos EUA.
+revisão: montar o rascunho (assinaturas, grupo e placar primeiro, versão por
+último) e a ordem do dono. As assinaturas já estão abertas nos EUA.
+
+**Captura de revisão da assinatura em dólar, feita em 2026-12-18:**
+`docs/store/assets/en-US/subscription-review.png` (1206×2622). Mostra
+`RadTech Daily Unlimited`, Monthly a $6.99, Annual a $49.99, o texto de renovação,
+Restore Purchases, Terms of Use e Privacy Policy; a tela foi rolada para os links
+caberem. App Debug da `main` em `d1ed13c9`, lançado pelo botão de executar do
+Xcode com o esquema local `Radiant-US`; os preços vêm do arquivo de teste
+`RadiantUnlimited-US.storekit`, não da loja. Para compilar no Xcode 27.3, três
+ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 no
+`Podfile`, e `SENTRY_DISABLE_AUTO_UPLOAD=true` e Node 20 no `.xcode.env.local`
+(sem eles o Xcode reprova o build no envio ao Sentry). **Anexada em 2026-12-18**
+às informações de revisão da versão 1.8.0 no App Store Connect, com ordem do
+dono; o console grava o anexo na hora, e ele foi lido de volta depois de
+recarregar.
 
 ## Bloqueios abertos, por frente
 

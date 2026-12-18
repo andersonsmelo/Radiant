@@ -163,7 +163,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Onde** | Assinatura → **Disponibilidade** → **Editar** (mensal e anual, uma de cada vez) |
 | **O que fazer** | Marcar **Estados Unidos**. Em 2026-12-17 cada assinatura estava em "1 de 175 países ou regiões": só o Brasil. É uma lista **separada** da disponibilidade do app (passo 12) |
 | **Quando** | Não foi decidido. Sem o app disponível nos EUA a assinatura não aparece para ninguém lá, mas a ordem em relação à revisão não foi conferida na ajuda da Apple |
-| **Estado** | **ABERTO**, espera ordem do dono |
+| **Estado** | **FEITO em 2026-12-18**, com ordem do dono: as duas em "2 de 175". A tela de confirmação mostrou o preço em vigor no dia (US$ 2.99 e US$ 22.99); a mudança agendada para 2026-12-19 não foi afetada. Na anual a lista se chama "Disponibilidade de cobrança antecipada" |
 
 ### Passo 8 — Placar do Game Center: localização en-US
 
@@ -195,7 +195,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Anexo** | Captura de revisão da assinatura en-US com preço em dólar ([seção 4](#4-capturas-em-inglês-necessárias)) |
 | **Conferir depois** | Ler as notas de volta depois de recarregar. Elas são **um campo só por versão**, não por idioma: o texto em inglês substitui o português nessa versão |
 | **Reversível?** | Sim; a seção se edita a qualquer momento (ajuda da Apple) |
-| **Estado** | **Notas FEITAS em 2026-12-17** (2.154 caracteres). **Falta o anexo:** a captura de revisão da assinatura em dólar não existe. O contato da revisão ficou o que já estava no console |
+| **Estado** | **Notas FEITAS em 2026-12-17** (2.154 caracteres). **Captura de revisão em dólar anexada em 2026-12-18** (`docs/store/assets/en-US/subscription-review.png`), lida de volta depois de recarregar. O contato da revisão ficou o que já estava no console |
 
 ### Passo 11 — Rascunho de envio: assinaturas primeiro, versão por último
 
@@ -239,11 +239,11 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | 5 Grupo de assinaturas | **FEITO em 2026-12-17** |
 | 6 Localização das assinaturas | **FEITO em 2026-12-17** |
 | 7 Preço em dólar | **FEITO em 2026-12-17**: US$ 6.99 e US$ 49.99, valendo em 2026-12-19 |
-| 7b Disponibilidade das assinaturas nos EUA | ABERTO (ordem do dono) |
+| 7b Disponibilidade das assinaturas nos EUA | **FEITO em 2026-12-18** |
 | 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
 | 9 Página da versão en-US | **FEITO**: textos e capturas em 2026-12-17, build 24 anexado em 2026-12-18 |
-| 10 Notas ao revisor | **FEITO em 2026-12-17** (notas); falta a captura de revisão da assinatura em dólar |
-| 11 Rascunho de envio | ABERTO (falta a captura de revisão em dólar, o passo 7b e a ordem do dono) |
+| 10 Notas ao revisor | **FEITO**: notas em 2026-12-17, captura de revisão em dólar anexada em 2026-12-18 |
+| 11 Rascunho de envio | ABERTO (falta a ordem do dono) |
 | 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
 
 ## 4. Capturas em inglês necessárias
