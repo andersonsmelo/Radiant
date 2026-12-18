@@ -214,7 +214,7 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | **Por que esta ordem** | Em 2026-10-11 a versão foi adicionada primeiro, sem rascunho, e foi à revisão **sozinha em 10 segundos**; teve de ser cancelada. Com as assinaturas e o grupo já no rascunho, o diálogo avisa o que falta e mantém o envio desativado |
 | **Conferir depois** | O agente lê, só com GET, `reviewSubmissions` e `reviewSubmissions/<id>/items` pela API interna da página. O `id` de cada item, decodificado de base64, diz o tipo: **6 versão, 18 assinatura, 19 grupo** (lição de 2026-10-10 e 11). O erro real de um botão se lê no `read_network_requests` |
 | **Reversível?** | Parcialmente. Uma submissão reprovada **prende os itens**: tirar uma assinatura com o ⊖ a deixa "Removido" mas ainda ligada, e "Adicionar para revisão" devolve o 409 `ITEM_PART_OF_ANOTHER_SUBMISSION`. A saída é **Cancelar envio** da submissão inteira e montar outra |
-| **Estado** | **BLOQUEADO** por tudo o que trava os passos 5, 6, 7, 9 e 10 |
+| **Estado** | **FEITO em 2026-12-18**, com ordem do dono: submissão `3df20cbb`, cinco itens (versão, duas assinaturas, grupo, placar), `WAITING_FOR_REVIEW`. O primeiro "Adicionar para revisão" cria o rascunho; do segundo item em diante o menu oferece "Rascunho de envio (N)". Ao adicionar a versão, o console lista as mudanças nas informações compartilhadas e pede "Continuar"; isso ainda não envia |
 
 ### Passo 12 — Disponibilidade nos Estados Unidos (último passo)
 
@@ -243,7 +243,7 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
 | 9 Página da versão en-US | **FEITO**: textos e capturas em 2026-12-17, build 24 anexado em 2026-12-18 |
 | 10 Notas ao revisor | **FEITO**: notas em 2026-12-17, captura de revisão em dólar anexada em 2026-12-18 |
-| 11 Rascunho de envio | ABERTO (falta a ordem do dono) |
+| 11 Rascunho de envio | **ENVIADO em 2026-12-18** (aguardando revisão) |
 | 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
 
 ## 4. Capturas em inglês necessárias
