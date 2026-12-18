@@ -22,7 +22,7 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 | Frente | Estado | Medido em |
 | --- | --- | --- |
 | **App Store, liberada** | **`1.7.0 (19)` liberada pelo dono em 2026-12-17**, para todos os usuários de uma vez, só no Brasil e em português. O console passou de "Liberação do desenvolvedor pendente" a "Pronto para distribuição" (clique do agente, com ordem do dono na conversa). **Não verificado:** a consulta pública da App Store brasileira depois da liberação; a Apple avisa que pode levar até 24 horas. | 2026-12-17 |
-| **App Store, em preparo** | **`1.8.0` criada em 2026-12-17, em "Preparar para envio", com o build `1.8.0 (24)` anexado em 2026-12-18.** É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-17 |
+| **App Store, em revisão** | **`1.8.0 (24)` enviada à revisão da Apple em 2026-12-18, às 13:43 (America/Bahia)**, com ordem do dono: submissão `3df20cbb`, "Aguardando revisão". Lançamento manual: aprovada, só vai ao ar quando o dono liberar. É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-18 |
 | **App Store, aprovada** | **`1.6.0 (18)` aprovada pela Apple em 2026-11-18**, com o placar `radiant.liga.semanal.xp` no mesmo envio (`87cd4e73`); e-mail "Review of your submission is complete" recebido pelo dono às 14:53 (America/Bahia). Lançamento automático após a aprovação. **A consulta pública da App Store brasileira ainda devolvia a 1.5.0** na tarde de 2026-11-18; a Apple avisa que pode levar até 24 horas. | 2026-11-18 |
 | **App Store, no ar na última consulta** | **`1.5.0 (14)` aprovada e liberada em 2026-11-11.** A Apple mandou o e-mail de aprovação às 18h44 (America/Bahia), e a consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) mostrou a versão 1.5.0, liberada às 18h47, com as novidades aprovadas pelo dono, medido às 19h59. Envio `cf9045f1`, liberação automática para todos de uma vez. Build compilada do `6c11140`; a PR #69 entrou na `main` em `20dd593`. O agente montou a versão no App Store Connect a pedido do dono e conferiu tudo pela API interna. **A descrição da página continua a da 1.4.0** e cita "Fundamentos", "Tórax e Abdome" e estudantes de medicina. **Não verificado:** o app no aparelho pelo TestFlight e o estado interno do App Store Connect depois da aprovação; o conteúdo foi revisado só por IA. | 2026-11-11 |
 | **App Store, anterior** | **`1.4.0 (12)` aprovada e liberada em 2026-10-12, às 08:47 (America/Bahia), para o Brasil; "Pronto para distribuição" no App Store Connect.** Os dois produtos e o grupo "Radiant Ilimitado" também foram aprovados (submissão `a5e5a094`). Binário = `main` em `221e2ec`. A página pública brasileira já mostra **`1.4.0` às 08:50**, com mensal de R$ 19,90 e anual de R$ 149,90. [Evidência](evidence/2026-10-12-radiant-liberacao-1-4-0.md). | 2026-10-12 |
@@ -1208,15 +1208,15 @@ de volta depois de recarregar a página. O passo a passo está no
 | **Preço nos EUA** | Agendado para **2026-12-19**: mensal **US$ 6.99** (era US$ 2.99) e anual **US$ 49.99** (era US$ 22.99), os dois valores antigos calculados pela Apple. Só o território Estados Unidos mudou: cada plano tem 176 linhas de preço e uma única com data futura. Brasil segue em R$ 19,90 e R$ 149,90. Confirmado pelo dono na conversa antes de salvar. | 2026-12-17 |
 | **Placar `radiant.liga.semanal.xp`, inglês (EUA)** | `Weekly League`, números inteiros, sufixos ` XP`, descrição da ficha. "Preparar para envio". | 2026-12-17 |
 | **Nome, subtítulo e URL de privacidade em inglês** | Nome `RadTech Daily`, subtítulo `Radiography Study & Review`, URL `https://saudediagnostica.com/radtech-daily/en/privacy/`. O console aceitou o nome. Os três saem com a 1.8.0. Em português nada mudou (`Radiant — Radiologia`). | 2026-12-17 |
-| **Página da versão 1.8.0, inglês (EUA)** | Texto promocional (169), descrição (3.134), novidades (648), palavras-chave (95) e URL de suporte `https://saudediagnostica.com/radtech-daily/en/support/`, copiados da [ficha](store/textos-loja-en-US.md). Notas ao revisor trocadas pelas da ficha (2.154; campo único por versão). A página em português da 1.8.0 ainda repete os textos da 1.7.0, inclusive as novidades. | 2026-12-17 |
+| **Página da versão 1.8.0, inglês (EUA)** | Texto promocional (169), descrição (3.134), novidades (648), palavras-chave (95) e URL de suporte `https://saudediagnostica.com/radtech-daily/en/support/`, copiados da [ficha](store/textos-loja-en-US.md). Notas ao revisor trocadas pelas da ficha (2.154; campo único por versão). Na página em português da 1.8.0 só as novidades mudaram, em 2026-12-18, com texto aprovado pelo dono ("O app agora também está disponível em inglês…"); o resto repete a 1.7.0. | 2026-12-17 |
 | **Capturas, inglês (EUA)** | As seis de `docs/store/assets/en-US/`, na ordem, no grupo obrigatório "iPhone com Dynamic Island (tela média)". **O grupo só aceita 1179×2556 ou 1206×2622, e as do repositório têm 1242×2688**: subiram cópias reduzidas com `sips -z 2556 1179`, que apertam a largura em 2 px (0,17%). Os grupos de tela grande usam essas mesmas. iPad sem capturas, como em português. | 2026-12-17 |
-| **Disponibilidade** | App e as duas assinaturas só no Brasil (1 de 175). **A disponibilidade da assinatura é uma lista separada da do app**; os EUA terão de entrar nas duas. Nenhuma foi aberta. | 2026-12-17 |
-| **Revisão** | Nada enviado. As sete submissões do app estão concluídas; não há rascunho aberto. A 1.8.0 tem o build 24 anexado desde 2026-12-18. | 2026-12-18 |
+| **Disponibilidade** | **Assinaturas abertas nos EUA em 2026-12-18**, com ordem do dono: mensal e anual em "2 de 175" (Brasil e Estados Unidos). Até 2026-12-19 o preço americano em vigor é o antigo (US$ 2.99 e US$ 22.99); a mudança agendada para US$ 6.99 e US$ 49.99 continua lá, lida pela API da página depois de abrir. **O app segue só no Brasil**, então ninguém nos EUA vê nem compra. | 2026-12-18 |
+| **Revisão** | **Enviado em 2026-12-18**: submissão `3df20cbb` com cinco itens, lidos pela API da página antes e depois do envio: versão 1.8.0 (24), assinaturas mensal e anual, grupo e placar. Montada pelas assinaturas, com a versão por último. Estado: `WAITING_FOR_REVIEW`. | 2026-12-18 |
 
 Os textos em português do grupo, dos planos e do placar não mudaram e seguem
 aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar para
 envio" com o mesmo texto. **Não verificado:** acordo de apps pagos e formulário
-fiscal (Negócios), a captura de revisão da assinatura em dólar (não existe) e o
+fiscal (Negócios) e o
 preço em dólar na tela de planos do app depois de 2026-12-19. Os avisos da Apple
 na página da versão (perguntas novas de classificação etária, com prazo em
 2027-01-15, e duas exigências da China continental) não foram tratados.
@@ -1275,8 +1275,25 @@ sem mudar o `package.json`. O login é do dono, no terminal.
 nome sob o ícone, tela de planos e os três links ("Estão certas"). O agente não
 viu as telas. **Não verificado:** a folha de faixa etária da Apple e o preço em
 dólar, que não se espera ver numa conta do Brasil. Falta, para enviar à
-revisão: a captura de revisão da assinatura em dólar e a disponibilidade das
-assinaturas nos EUA.
+revisão: nada; **foi enviado em 2026-12-18** (linha "Revisão" da seção do
+console). No dia do envio o preço americano em vigor ainda era US$ 2.99 e
+US$ 22.99, diferente da captura anexada (US$ 6.99 e US$ 49.99, que valem a
+partir de 2026-12-19); o dono foi avisado e mandou enviar. **Depois da
+aprovação:** liberar a versão e abrir o app nos EUA, cada um com ordem do dono.
+
+**Captura de revisão da assinatura em dólar, feita em 2026-12-18:**
+`docs/store/assets/en-US/subscription-review.png` (1206×2622). Mostra
+`RadTech Daily Unlimited`, Monthly a $6.99, Annual a $49.99, o texto de renovação,
+Restore Purchases, Terms of Use e Privacy Policy; a tela foi rolada para os links
+caberem. App Debug da `main` em `d1ed13c9`, lançado pelo botão de executar do
+Xcode com o esquema local `Radiant-US`; os preços vêm do arquivo de teste
+`RadiantUnlimited-US.storekit`, não da loja. Para compilar no Xcode 27.3, três
+ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 no
+`Podfile`, e `SENTRY_DISABLE_AUTO_UPLOAD=true` e Node 20 no `.xcode.env.local`
+(sem eles o Xcode reprova o build no envio ao Sentry). **Anexada em 2026-12-18**
+às informações de revisão da versão 1.8.0 no App Store Connect, com ordem do
+dono; o console grava o anexo na hora, e ele foi lido de volta depois de
+recarregar.
 
 ## Bloqueios abertos, por frente
 

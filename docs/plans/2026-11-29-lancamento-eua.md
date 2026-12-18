@@ -284,7 +284,7 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Política em português | dono | — | **a decidir**: a política publicada em pt-BR também não descreve o backup opcional no iCloud |
 | Termos e preço | controlador | D5, D6 | **feito em 2026-12-17**: 23 termos uniformizados nas 40 unidades (cerca de 240 textos), "exam room" trocado por "imaging room", título da m09 sem "Exam Prep" e preço dos EUA no arquivo de teste |
 | Páginas em inglês | controlador | D4, D9 | **publicadas em 2026-12-17**, com ordem do dono: política de privacidade e suporte respondem 200 e os links do app em inglês apontam para elas |
-| Console en-US | controlador | D2, D6, D10 | **feito em 2026-12-17**, com ordem do dono a cada passo: 1.7.0 liberada no Brasil, 1.8.0 criada, nome, subtítulo, URLs, textos, notas ao revisor e seis capturas em inglês; antes, grupo, planos, preço e placar. **Falta:** build de produção, captura de revisão da assinatura em dólar, disponibilidade das assinaturas e do app nos EUA, envio à revisão ([estado](../STATUS.md)) |
+| Console en-US | controlador | D2, D6, D10 | **enviado à revisão em 2026-12-18**, com ordem do dono a cada passo: 1.7.0 liberada no Brasil, 1.8.0 com a página em inglês, build de produção 24, captura de revisão em dólar, assinaturas abertas nos EUA e submissão `3df20cbb` com cinco itens. **Falta:** aprovação da Apple, liberar a versão e abrir o app nos EUA ([estado](../STATUS.md)) |
 | Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
 | EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
 | EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
