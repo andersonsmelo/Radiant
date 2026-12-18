@@ -184,7 +184,7 @@ Repetir para a **mensal** e para a **anual**. Os IDs de produto não mudam
 | **Conferir antes de colar** | Lição de 2026-11-17 e 18: cada afirmação sobre o que o app faz ou cobra leva um `grep` antes de salvar. A conferência de 2026-12-04 está na [seção 7 da ficha](../textos-loja-en-US.md); se a build tiver mudado depois dela, refazer as linhas afetadas |
 | **Conferir depois** | Ler os campos de volta, recarregar, ler de novo. A descrição tem de conter os links de Privacy Policy e Terms of Use (diretriz 3.1.2; a 1.4.0 foi reprovada em 2026-10-10 pela falta do EULA na descrição) |
 | **Reversível?** | Sim até o envio; o texto promocional muda depois sem nova versão (ajuda da Apple); os demais campos só com nova versão |
-| **Estado** | **FEITO em 2026-12-17** na versão 1.8.0: os cinco campos e as seis capturas, lidos de volta depois de recarregar. As capturas subiram reduzidas para 1179×2556 ([seção 4](#4-capturas-em-inglês-necessárias)). **Falta o build** |
+| **Estado** | **FEITO em 2026-12-17** na versão 1.8.0: os cinco campos e as seis capturas, lidos de volta depois de recarregar. As capturas subiram reduzidas para 1179×2556 ([seção 4](#4-capturas-em-inglês-necessárias)). **Build `1.8.0 (24)` anexado em 2026-12-18** |
 
 ### Passo 10 — Informações para a revisão da Apple
 
@@ -241,9 +241,9 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | 7 Preço em dólar | **FEITO em 2026-12-17**: US$ 6.99 e US$ 49.99, valendo em 2026-12-19 |
 | 7b Disponibilidade das assinaturas nos EUA | ABERTO (ordem do dono) |
 | 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
-| 9 Página da versão en-US | **FEITO em 2026-12-17** na 1.8.0 (textos e capturas); falta anexar o build de produção |
+| 9 Página da versão en-US | **FEITO**: textos e capturas em 2026-12-17, build 24 anexado em 2026-12-18 |
 | 10 Notas ao revisor | **FEITO em 2026-12-17** (notas); falta a captura de revisão da assinatura em dólar |
-| 11 Rascunho de envio | ABERTO (falta o build de produção e a ordem do dono) |
+| 11 Rascunho de envio | ABERTO (falta a captura de revisão em dólar, o passo 7b e a ordem do dono) |
 | 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
 
 ## 4. Capturas em inglês necessárias
