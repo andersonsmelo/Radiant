@@ -256,6 +256,7 @@ varredura do padrão `jest.spyOn` sobre mocks oficiais também fecharam em
 
 - checklist: [`release/CHECKLIST_RELEASE_V1.3.md`](release/CHECKLIST_RELEASE_V1.3.md)
 - Play Console: [`store/RUNBOOK_PLAY_CONSOLE.md`](store/RUNBOOK_PLAY_CONSOLE.md)
+- abertura em outros países: [`store/ROTEIRO_ABERTURA_PAISES.md`](store/ROTEIRO_ABERTURA_PAISES.md)
 - EAS: [`store/EAS_SUBMIT_SETUP.md`](store/EAS_SUBMIT_SETUP.md)
 - convites: [`store/TESTER_INVITE_KIT.md`](store/TESTER_INVITE_KIT.md)
 - dados e classificação: [`store/DATA_SAFETY_E_CLASSIFICACAO.md`](store/DATA_SAFETY_E_CLASSIFICACAO.md)

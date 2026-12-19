@@ -1281,6 +1281,11 @@ US$ 22.99, diferente da captura anexada (US$ 6.99 e US$ 49.99, que valem a
 partir de 2026-12-19); o dono foi avisado e mandou enviar. **Depois da
 aprovação:** liberar a versão e abrir o app nos EUA, cada um com ordem do dono.
 
+**Outros países, medido em 2026-12-18:** nada aberto. O
+[roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
+Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
+loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
+
 **Captura de revisão da assinatura em dólar, feita em 2026-12-18:**
 `docs/store/assets/en-US/subscription-review.png` (1206×2622). Mostra
 `RadTech Daily Unlimited`, Monthly a $6.99, Annual a $49.99, o texto de renovação,
