@@ -225,7 +225,7 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | **O que marcar** | Só **Estados Unidos**. Outros países de língua inglesa estão fora desta onda (plano, seção 6). Não marcar "novos países automaticamente" |
 | **Conferir depois** | A lista mostra Brasil e Estados Unidos; a página da loja dos EUA (`apps.apple.com/us/…`) abre em até 24 h com o nome e o texto en-US |
 | **Reversível?** | Sim. Desmarcar o país tira o app de lá; quem já baixou mantém o app e as atualizações |
-| **Estado** | **BLOQUEADO por** aprovação da versão (passo 11) e pela ordem de lançamento do dono (porta P4) |
+| **Estado** | **FEITO em 2026-12-19**, com ordem do dono: a 1.8.0 foi liberada primeiro e conferida na loja pública do Brasil; só então os Estados Unidos foram marcados. A confirmação lista o país e não mostra preço (app gratuito). Lido de volta: "2 países ou regiões", Estados Unidos em processamento |
 
 ## 3. Resumo dos estados
 
@@ -243,8 +243,8 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 | 8 Placar | **FEITO em 2026-12-17** (vai à revisão com a versão) |
 | 9 Página da versão en-US | **FEITO**: textos e capturas em 2026-12-17, build 24 anexado em 2026-12-18 |
 | 10 Notas ao revisor | **FEITO**: notas em 2026-12-17, captura de revisão em dólar anexada em 2026-12-18 |
-| 11 Rascunho de envio | **ENVIADO em 2026-12-18** (aguardando revisão) |
-| 12 Disponibilidade nos EUA | BLOQUEADO (aprovação e P4) |
+| 11 Rascunho de envio | **APROVADO em 2026-12-18**; versão liberada em 2026-12-19 |
+| 12 Disponibilidade nos EUA | **FEITO em 2026-12-19** (em processamento na Apple) |
 
 ## 4. Capturas em inglês necessárias
 

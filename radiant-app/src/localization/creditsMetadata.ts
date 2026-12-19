@@ -84,7 +84,7 @@ export const creditsMetadataEnUS: Readonly<Record<string, { alt: string; modific
         "modification": "Cropped to separate the panel without resizing, then encoded as grayscale JPEG."
     },
     "image:rtg-2026:m29:rm-artefato-metal-ombro-01": {
-        "alt": "Sagittal shoulder image with bright areas grouped around dark spots.",
+        "alt": "Sagittal grayscale shoulder image.",
         "modification": "Cropped to separate the panel without resizing, then encoded as grayscale JPEG."
     },
     "image:rtg-2026:m29:rm-artefato-dobramento-esfera-01": {
@@ -92,11 +92,11 @@ export const creditsMetadataEnUS: Readonly<Record<string, { alt: string; modific
         "modification": "Cropped both acquisitions to remove the printed caption, then encoded as grayscale JPEG without resizing."
     },
     "image:rtg-2026:m29:rm-movimento-sagital-referencia-01": {
-        "alt": "Sagittal grayscale brain image. Several dark sulci stand out from the surrounding gray tissue.",
+        "alt": "Sagittal grayscale brain image.",
         "modification": "Cropped to separate the panel without resizing, then encoded as grayscale JPEG."
     },
     "image:rtg-2026:m29:rm-movimento-sagital-artefato-01": {
-        "alt": "Sagittal grayscale brain image. Several sulci blend into the surrounding gray regions.",
+        "alt": "Sagittal grayscale brain image.",
         "modification": "Cropped to separate the panel without resizing, then encoded as grayscale JPEG."
     },
     "cranio-de-perfil-ossos": {

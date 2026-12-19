@@ -6,7 +6,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m23",
-  "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff",
+  "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc",
   "trackId": "track:rtg-2026:m23",
   "unitId": "unit:rtg-2026:m23",
   "contentVersion": "rtg-2026-m23-v1",
@@ -559,7 +559,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
             "accessibility": {
               "label": "Múltipla escolha: Na aula anterior, qual passo do roteiro procura marcas que não são do corpo?"
             },
-            "help": "Lembre qual passo fecha a rotina.",
+            "help": "Esse passo vem logo depois de conferir a posição.",
             "type": "multiple-choice",
             "feedback": {
               "correct": "Isso: o quarto passo procura, na área toda, o que não pertence ao corpo.",
@@ -6806,7 +6806,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     },
     {
       "schemaVersion": 1,
@@ -6815,7 +6815,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     },
     {
       "schemaVersion": 1,
@@ -6824,7 +6824,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     },
     {
       "schemaVersion": 1,
@@ -6833,7 +6833,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     },
     {
       "schemaVersion": 1,
@@ -6842,7 +6842,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     },
     {
       "schemaVersion": 1,
@@ -6851,7 +6851,7 @@ export const RTG_2026_M23: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6a3419c0f02f175f367f03d1ef5668fa7a3eafda190d31ce911efb6f433ec4ff"
+      "materialSha256": "f82094bb23fb10a43f3e8aa9606881cc5126cec230a4019fa8aca789632dcebc"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

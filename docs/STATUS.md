@@ -22,7 +22,7 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 | Frente | Estado | Medido em |
 | --- | --- | --- |
 | **App Store, liberada** | **`1.7.0 (19)` liberada pelo dono em 2026-12-17**, para todos os usuários de uma vez, só no Brasil e em português. O console passou de "Liberação do desenvolvedor pendente" a "Pronto para distribuição" (clique do agente, com ordem do dono na conversa). **Não verificado:** a consulta pública da App Store brasileira depois da liberação; a Apple avisa que pode levar até 24 horas. | 2026-12-17 |
-| **App Store, em revisão** | **`1.8.0 (24)` enviada à revisão da Apple em 2026-12-18, às 13:43 (America/Bahia)**, com ordem do dono: submissão `3df20cbb`, "Aguardando revisão". Lançamento manual: aprovada, só vai ao ar quando o dono liberar. É a versão do lançamento nos EUA; o estado dos campos está na [seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17). | 2026-12-18 |
+| **App Store, no ar** | **`1.8.0 (24)` aprovada pela Apple em 2026-12-18** (e-mail "Review of your submission is complete" às 19:08, America/Bahia, submissão `3df20cbb`, cinco itens aceitos) **e liberada pelo dono em 2026-12-19**, para todos de uma vez. A consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) devolveu a 1.8.0, liberada às 10:07, com as novidades em português aprovadas. **Disponível no Brasil e, desde 2026-12-19, nos Estados Unidos** ([seção do console](#lançamento-nos-eua--app-store-connect-medido-em-2026-12-17)). | 2026-12-19 |
 | **App Store, aprovada** | **`1.6.0 (18)` aprovada pela Apple em 2026-11-18**, com o placar `radiant.liga.semanal.xp` no mesmo envio (`87cd4e73`); e-mail "Review of your submission is complete" recebido pelo dono às 14:53 (America/Bahia). Lançamento automático após a aprovação. **A consulta pública da App Store brasileira ainda devolvia a 1.5.0** na tarde de 2026-11-18; a Apple avisa que pode levar até 24 horas. | 2026-11-18 |
 | **App Store, no ar na última consulta** | **`1.5.0 (14)` aprovada e liberada em 2026-11-11.** A Apple mandou o e-mail de aprovação às 18h44 (America/Bahia), e a consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) mostrou a versão 1.5.0, liberada às 18h47, com as novidades aprovadas pelo dono, medido às 19h59. Envio `cf9045f1`, liberação automática para todos de uma vez. Build compilada do `6c11140`; a PR #69 entrou na `main` em `20dd593`. O agente montou a versão no App Store Connect a pedido do dono e conferiu tudo pela API interna. **A descrição da página continua a da 1.4.0** e cita "Fundamentos", "Tórax e Abdome" e estudantes de medicina. **Não verificado:** o app no aparelho pelo TestFlight e o estado interno do App Store Connect depois da aprovação; o conteúdo foi revisado só por IA. | 2026-11-11 |
 | **App Store, anterior** | **`1.4.0 (12)` aprovada e liberada em 2026-10-12, às 08:47 (America/Bahia), para o Brasil; "Pronto para distribuição" no App Store Connect.** Os dois produtos e o grupo "Radiant Ilimitado" também foram aprovados (submissão `a5e5a094`). Binário = `main` em `221e2ec`. A página pública brasileira já mostra **`1.4.0` às 08:50**, com mensal de R$ 19,90 e anual de R$ 149,90. [Evidência](evidence/2026-10-12-radiant-liberacao-1-4-0.md). | 2026-10-12 |
@@ -329,6 +329,14 @@ página pública desde 2026-11-16; a URL
 `https://saudediagnostica.com/radiant/privacidade/` responde 200 com o SHA-256
 do arquivo do repositório (`b13f9d48…`). A página de suporte no ar continua a de
 2026-07-29.
+
+**Política de privacidade, 2026-12-19:** passou a descrever o Backup no iCloud
+opcional (CloudKit, banco privado da conta do usuário), que o app tem e a página
+não citava. Texto aprovado pelo dono e publicado no mesmo dia por SSH, com
+ordem dele; a URL responde 200, sem redirecionar, com o SHA-256 do repositório
+(`9f04d312…`). A versão anterior ficou no servidor como
+`index.html.bak-2026-12-19`, na mesma pasta. As páginas de suporte e as duas em
+inglês não mudaram.
 
 **Falta, do dono:** ver a build no aparelho pelo TestFlight; conferir a compra
 em sandbox com os convites ligados; criar a versão 1.6.0 no App Store Connect e
@@ -1210,8 +1218,8 @@ de volta depois de recarregar a página. O passo a passo está no
 | **Nome, subtítulo e URL de privacidade em inglês** | Nome `RadTech Daily`, subtítulo `Radiography Study & Review`, URL `https://saudediagnostica.com/radtech-daily/en/privacy/`. O console aceitou o nome. Os três saem com a 1.8.0. Em português nada mudou (`Radiant — Radiologia`). | 2026-12-17 |
 | **Página da versão 1.8.0, inglês (EUA)** | Texto promocional (169), descrição (3.134), novidades (648), palavras-chave (95) e URL de suporte `https://saudediagnostica.com/radtech-daily/en/support/`, copiados da [ficha](store/textos-loja-en-US.md). Notas ao revisor trocadas pelas da ficha (2.154; campo único por versão). Na página em português da 1.8.0 só as novidades mudaram, em 2026-12-18, com texto aprovado pelo dono ("O app agora também está disponível em inglês…"); o resto repete a 1.7.0. | 2026-12-17 |
 | **Capturas, inglês (EUA)** | As seis de `docs/store/assets/en-US/`, na ordem, no grupo obrigatório "iPhone com Dynamic Island (tela média)". **O grupo só aceita 1179×2556 ou 1206×2622, e as do repositório têm 1242×2688**: subiram cópias reduzidas com `sips -z 2556 1179`, que apertam a largura em 2 px (0,17%). Os grupos de tela grande usam essas mesmas. iPad sem capturas, como em português. | 2026-12-17 |
-| **Disponibilidade** | **Assinaturas abertas nos EUA em 2026-12-18**, com ordem do dono: mensal e anual em "2 de 175" (Brasil e Estados Unidos). Até 2026-12-19 o preço americano em vigor é o antigo (US$ 2.99 e US$ 22.99); a mudança agendada para US$ 6.99 e US$ 49.99 continua lá, lida pela API da página depois de abrir. **O app segue só no Brasil**, então ninguém nos EUA vê nem compra. | 2026-12-18 |
-| **Revisão** | **Enviado em 2026-12-18**: submissão `3df20cbb` com cinco itens, lidos pela API da página antes e depois do envio: versão 1.8.0 (24), assinaturas mensal e anual, grupo e placar. Montada pelas assinaturas, com a versão por último. Estado: `WAITING_FOR_REVIEW`. | 2026-12-18 |
+| **Disponibilidade** | **App aberto nos Estados Unidos em 2026-12-19**, com ordem do dono, depois de a 1.8.0 estar no ar no Brasil: "2 países ou regiões", Estados Unidos em "De Em processamento para Disponível" (o console avisa que leva até 24 horas). Assinaturas mensal e anual em "2 de 175" desde 2026-12-18. Preço americano: a lista de preços da assinatura mensal mostrou "Alterações futuras (0)" em 2026-12-19, sinal de que US$ 6.99 e US$ 49.99 entraram em vigor; **a linha dos Estados Unidos não foi lida na tela**. | 2026-12-19 |
+| **Revisão** | **Aprovada em 2026-12-18**, menos de seis horas depois do envio: submissão `3df20cbb`, cinco itens (versão 1.8.0 (24), assinaturas mensal e anual, grupo e placar). A diferença entre o preço em vigor no dia e o da captura anexada não gerou pergunta. | 2026-12-18 |
 
 Os textos em português do grupo, dos planos e do placar não mudaram e seguem
 aprovados. O console criou, ao lado de cada um, uma cópia pt-BR em "Preparar para
@@ -1299,6 +1307,29 @@ ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 n
 às informações de revisão da versão 1.8.0 no App Store Connect, com ordem do
 dono; o console grava o anexo na hora, e ele foi lido de volta depois de
 recarregar.
+
+## Correções na `main` que ainda não estão em versão publicada (2026-12-19)
+
+Sete dos oito defeitos da fila do dono em
+[`EUA-B11p-retorno.md`](handoff/lancamento-eua/EUA-B11p-retorno.md), com texto
+aprovado por ele. **Só chegam aos alunos com a próxima versão** (a `1.8.0 (24)`
+no ar não as tem):
+
+- Textos alternativos que entregavam a resposta: tomografia da unidade 28 (pt-BR)
+  e três imagens de ressonância da unidade 29 (pt-BR e en-US).
+- Unidade 22: distrator `irreversível`, sinônimo da resposta, trocado por `manual`.
+- Unidade 23: pista que apontava para o último passo.
+- Revisão com a fila vazia mostrava "Este conteúdo foi atualizado" para todo
+  mundo, por uma condição global do currículo em `useReview`. Passou a mostrar
+  "Nenhuma revisão pendente"; o aviso de conteúdo atualizado fica para quem tem
+  cartão de lição fora do catálogo. Teste novo em `useReview.test.ts`, visto
+  falhar antes do conserto.
+- Fala do Pixel com "Quatro dias" fixo (pt-BR e en-US). As falas do Pixel só são
+  lidas pela tela antiga de quiz, que o aluno não alcança.
+
+**Fora, por decisão do dono:** o defeito 8 (duas URLs num campo de crédito de três
+figuras); o app já abre os dois links. **Não verificado:** nenhuma dessas telas
+no simulador.
 
 ## Bloqueios abertos, por frente
 
