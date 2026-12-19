@@ -1,6 +1,6 @@
 # Publicação das páginas legais em inglês (`en-US`)
 
-> **EUA-B11n · Atualizado em 2026-12-10** *(base: EUA-B11p, 2026-12-05)*. Nenhuma página foi publicada e nenhum texto legal foi editado além da troca do marcador pelo nome escolhido pelo dono (**`RadTech Daily`**, decisão D2 de `2026-12-10`). Os marcadores `[SELLER NAME]`, `[CONTACT EMAIL]`, `[EFFECTIVE DATE]`, `[EN-US PRIVACY URL]`, `[EN-US TERMS URL]` e `[GOVERNING LAW & DISPUTES — TO BE FINALIZED BY U.S. COUNSEL]` continuam nos arquivos até o fechamento do **parecer do advogado de marcas**, **D4** e **D9**.
+> **Publicadas em 2026-12-17.** As páginas de privacidade e de suporte em inglês estão no ar, com o nome `RadTech Daily`, o mesmo responsável e o mesmo e-mail das páginas em português (decisão D9) e sem advogado (decisão D4); os termos de uso são o contrato padrão da Apple. Não resta marcador a preencher. O texto abaixo guarda o histórico da preparação.
 
 ---
 

@@ -1,5 +1,12 @@
 # Lançamento do Radiant nos Estados Unidos (en-US) — plano por tasks
 
+> **Concluído em 2026-12-19.** O app está na App Store dos Estados Unidos como
+> `RadTech Daily`, versão 1.8.0, só no iOS. O estado atual está em
+> [`STATUS.md`](../STATUS.md), seção "Lançamento nos EUA — no ar". Este documento
+> fica como registro do plano e das decisões. A partir de 2026-12-11 o modelo de
+> duas IAs executoras deu lugar ao controlador executando direto com o dono,
+> uma pendência por vez; as seções 3 e 4 descrevem o modelo anterior.
+
 > Aberto em 2026-11-29, a pedido do dono. **Plano, não estado:** o estado vivo
 > continua em [`STATUS.md`](../STATUS.md). Este plano é executado por **duas IAs
 > em paralelo**: o **Codex** na faixa A e o **Antigravity** na faixa B, nomeados
@@ -22,7 +29,7 @@
 | Figuras com texto | Quatro arquivos com `<text` em `radiant-app/src` e `assets`; a contagem real de rótulos em diagramas é tarefa da EUA-A1. |
 | Fluxos Maestro | 351 seletores por texto em `radiant-app/.maestro`, todos em português. |
 | Preço na tela | Vem da loja já localizado (`subscription.types.ts`); `R$` fixo só aparece em histórias do Storybook. |
-| Loja Apple | App só na loja brasileira, textos só em pt-BR ([`textos-loja-pt-BR.md`](../store/textos-loja-pt-BR.md)). Segundo a PR #99, ainda aberta, a 1.7.0 aguardava revisão em 2026-11-25. **Não remedido aqui.** |
+| Loja Apple | App só na loja brasileira, textos só em pt-BR ([`textos-loja-pt-BR.md`](../store/textos-loja-pt-BR.md)). Segundo a PR #99, ainda aberta, a 1.7.0 aguardava revisão em 2026-11-25. **Ponto de partida de 2026-11-29; em 2026-12-19 o app está também nos EUA.** |
 | Google Play | Sem acesso de produção: teste fechado com 5 dos 12 testadores exigidos da conta pessoal ([`STATUS.md`](../STATUS.md)). |
 | Vendedor | Pessoa física nas duas lojas. A conversão para a empresa está decidida e não feita ([ADR](../adr/ADR-2026-11-18-contas-de-loja-da-empresa.md), PR #92 aberta). |
 | Documentos legais | Política de privacidade e página de suporte só em português, com base na LGPD e controlador pessoa física ([`legal/`](../legal/)). Não existem Termos de Uso. |
@@ -44,7 +51,7 @@ o dono confirma ou troca até a porta indicada.
 | D7 | Plataformas da 1ª onda | **Assumido em 2026-11-29, sem objeção do dono:** iOS primeiro, porque o Android segue sem acesso de produção | EUA-B10 |
 | D8 | Unidades e convenções: SI, convencionais (rad, rem, R) ou as duas; centímetro ou polegada na distância | Seguir o que a EUA-B2 medir nas referências dos EUA e registrar no glossário | EUA-A4 |
 | D9 | E-mail de contato público em inglês | **Decidido em 2026-12-17:** os EUA usam o mesmo responsável e o mesmo e-mail das páginas em português, já publicadas. Pode virar um endereço do produto depois, editando as duas páginas e a ficha | EUA-B3 |
-| D10 | Número da versão do lançamento | 1.8.0, sem misturar com a 1.7 em revisão | EUA-A10 |
+| D10 | Número da versão do lançamento | **Decidido em 2026-12-17: 1.8.0.** A 1.7.0 foi liberada no Brasil nesse dia, antes de a 1.8.0 ser criada | EUA-A10 |
 | D11 | Texas SB 2420 está exigível (suspensão da liminar pelo 5º Circuito em 2026-06-04; Suprema Corte negou o pedido em 2026-07-06): integrar a API de faixa etária da Apple? | **Decidido em 2026-12-17: integrar a API de faixa etária da Apple antes de lançar**, para cumprir a lei do Texas sem depender de parecer. É trabalho de código nativo, ainda não feito | Porta P2 |
 
 ## 3. Como as duas IAs trabalham
@@ -285,11 +292,11 @@ ADR do lançamento e roteiro de acompanhamento das duas primeiras semanas
 | Termos e preço | controlador | D5, D6 | **feito em 2026-12-17**: 23 termos uniformizados nas 40 unidades (cerca de 240 textos), "exam room" trocado por "imaging room", título da m09 sem "Exam Prep" e preço dos EUA no arquivo de teste |
 | Páginas em inglês | controlador | D4, D9 | **publicadas em 2026-12-17**, com ordem do dono: política de privacidade e suporte respondem 200 e os links do app em inglês apontam para elas |
 | Console en-US | controlador | D2, D6, D10 | **lançado em 2026-12-19**, com ordem do dono a cada passo: 1.8.0 aprovada pela Apple em 2026-12-18, liberada em 2026-12-19 e conferida na loja pública do Brasil; app aberto nos Estados Unidos no mesmo dia, em processamento na Apple. **Falta conferir:** a ficha pública americana e o preço em dólar na tela de planos ([estado](../STATUS.md)) |
-| Rodadas 10 e 11 (versão, consoles, lançamento) | A e B | D2, D4, D5, D6, D9, D10, D11 | **paradas em 2026-12-10**: o trabalho que não depende do dono acabou; cada passo seguinte pede decisão ou ordem dele |
-| EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | não iniciadas |
-| EUA-A9, EUA-B9 | A e B | rodada 8, A3 | não iniciadas |
-| EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | não iniciadas |
-| EUA-A11, EUA-B11 | A e B | rodada 10 | não iniciadas |
+| Rodadas 10 e 11 (versão, consoles, lançamento) | controlador | D2, D4, D5, D6, D9, D10, D11 | **concluídas em 2026-12-19** pelo controlador com o dono, sem as duas faixas: ver a linha "Console en-US" |
+| EUA-A8r, EUA-B8r | A e B | rodadas 5 a 7 | linha antiga do quadro; as revisões cruzadas saíram como EUA-A8 e EUA-B8r, acima |
+| EUA-A9, EUA-B9 | A e B | rodada 8, A3 | linha antiga do quadro; ver EUA-A9 e EUA-B9c, acima |
+| EUA-A10, EUA-B10 | A e B | rodada 9, P3, D3, D6, D10 | linha antiga do quadro; ver EUA-A10p e EUA-B10, acima |
+| EUA-A11, EUA-B11 | A e B | rodada 10 | linha antiga do quadro; ver EUA-A11n e EUA-B11n, acima |
 
 ### Achados da rodada 1 e onde cada um entra
 
