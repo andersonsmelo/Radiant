@@ -211,13 +211,55 @@ registra as lições no `AGENTS.md`.
 
 | Task | Faixa | Estado | Branch / PR | Observação |
 | --- | --- | --- | --- | --- |
-| INT-A1 | A — Opus 5.5 | A FAZER | — | — |
-| INT-B1 | B — Antigravity | A FAZER | — | — |
-| INT-C1 | C — Codex | A FAZER | — | — |
+| INT-A1 | A — Opus 5.5 | **ACEITA** em 2026-12-19, com ressalvas | `claude/int-a1-app-por-pais-a3e163` / PR 143 | Nada no app impede abrir; nenhuma tela vista em aparelho |
+| INT-B1 | B — Antigravity | **ACEITA** em 2026-12-19, com uma correção | `int/b1-conformidade-por-pais` / PR 145 | Os oito registros de marca ficaram "não verificado" (CAPTCHA ou login) |
+| INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
 | INT-K1 | Controlador e dono | ESPERA O DONO | — | Preço em NZD e ordem de abrir |
 | INT-A2, B2, C2 | — | ESPERA A P1 | — | — |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
+
+### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
+
+Conferência de 2026-12-19, por amostra. As três PRs tocam só os dois arquivos
+pedidos e dependem da PR 138.
+
+| Task | Refeito pelo controlador | Resultado |
+| --- | --- | --- |
+| INT-A1 | Frase da política em inglês, `resolveLocale`, `formatShortDate`, `monthlyEquivalent` | Conferem com o código |
+| INT-B1 | Busca na App Store de `RadTech Daily` e "Radiant" em `gb`, `au` e `pt`; registro `1412818` no WIPO | Zero app com `RadTech Daily` nas três; registro confere (`RadiAnt DICOM Viewer`, base na União Europeia `011826963`, designações CN, RU e US). **Correção:** `Radiant Radiology Patient` também aparece no Reino Unido, que o retorno não listava |
+| INT-C1 | Preço do Prepry nas páginas públicas de `ca` e `gb` | Confere: mensal a CAD 69.99 e GBP 49.99 |
+
+**Não reconferido:** faixa etária, widget e medições no Hermes (A1); as leis país a
+país e os tratados de imposto (B1); as parcelas de iPhone e os números de
+profissionais (C1).
+
+Achados que mudam decisão:
+
+- **I7 (versão nova):** não há impeditivo no app. Duas asperezas só saem com
+  versão: a data em inglês em mês/dia/ano (`catalog.ts:107`) e o widget em
+  português quando o aparelho não tem inglês nem português.
+- **Antes da onda 1, fora do app:** a política de privacidade em inglês diz que
+  vale para usuários nos Estados Unidos. Entra na INT-B2 como condição.
+- **I4 (preço):** os concorrentes lidos cobram de dez a vinte vezes o valor que a
+  Apple calculou para o Radiant (Reino Unido: GBP 2.99 contra GBP 39.99 a 49.99
+  por mês). A equivalência com US$ 6.99 continua abaixo deles.
+- **I5 e I6 (União Europeia e Portugal):** comerciante declarado publica endereço,
+  telefone e e-mail; e há marca `RadiAnt DICOM Viewer` com base na União Europeia.
+  A onda 2 segue parada até a P2.
+- **I8 (Canadá):** o retorno lê a lei de Quebec como isentando software sem versão
+  francesa, com risco residual na ficha e no site. Leitura do executor, sem
+  advogado.
+- **I3 (vocabulário):** "technologist" pode confundir a função no Reino Unido,
+  Austrália, Irlanda, África do Sul, Nigéria e Índia; no Canadá, Nova Zelândia e
+  Filipinas só soa estrangeiro. Avaliação de leitura, sem teste com alunos. O dono
+  pediu em 2026-12-19 trocar "técnico" e "tecnólogo" nas aulas por termo genérico;
+  a troca ainda não foi definida e, se sair, resolve esta decisão.
+- **Prazo da Apple:** as duas perguntas novas de classificação etária. O retorno
+  da B1 cita 2027-01-12 e o `STATUS.md`, 2027-01-15; vale conferir no console.
+- **Mercado:** a tabela da C1 mistura profissionais registrados, aprovados em uma
+  prova e matrículas de uma escola. **Não usar para excluir país** (aviso do
+  próprio executor).
 
 ## 6. Prompt de entrada de cada executor
 
