@@ -48,7 +48,10 @@ Quando documentos divergirem, use esta ordem:
 - [`CONTENT_PIPELINE.md`](CONTENT_PIPELINE.md)
 - [`STATUS.md`](STATUS.md) — estado vivo e handoff para a próxima sessão
 
-### Lançamento nos Estados Unidos — aberto em 2026-11-29
+### Lançamento nos Estados Unidos — concluído em 2026-12-19
+
+- [Roteiro executado no App Store Connect](store/eua/roteiro-app-store-connect.md),
+  com o estado de cada passo.
 
 - [Plano por tasks](plans/2026-11-29-lancamento-eua.md), para duas IAs em
   paralelo, com decisões do dono, portas e quadro das tasks.

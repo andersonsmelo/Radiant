@@ -665,6 +665,48 @@ defeito que se queria pegar.
   regenera roteiros de outras unidades: rode `figuras-no-simulador.mjs --check` antes
   de abrir o run, porque o `m26-aula-04.yaml` ficou de fora da lista e custou um ciclo.
 
+### Seis lições de 2026-12-17 a 19 (lançamento nos EUA: builds, console e loja)
+
+- **O `eas-cli` 24.8.0 do projeto não entra mais na Apple com senha.** Com a sessão
+  salva expirada, ele falha em "Authentication with Apple Developer Portal failed"
+  com `Received undefined`. O que funcionou, sem mexer no `package.json`:
+  `npx -y eas-cli@28.5.0 build --profile production --platform ios --auto-submit --no-wait`.
+  Entitlement novo pede perfil de provisionamento novo, e `--non-interactive` não o
+  regenera: o build é interativo, no painel Terminal, com o login do dono. Disparado
+  pelo Bash em primeiro plano, ele morre com o turno. Cada tentativa que morre antes
+  da fila gasta um número de build (a 1.8.0 saiu como 24, e os números 20 a 23 se
+  perderam). Se o dono disser "deu erro", leia a aba antes que ela feche.
+- **O login do EAS sincroniza as capacidades do identificador com o perfil do
+  build.** Um build `preview` desligou App Groups no portal, porque esse perfil não
+  liga os widgets; o de produção religou. Em build de teste, use
+  `EXPO_NO_CAPABILITY_SYNC=1`, e confira o portal depois de qualquer build
+  interativo.
+- **No App Store Connect a ordem é da loja, não do roteiro.** Versão aprovada em
+  "Liberação do desenvolvedor pendente" trava criar versão nova e editar nome,
+  subtítulo e URL de privacidade. País novo só se abre **depois** de a versão nova
+  estar no ar, ou a loja nova mostra a versão antiga. A disponibilidade de cada
+  assinatura é uma lista separada da do app, e abri-la não mexe em mudança de preço
+  agendada. A página em português de uma versão nova **herda as novidades da
+  anterior**: leia cada idioma antes de enviar.
+- **Captura de loja sai no tamanho do grupo obrigatório do console**, que em
+  dezembro de 2026 era 1179×2556 ou 1206×2622 ("iPhone com Dynamic Island, tela
+  média"). As de 1242×2688 só entram reduzidas. O `file_upload` do navegador
+  embutido envia um arquivo por vez no campo `type="file"` da página.
+- **Captura com preço do StoreKit: o botão de executar do Xcode basta.** O uso do
+  computador controla o Xcode só por clique simples, sem barra de menus, então
+  "Run Without Building" não está ao alcance; escolher esquema e destino pelos
+  menus da barra de ferramentas e clicar em executar funciona. Para o Xcode 27
+  compilar: alvo mínimo dos Pods em 15.1 (`post_install` no `Podfile` local) e, no
+  `.xcode.env.local`, Node 20 e `SENTRY_DISABLE_AUTO_UPLOAD=true`. Sem isso o
+  `xcodebuild` passa e o Xcode reprova no envio ao Sentry. Tudo em
+  `radiant-app/ios/`, que o git ignora.
+- **`loop validate` aprovado não valida de novo.** Editar depois dele deixa o
+  texto final sem validação, e uma segunda chamada devolve `INVALID_TRANSITION`.
+  Termine todas as edições antes de validar; se um passo externo vier no meio
+  (publicar uma página, mexer no console), faça-o antes e registre o resultado
+  medido. Quando o checkout principal está no ramo de outra sessão, trabalhe numa
+  worktree provisionada em vez de trocar o ramo dela.
+
 ### O que nunca fazer
 
 - Editar o vault do Obsidian diretamente (o cérebro só recebe conteúdo por

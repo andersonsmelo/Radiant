@@ -1,10 +1,10 @@
 # Roteiro do App Store Connect — lançamento nos EUA (en-US)
 
-> **EUA-B10, escrito em 2026-12-04; execução parcial em 2026-12-17.** Os passos
-> 5, 6, 7 e 8 foram executados no console pelo agente, com a sessão e a ordem do
-> dono, e lidos de volta depois de recarregar. O que está feito e o que falta está
-> na [seção 3](#3-resumo-dos-estados). Nada foi enviado à revisão e a
-> disponibilidade nos EUA segue fechada.
+> **EUA-B10, escrito em 2026-12-04; executado inteiro entre 2026-12-17 e
+> 2026-12-19.** Todos os passos foram feitos no console pelo agente, com a sessão
+> e a ordem do dono a cada passo, e lidos de volta depois de recarregar. A versão
+> 1.8.0 foi aprovada em 2026-12-18 e o app está nos Estados Unidos desde
+> 2026-12-19. O estado de cada passo está na [seção 3](#3-resumo-dos-estados).
 >
 > **Trava de 2026-12-17, resolvida no mesmo dia:** a 1.7.0 estava aprovada e em
 > "Liberação do desenvolvedor pendente", e o console não criava versão nova nem
@@ -15,11 +15,11 @@
 > **Em 2026-12-17 os cliques do agente no console funcionaram** (extensão do
 > Chrome), ao contrário de 2026-10-10 e 11.
 >
-> **Quem executa:** o dono. No App Store Connect **quem edita é o dono, e o agente
-> confere** (`AGENTS.md`, lições de 2026-10-10 e 11): o classificador do modo
-> automático bloqueou cliques do agente no console, e o que funcionou foi o dono
-> clicar e o agente ler a página pela API interna, só com GET. Cada passo externo
-> pede ordem do dono no momento (plano, seção 3, regra 5).
+> **Quem executou:** o agente, pelo navegador embutido do app do Claude, com o
+> login feito pelo dono e uma ordem dele por passo. Em outubro de 2026 o
+> classificador do modo automático tinha bloqueado os cliques do agente no
+> console (`AGENTS.md`, lições de 2026-10-10 e 11); em dezembro eles passaram. A
+> leitura pela API interna da página, só com GET, continuou sendo a conferência.
 >
 > **Primeira onda: só iOS (D7).** O Play está em
 > [`roteiro-play-console.md`](roteiro-play-console.md), marcado como segunda onda.
@@ -231,10 +231,10 @@ Ordem que funcionou na 1.4.0 (`AGENTS.md`, lições de 2026-10-10 e 11, e
 
 | Passo | Estado |
 | --- | --- |
-| 0 Negócios | BLOQUEADO (W-8BEN) |
+| 0 Negócios | **CONFERIDO em 2026-12-19**: acordo de apps pagos, conta bancária e W-8BEN ativos |
 | 1 Idioma principal | PRONTO (não mexer) |
 | 2 Localização das informações do app | **FEITO em 2026-12-17** |
-| 3 Classificação etária | PRONTO na linha de competições; BLOQUEADO (D11, D4) na garantia de idade |
+| 3 Classificação etária | Sem mudança nesta onda. **PENDENTE até 2027-01-15:** duas perguntas novas da Apple (compartilhamento de localização e encontros), resposta "não"; o questionário só abre com uma versão em preparo |
 | 4 Privacidade do app | **FEITO em 2026-12-17** (URL); respostas sem mudança |
 | 5 Grupo de assinaturas | **FEITO em 2026-12-17** |
 | 6 Localização das assinaturas | **FEITO em 2026-12-17** |
