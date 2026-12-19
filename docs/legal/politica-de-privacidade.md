@@ -6,7 +6,7 @@
 > recomendada como boa prática, mas não bloqueia a publicação — o conteúdo
 > reflete fielmente o tratamento de dados atual.
 
-**Última atualização:** 2026-11-29
+**Última atualização:** 2026-12-19
 **Aplicativo:** Radiant — aplicativo educacional de radiologia
 **Controlador dos dados:** Anderson Melo (pessoa física)
 **Contato para privacidade:** anderson.smelo94@gmail.com
@@ -18,8 +18,8 @@
 
 O Radiant é um aplicativo **local-first**: ele funciona sem conta e, na
 configuração distribuída nas lojas, **os seus dados de estudo ficam no seu
-dispositivo** (e no backup da sua própria conta Apple ou Google, se ele estiver
-ativo) e não são enviados para nós nem vendidos a terceiros.
+dispositivo** (e, se você ligar o Backup no iCloud ou se o backup do sistema
+estiver ativo, na sua própria conta Apple ou Google) e não são enviados para nós nem vendidos a terceiros.
 
 ## 2. Quem somos
 
@@ -56,6 +56,14 @@ estiver ativo no seu aparelho, uma cópia desses dados pode entrar no backup da
 **sua** conta, sob as regras da Apple ou do Google, e voltar quando você
 restaura um aparelho a partir dele. Nós não temos acesso a esse backup.
 
+**Backup no iCloud (opcional, só no iPhone).** Em Ajustes, você pode ligar o
+**Backup no iCloud**. Ele é opcional e vem desligado. Enquanto estiver ligado, o
+app guarda uma cópia do seu progresso de estudo no **banco de dados privado da
+sua própria conta iCloud**, pelo serviço CloudKit da Apple, para que você possa
+recuperá-lo. Você pode desligar quando quiser, e o progresso continua no
+aparelho. A Apple guarda essa cópia sob as regras dela. **Nós não conseguimos ler
+nem acessar esses dados**, e nenhuma cópia vai para servidor nosso.
+
 Você pode apagar todos esses dados a qualquer momento (ver seção 8).
 
 ### 3.2. Notificações locais
@@ -75,11 +83,11 @@ anúncios**, **não usa rastreadores de marketing** e **não vende dados**.
 
 ## 4. Quando algum dado pode sair do dispositivo (terceiros)
 
-Há quatro situações em que dados técnicos ou de plataforma podem ser processados
+Há cinco situações em que dados técnicos ou de plataforma podem ser processados
 por terceiros. Na versão atual, a entrega de atualizações (4.1) é ativa, a liga
 do Game Center (4.3) é opcional e depende da sua entrada no serviço da Apple, o
-relatório de falhas (4.2) está desligado e a distribuição/assinatura (4.4)
-ocorre diretamente nas lojas.
+relatório de falhas (4.2) está desligado, a distribuição/assinatura (4.4)
+ocorre diretamente nas lojas e o backup no iCloud (4.5) só existe se você ligar.
 
 ### 4.1. Atualizações do aplicativo (Expo Updates) — ativo
 
@@ -122,10 +130,16 @@ O download e a distribuição do app são feitos pela **App Store (Apple)** e pe
 **Google Play (Google)**, que tratam dados conforme as suas próprias políticas de
 privacidade, fora do controle do Radiant.
 
-## 5. Conta e sincronização (não ativas nesta versão)
+### 4.5. Backup no iCloud (CloudKit da Apple) — opcional
+
+Só ocorre se você ligar o Backup no iCloud (seção 3.1). O progresso de estudo vai
+do seu aparelho para a sua conta iCloud, processado pela Apple.
+
+## 5. Conta e sincronização com servidor nosso (não ativas nesta versão)
 
 Esta versão do Radiant **não exige nem oferece a criação de conta** e **não
-sincroniza** o seu progresso com nenhum servidor: todo o uso é anônimo e local.
+envia** o seu progresso a nenhum servidor nosso. O Backup no iCloud (seção 3.1)
+não é uma conta do Radiant: ele usa a sua conta Apple, e só se você ligar.
 Existe, no código, a base para um futuro recurso de conta (e-mail e senha) e de
 sincronização, mas ele está **inativo** na versão distribuída.
 
@@ -149,7 +163,7 @@ aplicativo**, conforme exigido pelas lojas.
 
 Nós **não vendemos e não compartilhamos** seus dados para fins de marketing. O
 único compartilhamento possível é o processamento técnico pelos terceiros da
-seção 4 (Expo, a Apple pelo Game Center se você entrar nele e, quando ativo, Sentry), estritamente para operar e manter o app.
+seção 4 (Expo, a Apple pelo Game Center se você entrar nele, a Apple pelo iCloud se você ligar o backup e, quando ativo, Sentry), estritamente para operar e manter o app.
 
 ## 8. Retenção e como apagar seus dados
 
@@ -163,6 +177,10 @@ Se o backup do sistema estiver ativo, uma cópia pode continuar no backup da sua
 conta Apple ou Google até ele ser substituído ou apagado. No Android, o sistema
 pode devolvê-la quando você reinstala o app; para zerar sem essa restauração,
 limpe os dados do app em vez de desinstalar.
+
+Se você ligou o Backup no iCloud, desligá-lo em Ajustes não apaga a cópia. Para
+apagá-la, abra os Ajustes do iPhone, toque no seu nome, em iCloud, em gerenciar o
+armazenamento, e remova os dados do Radiant.
 
 Dados de diagnóstico de falha (quando o recurso estiver ativo) são retidos pela
 Sentry conforme a configuração de retenção do serviço e depois descartados.
@@ -192,7 +210,7 @@ a superfície de exposição em trânsito é mínima. Quando houver transmissão
 
 ## 12. Transferência internacional
 
-Os terceiros da seção 4 (Expo, a Apple pelo Game Center quando você entra nele e, quando ativo, Sentry) podem processar os
+Os terceiros da seção 4 (Expo, a Apple pelo Game Center quando você entra nele, a Apple pelo iCloud se você ligar o backup e, quando ativo, Sentry) podem processar os
 metadados técnicos em servidores **fora do Brasil** (por exemplo, nos Estados
 Unidos). Nesses casos, o tratamento se limita ao necessário para operar o app e
 segue as salvaguardas aplicáveis.
