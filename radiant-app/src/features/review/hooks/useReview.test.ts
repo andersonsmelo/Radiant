@@ -256,3 +256,28 @@ describe('useReview — o cartão legado avança uma vez por lição na sessão 
         expect(legacyCalls()).toEqual([['lesson:1', 2, 1]]);
     });
 });
+
+describe('useReview — fila vazia não é conteúdo atualizado', () => {
+    afterEach(() => jest.restoreAllMocks());
+    beforeEach(() => {
+        jest.clearAllMocks();
+        jest.spyOn(ItemReviewService, 'loadQueue').mockResolvedValue([]);
+    });
+
+    it('cartão válido ainda não devido deixa a fila vazia sem marcar conteúdo indisponível', async () => {
+        (SpacedRepetitionService.getAllCards as jest.Mock).mockResolvedValue([{ lessonId: 'lesson-1' }]);
+        (LessonCatalogService.getReviewQuestionsForLesson as jest.Mock).mockReturnValue([question('q1')]);
+        const { result } = renderHook(() => useReview());
+        await waitFor(() => expect(result.current.loading).toBe(false));
+        expect(result.current.totalItems).toBe(0);
+        expect(result.current.hasUnavailableReviews).toBe(false);
+    });
+
+    it('cartão de lição que saiu do catálogo marca conteúdo indisponível', async () => {
+        (SpacedRepetitionService.getAllCards as jest.Mock).mockResolvedValue([{ lessonId: 'lesson-antiga' }]);
+        (LessonCatalogService.getReviewQuestionsForLesson as jest.Mock).mockReturnValue(undefined);
+        const { result } = renderHook(() => useReview());
+        await waitFor(() => expect(result.current.loading).toBe(false));
+        expect(result.current.hasUnavailableReviews).toBe(true);
+    });
+});

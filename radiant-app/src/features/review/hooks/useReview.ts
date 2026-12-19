@@ -1,4 +1,3 @@
-import curriculumState from '../../../data/curriculum-state.json';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { SpacedRepetitionService } from '../../spaced-repetition/services/SpacedRepetitionService';
 import { GamificationService } from '../../gamification/services/GamificationService';
@@ -51,8 +50,9 @@ export function useReview(options: UseReviewOptions = {}) {
                 }).slice(0, 50);
             }
 
-            setHasUnavailableReviews(items.length === 0 && (curriculumState.state === 'retired'
-                || legacyCards.some(card => !(LessonCatalogService.getReviewQuestionsForLesson(card.lessonId)?.length))));
+            // Fila vazia só é "conteúdo atualizado" quando há cartão de lição fora do catálogo.
+            setHasUnavailableReviews(items.length === 0
+                && legacyCards.some(card => !(LessonCatalogService.getReviewQuestionsForLesson(card.lessonId)?.length)));
             legacyTally.current.clear();
             setQueue(items);
             setCurrentIndex(0);
