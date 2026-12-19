@@ -48,14 +48,14 @@ Nenhuma bloqueia a rodada 1. A recomendação do controlador vem em cada linha.
 
 | # | Decisão | Recomendação | Trava |
 | --- | --- | --- | --- |
-| I1 | Quais países entram e em que onda | A tabela da seção 1; a onda 3 só se a INT-C1 mostrar público com iPhone | Porta P1 |
-| I2 | Ficha nas lojas que não listam Inglês (EUA) | Medir com a sonda (INT-K1). Se vier em português: trocar o idioma principal para Inglês (EUA) | Porta P1 |
-| I3 | Variante de texto para "radiographer" (Reino Unido, Austrália, Irlanda, África do Sul) e para Portugal | **Não criar** variante de conteúdo na primeira abertura. Só a ficha de loja ganha texto próprio, se a INT-C1 mostrar que a busca muda | Porta P1 |
+| I1 | Quais países entram e em que onda | **Decidido em 2026-12-19:** os doze países, nas quatro ondas da seção 1 | — |
+| I2 | Ficha nas lojas que não listam Inglês (EUA) | **Decidido em 2026-12-19:** se a sonda vier em inglês, nada; se vier em português, o idioma principal passa a Inglês (EUA). Sem fichas por país | INT-K1 |
+| I3 | Vocabulário das aulas | **Decidido em 2026-12-19:** termo genérico igual em todos os países, nos dois idiomas, sem variante por país. Tabela de troca na [ADR](../adr/ADR-2026-12-19-abertura-internacional-porta-p1.md) | INT-C2, INT-A3 |
 | I4 | Preço por país | Partir da equivalência com US$ 6.99 e US$ 49.99; a INT-C1 traz a referência dos concorrentes em cada loja | Porta P2 |
 | I5 | União Europeia: declarar-se comerciante e publicar endereço, telefone e e-mail na ficha | Decidir só depois da INT-B1. Sem isso, a onda 2 não sai | Porta P2 |
-| I6 | Nome fora dos EUA: `RadTech Daily` em inglês, "Radiant" em português | Manter, salvo conflito achado na INT-B1 | Porta P1 |
-| I7 | Versão nova do app | Só se a INT-A1 achar defeito que impeça abrir. Sem defeito, a abertura é toda de console | Porta P1 |
-| I8 | Canadá: abrir sem francês | Abrir, salvo se a INT-B1 achar exigência aplicável em Quebec | Porta P1 |
+| I6 | Nome fora dos EUA | **Decidido em 2026-12-19:** `RadTech Daily` em inglês e "Radiant" em português; Portugal na P2 | Porta P2 |
+| I7 | Versão nova do app | **Decidido em 2026-12-19:** 1.9.0 com a troca de termos, a data sem ambiguidade em inglês e o widget no idioma do app. A onda 1 não espera por ela | INT-A2, INT-A3 |
+| I8 | Canadá: abrir sem francês | **Decidido em 2026-12-19:** abre em inglês | — |
 
 ## 3. Como as três IAs trabalham
 
@@ -170,26 +170,75 @@ o dono define o preço em NZD e abre o território; o controlador lê a página
 
 **Porta P1:** o dono lê os três retornos e a sonda e fecha I1, I2, I3, I6, I7 e I8.
 
-### Rodada 2 — preparar (detalhada pelo controlador depois da P1)
+### Rodada 2 — preparar (detalhada em 2026-12-19, depois da P1)
 
-- **INT-A2 (Opus 5.5):** corrigir o que a INT-A1 classificou como impeditivo, com
-  teste que falha antes; testes do resolvedor para as listas dos países aceitos.
-  Se nada for impeditivo, a task se reduz aos testes.
-- **INT-B2 (Antigravity):** ajustar a política de privacidade e a página de
-  suporte em inglês para leitores fora dos EUA, e a versão em português para
-  Portugal se I3 pedir; respostas dos questionários de loja por região.
-- **INT-C2 (Codex):** textos de ficha para os idiomas de loja que I2 e I3
-  definirem (nome, subtítulo, descrição, palavras-chave), cada afirmação
-  conferida contra o código; proposta de preço por país para a I4.
+Três tasks em paralelo, sem arquivo em comum. A INT-A2 e a INT-C2 formam a 1.9.0;
+a INT-B2 destrava a onda 1.
 
-**Porta P2:** o dono fecha I4 e I5 e aprova os textos.
+**INT-A2 · Código da 1.9.0 (Claude Opus 5.5).** Em `radiant-app/`:
+
+- data sem ambiguidade em inglês: `formatShortDate` (`src/localization/catalog.ts`)
+  deixa de devolver `01/05/2027` em `en-US` e passa a escrever o mês por extenso
+  abreviado; o português não muda;
+- widget no idioma do app: quando o aparelho não tem inglês nem português, o widget
+  segue o mesmo idioma que o app resolveu (`RadiantWidgets.swift`), não o português;
+- as quatro frases da interface que dizem "tecnólogo" ou "technologist"
+  (`pixelCopy.ts`, `firstRunCopy.ts`) passam aos termos da I3, com os testes que as
+  citam;
+- testes do resolvedor para as catorze listas de idioma da INT-A1.
+
+*Pronto:* cada correção tem um teste visto falhando com o defeito que nomeia, e a
+execução vermelha está na evidência; `EXPO_NO_DOTENV=1 npm run quality` verde no
+Node 20; o pt-BR fica idêntico fora das quatro frases. **Não toca em
+`content-manifest/` nem nos lotes gerados**, não sobe o número da versão e não faz
+build.
+
+**INT-B2 · Páginas legais para fora dos EUA (Antigravity).** Em `docs/legal/`:
+
+- política de privacidade em inglês: sai a frase que a limita aos Estados Unidos e
+  entram os pontos da seção 5 da [matriz](../legal/internacional/matriz-de-conformidade.md)
+  (idade de consentimento por região, responsável e canal de contato, direitos do
+  titular e autoridades do Reino Unido e da Irlanda), sem mudar o que o app faz;
+- página de suporte em inglês e em português alinhadas ao app atual, com o backup
+  opcional no iCloud;
+- respostas dos questionários de loja por região e o prazo da Apple para as duas
+  perguntas novas de classificação etária, com a data conferida em fonte da Apple;
+- palavras-chave sugeridas para a ficha em inglês que cubram "radiographer" e
+  "medical imaging", dentro do limite de 100 caracteres.
+
+*Pronto:* cada afirmação da política sobre o que o app faz tem o arquivo e a linha
+que a sustenta; o texto fica em `docs/legal/` pronto para publicar. **Não publica
+página, não muda a ficha.**
+
+**INT-C2 · Troca de termos nas aulas (Codex).** Em `content-manifest/rtg-2026/aulas/`
+(português) e `content-manifest/rtg-2026/aulas/en-US/` (inglês), aplicando a tabela
+da I3. Em duas etapas:
+
+1. **Amostra:** as unidades `m01` e `m07` nos dois idiomas, com antes e depois de
+   cada trecho num arquivo de revisão. Para e espera o aceite do dono.
+2. **Volume:** as outras 38 unidades, só depois do aceite.
+
+*Pronto:* nenhum "técnico", "tecnólogo", "technologist", "technician" ou
+"radiographer" referindo-se à profissão nas aulas-fonte, com o comando que conta;
+nenhum identificador, gabarito, ordem de alternativa ou número mudou (diff só em
+campos de texto); os verificadores de conteúdo passam; frase que estourou o limite
+foi reescrita, e a lista delas está no retorno. **Não roda o gerador de lotes nem
+toca em `radiant-app/`**: a regeneração é da INT-A3.
+
+**INT-K1 · Sonda da Nova Zelândia** segue esperando o preço em NZD e a ordem do
+dono. Pela I2, se a ficha vier em português, troca-se o idioma principal.
+
+**Porta P2:** o dono aceita a amostra da C2, fecha I4 (preço) e I5 (União Europeia)
+e aprova o texto da política.
 
 ### Rodada 3 — onda 1
 
 - **INT-K2 (controlador e dono):** Canadá, Filipinas, Reino Unido e Austrália pelo
   roteiro, um território por vez, com leitura de volta e página pública.
-- **INT-A3 (Opus 5.5):** só se I7 pedir versão nova: preparar a versão e parar
-  antes do build.
+- **INT-A3 (Opus 5.5):** regenerar os lotes a partir das aulas-fonte da INT-C2,
+  acrescentar ao verificador de termos uma regra que reprova a volta de "tecnólogo"
+  e "technologist" (vista falhando), subir a versão para 1.9.0 e parar antes do
+  build.
 - **INT-B3 (Antigravity):** respostas de suporte e plano de reversão por país.
 - **INT-C3 (Codex):** conferência das páginas públicas das quatro lojas contra a
   ficha aprovada.
@@ -215,7 +264,9 @@ registra as lições no `AGENTS.md`.
 | INT-B1 | B — Antigravity | **ACEITA** em 2026-12-19, com uma correção | `int/b1-conformidade-por-pais` / PR 145 | Os oito registros de marca ficaram "não verificado" (CAPTCHA ou login) |
 | INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
 | INT-K1 | Controlador e dono | ESPERA O DONO | — | Preço em NZD e ordem de abrir |
-| INT-A2, B2, C2 | — | ESPERA A P1 | — | — |
+| INT-A2 | A — Opus 5.5 | A FAZER | — | Código da 1.9.0 |
+| INT-B2 | B — Antigravity | A FAZER | — | Condição da onda 1 |
+| INT-C2 | C — Codex | A FAZER | — | Amostra primeiro, volume depois do aceite |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 

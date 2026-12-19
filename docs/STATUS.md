@@ -1229,7 +1229,12 @@ app não é distribuído lá.
 
 **Outros países, medido em 2026-12-18:** nada aberto além do Brasil e dos EUA. O
 [plano de abertura internacional](plans/2026-12-19-abertura-internacional.md), de
-2026-12-19, distribui o trabalho em três faixas; a rodada 1 ainda não começou. O
+2026-12-19, distribui o trabalho em três faixas. Em 2026-12-19 a rodada 1 foi
+concluída e o dono fechou a porta P1
+([ADR](adr/ADR-2026-12-19-abertura-internacional-porta-p1.md)): doze países em
+quatro ondas, versão 1.9.0 com termo genérico no lugar de "tecnólogo" nas aulas, e
+Canadá em inglês. A rodada 2 ainda não começou; preço e União Europeia seguem
+abertos. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
