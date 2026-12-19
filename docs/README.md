@@ -56,6 +56,11 @@ Quando documentos divergirem, use esta ordem:
 - [Plano por tasks](plans/2026-11-29-lancamento-eua.md), para duas IAs em
   paralelo, com decisões do dono, portas e quadro das tasks.
 
+### Abertura internacional — aberto em 2026-12-19
+
+- [Plano por tasks](plans/2026-12-19-abertura-internacional.md), para três IAs em
+  paralelo, com decisões do dono, portas e quadro das tasks.
+
 ### Conteúdo — reinício de 2026-11-02
 
 - [Plano único](plans/2026-11-02-planejamento-conteudo-radiant.md), com decisões
@@ -259,6 +264,7 @@ varredura do padrão `jest.spyOn` sobre mocks oficiais também fecharam em
 
 - checklist: [`release/CHECKLIST_RELEASE_V1.3.md`](release/CHECKLIST_RELEASE_V1.3.md)
 - Play Console: [`store/RUNBOOK_PLAY_CONSOLE.md`](store/RUNBOOK_PLAY_CONSOLE.md)
+- abertura em outros países: [`store/ROTEIRO_ABERTURA_PAISES.md`](store/ROTEIRO_ABERTURA_PAISES.md)
 - EAS: [`store/EAS_SUBMIT_SETUP.md`](store/EAS_SUBMIT_SETUP.md)
 - convites: [`store/TESTER_INVITE_KIT.md`](store/TESTER_INVITE_KIT.md)
 - dados e classificação: [`store/DATA_SAFETY_E_CLASSIFICACAO.md`](store/DATA_SAFETY_E_CLASSIFICACAO.md)

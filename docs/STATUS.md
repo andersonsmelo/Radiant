@@ -1227,6 +1227,12 @@ onde a Apple exige); a página pública americana aberta num navegador.
 resposta das duas é "não". Os dois avisos da China continental não se aplicam: o
 app não é distribuído lá.
 
+**Outros países, medido em 2026-12-18:** nada aberto além do Brasil e dos EUA. O
+[plano de abertura internacional](plans/2026-12-19-abertura-internacional.md), de
+2026-12-19, distribui o trabalho em três faixas; a rodada 1 ainda não começou. O
+[roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
+Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
+loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
 
 ## Correções na `main` que ainda não estão em versão publicada (2026-12-19)
 
