@@ -6,7 +6,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m28",
-  "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd",
+  "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b",
   "trackId": "track:rtg-2026:m28",
   "unitId": "unit:rtg-2026:m28",
   "contentVersion": "rtg-2026-m28-v1",
@@ -1706,7 +1706,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
                   "label": "Imagem C",
                   "explanation": "O acervo descreve esta imagem como coronal: o corpo aparece de frente, numa imagem alta, com a coluna no meio e os lados parecidos.",
                   "imageRef": "image:rtg-2026:m28:tc-coronal-abdome-01",
-                  "imageAlt": "Tomografia em tons de cinza sobre fundo preto. O tronco aparece de frente, da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
+                  "imageAlt": "Tomografia em tons de cinza sobre fundo preto. Mostra o tronco da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
                 }
               ],
               "correctOptionId": "option:rtg-2026:m28:aula-05:i2:a"
@@ -1843,7 +1843,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
                   "label": "Imagem E",
                   "explanation": "Isso. O acervo descreve esta imagem como coronal: o corpo é visto de frente, com a coluna em fileira no meio e os lados parecidos.",
                   "imageRef": "image:rtg-2026:m28:tc-coronal-abdome-01",
-                  "imageAlt": "Tomografia em tons de cinza sobre fundo preto. O tronco aparece de frente, da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
+                  "imageAlt": "Tomografia em tons de cinza sobre fundo preto. Mostra o tronco da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto."
                 }
               ],
               "correctOptionId": "option:rtg-2026:m28:aula-05:i5:b"
@@ -6750,7 +6750,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
         "sha256Original": "2db8cb23220fc57d2ed3484a219eff959b845b2c1af3b21aa4acd17de846ed9d",
         "sha256Asset": "3fa7171b4e4187056dbe358c24f0256e510d61f321f0910b78cee68b4bbe94d9",
         "modification": "recorte da área da imagem coronal (removidos o quadro de localização e as marcas do visualizador à direita) e conversão para JPEG",
-        "alt": "Tomografia em tons de cinza sobre fundo preto. O tronco aparece de frente, da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto.",
+        "alt": "Tomografia em tons de cinza sobre fundo preto. Mostra o tronco da base do tórax até o quadril, com a coluna clara no centro. Não há marcações de texto.",
         "width": 500,
         "height": 672
       },
@@ -6785,7 +6785,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     },
     {
       "schemaVersion": 1,
@@ -6794,7 +6794,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     },
     {
       "schemaVersion": 1,
@@ -6803,7 +6803,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     },
     {
       "schemaVersion": 1,
@@ -6812,7 +6812,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     },
     {
       "schemaVersion": 1,
@@ -6821,7 +6821,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     },
     {
       "schemaVersion": 1,
@@ -6830,7 +6830,7 @@ export const RTG_2026_M28: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "2cbd7e06c9aa4c0fe0d5a96fc521bf47de772414e4c087a6164f17ba270f62cd"
+      "materialSha256": "351ff44cc3953784d18e9be41bbece7826b9530eea4b00efde2040e7088c233b"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

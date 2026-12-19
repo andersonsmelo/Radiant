@@ -1303,6 +1303,29 @@ ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 n
 dono; o console grava o anexo na hora, e ele foi lido de volta depois de
 recarregar.
 
+## Correções na `main` que ainda não estão em versão publicada (2026-12-19)
+
+Sete dos oito defeitos da fila do dono em
+[`EUA-B11p-retorno.md`](handoff/lancamento-eua/EUA-B11p-retorno.md), com texto
+aprovado por ele. **Só chegam aos alunos com a próxima versão** (a `1.8.0 (24)`
+no ar não as tem):
+
+- Textos alternativos que entregavam a resposta: tomografia da unidade 28 (pt-BR)
+  e três imagens de ressonância da unidade 29 (pt-BR e en-US).
+- Unidade 22: distrator `irreversível`, sinônimo da resposta, trocado por `manual`.
+- Unidade 23: pista que apontava para o último passo.
+- Revisão com a fila vazia mostrava "Este conteúdo foi atualizado" para todo
+  mundo, por uma condição global do currículo em `useReview`. Passou a mostrar
+  "Nenhuma revisão pendente"; o aviso de conteúdo atualizado fica para quem tem
+  cartão de lição fora do catálogo. Teste novo em `useReview.test.ts`, visto
+  falhar antes do conserto.
+- Fala do Pixel com "Quatro dias" fixo (pt-BR e en-US). As falas do Pixel só são
+  lidas pela tela antiga de quiz, que o aluno não alcança.
+
+**Fora, por decisão do dono:** o defeito 8 (duas URLs num campo de crédito de três
+figuras); o app já abre os dois links. **Não verificado:** nenhuma dessas telas
+no simulador.
+
 ## Bloqueios abertos, por frente
 
 - **Android em produção** — exige 12 testadores **participando** por 14 dias

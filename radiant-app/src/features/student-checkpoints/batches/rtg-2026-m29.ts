@@ -6,7 +6,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m29",
-  "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd",
+  "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9",
   "trackId": "track:rtg-2026:m29",
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
@@ -1605,7 +1605,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                   "label": "Imagem B",
                   "explanation": "Isso. Na imagem B, o metal do implante distorce a imagem, com perda de sinal nas áreas escuras e acúmulo de sinal nas áreas claras.",
                   "imageRef": "image:rtg-2026:m29:rm-artefato-metal-ombro-01",
-                  "imageAlt": "Corte sagital de um ombro em tons de cinza, com áreas muito claras agrupadas ao redor de pontos escuros."
+                  "imageAlt": "Corte sagital de um ombro em tons de cinza."
                 },
                 {
                   "id": "option:rtg-2026:m29:aula-05:i2:c",
@@ -1958,14 +1958,14 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                   "label": "Imagem A",
                   "explanation": "Observe o contorno do cérebro nas duas imagens. Na imagem B ele está mais borrado.",
                   "imageRef": "image:rtg-2026:m29:rm-movimento-sagital-referencia-01",
-                  "imageAlt": "Corte sagital do encéfalo em tons de cinza. Linhas escuras de vários sulcos se distinguem do tecido cinza ao redor."
+                  "imageAlt": "Corte sagital do encéfalo em tons de cinza."
                 },
                 {
                   "id": "option:rtg-2026:m29:aula-06:i2:b",
                   "label": "Imagem B",
                   "explanation": "Isso. Na imagem B, o movimento deixou os contornos menos definidos.",
                   "imageRef": "image:rtg-2026:m29:rm-movimento-sagital-artefato-01",
-                  "imageAlt": "Corte sagital do encéfalo em tons de cinza. Vários sulcos se confundem com as regiões cinzas vizinhas."
+                  "imageAlt": "Corte sagital do encéfalo em tons de cinza."
                 }
               ],
               "correctOptionId": "option:rtg-2026:m29:aula-06:i2:b"
@@ -6511,7 +6511,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         "sha256Original": "d3b678b02420c0f408f41325af93ea0343e85da85b2a1fa68f5beedc3c1feb18",
         "sha256Asset": "66cf78506e4af7ab3c7ac8c732730862b07234d34f983a8195ae677fa77b7614",
         "modification": "Recorte para separar o painel, sem redimensionamento; codificação JPEG em tons de cinza.",
-        "alt": "Corte sagital de um ombro em tons de cinza, com áreas muito claras agrupadas ao redor de pontos escuros.",
+        "alt": "Corte sagital de um ombro em tons de cinza.",
         "width": 636,
         "height": 602
       },
@@ -6541,7 +6541,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         "sha256Original": "88d3272122e6fc4fea3abfde378daf45c6b35f9bcc6037b9c40b9d3b83b245f0",
         "sha256Asset": "68c439f723bed716d12a441ea2974ba4cc324307973a009f02c0a15840f20e71",
         "modification": "Recorte para separar o painel, sem redimensionamento; codificação JPEG em tons de cinza.",
-        "alt": "Corte sagital do encéfalo em tons de cinza. Linhas escuras de vários sulcos se distinguem do tecido cinza ao redor.",
+        "alt": "Corte sagital do encéfalo em tons de cinza.",
         "width": 218,
         "height": 207
       },
@@ -6556,7 +6556,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         "sha256Original": "88d3272122e6fc4fea3abfde378daf45c6b35f9bcc6037b9c40b9d3b83b245f0",
         "sha256Asset": "8899e246162c7408540833b90711d3255efb0bc5cfefdc36957799c68e24f635",
         "modification": "Recorte para separar o painel, sem redimensionamento; codificação JPEG em tons de cinza.",
-        "alt": "Corte sagital do encéfalo em tons de cinza. Vários sulcos se confundem com as regiões cinzas vizinhas.",
+        "alt": "Corte sagital do encéfalo em tons de cinza.",
         "width": 218,
         "height": 207
       }
@@ -6576,7 +6576,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     },
     {
       "schemaVersion": 1,
@@ -6585,7 +6585,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     },
     {
       "schemaVersion": 1,
@@ -6594,7 +6594,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     },
     {
       "schemaVersion": 1,
@@ -6603,7 +6603,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     },
     {
       "schemaVersion": 1,
@@ -6612,7 +6612,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     },
     {
       "schemaVersion": 1,
@@ -6621,7 +6621,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "d7b9638552e991913ad75568cee00dee4b6c29e18b90abf49aa8a2a7797c0bbd"
+      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

@@ -543,7 +543,7 @@
        "feedback": "O índice é um valor do sistema, fora da imagem, e não uma marca nela."
       }
      ],
-     "help": "Lembre qual passo fecha a rotina.",
+     "help": "Esse passo vem logo depois de conferir a posição.",
      "sourceIds": [
       "pmc-rejeicao-radiografia-digital"
      ]
