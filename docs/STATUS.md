@@ -330,6 +330,14 @@ página pública desde 2026-11-16; a URL
 do arquivo do repositório (`b13f9d48…`). A página de suporte no ar continua a de
 2026-07-29.
 
+**Política de privacidade, 2026-12-19:** passou a descrever o Backup no iCloud
+opcional (CloudKit, banco privado da conta do usuário), que o app tem e a página
+não citava. Texto aprovado pelo dono e publicado no mesmo dia por SSH, com
+ordem dele; a URL responde 200, sem redirecionar, com o SHA-256 do repositório
+(`9f04d312…`). A versão anterior ficou no servidor como
+`index.html.bak-2026-12-19`, na mesma pasta. As páginas de suporte e as duas em
+inglês não mudaram.
+
 **Falta, do dono:** ver a build no aparelho pelo TestFlight; conferir a compra
 em sandbox com os convites ligados; criar a versão 1.6.0 no App Store Connect e
 **adicionar o placar a ela** antes do envio; as novidades e a descrição da loja;
