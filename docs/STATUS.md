@@ -1290,6 +1290,8 @@ partir de 2026-12-19); o dono foi avisado e mandou enviar. **Depois da
 aprovação:** liberar a versão e abrir o app nos EUA, cada um com ordem do dono.
 
 **Outros países, medido em 2026-12-18:** nada aberto. O
+[plano de abertura internacional](plans/2026-12-19-abertura-internacional.md), de
+2026-12-19, distribui o trabalho em três faixas; a rodada 1 ainda não começou. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).

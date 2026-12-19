@@ -53,6 +53,11 @@ Quando documentos divergirem, use esta ordem:
 - [Plano por tasks](plans/2026-11-29-lancamento-eua.md), para duas IAs em
   paralelo, com decisões do dono, portas e quadro das tasks.
 
+### Abertura internacional — aberto em 2026-12-19
+
+- [Plano por tasks](plans/2026-12-19-abertura-internacional.md), para três IAs em
+  paralelo, com decisões do dono, portas e quadro das tasks.
+
 ### Conteúdo — reinício de 2026-11-02
 
 - [Plano único](plans/2026-11-02-planejamento-conteudo-radiant.md), com decisões

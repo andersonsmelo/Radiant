@@ -22,8 +22,9 @@ Lido pela API interna do App Store Connect, só com GET, na sessão do dono.
 | Novos territórios entram sozinhos | não (`availableInNewTerritories: false`) |
 | Estado das duas assinaturas | `APPROVED` |
 
-A 1.8.0 (24) está na revisão da Apple desde 2026-12-18; o app ainda não abriu nos
-EUA. Este roteiro só começa depois disso.
+A 1.8.0 (24) foi liberada e o app abriu nos EUA em 2026-12-19
+([`STATUS.md`](../STATUS.md)); a linha de territórios acima é de antes disso. A
+execução segue o [plano de abertura internacional](../plans/2026-12-19-abertura-internacional.md).
 
 ### Preços que a Apple calculou a partir do real
 
