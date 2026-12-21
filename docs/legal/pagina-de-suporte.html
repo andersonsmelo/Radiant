@@ -30,6 +30,8 @@
   .contact:hover { text-decoration: none; opacity: 0.92; }
   .faq h3 { color: var(--ink); }
   .faq p { margin: 4px 0 16px; color: var(--muted); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
   hr { border: none; border-top: 1px solid var(--line); margin: 40px 0; }
   .disclaimer { color: var(--muted); font-size: 0.95rem; font-style: italic; }
   footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
@@ -43,13 +45,14 @@
   <header>
     <h1>Suporte — Radiant</h1>
     <p class="meta"><strong>Aplicativo:</strong> Radiant — aplicativo educacional de radiologia</p>
-    <p class="meta"><strong>Última atualização:</strong> 19 de outubro de 2026</p>
+    <p class="meta"><strong>Última atualização:</strong> 21 de dezembro de 2026</p>
+    <p class="meta"><strong>Responsável:</strong> Anderson Melo</p>
   </header>
 
   <h2>Como falar com a gente</h2>
-  <p>Dúvidas, problemas, sugestões ou relato de bugs:</p>
+  <p>Dúvidas, problemas técnicos, assinatura, privacidade, acessibilidade ou avisos de direitos autorais:</p>
   <p><a class="contact" href="mailto:anderson.smelo94@gmail.com">anderson.smelo94@gmail.com</a></p>
-  <p class="meta">Respondemos o mais rápido possível. Ao relatar um problema, ajuda informar o <strong>modelo do aparelho</strong>, a <strong>versão do sistema</strong> (Android/iOS) e a <strong>versão do app</strong>, além de descrever <strong>o que você fez</strong> e <strong>o que aconteceu</strong>.</p>
+  <p class="meta">Respondemos o mais rápido possível. Ao relatar um problema, ajuda informar o <strong>modelo do aparelho</strong>, a <strong>versão do sistema</strong> (iOS/Android) e a <strong>versão do app</strong>, além de descrever <strong>o que você fez</strong> e <strong>o que aconteceu</strong>. Por favor, <strong>não</strong> envie exames pessoais ou dados identificáveis de pacientes por e-mail.</p>
 
   <h2>Perguntas frequentes</h2>
   <div class="faq">
@@ -57,26 +60,50 @@
     <p>Não. O Radiant é <strong>local-first</strong>: funciona sem cadastro e sem login. É só abrir e estudar.</p>
 
     <h3>Funciona sem internet?</h3>
-    <p>Sim. O catálogo, o progresso e as revisões funcionam <strong>offline</strong>; seu progresso fica salvo no próprio aparelho.</p>
+    <p>Sim. Todas as 40 unidades (253 lições), quizzes, revisões espaçadas e avaliações funcionam <strong>offline</strong>. A internet só é necessária para verificar atualizações do app, usar o <strong>Backup no iCloud</strong> (opcional, no iPhone), gerenciar a assinatura na App Store ou participar da <strong>Liga da semana</strong> (opcional, via Game Center no iPhone).</p>
 
     <h3>Onde fica o meu progresso?</h3>
-    <p>No <strong>seu dispositivo</strong>. Ele não é enviado para servidores nem sincronizado nesta versão. Se o backup do iCloud ou do Google estiver ativo, uma cópia vai no backup da sua conta — veja a <a href="https://saudediagnostica.com/radiant/privacidade">Política de Privacidade</a>.</p>
+    <p>No <strong>seu aparelho</strong>, sem envio para servidores nossos. No <strong>iPhone</strong>, você pode ligar o <strong>Backup no iCloud</strong> em <strong>Ajustes → Backup no iCloud</strong> (ele é opcional e começa desligado): enquanto estiver ligado, o app guarda uma cópia do seu progresso no <strong>banco de dados privado da sua própria conta iCloud</strong> (CloudKit da Apple), ao qual não temos acesso nem leitura. Separadamente, se o backup geral do aparelho (iCloud no iPhone ou Google no Android) estiver ativo, o sistema pode incluir os dados locais sob as regras da Apple ou do Google. Veja a <a href="https://saudediagnostica.com/radiant/privacidade/">Política de Privacidade</a>.</p>
 
     <h3>Troquei de celular. Meu progresso vem junto?</h3>
-    <p>Vem se você configurar o aparelho novo a partir de um backup do antigo: iCloud ou computador no iPhone, Google no Android. Sem backup, o app começa do zero, porque nesta versão o progresso não é sincronizado com servidor.</p>
+    <p>No <strong>iPhone</strong>, ligue o <strong>Backup no iCloud</strong> em <strong>Ajustes</strong> no aparelho antigo e abra o Radiant no aparelho novo usando a mesma <strong>Conta Apple</strong>. Você também pode configurar o iPhone novo a partir de um backup do antigo (iCloud ou computador). No <strong>Android</strong>, restaure a partir do backup do Google. Sem backup, o app começa do zero, porque não há conta nem sincronização em servidor nosso.</p>
 
     <h3>Como reinicio ou apago meu progresso?</h3>
-    <p>No <strong>iPhone</strong>, apague o app e instale de novo: a reinstalação começa do zero. No <strong>Android</strong>, vá em Configurações → Apps → Radiant → Armazenamento → <strong>Limpar armazenamento</strong> (os nomes variam um pouco entre fabricantes). Só desinstalar pode não bastar no Android: com o backup do Google ativo, o sistema pode devolver o progresso quando você reinstala.</p>
+    <p>No <strong>iPhone</strong>, apague o app e instale de novo para começar do zero. Se você ligou o <strong>Backup no iCloud</strong> no app, desligar a opção em Ajustes interrompe novos backups, mas <strong>não apaga</strong> a cópia já salva no iCloud — para removê-la, abra <strong>Ajustes do iPhone → [Seu Nome] → iCloud → Gerenciar armazenamento</strong> e apague os dados do Radiant. No <strong>Android</strong>, vá em Configurações → Apps → Radiant → Armazenamento → <strong>Limpar armazenamento</strong> (os nomes variam um pouco entre fabricantes). Só desinstalar pode não bastar no Android: com o backup do Google ativo, o sistema pode devolver o progresso quando você reinstala.</p>
+
+    <h3>O que está incluído no Radiant Ilimitado (iPhone)?</h3>
+    <p>Todas as 40 unidades, lições, revisões e avaliações são gratuitas (com <strong>5 vidas</strong> que se recuperam — 1 vida a cada 30 minutos — e errar na revisão nunca gasta vida). O <strong>Radiant Ilimitado</strong> é uma assinatura opcional (Mensal ou Anual, pela App Store) que libera <strong>vidas ilimitadas</strong> e <strong>3 decorações exclusivas de perfil</strong> (Moldura Ouro, Selo Cometa e Cartão Dourado).</p>
+
+    <h3>A amostra de 30 minutos cobra automaticamente?</h3>
+    <p>Não. A <strong>amostra única de 30 minutos</strong> de vidas ilimitadas não pede dados de pagamento e nunca se converte automaticamente em assinatura paga.</p>
+
+    <h3>Como gerencio ou cancelo a assinatura?</h3>
+    <p>Você pode gerenciar ou cancelar a qualquer momento dentro do app em <strong>Perfil → Ajustes → Radiant Ilimitado → Gerenciar assinatura</strong>, ou diretamente em <strong>Ajustes do iOS → [Seu Nome] → Assinaturas</strong>. Cancele até 24 horas antes da data de renovação para evitar a cobrança do próximo período.</p>
+
+    <h3>Como restauro uma compra em outro iPhone?</h3>
+    <p>Confira se está na mesma <strong>Conta Apple</strong>, abra a tela da assinatura no Radiant e toque em <strong>Restaurar compras</strong>.</p>
+
+    <h3>Como peço reembolso?</h3>
+    <p>Toda cobrança, cancelamento e pedido de reembolso ou direito de arrependimento são tratados diretamente pela Apple na App Store. Acesse <a href="https://reportaproblem.apple.com">https://reportaproblem.apple.com</a> com a sua Conta Apple para solicitar reembolso. Nada nesta página limita os direitos legais do consumidor aplicáveis no seu país.</p>
 
     <h3>Não estou recebendo os lembretes de estudo.</h3>
-    <p>Os lembretes são <strong>notificações locais</strong> e dependem da permissão de notificações. Verifique em Ajustes → Notificações se o Radiant está autorizado.</p>
+    <p>Os lembretes são <strong>notificações locais</strong> agendadas no próprio aparelho (em <strong>Ajustes → Lembrete</strong>) e dependem da permissão do sistema. Verifique em <strong>Ajustes → Notificações → Radiant</strong> se as notificações estão autorizadas.</p>
+
+    <h3>Como funciona a Liga da semana (iPhone)?</h3>
+    <p>A <strong>Liga da semana</strong> usa o <strong>Game Center da Apple</strong> para mostrar a pontuação semanal de XP (acessível na aba <strong>Perfil</strong>). A participação é totalmente opcional; você pode entrar ou sair do Game Center quando quiser em <strong>Ajustes do iOS → Game Center</strong>.</p>
+
+    <h3>Acessibilidade, créditos e licenças</h3>
+    <p>O Radiant é projetado com suporte a VoiceOver, texto ampliado, Reduzir movimento e alvos de toque acessíveis; se encontrar alguma barreira, escreva para <a href="mailto:anderson.smelo94@gmail.com">anderson.smelo94@gmail.com</a> com <strong>"Acessibilidade"</strong> no assunto. Os créditos das imagens e as licenças de código aberto e fontes (incluindo a <strong>SIL Open Font License 1.1</strong> da fonte Sora) ficam em <strong>Ajustes → Créditos das imagens</strong> e <strong>Ajustes → Licenças de código aberto e fontes</strong>.</p>
 
     <h3>O conteúdo do Radiant vale como orientação médica?</h3>
-    <p>Não. O Radiant é <strong>educacional</strong>. Veja o aviso abaixo.</p>
+    <p>Não. O Radiant é estritamente <strong>educacional</strong>. Veja o aviso abaixo.</p>
   </div>
 
-  <h2>Privacidade</h2>
-  <p>Consulte a <a href="https://saudediagnostica.com/radiant/privacidade">Política de Privacidade do Radiant</a>. Resumo: o app não coleta seus dados de estudo — eles ficam no seu aparelho.</p>
+  <h2>Privacidade e termos</h2>
+  <ul>
+    <li><strong>Política de Privacidade:</strong> <a href="https://saudediagnostica.com/radiant/privacidade/">https://saudediagnostica.com/radiant/privacidade/</a></li>
+    <li><strong>Termos de Uso:</strong> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a> (Contrato Padrão da Apple — Standard EULA)</li>
+  </ul>
 
   <hr>
   <p class="disclaimer">O Radiant é um aplicativo educacional de radiologia. O conteúdo tem finalidade de estudo e <strong>não substitui</strong> formação, julgamento clínico ou orientação médica profissional.</p>

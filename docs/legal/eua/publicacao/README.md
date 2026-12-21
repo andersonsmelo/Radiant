@@ -1,6 +1,6 @@
 # Publicação das páginas legais em inglês (`en-US`)
 
-> **Publicadas em 2026-12-17.** As páginas de privacidade e de suporte em inglês estão no ar, com o nome `RadTech Daily`, o mesmo responsável e o mesmo e-mail das páginas em português (decisão D9) e sem advogado (decisão D4); os termos de uso são o contrato padrão da Apple. Não resta marcador a preencher. O texto abaixo guarda o histórico da preparação.
+> **Atualizado em 2026-12-21 (`INT-B2` — pronto no repositório, pendente de publicação pelo dono):** as páginas de privacidade e de suporte em inglês foram atualizadas para leitores de qualquer país (removida a restrição aos Estados Unidos na política; incluídos responsável pela privacidade, idade mínima de consentimento por região, bases legais, direitos do titular e autoridades ICO/Reino Unido e DPC/Irlanda; suporte alinhado ao Backup no iCloud e direitos legais do consumidor). **As versões atualmente no ar em `saudediagnostica.com` continuam sendo as de `2026-12-17`** até o dono aprovar e publicar os novos HTMLs abaixo por SSH. Os termos de uso seguem sendo o contrato padrão da Apple (decisão D4). O texto abaixo guarda o histórico e os novos checksums.
 
 ---
 
@@ -28,24 +28,29 @@
 ---
 
 
-## Estado em 2026-12-17: páginas publicadas
+## Estado em 2026-12-21 (`INT-B2`): atualização internacional pronta para republicação
 
-O dono confirmou em 2026-12-17 que os EUA usam o mesmo responsável e o mesmo
-e-mail das páginas em português. Nome, e-mail, data de vigência (December 17,
-2026) e URL de privacidade estão preenchidos, e as duas páginas foram geradas
-em HTML com o estilo das páginas em português:
+Os arquivos `.md` e `.html` foram atualizados em `2026-12-21` para a abertura internacional (Onda 1 e demais países de língua inglesa), mantendo intactas todas as divulgações aplicáveis aos EUA (CalOPPA, DNT, CCPA/CPRA, Texas TDPSA, COPPA e Declared Age Range):
 
-| Arquivo | SHA-256 |
+| Arquivo (versão `2026-12-21` — pronta no repositório) | Destino no servidor (`sd-hostgator`) | URL pública | SHA-256 |
+| --- | --- | --- | --- |
+| `privacy-policy-en-US.html` | `public_html/radtech-daily/en/privacy/index.html` | `https://saudediagnostica.com/radtech-daily/en/privacy/` | `99aa9481e090c8a60c06d506c524748002fe394ba0b383dbc76f7c00e2a264d8` |
+| `support-page-en-US.html` | `public_html/radtech-daily/en/support/index.html` | `https://saudediagnostica.com/radtech-daily/en/support/` | `df7e228bafb1c23cba6b714f4410a74e104936fe3066a85c8412f2138d6ebdfd` |
+
+**Atenção:** nenhuma página foi publicada nesta task (`INT-B2`). As versões atualmente publicadas no servidor desde `2026-12-17` têm os hashes anteriores:
+
+| Arquivo (versão `2026-12-17` — no ar até republicação) | SHA-256 |
 | --- | --- |
 | `privacy-policy-en-US.html` | `fcc75939cdcd429a045d94e8467a984cf6661fb88e2db41a62bc29001201ed25` |
 | `support-page-en-US.html` | `06354398495dc06517a457e2db770606a1f308c654c58060c71c29e394c77398` |
 
 Quem editar o `.md` precisa gerar o `.html` de novo e atualizar esta tabela.
 **Publicadas em 2026-12-17 por SSH, com ordem do dono:**
-`https://saudediagnostica.com/radtech-daily/en/privacy/` e `/support/` respondem
-200, sem redirecionar, com o mesmo SHA-256 da tabela. As duas URLs já estão no
-App Store Connect, na localização em inglês. O aviso do alto desta página e as
-seções 3 e 4 ficam como registro do que foi cumprido.
+`https://saudediagnostica.com/radtech-daily/en/privacy/` e `/support/` respondiam
+200, sem redirecionar, com os hashes de `2026-12-17`. As duas URLs já estão no
+App Store Connect, na localização em inglês — basta sobrescrever os dois
+`index.html` no servidor quando o dono aprovar a revisão de `2026-12-21`. O aviso
+do alto desta página e as seções 3 e 4 ficam como registro operacional.
 
 ## 3. Pré-requisitos obrigatórios antes de gerar o HTML e publicar
 
