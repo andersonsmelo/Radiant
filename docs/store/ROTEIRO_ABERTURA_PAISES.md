@@ -52,6 +52,38 @@ valem a partir de 2026-12-19.
 Canadá, Reino Unido, Austrália e Nova Zelândia estão em menos da metade do preço
 americano novo. O preço por país é decisão do dono, como foi a D6.
 
+### Preços aprovados pelo dono em 2026-12-19
+
+Regra do dono: abaixo dos concorrentes, mas perto. O mensal fica um degrau abaixo
+do concorrente mais barato da loja; o anual é cinco vezes o mensal. Se o valor não
+existir na tabela da Apple, vale o degrau logo abaixo. **Nenhum destes preços está
+no console ainda.**
+
+| Território | Moeda | Concorrente mais barato (mensal) | Mensal | Anual |
+| --- | --- | --- | --- | --- |
+| Nova Zelândia | NZD | 59.99 | 49.99 | 249.99 |
+| Canadá | CAD | 49.99 | 39.99 | 199.99 |
+| Reino Unido | GBP | 34.99 | 29.99 | 149.99 |
+| Austrália | AUD | 59.99 | 49.99 | 249.99 |
+| Filipinas | PHP | 1990 | 1490 | 7490 |
+| Irlanda e Portugal | EUR | 39.99 | 34.99 | 169.99 |
+| África do Sul | ZAR | 699.99 | 599.99 | 2999.99 |
+| Índia | INR | 3499 | 2999 | 14999 |
+| Nigéria | NGN | 59900 | 49900 | 249900 |
+| Angola e Moçambique | USD | 34.99 | 29.99 | 149.99 |
+
+Concorrentes lidos nas páginas públicas em 2026-12-19: Prepry, RadReady e
+Radiologic Technologist Exam, os três preparatórios para exame. O controlador leu
+as lojas dos EUA, Nova Zelândia, Canadá, Reino Unido, Austrália e Brasil; as demais
+vêm da [pesquisa da INT-C1](../research/internacional/2026-12-19-mercado-e-terminologia.md).
+Só o Prepry vende plano anual (NZD 399.99, CAD 249.99, GBP 199.99, AUD 299.99); nos
+outros países o anual não tem concorrente para comparar.
+
+**EUA e Brasil ficam em US$ 6.99 e R$ 19,90**, onde os mesmos concorrentes cobram
+de US$ 34.99 a 49.99 e de R$ 199,90 a 299,90 por mês. O dono foi avisado de que a
+regra, aplicada só aos países novos, deixa o Canadá em cerca de quatro vezes o
+preço americano, e aprovou a tabela assim.
+
 ## 2. Qual ficha cada loja mostra
 
 Lido em 2026-12-18 na
