@@ -4,7 +4,7 @@
     "id": "m01",
     "code": "M01",
     "title": "Entrar na profissão e cuidar",
-    "summary": "Você conhece o papel do tecnólogo na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação."
+    "summary": "Você conhece o papel do profissional de imagem na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação."
   },
   "sources": [
     {
@@ -84,7 +84,7 @@
     {
       "id": "m01-01",
       "code": "M01.01",
-      "title": "O trabalho do tecnólogo",
+      "title": "O trabalho do profissional de imagem",
       "objective": "Hoje você vai conseguir separar o que é tarefa técnica, o que é decisão clínica e quando pedir apoio à equipe.",
       "competency": "Distinguir tarefa técnica, decisão clínica e pedido de apoio.",
       "minutes": 5,
@@ -107,7 +107,7 @@
       },
       "concept": {
         "title": "Três tipos de situação",
-        "body": "No serviço de imagem, o tecnólogo realiza a aquisição: opera o equipamento, posiciona, confere a qualidade técnica e orienta o paciente e o acompanhante. Indicar o exame, interpretar a imagem e emitir o laudo são decisões clínicas: quem interpreta e lauda é quem a regra do serviço habilita para isso, e o estudante nunca interpreta nem dá resultado. Quem faz o quê, a equipe local define. Existe ainda uma terceira situação, a dúvida. Quando a orientação não está clara ou algo não confere, você descreve o que viu e pede apoio antes de seguir. Nesta trilha, você atua como estudante em simulação supervisionada.",
+        "body": "No serviço, o profissional de imagem realiza a aquisição: opera o equipamento, posiciona, confere a qualidade técnica e orienta o paciente e o acompanhante. Indicar o exame, interpretar a imagem e emitir o laudo são decisões clínicas: quem interpreta e lauda é quem a regra do serviço habilita para isso, e o estudante nunca interpreta nem dá resultado. Quem faz o quê, a equipe local define. Existe ainda uma terceira situação, a dúvida. Quando a orientação não está clara ou algo não confere, você descreve o que viu e pede apoio antes de seguir. Nesta trilha, você atua como estudante em simulação supervisionada.",
         "keyPoints": [
           "Tarefa técnica: adquirir a imagem com qualidade e orientar o paciente.",
           "Decisão clínica: indicar, interpretar e laudar não são tarefas da aquisição.",

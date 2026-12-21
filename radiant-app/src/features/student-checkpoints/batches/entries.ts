@@ -7,7 +7,7 @@ export const RTG_2026_PRESENTATIONS: Readonly<Record<string, ProductionCatalogEn
   "batch:rtg-2026:m01": {
     "slug": "rtg-2026-m01",
     "title": "Entrar na profissão e cuidar",
-    "description": "Você conhece o papel do tecnólogo na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação.",
+    "description": "Você conhece o papel do profissional de imagem na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação.",
     "unitTitle": "Entrar na profissão e cuidar",
     "reward": {
       "id": "node:reward:rtg-2026:m01",

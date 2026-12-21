@@ -5,7 +5,7 @@ import type { RtgPresentationOverlay } from '../../rtgLocaleOverlay';
 export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentationOverlay>> = {
   "batch:rtg-2026:m01": {
     "title": "Entering the Profession and Patient Care",
-    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
+    "description": "Learn the imaging professional's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
     "unitTitle": "Entering the Profession and Patient Care",
     "reward": {
       "title": "Unit complete",

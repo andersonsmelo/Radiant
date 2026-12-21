@@ -6,7 +6,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m07",
-  "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784",
+  "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4",
   "trackId": "track:rtg-2026:m07",
   "unitId": "unit:rtg-2026:m07",
   "contentVersion": "rtg-2026-m07-v1",
@@ -808,7 +808,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
                 {
                   "id": "option:rtg-2026:m07:aula-02:i5:a",
                   "label": "Conclui que há luxação e anota isso na ficha",
-                  "explanation": "Nomear a lesão é diagnóstico, e isso não cabe ao estudante nem ao tecnólogo. Retome o que é descrição técnica."
+                  "explanation": "Nomear a lesão é diagnóstico, e isso não cabe ao estudante nem ao profissional de imagem. Retome o que é descrição técnica."
                 },
                 {
                   "id": "option:rtg-2026:m07:aula-02:i5:b",
@@ -6186,7 +6186,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     },
     {
       "schemaVersion": 1,
@@ -6195,7 +6195,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     },
     {
       "schemaVersion": 1,
@@ -6204,7 +6204,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     },
     {
       "schemaVersion": 1,
@@ -6213,7 +6213,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     },
     {
       "schemaVersion": 1,
@@ -6222,7 +6222,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     },
     {
       "schemaVersion": 1,
@@ -6231,7 +6231,7 @@ export const RTG_2026_M07: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "09769ab256dcab16fe040abb91c6d67bf3b52eabec100d22053da477d26e8784"
+      "materialSha256": "de26e048ec15626d143741d3304ba8cf430ec295866f74e9f7aaf38351a171b4"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

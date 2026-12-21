@@ -142,7 +142,7 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         expect(LessonCatalogService.listTracks().find(t => t.id === 'track:rtg-2026:m01')?.title)
             .toBe('Entering the Profession and Patient Care');
         expect(JourneyDefinitionService.getTrackDefinition('track:rtg-2026:m01').units[0].nodes[0].title)
-            .toBe("The Technologist's Role");
+            .toBe("The Imaging Professional's Role");
         expect(JourneyDefinitionService.getTrackDefinition('track:rtg-2026:m01').units[0].nodes[1].title)
             .toBe('Assessment 1 of 6');
 
