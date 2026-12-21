@@ -37,6 +37,15 @@ test.each([
     expect(resolveLocale(tags.map(languageTag => ({ languageTag })))).toBe(expected);
 });
 
+// As catorze listas de um idioma só medidas na INT-A1 (abertura internacional, seção 1 da evidência).
+test.each([
+    ['en-GB', 'en-US'], ['en-AU', 'en-US'], ['en-NZ', 'en-US'], ['en-CA', 'en-US'], ['fr-CA', 'en-US'],
+    ['en-PH', 'en-US'], ['fil-PH', 'en-US'], ['en-IE', 'en-US'], ['en-ZA', 'en-US'], ['en-IN', 'en-US'],
+    ['en-NG', 'en-US'], ['pt-PT', 'pt-BR'], ['pt-AO', 'pt-BR'], ['pt-MZ', 'pt-BR'],
+])('aparelho só em %s abre o app em %s', (tag, expected) => {
+    expect(resolveLocale([{ languageTag: tag }])).toBe(expected);
+});
+
 test('o idioma do aparelho vale já na primeira renderização e acompanha a atualização da lista', () => {
     function Welcome() {
         return <Text>{useCopy()('welcomeContinue')}</Text>;
@@ -77,7 +86,14 @@ test('a tela de assinatura lista cada decoração que o catálogo libera para as
 test('formata a mesma data nos dois idiomas e preserva a ordem brasileira', () => {
     const date = new Date(2026, 0, 13, 12).toISOString();
     expect(formatShortDate(date, 'pt-BR')).toBe('13/01/2026');
-    expect(formatShortDate(date, 'en-US')).toBe('01/13/2026');
+    expect(formatShortDate(date, 'en-US')).toBe('Jan 13, 2026');
+});
+
+// INT-A2 (D4 da INT-A1): "01/05/2027" é 5 de janeiro nos EUA e 1º de maio no Reino Unido, na Austrália e na Índia.
+test('em inglês, a data escreve o mês: 5 de janeiro não se lê como 1º de maio', () => {
+    const fifthOfJanuary = new Date(2027, 0, 5, 15, 7).toISOString();
+    expect(formatShortDate(fifthOfJanuary, 'en-US')).toBe('Jan 5, 2027');
+    expect(formatShortDate(fifthOfJanuary, 'pt-BR')).toBe('05/01/2027');
 });
 
 test('o plural das decorações funciona no Hermes sem Intl.PluralRules', () => {
@@ -156,7 +172,7 @@ test('retorno de conjunto marcado, elenco e valor da bancada seguem o idioma ati
         setActiveLocale('en-US');
         expect(feedbackFor(multiSelect, JSON.stringify(['a', 'c']), false)).toBe('You missed: B. Marked by mistake: C. fallback');
         expect(castSpeakerName('lia')).toBe('Prof. Lia');
-        expect(CAST.caio).toMatchObject({ displayName: 'Caio', role: 'technologist on shift' });
+        expect(CAST.caio).toMatchObject({ displayName: 'Caio', role: 'imaging professional on shift' });
         expect(castAvatarLabel('lia', undefined, 'feliz')).toBe('Prof. Lia, clinical instructor, smiling');
         expect(formatBenchValue(1.5, 0.5)).toBe('1.5');
         expect(comboLabel(3)).toBe('3 in a row');

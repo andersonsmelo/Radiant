@@ -104,7 +104,11 @@ export function copyFor(locale: AppLocale) {
 export function formatShortDate(iso: string, locale: AppLocale): string {
     const date = new Date(iso);
     if (Number.isNaN(date.getTime())) return '—';
-    return new Intl.DateTimeFormat(locale, { day: '2-digit', month: '2-digit', year: 'numeric' }).format(date);
+    // Em inglês o mês vai por extenso: "01/05/2027" se lê 1º de maio fora dos EUA (INT-A2, D4 da INT-A1).
+    const options: Intl.DateTimeFormatOptions = locale === 'en-US'
+        ? { day: 'numeric', month: 'short', year: 'numeric' }
+        : { day: '2-digit', month: '2-digit', year: 'numeric' };
+    return new Intl.DateTimeFormat(locale, options).format(date);
 }
 
 export function formatDecorationHeading(count: number, locale: AppLocale): string {
