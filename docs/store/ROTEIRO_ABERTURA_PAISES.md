@@ -56,8 +56,9 @@ americano novo. O preço por país é decisão do dono, como foi a D6.
 
 Regra do dono: abaixo dos concorrentes, mas perto. O mensal fica um degrau abaixo
 do concorrente mais barato da loja; o anual é cinco vezes o mensal. Se o valor não
-existir na tabela da Apple, vale o degrau logo abaixo. **No console, em 2026-12-21, só os da
-Nova Zelândia** (ver "Sonda da Nova Zelândia", abaixo).
+existir na tabela da Apple, vale o degrau logo abaixo. **No console, em 2026-12-21:** os da Nova
+Zelândia em vigor, e os de Canadá, Reino Unido, Austrália e Filipinas agendados
+para 2026-12-23 (ver abaixo). Os demais países seguem no preço calculado pela Apple.
 
 | Território | Moeda | Concorrente mais barato (mensal) | Mensal | Anual |
 | --- | --- | --- | --- | --- |
@@ -108,6 +109,26 @@ O que o console mostrou e o roteiro não sabia:
   para assinantes ativos"; sem assinante no país, não afeta ninguém.
 - **Na assinatura anual o diálogo se chama "Disponibilidade de cobrança antecipada".**
   É a mesma lista de países.
+
+### Preços da onda 1 agendados (medido em 2026-12-21)
+
+Com ordem do dono, agendados no console para **2026-12-23**, a primeira data que o
+diálogo aceitou, e lidos de volta pela API da página. **Nenhum desses países foi
+aberto:** as duas assinaturas seguem disponíveis só em Brasil, Estados Unidos e
+Nova Zelândia.
+
+| Território | Mensal agendado | Anual agendado | Preço que sai |
+| --- | --- | --- | --- |
+| Canadá | CAD 39.99 | CAD 199.99 | 3.99 e 29.99 |
+| Reino Unido | GBP 29.99 | GBP 149.99 | 2.99 e 22.99 |
+| Austrália | AUD 49.99 | AUD 249.99 | 4.99 e 39.99 |
+| Filipinas | PHP 1490 | PHP 7490 | 199 e 1490 |
+
+Os quatro países entram num diálogo só por assinatura. O console calcula os outros
+a partir do país de referência (aqui, o Canadá) e **erra o alvo em parte deles**:
+propôs PHP 1990 no mensal e AUD 229.99 e PHP 9990 no anual. Cada linha tem a sua
+lista e foi corrigida à mão antes de confirmar. Confira todas as linhas da tela
+"Preço por país ou região", não só a do país de referência.
 
 ## 2. Qual ficha cada loja mostra
 
