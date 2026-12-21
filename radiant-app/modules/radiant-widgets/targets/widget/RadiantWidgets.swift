@@ -103,10 +103,7 @@ private struct WidgetCopy {
     private var english: Bool { locale.language.languageCode?.identifier == "en" }
 
     static var current: WidgetCopy {
-        let language = Locale.preferredLanguages.lazy
-            .compactMap { Locale(identifier: $0).language.languageCode?.identifier }
-            .first { $0 == "pt" || $0 == "en" } ?? "pt"
-        let english = language == "en"
+        let english = widgetLanguage(Locale.preferredLanguages) == "en"
         let tag = english ? "en-US" : "pt-BR"
         // WidgetKit runs inside an extension. The app's localized name is in
         // the enclosing app bundle generated from app.json's locales.

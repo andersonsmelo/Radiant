@@ -15,7 +15,7 @@ const RETRATOS: CastPortraitId[] = ['lia', 'caio', 'duda', 'paciente'];
 describe('CastAvatar', () => {
     it.each([
         ['lia', 'Profa. Lia, supervisora de estágio'],
-        ['caio', 'Caio, tecnólogo do plantão'],
+        ['caio', 'Caio, profissional de imagem do plantão'],
         ['duda', 'Duda, colega de turma'],
         ['paciente', 'Paciente, paciente'],
         ['pixel', 'Pixel, guia de estudo'],
@@ -85,7 +85,7 @@ describe('CastAvatar', () => {
         render(<CastAvatar speaker="caio" />);
 
         expect(screen.getByTestId('cast-face-neutro', { includeHiddenElements: true })).toBeTruthy();
-        expect(screen.getByLabelText('Caio, tecnólogo do plantão')).toBeTruthy();
+        expect(screen.getByLabelText('Caio, profissional de imagem do plantão')).toBeTruthy();
     });
 
     it('com expressão, o rosto troca e o rótulo diz a expressão', () => {
