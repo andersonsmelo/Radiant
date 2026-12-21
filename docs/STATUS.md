@@ -1237,8 +1237,9 @@ concluída e o dono fechou a porta P1
 quatro ondas, versão 1.9.0 com termo genérico no lugar de "tecnólogo" nas aulas, e
 Canadá em inglês. Preço por país aprovado em 2026-12-19. **Nova Zelândia aberta no
 console em 2026-12-21**, com ordem do dono: app e as duas assinaturas, a NZD 49.99
-e 249.99; a loja pública ainda não mostrava o app no mesmo dia, então o idioma da
-ficha de lá segue sem medida. Preços de Canadá, Reino Unido, Austrália e Filipinas
+e 249.99. Horas depois, no mesmo dia, a página pública de lá mostrava a ficha em
+inglês (`RadTech Daily`, descrição em inglês); pela decisão I2, o idioma principal
+da loja não muda. Preços de Canadá, Reino Unido, Austrália e Filipinas
 agendados no console para 2026-12-23, sem abrir nenhum deles. Rodada 2 em
 andamento, medido em 2026-12-21: INT-A2 aceita e mesclada (PR 147); INT-B2 aceita e
 mesclada (PR 149), com três páginas HTML esperando o dono publicar, o que é

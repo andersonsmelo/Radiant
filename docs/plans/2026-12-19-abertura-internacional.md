@@ -229,8 +229,8 @@ regeneração para a INT-A3, e isso não fecha: `RtgCatalog.test.ts` roda o `--c
 do gerador, então aula alterada sem lote regenerado reprova `app-test` e
 `app-quality` (medido na amostra: `rtg-en-US-unit-label-mismatch:m01:summary`).
 
-**INT-K1 · Sonda da Nova Zelândia** segue esperando o preço em NZD e a ordem do
-dono. Pela I2, se a ficha vier em português, troca-se o idioma principal.
+**INT-K1 · Sonda da Nova Zelândia** concluída em 2026-12-21: a ficha pública veio
+em inglês, então, pela I2, o idioma principal da loja não muda.
 
 **Porta P2:** o dono aceita a amostra da C2, fecha I5 (União Europeia) e aprova o
 texto da política. A I4 (preço) foi fechada em 2026-12-19.
@@ -267,7 +267,7 @@ registra as lições no `AGENTS.md`.
 | INT-A1 | A — Opus 5.5 | **ACEITA** em 2026-12-19, com ressalvas | `claude/int-a1-app-por-pais-a3e163` / PR 143 | Nada no app impede abrir; nenhuma tela vista em aparelho |
 | INT-B1 | B — Antigravity | **ACEITA** em 2026-12-19, com uma correção | `int/b1-conformidade-por-pais` / PR 145 | Os oito registros de marca ficaram "não verificado" (CAPTCHA ou login) |
 | INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
-| INT-K1 | Controlador e dono | **ABERTA NO CONSOLE** em 2026-12-21; falta ler a página pública | — | NZD 49.99 e 249.99; a loja pública ainda devolvia zero resultados no dia da abertura |
+| INT-K1 | Controlador e dono | **CONCLUÍDA** em 2026-12-21 | — | Ficha pública da Nova Zelândia em inglês (`RadTech Daily`, NZD 49.99 e 249.99); pela I2, nada a trocar. Lida pela web, não num iPhone de lá |
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
 | INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; três HTMLs esperam o dono publicar (condição da onda 1); sem revisão de advogado |
 | INT-C2 | C — Codex | **BLOQUEADA** em 2026-12-21; prompt de desbloqueio entregue ao dono | `int/c2-termo-generico-nas-aulas` / sem PR | Amostra (m01, m07) correta; faltam `unidades-en-US.json` e os lotes no mesmo run; volume só depois do aceite |
