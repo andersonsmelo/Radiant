@@ -51,7 +51,7 @@ Nenhuma bloqueia a rodada 1. A recomendação do controlador vem em cada linha.
 | I1 | Quais países entram e em que onda | **Decidido em 2026-12-19:** os doze países, nas quatro ondas da seção 1 | — |
 | I2 | Ficha nas lojas que não listam Inglês (EUA) | **Decidido em 2026-12-19:** se a sonda vier em inglês, nada; se vier em português, o idioma principal passa a Inglês (EUA). Sem fichas por país | INT-K1 |
 | I3 | Vocabulário das aulas | **Decidido em 2026-12-19:** termo genérico igual em todos os países, nos dois idiomas, sem variante por país. Tabela de troca na [ADR](../adr/ADR-2026-12-19-abertura-internacional-porta-p1.md) | INT-C2, INT-A3 |
-| I4 | Preço por país | Partir da equivalência com US$ 6.99 e US$ 49.99; a INT-C1 traz a referência dos concorrentes em cada loja | Porta P2 |
+| I4 | Preço por país | **Decidido em 2026-12-19:** um degrau abaixo do concorrente mais barato de cada loja, com o anual em cinco vezes o mensal. Tabela aprovada no [roteiro](../store/ROTEIRO_ABERTURA_PAISES.md#preços-aprovados-pelo-dono-em-2026-12-19). EUA e Brasil não mudam | INT-K1, INT-K2 |
 | I5 | União Europeia: declarar-se comerciante e publicar endereço, telefone e e-mail na ficha | Decidir só depois da INT-B1. Sem isso, a onda 2 não sai | Porta P2 |
 | I6 | Nome fora dos EUA | **Decidido em 2026-12-19:** `RadTech Daily` em inglês e "Radiant" em português; Portugal na P2 | Porta P2 |
 | I7 | Versão nova do app | **Decidido em 2026-12-19:** 1.9.0 com a troca de termos, a data sem ambiguidade em inglês e o widget no idioma do app. A onda 1 não espera por ela | INT-A2, INT-A3 |
@@ -228,8 +228,8 @@ toca em `radiant-app/`**: a regeneração é da INT-A3.
 **INT-K1 · Sonda da Nova Zelândia** segue esperando o preço em NZD e a ordem do
 dono. Pela I2, se a ficha vier em português, troca-se o idioma principal.
 
-**Porta P2:** o dono aceita a amostra da C2, fecha I4 (preço) e I5 (União Europeia)
-e aprova o texto da política.
+**Porta P2:** o dono aceita a amostra da C2, fecha I5 (União Europeia) e aprova o
+texto da política. A I4 (preço) foi fechada em 2026-12-19.
 
 ### Rodada 3 — onda 1
 
