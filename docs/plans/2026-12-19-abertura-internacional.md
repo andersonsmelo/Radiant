@@ -263,10 +263,10 @@ registra as lições no `AGENTS.md`.
 | INT-A1 | A — Opus 5.5 | **ACEITA** em 2026-12-19, com ressalvas | `claude/int-a1-app-por-pais-a3e163` / PR 143 | Nada no app impede abrir; nenhuma tela vista em aparelho |
 | INT-B1 | B — Antigravity | **ACEITA** em 2026-12-19, com uma correção | `int/b1-conformidade-por-pais` / PR 145 | Os oito registros de marca ficaram "não verificado" (CAPTCHA ou login) |
 | INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
-| INT-K1 | Controlador e dono | ESPERA O DONO | — | Preço em NZD e ordem de abrir |
-| INT-A2 | A — Opus 5.5 | A FAZER | — | Código da 1.9.0 |
-| INT-B2 | B — Antigravity | A FAZER | — | Condição da onda 1 |
-| INT-C2 | C — Codex | A FAZER | — | Amostra primeiro, volume depois do aceite |
+| INT-K1 | Controlador e dono | **ABERTA NO CONSOLE** em 2026-12-21; falta ler a página pública | — | NZD 49.99 e 249.99; a loja pública ainda devolvia zero resultados no dia da abertura |
+| INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
+| INT-B2 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-21) | — | Condição da onda 1 |
+| INT-C2 | C — Codex | A FAZER (prompt entregue ao dono em 2026-12-21) | — | Amostra primeiro, volume depois do aceite |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
