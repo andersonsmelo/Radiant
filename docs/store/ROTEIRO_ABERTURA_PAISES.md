@@ -97,6 +97,7 @@ lido de volta pela API da página.
 | Disponibilidade das assinaturas | Mensal e anual em Brasil, Estados Unidos e Nova Zelândia. A tela de confirmação já mostrava o preço novo | 2026-12-21 |
 | Disponibilidade do app | Nova Zelândia em "De Em processamento para Disponível"; Brasil e Estados Unidos disponíveis | 2026-12-21 |
 | Página pública | `itunes.apple.com/lookup?id=6797078156&country=nz` devolvia zero resultados e `apps.apple.com/nz/app/id6797078156`, 404. **Idioma da ficha ainda não lido** | 2026-12-21 |
+| Página pública, horas depois | A página pública `apps.apple.com/nz/app/id6797078156`, lida em 2026-12-21 horas depois da abertura, mostra a ficha **em inglês**: nome `RadTech Daily`, subtítulo `Radiography Study & Review`, descrição em inglês, assinaturas a $49.99 e $249.99, página em `en-AU`. Pela I2, **o idioma principal da loja não muda**. A consulta `lookup` seguia devolvendo zero; lido pela web, não num iPhone com conta de lá | 2026-12-21 |
 
 O que o console mostrou e o roteiro não sabia:
 
