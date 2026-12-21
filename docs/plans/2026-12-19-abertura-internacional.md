@@ -222,8 +222,12 @@ da I3. Em duas etapas:
 "radiographer" referindo-se à profissão nas aulas-fonte, com o comando que conta;
 nenhum identificador, gabarito, ordem de alternativa ou número mudou (diff só em
 campos de texto); os verificadores de conteúdo passam; frase que estourou o limite
-foi reescrita, e a lista delas está no retorno. **Não roda o gerador de lotes nem
-toca em `radiant-app/`**: a regeneração é da INT-A3.
+foi reescrita, e a lista delas está no retorno. **Replanejado em 2026-12-21:** a
+INT-C2 também atualiza `content-manifest/rtg-2026/unidades-en-US.json` e regenera
+os lotes com `scripts/content/build-rtg-batches.mjs`. O plano original deixava a
+regeneração para a INT-A3, e isso não fecha: `RtgCatalog.test.ts` roda o `--check`
+do gerador, então aula alterada sem lote regenerado reprova `app-test` e
+`app-quality` (medido na amostra: `rtg-en-US-unit-label-mismatch:m01:summary`).
 
 **INT-K1 · Sonda da Nova Zelândia** segue esperando o preço em NZD e a ordem do
 dono. Pela I2, se a ficha vier em português, troca-se o idioma principal.
@@ -235,7 +239,7 @@ texto da política. A I4 (preço) foi fechada em 2026-12-19.
 
 - **INT-K2 (controlador e dono):** Canadá, Filipinas, Reino Unido e Austrália pelo
   roteiro, um território por vez, com leitura de volta e página pública.
-- **INT-A3 (Opus 5.5):** regenerar os lotes a partir das aulas-fonte da INT-C2,
+- **INT-A3 (Opus 5.5):** depois da INT-C2 mesclada (os lotes já vêm dela),
   acrescentar ao verificador de termos uma regra que reprova a volta de "tecnólogo"
   e "technologist" (vista falhando), subir a versão para 1.9.0 e parar antes do
   build.
@@ -265,8 +269,8 @@ registra as lições no `AGENTS.md`.
 | INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
 | INT-K1 | Controlador e dono | **ABERTA NO CONSOLE** em 2026-12-21; falta ler a página pública | — | NZD 49.99 e 249.99; a loja pública ainda devolvia zero resultados no dia da abertura |
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
-| INT-B2 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-21) | — | Condição da onda 1 |
-| INT-C2 | C — Codex | A FAZER (prompt entregue ao dono em 2026-12-21) | — | Amostra primeiro, volume depois do aceite |
+| INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; três HTMLs esperam o dono publicar (condição da onda 1); sem revisão de advogado |
+| INT-C2 | C — Codex | **BLOQUEADA** em 2026-12-21; prompt de desbloqueio entregue ao dono | `int/c2-termo-generico-nas-aulas` / sem PR | Amostra (m01, m07) correta; faltam `unidades-en-US.json` e os lotes no mesmo run; volume só depois do aceite |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
@@ -306,8 +310,9 @@ Achados que mudam decisão:
   Filipinas só soa estrangeiro. Avaliação de leitura, sem teste com alunos. O dono
   pediu em 2026-12-19 trocar "técnico" e "tecnólogo" nas aulas por termo genérico;
   a troca ainda não foi definida e, se sair, resolve esta decisão.
-- **Prazo da Apple:** as duas perguntas novas de classificação etária. O retorno
-  da B1 cita 2027-01-12 e o `STATUS.md`, 2027-01-15; vale conferir no console.
+- **Prazo da Apple:** as duas perguntas novas de classificação etária. **2027-01-12**,
+  conferido em 2026-12-21 no comunicado da Apple de 2026-11-02. O `STATUS.md` dizia
+  2027-01-15 e foi corrigido.
 - **Mercado:** a tabela da C1 mistura profissionais registrados, aprovados em uma
   prova e matrículas de uma escola. **Não usar para excluir país** (aviso do
   próprio executor).

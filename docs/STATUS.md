@@ -1222,8 +1222,9 @@ dos EUA; a folha de faixa etária da Apple (só aparece no iOS 26.2 ou mais novo
 onde a Apple exige); a página pública americana aberta num navegador.
 
 **Pendente:** as perguntas novas de classificação etária da Apple
-(compartilhamento de localização e encontros), obrigatórias a partir de
-**2027-01-15**. O questionário só abre para edição com uma versão em preparo; a
+(compartilhamento de localização e encontros), com prazo em **2027-01-12** (data
+conferida em 2026-12-21 no comunicado da Apple de 2026-11-02; este documento dizia
+2027-01-15). O questionário só abre para edição com uma versão em preparo; a
 resposta das duas é "não". Os dois avisos da China continental não se aplicam: o
 app não é distribuído lá.
 
@@ -1239,7 +1240,10 @@ console em 2026-12-21**, com ordem do dono: app e as duas assinaturas, a NZD 49.
 e 249.99; a loja pública ainda não mostrava o app no mesmo dia, então o idioma da
 ficha de lá segue sem medida. Preços de Canadá, Reino Unido, Austrália e Filipinas
 agendados no console para 2026-12-23, sem abrir nenhum deles. Rodada 2 em
-andamento: INT-A2 aceita e mesclada (PR 147), INT-B2 e INT-C2 a fazer. União Europeia segue aberta. O
+andamento, medido em 2026-12-21: INT-A2 aceita e mesclada (PR 147); INT-B2 aceita e
+mesclada (PR 149), com três páginas HTML esperando o dono publicar, o que é
+condição da onda 1; INT-C2 com a amostra pronta e bloqueada na validação, porque
+os lotes gerados precisam acompanhar as aulas no mesmo run. União Europeia segue aberta. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
