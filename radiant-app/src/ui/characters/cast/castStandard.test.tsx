@@ -274,9 +274,9 @@ describe('padrão do elenco: cada auditor reprova o defeito que nomeia', () => {
 
     it('pega personagem sem rótulo acessível, e rótulo sem o nome ou sem a expressão', () => {
         expect(auditLabel(<View accessibilityRole="image" />, 'Caio', 'neutro')).toEqual(['sem rótulo acessível']);
-        expect(auditLabel(<View accessibilityRole="image" accessibilityLabel="tecnólogo" />, 'Caio', 'neutro')).toEqual(['rótulo sem o nome Caio: tecnólogo']);
-        expect(auditLabel(<CastAvatar speaker="caio" expression="preocupado" accessibilityLabel="Caio, tecnólogo do plantão" />, 'Caio', 'preocupado'))
-            .toEqual(['rótulo sem a expressão preocupado: Caio, tecnólogo do plantão']);
+        expect(auditLabel(<View accessibilityRole="image" accessibilityLabel="profissional de imagem" />, 'Caio', 'neutro')).toEqual(['rótulo sem o nome Caio: profissional de imagem']);
+        expect(auditLabel(<CastAvatar speaker="caio" expression="preocupado" accessibilityLabel="Caio, profissional de imagem do plantão" />, 'Caio', 'preocupado'))
+            .toEqual(['rótulo sem a expressão preocupado: Caio, profissional de imagem do plantão']);
     });
 
     it('pega cabelo escuro com a faixa de luz reduzida a um ponto', () => {

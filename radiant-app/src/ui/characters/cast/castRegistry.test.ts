@@ -9,7 +9,7 @@ describe('elenco das cenas de diálogo', () => {
         expect(ELENCO.map((id) => `${CAST[id].displayName}, ${CAST[id].role}`)).toEqual([
             'Pixel, guia de estudo',
             'Profa. Lia, supervisora de estágio',
-            'Caio, tecnólogo do plantão',
+            'Caio, profissional de imagem do plantão',
             'Duda, colega de turma',
             'Paciente, paciente',
         ]);
