@@ -56,8 +56,9 @@ americano novo. O preço por país é decisão do dono, como foi a D6.
 
 Regra do dono: abaixo dos concorrentes, mas perto. O mensal fica um degrau abaixo
 do concorrente mais barato da loja; o anual é cinco vezes o mensal. Se o valor não
-existir na tabela da Apple, vale o degrau logo abaixo. **Nenhum destes preços está
-no console ainda.**
+existir na tabela da Apple, vale o degrau logo abaixo. **No console, em 2026-12-21:** os da Nova
+Zelândia em vigor, e os de Canadá, Reino Unido, Austrália e Filipinas agendados
+para 2026-12-23 (ver abaixo). Os demais países seguem no preço calculado pela Apple.
 
 | Território | Moeda | Concorrente mais barato (mensal) | Mensal | Anual |
 | --- | --- | --- | --- | --- |
@@ -83,6 +84,51 @@ outros países o anual não tem concorrente para comparar.
 de US$ 34.99 a 49.99 e de R$ 199,90 a 299,90 por mês. O dono foi avisado de que a
 regra, aplicada só aos países novos, deixa o Canadá em cerca de quatro vezes o
 preço americano, e aprovou a tabela assim.
+
+### Sonda da Nova Zelândia (medido em 2026-12-19 e 21)
+
+Feito pelo agente no navegador interno, com a sessão e a ordem do dono; cada passo
+lido de volta pela API da página.
+
+| Passo | Estado | Medido em |
+| --- | --- | --- |
+| Preço mensal | NZD 49.99, com início em 2026-12-21; o anterior (NZD 4.99) fica preservado para assinantes ativos, que não existem | 2026-12-19 |
+| Preço anual | NZD 249.99, com início em 2026-12-21; anterior NZD 39.99 | 2026-12-19 |
+| Disponibilidade das assinaturas | Mensal e anual em Brasil, Estados Unidos e Nova Zelândia. A tela de confirmação já mostrava o preço novo | 2026-12-21 |
+| Disponibilidade do app | Nova Zelândia em "De Em processamento para Disponível"; Brasil e Estados Unidos disponíveis | 2026-12-21 |
+| Página pública | `itunes.apple.com/lookup?id=6797078156&country=nz` devolvia zero resultados e `apps.apple.com/nz/app/id6797078156`, 404. **Idioma da ficha ainda não lido** | 2026-12-21 |
+
+O que o console mostrou e o roteiro não sabia:
+
+- **Preço não muda na hora.** Só existe "programar alteração de preço", e a primeira
+  data aceita foi dois dias à frente. Para um país novo, agende o preço antes e abra
+  a disponibilidade a partir da data, ou o país abre com o preço calculado pela Apple.
+- **O valor anual não aparece na lista curta.** `249.99` deu "Nenhum resultado" até
+  clicar em "Ver preços adicionais".
+- **O diálogo pergunta sobre assinantes ativos.** Foi marcado "manter o preço atual
+  para assinantes ativos"; sem assinante no país, não afeta ninguém.
+- **Na assinatura anual o diálogo se chama "Disponibilidade de cobrança antecipada".**
+  É a mesma lista de países.
+
+### Preços da onda 1 agendados (medido em 2026-12-21)
+
+Com ordem do dono, agendados no console para **2026-12-23**, a primeira data que o
+diálogo aceitou, e lidos de volta pela API da página. **Nenhum desses países foi
+aberto:** as duas assinaturas seguem disponíveis só em Brasil, Estados Unidos e
+Nova Zelândia.
+
+| Território | Mensal agendado | Anual agendado | Preço que sai |
+| --- | --- | --- | --- |
+| Canadá | CAD 39.99 | CAD 199.99 | 3.99 e 29.99 |
+| Reino Unido | GBP 29.99 | GBP 149.99 | 2.99 e 22.99 |
+| Austrália | AUD 49.99 | AUD 249.99 | 4.99 e 39.99 |
+| Filipinas | PHP 1490 | PHP 7490 | 199 e 1490 |
+
+Os quatro países entram num diálogo só por assinatura. O console calcula os outros
+a partir do país de referência (aqui, o Canadá) e **erra o alvo em parte deles**:
+propôs PHP 1990 no mensal e AUD 229.99 e PHP 9990 no anual. Cada linha tem a sua
+lista e foi corrigida à mão antes de confirmar. Confira todas as linhas da tela
+"Preço por país ou região", não só a do país de referência.
 
 ## 2. Qual ficha cada loja mostra
 

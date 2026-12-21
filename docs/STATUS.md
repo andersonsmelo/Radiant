@@ -1227,14 +1227,19 @@ onde a Apple exige); a página pública americana aberta num navegador.
 resposta das duas é "não". Os dois avisos da China continental não se aplicam: o
 app não é distribuído lá.
 
-**Outros países, medido em 2026-12-18:** nada aberto além do Brasil e dos EUA. O
+**Outros países, medido em 2026-12-21:** além do Brasil e dos EUA, só a Nova
+Zelândia foi aberta no console (detalhe adiante). O
 [plano de abertura internacional](plans/2026-12-19-abertura-internacional.md), de
 2026-12-19, distribui o trabalho em três faixas. Em 2026-12-19 a rodada 1 foi
 concluída e o dono fechou a porta P1
 ([ADR](adr/ADR-2026-12-19-abertura-internacional-porta-p1.md)): doze países em
 quatro ondas, versão 1.9.0 com termo genérico no lugar de "tecnólogo" nas aulas, e
-Canadá em inglês. A rodada 2 ainda não começou; preço e União Europeia seguem
-abertos. O
+Canadá em inglês. Preço por país aprovado em 2026-12-19. **Nova Zelândia aberta no
+console em 2026-12-21**, com ordem do dono: app e as duas assinaturas, a NZD 49.99
+e 249.99; a loja pública ainda não mostrava o app no mesmo dia, então o idioma da
+ficha de lá segue sem medida. Preços de Canadá, Reino Unido, Austrália e Filipinas
+agendados no console para 2026-12-23, sem abrir nenhum deles. Rodada 2 em
+andamento: INT-A2 aceita e mesclada (PR 147), INT-B2 e INT-C2 a fazer. União Europeia segue aberta. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
