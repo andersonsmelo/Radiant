@@ -33,6 +33,13 @@ fecha seis das oito decisões do plano.
    | "technologist" | "imaging professional" |
    | "radiologic technologist" | "diagnostic imaging professional" |
 
+   **Exceção, decidida pelo dono em 2026-12-22:** na unidade de radioterapia
+   (`s-rt`) em português, quem posiciona o paciente e opera o aparelho de
+   tratamento é "profissional de radioterapia". Radioterapia não é imagem, e o
+   inglês da mesma unidade já dizia "radiation therapist". A descrição da
+   população de um estudo citado ("a survey of radiographers") também fica como a
+   fonte a escreve.
+
 4. **I6 — nome.** `RadTech Daily` em inglês e "Radiant" em português. O nome em
    Portugal fica para a porta P2.
 5. **I7 — versão nova.** Sai a 1.9.0 com três mudanças: a troca de termos da I3, a
