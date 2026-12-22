@@ -27,6 +27,6 @@ tags:
 - assertVisible:
     id: journey-trail
 - extendedWaitUntil:
-    visible: 'The Technologist''s Role\. Completed\.'
+    visible: 'The Imaging Professional''s Role\. Completed\.'
     timeout: 30000
 - takeScreenshot: progresso-en-us
