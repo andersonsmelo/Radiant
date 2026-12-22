@@ -269,7 +269,7 @@ registra as lições no `AGENTS.md`.
 | INT-C1 | C — Codex | **ACEITA COMO PARCIAL** em 2026-12-19 | `int/c1-mercado-e-terminologia` / PR 144 (rascunho) | Preços servem; o tamanho de mercado não serve para ordenar países |
 | INT-K1 | Controlador e dono | **CONCLUÍDA** em 2026-12-21 | — | Ficha pública da Nova Zelândia em inglês (`RadTech Daily`, NZD 49.99 e 249.99); pela I2, nada a trocar. Lida pela web, não num iPhone de lá |
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
-| INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; três HTMLs esperam o dono publicar (condição da onda 1); sem revisão de advogado |
+| INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; os três HTMLs foram publicados em 2026-12-22, com hashes conferidos no servidor e pela URL (condição da onda 1 cumprida); sem revisão de advogado |
 | INT-C2 | C — Codex | **ACEITA** em 2026-12-22, com ressalvas | `int/c2-termo-generico-nas-aulas` / PR 151 (mesclada) | 40 unidades nos dois idiomas, lotes regenerados; conferida campo a campo contra a `main` (só textos mudaram). Exceção aprovada pelo dono: `s-rt` em português usa "profissional de radioterapia". Validadores locais não refeitos pelo controlador; vale o CI |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |

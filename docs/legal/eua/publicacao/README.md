@@ -37,7 +37,9 @@ Os arquivos `.md` e `.html` foram atualizados em `2026-12-21` para a abertura in
 | `privacy-policy-en-US.html` | `public_html/radtech-daily/en/privacy/index.html` | `https://saudediagnostica.com/radtech-daily/en/privacy/` | `99aa9481e090c8a60c06d506c524748002fe394ba0b383dbc76f7c00e2a264d8` |
 | `support-page-en-US.html` | `public_html/radtech-daily/en/support/index.html` | `https://saudediagnostica.com/radtech-daily/en/support/` | `df7e228bafb1c23cba6b714f4410a74e104936fe3066a85c8412f2138d6ebdfd` |
 
-**Atenção:** nenhuma página foi publicada nesta task (`INT-B2`). As versões atualmente publicadas no servidor desde `2026-12-17` têm os hashes anteriores:
+**Publicadas em 2026-12-22 por SSH, com ordem do dono na conversa:** os três `index.html` foram sobrescritos em `sd-hostgator`, e os SHA-256 lidos no servidor e pela URL pública (HTTP 200, sem redirecionar) são os deste repositório: privacidade em inglês `99aa9481…`, suporte em inglês `df7e228b…`, suporte em português `d56341df…`. As versões anteriores ficaram em `~/backup-radiant-legal-2026-12-22/`, fora da pasta pública.
+
+**Registro anterior:** nenhuma página foi publicada na task `INT-B2`. As versões atualmente publicadas no servidor desde `2026-12-17` têm os hashes anteriores:
 
 | Arquivo (versão `2026-12-17` — no ar até republicação) | SHA-256 |
 | --- | --- |

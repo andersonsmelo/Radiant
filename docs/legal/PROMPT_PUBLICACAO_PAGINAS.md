@@ -45,6 +45,8 @@ créditos e licenças. **Pendente de publicação pelo dono** (a página no ar e
 `https://saudediagnostica.com/radiant/suporte/` seguia na versão de `2026-07-29`,
 medido em `2026-12-21`).
 
+**Publicadas em 2026-12-22 por SSH, com ordem do dono na conversa:** os três `index.html` foram sobrescritos em `sd-hostgator`, e os SHA-256 lidos no servidor e pela URL pública (HTTP 200, sem redirecionar) são os deste repositório: privacidade em inglês `99aa9481…`, suporte em inglês `df7e228b…`, suporte em português `d56341df…`. As versões anteriores ficaram em `~/backup-radiant-legal-2026-12-22/`, fora da pasta pública.
+
 **Checksums das fontes (SHA-256).** Servem para detectar divergência entre o que
 está aqui e o que foi publicado:
 
