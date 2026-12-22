@@ -7,6 +7,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { findNationalReferences } from './rtg-national-terms.mjs';
+import { findProfessionTerms } from './rtg-profession-terms.mjs';
 
 // Alvos declarados por figura (content-manifest/rtg-2026/figuras/<id>.alvos.json): { [diagramId]: [{ nome, x, y, width, height, rotulos? }] }.
 // `rotulos` (opcional): textos que a aula pode mostrar para aquela estrutura além do `nome`, quando descreve a região por forma ou posição.
@@ -595,6 +596,14 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     else if (value && typeof value === 'object') Object.entries(value).forEach(([key, item]) => NOT_TEXT.has(key) || national(`${where}.${key}`, item));
   };
   national('unit', doc.unit); national('sources', doc.sources); national('lessons', doc.lessons);
+  // Termo de profissão (decisão I3). Também varre tudo, menos o que o aluno não lê como texto da aula:
+  // as fontes citam a obra pelo título dela, e `competency` é rótulo interno, em português nos dois idiomas.
+  const profession = (where, value) => {
+    if (typeof value === 'string') findProfessionTerms(value, { locale, unitId: doc.unit?.id }).forEach((found) => err(where, `termo de profissão "${found}"; use o termo genérico da decisão I3 (ADR-2026-12-19-abertura-internacional-porta-p1)`));
+    else if (Array.isArray(value)) value.forEach((item, i) => profession(`${where}[${i}]`, item));
+    else if (value && typeof value === 'object') Object.entries(value).forEach(([key, item]) => NOT_TEXT.has(key) || key === 'competency' || profession(`${where}.${key}`, item));
+  };
+  profession('unit', doc.unit); profession('lessons', doc.lessons);
   return errors;
 }
 

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
@@ -1042,4 +1042,78 @@ test('en-US: m01 traduzida passa no lint e marcas ARRT/ASRT ou all of the above 
   const withAllOfAbove = structuredClone(m01En);
   withAllOfAbove.lessons[0].interactions[0].options[0].label = 'All of the above options.';
   assert.match(lintUnit(withAllOfAbove, { locale: 'en-US' }).join('\n'), /all\/none of the above/);
+});
+
+// INT-A3 (decisão I3, ADR-2026-12-19-abertura-internacional-porta-p1): a profissão nas aulas
+// tem termo genérico. Cada teste aplica o defeito que a regra nomeia e exige só o erro dela.
+const aulaReal = (arquivo) => JSON.parse(readFileSync(fileURLToPath(new URL(`../../content-manifest/rtg-2026/aulas/${arquivo}`, import.meta.url)), 'utf8'));
+const imagensReais = JSON.parse(readFileSync(fileURLToPath(new URL('../../content-manifest/rtg-2026/imagens.json', import.meta.url)), 'utf8'));
+function defeitoReal(arquivo, locale, mutate) {
+  const options = { locale, images: imagensReais };
+  assert.deepEqual(lintUnit(aulaReal(arquivo), options), [], `${arquivo} precisa passar antes do defeito`);
+  const doc = aulaReal(arquivo);
+  mutate(doc);
+  return lintUnit(doc, options);
+}
+
+test('termo de profissão: "tecnólogo" num label em português reprova', () => {
+  const errors = defect(doc => {
+    doc.lessons[0].interactions[0].options.find(option => option.label === 'Guardar a ficha sem olhar nada').label = 'Chamar o tecnólogo sem olhar';
+  });
+  expectOnly(errors, /^lessons\[0\]\.interactions\[0\]\.options\[1\]\.label: termo de profissão "tecnólogo"/);
+  assert.equal(errors.length, 1);
+});
+
+test('termo de profissão: "technologist" num body em inglês reprova', () => {
+  const errors = defeitoReal('en-US/m01.json', 'en-US', doc => {
+    const concept = doc.lessons[0].concept;
+    assert.match(concept.body, /diagnostic imaging professional/);
+    concept.body = concept.body.replace('diagnostic imaging professional', 'radiologic technologist');
+  });
+  expectOnly(errors, /^lessons\[0\]\.concept\.body: termo de profissão "technologist"/);
+  assert.equal(errors.length, 1);
+});
+
+test('termo de profissão: "profissional de imagem" na s-rt em português reprova; lá o termo é "profissional de radioterapia"', () => {
+  const alvo = 'Diz que só Marta fica e chama o profissional de radioterapia';
+  const errors = defeitoReal('s-rt.json', 'pt-BR', doc => {
+    const option = doc.lessons.flatMap(lesson => lesson.interactions).flatMap(item => item.options ?? []).find(o => o.label === alvo);
+    option.label = alvo.replace('profissional de radioterapia', 'profissional de imagem');
+  });
+  expectOnly(errors, /\.label: termo de profissão "profissional de imagem"/);
+  assert.equal(errors.length, 1);
+});
+
+test('termo de profissão: fora da s-rt, "profissional de imagem" é o termo certo e não reprova', () => {
+  const doc = aulaReal('m01.json');
+  assert.match(doc.lessons[0].concept.body, /profissional de imagem/);
+  assert.deepEqual(lintUnit(doc, { images: imagensReais }), []);
+});
+
+test('termo de profissão: as sobras legítimas não reprovam', () => {
+  const doc = fixture();
+  doc.sources[0].title = 'Atualização em mamografia para técnicos e tecnólogos em radiologia';
+  doc.sources[0].publisher = 'European Federation of Radiographer Societies';
+  doc.sources[0].licenseNote = 'Scattering Radiation to the Radiological Technologist, citado pelo título.';
+  doc.lessons[0].competency = 'Organizar fichas como o tecnólogo da turma combinou.';
+  doc.lessons[0].concept.body = doc.lessons[0].concept.body.replace('a atitude certa', 'o critério técnico');
+  assert.deepEqual(lintUnit(doc).filter(error => /termo de profissão/.test(error)), []);
+
+  const en = aulaReal('en-US/s-md.json');
+  const label = en.lessons.flatMap(lesson => lesson.checkpoint).flatMap(item => item.options).find(o => /service technician/.test(o.label));
+  assert.ok(label, 'a s-md em inglês ainda cita o técnico da manutenção');
+  en.lessons[0].competency = 'Reconhecer o papel do tecnólogo.';
+  assert.deepEqual(lintUnit(en, { locale: 'en-US', images: imagensReais }).filter(error => /termo de profissão/.test(error)), []);
+});
+
+test('termo de profissão: as 80 aulas-fonte atuais passam na regra', () => {
+  const dir = fileURLToPath(new URL('../../content-manifest/rtg-2026/aulas/', import.meta.url));
+  const arquivos = [
+    ...readdirSync(dir).filter(name => name.endsWith('.json')).map(name => [name, 'pt-BR']),
+    ...readdirSync(`${dir}en-US`).filter(name => name.endsWith('.json')).map(name => [`en-US/${name}`, 'en-US']),
+  ];
+  assert.equal(arquivos.length, 80);
+  const achados = arquivos.flatMap(([arquivo, locale]) => lintUnit(aulaReal(arquivo), { locale, images: imagensReais })
+    .filter(error => /termo de profissão/.test(error)).map(error => `${arquivo}: ${error}`));
+  assert.deepEqual(achados, []);
 });

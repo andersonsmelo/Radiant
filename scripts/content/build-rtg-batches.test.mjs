@@ -158,7 +158,7 @@ test('gera overlays en-US, valida paridade e recusa divergência de gabarito', (
   const ptDoc = fixture();
   const enDoc = fixture();
   enDoc.unit.title = 'Entering the Profession';
-  enDoc.lessons[0].title = 'The Technologist Role';
+  enDoc.lessons[0].title = 'The Imaging Professional Role';
 
   const built = renderRtgBatches(
     [{ file: 'm01.json', doc: ptDoc }],

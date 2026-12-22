@@ -271,7 +271,8 @@ registra as lições no `AGENTS.md`.
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
 | INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; três HTMLs esperam o dono publicar (condição da onda 1); sem revisão de advogado |
 | INT-C2 | C — Codex | **BLOQUEADA** em 2026-12-21; prompt de desbloqueio entregue ao dono | `int/c2-termo-generico-nas-aulas` / sem PR | Amostra (m01, m07) correta; faltam `unidades-en-US.json` e os lotes no mesmo run; volume só depois do aceite |
-| INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
+| INT-A3 | A — Opus 5.5 | **ENTREGUE** em 2026-12-22, espera a conferência do controlador | `claude/int-a3-verificador-1-9-0-9fc3ec` / PR desta branch | Regra vista falhando nos três defeitos; versão 1.9.0 nos quatro campos; build não feito. "técnico" sozinho ficou fora da regra (falso positivo) |
+| INT-K2, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
