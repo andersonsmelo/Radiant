@@ -3,7 +3,7 @@
  "unit": {
   "id": "s-us",
   "code": "S-US",
-  "title": "Ultrassonografia para o tecnólogo",
+  "title": "Ultrassonografia para o profissional de imagem",
   "summary": "Som, eco, transdutor, frequência, modos e artefatos, a segurança do ultrassom e o limite do que cabe ao aluno e à equipe."
  },
  "sources": [
@@ -1678,7 +1678,7 @@
   {
    "id": "s-us-06",
    "code": "S-US.06",
-   "title": "Onde o tecnólogo entra",
+   "title": "Onde o profissional de imagem entra",
    "objective": "Hoje você vai conseguir separar o apoio que vale em qualquer serviço do que você pergunta à supervisão e do que nunca é do estudante.",
    "competency": "Separar o apoio que o estudante pode dar do alcance que a supervisão informa e da interpretação, que não é dele.",
    "minutes": 5,
@@ -1701,7 +1701,7 @@
    },
    "concept": {
     "title": "Seu papel na equipe",
-    "body": "O alcance de quem atua no ultrassom varia entre serviços. Na maioria dos países, o tecnólogo executa o exame e o médico radiologista o interpreta; quem faz a varredura e quem assina o laudo o serviço e as regras locais definem, com tarefas divididas em equipe. Por isso você pergunta e segue a regra do lugar. Vale em qualquer lugar: preparar sala e equipamento, limpar o transdutor, acolher e identificar o paciente, registrar e apoiar quem executa. Nunca é do estudante: interpretar, dar resultado ao paciente ou decidir conduta. Na dúvida, descreva e pergunte.",
+    "body": "O alcance de quem atua no ultrassom varia entre serviços. Na maioria dos países, o profissional de imagem executa o exame e o médico radiologista o interpreta; quem faz a varredura e quem assina o laudo o serviço e as regras locais definem, com tarefas divididas em equipe. Por isso você pergunta e segue a regra do lugar. Vale em qualquer lugar: preparar sala e equipamento, limpar o transdutor, acolher e identificar o paciente, registrar e apoiar quem executa. Nunca é do estudante: interpretar, dar resultado ao paciente ou decidir conduta. Na dúvida, descreva e pergunte.",
     "keyPoints": [
      "O alcance de cada papel (preparar, executar, laudar) varia por serviço; pergunte e siga a regra local.",
      "Em qualquer lugar, o estudante apoia: sala, transdutor limpo, acolhimento e registro.",

@@ -6,7 +6,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m29",
-  "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9",
+  "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4",
   "trackId": "track:rtg-2026:m29",
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
@@ -1019,7 +1019,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m29:aula-03:i4:b",
-                  "label": "Descrever à tecnóloga o brilho que você vê no líquido",
+                  "label": "Descrever à profissional de imagem o brilho visto no líquido",
                   "explanation": "Descrever o que se vê, com palavras simples, é o que cabe a você."
                 },
                 {
@@ -1071,7 +1071,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Dona Celina faz, em simulação, uma série da cabeça. A folha do protocolo pede imagem com o líquido suprimido, mas na tela os ventrículos aparecem claros. A tecnóloga está na sala de comando.",
+              "context": "Dona Celina faz, em simulação, uma série da cabeça. A folha do protocolo pede imagem com o líquido suprimido, mas na tela os ventrículos aparecem claros. A profissional de imagem está na sala de comando.",
               "prompt": "O que você faz diante dessa diferença?",
               "options": [
                 {
@@ -1086,7 +1086,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m29:aula-03:i5:c",
-                  "label": "Descreve a diferença à tecnóloga e aguarda a resposta",
+                  "label": "Descreve a diferença à profissional de imagem e aguarda a resposta",
                   "explanation": "Descrever a diferença e aguardar mantém a decisão com a equipe."
                 },
                 {
@@ -1461,7 +1461,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
               "lines": [
                 {
                   "speaker": "caio",
-                  "text": "Faixa clara perto de metal: descreva onde, e chame a tecnóloga."
+                  "text": "Faixa clara perto de metal: descreva onde, e chame a profissional de imagem."
                 }
               ]
             }
@@ -1782,7 +1782,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m29:aula-05:i5:b",
-                  "label": "Para e descreve a marca e o lugar à tecnóloga",
+                  "label": "Para e relata à profissional de imagem a marca e o local",
                   "explanation": "Parar e descrever dá à equipe a marca e o lugar dela."
                 },
                 {
@@ -1864,7 +1864,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                 },
                 {
                   "speaker": "caio",
-                  "text": "Fale do que a equipe já orientou e não prometa o que não é seu. O resto vai para a tecnóloga."
+                  "text": "Fale do que a equipe já orientou e não prometa o que não é seu. O resto vai para a profissional de imagem."
                 }
               ]
             }
@@ -1876,11 +1876,11 @@ export const RTG_2026_M29: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Ruído, imobilidade e tempo",
-            "body": "Dentro do túnel pesam três coisas para o paciente. O aparelho faz barulhos altos de batida, e a equipe entrega protetor de ouvido. Mexer borra a imagem, por isso ficar parado importa. Algumas pessoas se sentem fechadas no túnel; a tecnóloga vê e ouve o paciente pelo intercomunicador, e ele pode chamar a equipe pela campainha. Você explica o que a equipe já orientou, sem prometer duração nem resultado. Perguntas sobre duração vão para a tecnóloga, e quem analisa e comunica o resultado é a equipe médica.",
+            "body": "Dentro do túnel pesam três coisas para o paciente. O aparelho faz barulhos altos de batida, e a equipe entrega protetor de ouvido. Mexer borra a imagem, por isso ficar parado importa. Algumas pessoas se sentem fechadas no túnel; a profissional de imagem vê e ouve o paciente pelo intercomunicador, e ele pode chamar a equipe pela campainha. Você explica o que a equipe já orientou, sem prometer duração nem resultado. Perguntas sobre duração vão para a profissional de imagem, e quem analisa e comunica o resultado é a equipe médica.",
             "keyPoints": [
               "Ruído alto: há proteção para os ouvidos.",
               "Ficar parado importa: mexer borra a imagem.",
-              "Duração e imagem: você não promete, a tecnóloga responde."
+              "Duração e imagem: você não promete, a profissional de imagem responde."
             ]
           }
         },
@@ -1988,7 +1988,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
             "help": "Responda com o que a equipe já orientou, sem prometer o que não é seu.",
             "type": "conversation",
             "feedback": {
-              "correct": "Isso mesmo: você explicou o ruído e a campainha, e deixou a duração com a tecnóloga.",
+              "correct": "Isso mesmo: você explicou o ruído e a campainha, e deixou a duração com a profissional de imagem.",
               "incorrect": "Reveja a conversa: explique o que a equipe orientou, não prometa duração nem resultado e lembre a campainha."
             },
             "payload": {
@@ -2024,7 +2024,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                   "options": [
                     {
                       "id": "option:rtg-2026:m29:aula-06:i3:2a",
-                      "label": "A tecnóloga diz a duração, vou chamá-la.",
+                      "label": "Chamo a profissional para dizer quanto dura.",
                       "reply": "Está bem, prefiro saber por ela mesma."
                     },
                     {
@@ -2082,8 +2082,8 @@ export const RTG_2026_M29: ProductionBatchV1 = {
             "help": "Separe o que você pode explicar do que precisa levar à equipe.",
             "type": "matching",
             "feedback": {
-              "correct": "Isso mesmo: o que a equipe já orientou você explica, e o resto vai para a tecnóloga.",
-              "incorrect": "Confira de novo: o ruído tem proteção, a duração é da tecnóloga, a aflição pede a campainha e a imagem é da equipe."
+              "correct": "Isso mesmo: o que a equipe já orientou você explica, e o resto vai para a profissional de imagem.",
+              "incorrect": "Confira de novo: o ruído tem proteção, a duração é da profissional de imagem, a aflição pede a campainha e a imagem é da equipe."
             },
             "payload": {
               "prompt": "Ligue cada dúvida do paciente ao que você faz, como ensinado nesta aula.",
@@ -2096,7 +2096,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
                 {
                   "id": "pair:rtg-2026:m29:aula-06:i4:2",
                   "left": "Pergunta sobre a duração",
-                  "right": "Leva a pergunta à tecnóloga"
+                  "right": "Leva a pergunta à profissional de imagem"
                 },
                 {
                   "id": "pair:rtg-2026:m29:aula-06:i4:3",
@@ -2129,14 +2129,14 @@ export const RTG_2026_M29: ProductionBatchV1 = {
             "type": "true-false",
             "feedback": {
               "correct": "Você ouviu, lembrou a campainha e não prometeu o que não é seu.",
-              "incorrect": "Releia o conceito: você explica o que a equipe orientou, leva a aflição à tecnóloga e não promete."
+              "incorrect": "Releia o conceito: você explica o que a equipe orientou, leva a aflição à profissional de imagem e não promete."
             },
             "payload": {
               "prompt": "Seu Otávio, em simulação, diz que é a primeira vez e que ficou aflito num exame anterior. Julgue cada afirmação.",
               "statements": [
                 {
                   "id": "statement:rtg-2026:m29:aula-06:i5:1",
-                  "text": "Você escuta a aflição dele e a leva à tecnóloga antes de começar.",
+                  "text": "Você escuta a aflição dele e a leva à profissional de imagem antes de começar.",
                   "isTrue": true,
                   "explanation": "Certo: levar a aflição à equipe antes da série deixa a equipe preparada."
                 },
@@ -2168,7 +2168,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
           "role": "closing",
           "payload": {
             "title": "Você prepara quem entra no túnel",
-            "body": "Agora você explica ao paciente o ruído e a proteção, a importância de ficar parado e a campainha, sem prometer duração nem resultado. E leva à tecnóloga o que ele perguntar além disso.",
+            "body": "Agora você explica ao paciente o ruído e a proteção, a importância de ficar parado e a campainha, sem prometer duração nem resultado. E leva à profissional de imagem o que ele perguntar além disso.",
             "tone": "positive",
             "dialogue": {
               "lines": [
@@ -2457,7 +2457,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         "competencyIds": [
           "competency:rtg-2026:m29:aula-05"
         ],
-        "prompt": "Numa série de abdome, uma forma clara aparece por cima da borda do corpo, com o contorno exato do braço que ficou fora do campo de visão, do outro lado. O que você descreve à tecnóloga?",
+        "prompt": "Numa série de abdome, uma forma clara aparece por cima da borda do corpo, com o contorno exato do braço que ficou fora do campo de visão, do outro lado. O que você descreve à profissional de imagem?",
         "options": [
           {
             "id": "option:rtg-2026:m29:aula-05:c1:a",
@@ -2528,7 +2528,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         "options": [
           {
             "id": "option:rtg-2026:m29:aula-06:c1:a",
-            "label": "Dizer que a tecnóloga informa a duração e chamá-la"
+            "label": "Chamar a profissional para informar a duração"
           },
           {
             "id": "option:rtg-2026:m29:aula-06:c1:b",
@@ -2545,7 +2545,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
         ],
         "correctOptionId": "option:rtg-2026:m29:aula-06:c1:a",
         "feedback": {
-          "correct": "A duração é informada pela tecnóloga, e você a chama.",
+          "correct": "A duração é informada pela profissional de imagem, e você a chama.",
           "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
         },
         "sourceIds": [
@@ -6440,12 +6440,12 @@ export const RTG_2026_M29: ProductionBatchV1 = {
             },
             {
               "id": "option:rtg-2026:m29:aula-06:rt:d",
-              "label": "Explicar o que se sabe e levar o resto à tecnóloga"
+              "label": "Explicar o que sabe e consultar a profissional de imagem"
             }
           ],
           "correctOptionId": "option:rtg-2026:m29:aula-06:rt:d",
           "feedback": {
-            "correct": "Explicar o que se sabe e levar o resto à tecnóloga é o que cabe a você.",
+            "correct": "Explicar o que sabe e consultar a profissional de imagem é o que cabe a você.",
             "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
           },
           "sourceIds": [
@@ -6576,7 +6576,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     },
     {
       "schemaVersion": 1,
@@ -6585,7 +6585,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     },
     {
       "schemaVersion": 1,
@@ -6594,7 +6594,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     },
     {
       "schemaVersion": 1,
@@ -6603,7 +6603,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     },
     {
       "schemaVersion": 1,
@@ -6612,7 +6612,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     },
     {
       "schemaVersion": 1,
@@ -6621,7 +6621,7 @@ export const RTG_2026_M29: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "7430c2060cc3114a2a0303343973c8f528a56a3d7b82bc157c5a76457ac9d3a9"
+      "materialSha256": "aaa8ebbaf9677e360d0de7331acbe48af8344c1bdad96e6664774e534b73def4"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

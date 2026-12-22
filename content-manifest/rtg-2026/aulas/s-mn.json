@@ -1463,7 +1463,7 @@
       },
       "concept": {
         "title": "Ouvir, anotar, passar adiante",
-        "body": "O serviço instrui paciente, acompanhante e lactante por escrito e verbalmente. Você ajuda na coleta: gravidez ou suspeita, amamentação, medicamentos, vitaminas e fitoterápicos, alergias e doenças recentes. A ordem ensinada aqui é: perguntar, anotar sem interpretar, passar à equipe e aguardar a orientação. Quem decide é a equipe; gravidez passa pelo médico nuclear. No PET de corpo inteiro, em geral há jejum de algumas horas, só com água, nada açucarado ou calórico, porque comer pode mudar a distribuição do material; quem tem diabetes recebe instrução especial. Joias e adornos saem, pois podem interferir; a pessoa fica parada; a câmara pode chegar bem perto. Medo de lugar fechado vai ao tecnólogo.",
+        "body": "O serviço instrui paciente, acompanhante e lactante por escrito e verbalmente. Você ajuda na coleta: gravidez ou suspeita, amamentação, medicamentos, vitaminas e fitoterápicos, alergias e doenças recentes. A sequência: perguntar, anotar sem interpretar, passar à equipe e aguardar a orientação. Quem decide é a equipe; gravidez passa pelo médico nuclear. No PET de corpo inteiro, em geral há jejum de algumas horas, só com água, nada açucarado ou calórico, porque comer pode mudar a distribuição do material; quem tem diabetes recebe instrução especial. Joias e adornos saem, pois podem interferir; a pessoa fica parada; a câmara pode chegar bem perto. Medo de lugar fechado vai ao profissional de imagem.",
         "keyPoints": [
           "Perguntar, anotar, passar à equipe, aguardar.",
           "Gravidez, amamentação e jejum: você não julga.",
@@ -1669,7 +1669,7 @@
             {
               "label": "Pede que aguente, porque já vai acabar",
               "correct": false,
-              "feedback": "Minimizar o medo deixa o tecnólogo sem saber. Retome para quem vai essa informação."
+              "feedback": "Minimizar o medo deixa o profissional de imagem sem saber. Retome para quem vai essa informação."
             },
             {
               "label": "Afasta a câmara com as próprias mãos",
@@ -1682,7 +1682,7 @@
               "feedback": "Interromper por conta própria não é seu papel. Retome quem precisa saber do que ele sente."
             },
             {
-              "label": "Avisa o tecnólogo agora e fica por perto",
+              "label": "Avisa já o profissional e fica por perto",
               "correct": true,
               "feedback": "Isso. Quem conduz o exame precisa saber de medo de lugar fechado, para acolher e ajustar com a equipe."
             }
@@ -1985,9 +1985,9 @@
               "feedback": "O resultado de ontem não fala do equipamento de hoje. Retome o que o teste confere."
             },
             {
-              "label": "Cada técnico de plantão escolhe sozinho o que testar e quando",
+              "label": "Cada profissional de imagem de plantão escolhe sozinho o que testar e quando",
               "correct": false,
-              "feedback": "Quando testar não é escolha de cada técnico. Confira de novo quem define."
+              "feedback": "Quando testar não é escolha de cada profissional de imagem. Confira de novo quem define."
             },
             {
               "label": "Repetir o teste só atrasa a agenda do dia",

@@ -7,7 +7,7 @@ export const RTG_2026_M26_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m26",
   "contentVersion": "rtg-2026-m26-v1",
   "locale": "en-US",
-  "materialSha256": "c6b41547f2697e56c18dafa8f189931831a1fa267874ac7ff90e446278155787",
+  "materialSha256": "669820e6525d20561c96b2e956bc775ab3da84934ed8e591846415563c376b9e",
   "presentation": {
     "title": "Contrast Studies and Fluoroscopy",
     "description": "Follow barium and iodinated contrast in the body, name the fluoroscopy chain, see how pulsed fluoro and last-image hold change exposure, learn where to stand in the room, and follow GI and urinary exams.",

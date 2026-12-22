@@ -162,7 +162,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "No setor de densitometria da simulação, a técnica do turno mostra um caderno: “aqui a gente anota o resultado da conferência de todo dia”. Que peça do programa de qualidade é esse caderno?",
+            "prompt": "No setor de densitometria da simulação, a profissional de imagem do turno mostra um caderno: “aqui a gente anota o resultado da conferência de todo dia”. Que peça do programa de qualidade é esse caderno?",
             "options": [
               { "label": "A rotina escrita.", "correct": false, "feedback": "A rotina diz como fazer a conferência; o caderno guarda o que a conferência mediu. Retome a diferença." },
               { "label": "O teste de constância.", "correct": false, "feedback": "O teste é a medida em si. O caderno é onde o resultado dela fica guardado. Confira de novo." },
@@ -483,7 +483,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Em outra simulação, num hospital público, a densitometria perde uma das duas técnicas no meio da manhã, e há seis pessoas agendadas. Antes de propor qualquer mudança à supervisão, o que você levanta primeiro?",
+            "prompt": "Em outra simulação, num hospital público, uma das duas profissionais de imagem da densitometria sai no meio da manhã, e há seis pessoas agendadas. Antes de propor qualquer mudança à supervisão, o que você levanta primeiro?",
             "options": [
               { "label": "Quem mora mais perto e poderia voltar em outro dia da semana.", "correct": false, "feedback": "Morar perto não é critério de prioridade, e supor que alguém pode voltar é decidir por ele. Retome o primeiro passo." },
               { "label": "Quem está mais calmo e reclama menos da espera.", "correct": false, "feedback": "Calma não é critério: quem não reclama acabaria sempre remarcado. Confira de novo o que entra na proposta." },

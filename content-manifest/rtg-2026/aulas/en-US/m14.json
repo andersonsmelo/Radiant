@@ -404,7 +404,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
+            "prompt": "In the simulated bone densitometry department, the imaging professional on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
             "options": [
               {
                 "label": "The written procedure",
@@ -1063,7 +1063,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In another public hospital simulation, one of two bone densitometry technologists leaves midmorning. Six patients are on the schedule. What do you find out before proposing changes to the supervisor?",
+            "prompt": "In another public hospital simulation, one of the two imaging professionals in bone densitometry leaves midmorning. Six patients are on the schedule. What do you find out before proposing changes to the supervisor?",
             "options": [
               {
                 "label": "Who lives closest and might be able to return on another weekday",

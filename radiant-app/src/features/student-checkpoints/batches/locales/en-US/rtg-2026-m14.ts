@@ -7,7 +7,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m14",
   "contentVersion": "rtg-2026-m14-v1",
   "locale": "en-US",
-  "materialSha256": "6b99e3447527891292ff1d7d353ab8c7e2ff638ea228fb18aedf4236fbd2a0cd",
+  "materialSha256": "0c24a0e7c43edf3e4ef486cbf6eff81c5edb9b16fd901455b1dd95a459fd105b",
   "presentation": {
     "title": "Quality, Management, and Integration",
     "description": "Close the core with what sustains a reliable service: quality control tests and logs, protected data, fair workflow, critical reading, waste handling, and new cases.",
@@ -1258,7 +1258,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In the simulated bone densitometry department, the technologist on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
+        "prompt": "In the simulated bone densitometry department, the imaging professional on duty shows you a notebook. \"We write our daily check results here,\" they say. Which part of the quality program is this notebook?",
         "options": {
           "option:rtg-2026:m14:aula-01:rt:a": "The written procedure",
           "option:rtg-2026:m14:aula-01:rt:b": "The constancy test",
@@ -1316,7 +1316,7 @@ export const RTG_2026_M14_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In another public hospital simulation, one of two bone densitometry technologists leaves midmorning. Six patients are on the schedule. What do you find out before proposing changes to the supervisor?",
+        "prompt": "In another public hospital simulation, one of the two imaging professionals in bone densitometry leaves midmorning. Six patients are on the schedule. What do you find out before proposing changes to the supervisor?",
         "options": {
           "option:rtg-2026:m14:aula-03:rt:a": "Who lives closest and might be able to return on another weekday",
           "option:rtg-2026:m14:aula-03:rt:b": "Which patients are calmest and complain the least",

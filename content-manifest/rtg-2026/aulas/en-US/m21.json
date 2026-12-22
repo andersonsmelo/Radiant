@@ -1438,7 +1438,7 @@
                 "feedback": "Image quality is described by noise, contrast, and resolution."
               },
               {
-                "label": "The dose to the technologist in the room",
+                "label": "The dose to the imaging professional in the room",
                 "correct": false,
                 "feedback": "Staff dose is tracked by a personal dosimeter."
               },

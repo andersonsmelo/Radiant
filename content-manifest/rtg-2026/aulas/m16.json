@@ -68,7 +68,7 @@
    "code": "M16.01",
    "title": "Condição clínica não é diagnóstico",
    "objective": "Hoje você vai conseguir separar o que a solicitação informa do que cabe a outro profissional decidir.",
-   "competency": "Separar o que a solicitação informa do que o tecnólogo decide.",
+   "competency": "Separar o que a solicitação informa do que o profissional de imagem decide.",
    "minutes": 5,
    "scene": {
     "setting": "Sala de radiografia do serviço-escola",
@@ -345,9 +345,9 @@
       "prompt": "Quem interpreta as imagens e envia o relatório ao médico da pessoa?",
       "options": [
        {
-        "label": "O tecnólogo, no momento da exposição.",
+        "label": "O profissional de imagem, no momento da exposição.",
         "correct": false,
-        "feedback": "O tecnólogo produz a imagem; interpretar cabe a outro. Retome o conceito."
+        "feedback": "O profissional de imagem faz a aquisição; interpretar cabe a outro. Retome o conceito."
        },
        {
         "label": "O radiologista.",
@@ -1291,7 +1291,7 @@
      "prompt": "Quem decide o que fazer quando a paciente informa possível gestação?",
      "options": [
       {
-       "label": "O tecnólogo que está na sala, decidindo sozinho.",
+       "label": "O profissional de imagem que está na sala, decidindo sozinho.",
        "correct": false,
        "feedback": "Decidir sozinho não é seu papel. Retome o conceito."
       },
@@ -1335,9 +1335,9 @@
        "feedback": "Acalmar a paciente é bom, mas não é a razão da pausa. Retome."
       },
       {
-       "label": "Porque o tecnólogo deve calcular o risco para o feto.",
+       "label": "Porque o profissional de imagem deve calcular o risco para o feto.",
        "correct": false,
-       "feedback": "Calcular risco não é função do tecnólogo. A equipe avalia."
+       "feedback": "Calcular risco não é função do profissional de imagem. A equipe avalia."
       }
      ],
      "sourceIds": [
@@ -1627,7 +1627,7 @@
      "prompt": "Quem indica o tipo de precaução de um paciente?",
      "options": [
       {
-       "label": "O tecnólogo, conforme a aparência do paciente.",
+       "label": "O profissional de imagem, conforme a aparência do paciente.",
        "correct": false,
        "feedback": "A aparência não define a precaução. Retome o conceito."
       },
@@ -1993,9 +1993,9 @@
      "prompt": "Quem interpreta o que a imagem mostra de diferente do padrão?",
      "options": [
       {
-       "label": "O tecnólogo que fez a imagem.",
+       "label": "O profissional de imagem que fez a aquisição.",
        "correct": false,
-       "feedback": "O tecnólogo descreve o que observou; interpretar é de outro. Retome."
+       "feedback": "O profissional de imagem descreve o que observou; interpretar é de outro. Retome."
       },
       {
        "label": "A pessoa atendida.",

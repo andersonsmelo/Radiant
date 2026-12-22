@@ -7,7 +7,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-md",
   "contentVersion": "rtg-2026-s-md-v1",
   "locale": "en-US",
-  "materialSha256": "b93e089013f929a48a12a7b485e3e277aae546b49eac461b5b0f04b45f9f4c59",
+  "materialSha256": "b0558914348900431a71273eb31df821549abec652e630de4091affedb39965c",
   "presentation": {
     "title": "Mammography and Densitometry Deep Dive",
     "description": "Deepen breast anatomy, physics, positioning, criteria, technologies, and DXA in supervised simulation. Trains coverage and records without interpreting, and does not prove live operation.",
@@ -1291,7 +1291,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-md:aula-08:conceito": {
         "kind": "presentation",
         "title": "Technique and Documentation, Start to Finish",
-        "body": "The order taught has five steps. Identify and welcome. Ask about pregnancy, implants, and metal. Check coverage: CC and MLO criteria and, for DXA, site and side. Document: deviations from routine, what the patient reported, skin residue, scars on the breast diagram, and prior exams with manufacturer and model. Take questions to the team. In digital mammography, the technologist enters the facility, patient, view, side, and their own initials; kVp and mAs come from the unit. A site without technical validity stays out of the report, and the reason is stated. You evaluate technique and documentation; you don't classify findings or order exams. This unit doesn't certify real equipment operation.",
+        "body": "Follow these five steps. Identify and welcome. Ask about pregnancy, implants, and metal. Check coverage: CC and MLO criteria and, for DXA, site and side. Document: deviations from routine, what the patient reported, skin residue, scars on the breast diagram, and prior exams with manufacturer and model. Take questions to the team. In digital mammography, the imaging professional enters the facility, patient, view, side, and their own initials; kVp and mAs come from the unit. A site without technical validity stays out of the report, and the reason is stated. You evaluate technique and documentation; you don't classify findings or order exams. This unit doesn't certify real equipment operation.",
         "keyPoints": [
           "Identify, ask, check, document, and take it to the team.",
           "You describe what's technical and what limited the exam.",
@@ -1476,7 +1476,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:s-md:aula-02:c1:a": "The required force target for every patient",
         "option:rtg-2026:s-md:aula-02:c1:b": "The maximum force of automatic mode, in testing",
         "option:rtg-2026:s-md:aula-02:c1:c": "The point at which compression starts to hurt",
-        "option:rtg-2026:s-md:aula-02:c1:d": "The setting each technologist chooses per shift"
+        "option:rtg-2026:s-md:aula-02:c1:d": "The setting each imaging professional chooses per shift"
       },
       "feedback": {
         "correct": "It's the maximum of the motorized system, checked during testing. Clinically, force varies with the breast and tolerance.",
@@ -1640,7 +1640,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:s-md:aula-08:c2": {
-      "prompt": "The identification on a simulated digital mammogram includes the facility, patient name, view, and side. What data entered by the technologist is still missing?",
+      "prompt": "The identification on a simulated digital mammogram includes the facility, patient name, view, and side. What data entered by the imaging professional is still missing?",
       "options": {
         "option:rtg-2026:s-md:aula-08:c2:a": "The kVp and mAs used for the exam",
         "option:rtg-2026:s-md:aula-08:c2:b": "The initials of whoever did the exam",
@@ -1648,7 +1648,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:s-md:aula-08:c2:d": "The target-filter combination used"
       },
       "feedback": {
-        "correct": "The initials complete what the technologist enters, so it's clear who performed the exam.",
+        "correct": "The initials complete what the imaging professional enters, so it's clear who performed the exam.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     }
@@ -1707,7 +1707,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-md:aula-02:rt:d": "Facility staff trained to do it"
         },
         "feedback": {
-          "correct": "Frequent tests are left to local staff, usually technologists trained to perform them.",
+          "correct": "Frequent tests are left to local staff, usually imaging professionals trained to perform them.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }
@@ -1781,7 +1781,7 @@ export const RTG_2026_S_MD_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:s-md:aula-05:rg:d": "The facility's medical physicist"
         },
         "feedback": {
-          "correct": "That order belongs to the radiologist. Experienced technologists can assist without making the decision.",
+          "correct": "That order belongs to the radiologist. Experienced imaging professionals can assist without making the decision.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       },

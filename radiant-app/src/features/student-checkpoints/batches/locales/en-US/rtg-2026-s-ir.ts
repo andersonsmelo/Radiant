@@ -7,7 +7,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-ir",
   "contentVersion": "rtg-2026-s-ir-v1",
   "locale": "en-US",
-  "materialSha256": "4bcf57126f46305f65c983da162afa78733586359f9780d01b2de18719075016",
+  "materialSha256": "31a05ee24e0f5e0b87ae5c579efdeead5ce67b9ca8febdb0d22189d607406c68",
   "presentation": {
     "title": "Interventional Radiology Deep Dive",
     "description": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures.",
@@ -769,7 +769,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-ir:aula-05:conceito": {
         "kind": "presentation",
         "title": "Listen, Write It Down, Tell the Team",
-        "body": "For prep, RadiologyInfo lists what the patient should report: medications, allergies, especially to iodinated contrast, illnesses, and possible pregnancy. The patient removes jewelry, removable dentures, eyeglasses, and metal objects. With iodinated contrast, the source mentions warmth and a metallic taste for a few minutes. Serious reactions are very uncommon, but itching, hives, nausea, shortness of breath, or swelling may occur; a rash can appear hours or days later. In the source, the physician makes the incision, the technologist obtains the images, and the radiologist interprets them and signs the report. At your facility, local protocol defines roles. You don't choose or administer contrast or medication. New symptom: call the team.",
+        "body": "For prep, RadiologyInfo lists what the patient should report: medications, allergies, especially to iodinated contrast, illnesses, and possible pregnancy. The patient removes jewelry, removable dentures, eyeglasses, and metal objects. With iodinated contrast, the source mentions warmth and a metallic taste for a few minutes. Serious reactions are very uncommon, but itching, hives, nausea, shortness of breath, or swelling may occur; a rash can appear hours or days later. In the source, the physician makes the incision, the imaging professional obtains the images, and the radiologist interprets them and signs the report. Your facility’s protocol defines roles. You don't choose or administer contrast or medication. New symptom: call the team.",
         "keyPoints": [
           "What the patient reports goes on the form and to the team.",
           "You don't decide whether a symptom is minor: call the team.",
@@ -791,8 +791,8 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Simulation is for following along, not for performing the procedure on a patient. Review whose role it is."
           },
           "option:rtg-2026:s-ir:aula-05:i1:b": {
-            "label": "The technologist who directs the beam",
-            "explanation": "In the overview, the technologist directs the beam and records images without performing the invasive procedure. Check the concept again."
+            "label": "The imaging professional who directs the beam",
+            "explanation": "In the overview, the imaging professional directs the beam and records images without performing the invasive procedure. Check the concept again."
           },
           "option:rtg-2026:s-ir:aula-05:i1:c": {
             "label": "Whoever happens to be closest",
@@ -823,7 +823,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
             "right": "Interprets the images and signs the report"
           },
           "pair:rtg-2026:s-ir:aula-05:i2:3": {
-            "left": "Technologist, in the source",
+            "left": "Imaging professional, in the source",
             "right": "Obtains the exam images"
           },
           "pair:rtg-2026:s-ir:aula-05:i2:4": {
@@ -1838,7 +1838,7 @@ export const RTG_2026_S_IR_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "At another facility, during an observation, a newly hired technologist asks who may read the checklist aloud. According to the lesson's source, what is the answer?",
+        "prompt": "At another facility, during an observation, a newly hired imaging professional asks who may read the checklist aloud. According to the lesson's source, what is the answer?",
         "options": {
           "option:rtg-2026:s-ir:aula-06:rt:a": "Only the physician performing it",
           "option:rtg-2026:s-ir:aula-06:rt:b": "Only the department head on site",

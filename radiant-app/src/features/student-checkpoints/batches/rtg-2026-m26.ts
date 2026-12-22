@@ -6,7 +6,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m26",
-  "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e",
+  "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c",
   "trackId": "track:rtg-2026:m26",
   "unitId": "unit:rtg-2026:m26",
   "contentVersion": "rtg-2026-m26-v1",
@@ -53,7 +53,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "url": "https://www.radiologyinfo.org/en/info/urography",
       "accessedAt": "2026-11-19",
       "use": "factual-reference",
-      "licenseNote": "Página para pacientes; consultada para os papéis do tecnólogo, do radiologista e do médico que pediu o exame, com redação própria."
+      "licenseNote": "Página para pacientes; consultada para os papéis do profissional de imagem, do radiologista e do médico que pediu o exame, com redação própria."
     },
     {
       "id": "source:rtg-2026:m26:cun-urografia",
@@ -80,7 +80,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series",
       "accessedAt": "2026-11-19",
       "use": "factual-reference",
-      "licenseNote": "Página institucional para pacientes; consultada para o papel do técnico e do radiologista e para o bário nas fezes, com redação própria."
+      "licenseNote": "Página institucional para pacientes; consultada para o papel do profissional de imagem e do radiologista e para o bário nas fezes, com redação própria."
     },
     {
       "id": "source:rtg-2026:m26:kjp-espalhamento",
@@ -6620,7 +6620,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     },
     {
       "schemaVersion": 1,
@@ -6629,7 +6629,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     },
     {
       "schemaVersion": 1,
@@ -6638,7 +6638,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     },
     {
       "schemaVersion": 1,
@@ -6647,7 +6647,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     },
     {
       "schemaVersion": 1,
@@ -6656,7 +6656,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     },
     {
       "schemaVersion": 1,
@@ -6665,7 +6665,7 @@ export const RTG_2026_M26: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b1c3c3af475eb3849df0c007b1c63e146849a0145d3f1ea1b63b28ee9db9f03e"
+      "materialSha256": "2c75e9b24393bb57ddadcdfd66312c9d0102a9914d3447a48866712cf8ccbe8c"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

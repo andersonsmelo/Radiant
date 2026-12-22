@@ -6,7 +6,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m14",
-  "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7",
+  "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2",
   "trackId": "track:rtg-2026:m14",
   "unitId": "unit:rtg-2026:m14",
   "contentVersion": "rtg-2026-m14-v1",
@@ -5676,7 +5676,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:m14:aula-01"
           ],
-          "prompt": "No setor de densitometria da simulação, a técnica do turno mostra um caderno: “aqui a gente anota o resultado da conferência de todo dia”. Que peça do programa de qualidade é esse caderno?",
+          "prompt": "No setor de densitometria da simulação, a profissional de imagem do turno mostra um caderno: “aqui a gente anota o resultado da conferência de todo dia”. Que peça do programa de qualidade é esse caderno?",
           "options": [
             {
               "id": "option:rtg-2026:m14:aula-01:rt:a",
@@ -5818,7 +5818,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:m14:aula-03"
           ],
-          "prompt": "Em outra simulação, num hospital público, a densitometria perde uma das duas técnicas no meio da manhã, e há seis pessoas agendadas. Antes de propor qualquer mudança à supervisão, o que você levanta primeiro?",
+          "prompt": "Em outra simulação, num hospital público, uma das duas profissionais de imagem da densitometria sai no meio da manhã, e há seis pessoas agendadas. Antes de propor qualquer mudança à supervisão, o que você levanta primeiro?",
           "options": [
             {
               "id": "option:rtg-2026:m14:aula-03:rt:a",
@@ -6076,7 +6076,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     },
     {
       "schemaVersion": 1,
@@ -6085,7 +6085,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     },
     {
       "schemaVersion": 1,
@@ -6094,7 +6094,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     },
     {
       "schemaVersion": 1,
@@ -6103,7 +6103,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     },
     {
       "schemaVersion": 1,
@@ -6112,7 +6112,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     },
     {
       "schemaVersion": 1,
@@ -6121,7 +6121,7 @@ export const RTG_2026_M14: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e18975fd93f464a988743d4df5ec3927e8352e4a213783e2f60adac3e02a6da7"
+      "materialSha256": "98dda51c5ff87d4ecd7d9eb9a481ca3b2c03168ebfce01d71ea302205c11b7b2"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

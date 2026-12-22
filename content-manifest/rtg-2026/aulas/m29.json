@@ -889,7 +889,7 @@
               "feedback": "Trocar a ponderação é mudar o protocolo, e isso não é tarefa do estudante."
             },
             {
-              "label": "Descrever à tecnóloga o brilho que você vê no líquido",
+              "label": "Descrever à profissional de imagem o brilho visto no líquido",
               "correct": true,
               "feedback": "Descrever o que se vê, com palavras simples, é o que cabe a você."
             },
@@ -925,7 +925,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "Dona Celina faz, em simulação, uma série da cabeça. A folha do protocolo pede imagem com o líquido suprimido, mas na tela os ventrículos aparecem claros. A tecnóloga está na sala de comando.",
+          "context": "Dona Celina faz, em simulação, uma série da cabeça. A folha do protocolo pede imagem com o líquido suprimido, mas na tela os ventrículos aparecem claros. A profissional de imagem está na sala de comando.",
           "prompt": "O que você faz diante dessa diferença?",
           "options": [
             {
@@ -939,7 +939,7 @@
               "feedback": "O líquido visível não prova que o pedido foi cumprido: o pedido era líquido escuro."
             },
             {
-              "label": "Descreve a diferença à tecnóloga e aguarda a resposta",
+              "label": "Descreve a diferença à profissional de imagem e aguarda a resposta",
               "correct": true,
               "feedback": "Descrever a diferença e aguardar mantém a decisão com a equipe."
             },
@@ -1304,7 +1304,7 @@
         "body": "Agora você diz o que a supressão de gordura muda, a gordura sob a pele fica escura, e reconhece, numa série descrita, a faixa clara perto de metal como possível falha. E leva isso à equipe, sem ajustar nada.",
         "line": {
           "speaker": "caio",
-          "text": "Faixa clara perto de metal: descreva onde, e chame a tecnóloga."
+          "text": "Faixa clara perto de metal: descreva onde, e chame a profissional de imagem."
         }
       },
       "checkpoint": [
@@ -1633,7 +1633,7 @@
               "feedback": "Repetir a série e mexer no campo de visão não é seu, e não resolve uma marca de metal."
             },
             {
-              "label": "Para e descreve a marca e o lugar à tecnóloga",
+              "label": "Para e relata à profissional de imagem a marca e o local",
               "correct": true,
               "feedback": "Parar e descrever dá à equipe a marca e o lugar dela."
             },
@@ -1672,7 +1672,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "Numa série de abdome, uma forma clara aparece por cima da borda do corpo, com o contorno exato do braço que ficou fora do campo de visão, do outro lado. O que você descreve à tecnóloga?",
+          "prompt": "Numa série de abdome, uma forma clara aparece por cima da borda do corpo, com o contorno exato do braço que ficou fora do campo de visão, do outro lado. O que você descreve à profissional de imagem?",
           "options": [
             {
               "label": "Que a paciente mexeu o braço durante a série",
@@ -1815,17 +1815,17 @@
           },
           {
             "speaker": "caio",
-            "text": "Fale do que a equipe já orientou e não prometa o que não é seu. O resto vai para a tecnóloga."
+            "text": "Fale do que a equipe já orientou e não prometa o que não é seu. O resto vai para a profissional de imagem."
           }
         ]
       },
       "concept": {
         "title": "Ruído, imobilidade e tempo",
-        "body": "Dentro do túnel pesam três coisas para o paciente. O aparelho faz barulhos altos de batida, e a equipe entrega protetor de ouvido. Mexer borra a imagem, por isso ficar parado importa. Algumas pessoas se sentem fechadas no túnel; a tecnóloga vê e ouve o paciente pelo intercomunicador, e ele pode chamar a equipe pela campainha. Você explica o que a equipe já orientou, sem prometer duração nem resultado. Perguntas sobre duração vão para a tecnóloga, e quem analisa e comunica o resultado é a equipe médica.",
+        "body": "Dentro do túnel pesam três coisas para o paciente. O aparelho faz barulhos altos de batida, e a equipe entrega protetor de ouvido. Mexer borra a imagem, por isso ficar parado importa. Algumas pessoas se sentem fechadas no túnel; a profissional de imagem vê e ouve o paciente pelo intercomunicador, e ele pode chamar a equipe pela campainha. Você explica o que a equipe já orientou, sem prometer duração nem resultado. Perguntas sobre duração vão para a profissional de imagem, e quem analisa e comunica o resultado é a equipe médica.",
         "keyPoints": [
           "Ruído alto: há proteção para os ouvidos.",
           "Ficar parado importa: mexer borra a imagem.",
-          "Duração e imagem: você não promete, a tecnóloga responde."
+          "Duração e imagem: você não promete, a profissional de imagem responde."
         ]
       },
       "interactions": [
@@ -1919,7 +1919,7 @@
               "line": "E quanto tempo eu vou ficar parada lá dentro?",
               "options": [
                 {
-                  "label": "A tecnóloga diz a duração, vou chamá-la.",
+                  "label": "Chamo a profissional para dizer quanto dura.",
                   "correct": true,
                   "reply": "Está bem, prefiro saber por ela mesma."
                 },
@@ -1956,7 +1956,7 @@
               ]
             }
           ],
-          "feedbackCorrect": "Isso mesmo: você explicou o ruído e a campainha, e deixou a duração com a tecnóloga.",
+          "feedbackCorrect": "Isso mesmo: você explicou o ruído e a campainha, e deixou a duração com a profissional de imagem.",
           "feedbackIncorrect": "Reveja a conversa: explique o que a equipe orientou, não prometa duração nem resultado e lembre a campainha.",
           "help": "Responda com o que a equipe já orientou, sem prometer o que não é seu.",
           "sourceIds": [
@@ -1975,7 +1975,7 @@
             },
             {
               "left": "Pergunta sobre a duração",
-              "right": "Leva a pergunta à tecnóloga"
+              "right": "Leva a pergunta à profissional de imagem"
             },
             {
               "left": "Aflição com lugar fechado",
@@ -1986,8 +1986,8 @@
               "right": "Diz que a equipe responsável fala sobre a imagem"
             }
           ],
-          "feedbackCorrect": "Isso mesmo: o que a equipe já orientou você explica, e o resto vai para a tecnóloga.",
-          "feedbackIncorrect": "Confira de novo: o ruído tem proteção, a duração é da tecnóloga, a aflição pede a campainha e a imagem é da equipe.",
+          "feedbackCorrect": "Isso mesmo: o que a equipe já orientou você explica, e o resto vai para a profissional de imagem.",
+          "feedbackIncorrect": "Confira de novo: o ruído tem proteção, a duração é da profissional de imagem, a aflição pede a campainha e a imagem é da equipe.",
           "help": "Separe o que você pode explicar do que precisa levar à equipe.",
           "sourceIds": [
             "radiologyinfo-preparo-rm"
@@ -2000,7 +2000,7 @@
           "prompt": "Seu Otávio, em simulação, diz que é a primeira vez e que ficou aflito num exame anterior. Julgue cada afirmação.",
           "statements": [
             {
-              "text": "Você escuta a aflição dele e a leva à tecnóloga antes de começar.",
+              "text": "Você escuta a aflição dele e a leva à profissional de imagem antes de começar.",
               "correct": true,
               "feedback": "Certo: levar a aflição à equipe antes da série deixa a equipe preparada."
             },
@@ -2021,7 +2021,7 @@
             }
           ],
           "feedbackCorrect": "Você ouviu, lembrou a campainha e não prometeu o que não é seu.",
-          "feedbackIncorrect": "Releia o conceito: você explica o que a equipe orientou, leva a aflição à tecnóloga e não promete.",
+          "feedbackIncorrect": "Releia o conceito: você explica o que a equipe orientou, leva a aflição à profissional de imagem e não promete.",
           "help": "Pergunte de cada frase: é levar à equipe ou é prometer algo?",
           "sourceIds": [
             "radiologyinfo-preparo-rm",
@@ -2031,7 +2031,7 @@
       ],
       "closing": {
         "title": "Você prepara quem entra no túnel",
-        "body": "Agora você explica ao paciente o ruído e a proteção, a importância de ficar parado e a campainha, sem prometer duração nem resultado. E leva à tecnóloga o que ele perguntar além disso.",
+        "body": "Agora você explica ao paciente o ruído e a proteção, a importância de ficar parado e a campainha, sem prometer duração nem resultado. E leva à profissional de imagem o que ele perguntar além disso.",
         "line": {
           "speaker": "lia",
           "text": "Preparar é explicar o que se sabe e passar adiante o resto."
@@ -2042,9 +2042,9 @@
           "prompt": "Um paciente pergunta quanto tempo a série vai durar. Qual resposta cabe a você?",
           "options": [
             {
-              "label": "Dizer que a tecnóloga informa a duração e chamá-la",
+              "label": "Chamar a profissional para informar a duração",
               "correct": true,
-              "feedback": "A duração é informada pela tecnóloga, e você a chama."
+              "feedback": "A duração é informada pela profissional de imagem, e você a chama."
             },
             {
               "label": "Dizer um tempo aproximado para tranquilizar",
@@ -2059,7 +2059,7 @@
             {
               "label": "Dizer que não vale a pena saber o tempo",
               "correct": false,
-              "feedback": "Negar a pergunta não ajuda. O certo é levá-la à tecnóloga."
+              "feedback": "Negar a pergunta não ajuda. O certo é levá-la à profissional de imagem."
             }
           ],
           "sourceIds": [
@@ -2149,9 +2149,9 @@
                 "feedback": "A imagem não está em jogo agora, e quem fala sobre ela é a equipe responsável."
               },
               {
-                "label": "Explicar o que se sabe e levar o resto à tecnóloga",
+                "label": "Explicar o que sabe e consultar a profissional de imagem",
                 "correct": true,
-                "feedback": "Explicar o que se sabe e levar o resto à tecnóloga é o que cabe a você."
+                "feedback": "Explicar o que sabe e consultar a profissional de imagem é o que cabe a você."
               }
             ],
             "sourceIds": [

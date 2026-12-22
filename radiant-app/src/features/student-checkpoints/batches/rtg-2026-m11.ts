@@ -6,7 +6,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m11",
-  "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51",
+  "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37",
   "trackId": "track:rtg-2026:m11",
   "unitId": "unit:rtg-2026:m11",
   "contentVersion": "rtg-2026-m11-v1",
@@ -337,12 +337,12 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na simulação, você acompanha a triagem de Dona Marta na zona II. No questionário ela marcou 'não' para implantes. Enquanto guarda os brincos, comenta que operou um aneurisma na cabeça há muitos anos e que 'puseram um grampinho'. A tecnóloga responsável está na sala de comando, a poucos passos.",
+              "context": "Na simulação, você acompanha a triagem de Dona Marta na zona II. No questionário ela marcou 'não' para implantes. Enquanto guarda os brincos, comenta que operou um aneurisma na cabeça há muitos anos e que 'puseram um grampinho'. A profissional de imagem responsável está na sala de comando, a poucos passos.",
               "prompt": "O que você faz com essa informação?",
               "options": [
                 {
                   "id": "option:rtg-2026:m11:aula-01:i4:a",
-                  "label": "Interrompe o preparo e relata a fala à tecnóloga responsável",
+                  "label": "Para o preparo e relata a fala à profissional de imagem responsável",
                   "explanation": "A fala contradiz o questionário e indica um possível implante. Parar e relatar entrega a avaliação a quem pode identificar o dispositivo."
                 },
                 {
@@ -648,7 +648,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na simulação, Seu Jorge está na mesa e a tecnóloga foi buscar a bobina. Ele pergunta a você por que precisa dos protetores de ouvido 'se é só um ímã parado', diz que eles incomodam e que prefere fazer o exame sem eles. O exame ainda não começou.",
+              "context": "Na simulação, Seu Jorge está na mesa e a profissional de imagem foi buscar a bobina. Ele pergunta a você por que precisa dos protetores de ouvido 'se é só um ímã parado', diz que eles incomodam e que prefere fazer o exame sem eles. O exame ainda não começou.",
               "prompt": "O que você faz diante do pedido dele?",
               "options": [
                 {
@@ -663,7 +663,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m11:aula-02:i4:c",
-                  "label": "Explica a origem do ruído e leva o pedido à tecnóloga",
+                  "label": "Explica o ruído e leva o pedido à profissional de imagem",
                   "explanation": "Os gradientes ligam e desligam depressa, e o ruído pode ferir a audição. Explicar sem jargão e avisar a equipe mantém a proteção e trata o incômodo."
                 },
                 {
@@ -1271,12 +1271,12 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na simulação, o protocolo impresso do serviço pede, para a série 3, ponderação em T2. Na tela de comando, a série 3 preparada mostra TR de 500 ms e TE de 20 ms, os valores do exemplo didático de T1. A tecnóloga responsável está ao telefone na mesma sala. O exame ainda não foi iniciado.",
+              "context": "Na simulação, o protocolo impresso do serviço pede, para a série 3, ponderação em T2. Na tela de comando, a série 3 preparada mostra TR de 500 ms e TE de 20 ms, os valores do exemplo didático de T1. A profissional de imagem responsável está ao telefone na mesma sala. O exame ainda não foi iniciado.",
               "prompt": "O que você faz ao notar a diferença?",
               "options": [
                 {
                   "id": "option:rtg-2026:m11:aula-04:i4:a",
-                  "label": "Não inicia, descreve a diferença à tecnóloga e aguarda",
+                  "label": "Não inicia, descreve a diferença à profissional de imagem e aguarda",
                   "explanation": "Os tempos da tela combinam com T1, não com o T2 do protocolo. Descrever o que viu deixa a correção com quem responde pela série."
                 },
                 {
@@ -1587,7 +1587,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Dona Marta está posicionada para um exame de abdome. Antes de a mesa entrar, você nota três coisas: as mãos dela estão cruzadas sobre a barriga, o cabo da bobina faz uma volta encostada no braço e o cotovelo toca a parede do tubo. O tecnólogo responsável está de costas, ajustando a proteção auditiva dela.",
+              "context": "Dona Marta está posicionada para um exame de abdome. Antes de a mesa entrar, você nota três coisas: as mãos dela estão cruzadas sobre a barriga, o cabo da bobina faz uma volta encostada no braço e o cotovelo toca a parede do tubo. O profissional de imagem responsável está de costas, ajustando a proteção auditiva dela.",
               "prompt": "O que você faz antes de a mesa entrar?",
               "options": [
                 {
@@ -1607,7 +1607,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m11:aula-05:i4:d",
-                  "label": "Avisa o tecnólogo e descreve os três pontos que observou",
+                  "label": "Avisa o profissional de imagem e descreve os três pontos que observou",
                   "explanation": "Mãos cruzadas, cabo em volta e contato com o tubo são os três riscos de aquecimento da aula. Descrevê-los permite reposicionar e isolar com almofadas."
                 }
               ],
@@ -1635,7 +1635,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na simulação, um paciente que respondeu 'não' para metal no corpo faz exame da coluna lombar. A primeira série mostra, perto do quadril, uma área sem sinal com distorção ao redor, que ninguém esperava. O paciente está tranquilo na mesa, e a tecnóloga responsável está na sala de comando, ao seu lado.",
+              "context": "Na simulação, um paciente que respondeu 'não' para metal no corpo faz exame da coluna lombar. A primeira série mostra, perto do quadril, uma área sem sinal com distorção ao redor, que ninguém esperava. O paciente está tranquilo na mesa, e a profissional de imagem responsável está na sala de comando, ao seu lado.",
               "prompt": "Como você age diante dessa imagem?",
               "options": [
                 {
@@ -1645,7 +1645,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m11:aula-05:i5:b",
-                  "label": "Aponta a marca à tecnóloga antes de qualquer nova série",
+                  "label": "Aponta a marca à profissional de imagem antes de qualquer nova série",
                   "explanation": "Área sem sinal com distorção sugere metal não declarado. Mostrar à responsável antes de prosseguir permite que a equipe pare e investigue."
                 },
                 {
@@ -1850,7 +1850,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
             "completionRule": "confirmed",
             "criticalSafety": false,
             "accessibility": {
-              "label": "Caso com decisão: O que você descreve à tecnóloga antes de a mesa entrar?"
+              "label": "Caso com decisão: O que você descreve à profissional de imagem antes de a mesa entrar?"
             },
             "help": "Percorra os itens do passo de posicionamento, um a um, olhando para a mesa.",
             "type": "case-decision",
@@ -1859,8 +1859,8 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Seu Jorge vem para ressonância da coluna lombar. A identidade confere com o pedido. Na triagem de hoje ele marcou 'não' em tudo, e a tecnóloga já viu a ficha. Na mesa, você nota que a bobina de coluna está no lugar, mas o braço dele encosta direto na parede do tubo, e a campainha ficou pendurada no suporte, longe da mão.",
-              "prompt": "O que você descreve à tecnóloga antes de a mesa entrar?",
+              "context": "Seu Jorge vem para ressonância da coluna lombar. A identidade confere com o pedido. Na triagem de hoje ele marcou 'não' em tudo, e a profissional de imagem já viu a ficha. Na mesa, você nota que a bobina de coluna está no lugar, mas o braço dele encosta direto na parede do tubo, e a campainha ficou pendurada no suporte, longe da mão.",
+              "prompt": "O que você descreve à profissional de imagem antes de a mesa entrar?",
               "options": [
                 {
                   "id": "option:rtg-2026:m11:aula-06:i3:a",
@@ -1907,12 +1907,12 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na mesma simulação, com tudo pronto, Seu Jorge comenta, já deitado: 'Mês passado colocaram um aparelhinho no meu peito para vigiar o coração, bem pequeno, nem dá para ver'. A ficha de hoje marca 'não' para dispositivos. A mesa ainda não entrou, e a tecnóloga está na porta.",
+              "context": "Na mesma simulação, com tudo pronto, Seu Jorge comenta, já deitado: 'Mês passado colocaram um aparelhinho no meu peito para vigiar o coração, bem pequeno, nem dá para ver'. A ficha de hoje marca 'não' para dispositivos. A mesa ainda não entrou, e a profissional de imagem está na porta.",
               "prompt": "Qual é a sua ação imediata?",
               "options": [
                 {
                   "id": "option:rtg-2026:m11:aula-06:i4:a",
-                  "label": "Pede para não avançar a mesa e relata a fala à tecnóloga",
+                  "label": "Pede para não avançar a mesa e relata a fala à profissional de imagem",
                   "explanation": "Dispositivo cardíaco não identificado interrompe tudo. Avisar na hora mantém o paciente fora do tubo enquanto a equipe identifica e avalia."
                 },
                 {
@@ -1955,7 +1955,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Outro dia, outra paciente: Dona Marta fará ressonância do joelho esquerdo. Triagem de hoje sem pendências, vista pela equipe. Na mesa, a bobina de joelho está montada no joelho direito dela. Na tela, a série preparada traz 'joelho E'. O tecnólogo responsável organiza as almofadas ao lado da mesa.",
+              "context": "Outro dia, outra paciente: Dona Marta fará ressonância do joelho esquerdo. Triagem de hoje sem pendências, vista pela equipe. Na mesa, a bobina de joelho está montada no joelho direito dela. Na tela, a série preparada traz 'joelho E'. O profissional de imagem responsável organiza as almofadas ao lado da mesa.",
               "prompt": "O que você faz ao perceber isso?",
               "options": [
                 {
@@ -1975,7 +1975,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m11:aula-06:i5:d",
-                  "label": "Diz ao tecnólogo que bobina e pedido indicam lados diferentes",
+                  "label": "Avisa o profissional de imagem: bobina e pedido indicam lados opostos",
                   "explanation": "O pedido e a tela indicam o joelho esquerdo da paciente, e a bobina está no direito. Descrever a divergência permite corrigir antes de adquirir."
                 }
               ],
@@ -6086,7 +6086,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     },
     {
       "schemaVersion": 1,
@@ -6095,7 +6095,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     },
     {
       "schemaVersion": 1,
@@ -6104,7 +6104,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     },
     {
       "schemaVersion": 1,
@@ -6113,7 +6113,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     },
     {
       "schemaVersion": 1,
@@ -6122,7 +6122,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     },
     {
       "schemaVersion": 1,
@@ -6131,7 +6131,7 @@ export const RTG_2026_M11: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ab6ff1e1a08e98d9a83998b23c586a3404631d5c2adbe506f9c1275b41357f51"
+      "materialSha256": "3570cefbbe362e5e77f0859c291a4e8ac40bf48a27e51143338349b3c164aa37"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

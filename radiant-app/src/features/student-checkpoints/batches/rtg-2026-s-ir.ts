@@ -6,7 +6,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-ir",
-  "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa",
+  "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4",
   "trackId": "track:rtg-2026:s-ir",
   "unitId": "unit:rtg-2026:s-ir",
   "contentVersion": "rtg-2026-s-ir-v1",
@@ -1405,7 +1405,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Ouvir, anotar e levar à equipe",
-            "body": "No preparo, RadiologyInfo lista o que o paciente informa: medicamentos, alergias, em especial a contraste iodado, doenças e possível gravidez. Ele retira joias, próteses dentárias removíveis, óculos e objetos metálicos. Com contraste iodado, a fonte cita calor e gosto metálico por alguns minutos. Reações graves são muito incomuns, mas podem surgir coceira, urticária, náusea, falta de ar ou inchaço; erupção pode vir horas ou dias depois. Na fonte, o médico faz a incisão, o tecnólogo obtém as imagens e o radiologista analisa e assina o laudo. No seu serviço, o protocolo local define as funções. Você não escolhe nem administra contraste ou medicamento. Sinal novo: chame a equipe.",
+            "body": "No preparo, RadiologyInfo lista o que o paciente informa: medicamentos, alergias, em especial a contraste iodado, doenças e possível gravidez. Ele retira joias, próteses dentárias removíveis, óculos e objetos metálicos. Com contraste iodado, a fonte cita calor e gosto metálico por alguns minutos. Reações graves são muito incomuns, mas podem surgir coceira, urticária, náusea, falta de ar ou inchaço; erupção pode vir horas ou dias depois. Na fonte, o médico faz a incisão, o profissional de imagem obtém as imagens e o radiologista analisa e assina o laudo. No seu serviço, o protocolo local define as funções. Você não escolhe nem administra contraste ou medicamento. Sinal novo: chame a equipe.",
             "keyPoints": [
               "Informação do paciente vai para a ficha e para a equipe.",
               "Você não decide se um sinal é simples: chame a equipe.",
@@ -1442,8 +1442,8 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-ir:aula-05:i1:b",
-                  "label": "O técnico que dirige o feixe",
-                  "explanation": "No panorama, o técnico dirige o feixe e registra as imagens, sem fazer o ato invasivo. Confira de novo o conceito."
+                  "label": "O profissional de imagem que dirige o feixe",
+                  "explanation": "No panorama, o profissional de imagem dirige o feixe e registra as imagens, sem fazer o ato invasivo. Confira de novo o conceito."
                 },
                 {
                   "id": "option:rtg-2026:s-ir:aula-05:i1:c",
@@ -1494,7 +1494,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
                 },
                 {
                   "id": "pair:rtg-2026:s-ir:aula-05:i2:3",
-                  "left": "Tecnólogo, na fonte",
+                  "left": "Profissional de imagem, na fonte",
                   "right": "Obtém as imagens do exame"
                 },
                 {
@@ -7615,7 +7615,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:s-ir:aula-06"
           ],
-          "prompt": "Em outro serviço, durante a observação, uma técnica recém-chegada pergunta quem pode ler a lista em voz alta. Segundo a fonte da aula, qual é a resposta?",
+          "prompt": "Em outro serviço, durante a observação, uma profissional de imagem recém-chegada pergunta quem pode ler a lista em voz alta. Segundo a fonte da aula, qual é a resposta?",
           "options": [
             {
               "id": "option:rtg-2026:s-ir:aula-06:rt:a",
@@ -7800,7 +7800,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     },
     {
       "schemaVersion": 1,
@@ -7809,7 +7809,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     },
     {
       "schemaVersion": 1,
@@ -7818,7 +7818,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     },
     {
       "schemaVersion": 1,
@@ -7827,7 +7827,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     },
     {
       "schemaVersion": 1,
@@ -7836,7 +7836,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     },
     {
       "schemaVersion": 1,
@@ -7845,7 +7845,7 @@ export const RTG_2026_S_IR: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8f76b366e0a65f54e86a23d3ca93450dba769b89da0da6146cc5c6264e33cdaa"
+      "materialSha256": "cd4ad1335c9bf2df2702ce7d7efa9218b10395b3bb25b3670f78541b95cac6e4"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

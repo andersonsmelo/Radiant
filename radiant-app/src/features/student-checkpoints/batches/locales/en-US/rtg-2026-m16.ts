@@ -7,7 +7,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m16",
   "contentVersion": "rtg-2026-m16-v1",
   "locale": "en-US",
-  "materialSha256": "c2cebeb4160a25dd3d8f38719e53ba3c411021da04a7b03d1f598734f1c87004",
+  "materialSha256": "1d0fcf2477bb6496fb3a73a1517312c0ea4723d4d4d88ffdeeaf88e8f5d8553e",
   "presentation": {
     "title": "Patient Condition During Acquisition",
     "description": "Practice responding to pain, shortness of breath, pregnancy, isolation, and images that depart from the standard. Adapt within the protocol and pause to get help when you're unsure.",
@@ -1206,7 +1206,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m16:aula-04:c1": {
       "prompt": "Who decides how to proceed when a patient reports a possible pregnancy?",
       "options": {
-        "option:rtg-2026:m16:aula-04:c1:a": "The technologist in the room, acting alone",
+        "option:rtg-2026:m16:aula-04:c1:a": "The imaging professional in the room, acting alone",
         "option:rtg-2026:m16:aula-04:c1:b": "The patient, by signing the facility's form",
         "option:rtg-2026:m16:aula-04:c1:c": "The colleague who cared for the patient at the last visit",
         "option:rtg-2026:m16:aula-04:c1:d": "The team responsible for the exam and its justification"
@@ -1222,7 +1222,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m16:aula-04:c2:a": "The pause is part of getting the imaging room ready.",
         "option:rtg-2026:m16:aula-04:c2:b": "The team needs to assess before using radiation.",
         "option:rtg-2026:m16:aula-04:c2:c": "The patient needs to calm down before imaging.",
-        "option:rtg-2026:m16:aula-04:c2:d": "The technologist must calculate the risk to the fetus."
+        "option:rtg-2026:m16:aula-04:c2:d": "The imaging professional must calculate the risk to the fetus."
       },
       "feedback": {
         "correct": "Right. Assess before exposure.",
@@ -1232,7 +1232,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m16:aula-05:c1": {
       "prompt": "Who specifies which precautions a patient needs?",
       "options": {
-        "option:rtg-2026:m16:aula-05:c1:a": "The radiologic technologist, based on the patient's appearance",
+        "option:rtg-2026:m16:aula-05:c1:a": "The diagnostic imaging professional, based on the patient's appearance",
         "option:rtg-2026:m16:aula-05:c1:b": "The care team specifies them and you confirm them.",
         "option:rtg-2026:m16:aula-05:c1:c": "The patient, by choosing the room",
         "option:rtg-2026:m16:aula-05:c1:d": "The environmental services team while preparing the room"
@@ -1271,7 +1271,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m16:aula-06:c2": {
       "prompt": "Who interprets the differences you see on the image?",
       "options": {
-        "option:rtg-2026:m16:aula-06:c2:a": "The radiologic technologist who acquired the image",
+        "option:rtg-2026:m16:aula-06:c2:a": "The diagnostic imaging professional who acquired the image",
         "option:rtg-2026:m16:aula-06:c2:b": "The patient who had the exam",
         "option:rtg-2026:m16:aula-06:c2:c": "The colleague who saw the image first",
         "option:rtg-2026:m16:aula-06:c2:d": "The radiologist"
@@ -1288,7 +1288,7 @@ export const RTG_2026_M16_EN_US: RtgUnitLocaleOverlay = {
       "guided": {
         "prompt": "Who interprets the images and sends the radiology report to the patient's doctor?",
         "options": {
-          "option:rtg-2026:m16:aula-01:rg:a": "The radiologic technologist, at the time of the exposure",
+          "option:rtg-2026:m16:aula-01:rg:a": "The diagnostic imaging professional, at the time of the exposure",
           "option:rtg-2026:m16:aula-01:rg:b": "The radiologist",
           "option:rtg-2026:m16:aula-01:rg:c": "The patient, by looking at the screen",
           "option:rtg-2026:m16:aula-01:rg:d": "The colleague who positioned the patient"

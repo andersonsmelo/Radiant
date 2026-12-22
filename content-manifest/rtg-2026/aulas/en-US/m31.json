@@ -384,7 +384,7 @@
               "feedback": "The owner provides history, but does not make the clinical decision."
             },
             {
-              "label": "The technologist operating the unit",
+              "label": "The imaging professional operating the unit",
               "correct": false,
               "feedback": "Operating the x-ray unit does not include deciding on sedation."
             }
@@ -1469,7 +1469,7 @@
               "feedback": "The acquisition role records and preserves; it does not draw conclusions."
             },
             {
-              "label": "The technologist who operated the unit",
+              "label": "The imaging professional who operated the unit",
               "correct": false,
               "feedback": "Operating the equipment does not grant authority to conclude on the case."
             },

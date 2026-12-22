@@ -624,7 +624,7 @@
               "feedback": "Pain varies from person to person and isn't measured by this number. It comes from an equipment test."
             },
             {
-              "label": "The setting each technologist chooses per shift",
+              "label": "The setting each imaging professional chooses per shift",
               "correct": false,
               "feedback": "This range comes from an equipment test, not from personal choice."
             }
@@ -716,7 +716,7 @@
               {
                 "label": "Facility staff trained to do it",
                 "correct": true,
-                "feedback": "Frequent tests are left to local staff, usually technologists trained to perform them."
+                "feedback": "Frequent tests are left to local staff, usually imaging professionals trained to perform them."
               }
             ],
             "sourceIds": [
@@ -1644,7 +1644,7 @@
               {
                 "label": "The radiologist",
                 "correct": true,
-                "feedback": "That order belongs to the radiologist. Experienced technologists can assist without making the decision."
+                "feedback": "That order belongs to the radiologist. Experienced imaging professionals can assist without making the decision."
               },
               {
                 "label": "The student in the simulation",
@@ -2363,7 +2363,7 @@
       },
       "concept": {
         "title": "Technique and Documentation, Start to Finish",
-        "body": "The order taught has five steps. Identify and welcome. Ask about pregnancy, implants, and metal. Check coverage: CC and MLO criteria and, for DXA, site and side. Document: deviations from routine, what the patient reported, skin residue, scars on the breast diagram, and prior exams with manufacturer and model. Take questions to the team. In digital mammography, the technologist enters the facility, patient, view, side, and their own initials; kVp and mAs come from the unit. A site without technical validity stays out of the report, and the reason is stated. You evaluate technique and documentation; you don't classify findings or order exams. This unit doesn't certify real equipment operation.",
+        "body": "Follow these five steps. Identify and welcome. Ask about pregnancy, implants, and metal. Check coverage: CC and MLO criteria and, for DXA, site and side. Document: deviations from routine, what the patient reported, skin residue, scars on the breast diagram, and prior exams with manufacturer and model. Take questions to the team. In digital mammography, the imaging professional enters the facility, patient, view, side, and their own initials; kVp and mAs come from the unit. A site without technical validity stays out of the report, and the reason is stated. You evaluate technique and documentation; you don't classify findings or order exams. This unit doesn't certify real equipment operation.",
         "keyPoints": [
           "Identify, ask, check, document, and take it to the team.",
           "You describe what's technical and what limited the exam.",
@@ -2562,7 +2562,7 @@
           ]
         },
         {
-          "prompt": "The identification on a simulated digital mammogram includes the facility, patient name, view, and side. What data entered by the technologist is still missing?",
+          "prompt": "The identification on a simulated digital mammogram includes the facility, patient name, view, and side. What data entered by the imaging professional is still missing?",
           "options": [
             {
               "label": "The kVp and mAs used for the exam",
@@ -2572,7 +2572,7 @@
             {
               "label": "The initials of whoever did the exam",
               "correct": true,
-              "feedback": "The initials complete what the technologist enters, so it's clear who performed the exam."
+              "feedback": "The initials complete what the imaging professional enters, so it's clear who performed the exam."
             },
             {
               "label": "The suggested category for the report",

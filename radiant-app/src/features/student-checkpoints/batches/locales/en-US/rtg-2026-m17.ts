@@ -7,7 +7,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m17",
   "contentVersion": "rtg-2026-m17-v1",
   "locale": "en-US",
-  "materialSha256": "2fdc3d8665706f09b98063513bd4bcdf67d0682333e122fd5162162e3f168041",
+  "materialSha256": "28473739af09997bcc585963681bb6c3ee1ba722fb6ffb8d6601a768b8980b1b",
   "presentation": {
     "title": "Patient Safety in the Imaging Room",
     "description": "Bring safety into the imaging room: failed ID checks, falls and transfers, cleaning between patients, and warning signs—always recognizing, pausing, and calling the team.",
@@ -1235,7 +1235,7 @@ export const RTG_2026_M17_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m17:aula-05:c2:a": "Anyone present in the room, using the posted number",
         "option:rtg-2026:m17:aula-05:c2:b": "Only the physician responsible for the exam underway",
-        "option:rtg-2026:m17:aula-05:c2:c": "Only the most senior technologist in the imaging room",
+        "option:rtg-2026:m17:aula-05:c2:c": "Only the most senior imaging professional in the exam room",
         "option:rtg-2026:m17:aula-05:c2:d": "Only someone trained to operate the room's crash cart"
       },
       "feedback": {

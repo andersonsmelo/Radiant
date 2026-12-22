@@ -1840,7 +1840,7 @@
               "feedback": "Activating emergency help is not limited to physicians."
             },
             {
-              "label": "Only the most senior technologist in the imaging room",
+              "label": "Only the most senior imaging professional in the exam room",
               "correct": false,
               "feedback": "Calling for help never depends on seniority."
             },

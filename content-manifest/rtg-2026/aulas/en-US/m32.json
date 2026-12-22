@@ -1113,7 +1113,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "In another simulation room, a technologist notices the beam seems to land farther to one side than the light. What should be done?",
+            "prompt": "In another simulation room, an imaging professional notices the beam seems to land farther to one side than the light. What should be done?",
             "options": [
               {
                 "label": "Turn the collimator until the light lines up",

@@ -380,7 +380,7 @@
               {
                 "label": "That they'll release the compression paddle if it hurts",
                 "correct": false,
-                "feedback": "The technologist operates the equipment. The patient tells you how they feel, and you respond."
+                "feedback": "The imaging professional operates the equipment. The patient tells you how they feel, and you respond."
               },
               {
                 "label": "That they'll tell you if it hurts so you can adjust",
@@ -1700,7 +1700,7 @@
                 "feedback": "Time of day and clothing don't standardize the measurement. The clothing just needs to be free of metal."
               },
               {
-                "label": "The same technologist and waiting room",
+                "label": "The same imaging professional and waiting room",
                 "correct": false,
                 "feedback": "The waiting room doesn't affect the measurement. Go back to the sentence you completed."
               },

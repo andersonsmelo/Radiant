@@ -6,7 +6,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m09",
-  "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53",
+  "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc",
   "trackId": "track:rtg-2026:m09",
   "unitId": "unit:rtg-2026:m09",
   "contentVersion": "rtg-2026-m09-v1",
@@ -590,7 +590,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
               "options": [
                 {
                   "id": "option:rtg-2026:m09:aula-02:i3:a",
-                  "label": "O tecnólogo que opera o equipamento.",
+                  "label": "O profissional de imagem que opera o equipamento.",
                   "explanation": "Operar o equipamento é tarefa técnica. Retome: a justificação cabe ao médico responsável."
                 },
                 {
@@ -6069,7 +6069,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     },
     {
       "schemaVersion": 1,
@@ -6078,7 +6078,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     },
     {
       "schemaVersion": 1,
@@ -6087,7 +6087,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     },
     {
       "schemaVersion": 1,
@@ -6096,7 +6096,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     },
     {
       "schemaVersion": 1,
@@ -6105,7 +6105,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     },
     {
       "schemaVersion": 1,
@@ -6114,7 +6114,7 @@ export const RTG_2026_M09: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cd4e18313e988731cb6709dd33d9f46447575927ea9ff6fad2562c66833ebb53"
+      "materialSha256": "26ae0cedb151f1139f01b3872a337222f89ae2ac171c270564f905c64b590ecc"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

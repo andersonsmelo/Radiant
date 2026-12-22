@@ -7,7 +7,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m31",
   "contentVersion": "rtg-2026-m31-v1",
   "locale": "en-US",
-  "materialSha256": "a8ec2213f2b3b47db5701c55df5822942fdd1aecefdb5bf7bbf322914252f0a9",
+  "materialSha256": "243e79e5ce583e3e608fc64a97e3379937ffa0296179acf059df51d523bed73a",
   "presentation": {
     "title": "Other Fields: Veterinary, Forensic, Research",
     "description": "The same technique for other purposes: animal imaging, images as evidence, human-subject research, and object radiography, and how your role changes.",
@@ -1128,7 +1128,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m31:aula-01:c1:a": "The veterinarian caring for the animal",
         "option:rtg-2026:m31:aula-01:c1:b": "The student standing beside the table",
         "option:rtg-2026:m31:aula-01:c1:c": "The owner who knows the animal best",
-        "option:rtg-2026:m31:aula-01:c1:d": "The technologist operating the unit"
+        "option:rtg-2026:m31:aula-01:c1:d": "The imaging professional operating the unit"
       },
       "feedback": {
         "correct": "Correct: sedation is the veterinarian's decision.",
@@ -1204,7 +1204,7 @@ export const RTG_2026_M31_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "Who draws conclusions about the cause of a mark seen on a forensic image?",
       "options": {
         "option:rtg-2026:m31:aula-04:c1:a": "The student who acquired the image",
-        "option:rtg-2026:m31:aula-04:c1:b": "The technologist who operated the unit",
+        "option:rtg-2026:m31:aula-04:c1:b": "The imaging professional who operated the unit",
         "option:rtg-2026:m31:aula-04:c1:c": "The officer who delivered the item",
         "option:rtg-2026:m31:aula-04:c1:d": "The forensic team handling the case"
       },

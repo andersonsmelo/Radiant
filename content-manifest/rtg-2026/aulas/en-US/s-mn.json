@@ -1463,7 +1463,7 @@
       },
       "concept": {
         "title": "Listen, Note, Pass It On",
-        "body": "The department instructs patients, companions, and breastfeeding patients in writing and verbally. You help gather: known or possible pregnancy, breastfeeding, medications, vitamins, herbal products, allergies, and recent illness. The order taught here: ask, note without interpreting, pass it to the team, and wait for instructions. The team decides; pregnancy goes to the nuclear medicine physician. Whole-body PET usually requires a few hours of fasting, water only, nothing sugary or caloric, because eating can change the material's distribution; patients with diabetes get special instructions. Jewelry and accessories come off, since they can interfere; the patient stays still; the camera may come very close. Fear of enclosed spaces goes to the technologist.",
+        "body": "The department instructs patients, companions, and breastfeeding patients in writing and verbally. You help gather: known or possible pregnancy, breastfeeding, medications, vitamins, herbal products, allergies, and recent illness. The sequence: ask, note without interpreting, pass it to the team, and wait for instructions. The team decides; pregnancy goes to the nuclear medicine physician. Whole-body PET usually requires a few hours of fasting, water only, nothing sugary or caloric, because eating can change the material's distribution; patients with diabetes get special instructions. Jewelry and accessories come off, since they can interfere; the patient stays still; the camera may come very close. Fear of enclosed spaces goes to the imaging professional.",
         "keyPoints": [
           "Ask, write it down, pass it to the team, wait.",
           "Pregnancy, breastfeeding, and fasting: you don't judge.",
@@ -1669,7 +1669,7 @@
             {
               "label": "Ask them to hang on, since it's almost over",
               "correct": false,
-              "feedback": "Downplaying the fear leaves the technologist unaware. Review who this information goes to."
+              "feedback": "Downplaying the fear leaves the imaging professional unaware. Review who this information goes to."
             },
             {
               "label": "Move the camera away with your own hands",
@@ -1682,7 +1682,7 @@
               "feedback": "Stopping the exam on your own isn't your role. Review who needs to know what they're feeling."
             },
             {
-              "label": "Tell the technologist now and stay nearby",
+              "label": "Tell the imaging professional now and stay nearby",
               "correct": true,
               "feedback": "Yes. The person running the exam needs to know about fear of enclosed spaces, to support the patient and adjust with the team."
             }
@@ -1985,9 +1985,9 @@
               "feedback": "Yesterday's result says nothing about today's equipment. Review what the test checks."
             },
             {
-              "label": "Each technologist on duty decides alone what to test and when",
+              "label": "Each imaging professional on duty decides alone what to test and when",
               "correct": false,
-              "feedback": "When to test isn't up to each technologist. Check again who defines it."
+              "feedback": "When to test isn't up to each imaging professional. Check again who defines it."
             },
             {
               "label": "Repeating the test only delays the day's schedule",

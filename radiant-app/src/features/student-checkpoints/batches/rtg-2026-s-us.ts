@@ -6,7 +6,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-us",
-  "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445",
+  "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af",
   "trackId": "track:rtg-2026:s-us",
   "unitId": "unit:rtg-2026:s-us",
   "contentVersion": "rtg-2026-s-us-v1",
@@ -1710,7 +1710,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
           "id": "step:rtg-2026:s-us:aula-06:abertura",
           "role": "hook",
           "payload": {
-            "title": "Onde o tecnólogo entra",
+            "title": "Onde o profissional de imagem entra",
             "body": "Hoje você vai conseguir separar o apoio que vale em qualquer serviço do que você pergunta à supervisão e do que nunca é do estudante.",
             "dialogue": {
               "setting": "Sala de ultrassonografia (simulação)",
@@ -1737,7 +1737,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Seu papel na equipe",
-            "body": "O alcance de quem atua no ultrassom varia entre serviços. Na maioria dos países, o tecnólogo executa o exame e o médico radiologista o interpreta; quem faz a varredura e quem assina o laudo o serviço e as regras locais definem, com tarefas divididas em equipe. Por isso você pergunta e segue a regra do lugar. Vale em qualquer lugar: preparar sala e equipamento, limpar o transdutor, acolher e identificar o paciente, registrar e apoiar quem executa. Nunca é do estudante: interpretar, dar resultado ao paciente ou decidir conduta. Na dúvida, descreva e pergunte.",
+            "body": "O alcance de quem atua no ultrassom varia entre serviços. Na maioria dos países, o profissional de imagem executa o exame e o médico radiologista o interpreta; quem faz a varredura e quem assina o laudo o serviço e as regras locais definem, com tarefas divididas em equipe. Por isso você pergunta e segue a regra do lugar. Vale em qualquer lugar: preparar sala e equipamento, limpar o transdutor, acolher e identificar o paciente, registrar e apoiar quem executa. Nunca é do estudante: interpretar, dar resultado ao paciente ou decidir conduta. Na dúvida, descreva e pergunte.",
             "keyPoints": [
               "O alcance de cada papel (preparar, executar, laudar) varia por serviço; pergunte e siga a regra local.",
               "Em qualquer lugar, o estudante apoia: sala, transdutor limpo, acolhimento e registro.",
@@ -6070,7 +6070,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     },
     {
       "schemaVersion": 1,
@@ -6079,7 +6079,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     },
     {
       "schemaVersion": 1,
@@ -6088,7 +6088,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     },
     {
       "schemaVersion": 1,
@@ -6097,7 +6097,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     },
     {
       "schemaVersion": 1,
@@ -6106,7 +6106,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     },
     {
       "schemaVersion": 1,
@@ -6115,7 +6115,7 @@ export const RTG_2026_S_US: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "69095e977a79195b877dd975c045b8bc7712da6e648e9032b45e105db802e445"
+      "materialSha256": "0aa8affae207749f5ed558166ad06b1eab37905c7eb8004655c73ef83d3211af"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

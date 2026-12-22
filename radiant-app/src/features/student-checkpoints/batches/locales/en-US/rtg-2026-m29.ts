@@ -7,7 +7,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "en-US",
-  "materialSha256": "c07546395d5300ef4385bf2dd1d624ff37eba4d249b0579c27fcb77f70372956",
+  "materialSha256": "a4be023c33e45b4952a0f1bc771c3a2b95d8206af035b5700188fbb847978303",
   "presentation": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
     "description": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team.",
@@ -470,7 +470,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Switching the weighting changes the protocol, which is not a student task."
           },
           "option:rtg-2026:m29:aula-03:i4:b": {
-            "label": "Describe the fluid brightness you see to the technologist",
+            "label": "Describe the fluid brightness you see to the imaging professional",
             "explanation": "Describing what you see in plain words is exactly your role."
           },
           "option:rtg-2026:m29:aula-03:i4:c": {
@@ -500,7 +500,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do about this discrepancy?",
-        "context": "In simulation, Ms. Celina undergoes a head series. The protocol sheet calls for a fluid-suppressed image, but on screen the ventricles appear bright. The technologist is in the control room.",
+        "context": "In simulation, Ms. Celina undergoes a head series. The protocol sheet calls for a fluid-suppressed image, but on screen the ventricles appear bright. The imaging professional is in the control room.",
         "options": {
           "option:rtg-2026:m29:aula-03:i5:a": {
             "label": "Change the series on screen to fluid-suppressed yourself",
@@ -511,7 +511,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Seeing fluid does not mean the order was met: the order called for dark fluid."
           },
           "option:rtg-2026:m29:aula-03:i5:c": {
-            "label": "Describe the difference to the technologist and wait",
+            "label": "Describe the difference to the imaging professional and wait",
             "explanation": "Describing the discrepancy and waiting keeps the decision with the team."
           },
           "option:rtg-2026:m29:aula-03:i5:d": {
@@ -696,7 +696,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "dialogue": {
           "lines": [
             {
-              "text": "Bright band near metal: describe where it is, and call the technologist."
+              "text": "Bright band near metal: describe where it is, and call the imaging professional."
             }
           ]
         }
@@ -864,7 +864,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Repeating the series or changing the field of view is not your task and will not fix a metal artifact."
           },
           "option:rtg-2026:m29:aula-05:i5:b": {
-            "label": "Stop and describe the mark and site to the technologist",
+            "label": "Stop. Tell the imaging professional what you see and where",
             "explanation": "Stopping and describing gives the team both the appearance and exact location."
           },
           "option:rtg-2026:m29:aula-05:i5:c": {
@@ -910,7 +910,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
               "text": "I know the knocking noise can be rough, but I'm not sure what I'm allowed to tell her."
             },
             {
-              "text": "Share what the team has already instructed and never promise what isn't yours to promise. Everything else goes to the technologist."
+              "text": "Share what the team has already instructed and never promise what isn't yours to promise. Everything else goes to the imaging professional."
             }
           ]
         }
@@ -918,11 +918,11 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-06:conceito": {
         "kind": "presentation",
         "title": "Noise, holding still, and time",
-        "body": "Inside the scanner bore, three things weigh on the patient. The scanner makes loud knocking noises, so the team provides hearing protection. Moving blurs the image, which is why holding still matters. Some people feel closed in inside the bore; the technologist sees and hears the patient over the intercom, and the patient can summon the team with the call button. You explain only what the team has already instructed, without promising duration or results. Timing questions go to the technologist, and the medical team reviews and shares results.",
+        "body": "Inside the scanner bore, three things weigh on the patient. The scanner makes loud knocking noises, so the team provides hearing protection. Moving blurs the image, which is why holding still matters. Some people feel closed in inside the bore; the imaging professional sees and hears the patient over the intercom, and the patient can summon the team with the call button. You explain only what the team has already instructed, without promising duration or results. Timing questions go to the imaging professional, and the medical team reviews and shares results.",
         "keyPoints": [
           "Loud noise: hearing protection is provided.",
           "Holding still matters: moving blurs the image.",
-          "Scan time and images: you do not promise; the technologist answers."
+          "Scan time and images: you do not promise; the imaging professional answers."
         ]
       },
       "interaction:rtg-2026:m29:aula-06:i1": {
@@ -980,7 +980,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Conversation: Ms. Zuleica feels anxious before her exam. Help her without promising what is not yours to promise.",
         "help": "Answer using what the team has already instructed, without promising what is not yours to promise.",
         "feedback": {
-          "correct": "That is it: you explained the noise and the call button, and left scan timing to the technologist.",
+          "correct": "That is it: you explained the noise and the call button, and left scan timing to the imaging professional.",
           "incorrect": "Review the conversation: share only what the team instructed, never promise timing or results, and remind her of the call button."
         },
         "prompt": "Ms. Zuleica feels anxious before her exam. Help her without promising what is not yours to promise.",
@@ -1007,7 +1007,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
             "line": "And how long will I have to lie still inside there?",
             "options": {
               "option:rtg-2026:m29:aula-06:i3:2a": {
-                "label": "The technologist gives the time; I'll get her.",
+                "label": "I'll ask the imaging professional how long it takes.",
                 "reply": "Okay, I'd rather hear it directly from her."
               },
               "option:rtg-2026:m29:aula-06:i3:2b": {
@@ -1044,8 +1044,8 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Matching: Match each patient concern to what you do, as taught in this lesson.",
         "help": "Separate what you can explain from what needs to go to the team.",
         "feedback": {
-          "correct": "That is it: you explain what the team already instructed, and everything else goes to the technologist.",
-          "incorrect": "Check again: noise has hearing protection, timing belongs to the technologist, claustrophobia calls for the call button, and results belong to the team."
+          "correct": "That is it: you explain what the team already instructed, and everything else goes to the imaging professional.",
+          "incorrect": "Check again: noise has hearing protection, timing belongs to the imaging professional, claustrophobia calls for the call button, and results belong to the team."
         },
         "prompt": "Match each patient concern to what you do, as taught in this lesson.",
         "pairs": {
@@ -1055,7 +1055,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           },
           "pair:rtg-2026:m29:aula-06:i4:2": {
             "left": "Question about scan time",
-            "right": "Bring the question to the technologist"
+            "right": "Bring the question to the imaging professional"
           },
           "pair:rtg-2026:m29:aula-06:i4:3": {
             "left": "Fear of enclosed space",
@@ -1073,12 +1073,12 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
         "help": "Ask about each statement: is it relaying to the team or making a promise?",
         "feedback": {
           "correct": "You listened, mentioned the call button, and avoided promises that are not yours to make.",
-          "incorrect": "Reread the concept: share what the team instructed, bring concerns to the technologist, and avoid promises."
+          "incorrect": "Reread the concept: share what the team instructed, bring concerns to the imaging professional, and avoid promises."
         },
         "prompt": "In simulation, Mr. Otavio says it is his first MRI and he felt anxious during a past exam. Judge each statement.",
         "statements": {
           "statement:rtg-2026:m29:aula-06:i5:1": {
-            "text": "You listen to his concern and tell the technologist before starting.",
+            "text": "You listen and alert the imaging professional before starting.",
             "explanation": "True: sharing his anxiety with the team before the series helps them prepare."
           },
           "statement:rtg-2026:m29:aula-06:i5:2": {
@@ -1098,7 +1098,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m29:aula-06:fecho": {
         "kind": "presentation",
         "title": "You can prepare patients for the bore",
-        "body": "Now you know how to explain noise and hearing protection, why holding still matters, and how the call button works, without promising scan time or results. Anything beyond that goes to the technologist.",
+        "body": "Now you know how to explain noise and hearing protection, why holding still matters, and how the call button works, without promising scan time or results. Anything beyond that goes to the imaging professional.",
         "dialogue": {
           "lines": [
             {
@@ -1215,7 +1215,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m29:aula-05:c1": {
-      "prompt": "On an abdominal series, a bright shape overlaps the edge of the body with the exact outline of the arm that sat outside the field of view on the other side. What do you describe to the technologist?",
+      "prompt": "On an abdominal series, a bright shape overlaps the edge of the body with the exact outline of the arm that sat outside the field of view on the other side. What do you describe to the imaging professional?",
       "options": {
         "option:rtg-2026:m29:aula-05:c1:a": "That the patient moved her arm during the series",
         "option:rtg-2026:m29:aula-05:c1:b": "That a metallic object sits right against the body edge",
@@ -1243,13 +1243,13 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
     "checkpoint-item:rtg-2026:m29:aula-06:c1": {
       "prompt": "A patient asks how long the series will take. Which response belongs to you?",
       "options": {
-        "option:rtg-2026:m29:aula-06:c1:a": "Say the technologist gives the timing and call her",
+        "option:rtg-2026:m29:aula-06:c1:a": "Say the imaging professional gives the timing and call her",
         "option:rtg-2026:m29:aula-06:c1:b": "Give a rough time estimate to reassure the patient",
         "option:rtg-2026:m29:aula-06:c1:c": "Say it only depends on how still they lie inside",
         "option:rtg-2026:m29:aula-06:c1:d": "Say it is better not to worry about the time"
       },
       "feedback": {
-        "correct": "The technologist provides the scan timing, and you call her.",
+        "correct": "The imaging professional provides the scan timing, and you call her.",
         "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
       }
     },
@@ -1434,10 +1434,10 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
           "option:rtg-2026:m29:aula-06:rt:a": "Guarantee it will not hurt at all so they relax",
           "option:rtg-2026:m29:aula-06:rt:b": "Tell them they need to be brave and hold still",
           "option:rtg-2026:m29:aula-06:rt:c": "Reply that it depends on what their image shows",
-          "option:rtg-2026:m29:aula-06:rt:d": "Share what you know and ask the technologist the rest"
+          "option:rtg-2026:m29:aula-06:rt:d": "Explain what you know. Ask the imaging professional."
         },
         "feedback": {
-          "correct": "Sharing what you know and bringing the rest to the technologist is your role.",
+          "correct": "Sharing what you know and bringing the rest to the imaging professional is your role.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         }
       }

@@ -7,7 +7,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m09",
   "contentVersion": "rtg-2026-m09-v1",
   "locale": "en-US",
-  "materialSha256": "53e34608784767e11af03af50f9f7798d65a3beb8ec2aa2c535419dc762a88f4",
+  "materialSha256": "35751bde7c08e7b88fa36910327588578a37dfddc73a71525eba21699a7075dc",
   "presentation": {
     "title": "Patient Prep, Contrast Media, and Extended Care",
     "description": "Read the protocol, verify patient prep, report risk factors to the team, and recognize a contrast reaction—always without prescribing, choosing, or administering.",
@@ -296,7 +296,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
       "interaction:rtg-2026:m09:aula-02:i3": {
         "kind": "interaction",
         "accessibilityLabel": "Multiple choice: Mr. Jorge's order says \"CT with contrast.\" Who is responsible for justifying the exam?",
-        "help": "Separate the roles of the scheduler, technologist, student, and physician.",
+        "help": "Separate the roles of the scheduler, imaging professional, student, and physician.",
         "feedback": {
           "correct": "The responsible physician justifies the exam. The facility protocol and local practice govern who selects, prescribes, and administers contrast.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
@@ -304,7 +304,7 @@ export const RTG_2026_M09_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "Mr. Jorge's order says \"CT with contrast.\" Who is responsible for justifying the exam?",
         "options": {
           "option:rtg-2026:m09:aula-02:i3:a": {
-            "label": "The technologist who operates the scanner.",
+            "label": "The imaging professional who operates the scanner.",
             "explanation": "Operating the scanner is a technical task. The responsible physician justifies the exam."
           },
           "option:rtg-2026:m09:aula-02:i3:b": {

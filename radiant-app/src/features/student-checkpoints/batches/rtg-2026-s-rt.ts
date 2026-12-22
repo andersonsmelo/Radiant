@@ -6,7 +6,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-rt",
-  "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860",
+  "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06",
   "trackId": "track:rtg-2026:s-rt",
   "unitId": "unit:rtg-2026:s-rt",
   "contentVersion": "rtg-2026-s-rt-v1",
@@ -177,7 +177,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Cada função, uma parte do cuidado",
-            "body": "Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Técnicos e tecnólogos posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe.",
+            "body": "Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Profissionais de imagem posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe.",
             "keyPoints": [
               "Definir, calcular e posicionar são funções diferentes.",
               "O paciente fica só na sala, visto e ouvido pelo comando.",
@@ -266,7 +266,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "pair:rtg-2026:s-rt:aula-01:i2:3",
-                  "left": "Técnico ou tecnólogo",
+                  "left": "Profissional de imagem",
                   "right": "Posiciona o paciente e opera o aparelho"
                 },
                 {
@@ -294,22 +294,22 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "help": "Separe o que é regra do setor do que é acolher o medo, e pense em quem conduz a sessão.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o técnico explica como ela é vista e ouvida.",
+              "correct": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o profissional de imagem explica como ela é vista e ouvida.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O técnico está terminando de preparar a mesa, e você acompanha a cena como estudante.",
+              "context": "Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O profissional de imagem está terminando de preparar a mesa, e você acompanha a cena como estudante.",
               "prompt": "O que você faz diante do pedido dela?",
               "options": [
                 {
                   "id": "option:rtg-2026:s-rt:aula-01:i3:a",
                   "label": "Diz que a filha pode entrar até o feixe ser ligado",
-                  "explanation": "Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do técnico. Retome a regra da sala de tratamento."
+                  "explanation": "Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do profissional de imagem. Retome a regra da sala de tratamento."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-01:i3:b",
-                  "label": "Diz que só o paciente fica e chama o técnico",
-                  "explanation": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o técnico explica como ela é vista e ouvida."
+                  "label": "Diz que só o paciente fica e chama o profissional de imagem",
+                  "explanation": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o profissional de imagem explica como ela é vista e ouvida."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-01:i3:c",
@@ -346,7 +346,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Seu Jorge já está na mesa. Enquanto o técnico confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.'",
+              "context": "Seu Jorge já está na mesa. Enquanto o profissional de imagem confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.'",
               "prompt": "Qual é a sua ação agora?",
               "options": [
                 {
@@ -366,7 +366,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-01:i4:d",
-                  "label": "Avisa o técnico agora, com as palavras que ele usou",
+                  "label": "Repete já ao profissional de imagem as palavras dele",
                   "explanation": "Isso. Você não julga o sintoma: para, leva o relato como foi dito, e a equipe decide o que fazer."
                 }
               ],
@@ -662,7 +662,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Duda esqueceu o caderno na sala de tratamento. O técnico já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.'",
+              "context": "Duda esqueceu o caderno na sala de tratamento. O profissional de imagem já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.'",
               "prompt": "O que você responde a ela?",
               "options": [
                 {
@@ -672,12 +672,12 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-02:i4:b",
-                  "label": "Entre logo, antes de o técnico perceber",
-                  "explanation": "Entrar sem o técnico saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno."
+                  "label": "Entre logo, antes de o profissional de imagem perceber",
+                  "explanation": "Entrar sem o profissional de imagem saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-02:i4:c",
-                  "label": "Deixe fechada e avise o técnico do caderno",
+                  "label": "Deixe fechada e avise o profissional de imagem do caderno",
                   "explanation": "Isso. Quem conduz a sessão decide quando a porta abre. O caderno espera, e a interrupção não vira atalho."
                 },
                 {
@@ -976,7 +976,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "options": [
                 {
                   "id": "option:rtg-2026:s-rt:aula-03:i4:a",
-                  "label": "Pede que ele aguarde e avisa o técnico da diferença",
+                  "label": "Pede que ele aguarde e avisa o profissional de imagem da diferença",
                   "explanation": "Isso. Os dois registros não concordam, e não é você quem escolhe entre eles: pare e leve à equipe."
                 },
                 {
@@ -1115,7 +1115,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Repetir a mesma posição",
-            "body": "A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o técnico confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe.",
+            "body": "A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o profissional de imagem confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe.",
             "keyPoints": [
               "Imobilizadores, marcas, lasers e fotos servem à repetição.",
               "Tatuagem é permanente; tinta desbota e precisa ser preservada.",
@@ -1181,7 +1181,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "completionRule": "confirmed",
             "criticalSafety": false,
             "accessibility": {
-              "label": "Ordenação: Ordene o que você observa o técnico fazer na mesa, na ordem ensinada nesta aula."
+              "label": "Ordenação: Ordene o que você observa o profissional de imagem fazer na mesa, na ordem ensinada nesta aula."
             },
             "help": "Pergunte o que não faria sentido alinhar sem ter feito antes.",
             "type": "ordering",
@@ -1190,7 +1190,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "incorrect": "Retome o conceito: primeiro vem a pessoa, depois os recursos, depois o alinhamento e, por fim, a confirmação com o paciente."
             },
             "payload": {
-              "prompt": "Ordene o que você observa o técnico fazer na mesa, na ordem ensinada nesta aula.",
+              "prompt": "Ordene o que você observa o profissional de imagem fazer na mesa, na ordem ensinada nesta aula.",
               "items": [
                 {
                   "id": "item:rtg-2026:s-rt:aula-04:i2:2",
@@ -1280,11 +1280,11 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "help": "Pergunte quem pode dizer onde a marca deve estar, com que registro.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. A marca fica como está, e o técnico sabe antes de seguir. A decisão sobre refazer é da equipe.",
+              "correct": "Isso. A marca fica como está, e o profissional de imagem sabe antes de seguir. A decisão sobre refazer é da equipe.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o técnico voltar.'",
+              "context": "Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o profissional de imagem voltar.'",
               "prompt": "O que você faz diante da sugestão de Duda?",
               "options": [
                 {
@@ -1299,8 +1299,8 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-04:i4:c",
-                  "label": "Deixa como está e conta ao técnico o que viu",
-                  "explanation": "Isso. A marca fica como está, e o técnico sabe antes de seguir. A decisão sobre refazer é da equipe."
+                  "label": "Sem mexer, relata ao profissional de imagem o que viu",
+                  "explanation": "Isso. A marca fica como está, e o profissional de imagem sabe antes de seguir. A decisão sobre refazer é da equipe."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-04:i4:d",
@@ -1352,7 +1352,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-04:i5:d",
-                  "label": "Avisa o técnico da falta do apoio",
+                  "label": "Informa ao profissional que falta o apoio",
                   "explanation": "Isso. Ficha e sala não concordam, e quem resolve é a equipe. Você descreve a diferença e aguarda."
                 }
               ],
@@ -1426,7 +1426,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Da referência à imagem do dia",
-            "body": "A tomografia de simulação é feita para planejar, na posição de tratamento. Ela vira a referência. Sementes marcadoras ajudam a localizar o alvo. No dia, na ordem desta aula: o técnico reposiciona com os mesmos recursos; os técnicos adquirem a imagem; a equipe compara com a referência (um guia dos EUA cita médico e técnicos; o serviço define quem responde); se preciso, reposicionam e repetem; o técnico sai e liga o feixe pelo comando. Tumores como os de pulmão, fígado, pâncreas e próstata podem se mover, e às vezes o paciente prende a respiração na imagem. Você observa e fala o que viu: não aprova imagem nem move a mesa.",
+            "body": "A tomografia de simulação é feita para planejar, na posição de tratamento. Ela vira a referência. Sementes marcadoras ajudam a localizar o alvo. No dia, o profissional de imagem reposiciona com os mesmos recursos. Os profissionais fazem a aquisição. A equipe compara com a referência (um guia dos EUA cita médico e profissionais de imagem; o serviço define os responsáveis). Se preciso, reposicionam e repetem. O profissional sai e liga o feixe pelo comando. Tumores como os de pulmão, fígado, pâncreas e próstata podem se mover, e às vezes o paciente prende a respiração na imagem. Você observa e fala o que viu: não aprova imagem nem move a mesa.",
             "keyPoints": [
               "Simulação cria a referência. A imagem do dia confere a posição.",
               "A equipe compara, como o serviço define. O estudante observa e relata.",
@@ -1497,7 +1497,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "help": "Ache o que depende de todos os outros passos e o que não depende de nenhum.",
             "type": "ordering",
             "feedback": {
-              "correct": "Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o técnico fora da sala.",
+              "correct": "Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o profissional de imagem fora da sala.",
               "incorrect": "Retome o conceito: sem imagem do dia não há comparação, e o feixe é o último passo de todos."
             },
             "payload": {
@@ -1505,7 +1505,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "items": [
                 {
                   "id": "item:rtg-2026:s-rt:aula-05:i2:5",
-                  "label": "Técnico sai e liga o feixe pelo comando"
+                  "label": "Profissional de imagem sai e liga o feixe pelo comando"
                 },
                 {
                   "id": "item:rtg-2026:s-rt:aula-05:i2:2",
@@ -1591,7 +1591,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "completionRule": "confirmed",
             "criticalSafety": true,
             "accessibility": {
-              "label": "Caso com decisão: O que você faz antes de o técnico ligar o feixe?"
+              "label": "Caso com decisão: O que você faz antes de o profissional de imagem ligar o feixe?"
             },
             "help": "Separe duas coisas: comparar para decidir e dizer o que você notou.",
             "type": "case-decision",
@@ -1600,8 +1600,8 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O técnico está olhando outra tela e diz: 'Vou ligar em um minuto.'",
-              "prompt": "O que você faz antes de o técnico ligar o feixe?",
+              "context": "No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O profissional de imagem está olhando outra tela e diz: 'Vou ligar em um minuto.'",
+              "prompt": "O que você faz antes de o profissional de imagem ligar o feixe?",
               "options": [
                 {
                   "id": "option:rtg-2026:s-rt:aula-05:i4:a",
@@ -1620,7 +1620,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-05:i4:d",
-                  "label": "Diz ao técnico que a posição está aprovada",
+                  "label": "Diz ao profissional de imagem que a posição está aprovada",
                   "explanation": "Aprovar imagem não cabe ao estudante, e aqui você até viu uma dúvida. Retome quem compara as imagens."
                 }
               ],
@@ -1776,8 +1776,8 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
               "options": [
                 {
                   "id": "option:rtg-2026:s-rt:aula-06:i1:a",
-                  "label": "O técnico que opera o aparelho",
-                  "explanation": "O técnico posiciona e opera conforme o plano. Retome quem define o tratamento."
+                  "label": "O profissional de imagem que opera o aparelho",
+                  "explanation": "O profissional de imagem posiciona e opera conforme o plano. Retome quem define o tratamento."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-06:i1:b",
@@ -1914,11 +1914,11 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "help": "Pergunte quem pode dizer qual registro vale.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. Divergência de plano vai para a equipe assim como está. Técnico, física e radio-oncologista resolvem.",
+              "correct": "Isso. Divergência de plano vai para a equipe assim como está. Profissional de imagem, física e radio-oncologista resolvem.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O técnico está ao telefone, e ela já chegou à recepção.",
+              "context": "No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O profissional de imagem está ao telefone, e ela já chegou à recepção.",
               "prompt": "O que você faz com os dois números que encontrou?",
               "options": [
                 {
@@ -1928,8 +1928,8 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-06:i4:b",
-                  "label": "Mostra ao técnico os dois, sem escolher nenhum",
-                  "explanation": "Isso. Divergência de plano vai para a equipe assim como está. Técnico, física e radio-oncologista resolvem."
+                  "label": "Mostra ao profissional de imagem os dois, sem escolher nenhum",
+                  "explanation": "Isso. Divergência de plano vai para a equipe assim como está. Profissional de imagem, física e radio-oncologista resolvem."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-06:i4:c",
@@ -2063,7 +2063,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "keyPoints": [
               "Nomes de técnicas são vocabulário: indicar não é papel do estudante.",
               "Teste de segurança, dose, fonte e auditoria: controles em camadas.",
-              "Teste fora do aceito: pare e avise técnico e física."
+              "Teste fora do aceito: pare e avise profissional de imagem e física."
             ]
           }
         },
@@ -2096,8 +2096,8 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-07:i1:b",
-                  "label": "É reescrito pelo técnico a cada dia",
-                  "explanation": "O técnico segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação."
+                  "label": "É reescrito pelo profissional de imagem a cada dia",
+                  "explanation": "O profissional de imagem segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-07:i1:c",
@@ -2247,7 +2247,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-07:i4:d",
-                  "label": "Avisa o técnico e a física e aguarda",
+                  "label": "Avisa o profissional de imagem e a física e aguarda",
                   "explanation": "Isso. Teste que falhou significa parar e avisar. O que fazer com o aparelho é decisão de quem responde por ele."
                 }
               ],
@@ -2285,7 +2285,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-07:i5:b",
-                  "label": "Conta hoje ao técnico, sem mexer na ficha",
+                  "label": "Avisa hoje o profissional sem alterar a ficha",
                   "explanation": "Isso. Sem julgar se houve desvio, você leva o que notou. Se houver, a investigação é da equipe."
                 },
                 {
@@ -2355,7 +2355,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "speaker": "duda",
-                  "text": "Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o técnico."
+                  "text": "Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o profissional de imagem."
                 },
                 {
                   "speaker": "pixel",
@@ -2538,14 +2538,14 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "accessibility": {
               "label": "Caso com decisão: O que você faz antes de o feixe ser ligado?"
             },
-            "help": "Pense no ponto de conferência atingido e no momento em que o técnico precisa saber.",
+            "help": "Pense no ponto de conferência atingido e no momento em que o profissional de imagem precisa saber.",
             "type": "case-decision",
             "feedback": {
               "correct": "Isso. Antes do feixe, a divergência de identidade é dita com clareza, e a sessão não segue até a equipe resolver.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O técnico está se preparando para ligar o feixe.",
+              "context": "Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O profissional de imagem está se preparando para ligar o feixe.",
               "prompt": "O que você faz antes de o feixe ser ligado?",
               "options": [
                 {
@@ -2565,7 +2565,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-08:i4:d",
-                  "label": "Avisa o técnico agora sobre a foto diferente",
+                  "label": "Avisa já o profissional de imagem da foto diferente",
                   "explanation": "Isso. Antes do feixe, a divergência de identidade é dita com clareza, e a sessão não segue até a equipe resolver."
                 }
               ],
@@ -2589,11 +2589,11 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             "help": "Pergunte quem está em condições de agir agora, e o que falta para essa pessoa saber.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o técnico conduz o que vem a seguir.",
+              "correct": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o profissional de imagem conduz o que vem a seguir.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O técnico está olhando outro monitor e parece não ter ouvido.",
+              "context": "A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O profissional de imagem está olhando outro monitor e parece não ter ouvido.",
               "prompt": "O que você faz ao ouvir a fala de Dona Marta?",
               "options": [
                 {
@@ -2603,12 +2603,12 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-08:i5:b",
-                  "label": "Avisa já o técnico, com as palavras dela",
-                  "explanation": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o técnico conduz o que vem a seguir."
+                  "label": "Avisa já o profissional de imagem, com as palavras dela",
+                  "explanation": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o profissional de imagem conduz o que vem a seguir."
                 },
                 {
                   "id": "option:rtg-2026:s-rt:aula-08:i5:c",
-                  "label": "Espera o feixe acabar para contar ao técnico",
+                  "label": "Espera o feixe acabar para contar ao profissional de imagem",
                   "explanation": "Esperar atrasa uma informação de que a equipe precisa agora. Confira de novo quando falar."
                 },
                 {
@@ -2667,7 +2667,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-rt:aula-01:c1:d",
-            "label": "O técnico, que posiciona o paciente na mesa"
+            "label": "O profissional de imagem, que posiciona o paciente na mesa"
           }
         ],
         "correctOptionId": "option:rtg-2026:s-rt:aula-01:c1:b",
@@ -2692,7 +2692,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-rt:aula-01:c2:b",
-            "label": "Um técnico ao lado da mesa durante o feixe"
+            "label": "Um profissional de imagem ao lado da mesa durante o feixe"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-01:c2:c",
@@ -2891,7 +2891,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-rt:aula-04:c2:b",
-            "label": "Avisa o técnico sem mexer na posição"
+            "label": "Avisa o profissional de imagem sem mexer na posição"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-04:c2:c",
@@ -2921,7 +2921,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
         "options": [
           {
             "id": "option:rtg-2026:s-rt:aula-05:c1:a",
-            "label": "O médico e os técnicos, em equipe"
+            "label": "Médico e profissionais de imagem juntos"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-05:c1:b",
@@ -2938,7 +2938,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
         ],
         "correctOptionId": "option:rtg-2026:s-rt:aula-05:c1:a",
         "feedback": {
-          "correct": "Isso. O guia cita médico e técnicos, e no estágio o protocolo do serviço define quem responde.",
+          "correct": "Isso. O guia cita médico e profissionais de imagem, e no estágio o protocolo do serviço define quem responde.",
           "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
         },
         "sourceIds": [
@@ -3020,7 +3020,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
         "options": [
           {
             "id": "option:rtg-2026:s-rt:aula-06:c2:a",
-            "label": "Treinar o técnico na operação da mesa"
+            "label": "Treinar o profissional de imagem na operação da mesa"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-06:c2:b",
@@ -3057,7 +3057,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-rt:aula-07:c1:b",
-            "label": "Cabe ao técnico que opera o aparelho"
+            "label": "Cabe ao profissional de imagem que opera o aparelho"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-07:c1:c",
@@ -3128,7 +3128,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-rt:aula-08:c1:c",
-            "label": "Para e mostra ao técnico os dois dados"
+            "label": "Para e mostra os dois dados ao profissional"
           },
           {
             "id": "option:rtg-2026:s-rt:aula-08:c1:d",
@@ -3150,7 +3150,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
         "competencyIds": [
           "competency:rtg-2026:s-rt:aula-08"
         ],
-        "prompt": "Ao relatar uma divergência ao técnico, qual fala descreve o fato sem interpretar?",
+        "prompt": "Ao relatar uma divergência ao profissional de imagem, qual fala descreve o fato sem interpretar?",
         "options": [
           {
             "id": "option:rtg-2026:s-rt:aula-08:c2:a",
@@ -7598,7 +7598,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "options": [
             {
               "id": "option:rtg-2026:s-rt:aula-03:rt:a",
-              "label": "Um técnico fica ao lado dele durante a aplicação"
+              "label": "Um profissional de imagem fica ao lado dele durante a aplicação"
             },
             {
               "id": "option:rtg-2026:s-rt:aula-03:rt:b",
@@ -7645,7 +7645,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             },
             {
               "id": "option:rtg-2026:s-rt:aula-04:rg:c",
-              "label": "Para e chama o técnico para ver"
+              "label": "Para e chama o profissional para ver"
             },
             {
               "id": "option:rtg-2026:s-rt:aula-04:rg:d",
@@ -7715,7 +7715,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             },
             {
               "id": "option:rtg-2026:s-rt:aula-05:rg:c",
-              "label": "Peço que o técnico confira a imagem"
+              "label": "Peço ao profissional que confira a imagem"
             },
             {
               "id": "option:rtg-2026:s-rt:aula-05:rg:d",
@@ -7736,7 +7736,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:s-rt:aula-05"
           ],
-          "prompt": "Durante a imagem do dia, o técnico pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta?",
+          "prompt": "Durante a imagem do dia, o profissional de imagem pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta?",
           "options": [
             {
               "id": "option:rtg-2026:s-rt:aula-05:rt:a",
@@ -7757,7 +7757,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           ],
           "correctOptionId": "option:rtg-2026:s-rt:aula-05:rt:a",
           "feedback": {
-            "correct": "Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o técnico.",
+            "correct": "Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o profissional de imagem.",
             "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
           },
           "sourceIds": [
@@ -7852,7 +7852,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             },
             {
               "id": "option:rtg-2026:s-rt:aula-07:rg:b",
-              "label": "Avisar o técnico e a física médica"
+              "label": "Avisar o profissional e a física médica"
             },
             {
               "id": "option:rtg-2026:s-rt:aula-07:rg:c",
@@ -7877,7 +7877,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:s-rt:aula-07"
           ],
-          "prompt": "Durante um teste sem paciente, o técnico mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta?",
+          "prompt": "Durante um teste sem paciente, o profissional de imagem mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta?",
           "options": [
             {
               "id": "option:rtg-2026:s-rt:aula-07:rt:a",
@@ -7963,7 +7963,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
             },
             {
               "id": "option:rtg-2026:s-rt:aula-08:rt:d",
-              "label": "Não assina e leva o pedido ao técnico"
+              "label": "Não assina. Leva o pedido ao profissional"
             }
           ],
           "correctOptionId": "option:rtg-2026:s-rt:aula-08:rt:d",
@@ -7992,7 +7992,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     },
     {
       "schemaVersion": 1,
@@ -8001,7 +8001,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     },
     {
       "schemaVersion": 1,
@@ -8010,7 +8010,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     },
     {
       "schemaVersion": 1,
@@ -8019,7 +8019,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     },
     {
       "schemaVersion": 1,
@@ -8028,7 +8028,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     },
     {
       "schemaVersion": 1,
@@ -8037,7 +8037,7 @@ export const RTG_2026_S_RT: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "0b6048f01ff97cebd4c86390d1d6af789d64cb081b48d8d937cf7f02e4370860"
+      "materialSha256": "9d2b4bf868523113973ec8d33d3c5b0827dd056daf4765f87fe2f1c57eb38f06"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

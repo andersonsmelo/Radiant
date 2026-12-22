@@ -7,7 +7,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
   "locale": "en-US",
-  "materialSha256": "557fac8d61ad0b61542d64f50eec25bfe16e11a11cf2105b67e6f722b8ed621a",
+  "materialSha256": "c80183ea72d12bcb4c265816a60248ad4eccb7f2866b816f6a2c428a8f20eb69",
   "presentation": {
     "title": "Equipment Quality Control and DRLs",
     "description": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for.",
@@ -1404,7 +1404,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
         }
       },
       "transfer": {
-        "prompt": "In another simulation room, a technologist notices the beam seems to land farther to one side than the light. What should be done?",
+        "prompt": "In another simulation room, an imaging professional notices the beam seems to land farther to one side than the light. What should be done?",
         "options": {
           "option:rtg-2026:m32:aula-03:rt:a": "Turn the collimator until the light lines up",
           "option:rtg-2026:m32:aula-03:rt:b": "Open the field wider just to play it safe",

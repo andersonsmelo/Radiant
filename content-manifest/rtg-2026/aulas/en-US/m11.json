@@ -227,13 +227,13 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In this simulation, you're helping screen Ms. Marta in Zone II. She marked \"no\" for implants. As she puts away her earrings, she mentions surgery for a brain aneurysm years ago. \"They put in a little clip.\" The radiologic technologist overseeing screening is just steps away in the control room.",
+          "context": "In this simulation, you're helping screen Ms. Marta in Zone II. She marked \"no\" for implants. As she puts away her earrings, she mentions surgery for a brain aneurysm years ago. \"They put in a little clip.\" The diagnostic imaging professional overseeing screening is just steps away in the control room.",
           "prompt": "What do you do with that information?",
           "options": [
             {
-              "label": "Pause preparation and tell the technologist what she said",
+              "label": "Pause preparation and tell the imaging professional what she said",
               "correct": true,
-              "feedback": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the technologist can identify the device."
+              "feedback": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the imaging professional can identify the device."
             },
             {
               "label": "Continue preparation because she signed the form",
@@ -564,13 +564,13 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In this simulation, Mr. Jorge is on the table while the technologist gets the coil. He asks why he needs hearing protection \"if it's just a magnet sitting there.\" The protection bothers him, and he'd rather go without it. The scan hasn't started.",
+          "context": "In this simulation, Mr. Jorge is on the table while the imaging professional gets the coil. He asks why he needs hearing protection \"if it's just a magnet sitting there.\" The protection bothers him, and he'd rather go without it. The scan hasn't started.",
           "prompt": "How do you handle his request?",
           "options": [
             {
               "label": "Agree and put the protection away because he's an adult",
               "correct": false,
-              "feedback": "Gradient noise can damage hearing. Tell the technologist about the request before making any change."
+              "feedback": "Gradient noise can damage hearing. Tell the imaging professional about the request before making any change."
             },
             {
               "label": "Say the magnet is spinning and the noise will pass soon",
@@ -578,7 +578,7 @@
               "feedback": "The gradients switch rapidly and make the noise. Saying the magnet spins gives a false explanation and leaves his request unanswered."
             },
             {
-              "label": "Explain the noise and relay the request to the technologist",
+              "label": "Explain the noise and tell the imaging professional the request",
               "correct": true,
               "feedback": "Explain in plain language that rapid gradient switching makes noise that can damage hearing. Tell the team so they can address the discomfort and protect his hearing."
             },
@@ -1213,13 +1213,13 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "In this simulation, the department's printed protocol calls for T2 weighting in series 3. On the console, series 3 shows a TR of 500 ms and a TE of 20 ms, the training example for T1. The technologist is on the phone in the same room. The scan hasn't started.",
+          "context": "In this simulation, the department's printed protocol calls for T2 weighting in series 3. On the console, series 3 shows a TR of 500 ms and a TE of 20 ms, the training example for T1. The imaging professional is on the phone in the same room. The scan hasn't started.",
           "prompt": "What do you do when you notice the difference?",
           "options": [
             {
-              "label": "Hold the scan, tell the technologist what you see, and wait",
+              "label": "Hold the scan, tell the imaging professional what you see, and wait",
               "correct": true,
-              "feedback": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the technologist in charge can resolve it."
+              "feedback": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the imaging professional in charge can resolve it."
             },
             {
               "label": "Change the values to 2,000 ms and 80 ms and start the series",
@@ -1552,7 +1552,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Ms. Marta is positioned for an abdominal scan. Before the table moves in, you notice three things. Her hands are crossed over her stomach, the coil cable loops against her arm, and her elbow touches the bore wall. The technologist in charge has their back to you while adjusting her hearing protection.",
+          "context": "Ms. Marta is positioned for an abdominal scan. Before the table moves in, you notice three things. Her hands are crossed over her stomach, the coil cable loops against her arm, and her elbow touches the bore wall. The imaging professional in charge has their back to you while adjusting her hearing protection.",
           "prompt": "What do you do before the table moves in?",
           "options": [
             {
@@ -1563,7 +1563,7 @@
             {
               "label": "Move the cable and uncross her arms yourself without saying anything",
               "correct": false,
-              "feedback": "Repositioning her without telling anyone takes the final check away from the technologist. Think about who needs to know."
+              "feedback": "Repositioning her without telling anyone takes the final check away from the imaging professional. Think about who needs to know."
             },
             {
               "label": "Wait for the first series to see if she feels any heat",
@@ -1571,7 +1571,7 @@
               "feedback": "By the time she feels heat, an injury could already be starting. Prevent RF burns before scanning. Now is the time to speak up."
             },
             {
-              "label": "Tell the technologist and describe the three things you observed",
+              "label": "Tell the imaging professional and describe the three things you observed",
               "correct": true,
               "feedback": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use dry, nonconductive pads."
             }
@@ -1586,7 +1586,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
+          "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the imaging professional in charge is next to you in the control room.",
           "prompt": "What do you do when you see this image?",
           "options": [
             {
@@ -1595,9 +1595,9 @@
               "feedback": "A larger field of view addresses wraparound. This is a different artifact. Repeating without understanding the cause leaves the patient in the scanner with an unresolved risk."
             },
             {
-              "label": "Point out the mark to the technologist before starting another series",
+              "label": "Point out the mark to the imaging professional before starting another series",
               "correct": true,
-              "feedback": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
+              "feedback": "A signal void with distortion suggests metal that wasn't reported. Showing it to the imaging professional before continuing lets the team stop and investigate."
             },
             {
               "label": "Write \"artifact\" in your notes and move on to the next series",
@@ -1607,7 +1607,7 @@
             {
               "label": "Go into the room and ask if the patient lied on their form",
               "correct": false,
-              "feedback": "Entering without coordinating with the team and accusing the patient won't resolve the issue safely. Bring the mark to the technologist in charge first."
+              "feedback": "Entering without coordinating with the team and accusing the patient won't resolve the issue safely. Bring the mark to the imaging professional in charge first."
             }
           ],
           "help": "What usually causes this mark, and what would that mean inside the magnet?",
@@ -1843,8 +1843,8 @@
           "id": "i3",
           "type": "case-decision",
           "role": "practice",
-          "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
-          "prompt": "What do you tell the technologist before the table moves in?",
+          "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the imaging professional has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
+          "prompt": "What do you tell the imaging professional before the table moves in?",
           "options": [
             {
               "label": "That you need to check his identity one more time",
@@ -1854,7 +1854,7 @@
             {
               "label": "That the series should be replaced with a faster one",
               "correct": false,
-              "feedback": "Choosing or changing the series is the technologist's responsibility. Look again at what's missing on the table."
+              "feedback": "Choosing or changing the series is the imaging professional's responsibility. Look again at what's missing on the table."
             },
             {
               "label": "That the pads are missing and the call button is out of reach",
@@ -1879,11 +1879,11 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the technologist is at the door.",
+          "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the imaging professional is at the door.",
           "prompt": "What do you do right away?",
           "options": [
             {
-              "label": "Ask them to hold the table and tell the technologist what he said",
+              "label": "Ask them to hold the table. Tell the imaging professional his words",
               "correct": true,
               "feedback": "An unidentified cardiac device stops the exam. Speaking up right away keeps him out of the bore while the team identifies and evaluates it."
             },
@@ -1914,13 +1914,13 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The technologist is arranging pads beside the table.",
+          "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The imaging professional is arranging pads beside the table.",
           "prompt": "What do you do when you notice this?",
           "options": [
             {
               "label": "Move the knee coil yourself without interrupting anyone",
               "correct": false,
-              "feedback": "Repositioning the coil yourself takes the side check away from the technologist. Think about who needs to hear about the mismatch."
+              "feedback": "Repositioning the coil yourself takes the side check away from the imaging professional. Think about who needs to hear about the mismatch."
             },
             {
               "label": "Switch the series to \"right knee\" to match the coil",
@@ -1933,7 +1933,7 @@
               "feedback": "Waiting for the image keeps the patient in the scanner when an error is already visible. The mismatch is in front of you now."
             },
             {
-              "label": "Tell the technologist that the coil and order show different sides",
+              "label": "Tell the imaging professional the coil and order disagree on side",
               "correct": true,
               "feedback": "The order and screen say left knee, but the coil is on the right knee. Reporting the mismatch lets the team correct it before scanning."
             }

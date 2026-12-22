@@ -1576,7 +1576,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "No treino simulado de injeção, Dona Marta fala: \"Está doendo e inchando aqui no braço, onde está a agulha\". A injeção simulada segue em andamento, e o tecnólogo Caio está no console.",
+          "context": "No treino simulado de injeção, Dona Marta fala: \"Está doendo e inchando aqui no braço, onde está a agulha\". A injeção simulada segue em andamento, e o profissional de imagem Caio está no console.",
           "prompt": "O que você faz diante da fala dela?",
           "options": [
             {

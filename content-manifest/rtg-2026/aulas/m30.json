@@ -96,7 +96,7 @@
           "prompt": "Na M12, você viu quem interpreta o resultado da densitometria. Quem é?",
           "options": [
             {
-              "label": "O tecnólogo que posicionou a pessoa",
+              "label": "O profissional de imagem que posicionou a pessoa",
               "correct": false,
               "feedback": "Posicionar e conferir a técnica é o seu papel; interpretar o resultado, não."
             },
@@ -196,7 +196,7 @@
               "feedback": "Certo: essa diferença de absorção é o que o programa usa para separar um do outro."
             },
             {
-              "text": "Com o resultado na tela, o tecnólogo diz à pessoa o que ele significa.",
+              "text": "Com o resultado na tela, o profissional de imagem diz à pessoa o que ele significa.",
               "correct": false,
               "feedback": "Errado: o resultado é interpretado pelo médico; você pode explicar o exame, mas não o que o resultado significa."
             }

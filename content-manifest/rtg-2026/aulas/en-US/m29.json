@@ -889,7 +889,7 @@
               "feedback": "Switching the weighting changes the protocol, which is not a student task."
             },
             {
-              "label": "Describe the fluid brightness you see to the technologist",
+              "label": "Describe the fluid brightness you see to the imaging professional",
               "correct": true,
               "feedback": "Describing what you see in plain words is exactly your role."
             },
@@ -925,7 +925,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In simulation, Ms. Celina undergoes a head series. The protocol sheet calls for a fluid-suppressed image, but on screen the ventricles appear bright. The technologist is in the control room.",
+          "context": "In simulation, Ms. Celina undergoes a head series. The protocol sheet calls for a fluid-suppressed image, but on screen the ventricles appear bright. The imaging professional is in the control room.",
           "prompt": "What do you do about this discrepancy?",
           "options": [
             {
@@ -939,7 +939,7 @@
               "feedback": "Seeing fluid does not mean the order was met: the order called for dark fluid."
             },
             {
-              "label": "Describe the difference to the technologist and wait",
+              "label": "Describe the difference to the imaging professional and wait",
               "correct": true,
               "feedback": "Describing the discrepancy and waiting keeps the decision with the team."
             },
@@ -1304,7 +1304,7 @@
         "body": "Now you know what fat suppression changes, making fat under the skin dark, and you recognize a bright band near metal on a described series as possible failed suppression. You report it to the team without adjusting anything.",
         "line": {
           "speaker": "caio",
-          "text": "Bright band near metal: describe where it is, and call the technologist."
+          "text": "Bright band near metal: describe where it is, and call the imaging professional."
         }
       },
       "checkpoint": [
@@ -1633,7 +1633,7 @@
               "feedback": "Repeating the series or changing the field of view is not your task and will not fix a metal artifact."
             },
             {
-              "label": "Stop and describe the mark and site to the technologist",
+              "label": "Stop. Tell the imaging professional what you see and where",
               "correct": true,
               "feedback": "Stopping and describing gives the team both the appearance and exact location."
             },
@@ -1672,7 +1672,7 @@
       },
       "checkpoint": [
         {
-          "prompt": "On an abdominal series, a bright shape overlaps the edge of the body with the exact outline of the arm that sat outside the field of view on the other side. What do you describe to the technologist?",
+          "prompt": "On an abdominal series, a bright shape overlaps the edge of the body with the exact outline of the arm that sat outside the field of view on the other side. What do you describe to the imaging professional?",
           "options": [
             {
               "label": "That the patient moved her arm during the series",
@@ -1815,17 +1815,17 @@
           },
           {
             "speaker": "caio",
-            "text": "Share what the team has already instructed and never promise what isn't yours to promise. Everything else goes to the technologist."
+            "text": "Share what the team has already instructed and never promise what isn't yours to promise. Everything else goes to the imaging professional."
           }
         ]
       },
       "concept": {
         "title": "Noise, holding still, and time",
-        "body": "Inside the scanner bore, three things weigh on the patient. The scanner makes loud knocking noises, so the team provides hearing protection. Moving blurs the image, which is why holding still matters. Some people feel closed in inside the bore; the technologist sees and hears the patient over the intercom, and the patient can summon the team with the call button. You explain only what the team has already instructed, without promising duration or results. Timing questions go to the technologist, and the medical team reviews and shares results.",
+        "body": "Inside the scanner bore, three things weigh on the patient. The scanner makes loud knocking noises, so the team provides hearing protection. Moving blurs the image, which is why holding still matters. Some people feel closed in inside the bore; the imaging professional sees and hears the patient over the intercom, and the patient can summon the team with the call button. You explain only what the team has already instructed, without promising duration or results. Timing questions go to the imaging professional, and the medical team reviews and shares results.",
         "keyPoints": [
           "Loud noise: hearing protection is provided.",
           "Holding still matters: moving blurs the image.",
-          "Scan time and images: you do not promise; the technologist answers."
+          "Scan time and images: you do not promise; the imaging professional answers."
         ]
       },
       "interactions": [
@@ -1919,7 +1919,7 @@
               "line": "And how long will I have to lie still inside there?",
               "options": [
                 {
-                  "label": "The technologist gives the time; I'll get her.",
+                  "label": "I'll ask the imaging professional how long it takes.",
                   "correct": true,
                   "reply": "Okay, I'd rather hear it directly from her."
                 },
@@ -1956,7 +1956,7 @@
               ]
             }
           ],
-          "feedbackCorrect": "That is it: you explained the noise and the call button, and left scan timing to the technologist.",
+          "feedbackCorrect": "That is it: you explained the noise and the call button, and left scan timing to the imaging professional.",
           "feedbackIncorrect": "Review the conversation: share only what the team instructed, never promise timing or results, and remind her of the call button.",
           "help": "Answer using what the team has already instructed, without promising what is not yours to promise.",
           "sourceIds": [
@@ -1975,7 +1975,7 @@
             },
             {
               "left": "Question about scan time",
-              "right": "Bring the question to the technologist"
+              "right": "Bring the question to the imaging professional"
             },
             {
               "left": "Fear of enclosed space",
@@ -1986,8 +1986,8 @@
               "right": "Say the responsible team discusses results"
             }
           ],
-          "feedbackCorrect": "That is it: you explain what the team already instructed, and everything else goes to the technologist.",
-          "feedbackIncorrect": "Check again: noise has hearing protection, timing belongs to the technologist, claustrophobia calls for the call button, and results belong to the team.",
+          "feedbackCorrect": "That is it: you explain what the team already instructed, and everything else goes to the imaging professional.",
+          "feedbackIncorrect": "Check again: noise has hearing protection, timing belongs to the imaging professional, claustrophobia calls for the call button, and results belong to the team.",
           "help": "Separate what you can explain from what needs to go to the team.",
           "sourceIds": [
             "radiologyinfo-preparo-rm"
@@ -2000,7 +2000,7 @@
           "prompt": "In simulation, Mr. Otavio says it is his first MRI and he felt anxious during a past exam. Judge each statement.",
           "statements": [
             {
-              "text": "You listen to his concern and tell the technologist before starting.",
+              "text": "You listen and alert the imaging professional before starting.",
               "correct": true,
               "feedback": "True: sharing his anxiety with the team before the series helps them prepare."
             },
@@ -2021,7 +2021,7 @@
             }
           ],
           "feedbackCorrect": "You listened, mentioned the call button, and avoided promises that are not yours to make.",
-          "feedbackIncorrect": "Reread the concept: share what the team instructed, bring concerns to the technologist, and avoid promises.",
+          "feedbackIncorrect": "Reread the concept: share what the team instructed, bring concerns to the imaging professional, and avoid promises.",
           "help": "Ask about each statement: is it relaying to the team or making a promise?",
           "sourceIds": [
             "radiologyinfo-preparo-rm",
@@ -2031,7 +2031,7 @@
       ],
       "closing": {
         "title": "You can prepare patients for the bore",
-        "body": "Now you know how to explain noise and hearing protection, why holding still matters, and how the call button works, without promising scan time or results. Anything beyond that goes to the technologist.",
+        "body": "Now you know how to explain noise and hearing protection, why holding still matters, and how the call button works, without promising scan time or results. Anything beyond that goes to the imaging professional.",
         "line": {
           "speaker": "lia",
           "text": "Preparing a patient means sharing what you know and passing along the rest."
@@ -2042,9 +2042,9 @@
           "prompt": "A patient asks how long the series will take. Which response belongs to you?",
           "options": [
             {
-              "label": "Say the technologist gives the timing and call her",
+              "label": "Say the imaging professional gives the timing and call her",
               "correct": true,
-              "feedback": "The technologist provides the scan timing, and you call her."
+              "feedback": "The imaging professional provides the scan timing, and you call her."
             },
             {
               "label": "Give a rough time estimate to reassure the patient",
@@ -2059,7 +2059,7 @@
             {
               "label": "Say it is better not to worry about the time",
               "correct": false,
-              "feedback": "Brushing off the question does not help. Bring it to the technologist."
+              "feedback": "Brushing off the question does not help. Bring it to the imaging professional."
             }
           ],
           "sourceIds": [
@@ -2149,9 +2149,9 @@
                 "feedback": "The image is not the issue here, and only the responsible team discusses results."
               },
               {
-                "label": "Share what you know and ask the technologist the rest",
+                "label": "Explain what you know. Ask the imaging professional.",
                 "correct": true,
-                "feedback": "Sharing what you know and bringing the rest to the technologist is your role."
+                "feedback": "Sharing what you know and bringing the rest to the imaging professional is your role."
               }
             ],
             "sourceIds": [

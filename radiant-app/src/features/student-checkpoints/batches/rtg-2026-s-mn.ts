@@ -6,7 +6,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-mn",
-  "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3",
+  "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7",
   "trackId": "track:rtg-2026:s-mn",
   "unitId": "unit:rtg-2026:s-mn",
   "contentVersion": "rtg-2026-s-mn-v1",
@@ -1460,7 +1460,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Ouvir, anotar, passar adiante",
-            "body": "O serviço instrui paciente, acompanhante e lactante por escrito e verbalmente. Você ajuda na coleta: gravidez ou suspeita, amamentação, medicamentos, vitaminas e fitoterápicos, alergias e doenças recentes. A ordem ensinada aqui é: perguntar, anotar sem interpretar, passar à equipe e aguardar a orientação. Quem decide é a equipe; gravidez passa pelo médico nuclear. No PET de corpo inteiro, em geral há jejum de algumas horas, só com água, nada açucarado ou calórico, porque comer pode mudar a distribuição do material; quem tem diabetes recebe instrução especial. Joias e adornos saem, pois podem interferir; a pessoa fica parada; a câmara pode chegar bem perto. Medo de lugar fechado vai ao tecnólogo.",
+            "body": "O serviço instrui paciente, acompanhante e lactante por escrito e verbalmente. Você ajuda na coleta: gravidez ou suspeita, amamentação, medicamentos, vitaminas e fitoterápicos, alergias e doenças recentes. A sequência: perguntar, anotar sem interpretar, passar à equipe e aguardar a orientação. Quem decide é a equipe; gravidez passa pelo médico nuclear. No PET de corpo inteiro, em geral há jejum de algumas horas, só com água, nada açucarado ou calórico, porque comer pode mudar a distribuição do material; quem tem diabetes recebe instrução especial. Joias e adornos saem, pois podem interferir; a pessoa fica parada; a câmara pode chegar bem perto. Medo de lugar fechado vai ao profissional de imagem.",
             "keyPoints": [
               "Perguntar, anotar, passar à equipe, aguardar.",
               "Gravidez, amamentação e jejum: você não julga.",
@@ -2995,7 +2995,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-mn:aula-05:c2:d",
-            "label": "Avisa o tecnólogo agora e fica por perto"
+            "label": "Avisa já o profissional e fica por perto"
           }
         ],
         "correctOptionId": "option:rtg-2026:s-mn:aula-05:c2:d",
@@ -3024,7 +3024,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-mn:aula-06:c1:c",
-            "label": "Cada técnico de plantão escolhe sozinho o que testar e quando"
+            "label": "Cada profissional de imagem de plantão escolhe sozinho o que testar e quando"
           },
           {
             "id": "option:rtg-2026:s-mn:aula-06:c1:d",
@@ -8172,7 +8172,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     },
     {
       "schemaVersion": 1,
@@ -8181,7 +8181,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     },
     {
       "schemaVersion": 1,
@@ -8190,7 +8190,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     },
     {
       "schemaVersion": 1,
@@ -8199,7 +8199,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     },
     {
       "schemaVersion": 1,
@@ -8208,7 +8208,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     },
     {
       "schemaVersion": 1,
@@ -8217,7 +8217,7 @@ export const RTG_2026_S_MN: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "97761d26b7fe0192d90749230a8be3c53d3c905fdb5154fa3ff2be357e5107d3"
+      "materialSha256": "d552297a2a7b7f0e2d575c15e5191197f926400ef540f4b83930c034341d00d7"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

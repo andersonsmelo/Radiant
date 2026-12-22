@@ -7,7 +7,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-rm",
   "contentVersion": "rtg-2026-s-rm-v1",
   "locale": "en-US",
-  "materialSha256": "62ba2a10fec2ac09cb01eb0765c7999fd266cbc23c930b523cec1cf3e5504412",
+  "materialSha256": "6371dd099da9a8cc301c9a9da66d045c4cbc1e211179876f58442463f5fa89ee",
   "presentation": {
     "title": "MRI Deep Dive",
     "description": "Deepen MRI physics, equipment, safety, sequences, parameters, positioning, and artifacts in supervised simulation. Does not clear implants or prove live operation.",
@@ -319,7 +319,7 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What is your action in the drill?",
-        "context": "During an emergency drill, the scenario describes helium leaking into the scanner room and the oxygen monitor alarming. The supervising technologist orders everyone out to follow the facility plan. You are just outside the door, and no one remains inside.",
+        "context": "During an emergency drill, the scenario describes helium leaking into the scanner room and the oxygen monitor alarming. The supervising imaging professional orders everyone out to follow the facility plan. You are just outside the door, and no one remains inside.",
         "options": {
           "option:rtg-2026:s-rm:aula-02:i4:a": {
             "label": "Step in briefly to shut off the room ventilation",
@@ -858,11 +858,11 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What is your action right now?",
         "help": "Who is responsible for the series settings?",
         "feedback": {
-          "correct": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters.",
+          "correct": "The imaging professional knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What is your action right now?",
-        "context": "On the simulated screen, Ms. Iara's series is running long, and she asks over the intercom how much longer it will take. Duda spots the number of signal averages on screen and suggests lowering it to finish sooner. The supervising technologist is right beside you checking another monitor.",
+        "context": "On the simulated screen, Ms. Iara's series is running long, and she asks over the intercom how much longer it will take. Duda spots the number of signal averages on screen and suggests lowering it to finish sooner. The supervising imaging professional is right beside you checking another monitor.",
         "options": {
           "option:rtg-2026:s-rm:aula-05:i4:a": {
             "label": "Lower the averages, since it only saves scan time",
@@ -877,8 +877,8 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Stopping a series and moving the patient off the table is not a student decision. The team leads; revisit whom to tell."
           },
           "option:rtg-2026:s-rm:aula-05:i4:d": {
-            "label": "Take her request to the technologist; do not change the series",
-            "explanation": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
+            "label": "Tell the imaging professional her request. Keep the series as is",
+            "explanation": "The imaging professional knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
           }
         }
       },
@@ -1388,15 +1388,15 @@ export const RTG_2026_S_RM_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do right now?",
         "help": "Think about what happens to the patient while the series keeps running.",
         "feedback": {
-          "correct": "A complaint of warmth can signal a burn in progress. Passing her exact words to the technologist lets them act immediately.",
+          "correct": "A complaint of warmth can signal a burn in progress. Passing her exact words to the imaging professional lets them act immediately.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do right now?",
-        "context": "In another part of the scenario, the team runs a series for Ms. Rosa after clearing her. Over the intercom, Ms. Rosa says, 'My leg is starting to feel warm, though that's probably normal, right?' You are the one listening, and the technologist is two steps away.",
+        "context": "In another part of the scenario, the team runs a series for Ms. Rosa after clearing her. Over the intercom, Ms. Rosa says, 'My leg is starting to feel warm, though that's probably normal, right?' You are the one listening, and the imaging professional is two steps away.",
         "options": {
           "option:rtg-2026:s-rm:aula-08:i4:a": {
-            "label": "Alert the technologist now, using Ms. Rosa's words",
-            "explanation": "A complaint of warmth can signal a burn in progress. Passing her exact words to the technologist lets them act immediately."
+            "label": "Alert the imaging professional now, using Ms. Rosa's words",
+            "explanation": "A complaint of warmth can signal a burn in progress. Passing her exact words to the imaging professional lets them act immediately."
           },
           "option:rtg-2026:s-rm:aula-08:i4:b": {
             "label": "Tell her it is normal and ask her to hold still",

@@ -533,7 +533,7 @@
           "prompt": "Mr. Jorge's order says \"CT with contrast.\" Who is responsible for justifying the exam?",
           "options": [
             {
-              "label": "The technologist who operates the scanner.",
+              "label": "The imaging professional who operates the scanner.",
               "correct": false,
               "feedback": "Operating the scanner is a technical task. The responsible physician justifies the exam."
             },
@@ -553,7 +553,7 @@
               "feedback": "The responsible physician justifies the exam. The facility protocol and local practice govern who selects, prescribes, and administers contrast."
             }
           ],
-          "help": "Separate the roles of the scheduler, technologist, student, and physician.",
+          "help": "Separate the roles of the scheduler, imaging professional, student, and physician.",
           "sourceIds": [
             "iaea-gsr-part3-2014",
             "esr-efrs-seguranca-2019"

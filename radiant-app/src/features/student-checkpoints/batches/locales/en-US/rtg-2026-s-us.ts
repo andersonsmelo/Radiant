@@ -7,14 +7,14 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-us",
   "contentVersion": "rtg-2026-s-us-v1",
   "locale": "en-US",
-  "materialSha256": "669a9767be51bb55bb169ad865a5d851972b7e832b436d89e1f31b4ab0fc64ea",
+  "materialSha256": "ba611fef1d1a802ea0b881828f6dd8c87a20bcf8a9b6ada640d514df593e53c1",
   "presentation": {
-    "title": "Ultrasound for the Technologist",
+    "title": "Ultrasound for the Imaging Professional",
     "description": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities.",
-    "unitTitle": "Ultrasound for the Technologist",
+    "unitTitle": "Ultrasound for the Imaging Professional",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Ultrasound for the Technologist."
+      "description": "You completed the unit Ultrasound for the Imaging Professional."
     }
   },
   "activities": {
@@ -902,7 +902,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:s-us:aula-06": {
       "step:rtg-2026:s-us:aula-06:abertura": {
         "kind": "presentation",
-        "title": "Where the Technologist Fits In",
+        "title": "Where the Imaging Professional Fits In",
         "body": "Today you will learn to separate universal support tasks from what you confirm with supervision and what is never a student's role.",
         "dialogue": {
           "setting": "Simulated ultrasound room",
@@ -922,7 +922,7 @@ export const RTG_2026_S_US_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-us:aula-06:conceito": {
         "kind": "presentation",
         "title": "Your role on the team",
-        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
+        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or another imaging professional performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
         "keyPoints": [
           "Scope of each role (prep, scanning, reporting) varies by facility; ask and follow local policy.",
           "Everywhere, students support: room setup, transducer cleaning, greeting, and documentation.",

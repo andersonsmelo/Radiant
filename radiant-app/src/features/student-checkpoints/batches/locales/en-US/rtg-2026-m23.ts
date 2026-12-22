@@ -7,7 +7,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m23",
   "contentVersion": "rtg-2026-m23-v1",
   "locale": "en-US",
-  "materialSha256": "f076844156649a7fe82f83f2e7b786a15f3da10d7cfb23f65f63953da56f32c2",
+  "materialSha256": "0a3f3d47f85fd9c4f649d07620e80abdb4900080ed35eab9e14ed56b5da89427",
   "presentation": {
     "title": "Critical Image Reading and Reject Analysis",
     "description": "A reading routine on real chest radiographs, object and equipment artifact examples, exposure and collimation benches, and logging causes of rejected images.",
@@ -969,7 +969,7 @@ export const RTG_2026_M23_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m23:aula-06:conceito": {
         "kind": "presentation",
         "title": "Log the cause, not blame",
-        "body": "Rejecting an image is about describing what happened, not assigning blame. A reject log helps the department learn: logged causes turn into better routines and training. Name the cause from what you see: external object, positioning or motion, collimation, exposure, or equipment artifact. In a survey of radiographers, positioning was the most cited reason for repeats. Repeating means a new radiation exposure, and the team makes that call. Your job is to describe the mark, its location, and the likely cause, then log it per facility policy.",
+        "body": "Rejecting an image is about describing what happened, not assigning blame. A reject log helps the department learn: logged causes turn into better routines and training. Name the cause from what you see: external object, positioning or motion, collimation, exposure, or equipment artifact. In a survey of imaging professionals, positioning was the most cited reason for repeats. Repeating means a new radiation exposure, and the team makes that call. Your job is to describe the mark, its location, and the likely cause, then log it per facility policy.",
         "keyPoints": [
           "Name the cause from what is actually visible.",
           "The reject log exists for learning, not blaming.",
