@@ -1243,8 +1243,10 @@ da loja não muda. Preços de Canadá, Reino Unido, Austrália e Filipinas
 agendados no console para 2026-12-23, sem abrir nenhum deles. Rodada 2 em
 andamento, medido em 2026-12-21: INT-A2 aceita e mesclada (PR 147); INT-B2 aceita e
 mesclada (PR 149), com três páginas HTML esperando o dono publicar, o que é
-condição da onda 1; INT-C2 com a amostra pronta e bloqueada na validação, porque
-os lotes gerados precisam acompanhar as aulas no mesmo run. União Europeia segue aberta. O
+condição da onda 1; INT-C2 aceita e mesclada em 2026-12-22 (PR 151): as 40
+unidades trocaram o termo nos dois idiomas, com os lotes regenerados no mesmo run;
+na unidade de radioterapia em português o termo é "profissional de radioterapia".
+INT-A3 (regra no verificador e versão 1.9.0) disparada em 2026-12-22. União Europeia segue aberta. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
