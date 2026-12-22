@@ -2,11 +2,11 @@
 - **Estado:** CONCLUÍDA para revisão.
 - **Pode prosseguir?** SIM, para revisão da PR.
 - **Branch e PR:** `int/c2-termo-generico-nas-aulas`, [PR 151](https://github.com/andersonsmelo/Radiant/pull/151) contra main.
-- **Run do Loop:** amostra `run-1797885841751-8276db02` fechada com 15/15. Volume `run-1797887109916-43cbfd89`. O resultado final consta na PR após o fechamento.
+- **Run do Loop:** amostra `run-1797885841751-8276db02` fechada com 15/15. Volume `run-1797887109916-43cbfd89`. Volume fechado com 15/15. Ajustes de 2026-12-22 em `run-1797968915651-0807335e`, com resultado na PR após o fechamento.
 
 ## Feito
 
-O dono aceitou a [amostra](INT-C2-amostra.md) em 2026-12-21. A revisão das outras 38 unidades removeu 311 ocorrências em 296 campos. Com m01 e m07, são 319 ocorrências em 304 campos de aula. Algumas frases usavam duas designações para a mesma função.
+O dono aceitou a [amostra](INT-C2-amostra.md) em 2026-12-21. A revisão das outras 38 unidades removeu 310 ocorrências em 295 campos. Com m01 e m07, são 318 ocorrências em 303 campos de aula. Algumas frases usavam duas designações para a mesma função.
 
 ## Arquivos alterados
 
@@ -42,7 +42,7 @@ Cada célula mostra ocorrências removidas / campos alterados nas aulas, por idi
 | m20 | 0 / 0 | 0 / 0 |
 | m21 | 0 / 0 | 1 / 1 |
 | m22 | 0 / 0 | 0 / 0 |
-| m23 | 0 / 0 | 1 / 1 |
+| m23 | 0 / 0 | 0 / 0 |
 | m24 | 0 / 0 | 0 / 0 |
 | m25 | 0 / 0 | 0 / 0 |
 | m26 | 2 / 2 | 2 / 2 |
@@ -60,7 +60,7 @@ Cada célula mostra ocorrências removidas / campos alterados nas aulas, por idi
 | s-rt | 69 / 64 | 0 / 0 |
 | s-tc | 1 / 1 | 1 / 1 |
 | s-us | 3 / 3 | 3 / 3 |
-| Total | 191 / 179 | 128 / 125 |
+| Total | 191 / 179 | 127 / 124 |
 
 ## Verificação (comando e resultado, com números)
 
@@ -83,13 +83,14 @@ JS
 
 ### Falsos positivos mantidos
 
-A busca ampla encontrou 315 ocorrências. Após leitura contextual, **zero usos antigos para a profissão**.
+A busca ampla encontrou 316 ocorrências. Após leitura contextual, **zero usos antigos para nomear a equipe das cenas**.
 
+- 1 referência à população do estudo em m23, em inglês. A expressão “a survey of radiographers” identifica os participantes.
 - 286 usos de técnica, técnicas, técnico e técnicos para métodos, linguagem, qualidade, parâmetros, critérios, problemas, tarefas, suporte e descrições. Incluem “Técnico se confere” e “a ficha descreve o técnico”, sobre o aspecto técnico.
 - 6 menções à manutenção em m11, s-md e s-mn nos dois idiomas. A última trata do conserto da câmara.
 - 23 ocorrências em títulos e entidades. European Federation of Radiographer Societies (8), Society and College of Radiographers (2), Atualização em mamografia para técnicos e tecnólogos em radiologia (8), Radiographers’ decision-making processes (2), Assessment of image rejection in digital radiography (1) e Spatial Scattering Radiation to the Radiological Technologist (2).
 
-O comando compara as aulas com a base da PR, inclusive chaves, ordem, gabaritos e números. A assinatura inclui caminho, campo, grafia e contexto das 315 ocorrências revisadas. Se o conjunto mudar, o comando interrompe a contagem para nova leitura.
+O comando compara as aulas com a base da PR, inclusive chaves, ordem, gabaritos e números. A assinatura inclui caminho, campo, grafia e contexto das 316 ocorrências revisadas. Se o conjunto mudar, o comando interrompe a contagem para nova leitura.
 
 ```bash
 python3 - <<'PY'
@@ -98,6 +99,7 @@ from pathlib import Path
 root=Path('content-manifest/rtg-2026')
 counts=collections.Counter(); tokens=collections.Counter();remain=[]
 pat=re.compile(r'\b(?:tecnólog[oa]s?|técnic[oa]s?|technologists?|technicians?|radiographers?)\b',re.I)
+ajustes={'/lessons/2/interactions/3/options/2/label': ('Leva ao aparelho 2, porque o cartão fica com o paciente', 'Leva ao aparelho 2, porque é o paciente que guarda o cartão'), '/lessons/3/interactions/4/options/2/label': ('Risca o apoio da ficha para ela bater', 'Risca o apoio da ficha para que ela corresponda à montagem'), '/lessons/3/recovery/guided/item/options/1/label': ('Afrouxa um pouco e segue em frente', 'Afrouxa um pouco a máscara e segue com o preparo'), '/lessons/4/recovery/guided/item/options/1/label': ('Corrijo a posição pelo painel de controle', 'Corrijo a posição do paciente pelo painel de controle'), '/lessons/6/interactions/3/options/2/label': ('Chama o primeiro paciente, já que ontem passou', 'Chama o primeiro paciente, pois o teste passou ontem'), '/lessons/6/interactions/4/options/0/label': ('Escreve na ficha que o acessório foi usado', 'Registra na ficha do paciente que o acessório foi usado'), '/lessons/6/recovery/guided/item/options/3/label': ('Liberar a sala depois de um intervalo', 'Liberar a sala de tratamento após um intervalo'), '/lessons/7/checkpoint/0/options/0/label': ('Corrige a ficha com a data do documento', 'Corrige a data na ficha usando a que consta no documento'), '/lessons/7/recovery/transfer/item/options/1/label': ('Assina a lápis, para apagar se for preciso', 'Assina a lápis para poder apagar a assinatura se precisar')}
 def walk(a,b,k=''):
  if isinstance(a,(list,dict)):
   assert type(a)==type(b) and len(a)==len(b)
@@ -106,6 +108,9 @@ def walk(a,b,k=''):
  elif a!=b:
   assert isinstance(a,str) and isinstance(b,str) and re.findall(r'\d+',a)==re.findall(r'\d+',b)
   assert re.search(r'/(label|feedback|feedbackCorrect|feedbackIncorrect|body|context|prompt|title|text|competency|licenseNote|left|right|help|summary|keyPoints/\d+|\d+)$',k),k
+  if f.name=='s-rt.json' and k in ajustes:
+   assert ajustes[k]==(a,b)
+   return
   n=len(pat.findall(a))-len(pat.findall(b));assert n>0,(f,k)
   counts[f.stem,lang]+=1;tokens[f.stem,lang]+=n
  if isinstance(b,str):
@@ -116,12 +121,12 @@ for f in sorted((root/'aulas').rglob('*.json')):
  old=json.loads(subprocess.check_output(['git','show','976c5fba:'+str(f)]))
  walk(old,json.loads(f.read_text()))
 assert len(list((root/'aulas').rglob('*.json')))==80
-assert hashlib.sha256(json.dumps(remain,ensure_ascii=False).encode()).hexdigest()=='7c8a6a56caf3b50ad93552d8302b9a41e6fb4e5258ccd1bf2d650c5a14eb4c9d'
-print('Usos profissionais antigos:',len(remain)-315)
+assert hashlib.sha256(json.dumps(remain,ensure_ascii=False).encode()).hexdigest()=='c9217c24a66b68711974bc84ab861b387b492e229c7f61c0f89bed050c5eeefe'
+print('Usos profissionais antigos:',len(remain)-316)
 PY
 ```
 
-## Problemas encontrados
+## Reescritas da primeira rodada, antes dos ajustes de 2026-12-22
 
 A troca literal estourou limites e destacou respostas corretas pelo tamanho. A tabela registra reescritas por tamanho, concordância, clareza ou repetição, inclusive fusões de títulos equivalentes. Os caminhos são relativos ao JSON da unidade. Omitimos frases idênticas nas extremidades dos parágrafos.
 
@@ -190,6 +195,89 @@ A troca literal estourou limites e destacou respostas corretas pelo tamanho. A t
 | s-rt PT | `/lessons/7/interactions/3/options/3/label` | Avisa o técnico agora sobre a foto diferente | Avisa já o profissional de imagem da foto diferente |
 | s-rt PT | `/lessons/7/checkpoint/0/options/2/label` | Para e mostra ao técnico os dois dados | Para e mostra os dois dados ao profissional |
 | s-rt PT | `/lessons/7/recovery/transfer/item/options/3/label` | Não assina e leva o pedido ao técnico | Não assina. Leva o pedido ao profissional |
+
+## Ajustes de 2026-12-22
+
+Em s-rt, 73 campos de texto em português. A referência ao [guia dos EUA](https://www.radiologyinfo.org/en/info/igrt) conserva médico e profissionais de radioterapia. Para respeitar os limites de tamanho, a revisão inclui 9 alternativas incorretas reformuladas sem mudar o sentido. O inglês da unidade permanece intacto. Em m23, a correção do único campo devolve o arquivo inglês ao conteúdo da base da PR.
+
+Os lotes gerados são `rtg-2026-s-rt.ts` e `locales/en-US/rtg-2026-m23.ts`. A tabela mostra a diferença em relação a `7f5de902`. Os totais por unidade acima contam apenas as remoções da I3.
+
+| Unidade | Campo | Antes | Depois |
+|---|---|---|---|
+| s-rt | `/lessons/0/concept/body` | Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Profissionais de imagem posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe. | Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Profissionais de radioterapia posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe. |
+| s-rt | `/lessons/0/interactions/1/pairs/2/left` | Profissional de imagem | Profissional de radioterapia |
+| s-rt | `/lessons/0/interactions/2/context` | Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O profissional de imagem está terminando de preparar a mesa, e você acompanha a cena como estudante. | Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O profissional de radioterapia está terminando de preparar a mesa, e você acompanha a cena como estudante. |
+| s-rt | `/lessons/0/interactions/2/options/0/feedback` | Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do profissional de imagem. Retome a regra da sala de tratamento. | Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do profissional de radioterapia. Retome a regra da sala de tratamento. |
+| s-rt | `/lessons/0/interactions/2/options/1/label` | Diz que só o paciente fica e chama o profissional de imagem | Diz que só Marta fica e chama o profissional de radioterapia |
+| s-rt | `/lessons/0/interactions/2/options/1/feedback` | Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o profissional de imagem explica como ela é vista e ouvida. | Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o profissional de radioterapia explica como ela é vista e ouvida. |
+| s-rt | `/lessons/0/interactions/3/context` | Seu Jorge já está na mesa. Enquanto o profissional de imagem confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.' | Seu Jorge já está na mesa. Enquanto o profissional de radioterapia confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.' |
+| s-rt | `/lessons/0/interactions/3/options/3/label` | Repete já ao profissional de imagem as palavras dele | Repete já ao profissional de radioterapia as palavras dele |
+| s-rt | `/lessons/0/checkpoint/0/options/3/label` | O profissional de imagem, que posiciona o paciente na mesa | O profissional de radioterapia, que posiciona o paciente na mesa |
+| s-rt | `/lessons/0/checkpoint/0/options/3/feedback` | O profissional de imagem posiciona e opera, mas a resposta pela qualidade dos aparelhos é de outra função. Retome o conceito. | O profissional de radioterapia posiciona e opera, mas a resposta pela qualidade dos aparelhos é de outra função. Retome o conceito. |
+| s-rt | `/lessons/0/checkpoint/1/options/1/label` | Um profissional de imagem ao lado da mesa durante o feixe | Um profissional de radioterapia ao lado da mesa durante o feixe |
+| s-rt | `/lessons/0/checkpoint/1/options/1/feedback` | O profissional de imagem liga o aparelho de fora da sala. Confira de novo como ele vê e ouve a paciente. | O profissional de radioterapia liga o aparelho de fora da sala. Confira de novo como ele vê e ouve a paciente. |
+| s-rt | `/lessons/1/interactions/3/context` | Duda esqueceu o caderno na sala de tratamento. O profissional de imagem já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.' | Duda esqueceu o caderno na sala de tratamento. O profissional de radioterapia já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.' |
+| s-rt | `/lessons/1/interactions/3/options/1/label` | Entre logo, antes de o profissional de imagem perceber | Entre logo, antes de o profissional de radioterapia perceber |
+| s-rt | `/lessons/1/interactions/3/options/1/feedback` | Entrar sem o profissional de imagem saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno. | Entrar sem o profissional de radioterapia saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno. |
+| s-rt | `/lessons/1/interactions/3/options/2/label` | Deixe fechada e avise o profissional de imagem do caderno | Deixe fechada e avise o profissional de radioterapia do caderno |
+| s-rt | `/lessons/2/interactions/3/options/0/label` | Pede que ele aguarde e avisa o profissional de imagem da diferença | Pede que espere e informa a diferença ao profissional de radioterapia |
+| s-rt | `/lessons/2/interactions/3/options/2/label` | Leva ao aparelho 2, porque o cartão fica com o paciente | Leva ao aparelho 2, porque é o paciente que guarda o cartão |
+| s-rt | `/lessons/2/checkpoint/1/options/2/feedback` | As duas envolvem equipe, com física e profissionais de imagem. Confira de novo o que separa as modalidades. | As duas envolvem equipe, com física e profissionais de radioterapia. Confira de novo o que separa as modalidades. |
+| s-rt | `/lessons/2/recovery/transfer/item/options/0/label` | Um profissional de imagem fica ao lado dele durante a aplicação | Um profissional de radioterapia fica ao lado dele durante a aplicação |
+| s-rt | `/lessons/3/concept/body` | A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o profissional de imagem confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe. | A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o profissional de radioterapia confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe. |
+| s-rt | `/lessons/3/interactions/1/prompt` | Ordene o que você observa o profissional de imagem fazer na mesa, na ordem ensinada nesta aula. | Ordene o que você observa o profissional de radioterapia fazer na mesa, na ordem ensinada nesta aula. |
+| s-rt | `/lessons/3/interactions/3/context` | Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o profissional de imagem voltar.' | Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o profissional de radioterapia voltar.' |
+| s-rt | `/lessons/3/interactions/3/options/2/label` | Sem mexer, relata ao profissional de imagem o que viu | Sem mexer, diz ao profissional de radioterapia o que viu |
+| s-rt | `/lessons/3/interactions/3/options/2/feedback` | Isso. A marca fica como está, e o profissional de imagem sabe antes de seguir. A decisão sobre refazer é da equipe. | Isso. A marca fica como está, e o profissional de radioterapia sabe antes de seguir. A decisão sobre refazer é da equipe. |
+| s-rt | `/lessons/3/interactions/4/options/2/label` | Risca o apoio da ficha para ela bater | Risca o apoio da ficha para que ela corresponda à montagem |
+| s-rt | `/lessons/3/interactions/4/options/3/label` | Informa ao profissional que falta o apoio | Avisa o profissional de radioterapia da falta do apoio |
+| s-rt | `/lessons/3/checkpoint/1/options/1/label` | Avisa o profissional de imagem sem mexer na posição | Avisa o profissional de radioterapia sem mexer na posição |
+| s-rt | `/lessons/3/recovery/guided/item/options/1/label` | Afrouxa um pouco e segue em frente | Afrouxa um pouco a máscara e segue com o preparo |
+| s-rt | `/lessons/3/recovery/guided/item/options/2/label` | Para e chama o profissional para ver | Para e chama o profissional de radioterapia para conferir |
+| s-rt | `/lessons/4/concept/body` | A tomografia de simulação é feita para planejar, na posição de tratamento. Ela vira a referência. Sementes marcadoras ajudam a localizar o alvo. No dia, o profissional de imagem reposiciona com os mesmos recursos. Os profissionais fazem a aquisição. A equipe compara com a referência (um guia dos EUA cita médico e profissionais de imagem; o serviço define os responsáveis). Se preciso, reposicionam e repetem. O profissional sai e liga o feixe pelo comando. Tumores como os de pulmão, fígado, pâncreas e próstata podem se mover, e às vezes o paciente prende a respiração na imagem. Você observa e fala o que viu: não aprova imagem nem move a mesa. | A tomografia de simulação, na posição de tratamento, guia o planejamento e serve de referência. Sementes marcadoras facilitam a localização do alvo. No dia, os profissionais de radioterapia reposicionam o paciente com os mesmos recursos e adquirem a imagem. A equipe compara com a referência (um guia dos EUA cita médico e profissionais de radioterapia; o serviço define os responsáveis). Se preciso, reposicionam e repetem. O profissional de radioterapia sai e liga o feixe pelo comando. Tumores de pulmão, fígado, pâncreas e próstata, por exemplo, podem se mover. Às vezes, o paciente prende a respiração na aquisição. Você observa e relata, sem aprovar imagens nem mover a mesa. |
+| s-rt | `/lessons/4/interactions/1/items/4` | Profissional de imagem sai e liga o feixe pelo comando | Profissional de radioterapia sai e liga o feixe pelo comando |
+| s-rt | `/lessons/4/interactions/1/feedbackCorrect` | Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o profissional de imagem fora da sala. | Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o profissional de radioterapia fora da sala. |
+| s-rt | `/lessons/4/interactions/3/context` | No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O profissional de imagem está olhando outra tela e diz: 'Vou ligar em um minuto.' | No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O profissional de radioterapia está olhando outra tela e diz: 'Vou ligar em um minuto.' |
+| s-rt | `/lessons/4/interactions/3/prompt` | O que você faz antes de o profissional de imagem ligar o feixe? | O que você faz antes de o profissional de radioterapia ligar o feixe? |
+| s-rt | `/lessons/4/interactions/3/options/3/label` | Diz ao profissional de imagem que a posição está aprovada | Diz ao profissional de radioterapia que a posição está aprovada |
+| s-rt | `/lessons/4/checkpoint/0/options/0/label` | Médico e profissionais de imagem juntos | Médico e profissionais de radioterapia |
+| s-rt | `/lessons/4/checkpoint/0/options/0/feedback` | Isso. O guia cita médico e profissionais de imagem, e no estágio o protocolo do serviço define quem responde. | Isso. O guia cita médico e profissionais de radioterapia, e no estágio o protocolo do serviço define quem responde. |
+| s-rt | `/lessons/4/recovery/guided/item/options/1/label` | Corrijo a posição pelo painel de controle | Corrijo a posição do paciente pelo painel de controle |
+| s-rt | `/lessons/4/recovery/guided/item/options/2/label` | Peço ao profissional que confira a imagem | Peço ao profissional de radioterapia que reveja a imagem |
+| s-rt | `/lessons/4/recovery/transfer/item/prompt` | Durante a imagem do dia, o profissional de imagem pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta? | Durante a imagem do dia, o profissional de radioterapia pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta? |
+| s-rt | `/lessons/4/recovery/transfer/item/options/0/feedback` | Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o profissional de imagem. | Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o profissional de radioterapia. |
+| s-rt | `/lessons/5/interactions/0/options/0/label` | O profissional de imagem que opera o aparelho | O profissional de radioterapia que opera o aparelho |
+| s-rt | `/lessons/5/interactions/0/options/0/feedback` | O profissional de imagem posiciona e opera conforme o plano. Retome quem define o tratamento. | O profissional de radioterapia posiciona e opera conforme o plano. Retome quem define o tratamento. |
+| s-rt | `/lessons/5/interactions/3/context` | No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O profissional de imagem está ao telefone, e ela já chegou à recepção. | No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O profissional de radioterapia está ao telefone, e ela já chegou à recepção. |
+| s-rt | `/lessons/5/interactions/3/options/1/label` | Mostra ao profissional de imagem os dois, sem escolher nenhum | Mostra ambos ao profissional de radioterapia sem escolher |
+| s-rt | `/lessons/5/interactions/3/options/1/feedback` | Isso. Divergência de plano vai para a equipe assim como está. Profissional de imagem, física e radio-oncologista resolvem. | Isso. Divergência de plano vai para a equipe assim como está. Profissional de radioterapia, física e radio-oncologista resolvem. |
+| s-rt | `/lessons/5/checkpoint/1/options/0/label` | Treinar o profissional de imagem na operação da mesa | Treinar o profissional de radioterapia na operação da mesa |
+| s-rt | `/lessons/6/concept/keyPoints/2` | Teste fora do aceito: pare e avise profissional de imagem e física. | Teste fora do aceito: pare e avise profissional de radioterapia e física. |
+| s-rt | `/lessons/6/interactions/0/options/1/label` | É reescrito pelo profissional de imagem a cada dia | É reescrito pelo profissional de radioterapia a cada dia |
+| s-rt | `/lessons/6/interactions/0/options/1/feedback` | O profissional de imagem segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação. | O profissional de radioterapia segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação. |
+| s-rt | `/lessons/6/interactions/3/options/2/label` | Chama o primeiro paciente, já que ontem passou | Chama o primeiro paciente, pois o teste passou ontem |
+| s-rt | `/lessons/6/interactions/3/options/3/label` | Avisa o profissional de imagem e a física e aguarda | Alerta o profissional de radioterapia e a física e espera |
+| s-rt | `/lessons/6/interactions/4/options/0/label` | Escreve na ficha que o acessório foi usado | Registra na ficha do paciente que o acessório foi usado |
+| s-rt | `/lessons/6/interactions/4/options/1/label` | Avisa hoje o profissional sem alterar a ficha | Avisa hoje o profissional de radioterapia sem mudar a ficha |
+| s-rt | `/lessons/6/checkpoint/0/options/1/label` | Cabe ao profissional de imagem que opera o aparelho | Cabe ao profissional de radioterapia que opera o aparelho |
+| s-rt | `/lessons/6/checkpoint/0/options/1/feedback` | O profissional de imagem opera o que foi planejado e não indica técnica. Confira de novo. | O profissional de radioterapia opera o que foi planejado e não indica técnica. Confira de novo. |
+| s-rt | `/lessons/6/recovery/guided/item/options/1/label` | Avisar o profissional e a física médica | Avisar o profissional de radioterapia e a física médica |
+| s-rt | `/lessons/6/recovery/guided/item/options/3/label` | Liberar a sala depois de um intervalo | Liberar a sala de tratamento após um intervalo |
+| s-rt | `/lessons/6/recovery/transfer/item/prompt` | Durante um teste sem paciente, o profissional de imagem mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta? | Durante um teste sem paciente, o profissional de radioterapia mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta? |
+| s-rt | `/lessons/7/scene/lines/1/text` | Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o profissional de imagem. | Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o profissional de radioterapia. |
+| s-rt | `/lessons/7/interactions/3/context` | Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O profissional de imagem está se preparando para ligar o feixe. | Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O profissional de radioterapia está se preparando para ligar o feixe. |
+| s-rt | `/lessons/7/interactions/3/options/3/label` | Avisa já o profissional de imagem da foto diferente | Avisa já o profissional de radioterapia da foto diferente |
+| s-rt | `/lessons/7/interactions/3/help` | Pense no ponto de conferência atingido e no momento em que o profissional de imagem precisa saber. | Pense no ponto de conferência atingido e no momento em que o profissional de radioterapia precisa saber. |
+| s-rt | `/lessons/7/interactions/4/context` | A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O profissional de imagem está olhando outro monitor e parece não ter ouvido. | A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O profissional de radioterapia está olhando outro monitor e parece não ter ouvido. |
+| s-rt | `/lessons/7/interactions/4/options/1/label` | Avisa já o profissional de imagem, com as palavras dela | Avisa já o profissional de radioterapia, com as palavras dela |
+| s-rt | `/lessons/7/interactions/4/options/1/feedback` | Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o profissional de imagem conduz o que vem a seguir. | Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o profissional de radioterapia conduz o que vem a seguir. |
+| s-rt | `/lessons/7/interactions/4/options/2/label` | Espera o feixe acabar para contar ao profissional de imagem | Espera o feixe acabar para contar ao profissional de radioterapia |
+| s-rt | `/lessons/7/checkpoint/0/options/0/label` | Corrige a ficha com a data do documento | Corrige a data na ficha usando a que consta no documento |
+| s-rt | `/lessons/7/checkpoint/0/options/2/label` | Para e mostra os dois dados ao profissional | Para e mostra os dois dados ao profissional de radioterapia |
+| s-rt | `/lessons/7/checkpoint/1/prompt` | Ao relatar uma divergência ao profissional de imagem, qual fala descreve o fato sem interpretar? | Ao relatar uma divergência ao profissional de radioterapia, qual fala descreve o fato sem interpretar? |
+| s-rt | `/lessons/7/recovery/transfer/item/options/1/label` | Assina a lápis, para apagar se for preciso | Assina a lápis para poder apagar a assinatura se precisar |
+| s-rt | `/lessons/7/recovery/transfer/item/options/3/label` | Não assina. Leva o pedido ao profissional | Não assina. Leva o pedido ao profissional de radioterapia |
+| en-US/m23 | `/lessons/5/concept/body` | Rejecting an image is about describing what happened, not assigning blame. A reject log helps the department learn: logged causes turn into better routines and training. Name the cause from what you see: external object, positioning or motion, collimation, exposure, or equipment artifact. In a survey of imaging professionals, positioning was the most cited reason for repeats. Repeating means a new radiation exposure, and the team makes that call. Your job is to describe the mark, its location, and the likely cause, then log it per facility policy. | Rejecting an image is about describing what happened, not assigning blame. A reject log helps the department learn: logged causes turn into better routines and training. Name the cause from what you see: external object, positioning or motion, collimation, exposure, or equipment artifact. In a survey of radiographers, positioning was the most cited reason for repeats. Repeating means a new radiation exposure, and the team makes that call. Your job is to describe the mark, its location, and the likely cause, then log it per facility policy. |
 
 ## Desvios do pedido e por quê
 
