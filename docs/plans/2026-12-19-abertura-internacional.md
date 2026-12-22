@@ -232,8 +232,8 @@ do gerador, então aula alterada sem lote regenerado reprova `app-test` e
 **INT-K1 · Sonda da Nova Zelândia** concluída em 2026-12-21: a ficha pública veio
 em inglês, então, pela I2, o idioma principal da loja não muda.
 
-**Porta P2:** o dono aceita a amostra da C2, fecha I5 (União Europeia) e aprova o
-texto da política. A I4 (preço) foi fechada em 2026-12-19.
+**Porta P2:** o dono aceita a amostra da C2 (**aceita em 2026-12-21**), fecha I5
+(União Europeia) e aprova o texto da política. A I4 (preço) foi fechada em 2026-12-19.
 
 ### Rodada 3 — onda 1
 
@@ -270,7 +270,7 @@ registra as lições no `AGENTS.md`.
 | INT-K1 | Controlador e dono | **CONCLUÍDA** em 2026-12-21 | — | Ficha pública da Nova Zelândia em inglês (`RadTech Daily`, NZD 49.99 e 249.99); pela I2, nada a trocar. Lida pela web, não num iPhone de lá |
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
 | INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; três HTMLs esperam o dono publicar (condição da onda 1); sem revisão de advogado |
-| INT-C2 | C — Codex | **BLOQUEADA** em 2026-12-21; prompt de desbloqueio entregue ao dono | `int/c2-termo-generico-nas-aulas` / sem PR | Amostra (m01, m07) correta; faltam `unidades-en-US.json` e os lotes no mesmo run; volume só depois do aceite |
+| INT-C2 | C — Codex | **ACEITA** em 2026-12-22, com ressalvas | `int/c2-termo-generico-nas-aulas` / PR 151 (mesclada) | 40 unidades nos dois idiomas, lotes regenerados; conferida campo a campo contra a `main` (só textos mudaram). Exceção aprovada pelo dono: `s-rt` em português usa "profissional de radioterapia". Validadores locais não refeitos pelo controlador; vale o CI |
 | INT-K2, A3, B3, C3 | — | ESPERA A P2 | — | — |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
