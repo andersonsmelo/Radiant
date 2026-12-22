@@ -21,6 +21,7 @@ remede**. Contagem envelhece e comando não: remeça antes de decidir.
 
 | Frente | Estado | Medido em |
 | --- | --- | --- |
+| **App Store, em revisão** | **`1.9.0 (25)` enviada à revisão da Apple em 2026-12-22** (submissão `f95c21f4`, `WAITING_FOR_REVIEW`, liberação manual). Build `afa16b58` do EAS, da `main` em `1ac650f3`. Leva o termo genérico nas aulas e no app, a data sem ambiguidade em inglês, o widget no idioma do app e as correções de conteúdo de 2026-12-19. As duas perguntas novas de classificação etária foram respondidas com "não"; a classificação segue +13. Detalhe em [`k-envio-1-9-0.md`](evidence/2026-12-19-abertura-internacional/k-envio-1-9-0.md). **Não vista em aparelho.** | 2026-12-22 |
 | **App Store, no ar** | **`1.8.0 (24)` aprovada pela Apple em 2026-12-18** (e-mail "Review of your submission is complete" às 19:08, America/Bahia, submissão `3df20cbb`, cinco itens aceitos) **e liberada pelo dono em 2026-12-19**, para todos de uma vez. A consulta pública da App Store brasileira (`itunes.apple.com/lookup?id=6797078156&country=br`) devolveu a 1.8.0, liberada às 10:07, com as novidades em português aprovadas. **Disponível no Brasil e, desde 2026-12-19, nos Estados Unidos** ([seção do lançamento](#lançamento-nos-eua--no-ar-medido-em-2026-12-19)). | 2026-12-19 |
 | **Atualização OTA** | Nenhuma no canal `production`: o que roda é exatamente o binário. | 2026-09-23 |
 | **Google Play** | **Produção inativa; acesso de produção ainda não liberado.** Lido no Play Console em 2026-11-18: o teste fechado `alpha` tem a `1.3.0 (4)` no ar (publicada em 2026-07-31) e **5 testadores participando**, dos 12 que o Google exige por 14 dias antes de liberar "Solicitar a produção". A **`1.6.0 (7)` foi enviada à revisão do teste fechado em 2026-11-18** pelo agente, por ordem do dono; estado lido logo depois: "Alterações em análise". Publicação gerenciada desativada: aprovada, ela vai direto aos testadores. Há um aviso do console para declarar o status de comerciante até fevereiro de 2027. | 2026-11-18 |
@@ -1246,7 +1247,9 @@ mesclada (PR 149), e as três páginas HTML dela foram publicadas em 2026-12-22
 (hashes conferidos no servidor e pela URL), o que cumpre a condição da onda 1; INT-C2 aceita e mesclada em 2026-12-22 (PR 151): as 40
 unidades trocaram o termo nos dois idiomas, com os lotes regenerados no mesmo run;
 na unidade de radioterapia em português o termo é "profissional de radioterapia".
-INT-A3 (regra no verificador e versão 1.9.0) disparada em 2026-12-22. União Europeia segue aberta. O
+INT-A3 (regra no verificador e versão 1.9.0) e INT-B3 (respostas de suporte e plano de
+reversão por país) aceitas e mescladas em 2026-12-22 (PRs 153 e 156). A 1.9.0 foi
+enviada à revisão da Apple no mesmo dia. União Europeia segue aberta. O
 [roteiro de abertura](store/ROTEIRO_ABERTURA_PAISES.md) traz os preços que a
 Apple calculou, a ordem recomendada e a pendência da ficha: o idioma principal na
 loja é `pt-BR`, e as lojas de língua inglesa fora dos EUA não listam Inglês (EUA).
