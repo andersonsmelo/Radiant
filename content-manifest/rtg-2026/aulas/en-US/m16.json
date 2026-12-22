@@ -68,7 +68,7 @@
       "code": "M16.01",
       "title": "Clinical History and Diagnosis",
       "objective": "Today you'll learn to distinguish what an exam order tells you from what other professionals decide.",
-      "competency": "Separar o que a solicitação informa do que o tecnólogo decide.",
+      "competency": "Separar o que a solicitação informa do que o profissional de imagem decide.",
       "minutes": 5,
       "scene": {
         "setting": "Radiography room at the clinical training site",
@@ -345,9 +345,9 @@
             "prompt": "Who interprets the images and sends the radiology report to the patient's doctor?",
             "options": [
               {
-                "label": "The radiologic technologist, at the time of the exposure",
+                "label": "The diagnostic imaging professional, at the time of the exposure",
                 "correct": false,
-                "feedback": "The technologist acquires the images. Review who interprets them."
+                "feedback": "The imaging professional acquires the images. Review who interprets them."
               },
               {
                 "label": "The radiologist",
@@ -1291,7 +1291,7 @@
           "prompt": "Who decides how to proceed when a patient reports a possible pregnancy?",
           "options": [
             {
-              "label": "The technologist in the room, acting alone",
+              "label": "The imaging professional in the room, acting alone",
               "correct": false,
               "feedback": "Deciding on your own is outside your role. Review the concept."
             },
@@ -1335,9 +1335,9 @@
               "feedback": "Helping the patient feel calm can be useful, but it isn't the reason for the pause."
             },
             {
-              "label": "The technologist must calculate the risk to the fetus.",
+              "label": "The imaging professional must calculate the risk to the fetus.",
               "correct": false,
-              "feedback": "Calculating the risk is outside the technologist's role. The team assesses the situation."
+              "feedback": "Calculating the risk is outside the imaging professional's role. The team assesses the situation."
             }
           ],
           "sourceIds": [
@@ -1627,7 +1627,7 @@
           "prompt": "Who specifies which precautions a patient needs?",
           "options": [
             {
-              "label": "The radiologic technologist, based on the patient's appearance",
+              "label": "The diagnostic imaging professional, based on the patient's appearance",
               "correct": false,
               "feedback": "Appearance doesn't determine the precautions. Review the concept."
             },
@@ -1993,9 +1993,9 @@
           "prompt": "Who interprets the differences you see on the image?",
           "options": [
             {
-              "label": "The radiologic technologist who acquired the image",
+              "label": "The diagnostic imaging professional who acquired the image",
               "correct": false,
-              "feedback": "The technologist describes observations. Review who interprets them."
+              "feedback": "The imaging professional describes observations. Review who interprets them."
             },
             {
               "label": "The patient who had the exam",

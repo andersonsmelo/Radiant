@@ -7,7 +7,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-tc",
   "contentVersion": "rtg-2026-s-tc-v1",
   "locale": "en-US",
-  "materialSha256": "c88c43d79cf8678bd12be6cad0b46bd8f708f01177d7462a2fd19af5c06b7c10",
+  "materialSha256": "1b764637597dbd290a37480155c78f7f98d0911862641855816307d77f4ab7cf",
   "presentation": {
     "title": "Computed Tomography Deep Dive",
     "description": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation.",
@@ -862,7 +862,7 @@ export const RTG_2026_S_TC_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when she says this?",
-        "context": "During a simulated injection, Ms. Marta says: \"It hurts and feels swollen right here in my arm where the needle is.\" The simulated injection is still running, and technologist Caio is at the console.",
+        "context": "During a simulated injection, Ms. Marta says: \"It hurts and feels swollen right here in my arm where the needle is.\" The simulated injection is still running, and imaging professional Caio is at the console.",
         "options": {
           "option:rtg-2026:s-tc:aula-05:i4:a": {
             "label": "Ask her to hold on until the injection finishes",

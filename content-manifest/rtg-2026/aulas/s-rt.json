@@ -144,7 +144,7 @@
       },
       "concept": {
         "title": "Cada função, uma parte do cuidado",
-        "body": "Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Técnicos e tecnólogos posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe.",
+        "body": "Na radioterapia, o radio-oncologista consulta e define o tipo e o tempo do tratamento. A física médica calcula a dose e controla a qualidade dos aparelhos. Profissionais de radioterapia posicionam o paciente e operam o aparelho. A enfermagem orienta os cuidados. Com o feixe ligado, ninguém além do paciente fica na sala de tratamento, e a equipe o vê e fala com ele a partir do comando, por câmera e interfone. Você, estudante, não avalia nem minimiza o que o paciente conta. Sintoma relatado, dúvida sobre resultado ou vontade de faltar: escute, pare e leve à equipe.",
         "keyPoints": [
           "Definir, calcular e posicionar são funções diferentes.",
           "O paciente fica só na sala, visto e ouvido pelo comando.",
@@ -199,7 +199,7 @@
               "right": "Calcula a dose e controla a qualidade dos aparelhos"
             },
             {
-              "left": "Técnico ou tecnólogo",
+              "left": "Profissional de radioterapia",
               "right": "Posiciona o paciente e opera o aparelho"
             },
             {
@@ -219,18 +219,18 @@
           "id": "i3",
           "type": "case-decision",
           "role": "practice",
-          "context": "Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O técnico está terminando de preparar a mesa, e você acompanha a cena como estudante.",
+          "context": "Na porta da sala, Dona Marta pergunta: 'Minha filha pode ficar aqui dentro comigo? Tenho medo de ficar sozinha.' O profissional de radioterapia está terminando de preparar a mesa, e você acompanha a cena como estudante.",
           "prompt": "O que você faz diante do pedido dela?",
           "options": [
             {
               "label": "Diz que a filha pode entrar até o feixe ser ligado",
               "correct": false,
-              "feedback": "Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do técnico. Retome a regra da sala de tratamento."
+              "feedback": "Com o feixe ligado, só o paciente fica na sala, e quem entra antes é decisão do profissional de radioterapia. Retome a regra da sala de tratamento."
             },
             {
-              "label": "Diz que só o paciente fica e chama o técnico",
+              "label": "Diz que só Marta fica e chama o profissional de radioterapia",
               "correct": true,
-              "feedback": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o técnico explica como ela é vista e ouvida."
+              "feedback": "Isso. A regra existe, e o medo dela merece atenção de quem conduz a sessão: o profissional de radioterapia explica como ela é vista e ouvida."
             },
             {
               "label": "Diz que o medo passa e que é só deitar e ficar quieta",
@@ -254,7 +254,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Seu Jorge já está na mesa. Enquanto o técnico confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.'",
+          "context": "Seu Jorge já está na mesa. Enquanto o profissional de radioterapia confere a ficha, ele cochicha para você: 'Desde ontem estou com uma tontura diferente, mas não conta para ninguém, senão param o tratamento.'",
           "prompt": "Qual é a sua ação agora?",
           "options": [
             {
@@ -273,7 +273,7 @@
               "feedback": "Deixar para o fim do turno leva a informação para depois da aplicação. Confira de novo quando a equipe precisa saber."
             },
             {
-              "label": "Avisa o técnico agora, com as palavras que ele usou",
+              "label": "Repete já ao profissional de radioterapia as palavras dele",
               "correct": true,
               "feedback": "Isso. Você não julga o sintoma: para, leva o relato como foi dito, e a equipe decide o que fazer."
             }
@@ -344,9 +344,9 @@
               "feedback": "O radio-oncologista define tipo e tempo do tratamento. Confira de novo quem cuida dos aparelhos."
             },
             {
-              "label": "O técnico, que posiciona o paciente na mesa",
+              "label": "O profissional de radioterapia, que posiciona o paciente na mesa",
               "correct": false,
-              "feedback": "O técnico posiciona e opera, mas a resposta pela qualidade dos aparelhos é de outra função. Retome o conceito."
+              "feedback": "O profissional de radioterapia posiciona e opera, mas a resposta pela qualidade dos aparelhos é de outra função. Retome o conceito."
             }
           ],
           "sourceIds": [
@@ -362,9 +362,9 @@
               "feedback": "Com o feixe ligado, só a paciente fica na sala. Retome de onde a equipe acompanha a paciente."
             },
             {
-              "label": "Um técnico ao lado da mesa durante o feixe",
+              "label": "Um profissional de radioterapia ao lado da mesa durante o feixe",
               "correct": false,
-              "feedback": "O técnico liga o aparelho de fora da sala. Confira de novo como ele vê e ouve a paciente."
+              "feedback": "O profissional de radioterapia liga o aparelho de fora da sala. Confira de novo como ele vê e ouve a paciente."
             },
             {
               "label": "Observar e falar com ela pelo comando",
@@ -570,7 +570,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Duda esqueceu o caderno na sala de tratamento. O técnico já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.'",
+          "context": "Duda esqueceu o caderno na sala de tratamento. O profissional de radioterapia já fechou a porta, e a aplicação está para começar. Ela pergunta: 'Dá para abrir rapidinho? Se abrir, a máquina para sozinha mesmo.'",
           "prompt": "O que você responde a ela?",
           "options": [
             {
@@ -579,12 +579,12 @@
               "feedback": "O intertravamento interrompe a irradiação numa porta aberta, mas não é passagem de rotina. Retome de quem é o controle da sala."
             },
             {
-              "label": "Entre logo, antes de o técnico perceber",
+              "label": "Entre logo, antes de o profissional de radioterapia perceber",
               "correct": false,
-              "feedback": "Entrar sem o técnico saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno."
+              "feedback": "Entrar sem o profissional de radioterapia saber é justamente o que tira a segurança. Confira de novo a quem contar sobre o caderno."
             },
             {
-              "label": "Deixe fechada e avise o técnico do caderno",
+              "label": "Deixe fechada e avise o profissional de radioterapia do caderno",
               "correct": true,
               "feedback": "Isso. Quem conduz a sessão decide quando a porta abre. O caderno espera, e a interrupção não vira atalho."
             },
@@ -904,7 +904,7 @@
           "prompt": "O que você faz diante dessa diferença entre cartão e agenda?",
           "options": [
             {
-              "label": "Pede que ele aguarde e avisa o técnico da diferença",
+              "label": "Pede que espere e informa a diferença ao profissional de radioterapia",
               "correct": true,
               "feedback": "Isso. Os dois registros não concordam, e não é você quem escolhe entre eles: pare e leve à equipe."
             },
@@ -914,7 +914,7 @@
               "feedback": "Você não sabe qual é a mais recente, e escolher um dos dados não cabe a você. Retome o que fazer numa divergência."
             },
             {
-              "label": "Leva ao aparelho 2, porque o cartão fica com o paciente",
+              "label": "Leva ao aparelho 2, porque é o paciente que guarda o cartão",
               "correct": false,
               "feedback": "Ficar com o paciente não torna o cartão a referência certa. Confira de novo quem resolve a diferença."
             },
@@ -1016,7 +1016,7 @@
             {
               "label": "Uma tem equipe; a outra, só o radio-oncologista",
               "correct": false,
-              "feedback": "As duas envolvem equipe, com física e técnicos. Confira de novo o que separa as modalidades."
+              "feedback": "As duas envolvem equipe, com física e profissionais de radioterapia. Confira de novo o que separa as modalidades."
             },
             {
               "label": "Uma usa a sala de comando; a outra, não tem comando",
@@ -1067,7 +1067,7 @@
             "prompt": "Um paciente da braquiterapia de alta taxa de dose diz que tem medo de ficar sozinho na sala. O que está correto dizer a ele?",
             "options": [
               {
-                "label": "Um técnico fica ao lado dele durante a aplicação",
+                "label": "Um profissional de radioterapia fica ao lado dele durante a aplicação",
                 "correct": false,
                 "feedback": "O paciente fica só na sala durante a aplicação. Retome como a equipe o acompanha."
               },
@@ -1127,7 +1127,7 @@
       },
       "concept": {
         "title": "Repetir a mesma posição",
-        "body": "A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o técnico confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe.",
+        "body": "A radioterapia repete a mesma posição a cada aplicação. Na simulação, a equipe a registra: máscara ou molde limitam o movimento, pequenas tatuagens ou tinta marcam a pele e fotos ficam de referência. A tatuagem é permanente. A tinta desbota, e o paciente a preserva até o fim do tratamento. No dia, na ordem desta aula, o profissional de radioterapia confere quem é o paciente, coloca os mesmos imobilizadores, alinha marcas e lasers e confirma que ele consegue ficar imóvel. Marca apagada, máscara que não encaixa, acessório diferente da ficha ou posição que o paciente não sustenta: você não adapta nem refaz. Pare e leve à equipe.",
         "keyPoints": [
           "Imobilizadores, marcas, lasers e fotos servem à repetição.",
           "Tatuagem é permanente; tinta desbota e precisa ser preservada.",
@@ -1172,7 +1172,7 @@
           "id": "i2",
           "type": "ordering",
           "role": "practice",
-          "prompt": "Ordene o que você observa o técnico fazer na mesa, na ordem ensinada nesta aula.",
+          "prompt": "Ordene o que você observa o profissional de radioterapia fazer na mesa, na ordem ensinada nesta aula.",
           "items": [
             "Conferir quem é o paciente",
             "Colocar os mesmos imobilizadores da simulação",
@@ -1223,7 +1223,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o técnico voltar.'",
+          "context": "Na mesa, a marca de tinta no tórax de Dona Marta está quase apagada. Duda cochicha: 'Eu lembro onde era. Dá para reforçar com a caneta antes de o profissional de radioterapia voltar.'",
           "prompt": "O que você faz diante da sugestão de Duda?",
           "options": [
             {
@@ -1237,9 +1237,9 @@
               "feedback": "Passar a tarefa a outra estudante mantém o mesmo problema. Confira de novo quem resolve isso."
             },
             {
-              "label": "Deixa como está e conta ao técnico o que viu",
+              "label": "Sem mexer, diz ao profissional de radioterapia o que viu",
               "correct": true,
-              "feedback": "Isso. A marca fica como está, e o técnico sabe antes de seguir. A decisão sobre refazer é da equipe."
+              "feedback": "Isso. A marca fica como está, e o profissional de radioterapia sabe antes de seguir. A decisão sobre refazer é da equipe."
             },
             {
               "label": "Deixa como está e não comenta, para não atrasar",
@@ -1271,12 +1271,12 @@
               "feedback": "O paciente não pode ser a referência para esse dado, e ele mesmo diz 'eu acho'. Confira de novo quem resolve."
             },
             {
-              "label": "Risca o apoio da ficha para ela bater",
+              "label": "Risca o apoio da ficha para que ela corresponda à montagem",
               "correct": false,
               "feedback": "Alterar a ficha apaga a divergência, e o registro não é seu para corrigir. Retome a ação certa."
             },
             {
-              "label": "Avisa o técnico da falta do apoio",
+              "label": "Avisa o profissional de radioterapia da falta do apoio",
               "correct": true,
               "feedback": "Isso. Ficha e sala não concordam, e quem resolve é a equipe. Você descreve a diferença e aguarda."
             }
@@ -1333,7 +1333,7 @@
               "feedback": "Mudar a posição por conta própria altera o que foi registrado. Retome: o relato vai para a equipe."
             },
             {
-              "label": "Avisa o técnico sem mexer na posição",
+              "label": "Avisa o profissional de radioterapia sem mexer na posição",
               "correct": true,
               "feedback": "Isso. Sintoma e posição que ele não sustenta são assuntos da equipe, e você leva os dois na hora."
             },
@@ -1366,12 +1366,12 @@
                 "feedback": "Forçar a máscara é adaptar por conta própria. Retome a frase."
               },
               {
-                "label": "Afrouxa um pouco e segue em frente",
+                "label": "Afrouxa um pouco a máscara e segue com o preparo",
                 "correct": false,
                 "feedback": "Afrouxar também muda o que foi registrado. Confira de novo o que fazer."
               },
               {
-                "label": "Para e chama o técnico para ver",
+                "label": "Para e chama o profissional de radioterapia para conferir",
                 "correct": true,
                 "feedback": "Isso. O que não encaixa como na simulação vai para a equipe antes de qualquer outro passo."
               },
@@ -1448,7 +1448,7 @@
       },
       "concept": {
         "title": "Da referência à imagem do dia",
-        "body": "A tomografia de simulação é feita para planejar, na posição de tratamento. Ela vira a referência. Sementes marcadoras ajudam a localizar o alvo. No dia, na ordem desta aula: o técnico reposiciona com os mesmos recursos; os técnicos adquirem a imagem; a equipe compara com a referência (um guia dos EUA cita médico e técnicos; o serviço define quem responde); se preciso, reposicionam e repetem; o técnico sai e liga o feixe pelo comando. Tumores como os de pulmão, fígado, pâncreas e próstata podem se mover, e às vezes o paciente prende a respiração na imagem. Você observa e fala o que viu: não aprova imagem nem move a mesa.",
+        "body": "A tomografia de simulação, na posição de tratamento, guia o planejamento e serve de referência. Sementes marcadoras facilitam a localização do alvo. No dia, os profissionais de radioterapia reposicionam o paciente com os mesmos recursos e adquirem a imagem. A equipe compara com a referência (um guia dos EUA cita médico e profissionais de radioterapia; o serviço define os responsáveis). Se preciso, reposicionam e repetem. O profissional de radioterapia sai e liga o feixe pelo comando. Tumores de pulmão, fígado, pâncreas e próstata, por exemplo, podem se mover. Às vezes, o paciente prende a respiração na aquisição. Você observa e relata, sem aprovar imagens nem mover a mesa.",
         "keyPoints": [
           "Simulação cria a referência. A imagem do dia confere a posição.",
           "A equipe compara, como o serviço define. O estudante observa e relata.",
@@ -1498,9 +1498,9 @@
             "Adquirir a imagem do dia",
             "Comparar com a imagem de referência da simulação",
             "Reposicionar e repetir a imagem, se preciso",
-            "Técnico sai e liga o feixe pelo comando"
+            "Profissional de radioterapia sai e liga o feixe pelo comando"
           ],
-          "feedbackCorrect": "Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o técnico fora da sala.",
+          "feedbackCorrect": "Essa é a sequência da aula. O feixe vem depois de todas as conferências, com o profissional de radioterapia fora da sala.",
           "feedbackIncorrect": "Retome o conceito: sem imagem do dia não há comparação, e o feixe é o último passo de todos.",
           "help": "Ache o que depende de todos os outros passos e o que não depende de nenhum.",
           "sourceIds": [
@@ -1545,8 +1545,8 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O técnico está olhando outra tela e diz: 'Vou ligar em um minuto.'",
-          "prompt": "O que você faz antes de o técnico ligar o feixe?",
+          "context": "No comando, a imagem do dia de Dona Marta aparece sobre a de referência. Para você, um contorno parece deslocado. O profissional de radioterapia está olhando outra tela e diz: 'Vou ligar em um minuto.'",
+          "prompt": "O que você faz antes de o profissional de radioterapia ligar o feixe?",
           "options": [
             {
               "label": "Diz agora o que viu e pede que ele confira",
@@ -1564,7 +1564,7 @@
               "feedback": "Não aprovar imagem não quer dizer calar. Confira de novo: falar o que viu é o seu papel."
             },
             {
-              "label": "Diz ao técnico que a posição está aprovada",
+              "label": "Diz ao profissional de radioterapia que a posição está aprovada",
               "correct": false,
               "feedback": "Aprovar imagem não cabe ao estudante, e aqui você até viu uma dúvida. Retome quem compara as imagens."
             }
@@ -1621,9 +1621,9 @@
           "prompt": "Segundo o guia citado nesta aula, quem compara a imagem do dia com a referência da simulação?",
           "options": [
             {
-              "label": "O médico e os técnicos, em equipe",
+              "label": "Médico e profissionais de radioterapia",
               "correct": true,
-              "feedback": "Isso. O guia cita médico e técnicos, e no estágio o protocolo do serviço define quem responde."
+              "feedback": "Isso. O guia cita médico e profissionais de radioterapia, e no estágio o protocolo do serviço define quem responde."
             },
             {
               "label": "A enfermagem, antes da sessão",
@@ -1686,12 +1686,12 @@
                 "feedback": "Depois da aplicação, sua observação chega tarde. Retome a frase."
               },
               {
-                "label": "Corrijo a posição pelo painel de controle",
+                "label": "Corrijo a posição do paciente pelo painel de controle",
                 "correct": false,
                 "feedback": "Corrigir a posição não cabe a você. Confira de novo o que completa a frase."
               },
               {
-                "label": "Peço que o técnico confira a imagem",
+                "label": "Peço ao profissional de radioterapia que reveja a imagem",
                 "correct": true,
                 "feedback": "Isso. Você não conclui: diz o que viu, e a comparação fica com quem responde por ela."
               },
@@ -1708,12 +1708,12 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Durante a imagem do dia, o técnico pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta?",
+            "prompt": "Durante a imagem do dia, o profissional de radioterapia pede pelo microfone que o paciente prenda a respiração. Duda pergunta o motivo. O que a aula sustenta?",
             "options": [
               {
                 "label": "Esse pedido pode fazer parte da aquisição",
                 "correct": true,
-                "feedback": "Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o técnico."
+                "feedback": "Isso. Segurar a respiração pode ser pedido enquanto as imagens são adquiridas, e quem conduz é o profissional de radioterapia."
               },
               {
                 "label": "Prender o ar diminui a dose total prescrita",
@@ -1783,9 +1783,9 @@
           "prompt": "Recuperando a primeira aula desta unidade: qual função define o tipo e o tempo do tratamento?",
           "options": [
             {
-              "label": "O técnico que opera o aparelho",
+              "label": "O profissional de radioterapia que opera o aparelho",
               "correct": false,
-              "feedback": "O técnico posiciona e opera conforme o plano. Retome quem define o tratamento."
+              "feedback": "O profissional de radioterapia posiciona e opera conforme o plano. Retome quem define o tratamento."
             },
             {
               "label": "O estudante, com a supervisão",
@@ -1864,7 +1864,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O técnico está ao telefone, e ela já chegou à recepção.",
+          "context": "No estágio, você vê que a folha impressa de Dona Marta traz um número de frações, e a tela do comando, outro. O profissional de radioterapia está ao telefone, e ela já chegou à recepção.",
           "prompt": "O que você faz com os dois números que encontrou?",
           "options": [
             {
@@ -1873,9 +1873,9 @@
               "feedback": "Você não tem como saber qual é o certo, e escolher um não é seu papel. Retome o que fazer com dois números."
             },
             {
-              "label": "Mostra ao técnico os dois, sem escolher nenhum",
+              "label": "Mostra ambos ao profissional de radioterapia sem escolher",
               "correct": true,
-              "feedback": "Isso. Divergência de plano vai para a equipe assim como está. Técnico, física e radio-oncologista resolvem."
+              "feedback": "Isso. Divergência de plano vai para a equipe assim como está. Profissional de radioterapia, física e radio-oncologista resolvem."
             },
             {
               "label": "Corrige a folha a caneta para ela bater com a tela",
@@ -1968,7 +1968,7 @@
           "prompt": "Num caso de IMRT, você vê a física médica ligar o feixe com um fantoma sobre a mesa, sem paciente. Qual é a finalidade?",
           "options": [
             {
-              "label": "Treinar o técnico na operação da mesa",
+              "label": "Treinar o profissional de radioterapia na operação da mesa",
               "correct": false,
               "feedback": "Treinamento não é o motivo dessa medida. Retome a etapa do plano em que ela aparece."
             },
@@ -2092,7 +2092,7 @@
         "keyPoints": [
           "Nomes de técnicas são vocabulário: indicar não é papel do estudante.",
           "Teste de segurança, dose, fonte e auditoria: controles em camadas.",
-          "Teste fora do aceito: pare e avise técnico e física."
+          "Teste fora do aceito: pare e avise profissional de radioterapia e física."
         ]
       },
       "interactions": [
@@ -2108,9 +2108,9 @@
               "feedback": "Isso. Hoje você vê que os aparelhos, além dos planos, também são conferidos com regularidade."
             },
             {
-              "label": "É reescrito pelo técnico a cada dia",
+              "label": "É reescrito pelo profissional de radioterapia a cada dia",
               "correct": false,
-              "feedback": "O técnico segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação."
+              "feedback": "O profissional de radioterapia segue o plano, sem reescrevê-lo. Retome a etapa antes da primeira aplicação."
             },
             {
               "label": "É enviado ao paciente para aprovação",
@@ -2209,12 +2209,12 @@
               "feedback": "Escrever outro valor falsifica o registro. Confira de novo: o resultado é dito como apareceu."
             },
             {
-              "label": "Chama o primeiro paciente, já que ontem passou",
+              "label": "Chama o primeiro paciente, pois o teste passou ontem",
               "correct": false,
               "feedback": "O resultado de ontem não responde pelo aparelho hoje. Retome o que um teste que falhou pede."
             },
             {
-              "label": "Avisa o técnico e a física e aguarda",
+              "label": "Alerta o profissional de radioterapia e a física e espera",
               "correct": true,
               "feedback": "Isso. Teste que falhou significa parar e avisar. O que fazer com o aparelho é decisão de quem responde por ele."
             }
@@ -2233,12 +2233,12 @@
           "prompt": "O que você faz com o que notou na ficha?",
           "options": [
             {
-              "label": "Escreve na ficha que o acessório foi usado",
+              "label": "Registra na ficha do paciente que o acessório foi usado",
               "correct": false,
               "feedback": "Escrever o que você não viu cria um registro falso. Retome o que fazer quando a dúvida aparece depois."
             },
             {
-              "label": "Conta hoje ao técnico, sem mexer na ficha",
+              "label": "Avisa hoje o profissional de radioterapia sem mudar a ficha",
               "correct": true,
               "feedback": "Isso. Sem julgar se houve desvio, você leva o que notou. Se houver, a investigação é da equipe."
             },
@@ -2277,9 +2277,9 @@
               "feedback": "Autorização não muda o limite: o estudante não indica técnica. Retome de quem é essa função."
             },
             {
-              "label": "Cabe ao técnico que opera o aparelho",
+              "label": "Cabe ao profissional de radioterapia que opera o aparelho",
               "correct": false,
-              "feedback": "O técnico opera o que foi planejado e não indica técnica. Confira de novo."
+              "feedback": "O profissional de radioterapia opera o que foi planejado e não indica técnica. Confira de novo."
             },
             {
               "label": "Cabe a quem vai posicionar o paciente",
@@ -2338,7 +2338,7 @@
                 "feedback": "Refazer em busca de um número não informa ninguém. Retome a frase."
               },
               {
-                "label": "Avisar o técnico e a física médica",
+                "label": "Avisar o profissional de radioterapia e a física médica",
                 "correct": true,
                 "feedback": "Isso. Parar e avisar: quem responde pelo aparelho decide o próximo passo."
               },
@@ -2348,7 +2348,7 @@
                 "feedback": "No fim do plantão, as aplicações já podem ter ocorrido. Confira de novo."
               },
               {
-                "label": "Liberar a sala depois de um intervalo",
+                "label": "Liberar a sala de tratamento após um intervalo",
                 "correct": false,
                 "feedback": "Liberar a sala não é decisão sua. Retome a frase."
               }
@@ -2360,7 +2360,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Durante um teste sem paciente, o técnico mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta?",
+            "prompt": "Durante um teste sem paciente, o profissional de radioterapia mostra que o botão de emergência de uma das paredes não interrompeu o aparelho. Um colega diz: 'Tem outros botões, dá para usar a sala.' O que a aula sustenta?",
             "options": [
               {
                 "label": "Os outros botões bastam até a manutenção",
@@ -2410,7 +2410,7 @@
           },
           {
             "speaker": "duda",
-            "text": "Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o técnico."
+            "text": "Parar e avisar eu já entendi. Mas o que eu digo? Às vezes travo na hora de falar com o profissional de radioterapia."
           },
           {
             "speaker": "pixel",
@@ -2516,7 +2516,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O técnico está se preparando para ligar o feixe.",
+          "context": "Na agenda de hoje há dois pacientes de nome parecido. Seu Jorge já está na mesa. A foto no painel mostra outro rosto, e o nome na tela é quase igual ao dele. O profissional de radioterapia está se preparando para ligar o feixe.",
           "prompt": "O que você faz antes de o feixe ser ligado?",
           "options": [
             {
@@ -2535,12 +2535,12 @@
               "feedback": "Mexer no cadastro é corrigir sozinho, sem saber qual é o certo. Retome: você mostra, a equipe resolve."
             },
             {
-              "label": "Avisa o técnico agora sobre a foto diferente",
+              "label": "Avisa já o profissional de radioterapia da foto diferente",
               "correct": true,
               "feedback": "Isso. Antes do feixe, a divergência de identidade é dita com clareza, e a sessão não segue até a equipe resolver."
             }
           ],
-          "help": "Pense no ponto de conferência atingido e no momento em que o técnico precisa saber.",
+          "help": "Pense no ponto de conferência atingido e no momento em que o profissional de radioterapia precisa saber.",
           "sourceIds": [
             "iaea-ssg46-2018",
             "who-identificacao-paciente-2007"
@@ -2550,7 +2550,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O técnico está olhando outro monitor e parece não ter ouvido.",
+          "context": "A aplicação está em curso. Pelo sistema de comunicação, Dona Marta diz: 'Não estou me sentindo bem.' O profissional de radioterapia está olhando outro monitor e parece não ter ouvido.",
           "prompt": "O que você faz ao ouvir a fala de Dona Marta?",
           "options": [
             {
@@ -2559,12 +2559,12 @@
               "feedback": "Pedir calma sem avisar deixa a equipe de fora de um sintoma. Retome a quem levar o que ela disse."
             },
             {
-              "label": "Avisa já o técnico, com as palavras dela",
+              "label": "Avisa já o profissional de radioterapia, com as palavras dela",
               "correct": true,
-              "feedback": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o técnico conduz o que vem a seguir."
+              "feedback": "Isso. Você não avalia o que ela sente: diz na hora o que ouviu, e o profissional de radioterapia conduz o que vem a seguir."
             },
             {
-              "label": "Espera o feixe acabar para contar ao técnico",
+              "label": "Espera o feixe acabar para contar ao profissional de radioterapia",
               "correct": false,
               "feedback": "Esperar atrasa uma informação de que a equipe precisa agora. Confira de novo quando falar."
             },
@@ -2594,7 +2594,7 @@
           "prompt": "Antes do feixe, você nota que a data de nascimento na ficha difere da que está no documento do paciente. O que você faz?",
           "options": [
             {
-              "label": "Corrige a ficha com a data do documento",
+              "label": "Corrige a data na ficha usando a que consta no documento",
               "correct": false,
               "feedback": "Corrigir o registro sozinho não é seu papel, mesmo com o documento à mão. Retome o que fazer com os dois dados."
             },
@@ -2604,7 +2604,7 @@
               "feedback": "Anotar a resposta ainda é corrigir o registro por conta própria. Confira de novo a sua parte."
             },
             {
-              "label": "Para e mostra ao técnico os dois dados",
+              "label": "Para e mostra os dois dados ao profissional de radioterapia",
               "correct": true,
               "feedback": "Isso. Identidade que não concorda vai para a equipe, com os dois dados como estão."
             },
@@ -2620,7 +2620,7 @@
           ]
         },
         {
-          "prompt": "Ao relatar uma divergência ao técnico, qual fala descreve o fato sem interpretar?",
+          "prompt": "Ao relatar uma divergência ao profissional de radioterapia, qual fala descreve o fato sem interpretar?",
           "options": [
             {
               "label": "Acho que o sistema trocou os pacientes",
@@ -2690,7 +2690,7 @@
                 "feedback": "Assinar o que não viu cria um registro falso, mesmo com confiança no colega. Retome o seu papel."
               },
               {
-                "label": "Assina a lápis, para apagar se for preciso",
+                "label": "Assina a lápis para poder apagar a assinatura se precisar",
                 "correct": false,
                 "feedback": "Registro provisório continua dizendo algo que você não viu. Confira de novo o que fazer."
               },
@@ -2700,7 +2700,7 @@
                 "feedback": "Trocar quem assina não muda o fato de ninguém ter visto. Retome a quem levar o pedido."
               },
               {
-                "label": "Não assina e leva o pedido ao técnico",
+                "label": "Não assina. Leva o pedido ao profissional de radioterapia",
                 "correct": true,
                 "feedback": "Isso. Você não registra o que não viu, e o pedido fica às claras para quem responde pelo turno."
               }

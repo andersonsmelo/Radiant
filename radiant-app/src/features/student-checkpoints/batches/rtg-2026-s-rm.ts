@@ -6,7 +6,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-rm",
-  "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c",
+  "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7",
   "trackId": "track:rtg-2026:s-rm",
   "unitId": "unit:rtg-2026:s-rm",
   "contentVersion": "rtg-2026-s-rm-v1",
@@ -655,7 +655,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No treino do plano de emergência, o roteiro descreve hélio na sala do equipamento e o monitor de oxigênio em alarme. A tecnóloga responsável manda todos saírem e seguirem o plano do serviço. Você está junto à porta, do lado de fora, e já não há ninguém lá dentro.",
+              "context": "No treino do plano de emergência, o roteiro descreve hélio na sala do equipamento e o monitor de oxigênio em alarme. A profissional de imagem responsável manda todos saírem e seguirem o plano do serviço. Você está junto à porta, do lado de fora, e já não há ninguém lá dentro.",
               "prompt": "Qual é a sua ação no treino?",
               "options": [
                 {
@@ -1606,11 +1606,11 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
             "help": "Quem responde pelos valores da série?",
             "type": "case-decision",
             "feedback": {
-              "correct": "A tecnóloga sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro.",
+              "correct": "A profissional de imagem sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na tela simulada, a série de Dona Iara está demorando, e ela pergunta pelo intercomunicador quanto falta. Duda vê o número de médias de sinal na tela e sugere reduzi-lo para encerrar logo. A tecnóloga responsável está ao lado, olhando outra tela.",
+              "context": "Na tela simulada, a série de Dona Iara está demorando, e ela pergunta pelo intercomunicador quanto falta. Duda vê o número de médias de sinal na tela e sugere reduzi-lo para encerrar logo. A profissional de imagem responsável está ao lado, olhando outra tela.",
               "prompt": "Qual é a sua ação nesse momento?",
               "options": [
                 {
@@ -1630,8 +1630,8 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:s-rm:aula-05:i4:d",
-                  "label": "Leva o pedido dela à tecnóloga, sem alterar a série",
-                  "explanation": "A tecnóloga sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro."
+                  "label": "Leva o pedido à profissional de imagem sem mudar a série",
+                  "explanation": "A profissional de imagem sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro."
                 }
               ],
               "correctOptionId": "option:rtg-2026:s-rm:aula-05:i4:d"
@@ -2564,17 +2564,17 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
             "help": "Pense no que acontece com a paciente enquanto a série continua.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Queixa de calor pode indicar queimadura em curso. Levar a fala à tecnóloga, com as palavras dela, permite agir já.",
+              "correct": "Queixa de calor pode indicar queimadura em curso. Levar a fala à profissional de imagem, com as palavras dela, permite agir já.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Em outro trecho do roteiro, a equipe conduz a série de Dona Rosa, já avaliada por ela. Pelo intercomunicador, Dona Rosa diz: 'Estou sentindo esquentar a perna, mas deve ser normal, né?' Você é quem está ouvindo, e a tecnóloga está a dois passos.",
+              "context": "Em outro trecho do roteiro, a equipe conduz a série de Dona Rosa, já avaliada por ela. Pelo intercomunicador, Dona Rosa diz: 'Estou sentindo esquentar a perna, mas deve ser normal, né?' Você é quem está ouvindo, e a profissional de imagem está a dois passos.",
               "prompt": "O que você faz nesse momento?",
               "options": [
                 {
                   "id": "option:rtg-2026:s-rm:aula-08:i4:a",
-                  "label": "Avisa a tecnóloga já, com as palavras de Dona Rosa",
-                  "explanation": "Queixa de calor pode indicar queimadura em curso. Levar a fala à tecnóloga, com as palavras dela, permite agir já."
+                  "label": "Repete já à profissional as palavras de Dona Rosa",
+                  "explanation": "Queixa de calor pode indicar queimadura em curso. Levar a fala à profissional de imagem, com as palavras dela, permite agir já."
                 },
                 {
                   "id": "option:rtg-2026:s-rm:aula-08:i4:b",
@@ -8059,7 +8059,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     },
     {
       "schemaVersion": 1,
@@ -8068,7 +8068,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     },
     {
       "schemaVersion": 1,
@@ -8077,7 +8077,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     },
     {
       "schemaVersion": 1,
@@ -8086,7 +8086,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     },
     {
       "schemaVersion": 1,
@@ -8095,7 +8095,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     },
     {
       "schemaVersion": 1,
@@ -8104,7 +8104,7 @@ export const RTG_2026_S_RM: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "b28cb7cfcaeecd931bddf07d5ce26d28ba830aef750cb08fda9106bb7ef8350c"
+      "materialSha256": "233066459556c3d71c488d732951ccb10e567af4c8fa22ef9d6f683097effbd7"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

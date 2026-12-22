@@ -7,7 +7,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m30",
   "contentVersion": "rtg-2026-m30-v1",
   "locale": "en-US",
-  "materialSha256": "ae98164cfb5761d9d5a455000e692328fdb8f4a91a7e1f2acce62b4118fb921d",
+  "materialSha256": "ec582c27b33ab5bedba52a601771d8a48e5cbfa57968c228c5f25053f1c1c5d4",
   "presentation": {
     "title": "Bone Densitometry and Body Composition",
     "description": "Explore DXA: dual energy levels, measured regions, repeatable positioning, what spoils measurements, whole-body scans, and serial comparison without interpreting.",
@@ -60,7 +60,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
         "prompt": "In M12, you learned who interprets bone densitometry results. Who is it?",
         "options": {
           "option:rtg-2026:m30:aula-01:i1:a": {
-            "label": "The technologist who positioned the patient",
+            "label": "The imaging professional who positioned the patient",
             "explanation": "Positioning and checking technique are your role; interpreting the results is not."
           },
           "option:rtg-2026:m30:aula-01:i1:b": {
@@ -125,7 +125,7 @@ export const RTG_2026_M30_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "True: that difference in absorption lets the software separate one tissue from the other."
           },
           "statement:rtg-2026:m30:aula-01:i3:4": {
-            "text": "With the result on screen, the technologist explains what it means to the patient.",
+            "text": "With the result on screen, the imaging professional explains what it means to the patient.",
             "explanation": "False: the physician interprets the results; you can explain how the scan works, not what the results mean."
           }
         }

@@ -384,7 +384,7 @@
               "feedback": "O tutor dá informações, mas a decisão clínica não é dele."
             },
             {
-              "label": "O tecnólogo que opera o aparelho",
+              "label": "O profissional de imagem que opera o aparelho",
               "correct": false,
               "feedback": "Operar o aparelho não inclui decidir sobre sedação."
             }
@@ -1469,7 +1469,7 @@
               "feedback": "Quem adquire registra e preserva; não conclui."
             },
             {
-              "label": "O tecnólogo, por ter operado o aparelho",
+              "label": "O profissional de imagem, por ter operado o aparelho",
               "correct": false,
               "feedback": "Operar o aparelho não dá a conclusão sobre o caso."
             },

@@ -1430,7 +1430,7 @@
       },
       "concept": {
         "title": "Live Imaging With the Team in the Room",
-        "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The radiologic technologist directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
+        "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The diagnostic imaging professional directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
         "keyPoints": [
           "The patient is the main source of scatter radiation for staff.",
           "Use an apron, thyroid shield, lead glasses, a suspended shield, and distance together.",
@@ -1764,7 +1764,7 @@
       },
       "concept": {
         "title": "Three Questions for Any Department",
-        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Technologists' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
+        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Imaging professionals' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
         "keyPoints": [
           "Is the source in the patient, the treatment machine, or the tube?",
           "What do we check first: records, position, or shielding?",
@@ -1875,7 +1875,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
+          "context": "On your nuclear medicine rotation, a busy imaging professional holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
           "prompt": "What do you do at this point?",
           "options": [
             {
@@ -1884,7 +1884,7 @@
               "feedback": "Administering it is outside the student's role. The person administering it must verify the patient's identity beforehand. Review the limits of your role."
             },
             {
-              "label": "Hold the shielded syringe until the technologist comes back",
+              "label": "Hold the shielded syringe until the imaging professional comes back",
               "correct": false,
               "feedback": "Holding the syringe counts as handling radioactive material. Review which tasks are outside your role in this department."
             },

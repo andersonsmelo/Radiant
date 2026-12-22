@@ -344,7 +344,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "No treino do plano de emergência, o roteiro descreve hélio na sala do equipamento e o monitor de oxigênio em alarme. A tecnóloga responsável manda todos saírem e seguirem o plano do serviço. Você está junto à porta, do lado de fora, e já não há ninguém lá dentro.",
+          "context": "No treino do plano de emergência, o roteiro descreve hélio na sala do equipamento e o monitor de oxigênio em alarme. A profissional de imagem responsável manda todos saírem e seguirem o plano do serviço. Você está junto à porta, do lado de fora, e já não há ninguém lá dentro.",
           "prompt": "Qual é a sua ação no treino?",
           "options": [
             { "label": "Entra um instante para desligar a ventilação da sala", "correct": false, "feedback": "Entrar expõe você a um ar com pouco oxigênio, e mexer na ventilação não é decisão sua. Retome o que o plano pede." },
@@ -831,13 +831,13 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "Na tela simulada, a série de Dona Iara está demorando, e ela pergunta pelo intercomunicador quanto falta. Duda vê o número de médias de sinal na tela e sugere reduzi-lo para encerrar logo. A tecnóloga responsável está ao lado, olhando outra tela.",
+          "context": "Na tela simulada, a série de Dona Iara está demorando, e ela pergunta pelo intercomunicador quanto falta. Duda vê o número de médias de sinal na tela e sugere reduzi-lo para encerrar logo. A profissional de imagem responsável está ao lado, olhando outra tela.",
           "prompt": "Qual é a sua ação nesse momento?",
           "options": [
             { "label": "Reduz as médias, pois o único efeito é poupar tempo", "correct": false, "feedback": "Menos médias também significam menos sinal, e alterar parâmetro não cabe ao estudante. Retome o custo dessa troca." },
             { "label": "Aumenta as médias para compensar a espera da paciente", "correct": false, "feedback": "Mais médias alongam ainda mais a série. Além disso, a alteração não é sua: confira o sentido da relação." },
             { "label": "Encerra a série e orienta Dona Iara a sair da mesa", "correct": false, "feedback": "Encerrar a série e tirar a paciente não é decisão do estudante. Quem conduz é a equipe: retome a quem levar o pedido." },
-            { "label": "Leva o pedido dela à tecnóloga, sem alterar a série", "correct": true, "feedback": "A tecnóloga sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro." }
+            { "label": "Leva o pedido à profissional de imagem sem mudar a série", "correct": true, "feedback": "A profissional de imagem sabe o que o protocolo permite. A sua função é levar o pedido de Dona Iara, sem mexer no parâmetro." }
           ],
           "help": "Quem responde pelos valores da série?",
           "sourceIds": ["radiopaedia-snr"]
@@ -1320,10 +1320,10 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Em outro trecho do roteiro, a equipe conduz a série de Dona Rosa, já avaliada por ela. Pelo intercomunicador, Dona Rosa diz: 'Estou sentindo esquentar a perna, mas deve ser normal, né?' Você é quem está ouvindo, e a tecnóloga está a dois passos.",
+          "context": "Em outro trecho do roteiro, a equipe conduz a série de Dona Rosa, já avaliada por ela. Pelo intercomunicador, Dona Rosa diz: 'Estou sentindo esquentar a perna, mas deve ser normal, né?' Você é quem está ouvindo, e a profissional de imagem está a dois passos.",
           "prompt": "O que você faz nesse momento?",
           "options": [
-            { "label": "Avisa a tecnóloga já, com as palavras de Dona Rosa", "correct": true, "feedback": "Queixa de calor pode indicar queimadura em curso. Levar a fala à tecnóloga, com as palavras dela, permite agir já." },
+            { "label": "Repete já à profissional as palavras de Dona Rosa", "correct": true, "feedback": "Queixa de calor pode indicar queimadura em curso. Levar a fala à profissional de imagem, com as palavras dela, permite agir já." },
             { "label": "Diz que é normal e pede que ela fique parada", "correct": false, "feedback": "Dispensar a queixa é o erro que a literatura aponta: há relatos de alerta ignorado. Retome o que a queixa pede." },
             { "label": "Espera a série acabar para não perder a imagem", "correct": false, "feedback": "Esperar mantém a exposição enquanto a perna aquece. A imagem pode ser refeita; a queimadura, não." },
             { "label": "Entra sozinho na sala para olhar a perna dela", "correct": false, "feedback": "Entrar por conta própria pula a equipe e a sua segurança. Confira de novo quem conduz a série." }

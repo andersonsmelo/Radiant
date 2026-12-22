@@ -6,7 +6,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m01",
-  "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72",
+  "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577",
   "trackId": "track:rtg-2026:m01",
   "unitId": "unit:rtg-2026:m01",
   "contentVersion": "rtg-2026-m01-v1",
@@ -111,7 +111,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
           "id": "step:rtg-2026:m01:aula-01:abertura",
           "role": "hook",
           "payload": {
-            "title": "O trabalho do tecnólogo",
+            "title": "O trabalho do profissional de imagem",
             "body": "Hoje você vai conseguir separar o que é tarefa técnica, o que é decisão clínica e quando pedir apoio à equipe.",
             "dialogue": {
               "setting": "Laboratório didático, primeiro dia de simulação",
@@ -138,7 +138,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Três tipos de situação",
-            "body": "No serviço de imagem, o tecnólogo realiza a aquisição: opera o equipamento, posiciona, confere a qualidade técnica e orienta o paciente e o acompanhante. Indicar o exame, interpretar a imagem e emitir o laudo são decisões clínicas: quem interpreta e lauda é quem a regra do serviço habilita para isso, e o estudante nunca interpreta nem dá resultado. Quem faz o quê, a equipe local define. Existe ainda uma terceira situação, a dúvida. Quando a orientação não está clara ou algo não confere, você descreve o que viu e pede apoio antes de seguir. Nesta trilha, você atua como estudante em simulação supervisionada.",
+            "body": "No serviço, o profissional de imagem realiza a aquisição: opera o equipamento, posiciona, confere a qualidade técnica e orienta o paciente e o acompanhante. Indicar o exame, interpretar a imagem e emitir o laudo são decisões clínicas: quem interpreta e lauda é quem a regra do serviço habilita para isso, e o estudante nunca interpreta nem dá resultado. Quem faz o quê, a equipe local define. Existe ainda uma terceira situação, a dúvida. Quando a orientação não está clara ou algo não confere, você descreve o que viu e pede apoio antes de seguir. Nesta trilha, você atua como estudante em simulação supervisionada.",
             "keyPoints": [
               "Tarefa técnica: adquirir a imagem com qualidade e orientar o paciente.",
               "Decisão clínica: indicar, interpretar e laudar não são tarefas da aquisição.",
@@ -6316,7 +6316,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     },
     {
       "schemaVersion": 1,
@@ -6325,7 +6325,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     },
     {
       "schemaVersion": 1,
@@ -6334,7 +6334,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     },
     {
       "schemaVersion": 1,
@@ -6343,7 +6343,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     },
     {
       "schemaVersion": 1,
@@ -6352,7 +6352,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     },
     {
       "schemaVersion": 1,
@@ -6361,7 +6361,7 @@ export const RTG_2026_M01: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "8d02c53fcae40d7bf8c1fb7e7cd974dd0c920cec3d10f1ff690a767b36861a72"
+      "materialSha256": "ddfae699b1913d5299d28afb1c0d6d97c5192915f04d041f2af32a1f44dba577"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

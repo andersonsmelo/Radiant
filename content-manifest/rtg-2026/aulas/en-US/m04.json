@@ -950,7 +950,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In a simulated inpatient unit, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
+          "context": "In a simulated inpatient unit, the imaging professional is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The imaging professional asks what you noticed.",
           "prompt": "What should you tell the team before the exposure?",
           "options": [
             {
@@ -1136,7 +1136,7 @@
           },
           {
             "speaker": "lia",
-            "text": "You can't predict what will happen to her. You can explain risk and call the technologist. How is a possible effect different from a sure thing?"
+            "text": "You can't predict what will happen to her. You can explain risk and call the imaging professional. How is a possible effect different from a sure thing?"
           }
         ]
       },
@@ -1250,7 +1250,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "Ms. Marta is waiting for a chest radiograph in a simulation. A neighbor told her x-rays cause cancer. She asks whether today's exam will make her sick. The technologist is in the next room.",
+          "context": "Ms. Marta is waiting for a chest radiograph in a simulation. A neighbor told her x-rays cause cancer. She asks whether today's exam will make her sick. The imaging professional is in the next room.",
           "prompt": "Which response stays within your role as a student?",
           "options": [
             {
@@ -1259,7 +1259,7 @@
               "feedback": "You can't guarantee zero risk. That answer also cuts off her chance to speak with the team."
             },
             {
-              "label": "Listen and call the technologist",
+              "label": "Listen and call the imaging professional",
               "correct": true,
               "feedback": "Exactly. You heard her concern and brought it to the person responsible for the exam."
             },
@@ -1569,16 +1569,16 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and a technologist spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
+          "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and an imaging professional spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
           "prompt": "Who is responsible for each issue under good radiation protection practice?",
           "options": [
             {
-              "label": "Management provides resources and appoints the radiation safety officer. The technologist reports the fault.",
+              "label": "Resources and radiation safety officer appointment: management. Fault report: the imaging professional.",
               "correct": true,
               "feedback": "Exactly. Management provides resources and appoints the radiation safety officer. Anyone who notices an increased risk should report it right away."
             },
             {
-              "label": "The technologist provides resources and appoints the radiation safety officer. The patient reports the fault.",
+              "label": "Resources and radiation safety officer appointment: the imaging professional. Fault report: the patient.",
               "correct": false,
               "feedback": "Management is responsible for resources and for appointing the radiation safety officer. The staff member who spots the fault reports it."
             },
@@ -1656,9 +1656,9 @@
               "feedback": "That value applies to members of the public. The patient falls into a different exposure category."
             },
             {
-              "label": "A limit the technologist sets for each exam",
+              "label": "A limit the imaging professional sets for each exam",
               "correct": false,
-              "feedback": "The technologist doesn't set dose limits. Which principles apply to patient exams?"
+              "feedback": "The imaging professional doesn't set dose limits. Which principles apply to patient exams?"
             },
             {
               "label": "No dose limit: justification and optimization apply",
@@ -1672,7 +1672,7 @@
           ]
         },
         {
-          "prompt": "A technologist at the simulated facility learns she is pregnant. Which step lets the facility review her working conditions?",
+          "prompt": "An imaging professional at the simulated facility learns she is pregnant. Which step lets the facility review her working conditions?",
           "options": [
             {
               "label": "Notify facility management",
@@ -1890,7 +1890,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "During a simulated shift, a 4-year-old can't stay still for a radiograph. The child's mother is visibly pregnant and offers to hold them. A classmate says, “Let her do it. It'll be quick.” The technologist is getting the detector from the next room.",
+          "context": "During a simulated shift, a 4-year-old can't stay still for a radiograph. The child's mother is visibly pregnant and offers to hold them. A classmate says, “Let her do it. It'll be quick.” The imaging professional is getting the detector from the next room.",
           "prompt": "As a student, what do you do now?",
           "options": [
             {
@@ -1909,7 +1909,7 @@
               "feedback": "The facility prohibits holding the image receptor by hand during this exposure. The mother would still be exposed."
             },
             {
-              "label": "Pause, tell the technologist, and describe what you saw",
+              "label": "Pause, tell the imaging professional, and describe what you saw",
               "correct": true,
               "feedback": "Exactly. You stop the shortcut and explain that the child can't stay still and the pregnant mother offered to hold them. The team decides what to do."
             }
@@ -1924,7 +1924,7 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "context": "In a simulated operating room, you're helping the technologist prepare a portable x-ray unit. A surgical team member without protective apparel rests a hand near the patient in the field and says they're staying there. The technologist hasn't noticed.",
+          "context": "In a simulated operating room, you're helping the imaging professional prepare a portable x-ray unit. A surgical team member without protective apparel rests a hand near the patient in the field and says they're staying there. The imaging professional hasn't noticed.",
           "prompt": "What should you do before anyone makes an exposure?",
           "options": [
             {
@@ -1933,9 +1933,9 @@
               "feedback": "Speaking up after the exposure comes too late to protect the person in the beam."
             },
             {
-              "label": "Tell the technologist immediately what you saw",
+              "label": "Tell the imaging professional immediately what you saw",
               "correct": true,
-              "feedback": "Exactly. Explain that someone without protection has a hand near the beam. The technologist and team will decide what to do next."
+              "feedback": "Exactly. Explain that someone without protection has a hand near the beam. The imaging professional and team will decide what to do next."
             },
             {
               "label": "Ask the team member to sign a risk waiver",
@@ -1972,7 +1972,7 @@
               "feedback": "Exactly. A companion is an informed adult with appropriate protection. Avoid asking a minor when an adult is available. Pause, report what you saw, and let the team decide."
             },
             {
-              "label": "The technologist watches the patient through the viewing window",
+              "label": "The imaging professional watches the patient through the viewing window",
               "correct": false,
               "feedback": "The operator should be in the booth with the patient in sight."
             },
@@ -2011,7 +2011,7 @@
               "feedback": "Holding the image receptor by hand is prohibited. His role is to comfort the child, not hold the receptor."
             },
             {
-              "label": "Sign the exam record for the technologist",
+              "label": "Sign the exam record for the imaging professional",
               "correct": false,
               "feedback": "The exam record is the team's responsibility."
             }
@@ -2059,7 +2059,7 @@
             "prompt": "In a simulated x-ray room, a family member offers to hold the image receptor behind the patient by hand. What do you do?",
             "options": [
               {
-                "label": "Pause and tell the technologist",
+                "label": "Pause and tell the imaging professional",
                 "correct": true,
                 "feedback": "Exactly. Under the simulated facility's policy, nobody holds the image receptor by hand during exposure outside intraoral dental radiography. The team finds another way to support it."
               },

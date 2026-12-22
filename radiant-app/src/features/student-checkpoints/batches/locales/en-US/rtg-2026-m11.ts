@@ -7,7 +7,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m11",
   "contentVersion": "rtg-2026-m11-v1",
   "locale": "en-US",
-  "materialSha256": "90d908352bc91e2344709f16d13cc0949441c96b5ae5820d3440bf44a53c4090",
+  "materialSha256": "c0cb3b8e9dd0bbee115aceb7e2fa7b8db7c715dc4210b530291ca333a35aba90",
   "presentation": {
     "title": "MRI Foundations",
     "description": "Learn MRI safety before you enter the room and the ideas behind the magnetic field, RF, signal, relaxation, weighting, coils, and artifacts, always ready to pause and call the team.",
@@ -130,15 +130,15 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do with that information?",
         "help": "Compare what she checked on the form with what she just told you.",
         "feedback": {
-          "correct": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the technologist can identify the device.",
+          "correct": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the imaging professional can identify the device.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do with that information?",
-        "context": "In this simulation, you're helping screen Ms. Marta in Zone II. She marked \"no\" for implants. As she puts away her earrings, she mentions surgery for a brain aneurysm years ago. \"They put in a little clip.\" The radiologic technologist overseeing screening is just steps away in the control room.",
+        "context": "In this simulation, you're helping screen Ms. Marta in Zone II. She marked \"no\" for implants. As she puts away her earrings, she mentions surgery for a brain aneurysm years ago. \"They put in a little clip.\" The diagnostic imaging professional overseeing screening is just steps away in the control room.",
         "options": {
           "option:rtg-2026:m11:aula-01:i4:a": {
-            "label": "Pause preparation and tell the technologist what she said",
-            "explanation": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the technologist can identify the device."
+            "label": "Pause preparation and tell the imaging professional what she said",
+            "explanation": "Her account conflicts with the form and suggests a possible implant. Pause and report it so the imaging professional can identify the device."
           },
           "option:rtg-2026:m11:aula-01:i4:b": {
             "label": "Continue preparation because she signed the form",
@@ -319,18 +319,18 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "How do you handle his request?",
-        "context": "In this simulation, Mr. Jorge is on the table while the technologist gets the coil. He asks why he needs hearing protection \"if it's just a magnet sitting there.\" The protection bothers him, and he'd rather go without it. The scan hasn't started.",
+        "context": "In this simulation, Mr. Jorge is on the table while the imaging professional gets the coil. He asks why he needs hearing protection \"if it's just a magnet sitting there.\" The protection bothers him, and he'd rather go without it. The scan hasn't started.",
         "options": {
           "option:rtg-2026:m11:aula-02:i4:a": {
             "label": "Agree and put the protection away because he's an adult",
-            "explanation": "Gradient noise can damage hearing. Tell the technologist about the request before making any change."
+            "explanation": "Gradient noise can damage hearing. Tell the imaging professional about the request before making any change."
           },
           "option:rtg-2026:m11:aula-02:i4:b": {
             "label": "Say the magnet is spinning and the noise will pass soon",
             "explanation": "The gradients switch rapidly and make the noise. Saying the magnet spins gives a false explanation and leaves his request unanswered."
           },
           "option:rtg-2026:m11:aula-02:i4:c": {
-            "label": "Explain the noise and relay the request to the technologist",
+            "label": "Explain the noise and tell the imaging professional the request",
             "explanation": "Explain in plain language that rapid gradient switching makes noise that can damage hearing. Tell the team so they can address the discomfort and protect his hearing."
           },
           "option:rtg-2026:m11:aula-02:i4:d": {
@@ -671,15 +671,15 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do when you notice the difference?",
         "help": "Compare the timing on the console with the lesson example. Who resolves a protocol mismatch?",
         "feedback": {
-          "correct": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the technologist in charge can resolve it.",
+          "correct": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the imaging professional in charge can resolve it.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when you notice the difference?",
-        "context": "In this simulation, the department's printed protocol calls for T2 weighting in series 3. On the console, series 3 shows a TR of 500 ms and a TE of 20 ms, the training example for T1. The technologist is on the phone in the same room. The scan hasn't started.",
+        "context": "In this simulation, the department's printed protocol calls for T2 weighting in series 3. On the console, series 3 shows a TR of 500 ms and a TE of 20 ms, the training example for T1. The imaging professional is on the phone in the same room. The scan hasn't started.",
         "options": {
           "option:rtg-2026:m11:aula-04:i4:a": {
-            "label": "Hold the scan, tell the technologist what you see, and wait",
-            "explanation": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the technologist in charge can resolve it."
+            "label": "Hold the scan, tell the imaging professional what you see, and wait",
+            "explanation": "The console settings fit the T1 example, while the protocol calls for T2. Describe what you saw so the imaging professional in charge can resolve it."
           },
           "option:rtg-2026:m11:aula-04:i4:b": {
             "label": "Change the values to 2,000 ms and 80 ms and start the series",
@@ -863,7 +863,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do before the table moves in?",
-        "context": "Ms. Marta is positioned for an abdominal scan. Before the table moves in, you notice three things. Her hands are crossed over her stomach, the coil cable loops against her arm, and her elbow touches the bore wall. The technologist in charge has their back to you while adjusting her hearing protection.",
+        "context": "Ms. Marta is positioned for an abdominal scan. Before the table moves in, you notice three things. Her hands are crossed over her stomach, the coil cable loops against her arm, and her elbow touches the bore wall. The imaging professional in charge has their back to you while adjusting her hearing protection.",
         "options": {
           "option:rtg-2026:m11:aula-05:i4:a": {
             "label": "Leave her as she is because she said she's comfortable that way",
@@ -871,14 +871,14 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-05:i4:b": {
             "label": "Move the cable and uncross her arms yourself without saying anything",
-            "explanation": "Repositioning her without telling anyone takes the final check away from the technologist. Think about who needs to know."
+            "explanation": "Repositioning her without telling anyone takes the final check away from the imaging professional. Think about who needs to know."
           },
           "option:rtg-2026:m11:aula-05:i4:c": {
             "label": "Wait for the first series to see if she feels any heat",
             "explanation": "By the time she feels heat, an injury could already be starting. Prevent RF burns before scanning. Now is the time to speak up."
           },
           "option:rtg-2026:m11:aula-05:i4:d": {
-            "label": "Tell the technologist and describe the three things you observed",
+            "label": "Tell the imaging professional and describe the three things you observed",
             "explanation": "Crossed hands, a looped cable, and contact with the bore are the three heating risks from the lesson. Reporting them lets the team reposition her and use dry, nonconductive pads."
           }
         }
@@ -888,19 +888,19 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What do you do when you see this image?",
         "help": "What usually causes this mark, and what would that mean inside the magnet?",
         "feedback": {
-          "correct": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate.",
+          "correct": "A signal void with distortion suggests metal that wasn't reported. Showing it to the imaging professional before continuing lets the team stop and investigate.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when you see this image?",
-        "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the technologist in charge is next to you in the control room.",
+        "context": "In the simulation, a patient who reported no metal in their body is having a lumbar spine scan. The first series shows an unexpected signal void with distortion near the hip. The patient is resting calmly on the table, and the imaging professional in charge is next to you in the control room.",
         "options": {
           "option:rtg-2026:m11:aula-05:i5:a": {
             "label": "Repeat the series with a different field of view to remove the mark",
             "explanation": "A larger field of view addresses wraparound. This is a different artifact. Repeating without understanding the cause leaves the patient in the scanner with an unresolved risk."
           },
           "option:rtg-2026:m11:aula-05:i5:b": {
-            "label": "Point out the mark to the technologist before starting another series",
-            "explanation": "A signal void with distortion suggests metal that wasn't reported. Showing it to the technologist before continuing lets the team stop and investigate."
+            "label": "Point out the mark to the imaging professional before starting another series",
+            "explanation": "A signal void with distortion suggests metal that wasn't reported. Showing it to the imaging professional before continuing lets the team stop and investigate."
           },
           "option:rtg-2026:m11:aula-05:i5:c": {
             "label": "Write \"artifact\" in your notes and move on to the next series",
@@ -908,7 +908,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-05:i5:d": {
             "label": "Go into the room and ask if the patient lied on their form",
-            "explanation": "Entering without coordinating with the team and accusing the patient won't resolve the issue safely. Bring the mark to the technologist in charge first."
+            "explanation": "Entering without coordinating with the team and accusing the patient won't resolve the issue safely. Bring the mark to the imaging professional in charge first."
           }
         }
       },
@@ -1002,14 +1002,14 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
       },
       "interaction:rtg-2026:m11:aula-06:i3": {
         "kind": "interaction",
-        "accessibilityLabel": "Case decision: What do you tell the technologist before the table moves in?",
+        "accessibilityLabel": "Case decision: What do you tell the imaging professional before the table moves in?",
         "help": "Look at the table and go through the positioning checklist one item at a time.",
         "feedback": {
           "correct": "An arm against the bore wall creates a heating risk. Without the call button, he can't alert the team. Both are part of the positioning check.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
-        "prompt": "What do you tell the technologist before the table moves in?",
-        "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the technologist has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
+        "prompt": "What do you tell the imaging professional before the table moves in?",
+        "context": "Mr. Jorge is here for a lumbar spine MRI. His identity matches the order. He answered \"no\" to every question on today's screening form, and the imaging professional has reviewed it. On the table, the spine coil is in place, but his arm is against the bore wall and the call button is hanging out of reach.",
         "options": {
           "option:rtg-2026:m11:aula-06:i3:a": {
             "label": "That you need to check his identity one more time",
@@ -1017,7 +1017,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           },
           "option:rtg-2026:m11:aula-06:i3:b": {
             "label": "That the series should be replaced with a faster one",
-            "explanation": "Choosing or changing the series is the technologist's responsibility. Look again at what's missing on the table."
+            "explanation": "Choosing or changing the series is the imaging professional's responsibility. Look again at what's missing on the table."
           },
           "option:rtg-2026:m11:aula-06:i3:c": {
             "label": "That the pads are missing and the call button is out of reach",
@@ -1038,10 +1038,10 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do right away?",
-        "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the technologist is at the door.",
+        "context": "In the same simulation, everything is ready and Mr. Jorge is already lying down. He says, \"Last month they put a little device in my chest to watch my heart. It's so small you can't see it.\" Today's form says \"no\" to devices. The table is still outside the bore, and the imaging professional is at the door.",
         "options": {
           "option:rtg-2026:m11:aula-06:i4:a": {
-            "label": "Ask them to hold the table and tell the technologist what he said",
+            "label": "Ask them to hold the table. Tell the imaging professional his words",
             "explanation": "An unidentified cardiac device stops the exam. Speaking up right away keeps him out of the bore while the team identifies and evaluates it."
           },
           "option:rtg-2026:m11:aula-06:i4:b": {
@@ -1067,11 +1067,11 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do when you notice this?",
-        "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The technologist is arranging pads beside the table.",
+        "context": "On another day, Ms. Marta is here for a left knee MRI. The team reviewed today's screening and found no outstanding issues. The knee coil is on her right knee, but the series on the screen says \"left knee.\" The imaging professional is arranging pads beside the table.",
         "options": {
           "option:rtg-2026:m11:aula-06:i5:a": {
             "label": "Move the knee coil yourself without interrupting anyone",
-            "explanation": "Repositioning the coil yourself takes the side check away from the technologist. Think about who needs to hear about the mismatch."
+            "explanation": "Repositioning the coil yourself takes the side check away from the imaging professional. Think about who needs to hear about the mismatch."
           },
           "option:rtg-2026:m11:aula-06:i5:b": {
             "label": "Switch the series to \"right knee\" to match the coil",
@@ -1082,7 +1082,7 @@ export const RTG_2026_M11_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "Waiting for the image keeps the patient in the scanner when an error is already visible. The mismatch is in front of you now."
           },
           "option:rtg-2026:m11:aula-06:i5:d": {
-            "label": "Tell the technologist that the coil and order show different sides",
+            "label": "Tell the imaging professional the coil and order disagree on side",
             "explanation": "The order and screen say left knee, but the coil is on the right knee. Reporting the mismatch lets the team correct it before scanning."
           }
         }

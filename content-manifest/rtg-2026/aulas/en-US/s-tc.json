@@ -1576,7 +1576,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "During a simulated injection, Ms. Marta says: \"It hurts and feels swollen right here in my arm where the needle is.\" The simulated injection is still running, and technologist Caio is at the console.",
+          "context": "During a simulated injection, Ms. Marta says: \"It hurts and feels swollen right here in my arm where the needle is.\" The simulated injection is still running, and imaging professional Caio is at the console.",
           "prompt": "What do you do when she says this?",
           "options": [
             {

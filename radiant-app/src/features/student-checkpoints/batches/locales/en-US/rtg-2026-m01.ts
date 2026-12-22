@@ -7,10 +7,10 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m01",
   "contentVersion": "rtg-2026-m01-v1",
   "locale": "en-US",
-  "materialSha256": "2a5ecd41b8ea88aee403ccf3b31289beb30a95a0d7af0026d89bc43c74322384",
+  "materialSha256": "91464cccc02ee6d1c35ecbb6a7739f7c05d29479dcc658a40cb18a8bb94cd8ea",
   "presentation": {
     "title": "Entering the Profession and Patient Care",
-    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
+    "description": "Learn the imaging professional's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
     "unitTitle": "Entering the Profession and Patient Care",
     "reward": {
       "title": "Unit complete",
@@ -21,7 +21,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
     "activity:rtg-2026:m01:aula-01": {
       "step:rtg-2026:m01:aula-01:abertura": {
         "kind": "presentation",
-        "title": "The Technologist's Role",
+        "title": "The Imaging Professional's Role",
         "body": "Today you will learn to separate technical tasks from clinical decisions and recognize when to ask the team for support.",
         "dialogue": {
           "setting": "Teaching lab, first day of simulation",
@@ -41,7 +41,7 @@ export const RTG_2026_M01_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m01:aula-01:conceito": {
         "kind": "presentation",
         "title": "Three kinds of situations",
-        "body": "In medical imaging, the radiologic technologist performs image acquisition: operating equipment, positioning, checking technical quality, and guiding patients and companions. Ordering an exam, interpreting the image, and issuing the report are clinical decisions. Interpretation belongs to the provider authorized by the facility, and students never interpret or give results. Local teams define exact duties. There is also a third situation: uncertainty. When instructions are unclear or something does not match, describe what you saw and ask for support before continuing. In this path, you practice as a student in supervised simulation.",
+        "body": "In medical imaging, the diagnostic imaging professional performs image acquisition: operating equipment, positioning, checking technical quality, and guiding patients and companions. Ordering an exam, interpreting the image, and issuing the report are clinical decisions. Interpretation belongs to the provider authorized by the facility, and students never interpret or give results. Local teams define exact duties. There is also a third situation: uncertainty. When instructions are unclear or something does not match, describe what you saw and ask for support before continuing. In this path, you practice as a student in supervised simulation.",
         "keyPoints": [
           "Technical task: acquire a quality image and guide the patient.",
           "Clinical decision: ordering, interpreting, and reporting are outside acquisition.",

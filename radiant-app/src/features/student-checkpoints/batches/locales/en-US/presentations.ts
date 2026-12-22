@@ -5,7 +5,7 @@ import type { RtgPresentationOverlay } from '../../rtgLocaleOverlay';
 export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentationOverlay>> = {
   "batch:rtg-2026:m01": {
     "title": "Entering the Profession and Patient Care",
-    "description": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
+    "description": "Learn the imaging professional's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication.",
     "unitTitle": "Entering the Profession and Patient Care",
     "reward": {
       "title": "Unit complete",
@@ -355,12 +355,12 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
     }
   },
   "batch:rtg-2026:s-us": {
-    "title": "Ultrasound for the Technologist",
+    "title": "Ultrasound for the Imaging Professional",
     "description": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities.",
-    "unitTitle": "Ultrasound for the Technologist",
+    "unitTitle": "Ultrasound for the Imaging Professional",
     "reward": {
       "title": "Unit complete",
-      "description": "You completed the unit Ultrasound for the Technologist."
+      "description": "You completed the unit Ultrasound for the Imaging Professional."
     }
   }
 };

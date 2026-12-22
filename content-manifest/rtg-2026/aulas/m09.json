@@ -312,7 +312,7 @@
           "role": "practice",
           "prompt": "O pedido de Seu Jorge diz “tomografia com contraste”. Segundo a aula, quem é o responsável por justificar o exame?",
           "options": [
-            { "label": "O tecnólogo que opera o equipamento.", "correct": false, "feedback": "Operar o equipamento é tarefa técnica. Retome: a justificação cabe ao médico responsável." },
+            { "label": "O profissional de imagem que opera o equipamento.", "correct": false, "feedback": "Operar o equipamento é tarefa técnica. Retome: a justificação cabe ao médico responsável." },
             { "label": "A recepção, ao agendar o horário do exame.", "correct": false, "feedback": "A agenda registra o que foi definido, não define. Confira de novo quem justifica o exame." },
             { "label": "O estudante, se achar que o contraste ajuda.", "correct": false, "feedback": "O estudante não prescreve nem escolhe contraste. Retome o seu papel." },
             { "label": "O médico responsável pelo exame.", "correct": true, "feedback": "O médico responsável justifica o exame; indicar, prescrever e administrar o contraste segue o protocolo do serviço e a prática local." }

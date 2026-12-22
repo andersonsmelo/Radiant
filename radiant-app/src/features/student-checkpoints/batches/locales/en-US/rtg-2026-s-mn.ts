@@ -7,7 +7,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:s-mn",
   "contentVersion": "rtg-2026-s-mn-v1",
   "locale": "en-US",
-  "materialSha256": "71edba32622d448179f1d99f229bfb2ec8adaa5adccedfe6a8f75ddfc56d65dc",
+  "materialSha256": "c8e6eec79883512efa76208d359b724e42aecf6cc5b1e9d2fa9813213abd3008",
   "presentation": {
     "title": "Nuclear Medicine Deep Dive",
     "description": "Physics, the radiopharmaceutical's path, detection, protection, patient prep, quality, hybrid imaging, and traceability, in supervised simulation. It does not qualify you to handle or administer radiopharmaceuticals.",
@@ -745,7 +745,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:s-mn:aula-05:conceito": {
         "kind": "presentation",
         "title": "Listen, Note, Pass It On",
-        "body": "The department instructs patients, companions, and breastfeeding patients in writing and verbally. You help gather: known or possible pregnancy, breastfeeding, medications, vitamins, herbal products, allergies, and recent illness. The order taught here: ask, note without interpreting, pass it to the team, and wait for instructions. The team decides; pregnancy goes to the nuclear medicine physician. Whole-body PET usually requires a few hours of fasting, water only, nothing sugary or caloric, because eating can change the material's distribution; patients with diabetes get special instructions. Jewelry and accessories come off, since they can interfere; the patient stays still; the camera may come very close. Fear of enclosed spaces goes to the technologist.",
+        "body": "The department instructs patients, companions, and breastfeeding patients in writing and verbally. You help gather: known or possible pregnancy, breastfeeding, medications, vitamins, herbal products, allergies, and recent illness. The sequence: ask, note without interpreting, pass it to the team, and wait for instructions. The team decides; pregnancy goes to the nuclear medicine physician. Whole-body PET usually requires a few hours of fasting, water only, nothing sugary or caloric, because eating can change the material's distribution; patients with diabetes get special instructions. Jewelry and accessories come off, since they can interfere; the patient stays still; the camera may come very close. Fear of enclosed spaces goes to the imaging professional.",
         "keyPoints": [
           "Ask, write it down, pass it to the team, wait.",
           "Pregnancy, breastfeeding, and fasting: you don't judge.",
@@ -1552,7 +1552,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:s-mn:aula-05:c2:a": "Ask them to hang on, since it's almost over",
         "option:rtg-2026:s-mn:aula-05:c2:b": "Move the camera away with your own hands",
         "option:rtg-2026:s-mn:aula-05:c2:c": "Tell them to get up and walk out",
-        "option:rtg-2026:s-mn:aula-05:c2:d": "Tell the technologist now and stay nearby"
+        "option:rtg-2026:s-mn:aula-05:c2:d": "Tell the imaging professional now and stay nearby"
       },
       "feedback": {
         "correct": "Yes. The person running the exam needs to know about fear of enclosed spaces, to support the patient and adjust with the team.",
@@ -1564,7 +1564,7 @@ export const RTG_2026_S_MN_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:s-mn:aula-06:c1:a": "It shows today's status; the department's program sets when",
         "option:rtg-2026:s-mn:aula-06:c1:b": "Yesterday's result counts as long as nobody complains about the exam",
-        "option:rtg-2026:s-mn:aula-06:c1:c": "Each technologist on duty decides alone what to test and when",
+        "option:rtg-2026:s-mn:aula-06:c1:c": "Each imaging professional on duty decides alone what to test and when",
         "option:rtg-2026:s-mn:aula-06:c1:d": "Repeating the test only delays the day's schedule"
       },
       "feedback": {

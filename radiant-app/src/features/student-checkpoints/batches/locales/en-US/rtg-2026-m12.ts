@@ -7,7 +7,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m12",
   "contentVersion": "rtg-2026-m12-v1",
   "locale": "en-US",
-  "materialSha256": "704f1463204fab8d77ab06e6707abbc41f00b064922d4ab69b792b0b87a8d176",
+  "materialSha256": "462b72a8b5a83be96e2eb3bf1210c8e1164c3bd4ddaf9985d3fce055caed1b82",
   "presentation": {
     "title": "Mammography and Bone Densitometry",
     "description": "From patient care to technical checks: breast anatomy, mammography chain, CC and MLO coverage, documentation, DXA basics, and when to pause, without interpreting.",
@@ -1353,7 +1353,7 @@ export const RTG_2026_M12_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m12:aula-05:rg:a": "The same scanner and patient positioning",
           "option:rtg-2026:m12:aula-05:rg:b": "The same time of day and the same clothes",
-          "option:rtg-2026:m12:aula-05:rg:c": "The same technologist and waiting room",
+          "option:rtg-2026:m12:aula-05:rg:c": "The same imaging professional and waiting room",
           "option:rtg-2026:m12:aula-05:rg:d": "The same calcium dose the day before"
         },
         "feedback": {

@@ -1113,7 +1113,7 @@
         },
         "transfer": {
           "item": {
-            "prompt": "Em outra sala da simulação, o técnico nota que o feixe parece cair mais para um lado que a luz. O que ele faz?",
+            "prompt": "Em outra sala da simulação, o profissional de imagem nota que o feixe parece cair mais para um lado que a luz. O que ele faz?",
             "options": [
               {
                 "label": "Gira o colimador até a luz coincidir",

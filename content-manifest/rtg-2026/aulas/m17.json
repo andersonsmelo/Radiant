@@ -1840,7 +1840,7 @@
               "feedback": "A chamada não é exclusiva do médico."
             },
             {
-              "label": "Só o tecnólogo mais antigo da sala de exames, por hierarquia",
+              "label": "Só o profissional de imagem mais antigo da sala de exames, por hierarquia",
               "correct": false,
               "feedback": "A chamada não depende do tempo de trabalho."
             },

@@ -567,7 +567,7 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "During an emergency drill, the scenario describes helium leaking into the scanner room and the oxygen monitor alarming. The supervising technologist orders everyone out to follow the facility plan. You are just outside the door, and no one remains inside.",
+          "context": "During an emergency drill, the scenario describes helium leaking into the scanner room and the oxygen monitor alarming. The supervising imaging professional orders everyone out to follow the facility plan. You are just outside the door, and no one remains inside.",
           "prompt": "What is your action in the drill?",
           "options": [
             {
@@ -1559,7 +1559,7 @@
           "id": "i4",
           "type": "case-decision",
           "role": "practice",
-          "context": "On the simulated screen, Ms. Iara's series is running long, and she asks over the intercom how much longer it will take. Duda spots the number of signal averages on screen and suggests lowering it to finish sooner. The supervising technologist is right beside you checking another monitor.",
+          "context": "On the simulated screen, Ms. Iara's series is running long, and she asks over the intercom how much longer it will take. Duda spots the number of signal averages on screen and suggests lowering it to finish sooner. The supervising imaging professional is right beside you checking another monitor.",
           "prompt": "What is your action right now?",
           "options": [
             {
@@ -1578,9 +1578,9 @@
               "feedback": "Stopping a series and moving the patient off the table is not a student decision. The team leads; revisit whom to tell."
             },
             {
-              "label": "Take her request to the technologist; do not change the series",
+              "label": "Tell the imaging professional her request. Keep the series as is",
               "correct": true,
-              "feedback": "The technologist knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
+              "feedback": "The imaging professional knows what the protocol allows. Your role is to pass along Ms. Iara's question without touching parameters."
             }
           ],
           "help": "Who is responsible for the series settings?",
@@ -2535,13 +2535,13 @@
           "type": "case-decision",
           "role": "safety",
           "criticalSafety": true,
-          "context": "In another part of the scenario, the team runs a series for Ms. Rosa after clearing her. Over the intercom, Ms. Rosa says, 'My leg is starting to feel warm, though that's probably normal, right?' You are the one listening, and the technologist is two steps away.",
+          "context": "In another part of the scenario, the team runs a series for Ms. Rosa after clearing her. Over the intercom, Ms. Rosa says, 'My leg is starting to feel warm, though that's probably normal, right?' You are the one listening, and the imaging professional is two steps away.",
           "prompt": "What do you do right now?",
           "options": [
             {
-              "label": "Alert the technologist now, using Ms. Rosa's words",
+              "label": "Alert the imaging professional now, using Ms. Rosa's words",
               "correct": true,
-              "feedback": "A complaint of warmth can signal a burn in progress. Passing her exact words to the technologist lets them act immediately."
+              "feedback": "A complaint of warmth can signal a burn in progress. Passing her exact words to the imaging professional lets them act immediately."
             },
             {
               "label": "Tell her it is normal and ask her to hold still",

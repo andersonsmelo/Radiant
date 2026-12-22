@@ -7,7 +7,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "en-US",
-  "materialSha256": "3d5283b63c27119081edcf77cf77b33a6a7d3ca5d0b8ed832e1a326db0f9151b",
+  "materialSha256": "d3433ead9548fb7545f46e71669fa5d50b34dce7e273502615e9dd802b3ced21",
   "presentation": {
     "title": "Radiobiology and Dosimetry",
     "description": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log.",
@@ -1333,7 +1333,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m21:aula-04:rg:a": "The dose received on the patient's skin",
           "option:rtg-2026:m21:aula-04:rg:b": "A measure of image quality on the monitor",
-          "option:rtg-2026:m21:aula-04:rg:c": "The dose to the technologist in the room",
+          "option:rtg-2026:m21:aula-04:rg:c": "The dose to the imaging professional in the room",
           "option:rtg-2026:m21:aula-04:rg:d": "An equipment indicator, not patient dose"
         },
         "feedback": {

@@ -624,7 +624,7 @@
               "feedback": "Dor varia de pessoa para pessoa e não é medida por esse número. Ele vem de um teste do aparelho."
             },
             {
-              "label": "O ajuste que cada tecnólogo define no turno",
+              "label": "O ajuste que cada profissional de imagem define no turno",
               "correct": false,
               "feedback": "Esse intervalo vem de um teste do equipamento, não de escolha pessoal."
             }
@@ -716,7 +716,7 @@
               {
                 "label": "Profissional do serviço, treinado para isso",
                 "correct": true,
-                "feedback": "Os testes frequentes ficam com o pessoal local, em geral tecnólogos treinados para eles."
+                "feedback": "Os testes frequentes ficam com o pessoal local, em geral profissionais de imagem treinados para eles."
               }
             ],
             "sourceIds": [
@@ -1644,7 +1644,7 @@
               {
                 "label": "O médico radiologista",
                 "correct": true,
-                "feedback": "Essa indicação é do radiologista. O técnico e o tecnólogo experientes podem auxiliar, sem tomar a decisão."
+                "feedback": "Essa indicação é do radiologista. Profissionais de imagem experientes podem auxiliar, sem tomar a decisão."
               },
               {
                 "label": "O estudante na simulação",

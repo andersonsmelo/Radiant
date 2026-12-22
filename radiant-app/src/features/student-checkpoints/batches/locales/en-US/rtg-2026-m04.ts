@@ -7,7 +7,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m04",
   "contentVersion": "rtg-2026-m04-v1",
   "locale": "en-US",
-  "materialSha256": "92d4b67f4da9ef4197f4e43c51262a8ad69ae13595db525ab0a0e2c695e8ec2b",
+  "materialSha256": "69f7c89db3d5a098415babcc40c0cc758656141c5eaef1aaff59c5e98720ac06",
   "presentation": {
     "title": "Radiation, Interaction, and Protection",
     "description": "From x-ray production to the detector: matter interactions, biological effects, radiation protection principles, and when to pause and call the team.",
@@ -503,7 +503,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you tell the team before the exposure?",
-        "context": "In a simulated inpatient unit, the technologist is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The technologist asks what you noticed.",
+        "context": "In a simulated inpatient unit, the imaging professional is preparing a portable radiograph at the bedside. The occupied bed next to it can't be moved, and a visitor is standing near the door. The imaging professional asks what you noticed.",
         "options": {
           "option:rtg-2026:m04:aula-03:i5:a": {
             "label": "There's no barrier at the next bed, and a visitor is nearby",
@@ -552,7 +552,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
               "text": "I… I'm not sure what I'm allowed to say."
             },
             {
-              "text": "You can't predict what will happen to her. You can explain risk and call the technologist. How is a possible effect different from a sure thing?"
+              "text": "You can't predict what will happen to her. You can explain risk and call the imaging professional. How is a possible effect different from a sure thing?"
             }
           ]
         }
@@ -660,14 +660,14 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Which response stays within your role as a student?",
-        "context": "Ms. Marta is waiting for a chest radiograph in a simulation. A neighbor told her x-rays cause cancer. She asks whether today's exam will make her sick. The technologist is in the next room.",
+        "context": "Ms. Marta is waiting for a chest radiograph in a simulation. A neighbor told her x-rays cause cancer. She asks whether today's exam will make her sick. The imaging professional is in the next room.",
         "options": {
           "option:rtg-2026:m04:aula-04:i4:a": {
             "label": "Guarantee that today's exam carries zero risk",
             "explanation": "You can't guarantee zero risk. That answer also cuts off her chance to speak with the team."
           },
           "option:rtg-2026:m04:aula-04:i4:b": {
-            "label": "Listen and call the technologist",
+            "label": "Listen and call the imaging professional",
             "explanation": "Exactly. You heard her concern and brought it to the person responsible for the exam."
           },
           "option:rtg-2026:m04:aula-04:i4:c": {
@@ -833,14 +833,14 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "Who is responsible for each issue under good radiation protection practice?",
-        "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and a technologist spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
+        "context": "At the simulated facility, some rooms lack protective apparel, no radiation safety officer has been appointed, and an imaging professional spots a fault that could increase dose. Prof. Lia asks who handles each issue.",
         "options": {
           "option:rtg-2026:m04:aula-05:i4:a": {
-            "label": "Management provides resources and appoints the radiation safety officer. The technologist reports the fault.",
+            "label": "Resources and radiation safety officer appointment: management. Fault report: the imaging professional.",
             "explanation": "Exactly. Management provides resources and appoints the radiation safety officer. Anyone who notices an increased risk should report it right away."
           },
           "option:rtg-2026:m04:aula-05:i4:b": {
-            "label": "The technologist provides resources and appoints the radiation safety officer. The patient reports the fault.",
+            "label": "Resources and radiation safety officer appointment: the imaging professional. Fault report: the patient.",
             "explanation": "Management is responsible for resources and for appointing the radiation safety officer. The staff member who spots the fault reports it."
           },
           "option:rtg-2026:m04:aula-05:i4:c": {
@@ -1006,7 +1006,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "As a student, what do you do now?",
-        "context": "During a simulated shift, a 4-year-old can't stay still for a radiograph. The child's mother is visibly pregnant and offers to hold them. A classmate says, “Let her do it. It'll be quick.” The technologist is getting the detector from the next room.",
+        "context": "During a simulated shift, a 4-year-old can't stay still for a radiograph. The child's mother is visibly pregnant and offers to hold them. A classmate says, “Let her do it. It'll be quick.” The imaging professional is getting the detector from the next room.",
         "options": {
           "option:rtg-2026:m04:aula-06:i4:a": {
             "label": "Let the mother hold the child because it will be quick",
@@ -1021,7 +1021,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
             "explanation": "The facility prohibits holding the image receptor by hand during this exposure. The mother would still be exposed."
           },
           "option:rtg-2026:m04:aula-06:i4:d": {
-            "label": "Pause, tell the technologist, and describe what you saw",
+            "label": "Pause, tell the imaging professional, and describe what you saw",
             "explanation": "Exactly. You stop the shortcut and explain that the child can't stay still and the pregnant mother offered to hold them. The team decides what to do."
           }
         }
@@ -1031,19 +1031,19 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "accessibilityLabel": "Case decision: What should you do before anyone makes an exposure?",
         "help": "Compare what you see with the precautions for people near the beam.",
         "feedback": {
-          "correct": "Exactly. Explain that someone without protection has a hand near the beam. The technologist and team will decide what to do next.",
+          "correct": "Exactly. Explain that someone without protection has a hand near the beam. The imaging professional and team will decide what to do next.",
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What should you do before anyone makes an exposure?",
-        "context": "In a simulated operating room, you're helping the technologist prepare a portable x-ray unit. A surgical team member without protective apparel rests a hand near the patient in the field and says they're staying there. The technologist hasn't noticed.",
+        "context": "In a simulated operating room, you're helping the imaging professional prepare a portable x-ray unit. A surgical team member without protective apparel rests a hand near the patient in the field and says they're staying there. The imaging professional hasn't noticed.",
         "options": {
           "option:rtg-2026:m04:aula-06:i5:a": {
             "label": "Wait and mention it afterward to avoid a delay",
             "explanation": "Speaking up after the exposure comes too late to protect the person in the beam."
           },
           "option:rtg-2026:m04:aula-06:i5:b": {
-            "label": "Tell the technologist immediately what you saw",
-            "explanation": "Exactly. Explain that someone without protection has a hand near the beam. The technologist and team will decide what to do next."
+            "label": "Tell the imaging professional immediately what you saw",
+            "explanation": "Exactly. Explain that someone without protection has a hand near the beam. The imaging professional and team will decide what to do next."
           },
           "option:rtg-2026:m04:aula-06:i5:c": {
             "label": "Ask the team member to sign a risk waiver",
@@ -1179,7 +1179,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "options": {
         "option:rtg-2026:m04:aula-05:c1:a": "The same 20 mSv limit that applies to a worker",
         "option:rtg-2026:m04:aula-05:c1:b": "The same 1 mSv limit that applies to the public",
-        "option:rtg-2026:m04:aula-05:c1:c": "A limit the technologist sets for each exam",
+        "option:rtg-2026:m04:aula-05:c1:c": "A limit the imaging professional sets for each exam",
         "option:rtg-2026:m04:aula-05:c1:d": "No dose limit: justification and optimization apply"
       },
       "feedback": {
@@ -1188,7 +1188,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       }
     },
     "checkpoint-item:rtg-2026:m04:aula-05:c2": {
-      "prompt": "A technologist at the simulated facility learns she is pregnant. Which step lets the facility review her working conditions?",
+      "prompt": "An imaging professional at the simulated facility learns she is pregnant. Which step lets the facility review her working conditions?",
       "options": {
         "option:rtg-2026:m04:aula-05:c2:a": "Notify facility management",
         "option:rtg-2026:m04:aula-05:c2:b": "Stop wearing her dosimeter until delivery",
@@ -1204,7 +1204,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "prompt": "In the simulated room, which situation should make you pause and call the team before exposure?",
       "options": {
         "option:rtg-2026:m04:aula-06:c1:a": "A 16-year-old holds their younger sibling still",
-        "option:rtg-2026:m04:aula-06:c1:b": "The technologist watches the patient through the viewing window",
+        "option:rtg-2026:m04:aula-06:c1:b": "The imaging professional watches the patient through the viewing window",
         "option:rtg-2026:m04:aula-06:c1:c": "The patient is alone in the room with the door closed",
         "option:rtg-2026:m04:aula-06:c1:d": "A mechanical immobilizer helps the child stay still"
       },
@@ -1219,7 +1219,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
         "option:rtg-2026:m04:aula-06:c2:a": "Wear a personal dosimeter from the facility",
         "option:rtg-2026:m04:aula-06:c2:b": "Wear appropriate protective apparel",
         "option:rtg-2026:m04:aula-06:c2:c": "Hold the image receptor by hand",
-        "option:rtg-2026:m04:aula-06:c2:d": "Sign the exam record for the technologist"
+        "option:rtg-2026:m04:aula-06:c2:d": "Sign the exam record for the imaging professional"
       },
       "feedback": {
         "correct": "Exactly. Anyone who needs to stay with the patient wears protective equipment appropriate for the procedure.",
@@ -1391,7 +1391,7 @@ export const RTG_2026_M04_EN_US: RtgUnitLocaleOverlay = {
       "transfer": {
         "prompt": "In a simulated x-ray room, a family member offers to hold the image receptor behind the patient by hand. What do you do?",
         "options": {
-          "option:rtg-2026:m04:aula-06:rt:a": "Pause and tell the technologist",
+          "option:rtg-2026:m04:aula-06:rt:a": "Pause and tell the imaging professional",
           "option:rtg-2026:m04:aula-06:rt:b": "Let them hold it if they wear regular gloves",
           "option:rtg-2026:m04:aula-06:rt:c": "Let them hold it if the exposure is very short",
           "option:rtg-2026:m04:aula-06:rt:d": "Hold it yourself to spare the family member"

@@ -680,7 +680,7 @@
             {
               "label": "Record a diagnosis of dislocation",
               "correct": false,
-              "feedback": "Naming the injury is diagnosis, which is outside the student's and technologist's roles. Stick to what the image shows."
+              "feedback": "Naming the injury is diagnosis, which is outside the student's and imaging professional's roles. Stick to what the image shows."
             },
             {
               "label": "Repeat the projection until the head is centered",

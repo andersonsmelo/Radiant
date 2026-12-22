@@ -470,7 +470,7 @@
       ] },
       "concept": {
         "title": "Ouvir, anotar e levar à equipe",
-        "body": "No preparo, RadiologyInfo lista o que o paciente informa: medicamentos, alergias, em especial a contraste iodado, doenças e possível gravidez. Ele retira joias, próteses dentárias removíveis, óculos e objetos metálicos. Com contraste iodado, a fonte cita calor e gosto metálico por alguns minutos. Reações graves são muito incomuns, mas podem surgir coceira, urticária, náusea, falta de ar ou inchaço; erupção pode vir horas ou dias depois. Na fonte, o médico faz a incisão, o tecnólogo obtém as imagens e o radiologista analisa e assina o laudo. No seu serviço, o protocolo local define as funções. Você não escolhe nem administra contraste ou medicamento. Sinal novo: chame a equipe.",
+        "body": "No preparo, RadiologyInfo lista o que o paciente informa: medicamentos, alergias, em especial a contraste iodado, doenças e possível gravidez. Ele retira joias, próteses dentárias removíveis, óculos e objetos metálicos. Com contraste iodado, a fonte cita calor e gosto metálico por alguns minutos. Reações graves são muito incomuns, mas podem surgir coceira, urticária, náusea, falta de ar ou inchaço; erupção pode vir horas ou dias depois. Na fonte, o médico faz a incisão, o profissional de imagem obtém as imagens e o radiologista analisa e assina o laudo. No seu serviço, o protocolo local define as funções. Você não escolhe nem administra contraste ou medicamento. Sinal novo: chame a equipe.",
         "keyPoints": ["Informação do paciente vai para a ficha e para a equipe.", "Você não decide se um sinal é simples: chame a equipe.", "Prescrever, escolher e administrar não são tarefas do estudante."]
       },
       "interactions": [
@@ -478,7 +478,7 @@
           "prompt": "Na aula sobre o mapa vascular, você viu de quem é o ato invasivo. Quem conduz o cateter pelos vasos?",
           "options": [
             { "label": "O estudante, com o manequim", "correct": false, "feedback": "A simulação serve para acompanhar, não para conduzir o ato em paciente. Retome de quem ele é." },
-            { "label": "O técnico que dirige o feixe", "correct": false, "feedback": "No panorama, o técnico dirige o feixe e registra as imagens, sem fazer o ato invasivo. Confira de novo o conceito." },
+            { "label": "O profissional de imagem que dirige o feixe", "correct": false, "feedback": "No panorama, o profissional de imagem dirige o feixe e registra as imagens, sem fazer o ato invasivo. Confira de novo o conceito." },
             { "label": "A pessoa que estiver mais perto", "correct": false, "feedback": "Função não se define por proximidade. Retome o papel de cada um." },
             { "label": "O médico habilitado para o ato", "correct": true, "feedback": "Isso. O médico faz o ato invasivo. A equipe dá apoio de acordo com o protocolo." }
           ],
@@ -489,7 +489,7 @@
           "pairs": [
             { "left": "Médico do procedimento", "right": "Faz a incisão para o acesso" },
             { "left": "Radiologista", "right": "Analisa as imagens e assina o laudo" },
-            { "left": "Tecnólogo, na fonte", "right": "Obtém as imagens do exame" },
+            { "left": "Profissional de imagem, na fonte", "right": "Obtém as imagens do exame" },
             { "left": "Estudante na simulação", "right": "Observa, anota e leva à equipe" }
           ],
           "feedbackCorrect": "Isso. Cada função é clara, e a sua é fazer a informação chegar a quem decide.",
@@ -665,7 +665,7 @@
               { "label": "Teste", "correct": false, "feedback": "Teste de equipamento é outro assunto. Retome as três fases." }
             ],
             "sourceIds": ["rcr-lista-verificacao"] } },
-        "transfer": { "item": { "prompt": "Em outro serviço, durante a observação, uma técnica recém-chegada pergunta quem pode ler a lista em voz alta. Segundo a fonte da aula, qual é a resposta?",
+        "transfer": { "item": { "prompt": "Em outro serviço, durante a observação, uma profissional de imagem recém-chegada pergunta quem pode ler a lista em voz alta. Segundo a fonte da aula, qual é a resposta?",
             "options": [
               { "label": "Só o médico que faz o ato", "correct": false, "feedback": "A fonte não restringe a leitura ao médico. Retome o que ela diz." },
               { "label": "Só o chefe do setor presente", "correct": false, "feedback": "A leitura não depende de chefia. Confira de novo o conceito." },

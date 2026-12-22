@@ -7,7 +7,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m13",
   "contentVersion": "rtg-2026-m13-v1",
   "locale": "en-US",
-  "materialSha256": "69a21e773a4487be11446d0a20758e93c4fcbc275326e4ba6c473e48bd9c9ae0",
+  "materialSha256": "986c9e6dbcdd3d4871487599c7f63ef40534c25960fcc676ce833f6e4c3f59e1",
   "presentation": {
     "title": "Nuclear Medicine, Radiation Therapy, and IR",
     "description": "Overview of nuclear medicine, radiation therapy, and interventional radiology: radiation sources, workflow, team roles, protection, and when to ask for support.",
@@ -758,7 +758,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m13:aula-05:conceito": {
         "kind": "presentation",
         "title": "Live Imaging With the Team in the Room",
-        "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The radiologic technologist directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
+        "body": "In interventional radiology, a physician guides a catheter through blood vessels using fluoroscopy, which produces live x-ray images. The suite has a table, x-ray tube, detector, monitors, catheters, and contrast media to show the vessels. The physician performs the invasive procedure. The diagnostic imaging professional directs the beam and records images. Staff stay in the room and receive radiation scattered by the patient, especially on the tube side. Staff combine protective measures per facility protocol: lead apron, thyroid shield, lead glasses, ceiling-suspended shield, and distance. In this controlled area, access is limited to essential personnel, who wear dosimeters.",
         "keyPoints": [
           "The patient is the main source of scatter radiation for staff.",
           "Use an apron, thyroid shield, lead glasses, a suspended shield, and distance together.",
@@ -943,7 +943,7 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m13:aula-06:conceito": {
         "kind": "presentation",
         "title": "Three Questions for Any Department",
-        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Technologists' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
+        "body": "Where's the source? In nuclear medicine, it's the patient after receiving a radiopharmaceutical. In external beam radiation therapy, it's the treatment machine. In interventional radiology, it's the tube, with scatter in the room. What do we check? In nuclear medicine, patient ID, records, and contamination. In radiation therapy, position against a reference. In interventional radiology, shielding and access. Who do I call? The department lead and the radiation safety officer. Imaging professionals' duties vary by country and facility, and the facility defines each role. As a supervised student, you don't administer radiopharmaceuticals, plan or deliver a dose, or perform invasive procedures.",
         "keyPoints": [
           "Is the source in the patient, the treatment machine, or the tube?",
           "What do we check first: records, position, or shielding?",
@@ -1044,14 +1044,14 @@ export const RTG_2026_M13_EN_US: RtgUnitLocaleOverlay = {
           "incorrect": "Not yet. Reread the question and compare each option with the lesson concept."
         },
         "prompt": "What do you do at this point?",
-        "context": "On your nuclear medicine rotation, a busy technologist holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
+        "context": "On your nuclear medicine rotation, a busy imaging professional holds out a shielded syringe and says, \"Give this to Mr. Jorge for me. We've already identified him. I'll check later.\" Mr. Jorge is sitting beside you with his IV line in place.",
         "options": {
           "option:rtg-2026:m13:aula-06:i4:a": {
             "label": "Give the injection slowly, since someone already checked his identity",
             "explanation": "Administering it is outside the student's role. The person administering it must verify the patient's identity beforehand. Review the limits of your role."
           },
           "option:rtg-2026:m13:aula-06:i4:b": {
-            "label": "Hold the shielded syringe until the technologist comes back",
+            "label": "Hold the shielded syringe until the imaging professional comes back",
             "explanation": "Holding the syringe counts as handling radioactive material. Review which tasks are outside your role in this department."
           },
           "option:rtg-2026:m13:aula-06:i4:c": {

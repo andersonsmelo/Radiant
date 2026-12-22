@@ -6,7 +6,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-tc",
-  "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b",
+  "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01",
   "trackId": "track:rtg-2026:s-tc",
   "unitId": "unit:rtg-2026:s-tc",
   "contentVersion": "rtg-2026-s-tc-v1",
@@ -1618,7 +1618,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No treino simulado de injeção, Dona Marta fala: \"Está doendo e inchando aqui no braço, onde está a agulha\". A injeção simulada segue em andamento, e o tecnólogo Caio está no console.",
+              "context": "No treino simulado de injeção, Dona Marta fala: \"Está doendo e inchando aqui no braço, onde está a agulha\". A injeção simulada segue em andamento, e o profissional de imagem Caio está no console.",
               "prompt": "O que você faz diante da fala dela?",
               "options": [
                 {
@@ -7990,7 +7990,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     },
     {
       "schemaVersion": 1,
@@ -7999,7 +7999,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     },
     {
       "schemaVersion": 1,
@@ -8008,7 +8008,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     },
     {
       "schemaVersion": 1,
@@ -8017,7 +8017,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     },
     {
       "schemaVersion": 1,
@@ -8026,7 +8026,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     },
     {
       "schemaVersion": 1,
@@ -8035,7 +8035,7 @@ export const RTG_2026_S_TC: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "e57907817c85536f31fbfcae9e4d52604a0d41a799a26c4f520e0731f907567b"
+      "materialSha256": "18930a047fa2076ab97f2063c85b212f5a30083f83fd5880d13798e50efdeb01"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

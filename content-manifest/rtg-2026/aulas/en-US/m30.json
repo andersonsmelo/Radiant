@@ -96,7 +96,7 @@
           "prompt": "In M12, you learned who interprets bone densitometry results. Who is it?",
           "options": [
             {
-              "label": "The technologist who positioned the patient",
+              "label": "The imaging professional who positioned the patient",
               "correct": false,
               "feedback": "Positioning and checking technique are your role; interpreting the results is not."
             },
@@ -196,7 +196,7 @@
               "feedback": "True: that difference in absorption lets the software separate one tissue from the other."
             },
             {
-              "text": "With the result on screen, the technologist explains what it means to the patient.",
+              "text": "With the result on screen, the imaging professional explains what it means to the patient.",
               "correct": false,
               "feedback": "False: the physician interprets the results; you can explain how the scan works, not what the results mean."
             }

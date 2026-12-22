@@ -7,7 +7,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m07",
   "contentVersion": "rtg-2026-m07-v1",
   "locale": "en-US",
-  "materialSha256": "bfac003307b60417637fef6c93fd11d2a47781b4fc9aa0bf7ddbddc7b6b0f159",
+  "materialSha256": "3be3a304124a12709db17deae57ed1f1c7288b574a78a979b6116a666c8b7056",
   "presentation": {
     "title": "Musculoskeletal Positioning",
     "description": "Connect bony landmarks of the limbs, girdles, and spine to introductory projections, alignment and coverage criteria, and safe adaptations for patient limitations.",
@@ -335,7 +335,7 @@ export const RTG_2026_M07_EN_US: RtgUnitLocaleOverlay = {
         "options": {
           "option:rtg-2026:m07:aula-02:i5:a": {
             "label": "Record a diagnosis of dislocation",
-            "explanation": "Naming the injury is diagnosis, which is outside the student's and technologist's roles. Stick to what the image shows."
+            "explanation": "Naming the injury is diagnosis, which is outside the student's and imaging professional's roles. Stick to what the image shows."
           },
           "option:rtg-2026:m07:aula-02:i5:b": {
             "label": "Repeat the projection until the head is centered",

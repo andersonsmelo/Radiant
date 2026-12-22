@@ -262,7 +262,7 @@
             { "label": "Deixa a Duda apenas dar um passo para trás", "correct": false, "feedback": "Um passo não substitui sair da sala nem a proteção exigida. O espalhamento sai em todas as direções." } ],
           "help": "Pergunte quem precisa estar na sala no momento da exposição.", "sourceIds": ["iaea-ssg46-2018"] },
         { "id": "i5", "type": "case-decision", "role": "transfer",
-          "context": "Radiografia com equipamento móvel num leito de enfermaria simulada. Há outro leito ocupado ao lado, que não pode ser removido, e um visitante parado perto da porta. O técnico responsável prepara o equipamento e pergunta a você, estagiário, o que observou no ambiente.",
+          "context": "Radiografia com equipamento móvel num leito de enfermaria simulada. Há outro leito ocupado ao lado, que não pode ser removido, e um visitante parado perto da porta. O profissional de imagem responsável prepara o equipamento e pergunta a você, estagiário, o que observou no ambiente.",
           "prompt": "O que você descreve à equipe antes do disparo?",
           "options": [
             { "label": "O leito vizinho sem barreira e o visitante próximo", "correct": true, "feedback": "Isso. Você descreve e a equipe decide: a proteção pede barreira ou distância para os demais pacientes e distância para o público." },
@@ -350,11 +350,11 @@
             { "label": "Efeito Compton, por envolver espalhamento", "correct": false, "feedback": "Compton é interação física do fóton com a matéria, não um efeito biológico." } ],
           "help": "Procure no texto as palavras que indicam limiar e gravidade.", "sourceIds": ["icrpaedia-efeitos"] },
         { "id": "i4", "type": "case-decision", "role": "safety", "criticalSafety": true,
-          "context": "Dona Marta, paciente simulada, aguarda uma radiografia de tórax. Ela conta que uma vizinha falou que raio X dá câncer e pergunta a você, estagiário, se ela vai ficar doente por causa do exame de hoje. O técnico responsável está na sala ao lado.",
+          "context": "Dona Marta, paciente simulada, aguarda uma radiografia de tórax. Ela conta que uma vizinha falou que raio X dá câncer e pergunta a você, estagiário, se ela vai ficar doente por causa do exame de hoje. O profissional de imagem responsável está na sala ao lado.",
           "prompt": "Qual resposta respeita o seu limite como estudante?",
           "options": [
             { "label": "Garantir que o exame de hoje não traz risco nenhum", "correct": false, "feedback": "Prometer risco zero é uma previsão que ninguém pode fazer, e ainda fecha a conversa dela com a equipe." },
-            { "label": "Acolher a dúvida e chamar o técnico para responder", "correct": true, "feedback": "Isso. Você acolhe, não prevê nada sobre ela e leva a pergunta a quem responde pelo exame." },
+            { "label": "Ouvir a dúvida e chamar o profissional de imagem", "correct": true, "feedback": "Isso. Você acolhe, não prevê nada sobre ela e leva a pergunta a quem responde pelo exame." },
             { "label": "Estimar a chance dela pelo número de exames feitos", "correct": false, "feedback": "Calcular risco individual não é papel do estudante. Retome o que a aula diz sobre populações." },
             { "label": "Dizer que a vizinha tem razão e sugerir cancelar", "correct": false, "feedback": "Assustar e sugerir cancelamento é interferir numa decisão clínica que não é sua." } ],
           "help": "Pergunte: esta resposta é conceito geral ou previsão sobre a Dona Marta?", "sourceIds": ["icrpaedia-efeitos", "iaea-ssg46-2018"] },
@@ -445,11 +445,11 @@
           "feedbackIncorrect": "Confira de novo: o dosímetro sai do quadro antes do turno e volta para junto do dosímetro padrão quando não está em uso.",
           "help": "Pense no começo e no fim do dia: onde o dosímetro fica quando não está com você?", "sourceIds": ["iaea-gsr-part3-2014", "iaea-ssg46-2018"] },
         { "id": "i4", "type": "case-decision", "role": "practice",
-          "context": "No serviço simulado, três situações aparecem no mesmo dia: falta vestimenta de proteção para todas as salas; ninguém foi designado como responsável pela proteção radiológica; e um técnico percebe um defeito que pode aumentar a dose. A Profa. Lia pede que você separe quem responde por quê, segundo os princípios de proteção.",
+          "context": "No serviço simulado, três situações aparecem no mesmo dia: falta vestimenta de proteção para todas as salas; ninguém foi designado como responsável pela proteção radiológica; e um profissional de imagem percebe um defeito que pode aumentar a dose. A Profa. Lia pede que você separe quem responde por quê, segundo os princípios de proteção.",
           "prompt": "Qual separação de responsabilidades está de acordo com a boa prática de proteção?",
           "options": [
-            { "label": "Recursos e designação: a direção do serviço. Informar o defeito: o técnico", "correct": true, "feedback": "Isso. A direção do serviço assegura recursos e designa o responsável; cada membro da equipe informa de imediato o que pode aumentar o risco." },
-            { "label": "Recursos e designação: o técnico. Informar o defeito: o paciente", "correct": false, "feedback": "Prover recursos e designar funções não é atribuição do técnico, e o aviso não depende do paciente." },
+            { "label": "Recursos e designação: a direção do serviço. Informar o defeito: o profissional de imagem", "correct": true, "feedback": "Isso. A direção do serviço assegura recursos e designa o responsável; cada membro da equipe informa de imediato o que pode aumentar o risco." },
+            { "label": "Recursos e designação: o profissional de imagem. Informar o defeito: o paciente", "correct": false, "feedback": "Prover recursos e designar funções não é atribuição do profissional de imagem, e o aviso não depende do paciente." },
             { "label": "Recursos: o paciente. Designação e defeito: o estagiário do plantão", "correct": false, "feedback": "Nem paciente nem estagiário respondem pela estrutura do serviço. Retome quem é o principal responsável." },
             { "label": "Tudo cabe ao responsável, e o restante da equipe só aguarda ordens", "correct": false, "feedback": "O responsável é designado pela direção do serviço, e cada membro da equipe tem o dever de informar eventos." } ],
           "help": "Pergunte quem tem poder para prover recursos e quem está perto o bastante para notar o defeito.", "sourceIds": ["iaea-gsr-part3-2014"] },
@@ -471,10 +471,10 @@
           "options": [
             { "label": "O mesmo limite do trabalhador, de 20 mSv", "correct": false, "feedback": "Esse valor é o limite do trabalhador (média de 5 anos), não do paciente." },
             { "label": "O mesmo limite do público, de 1 mSv", "correct": false, "feedback": "Esse valor vale para o indivíduo do público. O paciente está em outra categoria de exposição." },
-            { "label": "Um limite definido pelo técnico em cada exame", "correct": false, "feedback": "O técnico não define limite de dose. Retome quais princípios valem para o paciente." },
+            { "label": "Um limite definido pelo profissional de imagem em cada exame", "correct": false, "feedback": "O profissional de imagem não define limite de dose. Retome quais princípios valem para o paciente." },
             { "label": "Não há limite: valem justificação e otimização", "correct": true, "feedback": "Isso. Os limites de dose não se aplicam à exposição médica de pacientes; a exposição precisa ser justificada e otimizada." } ],
           "sourceIds": ["iaea-gsr-part3-2014", "icrpaedia-dose-limits"] },
-        { "prompt": "Uma técnica do serviço simulado descobre que está grávida. Qual é o primeiro passo dela?",
+        { "prompt": "Uma profissional de imagem do serviço simulado descobre que está grávida. Qual é o primeiro passo dela?",
           "options": [
             { "label": "Notificar a direção do serviço", "correct": true, "feedback": "Isso. Avisar não é motivo de afastamento: permite ao serviço adaptar as condições de trabalho para proteger o embrião ou feto." },
             { "label": "Parar de usar o dosímetro até o parto", "correct": false, "feedback": "A monitoração individual continua sendo exigida de quem trabalha exposto." },
@@ -540,20 +540,20 @@
           "feedbackIncorrect": "Retome a pergunta de cada linha: a medida afasta você, encurta a exposição, coloca material no caminho ou mantém o paciente parado?",
           "help": "Três das medidas protegem quem está perto; uma evita que alguém precise segurar o paciente.", "sourceIds": ["cdc-alara", "radiopaedia-inverso-quadrado", "iaea-ssg46-2018"] },
         { "id": "i4", "type": "case-decision", "role": "safety", "criticalSafety": true,
-          "context": "Plantão simulado. Uma criança de 4 anos não para quieta para a radiografia. A mãe, visivelmente grávida, se oferece para segurá-la na mesa. Um colega apressado diz: 'Deixa ela segurar, é rapidinho'. O técnico responsável foi buscar o detector na sala ao lado.",
+          "context": "Plantão simulado. Uma criança de 4 anos não para quieta para a radiografia. A mãe, visivelmente grávida, se oferece para segurá-la na mesa. Um colega apressado diz: 'Deixa ela segurar, é rapidinho'. O profissional de imagem responsável foi buscar o detector na sala ao lado.",
           "prompt": "Qual é a sua ação agora, como estudante?",
           "options": [
             { "label": "Deixar a mãe segurar, já que será rápido", "correct": false, "feedback": "Rapidez não muda a conduta: quem ajuda a segurar não deve estar gestante, e a equipe ainda não decidiu." },
             { "label": "Segurar a criança você mesmo, sem avisar", "correct": false, "feedback": "Você se exporia sem que a equipe decidisse. Retome o que fazer diante de dúvida." },
             { "label": "Pedir à mãe que segure só o detector", "correct": false, "feedback": "Segurar o receptor com as mãos durante a exposição é proibido, e ela continuaria exposta." },
-            { "label": "Parar, avisar o técnico e descrever a situação", "correct": true, "feedback": "Isso. Você interrompe o atalho e leva os fatos ao técnico: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe." } ],
+            { "label": "Parar e relatar o caso ao profissional de imagem", "correct": true, "feedback": "Isso. Você interrompe o atalho e leva os fatos ao profissional de imagem: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe." } ],
           "help": "Procure no caso quem deve ser evitado como acompanhante na exposição.", "sourceIds": ["iaea-ssg46-2018", "iaea-gsr-part3-2014"] },
         { "id": "i5", "type": "case-decision", "role": "transfer",
-          "context": "Centro cirúrgico simulado. Um equipamento móvel vai ser usado, e você acompanha o técnico. Um profissional da equipe cirúrgica, sem vestimenta de proteção, apoia a mão sobre o campo, perto do paciente, e diz que não vai sair dali. O técnico ainda ajusta o equipamento e não viu.",
+          "context": "Centro cirúrgico simulado. Um equipamento móvel vai ser usado, e você acompanha o profissional de imagem. Alguém da equipe cirúrgica, sem vestimenta de proteção, apoia a mão sobre o campo, perto do paciente, e diz que não vai sair dali. Quem ajusta o equipamento ainda não viu a mão no campo.",
           "prompt": "O que você faz antes de qualquer exposição?",
           "options": [
             { "label": "Espera o disparo e comenta depois, para não atrasar", "correct": false, "feedback": "Depois da exposição o aviso já não protege a pessoa que estava no feixe." },
-            { "label": "Avisa o técnico agora sobre o que você observou", "correct": true, "feedback": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O técnico e a equipe decidem o próximo passo." },
+            { "label": "Relata já o que viu ao profissional de imagem", "correct": true, "feedback": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O profissional de imagem e a equipe decidem o próximo passo." },
             { "label": "Pede ao profissional que assine um termo de risco", "correct": false, "feedback": "Um papel não substitui a proteção, e essa negociação não cabe ao estudante." },
             { "label": "Aciona você mesmo o disparo, para encurtar o tempo", "correct": false, "feedback": "Estudante não dispara por conta própria, menos ainda com alguém desprotegido junto ao campo." } ],
           "help": "Compare o que você vê com o que se espera de quem fica perto do feixe.", "sourceIds": ["iaea-ssg46-2018"] }
@@ -565,7 +565,7 @@
         { "prompt": "Na sala simulada, qual destas cenas pede que você pare e chame a equipe antes do disparo?",
           "options": [
             { "label": "Criança contida pelo irmão de 16 anos", "correct": true, "feedback": "Isso. Acompanhante é adulto orientado e protegido; criança é evitada quando há outra pessoa. Você para, descreve o que viu e a equipe decide." },
-            { "label": "Técnico observando o paciente pelo visor", "correct": false, "feedback": "Essa é a posição esperada do operador: na cabine, com o paciente à vista." },
+            { "label": "Profissional de imagem observando o paciente pelo visor", "correct": false, "feedback": "Essa é a posição esperada do operador: na cabine, com o paciente à vista." },
             { "label": "Paciente sozinho na sala, de porta fechada", "correct": false, "feedback": "Acesso restrito e só o paciente na sala é a condição esperada, não um alerta." },
             { "label": "Criança contida por imobilizador mecânico", "correct": false, "feedback": "O serviço dispõe de imobilização mecânica justamente para que ninguém precise segurar o paciente." } ],
           "sourceIds": ["iaea-ssg46-2018", "iaea-gsr-part3-2014"] },
@@ -574,7 +574,7 @@
             { "label": "Usar um dosímetro individual do serviço", "correct": false, "feedback": "O dosímetro é exigido de quem trabalha exposto, não do acompanhante." },
             { "label": "Usar vestimenta de proteção adequada", "correct": true, "feedback": "Isso. O acompanhante usa equipamento de proteção individual compatível com o procedimento." },
             { "label": "Segurar o receptor de imagem com as mãos", "correct": false, "feedback": "Isso é proibido. O papel dele é confortar a criança, não sustentar o receptor." },
-            { "label": "Assinar o registro do exame pelo técnico", "correct": false, "feedback": "Registro do exame é atribuição da equipe, não do acompanhante." } ],
+            { "label": "Assinar o registro do exame pelo profissional de imagem", "correct": false, "feedback": "Registro do exame é atribuição da equipe, não do acompanhante." } ],
           "sourceIds": ["iaea-ssg46-2018", "iaea-gsr-part3-2014"] }
       ],
       "recovery": {
@@ -588,7 +588,7 @@
             "sourceIds": ["iaea-ssg46-2018"] } },
         "transfer": { "item": { "prompt": "Numa sala de radiografia simulada, um familiar se oferece para segurar o receptor de imagem com as mãos atrás do paciente. O que você faz?",
           "options": [
-            { "label": "Para e avisa o técnico: isso é proibido", "correct": true, "feedback": "Isso. Fora da radiografia odontológica intraoral, ninguém segura o receptor com as mãos durante a exposição; a equipe busca outro meio de apoio." },
+            { "label": "Para e alerta o profissional: isso é proibido", "correct": true, "feedback": "Isso. Fora da radiografia odontológica intraoral, ninguém segura o receptor com as mãos durante a exposição; a equipe busca outro meio de apoio." },
             { "label": "Aceita, desde que ele use luvas comuns", "correct": false, "feedback": "Luvas comuns não são blindagem, e a proibição continua valendo." },
             { "label": "Aceita, se o disparo for bem curto", "correct": false, "feedback": "A duração não torna a prática permitida." },
             { "label": "Segura você mesmo, para poupar o familiar", "correct": false, "feedback": "A proibição vale para qualquer pessoa, inclusive para você." } ],

@@ -6,7 +6,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m30",
-  "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca",
+  "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397",
   "trackId": "track:rtg-2026:m30",
   "unitId": "unit:rtg-2026:m30",
   "contentVersion": "rtg-2026-m30-v1",
@@ -144,7 +144,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
               "options": [
                 {
                   "id": "option:rtg-2026:m30:aula-01:i1:a",
-                  "label": "O tecnólogo que posicionou a pessoa",
+                  "label": "O profissional de imagem que posicionou a pessoa",
                   "explanation": "Posicionar e conferir a técnica é o seu papel; interpretar o resultado, não."
                 },
                 {
@@ -297,7 +297,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
                 },
                 {
                   "id": "statement:rtg-2026:m30:aula-01:i3:4",
-                  "text": "Com o resultado na tela, o tecnólogo diz à pessoa o que ele significa.",
+                  "text": "Com o resultado na tela, o profissional de imagem diz à pessoa o que ele significa.",
                   "isTrue": false,
                   "explanation": "Errado: o resultado é interpretado pelo médico; você pode explicar o exame, mas não o que o resultado significa."
                 }
@@ -6773,7 +6773,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     },
     {
       "schemaVersion": 1,
@@ -6782,7 +6782,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     },
     {
       "schemaVersion": 1,
@@ -6791,7 +6791,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     },
     {
       "schemaVersion": 1,
@@ -6800,7 +6800,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     },
     {
       "schemaVersion": 1,
@@ -6809,7 +6809,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     },
     {
       "schemaVersion": 1,
@@ -6818,7 +6818,7 @@ export const RTG_2026_M30: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "72bc56089be700254371f2247acf8ddc5484e419ef391a9e5a8bd3c1eefa1dca"
+      "materialSha256": "372fc4925b723f5d1442d93a917f427078034d2b57e285462eb4b5723d17b397"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

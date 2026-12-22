@@ -6,7 +6,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m13",
-  "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42",
+  "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660",
   "trackId": "track:rtg-2026:m13",
   "unitId": "unit:rtg-2026:m13",
   "contentVersion": "rtg-2026-m13-v1",
@@ -785,7 +785,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Radiação para tratar",
-            "body": "Na radioterapia, a radiação ionizante não forma imagem: ela é o tratamento. O objetivo é destruir células do tumor ou impedir que se multipliquem, para curar, controlar a doença ou aliviar sintomas. Na radioterapia externa, o aparelho fica afastado do paciente e as aplicações costumam ser diárias, de segunda a sexta. Na braquiterapia, a fonte fica em contato com a região tratada. Na equipe, o radio-oncologista define e prescreve; a física médica calcula a dose e controla a qualidade dos aparelhos; o técnico ou tecnólogo posiciona o paciente e opera o aparelho; a enfermagem orienta os cuidados. Antes de cada aplicação, marcas na pele ajudam a conferir a posição planejada.",
+            "body": "Na radioterapia, a radiação ionizante não forma imagem: ela é o tratamento. O objetivo é destruir células do tumor ou impedir que se multipliquem, para curar, controlar a doença ou aliviar sintomas. Na radioterapia externa, o aparelho fica afastado do paciente e as aplicações costumam ser diárias, de segunda a sexta. Na braquiterapia, a fonte fica em contato com a região tratada. Na equipe, o radio-oncologista define e prescreve; a física médica calcula a dose e controla a qualidade dos aparelhos; o profissional de imagem posiciona o paciente e opera o aparelho; a enfermagem orienta os cuidados. Antes de cada aplicação, marcas na pele ajudam a conferir a posição planejada.",
             "keyPoints": [
               "Diagnóstico: radiação para ver. Radioterapia: radiação para tratar.",
               "Quem prescreve, quem calcula e quem posiciona são pessoas diferentes.",
@@ -874,7 +874,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
                 },
                 {
                   "id": "pair:rtg-2026:m13:aula-03:i2:3",
-                  "left": "Técnico ou tecnólogo",
+                  "left": "Profissional de imagem",
                   "right": "Posiciona o paciente e opera o aparelho"
                 },
                 {
@@ -953,7 +953,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Na simulação, você acompanha o posicionamento de Dona Marta para a aplicação do dia. De um lado do corpo, as marcas na pele estão quase apagadas. A técnica responsável foi chamada à sala de comando. Dona Marta diz: 'Pode alinhar pelo que der, é só hoje'.",
+              "context": "Na simulação, você acompanha o posicionamento de Dona Marta para a aplicação do dia. De um lado do corpo, as marcas na pele estão quase apagadas. A profissional de imagem responsável foi chamada à sala de comando. Dona Marta diz: 'Pode alinhar pelo que der, é só hoje'.",
               "prompt": "O que você faz agora?",
               "options": [
                 {
@@ -969,11 +969,11 @@ export const RTG_2026_M13: ProductionBatchV1 = {
                 {
                   "id": "option:rtg-2026:m13:aula-03:i4:c",
                   "label": "Pede a Dona Marta que mostre onde ficava a marca",
-                  "explanation": "A memória da paciente não substitui a referência do planejamento. A dúvida vai para a técnica responsável."
+                  "explanation": "A memória da paciente não substitui a referência do planejamento. A dúvida vai para a profissional de imagem responsável."
                 },
                 {
                   "id": "option:rtg-2026:m13:aula-03:i4:d",
-                  "label": "Para e avisa a técnica antes de qualquer ajuste",
+                  "label": "Para e avisa a profissional de imagem antes de qualquer ajuste",
                   "explanation": "Isso. As marcas guiam a posição em toda aplicação. Se estão apagadas, quem confere e resolve é a equipe do tratamento."
                 }
               ],
@@ -1410,7 +1410,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Imagem ao vivo, equipe dentro da sala",
-            "body": "Na radiologia intervencionista, o médico conduz um cateter por dentro dos vasos, guiado por fluoroscopia: raios X convertidos em vídeo. A sala reúne mesa, tubo de raios X, detector, monitores, cateteres e contraste, que torna os vasos visíveis. O médico faz o ato invasivo; o técnico ou tecnólogo dirige o feixe e registra as imagens. Como a equipe fica na sala, recebe radiação espalhada pelo paciente, mais intensa do lado do tubo. As barreiras se somam, conforme o protocolo do serviço: avental plumbífero, protetor de tireoide, óculos plumbíferos, anteparo suspenso e distância. A sala é área controlada: só entra quem é necessário ao procedimento, e a equipe usa dosímetro.",
+            "body": "Na radiologia intervencionista, o médico conduz um cateter por dentro dos vasos, guiado por fluoroscopia: raios X convertidos em vídeo. A sala reúne mesa, tubo de raios X, detector, monitores, cateteres e contraste, que torna os vasos visíveis. O médico faz o ato invasivo; o profissional de imagem dirige o feixe e registra as imagens. Como a equipe fica na sala, recebe radiação espalhada pelo paciente, mais intensa do lado do tubo. As barreiras se somam, conforme o protocolo do serviço: avental plumbífero, protetor de tireoide, óculos plumbíferos, anteparo suspenso e distância. A sala é área controlada: só entra quem é necessário ao procedimento, e a equipe usa dosímetro.",
             "keyPoints": [
               "A maior fonte para a equipe é o espalhamento que sai do paciente.",
               "Avental, protetor de tireoide, óculos, anteparo e distância se somam.",
@@ -1723,7 +1723,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
           "role": "concept",
           "payload": {
             "title": "Três perguntas para qualquer setor",
-            "body": "Diante de um setor novo, faça três perguntas. Onde está a fonte? Na medicina nuclear, no paciente que recebeu o radiofármaco; na radioterapia externa, no aparelho de tratamento; na intervencionista, no tubo, com espalhamento na sala. O que se confere? Na medicina nuclear, identificação, registro e contaminação; na radioterapia, a posição contra a referência; na intervencionista, barreiras e acesso. Quem eu chamo? O responsável pelo setor e o responsável pela proteção radiológica. O alcance da atuação do técnico ou tecnólogo varia entre países e serviços; o serviço define o que cada um faz. Como estudante, sob supervisão, você não administra radiofármaco, não planeja nem entrega dose nem faz ato invasivo.",
+            "body": "Diante de um setor novo, faça três perguntas. Onde está a fonte? Na medicina nuclear, no paciente que recebeu o radiofármaco; na radioterapia externa, no aparelho de tratamento; na intervencionista, no tubo, com espalhamento na sala. O que se confere? Na medicina nuclear, identificação, registro e contaminação; na radioterapia, a posição contra a referência; na intervencionista, barreiras e acesso. Quem eu chamo? O responsável pelo setor e o responsável pela proteção radiológica. O alcance da atuação do profissional de imagem varia entre países e serviços; o serviço define o que cada um faz. Como estudante, sob supervisão, você não administra radiofármaco, não planeja nem entrega dose nem faz ato invasivo.",
             "keyPoints": [
               "Onde está a fonte: no paciente, no aparelho ou no tubo?",
               "O que se confere antes: registro, posição ou barreiras?",
@@ -1892,7 +1892,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No rodízio de medicina nuclear, uma técnica atarefada estende a você uma seringa dentro do protetor blindado e diz: 'Aplica no Seu Jorge para mim, ele já foi identificado, depois eu confiro'. Seu Jorge está sentado ao lado, com o acesso na veia.",
+              "context": "No rodízio de medicina nuclear, uma profissional de imagem atarefada estende a você uma seringa dentro do protetor blindado e diz: 'Aplica no Seu Jorge para mim, ele já foi identificado, depois eu confiro'. Seu Jorge está sentado ao lado, com o acesso na veia.",
               "prompt": "O que você faz agora?",
               "options": [
                 {
@@ -1902,7 +1902,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m13:aula-06:i4:b",
-                  "label": "Segura a seringa blindada até a técnica voltar",
+                  "label": "Segura a seringa blindada até a profissional de imagem voltar",
                   "explanation": "Segurar a seringa já é manipular material radioativo. Confira de novo o que o estudante não faz neste setor."
                 },
                 {
@@ -6001,7 +6001,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     },
     {
       "schemaVersion": 1,
@@ -6010,7 +6010,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     },
     {
       "schemaVersion": 1,
@@ -6019,7 +6019,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     },
     {
       "schemaVersion": 1,
@@ -6028,7 +6028,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     },
     {
       "schemaVersion": 1,
@@ -6037,7 +6037,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     },
     {
       "schemaVersion": 1,
@@ -6046,7 +6046,7 @@ export const RTG_2026_M13: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9804cc415482a5e981a8229acc7b89b6e949a5cc9d1bd1f2e95170a449d59b42"
+      "materialSha256": "74d6d958aad36af2f0de3c7bd529fbaad40488a82b6e18f28646c79b60b1f660"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

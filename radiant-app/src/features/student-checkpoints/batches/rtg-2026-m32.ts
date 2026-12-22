@@ -6,7 +6,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m32",
-  "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432",
+  "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d",
   "trackId": "track:rtg-2026:m32",
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
@@ -6522,7 +6522,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
           "competencyIds": [
             "competency:rtg-2026:m32:aula-03"
           ],
-          "prompt": "Em outra sala da simulação, o técnico nota que o feixe parece cair mais para um lado que a luz. O que ele faz?",
+          "prompt": "Em outra sala da simulação, o profissional de imagem nota que o feixe parece cair mais para um lado que a luz. O que ele faz?",
           "options": [
             {
               "id": "option:rtg-2026:m32:aula-03:rt:a",
@@ -6780,7 +6780,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     },
     {
       "schemaVersion": 1,
@@ -6789,7 +6789,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     },
     {
       "schemaVersion": 1,
@@ -6798,7 +6798,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     },
     {
       "schemaVersion": 1,
@@ -6807,7 +6807,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     },
     {
       "schemaVersion": 1,
@@ -6816,7 +6816,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     },
     {
       "schemaVersion": 1,
@@ -6825,7 +6825,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "1a1810df66b8699c1c54b8f2086ba77c070b0f93ba87efc0f21730a7f73be432"
+      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

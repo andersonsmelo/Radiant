@@ -4,7 +4,7 @@
     "id": "m01",
     "code": "M01",
     "title": "Entering the Profession and Patient Care",
-    "summary": "Learn the technologist's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication."
+    "summary": "Learn the imaging professional's role on the team and practice the safety checks before any image: patient ID, hand hygiene, reasons to pause, privacy, and communication."
   },
   "sources": [
     {
@@ -84,7 +84,7 @@
     {
       "id": "m01-01",
       "code": "M01.01",
-      "title": "The Technologist's Role",
+      "title": "The Imaging Professional's Role",
       "objective": "Today you will learn to separate technical tasks from clinical decisions and recognize when to ask the team for support.",
       "competency": "Distinguish technical tasks, clinical decisions, and support requests.",
       "minutes": 5,
@@ -107,7 +107,7 @@
       },
       "concept": {
         "title": "Three kinds of situations",
-        "body": "In medical imaging, the radiologic technologist performs image acquisition: operating equipment, positioning, checking technical quality, and guiding patients and companions. Ordering an exam, interpreting the image, and issuing the report are clinical decisions. Interpretation belongs to the provider authorized by the facility, and students never interpret or give results. Local teams define exact duties. There is also a third situation: uncertainty. When instructions are unclear or something does not match, describe what you saw and ask for support before continuing. In this path, you practice as a student in supervised simulation.",
+        "body": "In medical imaging, the diagnostic imaging professional performs image acquisition: operating equipment, positioning, checking technical quality, and guiding patients and companions. Ordering an exam, interpreting the image, and issuing the report are clinical decisions. Interpretation belongs to the provider authorized by the facility, and students never interpret or give results. Local teams define exact duties. There is also a third situation: uncertainty. When instructions are unclear or something does not match, describe what you saw and ask for support before continuing. In this path, you practice as a student in supervised simulation.",
         "keyPoints": [
           "Technical task: acquire a quality image and guide the patient.",
           "Clinical decision: ordering, interpreting, and reporting are outside acquisition.",

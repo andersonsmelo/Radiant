@@ -3,7 +3,7 @@
   "unit": {
     "id": "s-us",
     "code": "S-US",
-    "title": "Ultrasound for the Technologist",
+    "title": "Ultrasound for the Imaging Professional",
     "summary": "Sound, echo, transducer, frequency, modes, and artifacts, ultrasound safety, and the boundary between student tasks and team responsibilities."
   },
   "sources": [
@@ -1678,7 +1678,7 @@
     {
       "id": "s-us-06",
       "code": "S-US.06",
-      "title": "Where the Technologist Fits In",
+      "title": "Where the Imaging Professional Fits In",
       "objective": "Today you will learn to separate universal support tasks from what you confirm with supervision and what is never a student's role.",
       "competency": "Separar o apoio que o estudante pode dar do alcance que a supervisão informa e da interpretação, que não é dele.",
       "minutes": 5,
@@ -1701,7 +1701,7 @@
       },
       "concept": {
         "title": "Your role on the team",
-        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or technologist performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
+        "body": "The scope of who works in ultrasound varies by facility. In most countries, a sonographer or another imaging professional performs the scan and a radiologist interprets it; local rules and facility policies define who scans and who signs the report, with duties shared across the team. That is why you ask and follow site policy. Valid everywhere: prepping the room and equipment, cleaning the transducer, greeting and identifying the patient, documenting, and assisting the operator. Never a student's role: interpreting images, sharing results with the patient, or deciding clinical management. When in doubt, describe and ask.",
         "keyPoints": [
           "Scope of each role (prep, scanning, reporting) varies by facility; ask and follow local policy.",
           "Everywhere, students support: room setup, transducer cleaning, greeting, and documentation.",

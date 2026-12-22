@@ -7,7 +7,7 @@ export const RTG_2026_PRESENTATIONS: Readonly<Record<string, ProductionCatalogEn
   "batch:rtg-2026:m01": {
     "slug": "rtg-2026-m01",
     "title": "Entrar na profissão e cuidar",
-    "description": "Você conhece o papel do tecnólogo na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação.",
+    "description": "Você conhece o papel do profissional de imagem na equipe e pratica as conferências que vêm antes de qualquer imagem: identidade, higiene, sinais de pausa, privacidade e comunicação.",
     "unitTitle": "Entrar na profissão e cuidar",
     "reward": {
       "id": "node:reward:rtg-2026:m01",
@@ -435,13 +435,13 @@ export const RTG_2026_PRESENTATIONS: Readonly<Record<string, ProductionCatalogEn
   },
   "batch:rtg-2026:s-us": {
     "slug": "rtg-2026-s-us",
-    "title": "Ultrassonografia para o tecnólogo",
+    "title": "Ultrassonografia para o profissional de imagem",
     "description": "Som, eco, transdutor, frequência, modos e artefatos, a segurança do ultrassom e o limite do que cabe ao aluno e à equipe.",
-    "unitTitle": "Ultrassonografia para o tecnólogo",
+    "unitTitle": "Ultrassonografia para o profissional de imagem",
     "reward": {
       "id": "node:reward:rtg-2026:s-us",
       "title": "Unidade concluída",
-      "description": "Você concluiu a unidade Ultrassonografia para o tecnólogo."
+      "description": "Você concluiu a unidade Ultrassonografia para o profissional de imagem."
     }
   }
 };

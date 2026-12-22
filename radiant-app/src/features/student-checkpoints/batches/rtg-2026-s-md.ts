@@ -6,7 +6,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:s-md",
-  "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3",
+  "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04",
   "trackId": "track:rtg-2026:s-md",
   "unitId": "unit:rtg-2026:s-md",
   "contentVersion": "rtg-2026-s-md-v1",
@@ -2676,7 +2676,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:s-md:aula-02:c1:d",
-            "label": "O ajuste que cada tecnólogo define no turno"
+            "label": "O ajuste que cada profissional de imagem define no turno"
           }
         ],
         "correctOptionId": "option:rtg-2026:s-md:aula-02:c1:b",
@@ -7382,7 +7382,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
           ],
           "correctOptionId": "option:rtg-2026:s-md:aula-02:rt:d",
           "feedback": {
-            "correct": "Os testes frequentes ficam com o pessoal local, em geral tecnólogos treinados para eles.",
+            "correct": "Os testes frequentes ficam com o pessoal local, em geral profissionais de imagem treinados para eles.",
             "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
           },
           "sourceIds": [
@@ -7559,7 +7559,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
           ],
           "correctOptionId": "option:rtg-2026:s-md:aula-05:rg:a",
           "feedback": {
-            "correct": "Essa indicação é do radiologista. O técnico e o tecnólogo experientes podem auxiliar, sem tomar a decisão.",
+            "correct": "Essa indicação é do radiologista. Profissionais de imagem experientes podem auxiliar, sem tomar a decisão.",
             "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
           },
           "sourceIds": [
@@ -7827,7 +7827,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     },
     {
       "schemaVersion": 1,
@@ -7836,7 +7836,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     },
     {
       "schemaVersion": 1,
@@ -7845,7 +7845,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     },
     {
       "schemaVersion": 1,
@@ -7854,7 +7854,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     },
     {
       "schemaVersion": 1,
@@ -7863,7 +7863,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     },
     {
       "schemaVersion": 1,
@@ -7872,7 +7872,7 @@ export const RTG_2026_S_MD: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "6612f764966bfa928f25fad94065e8a226f134a81b4faf4f79e800134f4b7fe3"
+      "materialSha256": "3c15ddc71fa061a2d120b3ae3bc27d012bb2736c11242c349328703abfcbec04"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

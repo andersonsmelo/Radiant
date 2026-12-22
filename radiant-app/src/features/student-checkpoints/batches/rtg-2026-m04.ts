@@ -6,7 +6,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m04",
-  "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e",
+  "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706",
   "trackId": "track:rtg-2026:m04",
   "unitId": "unit:rtg-2026:m04",
   "contentVersion": "rtg-2026-m04-v1",
@@ -1065,7 +1065,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Radiografia com equipamento móvel num leito de enfermaria simulada. Há outro leito ocupado ao lado, que não pode ser removido, e um visitante parado perto da porta. O técnico responsável prepara o equipamento e pergunta a você, estagiário, o que observou no ambiente.",
+              "context": "Radiografia com equipamento móvel num leito de enfermaria simulada. Há outro leito ocupado ao lado, que não pode ser removido, e um visitante parado perto da porta. O profissional de imagem responsável prepara o equipamento e pergunta a você, estagiário, o que observou no ambiente.",
               "prompt": "O que você descreve à equipe antes do disparo?",
               "options": [
                 {
@@ -1328,7 +1328,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Dona Marta, paciente simulada, aguarda uma radiografia de tórax. Ela conta que uma vizinha falou que raio X dá câncer e pergunta a você, estagiário, se ela vai ficar doente por causa do exame de hoje. O técnico responsável está na sala ao lado.",
+              "context": "Dona Marta, paciente simulada, aguarda uma radiografia de tórax. Ela conta que uma vizinha falou que raio X dá câncer e pergunta a você, estagiário, se ela vai ficar doente por causa do exame de hoje. O profissional de imagem responsável está na sala ao lado.",
               "prompt": "Qual resposta respeita o seu limite como estudante?",
               "options": [
                 {
@@ -1338,7 +1338,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-04:i4:b",
-                  "label": "Acolher a dúvida e chamar o técnico para responder",
+                  "label": "Ouvir a dúvida e chamar o profissional de imagem",
                   "explanation": "Isso. Você acolhe, não prevê nada sobre ela e leva a pergunta a quem responde pelo exame."
                 },
                 {
@@ -1641,18 +1641,18 @@ export const RTG_2026_M04: ProductionBatchV1 = {
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "No serviço simulado, três situações aparecem no mesmo dia: falta vestimenta de proteção para todas as salas; ninguém foi designado como responsável pela proteção radiológica; e um técnico percebe um defeito que pode aumentar a dose. A Profa. Lia pede que você separe quem responde por quê, segundo os princípios de proteção.",
+              "context": "No serviço simulado, três situações aparecem no mesmo dia: falta vestimenta de proteção para todas as salas; ninguém foi designado como responsável pela proteção radiológica; e um profissional de imagem percebe um defeito que pode aumentar a dose. A Profa. Lia pede que você separe quem responde por quê, segundo os princípios de proteção.",
               "prompt": "Qual separação de responsabilidades está de acordo com a boa prática de proteção?",
               "options": [
                 {
                   "id": "option:rtg-2026:m04:aula-05:i4:a",
-                  "label": "Recursos e designação: a direção do serviço. Informar o defeito: o técnico",
+                  "label": "Recursos e designação: a direção do serviço. Informar o defeito: o profissional de imagem",
                   "explanation": "Isso. A direção do serviço assegura recursos e designa o responsável; cada membro da equipe informa de imediato o que pode aumentar o risco."
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-05:i4:b",
-                  "label": "Recursos e designação: o técnico. Informar o defeito: o paciente",
-                  "explanation": "Prover recursos e designar funções não é atribuição do técnico, e o aviso não depende do paciente."
+                  "label": "Recursos e designação: o profissional de imagem. Informar o defeito: o paciente",
+                  "explanation": "Prover recursos e designar funções não é atribuição do profissional de imagem, e o aviso não depende do paciente."
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-05:i4:c",
@@ -1949,11 +1949,11 @@ export const RTG_2026_M04: ProductionBatchV1 = {
             "help": "Procure no caso quem deve ser evitado como acompanhante na exposição.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. Você interrompe o atalho e leva os fatos ao técnico: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe.",
+              "correct": "Isso. Você interrompe o atalho e leva os fatos ao profissional de imagem: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Plantão simulado. Uma criança de 4 anos não para quieta para a radiografia. A mãe, visivelmente grávida, se oferece para segurá-la na mesa. Um colega apressado diz: 'Deixa ela segurar, é rapidinho'. O técnico responsável foi buscar o detector na sala ao lado.",
+              "context": "Plantão simulado. Uma criança de 4 anos não para quieta para a radiografia. A mãe, visivelmente grávida, se oferece para segurá-la na mesa. Um colega apressado diz: 'Deixa ela segurar, é rapidinho'. O profissional de imagem responsável foi buscar o detector na sala ao lado.",
               "prompt": "Qual é a sua ação agora, como estudante?",
               "options": [
                 {
@@ -1973,8 +1973,8 @@ export const RTG_2026_M04: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-06:i4:d",
-                  "label": "Parar, avisar o técnico e descrever a situação",
-                  "explanation": "Isso. Você interrompe o atalho e leva os fatos ao técnico: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe."
+                  "label": "Parar e relatar o caso ao profissional de imagem",
+                  "explanation": "Isso. Você interrompe o atalho e leva os fatos ao profissional de imagem: criança agitada e mãe grávida oferecendo contenção. A decisão é da equipe."
                 }
               ],
               "correctOptionId": "option:rtg-2026:m04:aula-06:i4:d"
@@ -1997,11 +1997,11 @@ export const RTG_2026_M04: ProductionBatchV1 = {
             "help": "Compare o que você vê com o que se espera de quem fica perto do feixe.",
             "type": "case-decision",
             "feedback": {
-              "correct": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O técnico e a equipe decidem o próximo passo.",
+              "correct": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O profissional de imagem e a equipe decidem o próximo passo.",
               "incorrect": "Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula."
             },
             "payload": {
-              "context": "Centro cirúrgico simulado. Um equipamento móvel vai ser usado, e você acompanha o técnico. Um profissional da equipe cirúrgica, sem vestimenta de proteção, apoia a mão sobre o campo, perto do paciente, e diz que não vai sair dali. O técnico ainda ajusta o equipamento e não viu.",
+              "context": "Centro cirúrgico simulado. Um equipamento móvel vai ser usado, e você acompanha o profissional de imagem. Alguém da equipe cirúrgica, sem vestimenta de proteção, apoia a mão sobre o campo, perto do paciente, e diz que não vai sair dali. Quem ajusta o equipamento ainda não viu a mão no campo.",
               "prompt": "O que você faz antes de qualquer exposição?",
               "options": [
                 {
@@ -2011,8 +2011,8 @@ export const RTG_2026_M04: ProductionBatchV1 = {
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-06:i5:b",
-                  "label": "Avisa o técnico agora sobre o que você observou",
-                  "explanation": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O técnico e a equipe decidem o próximo passo."
+                  "label": "Relata já o que viu ao profissional de imagem",
+                  "explanation": "Isso. Você descreve o que viu: uma pessoa sem proteção com a mão perto do feixe. O profissional de imagem e a equipe decidem o próximo passo."
                 },
                 {
                   "id": "option:rtg-2026:m04:aula-06:i5:c",
@@ -2335,7 +2335,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:m04:aula-05:c1:c",
-            "label": "Um limite definido pelo técnico em cada exame"
+            "label": "Um limite definido pelo profissional de imagem em cada exame"
           },
           {
             "id": "option:rtg-2026:m04:aula-05:c1:d",
@@ -2357,7 +2357,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
         "competencyIds": [
           "competency:rtg-2026:m04:aula-05"
         ],
-        "prompt": "Uma técnica do serviço simulado descobre que está grávida. Qual é o primeiro passo dela?",
+        "prompt": "Uma profissional de imagem do serviço simulado descobre que está grávida. Qual é o primeiro passo dela?",
         "options": [
           {
             "id": "option:rtg-2026:m04:aula-05:c2:a",
@@ -2398,7 +2398,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:m04:aula-06:c1:b",
-            "label": "Técnico observando o paciente pelo visor"
+            "label": "Profissional de imagem observando o paciente pelo visor"
           },
           {
             "id": "option:rtg-2026:m04:aula-06:c1:c",
@@ -2440,7 +2440,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
           },
           {
             "id": "option:rtg-2026:m04:aula-06:c2:d",
-            "label": "Assinar o registro do exame pelo técnico"
+            "label": "Assinar o registro do exame pelo profissional de imagem"
           }
         ],
         "correctOptionId": "option:rtg-2026:m04:aula-06:c2:b",
@@ -6053,7 +6053,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
           "options": [
             {
               "id": "option:rtg-2026:m04:aula-06:rt:a",
-              "label": "Para e avisa o técnico: isso é proibido"
+              "label": "Para e alerta o profissional: isso é proibido"
             },
             {
               "id": "option:rtg-2026:m04:aula-06:rt:b",
@@ -6094,7 +6094,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     },
     {
       "schemaVersion": 1,
@@ -6103,7 +6103,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     },
     {
       "schemaVersion": 1,
@@ -6112,7 +6112,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     },
     {
       "schemaVersion": 1,
@@ -6121,7 +6121,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     },
     {
       "schemaVersion": 1,
@@ -6130,7 +6130,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     },
     {
       "schemaVersion": 1,
@@ -6139,7 +6139,7 @@ export const RTG_2026_M04: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "cecd60c5d5e8645995ddcd6000e1866466f1a11925dac9f4db1103397ce8143e"
+      "materialSha256": "c6715e5ca98315dd798183c30ab4fbbaf5951dbb9726def977e7c6c90947e706"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

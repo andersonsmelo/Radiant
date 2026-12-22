@@ -253,7 +253,7 @@
           "id": "i5", "type": "multiple-choice", "role": "transfer",
           "prompt": "Numa incidência em Y descrita em aula, a cabeça do úmero aparece fora da base do Y, à frente do corpo da escápula. Como estudante, o que você faz com essa observação?",
           "options": [
-            { "label": "Conclui que há luxação e anota isso na ficha", "correct": false, "feedback": "Nomear a lesão é diagnóstico, e isso não cabe ao estudante nem ao tecnólogo. Retome o que é descrição técnica." },
+            { "label": "Conclui que há luxação e anota isso na ficha", "correct": false, "feedback": "Nomear a lesão é diagnóstico, e isso não cabe ao estudante nem ao profissional de imagem. Retome o que é descrição técnica." },
             { "label": "Repete a incidência por conta própria até centralizar", "correct": false, "feedback": "Repetir sem conferir expõe de novo sem necessidade, e a posição do úmero pode não ser erro de posicionamento. Retome o caminho seguro." },
             { "label": "Ignora, porque o Y só serve para avaliar a clavícula", "correct": false, "feedback": "O Y mostra a escápula de perfil e a posição da cabeça do úmero em relação a ela. Confira de novo para que a incidência serve." },
             { "label": "Descreve o alinhamento visto e avisa a supervisão", "correct": true, "feedback": "Isso. Você relata que a cabeça do úmero não está sobre a base do Y. A interpretação e a conduta ficam com a equipe responsável." }
