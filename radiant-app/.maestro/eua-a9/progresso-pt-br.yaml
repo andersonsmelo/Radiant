@@ -27,6 +27,6 @@ tags:
 - assertVisible:
     id: journey-trail
 - extendedWaitUntil:
-    visible: 'O trabalho do tecnólogo\. Concluído\.'
+    visible: 'O trabalho do profissional de imagem\. Concluído\.'
     timeout: 30000
 - takeScreenshot: progresso-pt-br

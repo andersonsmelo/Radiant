@@ -271,8 +271,10 @@ registra as lições no `AGENTS.md`.
 | INT-A2 | A — Opus 5.5 | **ACEITA** em 2026-12-21, com ressalvas | `claude/int-a2-codigo-1-9-0-00233d` / PR 147 | Widget e data no aparelho não vistos; fecham no build da 1.9.0 |
 | INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; os três HTMLs foram publicados em 2026-12-22, com hashes conferidos no servidor e pela URL (condição da onda 1 cumprida); sem revisão de advogado |
 | INT-C2 | C — Codex | **ACEITA** em 2026-12-22, com ressalvas | `int/c2-termo-generico-nas-aulas` / PR 151 (mesclada) | 40 unidades nos dois idiomas, lotes regenerados; conferida campo a campo contra a `main` (só textos mudaram). Exceção aprovada pelo dono: `s-rt` em português usa "profissional de radioterapia". Validadores locais não refeitos pelo controlador; vale o CI |
-| INT-A3 | A — Opus 5.5 | **ENTREGUE** em 2026-12-22, espera a conferência do controlador | `claude/int-a3-verificador-1-9-0-9fc3ec` / PR desta branch | Regra vista falhando nos três defeitos; versão 1.9.0 nos quatro campos; build não feito. "técnico" sozinho ficou fora da regra (falso positivo) |
-| INT-K2, B3, C3 | — | ESPERA A P2 | — | — |
+| INT-A3 | A — Opus 5.5 | **ACEITA** em 2026-12-22, com ressalvas | `claude/int-a3-verificador-1-9-0-9fc3ec` / PR 153 (mesclada) | Regra conferida pelo controlador com os três defeitos injetados; versão 1.9.0; build não feito. "técnico" sozinho ficou fora da regra (falso positivo) |
+| INT-K2 | Controlador e dono | A FAZER; liberada | — | Páginas publicadas em 2026-12-22 e preços em vigor em 2026-12-23; espera a ordem e o login do dono |
+| INT-B3 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-22) | — | Respostas de suporte e plano de reversão por país |
+| INT-C3 | C — Codex | ESPERA A INT-K2 | — | Confere as páginas públicas depois de abertos os países |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
