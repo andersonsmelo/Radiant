@@ -11,6 +11,15 @@ export type RtgPresentationOverlay = Readonly<{
     reward: Readonly<{ title: string; description: string }>;
 }>;
 
+/** O marco de fim de unidade. É texto do app, não da aula: segue o idioma do app mesmo na unidade ainda sem tradução. */
+export function rtgRewardCopy(locale: AppLocale, unitTitle: string): RtgPresentationOverlay['reward'] {
+    return {
+        'pt-BR': { title: 'Unidade concluída', description: `Você concluiu a unidade ${unitTitle}.` },
+        'en-US': { title: 'Unit complete', description: `You completed the unit ${unitTitle}.` },
+        es: { title: 'Unidad completada', description: `Completaste la unidad ${unitTitle}.` },
+    }[locale];
+}
+
 export type RtgChoiceOverlay = Readonly<{
     prompt: string;
     options: Readonly<Record<string, string>>;

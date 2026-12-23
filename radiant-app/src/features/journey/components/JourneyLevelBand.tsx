@@ -53,9 +53,7 @@ export function JourneyLevelBand({ trackId, trackTitle, unlocked, previousTrackT
         )}
         <View style={styles.copy}>
           <Text style={styles.eyebrow}>{eyebrow}</Text>
-          <Text style={styles.title} numberOfLines={2}>
-            {trackTitle}
-          </Text>
+          <Text style={styles.title}>{trackTitle}</Text>
           {unlockHint ? <Text style={styles.hint}>{unlockHint}</Text> : null}
         </View>
       </View>
@@ -89,6 +87,7 @@ const styles = StyleSheet.create({
     maxWidth: '72%',
   },
   copy: {
+    flexShrink: 1,
     alignItems: 'center',
   },
   eyebrow: {

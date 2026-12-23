@@ -15,6 +15,7 @@ import {
     type ProductionBatchV1,
 } from '../ProductionBatch';
 import type { ProductionCatalogEntry } from '../createProductionCurriculumCatalog';
+import { rtgRewardCopy } from './rtgLocaleOverlay';
 import { diagramRef } from '../../../ui/diagrams/diagramRegistry';
 import type { BenchControl, BenchGoal, BenchPayload, EvidenceKind, ParameterLabPayload, LearningActivityV2, LearningInteractionV2, LearningStepV2, LessonCastId, LessonDialogueLine } from '../../../types/learningActivity';
 
@@ -378,11 +379,7 @@ export function buildRtgBatch(
         batch,
         presentation: {
             slug: `rtg-2026-${unit}`, title: doc.unit.title, description: doc.unit.summary, unitTitle: doc.unit.title,
-            reward: { id: `node:reward:rtg-2026:${unit}`, ...{
-                'pt-BR': { title: 'Unidade concluída', description: `Você concluiu a unidade ${doc.unit.title}.` },
-                'en-US': { title: 'Unit complete', description: `You completed the unit ${doc.unit.title}.` },
-                es: { title: 'Unidad completada', description: `Completaste la unidad ${doc.unit.title}.` },
-            }[locale] },
+            reward: { id: `node:reward:rtg-2026:${unit}`, ...rtgRewardCopy(locale, doc.unit.title) },
         },
     };
 }

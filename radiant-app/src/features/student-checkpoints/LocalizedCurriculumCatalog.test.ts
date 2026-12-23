@@ -152,6 +152,17 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         expect(es.getActivityById(untranslated)).toEqual(en.getActivityById(untranslated));
     });
 
+    test('em es, o marco de fim de unidade é texto do app: sai em espanhol também na unidade que ainda está em inglês', () => {
+        const es = getProductionCurriculumCatalog('es');
+        const rewards = es.listTracks().map(track => {
+            const { nodes, title } = es.getJourneyTrackDefinition(track.id)!.units[0];
+            const { title: rewardTitle, description } = nodes.find(node => node.type === 'reward')!;
+            return [track.id, title, rewardTitle, description];
+        });
+        expect(rewards).toHaveLength(40);
+        expect(rewards).toEqual(rewards.map(([id, title]) => [id, title, 'Unidad completada', `Completaste la unidad ${title}.`]));
+    });
+
     test('entrega os 40 nomes de unidades em en-US e cai em pt-BR para aulas sem tradução sem quebrar', () => {
         const ptTracks = getProductionCurriculumCatalog('pt-BR').listTracks();
         const enTracks = getProductionCurriculumCatalog('en-US').listTracks();

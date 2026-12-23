@@ -93,6 +93,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Anatomía seccional y fundamentos de TC."
     }
   },
+  "batch:rtg-2026:m11": {
+    "title": "Fundamentos de RM",
+    "description": "Aprende la seguridad en RM antes de entrar en la sala y las bases de campo magnético, RF, señal, relajación, ponderación, bobinas y artefactos, siempre listo para detenerte y llamar al equipo.",
+    "unitTitle": "Fundamentos de RM",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Fundamentos de RM."
+    }
+  },
   "batch:rtg-2026:m12": {
     "title": "Mamografía y densitometría ósea",
     "description": "Del trato respetuoso a la verificación técnica: anatomía de la mama, cadena del mamógrafo, cobertura en CC y MLO, documentación, fundamentos de la DXA y cuándo hacer una pausa, sin emitir informe.",
