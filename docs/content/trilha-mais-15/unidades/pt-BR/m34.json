@@ -1,0 +1,2394 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m34",
+    "code": "M34",
+    "title": "Amostragem e perda de detalhe",
+    "summary": "Acompanhe padrões de linhas da coleta à ampliação e identifique o detalhe perdido."
+  },
+  "sources": [
+    {
+      "id": "physics",
+      "title": "Diagnostic Radiology Physics, chapters 4 and 7",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "qc",
+      "title": "Handbook of Basic Quality Control Tests for Diagnostic Radiology",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/PUB2021_web.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "motion",
+      "title": "Motion in structural imaging, figure 1",
+      "publisher": "Scientific Data",
+      "url": "https://www.nature.com/articles/s41597-022-01694-8",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m34-01",
+      "code": "M34.01",
+      "title": "Entre dois pontos",
+      "objective": "Hoje você vai conseguir converter o passo de uma grade em amostras por mm.",
+      "competency": "Converter o passo de uma grade em amostras por mm.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "O dobro de pontos pede o dobro do passo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Passo em mm, trecho de 3 mm com ambas as pontas (1/5)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Entre dois pontos",
+        "body": "Imagine uma régua sobre as linhas do monitor. O passo é a distância entre centros consecutivos. A frequência de amostragem é um dividido pelo passo em mm. Por exemplo, 0,25 mm dá quatro amostras por mm. Em um trecho que inclui os dois centros extremos, conte um ponto a mais que o número de intervalos.",
+        "keyPoints": [
+          "O passo é a distância entre centros consecutivos.",
+          "Em um trecho que inclui os dois centros extremos, conte um ponto a mais que o número de intervalos."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Imagine uma régua sobre as linhas do monitor.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/4). Qual é o valor pedido (Intervalos em 3 mm)?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Amostras por mm. O inverso de 1/4 mm dá 4 amostras por mm. Três trechos de 1 mm contêm 3 × 4 intervalos."
+            },
+            {
+              "label": "13",
+              "correct": false,
+              "feedback": "Centros nas duas pontas e no interior. O centro inicial se soma aos 12 finais de intervalo. Três trechos de 1 mm contêm 3 × 4 intervalos."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Intervalos em 2 mm. Dois milímetros cobrem dois grupos de 4 passos. Três trechos de 1 mm contêm 3 × 4 intervalos."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Três trechos de 1 mm contêm 3 × 4 intervalos."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Imagine uma régua sobre as linhas do monitor.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "O inverso de 1/5 mm dá 5 amostras por mm.",
+          "feedbackIncorrect": "Se eu marcar só as chegadas, perco o ponto de partida. O inverso de 1/5 mm dá 5 amostras por mm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Conto o primeiro centro?",
+              "options": [
+                {
+                  "label": "Conte só a ponta final de cada intervalo.",
+                  "reply": "Se eu marcar só as chegadas, perco o ponto de partida.",
+                  "correct": false
+                },
+                {
+                  "label": "Inclua as duas pontas.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Passo em mm, trecho de 3 mm com ambas as pontas (1/5). Amostras por mm?",
+              "options": [
+                {
+                  "label": "5",
+                  "reply": "O inverso de 1/5 mm dá 5 amostras por mm.",
+                  "correct": true
+                },
+                {
+                  "label": "16",
+                  "reply": "O centro inicial se soma aos 15 finais de intervalo.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Imagine uma régua sobre as linhas do monitor.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/7). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "Três trechos de 1 mm contêm 3 × 7 intervalos. O inverso de 1/7 mm dá 7 amostras por mm.",
+          "feedbackIncorrect": "O centro inicial se soma aos 21 finais de intervalo. Dois milímetros cobrem dois grupos de 7 passos.",
+          "pairs": [
+            {
+              "left": "Intervalos em 3 mm",
+              "right": "21"
+            },
+            {
+              "left": "Amostras por mm",
+              "right": "7"
+            },
+            {
+              "left": "Centros nas duas pontas e no interior",
+              "right": "22"
+            },
+            {
+              "left": "Intervalos em 2 mm",
+              "right": "14"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Imagine uma régua sobre as linhas do monitor.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/8). Confira as anotações de Duda, uma de cada vez.",
+          "feedbackCorrect": "O inverso de 1/8 mm dá 8 amostras por mm.",
+          "feedbackIncorrect": "O centro inicial se soma aos 24 finais de intervalo. Dois milímetros cobrem dois grupos de 8 passos.",
+          "statements": [
+            {
+              "text": "Registro proposto · Intervalos em 3 mm = 8.",
+              "correct": false,
+              "feedback": "O inverso de 1/8 mm dá 8 amostras por mm. Três trechos de 1 mm contêm 3 × 8 intervalos."
+            },
+            {
+              "text": "Registro proposto · Amostras por mm = 8.",
+              "correct": true,
+              "feedback": "O inverso de 1/8 mm dá 8 amostras por mm."
+            },
+            {
+              "text": "Registro proposto · Centros nas duas pontas e no interior = 25.",
+              "correct": true,
+              "feedback": "O centro inicial se soma aos 24 finais de intervalo."
+            },
+            {
+              "text": "Registro proposto · Intervalos em 2 mm = 24.",
+              "correct": false,
+              "feedback": "Três trechos de 1 mm contêm 3 × 8 intervalos. Dois milímetros cobrem dois grupos de 8 passos."
+            },
+            {
+              "text": "Registro proposto · Amostras por mm = 25.",
+              "correct": false,
+              "feedback": "O centro inicial se soma aos 24 finais de intervalo. O inverso de 1/8 mm dá 8 amostras por mm."
+            },
+            {
+              "text": "Registro proposto · Intervalos em 3 mm = 24.",
+              "correct": true,
+              "feedback": "Três trechos de 1 mm contêm 3 × 8 intervalos."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas. Ordene os casos do menor ao maior resultado para “Amostras por mm”.",
+          "feedbackCorrect": "Amostras por mm em ordem crescente · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "O inverso de 1/4 mm dá 4 amostras por mm. O inverso de 1/12 mm dá 12 amostras por mm.",
+          "items": [
+            "1/4",
+            "1/6",
+            "1/9",
+            "1/12"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Entre dois pontos",
+        "body": "Agora você consegue converter o passo de uma grade em amostras por mm. Em um trecho que inclui os dois centros extremos, conte um ponto a mais que o número de intervalos."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/7). Qual é o valor pedido (Amostras por mm)?",
+          "options": [
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "Centros nas duas pontas e no interior. O centro inicial se soma aos 21 finais de intervalo. O inverso de 1/7 mm dá 7 amostras por mm."
+            },
+            {
+              "label": "7",
+              "correct": true,
+              "feedback": "O inverso de 1/7 mm dá 7 amostras por mm."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Intervalos em 2 mm. Dois milímetros cobrem dois grupos de 7 passos. O inverso de 1/7 mm dá 7 amostras por mm."
+            },
+            {
+              "label": "21",
+              "correct": false,
+              "feedback": "Intervalos em 3 mm. Três trechos de 1 mm contêm 3 × 7 intervalos. O inverso de 1/7 mm dá 7 amostras por mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/9). Qual é o valor pedido (Centros nas duas pontas e no interior)?",
+          "options": [
+            {
+              "label": "18",
+              "correct": false,
+              "feedback": "Intervalos em 2 mm. Dois milímetros cobrem dois grupos de 9 passos. O centro inicial se soma aos 27 finais de intervalo."
+            },
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Amostras por mm. O inverso de 1/9 mm dá 9 amostras por mm. O centro inicial se soma aos 27 finais de intervalo."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "O centro inicial se soma aos 27 finais de intervalo."
+            },
+            {
+              "label": "27",
+              "correct": false,
+              "feedback": "Intervalos em 3 mm. Três trechos de 1 mm contêm 3 × 9 intervalos. O centro inicial se soma aos 27 finais de intervalo."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Três trechos de 1 mm contêm 3 × 13 intervalos. O passo é a distância entre centros consecutivos.",
+          "item": {
+            "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/13). Qual é o valor pedido (Centros nas duas pontas e no interior)?",
+            "options": [
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Intervalos em 3 mm. Três trechos de 1 mm contêm 3 × 13 intervalos. O centro inicial se soma aos 39 finais de intervalo."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Amostras por mm. O inverso de 1/13 mm dá 13 amostras por mm. O centro inicial se soma aos 39 finais de intervalo."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Intervalos em 2 mm. Dois milímetros cobrem dois grupos de 13 passos. O centro inicial se soma aos 39 finais de intervalo."
+              },
+              {
+                "label": "40",
+                "correct": true,
+                "feedback": "O centro inicial se soma aos 39 finais de intervalo."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Passo em mm, trecho de 3 mm com ambas as pontas (1/6). Qual é o valor pedido (Intervalos em 2 mm)?",
+            "options": [
+              {
+                "label": "12",
+                "correct": true,
+                "feedback": "Dois milímetros cobrem dois grupos de 6 passos."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Intervalos em 3 mm. Três trechos de 1 mm contêm 3 × 6 intervalos. Dois milímetros cobrem dois grupos de 6 passos."
+              },
+              {
+                "label": "19",
+                "correct": false,
+                "feedback": "Centros nas duas pontas e no interior. O centro inicial se soma aos 18 finais de intervalo. Dois milímetros cobrem dois grupos de 6 passos."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Amostras por mm. O inverso de 1/6 mm dá 6 amostras por mm. Dois milímetros cobrem dois grupos de 6 passos."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-02",
+      "code": "M34.02",
+      "title": "Um ciclo completo",
+      "objective": "Hoje você vai conseguir contar pares de linhas por mm em um padrão periódico.",
+      "competency": "Contar pares de linhas por mm em um padrão periódico.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cada faixa clara vale um ciclo inteiro sozinha?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Faixas alternadas iguais em 2 mm (20)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Um ciclo completo",
+        "body": "No padrão do monitor, percorra as faixas na direção perpendicular às linhas. Uma faixa clara e uma escura formam um ciclo. Divida os ciclos completos pela extensão em mm para obter a frequência espacial. Entre faixas vizinhas há uma transição. Ignore as bordas externas do padrão.",
+        "keyPoints": [
+          "Uma faixa clara e uma escura formam um ciclo.",
+          "Ignore as bordas externas do padrão."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "No padrão do monitor, percorra as faixas na direção perpendicular às linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Faixas alternadas iguais em 2 mm (16). Qual é o valor pedido (Transições internas)?",
+          "options": [
+            {
+              "label": "15",
+              "correct": true,
+              "feedback": "Entre 16 faixas há 15 fronteiras internas."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Faixas individuais. A contagem bruta inclui 8 claras e 8 escuras. Entre 16 faixas há 15 fronteiras internas."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Ciclos no trecho inteiro. Agrupar as faixas duas a duas dá 8 ciclos. Entre 16 faixas há 15 fronteiras internas."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Pares de linhas por mm. Distribua os 8 pares pelos 2 mm para obter 4 por mm. Entre 16 faixas há 15 fronteiras internas."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "No padrão do monitor, percorra as faixas na direção perpendicular às linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "Distribua os 10 pares pelos 2 mm para obter 5 por mm.",
+          "feedbackIncorrect": "Duas mudanças de tom me levam de volta à fase inicial. Distribua os 10 pares pelos 2 mm para obter 5 por mm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Cada borda é um par?",
+              "options": [
+                {
+                  "label": "Junte clara e escura.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                },
+                {
+                  "label": "Conte toda mudança de tom como um ciclo.",
+                  "reply": "Duas mudanças de tom me levam de volta à fase inicial.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Faixas alternadas iguais em 2 mm (20). Pares de linhas por mm?",
+              "options": [
+                {
+                  "label": "10",
+                  "reply": "Agrupar as faixas duas a duas dá 10 ciclos.",
+                  "correct": false
+                },
+                {
+                  "label": "5",
+                  "reply": "Distribua os 10 pares pelos 2 mm para obter 5 por mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "No padrão do monitor, percorra as faixas na direção perpendicular às linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Faixas alternadas iguais em 2 mm (28). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "Entre 28 faixas há 27 fronteiras internas. Distribua os 14 pares pelos 2 mm para obter 7 por mm.",
+          "feedbackIncorrect": "Agrupar as faixas duas a duas dá 14 ciclos. A contagem bruta inclui 14 claras e 14 escuras.",
+          "pairs": [
+            {
+              "left": "Transições internas",
+              "right": "27"
+            },
+            {
+              "left": "Pares de linhas por mm",
+              "right": "7"
+            },
+            {
+              "left": "Ciclos no trecho inteiro",
+              "right": "14"
+            },
+            {
+              "left": "Faixas individuais",
+              "right": "28"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "No padrão do monitor, percorra as faixas na direção perpendicular às linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Faixas alternadas iguais em 2 mm (32). Confira as anotações de Duda, uma de cada vez.",
+          "feedbackCorrect": "Distribua os 16 pares pelos 2 mm para obter 8 por mm.",
+          "feedbackIncorrect": "Agrupar as faixas duas a duas dá 16 ciclos. A contagem bruta inclui 16 claras e 16 escuras.",
+          "statements": [
+            {
+              "text": "Registro proposto · Transições internas = 31.",
+              "correct": true,
+              "feedback": "Entre 32 faixas há 31 fronteiras internas."
+            },
+            {
+              "text": "Registro proposto · Pares de linhas por mm = 8.",
+              "correct": true,
+              "feedback": "Distribua os 16 pares pelos 2 mm para obter 8 por mm."
+            },
+            {
+              "text": "Registro proposto · Ciclos no trecho inteiro = 32.",
+              "correct": false,
+              "feedback": "A contagem bruta inclui 16 claras e 16 escuras. Agrupar as faixas duas a duas dá 16 ciclos."
+            },
+            {
+              "text": "Registro proposto · Faixas individuais = 31.",
+              "correct": false,
+              "feedback": "Entre 32 faixas há 31 fronteiras internas. A contagem bruta inclui 16 claras e 16 escuras."
+            },
+            {
+              "text": "Registro proposto · Ciclos no trecho inteiro = 16.",
+              "correct": true,
+              "feedback": "Agrupar as faixas duas a duas dá 16 ciclos."
+            },
+            {
+              "text": "Registro proposto · Transições internas = 8.",
+              "correct": false,
+              "feedback": "Distribua os 16 pares pelos 2 mm para obter 8 por mm. Entre 32 faixas há 31 fronteiras internas."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Faixas alternadas iguais em 2 mm. Ordene os casos do menor ao maior resultado para “Pares de linhas por mm”.",
+          "feedbackCorrect": "Pares de linhas por mm em ordem crescente · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "Distribua os 8 pares pelos 2 mm para obter 4 por mm. Distribua os 24 pares pelos 2 mm para obter 12 por mm.",
+          "items": [
+            "16",
+            "24",
+            "36",
+            "48"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Um ciclo completo",
+        "body": "Agora você consegue contar pares de linhas por mm em um padrão periódico. Ignore as bordas externas do padrão."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Faixas alternadas iguais em 2 mm (48). Qual é o valor pedido (Pares de linhas por mm)?",
+          "options": [
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "Faixas individuais. A contagem bruta inclui 24 claras e 24 escuras. Distribua os 24 pares pelos 2 mm para obter 12 por mm."
+            },
+            {
+              "label": "47",
+              "correct": false,
+              "feedback": "Transições internas. Entre 48 faixas há 47 fronteiras internas. Distribua os 24 pares pelos 2 mm para obter 12 por mm."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Distribua os 24 pares pelos 2 mm para obter 12 por mm."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Ciclos no trecho inteiro. Agrupar as faixas duas a duas dá 24 ciclos. Distribua os 24 pares pelos 2 mm para obter 12 por mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Faixas alternadas iguais em 2 mm (32). Qual é o valor pedido (Ciclos no trecho inteiro)?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Pares de linhas por mm. Distribua os 16 pares pelos 2 mm para obter 8 por mm. Agrupar as faixas duas a duas dá 16 ciclos."
+            },
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "Faixas individuais. A contagem bruta inclui 16 claras e 16 escuras. Agrupar as faixas duas a duas dá 16 ciclos."
+            },
+            {
+              "label": "31",
+              "correct": false,
+              "feedback": "Transições internas. Entre 32 faixas há 31 fronteiras internas. Agrupar as faixas duas a duas dá 16 ciclos."
+            },
+            {
+              "label": "16",
+              "correct": true,
+              "feedback": "Agrupar as faixas duas a duas dá 16 ciclos."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Entre 52 faixas há 51 fronteiras internas. Uma faixa clara e uma escura formam um ciclo.",
+          "item": {
+            "prompt": "Faixas alternadas iguais em 2 mm (52). Qual é o valor pedido (Ciclos no trecho inteiro)?",
+            "options": [
+              {
+                "label": "26",
+                "correct": true,
+                "feedback": "Agrupar as faixas duas a duas dá 26 ciclos."
+              },
+              {
+                "label": "51",
+                "correct": false,
+                "feedback": "Transições internas. Entre 52 faixas há 51 fronteiras internas. Agrupar as faixas duas a duas dá 26 ciclos."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Pares de linhas por mm. Distribua os 26 pares pelos 2 mm para obter 13 por mm. Agrupar as faixas duas a duas dá 26 ciclos."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Faixas individuais. A contagem bruta inclui 26 claras e 26 escuras. Agrupar as faixas duas a duas dá 26 ciclos."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Faixas alternadas iguais em 2 mm (24). Qual é o valor pedido (Faixas individuais)?",
+            "options": [
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Ciclos no trecho inteiro. Agrupar as faixas duas a duas dá 12 ciclos. A contagem bruta inclui 12 claras e 12 escuras."
+              },
+              {
+                "label": "24",
+                "correct": true,
+                "feedback": "A contagem bruta inclui 12 claras e 12 escuras."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Pares de linhas por mm. Distribua os 12 pares pelos 2 mm para obter 6 por mm. A contagem bruta inclui 12 claras e 12 escuras."
+              },
+              {
+                "label": "23",
+                "correct": false,
+                "feedback": "Transições internas. Entre 24 faixas há 23 fronteiras internas. A contagem bruta inclui 12 claras e 12 escuras."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-03",
+      "code": "M34.03",
+      "title": "Perto do limite",
+      "objective": "Hoje você vai conseguir calcular o limite de Nyquist e reconhecer o efeito da fase.",
+      "competency": "Calcular o limite de Nyquist e reconhecer o efeito da fase.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Dois pontos por ciclo garantem que verei as faixas?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Grade A em amostras por mm, B com o triplo da densidade linear (A = 10)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Perto do limite",
+        "body": "O limite de Nyquist vale metade da frequência de amostragem. Uma senoide exatamente nesse limite pode desaparecer se todas as amostras caírem nos cruzamentos do nível médio. Deslocar a grade muda a fase observada. Para representar o padrão, mantenha a frequência do sinal abaixo do limite e considere a resposta do sistema.",
+        "keyPoints": [
+          "Uma senoide exatamente nesse limite pode desaparecer se todas as amostras caírem nos cruzamentos do nível médio.",
+          "Para representar o padrão, mantenha a frequência do sinal abaixo do limite e considere a resposta do sistema."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "O limite de Nyquist vale metade da frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 8). Qual é o valor pedido (Amostras por mm em A)?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Nyquist de B em ciclos por mm. Em B, metade de 24 dá o limite de 12 ciclos por mm. A grade original registra 8 pontos a cada mm."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "A grade original registra 8 pontos a cada mm."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Amostras por mm em B. Triplicar a densidade leva de 8 a 24 pontos por mm. A grade original registra 8 pontos a cada mm."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Nyquist de A em ciclos por mm. Em A, dividir 8 por dois dá 4 ciclos por mm. A grade original registra 8 pontos a cada mm."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "O limite de Nyquist vale metade da frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "Em A, dividir 10 por dois dá 5 ciclos por mm.",
+          "feedbackIncorrect": "Mas posso colher apenas cruzamentos do nível médio. Em A, dividir 10 por dois dá 5 ciclos por mm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "No limite, a fase importa?",
+              "options": [
+                {
+                  "label": "Não, dois pontos sempre mostram a oscilação.",
+                  "reply": "Mas posso colher apenas cruzamentos do nível médio.",
+                  "correct": false
+                },
+                {
+                  "label": "Sim, pode ocultar o sinal.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 10). Nyquist de A em ciclos por mm?",
+              "options": [
+                {
+                  "label": "5",
+                  "reply": "Em A, dividir 10 por dois dá 5 ciclos por mm.",
+                  "correct": true
+                },
+                {
+                  "label": "15",
+                  "reply": "Em B, metade de 30 dá o limite de 15 ciclos por mm.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "O limite de Nyquist vale metade da frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 14). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "A grade original registra 14 pontos a cada mm. Em A, dividir 14 por dois dá 7 ciclos por mm.",
+          "feedbackIncorrect": "Em B, metade de 42 dá o limite de 21 ciclos por mm. Triplicar a densidade leva de 14 a 42 pontos por mm.",
+          "pairs": [
+            {
+              "left": "Amostras por mm em A",
+              "right": "14"
+            },
+            {
+              "left": "Nyquist de A em ciclos por mm",
+              "right": "7"
+            },
+            {
+              "left": "Nyquist de B em ciclos por mm",
+              "right": "21"
+            },
+            {
+              "left": "Amostras por mm em B",
+              "right": "42"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "O limite de Nyquist vale metade da frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 16). Confira as anotações de Duda, uma de cada vez.",
+          "feedbackCorrect": "Em A, dividir 16 por dois dá 8 ciclos por mm.",
+          "feedbackIncorrect": "Em B, metade de 48 dá o limite de 24 ciclos por mm. Triplicar a densidade leva de 16 a 48 pontos por mm.",
+          "statements": [
+            {
+              "text": "Registro proposto · Amostras por mm em A = 16.",
+              "correct": true,
+              "feedback": "A grade original registra 16 pontos a cada mm."
+            },
+            {
+              "text": "Registro proposto · Nyquist de A em ciclos por mm = 24.",
+              "correct": false,
+              "feedback": "Em B, metade de 48 dá o limite de 24 ciclos por mm. Em A, dividir 16 por dois dá 8 ciclos por mm."
+            },
+            {
+              "text": "Registro proposto · Nyquist de B em ciclos por mm = 48.",
+              "correct": false,
+              "feedback": "Triplicar a densidade leva de 16 a 48 pontos por mm. Em B, metade de 48 dá o limite de 24 ciclos por mm."
+            },
+            {
+              "text": "Registro proposto · Amostras por mm em B = 48.",
+              "correct": true,
+              "feedback": "Triplicar a densidade leva de 16 a 48 pontos por mm."
+            },
+            {
+              "text": "Registro proposto · Nyquist de A em ciclos por mm = 8.",
+              "correct": true,
+              "feedback": "Em A, dividir 16 por dois dá 8 ciclos por mm."
+            },
+            {
+              "text": "Registro proposto · Amostras por mm em A = 8.",
+              "correct": false,
+              "feedback": "Em A, dividir 16 por dois dá 8 ciclos por mm. A grade original registra 16 pontos a cada mm."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear. Ordene os casos do menor ao maior resultado para “Nyquist de A em ciclos por mm”.",
+          "feedbackCorrect": "Nyquist de A em ciclos por mm em ordem crescente · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "Em A, dividir 8 por dois dá 4 ciclos por mm. Em A, dividir 24 por dois dá 12 ciclos por mm.",
+          "items": [
+            "A = 8",
+            "A = 12",
+            "A = 18",
+            "A = 24"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Perto do limite",
+        "body": "Agora você consegue calcular o limite de Nyquist e reconhecer o efeito da fase. Para representar o padrão, mantenha a frequência do sinal abaixo do limite e considere a resposta do sistema."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 16). Qual é o valor pedido (Nyquist de A em ciclos por mm)?",
+          "options": [
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Nyquist de B em ciclos por mm. Em B, metade de 48 dá o limite de 24 ciclos por mm. Em A, dividir 16 por dois dá 8 ciclos por mm."
+            },
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "Amostras por mm em B. Triplicar a densidade leva de 16 a 48 pontos por mm. Em A, dividir 16 por dois dá 8 ciclos por mm."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Amostras por mm em A. A grade original registra 16 pontos a cada mm. Em A, dividir 16 por dois dá 8 ciclos por mm."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "Em A, dividir 16 por dois dá 8 ciclos por mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 14). Qual é o valor pedido (Nyquist de B em ciclos por mm)?",
+          "options": [
+            {
+              "label": "21",
+              "correct": true,
+              "feedback": "Em B, metade de 42 dá o limite de 21 ciclos por mm."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Amostras por mm em A. A grade original registra 14 pontos a cada mm. Em B, metade de 42 dá o limite de 21 ciclos por mm."
+            },
+            {
+              "label": "7",
+              "correct": false,
+              "feedback": "Nyquist de A em ciclos por mm. Em A, dividir 14 por dois dá 7 ciclos por mm. Em B, metade de 42 dá o limite de 21 ciclos por mm."
+            },
+            {
+              "label": "42",
+              "correct": false,
+              "feedback": "Amostras por mm em B. Triplicar a densidade leva de 14 a 42 pontos por mm. Em B, metade de 42 dá o limite de 21 ciclos por mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A grade original registra 26 pontos a cada mm. Uma senoide exatamente nesse limite pode desaparecer se todas as amostras caírem nos cruzamentos do nível médio.",
+          "item": {
+            "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 26). Qual é o valor pedido (Nyquist de B em ciclos por mm)?",
+            "options": [
+              {
+                "label": "78",
+                "correct": false,
+                "feedback": "Amostras por mm em B. Triplicar a densidade leva de 26 a 78 pontos por mm. Em B, metade de 78 dá o limite de 39 ciclos por mm."
+              },
+              {
+                "label": "39",
+                "correct": true,
+                "feedback": "Em B, metade de 78 dá o limite de 39 ciclos por mm."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Nyquist de A em ciclos por mm. Em A, dividir 26 por dois dá 13 ciclos por mm. Em B, metade de 78 dá o limite de 39 ciclos por mm."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Amostras por mm em A. A grade original registra 26 pontos a cada mm. Em B, metade de 78 dá o limite de 39 ciclos por mm."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Grade A em amostras por mm, B com o triplo da densidade linear (A = 12). Qual é o valor pedido (Amostras por mm em B)?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Nyquist de B em ciclos por mm. Em B, metade de 36 dá o limite de 18 ciclos por mm. Triplicar a densidade leva de 12 a 36 pontos por mm."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Nyquist de A em ciclos por mm. Em A, dividir 12 por dois dá 6 ciclos por mm. Triplicar a densidade leva de 12 a 36 pontos por mm."
+              },
+              {
+                "label": "36",
+                "correct": true,
+                "feedback": "Triplicar a densidade leva de 12 a 36 pontos por mm."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Amostras por mm em A. A grade original registra 12 pontos a cada mm. Triplicar a densidade leva de 12 a 36 pontos por mm."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-04",
+      "code": "M34.04",
+      "title": "Padrão fantasma",
+      "objective": "Hoje você vai conseguir prever a frequência aparente de uma senoide subamostrada.",
+      "competency": "Prever a frequência aparente de uma senoide subamostrada.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Como surgiram faixas largas num alvo fino?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Amostras por mm e ciclos reais por mm (20 · 15)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Padrão fantasma",
+        "body": "Considere uma única senoide entre o limite de Nyquist e a frequência de amostragem. Nessa faixa, subtraia a frequência real da frequência de amostragem. O resultado é a frequência aparente mais baixa, um exemplo de aliasing. Só com os pontos coletados não dá para decidir qual das duas ondas chegou ao detector.",
+        "keyPoints": [
+          "Nessa faixa, subtraia a frequência real da frequência de amostragem.",
+          "Só com os pontos coletados não dá para decidir qual das duas ondas chegou ao detector."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Considere uma única senoide entre o limite de Nyquist e a frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Amostras por mm e ciclos reais por mm (16 · 12). Qual é o valor pedido (Nyquist em ciclos por mm)?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Ciclos aparentes por mm. O padrão observado tem 16 − 12 = 4 ciclos por mm. A metade de 16 marca a dobra em 8 ciclos por mm."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Pontos coletados por mm. A grade coleta 16 pontos por mm, cada um em uma posição. A metade de 16 marca a dobra em 8 ciclos por mm."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "A metade de 16 marca a dobra em 8 ciclos por mm."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Ciclos originais por mm. A entrada de 12 ciclos por mm ultrapassa o limite de 8. A metade de 16 marca a dobra em 8 ciclos por mm."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Considere uma única senoide entre o limite de Nyquist e a frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "O padrão observado tem 20 − 15 = 5 ciclos por mm.",
+          "feedbackIncorrect": "Consigo traçar outra curva mais rápida pelos mesmos pontos. O padrão observado tem 20 − 15 = 5 ciclos por mm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "A onda lenta prova a entrada?",
+              "options": [
+                {
+                  "label": "Duas ondas podem coincidir.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                },
+                {
+                  "label": "Só a onda mais lenta atravessa os pontos.",
+                  "reply": "Consigo traçar outra curva mais rápida pelos mesmos pontos.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Amostras por mm e ciclos reais por mm (20 · 15). Ciclos aparentes por mm?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "A entrada de 15 ciclos por mm ultrapassa o limite de 10.",
+                  "correct": false
+                },
+                {
+                  "label": "5",
+                  "reply": "O padrão observado tem 20 − 15 = 5 ciclos por mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Considere uma única senoide entre o limite de Nyquist e a frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Amostras por mm e ciclos reais por mm (28 · 21). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "A metade de 28 marca a dobra em 14 ciclos por mm. O padrão observado tem 28 − 21 = 7 ciclos por mm.",
+          "feedbackIncorrect": "A entrada de 21 ciclos por mm ultrapassa o limite de 14. A grade coleta 28 pontos por mm, cada um em uma posição.",
+          "pairs": [
+            {
+              "left": "Nyquist em ciclos por mm",
+              "right": "14"
+            },
+            {
+              "left": "Ciclos aparentes por mm",
+              "right": "7"
+            },
+            {
+              "left": "Ciclos originais por mm",
+              "right": "21"
+            },
+            {
+              "left": "Pontos coletados por mm",
+              "right": "28"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Considere uma única senoide entre o limite de Nyquist e a frequência de amostragem.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Amostras por mm e ciclos reais por mm (32 · 24). Separe os registros conforme a leitura dos dados.",
+          "feedbackCorrect": "A metade de 32 marca a dobra em 16 ciclos por mm. O padrão observado tem 32 − 24 = 8 ciclos por mm.",
+          "feedbackIncorrect": "A entrada de 24 ciclos por mm ultrapassa o limite de 16. A grade coleta 32 pontos por mm, cada um em uma posição.",
+          "categories": [
+            "Compatível",
+            "Divergente"
+          ],
+          "items": [
+            {
+              "label": "Nyquist em ciclos por mm = 16",
+              "category": "Compatível"
+            },
+            {
+              "label": "Ciclos aparentes por mm = 24",
+              "category": "Divergente"
+            },
+            {
+              "label": "Ciclos originais por mm = 32",
+              "category": "Divergente"
+            },
+            {
+              "label": "Pontos coletados por mm = 32",
+              "category": "Compatível"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "explainer",
+          "role": "transfer",
+          "help": "Leia os dados do novo caso com atenção.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Avance pelos três quadros e resolva outro caso.",
+          "options": [
+            {
+              "label": "10",
+              "correct": true,
+              "feedback": "O padrão observado tem 40 − 30 = 10 ciclos por mm."
+            },
+            {
+              "label": "40",
+              "correct": false,
+              "feedback": "Pontos coletados por mm. A grade coleta 40 pontos por mm, cada um em uma posição. O padrão observado tem 40 − 30 = 10 ciclos por mm."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Ciclos originais por mm. A entrada de 30 ciclos por mm ultrapassa o limite de 20. O padrão observado tem 40 − 30 = 10 ciclos por mm."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Nyquist em ciclos por mm. A metade de 40 marca a dobra em 20 ciclos por mm. O padrão observado tem 40 − 30 = 10 ciclos por mm."
+            }
+          ],
+          "diagramId": "aliasing-em-fase",
+          "steps": [
+            {
+              "caption": "O padrão fino completa três ciclos.",
+              "description": "Uma curva fina aparece com três cristas em um trecho."
+            },
+            {
+              "caption": "A grade colhe quatro amostras por trecho.",
+              "description": "Quatro pontos igualmente espaçados na horizontal aparecem sobre a curva."
+            },
+            {
+              "caption": "Uma onda mais lenta também passa pelos pontos.",
+              "description": "Surge uma segunda curva de um ciclo com fase invertida, coincidindo nas quatro amostras."
+            }
+          ],
+          "question": "Amostras por mm e ciclos reais por mm (40 · 30). Qual é o valor pedido (Ciclos aparentes por mm)?"
+        }
+      ],
+      "closing": {
+        "title": "Padrão fantasma",
+        "body": "Agora você consegue prever a frequência aparente de uma senoide subamostrada. Só com os pontos coletados não dá para decidir qual das duas ondas chegou ao detector."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Amostras por mm e ciclos reais por mm (44 · 33). Qual é o valor pedido (Ciclos aparentes por mm)?",
+          "options": [
+            {
+              "label": "11",
+              "correct": true,
+              "feedback": "O padrão observado tem 44 − 33 = 11 ciclos por mm."
+            },
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "Nyquist em ciclos por mm. A metade de 44 marca a dobra em 22 ciclos por mm. O padrão observado tem 44 − 33 = 11 ciclos por mm."
+            },
+            {
+              "label": "33",
+              "correct": false,
+              "feedback": "Ciclos originais por mm. A entrada de 33 ciclos por mm ultrapassa o limite de 22. O padrão observado tem 44 − 33 = 11 ciclos por mm."
+            },
+            {
+              "label": "44",
+              "correct": false,
+              "feedback": "Pontos coletados por mm. A grade coleta 44 pontos por mm, cada um em uma posição. O padrão observado tem 44 − 33 = 11 ciclos por mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Amostras por mm e ciclos reais por mm (48 · 36). Qual é o valor pedido (Ciclos originais por mm)?",
+          "options": [
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Nyquist em ciclos por mm. A metade de 48 marca a dobra em 24 ciclos por mm. A entrada de 36 ciclos por mm ultrapassa o limite de 24."
+            },
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "A entrada de 36 ciclos por mm ultrapassa o limite de 24."
+            },
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "Pontos coletados por mm. A grade coleta 48 pontos por mm, cada um em uma posição. A entrada de 36 ciclos por mm ultrapassa o limite de 24."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Ciclos aparentes por mm. O padrão observado tem 48 − 36 = 12 ciclos por mm. A entrada de 36 ciclos por mm ultrapassa o limite de 24."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A metade de 52 marca a dobra em 26 ciclos por mm. Nessa faixa, subtraia a frequência real da frequência de amostragem.",
+          "item": {
+            "prompt": "Amostras por mm e ciclos reais por mm (52 · 39). Qual é o valor pedido (Ciclos originais por mm)?",
+            "options": [
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Pontos coletados por mm. A grade coleta 52 pontos por mm, cada um em uma posição. A entrada de 39 ciclos por mm ultrapassa o limite de 26."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Nyquist em ciclos por mm. A metade de 52 marca a dobra em 26 ciclos por mm. A entrada de 39 ciclos por mm ultrapassa o limite de 26."
+              },
+              {
+                "label": "39",
+                "correct": true,
+                "feedback": "A entrada de 39 ciclos por mm ultrapassa o limite de 26."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Ciclos aparentes por mm. O padrão observado tem 52 − 39 = 13 ciclos por mm. A entrada de 39 ciclos por mm ultrapassa o limite de 26."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Amostras por mm e ciclos reais por mm (24 · 18). Qual é o valor pedido (Pontos coletados por mm)?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Ciclos originais por mm. A entrada de 18 ciclos por mm ultrapassa o limite de 12. A grade coleta 24 pontos por mm, cada um em uma posição."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Nyquist em ciclos por mm. A metade de 24 marca a dobra em 12 ciclos por mm. A grade coleta 24 pontos por mm, cada um em uma posição."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Ciclos aparentes por mm. O padrão observado tem 24 − 18 = 6 ciclos por mm. A grade coleta 24 pontos por mm, cada um em uma posição."
+              },
+              {
+                "label": "24",
+                "correct": true,
+                "feedback": "A grade coleta 24 pontos por mm, cada um em uma posição."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-05",
+      "code": "M34.05",
+      "title": "Área sensível",
+      "objective": "Hoje você vai conseguir distinguir abertura sensível e passo entre centros.",
+      "competency": "Distinguir abertura sensível e passo entre centros.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Se a janela aumenta, os centros se afastam?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Largura ativa e lacuna em µm (15 · 5)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Área sensível",
+        "body": "Imagine janelas iguais sobre um perfil de linhas. Cada elemento integra sinal na largura sensível. Aumentar essa abertura pode suavizar variações finas sem mudar a distância entre centros. Em uma dimensão, o passo é a largura ativa mais a lacuna até a próxima janela. Duas janelas consecutivas incluem uma lacuna entre elas.",
+        "keyPoints": [
+          "Cada elemento integra sinal na largura sensível.",
+          "Duas janelas consecutivas incluem uma lacuna entre elas."
+        ],
+        "visual": "realce-e-suavizacao"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Imagine janelas iguais sobre um perfil de linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Largura ativa e lacuna em µm (12 · 4). Qual é o valor pedido (Abertura em µm)?",
+          "options": [
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Extensão de duas janelas com a lacuna em µm. Duas aberturas e uma lacuna somam 24 + 4 µm. Só os 12 µm ativos integram o sinal de uma janela."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Passo em µm. De centro a centro cabem 12 + 4 = 16 µm. Só os 12 µm ativos integram o sinal de uma janela."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Lacuna em µm. Os 4 µm inativos separam as bordas vizinhas. Só os 12 µm ativos integram o sinal de uma janela."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Só os 12 µm ativos integram o sinal de uma janela."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Imagine janelas iguais sobre um perfil de linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "De centro a centro cabem 15 + 5 = 20 µm.",
+          "feedbackIncorrect": "A janela pode ocupar parte da lacuna com os centros fixos. De centro a centro cabem 15 + 5 = 20 µm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Abrir a janela muda o passo?",
+              "options": [
+                {
+                  "label": "O passo cresce sempre com a abertura.",
+                  "reply": "A janela pode ocupar parte da lacuna com os centros fixos.",
+                  "correct": false
+                },
+                {
+                  "label": "Depende dos centros.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Largura ativa e lacuna em µm (15 · 5). Passo em µm?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "De centro a centro cabem 15 + 5 = 20 µm.",
+                  "correct": true
+                },
+                {
+                  "label": "35",
+                  "reply": "Duas aberturas e uma lacuna somam 30 + 5 µm.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Imagine janelas iguais sobre um perfil de linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Largura ativa e lacuna em µm (21 · 7). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "Só os 21 µm ativos integram o sinal de uma janela. De centro a centro cabem 21 + 7 = 28 µm.",
+          "feedbackIncorrect": "Duas aberturas e uma lacuna somam 42 + 7 µm. Os 7 µm inativos separam as bordas vizinhas.",
+          "pairs": [
+            {
+              "left": "Abertura em µm",
+              "right": "21"
+            },
+            {
+              "left": "Passo em µm",
+              "right": "28"
+            },
+            {
+              "left": "Extensão de duas janelas com a lacuna em µm",
+              "right": "49"
+            },
+            {
+              "left": "Lacuna em µm",
+              "right": "7"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Imagine janelas iguais sobre um perfil de linhas.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Largura ativa e lacuna em µm (24 · 8). Confira as anotações de Duda, uma de cada vez.",
+          "feedbackCorrect": "De centro a centro cabem 24 + 8 = 32 µm.",
+          "feedbackIncorrect": "Duas aberturas e uma lacuna somam 48 + 8 µm. Os 8 µm inativos separam as bordas vizinhas.",
+          "statements": [
+            {
+              "text": "Registro proposto · Abertura em µm = 24.",
+              "correct": true,
+              "feedback": "Só os 24 µm ativos integram o sinal de uma janela."
+            },
+            {
+              "text": "Registro proposto · Passo em µm = 32.",
+              "correct": true,
+              "feedback": "De centro a centro cabem 24 + 8 = 32 µm."
+            },
+            {
+              "text": "Registro proposto · Extensão de duas janelas com a lacuna em µm = 8.",
+              "correct": false,
+              "feedback": "Os 8 µm inativos separam as bordas vizinhas. Duas aberturas e uma lacuna somam 48 + 8 µm."
+            },
+            {
+              "text": "Registro proposto · Lacuna em µm = 24.",
+              "correct": false,
+              "feedback": "Só os 24 µm ativos integram o sinal de uma janela. Os 8 µm inativos separam as bordas vizinhas."
+            },
+            {
+              "text": "Registro proposto · Extensão de duas janelas com a lacuna em µm = 56.",
+              "correct": true,
+              "feedback": "Duas aberturas e uma lacuna somam 48 + 8 µm."
+            },
+            {
+              "text": "Registro proposto · Abertura em µm = 32.",
+              "correct": false,
+              "feedback": "De centro a centro cabem 24 + 8 = 32 µm. Só os 24 µm ativos integram o sinal de uma janela."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Largura ativa e lacuna em µm. Ordene os casos do menor ao maior resultado para “Passo em µm”.",
+          "feedbackCorrect": "Passo em µm · 8 < 10 < 12 < 15.",
+          "feedbackIncorrect": "Some a lacuna à abertura. Uma abertura de 9 µm pode ter passo maior que outra de 11 µm.",
+          "items": [
+            "7 · 1",
+            "6 · 4",
+            "11 · 1",
+            "9 · 6"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Área sensível",
+        "body": "Agora você consegue distinguir abertura sensível e passo entre centros. Duas janelas consecutivas incluem uma lacuna entre elas."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Largura ativa e lacuna em µm (27 · 9). Qual é o valor pedido (Passo em µm)?",
+          "options": [
+            {
+              "label": "27",
+              "correct": false,
+              "feedback": "Abertura em µm. Só os 27 µm ativos integram o sinal de uma janela. De centro a centro cabem 27 + 9 = 36 µm."
+            },
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "De centro a centro cabem 27 + 9 = 36 µm."
+            },
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Lacuna em µm. Os 9 µm inativos separam as bordas vizinhas. De centro a centro cabem 27 + 9 = 36 µm."
+            },
+            {
+              "label": "63",
+              "correct": false,
+              "feedback": "Extensão de duas janelas com a lacuna em µm. Duas aberturas e uma lacuna somam 54 + 9 µm. De centro a centro cabem 27 + 9 = 36 µm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Largura ativa e lacuna em µm (24 · 8). Qual é o valor pedido (Extensão de duas janelas com a lacuna em µm)?",
+          "options": [
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "Passo em µm. De centro a centro cabem 24 + 8 = 32 µm. Duas aberturas e uma lacuna somam 48 + 8 µm."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Abertura em µm. Só os 24 µm ativos integram o sinal de uma janela. Duas aberturas e uma lacuna somam 48 + 8 µm."
+            },
+            {
+              "label": "56",
+              "correct": true,
+              "feedback": "Duas aberturas e uma lacuna somam 48 + 8 µm."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Lacuna em µm. Os 8 µm inativos separam as bordas vizinhas. Duas aberturas e uma lacuna somam 48 + 8 µm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Só os 39 µm ativos integram o sinal de uma janela. Cada elemento integra sinal na largura sensível.",
+          "item": {
+            "prompt": "Largura ativa e lacuna em µm (39 · 13). Qual é o valor pedido (Extensão de duas janelas com a lacuna em µm)?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Lacuna em µm. Os 13 µm inativos separam as bordas vizinhas. Duas aberturas e uma lacuna somam 78 + 13 µm."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Abertura em µm. Só os 39 µm ativos integram o sinal de uma janela. Duas aberturas e uma lacuna somam 78 + 13 µm."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Passo em µm. De centro a centro cabem 39 + 13 = 52 µm. Duas aberturas e uma lacuna somam 78 + 13 µm."
+              },
+              {
+                "label": "91",
+                "correct": true,
+                "feedback": "Duas aberturas e uma lacuna somam 78 + 13 µm."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Largura ativa e lacuna em µm (18 · 6). Qual é o valor pedido (Lacuna em µm)?",
+            "options": [
+              {
+                "label": "6",
+                "correct": true,
+                "feedback": "Os 6 µm inativos separam as bordas vizinhas."
+              },
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "Extensão de duas janelas com a lacuna em µm. Duas aberturas e uma lacuna somam 36 + 6 µm. Os 6 µm inativos separam as bordas vizinhas."
+              },
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "Passo em µm. De centro a centro cabem 18 + 6 = 24 µm. Os 6 µm inativos separam as bordas vizinhas."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Abertura em µm. Só os 18 µm ativos integram o sinal de uma janela. Os 6 µm inativos separam as bordas vizinhas."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-06",
+      "code": "M34.06",
+      "title": "Contraste que cai",
+      "objective": "Hoje você vai conseguir comparar a modulação preservada em duas frequências.",
+      "competency": "Comparar a modulação preservada em duas frequências.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Ver metade do contraste significa perder metade dos pixels?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Resposta em frequência baixa e alta (85% · 17%)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Contraste que cai",
+        "body": "Para um sistema linear normalizado, a função de transferência de modulação compara a modulação de saída à de entrada em cada frequência. Uma resposta de 60% conserva 60% da modulação e perde 40%. Compare as respostas em pontos percentuais. Um padrão fino pode perder contraste mesmo com a mesma matriz.",
+        "keyPoints": [
+          "Uma resposta de 60% conserva 60% da modulação e perde 40%.",
+          "Um padrão fino pode perder contraste mesmo com a mesma matriz."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Para um sistema linear normalizado, a função de transferência de modulação compara a modulação de saída à de entrada em cada frequência.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Resposta em frequência baixa e alta (86% · 16%). Qual é o valor pedido (Percentual mantido em baixa)?",
+          "options": [
+            {
+              "label": "86",
+              "correct": true,
+              "feedback": "A primeira leitura descreve o padrão largo, com 86%."
+            },
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "Queda em pontos percentuais. Entre frequências a queda é 86 − 16 = 70 pontos. A primeira leitura descreve o padrão largo, com 86%."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Percentual mantido em alta. No padrão fino ainda se preservam 16% da modulação. A primeira leitura descreve o padrão largo, com 86%."
+            },
+            {
+              "label": "84",
+              "correct": false,
+              "feedback": "Percentual perdido em alta. A perda em alta é o complemento de 16% até 100%. A primeira leitura descreve o padrão largo, com 86%."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Para um sistema linear normalizado, a função de transferência de modulação compara a modulação de saída à de entrada em cada frequência.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "Entre frequências a queda é 85 − 17 = 68 pontos.",
+          "feedbackIncorrect": "Essa divisão me daria uma razão, não uma diferença em pontos. Entre frequências a queda é 85 − 17 = 68 pontos.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Meço a queda dividindo as leituras?",
+              "options": [
+                {
+                  "label": "Subtraia os percentuais.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                },
+                {
+                  "label": "Divida a resposta alta pela resposta baixa.",
+                  "reply": "Essa divisão me daria uma razão, não uma diferença em pontos.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Resposta em frequência baixa e alta (85% · 17%). Queda em pontos percentuais?",
+              "options": [
+                {
+                  "label": "17",
+                  "reply": "No padrão fino ainda se preservam 17% da modulação.",
+                  "correct": false
+                },
+                {
+                  "label": "68",
+                  "reply": "Entre frequências a queda é 85 − 17 = 68 pontos.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Para um sistema linear normalizado, a função de transferência de modulação compara a modulação de saída à de entrada em cada frequência.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Resposta em frequência baixa e alta (83% · 19%). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "A primeira leitura descreve o padrão largo, com 83%. Entre frequências a queda é 83 − 19 = 64 pontos.",
+          "feedbackIncorrect": "No padrão fino ainda se preservam 19% da modulação. A perda em alta é o complemento de 19% até 100%.",
+          "pairs": [
+            {
+              "left": "Percentual mantido em baixa",
+              "right": "83"
+            },
+            {
+              "left": "Queda em pontos percentuais",
+              "right": "64"
+            },
+            {
+              "left": "Percentual mantido em alta",
+              "right": "19"
+            },
+            {
+              "left": "Percentual perdido em alta",
+              "right": "81"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Para um sistema linear normalizado, a função de transferência de modulação compara a modulação de saída à de entrada em cada frequência.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Resposta em frequência baixa e alta (82% · 20%). Confira as anotações de Duda, uma de cada vez.",
+          "feedbackCorrect": "Entre frequências a queda é 82 − 20 = 62 pontos.",
+          "feedbackIncorrect": "No padrão fino ainda se preservam 20% da modulação. A perda em alta é o complemento de 20% até 100%.",
+          "statements": [
+            {
+              "text": "Registro proposto · Percentual mantido em baixa = 82.",
+              "correct": true,
+              "feedback": "A primeira leitura descreve o padrão largo, com 82%."
+            },
+            {
+              "text": "Registro proposto · Queda em pontos percentuais = 20.",
+              "correct": false,
+              "feedback": "No padrão fino ainda se preservam 20% da modulação. Entre frequências a queda é 82 − 20 = 62 pontos."
+            },
+            {
+              "text": "Registro proposto · Percentual mantido em alta = 80.",
+              "correct": false,
+              "feedback": "A perda em alta é o complemento de 20% até 100%. No padrão fino ainda se preservam 20% da modulação."
+            },
+            {
+              "text": "Registro proposto · Percentual perdido em alta = 80.",
+              "correct": true,
+              "feedback": "A perda em alta é o complemento de 20% até 100%."
+            },
+            {
+              "text": "Registro proposto · Queda em pontos percentuais = 62.",
+              "correct": true,
+              "feedback": "Entre frequências a queda é 82 − 20 = 62 pontos."
+            },
+            {
+              "text": "Registro proposto · Percentual mantido em baixa = 62.",
+              "correct": false,
+              "feedback": "Entre frequências a queda é 82 − 20 = 62 pontos. A primeira leitura descreve o padrão largo, com 82%."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Resposta em frequência baixa e alta. Ordene os casos do menor ao maior resultado para “Queda em pontos percentuais”.",
+          "feedbackCorrect": "Queda em pontos percentuais · 10 < 20 < 35 < 50.",
+          "feedbackIncorrect": "Subtraia cada segunda leitura da primeira. O par que começa em 90% perde 35 pontos.",
+          "items": [
+            "85% · 75%",
+            "60% · 40%",
+            "90% · 55%",
+            "70% · 20%"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Contraste que cai",
+        "body": "Agora você consegue comparar a modulação preservada em duas frequências. Um padrão fino pode perder contraste mesmo com a mesma matriz."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Resposta em frequência baixa e alta (85% · 17%). Qual é o valor pedido (Queda em pontos percentuais)?",
+          "options": [
+            {
+              "label": "83",
+              "correct": false,
+              "feedback": "Percentual perdido em alta. A perda em alta é o complemento de 17% até 100%. Entre frequências a queda é 85 − 17 = 68 pontos."
+            },
+            {
+              "label": "85",
+              "correct": false,
+              "feedback": "Percentual mantido em baixa. A primeira leitura descreve o padrão largo, com 85%. Entre frequências a queda é 85 − 17 = 68 pontos."
+            },
+            {
+              "label": "68",
+              "correct": true,
+              "feedback": "Entre frequências a queda é 85 − 17 = 68 pontos."
+            },
+            {
+              "label": "17",
+              "correct": false,
+              "feedback": "Percentual mantido em alta. No padrão fino ainda se preservam 17% da modulação. Entre frequências a queda é 85 − 17 = 68 pontos."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Resposta em frequência baixa e alta (80% · 22%). Qual é o valor pedido (Percentual mantido em alta)?",
+          "options": [
+            {
+              "label": "80",
+              "correct": false,
+              "feedback": "Percentual mantido em baixa. A primeira leitura descreve o padrão largo, com 80%. No padrão fino ainda se preservam 22% da modulação."
+            },
+            {
+              "label": "58",
+              "correct": false,
+              "feedback": "Queda em pontos percentuais. Entre frequências a queda é 80 − 22 = 58 pontos. No padrão fino ainda se preservam 22% da modulação."
+            },
+            {
+              "label": "78",
+              "correct": false,
+              "feedback": "Percentual perdido em alta. A perda em alta é o complemento de 22% até 100%. No padrão fino ainda se preservam 22% da modulação."
+            },
+            {
+              "label": "22",
+              "correct": true,
+              "feedback": "No padrão fino ainda se preservam 22% da modulação."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A primeira leitura descreve o padrão largo, com 77%. Uma resposta de 60% conserva 60% da modulação e perde 40%.",
+          "item": {
+            "prompt": "Resposta em frequência baixa e alta (77% · 25%). Qual é o valor pedido (Percentual mantido em alta)?",
+            "options": [
+              {
+                "label": "25",
+                "correct": true,
+                "feedback": "No padrão fino ainda se preservam 25% da modulação."
+              },
+              {
+                "label": "75",
+                "correct": false,
+                "feedback": "Percentual perdido em alta. A perda em alta é o complemento de 25% até 100%. No padrão fino ainda se preservam 25% da modulação."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Queda em pontos percentuais. Entre frequências a queda é 77 − 25 = 52 pontos. No padrão fino ainda se preservam 25% da modulação."
+              },
+              {
+                "label": "77",
+                "correct": false,
+                "feedback": "Percentual mantido em baixa. A primeira leitura descreve o padrão largo, com 77%. No padrão fino ainda se preservam 25% da modulação."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Resposta em frequência baixa e alta (84% · 18%). Qual é o valor pedido (Percentual perdido em alta)?",
+            "options": [
+              {
+                "label": "84",
+                "correct": false,
+                "feedback": "Percentual mantido em baixa. A primeira leitura descreve o padrão largo, com 84%. A perda em alta é o complemento de 18% até 100%."
+              },
+              {
+                "label": "82",
+                "correct": true,
+                "feedback": "A perda em alta é o complemento de 18% até 100%."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Percentual mantido em alta. No padrão fino ainda se preservam 18% da modulação. A perda em alta é o complemento de 18% até 100%."
+              },
+              {
+                "label": "66",
+                "correct": false,
+                "feedback": "Queda em pontos percentuais. Entre frequências a queda é 84 − 18 = 66 pontos. A perda em alta é o complemento de 18% até 100%."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-07",
+      "code": "M34.07",
+      "title": "Zoom sem novos dados",
+      "objective": "Hoje você vai conseguir separar pixels interpolados de amostras adquiridas.",
+      "competency": "Separar pixels interpolados de amostras adquiridas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de análise",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A linha maior contém novas medições?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos examinar este exemplo. Amostras originais, duas inserções por intervalo (6)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Zoom sem novos dados",
+        "body": "Amplie uma fila mantendo as duas pontas e inserindo dois valores entre vizinhos. Há um intervalo a menos que pontos originais. Cada intervalo ganha dois valores calculados. Some esses valores à contagem original para saber o tamanho da fila exibida. A interpolação não recupera detalhe perdido na aquisição.",
+        "keyPoints": [
+          "Há um intervalo a menos que pontos originais.",
+          "A interpolação não recupera detalhe perdido na aquisição."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Amplie uma fila mantendo as duas pontas e inserindo dois valores entre vizinhos.",
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ],
+          "prompt": "Amostras originais, duas inserções por intervalo (5). Qual é o valor pedido (Intervalos originais)?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Valores interpolados. Os 4 espaços recebem dois valores cada, totalizando 8. Com 5 pontos há 4 espaços entre vizinhos."
+            },
+            {
+              "label": "4",
+              "correct": true,
+              "feedback": "Com 5 pontos há 4 espaços entre vizinhos."
+            },
+            {
+              "label": "13",
+              "correct": false,
+              "feedback": "Pontos exibidos. A tela reúne 5 originais e 8 calculados. Com 5 pontos há 4 espaços entre vizinhos."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Medições após ampliar. As mesmas 5 medições alimentam as duas versões. Com 5 pontos há 4 espaços entre vizinhos."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Amplie uma fila mantendo as duas pontas e inserindo dois valores entre vizinhos.",
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ],
+          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
+          "feedbackCorrect": "Os 5 espaços recebem dois valores cada, totalizando 10.",
+          "feedbackIncorrect": "A tela cresceu, mas o detector não coletou outra fila. Os 5 espaços recebem dois valores cada, totalizando 10.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "O zoom mediu os pontos novos?",
+              "options": [
+                {
+                  "label": "Cada ponto novo veio de uma nova medição.",
+                  "reply": "A tela cresceu, mas o detector não coletou outra fila.",
+                  "correct": false
+                },
+                {
+                  "label": "São valores calculados.",
+                  "reply": "Vou conferir por esse caminho.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Amostras originais, duas inserções por intervalo (6). Valores interpolados?",
+              "options": [
+                {
+                  "label": "10",
+                  "reply": "Os 5 espaços recebem dois valores cada, totalizando 10.",
+                  "correct": true
+                },
+                {
+                  "label": "16",
+                  "reply": "A tela reúne 6 originais e 10 calculados.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Amplie uma fila mantendo as duas pontas e inserindo dois valores entre vizinhos.",
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ],
+          "prompt": "Amostras originais, duas inserções por intervalo (8). Ligue cada descrição ao resultado correspondente.",
+          "feedbackCorrect": "Com 8 pontos há 7 espaços entre vizinhos. Os 7 espaços recebem dois valores cada, totalizando 14.",
+          "feedbackIncorrect": "A tela reúne 8 originais e 14 calculados. As mesmas 8 medições alimentam as duas versões.",
+          "pairs": [
+            {
+              "left": "Intervalos originais",
+              "right": "7"
+            },
+            {
+              "left": "Valores interpolados",
+              "right": "14"
+            },
+            {
+              "left": "Pontos exibidos",
+              "right": "22"
+            },
+            {
+              "left": "Medições após ampliar",
+              "right": "8"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "comparison",
+          "role": "practice",
+          "help": "Compare a nitidez dos contornos antes de ampliar.",
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ],
+          "prompt": "Qual aquisição mostra perda de nitidez por movimento que o zoom sozinho não reverte?",
+          "options": [
+            {
+              "label": "Série A",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-referencia-01",
+              "correct": false,
+              "feedback": "Este corte é a referência. Compare os contornos mais definidos com os da outra aquisição."
+            },
+            {
+              "label": "Série B",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-artefato-01",
+              "correct": true,
+              "feedback": "O movimento degradou o detalhe na aquisição. Inserir pixels só amplia o que foi registrado."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare os resultados na unidade indicada.",
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ],
+          "prompt": "Amostras originais, duas inserções por intervalo. Ordene os casos do menor ao maior resultado para “Valores interpolados”.",
+          "feedbackCorrect": "Valores interpolados em ordem crescente · 8 < 12 < 18 < 24.",
+          "feedbackIncorrect": "Os 4 espaços recebem dois valores cada, totalizando 8. Os 12 espaços recebem dois valores cada, totalizando 24.",
+          "items": [
+            "5",
+            "7",
+            "10",
+            "13"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Zoom sem novos dados",
+        "body": "Agora você consegue separar pixels interpolados de amostras adquiridas. A interpolação não recupera detalhe perdido na aquisição."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Amostras originais, duas inserções por intervalo (11). Qual é o valor pedido (Valores interpolados)?",
+          "options": [
+            {
+              "label": "31",
+              "correct": false,
+              "feedback": "Pontos exibidos. A tela reúne 11 originais e 20 calculados. Os 10 espaços recebem dois valores cada, totalizando 20."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Intervalos originais. Com 11 pontos há 10 espaços entre vizinhos. Os 10 espaços recebem dois valores cada, totalizando 20."
+            },
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "Medições após ampliar. As mesmas 11 medições alimentam as duas versões. Os 10 espaços recebem dois valores cada, totalizando 20."
+            },
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "Os 10 espaços recebem dois valores cada, totalizando 20."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ]
+        },
+        {
+          "prompt": "Amostras originais, duas inserções por intervalo (7). Qual é o valor pedido (Pontos exibidos)?",
+          "options": [
+            {
+              "label": "19",
+              "correct": true,
+              "feedback": "A tela reúne 7 originais e 12 calculados."
+            },
+            {
+              "label": "7",
+              "correct": false,
+              "feedback": "Medições após ampliar. As mesmas 7 medições alimentam as duas versões. A tela reúne 7 originais e 12 calculados."
+            },
+            {
+              "label": "6",
+              "correct": false,
+              "feedback": "Intervalos originais. Com 7 pontos há 6 espaços entre vizinhos. A tela reúne 7 originais e 12 calculados."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Valores interpolados. Os 6 espaços recebem dois valores cada, totalizando 12. A tela reúne 7 originais e 12 calculados."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc",
+            "motion"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Com 14 pontos há 13 espaços entre vizinhos. Há um intervalo a menos que pontos originais.",
+          "item": {
+            "prompt": "Amostras originais, duas inserções por intervalo (14). Qual é o valor pedido (Pontos exibidos)?",
+            "options": [
+              {
+                "label": "14",
+                "correct": false,
+                "feedback": "Medições após ampliar. As mesmas 14 medições alimentam as duas versões. A tela reúne 14 originais e 26 calculados."
+              },
+              {
+                "label": "40",
+                "correct": true,
+                "feedback": "A tela reúne 14 originais e 26 calculados."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Valores interpolados. Os 13 espaços recebem dois valores cada, totalizando 26. A tela reúne 14 originais e 26 calculados."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Intervalos originais. Com 14 pontos há 13 espaços entre vizinhos. A tela reúne 14 originais e 26 calculados."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc",
+              "motion"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Amostras originais, duas inserções por intervalo (7). Qual é o valor pedido (Medições após ampliar)?",
+            "options": [
+              {
+                "label": "19",
+                "correct": false,
+                "feedback": "Pontos exibidos. A tela reúne 7 originais e 12 calculados. As mesmas 7 medições alimentam as duas versões."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Intervalos originais. Com 7 pontos há 6 espaços entre vizinhos. As mesmas 7 medições alimentam as duas versões."
+              },
+              {
+                "label": "7",
+                "correct": true,
+                "feedback": "As mesmas 7 medições alimentam as duas versões."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Valores interpolados. Os 6 espaços recebem dois valores cada, totalizando 12. As mesmas 7 medições alimentam as duas versões."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc",
+              "motion"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2404 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m33",
+    "code": "M33",
+    "title": "Estadística de la imagen",
+    "summary": "Del recuento de píxeles a la comparación de distribuciones en regiones de prueba."
+  },
+  "sources": [
+    {
+      "id": "hist",
+      "title": "Introductory Statistics 2e, 2.2 Histograms, Frequency Polygons, and Time Series Graphs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual, ejemplos propios."
+    },
+    {
+      "id": "center",
+      "title": "Introductory Statistics 2e, 2.5 Measures of the Center of the Data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual, ejemplos propios."
+    },
+    {
+      "id": "location",
+      "title": "Introductory Statistics 2e, 2 3 measures of the location of the data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con ejemplos propios."
+    },
+    {
+      "id": "spread",
+      "title": "Introductory Statistics 2e, 2 7 measures of the spread of the data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con ejemplos propios."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m33-01",
+      "code": "M33.01",
+      "title": "¿Dónde está la mediana?",
+      "objective": "Hoy aprenderás a localizar la mediana aunque el pico del histograma esté lejos.",
+      "competency": "Localizar la mediana aunque el pico del histograma esté lejos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿El pico siempre marca el centro?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Píxeles (9, 5, 25, 5, 12)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "¿Dónde está la mediana?",
+        "body": "Las barras cuentan píxeles por intervalo. Con una barra por valor, la más alta marca la moda. Para la mediana, ordena sin quitar repeticiones. En 2, 2, 5, 7, 9 el tercer valor es 5. Si hay dos centrales, calcula el promedio de ambos. El rango es la diferencia entre extremos.",
+        "keyPoints": [
+          "Con una barra por valor, la más alta marca la moda.",
+          "El rango es la diferencia entre extremos."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Las barras cuentan píxeles por intervalo.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Píxeles (8, 4, 24, 4, 11). ¿Qué valor corresponde a (Moda)?",
+          "options": [
+            {
+              "label": "4",
+              "correct": true,
+              "feedback": "El único valor repetido es 4."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Rango. Entre extremos hay 24 − 4 = 20 unidades. El único valor repetido es 4."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Máximo. El último lugar de la fila ordenada corresponde a 24. El único valor repetido es 4."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Mediana. En orden creciente, el tercer píxel vale 8. El único valor repetido es 4."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Las barras cuentan píxeles por intervalo.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "En orden creciente, el tercer píxel vale 9.",
+          "feedbackIncorrect": "Si borro un 2, la fila pierde un píxel y cambia de tamaño. En orden creciente, el tercer píxel vale 9.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿Puedo quitar los repetidos?",
+              "options": [
+                {
+                  "label": "Cuenta cada píxel.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                },
+                {
+                  "label": "Conserva solo una copia de cada valor.",
+                  "reply": "Si borro un 2, la fila pierde un píxel y cambia de tamaño.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Píxeles (9, 5, 25, 5, 12). Mediana?",
+              "options": [
+                {
+                  "label": "25",
+                  "reply": "El último lugar de la fila ordenada corresponde a 25.",
+                  "correct": false
+                },
+                {
+                  "label": "9",
+                  "reply": "En orden creciente, el tercer píxel vale 9.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Las barras cuentan píxeles por intervalo.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Píxeles (11, 7, 27, 7, 14). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "El único valor repetido es 7. En orden creciente, el tercer píxel vale 11.",
+          "feedbackIncorrect": "El último lugar de la fila ordenada corresponde a 27. Entre extremos hay 27 − 7 = 20 unidades.",
+          "pairs": [
+            {
+              "left": "Moda",
+              "right": "7"
+            },
+            {
+              "left": "Mediana",
+              "right": "11"
+            },
+            {
+              "left": "Máximo",
+              "right": "27"
+            },
+            {
+              "left": "Rango",
+              "right": "20"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Las barras cuentan píxeles por intervalo.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Píxeles (12, 8, 28, 8, 15). Separa los registros según concuerden con los datos.",
+          "feedbackCorrect": "El único valor repetido es 8. En orden creciente, el tercer píxel vale 12.",
+          "feedbackIncorrect": "El último lugar de la fila ordenada corresponde a 28. Entre extremos hay 28 − 8 = 20 unidades.",
+          "categories": [
+            "Compatible",
+            "Discrepante"
+          ],
+          "items": [
+            {
+              "label": "Moda = 12",
+              "category": "Discrepante"
+            },
+            {
+              "label": "Mediana = 12",
+              "category": "Compatible"
+            },
+            {
+              "label": "Máximo = 28",
+              "category": "Compatible"
+            },
+            {
+              "label": "Rango = 8",
+              "category": "Discrepante"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "explainer",
+          "role": "transfer",
+          "help": "Lee con atención los datos del nuevo caso.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Avanza por los tres cuadros y resuelve otro caso.",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Máximo. El último lugar de la fila ordenada corresponde a 30. En orden creciente, el tercer píxel vale 14."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Moda. El único valor repetido es 10. En orden creciente, el tercer píxel vale 14."
+            },
+            {
+              "label": "14",
+              "correct": true,
+              "feedback": "En orden creciente, el tercer píxel vale 14."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Rango. Entre extremos hay 30 − 10 = 20 unidades. En orden creciente, el tercer píxel vale 14."
+            }
+          ],
+          "diagramId": "mediana-em-fila",
+          "steps": [
+            {
+              "caption": "Cada punto representa un píxel.",
+              "description": "Aparecen cuatro columnas con dos, uno, uno y un punto."
+            },
+            {
+              "caption": "Conserva los valores repetidos al ordenar.",
+              "description": "Cinco puntos se alinean de menor a mayor, con dos valores iguales al inicio."
+            },
+            {
+              "caption": "Hay dos píxeles a cada lado del centro.",
+              "description": "Un aro rodea el tercer punto de la fila de cinco."
+            }
+          ],
+          "question": "Píxeles (14, 10, 30, 10, 17). ¿Qué valor corresponde a (Mediana)?"
+        }
+      ],
+      "closing": {
+        "title": "¿Dónde está la mediana?",
+        "body": "Ahora puedes localizar la mediana aunque el pico del histograma esté lejos. El rango es la diferencia entre extremos."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Píxeles (13, 9, 29, 9, 16). ¿Qué valor corresponde a (Mediana)?",
+          "options": [
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Moda. El único valor repetido es 9. En orden creciente, el tercer píxel vale 13."
+            },
+            {
+              "label": "13",
+              "correct": true,
+              "feedback": "En orden creciente, el tercer píxel vale 13."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Rango. Entre extremos hay 29 − 9 = 20 unidades. En orden creciente, el tercer píxel vale 13."
+            },
+            {
+              "label": "29",
+              "correct": false,
+              "feedback": "Máximo. El último lugar de la fila ordenada corresponde a 29. En orden creciente, el tercer píxel vale 13."
+            }
+          ],
+          "sourceIds": [
+            "hist",
+            "center"
+          ]
+        },
+        {
+          "prompt": "Píxeles (16, 12, 32, 12, 19). ¿Qué valor corresponde a (Máximo)?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Moda. El único valor repetido es 12. El último lugar de la fila ordenada corresponde a 32."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Rango. Entre extremos hay 32 − 12 = 20 unidades. El último lugar de la fila ordenada corresponde a 32."
+            },
+            {
+              "label": "32",
+              "correct": true,
+              "feedback": "El último lugar de la fila ordenada corresponde a 32."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Mediana. En orden creciente, el tercer píxel vale 16. El último lugar de la fila ordenada corresponde a 32."
+            }
+          ],
+          "sourceIds": [
+            "hist",
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "El único valor repetido es 13. Con una barra por valor, la más alta marca la moda.",
+          "item": {
+            "prompt": "Píxeles (17, 13, 33, 13, 20). ¿Qué valor corresponde a (Máximo)?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Moda. El único valor repetido es 13. El último lugar de la fila ordenada corresponde a 33."
+              },
+              {
+                "label": "20",
+                "correct": false,
+                "feedback": "Rango. Entre extremos hay 33 − 13 = 20 unidades. El último lugar de la fila ordenada corresponde a 33."
+              },
+              {
+                "label": "17",
+                "correct": false,
+                "feedback": "Mediana. En orden creciente, el tercer píxel vale 17. El último lugar de la fila ordenada corresponde a 33."
+              },
+              {
+                "label": "33",
+                "correct": true,
+                "feedback": "El último lugar de la fila ordenada corresponde a 33."
+              }
+            ],
+            "sourceIds": [
+              "hist",
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Píxeles (10, 6, 26, 6, 13). ¿Qué valor corresponde a (Rango)?",
+            "options": [
+              {
+                "label": "20",
+                "correct": true,
+                "feedback": "Entre extremos hay 26 − 6 = 20 unidades."
+              },
+              {
+                "label": "10",
+                "correct": false,
+                "feedback": "Mediana. En orden creciente, el tercer píxel vale 10. Entre extremos hay 26 − 6 = 20 unidades."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Moda. El único valor repetido es 6. Entre extremos hay 26 − 6 = 20 unidades."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Máximo. El último lugar de la fila ordenada corresponde a 26. Entre extremos hay 26 − 6 = 20 unidades."
+              }
+            ],
+            "sourceIds": [
+              "hist",
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-02",
+      "code": "M33.02",
+      "title": "Un valor extremo",
+      "objective": "Hoy aprenderás a predecir cuánto cambia la media al desplazar el valor mayor.",
+      "competency": "Predecir cuánto cambia la media al desplazar el valor mayor.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cambió un píxel. ¿Repito todos los cálculos?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Tres píxeles iguales, antes → después (5, 5, 5 → 5, 5, 35)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un valor extremo",
+        "body": "Imagina tres píxeles iguales. Uno sube al extremo superior del histograma. La suma gana todo el aumento. La media gana solo un tercio porque dividimos la suma entre tres. La mediana conserva el valor de los dos píxeles intactos. Comprueba el orden antes de generalizar.",
+        "keyPoints": [
+          "Uno sube al extremo superior del histograma.",
+          "Comprueba el orden antes de generalizar."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Imagina tres píxeles iguales.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Tres píxeles iguales, antes → después (4, 4, 4 → 4, 4, 28). ¿Qué valor corresponde a (Máximo final)?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Media final. La suma final es 36. Dividida entre tres da 12. Solo el píxel modificado alcanza 28."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "Solo el píxel modificado alcanza 28."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Mediana final. Las dos primeras posiciones siguen en 4. Solo el píxel modificado alcanza 28."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Aumento de la media. La media pasa de 4 a 12, un aumento de 8. Solo el píxel modificado alcanza 28."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Imagina tres píxeles iguales.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "La suma final es 45. Dividida entre tres da 15.",
+          "feedbackIncorrect": "El aumento completo va a la suma. Tres píxeles comparten ese aumento. La suma final es 45. Dividida entre tres da 15.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿La media gana todo el aumento?",
+              "options": [
+                {
+                  "label": "Suma todo el aumento a la media inicial.",
+                  "reply": "El aumento completo va a la suma. Tres píxeles comparten ese aumento.",
+                  "correct": false
+                },
+                {
+                  "label": "Divide el aumento entre tres.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Tres píxeles iguales, antes → después (5, 5, 5 → 5, 5, 35). Media final?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "La suma final es 45. Dividida entre tres da 15.",
+                  "correct": true
+                },
+                {
+                  "label": "10",
+                  "reply": "La media pasa de 5 a 15, un aumento de 10.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Imagina tres píxeles iguales.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Tres píxeles iguales, antes → después (7, 7, 7 → 7, 7, 49). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "Solo el píxel modificado alcanza 49. La suma final es 63. Dividida entre tres da 21.",
+          "feedbackIncorrect": "La media pasa de 7 a 21, un aumento de 14. Las dos primeras posiciones siguen en 7.",
+          "pairs": [
+            {
+              "left": "Máximo final",
+              "right": "49"
+            },
+            {
+              "left": "Media final",
+              "right": "21"
+            },
+            {
+              "left": "Aumento de la media",
+              "right": "14"
+            },
+            {
+              "left": "Mediana final",
+              "right": "7"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Imagina tres píxeles iguales.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Tres píxeles iguales, antes → después (8, 8, 8 → 8, 8, 56). Comprueba las notas de Duda una por una.",
+          "feedbackCorrect": "La suma final es 72. Dividida entre tres da 24.",
+          "feedbackIncorrect": "La media pasa de 8 a 24, un aumento de 16. Las dos primeras posiciones siguen en 8.",
+          "statements": [
+            {
+              "text": "Registro propuesto · Máximo final = 24.",
+              "correct": false,
+              "feedback": "La suma final es 72. Dividida entre tres da 24. Solo el píxel modificado alcanza 56."
+            },
+            {
+              "text": "Registro propuesto · Media final = 24.",
+              "correct": true,
+              "feedback": "La suma final es 72. Dividida entre tres da 24."
+            },
+            {
+              "text": "Registro propuesto · Aumento de la media = 16.",
+              "correct": true,
+              "feedback": "La media pasa de 8 a 24, un aumento de 16."
+            },
+            {
+              "text": "Registro propuesto · Mediana final = 56.",
+              "correct": false,
+              "feedback": "Solo el píxel modificado alcanza 56. Las dos primeras posiciones siguen en 8."
+            },
+            {
+              "text": "Registro propuesto · Media final = 16.",
+              "correct": false,
+              "feedback": "La media pasa de 8 a 24, un aumento de 16. La suma final es 72. Dividida entre tres da 24."
+            },
+            {
+              "text": "Registro propuesto · Máximo final = 56.",
+              "correct": true,
+              "feedback": "Solo el píxel modificado alcanza 56."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compara los resultados en la unidad indicada.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Tres píxeles iguales, antes → después. Ordena los casos de menor a mayor según “Media final”.",
+          "feedbackCorrect": "Media final · 6 < 8 < 9 < 12.",
+          "feedbackIncorrect": "Suma los tres valores finales y divide entre tres. El extremo mayor por sí solo no determina la media.",
+          "items": [
+            "4, 4, 4 → 4, 4, 10",
+            "2, 2, 2 → 2, 2, 20",
+            "7, 7, 7 → 7, 7, 13",
+            "5, 5, 5 → 5, 5, 26"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Un valor extremo",
+        "body": "Ahora puedes predecir cuánto cambia la media al desplazar el valor mayor. Comprueba el orden antes de generalizar."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Tres píxeles iguales, antes → después (8, 8, 8 → 8, 8, 56). ¿Qué valor corresponde a (Media final)?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Mediana final. Las dos primeras posiciones siguen en 8. La suma final es 72. Dividida entre tres da 24."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Aumento de la media. La media pasa de 8 a 24, un aumento de 16. La suma final es 72. Dividida entre tres da 24."
+            },
+            {
+              "label": "24",
+              "correct": true,
+              "feedback": "La suma final es 72. Dividida entre tres da 24."
+            },
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "Máximo final. Solo el píxel modificado alcanza 56. La suma final es 72. Dividida entre tres da 24."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        },
+        {
+          "prompt": "Tres píxeles iguales, antes → después (10, 10, 10 → 10, 10, 70). ¿Qué valor corresponde a (Aumento de la media)?",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Media final. La suma final es 90. Dividida entre tres da 30. La media pasa de 10 a 30, un aumento de 20."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Mediana final. Las dos primeras posiciones siguen en 10. La media pasa de 10 a 30, un aumento de 20."
+            },
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "Máximo final. Solo el píxel modificado alcanza 70. La media pasa de 10 a 30, un aumento de 20."
+            },
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "La media pasa de 10 a 30, un aumento de 20."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Solo el píxel modificado alcanza 91. Uno sube al extremo superior del histograma.",
+          "item": {
+            "prompt": "Tres píxeles iguales, antes → después (13, 13, 13 → 13, 13, 91). ¿Qué valor corresponde a (Aumento de la media)?",
+            "options": [
+              {
+                "label": "26",
+                "correct": true,
+                "feedback": "La media pasa de 13 a 39, un aumento de 26."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Mediana final. Las dos primeras posiciones siguen en 13. La media pasa de 13 a 39, un aumento de 26."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Media final. La suma final es 117. Dividida entre tres da 39. La media pasa de 13 a 39, un aumento de 26."
+              },
+              {
+                "label": "91",
+                "correct": false,
+                "feedback": "Máximo final. Solo el píxel modificado alcanza 91. La media pasa de 13 a 39, un aumento de 26."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Tres píxeles iguales, antes → después (6, 6, 6 → 6, 6, 42). ¿Qué valor corresponde a (Mediana final)?",
+            "options": [
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Aumento de la media. La media pasa de 6 a 18, un aumento de 12. Las dos primeras posiciones siguen en 6."
+              },
+              {
+                "label": "6",
+                "correct": true,
+                "feedback": "Las dos primeras posiciones siguen en 6."
+              },
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "Máximo final. Solo el píxel modificado alcanza 42. Las dos primeras posiciones siguen en 6."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Media final. La suma final es 54. Dividida entre tres da 18. Las dos primeras posiciones siguen en 6."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-03",
+      "code": "M33.03",
+      "title": "Misma media, distinta dispersión",
+      "objective": "Hoy aprenderás a comparar rangos de regiones con la misma media.",
+      "competency": "Comparar rangos de regiones con la misma media.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Las medias coinciden. ¿Y las anchuras?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Regiones A y B (A [45, 50, 55] · B [35, 50, 65])."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Misma media, distinta dispersión",
+        "body": "Dos regiones pueden compartir centro y ocupar anchuras distintas en el histograma. Resta el mínimo al máximo en cada región. Compara los rangos por diferencia o por cociente si el divisor es positivo. Un solo extremo puede ampliar el intervalo.",
+        "keyPoints": [
+          "Resta el mínimo al máximo en cada región.",
+          "Un solo extremo puede ampliar el intervalo."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Dos regiones pueden compartir centro y ocupar anchuras distintas en el histograma.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Regiones A y B (A [46, 50, 54] · B [38, 50, 62]). ¿Qué valor corresponde a (Rango A)?",
+          "options": [
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Razón de rangos B/A. Dividir 24 entre 8 da el factor de anchura. En A los extremos dan 54 − 46 = 8."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Exceso de rango de B sobre A. La diferencia de anchuras es 24 − 8 = 16. En A los extremos dan 54 − 46 = 8."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "En A los extremos dan 54 − 46 = 8."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Rango B. B va de 38 a 62 y abarca 24. En A los extremos dan 54 − 46 = 8."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Dos regiones pueden compartir centro y ocupar anchuras distintas en el histograma.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "B va de 35 a 65 y abarca 30.",
+          "feedbackIncorrect": "Miré solo el centro y perdí la distancia entre los extremos. B va de 35 a 65 y abarca 30.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿Basta comparar las medias?",
+              "options": [
+                {
+                  "label": "Compara los extremos.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                },
+                {
+                  "label": "Usa solo los dos valores centrales.",
+                  "reply": "Miré solo el centro y perdí la distancia entre los extremos.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Regiones A y B (A [45, 50, 55] · B [35, 50, 65]). Rango B?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "La diferencia de anchuras es 30 − 10 = 20.",
+                  "correct": false
+                },
+                {
+                  "label": "30",
+                  "reply": "B va de 35 a 65 y abarca 30.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Dos regiones pueden compartir centro y ocupar anchuras distintas en el histograma.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Regiones A y B (A [43, 50, 57] · B [29, 50, 71]). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "En A los extremos dan 57 − 43 = 14. B va de 29 a 71 y abarca 42.",
+          "feedbackIncorrect": "La diferencia de anchuras es 42 − 14 = 28. Dividir 42 entre 14 da el factor de anchura.",
+          "pairs": [
+            {
+              "left": "Rango A",
+              "right": "14"
+            },
+            {
+              "left": "Rango B",
+              "right": "42"
+            },
+            {
+              "left": "Exceso de rango de B sobre A",
+              "right": "28"
+            },
+            {
+              "left": "Razón de rangos B/A",
+              "right": "3"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Dos regiones pueden compartir centro y ocupar anchuras distintas en el histograma.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Regiones A y B (A [42, 50, 58] · B [26, 50, 74]). Comprueba las notas de Duda una por una.",
+          "feedbackCorrect": "B va de 26 a 74 y abarca 48.",
+          "feedbackIncorrect": "La diferencia de anchuras es 48 − 16 = 32. Dividir 48 entre 16 da el factor de anchura.",
+          "statements": [
+            {
+              "text": "Registro propuesto · Rango A = 16.",
+              "correct": true,
+              "feedback": "En A los extremos dan 58 − 42 = 16."
+            },
+            {
+              "text": "Registro propuesto · Rango B = 48.",
+              "correct": true,
+              "feedback": "B va de 26 a 74 y abarca 48."
+            },
+            {
+              "text": "Registro propuesto · Exceso de rango de B sobre A = 3.",
+              "correct": false,
+              "feedback": "Dividir 48 entre 16 da el factor de anchura. La diferencia de anchuras es 48 − 16 = 32."
+            },
+            {
+              "text": "Registro propuesto · Razón de rangos B/A = 16.",
+              "correct": false,
+              "feedback": "En A los extremos dan 58 − 42 = 16. Dividir 48 entre 16 da el factor de anchura."
+            },
+            {
+              "text": "Registro propuesto · Exceso de rango de B sobre A = 32.",
+              "correct": true,
+              "feedback": "La diferencia de anchuras es 48 − 16 = 32."
+            },
+            {
+              "text": "Registro propuesto · Rango A = 48.",
+              "correct": false,
+              "feedback": "B va de 26 a 74 y abarca 48. En A los extremos dan 58 − 42 = 16."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compara los resultados en la unidad indicada.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Regiones A y B. Ordena los casos de menor a mayor según “Rango B”.",
+          "feedbackCorrect": "Rango B · 4 < 6 < 10 < 14.",
+          "feedbackIncorrect": "Resta los extremos de B. Los dos casos que terminan en 13 empiezan en 7 y en 3.",
+          "items": [
+            "A [1, 2, 3] · B [0, 2, 4]",
+            "A [9, 10, 11] · B [7, 10, 13]",
+            "A [7, 8, 9] · B [3, 8, 13]",
+            "A [6, 7, 8] · B [0, 7, 14]"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Misma media, distinta dispersión",
+        "body": "Ahora puedes comparar rangos de regiones con la misma media. Un solo extremo puede ampliar el intervalo."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Regiones A y B (A [43, 50, 57] · B [29, 50, 71]). ¿Qué valor corresponde a (Rango B)?",
+          "options": [
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Razón de rangos B/A. Dividir 42 entre 14 da el factor de anchura. B va de 29 a 71 y abarca 42."
+            },
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Exceso de rango de B sobre A. La diferencia de anchuras es 42 − 14 = 28. B va de 29 a 71 y abarca 42."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Rango A. En A los extremos dan 57 − 43 = 14. B va de 29 a 71 y abarca 42."
+            },
+            {
+              "label": "42",
+              "correct": true,
+              "feedback": "B va de 29 a 71 y abarca 42."
+            }
+          ],
+          "sourceIds": [
+            "spread",
+            "center"
+          ]
+        },
+        {
+          "prompt": "Regiones A y B (A [41, 50, 59] · B [23, 50, 77]). ¿Qué valor corresponde a (Exceso de rango de B sobre A)?",
+          "options": [
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "La diferencia de anchuras es 54 − 18 = 36."
+            },
+            {
+              "label": "54",
+              "correct": false,
+              "feedback": "Rango B. B va de 23 a 77 y abarca 54. La diferencia de anchuras es 54 − 18 = 36."
+            },
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Razón de rangos B/A. Dividir 54 entre 18 da el factor de anchura. La diferencia de anchuras es 54 − 18 = 36."
+            },
+            {
+              "label": "18",
+              "correct": false,
+              "feedback": "Rango A. En A los extremos dan 59 − 41 = 18. La diferencia de anchuras es 54 − 18 = 36."
+            }
+          ],
+          "sourceIds": [
+            "spread",
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "En A los extremos dan 63 − 37 = 26. Resta el mínimo al máximo en cada región.",
+          "item": {
+            "prompt": "Regiones A y B (A [37, 50, 63] · B [11, 50, 89]). ¿Qué valor corresponde a (Exceso de rango de B sobre A)?",
+            "options": [
+              {
+                "label": "78",
+                "correct": false,
+                "feedback": "Rango B. B va de 11 a 89 y abarca 78. La diferencia de anchuras es 78 − 26 = 52."
+              },
+              {
+                "label": "52",
+                "correct": true,
+                "feedback": "La diferencia de anchuras es 78 − 26 = 52."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Rango A. En A los extremos dan 63 − 37 = 26. La diferencia de anchuras es 78 − 26 = 52."
+              },
+              {
+                "label": "3",
+                "correct": false,
+                "feedback": "Razón de rangos B/A. Dividir 78 entre 26 da el factor de anchura. La diferencia de anchuras es 78 − 26 = 52."
+              }
+            ],
+            "sourceIds": [
+              "spread",
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Regiones A y B (A [44, 50, 56] · B [32, 50, 68]). ¿Qué valor corresponde a (Razón de rangos B/A)?",
+            "options": [
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "Exceso de rango de B sobre A. La diferencia de anchuras es 36 − 12 = 24. Dividir 36 entre 12 da el factor de anchura."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Rango A. En A los extremos dan 56 − 44 = 12. Dividir 36 entre 12 da el factor de anchura."
+              },
+              {
+                "label": "3",
+                "correct": true,
+                "feedback": "Dividir 36 entre 12 da el factor de anchura."
+              },
+              {
+                "label": "36",
+                "correct": false,
+                "feedback": "Rango B. B va de 32 a 68 y abarca 36. Dividir 36 entre 12 da el factor de anchura."
+              }
+            ],
+            "sourceIds": [
+              "spread",
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-04",
+      "code": "M33.04",
+      "title": "Cuartiles de una serie",
+      "objective": "Hoy aprenderás a delimitar la mitad central con los cuartiles dados.",
+      "competency": "Delimitar la mitad central con los cuartiles dados.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿El máximo determina la anchura central?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Mínimo, Q1, Q2, Q3, máximo (0 · 5 · 10 · 20 · 35)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuartiles de una serie",
+        "body": "En el eje de valores del histograma, Q1 y Q3 delimitan la mitad central por posición. La mediana Q2 divide ese tramo en dos partes de anchuras posiblemente distintas. El rango intercuartílico es Q3 menos Q1. El rango total usa los extremos.",
+        "keyPoints": [
+          "La mediana Q2 divide ese tramo en dos partes de anchuras posiblemente distintas.",
+          "El rango total usa los extremos."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "En el eje de valores del histograma, Q1 y Q3 delimitan la mitad central por posición.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 4 · 8 · 16 · 28). ¿Qué valor corresponde a (Rango total)?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Distancia de Q1 a Q2. La parte inferior de la caja mide 8 − 4 = 4. Los extremos incluyen ambas colas, de 0 a 28."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Distancia de Q2 a Q3. La parte superior de la caja mide 16 − 8 = 8. Los extremos incluyen ambas colas, de 0 a 28."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Rango intercuartílico. Entre los cuartiles externos hay 16 − 4 = 12. Los extremos incluyen ambas colas, de 0 a 28."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "Los extremos incluyen ambas colas, de 0 a 28."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "En el eje de valores del histograma, Q1 y Q3 delimitan la mitad central por posición.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "Entre los cuartiles externos hay 20 − 5 = 15.",
+          "feedbackIncorrect": "Así incluiría las dos colas fuera de la caja. Entre los cuartiles externos hay 20 − 5 = 15.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿La caja usa los extremos de la serie?",
+              "options": [
+                {
+                  "label": "Usa el mínimo y el máximo de la serie.",
+                  "reply": "Así incluiría las dos colas fuera de la caja.",
+                  "correct": false
+                },
+                {
+                  "label": "Usa Q1 y Q3.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Mínimo, Q1, Q2, Q3, máximo (0 · 5 · 10 · 20 · 35). Rango intercuartílico?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "Entre los cuartiles externos hay 20 − 5 = 15.",
+                  "correct": true
+                },
+                {
+                  "label": "10",
+                  "reply": "La parte superior de la caja mide 20 − 10 = 10.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "En el eje de valores del histograma, Q1 y Q3 delimitan la mitad central por posición.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 7 · 14 · 28 · 49). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "Los extremos incluyen ambas colas, de 0 a 49. Entre los cuartiles externos hay 28 − 7 = 21.",
+          "feedbackIncorrect": "La parte inferior de la caja mide 14 − 7 = 7. La parte superior de la caja mide 28 − 14 = 14.",
+          "pairs": [
+            {
+              "left": "Rango total",
+              "right": "49"
+            },
+            {
+              "left": "Rango intercuartílico",
+              "right": "21"
+            },
+            {
+              "left": "Distancia de Q1 a Q2",
+              "right": "7"
+            },
+            {
+              "left": "Distancia de Q2 a Q3",
+              "right": "14"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "En el eje de valores del histograma, Q1 y Q3 delimitan la mitad central por posición.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 8 · 16 · 32 · 56). Separa los registros según concuerden con los datos.",
+          "feedbackCorrect": "Los extremos incluyen ambas colas, de 0 a 56. Entre los cuartiles externos hay 32 − 8 = 24.",
+          "feedbackIncorrect": "La parte inferior de la caja mide 16 − 8 = 8. La parte superior de la caja mide 32 − 16 = 16.",
+          "categories": [
+            "Compatible",
+            "Discrepante"
+          ],
+          "items": [
+            {
+              "label": "Rango total = 24",
+              "category": "Discrepante"
+            },
+            {
+              "label": "Rango intercuartílico = 24",
+              "category": "Compatible"
+            },
+            {
+              "label": "Distancia de Q1 a Q2 = 8",
+              "category": "Compatible"
+            },
+            {
+              "label": "Distancia de Q2 a Q3 = 56",
+              "category": "Discrepante"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "help": "Lee con atención los datos del nuevo caso.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 10 · 20 · 40 · 70). ¿Qué valor corresponde a (Rango intercuartílico)?",
+          "options": [
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "Rango total. Los extremos incluyen ambas colas, de 0 a 70. Entre los cuartiles externos hay 40 − 10 = 30."
+            },
+            {
+              "label": "30",
+              "correct": true,
+              "feedback": "Entre los cuartiles externos hay 40 − 10 = 30."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Distancia de Q2 a Q3. La parte superior de la caja mide 40 − 20 = 20. Entre los cuartiles externos hay 40 − 10 = 30."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Distancia de Q1 a Q2. La parte inferior de la caja mide 20 − 10 = 10. Entre los cuartiles externos hay 40 − 10 = 30."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cuartiles de una serie",
+        "body": "Ahora puedes delimitar la mitad central con los cuartiles dados. El rango total usa los extremos."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 11 · 22 · 44 · 77). ¿Qué valor corresponde a (Rango intercuartílico)?",
+          "options": [
+            {
+              "label": "33",
+              "correct": true,
+              "feedback": "Entre los cuartiles externos hay 44 − 11 = 33."
+            },
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "Distancia de Q2 a Q3. La parte superior de la caja mide 44 − 22 = 22. Entre los cuartiles externos hay 44 − 11 = 33."
+            },
+            {
+              "label": "77",
+              "correct": false,
+              "feedback": "Rango total. Los extremos incluyen ambas colas, de 0 a 77. Entre los cuartiles externos hay 44 − 11 = 33."
+            },
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "Distancia de Q1 a Q2. La parte inferior de la caja mide 22 − 11 = 11. Entre los cuartiles externos hay 44 − 11 = 33."
+            }
+          ],
+          "sourceIds": [
+            "location",
+            "spread"
+          ]
+        },
+        {
+          "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 8 · 16 · 32 · 56). ¿Qué valor corresponde a (Distancia de Q1 a Q2)?",
+          "options": [
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "Rango total. Los extremos incluyen ambas colas, de 0 a 56. La parte inferior de la caja mide 16 − 8 = 8."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "La parte inferior de la caja mide 16 − 8 = 8."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Distancia de Q2 a Q3. La parte superior de la caja mide 32 − 16 = 16. La parte inferior de la caja mide 16 − 8 = 8."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Rango intercuartílico. Entre los cuartiles externos hay 32 − 8 = 24. La parte inferior de la caja mide 16 − 8 = 8."
+            }
+          ],
+          "sourceIds": [
+            "location",
+            "spread"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Los extremos incluyen ambas colas, de 0 a 91. La mediana Q2 divide ese tramo en dos partes de anchuras posiblemente distintas.",
+          "item": {
+            "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 13 · 26 · 52 · 91). ¿Qué valor corresponde a (Distancia de Q1 a Q2)?",
+            "options": [
+              {
+                "label": "91",
+                "correct": false,
+                "feedback": "Rango total. Los extremos incluyen ambas colas, de 0 a 91. La parte inferior de la caja mide 26 − 13 = 13."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Rango intercuartílico. Entre los cuartiles externos hay 52 − 13 = 39. La parte inferior de la caja mide 26 − 13 = 13."
+              },
+              {
+                "label": "13",
+                "correct": true,
+                "feedback": "La parte inferior de la caja mide 26 − 13 = 13."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Distancia de Q2 a Q3. La parte superior de la caja mide 52 − 26 = 26. La parte inferior de la caja mide 26 − 13 = 13."
+              }
+            ],
+            "sourceIds": [
+              "location",
+              "spread"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Mínimo, Q1, Q2, Q3, máximo (0 · 6 · 12 · 24 · 42). ¿Qué valor corresponde a (Distancia de Q2 a Q3)?",
+            "options": [
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "Rango total. Los extremos incluyen ambas colas, de 0 a 42. La parte superior de la caja mide 24 − 12 = 12."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Rango intercuartílico. Entre los cuartiles externos hay 24 − 6 = 18. La parte superior de la caja mide 24 − 12 = 12."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Distancia de Q1 a Q2. La parte inferior de la caja mide 12 − 6 = 6. La parte superior de la caja mide 24 − 12 = 12."
+              },
+              {
+                "label": "12",
+                "correct": true,
+                "feedback": "La parte superior de la caja mide 24 − 12 = 12."
+              }
+            ],
+            "sourceIds": [
+              "location",
+              "spread"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-05",
+      "code": "M33.05",
+      "title": "Barras agrupadas",
+      "objective": "Hoy aprenderás a recalcular alturas al unir intervalos vecinos.",
+      "competency": "Recalcular alturas al unir intervalos vecinos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Adónde fue el pico estrecho?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Recuentos de izquierda a derecha (25 · 5 · 20 · 20)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Barras agrupadas",
+        "body": "En un histograma de recuentos con intervalos iguales, la altura cuenta píxeles. Une cuatro barras en dos pares vecinos. Suma las alturas de cada par. El total se conserva, pero la barra más alta puede quedar en el par menos poblado. El nuevo intervalo oculta la ubicación precisa del pico.",
+        "keyPoints": [
+          "Une cuatro barras en dos pares vecinos.",
+          "El nuevo intervalo oculta la ubicación precisa del pico."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "En un histograma de recuentos con intervalos iguales, la altura cuenta píxeles.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Recuentos de izquierda a derecha (20 · 4 · 16 · 16). ¿Qué valor corresponde a (Altura máxima original)?",
+          "options": [
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "La primera barra contiene por sí sola 20 píxeles."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Recuento del par izquierdo. A la izquierda la barra más alta solo gana 4 y llega a 24. La primera barra contiene por sí sola 20 píxeles."
+            },
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "Altura máxima tras unir pares. El par derecho suma 16 + 16 y supera al izquierdo. La primera barra contiene por sí sola 20 píxeles."
+            },
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "Total de píxeles. Sumar ambos pares da 24 + 32 = 56. La primera barra contiene por sí sola 20 píxeles."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "En un histograma de recuentos con intervalos iguales, la altura cuenta píxeles.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "El par derecho suma 20 + 20 y supera al izquierdo.",
+          "feedbackIncorrect": "Si divido entre dos, el recuento total se reduce a la mitad. El par derecho suma 20 + 20 y supera al izquierdo.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿Promedio las alturas?",
+              "options": [
+                {
+                  "label": "Suma los recuentos del par.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                },
+                {
+                  "label": "Divide la suma de las dos alturas entre dos.",
+                  "reply": "Si divido entre dos, el recuento total se reduce a la mitad.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Recuentos de izquierda a derecha (25 · 5 · 20 · 20). Altura máxima tras unir pares?",
+              "options": [
+                {
+                  "label": "30",
+                  "reply": "A la izquierda la barra más alta solo gana 5 y llega a 30.",
+                  "correct": false
+                },
+                {
+                  "label": "40",
+                  "reply": "El par derecho suma 20 + 20 y supera al izquierdo.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "En un histograma de recuentos con intervalos iguales, la altura cuenta píxeles.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Recuentos de izquierda a derecha (35 · 7 · 28 · 28). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "La primera barra contiene por sí sola 35 píxeles. El par derecho suma 28 + 28 y supera al izquierdo.",
+          "feedbackIncorrect": "A la izquierda la barra más alta solo gana 7 y llega a 42. Sumar ambos pares da 42 + 56 = 98.",
+          "pairs": [
+            {
+              "left": "Altura máxima original",
+              "right": "35"
+            },
+            {
+              "left": "Altura máxima tras unir pares",
+              "right": "56"
+            },
+            {
+              "left": "Recuento del par izquierdo",
+              "right": "42"
+            },
+            {
+              "left": "Total de píxeles",
+              "right": "98"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "En un histograma de recuentos con intervalos iguales, la altura cuenta píxeles.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Recuentos de izquierda a derecha (40 · 8 · 32 · 32). Comprueba las notas de Duda una por una.",
+          "feedbackCorrect": "El par derecho suma 32 + 32 y supera al izquierdo.",
+          "feedbackIncorrect": "A la izquierda la barra más alta solo gana 8 y llega a 48. Sumar ambos pares da 48 + 64 = 112.",
+          "statements": [
+            {
+              "text": "Registro propuesto · Altura máxima original = 64.",
+              "correct": false,
+              "feedback": "El par derecho suma 32 + 32 y supera al izquierdo. La primera barra contiene por sí sola 40 píxeles."
+            },
+            {
+              "text": "Registro propuesto · Altura máxima tras unir pares = 64.",
+              "correct": true,
+              "feedback": "El par derecho suma 32 + 32 y supera al izquierdo."
+            },
+            {
+              "text": "Registro propuesto · Recuento del par izquierdo = 48.",
+              "correct": true,
+              "feedback": "A la izquierda la barra más alta solo gana 8 y llega a 48."
+            },
+            {
+              "text": "Registro propuesto · Total de píxeles = 40.",
+              "correct": false,
+              "feedback": "La primera barra contiene por sí sola 40 píxeles. Sumar ambos pares da 48 + 64 = 112."
+            },
+            {
+              "text": "Registro propuesto · Altura máxima tras unir pares = 48.",
+              "correct": false,
+              "feedback": "A la izquierda la barra más alta solo gana 8 y llega a 48. El par derecho suma 32 + 32 y supera al izquierdo."
+            },
+            {
+              "text": "Registro propuesto · Altura máxima original = 40.",
+              "correct": true,
+              "feedback": "La primera barra contiene por sí sola 40 píxeles."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compara los resultados en la unidad indicada.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Recuentos de izquierda a derecha. Ordena los casos de menor a mayor según “Altura máxima tras unir pares”.",
+          "feedbackCorrect": "Altura máxima tras unir pares · 7 < 8 < 10 < 12.",
+          "feedbackIncorrect": "Suma cada par por separado y conserva la suma mayor de cada fila.",
+          "items": [
+            "4 · 3 · 2 · 4",
+            "2 · 3 · 5 · 3",
+            "6 · 4 · 3 · 3",
+            "5 · 4 · 6 · 6"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Barras agrupadas",
+        "body": "Ahora puedes recalcular alturas al unir intervalos vecinos. El nuevo intervalo oculta la ubicación precisa del pico."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Recuentos de izquierda a derecha (45 · 9 · 36 · 36). ¿Qué valor corresponde a (Altura máxima tras unir pares)?",
+          "options": [
+            {
+              "label": "45",
+              "correct": false,
+              "feedback": "Altura máxima original. La primera barra contiene por sí sola 45 píxeles. El par derecho suma 36 + 36 y supera al izquierdo."
+            },
+            {
+              "label": "72",
+              "correct": true,
+              "feedback": "El par derecho suma 36 + 36 y supera al izquierdo."
+            },
+            {
+              "label": "126",
+              "correct": false,
+              "feedback": "Total de píxeles. Sumar ambos pares da 54 + 72 = 126. El par derecho suma 36 + 36 y supera al izquierdo."
+            },
+            {
+              "label": "54",
+              "correct": false,
+              "feedback": "Recuento del par izquierdo. A la izquierda la barra más alta solo gana 9 y llega a 54. El par derecho suma 36 + 36 y supera al izquierdo."
+            }
+          ],
+          "sourceIds": [
+            "hist"
+          ]
+        },
+        {
+          "prompt": "Recuentos de izquierda a derecha (50 · 10 · 40 · 40). ¿Qué valor corresponde a (Recuento del par izquierdo)?",
+          "options": [
+            {
+              "label": "140",
+              "correct": false,
+              "feedback": "Total de píxeles. Sumar ambos pares da 60 + 80 = 140. A la izquierda la barra más alta solo gana 10 y llega a 60."
+            },
+            {
+              "label": "80",
+              "correct": false,
+              "feedback": "Altura máxima tras unir pares. El par derecho suma 40 + 40 y supera al izquierdo. A la izquierda la barra más alta solo gana 10 y llega a 60."
+            },
+            {
+              "label": "60",
+              "correct": true,
+              "feedback": "A la izquierda la barra más alta solo gana 10 y llega a 60."
+            },
+            {
+              "label": "50",
+              "correct": false,
+              "feedback": "Altura máxima original. La primera barra contiene por sí sola 50 píxeles. A la izquierda la barra más alta solo gana 10 y llega a 60."
+            }
+          ],
+          "sourceIds": [
+            "hist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "La primera barra contiene por sí sola 65 píxeles. Une cuatro barras en dos pares vecinos.",
+          "item": {
+            "prompt": "Recuentos de izquierda a derecha (65 · 13 · 52 · 52). ¿Qué valor corresponde a (Recuento del par izquierdo)?",
+            "options": [
+              {
+                "label": "182",
+                "correct": false,
+                "feedback": "Total de píxeles. Sumar ambos pares da 78 + 104 = 182. A la izquierda la barra más alta solo gana 13 y llega a 78."
+              },
+              {
+                "label": "104",
+                "correct": false,
+                "feedback": "Altura máxima tras unir pares. El par derecho suma 52 + 52 y supera al izquierdo. A la izquierda la barra más alta solo gana 13 y llega a 78."
+              },
+              {
+                "label": "65",
+                "correct": false,
+                "feedback": "Altura máxima original. La primera barra contiene por sí sola 65 píxeles. A la izquierda la barra más alta solo gana 13 y llega a 78."
+              },
+              {
+                "label": "78",
+                "correct": true,
+                "feedback": "A la izquierda la barra más alta solo gana 13 y llega a 78."
+              }
+            ],
+            "sourceIds": [
+              "hist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Recuentos de izquierda a derecha (30 · 6 · 24 · 24). ¿Qué valor corresponde a (Total de píxeles)?",
+            "options": [
+              {
+                "label": "84",
+                "correct": true,
+                "feedback": "Sumar ambos pares da 36 + 48 = 84."
+              },
+              {
+                "label": "30",
+                "correct": false,
+                "feedback": "Altura máxima original. La primera barra contiene por sí sola 30 píxeles. Sumar ambos pares da 36 + 48 = 84."
+              },
+              {
+                "label": "36",
+                "correct": false,
+                "feedback": "Recuento del par izquierdo. A la izquierda la barra más alta solo gana 6 y llega a 36. Sumar ambos pares da 36 + 48 = 84."
+              },
+              {
+                "label": "48",
+                "correct": false,
+                "feedback": "Altura máxima tras unir pares. El par derecho suma 24 + 24 y supera al izquierdo. Sumar ambos pares da 36 + 48 = 84."
+              }
+            ],
+            "sourceIds": [
+              "hist"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-06",
+      "code": "M33.06",
+      "title": "¿Una región o dos?",
+      "objective": "Hoy aprenderás a ponderar las medias por la cantidad de píxeles de cada región.",
+      "competency": "Ponderar las medias por la cantidad de píxeles de cada región.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Puedo dar el mismo peso a ambas regiones?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Media A (un píxel), media B (tres píxeles) (A = 5 · B = 25)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "¿Una región o dos?",
+        "body": "Una región pequeña y otra grande pueden formar dos grupos en el histograma. Conserva las medias separadas para mostrar la diferencia. Para la media conjunta, multiplica cada media por su recuento, suma los productos y divide entre el total de píxeles. Promediar las medias da el mismo peso a ambos grupos.",
+        "keyPoints": [
+          "Conserva las medias separadas para mostrar la diferencia.",
+          "Promediar las medias da el mismo peso a ambos grupos."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Una región pequeña y otra grande pueden formar dos grupos en el histograma.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Media A (un píxel), media B (tres píxeles) (A = 4 · B = 20). ¿Qué valor corresponde a (Promedio simple de ambas medias)?",
+          "options": [
+            {
+              "label": "60",
+              "correct": false,
+              "feedback": "Suma solo en B. Los tres píxeles de B aportan 3 × 20. Con un voto por grupo, (4 + 20) ÷ 2 da 12."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Con un voto por grupo, (4 + 20) ÷ 2 da 12."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Media de los cuatro píxeles. Cada píxel pesa igual en (4 + 3 × 20) ÷ 4 = 16. Con un voto por grupo, (4 + 20) ÷ 2 da 12."
+            },
+            {
+              "label": "64",
+              "correct": false,
+              "feedback": "Suma conjunta. Antes de dividir tenemos 4 + 60 = 64. Con un voto por grupo, (4 + 20) ÷ 2 da 12."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Una región pequeña y otra grande pueden formar dos grupos en el histograma.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "Cada píxel pesa igual en (5 + 3 × 25) ÷ 4 = 20.",
+          "feedbackIncorrect": "Así cada píxel del grupo menor tendría más peso. Cada píxel pesa igual en (5 + 3 × 25) ÷ 4 = 20.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿Cada región tiene un voto?",
+              "options": [
+                {
+                  "label": "Da un voto a cada media regional.",
+                  "reply": "Así cada píxel del grupo menor tendría más peso.",
+                  "correct": false
+                },
+                {
+                  "label": "Cada píxel tiene un voto.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Media A (un píxel), media B (tres píxeles) (A = 5 · B = 25). Media de los cuatro píxeles?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "Cada píxel pesa igual en (5 + 3 × 25) ÷ 4 = 20.",
+                  "correct": true
+                },
+                {
+                  "label": "75",
+                  "reply": "Los tres píxeles de B aportan 3 × 25.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Una región pequeña y otra grande pueden formar dos grupos en el histograma.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Media A (un píxel), media B (tres píxeles) (A = 7 · B = 35). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "Con un voto por grupo, (7 + 35) ÷ 2 da 21. Cada píxel pesa igual en (7 + 3 × 35) ÷ 4 = 28.",
+          "feedbackIncorrect": "Los tres píxeles de B aportan 3 × 35. Antes de dividir tenemos 7 + 105 = 112.",
+          "pairs": [
+            {
+              "left": "Promedio simple de ambas medias",
+              "right": "21"
+            },
+            {
+              "left": "Media de los cuatro píxeles",
+              "right": "28"
+            },
+            {
+              "left": "Suma solo en B",
+              "right": "105"
+            },
+            {
+              "left": "Suma conjunta",
+              "right": "112"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Una región pequeña y otra grande pueden formar dos grupos en el histograma.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Media A (un píxel), media B (tres píxeles) (A = 8 · B = 40). Comprueba las notas de Duda una por una.",
+          "feedbackCorrect": "Cada píxel pesa igual en (8 + 3 × 40) ÷ 4 = 32.",
+          "feedbackIncorrect": "Los tres píxeles de B aportan 3 × 40. Antes de dividir tenemos 8 + 120 = 128.",
+          "statements": [
+            {
+              "text": "Registro propuesto · Promedio simple de ambas medias = 24.",
+              "correct": true,
+              "feedback": "Con un voto por grupo, (8 + 40) ÷ 2 da 24."
+            },
+            {
+              "text": "Registro propuesto · Media de los cuatro píxeles = 32.",
+              "correct": true,
+              "feedback": "Cada píxel pesa igual en (8 + 3 × 40) ÷ 4 = 32."
+            },
+            {
+              "text": "Registro propuesto · Suma solo en B = 128.",
+              "correct": false,
+              "feedback": "Antes de dividir tenemos 8 + 120 = 128. Los tres píxeles de B aportan 3 × 40."
+            },
+            {
+              "text": "Registro propuesto · Suma conjunta = 24.",
+              "correct": false,
+              "feedback": "Con un voto por grupo, (8 + 40) ÷ 2 da 24. Antes de dividir tenemos 8 + 120 = 128."
+            },
+            {
+              "text": "Registro propuesto · Suma solo en B = 120.",
+              "correct": true,
+              "feedback": "Los tres píxeles de B aportan 3 × 40."
+            },
+            {
+              "text": "Registro propuesto · Promedio simple de ambas medias = 32.",
+              "correct": false,
+              "feedback": "Cada píxel pesa igual en (8 + 3 × 40) ÷ 4 = 32. Con un voto por grupo, (8 + 40) ÷ 2 da 24."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compara los resultados en la unidad indicada.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Media A (un píxel), media B (tres píxeles). Ordena los casos de menor a mayor según “Media de los cuatro píxeles”.",
+          "feedbackCorrect": "Media de los cuatro píxeles · 4 < 5 < 7 < 10.",
+          "feedbackIncorrect": "Cuenta B tres veces. Así, 10 y 2 dan (10 + 6) ÷ 4, menos que (2 + 18) ÷ 4.",
+          "items": [
+            "A = 10 · B = 2",
+            "A = 2 · B = 6",
+            "A = 16 · B = 4",
+            "A = 4 · B = 12"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "¿Una región o dos?",
+        "body": "Ahora puedes ponderar las medias por la cantidad de píxeles de cada región. Promediar las medias da el mismo peso a ambos grupos."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Media A (un píxel), media B (tres píxeles) (A = 12 · B = 60). ¿Qué valor corresponde a (Media de los cuatro píxeles)?",
+          "options": [
+            {
+              "label": "192",
+              "correct": false,
+              "feedback": "Suma conjunta. Antes de dividir tenemos 12 + 180 = 192. Cada píxel pesa igual en (12 + 3 × 60) ÷ 4 = 48."
+            },
+            {
+              "label": "36",
+              "correct": false,
+              "feedback": "Promedio simple de ambas medias. Con un voto por grupo, (12 + 60) ÷ 2 da 36. Cada píxel pesa igual en (12 + 3 × 60) ÷ 4 = 48."
+            },
+            {
+              "label": "48",
+              "correct": true,
+              "feedback": "Cada píxel pesa igual en (12 + 3 × 60) ÷ 4 = 48."
+            },
+            {
+              "label": "180",
+              "correct": false,
+              "feedback": "Suma solo en B. Los tres píxeles de B aportan 3 × 60. Cada píxel pesa igual en (12 + 3 × 60) ÷ 4 = 48."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "hist"
+          ]
+        },
+        {
+          "prompt": "Media A (un píxel), media B (tres píxeles) (A = 7 · B = 35). ¿Qué valor corresponde a (Suma solo en B)?",
+          "options": [
+            {
+              "label": "112",
+              "correct": false,
+              "feedback": "Suma conjunta. Antes de dividir tenemos 7 + 105 = 112. Los tres píxeles de B aportan 3 × 35."
+            },
+            {
+              "label": "21",
+              "correct": false,
+              "feedback": "Promedio simple de ambas medias. Con un voto por grupo, (7 + 35) ÷ 2 da 21. Los tres píxeles de B aportan 3 × 35."
+            },
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Media de los cuatro píxeles. Cada píxel pesa igual en (7 + 3 × 35) ÷ 4 = 28. Los tres píxeles de B aportan 3 × 35."
+            },
+            {
+              "label": "105",
+              "correct": true,
+              "feedback": "Los tres píxeles de B aportan 3 × 35."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "hist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Con un voto por grupo, (13 + 65) ÷ 2 da 39. Conserva las medias separadas para mostrar la diferencia.",
+          "item": {
+            "prompt": "Media A (un píxel), media B (tres píxeles) (A = 13 · B = 65). ¿Qué valor corresponde a (Suma solo en B)?",
+            "options": [
+              {
+                "label": "195",
+                "correct": true,
+                "feedback": "Los tres píxeles de B aportan 3 × 65."
+              },
+              {
+                "label": "208",
+                "correct": false,
+                "feedback": "Suma conjunta. Antes de dividir tenemos 13 + 195 = 208. Los tres píxeles de B aportan 3 × 65."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Promedio simple de ambas medias. Con un voto por grupo, (13 + 65) ÷ 2 da 39. Los tres píxeles de B aportan 3 × 65."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Media de los cuatro píxeles. Cada píxel pesa igual en (13 + 3 × 65) ÷ 4 = 52. Los tres píxeles de B aportan 3 × 65."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "hist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Media A (un píxel), media B (tres píxeles) (A = 6 · B = 30). ¿Qué valor corresponde a (Suma conjunta)?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Promedio simple de ambas medias. Con un voto por grupo, (6 + 30) ÷ 2 da 18. Antes de dividir tenemos 6 + 90 = 96."
+              },
+              {
+                "label": "96",
+                "correct": true,
+                "feedback": "Antes de dividir tenemos 6 + 90 = 96."
+              },
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "Media de los cuatro píxeles. Cada píxel pesa igual en (6 + 3 × 30) ÷ 4 = 24. Antes de dividir tenemos 6 + 90 = 96."
+              },
+              {
+                "label": "90",
+                "correct": false,
+                "feedback": "Suma solo en B. Los tres píxeles de B aportan 3 × 30. Antes de dividir tenemos 6 + 90 = 96."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "hist"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-07",
+      "code": "M33.07",
+      "title": "Resumen para el equipo",
+      "objective": "Hoy aprenderás a comunicar recuento, centro y dispersión sin mezclar unidades.",
+      "competency": "Comunicar recuento, centro y dispersión sin mezclar unidades.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Cinco es el tamaño de la muestra o una medida en mm?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Veamos este ejemplo. Anchuras en mm (10, 11, 12, 13, 40)."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Resumen para el equipo",
+        "body": "Al verificar un patrón de líneas, registra cuántas lecturas se hicieron y en qué unidad. Ordena las anchuras en mm. Informa la mediana y el rango en mm. El número de lecturas no lleva unidad de longitud. Incluye el máximo si el equipo pide el extremo superior.",
+        "keyPoints": [
+          "Ordena las anchuras en mm.",
+          "Incluye el máximo si el equipo pide el extremo superior."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Al verificar un patrón de líneas, registra cuántas lecturas se hicieron y en qué unidad.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Anchuras en mm (9, 10, 11, 12, 39). ¿Qué valor corresponde a (Número de lecturas)?",
+          "options": [
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "Mediana en mm. La tercera anchura deja dos a cada lado y mide 11 mm. Hay cinco registros sin importar la anchura."
+            },
+            {
+              "label": "39",
+              "correct": false,
+              "feedback": "Máximo en mm. La mayor anchura es la última lectura de 39 mm. Hay cinco registros sin importar la anchura."
+            },
+            {
+              "label": "5",
+              "correct": true,
+              "feedback": "Hay cinco registros sin importar la anchura."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Rango en mm. El intervalo mide 39 − 9 = 30 mm. Hay cinco registros sin importar la anchura."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Al verificar un patrón de líneas, registra cuántas lecturas se hicieron y en qué unidad.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Duda quiere otra opinión. Responde a las dos preguntas.",
+          "feedbackCorrect": "La tercera anchura deja dos a cada lado y mide 12 mm.",
+          "feedbackIncorrect": "Contar lecturas no mide una distancia. La tercera anchura deja dos a cada lado y mide 12 mm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "¿Escribo mm tras el recuento?",
+              "options": [
+                {
+                  "label": "Cuenta sin unidad.",
+                  "reply": "Lo comprobaré así.",
+                  "correct": true
+                },
+                {
+                  "label": "Usa mm en todas las columnas del informe.",
+                  "reply": "Contar lecturas no mide una distancia.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Anchuras en mm (10, 11, 12, 13, 40). Mediana en mm?",
+              "options": [
+                {
+                  "label": "30",
+                  "reply": "El intervalo mide 40 − 10 = 30 mm.",
+                  "correct": false
+                },
+                {
+                  "label": "12",
+                  "reply": "La tercera anchura deja dos a cada lado y mide 12 mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Al verificar un patrón de líneas, registra cuántas lecturas se hicieron y en qué unidad.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Anchuras en mm (12, 13, 14, 15, 42). Relaciona cada descripción con su resultado.",
+          "feedbackCorrect": "Hay cinco registros sin importar la anchura. La tercera anchura deja dos a cada lado y mide 14 mm.",
+          "feedbackIncorrect": "El intervalo mide 42 − 12 = 30 mm. La mayor anchura es la última lectura de 42 mm.",
+          "pairs": [
+            {
+              "left": "Número de lecturas",
+              "right": "5"
+            },
+            {
+              "left": "Mediana en mm",
+              "right": "14"
+            },
+            {
+              "left": "Rango en mm",
+              "right": "30"
+            },
+            {
+              "left": "Máximo en mm",
+              "right": "42"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Al verificar un patrón de líneas, registra cuántas lecturas se hicieron y en qué unidad.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Anchuras en mm (13, 14, 15, 16, 43). Separa los registros según concuerden con los datos.",
+          "feedbackCorrect": "Hay cinco registros sin importar la anchura. La tercera anchura deja dos a cada lado y mide 15 mm.",
+          "feedbackIncorrect": "El intervalo mide 43 − 13 = 30 mm. La mayor anchura es la última lectura de 43 mm.",
+          "categories": [
+            "Compatible",
+            "Discrepante"
+          ],
+          "items": [
+            {
+              "label": "Número de lecturas = 15",
+              "category": "Discrepante"
+            },
+            {
+              "label": "Mediana en mm = 15",
+              "category": "Compatible"
+            },
+            {
+              "label": "Rango en mm = 30",
+              "category": "Compatible"
+            },
+            {
+              "label": "Máximo en mm = 5",
+              "category": "Discrepante"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "help": "Lee con atención los datos del nuevo caso.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Anchuras en mm (15, 16, 17, 18, 45). ¿Qué valor corresponde a (Mediana en mm)?",
+          "options": [
+            {
+              "label": "17",
+              "correct": true,
+              "feedback": "La tercera anchura deja dos a cada lado y mide 17 mm."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Número de lecturas. Hay cinco registros sin importar la anchura. La tercera anchura deja dos a cada lado y mide 17 mm."
+            },
+            {
+              "label": "45",
+              "correct": false,
+              "feedback": "Máximo en mm. La mayor anchura es la última lectura de 45 mm. La tercera anchura deja dos a cada lado y mide 17 mm."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Rango en mm. El intervalo mide 45 − 15 = 30 mm. La tercera anchura deja dos a cada lado y mide 17 mm."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Resumen para el equipo",
+        "body": "Ahora puedes comunicar recuento, centro y dispersión sin mezclar unidades. Incluye el máximo si el equipo pide el extremo superior."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Anchuras en mm (11, 12, 13, 14, 41). ¿Qué valor corresponde a (Mediana en mm)?",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Rango en mm. El intervalo mide 41 − 11 = 30 mm. La tercera anchura deja dos a cada lado y mide 13 mm."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Número de lecturas. Hay cinco registros sin importar la anchura. La tercera anchura deja dos a cada lado y mide 13 mm."
+            },
+            {
+              "label": "41",
+              "correct": false,
+              "feedback": "Máximo en mm. La mayor anchura es la última lectura de 41 mm. La tercera anchura deja dos a cada lado y mide 13 mm."
+            },
+            {
+              "label": "13",
+              "correct": true,
+              "feedback": "La tercera anchura deja dos a cada lado y mide 13 mm."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "spread"
+          ]
+        },
+        {
+          "prompt": "Anchuras en mm (17, 18, 19, 20, 47). ¿Qué valor corresponde a (Rango en mm)?",
+          "options": [
+            {
+              "label": "30",
+              "correct": true,
+              "feedback": "El intervalo mide 47 − 17 = 30 mm."
+            },
+            {
+              "label": "19",
+              "correct": false,
+              "feedback": "Mediana en mm. La tercera anchura deja dos a cada lado y mide 19 mm. El intervalo mide 47 − 17 = 30 mm."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Número de lecturas. Hay cinco registros sin importar la anchura. El intervalo mide 47 − 17 = 30 mm."
+            },
+            {
+              "label": "47",
+              "correct": false,
+              "feedback": "Máximo en mm. La mayor anchura es la última lectura de 47 mm. El intervalo mide 47 − 17 = 30 mm."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "spread"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Hay cinco registros sin importar la anchura. Ordena las anchuras en mm.",
+          "item": {
+            "prompt": "Anchuras en mm (18, 19, 20, 21, 48). ¿Qué valor corresponde a (Rango en mm)?",
+            "options": [
+              {
+                "label": "20",
+                "correct": false,
+                "feedback": "Mediana en mm. La tercera anchura deja dos a cada lado y mide 20 mm. El intervalo mide 48 − 18 = 30 mm."
+              },
+              {
+                "label": "30",
+                "correct": true,
+                "feedback": "El intervalo mide 48 − 18 = 30 mm."
+              },
+              {
+                "label": "48",
+                "correct": false,
+                "feedback": "Máximo en mm. La mayor anchura es la última lectura de 48 mm. El intervalo mide 48 − 18 = 30 mm."
+              },
+              {
+                "label": "5",
+                "correct": false,
+                "feedback": "Número de lecturas. Hay cinco registros sin importar la anchura. El intervalo mide 48 − 18 = 30 mm."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "spread"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Anchuras en mm (11, 12, 13, 14, 41). ¿Qué valor corresponde a (Máximo en mm)?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Mediana en mm. La tercera anchura deja dos a cada lado y mide 13 mm. La mayor anchura es la última lectura de 41 mm."
+              },
+              {
+                "label": "5",
+                "correct": false,
+                "feedback": "Número de lecturas. Hay cinco registros sin importar la anchura. La mayor anchura es la última lectura de 41 mm."
+              },
+              {
+                "label": "41",
+                "correct": true,
+                "feedback": "La mayor anchura es la última lectura de 41 mm."
+              },
+              {
+                "label": "30",
+                "correct": false,
+                "feedback": "Rango en mm. El intervalo mide 41 − 11 = 30 mm. La mayor anchura es la última lectura de 41 mm."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "spread"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
