@@ -1,0 +1,2124 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m07",
+    "code": "M07",
+    "title": "Posicionamiento musculoesquelético",
+    "summary": "Conecta los reparos óseos de miembros, cinturas y columna vertebral con proyecciones introductorias, criterios de alineación y cobertura y adaptaciones seguras ante limitaciones del paciente."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap2e-coluna",
+      "title": "Anatomy and Physiology 2e, seção 7.3: The Vertebral Column",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto; consultado solo para verificar datos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-cintura-escapular",
+      "title": "Anatomy and Physiology 2e, seção 8.1: The Pectoral Girdle",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto; consultado solo para verificar datos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-membro-superior",
+      "title": "Anatomy and Physiology 2e, seção 8.2: Bones of the Upper Limb",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto; consultado solo para verificar datos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-pelve",
+      "title": "Anatomy and Physiology 2e, seção 8.3: The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto; consultado solo para verificar datos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-membro-inferior",
+      "title": "Anatomy and Physiology 2e, seção 8.4: Bones of the Lower Limb",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto; consultado solo para verificar datos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "radiopaedia-mao-pa",
+      "title": "Hand (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hand-pa-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-punho-perfil",
+      "title": "Wrist (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/wrist-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-cotovelo-perfil",
+      "title": "Elbow (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/elbow-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-ombro-ap",
+      "title": "Shoulder (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/shoulder-ap-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-escapula-y",
+      "title": "Shoulder (lateral scapula view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/shoulder-lateral-scapula-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-joelho-ap",
+      "title": "Knee (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-ap-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-joelho-perfil",
+      "title": "Knee (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-tornozelo-encaixe",
+      "title": "Ankle (mortise view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ankle-mortise-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-pelve-ap",
+      "title": "Pelvis (AP view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/pelvis-ap-view-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-quadril-raio-horizontal",
+      "title": "Hip (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hip-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-joelho-raio-horizontal",
+      "title": "Knee (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/knee-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-tornozelo-raio-horizontal",
+      "title": "Ankle (horizontal beam lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ankle-horizontal-beam-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-coluna-cervical-perfil",
+      "title": "Cervical spine (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/cervical-spine-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-coluna-lombar-perfil",
+      "title": "Lumbar spine (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/lumbar-spine-lateral-view",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-linha-intercristal",
+      "title": "Intercristal line",
+      "publisher": "Radiopaedia.org",
+      "url": "https://www.radiopaedia.org/articles/intercristal-line-1",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-projecao-ortogonal",
+      "title": "Orthogonal projection",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/58360",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para datos factuales, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "bmc-rethnam-2008-perfil-cervical",
+      "title": "The Swimmer's view: does it really show what it is supposed to show? A retrospective study (BMC Medical Imaging, 2008;8:2)",
+      "publisher": "BMC Medical Imaging, vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2241593/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto (CC BY 2.0); consultado para el criterio de cobertura de la proyección lateral cervical, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m07-01",
+      "code": "M07.01",
+      "title": "Miembro superior",
+      "objective": "Relaciona referencias óseas del miembro superior con tres proyecciones introductorias.",
+      "competency": "Relacionar referencias anatómicas del miembro superior y proyecciones introductorias en descripciones de texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de radiografía del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "PA de mano, lateral de muñeca, lateral de codo. Todo me suena a \"brazo sobre la mesa\". ¿Cómo sé si cada imagen salió bien?"
+          },
+          {
+            "speaker": "caio",
+            "text": "En la sala de imagen ubicamos el hueso antes de tocar los controles. Cada proyección muestra una referencia de un modo preciso."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Armemos el mapa. ¿Qué hueso está del lado del pulgar y qué debe mostrar cada proyección?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Las referencias guían la proyección",
+        "body": "En posición anatómica, el radio es lateral (del lado del pulgar) y el cúbito es medial. El olécranon, parte del cúbito, forma la punta del codo. La muñeca tiene ocho huesos del carpo en dos filas, y la mano suma cinco metacarpianos y 14 falanges. En la proyección PA de mano de referencia, la palma apoya en el receptor de imagen, los dedos quedan separados por igual y la cobertura va desde las puntas de los dedos hasta la muñeca. La lateral de muñeca superpone radio y cúbito. La lateral de codo muestra el olécranon de perfil con unos 90° de flexión. Sigue los protocolos locales en práctica.",
+        "keyPoints": [
+          "El radio está del lado del pulgar; el cúbito, del lado del meñique.",
+          "Cada proyección tiene criterios de imagen específicos.",
+          "Dos proyecciones a 90° muestran detalles ocultos en una sola."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Describes el antebrazo de un compañero en posición anatómica. ¿Hacia dónde miran sus palmas?",
+          "options": [
+            {
+              "label": "Hacia atrás, con los pulgares hacia el cuerpo",
+              "correct": false,
+              "feedback": "Con las palmas hacia atrás, los pulgares giran hacia adentro. Repasa la posición anatómica."
+            },
+            {
+              "label": "Hacia adelante, con los pulgares apuntando hacia afuera",
+              "correct": true,
+              "feedback": "Con las palmas hacia adelante, el pulgar queda lateral, del mismo lado que el radio."
+            },
+            {
+              "label": "Hacia los muslos, con los pulgares hacia adelante",
+              "correct": false,
+              "feedback": "Esa es una postura cotidiana de descanso. Piensa en la posición de referencia en anatomía."
+            },
+            {
+              "label": "Hacia arriba, con los codos flexionados a 90°",
+              "correct": false,
+              "feedback": "Flexionar los codos cambia la posición de todo el miembro. Imagina los brazos extendidos a los lados."
+            }
+          ],
+          "help": "Imagina a una persona de pie en posición anatómica antes de mover los antebrazos.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada referencia ósea con su ubicación en el miembro superior.",
+          "pairs": [
+            {
+              "left": "Olécranon",
+              "right": "Cúbito proximal en la punta del codo"
+            },
+            {
+              "left": "Apófisis estiloides del radio",
+              "right": "Antebrazo distal del lado del pulgar"
+            },
+            {
+              "left": "Epicóndilo medial",
+              "right": "Húmero distal en la cara interna"
+            },
+            {
+              "left": "Tubérculo mayor",
+              "right": "Húmero proximal en la cara lateral"
+            }
+          ],
+          "feedbackCorrect": "Estas cuatro referencias te orientan desde el hombro hasta la muñeca antes de elegir la proyección.",
+          "feedbackIncorrect": "Separa primero las referencias del húmero y del antebrazo; luego decide cuál es proximal y cuál distal.",
+          "help": "Proximal está más cerca del hombro; distal, más cerca de la mano.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los huesos del miembro superior de proximal a distal.",
+          "items": [
+            "Húmero",
+            "Radio y cúbito",
+            "Huesos del carpo",
+            "Metacarpianos",
+            "Falanges"
+          ],
+          "feedbackCorrect": "Brazo, antebrazo, muñeca, palma y dedos. Sigue ese mismo orden al verificar la cobertura de la imagen.",
+          "feedbackIncorrect": "Empieza por el hueso que articula con la escápula y avanza hacia las puntas de los dedos.",
+          "help": "Los huesos del carpo se ubican entre el antebrazo y la palma.",
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "La Profa. Lia describe una proyección PA de mano de un maniquí de posicionamiento. Los dedos están separados por igual y sin rotación, pero el campo termina a mitad de los metacarpianos y deja fuera la muñeca.",
+          "prompt": "¿Qué criterio de referencia incumplió esta imagen?",
+          "options": [
+            {
+              "label": "Dedos separados por igual sin superposición",
+              "correct": false,
+              "feedback": "Los dedos aparecen separados por igual y sin rotación. Observa dónde termina el campo."
+            },
+            {
+              "label": "Palma apoyada contra el receptor de imagen",
+              "correct": false,
+              "feedback": "La proyección PA de referencia parte con la palma sobre el receptor. Fíjate qué falta en el campo."
+            },
+            {
+              "label": "Olécranon visible de perfil",
+              "correct": false,
+              "feedback": "El olécranon corresponde a los criterios de codo lateral. Piensa qué debe incluir la PA de mano."
+            },
+            {
+              "label": "Cobertura proximal hasta incluir la muñeca",
+              "correct": true,
+              "feedback": "La cobertura debe ir desde las puntas de los dedos hasta la muñeca, y aquí acaba en los metacarpianos. Describe lo faltante a tu supervisora."
+            }
+          ],
+          "help": "Compara la anatomía que debe incluir la proyección con el borde del campo.",
+          "sourceIds": [
+            "radiopaedia-mao-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una proyección lateral de muñeca muestra el radio y el cúbito claramente separados. ¿Qué indica eso sobre el posicionamiento?",
+          "options": [
+            {
+              "label": "El antebrazo no estaba en posición lateral verdadera",
+              "correct": true,
+              "feedback": "En la lateral de muñeca de referencia, radio y cúbito aparecen superpuestos. Verlos separados indica que no hubo lateral verdadera."
+            },
+            {
+              "label": "La cobertura distal dejó fuera los dedos",
+              "correct": false,
+              "feedback": "La cobertura indica dónde acaba el campo. La alineación se evalúa observando cómo se superponen los huesos."
+            },
+            {
+              "label": "El marcador de lado se colocó en el lado equivocado",
+              "correct": false,
+              "feedback": "El marcador identifica el lado del cuerpo y no altera la relación entre radio y cúbito."
+            },
+            {
+              "label": "El codo estaba flexionado a unos 90°",
+              "correct": false,
+              "feedback": "Flexionar el codo unos 90° forma parte de la posición descrita. Revisa la superposición esperada."
+            }
+          ],
+          "help": "Imagina dos huesos paralelos y piensa cómo se ven mirados exactamente de costado.",
+          "sourceIds": [
+            "radiopaedia-punho-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De las referencias a las proyecciones",
+        "body": "Ubicas radio, cúbito, olécranon y huesos del carpo, y describes qué deben mostrar la PA de mano, la lateral de muñeca y la lateral de codo. Si falla un criterio, describe lo observado a tu supervisora.",
+        "line": {
+          "speaker": "lia",
+          "text": "Di qué debe mostrar la proyección antes de mirar. Así tendrás un criterio concreto para comprobar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué referencia del cúbito forma la punta del codo y aparece de perfil en la proyección lateral de codo?",
+          "options": [
+            {
+              "label": "Apófisis estiloides del cúbito",
+              "correct": false,
+              "feedback": "La apófisis estiloides está en el extremo distal del cúbito junto a la muñeca; la punta del codo es proximal."
+            },
+            {
+              "label": "Epicóndilo lateral",
+              "correct": false,
+              "feedback": "El epicóndilo lateral pertenece al húmero."
+            },
+            {
+              "label": "Olécranon",
+              "correct": true,
+              "feedback": "El olécranon se encuentra en el extremo proximal del cúbito, forma la punta del codo y se ve de perfil en esta proyección."
+            },
+            {
+              "label": "Tubérculo menor",
+              "correct": false,
+              "feedback": "El tubérculo menor está en el húmero proximal, cerca del hombro."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-superior",
+            "radiopaedia-cotovelo-perfil"
+          ]
+        },
+        {
+          "prompt": "Una proyección AP muestra el antebrazo en posición anatómica. ¿Qué hueso está del lado del pulgar?",
+          "options": [
+            {
+              "label": "Radio",
+              "correct": true,
+              "feedback": "En posición anatómica el radio es lateral, del lado del pulgar, y el cúbito es medial."
+            },
+            {
+              "label": "Cúbito",
+              "correct": false,
+              "feedback": "El cúbito es medial, del lado del meñique. Repasa la posición anatómica."
+            },
+            {
+              "label": "Húmero",
+              "correct": false,
+              "feedback": "El húmero está por encima del codo; la pregunta trata de un hueso del antebrazo."
+            },
+            {
+              "label": "Escafoides",
+              "correct": false,
+              "feedback": "El escafoides está del lado del pulgar, pero es un hueso del carpo en la muñeca."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-superior"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en la PA de mano, la palma apoya en el receptor y el campo va desde las puntas de los dedos hasta ...",
+          "item": {
+            "prompt": "¿Hasta dónde proximalmente debe cubrir la proyección PA de mano de referencia?",
+            "options": [
+              {
+                "label": "Hasta las cabezas de los metacarpianos",
+                "correct": false,
+                "feedback": "Eso incluye los dedos pero deja fuera la palma y la muñeca."
+              },
+              {
+                "label": "Hasta la mitad del húmero",
+                "correct": false,
+                "feedback": "Eso abarcaría el brazo, mucho más allá del campo de una proyección de mano."
+              },
+              {
+                "label": "Hasta el olécranon",
+                "correct": false,
+                "feedback": "El olécranon está en el codo; el campo de PA de mano termina mucho antes."
+              },
+              {
+                "label": "Hasta incluir la muñeca",
+                "correct": true,
+                "feedback": "La cobertura incluye la muñeca y la articulación entre radio y cúbito distales."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-mao-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el laboratorio, Duda palpa una prominencia ósea en el lado del pulgar de la muñeca. ¿Qué referencia es?",
+            "options": [
+              {
+                "label": "Olécranon en la punta del codo",
+                "correct": false,
+                "feedback": "El olécranon está en el codo, en el extremo proximal del cúbito."
+              },
+              {
+                "label": "Apófisis estiloides del radio",
+                "correct": true,
+                "feedback": "La apófisis estiloides del radio está en el extremo distal del radio, en el lado lateral de la muñeca."
+              },
+              {
+                "label": "Apófisis estiloides del cúbito",
+                "correct": false,
+                "feedback": "Esa referencia está en el extremo distal del cúbito, del lado del meñique."
+              },
+              {
+                "label": "Epicóndilo medial del húmero",
+                "correct": false,
+                "feedback": "El epicóndilo medial está en la cara interna del codo, lejos de la muñeca."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-superior"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esqueleto del miembro superior en vista anterior, con radio, cúbito, olécranon y apófisis estiloides rotulados.",
+        "Tres siluetas simples (PA de mano, lateral de muñeca y lateral de codo), cada una con su criterio clave destacado."
+      ]
+    },
+    {
+      "id": "m07-02",
+      "code": "M07.02",
+      "title": "Cintura escapular y articulaciones",
+      "objective": "Compara alineación y cobertura en dos proyecciones de hombro descritas con palabras.",
+      "competency": "Comparar la alineación y la cobertura anatómica en proyecciones introductorias de la cintura escapular.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula contigua al servicio de imagen",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "La clavícula y la escápula unen el miembro superior al tronco. ¿Cuántas articulaciones cuentan desde el esternón hasta el húmero?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo solo recordaba la del hombro. ¿También hay una en medio del pecho y otra en la punta del hombro?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Tres, entonces. ¿La AP de hombro debe mostrarlas todas o solo la articulación con el húmero?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres articulaciones y dos proyecciones",
+        "body": "La cintura escapular incluye la clavícula y la escápula. La clavícula articula con el manubrio en la articulación esternoclavicular y con el acromion en la acromioclavicular. La cabeza humeral encaja en la cavidad glenoidea en la articulación glenohumeral. La proyección AP de hombro de referencia abarca toda la clavícula, la escápula y el tercio proximal del húmero, con ligera superposición de la cabeza humeral y la glenoide. La proyección en Y escapular muestra la escápula de perfil: el cuerpo forma el tallo y el acromion y la apófisis coracoides forman los brazos. Con alineación normal, la cabeza humeral se superpone al centro de la Y.",
+        "keyPoints": [
+          "Las tres articulaciones son esternoclavicular, acromioclavicular y glenohumeral.",
+          "Revisa cobertura en la AP; la proyección en Y escapular muestra la escápula de perfil.",
+          "Ambas proyecciones se complementan en ángulos rectos."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ya tienes una proyección PA de muñeca. ¿Por qué la referencia solicita también una proyección lateral?",
+          "options": [
+            {
+              "label": "Para aumentar el contraste entre los huesos del carpo",
+              "correct": false,
+              "feedback": "La técnica y el procesamiento afectan el contraste. Piensa qué aporta otro ángulo de proyección."
+            },
+            {
+              "label": "Para evitar usar marcador de lado",
+              "correct": false,
+              "feedback": "El marcador de lado sigue siendo necesario en cada proyección. Piensa qué añade otro ángulo."
+            },
+            {
+              "label": "Para ver la región a 90° respecto a la primera",
+              "correct": true,
+              "feedback": "Las proyecciones ortogonales muestran la región en dos planos; una revela estructuras ocultas en la otra."
+            },
+            {
+              "label": "Para reducir a la mitad el tiempo del examen",
+              "correct": false,
+              "feedback": "Una segunda proyección añade tiempo; su beneficio es la información de un segundo plano."
+            }
+          ],
+          "help": "Piensa qué te pierdes al mirar un objeto solo desde un lado.",
+          "sourceIds": [
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las estructuras desde el centro del tórax hacia el brazo.",
+          "items": [
+            "Manubrio del esternón",
+            "Articulación esternoclavicular",
+            "Clavícula",
+            "Articulación acromioclavicular",
+            "Acromion de la escápula"
+          ],
+          "feedbackCorrect": "Ese es el recorrido de medial a lateral. La esternoclavicular es la única unión ósea directa de la cintura escapular con el esqueleto axial.",
+          "feedbackIncorrect": "Empieza en el hueso central del pecho; la clavícula queda entre dos articulaciones.",
+          "help": "El nombre de cada articulación indica qué estructuras se unen allí.",
+          "sourceIds": [
+            "openstax-ap2e-cintura-escapular"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada estructura de la escápula o la clavícula con su descripción.",
+          "pairs": [
+            {
+              "left": "Acromion",
+              "right": "Punta ósea del hombro que articula con la clavícula"
+            },
+            {
+              "left": "Apófisis coracoides",
+              "right": "Proyección en gancho en el borde superior de la escápula"
+            },
+            {
+              "left": "Cavidad glenoidea",
+              "right": "Cavidad poco profunda para la cabeza humeral"
+            },
+            {
+              "left": "Extremo esternal",
+              "right": "Punta medial de la clavícula junto al manubrio"
+            }
+          ],
+          "feedbackCorrect": "El acromion y la apófisis coracoides forman los dos brazos de la Y cuando se ve la escápula de perfil.",
+          "feedbackIncorrect": "Identifica qué estructura articula con la clavícula, cuál recibe el húmero y cuál tiene forma de gancho.",
+          "help": "Asocia glenoidea con cavidad articular y esternal con esternón.",
+          "sourceIds": [
+            "openstax-ap2e-cintura-escapular"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Caio describe dos proyecciones AP simuladas de hombro. La imagen 1 muestra toda la clavícula, la escápula y el tercio proximal del húmero. La imagen 2 empieza en la mitad lateral de la clavícula y deja fuera la articulación esternoclavicular.",
+          "prompt": "Al compararlas con la referencia, ¿qué informas a tu supervisora?",
+          "options": [
+            {
+              "label": "La imagen 2 tiene cobertura medial incompleta",
+              "correct": true,
+              "feedback": "La referencia incluye toda la clavícula hasta la articulación esternoclavicular. Describe lo que falta para que tu supervisora decida."
+            },
+            {
+              "label": "La imagen 1 se extiende demasiado hacia abajo",
+              "correct": false,
+              "feedback": "El tercio proximal del húmero forma parte del campo esperado. Compara la imagen 2 con la referencia."
+            },
+            {
+              "label": "Ambas imágenes cumplen el requisito de cobertura",
+              "correct": false,
+              "feedback": "La imagen 2 corta la parte medial de la clavícula. Revisa qué estructuras incluye la AP de hombro."
+            },
+            {
+              "label": "Ambas imágenes están rotadas al lado equivocado",
+              "correct": false,
+              "feedback": "Las descripciones señalan dónde terminan los campos; el criterio evaluado aquí es la cobertura."
+            }
+          ],
+          "help": "Enumera lo que incluye la AP de hombro de referencia y compruébalo en ambas descripciones.",
+          "sourceIds": [
+            "radiopaedia-ombro-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una proyección en Y escapular descrita en clase, la cabeza humeral aparece por delante del cuerpo escapular, fuera del centro de la Y. ¿Qué debes hacer como estudiante?",
+          "options": [
+            {
+              "label": "Registrar un diagnóstico de luxación",
+              "correct": false,
+              "feedback": "Nombrar la lesión es diagnosticar, algo fuera del papel del estudiante y del profesional de imagen. Limítate a describir la imagen."
+            },
+            {
+              "label": "Repetir la proyección hasta centrar la cabeza",
+              "correct": false,
+              "feedback": "Repetir añade exposición y esa posición puede no deberse a error técnico; consulta primero a tu supervisora."
+            },
+            {
+              "label": "Ignorarlo porque la Y solo evalúa la clavícula",
+              "correct": false,
+              "feedback": "La proyección en Y muestra la escápula de perfil y la posición de la cabeza humeral respecto a ella."
+            },
+            {
+              "label": "Describir la alineación y avisar a tu supervisora",
+              "correct": true,
+              "feedback": "Informa que la cabeza humeral no se superpone al centro de la Y. El equipo responsable gestiona la interpretación y el paso siguiente."
+            }
+          ],
+          "help": "Describe lo que ves antes de que alguien interprete qué significa.",
+          "sourceIds": [
+            "radiopaedia-escapula-y"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Compara las proyecciones antes de concluir",
+        "body": "Identificas las tres articulaciones de la cintura escapular, verificas la cobertura en la AP de hombro y compruebas si la cabeza humeral coincide con el centro de la Y. Si la alineación difiere, descríbela y avisa a tu supervisora.",
+        "line": {
+          "speaker": "caio",
+          "text": "Comprueba si la proyección muestra lo esperado. Quien emite el informe decide qué significa."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué articulación marca el límite medial de cobertura en la proyección AP de hombro de referencia?",
+          "options": [
+            {
+              "label": "Glenohumeral",
+              "correct": false,
+              "feedback": "La articulación glenohumeral es lateral, cerca del centro de la proyección. Busca más medialmente el borde del campo."
+            },
+            {
+              "label": "Esternoclavicular",
+              "correct": true,
+              "feedback": "La referencia abarca toda la clavícula hasta la articulación esternoclavicular."
+            },
+            {
+              "label": "Acromioclavicular",
+              "correct": false,
+              "feedback": "La acromioclavicular está en el extremo lateral de la clavícula; parar ahí cortaría su mitad medial."
+            },
+            {
+              "label": "Radiocubital distal",
+              "correct": false,
+              "feedback": "Esa articulación está en la muñeca, fuera del campo de una AP de hombro."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ombro-ap"
+          ]
+        },
+        {
+          "prompt": "¿Qué estructuras forman los brazos superiores de la proyección en Y escapular?",
+          "options": [
+            {
+              "label": "Clavícula y primera costilla",
+              "correct": false,
+              "feedback": "La Y la forma solo la escápula; la clavícula y las costillas no forman sus brazos."
+            },
+            {
+              "label": "Cabeza humeral y cavidad glenoidea",
+              "correct": false,
+              "feedback": "La cabeza humeral se superpone al centro de la Y cuando está alineada, pero no forma los brazos."
+            },
+            {
+              "label": "Borde medial y ángulo inferior",
+              "correct": false,
+              "feedback": "Pertenecen al cuerpo de la escápula, que forma el tallo de la Y."
+            },
+            {
+              "label": "Acromion y apófisis coracoides",
+              "correct": true,
+              "feedback": "Vista de perfil, el cuerpo forma el tallo y el acromion y la apófisis coracoides forman los brazos."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-escapula-y"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la AP de hombro de referencia incluye toda la clavícula, la escápula y ...",
+          "item": {
+            "prompt": "¿Qué parte del húmero incluye la proyección AP de hombro de referencia?",
+            "options": [
+              {
+                "label": "El tercio proximal",
+                "correct": true,
+                "feedback": "La cobertura llega al tercio proximal del húmero e incluye la articulación glenohumeral."
+              },
+              {
+                "label": "Todo el húmero hasta el codo",
+                "correct": false,
+                "feedback": "Eso correspondería a una proyección de húmero; la AP de hombro no necesita bajar tanto."
+              },
+              {
+                "label": "Solo los epicóndilos",
+                "correct": false,
+                "feedback": "Los epicóndilos son distales, junto al codo y fuera del campo del hombro."
+              },
+              {
+                "label": "Ninguna parte del húmero",
+                "correct": false,
+                "feedback": "La imagen necesita el húmero proximal para mostrar la articulación glenohumeral en el centro."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-ombro-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "La Sra. Marta, paciente simulada, señala la punta ósea en la parte alta del hombro y pregunta qué es. ¿Qué estructura forma esa punta?",
+            "options": [
+              {
+                "label": "Cabeza humeral",
+                "correct": false,
+                "feedback": "La cabeza humeral encaja en la cavidad glenoidea, más profunda que la punta ósea del hombro."
+              },
+              {
+                "label": "Apófisis coracoides",
+                "correct": false,
+                "feedback": "La coracoides es la proyección en gancho en el borde superior escapular. Busca la referencia que articula con la clavícula."
+              },
+              {
+                "label": "Acromion de la escápula",
+                "correct": true,
+                "feedback": "El acromion prolonga la espina de la escápula, forma la punta ósea del hombro y articula con la clavícula."
+              },
+              {
+                "label": "Manubrio del esternón",
+                "correct": false,
+                "feedback": "El manubrio está en el centro del pecho, donde el extremo medial de la clavícula articula con el esternón."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-cintura-escapular"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Vista anterior de la cintura escapular con las tres articulaciones numeradas desde el esternón hasta el húmero.",
+        "Esquema de la Y escapular de perfil, con el tallo, los dos brazos y la cabeza humeral sobre la unión."
+      ]
+    },
+    {
+      "id": "m07-03",
+      "code": "M07.03",
+      "title": "Miembro inferior",
+      "objective": "Localiza referencias del miembro inferior y verifica la orientación en descripciones de rodilla y tobillo.",
+      "competency": "Localizar estructuras del miembro inferior y verificar la orientación en proyecciones introductorias.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de radiografía del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "Me torcí el pie al bajar del autobús. Me duele justo aquí, en este bulto óseo de la parte externa del tobillo."
+          },
+          {
+            "speaker": "caio",
+            "text": "Ese bulto tiene nombre. Saber a qué hueso pertenece te ayuda a orientar la imagen."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Tibia o peroné? ¿Cómo te ayuda esa referencia a distinguir el lado medial del lateral?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Usa referencias mediales y laterales",
+        "body": "El fémur presenta un trocánter mayor lateral y termina en dos cóndilos. La rótula articula solo con el fémur. La tibia es medial y soporta el peso; el peroné es delgado y lateral. La tibia forma el maléolo medial y el peroné el maléolo lateral; entre ambos encaja el astrágalo. En la proyección AP de rodilla de referencia, los cóndilos son simétricos y la rótula se superpone al fémur distal. La lateral de rodilla usa unos 30° de flexión y superpone los cóndilos femorales. La proyección AP de mortaja del tobillo rota 15° a 20° medialmente desde la cadera y muestra un espacio articular uniforme.",
+        "keyPoints": [
+          "La tibia y su maléolo son mediales; el peroné y su maléolo son laterales.",
+          "Los cóndilos femorales se superponen en la proyección lateral de rodilla.",
+          "En la mortaja del tobillo, busca espacio articular uniforme y maléolos de perfil."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La referencia usa dos proyecciones a 90° para evaluar una articulación. ¿Qué par cumple esa función en el hombro?",
+          "options": [
+            {
+              "label": "AP de hombro y proyección en Y escapular",
+              "correct": true,
+              "feedback": "La proyección en Y escapular muestra la escápula de perfil y complementa en ángulo recto la AP de hombro."
+            },
+            {
+              "label": "AP de hombro y AP de clavícula",
+              "correct": false,
+              "feedback": "Ambas proyecciones son frontales. Piensa qué añade una proyección a 90°."
+            },
+            {
+              "label": "Dos proyecciones en Y escapular seguidas",
+              "correct": false,
+              "feedback": "Repetir la misma proyección no añade un segundo plano. Compara lo que muestran la AP y la Y."
+            },
+            {
+              "label": "PA de mano y lateral de muñeca",
+              "correct": false,
+              "feedback": "Esas imágenes muestran la mano y la muñeca. Busca el par correspondiente al hombro."
+            }
+          ],
+          "help": "Busca dos proyecciones de la misma región, una de frente y otra de lado.",
+          "sourceIds": [
+            "radiopaedia-escapula-y",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada proyección con el criterio de imagen de la referencia.",
+          "pairs": [
+            {
+              "left": "AP de rodilla",
+              "right": "Cóndilos simétricos y rótula sobre el fémur distal"
+            },
+            {
+              "left": "Lateral de rodilla",
+              "right": "Cóndilos femorales superpuestos"
+            },
+            {
+              "left": "AP de mortaja del tobillo",
+              "right": "Espacio articular uniforme y maléolos de perfil"
+            },
+            {
+              "left": "PA de mano",
+              "right": "Dedos separados por igual sin rotación"
+            }
+          ],
+          "feedbackCorrect": "Cada criterio emplea referencias que ya ubicas: cóndilos, rótula, maléolos y falanges.",
+          "feedbackIncorrect": "Para cada criterio, pregúntate si se mira de frente o de lado y qué articulación evalúas.",
+          "help": "La superposición completa de estructuras pares suele indicar una proyección de costado.",
+          "sourceIds": [
+            "radiopaedia-joelho-ap",
+            "radiopaedia-joelho-perfil",
+            "radiopaedia-tornozelo-encaixe",
+            "radiopaedia-mao-pa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena estas referencias del miembro inferior de proximal a distal.",
+          "items": [
+            "Trocánter mayor del fémur",
+            "Cóndilos femorales",
+            "Tuberosidad tibial",
+            "Maléolo medial",
+            "Metatarsianos"
+          ],
+          "feedbackCorrect": "Cadera, rodilla, pierna, tobillo y pie. Usa estas referencias para verificar la cobertura.",
+          "feedbackIncorrect": "La tuberosidad tibial está en la parte superior de la tibia y el maléolo en la inferior.",
+          "help": "Proximal está más cerca de la cadera; distal, más cerca de los dedos del pie.",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "La solicitud simulada del Sr. Jorge pide radiografías de tobillo. En la descripción de la proyección AP de Caio, un hueso de la pierna es delgado y el otro es ancho y soporta el peso. Duda quiere identificar el lado lateral.",
+          "prompt": "¿Cómo identificas el lado lateral del tobillo en la descripción?",
+          "options": [
+            {
+              "label": "El lado del hueso más ancho, la tibia",
+              "correct": false,
+              "feedback": "La tibia es más ancha y ocupa el lado medial de la pierna. Repasa la posición de ambos huesos."
+            },
+            {
+              "label": "El lado donde el campo colimado es más ancho",
+              "correct": false,
+              "feedback": "El ancho del campo depende de la colimación. Usa los huesos para orientar la imagen."
+            },
+            {
+              "label": "El lado del hueso delgado, el peroné",
+              "correct": true,
+              "feedback": "El peroné es lateral y termina en el maléolo lateral. Si el marcador o la solicitud discrepan, haz una pausa y pide apoyo."
+            },
+            {
+              "label": "Siempre es el lado izquierdo de la pantalla",
+              "correct": false,
+              "feedback": "La orientación en pantalla puede variar. Usa la anatomía junto con el marcador de lado."
+            }
+          ],
+          "help": "¿Cuál de los dos huesos de la pierna es medial y cuál es lateral?",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una proyección lateral de rodilla muestra los cóndilos femorales separados, uno delante del otro. ¿Qué sugiere esto?",
+          "options": [
+            {
+              "label": "El borde superior del campo corta el fémur distal",
+              "correct": false,
+              "feedback": "La cobertura señala dónde termina el campo; la separación de cóndilos indica alineación."
+            },
+            {
+              "label": "La rodilla no está en posición lateral verdadera",
+              "correct": true,
+              "feedback": "Los cóndilos femorales deben superponerse en la lateral. Verlos separados indica rotación; descríbelo a tu supervisora."
+            },
+            {
+              "label": "La rótula se confundió con el peroné",
+              "correct": false,
+              "feedback": "La rótula va delante del fémur y el peroné junto a la tibia; ninguna explica cóndilos separados."
+            },
+            {
+              "label": "La tibia y el peroné intercambiaron de lado",
+              "correct": false,
+              "feedback": "La tibia sigue siendo medial y el peroné lateral. Repasa cómo deben verse los cóndilos en una lateral."
+            }
+          ],
+          "help": "Recuerda cómo se ven el radio y el cúbito en una lateral verdadera de muñeca.",
+          "sourceIds": [
+            "radiopaedia-joelho-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Usa la anatomía para comprobar la orientación",
+        "body": "Ubicas trocánter mayor, cóndilos, rótula y maléolos. Usas el peroné para identificar el lado lateral y las referencias para revisar proyecciones de rodilla y mortaja del tobillo. Si marcador, solicitud y anatomía discrepan, haz una pausa y pide apoyo.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Ese bulto en la parte externa del tobillo del Sr. Jorge es el maléolo lateral del peroné."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué hueso forma el maléolo medial, la prominencia de la cara interna del tobillo?",
+          "options": [
+            {
+              "label": "Peroné",
+              "correct": false,
+              "feedback": "El peroné forma el maléolo lateral, en la cara externa."
+            },
+            {
+              "label": "Astrágalo",
+              "correct": false,
+              "feedback": "El astrágalo encaja entre los maléolos y no forma ninguno de los dos."
+            },
+            {
+              "label": "Calcáneo",
+              "correct": false,
+              "feedback": "El calcáneo es el hueso del talón, debajo del astrágalo."
+            },
+            {
+              "label": "Tibia",
+              "correct": true,
+              "feedback": "El extremo distal de la tibia forma el maléolo medial."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "prompt": "En la proyección AP de mortaja del tobillo de referencia, ¿dónde se origina la rotación medial?",
+          "options": [
+            {
+              "label": "En el tobillo, girando solo el pie",
+              "correct": false,
+              "feedback": "Girar solo el tobillo no muestra la mortaja como corresponde. Recuerda qué articulación inicia el giro."
+            },
+            {
+              "label": "En la cadera, rotando todo el miembro",
+              "correct": true,
+              "feedback": "Rota todo el miembro medialmente desde la cadera entre 15° y 20° hasta dejar paralela al receptor la línea entre maléolos."
+            },
+            {
+              "label": "En la rodilla, con flexión de 90°",
+              "correct": false,
+              "feedback": "El miembro inferior permanece extendido en la proyección descrita."
+            },
+            {
+              "label": "En el tronco, girando al paciente de costado",
+              "correct": false,
+              "feedback": "Girar el tronco cambia la proyección. La rotación descrita involucra solo al miembro inferior."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-tornozelo-encaixe"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la tibia es medial y soporta peso; el hueso delgado del lado lateral es el ...",
+          "item": {
+            "prompt": "¿Qué hueso está en el lado lateral de la pierna?",
+            "options": [
+              {
+                "label": "Fémur",
+                "correct": false,
+                "feedback": "El fémur es el hueso del muslo, por encima de la rodilla."
+              },
+              {
+                "label": "Rótula",
+                "correct": false,
+                "feedback": "La rótula está delante de la rodilla y articula solo con el fémur."
+              },
+              {
+                "label": "Peroné",
+                "correct": true,
+                "feedback": "El peroné es el hueso delgado y lateral de la pierna; su extremo distal forma el maléolo lateral."
+              },
+              {
+                "label": "Astrágalo",
+                "correct": false,
+                "feedback": "El astrágalo es un hueso del tobillo, por debajo de la tibia y el peroné."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Dónde debe aparecer la rótula en la proyección AP de rodilla de referencia?",
+            "options": [
+              {
+                "label": "Sobre el fémur distal",
+                "correct": true,
+                "feedback": "La rótula se superpone al fémur distal en la proyección AP y los cóndilos se ven simétricos."
+              },
+              {
+                "label": "Sobre la cabeza del peroné",
+                "correct": false,
+                "feedback": "La cabeza del peroné articula con el cóndilo tibial lateral; la rótula no se proyecta allí."
+              },
+              {
+                "label": "Debajo de la tuberosidad tibial",
+                "correct": false,
+                "feedback": "La tuberosidad está en la tibia proximal; la rótula se ubica arriba, en el tendón del cuádriceps."
+              },
+              {
+                "label": "Fuera del campo, para que no se vea",
+                "correct": false,
+                "feedback": "La rótula forma parte de la rodilla y debe incluirse en la proyección AP descrita."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-joelho-ap",
+              "openstax-ap2e-membro-inferior"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Pierna en vista anterior con tibia, peroné y ambos maléolos rotulados como medial y lateral.",
+        "Par de siluetas de rodilla en proyección lateral: cóndilos superpuestos y cóndilos separados por rotación."
+      ]
+    },
+    {
+      "id": "m07-04",
+      "code": "M07.04",
+      "title": "Pelvis y cadera",
+      "objective": "Evalúa simetría, cobertura y rotación de miembros inferiores en una descripción de pelvis AP.",
+      "competency": "Evaluar la representación y los criterios técnicos básicos de la pelvis AP en una descripción de texto.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de radiografía del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Una pelvis AP parece sencilla: el paciente se recuesta y hacemos una exposición. Deben cumplirse tres cosas. ¿Qué revisarías?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Que esté recto, que quepa todo y... ¿girar los pies hacia adentro?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Girar los pies hacia adentro ayuda a mostrar el fémur proximal. Pero hay una situación en la que no debemos intentarlo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Simetría, cobertura y rotación",
+        "body": "El ilion, el isquion y el pubis se unen en el acetábulo, cavidad para la cabeza femoral. Ambos huesos del pubis se unen en la sínfisis púbica. La proyección AP de pelvis de referencia va desde justo encima de las crestas ilíacas hasta el tercio proximal de los fémures. Sin rotación pélvica, los agujeros obturadores y las alas ilíacas son simétricos. Al rotar medialmente las piernas unos 15° a 20° o algo más, los trocánteres mayores se ven de perfil y los menores se superponen parcialmente a los cuellos femorales. Si sospechas fractura, no rotes el miembro y pide apoyo según el protocolo.",
+        "keyPoints": [
+          "Comprueba que agujeros obturadores y alas ilíacas sean simétricos.",
+          "Verifica cobertura desde las crestas ilíacas hasta el tercio proximal de ambos fémures.",
+          "Si se sospecha fractura, deja el miembro sin rotar y pide apoyo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Palpas el trocánter mayor en un modelo anatómico. ¿En qué parte del fémur debes buscarlo?",
+          "options": [
+            {
+              "label": "En el extremo distal cerca de la rodilla",
+              "correct": false,
+              "feedback": "Los cóndilos y epicóndilos están cerca de la rodilla; el trocánter es proximal."
+            },
+            {
+              "label": "En la cara medial justo debajo del cuello",
+              "correct": false,
+              "feedback": "Ahí se ubica el trocánter menor, que es más pequeño y medial."
+            },
+            {
+              "label": "En el centro de la cabeza femoral",
+              "correct": false,
+              "feedback": "La cabeza encaja en el acetábulo. Piensa en las prominencias óseas del fémur proximal."
+            },
+            {
+              "label": "En la cara lateral del fémur proximal",
+              "correct": true,
+              "feedback": "El trocánter mayor es la prominencia lateral grande que se palpa bajo la piel a la altura de la cadera."
+            }
+          ],
+          "help": "¿Qué prominencia ósea se palpa justo bajo la piel a la altura de la cadera?",
+          "sourceIds": [
+            "openstax-ap2e-membro-inferior"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada criterio de la pelvis AP con el aspecto que evalúa.",
+          "pairs": [
+            {
+              "left": "Agujeros obturadores simétricos",
+              "right": "Sin rotación de la pelvis"
+            },
+            {
+              "left": "Trocánteres mayores de perfil",
+              "right": "Rotación medial de los miembros inferiores"
+            },
+            {
+              "left": "Crestas ilíacas dentro del campo",
+              "right": "Cobertura superior completa"
+            },
+            {
+              "left": "Tercio proximal de ambos fémures en el campo",
+              "right": "Cobertura inferior completa"
+            }
+          ],
+          "feedbackCorrect": "Dos criterios verifican cobertura; uno verifica rotación pélvica y otro la rotación de los miembros inferiores.",
+          "feedbackIncorrect": "Identifica primero qué criterios marcan los límites del campo y luego separa simetría pélvica de posición de las piernas.",
+          "help": "La cobertura pregunta si cupo todo; la simetría, si la pelvis quedó recta.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena de arriba hacia abajo las estructuras del campo de una pelvis AP.",
+          "items": [
+            "Crestas ilíacas",
+            "Espinas ilíacas anterosuperiores",
+            "Sínfisis púbica",
+            "Tercio proximal de las diáfisis femorales"
+          ],
+          "feedbackCorrect": "La referencia ubica el centraje entre la espina ilíaca anterosuperior y la sínfisis púbica.",
+          "feedbackIncorrect": "Las crestas ilíacas marcan el límite superior y las diáfisis femorales llegan al límite inferior.",
+          "help": "La espina ilíaca anterosuperior está en el extremo anterior de la cresta ilíaca.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap",
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La Sra. Marta, paciente simulada de 78 años, llega en camilla tras una caída para una pelvis AP. Refiere dolor intenso en la ingle derecha y la solicitud indica sospecha de fractura. Duda se prepara para girar ambos pies hacia adentro como de costumbre.",
+          "prompt": "¿Cuál es el paso seguro a seguir?",
+          "options": [
+            {
+              "label": "Girar ambos pies despacio hasta donde ella tolere",
+              "correct": false,
+              "feedback": "La referencia indica evitar rotar un miembro con sospecha de fractura, incluso despacio. Piensa quién puede apoyar."
+            },
+            {
+              "label": "Dejar el miembro sin rotar y pedir apoyo al equipo",
+              "correct": true,
+              "feedback": "Con sospecha de fractura, déjala en la posición actual. Describe lo observado y planifica cualquier adaptación con tu supervisora."
+            },
+            {
+              "label": "Rotar solo la pierna sin dolor y tomar la imagen",
+              "correct": false,
+              "feedback": "Mover solo la pierna sana seguiría siendo decidir por tu cuenta. Haz una pausa y describe la situación al equipo primero."
+            },
+            {
+              "label": "Pedirle que ella misma gire su pierna derecha hacia adentro",
+              "correct": false,
+              "feedback": "El miembro doloroso se movería igualmente. Revisa qué indica la referencia ante sospecha de fractura."
+            }
+          ],
+          "help": "Repasa cuándo indica la referencia evitar la rotación medial.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una pelvis AP, el agujero obturador derecho se ve ancho y el izquierdo estrecho; las alas ilíacas también tienen distinto ancho. ¿Qué informas?",
+          "options": [
+            {
+              "label": "Falta la parte superior del campo",
+              "correct": false,
+              "feedback": "Fíjate en la diferencia entre ambos lados: la descripción trata sobre simetría."
+            },
+            {
+              "label": "Los miembros inferiores tienen demasiada rotación medial",
+              "correct": false,
+              "feedback": "Los trocánteres muestran la rotación de piernas; agujeros y alas desiguales indican rotación de la pelvis."
+            },
+            {
+              "label": "La pelvis aparece rotada hacia un lado",
+              "correct": true,
+              "feedback": "La asimetría de agujeros obturadores y alas ilíacas indica rotación pélvica. Describe este hallazgo técnico antes de repetir."
+            },
+            {
+              "label": "La paciente tiene una lesión del isquion derecho",
+              "correct": false,
+              "feedback": "Evaluar lesiones corresponde a quien interpreta la imagen. Como estudiante, describe la alineación."
+            }
+          ],
+          "help": "Cuando estructuras pares se ven distintas entre sí, piensa cómo quedó posicionado el paciente.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tres verificaciones en una imagen",
+        "body": "Revisas la pelvis AP buscando simetría y cobertura desde las crestas ilíacas hasta el tercio proximal de los fémures, usas los trocánteres para evaluar rotación de piernas y dejas el miembro sin rotar cuando hay sospecha de fractura.",
+        "line": {
+          "speaker": "lia",
+          "text": "Los criterios técnicos sirven al paciente. Si el posicionamiento choca con su seguridad, prioriza al paciente y decide con el equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué estructuras pares comparas para verificar rotación pélvica en una pelvis AP?",
+          "options": [
+            {
+              "label": "Agujeros obturadores y alas ilíacas",
+              "correct": true,
+              "feedback": "Los agujeros obturadores y las alas ilíacas se ven simétricos cuando no hay rotación pélvica."
+            },
+            {
+              "label": "Trocánteres mayores y menores",
+              "correct": false,
+              "feedback": "Los trocánteres evalúan rotación de los miembros inferiores. Usa otras referencias para la pelvis."
+            },
+            {
+              "label": "Crestas ilíacas y fémures proximales",
+              "correct": false,
+              "feedback": "Estas referencias marcan los bordes superior e inferior y verifican cobertura."
+            },
+            {
+              "label": "Cóndilos femorales y rótulas",
+              "correct": false,
+              "feedback": "Son referencias de rodilla, fuera del campo de una pelvis AP."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "prompt": "¿Dónde se ubica el límite superior de la proyección AP de pelvis de referencia?",
+          "options": [
+            {
+              "label": "En la sínfisis púbica",
+              "correct": false,
+              "feedback": "La sínfisis está en la parte baja de la pelvis; empezar ahí cortaría casi toda la pelvis."
+            },
+            {
+              "label": "En las espinas ilíacas anterosuperiores",
+              "correct": false,
+              "feedback": "Empezar en las espinas dejaría las crestas ilíacas fuera del campo."
+            },
+            {
+              "label": "Justo por encima de las crestas ilíacas",
+              "correct": true,
+              "feedback": "El campo comienza justo por encima de las crestas ilíacas para incluir toda la pelvis ósea."
+            },
+            {
+              "label": "En la mitad de la columna torácica",
+              "correct": false,
+              "feedback": "Eso añadiría anatomía torácica innecesaria muy por encima del límite del campo."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: ante sospecha de fractura de cadera, la rotación medial de los miembros inferiores ...",
+          "item": {
+            "prompt": "¿Qué indica la referencia sobre la rotación medial en una pelvis AP cuando se sospecha fractura?",
+            "options": [
+              {
+                "label": "Aplicar mayor fuerza",
+                "correct": false,
+                "feedback": "Debes evitar forzar o rotar el miembro."
+              },
+              {
+                "label": "Dejar el miembro sin rotar",
+                "correct": true,
+                "feedback": "La rotación medial ayuda a mostrar el fémur proximal, pero la sospecha de fractura cambia el plan: pide apoyo y sigue el protocolo."
+              },
+              {
+                "label": "Hacer que la realice el paciente",
+                "correct": false,
+                "feedback": "El miembro con sospecha de lesión se movería igual sin importar quién lo rote."
+              },
+              {
+                "label": "Aplicar rotación lateral en su lugar",
+                "correct": false,
+                "feedback": "Girar hacia el otro lado también movería el miembro con sospecha de lesión."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-pelve-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una pelvis AP de maniquí muestra trocánteres menores prominentes y trocánteres mayores que no están de perfil. ¿Qué indica esto sobre los miembros inferiores?",
+            "options": [
+              {
+                "label": "Tienen marcada rotación medial",
+                "correct": false,
+                "feedback": "La rotación medial superpondría parcialmente los trocánteres menores sobre los cuellos femorales."
+              },
+              {
+                "label": "Están fuera del campo colimado",
+                "correct": false,
+                "feedback": "Si los trocánteres se ven, los fémures proximales están dentro del campo."
+              },
+              {
+                "label": "El marcador de lado está invertido",
+                "correct": false,
+                "feedback": "El marcador identifica el lado y no modifica cómo se ven los trocánteres."
+              },
+              {
+                "label": "No están en rotación medial",
+                "correct": true,
+                "feedback": "La rotación medial pone de perfil los trocánteres mayores y oculta parcialmente los menores; aquí ocurre lo contrario."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-pelve-ap"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Contorno de pelvis AP con agujeros obturadores, crestas ilíacas y trocánteres destacados como puntos de verificación.",
+        "Par de fémures proximales, con y sin rotación medial, mostrando cómo cambia el aspecto del trocánter menor."
+      ]
+    },
+    {
+      "id": "m07-05",
+      "code": "M07.05",
+      "title": "Columna vertebral",
+      "objective": "Relaciona las regiones de la columna con sus referencias y comprueba cobertura en proyecciones laterales.",
+      "competency": "Relacionar regiones de la columna y posicionamiento dentro del contexto simulado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula contigua al servicio de imagen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cervical, torácica, lumbar: me las sé en un examen escrito. En una proyección lateral nunca sé dónde termina una."
+          },
+          {
+            "speaker": "lia",
+            "text": "Cuenta conmigo. ¿Cuántas vértebras necesitas ver antes de considerar completa la cobertura cervical?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Siete parece obvio. ¿Cuenta también la unión con la columna torácica?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Regiones, referencias y uniones",
+        "body": "La columna vertebral tiene siete vértebras cervicales, 12 torácicas y cinco lumbares, seguidas por el sacro y el cóccix. El atlas (C1) sostiene el cráneo y el axis (C2) tiene la apófisis odontoides (diente del axis). C7 presenta una apófisis espinosa palpable en la base del cuello. Las vértebras torácicas articulan con las costillas y las lumbares tienen cuerpos más grandes. Una proyección lateral cervical debe mostrar desde C1 hasta la unión C7-T1. La lateral lumbar de referencia se centra en las crestas ilíacas y cubre desde T12-L1 hasta el sacro; la línea intercrestal suele cruzar cerca de L4-L5, con variación individual.",
+        "keyPoints": [
+          "La columna suma 7 vértebras cervicales, 12 torácicas y 5 lumbares, más sacro y cóccix.",
+          "La proyección lateral cervical muestra de C1 hasta la unión C7-T1.",
+          "Las crestas ilíacas sirven como referencia superficial para la columna lumbar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Usaste la cresta ilíaca para comprobar la cobertura de la pelvis AP. ¿Dónde la palparías en un compañero?",
+          "options": [
+            {
+              "label": "En la parte anterior de la cadera cerca de la ingle",
+              "correct": false,
+              "feedback": "Cerca de la ingle está la región púbica; la cresta es el borde superior del ilion."
+            },
+            {
+              "label": "A la altura de la cintura, en el borde superior del ilion",
+              "correct": true,
+              "feedback": "La cresta ilíaca es el borde superior curvo del ilion; se palpa colocando las manos en la cintura."
+            },
+            {
+              "label": "En la parte inferior donde se apoya el peso al sentarse",
+              "correct": false,
+              "feedback": "Al sentarse apoyan las tuberosidades isquiáticas, en la parte inferior de la pelvis."
+            },
+            {
+              "label": "En la cara externa del muslo debajo de la cadera",
+              "correct": false,
+              "feedback": "En el costado superior del muslo se palpa el trocánter mayor del fémur."
+            }
+          ],
+          "help": "Busca la parte más alta de la pelvis ósea que se palpa bajo la piel.",
+          "sourceIds": [
+            "openstax-ap2e-pelve"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena de arriba hacia abajo estas referencias y regiones de la columna.",
+          "items": [
+            "Atlas (C1)",
+            "Axis (C2)",
+            "C7 con su apófisis espinosa prominente",
+            "Vértebras torácicas",
+            "Vértebras lumbares"
+          ],
+          "feedbackCorrect": "C1 y C2 inician la columna cervical y C7 la cierra; siguen las 12 vértebras torácicas y las cinco lumbares.",
+          "feedbackIncorrect": "El atlas sostiene el cráneo y C7 es la última vértebra cervical.",
+          "help": "La numeración vertebral aumenta de arriba hacia abajo en cada región.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada región vertebral con una característica que ayuda a identificarla.",
+          "pairs": [
+            {
+              "left": "Cervical",
+              "right": "Siete vértebras, incluidos el atlas y el axis"
+            },
+            {
+              "left": "Torácica",
+              "right": "Doce vértebras que articulan con las costillas"
+            },
+            {
+              "left": "Lumbar",
+              "right": "Cinco vértebras con cuerpos más grandes"
+            },
+            {
+              "left": "Sacra",
+              "right": "Cinco vértebras fusionadas en un solo hueso"
+            }
+          ],
+          "feedbackCorrect": "Usa las articulaciones costales, el tamaño del cuerpo vertebral y la fusión para distinguir regiones.",
+          "feedbackIncorrect": "Empieza por la cantidad de vértebras de cada región y luego busca las costillas.",
+          "help": "Solo una región articula con las costillas y solo una de estas tiene vértebras fusionadas.",
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Caio describe una proyección lateral cervical de un maniquí. Se ven con claridad de C1 a C6, pero los hombros tapan los niveles inferiores. Duda sugiere aceptarla porque se ve casi todo.",
+          "prompt": "¿Cómo se compara esta imagen con el criterio de cobertura?",
+          "options": [
+            {
+              "label": "Incompleta: no muestra la unión C7-T1",
+              "correct": true,
+              "feedback": "Una lateral cervical debe mostrar de C1 hasta la unión C7-T1. Describe lo que falta para que tu supervisora decida si hace falta otra proyección."
+            },
+            {
+              "label": "Completa: seis vértebras son suficientes",
+              "correct": false,
+              "feedback": "Hay siete vértebras cervicales y la transición con T1 también forma parte del criterio."
+            },
+            {
+              "label": "Completa: los hombros siempre tapan C7",
+              "correct": false,
+              "feedback": "Aunque los hombros oculten los niveles bajos, la unión C7-T1 debe verse en el estudio completo."
+            },
+            {
+              "label": "Incompleta: deja fuera el sacro y el cóccix",
+              "correct": false,
+              "feedback": "El sacro y el cóccix están en el otro extremo de la columna. Revisa el límite inferior cervical."
+            }
+          ],
+          "help": "Cuenta las vértebras cervicales y revisa dónde se unen con la siguiente región.",
+          "sourceIds": [
+            "bmc-rethnam-2008-perfil-cervical",
+            "radiopaedia-coluna-cervical-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una proyección lateral lumbar muestra de L2 a L5 y omite T12-L1 y el sacro. ¿Qué informas?",
+          "options": [
+            {
+              "label": "Cobertura completa, pues muestra casi toda la zona lumbar",
+              "correct": false,
+              "feedback": "El criterio exige toda la región, incluidos los límites superior e inferior."
+            },
+            {
+              "label": "La pelvis está rotada hacia un lado",
+              "correct": false,
+              "feedback": "La rotación afecta la superposición de estructuras pares; aquí se describen los bordes del campo."
+            },
+            {
+              "label": "Los agujeros obturadores son asimétricos",
+              "correct": false,
+              "feedback": "Los agujeros obturadores se revisan en la pelvis AP; aquí evalúas cobertura lateral lumbar."
+            },
+            {
+              "label": "La cobertura es incompleta en ambos extremos",
+              "correct": true,
+              "feedback": "La lateral lumbar de referencia abarca desde T12-L1 hasta el sacro. Informa ambos faltantes antes de pensar en repetir."
+            }
+          ],
+          "help": "Compara el primer y el último nivel visibles con los límites esperados.",
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Verifica la columna por región",
+        "body": "Cuentas las vértebras de cada región, reconoces atlas, axis y C7, usas las crestas ilíacas como referencia lumbar y buscas la unión C7-T1 en la lateral cervical. Informa cualquier cobertura incompleta a tu supervisora.",
+        "line": {
+          "speaker": "duda",
+          "text": "\"Casi todo\" no es un criterio. Contaré las vértebras antes de juzgar la cobertura."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una descripción lateral de columna menciona vértebras que articulan con las costillas. ¿Qué región muestra?",
+          "options": [
+            {
+              "label": "Lumbar",
+              "correct": false,
+              "feedback": "Las vértebras lumbares tienen cuerpos más grandes y no articulan con costillas."
+            },
+            {
+              "label": "Cervical",
+              "correct": false,
+              "feedback": "Las vértebras cervicales están en el cuello, encima de las costillas, e incluyen atlas y axis."
+            },
+            {
+              "label": "Torácica",
+              "correct": true,
+              "feedback": "Las 12 vértebras torácicas articulan con las costillas."
+            },
+            {
+              "label": "Sacra",
+              "correct": false,
+              "feedback": "El sacro es un solo hueso de vértebras fusionadas y no articula con costillas."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-coluna"
+          ]
+        },
+        {
+          "prompt": "¿Qué referencia anatómica de superficie usa la referencia para centrar la proyección lateral lumbar?",
+          "options": [
+            {
+              "label": "El nivel de las crestas ilíacas",
+              "correct": true,
+              "feedback": "Se centra a la altura de las crestas ilíacas, generalmente cerca de L4-L5."
+            },
+            {
+              "label": "La apófisis espinosa larga de C7",
+              "correct": false,
+              "feedback": "C7 es una referencia en la base del cuello para la región cervical."
+            },
+            {
+              "label": "La punta del acromion",
+              "correct": false,
+              "feedback": "El acromion es una referencia del hombro, muy por encima de la región lumbar."
+            },
+            {
+              "label": "El trocánter mayor del fémur",
+              "correct": false,
+              "feedback": "El trocánter mayor es una referencia de la cadera, por debajo de la columna lumbar."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil",
+            "radiopaedia-linha-intercristal"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la proyección lateral cervical tiene cobertura completa cuando muestra desde C1 hasta ...",
+          "item": {
+            "prompt": "¿Hasta qué nivel inferior debe mostrar una proyección lateral cervical?",
+            "options": [
+              {
+                "label": "Hasta la unión C5-C6",
+                "correct": false,
+                "feedback": "Detenerse en C5-C6 deja fuera la última vértebra cervical y la unión cervicotorácica."
+              },
+              {
+                "label": "Hasta la unión C6-C7",
+                "correct": false,
+                "feedback": "C6-C7 sigue sin llegar al punto donde se unen las regiones cervical y torácica."
+              },
+              {
+                "label": "Hasta la unión T12-L1",
+                "correct": false,
+                "feedback": "T12-L1 une las regiones torácica y lumbar, muy por debajo del campo cervical."
+              },
+              {
+                "label": "Hasta la unión C7-T1",
+                "correct": true,
+                "feedback": "La imagen necesita las siete vértebras cervicales y la unión donde C7 se encuentra con T1."
+              }
+            ],
+            "sourceIds": [
+              "bmc-rethnam-2008-perfil-cervical",
+              "radiopaedia-coluna-cervical-perfil"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "La Sra. Marta, paciente simulada, nota un bulto óseo en la base del cuello al inclinar la cabeza. ¿Qué estructura suele formarlo?",
+            "options": [
+              {
+                "label": "La apófisis odontoides del axis (C2)",
+                "correct": false,
+                "feedback": "La apófisis odontoides apunta hacia arriba en la parte alta del cuello y no se palpa bajo la piel."
+              },
+              {
+                "label": "La apófisis espinosa de C7",
+                "correct": true,
+                "feedback": "C7 posee una apófisis espinosa larga que se palpa bajo la piel en la base del cuello."
+              },
+              {
+                "label": "El cuerpo de L5",
+                "correct": false,
+                "feedback": "L5 está en la columna lumbar, junto a la pelvis."
+              },
+              {
+                "label": "El anillo óseo del atlas (C1)",
+                "correct": false,
+                "feedback": "El atlas sostiene el cráneo, muy por encima de la base del cuello."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-coluna"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Columna vertebral de perfil con las regiones coloreadas y las uniones C7-T1 y T12-L1 señaladas.",
+        "Tronco en vista posterior con la línea entre las crestas ilíacas cruzando la columna lumbar."
+      ]
+    },
+    {
+      "id": "m07-06",
+      "code": "M07.06",
+      "title": "Posicionamiento con movilidad limitada",
+      "objective": "Elige una adaptación segura de posicionamiento y pide apoyo cuando el paciente no puede moverse.",
+      "competency": "Elegir una adaptación de posicionamiento y pedir apoyo sin movilización insegura.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de radiografía del servicio de urgencias simulado",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "Por favor, no me pidan que gire de costado. Me duele muchísimo hasta cuando rozan mi pierna."
+          },
+          {
+            "speaker": "duda",
+            "text": "La solicitud incluye una lateral. ¿Cómo la obtenemos si no puede girar?"
+          },
+          {
+            "speaker": "caio",
+            "text": "No tiene por qué girar el paciente. También podemos mover el tubo y el detector."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué puedes mover alrededor del paciente y a quién le pides apoyo para decidir?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Adapta el equipo alrededor del paciente",
+        "body": "El dolor intenso o la sospecha de lesión pueden impedir el posicionamiento estándar. La referencia describe la proyección lateral con rayo horizontal en decúbito supino: el haz entra de costado con poco o ningún movimiento del paciente. En cadera, deja quieta la pierna afectada y ajusta la camilla o el colchón. Si se sospecha lesión vertebral, mantén al paciente en decúbito supino y deja cualquier movilización al equipo según protocolo. Si es imposible lograr 90°, otro ángulo igual aporta información. En este ejercicio: pausa, describe la limitación, acuerda la adaptación, ajusta el equipo y verifica la imagen.",
+        "keyPoints": [
+          "Mueve el tubo, el detector o la camilla según corresponda; no muevas el miembro lesionado.",
+          "El rayo horizontal permite una proyección lateral con el paciente en decúbito supino.",
+          "Haz una pausa, describe la limitación y pide apoyo antes de adaptar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La pelvis AP de referencia emplea rotación medial de piernas. ¿Cuándo debes evitarla?",
+          "options": [
+            {
+              "label": "Cuando el paciente es un adulto mayor",
+              "correct": false,
+              "feedback": "La edad por sí sola no determina eso. Repasa la condición señalada en la referencia."
+            },
+            {
+              "label": "Cuando la imagen se adquiere en bipedestación",
+              "correct": false,
+              "feedback": "La proyección puede hacerse de pie o en supino. Revisa qué condición limita la rotación."
+            },
+            {
+              "label": "Cuando se sospecha una fractura",
+              "correct": true,
+              "feedback": "Deja el miembro en su posición y llama al equipo cuando se sospecha una fractura."
+            },
+            {
+              "label": "Cuando el campo incluye las crestas ilíacas",
+              "correct": false,
+              "feedback": "Las crestas ilíacas forman parte del campo esperado y no impiden la rotación."
+            }
+          ],
+          "help": "Piensa qué podría agravarse si rotaras el miembro.",
+          "sourceIds": [
+            "radiopaedia-pelve-ap"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación simulada con una adaptación de la referencia.",
+          "pairs": [
+            {
+              "left": "Lateral de cadera con dolor intenso",
+              "right": "Rayo horizontal dejando quieta la pierna afectada"
+            },
+            {
+              "left": "Ajuste fino de posición en cadera",
+              "right": "Ajustar la camilla o el colchón sin mover el miembro"
+            },
+            {
+              "left": "Sospecha de lesión vertebral",
+              "right": "Mantener en decúbito supino y que decida el equipo"
+            },
+            {
+              "left": "Proyección a 90° imposible de obtener",
+              "right": "Segunda proyección en un ángulo distinto"
+            }
+          ],
+          "feedbackCorrect": "Cada adaptación protege al paciente ajustando el equipo o el soporte en lugar del área lesionada.",
+          "feedbackIncorrect": "Para cada caso, piensa qué se puede mover sin desplazar la zona con dolor.",
+          "help": "Ninguna adaptación implica girar ni levantar el miembro lesionado.",
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal",
+            "radiopaedia-coluna-lombar-perfil",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de estudio para adaptar cuando el paciente no tolera el posicionamiento estándar.",
+          "items": [
+            "Detener el movimiento que causó dolor",
+            "Describir la limitación al equipo",
+            "Acordar una adaptación con tu supervisora",
+            "Colocar el tubo y el detector alrededor del paciente",
+            "Verificar la imagen según los criterios"
+          ],
+          "feedbackCorrect": "La seguridad del paciente va primero; decide con el equipo antes de ajustar el equipo y revisar la imagen. En práctica, sigue el protocolo local.",
+          "feedbackIncorrect": "Detente y acuerda la adaptación con tu supervisora antes de mover el equipo.",
+          "help": "El primer paso protege al paciente; el último evalúa la imagen.",
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Tras caer por una escalera, el Sr. Jorge llega en decúbito supino sobre una camilla con sospecha de lesión vertebral. La solicitud incluye una lateral lumbar. La sala está ocupada y Duda propone girarlo rápido con ayuda de su acompañante.",
+          "prompt": "¿Cuál es el paso seguro en esta situación?",
+          "options": [
+            {
+              "label": "Girarlo con la ayuda de su acompañante",
+              "correct": false,
+              "feedback": "Con sospecha de lesión vertebral hay que evitar ese movimiento; sumar otra persona no elimina el riesgo."
+            },
+            {
+              "label": "Pedirle que gire lentamente por sí mismo",
+              "correct": false,
+              "feedback": "Girar igualmente mueve la columna. Mantenlo en decúbito supino y deja cualquier movilización al equipo."
+            },
+            {
+              "label": "Tomar solo la AP y terminar el examen",
+              "correct": false,
+              "feedback": "Terminar por tu cuenta deja la solicitud incompleta. Haz una pausa, describe la limitación y acuerda con el equipo."
+            },
+            {
+              "label": "Mantenerlo en decúbito supino y llamar al equipo",
+              "correct": true,
+              "feedback": "Déjalo en decúbito supino y explica la situación. El equipo elige según protocolo una adaptación como la lateral con rayo horizontal."
+            }
+          ],
+          "help": "Repasa qué indica la referencia sobre mover a un paciente con sospecha de lesión vertebral.",
+          "sourceIds": [
+            "radiopaedia-coluna-lombar-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "La Sra. Marta, paciente simulada en unidad de hospitalización, está en decúbito supino y no puede ser girada. La solicitud pide proyecciones AP y lateral de tobillo. Su pierna reposa en la cama sin dolor.",
+          "prompt": "¿Qué adaptación propondrías a tu supervisora?",
+          "options": [
+            {
+              "label": "Una lateral con rayo horizontal sin girarla",
+              "correct": true,
+              "feedback": "El rayo horizontal obtiene la lateral de tobillo con mínimo o nulo movimiento en decúbito supino. Proponlo a tu supervisora para confirmarlo."
+            },
+            {
+              "label": "Una lateral estándar girándola solo un poco",
+              "correct": false,
+              "feedback": "Incluso un giro leve incumple la restricción. Piensa qué equipo puedes mover alrededor de la paciente."
+            },
+            {
+              "label": "Dos proyecciones AP seguidas",
+              "correct": false,
+              "feedback": "Repetir la misma proyección no añade otro plano. La segunda proyección requiere un ángulo distinto."
+            },
+            {
+              "label": "Omitir la lateral y anotar que no fue posible",
+              "correct": false,
+              "feedback": "Un estudiante no puede omitir parte de la solicitud. Conversa la adaptación disponible con tu supervisora."
+            }
+          ],
+          "help": "Si la paciente no puede girar, ¿qué elementos de la sala pueden cambiar de dirección?",
+          "sourceIds": [
+            "radiopaedia-tornozelo-raio-horizontal",
+            "radiopaedia-projecao-ortogonal"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Adapta junto al equipo",
+        "body": "Reconoces cuándo la posición estándar no es adecuada, pides apoyo antes de modificar el montaje y ajustas tubo, detector o camilla en lugar de mover el miembro lesionado. Mantén como meta una segunda proyección aunque requiera otro ángulo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Pon primero la seguridad del paciente. La imagen la resolvemos juntos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Según la referencia, ¿cómo ajustas la posición para una lateral de cadera con rayo horizontal?",
+          "options": [
+            {
+              "label": "Elevar y apoyar la pierna afectada",
+              "correct": false,
+              "feedback": "Mantén quieta la pierna afectada; la referencia permite elevar y apoyar brevemente solo la pierna sana."
+            },
+            {
+              "label": "Ajustar la camilla o el colchón",
+              "correct": true,
+              "feedback": "Realiza ajustes finos moviendo la camilla o el colchón mientras la pierna afectada permanece quieta."
+            },
+            {
+              "label": "Rotar hacia adentro la pierna afectada",
+              "correct": false,
+              "feedback": "La referencia indica evitar rotar la pierna afectada."
+            },
+            {
+              "label": "Pedir al paciente que se siente",
+              "correct": false,
+              "feedback": "Sentarse movería la cadera y la zona con sospecha de lesión."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-quadril-raio-horizontal"
+          ]
+        },
+        {
+          "prompt": "Tras la AP, no es posible obtener una proyección a 90° exactos en esta simulación. ¿Qué dice la referencia sobre otro ángulo?",
+          "options": [
+            {
+              "label": "No resulta útil y debe evitarse",
+              "correct": false,
+              "feedback": "Una segunda proyección en otro ángulo igual puede aportar información."
+            },
+            {
+              "label": "Sustituye a la AP, que puede descartarse",
+              "correct": false,
+              "feedback": "El segundo ángulo aporta información complementaria junto a la AP."
+            },
+            {
+              "label": "Solo sirve si se repite dos veces",
+              "correct": false,
+              "feedback": "Repetir la misma proyección suma exposición sin aportar un nuevo plano."
+            },
+            {
+              "label": "Aún puede aportar información útil",
+              "correct": true,
+              "feedback": "Dos proyecciones ortogonales son ideales, pero si no es posible, otro ángulo igual puede revelar detalles ocultos en la primera."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-projecao-ortogonal"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: si el posicionamiento causa dolor intenso, primero detente y ...",
+          "item": {
+            "prompt": "El Sr. Jorge siente dolor intenso al empezar a posicionar su pierna. ¿Qué sigue justo después de detener el movimiento?",
+            "options": [
+              {
+                "label": "Describir la limitación al equipo",
+                "correct": true,
+                "feedback": "Explica lo observado y lo que tolera el paciente, y acuerda cualquier adaptación con tu supervisora."
+              },
+              {
+                "label": "Terminar el posicionamiento rápidamente",
+                "correct": false,
+                "feedback": "Seguir moviendo desplazaría la pierna afectada; la referencia exige detenerse."
+              },
+              {
+                "label": "Elegir otra proyección por tu cuenta",
+                "correct": false,
+                "feedback": "Cambiar la proyección corresponde al equipo responsable."
+              },
+              {
+                "label": "Dejar salir al paciente sin imagen",
+                "correct": false,
+                "feedback": "Terminar el examen está fuera del papel del estudiante; puede existir una adaptación segura."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-quadril-raio-horizontal"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Por qué la referencia prefiere una proyección lateral con rayo horizontal ante una lesión aguda simulada de rodilla?",
+            "options": [
+              {
+                "label": "Usa un detector más pequeño",
+                "correct": false,
+                "feedback": "El tamaño del detector no motiva esta elección."
+              },
+              {
+                "label": "Elimina la necesidad de una proyección AP",
+                "correct": false,
+                "feedback": "La AP sigue aportando; la lateral ofrece el segundo ángulo."
+              },
+              {
+                "label": "Exige poco o ningún movimiento",
+                "correct": true,
+                "feedback": "El paciente permanece en decúbito supino mientras el haz entra de costado, ideal para una lesión aguda."
+              },
+              {
+                "label": "Evita tener que colimar",
+                "correct": false,
+                "feedback": "Siempre se debe colimar a la región de interés en cualquier proyección."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-joelho-raio-horizontal",
+              "radiopaedia-joelho-perfil"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Vista superior de la sala con el paciente en decúbito supino y las posiciones del tubo para la AP y para la proyección lateral con rayo horizontal.",
+        "Flujo de cuatro pasos: detenerse, describir, acordar con el equipo y adaptar el equipo."
+      ]
+    }
+  ]
+}

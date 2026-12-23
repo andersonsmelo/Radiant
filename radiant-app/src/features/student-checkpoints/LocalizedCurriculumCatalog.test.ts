@@ -143,12 +143,13 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         });
 
         const m01 = 'activity:rtg-2026:m01:aula-01';
-        const m02 = 'activity:rtg-2026:m02:aula-01';
+        // A primeira unidade sem tradução, seja qual for: a lista cresce a cada lote.
+        const untranslated = esTracks.find(track => !translated.has(track.id.replace(/^track:/, 'batch:')))!.lessonIds[0];
         const ids = (id: string) => [pt, en, es].map(catalog => JSON.stringify(catalog.getActivityById(id)!.steps.map(step => step.kind === 'presentation' ? step.id : step.interaction.id)));
-        for (const id of [m01, m02]) expect(new Set(ids(id)).size).toBe(1);
+        for (const id of [m01, untranslated]) expect(new Set(ids(id)).size).toBe(1);
         const summary = es.listLessonSummaries().find(lesson => lesson.id === m01);
         expect(summary?.title).toBe(m01Es.lessons[0].title);
-        expect(es.getActivityById(m02)).toEqual(en.getActivityById(m02));
+        expect(es.getActivityById(untranslated)).toEqual(en.getActivityById(untranslated));
     });
 
     test('entrega os 40 nomes de unidades em en-US e cai em pt-BR para aulas sem tradução sem quebrar', () => {

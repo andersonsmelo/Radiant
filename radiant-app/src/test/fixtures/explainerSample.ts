@@ -42,3 +42,58 @@ export const EXPLAINER_SAMPLE: Record<'pt-BR' | 'en-US', ExplainerPayload> = {
         ],
     },
 };
+
+/**
+ * Os três diagramas da TRI-A3, com o texto em português da entrega da TRI-B2
+ * (docs/content/trilha-mais-15/unidades/pt-BR, commit 647f122f). As unidades ainda não estão no manifesto.
+ */
+export const EXPLAINER_LOTE_2 = {
+    medianaEmFila: {
+        diagramId: 'mediana-em-fila', correctOptionId: 'c',
+        prompt: 'Avance pelos três quadros e resolva outro caso.',
+        steps: [
+            { id: 's1', caption: 'Cada ponto representa um pixel.', description: 'Quatro colunas surgem com dois, um, um e um pontos.' },
+            { id: 's2', caption: 'Conserve os valores repetidos ao ordenar.', description: 'Os cinco pontos se alinham do menor ao maior, com dois iguais no início.' },
+            { id: 's3', caption: 'Há dois pixels de cada lado do centro.', description: 'Um anel envolve o terceiro ponto da fila de cinco.' },
+        ],
+        question: 'Pixels (14, 10, 30, 10, 17). Qual é o valor pedido (Mediana)?',
+        options: [
+            { id: 'a', label: '30', explanation: 'Máximo. O último lugar da fila ordenada cabe a 30. Na ordem crescente, o terceiro pixel vale 14.' },
+            { id: 'b', label: '10', explanation: 'Moda. O único valor repetido é 10. Na ordem crescente, o terceiro pixel vale 14.' },
+            { id: 'c', label: '14', explanation: 'Na ordem crescente, o terceiro pixel vale 14.' },
+            { id: 'd', label: '20', explanation: 'Amplitude. Do maior ao menor há 30 − 10 = 20 unidades. Na ordem crescente, o terceiro pixel vale 14.' },
+        ],
+    },
+    aliasingEmFase: {
+        diagramId: 'aliasing-em-fase', correctOptionId: 'a',
+        prompt: 'Avance pelos três quadros e resolva outro caso.',
+        steps: [
+            { id: 's1', caption: 'O padrão fino completa três ciclos.', description: 'Uma curva fina aparece com três cristas em um trecho.' },
+            { id: 's2', caption: 'A grade colhe quatro amostras por trecho.', description: 'Quatro pontos igualmente espaçados na horizontal aparecem sobre a curva.' },
+            { id: 's3', caption: 'Uma onda mais lenta também passa pelos pontos.', description: 'Surge uma segunda curva de um ciclo com fase invertida, coincidindo nas quatro amostras.' },
+        ],
+        question: 'Amostras por mm e ciclos reais por mm (40 · 30). Qual é o valor pedido (Ciclos aparentes por mm)?',
+        options: [
+            { id: 'a', label: '10', explanation: 'O padrão observado tem 40 − 30 = 10 ciclos por mm.' },
+            { id: 'b', label: '40', explanation: 'Pontos coletados por mm. A grade coleta 40 pontos por mm, cada um em uma posição. O padrão observado tem 40 − 30 = 10 ciclos por mm.' },
+            { id: 'c', label: '30', explanation: 'Ciclos originais por mm. A entrada de 30 ciclos por mm ultrapassa o limite de 20. O padrão observado tem 40 − 30 = 10 ciclos por mm.' },
+            { id: 'd', label: '20', explanation: 'Nyquist em ciclos por mm. A metade de 40 marca a dobra em 20 ciclos por mm. O padrão observado tem 40 − 30 = 10 ciclos por mm.' },
+        ],
+    },
+    confirmacaoEmCircuito: {
+        diagramId: 'confirmacao-em-circuito', correctOptionId: 'c',
+        prompt: 'Avance pelos três quadros e resolva outro caso.',
+        steps: [
+            { id: 's1', caption: 'Lia pede a Caio que confira os freios.', description: 'Uma seta liga dois círculos, da esquerda para a direita.' },
+            { id: 's2', caption: 'Caio repete qual tarefa entendeu.', description: 'Uma seta de retorno liga o círculo direito ao esquerdo por baixo.' },
+            { id: 's3', caption: 'Lia confirma que ouviu o pedido de volta como o fez.', description: 'Um anel se fecha em torno das duas setas.' },
+        ],
+        question: 'Após ouvir “Lia, confira a lista”, Lia diz “Vou conferir a lista”. Que etapa é essa?',
+        options: [
+            { id: 'a', label: 'Pedido', explanation: 'Quem solicita inicia a troca nomeando a ação e o colega. O destinatário devolve em voz alta o que pretende fazer.' },
+            { id: 'b', label: 'Ação feita', explanation: 'O colega relata algo já realizado, depois de combinar a tarefa. O destinatário devolve em voz alta o que pretende fazer.' },
+            { id: 'c', label: 'Repetição', explanation: 'O destinatário devolve em voz alta o que pretende fazer.' },
+            { id: 'd', label: 'Confirmação', explanation: 'Quem iniciou a conversa valida a interpretação do colega. O destinatário devolve em voz alta o que pretende fazer.' },
+        ],
+    },
+} satisfies Record<string, ExplainerPayload>;
