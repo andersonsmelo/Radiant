@@ -111,6 +111,22 @@ O que o console mostrou e o roteiro não sabia:
 - **Na assinatura anual o diálogo se chama "Disponibilidade de cobrança antecipada".**
   É a mesma lista de países.
 
+### Onda 1 aberta (medido em 2026-12-23)
+
+Com ordem do dono, depois de liberar a 1.9.0 no mesmo dia. Cada passo lido de volta
+pela API da página.
+
+| Passo | Estado |
+| --- | --- |
+| Preços em vigor | Os oito valores da tabela abaixo, com início em 2026-12-23 |
+| Assinatura mensal | Disponível em BRA, USA, NZL, CAN, GBR, AUS e PHL; a tela de confirmação mostrou os sete preços certos |
+| Assinatura anual | Idem, no diálogo "Disponibilidade de cobrança antecipada" |
+| App | CAN, GBR, AUS e PHL em `PROCESSING_TO_AVAILABLE`; o diálogo avisou "mais 4 países ou regiões" e até 24 horas |
+| Páginas públicas | **Ainda não lidas** |
+
+Ordem que funcionou: ler os preços, abrir a mensal, abrir a anual, abrir o app. Os
+quatro países entram num diálogo só em cada uma das três telas.
+
 ### Preços da onda 1 agendados (medido em 2026-12-21)
 
 Com ordem do dono, agendados no console para **2026-12-23**, a primeira data que o

@@ -272,9 +272,9 @@ registra as lições no `AGENTS.md`.
 | INT-B2 | B — Antigravity | **ACEITA** em 2026-12-21, com ressalvas | `int/b2-paginas-legais-internacionais` / PR 149 (mesclada) | Conferida por amostra; os três HTMLs foram publicados em 2026-12-22, com hashes conferidos no servidor e pela URL (condição da onda 1 cumprida); sem revisão de advogado |
 | INT-C2 | C — Codex | **ACEITA** em 2026-12-22, com ressalvas | `int/c2-termo-generico-nas-aulas` / PR 151 (mesclada) | 40 unidades nos dois idiomas, lotes regenerados; conferida campo a campo contra a `main` (só textos mudaram). Exceção aprovada pelo dono: `s-rt` em português usa "profissional de radioterapia". Validadores locais não refeitos pelo controlador; vale o CI |
 | INT-A3 | A — Opus 5.5 | **ACEITA** em 2026-12-22, com ressalvas | `claude/int-a3-verificador-1-9-0-9fc3ec` / PR 153 (mesclada) | Regra conferida pelo controlador com os três defeitos injetados; versão 1.9.0; build não feito. "técnico" sozinho ficou fora da regra (falso positivo) |
-| INT-K2 | Controlador e dono | A FAZER; liberada | — | Páginas publicadas em 2026-12-22 e preços em vigor em 2026-12-23; espera a ordem e o login do dono |
+| INT-K2 | Controlador e dono | **ABERTA NO CONSOLE** em 2026-12-23; falta ler as páginas públicas | — | Canadá, Reino Unido, Austrália e Filipinas: app e duas assinaturas, preços lidos antes e disponibilidade lida depois. A 1.9.0 foi liberada no mesmo dia, antes da abertura |
 | INT-B3 | B — Antigravity | **ACEITA** em 2026-12-22, com ressalvas | `int/b3-suporte-e-reversao-por-pais` / PR 156 (mesclada) | Conferida por amostra (um modelo de 31 lido inteiro); cita leis de consumo sem revisão de advogado |
-| INT-C3 | C — Codex | ESPERA A INT-K2 | — | Confere as páginas públicas depois de abertos os países |
+| INT-C3 | C — Codex | A FAZER quando as páginas públicas aparecerem | — | Confere as quatro lojas contra a ficha aprovada |
 | INT-K3, C4 | — | ESPERA A P3 | — | — |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
