@@ -4932,3 +4932,15 @@ ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 n
 às informações de revisão da versão 1.8.0 no App Store Connect, com ordem do
 dono; o console grava o anexo na hora, e ele foi lido de volta depois de
 recarregar.
+
+## Trilha 15% maior, formatos novos e espanhol — planejada em 2026-12-23
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46; cerca de 38 aulas e 190 interações a mais), em português, inglês e espanhol
+neutro, com um tipo novo de animação explicativa em código no lugar de vídeo e sem
+regionalização. [Plano](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada foi produzido:** a rodada 1 pede
+uma amostra de cada faixa (TRI-A1 Opus, TRI-B1 Codex, TRI-C1 Antigravity) e para na
+porta P1, à espera do dono. O espanhol ainda não existe no app (`AppLocale` tem só
+`pt-BR` e `en-US`, medido em 2026-12-23).
+

@@ -37,16 +37,27 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
-## Trilha 15% maior, formatos novos e espanhol — planejada em 2026-12-23
+## Trilha 15% maior, formatos novos e espanhol — rodada 3 em curso, medido em 2026-12-23
 
 O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
-46; cerca de 38 aulas e 190 interações a mais), em português, inglês e espanhol
-neutro, com um tipo novo de animação explicativa em código no lugar de vídeo e sem
-regionalização. [Plano](plans/2026-12-23-trilha-mais-15.md),
-[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada foi produzido:** a rodada 1 pede
-uma amostra de cada faixa (TRI-A1 Opus, TRI-B1 Codex, TRI-C1 Antigravity) e para na
-porta P1, à espera do dono. O espanhol ainda não existe no app (`AppLocale` tem só
-`pt-BR` e `en-US`, medido em 2026-12-23).
+46), em português, inglês e espanhol neutro, com animação explicativa em código no
+lugar de vídeo e sem regionalização, e aprovou os seis temas (M33 a M38).
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas, e o merge é do dono.
+
+- **Feito em branch:** o tipo de interação `explainer` com uma amostra (PR #167); o
+  espanhol no app atrás da flag `ENABLE_SPANISH`, desligada por padrão, com a interface
+  traduzida (PR #169); glossário e guia do espanhol (PR #166); 14 das 40 unidades
+  atuais traduzidas (`m01` integrada, `m02` a `m14` em `docs/`, PR #172).
+- **Devolvido:** as unidades M33 a M35 (PR #171) têm estrutura aceita e texto de molde,
+  em reescrita. M36 a M38 não foram escritas.
+- **Falta:** 26 unidades em espanhol; os diagramas das aulas novas; integrar as 6
+  unidades; percorrer o app em espanhol no simulador além de duas telas; build com os
+  textos nativos em espanhol; nome do app em espanhol e páginas legais, sem decisão.
+- **Fora da frente, em rascunho:** a tela da aula escrevia "certo" e "errado" em
+  português no app em inglês; correção na PR #170, sobre a `main`. Sem merge nem
+  publicação, o defeito segue no ar.
 
 ## Trilha dobrada (1.7) — fases A, B e lotes 1 a 4 da C em branches; figuras em troca, medido em 2026-11-19
 
