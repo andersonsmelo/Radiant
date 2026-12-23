@@ -73,6 +73,7 @@ import { JourneyDefinitionService } from '../../journey/services/JourneyDefiniti
 import { isBenchLessonId } from '../../bench/lessons/BenchLessonCatalog';
 import { labGoalText } from '../../parameter-lab/labModels';
 import { useCopy, useLocale } from '../../../localization/localization';
+import { activeCopy } from '../../../localization/activeLocale';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import { useUnlimitedExpiry } from '../../conversion/useConversionInvite';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
@@ -110,13 +111,14 @@ const TOKEN_FAMILIES = new Set<LearningInteractionV2['type']>(['cloze', 'categor
  * autoral explica.
  */
 export function correctAnswerText(interaction: LearningInteractionV2): string | undefined {
+    const t = activeCopy();
     switch (interaction.type) {
         case 'multi-select': {
             const { options, correctOptionIds } = interaction.payload;
             return options.filter(option => correctOptionIds.includes(option.id)).map(option => option.label).join('; ');
         }
         case 'true-false':
-            return interaction.payload.statements.map(statement => `${statementStem(statement.text)}: ${statement.isTrue ? 'certo' : 'errado'}`).join('; ');
+            return interaction.payload.statements.map(statement => `${statementStem(statement.text)}: ${t(statement.isTrue ? 'lessonTrueFalseRightLower' : 'lessonTrueFalseWrongLower')}`).join('; ');
         case 'ordering': {
             const { items, correctOrder } = interaction.payload;
             return correctOrder.map(id => items.find(item => item.id === id)?.label ?? id).join('; ');
@@ -142,7 +144,7 @@ export function correctAnswerText(interaction: LearningInteractionV2): string | 
             return points.map((point, index) => `${index + 1}: ${labels.find(entry => entry.id === point.correctLabelId)?.label ?? ''}`).join('; ');
         }
         case 'blitz':
-            return interaction.payload.statements.map(statement => `${statementStem(statement.text)}: ${statement.isTrue ? 'verdadeiro' : 'falso'}`).join('; ');
+            return interaction.payload.statements.map(statement => `${statementStem(statement.text)}: ${t(statement.isTrue ? 'lessonBlitzTrueLower' : 'lessonBlitzFalseLower')}`).join('; ');
         case 'parameter-lab':
             return labGoalText(interaction.payload.model, interaction.payload.goal);
         case 'conversation':
