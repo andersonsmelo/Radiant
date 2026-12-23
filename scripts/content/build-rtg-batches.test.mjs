@@ -263,3 +263,29 @@ test('recusa imagem acima de 150 KiB e cadastro acima de 15 MiB somados', async 
 test('as duas imagens reais cabem no orçamento', async () => {
   assert.equal((await readRtgImages()).length >= 2, true);
 });
+
+test('es: gera só a unidade que tem aula, sem mexer no inglês, e recusa gabarito divergente', () => {
+  const pt = [{ file: 'm01.json', doc: fixture() }];
+  const en = { 'en-US': { units: [{ file: 'm01.json', doc: fixture() }], presentations: {} } };
+  const esDoc = fixture();
+  esDoc.unit.title = 'Entrar en la profesión';
+  const es = doc => ({ es: { units: [{ file: 'm01.json', doc }], presentations: {}, imageAlts: {} } });
+  const built = renderRtgBatches(pt, [], [], { ...en, ...es(esDoc) });
+  const onlyEn = renderRtgBatches(pt, [], [], en);
+  for (const [name, content] of onlyEn.files) assert.equal(built.files.get(name), content, name);
+  assert.deepEqual([...built.files.keys()].filter(name => !onlyEn.files.has(name)).sort(),
+    ['locales/es/index.ts', 'locales/es/presentations.ts', 'locales/es/rtg-2026-m01.ts']);
+  const lot = built.files.get('locales/es/rtg-2026-m01.ts');
+  assert.match(lot, /RTG_2026_M01_ES: RtgUnitLocaleOverlay/);
+  assert.match(lot, /"locale": "es"/);
+  assert.match(lot, /Completaste la unidad Entrar en la profesión\./);
+  assert.match(lot, /Todavía no\. Relee la pregunta/);
+  assert.doesNotMatch(lot, /Múltipla escolha|Multiple choice|Unidade concluída|Unit complete/);
+
+  const broken = structuredClone(esDoc);
+  const options = broken.lessons[0].interactions[0].options;
+  const right = options.findIndex(o => o.correct);
+  options[right].correct = false;
+  options[(right + 1) % options.length].correct = true;
+  assert.throws(() => renderRtgBatches(pt, [], [], es(broken)), /rtg-parity-source:es:m01\.json/);
+});

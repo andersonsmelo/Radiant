@@ -83,3 +83,12 @@ test('assinatura estrutural captura contentVersion e IDs de checkpoint', () => {
   assert.equal(sig.contentVersion, 'rtg-2026-m01-v1');
   assert.equal(sig.checkpoint.items.length, 12);
 });
+
+test('es: a m01 traduzida tem a estrutura do português, e um id trocado reprova', async () => {
+  const read = async name => JSON.parse(await readFile(new URL(`../../content-manifest/rtg-2026/aulas/${name}`, import.meta.url), 'utf8'));
+  const [pt, es] = [await read('m01.json'), await read('es/m01.json')];
+  assert.deepEqual(validateSourceParity(pt, es), []);
+  assert.deepEqual(validateBatchParity(factory.buildRtgBatch(pt).batch, factory.buildRtgBatch(es, [], { locale: 'es' }).batch), []);
+  es.lessons[0].interactions[0].id = 'traducido';
+  assert.match(validateSourceParity(pt, es).join('\n'), /id diverge \(i1 vs traducido\)/);
+});

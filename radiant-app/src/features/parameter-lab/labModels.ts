@@ -15,11 +15,11 @@ type LabModel = {
   readouts(value: number): { label: string; value: string }[];
 };
 
-/** Separador decimal do idioma ativo: vírgula em pt-BR, ponto em en-US. */
-const num = (x: number) => (getActiveLocale() === 'pt-BR' ? String(x).replace('.', ',') : String(x));
+/** Separador decimal do idioma ativo: vírgula em pt-BR e es, ponto em en-US. */
+const num = (x: number) => (getActiveLocale() === 'en-US' ? String(x) : String(x).replace('.', ','));
 
-/** No máximo uma casa: 100 -> "100%", 44,44 -> "44,4%". */
-const percent = (x: number) => `${num(Number(x.toFixed(1)))}%`;
+/** No máximo uma casa: 100 -> "100%", 44,44 -> "44,4%". Em espanhol, com espaço antes do símbolo. */
+const percent = (x: number) => `${num(Number(x.toFixed(1)))}${getActiveLocale() === 'es' ? '\u00a0' : ''}%`;
 
 /** Os textos do modelo são lidos do catálogo a cada uso, no idioma ativo. */
 function model(

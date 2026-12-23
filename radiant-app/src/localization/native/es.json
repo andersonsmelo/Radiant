@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "RadTech Daily",
+    "NSUserNotificationUsageDescription": "RadTech Daily usa notificaciones para recordarte los repasos y las metas diarias de estudio."
+  },
+  "android": { "app_name": "RadTech Daily", "study_reminders_channel_name": "Recordatorios de estudio" }
+}

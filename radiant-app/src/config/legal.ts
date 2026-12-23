@@ -6,14 +6,18 @@ const currentUrls = {
   terms: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
 } as const;
 
+const englishUrls = {
+  privacy: 'https://saudediagnostica.com/radtech-daily/en/privacy/',
+  support: 'https://saudediagnostica.com/radtech-daily/en/support/',
+  terms: currentUrls.terms,
+};
+
 const urlsByLocale: Record<AppLocale, Record<keyof typeof currentUrls, string>> = {
   'pt-BR': currentUrls,
-  // Termos: contrato padrão da Apple nos dois idiomas (decisão do dono em 2026-12-17).
-  'en-US': {
-    privacy: 'https://saudediagnostica.com/radtech-daily/en/privacy/',
-    support: 'https://saudediagnostica.com/radtech-daily/en/support/',
-    terms: currentUrls.terms,
-  },
+  // Termos: contrato padrão da Apple em todos os idiomas (decisão do dono em 2026-12-17).
+  'en-US': englishUrls,
+  // Sem página em espanhol publicada: abre a inglesa.
+  es: englishUrls,
 };
 
 export function legalLinksFor(locale: AppLocale) {

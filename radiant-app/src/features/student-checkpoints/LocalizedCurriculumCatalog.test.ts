@@ -11,6 +11,8 @@ import { MemoryKeyValueStorage } from './storage';
 import { JourneyProgressService } from '../journey/services/JourneyProgressService';
 import { itemKey } from '../../types/itemReview';
 import { RTG_2026_EN_US_OVERLAYS } from './batches/locales/en-US';
+import { RTG_2026_ES_OVERLAYS } from './batches/locales/es';
+import m01Es from '../../../../content-manifest/rtg-2026/aulas/es/m01.json';
 
 jest.mock('@react-native-async-storage/async-storage', () =>
     require('@react-native-async-storage/async-storage/jest/async-storage-mock'),
@@ -123,6 +125,30 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         }
         expect(ptCpItems).toBe(12);
         expect(enCpItems).toBe(12);
+    });
+
+    test('em es, a unidade traduzida vem em espanhol e a que ainda não foi traduzida cai inteira no inglês', () => {
+        const pt = getProductionCurriculumCatalog('pt-BR');
+        const en = getProductionCurriculumCatalog('en-US');
+        const es = getProductionCurriculumCatalog('es');
+        const translated = new Set(Object.keys(RTG_2026_ES_OVERLAYS));
+        expect(translated.has('batch:rtg-2026:m01')).toBe(true);
+
+        const [ptTracks, enTracks, esTracks] = [pt, en, es].map(catalog => catalog.listTracks());
+        expect(esTracks.map(track => track.id)).toEqual(ptTracks.map(track => track.id));
+        esTracks.forEach((track, index) => {
+            const isTranslated = translated.has(track.id.replace(/^track:/, 'batch:'));
+            expect([track.id, track.title === enTracks[index].title]).toEqual([track.id, !isTranslated]);
+            expect(track.title).not.toBe(ptTracks[index].title);
+        });
+
+        const m01 = 'activity:rtg-2026:m01:aula-01';
+        const m02 = 'activity:rtg-2026:m02:aula-01';
+        const ids = (id: string) => [pt, en, es].map(catalog => JSON.stringify(catalog.getActivityById(id)!.steps.map(step => step.kind === 'presentation' ? step.id : step.interaction.id)));
+        for (const id of [m01, m02]) expect(new Set(ids(id)).size).toBe(1);
+        const summary = es.listLessonSummaries().find(lesson => lesson.id === m01);
+        expect(summary?.title).toBe(m01Es.lessons[0].title);
+        expect(es.getActivityById(m02)).toEqual(en.getActivityById(m02));
     });
 
     test('entrega os 40 nomes de unidades em en-US e cai em pt-BR para aulas sem tradução sem quebrar', () => {

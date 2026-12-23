@@ -31,7 +31,9 @@ const overlayContract = appContract.loadAppContract('features/student-checkpoint
 const { createProductionCurriculumCatalog } = appContract.loadAppContract('features/student-checkpoints/createProductionCurriculumCatalog.ts');
 const { isValidLicensedImage } = appContract.loadAppContract('features/student-checkpoints/EditorialWideContract.ts');
 const { DIAGRAMS } = appContract.loadAppContract('ui/diagrams/diagramRegistry.ts');
-const { RTG_IMAGE_ALT_EN_US } = appContract.loadAppContract('features/student-checkpoints/batches/rtgImageAlt.ts');
+const { RTG_IMAGE_ALT_EN_US, RTG_IMAGE_ALT_ES } = appContract.loadAppContract('features/student-checkpoints/batches/rtgImageAlt.ts');
+// Idiomas traduzidos e o sufixo das constantes geradas de cada um; a pasta das aulas tem o nome do idioma.
+const TRANSLATIONS = { 'en-US': 'EN_US', es: 'ES' };
 const constantName = unit => `RTG_2026_${unit.toUpperCase().replace(/-/g, '_')}`;
 
 /**
@@ -78,68 +80,69 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
   files.set('rtgImages.ts', renderRtgImages(images, figuras));
 
   const localeUnitsSummary = {};
-  if (localeSources && localeSources['en-US']) {
-    const enSource = localeSources['en-US'];
-    const enInputs = Array.isArray(enSource.units) ? enSource.units : [];
-    const unitLabels = enSource.presentations && typeof enSource.presentations === 'object' ? enSource.presentations : {};
-    const seenEn = new Set();
-    // Alt por idioma: imagem usada sem texto em inglês fica com alt vazio e o contrato reprova a unidade.
-    const enImages = images.map(image => ({ ...image, alt: enSource.imageAlts?.[image.id] ?? '' }));
-    const enOverlays = [];
+  for (const [locale, suffix] of Object.entries(TRANSLATIONS)) {
+    const source = localeSources?.[locale];
+    if (!source) continue;
+    const translated = Array.isArray(source.units) ? source.units : [];
+    const unitLabels = source.presentations && typeof source.presentations === 'object' ? source.presentations : {};
+    const seenTranslated = new Set();
+    // Alt por idioma: imagem usada sem texto no idioma fica com alt vazio e o contrato reprova a unidade.
+    const localizedImages = images.map(image => ({ ...image, alt: source.imageAlts?.[image.id] ?? '' }));
+    const localeOverlays = [];
 
-    for (const { file, doc } of enInputs) {
+    for (const { file, doc } of translated) {
       const unit = doc?.unit?.id;
       let errors;
-      try { errors = lintUnit(doc, { images, locale: 'en-US' }); }
+      try { errors = lintUnit(doc, { images, locale }); }
       catch (error) { errors = [`forma inesperada: ${error.message}`]; }
-      if (errors.length) throw new Error(`rtg-lint-en-US:${file}\n${errors.map(error => `  - ${error}`).join('\n')}`);
+      if (errors.length) throw new Error(`rtg-lint-${locale}:${file}\n${errors.map(error => `  - ${error}`).join('\n')}`);
       if (!order.includes(unit)) throw new Error(`rtg-unknown-unit:${file}:${unit}`);
       if (file !== `${unit}.json`) throw new Error(`rtg-file-name:${file}: o arquivo de ${unit} deve se chamar ${unit}.json`);
-      if (seenEn.has(unit)) throw new Error(`rtg-duplicate-unit:en-US:${unit}`);
-      if (!baseDocsByUnit.has(unit)) throw new Error(`rtg-locale-orphan:en-US:${unit}`);
-      seenEn.add(unit);
+      if (seenTranslated.has(unit)) throw new Error(`rtg-duplicate-unit:${locale}:${unit}`);
+      if (!baseDocsByUnit.has(unit)) throw new Error(`rtg-locale-orphan:${locale}:${unit}`);
+      seenTranslated.add(unit);
 
       // O mapa da trilha repete título e resumo da aula: os dois têm de ser iguais, e a aula é a fonte.
       if (Object.keys(unitLabels).length) {
         const label = unitLabels[unit];
         for (const field of ['title', 'summary']) {
-          if (label?.[field] !== doc.unit[field]) throw new Error(`rtg-en-US-unit-label-mismatch:${unit}:${field}: unidades-en-US.json difere da aula`);
+          if (label?.[field] !== doc.unit[field]) throw new Error(`rtg-${locale}-unit-label-mismatch:${unit}:${field}: unidades-${locale}.json difere da aula`);
         }
       }
 
       const sourceParityErrors = validateSourceParity(baseDocsByUnit.get(unit), doc);
-      if (sourceParityErrors.length) throw new Error(`rtg-parity-source:en-US:${file}\n${sourceParityErrors.map(error => `  - ${error}`).join('\n')}`);
+      if (sourceParityErrors.length) throw new Error(`rtg-parity-source:${locale}:${file}\n${sourceParityErrors.map(error => `  - ${error}`).join('\n')}`);
 
-      let enBuilt;
-      try { enBuilt = factory.buildRtgBatch(doc, enImages, { locale: 'en-US' }); }
-      catch (error) { throw new Error(`rtg-contract-en-US:${file}:${error.message}`); }
+      let localeBuilt;
+      try { localeBuilt = factory.buildRtgBatch(doc, localizedImages, { locale }); }
+      catch (error) { throw new Error(`rtg-contract-${locale}:${file}:${error.message}`); }
 
       const baseBuilt = buildsByUnit.get(unit);
-      const batchParityErrors = validateBatchParity(baseBuilt.batch, enBuilt.batch);
-      if (batchParityErrors.length) throw new Error(`rtg-parity-batch:en-US:${file}\n${batchParityErrors.map(error => `  - ${error}`).join('\n')}`);
+      const batchParityErrors = validateBatchParity(baseBuilt.batch, localeBuilt.batch);
+      if (batchParityErrors.length) throw new Error(`rtg-parity-batch:${locale}:${file}\n${batchParityErrors.map(error => `  - ${error}`).join('\n')}`);
 
-      const overlay = overlayContract.extractRtgUnitOverlay(enBuilt, 'en-US');
-      enOverlays.push({ unit, overlay });
+      const overlay = overlayContract.extractRtgUnitOverlay(localeBuilt, locale);
+      localeOverlays.push({ unit, overlay });
     }
 
-    enOverlays.sort((a, b) => order.indexOf(a.unit) - order.indexOf(b.unit));
-    for (const { unit, overlay } of enOverlays) {
+    localeOverlays.sort((a, b) => order.indexOf(a.unit) - order.indexOf(b.unit));
+    for (const { unit, overlay } of localeOverlays) {
       files.set(
-        `locales/en-US/rtg-2026-${unit}.ts`,
-        `${HEADER}import type { RtgUnitLocaleOverlay } from '../../rtgLocaleOverlay';\n\nexport const ${constantName(unit)}_EN_US: RtgUnitLocaleOverlay = ${JSON.stringify(overlay, null, 2)};\n`,
+        `locales/${locale}/rtg-2026-${unit}.ts`,
+        `${HEADER}import type { RtgUnitLocaleOverlay } from '../../rtgLocaleOverlay';\n\nexport const ${constantName(unit)}_${suffix}: RtgUnitLocaleOverlay = ${JSON.stringify(overlay, null, 2)};\n`,
       );
     }
 
-    const enPresentations = {};
+    const localePresentations = {};
     for (const { unit, batch } of builds) {
-      const unitOverlay = enOverlays.find(entry => entry.unit === unit)?.overlay;
+      const unitOverlay = localeOverlays.find(entry => entry.unit === unit)?.overlay;
       if (unitOverlay) {
-        enPresentations[batch.batchId] = unitOverlay.presentation;
+        localePresentations[batch.batchId] = unitOverlay.presentation;
       } else if (unitLabels[unit]) {
         const label = unitLabels[unit];
-        if (!label.title?.trim() || !label.summary?.trim()) throw new Error(`rtg-en-US-unit-label-invalid:${unit}`);
-        if (/\b(?:ARRT|ASRT)\b/.test(`${label.title} ${label.summary}`)) throw new Error(`rtg-en-US-unit-label-d1:${unit}`);
-        enPresentations[batch.batchId] = {
+        if (!label.title?.trim() || !label.summary?.trim()) throw new Error(`rtg-${locale}-unit-label-invalid:${unit}`);
+        if (/\b(?:ARRT|ASRT)\b/.test(`${label.title} ${label.summary}`)) throw new Error(`rtg-${locale}-unit-label-d1:${unit}`);
+        localePresentations[batch.batchId] = {
           title: label.title,
           description: label.summary,
           unitTitle: label.title,
@@ -148,26 +151,26 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
       }
     }
 
-    // Valida a composição completa do catálogo em en-US com overlays aplicados.
-    const enCatalogEntries = builds.map(({ unit, batch, presentation }) => {
-      const unitOverlay = enOverlays.find(entry => entry.unit === unit)?.overlay;
-      return overlayContract.applyRtgLocaleOverlay({ batch, presentation }, unitOverlay, enPresentations[batch.batchId]);
+    // Valida a composição completa do catálogo no idioma com overlays aplicados.
+    const localeCatalogEntries = builds.map(({ unit, batch, presentation }) => {
+      const unitOverlay = localeOverlays.find(entry => entry.unit === unit)?.overlay;
+      return overlayContract.applyRtgLocaleOverlay({ batch, presentation }, unitOverlay, localePresentations[batch.batchId]);
     });
-    createProductionCurriculumCatalog(enCatalogEntries, [], 'en-US');
+    createProductionCurriculumCatalog(localeCatalogEntries, [], locale);
 
     files.set(
-      'locales/en-US/presentations.ts',
-      `${HEADER}import type { RtgPresentationOverlay } from '../../rtgLocaleOverlay';\n\nexport const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentationOverlay>> = ${JSON.stringify(enPresentations, null, 2)};\n`,
+      `locales/${locale}/presentations.ts`,
+      `${HEADER}import type { RtgPresentationOverlay } from '../../rtgLocaleOverlay';\n\nexport const RTG_2026_${suffix}_PRESENTATIONS: Readonly<Record<string, RtgPresentationOverlay>> = ${JSON.stringify(localePresentations, null, 2)};\n`,
     );
     files.set(
-      'locales/en-US/index.ts',
-      `${HEADER}import type { RtgUnitLocaleOverlay } from '../../rtgLocaleOverlay';\nimport { RTG_2026_EN_US_PRESENTATIONS } from './presentations';\n${
-        enOverlays.map(({ unit }) => `import { ${constantName(unit)}_EN_US } from './rtg-2026-${unit}';\n`).join('')
-      }\nexport { RTG_2026_EN_US_PRESENTATIONS };\n\nexport const RTG_2026_EN_US_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverlay>> = {${
-        enOverlays.map(({ unit, overlay }) => `\n  ${JSON.stringify(overlay.batchId)}: ${constantName(unit)}_EN_US,`).join('')
-      }${enOverlays.length ? '\n' : ''}};\n`,
+      `locales/${locale}/index.ts`,
+      `${HEADER}import type { RtgUnitLocaleOverlay } from '../../rtgLocaleOverlay';\nimport { RTG_2026_${suffix}_PRESENTATIONS } from './presentations';\n${
+        localeOverlays.map(({ unit }) => `import { ${constantName(unit)}_${suffix} } from './rtg-2026-${unit}';\n`).join('')
+      }\nexport { RTG_2026_${suffix}_PRESENTATIONS };\n\nexport const RTG_2026_${suffix}_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverlay>> = {${
+        localeOverlays.map(({ unit, overlay }) => `\n  ${JSON.stringify(overlay.batchId)}: ${constantName(unit)}_${suffix},`).join('')
+      }${localeOverlays.length ? '\n' : ''}};\n`,
     );
-    localeUnitsSummary['en-US'] = enOverlays.map(({ unit, overlay }) => ({
+    localeUnitsSummary[locale] = localeOverlays.map(({ unit, overlay }) => ({
       unit, batchId: overlay.batchId, contentVersion: overlay.contentVersion, materialSha256: overlay.materialSha256,
     }));
   }
@@ -238,13 +241,17 @@ export async function readRtgSources(sourceDir = DEFAULT_SOURCE) {
 }
 
 export async function readRtgLocaleSources(sourceDir = DEFAULT_SOURCE, unitLabelsPath = DEFAULT_EN_US_UNITS) {
-  const enDir = path.join(sourceDir, 'en-US');
-  const enUnits = await readRtgSources(enDir);
+  const enUnits = await readRtgSources(path.join(sourceDir, 'en-US'));
   let presentations = null;
   try { presentations = JSON.parse(await readFile(unitLabelsPath, 'utf8')); }
   catch (error) { if (error?.code !== 'ENOENT') throw error; }
-  if (!enUnits.length && !presentations) return null;
-  return { 'en-US': { units: enUnits, presentations: presentations ?? {}, imageAlts: RTG_IMAGE_ALT_EN_US } };
+  // O espanhol chega em lotes e não tem mapa de nomes: unidade sem aula em `es/` fica fora do índice, e o app usa a inglesa.
+  const esUnits = await readRtgSources(path.join(sourceDir, 'es'));
+  const sources = {
+    ...(enUnits.length || presentations ? { 'en-US': { units: enUnits, presentations: presentations ?? {}, imageAlts: RTG_IMAGE_ALT_EN_US } } : {}),
+    ...(esUnits.length ? { es: { units: esUnits, presentations: {}, imageAlts: RTG_IMAGE_ALT_ES } } : {}),
+  };
+  return Object.keys(sources).length ? sources : null;
 }
 
 /** Arquivos gerados que diferem do disco: defasados, ausentes ou sobrando. */
@@ -256,10 +263,8 @@ export async function staleRtgFiles(files, outputDir = DEFAULT_OUTPUT) {
   }
   const existing = await readdir(outputDir).catch(() => []);
   for (const name of existing) if (/^rtg-2026-.+\.ts$/.test(name) && !files.has(name)) stale.push(`${name} (sem aula-fonte)`);
-  const enDir = path.join(outputDir, 'locales/en-US');
-  const existingEn = await readdir(enDir).catch(() => []);
-  for (const name of existingEn) {
-    const rel = `locales/en-US/${name}`;
+  for (const locale of Object.keys(TRANSLATIONS)) for (const name of await readdir(path.join(outputDir, 'locales', locale)).catch(() => [])) {
+    const rel = `locales/${locale}/${name}`;
     if (/^rtg-2026-.+\.ts$/.test(name) && !files.has(rel)) stale.push(`${rel} (sem aula-fonte)`);
   }
   return stale;
@@ -289,8 +294,10 @@ async function main() {
   } else {
     await mkdir(outputDir, { recursive: true });
     for (const name of await readdir(outputDir)) if (GENERATED.test(name) && /^rtg-2026-/.test(name) && !files.has(name)) await rm(path.join(outputDir, name));
-    const enDir = path.join(outputDir, 'locales/en-US');
-    for (const name of await readdir(enDir).catch(() => [])) if (/^rtg-2026-.+\.ts$/.test(name) && !files.has(`locales/en-US/${name}`)) await rm(path.join(enDir, name));
+    for (const locale of Object.keys(TRANSLATIONS)) {
+      const localeDir = path.join(outputDir, 'locales', locale);
+      for (const name of await readdir(localeDir).catch(() => [])) if (/^rtg-2026-.+\.ts$/.test(name) && !files.has(`locales/${locale}/${name}`)) await rm(path.join(localeDir, name));
+    }
     for (const [name, content] of files) {
       const target = path.join(outputDir, name);
       await mkdir(path.dirname(target), { recursive: true });

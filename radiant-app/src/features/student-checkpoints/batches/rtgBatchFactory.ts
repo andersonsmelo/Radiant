@@ -7,6 +7,7 @@
  * (`scripts/content/rtg-lesson-lint.mjs`); aqui o contrato do lote decide, e
  * `promoteProductionBatch` lança com a lista de violações.
  */
+import type { AppLocale } from '../../../localization/catalog';
 import type { CheckpointItemCandidateV1, ClaimProvenanceV1, EditorialWideCandidateV1 } from '../EditorialCurriculumCandidate';
 import { isGroupOrderBiased, wideInteractionClaims, type EditorialLicensedImageV1, type EditorialWideRecoveryV1 } from '../EditorialWideContract';
 import {
@@ -89,6 +90,7 @@ const PROMOTION = { promotedAt: RTG_REVIEW.decidedAt, promotionRef: 'ADR-2026-11
 const TRY_AGAIN_BY_LOCALE = {
     'pt-BR': 'Ainda não. Releia o enunciado e compare cada alternativa com o conceito da aula.',
     'en-US': 'Not yet. Reread the question and compare each option with the lesson concept.',
+    es: 'Todavía no. Relee la pregunta y compara cada opción con el concepto de la lección.',
 } as const;
 export const FAMILY_LABEL = { comparison: 'Comparação', 'multiple-choice': 'Múltipla escolha', 'case-decision': 'Caso com decisão', ordering: 'Ordenação', matching: 'Associação',
     cloze: 'Completar a frase', 'true-false': 'Certo ou errado', categorize: 'Classificação', 'multi-select': 'Marque todas as corretas',
@@ -98,7 +100,12 @@ export const FAMILY_LABEL_EN_US: Readonly<Record<keyof typeof FAMILY_LABEL, stri
     cloze: 'Fill in the blank', 'true-false': 'True or false', categorize: 'Categorize', 'multi-select': 'Select all that apply',
     hotspot: 'Tap the image', label: 'Label the image', 'risk-hunt': 'Spot the risks', conversation: 'Conversation', blitz: 'Rapid round', bench: 'Exposure bench', 'parameter-lab': 'Adjust the control', explainer: 'Animated explanation',
 };
-export type RtgBatchLocale = 'pt-BR' | 'en-US';
+export const FAMILY_LABEL_ES: Readonly<Record<keyof typeof FAMILY_LABEL, string>> = {
+    comparison: 'Comparación', 'multiple-choice': 'Opción múltiple', 'case-decision': 'Caso con decisión', ordering: 'Ordenar', matching: 'Asociar',
+    cloze: 'Completar la frase', 'true-false': 'Correcto o incorrecto', categorize: 'Clasificar', 'multi-select': 'Marca todas las correctas',
+    hotspot: 'Toca la imagen', label: 'Etiquetar la imagen', 'risk-hunt': 'Encuentra los riesgos', conversation: 'Conversación', blitz: 'Ronda rápida', bench: 'Banco de exposición', 'parameter-lab': 'Ajusta el control', explainer: 'Animación explicativa',
+};
+export type RtgBatchLocale = AppLocale;
 const EVIDENCE: Record<RtgInteractionBase['role'], EvidenceKind> = {
     prerequisite: 'independent-recall', prediction: 'guided-practice', practice: 'guided-practice',
     safety: 'guided-practice', transfer: 'applied-transfer',
@@ -165,7 +172,7 @@ export function buildRtgBatch(
 ): RtgBatchBuild {
     const locale: RtgBatchLocale = options.locale ?? 'pt-BR';
     const tryAgain = TRY_AGAIN_BY_LOCALE[locale];
-    const familyLabel = locale === 'en-US' ? FAMILY_LABEL_EN_US : FAMILY_LABEL;
+    const familyLabel = { 'pt-BR': FAMILY_LABEL, 'en-US': FAMILY_LABEL_EN_US, es: FAMILY_LABEL_ES }[locale];
     const unit = doc.unit.id;
     if (!(RTG_UNIT_ORDER as readonly string[]).includes(unit)) throw new Error(`rtg-batch-unknown-unit:${unit}`);
     const id = (kind: string, ...parts: string[]) => [kind, 'rtg-2026', unit, ...parts].join(':');
@@ -371,9 +378,11 @@ export function buildRtgBatch(
         batch,
         presentation: {
             slug: `rtg-2026-${unit}`, title: doc.unit.title, description: doc.unit.summary, unitTitle: doc.unit.title,
-            reward: locale === 'en-US'
-                ? { id: `node:reward:rtg-2026:${unit}`, title: 'Unit complete', description: `You completed the unit ${doc.unit.title}.` }
-                : { id: `node:reward:rtg-2026:${unit}`, title: 'Unidade concluída', description: `Você concluiu a unidade ${doc.unit.title}.` },
+            reward: { id: `node:reward:rtg-2026:${unit}`, ...{
+                'pt-BR': { title: 'Unidade concluída', description: `Você concluiu a unidade ${doc.unit.title}.` },
+                'en-US': { title: 'Unit complete', description: `You completed the unit ${doc.unit.title}.` },
+                es: { title: 'Unidad completada', description: `Completaste la unidad ${doc.unit.title}.` },
+            }[locale] },
         },
     };
 }

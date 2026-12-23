@@ -1,3 +1,4 @@
+import type { AppLocale } from '../../../localization/catalog';
 import type { LearningActivityV2, LearningInteractionV2, LearningStepV2 } from '../../../types/learningActivity';
 import type { CheckpointItemCandidateV1 } from '../EditorialCurriculumCandidate';
 import type { ProductionBatchV1 } from '../ProductionBatch';
@@ -59,7 +60,7 @@ export type RtgUnitLocaleOverlay = Readonly<{
     batchId: string;
     unitId: string;
     contentVersion: string;
-    locale: 'en-US';
+    locale: Exclude<AppLocale, 'pt-BR'>;
     materialSha256: string;
     presentation: RtgPresentationOverlay;
     activities: Readonly<Record<string, Readonly<Record<string, RtgStepOverlay>>>>;
@@ -208,7 +209,7 @@ function extractInteractionOverlay(interaction: LearningInteractionV2): RtgInter
 
 export function extractRtgUnitOverlay(
     entry: ProductionCatalogEntry,
-    locale: 'en-US' = 'en-US',
+    locale: RtgUnitLocaleOverlay['locale'] = 'en-US',
 ): RtgUnitLocaleOverlay {
     const { batch, presentation } = entry;
     const activities: Record<string, Record<string, RtgStepOverlay>> = {};

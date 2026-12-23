@@ -3,8 +3,9 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import appContract from './load-app-contract.cjs';
 import { figureTargetsFileErrors, lintUnit, readFigureTargets, targetErrors } from './rtg-lesson-lint.mjs';
 
@@ -1161,4 +1162,43 @@ test('explainer: a pergunta segue a régua da múltipla escolha e não repete ou
 test('explainer: recusa chave fora da lista, no passo e no item', () => {
   expectOnly(explainer(item => { item.steps[0].video = 'a.mp4'; }), /campo desconhecido: video/);
   expectOnly(explainer(item => { item.imageId = 'x'; }), /campo desconhecido: imageId/);
+});
+
+const m01Es = JSON.parse(readFileSync(new URL('../../content-manifest/rtg-2026/aulas/es/m01.json', import.meta.url), 'utf8'));
+const lintEs = (mutate) => { const doc = structuredClone(m01Es); mutate(doc); return lintUnit(doc, { locale: 'es' }).join('\n'); };
+
+test('es: a m01 traduzida passa', () => assert.deepEqual(lintUnit(m01Es, { locale: 'es' }), []));
+test('es: barra lei, regionalismo e título de um país no texto da aula', () => {
+  assert.match(lintEs((doc) => { doc.lessons[0].concept.body += ' Lo pide el Real Decreto.'; }), /referência nacional "Real Decreto"/);
+  assert.match(lintEs((doc) => { doc.unit.summary = 'Usa el ordenador de la sala.'; }), /regionalismo "ordenador"/);
+  assert.match(lintEs((doc) => { doc.lessons[0].concept.body += ' Pregunta al tecnólogo médico.'; }), /termo de profissão "tecnólogo médico"/);
+});
+test('es: a fonte pode citar editora ou sociedade de um país pelo nome', () => {
+  assert.doesNotMatch(lintEs((doc) => { doc.sources[0].publisher = 'Sociedad Española de Física Médica'; }), /Española/);
+});
+test('es: barra "todas las anteriores" e veredito na reação da conversa', () => {
+  assert.match(lintEs((doc) => { doc.lessons[0].interactions.find((item) => item.options).options[0].label = 'Todas las anteriores'; }), /ninguna de las anteriores/);
+  // A m01 não tem conversa: o defeito entra na unidade sintética que tem todos os formatos.
+  for (const palabra of ['Correcto', 'Incorrecta', 'Acertaste', 'Te equivocaste']) {
+    const doc = JSON.parse(readFileSync(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'));
+    const verdicts = () => lintUnit(doc, { locale: 'es' }).filter((error) => /a reação não pode julgar/.test(error)).length;
+    assert.equal(verdicts(), 0);
+    doc.lessons.flatMap((lesson) => lesson.interactions).find((item) => item.type === 'conversation').turns[0].options[0].reply = `${palabra}, dice Lia.`;
+    assert.equal(verdicts(), 1, palabra);
+  }
+});
+test('linha de comando: --locale=es e a pasta aulas/es/ aplicam as regras do espanhol; fora dela, não', () => {
+  const doc = structuredClone(m01Es);
+  doc.unit.summary = 'Usa el ordenador de la sala.';
+  const dir = mkdtempSync(join(tmpdir(), 'rtg-es-'));
+  const run = (...args) => spawnSync(process.execPath, [script, ...args], { encoding: 'utf8' });
+  try {
+    mkdirSync(join(dir, 'aulas/es'), { recursive: true });
+    for (const name of ['aulas/es/m01.json', 'aulas/m01.json']) writeFileSync(join(dir, name), JSON.stringify(doc));
+    assert.match(run(join(dir, 'aulas/es/m01.json')).stdout, /regionalismo "ordenador"/);
+    assert.doesNotMatch(run(join(dir, 'aulas/m01.json')).stdout, /regionalismo/);
+    const forced = run('--locale=es', join(dir, 'aulas/m01.json'));
+    assert.match(forced.stdout, /regionalismo "ordenador"/);
+    assert.equal(forced.status, 1);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });

@@ -13,11 +13,17 @@ function buildCatalogForLocale(locale: AppLocale): ProductionCurriculumCatalogIn
     if (locale === 'pt-BR') {
         return createProductionCurriculumCatalog(PRODUCTION_CATALOG_ENTRIES, [], 'pt-BR');
     }
-    const localizedEntries = PRODUCTION_CATALOG_ENTRIES.map(entry => applyRtgLocaleOverlay(
-        entry,
-        RTG_2026_EN_US_OVERLAYS[entry.batch.batchId],
-        RTG_2026_EN_US_PRESENTATIONS[entry.batch.batchId],
-    ));
+    // O `require` fica aqui para que só o app em espanhol avalie a tradução. Unidade ainda sem aula em
+    // `aulas/es/` cai inteira no inglês: a tradução chega em lotes.
+    const es = locale === 'es' ? require('./batches/locales/es/index') as typeof import('./batches/locales/es/index') : undefined;
+    const localizedEntries = PRODUCTION_CATALOG_ENTRIES.map(entry => {
+        const { batchId } = entry.batch;
+        return applyRtgLocaleOverlay(
+            entry,
+            es?.RTG_2026_ES_OVERLAYS[batchId] ?? RTG_2026_EN_US_OVERLAYS[batchId],
+            es?.RTG_2026_ES_PRESENTATIONS[batchId] ?? RTG_2026_EN_US_PRESENTATIONS[batchId],
+        );
+    });
     return createProductionCurriculumCatalog(localizedEntries, [], locale);
 }
 

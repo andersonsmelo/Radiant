@@ -946,6 +946,10 @@ Rode o verificador e corrija até passar:
 node scripts/content/rtg-lesson-lint.mjs content-manifest/rtg-2026/aulas/<unidade>.json
 ```
 
+Tradução fica em `aulas/en-US/` ou `aulas/es/`, e o verificador deduz o idioma pela pasta. Fora dela, use
+`--locale=es`. Em espanhol ele barra também leis, órgãos, moedas, unidades fora do SI, regionalismos e títulos
+profissionais de um país (guia de estilo do espanhol, § 7.8).
+
 O verificador confere forma, não verdade. A exatidão dos fatos é sua responsabilidade: na dúvida, corte o fato.
 
 Depois de a unidade entrar em `content-manifest/rtg-2026/aulas/`, confira as metas da trilha dobrada com `node scripts/content/rtg-inventory.mjs` (seção 3b).
