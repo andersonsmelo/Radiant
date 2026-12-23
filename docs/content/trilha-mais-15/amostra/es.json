@@ -50,7 +50,7 @@
       "concept": {
         "title": "Altura y posición",
         "visual": "histograma-e-lut",
-        "body": "Observa las barras del histograma. La altura indica cuántos píxeles hay en cada intervalo. Ahora imagina una barra por valor exacto. En 2, 2, 5, 7, 9, la barra más alta marca la moda, 2. La mediana depende del orden. Con cinco píxeles, cuenta hasta el tercero sin omitir repeticiones. Vale 5. Si hay dos posiciones centrales, calcula el promedio de sus valores.",
+        "body": "Observa las barras del histograma. La altura indica cuántos píxeles hay en cada intervalo. Ahora imagina una barra por valor exacto. En 2, 2, 5, 7, 9, la barra más alta marca la moda, 2. La mediana depende del orden. Con cinco píxeles, cuenta hasta el tercero sin omitir repeticiones. Vale 5. Si hay dos posiciones centrales, calcula el promedio de ambos valores.",
         "keyPoints": [
           "Ordena sin quitar repeticiones.",
           "Lee el valor de la posición central."

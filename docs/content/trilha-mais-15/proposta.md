@@ -138,3 +138,33 @@ Cada célula visual acima nomeia um diagrama novo de física, dados ou fluxo, co
 | Total | 190 |
 
 Ricos 71/190 (37.4%, mínimo 30%). Escolha e verdadeiro ou falso 40/190 (21.1%, máximo 35%). Todas as 38 linhas começam com escolha e têm visual. Checkpoints, recuperação, turnos e pergunta interna não entram no denominador. Os demais formatos contam zero. A amostra é M33.01. Nenhuma outra aula foi redigida.
+
+### Reprodução a partir da raiz
+
+```sh
+python3 - <<'PY'
+import json,glob,collections,re
+files=glob.glob('content-manifest/rtg-2026/aulas/*.json')
+ls=[l for p in files for l in json.load(open(p))['lessons']]
+print(len(files),len(ls),sum(len(l['interactions']) for l in ls))
+d='docs/content/trilha-mais-15/'
+rows=[[x.strip() for x in l.split('|')[1:-1]] for l in open(d+'proposta.md') if re.match(r'^\| M3[3-8]\.\d\d ',l)]
+assert len(rows)==38 and all(len(r)==9 and r[2] and 'multiple-choice' in r[4:] for r in rows)
+print(collections.Counter(r[0][:3] for r in rows),collections.Counter(t for r in rows for t in r[4:]))
+def shape(x,key=''):
+ if isinstance(x,dict):return {k:shape(v,k) for k,v in x.items()}
+ if isinstance(x,list):return [shape(v,key) for v in x]
+ return x if not isinstance(x,str) or key in ('id','code','type','speaker','visual','role','sourceIds','url') or x.isdigit() else '*'
+ref=None
+for loc in ['pt-BR','en-US','es']:
+ doc=json.load(open(d+'amostra/'+loc+'.json'))
+ assert not ref or ref==shape(doc)
+ ref=shape(doc)
+ its=doc['lessons'][0]['interactions']
+ assert [i['type'] for i in its]==rows[0][4:]
+ e=its[1];steps=e['steps']
+ assert 3<=len(steps)<=6 and all(s['description'].strip() and 0<len(s['caption'].split())<=18 for s in steps)
+ assert e['check']['prompt'] and [o['label'] for o in e['check']['options'] if o['correct']]==['5']
+ print(loc,[len(s['caption'].split()) for s in steps])
+PY
+```
