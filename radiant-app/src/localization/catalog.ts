@@ -93,10 +93,34 @@ export function resolveLocale(locales: readonly { languageTag: string }[]): AppL
     return 'en-US';
 }
 
+/**
+ * O nome do app pela mesma regra com que o iOS escolhe o `.lproj` do nome sob o ícone: o primeiro
+ * português ou inglês da lista. Só o português do Brasil (ou sem região) é "Radiant"; todo outro
+ * português é RadTech Daily, pela marca RadiAnt na UE (decisão do dono em 2026-12-23, INT-A4).
+ * O texto segue o catálogo de `resolveLocale`: pt-PT continua lendo o pt-BR.
+ */
+export function resolveAppName(locales: readonly { languageTag: string }[]): string {
+    for (const { languageTag } of locales) {
+        const [language, ...rest] = languageTag.split(/[-_]/);
+        const region = rest.find(part => part.length === 2)?.toUpperCase();
+        if (language.toLowerCase() === 'pt') return region === undefined || region === 'BR' ? ptBR.appName : enUS.appName;
+        if (language.toLowerCase() === 'en') return enUS.appName;
+    }
+    return enUS.appName;
+}
+
+// O nome que o catálogo pt-BR devolve neste aparelho. Gravado pelo LocalizationProvider, como o
+// idioma ativo, para que toda chamada de `copyFor`, dentro ou fora da árvore React, diga o mesmo nome.
+let portugueseAppName: string = ptBR.appName;
+
+export function setDeviceAppName(locales: readonly { languageTag: string }[]): void {
+    portugueseAppName = resolveAppName(locales);
+}
+
 export function copyFor(locale: AppLocale) {
     return <Key extends CopyKey>(key: Key, ...values: CopyArguments<Key>): string => {
         const args: Readonly<Record<string, string | number>> | undefined = values[0];
-        const template = catalogs[locale][key] ?? ptBR[key];
+        const template = (key === 'appName' && locale === 'pt-BR' ? portugueseAppName : catalogs[locale][key]) ?? ptBR[key];
         return template.replace(/\{(\w+)\}/g, (token, name: string) => String(args?.[name] ?? token));
     };
 }

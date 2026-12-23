@@ -109,7 +109,8 @@ private struct WidgetCopy {
         // the enclosing app bundle generated from app.json's locales.
         let appURL = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
         let appBundle = Bundle(url: appURL)
-        let resources = appBundle?.path(forResource: tag, ofType: "lproj").flatMap(Bundle.init(path:))
+        let nameTag = english ? tag : widgetPortugueseNameTag(Locale.preferredLanguages)
+        let resources = appBundle?.path(forResource: nameTag, ofType: "lproj").flatMap(Bundle.init(path:))
         let appName = resources?.localizedString(forKey: "CFBundleDisplayName", value: nil, table: "InfoPlist")
         let name = (appName == "CFBundleDisplayName" ? nil : appName)
             ?? appBundle?.infoDictionary?["CFBundleDisplayName"] as? String

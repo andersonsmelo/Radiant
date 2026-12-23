@@ -10,3 +10,10 @@ func widgetLanguage(_ preferred: [String]) -> String {
         .compactMap { Locale(identifier: $0).language.languageCode?.identifier }
         .first { $0 == "pt" || $0 == "en" } ?? "en"
 }
+
+/// A pasta de onde o widget lê o nome do app, entre as duas portuguesas, pela mesma regra com que o
+/// iOS escolhe o nome sob o ícone: pt-BR ou `pt` sem região leem "Radiant"; todo outro português lê
+/// pt-PT, "RadTech Daily" (decisão do dono em 2026-12-23, INT-A4). O texto do widget segue em pt-BR.
+func widgetPortugueseNameTag(_ preferred: [String]) -> String {
+    Bundle.preferredLocalizations(from: ["pt-BR", "pt-PT"], forPreferences: preferred).first ?? "pt-BR"
+}

@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useMemo } from 'react';
-import { copyFor, defaultLocale, resolveLocale } from './catalog';
+import { copyFor, defaultLocale, resolveLocale, setDeviceAppName } from './catalog';
 import { setActiveLocale } from './activeLocale';
 
 export const AppLocaleContext = createContext(defaultLocale);
@@ -10,6 +10,7 @@ export function LocalizationProvider({
 }: React.PropsWithChildren<{ locales: Parameters<typeof resolveLocale>[0] }>) {
     const resolved = resolveLocale(locales);
     setActiveLocale(resolved);
+    setDeviceAppName(locales);
     return <AppLocaleContext.Provider value={resolved}>{children}</AppLocaleContext.Provider>;
 }
 
