@@ -52,7 +52,7 @@ Nenhuma bloqueia a rodada 1. A recomendação do controlador vem em cada linha.
 | I2 | Ficha nas lojas que não listam Inglês (EUA) | **Decidido em 2026-12-19:** se a sonda vier em inglês, nada; se vier em português, o idioma principal passa a Inglês (EUA). Sem fichas por país | INT-K1 |
 | I3 | Vocabulário das aulas | **Decidido em 2026-12-19:** termo genérico igual em todos os países, nos dois idiomas, sem variante por país. Tabela de troca na [ADR](../adr/ADR-2026-12-19-abertura-internacional-porta-p1.md) | INT-C2, INT-A3 |
 | I4 | Preço por país | **Decidido em 2026-12-19:** um degrau abaixo do concorrente mais barato de cada loja, com o anual em cinco vezes o mensal. Tabela aprovada no [roteiro](../store/ROTEIRO_ABERTURA_PAISES.md#preços-aprovados-pelo-dono-em-2026-12-19). EUA e Brasil não mudam | INT-K1, INT-K2 |
-| I5 | União Europeia: declarar-se comerciante e publicar endereço, telefone e e-mail na ficha | Decidir só depois da INT-B1. Sem isso, a onda 2 não sai | Porta P2 |
+| I5 | União Europeia: comerciante ou não | **Decidido em 2026-12-23:** abrir como não comerciante, com a declaração que já estava no console. [ADR](../adr/ADR-2026-12-23-abertura-internacional-ondas-2-e-3.md) | INT-K3 |
 | I6 | Nome fora dos EUA | **Decidido em 2026-12-19:** `RadTech Daily` em inglês e "Radiant" em português; Portugal na P2 | Porta P2 |
 | I7 | Versão nova do app | **Decidido em 2026-12-19:** 1.9.0 com a troca de termos, a data sem ambiguidade em inglês e o widget no idioma do app. A onda 1 não espera por ela | INT-A2, INT-A3 |
 | I8 | Canadá: abrir sem francês | **Decidido em 2026-12-19:** abre em inglês | — |
@@ -275,7 +275,10 @@ registra as lições no `AGENTS.md`.
 | INT-K2 | Controlador e dono | **CONCLUÍDA** em 2026-12-23 | — | Canadá, Reino Unido, Austrália e Filipinas no ar, com a ficha em inglês, a 1.9.0 e os preços aprovados nas quatro páginas públicas. Não visto num iPhone com conta de lá |
 | INT-B3 | B — Antigravity | **ACEITA** em 2026-12-22, com ressalvas | `int/b3-suporte-e-reversao-por-pais` / PR 156 (mesclada) | Conferida por amostra (um modelo de 31 lido inteiro); cita leis de consumo sem revisão de advogado |
 | INT-C3 | C — Codex | **ACEITA** em 2026-12-23, com ressalvas | `int/c3-conferencia-das-lojas` / PR 159 | Cinco lojas conferem com a ficha; as seis diferenças são todas da consulta `lookup`, que fica atrás da página. Leituras do controlador batem por amostra |
-| INT-K3, C4 | — | ESPERA A P3 | — | — |
+| INT-K3 | Controlador e dono | A FAZER a partir de 2026-12-24 | — | Abrir África do Sul, Índia, Nigéria, Angola, Moçambique e Irlanda. Preços agendados para 2026-12-24 e lidos de volta. Portugal fica fechado |
+| INT-B4 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Seção do RGPD na política de privacidade em português, para Portugal |
+| INT-C5 | C — Codex | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Textos da ficha em `pt-PT`, com o nome `RadTech Daily` |
+| INT-C4 | C — Codex | ESPERA AS LOJAS ABERTAS | — | Acompanhamento de duas semanas |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
 

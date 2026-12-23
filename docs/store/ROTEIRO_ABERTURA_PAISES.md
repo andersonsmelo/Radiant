@@ -111,6 +111,26 @@ O que o console mostrou e o roteiro não sabia:
 - **Na assinatura anual o diálogo se chama "Disponibilidade de cobrança antecipada".**
   É a mesma lista de países.
 
+### Preços das ondas 2 e 3 agendados (medido em 2026-12-23)
+
+Com ordem do dono, agendados para **2026-12-24**, a primeira data que o diálogo
+aceitou, e lidos de volta pela API da página. Nenhum desses países foi aberto.
+
+| Território | Mensal | Anual |
+| --- | --- | --- |
+| África do Sul | ZAR 599.99 | ZAR 2999.99 |
+| Índia | INR 2999 | INR 14999 |
+| Nigéria | NGN 49900 | NGN 249900 |
+| Angola e Moçambique | USD 29.99 | USD 149.99 |
+| Irlanda e Portugal | EUR 34.99 | EUR 169.99 |
+
+Com o dólar como referência, o console acertou os sete valores mensais e errou três
+anuais: propôs INR 14900 e EUR 179.99 nos dois países do euro. Corrigidos à mão.
+
+**O diálogo "Escolher país ou região" abre com todos os 175 países marcados.**
+Clicar num país o desmarca. Use "Nenhum" primeiro, marque os que quer e leia a
+lista de marcados antes de avançar.
+
 ### Onda 1 aberta (medido em 2026-12-23)
 
 Com ordem do dono, depois de liberar a 1.9.0 no mesmo dia. Cada passo lido de volta
