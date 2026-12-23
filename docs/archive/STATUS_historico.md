@@ -4944,3 +4944,7 @@ uma amostra de cada faixa (TRI-A1 Opus, TRI-B1 Codex, TRI-C1 Antigravity) e para
 porta P1, à espera do dono. O espanhol ainda não existe no app (`AppLocale` tem só
 `pt-BR` e `en-US`, medido em 2026-12-23).
 
+
+- **Falta:** 26 unidades em espanhol; os diagramas das aulas novas; integrar as 6
+  unidades; percorrer o app em espanhol no simulador além de duas telas; build com os
+  textos nativos em espanhol; nome do app em espanhol e páginas legais, sem decisão.

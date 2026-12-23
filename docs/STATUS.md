@@ -52,9 +52,16 @@ publicado:** são PRs em rascunho, empilhadas, e o merge é do dono.
   atuais traduzidas (`m01` integrada, `m02` a `m14` em `docs/`, PR #172).
 - **Devolvido:** as unidades M33 a M35 (PR #171) têm estrutura aceita e texto de molde,
   em reescrita. M36 a M38 não foram escritas.
-- **Falta:** 26 unidades em espanhol; os diagramas das aulas novas; integrar as 6
-  unidades; percorrer o app em espanhol no simulador além de duas telas; build com os
-  textos nativos em espanhol; nome do app em espanhol e páginas legais, sem decisão.
+- **Animações refeitas:** o dono reprovou em 2026-12-23 as quatro animações em SVG e
+  escolheu o Blender entre três protótipos da mesma cena
+  ([ADR, adendo](adr/ADR-2026-12-23-trilha-mais-15.md)). Existe uma cena pronta (lei do
+  inverso do quadrado), **fora do repositório**, em
+  `/Volumes/Conteudo/Developer/Radiant-amostras-animacao/blender/`. O app ainda não
+  toca vídeo.
+- **Falta:** 26 unidades em espanhol; as cenas em Blender das aulas novas e o player de
+  vídeo no app (build nova); integrar as 6 unidades; percorrer o app em espanhol no
+  simulador além de poucas telas; build com os textos nativos em espanhol; nome do app
+  em espanhol e páginas legais, sem decisão.
 - **Fora da frente, em rascunho:** a tela da aula escrevia "certo" e "errado" em
   português no app em inglês; correção na PR #170, sobre a `main`. Sem merge nem
   publicação, o defeito segue no ar.

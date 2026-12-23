@@ -35,6 +35,31 @@ um idioma, com o trabalho dividido entre Opus 5.6, Codex e Antigravity. Em
 - Loja, documentos legais e nome do app em espanhol não foram decididos e ficam fora
   deste plano.
 
+## Adendo de 2026-12-23, tarde: as animações são renderizadas no Blender
+
+- **Decisor:** o dono.
+- **O que aconteceu:** o tipo `explainer` foi feito com camadas de SVG, como dizia a
+  decisão 3, e o dono viu quatro animações. Primeiro aprovou três por botão; em seguida
+  reprovou todas: "as animações ficaram de um nível muito baixo, muito aquém do nosso
+  projeto". O controlador tinha conferido se estavam corretas e legíveis, não se
+  estavam no nível do projeto.
+- **Protótipos:** a mesma cena (lei do inverso do quadrado) foi refeita em três
+  técnicas, fora do repositório, em
+  `/Volumes/Conteudo/Developer/Radiant-amostras-animacao/`: HyperFrames com GSAP e
+  Three.js (MP4, 574 KB, cerca de 9 min), Lottie (JSON de 210 KB, cerca de 10 min) e
+  Blender (MP4, 741 KB, cerca de 35 min, 16 de render).
+- **Decisão:** o dono viu os três vídeos e escolheu o **Blender**. O controlador
+  recomendava HyperFrames, pelo custo por cena.
+- **O que isso revoga:** a decisão 3. A animação do `explainer` passa a ser um vídeo
+  mudo pré-renderizado, sem palavra em nenhum idioma (algarismos e unidades podem), com
+  a legenda por fora. Entra um player de vídeo no app, que é módulo nativo e exige
+  build nova. Os quatro diagramas em SVG não vão para aula.
+- **O que fica:** o formato `explainer` (passos, legenda traduzível, pergunta no fim),
+  o limite de 12 no lote e a regra de amostra antes do volume.
+- **Não medido:** nenhum vídeo rodou dentro do app; a estimativa de 6 a 10 horas de
+  máquina para 12 cenas vem de um caso só; ninguém além do dono viu as peças em
+  movimento.
+
 ## Não decidido
 
 - Os temas das 6 unidades (saem da task TRI-B1 e vão à porta P1).
