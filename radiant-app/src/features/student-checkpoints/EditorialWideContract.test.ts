@@ -5,7 +5,10 @@ import { WIDE_ACTIVITY_FAMILIES } from './EditorialWideContract';
 import { fingerprintProductionBatchMaterial, validateProductionBatchDraft, type ProductionBatchDraftV1 } from './ProductionBatch';
 import { buildRtgBatch, categorizeDisplayOrder, clozeBankOrder, labelBankOrder, seededDisplayOrder, type RtgUnitSource } from './batches/rtgBatchFactory';
 import { isGroupOrderBiased } from './EditorialWideContract';
-import type { LearningStepV2 } from '../../types/learningActivity';
+import type { ExplainerPayload, LearningStepV2 } from '../../types/learningActivity';
+import { EXPLAINER_SAMPLE } from '../../test/fixtures/explainerSample';
+import { DIAGRAMS } from '../../ui/diagrams/diagramRegistry';
+import { applyRtgLocaleOverlay, extractRtgUnitOverlay } from './batches/rtgLocaleOverlay';
 
 const source = JSON.parse(readFileSync(resolve(__dirname, '../../../../scripts/content/fixtures/rtg-unit-fixture.json'), 'utf8')) as RtgUnitSource;
 const { batch } = buildRtgBatch(source);
@@ -712,6 +715,83 @@ describe('contrato amplo (wide)', () => {
 
         it('wide-feedback-not-distinct: o retorno de erro precisa de explicação própria', () => {
             expect(issuesWith(interaction => { interaction.feedback.incorrect = interaction.feedback.correct; })).toEqual([`wide-feedback-not-distinct:${ID}`]);
+        });
+    });
+
+    describe('explainer (trilha 15% maior)', () => {
+        const ID = 'interaction:rtg-2026:m01:aula-01:i2';
+        const sample = EXPLAINER_SAMPLE['pt-BR'];
+        function explainerCandidate(): EditorialWideCandidateV1 {
+            const doc = JSON.parse(JSON.stringify(source));
+            const old = doc.lessons[0].interactions[1];
+            doc.lessons[0].interactions[1] = {
+                id: old.id, type: 'explainer', role: 'practice', help: old.help, sourceIds: old.sourceIds,
+                prompt: sample.prompt, diagramId: sample.diagramId, question: sample.question,
+                steps: sample.steps.map(({ caption, description }) => ({ caption, description })),
+                options: sample.options.map(option => ({ label: option.label, correct: option.id === sample.correctOptionId, feedback: option.explanation })),
+            };
+            const built = buildRtgBatch(doc).batch;
+            return JSON.parse(JSON.stringify({
+                schemaVersion: 1, promotionState: 'human-gates-pending', trackId: built.trackId, unitId: built.unitId,
+                contentVersion: built.contentVersion, competencyIds: built.competencyIds, sources: built.sources,
+                activities: built.activities, checkpoint: built.checkpoint, reinforcement: built.reinforcement,
+                claimProvenance: built.claimProvenance, wide: built.wide,
+                approvals: { technical: 'pending', editorial: 'pending', accessibility: 'pending', rights: 'pending', schema: 'pending', product: 'pending' },
+            }));
+        }
+        const issuesWith = (mutate: (payload: Mutable<ExplainerPayload>) => void) => {
+            const value = explainerCandidate();
+            const found = interactionsOf(value.activities[0].steps).find(interaction => interaction.id === ID);
+            if (found?.type !== 'explainer') throw new Error('sem explainer');
+            mutate(found.payload as Mutable<ExplainerPayload>);
+            return validateEditorialCurriculumCandidate(value);
+        };
+
+        it('é família do contrato amplo, e o lote com a amostra é válido, com proveniência por passo e por alternativa', () => {
+            expect(WIDE_ACTIVITY_FAMILIES).toContain('explainer');
+            const value = explainerCandidate();
+            expect(validateEditorialCurriculumCandidate(value)).toEqual([]);
+            const claims = Object.fromEntries(value.claimProvenance.map(claim => [claim.claimId, claim.claimKind]));
+            expect(claims['frame:rtg-2026:m01:aula-01:i2:4']).toBe('prompt');
+            expect(claims['option:rtg-2026:m01:aula-01:i2:c']).toBe('correct-answer');
+            expect(claims['option:rtg-2026:m01:aula-01:i2:a']).toBe('distractor');
+        });
+
+        it('recusa chave a mais, diagrama fora do registro e legenda vazia', () => {
+            expect(issuesWith(payload => { (payload as Record<string, unknown>).video = 'x.mp4'; })).toContain(`unsupported-wide-payload:${ID}`);
+            expect(issuesWith(payload => { payload.diagramId = 'nao-existe'; })).toContain(`unregistered-diagram:${ID}`);
+            expect(issuesWith(payload => { payload.steps[1].caption = ' '; })).toContain(`unsupported-wide-payload:${ID}`);
+        });
+
+        it('aplica a régua dos passos: legenda longa e passo sem movimento próprio', () => {
+            expect(issuesWith(payload => { payload.steps[0].caption = 'p '.repeat(21); })).toContain(`wide-explainer-caption-words:${ID}`);
+            // Três passos sobre um diagrama desenhado para quatro: o último move a luz e o quadrado azul juntos.
+            expect(issuesWith(payload => { payload.steps.pop(); })).toContain(`wide-explainer-step-motion:${ID}`);
+            expect(issuesWith(payload => { payload.diagramId = 'colimador-abrindo'; })).toContain(`wide-explainer-diagram-loop:${ID}`);
+        });
+
+        it('recusa texto dentro do diagrama', () => {
+            const layer = DIAGRAMS[sample.diagramId].layers[1];
+            const { svg } = layer;
+            layer.svg = `${svg}<text x="110" y="230">d</text>`;
+            // A própria fábrica, que o gerador chama, recusa o lote.
+            try { expect(explainerCandidate).toThrow(`wide-explainer-diagram-text:${ID}`); } finally { layer.svg = svg; }
+        });
+
+        it('a sobreposição de idioma troca prompt, pergunta, legendas, descrições e alternativas, e nenhum id', () => {
+            const en = EXPLAINER_SAMPLE['en-US'];
+            const batch = explainerCandidate();
+            const interaction = interactionsOf(batch.activities[0].steps).find(item => item.id === ID)!;
+            const entry = (payload: ExplainerPayload) => ({
+                batch: { ...batch, activities: [{ ...batch.activities[0], steps: [{ kind: 'interaction', interaction: { ...interaction, payload } }] }] },
+                presentation: { reward: {} },
+            }) as unknown as Parameters<typeof extractRtgUnitOverlay>[0];
+            const base = (interaction as { payload: ExplainerPayload }).payload;
+            const translated: ExplainerPayload = { ...base, prompt: en.prompt, question: en.question,
+                steps: base.steps.map((step, i) => ({ ...en.steps[i], id: step.id })),
+                options: base.options.map((option, i) => ({ ...option, label: en.options[i].label, explanation: en.options[i].explanation })) };
+            const applied = applyRtgLocaleOverlay(entry(base), extractRtgUnitOverlay(entry(translated)));
+            expect((interactionsOf(applied.batch.activities[0].steps)[0] as { payload: ExplainerPayload }).payload).toEqual(translated);
         });
     });
 

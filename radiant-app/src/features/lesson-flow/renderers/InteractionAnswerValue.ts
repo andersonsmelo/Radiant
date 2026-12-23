@@ -205,6 +205,7 @@ export function isCompleteInteractionValue(
         case 'multiple-choice':
         case 'comparison':
         case 'case-decision':
+        case 'explainer':
             return interaction.payload.options.some((option) => option.id === value);
         case 'hotspot':
             return interaction.payload.regions.some((region) => region.id === value);
@@ -273,6 +274,7 @@ export function isCorrectInteractionValue(
         case 'multiple-choice':
         case 'comparison':
         case 'case-decision':
+        case 'explainer':
             return value === interaction.payload.correctOptionId;
         case 'hotspot':
             return interaction.payload.correctRegionIds.includes(value);

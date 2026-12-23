@@ -13,6 +13,7 @@ import { detectorConvertendo } from './specs/detector-convertendo';
 import { compressaoMama } from './specs/compressao-mama';
 import { salaComRiscos } from './specs/sala-com-riscos';
 import { inversoDoQuadrado } from './specs/inverso-do-quadrado';
+import { inversoDoQuadradoPassos } from './specs/inverso-do-quadrado-passos';
 import { blindagemCamadas } from './specs/blindagem-camadas';
 import { decaimentoRadioativo } from './specs/decaimento-radioativo';
 import { conferenciaDeIdentidade } from './specs/conferencia-de-identidade';
@@ -104,6 +105,7 @@ export const DIAGRAMS: Record<string, DiagramSpec> = {
   [compressaoMama.id]: compressaoMama,
   [salaComRiscos.id]: salaComRiscos,
   [inversoDoQuadrado.id]: inversoDoQuadrado,
+  [inversoDoQuadradoPassos.id]: inversoDoQuadradoPassos,
   [blindagemCamadas.id]: blindagemCamadas,
   [decaimentoRadioativo.id]: decaimentoRadioativo,
   [conferenciaDeIdentidade.id]: conferenciaDeIdentidade,

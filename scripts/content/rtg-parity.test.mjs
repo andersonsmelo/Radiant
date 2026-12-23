@@ -5,6 +5,7 @@ import appContract from './load-app-contract.cjs';
 import { structuralSignature, validateBatchParity, validateSourceParity } from './rtg-parity.mjs';
 
 const fixtureText = await readFile(new URL('./fixtures/rtg-unit-fixture.json', import.meta.url), 'utf8');
+const formatsText = await readFile(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8');
 const cloneFixture = () => JSON.parse(fixtureText);
 const factory = appContract.loadAppContract('features/student-checkpoints/batches/rtgBatchFactory.ts');
 
@@ -50,6 +51,29 @@ test('paridade reprova troca de índice de categoria em categorize', () => {
 
   const errors = validateSourceParity(pt, en);
   assert.ok(errors.some(e => e.includes('índice de categoria diverge')));
+});
+
+test('paridade do explainer: traduz textos, reprova passo a menos e diagrama trocado', () => {
+  const doc = () => JSON.parse(formatsText);
+  const explainerOf = unit => unit.lessons.flatMap(lesson => lesson.interactions).find(item => item.type === 'explainer');
+  const en = doc();
+  const item = explainerOf(en);
+  item.question = 'The measuring point moves from 1 m to 4 m. What happens to the intensity?';
+  item.steps.forEach((step, i) => { step.caption = `Caption ${i}`; step.description = `Description ${i}`; });
+  assert.deepEqual(validateSourceParity(doc(), en), []);
+  const build = source => factory.buildRtgBatch(source, []).batch;
+  assert.deepEqual(validateBatchParity(build(doc()), build(en)), []);
+
+  item.steps[0].caption = 'Changed again';
+  const otherDiagram = doc();
+  explainerOf(otherDiagram).diagramId = 'colimador-abrindo';
+  assert.ok(validateSourceParity(doc(), otherDiagram).some(error => /referência de mídia/.test(error)));
+  explainerOf(en).steps.pop();
+  assert.ok(validateSourceParity(doc(), en).some(error => /contagem de steps em explainer diverge/.test(error)));
+  // A assinatura do lote também vê o passo: sem ela, a tradução com um passo a menos passaria no segundo portão.
+  const signature = unit => structuralSignature({ batchId: 'b', trackId: 't', unitId: 'u', contentVersion: 'v', competencyIds: [], checkpoint: { items: [] },
+    activities: [{ id: 'a', competencyIds: [], provenance: { contentVersion: 'v', sourceIds: [] }, steps: [{ kind: 'interaction', interaction: { type: 'explainer', payload: { ...explainerOf(unit), steps: explainerOf(unit).steps.map((_, i) => ({ id: i })) } } }] }] });
+  assert.notDeepEqual(signature(doc()), signature(en));
 });
 
 test('assinatura estrutural captura contentVersion e IDs de checkpoint', () => {

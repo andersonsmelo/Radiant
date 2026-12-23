@@ -95,7 +95,7 @@ export function figureTargetErrors(where, list, declared, { locale = 'pt-BR' } =
 }
 
 const SPEAKERS = ['pixel', 'lia', 'caio', 'duda', 'paciente'];
-export const TYPES = ['multiple-choice', 'case-decision', 'ordering', 'matching', 'comparison', 'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab'];
+export const TYPES = ['multiple-choice', 'case-decision', 'ordering', 'matching', 'comparison', 'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab', 'explainer'];
 // Famílias da 1.6 (ADR-2026-11-13) e da fase B: retorno de acerto e de erro próprios, como ordenação e associação.
 const NEW_FAMILIES = ['cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab'];
 // Os diagramas em código moram no app; o verificador os lê pelo mesmo carregador do gerador.
@@ -104,6 +104,7 @@ const { DIAGRAMS } = loadAppContract('ui/diagrams/diagramRegistry.ts');
 const { BENCH_SIMULATOR_CONTROLS } = loadAppContract('types/learningActivity.ts');
 const { LAB_MODEL_IDS, isOnLabGrid } = loadAppContract('features/parameter-lab/labModels.ts');
 const { encodeBenchValue, isCorrectInteractionValue } = loadAppContract('features/lesson-flow/renderers/InteractionAnswerValue.ts');
+const { EXPLAINER_LIMITS, explainerIssues } = loadAppContract('ui/diagrams/explainerSteps.ts');
 const { TOUCH_FIGURE_WIDTH_PT, touchRect, touchRectInside, touchRectsOverlap } = loadAppContract('features/lesson-flow/renderers/hotspotTouch.ts');
 // As 24 unidades publicadas antes da fase B: o corpo do conceito delas segue com 110 palavras mesmo com `visual`.
 // Escritas por extenso, e não lidas da fábrica: a lista da fábrica cresce, esta não.
@@ -347,6 +348,30 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     // Sem mexer em nada o aluno já cumpriria a meta, e o laboratório se responderia sozinho.
     else if (limits.length && onGrid(item.start) && (goal.atLeast === undefined || item.start >= goal.atLeast) && (goal.atMost === undefined || item.start <= goal.atMost)) err(where, 'parameter-lab: a meta já vale no ponto de partida; o laboratório se responderia sozinho');
   };
+  // Animação explicativa: a régua mora no app (`explainerSteps.ts`), a mesma do contrato do lote; aqui só a voz do conteudista.
+  const EXPLAINER_MESSAGE = {
+    'step-count': `explainer: de ${EXPLAINER_LIMITS.minSteps} a ${EXPLAINER_LIMITS.maxSteps} passos`,
+    'caption-words': `explainer: legenda com mais de ${EXPLAINER_LIMITS.captionWords} palavras`,
+    'description-words': `explainer: descrição com mais de ${EXPLAINER_LIMITS.descriptionWords} palavras`,
+    'description-repeats-caption': 'explainer: a descrição repete a legenda; descreva o que o desenho mostra para quem não o vê',
+    'diagram-text': 'explainer: o diagrama tem texto ou imagem dentro; o texto vai na legenda, que se traduz',
+    'diagram-loop': 'explainer: o diagrama roda em laço; use camadas no modo once, dirigidas pelos passos',
+    'step-motion': 'explainer: o passo precisa mover exatamente uma camada do diagrama, e terminar diferente de como começou',
+  };
+  const explainer = (where, item) => {
+    errors.push(...keyErrors(where, item, ['id', 'type', 'role', 'criticalSafety', 'prompt', 'help', 'sourceIds', 'diagramId', 'steps', 'question', 'options']));
+    text(`${where}.prompt`, item.prompt, { min: 20, max: 300 });
+    const steps = Array.isArray(item.steps) ? item.steps : [];
+    steps.forEach((step, i) => {
+      errors.push(...keyErrors(`${where}.steps[${i}]`, step, ['caption', 'description']));
+      text(`${where}.steps[${i}].caption`, step?.caption, { min: 10 });
+      text(`${where}.steps[${i}].description`, step?.description, { min: 20 });
+    });
+    const diagram = Object.hasOwn(DIAGRAMS, item.diagramId ?? '') ? DIAGRAMS[item.diagramId] : undefined;
+    if (!diagram) err(where, `diagrama fora do registro: ${item.diagramId}`);
+    explainerIssues(steps, diagram).forEach(({ code, step }) => err(step === undefined ? where : `${where}.steps[${step}]`, EXPLAINER_MESSAGE[code]));
+    choice(`${where}.question`, { prompt: item.question, options: item.options, sourceIds: item.sourceIds });
+  };
   const newFamily = (where, item) => {
     if (norm(item.feedbackCorrect) === norm(item.feedbackIncorrect)) err(where, 'retorno de erro igual ao de acerto; o erro precisa de explicação própria');
     if (item.type === 'hotspot') {
@@ -539,6 +564,8 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
         newFamily(iw, it);
       } else if (it.type === 'comparison') {
         comparison(iw, it);
+      } else if (it.type === 'explainer') {
+        explainer(iw, it);
       } else if (CHOICE.includes(it.type)) {
         choice(iw, it);
         if (it.type === 'case-decision') text(`${iw}.context`, it.context, { min: 60, max: 520 });
@@ -565,7 +592,7 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     const answers = cp.map((item, i) => choice(`${w}.checkpoint[${i}]`, item));
     cp.forEach((item) => { const at = (Array.isArray(item?.options) ? item.options : []).findIndex((o) => o?.correct === true); if (at >= 0 && at < 4) checkpointPositions[at] += 1; });
     if (answers.length === 2 && norm(answers[0]) === norm(answers[1])) err(`${w}.checkpoint`, 'os dois itens têm a mesma resposta correta');
-    const prompts = [...interactions, ...cp].map((i) => norm(i.prompt));
+    const prompts = [...interactions, ...cp].flatMap((i) => (i.type === 'explainer' ? [i.prompt, i.question] : [i.prompt])).map(norm);
     if (new Set(prompts).size !== prompts.length) err(w, 'enunciado repetido entre prática e conferência');
     text(`${w}.recovery.guided.hook`, lesson.recovery?.guided?.hook, { min: 20, max: 200 });
     if (lesson.recovery?.guided?.item) choice(`${w}.recovery.guided.item`, lesson.recovery.guided.item); else err(`${w}.recovery.guided`, 'item ausente');

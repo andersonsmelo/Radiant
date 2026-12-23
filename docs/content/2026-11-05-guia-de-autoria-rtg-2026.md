@@ -55,6 +55,7 @@ Tipos de interação:
 
 - `cloze`, `true-false`, `categorize`, `multi-select`: famílias da 1.6, descritas na seção 3a.
 - `hotspot`, `label`, `risk-hunt`, `conversation`, `blitz`, `bench`, `parameter-lab`: formatos da trilha dobrada, descritos na seção 3b, com a regra de figura e o catálogo de diagramas.
+- `explainer`: animação explicativa por passos com uma pergunta no fim, também na seção 3b.
 
 `help` é uma pista que orienta o raciocínio sem entregar a resposta.
 
@@ -774,6 +775,53 @@ distância de 2 m para cima vale; se o enunciado pede "um quarto", use `atLeast`
 }
 ```
 
+### `explainer` (animação explicativa, 2026-12-23)
+
+**O aluno** avança por 3 a 6 passos de uma animação, pode voltar e repetir, e responde
+uma pergunta que aparece no último passo.
+**Use** para um processo que se entende em sequência: o que acontece primeiro, o que
+muda depois. **Não use** para figura parada nem para relação que o aluno pode explorar
+sozinho (aí é `parameter-lab`).
+
+Verificador: `diagramId` do registro; de 3 a 6 `steps`, cada um com `caption` (até 20
+palavras, aparece na tela) e `description` (até 40 palavras, é o que o leitor de tela
+ouve; não pode repetir a legenda); `question` e `options` na régua da múltipla escolha
+(4 alternativas, uma certa, retorno próprio em cada uma). Não tem `feedbackCorrect` nem
+`feedbackIncorrect`: o retorno é o da alternativa. Do diagrama ele exige: nenhum texto
+nem imagem dentro, nenhum laço, e **exatamente uma camada em movimento por passo**. Os
+passos dividem o relógio do diagrama em partes iguais, então o número de passos é o
+número de movimentos para o qual o diagrama foi desenhado.
+
+**Cuidado do autor.** Com "reduzir movimento" cada passo é o quadro final dele, parado:
+a legenda precisa fazer sentido assim. A pergunta pede que o aluno use a ideia num caso
+que a animação não mostrou; perguntar o que o último passo acabou de dizer não avalia.
+Diagrama novo é pedido à faixa do app; escreva o que se move em cada passo.
+
+```json
+{
+  "id": "i3",
+  "type": "explainer",
+  "role": "practice",
+  "prompt": "Acompanhe o feixe e veja o que a distância faz com a intensidade.",
+  "diagramId": "inverso-do-quadrado-passos",
+  "steps": [
+    {
+      "caption": "A radiação sai da fonte e se abre. No primeiro plano, ela cobre 1 quadrado.",
+      "description": "O feixe sai da fonte, à esquerda, e chega ao primeiro plano, que é um quadrado só, todo iluminado."
+    }
+  ],
+  "question": "O ponto de medida passa de 1 m para 4 m da fonte. O que acontece com a intensidade nele?",
+  "options": [
+    { "label": "Cai a 1/16", "correct": true, "feedback": "Quatro vezes mais longe, a mesma radiação cobre 4 × 4 = 16 quadrados." }
+  ],
+  "help": "Conte os quadrados iluminados em cada plano antes de responder.",
+  "sourceIds": ["iaea-ssg46-2018"]
+}
+```
+
+O exemplo mostra um passo e uma alternativa. O item completo, com 4 passos e 4
+alternativas, está em `scripts/content/fixtures/unidade-formatos.json` (aula `m01-06`).
+
 ### `visual` do conceito
 
 Para gráfico ou esquema físico, o desenho segue a [gramática dos gráficos](2026-11-19-gramatica-de-graficos.md); com alvo de toque, a figura aparece parada no quadro de pôster.
@@ -826,7 +874,7 @@ qualquer unidade nova.
   acima já fixa o piso de 1. Hoje: 77,4%.
 - **Meta 3, algo para ver: toda aula de unidade nova tem um passo visual.** Passo
   visual é conceito com `visual` ou interação `hotspot`, `label`, `risk-hunt`,
-  `comparison`, `bench` ou `parameter-lab`. `conversation` e `blitz` não contam. O
+  `comparison`, `bench`, `parameter-lab` ou `explainer`. `conversation` e `blitz` não contam. O
   inventário lista as unidades novas com aula sem visual. Hoje: 1 de 157 aulas.
 - **Meta 4, variedade: 4 ou mais famílias além de múltipla escolha e decisão de caso
   por unidade.** Conta tipo diferente de interação na unidade inteira; `ordering`,

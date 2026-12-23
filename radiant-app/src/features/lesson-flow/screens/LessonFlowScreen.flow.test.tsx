@@ -27,6 +27,7 @@ import { ChoiceOption } from '../../../components/ui/ChoiceOption';
 import { EXPOSICAO } from '../../../test/fixtures/syntheticLessons';
 import { AppConfig } from '../../../config';
 import { LessonSummary } from '../../quiz/components/LessonSummary';
+import { INTERACTION_FAMILY_FIXTURES } from '../../../test/fixtures/interactionFamilyFixtures';
 
 jest.mock('../../bench/lessons/BenchLessonCatalog', () => ({ isBenchLessonId: (id: string) => id.startsWith('bancada:'), BenchLessonCatalog: { getActivityById: () => null } }));
 
@@ -3102,6 +3103,39 @@ describe('LessonFlowScreen — conversa (fase B)', () => {
     expect(await screen.findByText(correct ? 'Isso mesmo: o pedido vem primeiro.' : /Releia: o pedido vem primeiro\./)).toBeTruthy();
     await waitFor(() => expect(hearts.spend).toHaveBeenCalledTimes(correct ? 0 : 1));
     expect(announceForAccessibility).toHaveBeenCalledWith(expect.stringContaining(correct ? 'Resposta correta.' : 'Resposta incorreta.'));
+  });
+});
+
+/** Trilha 15% maior: assistir aos passos não responde; só a alternativa libera a conferência. */
+describe('LessonFlowScreen — animação explicativa', () => {
+  const hearts = require('../../hearts/HeartsRepository').heartsRepository as { getSnapshot: jest.Mock; spend: jest.Mock };
+  const interaction = INTERACTION_FAMILY_FIXTURES.explainer.interaction;
+  const activity: LearningActivityV2 = {
+    id: 'activity:ex:aula', competencyIds: interaction.competencyIds, provenance: { contentVersion: 'ex-v1', sourceIds: ['source:ex'] },
+    steps: [
+      { kind: 'presentation', id: 'ex-hook', role: 'hook', payload: { title: 'Distância e intensidade' } },
+      { kind: 'presentation', id: 'ex-concept', role: 'concept', payload: { title: 'O feixe se abre' } },
+      { kind: 'interaction', interaction },
+      { kind: 'presentation', id: 'ex-closing', role: 'closing', payload: { title: 'Fechamento da distância' } },
+    ],
+  };
+
+  it('o botão só libera com a resposta, e o erro mostra a explicação da alternativa e cobra uma vida', async () => {
+    jest.clearAllMocks();
+    hearts.getSnapshot.mockResolvedValue({ count: 5, status: 'full', nextRefillAt: null, unlimitedUntil: null });
+    hearts.spend.mockResolvedValue({ count: 4, status: 'recovering', nextRefillAt: '2026-12-23T12:30:00.000Z', unlimitedUntil: null });
+    mockedLessonFlowService.getBlockById.mockReturnValue(null);
+    mockedLessonFlowService.getActivityById.mockReturnValue(activity);
+    mockedOutcome.recordActivityCompletion.mockResolvedValue(outcomeFixture);
+    renderWithProviders(<LessonFlowScreen blockId="activity:ex:aula" nodeId="" resumeCursorId="step-3" />);
+    expect(await screen.findByText(interaction.payload.prompt)).toBeTruthy();
+    for (let step = 0; step < 3; step += 1) fireEvent.press(screen.getByTestId('explainer-next'));
+    fireEvent.press(screen.getByText('Conferir resposta'));
+    expect(hearts.spend).not.toHaveBeenCalled();
+    fireEvent.press(screen.getByTestId('lesson-option-a'));
+    fireEvent.press(screen.getByText('Conferir resposta'));
+    expect(await screen.findByText(/Um quarto é o resultado de dobrar a distância/)).toBeTruthy();
+    await waitFor(() => expect(hearts.spend).toHaveBeenCalledTimes(1));
   });
 });
 

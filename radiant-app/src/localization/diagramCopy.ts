@@ -59,6 +59,7 @@ export const diagramAltEnUS: Readonly<Record<string, string>> = {
     'histograma-e-lut': 'Histogram with a narrow peak at each end and a broad group in the middle, covered by a blue band; beside it, an S-shaped conversion curve.',
     'idoso-apoios-e-riscos': 'Older adult standing by the image receptor, with a hand on a grab bar; a stool nearby, a step and a curled-up rug on the floor, and the walker far away, on the other side.',
     'inverso-do-quadrado': 'A source on the left emits a beam that opens into a cone. The detector moves away; the area lit by the beam grows, and the same radiation spreads out.',
+    'inverso-do-quadrado-passos': 'A source on the left and three planes farther and farther away. The same beam covers 1 square on the first, 4 on the second, and 9 on the third.',
     'itens-de-emergencia-da-sala': 'Wall of an imaging room: exit door, crash cart, oxygen outlet, call button, telephone, and exam table on the floor.',
     'joelho-frente-e-perfil': 'Right knee, bones in color: frontal view on the left, with the outer side on the left; lateral view on the right, with the front facing right.',
     'linha-do-tempo-tr-te': 'Timeline with a pulse, an echo shortly after, and the next pulse much farther along; a short bracket and a long one mark the intervals, and a cursor runs along it.',

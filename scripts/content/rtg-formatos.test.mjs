@@ -261,6 +261,31 @@ test('o laboratório com meta de menos de um limite usa Diminuir, um toque por p
   assert.deepEqual(lesson.filter(line => line === "- tapOn: 'Diminuir Distância'"), Array(3).fill("- tapOn: 'Diminuir Distância'"));
 });
 
+test('a animação explicativa chega ao lote com passos e alternativas por id, a correta por id e sem chave a mais', () => {
+  const { files } = renderRtgBatches([{ file: 'm01.json', doc }]);
+  const text = files.get('rtg-2026-m01.ts');
+  const batch = JSON.parse(text.slice(text.indexOf('= {') + 2, text.lastIndexOf(';')));
+  const interactions = batch.activities.flatMap(activity => activity.steps.filter(step => step.kind === 'interaction').map(step => step.interaction));
+  const { accessibility, feedback, payload } = interactions.find(interaction => interaction.type === 'explainer');
+  assert.match(accessibility.label, /^Animação explicativa: /);
+  assert.deepEqual(Object.keys(payload).sort(), ['correctOptionId', 'diagramId', 'options', 'prompt', 'question', 'steps']);
+  assert.deepEqual(payload.steps.map(step => step.id), [1, 2, 3, 4].map(n => `frame:rtg-2026:m01:aula-06:i3:${n}`));
+  assert.equal(payload.correctOptionId, 'option:rtg-2026:m01:aula-06:i3:c');
+  assert.equal(feedback.correct, payload.options[2].explanation);
+});
+
+test('o roteiro Maestro avança cada passo da animação, responde a pergunta e confere', () => {
+  const first = { ...doc, lessons: [doc.lessons[5], ...doc.lessons.slice(0, 5)] };
+  const lesson = renderRtgMaestroFlows([first]).get('m01-aula-01.yaml').split('\n');
+  const at = lesson.findIndex(line => line === '# interaction i3 explainer');
+  assert.ok(at > 0, 'sem o comentário da animação explicativa');
+  const segment = lesson.slice(at, lesson.findIndex((line, n) => n > at && line.startsWith('- assertVisible: \'Passo')));
+  // `id:` com quatro espaços é o toque; o da rolagem tem seis.
+  assert.deepEqual(segment.filter(line => /^ {4}id: |^- tapOn: '/.test(line)), [
+    ...Array(3).fill("    id: 'explainer-next'"), "    id: 'lesson-option-option:rtg-2026:m01:aula-06:i3:c'", "- tapOn: 'Conferir resposta'", "- tapOn: 'Continuar'",
+  ]);
+});
+
 test('tipo sem ramo na fábrica lança em vez de virar associação', () => {
   const broken = structuredClone(doc);
   broken.lessons[0].interactions[2].type = 'tipo-que-nao-existe';

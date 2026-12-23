@@ -1816,39 +1816,52 @@
         },
         {
           "id": "i3",
-          "type": "multi-select",
+          "type": "explainer",
           "role": "practice",
-          "prompt": "Marque todas as atitudes que mantêm a proteção durante o turno.",
-          "options": [
+          "prompt": "Acompanhe o feixe e veja o que a distância faz com a intensidade.",
+          "diagramId": "inverso-do-quadrado-passos",
+          "steps": [
             {
-              "label": "Usar o dosímetro no turno todo",
-              "correct": true,
-              "feedback": "Esta atitude mantém a proteção do turno. (Usar o dosím)"
+              "caption": "A radiação sai da fonte e se abre. No primeiro plano, ela cobre 1 quadrado.",
+              "description": "O feixe sai da fonte, à esquerda, e chega ao primeiro plano, que é um quadrado só, todo iluminado."
             },
             {
-              "label": "Fechar a porta na exposição",
-              "correct": true,
-              "feedback": "Esta atitude mantém a proteção do turno. (Fechar a por)"
+              "caption": "No dobro da distância, a mesma radiação cobre 4 quadrados.",
+              "description": "O feixe avança até o segundo plano, duas vezes mais longe, e ilumina 2 fileiras de 2 quadrados."
             },
             {
-              "label": "Tirar o avental no meio da exposição",
-              "correct": false,
-              "feedback": "Esta atitude tira a proteção e expõe a pessoa ao risco. (Tirar o aven)"
+              "caption": "No triplo da distância, ela cobre 9 quadrados.",
+              "description": "O feixe avança até o terceiro plano, três vezes mais longe, e ilumina 3 fileiras de 3 quadrados."
             },
             {
-              "label": "Avisar sobre material danificado",
-              "correct": true,
-              "feedback": "Esta atitude mantém a proteção do turno. (Avisar sobre)"
-            },
-            {
-              "label": "Deixar o dosímetro guardado na gaveta",
-              "correct": false,
-              "feedback": "Esta atitude tira a proteção e expõe a pessoa ao risco. (Deixar o dos)"
+              "caption": "Um quadrado do mesmo tamanho recebe agora só um nono da radiação.",
+              "description": "O contorno azul marca o quadrado do primeiro plano. No terceiro plano, um quadrado azul igual ocupa 1 dos 9 iluminados."
             }
           ],
-          "feedbackCorrect": "Isso mesmo: você marcou só o que mantém a proteção ligada.",
-          "feedbackIncorrect": "Confira o que sobrou ou faltou: protege quem usa e avisa quem supervisiona.",
-          "help": "Marque o que acompanha a pessoa e o que avisa a equipe.",
+          "question": "O ponto de medida passa de 1 m para 4 m da fonte. O que acontece com a intensidade nele?",
+          "options": [
+            {
+              "label": "Cai a 1/4",
+              "correct": false,
+              "feedback": "Um quarto é o resultado de dobrar a distância. De 1 m para 4 m ela ficou quatro vezes maior."
+            },
+            {
+              "label": "Cai a 1/9",
+              "correct": false,
+              "feedback": "Um nono é o resultado de triplicar a distância. De 1 m para 4 m ela ficou quatro vezes maior."
+            },
+            {
+              "label": "Cai a 1/16",
+              "correct": true,
+              "feedback": "Quatro vezes mais longe, a mesma radiação cobre 4 × 4 = 16 quadrados. Vale para fonte pequena, sem barreira no caminho."
+            },
+            {
+              "label": "Não muda",
+              "correct": false,
+              "feedback": "A radiação total é a mesma, mas se espalha por uma área maior, e cada ponto recebe menos."
+            }
+          ],
+          "help": "Conte os quadrados iluminados em cada plano antes de responder.",
           "sourceIds": [
             "iaea-ssg46-2018"
           ]

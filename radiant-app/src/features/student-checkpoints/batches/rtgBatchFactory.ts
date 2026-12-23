@@ -45,7 +45,9 @@ export type RtgInteractionSource = RtgInteractionBase & (
     | { type: 'bench'; simulator: BenchPayload['simulator']; mode: BenchPayload['mode']; controls: BenchControl[]; goal: BenchGoal; phantomLabel: string; hints: BenchPayload['hints']; feedbackCorrect: string; feedbackIncorrect: string }
     // Fase B: controle sobre um modelo registrado, com os mesmos campos de `ParameterLabPayload`.
     | ({ type: 'parameter-lab'; feedbackCorrect: string; feedbackIncorrect: string } & Omit<ParameterLabPayload, 'prompt'>)
-    | { type: 'conversation'; speaker: LessonCastId; name?: string; turns: { line: string; options: { label: string; correct: boolean; reply: string }[] }[]; feedbackCorrect: string; feedbackIncorrect: string });
+    | { type: 'conversation'; speaker: LessonCastId; name?: string; turns: { line: string; options: { label: string; correct: boolean; reply: string }[] }[]; feedbackCorrect: string; feedbackIncorrect: string }
+    // ADR-2026-12-23: animação explicativa sobre um diagrama, com uma pergunta no fim. O retorno é o da alternativa, como na múltipla escolha.
+    | { type: 'explainer'; diagramId: string; steps: { caption: string; description: string }[]; question: string; options: RtgOption[] });
 export type RtgLessonSource = {
     id: string; code: string; title: string; objective: string; competency: string; minutes?: number;
     scene: { setting: string; lines: LessonDialogueLine[] };
@@ -90,11 +92,11 @@ const TRY_AGAIN_BY_LOCALE = {
 } as const;
 export const FAMILY_LABEL = { comparison: 'Comparação', 'multiple-choice': 'Múltipla escolha', 'case-decision': 'Caso com decisão', ordering: 'Ordenação', matching: 'Associação',
     cloze: 'Completar a frase', 'true-false': 'Certo ou errado', categorize: 'Classificação', 'multi-select': 'Marque todas as corretas',
-    hotspot: 'Toque na imagem', label: 'Rotular a imagem', 'risk-hunt': 'Encontre os riscos', conversation: 'Conversa', blitz: 'Rodada rápida', bench: 'Bancada', 'parameter-lab': 'Ajuste o controle' } as const;
+    hotspot: 'Toque na imagem', label: 'Rotular a imagem', 'risk-hunt': 'Encontre os riscos', conversation: 'Conversa', blitz: 'Rodada rápida', bench: 'Bancada', 'parameter-lab': 'Ajuste o controle', explainer: 'Animação explicativa' } as const;
 export const FAMILY_LABEL_EN_US: Readonly<Record<keyof typeof FAMILY_LABEL, string>> = {
     comparison: 'Comparison', 'multiple-choice': 'Multiple choice', 'case-decision': 'Case decision', ordering: 'Ordering', matching: 'Matching',
     cloze: 'Fill in the blank', 'true-false': 'True or false', categorize: 'Categorize', 'multi-select': 'Select all that apply',
-    hotspot: 'Tap the image', label: 'Label the image', 'risk-hunt': 'Spot the risks', conversation: 'Conversation', blitz: 'Rapid round', bench: 'Exposure bench', 'parameter-lab': 'Adjust the control',
+    hotspot: 'Tap the image', label: 'Label the image', 'risk-hunt': 'Spot the risks', conversation: 'Conversation', blitz: 'Rapid round', bench: 'Exposure bench', 'parameter-lab': 'Adjust the control', explainer: 'Animated explanation',
 };
 export type RtgBatchLocale = 'pt-BR' | 'en-US';
 const EVIDENCE: Record<RtgInteractionBase['role'], EvidenceKind> = {
@@ -295,6 +297,12 @@ export function buildRtgBatch(
                 const { model, start, goal, hints } = source;
                 interaction = { ...base, type: 'parameter-lab', feedback: { correct: source.feedbackCorrect, incorrect: source.feedbackIncorrect },
                     payload: { prompt: source.prompt, model, start, goal, hints } };
+            } else if (source.type === 'explainer') {
+                const options = source.options.map((option, index) => ({ id: id('option', slug, source.id, LETTERS[index]), label: option.label, explanation: option.feedback }));
+                const correct = source.options.findIndex(option => option.correct);
+                interaction = { ...base, type: 'explainer', feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: tryAgain },
+                    payload: { prompt: source.prompt, diagramId: source.diagramId, question: source.question, options, correctOptionId: options[correct]?.id ?? '',
+                        steps: source.steps.map((step, index) => ({ id: id('frame', slug, source.id, String(index + 1)), caption: step.caption, description: step.description })) } };
             } else if (source.type === 'matching') {
                 interaction = { ...base, type: 'matching', feedback: { correct: source.feedbackCorrect, incorrect: source.feedbackIncorrect },
                     payload: { prompt: source.prompt, pairs: source.pairs.map((pair, index) => ({ id: id('pair', slug, source.id, String(index + 1)), ...pair })) } };

@@ -103,6 +103,16 @@ export const lessonFlowPtBR = {
   lessonConversationRight: 'Certo',
   lessonConversationWrong: 'Errado. Cabia: {correct}',
   lessonConversationReplyA11y: 'Responder: {label}',
+  // ExplainerStepRenderer
+  lessonExplainerPart: 'Etapa {current} de {total}',
+  lessonExplainerBack: 'Voltar',
+  lessonExplainerBackA11y: 'Voltar à etapa anterior',
+  lessonExplainerReplay: 'Repetir',
+  lessonExplainerReplayA11y: 'Repetir a animação desta etapa',
+  lessonExplainerNext: 'Avançar',
+  lessonExplainerNextA11y: 'Avançar para a próxima etapa',
+  lessonExplainerPending: 'A pergunta aparece na última etapa.',
+  lessonExplainerReady: 'A pergunta está logo abaixo.',
   lessonConversationReplyHint: 'Envia esta resposta, e ela não pode ser trocada. Você confirma ao fim em {confirm}.',
   // HotspotStepRenderer
   lessonHotspotSelectImageA11y: 'Selecionar {label} na imagem',
@@ -317,6 +327,16 @@ export const lessonFlowEnUS: Record<keyof typeof lessonFlowPtBR, string> = {
   lessonConversationRight: 'Correct',
   lessonConversationWrong: 'Incorrect. Best fit: {correct}',
   lessonConversationReplyA11y: 'Reply: {label}',
+  // ExplainerStepRenderer
+  lessonExplainerPart: 'Part {current} of {total}',
+  lessonExplainerBack: 'Back',
+  lessonExplainerBackA11y: 'Back to the previous part',
+  lessonExplainerReplay: 'Replay',
+  lessonExplainerReplayA11y: 'Replay the animation for this part',
+  lessonExplainerNext: 'Next',
+  lessonExplainerNextA11y: 'Next part',
+  lessonExplainerPending: 'The question appears in the last part.',
+  lessonExplainerReady: 'The question is just below.',
   lessonConversationReplyHint: 'Sends this reply and cannot be changed. Confirm at the end with {confirm}.',
   // HotspotStepRenderer
   lessonHotspotSelectImageA11y: 'Select {label} on the image',

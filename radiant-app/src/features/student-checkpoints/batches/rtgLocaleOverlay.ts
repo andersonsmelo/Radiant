@@ -46,6 +46,8 @@ export type RtgInteractionStepOverlay = Readonly<{
     labels?: Readonly<Record<string, string>>;
     name?: string;
     turns?: Readonly<Record<string, Readonly<{ line: string; options: Readonly<Record<string, Readonly<{ label: string; reply: string }>>> }>>>;
+    question?: string;
+    steps?: Readonly<Record<string, Readonly<{ caption: string; description: string }>>>;
     phantomLabel?: string;
     controls?: Readonly<Record<string, Readonly<{ label: string; unit: string }>>>;
     hints?: Readonly<{ tooLow: string; tooHigh: string }>;
@@ -177,6 +179,16 @@ function extractInteractionOverlay(interaction: LearningInteractionV2): RtgInter
                         line: turn.line,
                         options: Object.fromEntries(turn.options.map(option => [option.id, { label: option.label, reply: option.reply }])),
                     },
+                ])),
+            };
+        case 'explainer':
+            return {
+                ...base,
+                question: interaction.payload.question,
+                steps: Object.fromEntries(interaction.payload.steps.map(step => [step.id, { caption: step.caption, description: step.description }])),
+                options: Object.fromEntries(interaction.payload.options.map(option => [
+                    option.id,
+                    { label: option.label, ...(option.explanation !== undefined ? { explanation: option.explanation } : {}) },
                 ])),
             };
         case 'bench':
@@ -476,6 +488,18 @@ function applyInteractionOverlay(interaction: LearningInteractionV2, overlay?: R
                             }),
                         };
                     }),
+                },
+            };
+        case 'explainer':
+            return {
+                ...interaction,
+                ...common,
+                payload: {
+                    ...interaction.payload,
+                    prompt: overlay.prompt,
+                    question: overlay.question ?? interaction.payload.question,
+                    steps: interaction.payload.steps.map(step => ({ ...step, ...overlay.steps?.[step.id] })),
+                    options: interaction.payload.options.map(option => ({ ...option, ...overlay.options?.[option.id] })),
                 },
             };
         case 'bench':

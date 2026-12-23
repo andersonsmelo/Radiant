@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import { SvgXml } from 'react-native-svg';
 import { useReducedMotionPreferenceState } from '../accessibility/useReducedMotionPreference';
-import { DiagramLayerMotion, useLoopProgress } from '../motion';
+import { DiagramLayerMotion, useLoopProgress, useStepProgress, type DiagramSegment } from '../motion';
 import { semanticColors } from '../semantic-colors';
 import { radius } from '../styles';
 import { galaxyColors } from '../theme';
@@ -16,6 +16,8 @@ type DiagramViewProps = {
     id: string;
     /** 0 a 1: quem chama dirige o quadro. Sem ele, o laço roda no relógio. */
     progress?: number;
+    /** Um passo da animação explicativa: o quadro vai de `from` a `to` uma vez e para. */
+    segment?: DiagramSegment;
     /** Figura só de enfeite: sai da árvore de acessibilidade. */
     decorative?: boolean;
 };
@@ -23,15 +25,19 @@ type DiagramViewProps = {
 const hidden = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants' } as const;
 
 /** O diagrama em código sobre o painel escuro, no mesmo quadro das imagens do tocador. */
-export function DiagramView({ id, progress, decorative = false }: DiagramViewProps) {
+export function DiagramView({ id, progress, segment, decorative = false }: DiagramViewProps) {
     const spec = DIAGRAMS[id];
     const locale = useLocale();
     const t = useCopy();
     const preference = useReducedMotionPreferenceState();
-    const loop = useLoopProgress(spec?.periodMs, progress === undefined);
+    const driven = progress !== undefined || segment !== undefined;
+    const loop = useLoopProgress(spec?.periodMs, !driven);
+    const step = useStepProgress(segment);
     const focused = useScreenFocused();
     // Fora de foco o laço pausa, e o quadro parado é o pôster, não onde ele parou.
-    const animated = !!spec?.periodMs && progress === undefined && preference.resolved && !preference.reducedMotionEnabled && focused;
+    const motionAllowed = preference.resolved && !preference.reducedMotionEnabled;
+    const animated = motionAllowed && (segment !== undefined || (!!spec?.periodMs && !driven && focused));
+    const still = segment ? (preference.reducedMotionEnabled ? segment.to : segment.from) : progress ?? spec?.posterAt ?? 0;
     const a11y = decorative ? hidden : { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel: spec ? diagramAlt(spec, locale) : t('diagramUnavailable') };
 
     if (!spec) return <View testID="diagram-missing" style={[styles.frame, { aspectRatio: 4 / 3 }]} {...a11y} />;
@@ -41,7 +47,7 @@ export function DiagramView({ id, progress, decorative = false }: DiagramViewPro
             {animated ? (
                 groupLayers(spec.layers).map((group, index) =>
                     group[0].motion ? (
-                        <DiagramLayerMotion key={index} motion={group[0].motion} progress={loop} width={spec.width} height={spec.height}>
+                        <DiagramLayerMotion key={index} motion={group[0].motion} progress={segment ? step : loop} width={spec.width} height={spec.height}>
                             <SvgXml testID="diagram-layer" xml={layerFrameSvg(spec, group[0])} width="100%" height="100%" />
                         </DiagramLayerMotion>
                     ) : (
@@ -51,7 +57,7 @@ export function DiagramView({ id, progress, decorative = false }: DiagramViewPro
                     ),
                 )
             ) : (
-                <SvgXml testID="diagram-still" xml={diagramSvgAt(spec, progress ?? spec.posterAt ?? 0)} width="100%" height="100%" />
+                <SvgXml testID="diagram-still" xml={diagramSvgAt(spec, still)} width="100%" height="100%" />
             )}
         </View>
     );

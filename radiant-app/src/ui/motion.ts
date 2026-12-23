@@ -1064,11 +1064,41 @@ export function useLoopProgress(periodMs: number | undefined, playing: boolean):
     return clock;
 }
 
+/** Duração de um passo da animação explicativa: um movimento só, lento o bastante para acompanhar com os olhos. */
+const DIAGRAM_STEP_MS = 1400;
+
+/** O trecho do relógio que o passo percorre; `play` muda para repetir o mesmo trecho. */
+export type DiagramSegment = { from: number; to: number; play?: number };
+
+/**
+ * Relógio de um passo: vai de `from` a `to` uma vez e para lá. Com "reduzir
+ * movimento" fica em `to`; enquanto a preferência não responde, em `from`.
+ */
+export function useStepProgress(segment: DiagramSegment | undefined): SharedValue<number> {
+    const { reducedMotionEnabled, resolved } = useReducedMotionPreferenceState();
+    const from = segment?.from ?? 0;
+    const to = segment?.to ?? 0;
+    const play = segment?.play;
+    const clock = useSharedValue(from);
+
+    useEffect(() => {
+        cancelAnimation(clock);
+        clock.value = reducedMotionEnabled ? to : from;
+        if (reducedMotionEnabled || !resolved || from === to) return undefined;
+        clock.value = withTiming(to, { duration: DIAGRAM_STEP_MS, easing: ReanimatedEasing.bezier(0.45, 0, 0.55, 1) });
+        return () => cancelAnimation(clock);
+    }, [clock, from, to, play, reducedMotionEnabled, resolved]);
+
+    return clock;
+}
+
 /**
  * Uma camada de diagrama com movimento (um `SvgXml` por camada, desenhado com
  * `layerFrameSvg`) movida pelo relógio. A view tem folga de uma largura e uma
  * altura de cada lado, para o giro não perder o que sai do quadro; a moldura
  * corta o excesso. Origem e translação saem em porcentagem dessa view ampliada.
+ * A origem vai em lista: na forma de texto o React Native só lê porcentagem inteira,
+ * e "36.04%" jogava o giro e a escala para fora do quadro (visto em 2026-12-23).
  */
 export function DiagramLayerMotion({
     motion,
@@ -1101,7 +1131,7 @@ export function DiagramLayerMotion({
         {
             pointerEvents: 'none',
             style: [
-                { position: 'absolute', left: '-100%', top: '-100%', width: '300%', height: '300%', transformOrigin: `${origin.x}% ${origin.y}%` },
+                { position: 'absolute', left: '-100%', top: '-100%', width: '300%', height: '300%', transformOrigin: [`${origin.x}%`, `${origin.y}%`, 0] },
                 style,
             ],
         },
