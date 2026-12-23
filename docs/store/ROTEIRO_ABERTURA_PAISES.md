@@ -122,7 +122,7 @@ pela API da página.
 | Assinatura mensal | Disponível em BRA, USA, NZL, CAN, GBR, AUS e PHL; a tela de confirmação mostrou os sete preços certos |
 | Assinatura anual | Idem, no diálogo "Disponibilidade de cobrança antecipada" |
 | App | CAN, GBR, AUS e PHL em `PROCESSING_TO_AVAILABLE`; o diálogo avisou "mais 4 países ou regiões" e até 24 horas |
-| Páginas públicas | **Ainda não lidas** |
+| Páginas públicas | Lidas pelo controlador em 2026-12-23, por volta das 10h30 (America/Bahia): as quatro respondem 200, com `RadTech Daily`, subtítulo `Radiography Study & Review`, versão 1.9.0 com as novidades aprovadas, e os preços da tabela (CAD 39.99/199.99, GBP 29.99/149.99, AUD 49.99/249.99, PHP 1,490/7,490). Idioma da página: `en-CA`, `en-GB`, `en-AU` e, nas Filipinas, `en-GB`. Brasil e Estados Unidos também mostravam a 1.9.0. A consulta `itunes.apple.com/lookup` ficou atrás da página (vazia nas quatro lojas novas, 1.8.0 e 12+ na Nova Zelândia): **não serve para medir disponibilidade, versão nem classificação nas primeiras horas** |
 
 Ordem que funcionou: ler os preços, abrir a mensal, abrir a anual, abrir o app. Os
 quatro países entram num diálogo só em cada uma das três telas.
