@@ -61,7 +61,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “I read the wristband details.”"
+            "text": "Before ticking the box, tell me which sources you actually compared."
           }
         ]
       },
@@ -79,33 +79,33 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "An interruption separates what you saw from what you actually compared.",
+          "help": "How many sources has Lia checked so far?",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "“I read the wristband details.” What role does this statement play?",
+          "prompt": "Before opening the order Lia says she read the wristband. Which step has she completed?",
           "options": [
             {
               "label": "Interruption",
               "correct": false,
-              "feedback": "The call diverts attention before the sources are compared. Reading one source gives data, but comparison is still pending."
+              "feedback": "No second task drew Lia away from the wristband."
             },
             {
               "label": "Comparison",
               "correct": false,
-              "feedback": "Cross-checking tests agreement across separate sources. Reading one source gives data, but comparison is still pending."
+              "feedback": "Without opening the order Lia still lacks a second source."
             },
             {
               "label": "Reading",
               "correct": true,
-              "feedback": "Reading one source gives data, but comparison is still pending."
+              "feedback": "Lia obtained the wristband details and has yet to cross-check them."
             },
             {
               "label": "Resumption",
               "correct": false,
-              "feedback": "Returning to the order restores context without claiming the check is complete. Reading one source gives data, but comparison is still pending."
+              "feedback": "Resuming would require an earlier pause Lia never mentioned."
             }
           ]
         },
@@ -113,15 +113,15 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "An interruption separates what you saw from what you actually compared.",
+          "help": "The displayed order may have changed during the call.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "The call diverts attention before the sources are compared.",
-          "feedbackIncorrect": "I remember the name but the screen may have changed. The call diverts attention before the sources are compared.",
+          "prompt": "A call drew Duda away from the identification screen. How can you help her resume?",
+          "feedbackCorrect": "You located the break between reading and cross-checking.",
+          "feedbackIncorrect": "After the call check which order is open before using the details.",
           "speaker": "duda",
           "turns": [
             {
@@ -129,7 +129,7 @@
               "options": [
                 {
                   "label": "Restart the check.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll reopen the record and check it against the wristband.",
                   "correct": true
                 },
                 {
@@ -140,15 +140,15 @@
               ]
             },
             {
-              "line": "What is the purpose of this statement? “I took the call halfway through.”",
+              "line": "When I took the call between readings, what happened to the check?",
               "options": [
                 {
-                  "label": "I would classify it as Resumption.",
-                  "reply": "Returning to the order restores context without claiming the check is complete.",
+                  "label": "Taking the call was already a return to the check.",
+                  "reply": "But I’m still on the phone and haven’t returned to the record.",
                   "correct": false
                 },
                 {
-                  "label": "Interruption",
+                  "label": "The call interrupted the check.",
                   "reply": "The call diverts attention before the sources are compared.",
                   "correct": true
                 }
@@ -160,13 +160,13 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Return to the sources before completing the record.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Identity check after a call”.",
+          "prompt": "If the phone rings after you read the wristband, how do you pause and repeat the check in order?",
           "feedbackCorrect": "Read the wristband and open the order. When the call comes in, mark the pause.",
           "feedbackIncorrect": "On return, retrieve the original sources. Repeat the comparison before recording.",
           "items": [
@@ -180,13 +180,13 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "An interruption separates what you saw from what you actually compared.",
+          "help": "Distinguish opening a record from cross-checking details.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Match each statement from the other shift to its function.",
+          "prompt": "In the other shift’s account, which part describes each identification step?",
           "feedbackCorrect": "Reading gathers details from just one source. A competing demand breaks the ongoing sequence.",
           "feedbackIncorrect": "Returning to the source marks a restart after the pause. Two sources are checked against each other for agreement.",
           "pairs": [
@@ -212,65 +212,65 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decide based on what the speaker conveyed.",
+          "help": "Notice what diverted Caio’s attention.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "context": "At handoff you hear a single statement and need to classify it for the team.",
-          "prompt": "“Another team asked for help just then.” What role does this statement play?",
+          "context": "Caio was comparing the wristband with the order when the next room called him.",
+          "prompt": "What event in the check does Caio describe when he says another team asked for help just then?",
           "options": [
             {
               "label": "Interruption",
               "correct": true,
-              "feedback": "A competing demand breaks the ongoing sequence."
+              "feedback": "The call for help pulled Caio away from the ongoing comparison."
             },
             {
               "label": "Reading",
               "correct": false,
-              "feedback": "Reading gathers details from just one source. A competing demand breaks the ongoing sequence."
+              "feedback": "Caio had already read the wristband when called."
             },
             {
               "label": "Resumption",
               "correct": false,
-              "feedback": "Returning to the source marks a restart after the pause. A competing demand breaks the ongoing sequence."
+              "feedback": "The account ends before Caio returns to the workstation."
             },
             {
               "label": "Comparison",
               "correct": false,
-              "feedback": "Two sources are checked against each other for agreement. A competing demand breaks the ongoing sequence."
+              "feedback": "Comparison was the task the call suspended."
             }
           ]
         }
       ],
       "closing": {
         "title": "Two tasks at once",
-        "body": "You can now locate the step at risk during an interruption. Remembering a name does not establish that the same order is open."
+        "body": "After an interruption, say how far you got. If the screen changed, retrieve the sources before completing the check."
       },
       "checkpoint": [
         {
-          "prompt": "“The meeting began before I finished comparing the details.” What role does this statement play?",
+          "prompt": "The briefing started while Duda was checking details. What break in routine should she log?",
           "options": [
             {
               "label": "Resumption",
               "correct": false,
-              "feedback": "Returning to the source marks a restart after the pause. A competing demand breaks the ongoing sequence."
+              "feedback": "The briefing marks leaving the task rather than returning to it."
             },
             {
               "label": "Interruption",
               "correct": true,
-              "feedback": "A competing demand breaks the ongoing sequence."
+              "feedback": "The briefing drew Duda away before she finished the check."
             },
             {
               "label": "Reading",
               "correct": false,
-              "feedback": "Reading gathers details from just one source. A competing demand breaks the ongoing sequence."
+              "feedback": "Reading came before the event that broke the routine."
             },
             {
               "label": "Comparison",
               "correct": false,
-              "feedback": "Two sources are checked against each other for agreement. A competing demand breaks the ongoing sequence."
+              "feedback": "Comparison was underway when the other demand arose."
             }
           ],
           "sourceIds": [
@@ -280,27 +280,27 @@
           ]
         },
         {
-          "prompt": "“After the pause I retrieved both records to start again.” What role does this statement play?",
+          "prompt": "After the break Lia retrieves both records to start over. What stage is she at?",
           "options": [
             {
               "label": "Reading",
               "correct": false,
-              "feedback": "Reading gathers details from just one source. Returning to the source marks a restart after the pause."
+              "feedback": "Fetching the records prepares for return even before reading fields."
             },
             {
               "label": "Interruption",
               "correct": false,
-              "feedback": "A competing demand breaks the ongoing sequence. Returning to the source marks a restart after the pause."
+              "feedback": "The pause has ended by the time Lia retrieves the sources."
             },
             {
               "label": "Resumption",
               "correct": true,
-              "feedback": "Returning to the source marks a restart after the pause."
+              "feedback": "Starting over places Lia back on the suspended task."
             },
             {
               "label": "Comparison",
               "correct": false,
-              "feedback": "Two sources are checked against each other for agreement. Returning to the source marks a restart after the pause."
+              "feedback": "Holding both records does not yet establish agreement."
             }
           ],
           "sourceIds": [
@@ -314,27 +314,27 @@
         "guided": {
           "hook": "During identification distinguish reading, cross-checking and recording.",
           "item": {
-            "prompt": "“I checked two identifiers against the order.” What role does this statement play?",
+            "prompt": "Caio checked two identifiers against the order. What operation linked the sources?",
             "options": [
               {
                 "label": "Interruption",
                 "correct": false,
-                "feedback": "The call diverts attention before the sources are compared. Cross-checking tests agreement across separate sources."
+                "feedback": "Cross-checking details describes no distraction."
               },
               {
                 "label": "Resumption",
                 "correct": false,
-                "feedback": "Returning to the order restores context without claiming the check is complete. Cross-checking tests agreement across separate sources."
+                "feedback": "Resuming describes when work restarts rather than how records are checked."
               },
               {
                 "label": "Reading",
                 "correct": false,
-                "feedback": "Reading one source gives data, but comparison is still pending. Cross-checking tests agreement across separate sources."
+                "feedback": "Reading the details separately would be just the first step."
               },
               {
                 "label": "Comparison",
                 "correct": true,
-                "feedback": "Cross-checking tests agreement across separate sources."
+                "feedback": "Caio matched the identifiers against the order."
               }
             ],
             "sourceIds": [
@@ -346,27 +346,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“I copied the details on screen.” What role does this statement play?",
+            "prompt": "In the mobile unit Lia only copied the details on screen. Which step does that document?",
             "options": [
               {
                 "label": "Reading",
                 "correct": true,
-                "feedback": "Reading gathers details from just one source."
+                "feedback": "Copying the screen documents access to one source."
               },
               {
                 "label": "Interruption",
                 "correct": false,
-                "feedback": "A competing demand breaks the ongoing sequence. Reading gathers details from just one source."
+                "feedback": "Working in a mobile unit does not imply an interruption."
               },
               {
                 "label": "Resumption",
                 "correct": false,
-                "feedback": "Returning to the source marks a restart after the pause. Reading gathers details from just one source."
+                "feedback": "Copying alone gives no sign that Lia returned from a break."
               },
               {
                 "label": "Comparison",
                 "correct": false,
-                "feedback": "Two sources are checked against each other for agreement. Reading gathers details from just one source."
+                "feedback": "Even an accurate transcription needs an independent check."
               }
             ],
             "sourceIds": [
@@ -394,7 +394,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “The source log shows a send event.”"
+            "text": "Let’s see what the sender logged and how the receiver replied."
           }
         ]
       },
@@ -412,32 +412,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "In the path from order to archive, an open screen only shows your location.",
+          "help": "Check which side sent the message.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“The source log shows a send event.” What role does this statement play?",
+          "prompt": "The workstation log only says the series was sent. Which event is documented?",
           "options": [
             {
               "label": "Outcome",
               "correct": false,
-              "feedback": "Destination confirmation resolves the question of arrival. The local log documents departure without proving arrival."
+              "feedback": "Delivery outcome depends on the archive’s response."
             },
             {
               "label": "Pending work",
               "correct": false,
-              "feedback": "Destination evidence is missing despite a recorded send event. The local log documents departure without proving arrival."
+              "feedback": "Arrival is pending but the question asks what was logged."
             },
             {
               "label": "Assignment",
               "correct": false,
-              "feedback": "The request gives Lia a specific task she can accept. The local log documents departure without proving arrival."
+              "feedback": "The station log does not choose who will follow up."
             },
             {
               "label": "Dispatch",
               "correct": true,
-              "feedback": "The local log documents departure without proving arrival."
+              "feedback": "The send record establishes that the series left the source."
             }
           ]
         },
@@ -445,14 +445,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "In the path from order to archive, an open screen only shows your location.",
+          "help": "Look for evidence beyond the sending station.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "Destination evidence is missing despite a recorded send event.",
-          "feedbackIncorrect": "I might duplicate a series that already arrived. Destination evidence is missing despite a recorded send event.",
+          "prompt": "Duda lost the confirmation when the screen froze. How can you prevent a duplicate transfer?",
+          "feedbackCorrect": "You sought confirmation where the series should arrive.",
+          "feedbackIncorrect": "Resending before checking the archive risks duplicating a delivered series.",
           "speaker": "duda",
           "turns": [
             {
@@ -465,22 +465,22 @@
                 },
                 {
                   "label": "Check the destination.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll call the team receiving the series.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "What is the purpose of this statement? “Receipt still needs confirmation.”",
+              "line": "I’m missing the series receipt. How should I flag that at handoff?",
               "options": [
                 {
-                  "label": "Pending work",
+                  "label": "Flag receipt as pending.",
                   "reply": "Destination evidence is missing despite a recorded send event.",
                   "correct": true
                 },
                 {
-                  "label": "I would classify it as Assignment.",
-                  "reply": "The request gives Lia a specific task she can accept.",
+                  "label": "Record that the search was already assigned.",
+                  "reply": "I haven’t arranged who will look for the receipt yet.",
                   "correct": false
                 }
               ]
@@ -491,12 +491,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Identify the missing evidence before assigning the search.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Transmission without confirmation”.",
+          "prompt": "After a network failure, in what order would you investigate a transfer without a receipt?",
           "feedbackCorrect": "Find the last logged event. Identify the missing confirmation.",
           "feedbackIncorrect": "Agree who will check the destination. Record the destination’s response.",
           "items": [
@@ -510,12 +510,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "In the path from order to archive, an open screen only shows your location.",
+          "help": "A request to a colleague still awaits a reply.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Match each statement from the other shift to its function.",
+          "prompt": "The team exchanged messages about an alert. What role does each play in follow-up?",
           "feedbackCorrect": "The logged event proves dispatch but not delivery. Missing confirmation leaves delivery unresolved.",
           "feedbackIncorrect": "A colleague is asked to contact the destination. The receiver’s response establishes arrival.",
           "pairs": [
@@ -541,64 +541,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decide based on what the speaker conveyed.",
+          "help": "Distinguish an open question from confirmed delivery.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "At handoff you hear a single statement and need to classify it for the team.",
-          "prompt": "“We do not know whether the team received the message.” What role does this statement play?",
+          "context": "The workstation is back online and the alert appears under sent items. The archive has no receipt.",
+          "prompt": "If nobody knows whether the alert arrived, how should you classify that information?",
           "options": [
             {
               "label": "Dispatch",
               "correct": false,
-              "feedback": "The logged event proves dispatch but not delivery. Missing confirmation leaves delivery unresolved."
+              "feedback": "Seeing the alert in sent items proves dispatch but leaves arrival open."
             },
             {
               "label": "Pending work",
               "correct": true,
-              "feedback": "Missing confirmation leaves delivery unresolved."
+              "feedback": "Without a receipt, checking arrival remains unfinished work."
             },
             {
               "label": "Outcome",
               "correct": false,
-              "feedback": "The receiver’s response establishes arrival. Missing confirmation leaves delivery unresolved."
+              "feedback": "A missing receipt does not establish failure."
             },
             {
               "label": "Assignment",
               "correct": false,
-              "feedback": "A colleague is asked to contact the destination. Missing confirmation leaves delivery unresolved."
+              "feedback": "Assigning the search requires saying who will check the archive."
             }
           ]
         }
       ],
       "closing": {
         "title": "Resuming safely",
-        "body": "You can now separate the last confirmed step from pending work. Record the response."
+        "body": "At handoff, report the last verified event, the outstanding check and who will follow up."
       },
       "checkpoint": [
         {
-          "prompt": "“We still lack proof that the images arrived.” What role does this statement play?",
+          "prompt": "The reading room has yet to acknowledge receipt. What does the missing receipt mean for the shift?",
           "options": [
             {
               "label": "Assignment",
               "correct": false,
-              "feedback": "A colleague is asked to contact the destination. Missing confirmation leaves delivery unresolved."
+              "feedback": "Noticing a missing receipt does not assign an owner."
             },
             {
               "label": "Outcome",
               "correct": false,
-              "feedback": "The receiver’s response establishes arrival. Missing confirmation leaves delivery unresolved."
+              "feedback": "Silence from the room does not tell whether images arrived."
             },
             {
               "label": "Pending work",
               "correct": true,
-              "feedback": "Missing confirmation leaves delivery unresolved."
+              "feedback": "The shift still needs to verify image arrival."
             },
             {
               "label": "Dispatch",
               "correct": false,
-              "feedback": "The logged event proves dispatch but not delivery. Missing confirmation leaves delivery unresolved."
+              "feedback": "No reply does not even establish that a send occurred."
             }
           ],
           "sourceIds": [
@@ -607,27 +607,27 @@
           ]
         },
         {
-          "prompt": "“Duda, check whether the other workstation received the data.” What role does this statement play?",
+          "prompt": "When Lia asks Duda to check the other workstation, what does she do with the task?",
           "options": [
             {
               "label": "Outcome",
               "correct": false,
-              "feedback": "The receiver’s response establishes arrival. A colleague is asked to contact the destination."
+              "feedback": "The other station’s answer comes after Duda checks."
             },
             {
               "label": "Dispatch",
               "correct": false,
-              "feedback": "The logged event proves dispatch but not delivery. A colleague is asked to contact the destination."
+              "feedback": "Lia gave an instruction rather than sending the series."
             },
             {
               "label": "Pending work",
               "correct": false,
-              "feedback": "Missing confirmation leaves delivery unresolved. A colleague is asked to contact the destination."
+              "feedback": "The uncertainty existed before Lia called Duda by name."
             },
             {
               "label": "Assignment",
               "correct": true,
-              "feedback": "A colleague is asked to contact the destination."
+              "feedback": "Naming Duda and the station establishes who does what."
             }
           ],
           "sourceIds": [
@@ -640,27 +640,27 @@
         "guided": {
           "hook": "Find the last step with evidence, identify what remains and agree who will check it.",
           "item": {
-            "prompt": "“The destination confirmed the full series.” What role does this statement play?",
+            "prompt": "The archive confirmed the entire series arrived. Which part of the investigation just came in?",
             "options": [
               {
                 "label": "Outcome",
                 "correct": true,
-                "feedback": "Destination confirmation resolves the question of arrival."
+                "feedback": "Confirmation of a complete series resolves the delivery question."
               },
               {
                 "label": "Assignment",
                 "correct": false,
-                "feedback": "The request gives Lia a specific task she can accept. Destination confirmation resolves the question of arrival."
+                "feedback": "The check has produced an answer and needs no new assignment."
               },
               {
                 "label": "Dispatch",
                 "correct": false,
-                "feedback": "The local log documents departure without proving arrival. Destination confirmation resolves the question of arrival."
+                "feedback": "The message came from the destination beyond the dispatch record."
               },
               {
                 "label": "Pending work",
                 "correct": false,
-                "feedback": "Destination evidence is missing despite a recorded send event. Destination confirmation resolves the question of arrival."
+                "feedback": "With a complete receipt this open item is resolved."
               }
             ],
             "sourceIds": [
@@ -671,27 +671,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“The log confirms that the message went out.” What role does this statement play?",
+            "prompt": "The message log proves the alert left the room. Which event can you establish?",
             "options": [
               {
                 "label": "Pending work",
                 "correct": false,
-                "feedback": "Missing confirmation leaves delivery unresolved. The logged event proves dispatch but not delivery."
+                "feedback": "The alert may be in transit but departure is the proven event."
               },
               {
                 "label": "Dispatch",
                 "correct": true,
-                "feedback": "The logged event proves dispatch but not delivery."
+                "feedback": "The log entry identifies the message leaving the room."
               },
               {
                 "label": "Outcome",
                 "correct": false,
-                "feedback": "The receiver’s response establishes arrival. The logged event proves dispatch but not delivery."
+                "feedback": "Delivery would need a record from the receiving party."
               },
               {
                 "label": "Assignment",
                 "correct": false,
-                "feedback": "A colleague is asked to contact the destination. The logged event proves dispatch but not delivery."
+                "feedback": "This automatic entry gives nobody a task."
               }
             ],
             "sourceIds": [
@@ -718,7 +718,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “Caio, check the stretcher brakes.”"
+            "text": "Tell me what you’re going to check before we move the stretcher."
           }
         ]
       },
@@ -736,32 +736,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Before moving the stretcher, one colleague addresses another.",
+          "help": "Who is giving the first instruction?",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“Caio, check the stretcher brakes.” What role does this statement play?",
+          "prompt": "At the stretcher Lia says “Caio, check the brakes.” What part of the exchange is she starting?",
           "options": [
             {
               "label": "Request",
               "correct": true,
-              "feedback": "Naming the colleague and the brakes starts the request."
+              "feedback": "Lia addresses Caio by name and specifies the brake check."
             },
             {
               "label": "Read-back",
               "correct": false,
-              "feedback": "The receiver repeats the action and target before acting. Naming the colleague and the brakes starts the request."
+              "feedback": "Caio will read the request back after hearing Lia."
             },
             {
               "label": "Confirmation",
               "correct": false,
-              "feedback": "The sender confirms understanding without claiming completion. Naming the colleague and the brakes starts the request."
+              "feedback": "Caio has not yet replied for Lia to verify his understanding."
             },
             {
               "label": "Task result",
               "correct": false,
-              "feedback": "The past tense reports execution after the agreement. Naming the colleague and the brakes starts the request."
+              "feedback": "Requesting a check does not establish that the brakes were checked."
             }
           ]
         },
@@ -769,14 +769,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Before moving the stretcher, one colleague addresses another.",
+          "help": "Include the action and the part of the stretcher.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "The receiver repeats the action and target before acting.",
-          "feedbackIncorrect": "If I only say I heard, Lia cannot tell what I understood. The receiver repeats the action and target before acting.",
+          "prompt": "Duda heard the request about the brakes. How can Lia tell exactly what Duda understood?",
+          "feedbackCorrect": "A read-back lets the sender catch a mistaken target before action.",
+          "feedbackIncorrect": "Just saying “I heard” leaves the choice of brakes unclear.",
           "speaker": "duda",
           "turns": [
             {
@@ -784,7 +784,7 @@
               "options": [
                 {
                   "label": "Repeat the task.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll say aloud what I plan to check.",
                   "correct": true
                 },
                 {
@@ -795,15 +795,15 @@
               ]
             },
             {
-              "line": "What is the purpose of this statement? “I will check the stretcher brakes.”",
+              "line": "If I answer “I’ll check the stretcher brakes,” which part of the loop have I completed?",
               "options": [
                 {
-                  "label": "I would classify it as Confirmation.",
-                  "reply": "The sender confirms understanding without claiming completion.",
+                  "label": "You confirmed the receiver’s response.",
+                  "reply": "But Lia still has to tell me whether I understood her request.",
                   "correct": false
                 },
                 {
-                  "label": "Read-back",
+                  "label": "You read the request back.",
                   "reply": "The receiver repeats the action and target before acting.",
                   "correct": true
                 }
@@ -815,12 +815,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Understanding is confirmed before completed work is reported.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Request with a matching read-back”.",
+          "prompt": "If Caio heard the request accurately, how do the statements run through completion of the task?",
           "feedbackCorrect": "Address the request to a colleague. Listen to the read-back.",
           "feedbackIncorrect": "Confirm the read-back matches the request. Receive the report after completion.",
           "items": [
@@ -834,44 +834,44 @@
           "id": "i4",
           "type": "blitz",
           "role": "practice",
-          "help": "Before moving the stretcher, one colleague addresses another.",
+          "help": "Ask who is speaking and whether the action is over.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Check Duda’s notes one at a time.",
+          "prompt": "In the door drill Lia reads back her task and later reports the result. Which classifications fit the exchange?",
           "feedbackCorrect": "The receiver repeats the action and target.",
           "feedbackIncorrect": "Understanding a task and reporting completion are separate events.",
           "statements": [
             {
-              "text": "Proposed entry · “I will check the room door.” · Request.",
+              "text": "“I will check the room door.” · Request.",
               "correct": false,
-              "feedback": "The receiver says back what they intend to do. The requester opens by naming the action and the colleague."
+              "feedback": "The speaker plans to act rather than asking someone else."
             },
             {
-              "text": "Proposed entry · “I will check the room door.” · Read-back.",
+              "text": "“I will check the room door.” · Read-back.",
               "correct": true,
-              "feedback": "The receiver says back what they intend to do."
+              "feedback": "The receiver repeats what she will check in the room."
             },
             {
-              "text": "Proposed entry · “Yes, the room door is what I asked for.” · Confirmation.",
+              "text": "“Yes, the room door is what I asked for.” · Confirmation.",
               "correct": true,
-              "feedback": "The person who started the exchange validates the interpretation."
+              "feedback": "The sender recognizes the door named in the request."
             },
             {
-              "text": "Proposed entry · “Lia, check the room door.” · Task result.",
+              "text": "“Lia, check the room door.” · Task result.",
               "correct": false,
-              "feedback": "The requester opens by naming the action and the colleague. The colleague reports completed work after agreeing on the task."
+              "feedback": "The instruction to Lia leaves the check for later."
             },
             {
-              "text": "Proposed entry · “Yes, the room door is what I asked for.” · Read-back.",
+              "text": "“Yes, the room door is what I asked for.” · Read-back.",
               "correct": false,
-              "feedback": "The person who started the exchange validates the interpretation. The receiver says back what they intend to do."
+              "feedback": "The person who requested the door check is validating the reply."
             },
             {
-              "text": "Proposed entry · “Lia, check the room door.” · Request.",
+              "text": "“Lia, check the room door.” · Request.",
               "correct": true,
-              "feedback": "The requester opens by naming the action and the colleague."
+              "feedback": "Lia receives a specific task about the room door."
             }
           ]
         },
@@ -879,32 +879,32 @@
           "id": "i5",
           "type": "explainer",
           "role": "transfer",
-          "help": "Read the new case carefully.",
+          "help": "Follow the direction of the second arrow.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Step through the three frames and solve another case.",
+          "prompt": "In the stretcher diagram, what path does the request follow until Lia knows it was understood?",
           "options": [
             {
               "label": "Request",
               "correct": false,
-              "feedback": "The requester opens by naming the action and the colleague. The receiver says back what they intend to do."
+              "feedback": "The original request came from the person addressing Lia, not her reply."
             },
             {
               "label": "Task result",
               "correct": false,
-              "feedback": "The colleague reports completed work after agreeing on the task. The receiver says back what they intend to do."
+              "feedback": "“I will check” places the list review in the future."
             },
             {
               "label": "Read-back",
               "correct": true,
-              "feedback": "The receiver says back what they intend to do."
+              "feedback": "Lia repeated the same action on the same list."
             },
             {
               "label": "Confirmation",
               "correct": false,
-              "feedback": "The person who started the exchange validates the interpretation. The receiver says back what they intend to do."
+              "feedback": "The sender still needs to verify Lia’s understanding."
             }
           ],
           "diagramId": "confirmacao-em-circuito",
@@ -927,31 +927,31 @@
       ],
       "closing": {
         "title": "Closed-loop communication",
-        "body": "You can now close a message with a read-back and confirmation. Understanding a task and reporting completion are separate events."
+        "body": "The loop closes when the sender verifies the read-back. After acting, remember to report the outcome too."
       },
       "checkpoint": [
         {
-          "prompt": "“I understand I am to check the series identifier.” What role does this statement play?",
+          "prompt": "Duda replies “I understand I need to check the series identifier.” Which step did she just complete?",
           "options": [
             {
               "label": "Confirmation",
               "correct": false,
-              "feedback": "The person who started the exchange validates the interpretation. The receiver says back what they intend to do."
+              "feedback": "Duda receives the instruction rather than validating someone else’s reply."
             },
             {
               "label": "Request",
               "correct": false,
-              "feedback": "The requester opens by naming the action and the colleague. The receiver says back what they intend to do."
+              "feedback": "The statement echoes the request instead of starting a new task."
             },
             {
               "label": "Task result",
               "correct": false,
-              "feedback": "The colleague reports completed work after agreeing on the task. The receiver says back what they intend to do."
+              "feedback": "Saying a check is needed leaves the action undone."
             },
             {
               "label": "Read-back",
               "correct": true,
-              "feedback": "The receiver says back what they intend to do."
+              "feedback": "Duda states what she understood about identifying the series."
             }
           ],
           "sourceIds": [
@@ -960,27 +960,27 @@
           ]
         },
         {
-          "prompt": "“Yes, you repeated exactly the check I requested.” What role does this statement play?",
+          "prompt": "The sender says “That is exactly the check I requested.” What has the sender just given the team?",
           "options": [
             {
               "label": "Confirmation",
               "correct": true,
-              "feedback": "The person who started the exchange validates the interpretation."
+              "feedback": "The sender checks the reply against the original intent and confirms it."
             },
             {
               "label": "Task result",
               "correct": false,
-              "feedback": "The colleague reports completed work after agreeing on the task. The person who started the exchange validates the interpretation."
+              "feedback": "The exchange can close before anyone touches the equipment."
             },
             {
               "label": "Request",
               "correct": false,
-              "feedback": "The requester opens by naming the action and the colleague. The person who started the exchange validates the interpretation."
+              "feedback": "The words “I requested” refer to an earlier instruction."
             },
             {
               "label": "Read-back",
               "correct": false,
-              "feedback": "The receiver says back what they intend to do. The person who started the exchange validates the interpretation."
+              "feedback": "The original sender speaks after hearing the colleague’s read-back."
             }
           ],
           "sourceIds": [
@@ -993,27 +993,27 @@
         "guided": {
           "hook": "The receiver repeats the action and target.",
           "item": {
-            "prompt": "“I just finished checking the brakes.” What role does this statement play?",
+            "prompt": "After touching the brakes Caio says “I’ve just checked them.” What does that statement add?",
             "options": [
               {
                 "label": "Confirmation",
                 "correct": false,
-                "feedback": "The sender confirms understanding without claiming completion. The past tense reports execution after the agreement."
+                "feedback": "Caio reports his own work rather than verifying what he heard."
               },
               {
                 "label": "Task result",
                 "correct": true,
-                "feedback": "The past tense reports execution after the agreement."
+                "feedback": "“Just checked” places the action in the immediate past."
               },
               {
                 "label": "Read-back",
                 "correct": false,
-                "feedback": "The receiver repeats the action and target before acting. The past tense reports execution after the agreement."
+                "feedback": "Reading back the task would express intent before the brake check."
               },
               {
                 "label": "Request",
                 "correct": false,
-                "feedback": "Naming the colleague and the brakes starts the request. The past tense reports execution after the agreement."
+                "feedback": "Caio is not asking another colleague to act."
               }
             ],
             "sourceIds": [
@@ -1024,27 +1024,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Lia, check the room door.” What role does this statement play?",
+            "prompt": "In the next room Caio opens with “Lia, check the door.” What does that first statement do?",
             "options": [
               {
                 "label": "Confirmation",
                 "correct": false,
-                "feedback": "The person who started the exchange validates the interpretation. The requester opens by naming the action and the colleague."
+                "feedback": "The opening lacks a reply for Caio to confirm."
               },
               {
                 "label": "Read-back",
                 "correct": false,
-                "feedback": "The receiver says back what they intend to do. The requester opens by naming the action and the colleague."
+                "feedback": "Lia still needs to say what she understood about the door."
               },
               {
                 "label": "Request",
                 "correct": true,
-                "feedback": "The requester opens by naming the action and the colleague."
+                "feedback": "Caio specifies the recipient and the item to check."
               },
               {
                 "label": "Task result",
                 "correct": false,
-                "feedback": "The colleague reports completed work after agreeing on the task. The requester opens by naming the action and the colleague."
+                "feedback": "The door’s condition remains unknown until checked."
               }
             ],
             "sourceIds": [
@@ -1071,7 +1071,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “Someone needs to check the door.”"
+            "text": "I’ll wait for an answer before leaving the room."
           }
         ]
       },
@@ -1089,32 +1089,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "At handoff a general announcement can leave the door unchecked.",
+          "help": "Look for who took the door check in that sentence.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“Someone needs to check the door.” What role does this statement play?",
+          "prompt": "At room handoff someone says “We need to check the door.” Without naming anyone, what kind of message did they leave?",
           "options": [
             {
               "label": "Acceptance",
               "correct": false,
-              "feedback": "The person accepts the task without predicting the outcome. Someone leaves open who will take responsibility for checking."
+              "feedback": "Without anyone answering personally there is no acceptance yet."
             },
             {
               "label": "General notice",
               "correct": true,
-              "feedback": "Someone leaves open who will take responsibility for checking."
+              "feedback": "The team heard the need without anyone being singled out."
             },
             {
               "label": "Final report",
               "correct": false,
-              "feedback": "The report describes the observed state after the check. Someone leaves open who will take responsibility for checking."
+              "feedback": "Reporting the result would require knowing the door’s condition."
             },
             {
               "label": "Directed request",
               "correct": false,
-              "feedback": "Duda has been addressed but has yet to answer the request. Someone leaves open who will take responsibility for checking."
+              "feedback": "Knowing which door to check does not say who will check it."
             }
           ]
         },
@@ -1122,14 +1122,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "At handoff a general announcement can leave the door unchecked.",
+          "help": "Hearing her name does not mean Lia is available.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "Duda has been addressed but has yet to answer the request.",
-          "feedbackIncorrect": "Lia may be busy and has not answered yet. Duda has been addressed but has yet to answer the request.",
+          "prompt": "Duda called Lia and marked the task accepted. What should she hear before marking it?",
+          "feedbackCorrect": "You distinguished naming someone from hearing a commitment.",
+          "feedbackIncorrect": "Keep the task open until someone takes responsibility.",
           "speaker": "duda",
           "turns": [
             {
@@ -1142,22 +1142,22 @@
                 },
                 {
                   "label": "Wait for acceptance.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll wait for Lia to speak.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "What is the purpose of this statement? “Duda, can you check the door?”",
+              "line": "When Lia asked “Duda, can you check the door?”, how did she address me?",
               "options": [
                 {
-                  "label": "Directed request",
+                  "label": "She addressed you directly.",
                   "reply": "Duda has been addressed but has yet to answer the request.",
                   "correct": true
                 },
                 {
-                  "label": "I would classify it as Acceptance.",
-                  "reply": "The person accepts the task without predicting the outcome.",
+                  "label": "She recorded your acceptance already.",
+                  "reply": "But I was asked and haven’t said whether I can yet.",
                   "correct": false
                 }
               ]
@@ -1168,12 +1168,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Caio joins after Lia answers.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Reassignment after a refusal”.",
+          "prompt": "Lia was busy and declined the door check. How did responsibility change hands starting with the first request?",
           "feedbackCorrect": "Ask Lia if she can check the door. Hear Lia decline because she is busy.",
           "feedbackIncorrect": "Redirect the request to Caio. Confirm that Caio accepted.",
           "items": [
@@ -1187,12 +1187,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "At handoff a general announcement can leave the door unchecked.",
+          "help": "Notice the difference between “can you?” and “I will.”",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Match each statement from the other shift to its function.",
+          "prompt": "During list review, which statements leave the task open and which show commitment or a result?",
           "feedbackCorrect": "Without a name or acceptance, the task still lacks an owner. Addressing someone directly invites acceptance or refusal.",
           "feedbackIncorrect": "A first-person commitment establishes who will act. The statement gives a finding from completed work.",
           "pairs": [
@@ -1218,64 +1218,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decide based on what the speaker conveyed.",
+          "help": "Identify the person the question addresses.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "At handoff you hear a single statement and need to classify it for the team.",
-          "prompt": "“Lia, could you review the list?” What role does this statement play?",
+          "context": "The series list needs review before handoff. Lia has not answered yet.",
+          "prompt": "By asking “Lia, could you review the list?”, what step does Caio take beyond alerting the group?",
           "options": [
             {
               "label": "Final report",
               "correct": false,
-              "feedback": "The statement gives a finding from completed work. Addressing someone directly invites acceptance or refusal."
+              "feedback": "The list review is still a request with no reported outcome."
             },
             {
               "label": "Acceptance",
               "correct": false,
-              "feedback": "A first-person commitment establishes who will act. Addressing someone directly invites acceptance or refusal."
+              "feedback": "Lia has yet to reply and make a commitment."
             },
             {
               "label": "General notice",
               "correct": false,
-              "feedback": "Without a name or acceptance, the task still lacks an owner. Addressing someone directly invites acceptance or refusal."
+              "feedback": "Naming Lia takes the question beyond a general notice."
             },
             {
               "label": "Directed request",
               "correct": true,
-              "feedback": "Addressing someone directly invites acceptance or refusal."
+              "feedback": "Lia knows Caio expects an answer from her."
             }
           ]
         }
       ],
       "closing": {
         "title": "Who took responsibility?",
-        "body": "You can now identify a task without acceptance at handoff. Acceptance marks commitment while the final report gives the result."
+        "body": "Before leaving the room, know who accepted the task and when they will report back. If they decline, find another owner."
       },
       "checkpoint": [
         {
-          "prompt": "“Caio, can you check room access?” What role does this statement play?",
+          "prompt": "When Lia asks “Caio, can you check room access?”, how is she routing the task?",
           "options": [
             {
               "label": "Directed request",
               "correct": true,
-              "feedback": "Addressing someone directly invites acceptance or refusal."
+              "feedback": "By naming Caio, Lia chose whom to ask for the check."
             },
             {
               "label": "General notice",
               "correct": false,
-              "feedback": "Without a name or acceptance, the task still lacks an owner. Addressing someone directly invites acceptance or refusal."
+              "feedback": "Even with the team present, Lia addressed one person."
             },
             {
               "label": "Acceptance",
               "correct": false,
-              "feedback": "A first-person commitment establishes who will act. Addressing someone directly invites acceptance or refusal."
+              "feedback": "Only Caio can say whether he is free to take it on."
             },
             {
               "label": "Final report",
               "correct": false,
-              "feedback": "The statement gives a finding from completed work. Addressing someone directly invites acceptance or refusal."
+              "feedback": "The question gives no assessment of room access."
             }
           ],
           "sourceIds": [
@@ -1284,27 +1284,27 @@
           ]
         },
         {
-          "prompt": "“I agree to check access.” What role does this statement play?",
+          "prompt": "Caio replies “I’ll take the access check.” What can already be marked on the sheet?",
           "options": [
             {
               "label": "General notice",
               "correct": false,
-              "feedback": "Without a name or acceptance, the task still lacks an owner. A first-person commitment establishes who will act."
+              "feedback": "Caio speaks for himself rather than announcing a general need."
             },
             {
               "label": "Acceptance",
               "correct": true,
-              "feedback": "A first-person commitment establishes who will act."
+              "feedback": "Caio’s commitment identifies who owns the access check."
             },
             {
               "label": "Directed request",
               "correct": false,
-              "feedback": "Addressing someone directly invites acceptance or refusal. A first-person commitment establishes who will act."
+              "feedback": "The request preceded Caio’s answer."
             },
             {
               "label": "Final report",
               "correct": false,
-              "feedback": "The statement gives a finding from completed work. A first-person commitment establishes who will act."
+              "feedback": "Accepting does not mean Caio already inspected the passage."
             }
           ],
           "sourceIds": [
@@ -1317,27 +1317,27 @@
         "guided": {
           "hook": "Name the person, state what remains and wait for explicit acceptance.",
           "item": {
-            "prompt": "“I checked the door and it is closed.” What role does this statement play?",
+            "prompt": "Lia says she checked the door and found it closed. Which step conveys that observation?",
             "options": [
               {
                 "label": "Acceptance",
                 "correct": false,
-                "feedback": "The person accepts the task without predicting the outcome. The report describes the observed state after the check."
+                "feedback": "Lia went beyond accepting the job and described what she found."
               },
               {
                 "label": "Directed request",
                 "correct": false,
-                "feedback": "Duda has been addressed but has yet to answer the request. The report describes the observed state after the check."
+                "feedback": "The statement reports door status without requesting action."
               },
               {
                 "label": "Final report",
                 "correct": true,
-                "feedback": "The report describes the observed state after the check."
+                "feedback": "Learning that the door is closed completes the check."
               },
               {
                 "label": "General notice",
                 "correct": false,
-                "feedback": "Someone leaves open who will take responsibility for checking. The report describes the observed state after the check."
+                "feedback": "Reporting a finding differs from announcing a need."
               }
             ],
             "sourceIds": [
@@ -1348,27 +1348,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“We need someone to review the list.” What role does this statement play?",
+            "prompt": "The team receives “Someone needs to review the list.” Until someone is named, what kind of notice is this?",
             "options": [
               {
                 "label": "Final report",
                 "correct": false,
-                "feedback": "The statement gives a finding from completed work. Without a name or acceptance, the task still lacks an owner."
+                "feedback": "Nobody has reported a finding about the list yet."
               },
               {
                 "label": "Acceptance",
                 "correct": false,
-                "feedback": "A first-person commitment establishes who will act. Without a name or acceptance, the task still lacks an owner."
+                "feedback": "The group is still waiting for someone to commit."
               },
               {
                 "label": "Directed request",
                 "correct": false,
-                "feedback": "Addressing someone directly invites acceptance or refusal. Without a name or acceptance, the task still lacks an owner."
+                "feedback": "“Someone” does not identify the colleague expected to reply."
               },
               {
                 "label": "General notice",
                 "correct": true,
-                "feedback": "Without a name or acceptance, the task still lacks an owner."
+                "feedback": "The need reached the group without a named recipient."
               }
             ],
             "sourceIds": [
@@ -1395,7 +1395,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “Let’s pause setup now.”"
+            "text": "Start with what you can see next to the table."
           }
         ]
       },
@@ -1413,33 +1413,33 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "When you notice a hazard, call for a pause immediately.",
+          "help": "Notice the immediate effect on the work.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "“Let’s pause setup now.” What role does this statement play?",
+          "prompt": "Seeing the open door, Lia says “Let’s stop setup now.” What is she asking the team for?",
           "options": [
             {
               "label": "Potential risk",
               "correct": false,
-              "feedback": "Possible exposure explains why that position matters. The request interrupts the sequence before proceeding with risk."
+              "feedback": "The door prompted Lia to speak but she did not predict a consequence."
             },
             {
               "label": "Proposed check",
               "correct": false,
-              "feedback": "The review offers a specific action to address the risk. The request interrupts the sequence before proceeding with risk."
+              "feedback": "A specific check would follow the stop in setup."
             },
             {
               "label": "Pause",
               "correct": true,
-              "feedback": "The request interrupts the sequence before proceeding with risk."
+              "feedback": "“Now” asks the team to suspend action immediately."
             },
             {
               "label": "Observation",
               "correct": false,
-              "feedback": "Position is a visible fact another colleague can verify. The request interrupts the sequence before proceeding with risk."
+              "feedback": "Door position is visible but the statement calls for a stop."
             }
           ]
         },
@@ -1447,15 +1447,15 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "When you notice a hazard, call for a pause immediately.",
+          "help": "Who can help if the first attempt fails?",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "Position is a visible fact another colleague can verify.",
-          "feedbackIncorrect": "Silence leaves the risk unresolved during setup. Position is a visible fact another colleague can verify.",
+          "prompt": "The team did not respond when Duda flagged a hazard. How can she keep the warning active while work stays paused?",
+          "feedbackCorrect": "You kept work paused and took the observation to someone who can act.",
+          "feedbackIncorrect": "The first warning describes the person’s position. The team still needs to review protection.",
           "speaker": "duda",
           "turns": [
             {
@@ -1463,7 +1463,7 @@
               "options": [
                 {
                   "label": "Keep the pause and escalate.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll call the supervisor while setup stays paused.",
                   "correct": true
                 },
                 {
@@ -1474,15 +1474,15 @@
               ]
             },
             {
-              "line": "What is the purpose of this statement? “I see someone next to the table.”",
+              "line": "I said I saw someone beside the table. Which part of the warning have I given?",
               "options": [
                 {
-                  "label": "I would classify it as Potential risk.",
-                  "reply": "Possible exposure explains why that position matters.",
+                  "label": "You already predicted the exposure risk.",
+                  "reply": "I haven’t said what might happen to that person yet.",
                   "correct": false
                 },
                 {
-                  "label": "Observation",
+                  "label": "You described what you saw.",
                   "reply": "Position is a visible fact another colleague can verify.",
                   "correct": true
                 }
@@ -1494,13 +1494,13 @@
           "id": "i3",
           "type": "matching",
           "role": "practice",
-          "help": "When you notice a hazard, call for a pause immediately.",
+          "help": "Separate what everyone can see from what might happen.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Match each description to its result.",
+          "prompt": "In the X-ray room, what purpose does each statement about the person by the table serve?",
           "feedbackCorrect": "Describe what you see, explain the concern and propose a specific check.",
           "feedbackIncorrect": "The scene shows what to look for before exposure.",
           "pairs": [
@@ -1526,13 +1526,13 @@
           "id": "i4",
           "type": "risk-hunt",
           "role": "practice",
-          "help": "When you notice a hazard, call for a pause immediately.",
+          "help": "Trace the light field and inspect barriers around the table.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Before exposure, flag situations requiring a pause and protection review. The companion need not stay.",
+          "prompt": "The companion can leave the room. Which parts of the scene require a pause and protection review before exposure?",
           "feedbackCorrect": "The door, field and presence of the companion need review.",
           "feedbackIncorrect": "Check access to the corridor, field size and anyone without a barrier.",
           "diagramId": "sala-com-riscos",
@@ -1588,13 +1588,13 @@
           "id": "i5",
           "type": "ordering",
           "role": "transfer",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Make the second attempt while work is still paused.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Unanswered warning”.",
+          "prompt": "If nobody answers the warning in the room, how do you proceed from the pause to involving the supervisor?",
           "feedbackCorrect": "Request an immediate pause. Explain the observed risk.",
           "feedbackIncorrect": "If unanswered, repeat the concern. If silence persists, involve the supervisor.",
           "items": [
@@ -1607,31 +1607,31 @@
       ],
       "closing": {
         "title": "Speaking up in the room",
-        "body": "You can now request a pause based on a concrete observation. The scene shows what to look for before exposure."
+        "body": "Call for a pause, describe the observation and explain your concern. If nobody responds, keep work paused and involve the supervisor."
       },
       "checkpoint": [
         {
-          "prompt": "“The cable runs across the walkway.” What role does this statement play?",
+          "prompt": "By saying “The cable crosses the walkway,” which part of the problem does Duda describe directly?",
           "options": [
             {
               "label": "Proposed check",
               "correct": false,
-              "feedback": "The suggestion sets out a check to reduce risk. The colleague reports a directly observable fact."
+              "feedback": "Describing the cable does not yet suggest how to move it."
             },
             {
               "label": "Observation",
               "correct": true,
-              "feedback": "The colleague reports a directly observable fact."
+              "feedback": "Any colleague can look down and verify the position."
             },
             {
               "label": "Pause",
               "correct": false,
-              "feedback": "The immediate instruction stops the current action. The colleague reports a directly observable fact."
+              "feedback": "The cable may warrant a pause but Duda did not request one here."
             },
             {
               "label": "Potential risk",
               "correct": false,
-              "feedback": "The speaker anticipates a possible consequence of what was seen. The colleague reports a directly observable fact."
+              "feedback": "Duda has yet to say what could happen to someone walking by."
             }
           ],
           "sourceIds": [
@@ -1641,27 +1641,27 @@
           ]
         },
         {
-          "prompt": "“I am concerned someone could trip on the cable.” What role does this statement play?",
+          "prompt": "A colleague fears someone may trip on the cable. What does that concern add to the room description?",
           "options": [
             {
               "label": "Pause",
               "correct": false,
-              "feedback": "The immediate instruction stops the current action. The speaker anticipates a possible consequence of what was seen."
+              "feedback": "Predicting a fall can motivate a stop without requesting one."
             },
             {
               "label": "Proposed check",
               "correct": false,
-              "feedback": "The suggestion sets out a check to reduce risk. The speaker anticipates a possible consequence of what was seen."
+              "feedback": "The concern does not specify how to clear the passage."
             },
             {
               "label": "Potential risk",
               "correct": true,
-              "feedback": "The speaker anticipates a possible consequence of what was seen."
+              "feedback": "Tripping is a possible consequence of the cable’s position."
             },
             {
               "label": "Observation",
               "correct": false,
-              "feedback": "The colleague reports a directly observable fact. The speaker anticipates a possible consequence of what was seen."
+              "feedback": "The cable is visible but no actual trip was reported."
             }
           ],
           "sourceIds": [
@@ -1675,27 +1675,27 @@
         "guided": {
           "hook": "Describe what you see, explain the concern and propose a specific check.",
           "item": {
-            "prompt": "“Let’s review protection with the supervisor.” What role does this statement play?",
+            "prompt": "Lia suggests reviewing protection with the supervisor. Which component of the warning offers a next step?",
             "options": [
               {
                 "label": "Pause",
                 "correct": false,
-                "feedback": "The request interrupts the sequence before proceeding with risk. The review offers a specific action to address the risk."
+                "feedback": "Keeping work paused protects the group while review is arranged."
               },
               {
                 "label": "Potential risk",
                 "correct": false,
-                "feedback": "Possible exposure explains why that position matters. The review offers a specific action to address the risk."
+                "feedback": "The review addresses danger rather than predicting a consequence."
               },
               {
                 "label": "Observation",
                 "correct": false,
-                "feedback": "Position is a visible fact another colleague can verify. The review offers a specific action to address the risk."
+                "feedback": "Lia describes future work rather than something visible now."
               },
               {
                 "label": "Proposed check",
                 "correct": true,
-                "feedback": "The review offers a specific action to address the risk."
+                "feedback": "Consulting the supervisor gives the team a concrete protection check."
               }
             ],
             "sourceIds": [
@@ -1707,27 +1707,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Pause the transfer for a moment.” What role does this statement play?",
+            "prompt": "Seeing a loose wheel, Caio says “Stop the transfer for a moment.” What does he ask for before explaining why?",
             "options": [
               {
                 "label": "Pause",
                 "correct": true,
-                "feedback": "The immediate instruction stops the current action."
+                "feedback": "Caio wants motion stopped before discussing the wheel."
               },
               {
                 "label": "Observation",
                 "correct": false,
-                "feedback": "The colleague reports a directly observable fact. The immediate instruction stops the current action."
+                "feedback": "The loose wheel is the cause still to be explained."
               },
               {
                 "label": "Proposed check",
                 "correct": false,
-                "feedback": "The suggestion sets out a check to reduce risk. The immediate instruction stops the current action."
+                "feedback": "Checking brakes would follow the request to stop."
               },
               {
                 "label": "Potential risk",
                 "correct": false,
-                "feedback": "The speaker anticipates a possible consequence of what was seen. The immediate instruction stops the current action."
+                "feedback": "The statement has yet to mention possible stretcher movement."
               }
             ],
             "sourceIds": [
@@ -1755,7 +1755,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Let’s look at this example. “We want to track every series to its destination.”"
+            "text": "Let’s rehearse an outage before assigning stations."
           }
         ]
       },
@@ -1773,32 +1773,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Before the shift trace the path from order to archive.",
+          "help": "Is this a shared outcome or one person’s task?",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“We want to track every series to its destination.” What role does this statement play?",
+          "prompt": "The team opens the shift with “We want to track each series to its destination.” What has it defined?",
           "options": [
             {
               "label": "Trigger",
               "correct": false,
-              "feedback": "The visible alert tells the team when to switch plans. The desired outcome guides the team throughout the shift."
+              "feedback": "Tracking series is an ongoing aim rather than a fault alert."
             },
             {
               "label": "Assigned role",
               "correct": false,
-              "feedback": "The statement assigns a routine task to a named person. The desired outcome guides the team throughout the shift."
+              "feedback": "The statement does not name who will monitor transfers."
             },
             {
               "label": "Fallback",
               "correct": false,
-              "feedback": "The agreed response defines what to do if the archive fails. The desired outcome guides the team throughout the shift."
+              "feedback": "The team still needs a response if the queue stops."
             },
             {
               "label": "Shared goal",
               "correct": true,
-              "feedback": "The desired outcome guides the team throughout the shift."
+              "feedback": "Everyone shares the intended outcome of tracking each series."
             }
           ]
         },
@@ -1806,14 +1806,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Before the shift trace the path from order to archive.",
+          "help": "Agree who watches the queue and when to change plans.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda wants a second opinion. Answer both questions.",
-          "feedbackCorrect": "The statement assigns a routine task to a named person.",
-          "feedbackIncorrect": "When the failure occurs we could all be waiting for someone to act. The statement assigns a routine task to a named person.",
+          "prompt": "Duda knows the shift goal but the archive may fail. How can she complete the plan before the first exam?",
+          "feedbackCorrect": "The shift starts with a queue monitor and a fallback in place.",
+          "feedbackIncorrect": "Without assigned duties the alert may arrive unnoticed.",
           "speaker": "duda",
           "turns": [
             {
@@ -1826,22 +1826,22 @@
                 },
                 {
                   "label": "Assign roles and a fallback.",
-                  "reply": "I’ll check it that way.",
+                  "reply": "I’ll ask each colleague to repeat their part.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "What is the purpose of this statement? “Caio monitors the transfer queue.”",
+              "line": "If Caio watches the transfer queue, what have we settled for him?",
               "options": [
                 {
-                  "label": "Assigned role",
+                  "label": "He knows his role.",
                   "reply": "The statement assigns a routine task to a named person.",
                   "correct": true
                 },
                 {
-                  "label": "I would classify it as Trigger.",
-                  "reply": "The visible alert tells the team when to switch plans.",
+                  "label": "He already received the fault alert.",
+                  "reply": "But no alert has appeared on the panel yet.",
                   "correct": false
                 }
               ]
@@ -1852,12 +1852,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Look for what each step needs from the previous one.",
+          "help": "Decide what to monitor before agreeing on a failure response.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstruct the agreed sequence for this case “Archive downtime plan”.",
+          "prompt": "Lia wants to end the briefing with the team repeating the plan. How should the discussion progress from the tracking goal?",
           "feedbackCorrect": "Set the goal of tracking each series. Assign queue monitoring.",
           "feedbackIncorrect": "Agree how to respond to an outage alert. Ask the team to repeat the agreed plan.",
           "items": [
@@ -1871,12 +1871,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "Before the shift trace the path from order to archive.",
+          "help": "A blockage triggers action and the alternate route is a response.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Match each statement from the other shift to its function.",
+          "prompt": "How does each statement help the team organize its plan to keep the corridor clear?",
           "feedbackCorrect": "The goal describes the team’s desired outcome. One person is assigned routine monitoring.",
           "feedbackIncorrect": "An observable change signals a need to review the plan. The conditional action explains how to respond to the problem.",
           "pairs": [
@@ -1902,64 +1902,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decide based on what the speaker conveyed.",
+          "help": "Look for the link between a name and routine work.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "At handoff you hear a single statement and need to classify it for the team.",
-          "prompt": "“Duda monitors corridor traffic.” What role does this statement play?",
+          "context": "The group has agreed to keep the passage clear. Each colleague now needs to know their part.",
+          "prompt": "By announcing that Duda monitors corridor traffic, what has Lia specified for the shift?",
           "options": [
             {
               "label": "Fallback",
               "correct": false,
-              "feedback": "The conditional action explains how to respond to the problem. One person is assigned routine monitoring."
+              "feedback": "Routine traffic is monitored before a detour is needed."
             },
             {
               "label": "Assigned role",
               "correct": true,
-              "feedback": "One person is assigned routine monitoring."
+              "feedback": "Duda is responsible for watching movement in the corridor."
             },
             {
               "label": "Shared goal",
               "correct": false,
-              "feedback": "The goal describes the team’s desired outcome. One person is assigned routine monitoring."
+              "feedback": "The team agreed on the goal before naming Duda."
             },
             {
               "label": "Trigger",
               "correct": false,
-              "feedback": "An observable change signals a need to review the plan. One person is assigned routine monitoring."
+              "feedback": "No blockage requiring a change of plan is reported."
             }
           ]
         }
       ],
       "closing": {
         "title": "Pre-shift briefing",
-        "body": "You can now assign roles and agree on a fallback for a failure. Regroup when conditions change."
+        "body": "End the briefing by hearing each colleague explain their task and the trigger for switching plans. Clear up questions before an outage."
       },
       "checkpoint": [
         {
-          "prompt": "“Lia monitors the alert panel.” What role does this statement play?",
+          "prompt": "During briefing Caio records that Lia watches the alert panel. Which part of the plan did he document?",
           "options": [
             {
               "label": "Shared goal",
               "correct": false,
-              "feedback": "The goal describes the team’s desired outcome. One person is assigned routine monitoring."
+              "feedback": "The goal covers the whole group while this entry singles out Lia."
             },
             {
               "label": "Trigger",
               "correct": false,
-              "feedback": "An observable change signals a need to review the plan. One person is assigned routine monitoring."
+              "feedback": "Watching the panel is routine work rather than the alert that triggers change."
             },
             {
               "label": "Assigned role",
               "correct": true,
-              "feedback": "One person is assigned routine monitoring."
+              "feedback": "Lia’s name is linked to monitoring the panel."
             },
             {
               "label": "Fallback",
               "correct": false,
-              "feedback": "The conditional action explains how to respond to the problem. One person is assigned routine monitoring."
+              "feedback": "The monitoring duty starts before any outage procedure."
             }
           ],
           "sourceIds": [
@@ -1968,27 +1968,27 @@
           ]
         },
         {
-          "prompt": "“The panel has just reported connection failure.” What role does this statement play?",
+          "prompt": "The panel reports a lost connection. If the team agreed to switch procedures at that point, what does the alert represent?",
           "options": [
             {
               "label": "Assigned role",
               "correct": false,
-              "feedback": "One person is assigned routine monitoring. An observable change signals a need to review the plan."
+              "feedback": "The panel reports a condition without assigning a role."
             },
             {
               "label": "Shared goal",
               "correct": false,
-              "feedback": "The goal describes the team’s desired outcome. An observable change signals a need to review the plan."
+              "feedback": "Connection loss hinders the goal rather than defining it."
             },
             {
               "label": "Fallback",
               "correct": false,
-              "feedback": "The conditional action explains how to respond to the problem. An observable change signals a need to review the plan."
+              "feedback": "The alternate procedure is the response following the alert."
             },
             {
               "label": "Trigger",
               "correct": true,
-              "feedback": "An observable change signals a need to review the plan."
+              "feedback": "The visible fault marks the agreed time to switch procedures."
             }
           ],
           "sourceIds": [
@@ -2001,27 +2001,27 @@
         "guided": {
           "hook": "State a shared goal, assign roles and agree on an observable trigger for changing plans.",
           "item": {
-            "prompt": "“On failure Lia starts the downtime procedure.” What role does this statement play?",
+            "prompt": "If the archive fails, Lia will start the alternate procedure. Which part of the briefing set out that response?",
             "options": [
               {
                 "label": "Fallback",
                 "correct": true,
-                "feedback": "The agreed response defines what to do if the archive fails."
+                "feedback": "Starting the alternate procedure is the prepared failure response."
               },
               {
                 "label": "Shared goal",
                 "correct": false,
-                "feedback": "The desired outcome guides the team throughout the shift. The agreed response defines what to do if the archive fails."
+                "feedback": "The shared goal still applies during archive downtime."
               },
               {
                 "label": "Assigned role",
                 "correct": false,
-                "feedback": "The statement assigns a routine task to a named person. The agreed response defines what to do if the archive fails."
+                "feedback": "Lia has a role but the statement explains what to do if something fails."
               },
               {
                 "label": "Trigger",
                 "correct": false,
-                "feedback": "The visible alert tells the team when to switch plans. The agreed response defines what to do if the archive fails."
+                "feedback": "Archive failure is the trigger and switching procedures is the response."
               }
             ],
             "sourceIds": [
@@ -2032,27 +2032,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“We want to keep the corridor clear.” What role does this statement play?",
+            "prompt": "At shift start everyone agrees to keep the corridor clear. What do they share before dividing the work?",
             "options": [
               {
                 "label": "Trigger",
                 "correct": false,
-                "feedback": "An observable change signals a need to review the plan. The goal describes the team’s desired outcome."
+                "feedback": "A clear corridor is the desired state rather than an alert."
               },
               {
                 "label": "Shared goal",
                 "correct": true,
-                "feedback": "The goal describes the team’s desired outcome."
+                "feedback": "Keeping the way clear guides the group even before tasks are assigned."
               },
               {
                 "label": "Assigned role",
                 "correct": false,
-                "feedback": "One person is assigned routine monitoring. The goal describes the team’s desired outcome."
+                "feedback": "Nobody has yet been assigned to monitor the corridor."
               },
               {
                 "label": "Fallback",
                 "correct": false,
-                "feedback": "The conditional action explains how to respond to the problem. The goal describes the team’s desired outcome."
+                "feedback": "The alternate route would be used only for a blockage."
               }
             ],
             "sourceIds": [

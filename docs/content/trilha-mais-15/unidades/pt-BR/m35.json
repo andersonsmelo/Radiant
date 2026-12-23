@@ -61,7 +61,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “Li os dados da pulseira.”"
+            "text": "Antes de marcar a ficha, conte quais fontes você chegou a comparar."
           }
         ]
       },
@@ -79,33 +79,33 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Uma interrupção separa o que você viu do que chegou a comparar.",
+          "help": "Quantas fontes Lia consultou até agora?",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "“Li os dados da pulseira.” Qual é a função dessa fala?",
+          "prompt": "Antes de abrir o pedido, Lia diz que leu os dados da pulseira. Qual etapa ela já cumpriu?",
           "options": [
             {
               "label": "Interrupção",
               "correct": false,
-              "feedback": "A ligação desvia a atenção antes de confrontar as fontes. Ler uma fonte traz dados, mas a comparação ainda falta."
+              "feedback": "Nenhuma segunda tarefa desviou Lia da pulseira."
             },
             {
               "label": "Comparação",
               "correct": false,
-              "feedback": "O confronto verifica a correspondência entre fontes distintas. Ler uma fonte traz dados, mas a comparação ainda falta."
+              "feedback": "Sem abrir o pedido, Lia ainda não tem uma segunda fonte."
             },
             {
               "label": "Leitura",
               "correct": true,
-              "feedback": "Ler uma fonte traz dados, mas a comparação ainda falta."
+              "feedback": "Lia obteve os dados da pulseira e ainda vai confrontá-los."
             },
             {
               "label": "Retomada",
               "correct": false,
-              "feedback": "Voltar ao pedido recupera o contexto sem declarar a conferência completa. Ler uma fonte traz dados, mas a comparação ainda falta."
+              "feedback": "Retomar exigiria uma pausa anterior que Lia não relatou."
             }
           ]
         },
@@ -113,15 +113,15 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Uma interrupção separa o que você viu do que chegou a comparar.",
+          "help": "O pedido em tela pode ter mudado durante a chamada.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "A ligação desvia a atenção antes de confrontar as fontes.",
-          "feedbackIncorrect": "O nome ficou na memória, mas a tela pode ter mudado. A ligação desvia a atenção antes de confrontar as fontes.",
+          "prompt": "Uma ligação tirou Duda da tela de identificação. Como ajudá-la a voltar à tarefa?",
+          "feedbackCorrect": "Você localizou a quebra entre a leitura e o confronto.",
+          "feedbackIncorrect": "Depois da chamada, confirme qual pedido ficou aberto antes de usar os dados.",
           "speaker": "duda",
           "turns": [
             {
@@ -129,7 +129,7 @@
               "options": [
                 {
                   "label": "Reinicie a conferência.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou abrir a ficha de novo e comparar com a pulseira.",
                   "correct": true
                 },
                 {
@@ -140,15 +140,15 @@
               ]
             },
             {
-              "line": "Que função tem esta fala? “Atendi a ligação no meio da tarefa.”",
+              "line": "Quando atendi o telefone entre as leituras, o que aconteceu com a conferência?",
               "options": [
                 {
-                  "label": "Eu classificaria como Retomada.",
-                  "reply": "Voltar ao pedido recupera o contexto sem declarar a conferência completa.",
+                  "label": "Atender já foi a retomada da conferência.",
+                  "reply": "Mas ainda estou ao telefone e não voltei à ficha.",
                   "correct": false
                 },
                 {
-                  "label": "Interrupção",
+                  "label": "A chamada interrompeu a comparação.",
                   "reply": "A ligação desvia a atenção antes de confrontar as fontes.",
                   "correct": true
                 }
@@ -160,13 +160,13 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "Volte às fontes antes de concluir o registro.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Verificação de identidade depois de uma ligação”.",
+          "prompt": "Se o telefone tocar depois da leitura da pulseira, em que ordem você pausa e refaz a conferência?",
           "feedbackCorrect": "Leia a pulseira e abra o pedido. Ao receber a chamada, sinalize a pausa.",
           "feedbackIncorrect": "Ao voltar, recupere as fontes originais. Refaça a comparação antes de registrar.",
           "items": [
@@ -180,13 +180,13 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "Uma interrupção separa o que você viu do que chegou a comparar.",
+          "help": "Diferencie abrir a ficha de cruzar os dados.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "prompt": "Relacione as falas do outro turno com a função de cada uma.",
+          "prompt": "Ao ouvir o relato do outro turno, que trecho indica cada etapa da identificação?",
           "feedbackCorrect": "Uma leitura coleta dados de uma única fonte. Uma demanda concorrente quebra a sequência iniciada.",
           "feedbackIncorrect": "Recuperar a fonte marca o reinício depois da pausa. Duas fontes são confrontadas para verificar se os dados coincidem.",
           "pairs": [
@@ -212,65 +212,65 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decida com base no que a pessoa comunicou.",
+          "help": "Observe o que desviou a atenção de Caio.",
           "sourceIds": [
             "team",
             "check",
             "identity"
           ],
-          "context": "Na troca de turno, você ouve uma frase isolada e precisa classificá-la para a equipe.",
-          "prompt": "“Outra equipe pediu ajuda nesse momento.” Qual é a função dessa fala?",
+          "context": "Caio estava comparando a pulseira com o pedido quando o chamaram da sala ao lado.",
+          "prompt": "Que evento na conferência Caio descreve ao dizer que outra equipe pediu ajuda naquele instante?",
           "options": [
             {
               "label": "Interrupção",
               "correct": true,
-              "feedback": "Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "O pedido de ajuda tirou Caio da comparação em andamento."
             },
             {
               "label": "Leitura",
               "correct": false,
-              "feedback": "Uma leitura coleta dados de uma única fonte. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "Caio já tinha lido a pulseira quando foi chamado."
             },
             {
               "label": "Retomada",
               "correct": false,
-              "feedback": "Recuperar a fonte marca o reinício depois da pausa. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "O relato termina antes de Caio regressar à estação."
             },
             {
               "label": "Comparação",
               "correct": false,
-              "feedback": "Duas fontes são confrontadas para verificar se os dados coincidem. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "Comparar era a tarefa que a chamada suspendeu."
             }
           ]
         }
       ],
       "closing": {
         "title": "Duas tarefas ao mesmo tempo",
-        "body": "Agora você consegue localizar a etapa vulnerável a uma interrupção. A memória de um nome não prova que o pedido aberto é o mesmo."
+        "body": "Depois de uma interrupção, diga em voz alta até onde chegou. Se a tela mudou, recupere as fontes antes de concluir a conferência."
       },
       "checkpoint": [
         {
-          "prompt": "“A reunião começou antes de eu terminar de comparar os dados.” Qual é a função dessa fala?",
+          "prompt": "A reunião começou enquanto Duda ainda conferia os dados. Que quebra da rotina ela deve registrar?",
           "options": [
             {
               "label": "Retomada",
               "correct": false,
-              "feedback": "Recuperar a fonte marca o reinício depois da pausa. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "O começo da reunião marca a saída da tarefa, não a volta."
             },
             {
               "label": "Interrupção",
               "correct": true,
-              "feedback": "Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "A reunião desviou Duda antes de terminar a conferência."
             },
             {
               "label": "Leitura",
               "correct": false,
-              "feedback": "Uma leitura coleta dados de uma única fonte. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "A leitura ocorreu antes do evento que quebrou a rotina."
             },
             {
               "label": "Comparação",
               "correct": false,
-              "feedback": "Duas fontes são confrontadas para verificar se os dados coincidem. Uma demanda concorrente quebra a sequência iniciada."
+              "feedback": "A comparação estava em curso quando surgiu a outra demanda."
             }
           ],
           "sourceIds": [
@@ -280,27 +280,27 @@
           ]
         },
         {
-          "prompt": "“Depois da pausa, recuperei as duas fichas para recomeçar.” Qual é a função dessa fala?",
+          "prompt": "Ao voltar da pausa, Lia recupera as duas fichas para recomeçar. Em que etapa está?",
           "options": [
             {
               "label": "Leitura",
               "correct": false,
-              "feedback": "Uma leitura coleta dados de uma única fonte. Recuperar a fonte marca o reinício depois da pausa."
+              "feedback": "Buscar as fichas prepara a volta, mesmo sem ler os campos."
             },
             {
               "label": "Interrupção",
               "correct": false,
-              "feedback": "Uma demanda concorrente quebra a sequência iniciada. Recuperar a fonte marca o reinício depois da pausa."
+              "feedback": "A pausa já acabou quando Lia recupera as fontes."
             },
             {
               "label": "Retomada",
               "correct": true,
-              "feedback": "Recuperar a fonte marca o reinício depois da pausa."
+              "feedback": "O verbo recomeçar situa Lia de volta à tarefa suspensa."
             },
             {
               "label": "Comparação",
               "correct": false,
-              "feedback": "Duas fontes são confrontadas para verificar se os dados coincidem. Recuperar a fonte marca o reinício depois da pausa."
+              "feedback": "Ter as fichas em mãos ainda não demonstra que os dados batem."
             }
           ],
           "sourceIds": [
@@ -314,27 +314,27 @@
         "guided": {
           "hook": "Ao conferir a identidade, diferencie leitura, confronto e registro.",
           "item": {
-            "prompt": "“Confrontei dois identificadores com o pedido.” Qual é a função dessa fala?",
+            "prompt": "Caio confrontou dois identificadores com o pedido. Que operação fez entre as fontes?",
             "options": [
               {
                 "label": "Interrupção",
                 "correct": false,
-                "feedback": "A ligação desvia a atenção antes de confrontar as fontes. O confronto verifica a correspondência entre fontes distintas."
+                "feedback": "O ato de confrontar os dados não descreve uma distração."
               },
               {
                 "label": "Retomada",
                 "correct": false,
-                "feedback": "Voltar ao pedido recupera o contexto sem declarar a conferência completa. O confronto verifica a correspondência entre fontes distintas."
+                "feedback": "Voltar à tarefa explica quando se trabalha, não como se cruzam os dados."
               },
               {
                 "label": "Leitura",
                 "correct": false,
-                "feedback": "Ler uma fonte traz dados, mas a comparação ainda falta. O confronto verifica a correspondência entre fontes distintas."
+                "feedback": "Ler os dados separadamente seria só o primeiro passo."
               },
               {
                 "label": "Comparação",
                 "correct": true,
-                "feedback": "O confronto verifica a correspondência entre fontes distintas."
+                "feedback": "Caio relacionou os identificadores ao que consta no pedido."
               }
             ],
             "sourceIds": [
@@ -346,27 +346,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Copiei a identificação da tela.” Qual é a função dessa fala?",
+            "prompt": "Na sala móvel, Lia apenas copiou a identificação da tela. Qual etapa isso documenta?",
             "options": [
               {
                 "label": "Leitura",
                 "correct": true,
-                "feedback": "Uma leitura coleta dados de uma única fonte."
+                "feedback": "Copiar o que está na tela documenta acesso a uma fonte."
               },
               {
                 "label": "Interrupção",
                 "correct": false,
-                "feedback": "Uma demanda concorrente quebra a sequência iniciada. Uma leitura coleta dados de uma única fonte."
+                "feedback": "Trabalhar fora da sala fixa não significa ter sido interrompida."
               },
               {
                 "label": "Retomada",
                 "correct": false,
-                "feedback": "Recuperar a fonte marca o reinício depois da pausa. Uma leitura coleta dados de uma única fonte."
+                "feedback": "A cópia sozinha não indica que Lia voltou de uma pausa."
               },
               {
                 "label": "Comparação",
                 "correct": false,
-                "feedback": "Duas fontes são confrontadas para verificar se os dados coincidem. Uma leitura coleta dados de uma única fonte."
+                "feedback": "Uma transcrição fiel ainda precisa de conferência independente."
               }
             ],
             "sourceIds": [
@@ -394,7 +394,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “O envio consta no histórico de origem.”"
+            "text": "Quero ver o que a origem registrou e o que o destino respondeu."
           }
         ]
       },
@@ -412,32 +412,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "No fluxo entre pedido e arquivo, uma tela aberta só mostra onde você está.",
+          "help": "Veja de qual lado veio a mensagem.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“O envio consta no histórico de origem.” Qual é a função dessa fala?",
+          "prompt": "No histórico da estação só consta que a série foi enviada. Que evento está comprovado?",
           "options": [
             {
               "label": "Resultado",
               "correct": false,
-              "feedback": "A confirmação do destino resolve a dúvida sobre a chegada. O histórico local documenta a saída sem garantir a chegada."
+              "feedback": "O resultado de entrega depende da resposta do arquivo."
             },
             {
               "label": "Pendência",
               "correct": false,
-              "feedback": "Falta evidência no destino, mesmo com uma saída registrada. O histórico local documenta a saída sem garantir a chegada."
+              "feedback": "A chegada está pendente, mas a pergunta trata do evento já registrado."
             },
             {
               "label": "Atribuição",
               "correct": false,
-              "feedback": "O pedido dá a Lia uma tarefa concreta que ela pode aceitar. O histórico local documenta a saída sem garantir a chegada."
+              "feedback": "O histórico da estação não escolhe quem fará a verificação."
             },
             {
               "label": "Saída",
               "correct": true,
-              "feedback": "O histórico local documenta a saída sem garantir a chegada."
+              "feedback": "O registro de envio comprova que a série saiu da origem."
             }
           ]
         },
@@ -445,14 +445,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "No fluxo entre pedido e arquivo, uma tela aberta só mostra onde você está.",
+          "help": "Procure evidência fora da estação de origem.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "Falta evidência no destino, mesmo com uma saída registrada.",
-          "feedbackIncorrect": "Eu poderia criar uma segunda cópia de uma série já recebida. Falta evidência no destino, mesmo com uma saída registrada.",
+          "prompt": "Duda perdeu a confirmação quando a tela travou. Como evitar um envio em duplicidade?",
+          "feedbackCorrect": "Você procurou a confirmação onde a série deveria chegar.",
+          "feedbackIncorrect": "Reenviar sem consultar o arquivo arrisca duplicar uma série já entregue.",
           "speaker": "duda",
           "turns": [
             {
@@ -465,22 +465,22 @@
                 },
                 {
                   "label": "Consulte o destino.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou ligar para quem recebe as séries.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "Que função tem esta fala? “Ainda falta confirmar o recebimento.”",
+              "line": "Falta o recibo da série. Como marco isso na passagem de turno?",
               "options": [
                 {
-                  "label": "Pendência",
+                  "label": "Marque a chegada como pendente.",
                   "reply": "Falta evidência no destino, mesmo com uma saída registrada.",
                   "correct": true
                 },
                 {
-                  "label": "Eu classificaria como Atribuição.",
-                  "reply": "O pedido dá a Lia uma tarefa concreta que ela pode aceitar.",
+                  "label": "Anote que a busca já foi atribuída.",
+                  "reply": "Ainda não combinei quem vai buscar o recibo.",
                   "correct": false
                 }
               ]
@@ -491,12 +491,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "Descubra o que falta antes de distribuir a busca.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Envio sem confirmação”.",
+          "prompt": "Depois da falha de rede, como ordenar a investigação de um envio sem recibo?",
           "feedbackCorrect": "Localize o último evento registrado. Identifique a confirmação que falta.",
           "feedbackIncorrect": "Combine quem verificará o destino. Registre a resposta do destino.",
           "items": [
@@ -510,12 +510,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "No fluxo entre pedido e arquivo, uma tela aberta só mostra onde você está.",
+          "help": "Uma solicitação ao colega ainda aguarda resposta.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Relacione as falas do outro turno com a função de cada uma.",
+          "prompt": "A equipe trocou mensagens sobre um aviso. Que papel cada mensagem cumpre no acompanhamento?",
           "feedbackCorrect": "O evento registrado comprova a saída, sem comprovar entrega. A falta de confirmação deixa a entrega em aberto.",
           "feedbackIncorrect": "Um colega recebe a tarefa de consultar o destino. A resposta de quem recebeu comprova a chegada.",
           "pairs": [
@@ -541,64 +541,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decida com base no que a pessoa comunicou.",
+          "help": "Distingua uma dúvida aberta de uma entrega comprovada.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "Na troca de turno, você ouve uma frase isolada e precisa classificá-la para a equipe.",
-          "prompt": "“Não sabemos se a equipe recebeu a mensagem.” Qual é a função dessa fala?",
+          "context": "A estação voltou a funcionar e o aviso aparece entre os enviados. Não há recibo no arquivo.",
+          "prompt": "Se ninguém sabe se o aviso chegou, como classificar essa informação?",
           "options": [
             {
               "label": "Saída",
               "correct": false,
-              "feedback": "O evento registrado comprova a saída, sem comprovar entrega. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "Ver o aviso nos enviados comprova a saída e deixa a chegada aberta."
             },
             {
               "label": "Pendência",
               "correct": true,
-              "feedback": "A falta de confirmação deixa a entrega em aberto."
+              "feedback": "Sem recibo, confirmar a chegada ainda faz parte do trabalho."
             },
             {
               "label": "Resultado",
               "correct": false,
-              "feedback": "A resposta de quem recebeu comprova a chegada. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "A falta do recibo não autoriza concluir que houve falha."
             },
             {
               "label": "Atribuição",
               "correct": false,
-              "feedback": "Um colega recebe a tarefa de consultar o destino. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "Para atribuir a busca seria preciso dizer quem consultará o arquivo."
             }
           ]
         }
       ],
       "closing": {
         "title": "Retomada segura",
-        "body": "Agora você consegue distinguir o último passo confirmado do próximo pendente. Registre a resposta obtida."
+        "body": "Na passagem de turno, informe o último evento comprovado, o que falta verificar e quem vai buscar a resposta."
       },
       "checkpoint": [
         {
-          "prompt": "“Ainda não temos comprovante de chegada das imagens.” Qual é a função dessa fala?",
+          "prompt": "A sala de leitura ainda não acusou recebimento. O que a falta desse comprovante representa para o turno?",
           "options": [
             {
               "label": "Atribuição",
               "correct": false,
-              "feedback": "Um colega recebe a tarefa de consultar o destino. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "Identificar a falta do recibo não designa um responsável."
             },
             {
               "label": "Resultado",
               "correct": false,
-              "feedback": "A resposta de quem recebeu comprova a chegada. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "O silêncio da sala ainda não informa se as imagens chegaram."
             },
             {
               "label": "Pendência",
               "correct": true,
-              "feedback": "A falta de confirmação deixa a entrega em aberto."
+              "feedback": "O turno ainda precisa verificar a chegada das imagens."
             },
             {
               "label": "Saída",
               "correct": false,
-              "feedback": "O evento registrado comprova a saída, sem comprovar entrega. A falta de confirmação deixa a entrega em aberto."
+              "feedback": "A ausência de resposta não comprova nem mesmo o envio."
             }
           ],
           "sourceIds": [
@@ -607,27 +607,27 @@
           ]
         },
         {
-          "prompt": "“Duda, verifique se a outra estação recebeu os dados.” Qual é a função dessa fala?",
+          "prompt": "Ao pedir que Duda verifique a outra estação, o que Lia faz com a tarefa?",
           "options": [
             {
               "label": "Resultado",
               "correct": false,
-              "feedback": "A resposta de quem recebeu comprova a chegada. Um colega recebe a tarefa de consultar o destino."
+              "feedback": "A resposta da outra estação virá depois da consulta de Duda."
             },
             {
               "label": "Saída",
               "correct": false,
-              "feedback": "O evento registrado comprova a saída, sem comprovar entrega. Um colega recebe a tarefa de consultar o destino."
+              "feedback": "Lia deu uma instrução e não transmitiu a série."
             },
             {
               "label": "Pendência",
               "correct": false,
-              "feedback": "A falta de confirmação deixa a entrega em aberto. Um colega recebe a tarefa de consultar o destino."
+              "feedback": "A dúvida já existia antes de Lia chamar Duda pelo nome."
             },
             {
               "label": "Atribuição",
               "correct": true,
-              "feedback": "Um colega recebe a tarefa de consultar o destino."
+              "feedback": "Ao nomear Duda e a estação, Lia define quem faz o quê."
             }
           ],
           "sourceIds": [
@@ -640,27 +640,27 @@
         "guided": {
           "hook": "Procure a última etapa com evidência, identifique a próxima pendência e combine quem vai verificá-la.",
           "item": {
-            "prompt": "“O destino confirmou a série completa.” Qual é a função dessa fala?",
+            "prompt": "O arquivo confirmou que a série chegou inteira. Que parte da investigação você acaba de receber?",
             "options": [
               {
                 "label": "Resultado",
                 "correct": true,
-                "feedback": "A confirmação do destino resolve a dúvida sobre a chegada."
+                "feedback": "A confirmação de série completa encerra a dúvida sobre a entrega."
               },
               {
                 "label": "Atribuição",
                 "correct": false,
-                "feedback": "O pedido dá a Lia uma tarefa concreta que ela pode aceitar. A confirmação do destino resolve a dúvida sobre a chegada."
+                "feedback": "A verificação já produziu resposta e não precisa ser atribuída agora."
               },
               {
                 "label": "Saída",
                 "correct": false,
-                "feedback": "O histórico local documenta a saída sem garantir a chegada. A confirmação do destino resolve a dúvida sobre a chegada."
+                "feedback": "A mensagem veio do destino, além do registro de saída."
               },
               {
                 "label": "Pendência",
                 "correct": false,
-                "feedback": "Falta evidência no destino, mesmo com uma saída registrada. A confirmação do destino resolve a dúvida sobre a chegada."
+                "feedback": "Com o recibo completo, essa pendência já foi resolvida."
               }
             ],
             "sourceIds": [
@@ -671,27 +671,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“O histórico confirma que a mensagem saiu.” Qual é a função dessa fala?",
+            "prompt": "O histórico de mensagens comprova que o aviso partiu da sala. Qual evento você pode afirmar?",
             "options": [
               {
                 "label": "Pendência",
                 "correct": false,
-                "feedback": "A falta de confirmação deixa a entrega em aberto. O evento registrado comprova a saída, sem comprovar entrega."
+                "feedback": "O aviso pode estar a caminho, mas o evento comprovado é sua partida."
               },
               {
                 "label": "Saída",
                 "correct": true,
-                "feedback": "O evento registrado comprova a saída, sem comprovar entrega."
+                "feedback": "A marca no histórico identifica a saída da mensagem."
               },
               {
                 "label": "Resultado",
                 "correct": false,
-                "feedback": "A resposta de quem recebeu comprova a chegada. O evento registrado comprova a saída, sem comprovar entrega."
+                "feedback": "A entrega exigiria um registro de quem recebeu o aviso."
               },
               {
                 "label": "Atribuição",
                 "correct": false,
-                "feedback": "Um colega recebe a tarefa de consultar o destino. O evento registrado comprova a saída, sem comprovar entrega."
+                "feedback": "Nenhuma pessoa recebeu uma tarefa nesse registro automático."
               }
             ],
             "sourceIds": [
@@ -718,7 +718,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “Caio, confira os freios da maca.”"
+            "text": "Quero ouvir o que você vai conferir antes de movermos a maca."
           }
         ]
       },
@@ -736,32 +736,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Antes de mover a maca, uma pessoa dirige o pedido a outra.",
+          "help": "Quem está dando a primeira instrução?",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“Caio, confira os freios da maca.” Qual é a função dessa fala?",
+          "prompt": "Ao lado da maca, Lia diz “Caio, confira os freios”. Que parte da comunicação ela inicia?",
           "options": [
             {
               "label": "Pedido",
               "correct": true,
-              "feedback": "A fala nomeia o colega e inicia a tarefa de verificar os freios."
+              "feedback": "Lia chama Caio pelo nome e especifica a ação sobre os freios."
             },
             {
               "label": "Repetição",
               "correct": false,
-              "feedback": "Quem recebeu devolve a ação e o alvo antes de executar. A fala nomeia o colega e inicia a tarefa de verificar os freios."
+              "feedback": "A repetição caberá a Caio depois de ouvir Lia."
             },
             {
               "label": "Confirmação",
               "correct": false,
-              "feedback": "Quem pediu valida o entendimento sem afirmar que a ação acabou. A fala nomeia o colega e inicia a tarefa de verificar os freios."
+              "feedback": "Ainda não houve resposta de Caio para Lia validar."
             },
             {
               "label": "Ação feita",
               "correct": false,
-              "feedback": "O verbo no passado informa execução, uma etapa posterior ao acordo. A fala nomeia o colega e inicia a tarefa de verificar os freios."
+              "feedback": "Pedir a verificação não demonstra que os freios foram conferidos."
             }
           ]
         },
@@ -769,14 +769,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Antes de mover a maca, uma pessoa dirige o pedido a outra.",
+          "help": "Inclua a ação e a parte da maca.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "Quem recebeu devolve a ação e o alvo antes de executar.",
-          "feedbackIncorrect": "Se eu só disser que ouvi, Lia não descobre qual tarefa entendi. Quem recebeu devolve a ação e o alvo antes de executar.",
+          "prompt": "Duda ouviu o pedido sobre os freios. Como fazer Lia perceber exatamente o que Duda entendeu?",
+          "feedbackCorrect": "A repetição permite corrigir um alvo trocado antes de agir.",
+          "feedbackIncorrect": "Um simples “ouvi” não informa se Duda entendeu quais freios verificar.",
           "speaker": "duda",
           "turns": [
             {
@@ -784,7 +784,7 @@
               "options": [
                 {
                   "label": "Repita a tarefa.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou dizer em voz alta o que pretendo verificar.",
                   "correct": true
                 },
                 {
@@ -795,15 +795,15 @@
               ]
             },
             {
-              "line": "Que função tem esta fala? “Vou conferir os freios da maca.”",
+              "line": "Se eu responder “Vou conferir os freios da maca”, que parte do circuito fiz?",
               "options": [
                 {
-                  "label": "Eu classificaria como Confirmação.",
-                  "reply": "Quem pediu valida o entendimento sem afirmar que a ação acabou.",
+                  "label": "Você confirmou a fala de quem recebeu.",
+                  "reply": "Mas Lia ainda vai dizer se entendi o pedido dela.",
                   "correct": false
                 },
                 {
-                  "label": "Repetição",
+                  "label": "Você repetiu o pedido.",
                   "reply": "Quem recebeu devolve a ação e o alvo antes de executar.",
                   "correct": true
                 }
@@ -815,12 +815,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "A confirmação de entendimento vem antes do relato do que foi feito.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Pedido com retorno sem divergência”.",
+          "prompt": "Sem divergência entre o pedido e o que Caio ouviu, em que ordem vêm as falas até a conclusão da tarefa?",
           "feedbackCorrect": "Dirija o pedido a um colega. Ouça a repetição do pedido.",
           "feedbackIncorrect": "Confirme que a repetição corresponde ao pedido. Receba o relato após a execução.",
           "items": [
@@ -834,44 +834,44 @@
           "id": "i4",
           "type": "blitz",
           "role": "practice",
-          "help": "Antes de mover a maca, uma pessoa dirige o pedido a outra.",
+          "help": "Pergunte quem fala e se a ação já terminou.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Confira as anotações de Duda, uma de cada vez.",
+          "prompt": "No exercício da porta, Lia repete a tarefa e depois informa o resultado. Quais classificações das falas se sustentam?",
           "feedbackCorrect": "Quem recebe repete a ação e o alvo.",
           "feedbackIncorrect": "Entender uma tarefa e comunicar que foi executada são momentos distintos.",
           "statements": [
             {
-              "text": "Registro proposto · “Vou verificar a porta da sala.” · Pedido.",
+              "text": "“Vou verificar a porta da sala.” · Pedido.",
               "correct": false,
-              "feedback": "O destinatário devolve em voz alta o que pretende fazer. Quem solicita inicia a troca nomeando a ação e o colega."
+              "feedback": "A pessoa se compromete a agir em vez de pedir algo a outra."
             },
             {
-              "text": "Registro proposto · “Vou verificar a porta da sala.” · Repetição.",
+              "text": "“Vou verificar a porta da sala.” · Repetição.",
               "correct": true,
-              "feedback": "O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "A destinatária repete o que vai verificar na sala."
             },
             {
-              "text": "Registro proposto · “Sim, é a porta da sala que pedi.” · Confirmação.",
+              "text": "“Sim, é a porta da sala que pedi.” · Confirmação.",
               "correct": true,
-              "feedback": "Quem iniciou a conversa valida a interpretação do colega."
+              "feedback": "A pessoa que pediu reconhece a porta que mencionou."
             },
             {
-              "text": "Registro proposto · “Lia, verifique a porta da sala.” · Ação feita.",
+              "text": "“Lia, verifique a porta da sala.” · Ação feita.",
               "correct": false,
-              "feedback": "Quem solicita inicia a troca nomeando a ação e o colega. O colega relata algo já realizado, depois de combinar a tarefa."
+              "feedback": "A instrução a Lia deixa a verificação para depois."
             },
             {
-              "text": "Registro proposto · “Sim, é a porta da sala que pedi.” · Repetição.",
+              "text": "“Sim, é a porta da sala que pedi.” · Repetição.",
               "correct": false,
-              "feedback": "Quem iniciou a conversa valida a interpretação do colega. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Quem diz que pediu a porta está validando a resposta recebida."
             },
             {
-              "text": "Registro proposto · “Lia, verifique a porta da sala.” · Pedido.",
+              "text": "“Lia, verifique a porta da sala.” · Pedido.",
               "correct": true,
-              "feedback": "Quem solicita inicia a troca nomeando a ação e o colega."
+              "feedback": "Lia recebe uma tarefa específica sobre a porta da sala."
             }
           ]
         },
@@ -879,32 +879,32 @@
           "id": "i5",
           "type": "explainer",
           "role": "transfer",
-          "help": "Leia os dados do novo caso com atenção.",
+          "help": "Acompanhe a direção da segunda seta.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Avance pelos três quadros e resolva outro caso.",
+          "prompt": "No esquema da maca, que caminho o pedido percorre até Lia saber que foi entendido?",
           "options": [
             {
               "label": "Pedido",
               "correct": false,
-              "feedback": "Quem solicita inicia a troca nomeando a ação e o colega. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "O pedido original partiu de quem chamou Lia, não da resposta dela."
             },
             {
               "label": "Ação feita",
               "correct": false,
-              "feedback": "O colega relata algo já realizado, depois de combinar a tarefa. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "O futuro em “vou conferir” mostra que a lista ainda será lida."
             },
             {
               "label": "Repetição",
               "correct": true,
-              "feedback": "O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Lia devolveu a mesma ação sobre a mesma lista."
             },
             {
               "label": "Confirmação",
               "correct": false,
-              "feedback": "Quem iniciou a conversa valida a interpretação do colega. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Quem pediu ainda precisa validar o entendimento de Lia."
             }
           ],
           "diagramId": "confirmacao-em-circuito",
@@ -927,31 +927,31 @@
       ],
       "closing": {
         "title": "Mensagem em circuito fechado",
-        "body": "Agora você consegue fechar uma mensagem com repetição e confirmação. Entender uma tarefa e comunicar que foi executada são momentos distintos."
+        "body": "O circuito fecha quando quem pediu confere o que ouviu de volta. Depois da ação, ainda vale comunicar o resultado."
       },
       "checkpoint": [
         {
-          "prompt": "“Entendi que devo conferir a identificação da série.” Qual é a função dessa fala?",
+          "prompt": "Duda responde “Entendi que devo conferir a identificação da série”. Que etapa ela acabou de cumprir?",
           "options": [
             {
               "label": "Confirmação",
               "correct": false,
-              "feedback": "Quem iniciou a conversa valida a interpretação do colega. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Duda está recebendo a instrução e não validando a resposta de outra pessoa."
             },
             {
               "label": "Pedido",
               "correct": false,
-              "feedback": "Quem solicita inicia a troca nomeando a ação e o colega. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "A fala devolve o pedido em vez de iniciar uma nova tarefa."
             },
             {
               "label": "Ação feita",
               "correct": false,
-              "feedback": "O colega relata algo já realizado, depois de combinar a tarefa. O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Dizer que deve conferir ainda deixa a ação por fazer."
             },
             {
               "label": "Repetição",
               "correct": true,
-              "feedback": "O destinatário devolve em voz alta o que pretende fazer."
+              "feedback": "Duda explicita o que entendeu sobre a identificação da série."
             }
           ],
           "sourceIds": [
@@ -960,27 +960,27 @@
           ]
         },
         {
-          "prompt": "“Sim, você repetiu exatamente a conferência que pedi.” Qual é a função dessa fala?",
+          "prompt": "Quem fez o pedido diz “Foi essa mesma conferência que pedi”. O que essa pessoa acaba de dar à equipe?",
           "options": [
             {
               "label": "Confirmação",
               "correct": true,
-              "feedback": "Quem iniciou a conversa valida a interpretação do colega."
+              "feedback": "O autor do pedido compara o que ouviu com sua intenção e valida a resposta."
             },
             {
               "label": "Ação feita",
               "correct": false,
-              "feedback": "O colega relata algo já realizado, depois de combinar a tarefa. Quem iniciou a conversa valida a interpretação do colega."
+              "feedback": "A conversa pode fechar antes que alguém toque no equipamento."
             },
             {
               "label": "Pedido",
               "correct": false,
-              "feedback": "Quem solicita inicia a troca nomeando a ação e o colega. Quem iniciou a conversa valida a interpretação do colega."
+              "feedback": "A expressão “que pedi” remete a uma instrução anterior."
             },
             {
               "label": "Repetição",
               "correct": false,
-              "feedback": "O destinatário devolve em voz alta o que pretende fazer. Quem iniciou a conversa valida a interpretação do colega."
+              "feedback": "Aqui fala quem iniciou a troca, após ouvir o colega repetir."
             }
           ],
           "sourceIds": [
@@ -993,27 +993,27 @@
         "guided": {
           "hook": "Quem recebe repete a ação e o alvo.",
           "item": {
-            "prompt": "“Acabei de verificar os freios.” Qual é a função dessa fala?",
+            "prompt": "Depois de tocar nos freios, Caio diz “Acabei de verificar”. Que informação essa fala acrescenta?",
             "options": [
               {
                 "label": "Confirmação",
                 "correct": false,
-                "feedback": "Quem pediu valida o entendimento sem afirmar que a ação acabou. O verbo no passado informa execução, uma etapa posterior ao acordo."
+                "feedback": "Caio relata o próprio trabalho em vez de validar o que ouviu."
               },
               {
                 "label": "Ação feita",
                 "correct": true,
-                "feedback": "O verbo no passado informa execução, uma etapa posterior ao acordo."
+                "feedback": "A expressão “acabei de” situa a verificação no passado imediato."
               },
               {
                 "label": "Repetição",
                 "correct": false,
-                "feedback": "Quem recebeu devolve a ação e o alvo antes de executar. O verbo no passado informa execução, uma etapa posterior ao acordo."
+                "feedback": "Repetir a tarefa indicaria intenção antes de verificar os freios."
               },
               {
                 "label": "Pedido",
                 "correct": false,
-                "feedback": "A fala nomeia o colega e inicia a tarefa de verificar os freios. O verbo no passado informa execução, uma etapa posterior ao acordo."
+                "feedback": "Caio não está solicitando que outro colega aja."
               }
             ],
             "sourceIds": [
@@ -1024,27 +1024,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Lia, verifique a porta da sala.” Qual é a função dessa fala?",
+            "prompt": "Na sala ao lado, Caio abre a conversa com “Lia, verifique a porta”. Qual é a função dessa primeira fala?",
             "options": [
               {
                 "label": "Confirmação",
                 "correct": false,
-                "feedback": "Quem iniciou a conversa valida a interpretação do colega. Quem solicita inicia a troca nomeando a ação e o colega."
+                "feedback": "A abertura ainda não contém a resposta que Caio poderia confirmar."
               },
               {
                 "label": "Repetição",
                 "correct": false,
-                "feedback": "O destinatário devolve em voz alta o que pretende fazer. Quem solicita inicia a troca nomeando a ação e o colega."
+                "feedback": "Lia ainda precisa dizer o que entendeu sobre a porta."
               },
               {
                 "label": "Pedido",
                 "correct": true,
-                "feedback": "Quem solicita inicia a troca nomeando a ação e o colega."
+                "feedback": "Caio indica a destinatária e o objeto da verificação."
               },
               {
                 "label": "Ação feita",
                 "correct": false,
-                "feedback": "O colega relata algo já realizado, depois de combinar a tarefa. Quem solicita inicia a troca nomeando a ação e o colega."
+                "feedback": "O estado da porta continua desconhecido até a execução."
               }
             ],
             "sourceIds": [
@@ -1071,7 +1071,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “Alguém precisa conferir a porta.”"
+            "text": "Vou esperar a resposta antes de sair da sala."
           }
         ]
       },
@@ -1089,32 +1089,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Na troca de sala, um aviso geral pode deixar a porta sem responsável.",
+          "help": "Procure na frase quem assumiu a porta.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“Alguém precisa conferir a porta.” Qual é a função dessa fala?",
+          "prompt": "Na troca de sala alguém comenta “Precisamos conferir a porta”. Sem citar um colega, que tipo de mensagem deixou?",
           "options": [
             {
               "label": "Aceite",
               "correct": false,
-              "feedback": "A pessoa assume a tarefa sem antecipar o resultado. Alguém deixa em aberto qual pessoa assume a verificação."
+              "feedback": "Sem uma resposta em primeira pessoa ainda falta o aceite."
             },
             {
               "label": "Aviso geral",
               "correct": true,
-              "feedback": "Alguém deixa em aberto qual pessoa assume a verificação."
+              "feedback": "A equipe ouviu a necessidade e ninguém foi indicado."
             },
             {
               "label": "Retorno final",
               "correct": false,
-              "feedback": "O relato descreve a condição observada depois da verificação. Alguém deixa em aberto qual pessoa assume a verificação."
+              "feedback": "Para relatar o resultado precisaríamos saber como está a porta."
             },
             {
               "label": "Pedido dirigido",
               "correct": false,
-              "feedback": "Duda foi chamada, mas ainda precisa responder ao pedido. Alguém deixa em aberto qual pessoa assume a verificação."
+              "feedback": "Saber qual porta verificar não diz quem vai verificá-la."
             }
           ]
         },
@@ -1122,14 +1122,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Na troca de sala, um aviso geral pode deixar a porta sem responsável.",
+          "help": "Ouvir o próprio nome não obriga Lia a estar disponível.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "Duda foi chamada, mas ainda precisa responder ao pedido.",
-          "feedbackIncorrect": "Lia pode estar ocupada e ainda não me respondeu. Duda foi chamada, mas ainda precisa responder ao pedido.",
+          "prompt": "Duda chamou Lia e já marcou a tarefa como aceita. O que precisa ouvir antes de fazer essa marcação?",
+          "feedbackCorrect": "Você separou chamar pelo nome de ouvir o compromisso.",
+          "feedbackIncorrect": "Deixe a tarefa em aberto até ouvir quem se responsabiliza.",
           "speaker": "duda",
           "turns": [
             {
@@ -1142,22 +1142,22 @@
                 },
                 {
                   "label": "Espere o aceite.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou aguardar o que Lia tem a dizer.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "Que função tem esta fala? “Duda, pode verificar a porta?”",
+              "line": "Ao dizer “Duda, pode verificar a porta?”, o que Lia fez comigo?",
               "options": [
                 {
-                  "label": "Pedido dirigido",
+                  "label": "Ela dirigiu o pedido a você.",
                   "reply": "Duda foi chamada, mas ainda precisa responder ao pedido.",
                   "correct": true
                 },
                 {
-                  "label": "Eu classificaria como Aceite.",
-                  "reply": "A pessoa assume a tarefa sem antecipar o resultado.",
+                  "label": "Ela já registrou que você aceitou.",
+                  "reply": "Mas fui chamada e ainda nem disse se posso.",
                   "correct": false
                 }
               ]
@@ -1168,12 +1168,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "Caio entra na conversa depois da resposta de Lia.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Troca de responsável após recusa”.",
+          "prompt": "Lia recusou a conferência da porta por estar ocupada. Como reconstruir a troca de responsável desde o convite inicial?",
           "feedbackCorrect": "Pergunte a Lia se pode conferir a porta. Ouça Lia recusar por estar ocupada.",
           "feedbackIncorrect": "Redirecione o pedido a Caio. Confirme que Caio aceitou.",
           "items": [
@@ -1187,12 +1187,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "Na troca de sala, um aviso geral pode deixar a porta sem responsável.",
+          "help": "Repare na diferença entre “pode?” e “eu assumo”.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Relacione as falas do outro turno com a função de cada uma.",
+          "prompt": "Na revisão da lista, que falas deixam a tarefa em aberto e quais mostram compromisso ou resultado?",
           "feedbackCorrect": "Sem nome nem aceite, o grupo ainda não tem um responsável. Chamar alguém diretamente abre espaço para aceitar ou recusar.",
           "feedbackIncorrect": "O compromisso em primeira pessoa define quem vai agir. A fala já traz um achado de uma tarefa concluída.",
           "pairs": [
@@ -1218,64 +1218,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decida com base no que a pessoa comunicou.",
+          "help": "Identifique a pessoa a quem a pergunta foi feita.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "Na troca de turno, você ouve uma frase isolada e precisa classificá-la para a equipe.",
-          "prompt": "“Lia, você pode revisar a lista?” Qual é a função dessa fala?",
+          "context": "A lista de séries precisa de revisão antes da troca de turno. Lia ainda não respondeu.",
+          "prompt": "Ao perguntar “Lia, pode revisar a lista?”, que passo Caio dá além de avisar o grupo?",
           "options": [
             {
               "label": "Retorno final",
               "correct": false,
-              "feedback": "A fala já traz um achado de uma tarefa concluída. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "Revisar a lista ainda é um convite sem resultado informado."
             },
             {
               "label": "Aceite",
               "correct": false,
-              "feedback": "O compromisso em primeira pessoa define quem vai agir. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "A resposta de Lia ainda não veio para firmar compromisso."
             },
             {
               "label": "Aviso geral",
               "correct": false,
-              "feedback": "Sem nome nem aceite, o grupo ainda não tem um responsável. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "O nome de Lia tira a pergunta do âmbito geral."
             },
             {
               "label": "Pedido dirigido",
               "correct": true,
-              "feedback": "Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "Lia sabe que é dela que Caio espera uma resposta."
             }
           ]
         }
       ],
       "closing": {
         "title": "Quem ficou responsável?",
-        "body": "Agora você consegue identificar uma tarefa sem aceite na troca de sala. O aceite indica compromisso, enquanto o relato final informa o resultado."
+        "body": "Antes de sair da sala, saiba quem aceitou a tarefa e quando vai dar o retorno. Se a pessoa recusar, procure outro responsável."
       },
       "checkpoint": [
         {
-          "prompt": "“Caio, pode conferir o acesso à sala?” Qual é a função dessa fala?",
+          "prompt": "Quando Lia pergunta “Caio, pode conferir o acesso à sala?”, como ela encaminha a tarefa?",
           "options": [
             {
               "label": "Pedido dirigido",
               "correct": true,
-              "feedback": "Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "Ao citar Caio, Lia escolheu a pessoa a quem pedir a tarefa."
             },
             {
               "label": "Aviso geral",
               "correct": false,
-              "feedback": "Sem nome nem aceite, o grupo ainda não tem um responsável. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "Mesmo com a equipe presente, Lia falou com uma pessoa específica."
             },
             {
               "label": "Aceite",
               "correct": false,
-              "feedback": "O compromisso em primeira pessoa define quem vai agir. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "Só Caio pode dizer se está livre para assumir."
             },
             {
               "label": "Retorno final",
               "correct": false,
-              "feedback": "A fala já traz um achado de uma tarefa concluída. Chamar alguém diretamente abre espaço para aceitar ou recusar."
+              "feedback": "A pergunta não traz uma avaliação do acesso à sala."
             }
           ],
           "sourceIds": [
@@ -1284,27 +1284,27 @@
           ]
         },
         {
-          "prompt": "“Aceito fazer a conferência do acesso.” Qual é a função dessa fala?",
+          "prompt": "Caio responde “Eu assumo a conferência do acesso”. O que já pode ser assinalado na ficha?",
           "options": [
             {
               "label": "Aviso geral",
               "correct": false,
-              "feedback": "Sem nome nem aceite, o grupo ainda não tem um responsável. O compromisso em primeira pessoa define quem vai agir."
+              "feedback": "Caio responde em nome próprio e não avisa o grupo de uma necessidade."
             },
             {
               "label": "Aceite",
               "correct": true,
-              "feedback": "O compromisso em primeira pessoa define quem vai agir."
+              "feedback": "O compromisso de Caio identifica um responsável pelo acesso."
             },
             {
               "label": "Pedido dirigido",
               "correct": false,
-              "feedback": "Chamar alguém diretamente abre espaço para aceitar ou recusar. O compromisso em primeira pessoa define quem vai agir."
+              "feedback": "O pedido já aconteceu antes da resposta de Caio."
             },
             {
               "label": "Retorno final",
               "correct": false,
-              "feedback": "A fala já traz um achado de uma tarefa concluída. O compromisso em primeira pessoa define quem vai agir."
+              "feedback": "Aceitar não significa que Caio já inspecionou a passagem."
             }
           ],
           "sourceIds": [
@@ -1317,27 +1317,27 @@
         "guided": {
           "hook": "Nomeie a pessoa, declare o que falta e aguarde o aceite explícito.",
           "item": {
-            "prompt": "“Verifiquei a porta e está fechada.” Qual é a função dessa fala?",
+            "prompt": "Lia diz que verificou a porta e a encontrou fechada. Qual etapa traz essa condição observada?",
             "options": [
               {
                 "label": "Aceite",
                 "correct": false,
-                "feedback": "A pessoa assume a tarefa sem antecipar o resultado. O relato descreve a condição observada depois da verificação."
+                "feedback": "Lia foi além de assumir o trabalho e descreveu o que encontrou."
               },
               {
                 "label": "Pedido dirigido",
                 "correct": false,
-                "feedback": "Duda foi chamada, mas ainda precisa responder ao pedido. O relato descreve a condição observada depois da verificação."
+                "feedback": "A frase informa o estado da porta sem pedir nova ação."
               },
               {
                 "label": "Retorno final",
                 "correct": true,
-                "feedback": "O relato descreve a condição observada depois da verificação."
+                "feedback": "Saber que a porta está fechada conclui a verificação."
               },
               {
                 "label": "Aviso geral",
                 "correct": false,
-                "feedback": "Alguém deixa em aberto qual pessoa assume a verificação. O relato descreve a condição observada depois da verificação."
+                "feedback": "O relato de um achado difere de anunciar uma necessidade."
               }
             ],
             "sourceIds": [
@@ -1348,27 +1348,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Precisamos de alguém para revisar a lista.” Qual é a função dessa fala?",
+            "prompt": "A equipe recebe “Alguém precisa revisar a lista”. Enquanto ninguém for nomeado, como fica esse aviso?",
             "options": [
               {
                 "label": "Retorno final",
                 "correct": false,
-                "feedback": "A fala já traz um achado de uma tarefa concluída. Sem nome nem aceite, o grupo ainda não tem um responsável."
+                "feedback": "Ninguém apresentou ainda um achado sobre a lista."
               },
               {
                 "label": "Aceite",
                 "correct": false,
-                "feedback": "O compromisso em primeira pessoa define quem vai agir. Sem nome nem aceite, o grupo ainda não tem um responsável."
+                "feedback": "O grupo ainda espera que uma pessoa se comprometa."
               },
               {
                 "label": "Pedido dirigido",
                 "correct": false,
-                "feedback": "Chamar alguém diretamente abre espaço para aceitar ou recusar. Sem nome nem aceite, o grupo ainda não tem um responsável."
+                "feedback": "“Alguém” não identifica o colega que deve responder."
               },
               {
                 "label": "Aviso geral",
                 "correct": true,
-                "feedback": "Sem nome nem aceite, o grupo ainda não tem um responsável."
+                "feedback": "A necessidade chegou ao grupo sem destinatário definido."
               }
             ],
             "sourceIds": [
@@ -1395,7 +1395,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “Vamos interromper o preparo agora.”"
+            "text": "Comece pelo que está vendo ao lado da mesa."
           }
         ]
       },
@@ -1413,33 +1413,33 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Ao notar um risco, peça a pausa necessária de imediato.",
+          "help": "Observe o efeito imediato da fala no trabalho.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "“Vamos interromper o preparo agora.” Qual é a função dessa fala?",
+          "prompt": "Diante da porta aberta, Lia pede “Vamos interromper o preparo agora”. O que ela solicita à equipe?",
           "options": [
             {
               "label": "Risco previsto",
               "correct": false,
-              "feedback": "A possibilidade de exposição explica por que a posição preocupa. A solicitação interrompe a sequência antes de prosseguir com risco."
+              "feedback": "A porta motivou a fala, mas Lia não descreveu uma consequência possível."
             },
             {
               "label": "Ação proposta",
               "correct": false,
-              "feedback": "A revisão sugere uma ação concreta para resolver o risco. A solicitação interrompe a sequência antes de prosseguir com risco."
+              "feedback": "Uma verificação específica viria depois de interromper o preparo."
             },
             {
               "label": "Pausa",
               "correct": true,
-              "feedback": "A solicitação interrompe a sequência antes de prosseguir com risco."
+              "feedback": "A palavra “agora” pede que a equipe suspenda a ação de imediato."
             },
             {
               "label": "Fato visível",
               "correct": false,
-              "feedback": "A posição é um fato visível que outra pessoa pode conferir. A solicitação interrompe a sequência antes de prosseguir com risco."
+              "feedback": "A posição da porta é visível, mas a frase pede uma interrupção."
             }
           ]
         },
@@ -1447,15 +1447,15 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Ao notar um risco, peça a pausa necessária de imediato.",
+          "help": "Quem pode ajudar se a primeira tentativa falhar?",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "A posição é um fato visível que outra pessoa pode conferir.",
-          "feedbackIncorrect": "O silêncio deixa o risco sem solução durante o preparo. A posição é um fato visível que outra pessoa pode conferir.",
+          "prompt": "A equipe não respondeu quando Duda apontou o perigo. Como sustentar o alerta sem perder a pausa?",
+          "feedbackCorrect": "Você manteve a pausa e levou a observação a quem pode intervir.",
+          "feedbackIncorrect": "O primeiro alerta descreve a posição da pessoa. A equipe ainda precisa rever a proteção.",
           "speaker": "duda",
           "turns": [
             {
@@ -1463,7 +1463,7 @@
               "options": [
                 {
                   "label": "Mantenha a pausa e escale.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou chamar a supervisão sem retomar o preparo.",
                   "correct": true
                 },
                 {
@@ -1474,15 +1474,15 @@
               ]
             },
             {
-              "line": "Que função tem esta fala? “Vejo uma pessoa junto à mesa.”",
+              "line": "Eu disse que vi uma pessoa junto à mesa. Que parte do alerta já dei?",
               "options": [
                 {
-                  "label": "Eu classificaria como Risco previsto.",
-                  "reply": "A possibilidade de exposição explica por que a posição preocupa.",
+                  "label": "Você já previu o risco da exposição.",
+                  "reply": "Eu ainda não contei o que pode acontecer com essa pessoa.",
                   "correct": false
                 },
                 {
-                  "label": "Fato visível",
+                  "label": "Você descreveu o que viu.",
                   "reply": "A posição é um fato visível que outra pessoa pode conferir.",
                   "correct": true
                 }
@@ -1494,13 +1494,13 @@
           "id": "i3",
           "type": "matching",
           "role": "practice",
-          "help": "Ao notar um risco, peça a pausa necessária de imediato.",
+          "help": "Separe o que todos podem ver do que pode acontecer.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Ligue cada descrição ao resultado correspondente.",
+          "prompt": "Na sala de raios X, que função tem cada fala sobre a pessoa ao lado da mesa?",
           "feedbackCorrect": "Descreva o que vê, explique a preocupação e proponha uma verificação concreta.",
           "feedbackIncorrect": "A cena mostra o que procurar antes de uma exposição.",
           "pairs": [
@@ -1526,13 +1526,13 @@
           "id": "i4",
           "type": "risk-hunt",
           "role": "practice",
-          "help": "Ao notar um risco, peça a pausa necessária de imediato.",
+          "help": "Siga a luz do campo e examine as barreiras em volta da mesa.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Antes de expor, marque as situações que exigem pausa e revisão da proteção. O acompanhante não precisa ficar.",
+          "prompt": "O acompanhante pode sair da sala. Que pontos da cena exigem interromper o preparo e revisar a proteção antes de expor?",
           "feedbackCorrect": "A porta, o campo e a permanência do acompanhante pedem revisão.",
           "feedbackIncorrect": "Observe a passagem para o corredor, o tamanho do campo e quem fica sem barreira.",
           "diagramId": "sala-com-riscos",
@@ -1588,13 +1588,13 @@
           "id": "i5",
           "type": "ordering",
           "role": "transfer",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "Uma segunda tentativa deve ocorrer com o trabalho ainda parado.",
           "sourceIds": [
             "team",
             "check",
             "protection"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Alerta sem resposta”.",
+          "prompt": "Se ninguém responder ao alerta na sala, em que ordem agir desde a pausa até envolver a supervisão?",
           "feedbackCorrect": "Peça uma pausa imediata. Explique o risco observado.",
           "feedbackIncorrect": "Sem resposta, reitere a preocupação. Se o silêncio persistir, acione a supervisão.",
           "items": [
@@ -1607,31 +1607,31 @@
       ],
       "closing": {
         "title": "Discordância na sala",
-        "body": "Agora você consegue pedir uma pausa apoiada em uma observação concreta. A cena mostra o que procurar antes de uma exposição."
+        "body": "Peça a pausa, descreva o fato e diga qual risco preocupa você. Se o alerta ficar sem resposta, mantenha a pausa e procure a supervisão."
       },
       "checkpoint": [
         {
-          "prompt": "“O cabo está atravessado na passagem.” Qual é a função dessa fala?",
+          "prompt": "Ao dizer “O cabo atravessa a passagem”, que parte do problema Duda descreve diretamente?",
           "options": [
             {
               "label": "Ação proposta",
               "correct": false,
-              "feedback": "A sugestão define uma verificação para reduzir o risco. O colega relata um fato que pode ser observado diretamente."
+              "feedback": "Descrever o cabo ainda não sugere como retirá-lo."
             },
             {
               "label": "Fato visível",
               "correct": true,
-              "feedback": "O colega relata um fato que pode ser observado diretamente."
+              "feedback": "Qualquer colega pode olhar para o chão e conferir a posição."
             },
             {
               "label": "Pausa",
               "correct": false,
-              "feedback": "A ordem imediata detém a ação em andamento. O colega relata um fato que pode ser observado diretamente."
+              "feedback": "O cabo pode justificar uma pausa, mas Duda não a pediu nessa fala."
             },
             {
               "label": "Risco previsto",
               "correct": false,
-              "feedback": "A fala prevê uma consequência possível do que foi visto. O colega relata um fato que pode ser observado diretamente."
+              "feedback": "Duda ainda não mencionou o que pode acontecer a quem passar."
             }
           ],
           "sourceIds": [
@@ -1641,27 +1641,27 @@
           ]
         },
         {
-          "prompt": "“Tenho receio de que alguém tropece no cabo.” Qual é a função dessa fala?",
+          "prompt": "O colega teme que alguém tropece no cabo. O que essa preocupação acrescenta à descrição da sala?",
           "options": [
             {
               "label": "Pausa",
               "correct": false,
-              "feedback": "A ordem imediata detém a ação em andamento. A fala prevê uma consequência possível do que foi visto."
+              "feedback": "Prever uma queda pode motivar a parada sem chegar a solicitá-la."
             },
             {
               "label": "Ação proposta",
               "correct": false,
-              "feedback": "A sugestão define uma verificação para reduzir o risco. A fala prevê uma consequência possível do que foi visto."
+              "feedback": "A preocupação não especifica como desobstruir a passagem."
             },
             {
               "label": "Risco previsto",
               "correct": true,
-              "feedback": "A fala prevê uma consequência possível do que foi visto."
+              "feedback": "Tropeçar é uma consequência possível da posição do cabo."
             },
             {
               "label": "Fato visível",
               "correct": false,
-              "feedback": "O colega relata um fato que pode ser observado diretamente. A fala prevê uma consequência possível do que foi visto."
+              "feedback": "O cabo está à vista, mas ninguém relatou um tropeço ocorrido."
             }
           ],
           "sourceIds": [
@@ -1675,27 +1675,27 @@
         "guided": {
           "hook": "Descreva o que vê, explique a preocupação e proponha uma verificação concreta.",
           "item": {
-            "prompt": "“Vamos revisar a proteção com a supervisão.” Qual é a função dessa fala?",
+            "prompt": "Lia sugere revisar a proteção com a supervisão. Que componente do alerta oferece um próximo passo?",
             "options": [
               {
                 "label": "Pausa",
                 "correct": false,
-                "feedback": "A solicitação interrompe a sequência antes de prosseguir com risco. A revisão sugere uma ação concreta para resolver o risco."
+                "feedback": "Manter a pausa protege o grupo enquanto a revisão é organizada."
               },
               {
                 "label": "Risco previsto",
                 "correct": false,
-                "feedback": "A possibilidade de exposição explica por que a posição preocupa. A revisão sugere uma ação concreta para resolver o risco."
+                "feedback": "A revisão enfrenta o perigo em vez de prever uma consequência."
               },
               {
                 "label": "Fato visível",
                 "correct": false,
-                "feedback": "A posição é um fato visível que outra pessoa pode conferir. A revisão sugere uma ação concreta para resolver o risco."
+                "feedback": "Lia descreve algo a fazer, ainda fora do campo de observação."
               },
               {
                 "label": "Ação proposta",
                 "correct": true,
-                "feedback": "A revisão sugere uma ação concreta para resolver o risco."
+                "feedback": "Consultar a supervisão é uma forma concreta de revisar a proteção."
               }
             ],
             "sourceIds": [
@@ -1707,27 +1707,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Parem a transferência por um momento.” Qual é a função dessa fala?",
+            "prompt": "Ao notar a roda solta, Caio diz “Parem a transferência um momento”. O que ele pede antes de explicar a causa?",
             "options": [
               {
                 "label": "Pausa",
                 "correct": true,
-                "feedback": "A ordem imediata detém a ação em andamento."
+                "feedback": "Caio quer deter o movimento antes de discutir a roda."
               },
               {
                 "label": "Fato visível",
                 "correct": false,
-                "feedback": "O colega relata um fato que pode ser observado diretamente. A ordem imediata detém a ação em andamento."
+                "feedback": "A roda solta é a causa que ainda falta explicar na fala."
               },
               {
                 "label": "Ação proposta",
                 "correct": false,
-                "feedback": "A sugestão define uma verificação para reduzir o risco. A ordem imediata detém a ação em andamento."
+                "feedback": "Conferir os freios seria uma ação posterior ao pedido de parada."
               },
               {
                 "label": "Risco previsto",
                 "correct": false,
-                "feedback": "A fala prevê uma consequência possível do que foi visto. A ordem imediata detém a ação em andamento."
+                "feedback": "A fala ainda não diz que a maca pode deslizar."
               }
             ],
             "sourceIds": [
@@ -1755,7 +1755,7 @@
           },
           {
             "speaker": "lia",
-            "text": "Vamos examinar este exemplo. “Queremos rastrear cada série até o destino.”"
+            "text": "Vamos simular uma falha antes de distribuir os postos."
           }
         ]
       },
@@ -1773,32 +1773,32 @@
           "id": "i1",
           "type": "multiple-choice",
           "role": "prerequisite",
-          "help": "Antes do turno, trace o fluxo do pedido ao arquivo.",
+          "help": "A frase fala do resultado de todos ou da tarefa de alguém?",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "“Queremos rastrear cada série até o destino.” Qual é a função dessa fala?",
+          "prompt": "A equipe abre o turno com “Queremos rastrear cada série até o destino”. O que acaba de definir?",
           "options": [
             {
               "label": "Sinal de ação",
               "correct": false,
-              "feedback": "O alerta observável indica quando mudar o plano de trabalho. O resultado desejado orienta a equipe durante todo o turno."
+              "feedback": "Rastrear as séries é a intenção permanente, não um aviso de falha."
             },
             {
               "label": "Papel na equipe",
               "correct": false,
-              "feedback": "A frase associa a tarefa de rotina a uma pessoa definida. O resultado desejado orienta a equipe durante todo o turno."
+              "feedback": "A frase não nomeia quem acompanhará os envios."
             },
             {
               "label": "Plano B",
               "correct": false,
-              "feedback": "A resposta combinada define o que fazer se o arquivo falhar. O resultado desejado orienta a equipe durante todo o turno."
+              "feedback": "Ainda falta definir a resposta se a fila parar."
             },
             {
               "label": "Meta comum",
               "correct": true,
-              "feedback": "O resultado desejado orienta a equipe durante todo o turno."
+              "feedback": "Todos compartilham o resultado esperado de acompanhar cada série."
             }
           ]
         },
@@ -1806,14 +1806,14 @@
           "id": "i2",
           "type": "conversation",
           "role": "practice",
-          "help": "Antes do turno, trace o fluxo do pedido ao arquivo.",
+          "help": "Combine quem vigia a fila e quando mudar de plano.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Duda quer uma segunda opinião. Responda às duas perguntas.",
-          "feedbackCorrect": "A frase associa a tarefa de rotina a uma pessoa definida.",
-          "feedbackIncorrect": "Na hora da falha, podemos ficar todos esperando alguém agir. A frase associa a tarefa de rotina a uma pessoa definida.",
+          "prompt": "Duda sabe a meta do turno, mas o arquivo pode parar. Como completar o plano antes do primeiro exame?",
+          "feedbackCorrect": "O turno começa com alguém acompanhando a fila e uma alternativa definida.",
+          "feedbackIncorrect": "Sem combinar as funções, o alerta pode chegar sem que alguém o acompanhe.",
           "speaker": "duda",
           "turns": [
             {
@@ -1826,22 +1826,22 @@
                 },
                 {
                   "label": "Defina funções e plano alternativo.",
-                  "reply": "Vou conferir por esse caminho.",
+                  "reply": "Vou pedir a cada colega que repita sua parte.",
                   "correct": true
                 }
               ]
             },
             {
-              "line": "Que função tem esta fala? “Caio acompanha a fila de envios.”",
+              "line": "Se Caio acompanha a fila de envios, o que já ficou definido para ele?",
               "options": [
                 {
-                  "label": "Papel na equipe",
+                  "label": "Ele sabe qual é sua função.",
                   "reply": "A frase associa a tarefa de rotina a uma pessoa definida.",
                   "correct": true
                 },
                 {
-                  "label": "Eu classificaria como Sinal de ação.",
-                  "reply": "O alerta observável indica quando mudar o plano de trabalho.",
+                  "label": "Ele já recebeu o sinal de falha.",
+                  "reply": "Mas ainda não apareceu nenhum alerta no painel.",
                   "correct": false
                 }
               ]
@@ -1852,12 +1852,12 @@
           "id": "i3",
           "type": "ordering",
           "role": "practice",
-          "help": "Procure o que cada etapa exige da anterior.",
+          "help": "Defina o que será vigiado antes de combinar a reação à falha.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Reconstrua a sequência combinada para o caso “Plano de contingência para o arquivo”.",
+          "prompt": "Lia quer terminar a reunião ouvindo a equipe repetir o plano. Como organizar a conversa desde a meta de rastreio?",
           "feedbackCorrect": "Defina a meta de acompanhar cada série. Atribua a vigilância da fila.",
           "feedbackIncorrect": "Combine como reagir ao aviso de falha. Peça que repitam o plano combinado.",
           "items": [
@@ -1871,12 +1871,12 @@
           "id": "i4",
           "type": "matching",
           "role": "practice",
-          "help": "Antes do turno, trace o fluxo do pedido ao arquivo.",
+          "help": "Uma passagem bloqueada é um sinal para agir, e a rota alternativa é uma resposta.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "prompt": "Relacione as falas do outro turno com a função de cada uma.",
+          "prompt": "No plano para manter o corredor livre, como cada fala ajuda a equipe a se organizar?",
           "feedbackCorrect": "O objetivo expressa o resultado coletivo desejado. Uma pessoa fica encarregada da vigilância de rotina.",
           "feedbackIncorrect": "A mudança observável é o sinal para rever o plano. A ação condicional indica como responder ao problema.",
           "pairs": [
@@ -1902,64 +1902,64 @@
           "id": "i5",
           "type": "case-decision",
           "role": "transfer",
-          "help": "Decida com base no que a pessoa comunicou.",
+          "help": "Repare na ligação entre um nome e uma atividade habitual.",
           "sourceIds": [
             "team",
             "check"
           ],
-          "context": "Na troca de turno, você ouve uma frase isolada e precisa classificá-la para a equipe.",
-          "prompt": "“Duda acompanha a circulação no corredor.” Qual é a função dessa fala?",
+          "context": "O grupo já concordou em manter a passagem livre. Agora cada colega precisa saber sua parte.",
+          "prompt": "Ao anunciar que Duda acompanha a circulação no corredor, o que Lia especificou para o turno?",
           "options": [
             {
               "label": "Plano B",
               "correct": false,
-              "feedback": "A ação condicional indica como responder ao problema. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "A circulação habitual é acompanhada antes de ser preciso mudar de rota."
             },
             {
               "label": "Papel na equipe",
               "correct": true,
-              "feedback": "Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "Duda fica responsável por observar o movimento no corredor."
             },
             {
               "label": "Meta comum",
               "correct": false,
-              "feedback": "O objetivo expressa o resultado coletivo desejado. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "O grupo já tinha combinado a meta antes de indicar Duda."
             },
             {
               "label": "Sinal de ação",
               "correct": false,
-              "feedback": "A mudança observável é o sinal para rever o plano. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "A frase não relata nenhum bloqueio que exija mudar o plano."
             }
           ]
         }
       ],
       "closing": {
         "title": "Reunião antes do turno",
-        "body": "Agora você consegue distribuir funções e combinar uma alternativa para uma falha. Reúna a equipe de novo quando as condições mudarem."
+        "body": "Termine a reunião ouvindo cada colega explicar sua tarefa e o sinal para mudar de plano. Assim dá tempo de esclarecer dúvidas antes da falha."
       },
       "checkpoint": [
         {
-          "prompt": "“Lia monitora o painel de avisos.” Qual é a função dessa fala?",
+          "prompt": "Na reunião, Caio registra que Lia monitora o painel de avisos. Que parte do plano ele documentou?",
           "options": [
             {
               "label": "Meta comum",
               "correct": false,
-              "feedback": "O objetivo expressa o resultado coletivo desejado. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "A meta vale para o grupo inteiro, mas o registro individualiza Lia."
             },
             {
               "label": "Sinal de ação",
               "correct": false,
-              "feedback": "A mudança observável é o sinal para rever o plano. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "Vigiar o painel é rotina e não o aviso que dispara uma mudança."
             },
             {
               "label": "Papel na equipe",
               "correct": true,
-              "feedback": "Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "O nome de Lia fica ligado à vigilância do painel."
             },
             {
               "label": "Plano B",
               "correct": false,
-              "feedback": "A ação condicional indica como responder ao problema. Uma pessoa fica encarregada da vigilância de rotina."
+              "feedback": "A tarefa de observar começa antes de qualquer contingência."
             }
           ],
           "sourceIds": [
@@ -1968,27 +1968,27 @@
           ]
         },
         {
-          "prompt": "“O painel acaba de indicar falha de conexão.” Qual é a função dessa fala?",
+          "prompt": "O painel sinaliza perda de conexão. Se a equipe combinou mudar de fluxo nesse instante, o que o aviso representa?",
           "options": [
             {
               "label": "Papel na equipe",
               "correct": false,
-              "feedback": "Uma pessoa fica encarregada da vigilância de rotina. A mudança observável é o sinal para rever o plano."
+              "feedback": "O painel informa uma condição e não atribui uma função."
             },
             {
               "label": "Meta comum",
               "correct": false,
-              "feedback": "O objetivo expressa o resultado coletivo desejado. A mudança observável é o sinal para rever o plano."
+              "feedback": "A perda de conexão dificulta a meta em vez de defini-la."
             },
             {
               "label": "Plano B",
               "correct": false,
-              "feedback": "A ação condicional indica como responder ao problema. A mudança observável é o sinal para rever o plano."
+              "feedback": "O fluxo alternativo é a resposta que vem após o alerta."
             },
             {
               "label": "Sinal de ação",
               "correct": true,
-              "feedback": "A mudança observável é o sinal para rever o plano."
+              "feedback": "A falha visível marca a hora combinada de mudar de fluxo."
             }
           ],
           "sourceIds": [
@@ -2001,27 +2001,27 @@
         "guided": {
           "hook": "Declare a meta comum, distribua funções e combine um sinal observável para mudar de plano.",
           "item": {
-            "prompt": "“Na falha, Lia aciona o fluxo de contingência.” Qual é a função dessa fala?",
+            "prompt": "Quando o arquivo falhar, Lia acionará o fluxo alternativo. Que parte da reunião definiu essa resposta?",
             "options": [
               {
                 "label": "Plano B",
                 "correct": true,
-                "feedback": "A resposta combinada define o que fazer se o arquivo falhar."
+                "feedback": "Ativar o fluxo alternativo é a resposta preparada para a falha."
               },
               {
                 "label": "Meta comum",
                 "correct": false,
-                "feedback": "O resultado desejado orienta a equipe durante todo o turno. A resposta combinada define o que fazer se o arquivo falhar."
+                "feedback": "O objetivo do grupo continua valendo mesmo com o arquivo parado."
               },
               {
                 "label": "Papel na equipe",
                 "correct": false,
-                "feedback": "A frase associa a tarefa de rotina a uma pessoa definida. A resposta combinada define o que fazer se o arquivo falhar."
+                "feedback": "Lia tem uma função, mas a frase explica o que fazer se algo falhar."
               },
               {
                 "label": "Sinal de ação",
                 "correct": false,
-                "feedback": "O alerta observável indica quando mudar o plano de trabalho. A resposta combinada define o que fazer se o arquivo falhar."
+                "feedback": "O sinal é o arquivo parar, enquanto acionar o fluxo é a reação."
               }
             ],
             "sourceIds": [
@@ -2032,27 +2032,27 @@
         },
         "transfer": {
           "item": {
-            "prompt": "“Queremos manter o corredor livre.” Qual é a função dessa fala?",
+            "prompt": "No início do plantão todos concordam em manter o corredor livre. O que já compartilham antes de dividir o trabalho?",
             "options": [
               {
                 "label": "Sinal de ação",
                 "correct": false,
-                "feedback": "A mudança observável é o sinal para rever o plano. O objetivo expressa o resultado coletivo desejado."
+                "feedback": "O corredor livre é o estado desejado e não um alerta."
               },
               {
                 "label": "Meta comum",
                 "correct": true,
-                "feedback": "O objetivo expressa o resultado coletivo desejado."
+                "feedback": "A passagem livre orienta o grupo antes mesmo da distribuição das tarefas."
               },
               {
                 "label": "Papel na equipe",
                 "correct": false,
-                "feedback": "Uma pessoa fica encarregada da vigilância de rotina. O objetivo expressa o resultado coletivo desejado."
+                "feedback": "Ninguém recebeu ainda a tarefa de vigiar o corredor."
               },
               {
                 "label": "Plano B",
                 "correct": false,
-                "feedback": "A ação condicional indica como responder ao problema. O objetivo expressa o resultado coletivo desejado."
+                "feedback": "A rota alternativa só entraria em cena diante de um bloqueio."
               }
             ],
             "sourceIds": [
