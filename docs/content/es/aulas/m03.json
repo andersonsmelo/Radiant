@@ -1,0 +1,2136 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m03",
+    "code": "M03",
+    "title": "Bases cuantitativas y físicas",
+    "summary": "Lee unidades, proporciones y gráficos, y conecta los átomos, las ondas, la electricidad y el magnetismo con el funcionamiento de las modalidades de imagen."
+  },
+  "sources": [
+    {
+      "id": "bipm-si-prefixos",
+      "title": "SI prefixes",
+      "publisher": "Oficina Internacional de Pesas y Medidas (BIPM)",
+      "url": "https://www.bipm.org/en/measurement-units/si-prefixes",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del BIPM; consultada para nombres, símbolos y factores de los prefijos, sin reproducción de texto."
+    },
+    {
+      "id": "bipm-si-unidades-base",
+      "title": "SI base units",
+      "publisher": "Oficina Internacional de Pesas y Medidas (BIPM)",
+      "url": "https://www.bipm.org/en/measurement-units/si-base-units",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del BIPM; consultada para las siete unidades básicas, sin reproducción de texto."
+    },
+    {
+      "id": "openstax-up1-escala",
+      "title": "University Physics Volume 1, 1.1 The Scope and Scale of Physics",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para hechos, con redacción propia, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-up1-unidades",
+      "title": "University Physics Volume 1, 1.2 Units and Standards",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para hechos, con redacción propia, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-cp-graficos",
+      "title": "College Physics 2e, 2.8 Graphical Analysis of One-Dimensional Motion",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA en la fecha de acceso; consultada para hechos, con redacción propia, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-up1-intensidade",
+      "title": "University Physics Volume 1, 17.3 Sound Intensity",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para la relación entre intensidad y distancia, con redacción propia."
+    },
+    {
+      "id": "openstax-up1-ondas",
+      "title": "University Physics Volume 1, 16.1 Traveling Waves",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para hechos, con redacción propia, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-up2-espectro",
+      "title": "University Physics Volume 2, 16.5 The Electromagnetic Spectrum",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para hechos, con redacción propia, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-up3-fotons",
+      "title": "University Physics Volume 3, 6.2 Photoelectric Effect",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para la energía del fotón, con redacción propia."
+    },
+    {
+      "id": "openstax-up3-bohr",
+      "title": "University Physics Volume 3, 6.4 Bohr's Model of the Hydrogen Atom",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para niveles de energía, emisión, absorción e ionización, con redacción propia."
+    },
+    {
+      "id": "openstax-up3-nucleos",
+      "title": "University Physics Volume 3, 10.1 Properties of Nuclei",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para composición del núcleo, Z, A e isótopos, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-potencial",
+      "title": "University Physics Volume 2, 7.2 Electric Potential and Potential Difference",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para voltio y electronvoltio, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-corrente",
+      "title": "University Physics Volume 2, 9.1 Electrical Current",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para corriente, amperio y carga, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-campo-magnetico",
+      "title": "University Physics Volume 2, 11.2 Magnetic Fields and Lines",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para el tesla y el campo magnético de la Tierra, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-fontes-campo",
+      "title": "University Physics Volume 2, 12 Introduction (Sources of Magnetic Fields)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-introduction",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para el origen del campo magnético en cargas en movimiento, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-faraday",
+      "title": "University Physics Volume 2, 13.1 Faraday's Law",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para la inducción por campo magnético variable, con redacción propia."
+    },
+    {
+      "id": "openstax-up2-transformadores",
+      "title": "University Physics Volume 2, 15.6 Transformers",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA 4.0 en la fecha de acceso; consultada para la relación entre tensiones y espiras, con redacción propia."
+    },
+    {
+      "id": "openstax-cp-raios-x",
+      "title": "College Physics 2e, 30.4 X Rays: Atomic Origins and Applications",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "La página indicaba licencia CC BY-NC-SA en la fecha de acceso; consultada para la aceleración de los electrones en el tubo de rayos X, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-mas",
+      "title": "Milliampere-seconds (mAs)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/milliampere-seconds-mas",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado solo para la definición de mAs como producto de corriente y tiempo, con redacción propia."
+    },
+    {
+      "id": "nibib-ultrassom",
+      "title": "Ultrasound",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIH; consultada para la naturaleza sonora del ultrasonido y su rango de frecuencias, sin reproducción de texto."
+    },
+    {
+      "id": "nibib-rm",
+      "title": "Magnetic Resonance Imaging (MRI)",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIH; consultada para el principio de la resonancia magnética y el alcance del campo magnético, sin reproducción de texto."
+    },
+    {
+      "id": "fda-rm-riscos",
+      "title": "MRI (Magnetic Resonance Imaging): Benefits and Risks",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para hechos sobre el efecto proyectil y la verificación previa antes de entrar en la sala de RM, sin reproducción de texto."
+    },
+    {
+      "id": "maglab-rm",
+      "title": "MRI: A Guided Tour",
+      "publisher": "National High Magnetic Field Laboratory (MagLab)",
+      "url": "https://nationalmaglab.org/magnet-academy/read-science-stories/science-simplified/mri-a-guided-tour/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa del MagLab; consultada para el orden de magnitud del campo de los imanes de resonancia magnética, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m03-01",
+      "code": "M03.01",
+      "title": "Unidades y órdenes de magnitud",
+      "objective": "Aprende a comparar mediciones comprobando la magnitud física, la unidad y el prefijo de cada valor.",
+      "competency": "Comparar magnitudes sin confundir unidad y cantidad.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Aula de práctica",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, anoté 80 en tiempo y 80 en tensión en la hoja de ejercicios. Es lo mismo, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "¿Ochenta qué? Uno era 80 ms y el otro era 80 kV. Un número sin unidad solo cuenta la mitad de la historia."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Ante cada valor, pregúntate qué magnitud mide y qué unidad usa."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una medición necesita número y unidad",
+        "body": "Medir es comparar una magnitud con un patrón y expresarla con un número y una unidad. El SI tiene siete unidades básicas, entre ellas el segundo (s), el metro (m), el kilogramo (kg) y el amperio (A); las demás derivan de ellas. Los prefijos escalan la unidad: kilo (k) multiplica por mil, mega (M) por un millón, mili (m) divide por mil y micro (µ) por un millón. Cada factor de diez es un orden de magnitud. Por ejemplo, 0,1 s y 100 ms expresan la misma duración. Compara solo mediciones de la misma magnitud física en una unidad común.",
+        "keyPoints": [
+          "Toda medición necesita un número y una unidad.",
+          "Un prefijo cambia la forma de escribir el valor, pero la cantidad no cambia.",
+          "Comprueba que ambas mediciones correspondan a la misma magnitud física y conviértelas a la misma unidad antes de comparar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Una receta pide 0,5 kg de harina y tu balanza de cocina mide en gramos. ¿Qué valor debe mostrar la pantalla?",
+          "options": [
+            {
+              "label": "5 g",
+              "correct": false,
+              "feedback": "Eso multiplica por diez. Kilo significa mil veces la unidad, así que vuelve a calcular con ese factor."
+            },
+            {
+              "label": "50 g",
+              "correct": false,
+              "feedback": "Aquí usaste un factor de cien. El prefijo kilo equivale a mil; intenta de nuevo con ese factor."
+            },
+            {
+              "label": "500 g",
+              "correct": true,
+              "feedback": "Kilo significa mil. Al multiplicar 0,5 por 1000 obtienes 500 g: es la misma cantidad de harina en otra unidad."
+            },
+            {
+              "label": "5000 g",
+              "correct": false,
+              "feedback": "Eso equivaldría a 5 kg, diez veces más harina. Revisa cuántos lugares se desplaza la coma al multiplicar por 1000."
+            }
+          ],
+          "help": "Piensa en qué le hace el prefijo kilo al gramo.",
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada prefijo del SI según el efecto que produce sobre la unidad.",
+          "categories": [
+            "Aumenta la unidad",
+            "Reduce la unidad"
+          ],
+          "items": [
+            {
+              "label": "kilo (k)",
+              "category": "Aumenta la unidad"
+            },
+            {
+              "label": "mega (M)",
+              "category": "Aumenta la unidad"
+            },
+            {
+              "label": "mili (m)",
+              "category": "Reduce la unidad"
+            },
+            {
+              "label": "micro (µ)",
+              "category": "Reduce la unidad"
+            }
+          ],
+          "feedbackCorrect": "Kilo y mega aumentan la unidad; mili y micro la reducen. Cada paso de micro a mili, de mili a la unidad, de esta a kilo y de kilo a mega cambia por un factor de 1000.",
+          "feedbackIncorrect": "Revisa los dos símbolos parecidos: M mayúscula es mega y aumenta la unidad; m minúscula es mili y la reduce.",
+          "help": "Separa primero los prefijos que multiplican la unidad de los que la dividen.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-unidades"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena estas duraciones de la más corta a la más larga.",
+          "items": [
+            "50 µs",
+            "2 ms",
+            "0,1 s",
+            "3 s"
+          ],
+          "feedbackCorrect": "En segundos, el orden es 0,00005, luego 0,002, luego 0,1 y al final 3. El número 50 era el mayor, pero tenía el prefijo más pequeño.",
+          "feedbackIncorrect": "Ordenaste los números sin considerar los prefijos. Convierte las cuatro duraciones a segundos e inténtalo de nuevo.",
+          "help": "Convierte todos los valores a la misma unidad antes de comparar.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-escala"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, un compañero le entrega una hoja de trabajo a Duda. En la columna de tiempo figura 20 sin unidad. Casi todas las filas usan ms, pero una usa s. La Profa. Lia está en la sala contigua.",
+          "prompt": "¿Qué debe hacer Duda antes de usar ese valor?",
+          "options": [
+            {
+              "label": "Suponer ms, porque es lo que usan casi todas las filas",
+              "correct": false,
+              "feedback": "Aunque la mayoría use ms, eso no confirma la unidad de esta fila. 20 s es 1000 veces más largo que 20 ms. Haz una pausa para verificarlo."
+            },
+            {
+              "label": "Hacer una pausa, explicar qué falta y pedir apoyo a Lia",
+              "correct": true,
+              "feedback": "Hacer una pausa permite que quien puede confirmar la medición la aclare. Usa el valor solo después de confirmar la unidad."
+            },
+            {
+              "label": "Anotar s en la hoja, ya que es la unidad básica",
+              "correct": false,
+              "feedback": "Completar la unidad por tu cuenta modifica el registro de otra persona sin confirmar el dato. Consulta a quien pueda verificarlo."
+            },
+            {
+              "label": "Seguir adelante y preguntar al final del turno",
+              "correct": false,
+              "feedback": "Seguir arrastra un valor incierto a los pasos siguientes. Verifica la unidad antes de usar el número."
+            }
+          ],
+          "help": "¿Cuánto cambiaría el valor si supusieras la unidad equivocada? ¿Quién puede confirmarlo?",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Dos fichas de práctica muestran 100 kV y 100 mA. Juzga cada afirmación sobre ellas.",
+          "statements": [
+            {
+              "text": "Los voltios y los amperios miden la misma magnitud.",
+              "correct": false,
+              "feedback": "Falso: el voltio mide tensión y el amperio mide corriente. Son unidades de magnitudes físicas diferentes."
+            },
+            {
+              "text": "Ambos valores son iguales porque el número es el mismo.",
+              "correct": false,
+              "feedback": "Falso: el número por sí solo no indica qué se midió. Comprueba primero si las unidades corresponden a la misma magnitud."
+            },
+            {
+              "text": "Solo puedes comparar valores de la misma magnitud física.",
+              "correct": true,
+              "feedback": "Verdadero: solo tiene sentido decir cuál es mayor cuando ambos valores miden la misma magnitud y están en la misma unidad."
+            },
+            {
+              "text": "El valor en kV es mayor porque kilo es más grande que mili.",
+              "correct": false,
+              "feedback": "Falso: los prefijos sirven para comparar mediciones de la misma magnitud; aquí una ficha muestra tensión y la otra, corriente."
+            }
+          ],
+          "feedbackCorrect": "Tensión y corriente miden magnitudes diferentes. Los números solos no pueden decir qué medición es mayor.",
+          "feedbackIncorrect": "Alguna afirmación trató el número como si bastara. Mira la unidad que viene después del prefijo antes de comparar.",
+          "help": "Fíjate en la letra que sigue al prefijo en cada valor.",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "bipm-si-unidades-base"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Leer una medición antes de usarla",
+        "body": "Fíjate en el número, el prefijo y la unidad. Convierte a una unidad común antes de comparar. Si falta la unidad, haz una pausa y confírmala.",
+        "line": {
+          "speaker": "caio",
+          "text": "La próxima vez que alguien diga \"ochenta\", ya sabes qué preguntar: \"¿Ochenta qué?\""
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La ficha de práctica indica una corriente de 250 mA. ¿Cómo se escribe este valor en amperios?",
+          "options": [
+            {
+              "label": "0,025 A",
+              "correct": false,
+              "feedback": "Eso divide entre 10 000. Mili equivale a una milésima, así que mueve la coma tres lugares."
+            },
+            {
+              "label": "0,25 A",
+              "correct": true,
+              "feedback": "Mili equivale a una milésima, así que 250 dividido entre 1000 da 0,25 A. La corriente sigue siendo la misma."
+            },
+            {
+              "label": "2,5 A",
+              "correct": false,
+              "feedback": "Eso divide entre cien. Para convertir mA a A, mueve la coma decimal tres lugares a la izquierda."
+            },
+            {
+              "label": "25 A",
+              "correct": false,
+              "feedback": "Eso divide entre diez y da una corriente cien veces mayor que la indicada en la ficha. Revisa el factor de mili."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "prompt": "¿Qué par expresa la misma medición de dos maneras?",
+          "options": [
+            {
+              "label": "1500 V y 1,5 MV",
+              "correct": false,
+              "feedback": "Mega multiplica por un millón, así que 1,5 MV son 1,5 millones de voltios. Revisa el prefijo otra vez."
+            },
+            {
+              "label": "1500 V y 15 kV",
+              "correct": false,
+              "feedback": "15 kV son 15 000 V, diez veces 1500 V. Revisa la posición de la coma decimal."
+            },
+            {
+              "label": "150 V y 1,5 kV",
+              "correct": false,
+              "feedback": "1,5 kV equivale a 1500 V. La opción de 150 V usa un factor de cien, pero kilo equivale a 1000."
+            },
+            {
+              "label": "1500 V y 1,5 kV",
+              "correct": true,
+              "feedback": "Kilo significa mil. Al multiplicar 1,5 por 1000 obtienes 1500 V: ambos valores expresan la misma tensión."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: mili significa una milésima, así que convierto ms a s dividiendo entre...",
+          "item": {
+            "prompt": "¿A cuántos segundos equivalen 40 ms?",
+            "options": [
+              {
+                "label": "0,4 s",
+                "correct": false,
+                "feedback": "Eso divide entre cien. Mili equivale a una milésima, así que desplaza la coma decimal tres lugares a la izquierda."
+              },
+              {
+                "label": "4 s",
+                "correct": false,
+                "feedback": "Eso divide entre diez y vuelve la duración cien veces mayor. Revisa el factor del prefijo mili."
+              },
+              {
+                "label": "0,04 s",
+                "correct": true,
+                "feedback": "40 dividido entre 1000 es 0,04 s. Es la misma duración expresada en segundos."
+              },
+              {
+                "label": "0,004 s",
+                "correct": false,
+                "feedback": "Eso divide entre 10 000 y mueve la coma un lugar de más. Desplázala tres lugares a la izquierda."
+              }
+            ],
+            "sourceIds": [
+              "bipm-si-prefixos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Dos imanes didácticos tienen campos de 0,5 mT y 500 µT. ¿Cómo se comparan sus intensidades?",
+            "options": [
+              {
+                "label": "El de 500 µT es mil veces más intenso",
+                "correct": false,
+                "feedback": "500 es un número mayor, pero un microtesla es la milésima parte de un militesla. Convierte ambos a la misma unidad."
+              },
+              {
+                "label": "El de 0,5 mT es mil veces más intenso",
+                "correct": false,
+                "feedback": "El militesla es una unidad mayor, pero el número 0,5 es menor y lo compensa. Haz la conversión antes de decidir."
+              },
+              {
+                "label": "No se pueden comparar mT con µT",
+                "correct": false,
+                "feedback": "Ambos miden la misma magnitud en teslas. Conviértelos a una unidad común."
+              },
+              {
+                "label": "Los dos campos tienen el mismo valor",
+                "correct": true,
+                "feedback": "0,5 mT equivale a 500 µT, porque cada militesla contiene 1000 microteslas. Ambos campos tienen igual intensidad."
+              }
+            ],
+            "sourceIds": [
+              "bipm-si-prefixos",
+              "openstax-up2-campo-magnetico"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Regla de prefijos en escala de potencias de diez, de micro a mega, con un mismo valor deslizándose entre escrituras.",
+        "Tarjeta de valor dividida en tres campos: número, prefijo y unidad."
+      ]
+    },
+    {
+      "id": "m03-02",
+      "code": "M03.02",
+      "title": "Proporciones y lectura de gráficos",
+      "objective": "Aprende a leer los ejes y la línea de un gráfico sencillo y a identificar la relación que representa.",
+      "competency": "Interpretar variación y proporción en un gráfico sencillo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Duda, este gráfico de práctica muestra el producto corriente-tiempo en mAs para varios tiempos con corriente fija."
+          },
+          {
+            "speaker": "duda",
+            "text": "Veo una recta que sube, pero no sé bien qué me está diciendo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Empieza por los ejes: ¿qué hay en el eje horizontal, qué hay en el vertical y qué unidades usan?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Leer la relación en el gráfico",
+        "body": "Un gráfico muestra cómo cambia una magnitud cuando varía otra. Empieza por la magnitud y la unidad de cada eje. En una proporción directa, duplicar una magnitud duplica la otra; el gráfico es una recta que pasa por el origen. Su pendiente es el cambio vertical dividido entre el cambio horizontal, con su propia unidad. En una proporción inversa, duplicar una reduce la otra a la mitad. Según la ley del inverso del cuadrado, duplicar la distancia reduce la intensidad a la cuarta parte. Este modelo supone una fuente puntual que irradia por igual sin absorción en el trayecto.",
+        "keyPoints": [
+          "Lee la magnitud y la unidad de cada eje antes de mirar la línea.",
+          "Una recta que pasa por el origen muestra una proporción directa.",
+          "En el modelo de fuente puntual, duplicar la distancia reduce la intensidad a la cuarta parte."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Estás mirando un gráfico nuevo. ¿Qué debes comprobar primero en cada eje?",
+          "options": [
+            {
+              "label": "El color y el grosor de la línea",
+              "correct": false,
+              "feedback": "El color y el grosor ayudan a distinguir curvas, pero no indican qué se midió. Revisa los ejes para ver magnitudes y unidades."
+            },
+            {
+              "label": "La magnitud representada y su unidad",
+              "correct": true,
+              "feedback": "Los números necesitan etiqueta y unidad. Así cada punto entrega una medición completa en ambos ejes."
+            },
+            {
+              "label": "El número más grande al final del eje",
+              "correct": false,
+              "feedback": "El número mayor solo indica dónde termina la escala. Busca primero qué mide ese número."
+            },
+            {
+              "label": "El punto donde termina la línea en la hoja",
+              "correct": false,
+              "feedback": "El extremo de la línea es solo un punto entre muchos y todavía no sabes qué mide. Empieza por lo que representan los ejes."
+            }
+          ],
+          "help": "Recuerda qué le faltaba al número 80 en la hoja de ejercicios de Duda.",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-unidades"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "En un ejemplo de práctica, la corriente del tubo es fija en 100 mA. En 0,1 s, el producto corriente-tiempo es 10 mAs. ¿Qué valor esperas en 0,2 s?",
+          "options": [
+            {
+              "label": "5 mAs",
+              "correct": false,
+              "feedback": "Eso reduciría el producto a la mitad, como en una proporción inversa. Aquí multiplicas corriente por tiempo; revisa el cálculo."
+            },
+            {
+              "label": "10 mAs",
+              "correct": false,
+              "feedback": "Mantener 10 mAs ignora que el tiempo aumentó. El segundo factor se duplicó."
+            },
+            {
+              "label": "40 mAs",
+              "correct": false,
+              "feedback": "El resultado se cuadruplicaría en una relación cuadrática. Aquí multiplicas dos factores y solo uno se duplica."
+            },
+            {
+              "label": "20 mAs",
+              "correct": true,
+              "feedback": "Con corriente fija, duplicar el tiempo duplica los mAs. En el gráfico, eso dibuja una recta que pasa por el origen."
+            }
+          ],
+          "help": "¿Qué le ocurre a un producto cuando solo uno de sus factores se duplica?",
+          "sourceIds": [
+            "radiopaedia-mas",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre lectura de gráficos con las palabras del banco.",
+          "text": "Una recta que pasa por el origen indica proporción {{1}}. Si duplicar x reduce y a la mitad, la proporción es {{2}}.",
+          "answers": [
+            "directa",
+            "inversa"
+          ],
+          "distractors": [
+            "constante",
+            "horizontal"
+          ],
+          "feedbackCorrect": "Una recta por el origen muestra proporción directa. Si duplicar una magnitud reduce la otra a la mitad, es inversa. Pregunta siempre qué hace y cuando x se duplica.",
+          "feedbackIncorrect": "Aplica la prueba de duplicar: si x e y se duplican juntos, la proporción es directa; si duplicar x reduce y a la mitad, es inversa.",
+          "help": "Hazte la misma pregunta en cada gráfico: ¿qué le pasa a y cuando x se duplica?",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-intensidade"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para leer un valor en un gráfico de líneas.",
+          "items": [
+            "Leer el título y la magnitud de cada eje",
+            "Comprobar la unidad y la escala de cada eje",
+            "Buscar el valor pedido en el eje horizontal",
+            "Subir hasta la línea y leer el eje vertical",
+            "Expresar el resultado con número y unidad"
+          ],
+          "feedbackCorrect": "Primero compruebas qué mide el gráfico, luego ubicas el punto y al final expresas la respuesta con su unidad.",
+          "feedbackIncorrect": "Leíste el punto antes de revisar qué miden los ejes. Comprueba primero magnitudes y unidades, y luego lee el valor.",
+          "help": "¿Qué necesitas saber sobre los ejes antes de buscar un punto?",
+          "sourceIds": [
+            "openstax-cp-graficos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Un sensor marca 80 unidades a 1 m de una lámpara pequeña y lo mueves a 2 m. Juzga cada afirmación según el modelo de fuente puntual.",
+          "statements": [
+            {
+              "text": "A 2 m, el modelo predice 20 unidades en la pantalla.",
+              "correct": true,
+              "feedback": "Verdadero: duplicar la distancia reduce la lectura a la cuarta parte, y 80 dividido entre cuatro da 20."
+            },
+            {
+              "text": "A 2 m, la pantalla mostraría 40 unidades, la mitad de 80.",
+              "correct": false,
+              "feedback": "Falso: la mitad correspondería a una proporción inversa simple. El área crece con el cuadrado de la distancia."
+            },
+            {
+              "text": "Más lejos, el sensor capta más luz y la lectura aumenta.",
+              "correct": false,
+              "feedback": "Falso: el sensor mantiene su tamaño, pero la luz se reparte sobre un área mayor y la lectura disminuye."
+            },
+            {
+              "text": "La misma luz cubre un área cuatro veces mayor a 2 m.",
+              "correct": true,
+              "feedback": "Verdadero: el área crece con el cuadrado de la distancia, por eso el sensor recibe una cuarta parte."
+            }
+          ],
+          "feedbackCorrect": "En el modelo, la luz cubre cuatro veces más área a 2 m y el sensor recibe una cuarta parte. Esto vale solo para una fuente puntual sin absorción.",
+          "feedbackIncorrect": "Alguna afirmación supuso una relación simple con la distancia. La luz se distribuye sobre un área que crece con el cuadrado de la distancia.",
+          "help": "¿Sobre qué área se reparte la misma luz cuando la distancia se duplica?",
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Empiezas a leer un gráfico por sus ejes. Observas qué sucede al duplicar una magnitud para distinguir proporción directa, inversa e inverso del cuadrado, y señalas los límites del modelo utilizado.",
+        "line": {
+          "speaker": "lia",
+          "text": "Prueba la misma pregunta ante cualquier curva nueva: si una magnitud se duplica, ¿qué le pasa a la otra?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una recta que pasa por el origen cruza por 40 mAs en 0,2 s. ¿Qué corriente fija del tubo representa la pendiente?",
+          "options": [
+            {
+              "label": "8 mA",
+              "correct": false,
+              "feedback": "Ese valor multiplica 40 por 0,2. La pendiente es una división: cambio vertical entre cambio horizontal. Revisa el cálculo."
+            },
+            {
+              "label": "20 mA",
+              "correct": false,
+              "feedback": "A esa respuesta le falta una cifra decimal. Vuelve a calcular 40 dividido entre 0,2."
+            },
+            {
+              "label": "200 mA",
+              "correct": true,
+              "feedback": "Divides 40 mAs entre 0,2 s y obtienes una pendiente de 200 mA. La unidad resulta de dividir las unidades de ambos ejes."
+            },
+            {
+              "label": "400 mA",
+              "correct": false,
+              "feedback": "Eso es el doble de la pendiente y resulta de dividir entre 0,1 s. Usa el tiempo del punto, 0,2 s, y vuelve a dividir."
+            }
+          ],
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "radiopaedia-mas"
+          ]
+        },
+        {
+          "prompt": "Un sensor de luz pasa de 1 m a 3 m de una lámpara. ¿Qué ocurre con la lectura en el modelo de fuente puntual sin absorción?",
+          "options": [
+            {
+              "label": "Cae a la novena parte del valor inicial",
+              "correct": true,
+              "feedback": "La distancia se triplicó y el área sobre la que se reparte la luz se volvió nueve veces mayor. El sensor recibe una novena parte."
+            },
+            {
+              "label": "Cae a la tercera parte del valor inicial",
+              "correct": false,
+              "feedback": "Un tercio correspondería a una proporción inversa simple. En este modelo debes elevar al cuadrado el factor de distancia."
+            },
+            {
+              "label": "Cae a la sexta parte del valor inicial",
+              "correct": false,
+              "feedback": "Un sexto usa el doble de tres. Eleva tres al cuadrado en lugar de multiplicarlo por dos."
+            },
+            {
+              "label": "Permanece igual que el valor inicial",
+              "correct": false,
+              "feedback": "La fuente emite lo mismo, pero la luz se reparte en un área mayor. Piensa en cómo afecta eso a la intensidad."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en una proporción directa, ambas magnitudes cambian por el mismo factor; si una se triplica, la otra...",
+          "item": {
+            "prompt": "Una recta en un gráfico de distancia frente a tiempo pasa por el origen y marca 6 m a los 2 s. ¿Qué distancia marca a los 6 s?",
+            "options": [
+              {
+                "label": "9 m",
+                "correct": false,
+                "feedback": "Eso suma 3 m. El tiempo se triplicó, así que la distancia también se triplica."
+              },
+              {
+                "label": "12 m",
+                "correct": false,
+                "feedback": "Duplicar la distancia daría el valor a los 4 s. Pasar de 2 s a 6 s triplica el tiempo."
+              },
+              {
+                "label": "18 m",
+                "correct": true,
+                "feedback": "El tiempo se triplicó: multiplicas 6 m por tres y obtienes 18 m. Una recta por el origen aplica el mismo factor a ambas magnitudes."
+              },
+              {
+                "label": "36 m",
+                "correct": false,
+                "feedback": "Eso usa 6 s como multiplicador. La razón entre 6 s y 2 s es tres."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-graficos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una tabla muestra el tiempo para cruzar un mismo pasillo a tres velocidades: 20 s a 1 m/s, 10 s a 2 m/s y 5 s a 4 m/s. ¿Cómo se relacionan velocidad y tiempo?",
+            "options": [
+              {
+                "label": "Proporción inversa: el producto de ambos valores no cambia",
+                "correct": true,
+                "feedback": "El tiempo multiplicado por la velocidad da 20 m en cada fila. Cuando uno se duplica, el otro se reduce a la mitad."
+              },
+              {
+                "label": "Proporción directa: ambos valores aumentan juntos",
+                "correct": false,
+                "feedback": "En la tabla, cuando la velocidad aumenta, el tiempo disminuye. Revisa el sentido del cambio."
+              },
+              {
+                "label": "Inverso del cuadrado: duplicar uno divide el otro entre cuatro",
+                "correct": false,
+                "feedback": "De 1 m/s a 2 m/s el tiempo bajó de 20 s a 10 s, la mitad. Comprueba qué produce duplicar."
+              },
+              {
+                "label": "Sin relación: los valores varían sin ningún patrón",
+                "correct": false,
+                "feedback": "Sí existe un patrón: multiplica tiempo por velocidad en cada fila y compara los resultados."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-graficos"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tres miniaturas de gráfico lado a lado (recta por el origen, hipérbola, inverso del cuadrado) con el mismo par de puntos destacado en x y 2x.",
+        "Esquema de fuente puntual con dos capas esféricas, a r y a 2r, mostrando la misma luz cubriendo un área cuatro veces mayor."
+      ]
+    },
+    {
+      "id": "m03-03",
+      "code": "M03.03",
+      "title": "Átomos y energía",
+      "objective": "Identifica las partes de un átomo en un esquema y distingue entre excitación, emisión e ionización.",
+      "competency": "Distinguir componentes y cambios de energía en un esquema.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Pixel, el material habla de niveles de energía, excitación e ionización. Para mí todo suena a electrones saltando."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Separémoslo: ¿dónde está el electrón antes del cambio y dónde está después?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Lleva esa pregunta al esquema. Fíjate si el electrón sigue en el átomo o sale de él."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El núcleo y los niveles de energía",
+        "body": "Un átomo tiene un núcleo diminuto con protones positivos y neutrones sin carga. Alrededor, electrones negativos ocupan niveles de energía definidos. El número atómico Z cuenta los protones y el número másico A suma protones y neutrones. Al absorber energía, un electrón pasa a un nivel superior: eso es excitación. Al volver a un nivel inferior, el átomo emite un fotón con energía igual a la diferencia. Si el electrón recibe energía suficiente para escapar, el átomo se ioniza. En esta escala la energía se mide en electronvoltios (eV); en el modelo de Bohr del hidrógeno, ionizar el estado fundamental requiere 13,6 eV.",
+        "keyPoints": [
+          "Z cuenta protones; A suma protones y neutrones.",
+          "En la excitación, un electrón sube a un nivel superior y sigue en el átomo.",
+          "En la ionización, un electrón recibe energía suficiente para salir del átomo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "El electronvoltio (eV) es una unidad de energía. Con lo que sabes de prefijos, ¿cuántos eV hay en 1 keV?",
+          "options": [
+            {
+              "label": "0,001 eV",
+              "correct": false,
+              "feedback": "Dividir entre 1000 correspondería a mili, con m minúscula. Aquí k representa kilo."
+            },
+            {
+              "label": "100 eV",
+              "correct": false,
+              "feedback": "Hecto representa un factor de cien. Comprueba de nuevo el factor del prefijo kilo."
+            },
+            {
+              "label": "1 millón de eV",
+              "correct": false,
+              "feedback": "Mega equivale a un millón y usa M mayúscula. La k minúscula indica otro prefijo."
+            },
+            {
+              "label": "1000 eV",
+              "correct": true,
+              "feedback": "Kilo multiplica por 1000, tanto si la unidad es el gramo como si es el electronvoltio."
+            }
+          ],
+          "help": "Es el mismo prefijo que en kilogramo y kilovoltio.",
+          "sourceIds": [
+            "bipm-si-prefixos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre el átomo con las palabras del banco.",
+          "text": "El núcleo contiene {{1}} y neutrones, y los {{2}} ocupan niveles de energía a su alrededor.",
+          "answers": [
+            "protones",
+            "electrones"
+          ],
+          "distractors": [
+            "fotones",
+            "átomos",
+            "ionización"
+          ],
+          "feedbackCorrect": "Los protones y neutrones están en el núcleo, y los electrones ocupan niveles de energía alrededor. El número atómico Z cuenta los protones.",
+          "feedbackIncorrect": "Piensa en la ubicación y la carga: los protones tienen carga positiva dentro del núcleo y los electrones tienen carga negativa fuera de él.",
+          "help": "¿Qué partículas están dentro del núcleo y cuáles están a su alrededor?",
+          "sourceIds": [
+            "openstax-up3-nucleos",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena lo que ocurre cuando un átomo absorbe energía y después emite luz.",
+          "items": [
+            "El electrón está en el nivel de menor energía",
+            "El átomo absorbe energía",
+            "El electrón pasa a un nivel de energía más alto",
+            "El electrón regresa a su nivel de menor energía",
+            "El átomo emite un fotón con energía igual a la diferencia"
+          ],
+          "feedbackCorrect": "Absorber energía lleva al electrón a un nivel superior; al bajar, el átomo libera esa energía como un fotón equivalente a la diferencia entre niveles.",
+          "feedbackIncorrect": "Colocaste la emisión antes de que baje el electrón. El átomo emite el fotón cuando el electrón regresa a un nivel inferior.",
+          "help": "El átomo recibe energía antes de liberarla. ¿En qué momento sube el electrón al nivel superior?",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "En el modelo de Bohr del hidrógeno, un electrón parte de -13,6 eV y el átomo absorbe un fotón de 10,2 eV. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "El electrón sale del átomo y este queda ionizado.",
+              "correct": false,
+              "feedback": "Falso: arrancar el electrón desde el estado fundamental requiere 13,6 eV. Con 10,2 eV se excita y sigue ligado."
+            },
+            {
+              "text": "El electrón salta al siguiente nivel, en -3,4 eV.",
+              "correct": true,
+              "feedback": "Verdadero: en -3,4 eV está el siguiente nivel de energía, y la absorción lleva al electrón hasta allí."
+            },
+            {
+              "text": "La diferencia entre -3,4 eV y -13,6 eV es exactamente 10,2 eV.",
+              "correct": true,
+              "feedback": "Verdadero: el fotón tiene exactamente la energía que separa ambos niveles, por eso es absorbido."
+            },
+            {
+              "text": "El núcleo pierde un protón y el átomo cambia a otro elemento.",
+              "correct": false,
+              "feedback": "Falso: el esquema muestra cambios en los niveles de los electrones. El núcleo no participa en esta absorción."
+            }
+          ],
+          "feedbackCorrect": "La diferencia es de 10,2 eV: el electrón sube un nivel y sigue dentro del átomo, así que es excitación.",
+          "feedbackIncorrect": "Comprueba si el electrón sigue ligado y si el núcleo cambia. Compara la energía del fotón con la diferencia entre ambos niveles.",
+          "help": "Compara la energía del fotón con la diferencia de energía entre los dos niveles.",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Un esquema de práctica muestra un átomo modelo con dos niveles de energía, -8 eV y -2 eV. Una flecha indica un electrón que baja de -2 eV a -8 eV. Duda debe rotular qué hace el átomo. Estos valores solo aplican a este esquema.",
+          "prompt": "¿Qué rótulo describe el cambio del átomo?",
+          "options": [
+            {
+              "label": "Absorbe un fotón de 6 eV",
+              "correct": false,
+              "feedback": "La diferencia es correcta, pero la flecha apunta hacia abajo. Absorber haría subir al electrón; revisa el sentido."
+            },
+            {
+              "label": "Emite un fotón de 10 eV",
+              "correct": false,
+              "feedback": "Diez resulta de sumar ambos valores. El fotón lleva la diferencia de energía entre niveles; revisa la resta."
+            },
+            {
+              "label": "Emite un fotón de 6 eV",
+              "correct": true,
+              "feedback": "El electrón baja, así que se libera energía. La diferencia entre -2 eV y -8 eV es 6 eV, que es la energía del fotón."
+            },
+            {
+              "label": "Se ioniza con 8 eV",
+              "correct": false,
+              "feedback": "La ionización saca al electrón del átomo. Aquí sigue ligado y cambia de nivel; fíjate dónde termina la flecha."
+            }
+          ],
+          "help": "¿La flecha sube o baja? ¿Cuánta energía separa los dos niveles?",
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Seguir la energía del electrón",
+        "body": "Ubica protones, neutrones y electrones en un esquema, usa Z y A para contar partículas y distingue si el electrón sube de nivel, baja emitiendo un fotón o sale del átomo.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Ten presente la ionización: volverá a aparecer cuando estudiemos radiación y protección."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una ficha de referencia de un núcleo indica Z = 6 y A = 14. ¿Cuántos neutrones tiene ese núcleo?",
+          "options": [
+            {
+              "label": "6",
+              "correct": false,
+              "feedback": "Seis es el número de protones, es decir, Z. Para hallar los neutrones debes restar Z a A."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "A cuenta protones y neutrones juntos. Al restar 6 protones de 14 partículas quedan 8 neutrones."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Catorce es el total de partículas del núcleo. ¿Cuántas de esas partículas son protones?"
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Veinte resulta de sumar A y Z. Resta Z a A para obtener el número de neutrones."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-nucleos"
+          ]
+        },
+        {
+          "prompt": "El esquema muestra un electrón que recibe energía y sale del átomo, que queda con un electrón menos. ¿Cómo se llama este cambio?",
+          "options": [
+            {
+              "label": "Excitación del átomo",
+              "correct": false,
+              "feedback": "En la excitación el electrón sube a un nivel superior pero sigue ligado. Revisa si en este esquema permanece en el átomo."
+            },
+            {
+              "label": "Emisión de un fotón",
+              "correct": false,
+              "feedback": "La emisión ocurre cuando el electrón baja a un nivel inferior. En el esquema recibe energía y escapa."
+            },
+            {
+              "label": "Ionización del átomo",
+              "correct": true,
+              "feedback": "El electrón recibe energía suficiente para desprenderse. Al quedar con un electrón menos, el átomo está ionizado."
+            },
+            {
+              "label": "Cambio de número atómico",
+              "correct": false,
+              "feedback": "El número atómico cuenta los protones y el núcleo no ha cambiado. El esquema muestra un cambio en los electrones."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-bohr"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si el electrón pasa a un nivel superior y sigue ligado al átomo, el cambio se llama...",
+          "item": {
+            "prompt": "El esquema muestra un electrón pasando del primer al tercer nivel de energía mientras permanece en el átomo. ¿Cómo se llama este cambio?",
+            "options": [
+              {
+                "label": "Excitación",
+                "correct": true,
+                "feedback": "El electrón absorbe energía y pasa a un nivel superior sin abandonar el átomo: eso es excitación."
+              },
+              {
+                "label": "Ionización",
+                "correct": false,
+                "feedback": "Ionizar implica arrancar el electrón del átomo. En el esquema solo cambia de nivel; vuelve a mirar dónde termina."
+              },
+              {
+                "label": "Emisión de fotón",
+                "correct": false,
+                "feedback": "La emisión ocurre cuando un electrón baja a un nivel inferior. Aquí la flecha sube porque el electrón ganó energía."
+              },
+              {
+                "label": "Pérdida de un protón",
+                "correct": false,
+                "feedback": "Los protones permanecen en el núcleo. La partícula que cambia de nivel aquí es el electrón."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-bohr"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Dos fichas describen núcleos con Z = 1. Uno tiene A = 1 y el otro tiene A = 3. ¿Qué puedes concluir?",
+            "options": [
+              {
+                "label": "Son elementos distintos porque cambió el valor de A",
+                "correct": false,
+                "feedback": "El número de protones, Z, identifica al elemento, y es igual en ambas fichas. ¿Qué cuenta A?"
+              },
+              {
+                "label": "Son el mismo elemento con distinto número de neutrones",
+                "correct": true,
+                "feedback": "Ambos núcleos tienen el mismo Z, así que son el mismo elemento, pero difieren en neutrones (cero y dos): son isótopos."
+              },
+              {
+                "label": "Son iones porque cambió la carga del núcleo",
+                "correct": false,
+                "feedback": "La carga nuclear proviene de los protones y Z no cambió. Los neutrones no tienen carga; revisa de nuevo."
+              },
+              {
+                "label": "Describen el mismo núcleo de dos maneras",
+                "correct": false,
+                "feedback": "A = 1 y A = 3 indican cantidades diferentes de partículas en el núcleo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-nucleos"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema de átomo con núcleo ampliado (protones y neutrones en colores distintos) y electrones en niveles, con leyenda de Z y A.",
+        "Escalera de niveles de energía del hidrógeno con flechas de absorción, emisión e ionización, cada una con su valor en eV."
+      ]
+    },
+    {
+      "id": "m03-04",
+      "code": "M03.04",
+      "title": "Ondas y espectro electromagnético",
+      "objective": "Relaciona frecuencia, longitud de onda y energía del fotón al comparar distintas bandas del espectro.",
+      "competency": "Relacionar magnitudes de onda en una representación propia.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Pasillo frente a las salas de imagen (simulación)",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La radio del auto, el microondas de la sala de descanso, la luz del pasillo y los rayos X de la sala 2. Todos están emparentados."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Emparentados cómo? Uno calienta el almuerzo y otro produce una imagen."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Compara sus frecuencias y longitudes de onda. ¿Qué cambia de uno al siguiente?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres propiedades de una onda",
+        "body": "Una onda periódica tiene longitud de onda, frecuencia y velocidad. La longitud de onda separa dos crestas vecinas y la frecuencia cuenta ciclos por segundo, en hercios. Se relacionan con v = f × λ. En el vacío, toda onda electromagnética viaja a unos 300 000 km/s: a mayor frecuencia corresponde menor longitud de onda. El espectro abarca ondas de radio, microondas, infrarrojo, luz visible, ultravioleta, rayos X y rayos gamma. La energía del fotón crece con la frecuencia: E = h × f. El sonido, incluido el ultrasonido, es una onda mecánica que necesita materia para propagarse.",
+        "keyPoints": [
+          "Usa v = f × λ para relacionar velocidad, frecuencia y longitud de onda.",
+          "En el vacío, una mayor frecuencia significa una menor longitud de onda.",
+          "Cuanto mayor es la frecuencia, mayor es la energía de cada fotón."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Dos magnitudes tienen un producto constante. ¿Qué ocurre con una cuando la otra se duplica?",
+          "options": [
+            {
+              "label": "También se duplica",
+              "correct": false,
+              "feedback": "Si ambas se duplicaran sería una proporción directa y el producto se cuadruplicaría. El enunciado dice que el producto no cambia."
+            },
+            {
+              "label": "Se reduce a la mitad",
+              "correct": true,
+              "feedback": "En una proporción inversa, multiplicar una magnitud por un factor divide la otra por el mismo factor para mantener constante el producto."
+            },
+            {
+              "label": "Se reduce a la cuarta parte",
+              "correct": false,
+              "feedback": "Una cuarta parte corresponde a la ley del inverso del cuadrado. Aquí el factor es el mismo en ambos lados."
+            },
+            {
+              "label": "No cambia",
+              "correct": false,
+              "feedback": "Si una se duplicara y la otra quedara igual, el producto se duplicaría. Revisa qué indica el enunciado sobre el producto."
+            }
+          ],
+          "help": "Prueba con números: dos valores cuyo producto sea 12.",
+          "sourceIds": [
+            "openstax-cp-graficos",
+            "openstax-up1-ondas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Completa la relación entre frecuencia y longitud de onda en el vacío.",
+          "text": "En el vacío la velocidad es fija: si la frecuencia se duplica, la longitud de onda se reduce {{1}}.",
+          "answers": [
+            "a la mitad"
+          ],
+          "distractors": [
+            "a un cuarto",
+            "al doble",
+            "a cero"
+          ],
+          "feedbackCorrect": "Como f × λ siempre da la misma velocidad, duplicar la frecuencia reduce la longitud de onda a la mitad.",
+          "feedbackIncorrect": "Con velocidad fija, frecuencia y longitud de onda cambian en sentidos opuestos por el mismo factor. Un cuarto corresponde al inverso del cuadrado.",
+          "help": "¿Qué permanece fijo cuando una onda electromagnética viaja en el vacío?",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "openstax-up1-ondas"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena estas bandas del espectro electromagnético de la menor a la mayor frecuencia.",
+          "items": [
+            "Ondas de radio",
+            "Microondas",
+            "Luz visible",
+            "Ultravioleta",
+            "Rayos X"
+          ],
+          "feedbackCorrect": "De las ondas de radio a los rayos X la frecuencia aumenta, la longitud de onda se acorta y crece la energía por fotón.",
+          "feedbackIncorrect": "Empieza por los extremos: las ondas de radio tienen la menor frecuencia de la lista y los rayos X, la mayor.",
+          "help": "Ubica primero la menor y la mayor frecuencia y luego completa las bandas intermedias.",
+          "sourceIds": [
+            "openstax-up2-espectro"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Compara cada propiedad con la correspondiente de la luz visible y clasifícala en el grupo adecuado.",
+          "categories": [
+            "Mayor que la luz visible",
+            "Menor que la luz visible",
+            "Igual que la luz visible"
+          ],
+          "items": [
+            {
+              "label": "Energía de un fotón de rayos X",
+              "category": "Mayor que la luz visible"
+            },
+            {
+              "label": "Longitud de onda del infrarrojo",
+              "category": "Mayor que la luz visible"
+            },
+            {
+              "label": "Longitud de onda de los rayos X",
+              "category": "Menor que la luz visible"
+            },
+            {
+              "label": "Energía de un fotón infrarrojo",
+              "category": "Menor que la luz visible"
+            },
+            {
+              "label": "Velocidad de los rayos X en el vacío",
+              "category": "Igual que la luz visible"
+            },
+            {
+              "label": "Velocidad del infrarrojo en el vacío",
+              "category": "Igual que la luz visible"
+            }
+          ],
+          "feedbackCorrect": "Todas las ondas electromagnéticas viajan a igual velocidad en el vacío. Mayor frecuencia implica más energía por fotón y menor longitud de onda; menor frecuencia, lo opuesto.",
+          "feedbackIncorrect": "Usa v = f × λ, E = h × f y el orden del espectro: los rayos X tienen mayor frecuencia que la luz visible y el infrarrojo tiene menor frecuencia.",
+          "help": "En el espectro, los rayos X van después de la luz visible y el infrarrojo antes. ¿Cambia la velocidad en el vacío?",
+          "sourceIds": [
+            "openstax-up1-ondas",
+            "openstax-up3-fotons"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda arma un cuadro del espectro electromagnético con un compañero y coloca el ultrasonido entre las ondas de radio y las microondas. Argumenta que los transductores usan megahercios, la misma unidad que el resto del cuadro.",
+          "prompt": "¿Qué le señalas al revisar el cuadro con ella?",
+          "options": [
+            {
+              "label": "El lugar es correcto: el megahercio define la banda del cuadro",
+              "correct": false,
+              "feedback": "El hercio mide qué tan rápido oscila algo, pero no qué tipo de onda es. ¿Qué oscila en el ultrasonido?"
+            },
+            {
+              "label": "El ultrasonido debe ir después de los rayos X",
+              "correct": false,
+              "feedback": "Moverlo seguiría dejando al ultrasonido dentro del espectro electromagnético. Piensa qué tipo de onda es."
+            },
+            {
+              "label": "El ultrasonido es una onda mecánica fuera de este espectro",
+              "correct": true,
+              "feedback": "El ultrasonido es sonido por encima del rango audible y necesita materia para propagarse. El hercio mide frecuencia en cualquier onda."
+            },
+            {
+              "label": "El ultrasonido debe ir junto a la luz visible",
+              "correct": false,
+              "feedback": "La luz visible puede viajar en el vacío, mientras que el ultrasonido necesita materia. Esa diferencia indica qué tipo de onda es."
+            }
+          ],
+          "help": "¿Usar la misma unidad de frecuencia garantiza que dos ondas sean de la misma naturaleza?",
+          "sourceIds": [
+            "nibib-ultrassom",
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Leer el espectro por su frecuencia",
+        "body": "Usas v = f × λ para predecir cómo se compensan frecuencia y longitud de onda, ordenas las bandas del espectro, comparas energías de fotones y distingues ondas electromagnéticas de ondas mecánicas.",
+        "line": {
+          "speaker": "caio",
+          "text": "Misma familia de ondas, distintas frecuencias. El ultrasonido es la excepción en nuestros ejemplos: es sonido."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Compara un fotón de luz visible con un fotón de rayos X. ¿Cuál tiene más energía y por qué?",
+          "options": [
+            {
+              "label": "El de luz visible porque tiene mayor longitud de onda",
+              "correct": false,
+              "feedback": "Una mayor longitud de onda implica menor frecuencia, y la energía del fotón depende de la frecuencia mediante E = h × f."
+            },
+            {
+              "label": "El de rayos X porque tiene mayor frecuencia",
+              "correct": true,
+              "feedback": "La energía del fotón aumenta con la frecuencia, y los rayos X tienen una frecuencia mucho más alta que la luz visible."
+            },
+            {
+              "label": "Ambos tienen la misma energía porque igualan su velocidad",
+              "correct": false,
+              "feedback": "La velocidad en el vacío es la misma, pero la energía del fotón depende de la frecuencia. Revisa la relación."
+            },
+            {
+              "label": "El de rayos X porque viaja más rápido en el vacío",
+              "correct": false,
+              "feedback": "Elegiste el fotón correcto por un motivo equivocado: en el vacío todas las ondas electromagnéticas viajan a la misma velocidad."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up3-fotons",
+            "openstax-up2-espectro"
+          ]
+        },
+        {
+          "prompt": "Una onda en un tanque didáctico tiene una frecuencia de 2 Hz y una longitud de onda de 3 m. ¿Con qué velocidad se propaga?",
+          "options": [
+            {
+              "label": "6 m/s",
+              "correct": true,
+              "feedback": "Multiplicas frecuencia por longitud de onda: 2 por 3 da 6 m/s. La onda avanza dos longitudes de 3 m cada segundo."
+            },
+            {
+              "label": "1,5 m/s",
+              "correct": false,
+              "feedback": "Ese valor divide la longitud de onda entre la frecuencia. Recuerda que en v = f × λ las magnitudes se multiplican."
+            },
+            {
+              "label": "5 m/s",
+              "correct": false,
+              "feedback": "Sumar magnitudes diferentes no da velocidad. Comprueba de nuevo la relación entre las tres."
+            },
+            {
+              "label": "0,67 m/s",
+              "correct": false,
+              "feedback": "Aquí se dividió la frecuencia entre la longitud de onda. La ecuación pide el producto de ambos valores."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: las ondas electromagnéticas tienen la misma velocidad en el vacío, así que al subir la frecuencia la longitud de onda...",
+          "item": {
+            "prompt": "Las microondas tienen mayor frecuencia que las ondas de radio. En el vacío, ¿qué indica esto sobre la longitud de onda de las microondas?",
+            "options": [
+              {
+                "label": "Es más larga que la de las ondas de radio",
+                "correct": false,
+                "feedback": "Si ambas aumentaran, cambiaría la velocidad. En el vacío la velocidad es fija; usa el producto f × λ."
+              },
+              {
+                "label": "Es igual a la de las ondas de radio",
+                "correct": false,
+                "feedback": "Con igual velocidad y distintas frecuencias, las longitudes de onda no pueden coincidir. Revisa de nuevo."
+              },
+              {
+                "label": "Es más corta que la de las ondas de radio",
+                "correct": true,
+                "feedback": "El producto f × λ es fijo en el vacío. Como la frecuencia de las microondas es mayor, su longitud de onda es más corta."
+              },
+              {
+                "label": "No guarda relación con la frecuencia",
+                "correct": false,
+                "feedback": "La velocidad de onda vincula ambas magnitudes mediante v = f × λ."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-espectro"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un haz de luz de una sola frecuencia duplica su intensidad sin cambiar de color. En el modelo de fotones, ¿qué cambia?",
+            "options": [
+              {
+                "label": "Se duplica la energía de cada fotón",
+                "correct": false,
+                "feedback": "La energía de cada fotón depende de la frecuencia, que no cambió. Piensa en cuántos fotones llegan."
+              },
+              {
+                "label": "Se duplica la frecuencia de cada fotón",
+                "correct": false,
+                "feedback": "Si la frecuencia se duplicara, cambiaría el color. El enunciado indica que el color se mantiene; revisa de nuevo."
+              },
+              {
+                "label": "Se duplica la velocidad de los fotones",
+                "correct": false,
+                "feedback": "La velocidad de la luz no depende de la intensidad del haz. Lo que aumenta es otra cantidad."
+              },
+              {
+                "label": "Se duplica el número de fotones por segundo",
+                "correct": true,
+                "feedback": "Mayor intensidad con la misma frecuencia significa que llegan más fotones por segundo, cada uno con la misma energía."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up3-fotons"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Franja horizontal del espectro electromagnético con tres reglas alineadas: frecuencia, longitud de onda y energía del fotón.",
+        "Dos ondas sinusoidales a la misma escala, una con el doble de frecuencia que la otra, con la longitud de onda marcada en cada una."
+      ]
+    },
+    {
+      "id": "m03-05",
+      "code": "M03.05",
+      "title": "Electricidad y magnetismo",
+      "objective": "Aprende qué describen la tensión, la corriente y el campo magnético, y dónde aparece cada concepto en el diagnóstico por imagen.",
+      "competency": "Identificar las relaciones físicas usadas en las modalidades.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control simulada",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La consola de práctica muestra kVp y mAs. El cartel en la puerta de RM habla de teslas. Tres unidades, tres ideas."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿El kVp empuja, los mA cuentan y los teslas atraen? ¿Voy cerca?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Es un buen comienzo. Ahora expresa qué mide cada una en términos de física."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tensión, corriente y campo magnético",
+        "body": "La corriente eléctrica es el flujo de carga: un amperio es un culombio por segundo, así que corriente por tiempo da carga (mAs). La tensión es energía por carga: un voltio es un julio por culombio. Un electrón acelerado por 100 kV gana 100 keV, como ocurre en un tubo de rayos X. Las cargas en movimiento crean campos magnéticos, medidos en teslas (T). Un campo variable induce tensión en una bobina; un transformador aprovecha esto para cambiar la tensión alterna según el número de espiras de sus devanados. La RM usa pulsos de RF y un imán intenso cuyo campo sobrepasa el equipo y atrae objetos de hierro.",
+        "keyPoints": [
+          "Corriente por tiempo equivale a carga: mA × s = mAs.",
+          "Un electrón acelerado por una diferencia de potencial en voltios gana el mismo número de electronvoltios.",
+          "Un campo magnético variable induce tensión en una bobina; un campo constante mantiene la tensión en cero."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "¿Qué banda del espectro que ordenaste tiene la menor frecuencia? La RM utiliza pulsos en ese rango.",
+          "options": [
+            {
+              "label": "Rayos X",
+              "correct": false,
+              "feedback": "Los rayos X están en el extremo de alta frecuencia del espectro. Repasa el orden: ¿qué banda aparece primero?"
+            },
+            {
+              "label": "Rayos ultravioleta",
+              "correct": false,
+              "feedback": "El ultravioleta viene justo después de la luz visible, hacia el extremo de alta frecuencia. Revisa el extremo opuesto."
+            },
+            {
+              "label": "Ondas de radio",
+              "correct": true,
+              "feedback": "Las ondas de radio abren el espectro con la menor frecuencia. La RM utiliza pulsos de radiofrecuencia."
+            },
+            {
+              "label": "Luz visible",
+              "correct": false,
+              "feedback": "La luz visible está en la zona media del espectro. La RM opera en un rango de frecuencias mucho más bajo."
+            }
+          ],
+          "help": "Recuerda los dos extremos del espectro que ordenaste en la lección anterior.",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre unidades eléctricas y magnéticas con las palabras del banco.",
+          "text": "La tensión es energía por unidad de carga y se mide en {{1}}. La intensidad del campo magnético se mide en {{2}}.",
+          "answers": [
+            "voltios",
+            "teslas"
+          ],
+          "distractors": [
+            "amperios",
+            "culombios",
+            "julios"
+          ],
+          "feedbackCorrect": "Un voltio es un julio por culombio y el campo magnético se mide en teslas. Los amperios miden corriente y los culombios miden carga.",
+          "feedbackIncorrect": "Comprueba qué unidad corresponde a cada magnitud: los voltios miden energía por unidad de carga y los teslas miden campo magnético.",
+          "help": "Lee la definición de la unidad: ¿qué se divide entre qué?",
+          "sourceIds": [
+            "openstax-up2-potencial",
+            "openstax-up2-corrente",
+            "openstax-up2-campo-magnetico",
+            "openstax-up2-fontes-campo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "En un esquema de tubo de rayos X, la diferencia de potencial entre los electrodos es de 80 kV. ¿Cuánta energía gana un electrón al cruzarla?",
+          "options": [
+            {
+              "label": "80 eV",
+              "correct": false,
+              "feedback": "Eso omite el prefijo. Un electrón ganaría 80 eV al cruzar 80 V. Usa la tensión indicada en el esquema."
+            },
+            {
+              "label": "8 keV",
+              "correct": false,
+              "feedback": "Eso es una décima parte de la energía. Para un electrón, el valor en eV coincide con la tensión en V."
+            },
+            {
+              "label": "800 keV",
+              "correct": false,
+              "feedback": "Eso es diez veces la energía que esta tensión da a un electrón. Iguala el valor en eV a la tensión en V."
+            },
+            {
+              "label": "80 keV",
+              "correct": true,
+              "feedback": "Un electrón gana 1 eV al cruzar 1 V. Al cruzar 80 kV gana 80 keV, manteniendo el prefijo kilo."
+            }
+          ],
+          "help": "¿Cuánta energía gana un electrón al ser acelerado por 1 voltio?",
+          "sourceIds": [
+            "openstax-up2-potencial",
+            "openstax-cp-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El grupo visita la sala de RM en una simulación. En la puerta, Duda nota llaves y unas tijeras pequeñas en el bolsillo de su bata. El grupo está entrando y Caio, encargado de la verificación previa de seguridad, viene unos pasos atrás hablando con otro estudiante.",
+          "prompt": "¿Qué debe hacer Duda antes de entrar en la sala?",
+          "options": [
+            {
+              "label": "Entrar rápido y mantenerse lejos del equipo",
+              "correct": false,
+              "feedback": "El campo magnético se extiende más allá del equipo y atrae objetos ferromagnéticos. La verificación previa ocurre antes de entrar."
+            },
+            {
+              "label": "Detenerse afuera, avisar a Caio y esperar",
+              "correct": true,
+              "feedback": "Al detenerse afuera, Duda mantiene los objetos lejos del campo y permite que el responsable complete la verificación previa."
+            },
+            {
+              "label": "Entrar sujetando el bolsillo cerrado durante la visita",
+              "correct": false,
+              "feedback": "El campo magnético puede arrancar un objeto de la mano y convertirlo en proyectil. Recuerda cuándo se hace la verificación."
+            },
+            {
+              "label": "Dejar los objetos junto a la puerta y entrar",
+              "correct": false,
+              "feedback": "Dejar esos objetos afuera igual omite la verificación previa; Caio podría detectar otros elementos. Detente y avísale primero."
+            }
+          ],
+          "help": "¿Hasta dónde se extiende el campo del imán y quién revisa las pertenencias antes de entrar?",
+          "sourceIds": [
+            "fda-rm-riscos",
+            "nibib-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Un imán está quieto dentro de una bobina conectada a un medidor y luego alguien lo saca. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "Con el imán quieto, el medidor marca tensión debido al campo intenso.",
+              "correct": false,
+              "feedback": "Falso: un campo intenso pero constante no induce tensión. Hace falta una variación del campo en la bobina."
+            },
+            {
+              "text": "Se induce tensión sin batería cuando varía el campo que atraviesa la bobina.",
+              "correct": true,
+              "feedback": "Verdadero: un campo magnético variable en una bobina induce tensión sin necesidad de batería."
+            },
+            {
+              "text": "Con el imán quieto dentro de la bobina, el medidor marca cero.",
+              "correct": true,
+              "feedback": "Verdadero: si el campo que atraviesa la bobina no varía, no se induce ninguna tensión."
+            },
+            {
+              "text": "Mientras el imán se mueve, cambia el campo en la bobina y se induce tensión.",
+              "correct": true,
+              "feedback": "Verdadero: la tensión aparece únicamente mientras el campo magnético dentro de la bobina está cambiando."
+            }
+          ],
+          "feedbackCorrect": "Se induce tensión mientras cambia el campo que atraviesa la bobina. Con el imán quieto, el medidor marca cero.",
+          "feedbackIncorrect": "Alguna respuesta supuso que bastaba un campo constante. Compara ambos momentos: ¿en cuál cambia el campo dentro de la bobina?",
+          "help": "Compara los dos momentos: ¿en cuál está cambiando el campo dentro de la bobina?",
+          "sourceIds": [
+            "openstax-up2-faraday"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conectar la física con el equipo",
+        "body": "Distingues tensión, corriente, carga y campo magnético. Relacionas kV con energía de los electrones, mAs con carga y un campo variable con tensión inducida, y te detienes antes de la puerta de RM si llevas metal.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección no habrá relaciones nuevas: solo elegirás cuál pide cada situación."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una exposición de práctica usa 200 mA durante 0,5 s. ¿Cuál es el producto corriente-tiempo?",
+          "options": [
+            {
+              "label": "400 mAs",
+              "correct": false,
+              "feedback": "Eso divide la corriente entre el tiempo. Multiplica ambos valores para obtener el producto."
+            },
+            {
+              "label": "100 mAs",
+              "correct": true,
+              "feedback": "Multiplicas 200 mA por 0,5 s y obtienes 100 mAs. Como corriente es carga por segundo, multiplicarla por segundos da carga."
+            },
+            {
+              "label": "1000 mAs",
+              "correct": false,
+              "feedback": "Eso usa 5 s. El tiempo de exposición es 0,5 s, es decir, medio segundo."
+            },
+            {
+              "label": "10 mAs",
+              "correct": false,
+              "feedback": "Eso usa 0,05 s. Comprueba la posición de la coma decimal en el tiempo de exposición."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-mas",
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "prompt": "El devanado secundario de un transformador didáctico tiene el doble de espiras que el devanado primario. Con 10 V de CA en el primario, ¿cuál es la tensión ideal en el secundario?",
+          "options": [
+            {
+              "label": "5 V",
+              "correct": false,
+              "feedback": "La mitad de la tensión correspondería a la mitad de espiras en el secundario. Aquí tiene el doble."
+            },
+            {
+              "label": "10 V",
+              "correct": false,
+              "feedback": "Las tensiones serían iguales si el devanado primario y el secundario tuvieran las mismas espiras. Compara sus espiras."
+            },
+            {
+              "label": "20 V",
+              "correct": true,
+              "feedback": "En un transformador ideal, la relación de tensiones iguala la relación de espiras: el doble de espiras da el doble de tensión."
+            },
+            {
+              "label": "40 V",
+              "correct": false,
+              "feedback": "Cuadruplicar la tensión exigiría cuatro veces más espiras. Aquí la relación de espiras es de dos a uno."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up2-transformadores"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un electrón gana el mismo número de electronvoltios que la diferencia de potencial en voltios; en 60 kV gana...",
+          "item": {
+            "prompt": "En un esquema, un electrón se acelera mediante una diferencia de potencial de 60 kV. ¿Cuánta energía gana?",
+            "options": [
+              {
+                "label": "60 keV",
+                "correct": true,
+                "feedback": "El número y el prefijo coinciden: un electrón acelerado por 60 kV gana 60 keV."
+              },
+              {
+                "label": "6 keV",
+                "correct": false,
+                "feedback": "Eso divide el valor entre diez. Mantén el mismo número al pasar de kV a keV para un electrón."
+              },
+              {
+                "label": "60 eV",
+                "correct": false,
+                "feedback": "Eso omite el prefijo kilo. Un electrón ganaría 60 eV al cruzar 60 V."
+              },
+              {
+                "label": "600 keV",
+                "correct": false,
+                "feedback": "Eso es diez veces la energía suministrada a un electrón. Mantén el mismo número y prefijo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-potencial"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El campo magnético de la Tierra es de unos 0,00005 T en la superficie. ¿Aproximadamente cuántas veces más intenso es un imán de RM de 3 T?",
+            "options": [
+              {
+                "label": "Unas 60 veces",
+                "correct": false,
+                "feedback": "Faltan tres órdenes de magnitud. Escribe el campo terrestre como 50 µT y repite la comparación."
+              },
+              {
+                "label": "Unas 600 veces",
+                "correct": false,
+                "feedback": "Todavía faltan dos órdenes de magnitud. Cuenta cuántas cifras decimales tiene 0,00005."
+              },
+              {
+                "label": "Unas 6000 veces",
+                "correct": false,
+                "feedback": "Falta un factor de diez. Divide 3 entre 0,00005 revisando cada cifra decimal."
+              },
+              {
+                "label": "Unas 60 000 veces",
+                "correct": true,
+                "feedback": "3 dividido entre 0,00005 da 60 000. Esa diferencia explica por qué un imán de RM atrae objetos que el campo terrestre no mueve."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-campo-magnetico",
+              "maglab-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema simplificado de tubo de rayos X con la tensión en kV entre cátodo y ánodo y la energía del electrón creciendo a lo largo del trayecto.",
+        "Bobina con imán en dos cuadros (quieto y en movimiento) y la aguja del medidor en cada caso."
+      ]
+    },
+    {
+      "id": "m03-06",
+      "code": "M03.06",
+      "title": "Elegir la relación física adecuada",
+      "objective": "Ante un problema nuevo, elige la relación que conecta las magnitudes conocidas con la que necesitas y explica por qué aplica.",
+      "competency": "Aplicar una relación en una situación inédita y justificarla.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Sala de repaso",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy no hay fórmulas nuevas. Les daré un problema nuevo y ustedes eligen qué relación usar."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si me sé todas las fórmulas, pero me trabo al momento de elegir?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Empieza por lo que sabes: ¿qué magnitudes te dan y cuál necesitas hallar?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del problema a la fórmula",
+        "body": "Haz una lista de las magnitudes conocidas y la que necesitas, con sus unidades, y elige la relación que las conecta. Usa prefijos para convertir unidades, Q = I × t para carga y electronvoltios iguales a voltios para la energía de un electrón acelerado. Usa v = f × λ para ondas, E = h × f para fotones y la ley del inverso del cuadrado para intensidad y distancia desde una fuente puntual. Comprueba unidad y orden de magnitud del resultado, indica los supuestos del modelo y, si los datos se contradicen, haz una pausa y pide apoyo.",
+        "keyPoints": [
+          "Lista las magnitudes conocidas y la que necesitas antes de elegir una fórmula.",
+          "Elige una relación que conecte exactamente esas magnitudes.",
+          "Explica el límite del modelo que estás aplicando."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La corriente es carga por unidad de tiempo. Si conoces la corriente y el tiempo, ¿cómo hallas la carga?",
+          "options": [
+            {
+              "label": "Carga = corriente ÷ tiempo",
+              "correct": false,
+              "feedback": "Dividir corriente entre tiempo daría culombios por segundo al cuadrado. Revisa las unidades."
+            },
+            {
+              "label": "Carga = tiempo ÷ corriente",
+              "correct": false,
+              "feedback": "Eso da segundos por amperio. Un amperio es un culombio por segundo; usa las unidades para comprobar la fórmula."
+            },
+            {
+              "label": "Carga = corriente × tiempo",
+              "correct": true,
+              "feedback": "Culombios por segundo multiplicados por segundos dan culombios. Esa es la relación detrás de los mAs."
+            },
+            {
+              "label": "Carga = corriente + tiempo",
+              "correct": false,
+              "feedback": "Sumar magnitudes físicas diferentes no da carga. ¿Qué debes multiplicar por culombios por segundo para obtener culombios?"
+            }
+          ],
+          "help": "Escribe amperios como culombios por segundo y observa qué se simplifica.",
+          "sourceIds": [
+            "openstax-up2-corrente"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para resolver un problema de física.",
+          "items": [
+            "Listar las magnitudes dadas, con sus unidades",
+            "Identificar la magnitud que necesitas hallar",
+            "Elegir la relación que conecta esas magnitudes",
+            "Calcular con las unidades convertidas",
+            "Comprobar la unidad y el tamaño del resultado"
+          ],
+          "feedbackCorrect": "Primero listas los datos y lo que buscas, luego eliges la fórmula, calculas y compruebas el resultado. La fórmula va en tercer lugar.",
+          "feedbackIncorrect": "Elegiste la fórmula antes de identificar todas las magnitudes. Lista primero lo que conoces y lo que necesitas.",
+          "help": "¿Qué información necesitas antes de poder elegir una relación?",
+          "sourceIds": [
+            "openstax-up1-unidades",
+            "openstax-up1-escala"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa las frases con la relación que resuelve cada situación.",
+          "text": "Para hallar la longitud de onda a partir de la frecuencia uso {{1}}. Para hallar la carga con corriente y tiempo uso {{2}}.",
+          "answers": [
+            "v = f × λ",
+            "Q = I × t"
+          ],
+          "distractors": [
+            "E = h × f",
+            "ley del inverso del cuadrado",
+            "prefijo del SI"
+          ],
+          "feedbackCorrect": "Eliges una relación que contenga las magnitudes del problema: v, f y λ para ondas; Q, I y t para carga.",
+          "feedbackIncorrect": "Revisa qué variables aparecen en cada relación: ninguna de las dos situaciones trata sobre energía del fotón.",
+          "help": "Empareja las magnitudes del problema con las variables de cada relación.",
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-ondas",
+            "openstax-up2-corrente",
+            "openstax-up2-potencial"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Dos fotones de luz visible viajan en el vacío: uno tiene una longitud de onda de 400 nm y el otro de 700 nm. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "El fotón de 400 nm tiene mayor frecuencia porque la velocidad es fija.",
+              "correct": true,
+              "feedback": "Verdadero: con velocidad fija en el vacío, una longitud de onda más corta corresponde a una mayor frecuencia."
+            },
+            {
+              "text": "Ambos tienen la misma energía porque viajan a la misma velocidad.",
+              "correct": false,
+              "feedback": "Falso: ambos fotones viajan a la misma velocidad, pero su energía depende de su frecuencia."
+            },
+            {
+              "text": "La ley del inverso del cuadrado demuestra que el fotón de 400 nm es más intenso.",
+              "correct": false,
+              "feedback": "Falso: la ley del inverso del cuadrado relaciona intensidad con distancia, y aquí no se da ninguna de las dos."
+            },
+            {
+              "text": "El fotón de 400 nm transporta menos energía que el de 700 nm.",
+              "correct": false,
+              "feedback": "Falso: como E = h × f y el fotón de 400 nm tiene mayor frecuencia, transporta más energía."
+            }
+          ],
+          "feedbackCorrect": "Aplicaste dos relaciones seguidas: menor longitud de onda implica mayor frecuencia, y mayor frecuencia implica más energía por fotón.",
+          "feedbackIncorrect": "Sigue ambas ecuaciones: usa v = f × λ para relacionar longitud de onda y frecuencia, y E = h × f para frecuencia y energía.",
+          "help": "Te dan longitud de onda y preguntan por energía. ¿Qué magnitud conecta ambas?",
+          "sourceIds": [
+            "openstax-up2-espectro",
+            "openstax-up3-fotons"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En un equipo de práctica, un motor agita una cuerda tensa cuatro veces por segundo. Las marcas del banco muestran que la onda avanza 12 m cada segundo. La instructora pregunta qué distancia separa dos crestas vecinas y cómo lo calculas. Estos valores solo aplican a este equipo.",
+          "prompt": "¿Qué respuesta indica la distancia y el cálculo correcto?",
+          "options": [
+            {
+              "label": "3 m, porque λ = v ÷ f",
+              "correct": true,
+              "feedback": "Conoces la frecuencia (4 Hz) y la velocidad (12 m/s). Despejas λ de v = f × λ y divides 12 entre 4 para obtener 3 m."
+            },
+            {
+              "label": "48 m, porque λ = v × f",
+              "correct": false,
+              "feedback": "Multiplicar daría metros por segundo al cuadrado. Despeja la longitud de onda en v = f × λ."
+            },
+            {
+              "label": "8 m, porque λ = v − f",
+              "correct": false,
+              "feedback": "Velocidad y frecuencia tienen unidades distintas. Usa la ecuación que las relaciona con la longitud de onda."
+            },
+            {
+              "label": "0,33 m, porque λ = f ÷ v",
+              "correct": false,
+              "feedback": "Esa división está invertida y da el inverso del metro. Comprueba que el resultado quede en metros."
+            }
+          ],
+          "help": "¿Qué magnitudes miden cuatro ciclos por segundo y 12 m cada segundo?",
+          "sourceIds": [
+            "openstax-up1-ondas"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Elegir una fórmula ante un problema nuevo",
+        "body": "Listas lo que conoces y lo que necesitas, eliges la relación que conecta esas magnitudes, compruebas unidad y tamaño del resultado y señalas el límite del modelo utilizado.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Estas relaciones volverán en la próxima unidad, cuando la radiación interactúe con la materia."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el modelo de fuente puntual sin absorción, un sensor marca 90 unidades a 2 m de una lámpara. ¿Qué marca a 6 m y por qué?",
+          "options": [
+            {
+              "label": "30 unidades, por proporción inversa simple",
+              "correct": false,
+              "feedback": "Dividir entre tres ignora cómo se reparte la luz: en este modelo cubre un área que crece con el cuadrado de la distancia."
+            },
+            {
+              "label": "15 unidades, dividiendo la lectura entre 6 m",
+              "correct": false,
+              "feedback": "Esto usa la distancia final como divisor. Compara primero ambas distancias y luego eleva esa razón al cuadrado."
+            },
+            {
+              "label": "10 unidades, por la ley del inverso del cuadrado",
+              "correct": true,
+              "feedback": "Pasar de 2 m a 6 m triplica la distancia. Divides 90 entre tres al cuadrado, es decir, entre nueve, y obtienes 10 unidades."
+            },
+            {
+              "label": "2,5 unidades, dividiendo entre 6 al cuadrado",
+              "correct": false,
+              "feedback": "Elevar al cuadrado es la operación correcta, pero sobre el factor de cambio de la distancia: de 2 m a 6 m se triplica."
+            }
+          ],
+          "sourceIds": [
+            "openstax-up1-intensidade"
+          ]
+        },
+        {
+          "prompt": "Antes de dividir para comparar un campo de 3 T con uno de 0,5 mT, ¿qué debes hacer?",
+          "options": [
+            {
+              "label": "Escribir ambos valores en la misma unidad",
+              "correct": true,
+              "feedback": "Expresa ambas mediciones en teslas o ambas en militeslas. En militeslas, divides 3000 mT entre 0,5 mT."
+            },
+            {
+              "label": "Sumar ambos valores y calcular el promedio",
+              "correct": false,
+              "feedback": "Un promedio no dice cuántas veces mayor es un valor que otro. Busca una razón entre ambos."
+            },
+            {
+              "label": "Cambiar teslas por voltios en ambos valores",
+              "correct": false,
+              "feedback": "Los voltios miden tensión, otra magnitud. Puedes cambiar el prefijo, pero manteniendo la misma unidad."
+            },
+            {
+              "label": "Redondear 0,5 mT a 1 T y dividir",
+              "correct": false,
+              "feedback": "Eso borra el prefijo y altera el valor por un factor de 2000. Revisa qué significa mili."
+            }
+          ],
+          "sourceIds": [
+            "bipm-si-prefixos",
+            "openstax-up1-unidades"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: antes de elegir una fórmula, listo lo que conozco e identifico la magnitud que necesito...",
+          "item": {
+            "prompt": "La corriente es de 100 mA y el tiempo es de 0,3 s. ¿Qué relación entrega el producto en mAs?",
+            "options": [
+              {
+                "label": "v = f × λ",
+                "correct": false,
+                "feedback": "Esta relación trata sobre velocidad, frecuencia y longitud de onda; ninguna aparece en este problema."
+              },
+              {
+                "label": "E = h × f",
+                "correct": false,
+                "feedback": "Esta relación usa energía del fotón y frecuencia. El problema entrega corriente y tiempo."
+              },
+              {
+                "label": "Ley del inverso del cuadrado",
+                "correct": false,
+                "feedback": "La ley del inverso del cuadrado conecta intensidad y distancia. Revisa qué magnitudes da el problema."
+              },
+              {
+                "label": "Q = I × t",
+                "correct": true,
+                "feedback": "Usa corriente y tiempo para obtener el producto pedido: 100 mA por 0,3 s da 30 mAs."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-corrente",
+              "radiopaedia-mas"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un altavoz de prueba emite sonido a 500 Hz y la tabla indica una longitud de onda de 0,7 m en el aire de la sala. ¿Qué ecuación da la velocidad del sonido y cuál es su valor?",
+            "options": [
+              {
+                "label": "v = f × λ, que da 350 m/s.",
+                "correct": true,
+                "feedback": "Hallas la velocidad multiplicando frecuencia por longitud de onda: 500 por 0,7 es 350 m/s. La ecuación también vale para el sonido."
+              },
+              {
+                "label": "v = f ÷ λ, que da unos 714 m/s.",
+                "correct": false,
+                "feedback": "Hercios divididos entre metros no dan metros por segundo. Usa las unidades para comprobar la relación."
+              },
+              {
+                "label": "v = λ ÷ f, que da 0,0014 m/s.",
+                "correct": false,
+                "feedback": "Eso es demasiado lento para una onda sonora en la sala. Revisa cómo se combinan frecuencia y longitud de onda."
+              },
+              {
+                "label": "v = f + λ, que da 500,7 m/s.",
+                "correct": false,
+                "feedback": "Sumar hercios y metros mezcla magnitudes distintas. La relación entre las tres es un producto."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up1-ondas"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mapa de decisión en una pantalla: magnitudes dadas y pedida de un lado, las seis relaciones de la unidad del otro, con las conexiones posibles.",
+        "Tarjetas de relación con las magnitudes destacadas (Q, I, t; v, f, λ; E, f) para emparejar con cada situación."
+      ]
+    }
+  ]
+}
