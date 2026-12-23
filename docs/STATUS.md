@@ -37,6 +37,17 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
+## Trilha 15% maior, formatos novos e espanhol — planejada em 2026-12-23
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46; cerca de 38 aulas e 190 interações a mais), em português, inglês e espanhol
+neutro, com um tipo novo de animação explicativa em código no lugar de vídeo e sem
+regionalização. [Plano](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada foi produzido:** a rodada 1 pede
+uma amostra de cada faixa (TRI-A1 Opus, TRI-B1 Codex, TRI-C1 Antigravity) e para na
+porta P1, à espera do dono. O espanhol ainda não existe no app (`AppLocale` tem só
+`pt-BR` e `en-US`, medido em 2026-12-23).
+
 ## Trilha dobrada (1.7) — fases A, B e lotes 1 a 4 da C em branches; figuras em troca, medido em 2026-11-19
 
 O dono pediu em 2026-11-18 a trilha `rtg-2026` com o dobro do tamanho (cerca de 48
