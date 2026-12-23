@@ -707,6 +707,35 @@ defeito que se queria pegar.
   medido. Quando o checkout principal está no ramo de outra sessão, trabalhe numa
   worktree provisionada em vez de trocar o ramo dela.
 
+### Seis lições de 2026-12-21 a 23 (abertura internacional, três IAs e o console)
+
+- **Aula alterada sem lote regenerado não valida.** `RtgCatalog.test.ts` roda o
+  `--check` do gerador, e o resumo da unidade também mora em
+  `content-manifest/rtg-2026/unidades-en-US.json`. O plano separou "trocar o texto"
+  de "regenerar os lotes" em duas tasks, e a primeira nunca passaria. Quem divide
+  trabalho entre executores confere antes que cada pedaço fecha o gate sozinho.
+- **Troca de termo em volume se confere campo a campo, não por contagem.** Compare o
+  JSON da branch com o da `main` percorrendo a árvore: só textos podem mudar. Depois
+  leia as frases que mudaram além do termo. Foi assim que apareceram a unidade de
+  radioterapia chamando de "profissional de imagem" quem opera aparelho de
+  tratamento e a população de um estudo citado trocada.
+- **A consulta `itunes.apple.com/lookup` fica atrás da página pública.** Nas
+  primeiras horas ela devolveu vazio para loja já no ar, e versão e classificação
+  antigas. Disponibilidade, versão e preço se medem em
+  `apps.apple.com/<cc>/app/id<id>`.
+- **No console, leia a seleção antes de avançar.** O diálogo de preço abre com os
+  175 países marcados, e clicar num país o desmarca. "Adicionar para revisão", sem
+  rascunho aberto, envia a versão em segundos. A versão nova herda novidades e notas
+  do revisor da anterior. O cálculo automático de preço por país erra parte das
+  linhas, e mais na anual que na mensal.
+- **O painel do navegador interno muda de largura, e o quadro de coordenadas muda
+  junto.** Um clique por coordenada calculada no quadro antigo cai em outro lugar
+  sem erro. Prefira clicar por referência do elemento, e tire captura nova antes de
+  qualquer clique por coordenada. Abaixo de ~900 px a barra lateral do console some.
+- **Ordem que funcionou para abrir país:** liberar a versão nova, ler os preços em
+  vigor, abrir a assinatura mensal, a anual e por último o app. As páginas públicas
+  apareceram em menos de uma hora.
+
 ### O que nunca fazer
 
 - Editar o vault do Obsidian diretamente (o cérebro só recebe conteúdo por
