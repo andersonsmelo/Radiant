@@ -278,6 +278,7 @@ registra as lições no `AGENTS.md`.
 | INT-K3 | Controlador e dono | A FAZER a partir de 2026-12-24 | — | Abrir África do Sul, Índia, Nigéria, Angola, Moçambique e Irlanda. Preços agendados para 2026-12-24 e lidos de volta. Portugal fica fechado |
 | INT-B4 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Seção do RGPD na política de privacidade em português, para Portugal |
 | INT-C5 | C — Codex | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Textos da ficha em `pt-PT`, com o nome `RadTech Daily` |
+| INT-A4 | A — Opus 5.5 | ENTREGUE em 2026-12-23, à espera da conferência | `claude/int-a4-nome-pt-pt-1-9-1-3af05c` / PR (link no retorno) | `RadTech Daily` sob o ícone, nas telas e no widget em todo português fora do Brasil (o dono escolheu em 2026-12-23, mudando a I6 para Angola e Moçambique); versão 1.9.1. Escolha da pasta de idioma medida no macOS, não num iPhone; build não feito |
 | INT-C4 | C — Codex | ESPERA AS LOJAS ABERTAS | — | Acompanhamento de duas semanas |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1

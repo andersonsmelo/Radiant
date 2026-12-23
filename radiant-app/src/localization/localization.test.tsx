@@ -1,4 +1,6 @@
 import React from 'react';
+import fs from 'node:fs';
+import path from 'node:path';
 import { Text } from 'react-native';
 import { render, screen } from '@testing-library/react-native';
 import { catalogs, copyFor, formatDecorationHeading, formatShortDate, resolveLocale } from './catalog';
@@ -44,6 +46,53 @@ test.each([
     ['en-NG', 'en-US'], ['pt-PT', 'pt-BR'], ['pt-AO', 'pt-BR'], ['pt-MZ', 'pt-BR'],
 ])('aparelho só em %s abre o app em %s', (tag, expected) => {
     expect(resolveLocale([{ languageTag: tag }])).toBe(expected);
+});
+
+// O nome em português é estado do módulo, gravado pelo provedor: cada teste começa do Brasil.
+afterEach(() => {
+    render(<LocalizationProvider locales={[{ languageTag: 'pt-BR' }]}><Text>-</Text></LocalizationProvider>);
+});
+
+// INT-A4, decisão do dono em 2026-12-23: só o Brasil fica com "Radiant"; todo outro português
+// mostra RadTech Daily (marca RadiAnt na UE). O texto continua o do catálogo pt-BR.
+test.each([
+    [['pt-BR'], 'Oi, eu sou o Pixel. Vamos conhecer o Radiant.'],
+    [['pt'], 'Oi, eu sou o Pixel. Vamos conhecer o Radiant.'],
+    [['es-MX', 'pt-Latn-BR'], 'Oi, eu sou o Pixel. Vamos conhecer o Radiant.'],
+    [['pt-PT'], 'Oi, eu sou o Pixel. Vamos conhecer o RadTech Daily.'],
+    [['pt-AO'], 'Oi, eu sou o Pixel. Vamos conhecer o RadTech Daily.'],
+    [['pt-MZ'], 'Oi, eu sou o Pixel. Vamos conhecer o RadTech Daily.'],
+    [['fr-FR', 'pt-PT', 'pt-BR'], 'Oi, eu sou o Pixel. Vamos conhecer o RadTech Daily.'],
+    [['en-US'], 'Hi, I’m Pixel. Let’s get to know RadTech Daily.'],
+])('aparelho em %j vê o nome do app como em: %s', (tags, expected) => {
+    function Greeting() {
+        const t = useCopy();
+        return <Text>{t('welcomeGreeting', { appName: t('appName') })}</Text>;
+    }
+    render(<LocalizationProvider locales={tags.map(languageTag => ({ languageTag }))}><Greeting /></LocalizationProvider>);
+    expect(screen.getByText(expected)).toBeTruthy();
+});
+
+test('quem chama copyFor direto, como a assinatura e o backup, diz o mesmo nome que as telas', () => {
+    for (const [tag, name] of [['pt-PT', 'RadTech Daily'], ['pt-AO', 'RadTech Daily'], ['pt-BR', 'Radiant']] as const) {
+        render(<LocalizationProvider locales={[{ languageTag: tag }]}><Text>-</Text></LocalizationProvider>);
+        const t = copyFor('pt-BR');
+        expect(t('subscriptionName', { appName: t('appName') })).toBe(`${name} Ilimitado`);
+    }
+});
+
+test('cada português do app.json tem recurso nativo com o mesmo nome que as telas mostram', () => {
+    const { expo } = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../app.json'), 'utf8'));
+    const supported = expo.plugins.find((plugin: unknown) => Array.isArray(plugin) && plugin[0] === 'expo-localization')[1].supportedLocales;
+    for (const [tag, name] of [['pt-BR', 'Radiant'], ['pt-PT', 'RadTech Daily']] as const) {
+        expect(supported).toContain(tag);
+        const file = expo.locales[tag];
+        expect(file).toBe(`./src/localization/native/${tag}.json`);
+        const resources = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../..', file), 'utf8'));
+        expect(resources.ios.CFBundleDisplayName).toBe(name);
+        expect(resources.android.app_name).toBe(name);
+        expect(resources.ios.NSUserNotificationUsageDescription).toBe(`${name} usa notificações para lembrar revisões e metas diárias de estudo.`);
+    }
 });
 
 test('o idioma do aparelho vale já na primeira renderização e acompanha a atualização da lista', () => {

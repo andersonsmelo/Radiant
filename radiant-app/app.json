@@ -2,7 +2,7 @@
   "expo": {
     "name": "Radiant",
     "slug": "radiant-app",
-    "version": "1.9.0",
+    "version": "1.9.1",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "radiantapp",
@@ -46,11 +46,12 @@
     },
     "locales": {
       "pt-BR": "./src/localization/native/pt-BR.json",
-      "en-US": "./src/localization/native/en-US.json"
+      "en-US": "./src/localization/native/en-US.json",
+      "pt-PT": "./src/localization/native/pt-PT.json"
     },
     "plugins": [
       "expo-router",
-      ["expo-localization", { "supportedLocales": ["pt-BR", "en-US"] }],
+      ["expo-localization", { "supportedLocales": ["pt-BR", "en-US", "pt-PT"] }],
       [
         "expo-notifications",
         {
