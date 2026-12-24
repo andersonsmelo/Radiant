@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { IconSymbol } from '../../../../components/ui/icon-symbol';
 import { RTG_FIGURE_CREDITS, RTG_IMAGES } from '../../student-checkpoints/batches/rtgImages';
-import { creditsMetadataEnUS, localizeCreditAuthorEnUS } from '../../../localization/creditsMetadata';
+import { creditsMetadataEnUS, creditsMetadataEs, localizeCreditAuthorEnUS, localizeCreditAuthorEs } from '../../../localization/creditsMetadata';
 import { formatCount } from '../../../localization/formats';
 import { useCopy, useLocale } from '../../../localization/localization';
 import { radius, space, typography } from '../../../ui/styles';
@@ -29,8 +29,11 @@ export default function ImageCreditsScreen(): React.ReactElement {
       ].flatMap(({ type, items }) => items.map((credit, index) => {
         const image = type === 'radiograph';
         const number = formatCount(index + 1, locale);
-        const metadata = locale === 'en-US' ? creditsMetadataEnUS[credit.id] ?? credit : credit;
-        const author = locale === 'en-US' ? localizeCreditAuthorEnUS(credit.author) : credit.author;
+        const { metadata = credit, author } = {
+          'pt-BR': { metadata: credit, author: credit.author },
+          'en-US': { metadata: creditsMetadataEnUS[credit.id], author: localizeCreditAuthorEnUS(credit.author) },
+          es: { metadata: creditsMetadataEs[credit.id], author: localizeCreditAuthorEs(credit.author) },
+        }[locale];
         const license = credit.license === 'Domínio público' ? t('creditsPublicDomain') : credit.license;
         return <View key={credit.id} style={styles.card}>
           <Text style={styles.name}>{t(image ? 'creditsRadiograph' : 'creditsIllustration', { number })}</Text>

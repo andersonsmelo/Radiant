@@ -7,6 +7,7 @@ import type { JourneyNode, JourneyNodeStatus } from '../../../types/journey';
 import { useReducedMotionPreference } from '../../../ui/accessibility/useReducedMotionPreference';
 import { ThemeIllustration } from '../../../ui/illustrations/ThemeIllustration';
 import { depth, medalColors, medalStarTones } from '../../../ui/theme';
+import { AppLocaleContext } from '../../../localization/localization';
 import { JourneyMedal, medalStateFor } from './JourneyMedal';
 
 // O Jest não rasteriza Skia nem toca Lottie: a ilustração é um dublê que só
@@ -150,6 +151,18 @@ describe('JourneyMedal — acessibilidade', () => {
     [3, '3 estrelas'],
   ] as const)('com %s estrelas, o valor lido é "%s"', (stars, text) => {
     const view = renderMedal({ stars });
+    expect(view.getByRole('button').props.accessibilityValue).toEqual({ text });
+  });
+
+  it.each([
+    ['es', 1, '1 estrella'],
+    ['es', 3, '3 estrellas'],
+    ['en-US', 1, '1 star'],
+    ['en-US', 3, '3 stars'],
+  ] as const)('em %s, com %s estrelas, o valor lido é "%s"', (locale, stars, text) => {
+    const view = render(<AppLocaleContext.Provider value={locale}>
+      <JourneyMedal node={{ id: 'n1', type: 'lesson' }} theme="tubo" state="done" pulsing={false} stars={stars} accessibilityLabel="Aula" onPress={jest.fn()} />
+    </AppLocaleContext.Provider>);
     expect(view.getByRole('button').props.accessibilityValue).toEqual({ text });
   });
 

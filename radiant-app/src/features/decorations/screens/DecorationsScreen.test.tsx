@@ -3,6 +3,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { fireEvent, render, screen } from '@testing-library/react-native';
 import { router } from 'expo-router';
 import { STORAGE_KEYS } from '../../../constants/storageKeys';
+import { AppLocaleContext } from '../../../localization/localization';
 import DecorationsScreen from './DecorationsScreen';
 
 jest.mock('@react-native-async-storage/async-storage', () =>
@@ -38,6 +39,17 @@ describe('DecorationsScreen', () => {
     expect(screen.getByText('Bloqueada: Estude 7 dias seguidos')).toBeTruthy();
     expect(screen.getByLabelText('Órbita. Bloqueada. Estude 7 dias seguidos.')).toBeTruthy();
     expect(screen.getAllByText(/^(Ganha|Ganho)\. Toque para equipar\.$|^Bloquead|^Exclusiv/).length).toBe(11);
+  });
+
+  it('em espanhol o gênero segue marco, insignia e tarjeta, e não moldura, selo e cartão', async () => {
+    render(<AppLocaleContext.Provider value="es"><DecorationsScreen /></AppLocaleContext.Provider>);
+    await screen.findByRole('header', { name: 'Marco del avatar' });
+    const states = screen.getAllByText(/^(Conseguid|Bloquead|Exclusiv)/).map(node => String(node.props.children).split(/[ :.]/)[0]);
+    expect(states).toEqual([
+      'Conseguido', 'Bloqueado', 'Bloqueado', 'Exclusivo',
+      'Conseguida', 'Bloqueada', 'Bloqueada', 'Exclusiva',
+      'Bloqueada', 'Bloqueada', 'Exclusiva',
+    ]);
   });
 
   it('equipar e tirar: o estado muda na tela e no storage', async () => {

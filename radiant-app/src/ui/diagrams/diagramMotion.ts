@@ -75,6 +75,8 @@ function layerSvgAt(layer: DiagramLayer, progress: number): string {
   const { motion } = layer;
   if (!motion) return layer.svg;
   const s = layerStateAt(motion, progress);
+  // Camada invisível fica de fora: o react-native-svg do iOS ignora `opacity="0"` e a desenhava inteira (visto em 2026-12-23).
+  if (motion.kind === 'fade' && n(s.opacity) === 0) return '';
   if (motion.kind === 'fade') return `<g opacity="${n(s.opacity)}">${layer.svg}</g>`;
   if (motion.kind === 'translate') return `<g transform="translate(${n(s.translateX)} ${n(s.translateY)})">${layer.svg}</g>`;
   if (motion.kind === 'rotate') return `<g transform="rotate(${n(s.rotateDeg)} ${motion.cx} ${motion.cy})">${layer.svg}</g>`;

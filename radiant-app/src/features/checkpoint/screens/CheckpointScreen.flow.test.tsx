@@ -6,6 +6,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { AccessibilityInfo } from 'react-native';
 import CheckpointScreen from './CheckpointScreen';
 import { renderWithProviders } from '../../../test/renderWithProviders';
+import { AppLocaleContext } from '../../../localization/localization';
 import { JourneyProgressService } from '../../journey/services/JourneyProgressService';
 import { GamificationService } from '../../gamification/services/GamificationService';
 import { LessonOutcomeService } from '../../lesson-flow/services/LessonOutcomeService';
@@ -296,6 +297,17 @@ describe('CheckpointScreen flow', () => {
       progress: { completedNodeIds: ['aula-a'], pendingSyncEvents: [] },
     } as any;
 
+    it.each([
+      [['aula-a'], 'Se abre después de las 2 lecciones. Falta 1.'],
+      [[], 'Se abre después de las 2 lecciones. Faltan 2.'],
+    ])('em espanhol, o que falta concorda com a contagem: %j', async (completedNodeIds, hint) => {
+      const snapshot = { ...dependencySnapshot, progress: { ...dependencySnapshot.progress, completedNodeIds } };
+      mockedJourneyProgressService.getSnapshotForNode.mockResolvedValue(snapshot);
+      mockedJourneyProgressService.bootstrap.mockResolvedValue(snapshot);
+      renderWithProviders(<AppLocaleContext.Provider value="es"><CheckpointScreen nodeId={productionNodeId} /></AppLocaleContext.Provider>);
+      expect((await screen.findByText(/^Se abre después/u)).props.children).toBe(hint);
+    });
+
     it('bloqueada explica só as aulas necessárias e não abre histórico nem runtime', async () => {
       mockedJourneyProgressService.getSnapshotForNode.mockResolvedValue(dependencySnapshot);
       mockedJourneyProgressService.bootstrap.mockResolvedValue(dependencySnapshot);
@@ -304,7 +316,7 @@ describe('CheckpointScreen flow', () => {
       const shadow = jest.spyOn(shadowHook, 'useShadowCheckpoint');
       try {
         renderWithProviders(<CheckpointScreen nodeId={productionNodeId} />);
-        expect(await screen.findByText('Abre depois das 2 aulas. Faltam 1.')).toBeTruthy();
+        expect(await screen.findByText('Abre depois das 2 aulas. Falta 1.')).toBeTruthy();
         expect(screen.getByText('Avaliação da unidade 2')).toBeTruthy();
         expect(screen.getByLabelText('Avaliação da unidade 2. Bloqueada.')).toBeTruthy();
         expect(screen.UNSAFE_getByType(JourneyMedal).findAllByType(Circle).some((circle: { props: { fill?: string } }) => circle.props.fill === medalColors.locked.face)).toBe(true);

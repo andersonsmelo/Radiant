@@ -4932,3 +4932,192 @@ ajustes em `radiant-app/ios/`, que o git ignora: alvo mínimo dos Pods em 15.1 n
 às informações de revisão da versão 1.8.0 no App Store Connect, com ordem do
 dono; o console grava o anexo na hora, e ele foi lido de volta depois de
 recarregar.
+
+## Trilha 15% maior, formatos novos e espanhol — planejada em 2026-12-23
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46; cerca de 38 aulas e 190 interações a mais), em português, inglês e espanhol
+neutro, com um tipo novo de animação explicativa em código no lugar de vídeo e sem
+regionalização. [Plano](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada foi produzido:** a rodada 1 pede
+uma amostra de cada faixa (TRI-A1 Opus, TRI-B1 Codex, TRI-C1 Antigravity) e para na
+porta P1, à espera do dono. O espanhol ainda não existe no app (`AppLocale` tem só
+`pt-BR` e `en-US`, medido em 2026-12-23).
+
+
+- **Falta:** 26 unidades em espanhol; os diagramas das aulas novas; integrar as 6
+  unidades; percorrer o app em espanhol no simulador além de duas telas; build com os
+  textos nativos em espanhol; nome do app em espanhol e páginas legais, sem decisão.
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto de 2026-12-23
+
+### Trilha 15% maior, formatos novos e espanhol — rodada 3 em curso, medido em 2026-12-23
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, com animação explicativa em código no
+lugar de vídeo e sem regionalização, e aprovou os seis temas (M33 a M38).
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas, e o merge é do dono.
+
+- **Feito em branch:** o tipo de interação `explainer` com uma amostra (PR #167); o
+  espanhol no app atrás da flag `ENABLE_SPANISH`, desligada por padrão, com a interface
+  traduzida (PR #169); glossário e guia do espanhol (PR #166); 14 das 40 unidades
+  atuais traduzidas (`m01` integrada, `m02` a `m14` em `docs/`, PR #172).
+- **Devolvido:** as unidades M33 a M35 (PR #171) têm estrutura aceita e texto de molde,
+  em reescrita. M36 a M38 não foram escritas.
+- **Animações refeitas:** o dono reprovou em 2026-12-23 as quatro animações em SVG e
+  escolheu o Blender entre três protótipos da mesma cena
+  ([ADR, adendo](adr/ADR-2026-12-23-trilha-mais-15.md)). Existe uma cena pronta (lei do
+  inverso do quadrado), **fora do repositório**, em
+  `/Volumes/Conteudo/Developer/Radiant-amostras-animacao/blender/`. O app ainda não
+  toca vídeo.
+- **Falta:** 26 unidades em espanhol; as cenas em Blender das aulas novas e o player de
+  vídeo no app (build nova); integrar as 6 unidades; percorrer o app em espanhol no
+  simulador além de poucas telas; build com os textos nativos em espanhol; nome do app
+  em espanhol e páginas legais, sem decisão.
+- **Fora da frente, em rascunho:** a tela da aula escrevia "certo" e "errado" em
+  português no app em inglês; correção na PR #170, sobre a `main`. Sem merge nem
+  publicação, o defeito segue no ar.
+
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto da manhã de 2026-12-24
+
+### Trilha 15% maior, formatos novos e espanhol — rodada 3 em curso, medido em 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas (#165 a #176 e #179), e o merge é do dono.
+
+- **Feito em branch:** o tipo `explainer` (PR #167); o espanhol atrás da flag
+  `ENABLE_SPANISH`, desligada por padrão (PR #169, acertos na #174); 27 das 40 unidades
+  atuais traduzidas (`m01` a `m14` integradas até a PR #174; `m15` a `m27` em `docs/`,
+  PR #176, com a integração em curso na TRI-A7); as unidades M33 a M35 reescritas nos
+  três idiomas (PR #171).
+- **Vídeo no `explainer`:** registro, ativos e scripts de duas cenas (inverso do
+  quadrado e mediana) na PR #175. O tocador derrubava o app no iOS com o Skia 2.2.12;
+  com o 2.2.20, na PR #179, o relato da task é de 189 aberturas sem queda no simulador,
+  com CI verde. **Não visto:** aparelho, build de produção, Android (fica no quadro
+  parado) e o `explainer` dentro de uma aula. Levar isso às lojas pede build nova.
+- **Fora do repositório:** as cenas de aliasing e do circuito de confirmação, em
+  `/Volumes/Conteudo/Developer/Radiant-amostras-animacao/blender/`. O dono aprovou o
+  nível do formato em 2026-12-24.
+- **Falta:** M36 a M38 (prompt com o dono); 13 unidades em espanhol (`m28` a `m32` e os
+  oito ramos, prompt com o dono); as cenas das unidades M36 a M38; integrar as 6
+  unidades; percorrer o app em espanhol no simulador; build com os textos nativos em
+  espanhol; nome do app em espanhol e páginas legais, sem decisão.
+- **Fora da frente, em rascunho:** a tela da aula escrevia "certo" e "errado" em
+  português no app em inglês; correção na PR #170, sobre a `main`, com CI verde. Sem
+  merge nem publicação, o defeito segue no ar.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto do começo da tarde de 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas, e o merge é do dono.
+
+- **Espanhol:** as 40 unidades atuais estão em espanhol no app, atrás da flag
+  `ENABLE_SPANISH`, desligada por padrão (PRs #169, #173, #174, #180 e #183). Sem
+  leitura de falante nativo; 87 termos do glossário "não verificado"; poucas aulas
+  vistas na tela.
+- **Unidades novas:** M33 a M38 escritas nos três idiomas, em `docs/` (PRs #171 e
+  #177). **Não estão no app.**
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e quatro cenas no
+  registro: inverso do quadrado, mediana, aliasing e circuito (PRs #175 e #185).
+  **Não visto:** aparelho, build de produção, Android (fica no quadro parado) e o
+  `explainer` dentro de uma aula. Levar isso às lojas pede build nova.
+- **Fora do repositório:** a amostra da cena `barreira-na-triagem`, em
+  `/Volumes/Conteudo/Developer/Radiant-amostras-animacao/blender/d3/`, à espera do dono.
+- **Falta:** as cenas de M37 e M38; integrar as 6 unidades com os vídeos; percorrer o
+  app em espanhol no simulador; build com os textos nativos em espanhol; nome do app em
+  espanhol e páginas legais, sem decisão.
+- **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
+  "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
+  o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
+  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
+  errado, sem decisão.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto do meio da tarde de 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas (da #165 à #187), e o merge é do dono.
+
+- **Unidades novas:** M33 a M38 estão no app nos três idiomas, na ponta da pilha
+  (PR #187): 46 unidades e 291 aulas por idioma. Vistos no simulador: a trilha, o vídeo
+  da M33 dentro da aula, um `explainer` em espanhol, um em inglês e a primeira tela de
+  cada unidade. As demais aulas têm só o verificador e os testes.
+- **Espanhol:** as 40 unidades antigas e as 6 novas, atrás da flag `ENABLE_SPANISH`,
+  desligada por padrão. Sem leitura de falante nativo; 87 termos do glossário "não
+  verificado".
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e sete cenas no
+  registro (PRs #175, #185 e #186). O dono aprovou o nível do Blender e a cena
+  `barreira-na-triagem`; **`marca-na-matriz` e `tempo-em-comum` esperam o aceite dele**,
+  e a segunda é a mais fraca na leitura do controlador. **Não visto:** aparelho, build
+  de produção e Android (fica no quadro parado). Levar isso às lojas pede build nova.
+- **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
+  iniciada parou na M17; com M14, na M02). Medido só no cliente de desenvolvimento; a
+  causa foi lida, não testada. O defeito já existe sem as unidades novas.
+- **Falta:** o aceite das duas cenas; percorrer o app em espanhol no simulador; build
+  com os textos nativos em espanhol; nome do app em espanhol e páginas legais, sem
+  decisão; o merge da pilha.
+- **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
+  "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
+  o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
+  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
+  errado, sem decisão.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto do fim da tarde de 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas (da #165 à #188), e o merge é do dono.
+
+- **Unidades novas:** M33 a M38 estão no app nos três idiomas (PR #187): 46 unidades e
+  291 aulas por idioma. Poucas aulas foram vistas na tela; as demais têm só o
+  verificador e os testes.
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e sete cenas no
+  registro (PRs #175, #185 e #186), **todas aceitas pelo dono** em 2026-12-24. **Não
+  visto:** aparelho, build de produção e Android (fica no quadro parado). Levar isso às
+  lojas pede build nova.
+- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`, desligada por padrão. O
+  app foi percorrido em espanhol no simulador (PR #188, 73 capturas, 17 achados):
+  tratamento, vírgula decimal e layout sem achado. **Não ligar a flag antes de entrarem
+  as PRs #170 e #181** (abaixo): sem elas o retorno do erro sai com "certo" e "errado" em
+  português e a "Sra. Marta" aparece com o retrato do senhor. Seguem sem correção: gênero
+  trocado nas decorações, dois formatos de preço na assinatura, "Unos 1 minuto.",
+  "Faltan 1.", "3 estrelas" e as abas em inglês no leitor de tela, e a página de
+  privacidade em inglês. Sem leitura de falante nativo; 87 termos do glossário "não
+  verificado".
+- **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
+  iniciada parou na M17; com M14, na M02), visto de novo no percurso em espanhol. Medido
+  só no cliente de desenvolvimento; a causa foi lida, não testada. O defeito já existe
+  sem as unidades novas.
+- **Falta:** corrigir os achados do espanhol; build com os textos nativos em espanhol;
+  nome do app em espanhol e páginas legais, sem decisão; o merge da pilha.
+- **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
+  "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
+  o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
+  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
+  errado, sem decisão.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.

@@ -11,6 +11,14 @@ const BY_LOCALE = {
     `${B}t[ée]cnicos?\\s+(?:em|de|da)\\s+(?:radiologia|radioterapia|raios?[\\s-]?x|imagem)${E}`,
   ],
   'en-US': [`${B}technologists?${E}`],
+  // Títulos regulados de um país (guia docs/content/es/guia-de-estilo-es.md, § 7.8).
+  es: [
+    `${B}TSID${E}`,
+    `${B}t[ée]cnic[oa]s?\\s+superior(?:es)?\\s+en\\s+imagen${E}`,
+    `${B}tecn[óo]log[oa]s?\\s+m[ée]dic[oa]s?${E}`,
+    `${B}licenciad[oa]s?\\s+en\\s+(?:producción\\s+de\\s+)?bioim[áa]genes${E}`,
+    `${B}t[ée]cnic[oa]s?\\s+radi[óo]log[oa]s?${E}`,
+  ],
 };
 // Na radioterapia o termo não é o da imagem (exceção aprovada pelo dono em 2026-12-22).
 const BY_UNIT = { 'pt-BR': { 's-rt': [`${B}profissiona(?:l|is)\\s+de\\s+(?:bio)?imagem${E}`] } };

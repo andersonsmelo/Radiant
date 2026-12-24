@@ -7,6 +7,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
 import type * as ExpoNotifications from 'expo-notifications';
 import { Platform } from 'react-native';
+import { AppConfig } from '../../../config';
 import { copyFor, resolveLocale, type AppLocale } from '../../../localization/catalog';
 import { planReminder, type ReminderContext } from './composeReminder';
 import { LAST_SCHEDULED_KEY, gatherReminderContext } from './reminderContext';
@@ -16,7 +17,7 @@ export const PERSONALIZED_REMINDER_ID = 'radiant.lembrete.personalizado';
 const STUDY_CHANNEL_ID = 'study-reminders';
 
 export function readNotificationLocale(): AppLocale {
-    return resolveLocale(getLocales() ?? []);
+    return resolveLocale(getLocales() ?? [], AppConfig.ENABLE_SPANISH);
 }
 
 export async function prepareStudyChannel(notifications: Pick<typeof ExpoNotifications, 'setNotificationChannelAsync' | 'AndroidImportance'>) {

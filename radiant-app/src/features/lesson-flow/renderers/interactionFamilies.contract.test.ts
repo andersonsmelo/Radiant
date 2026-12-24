@@ -15,7 +15,7 @@ import { isCompleteInteractionValue, isCorrectInteractionValue } from './Interac
 const WITHOUT_ANSWER_TEXT: readonly InteractionType[] = ['bench', 'categorize'];
 
 /** Os tipos com retorno específico em `feedbackFor`; o `wrongValue` deles precisa produzir texto diferente do retorno autoral. */
-const FEEDBACK_IS_SPECIFIC: readonly InteractionType[] = ['bench', 'parameter-lab', 'multiple-choice', 'comparison', 'case-decision', 'multi-select', 'label', 'risk-hunt', 'conversation', 'blitz'];
+const FEEDBACK_IS_SPECIFIC: readonly InteractionType[] = ['bench', 'parameter-lab', 'multiple-choice', 'comparison', 'case-decision', 'multi-select', 'label', 'risk-hunt', 'conversation', 'blitz', 'explainer'];
 /** Os que caem no `default` de `feedbackFor` (retorno autoral de erro). Tipo novo com ramo próprio sai daqui. */
 const FEEDBACK_IS_GENERIC: readonly InteractionType[] = ['hotspot', 'matching', 'ordering', 'cloze', 'true-false', 'categorize'];
 

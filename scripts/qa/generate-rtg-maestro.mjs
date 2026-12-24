@@ -19,7 +19,7 @@ const factory = appContract.loadAppContract('features/student-checkpoints/batche
 const { LAB_MODELS } = appContract.loadAppContract('features/parameter-lab/labModels.ts');
 const APP_ID = 'com.ascendcreative.radiant';
 // Os mesmos rótulos de LessonFlowScreen (CHECKED_FAMILIES e confirmationLabel).
-const CHECKED = new Set(['multiple-choice', 'case-decision', 'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab']);
+const CHECKED = new Set(['multiple-choice', 'case-decision', 'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab', 'explainer']);
 
 /** O seletor do Maestro é regex de casamento total: todo metacaractere de um rótulo literal leva barra. */
 export const escapeMaestro = text => String(text).replace(/[.?()[\]+*^$|{}\\]/g, '\\$&');
@@ -106,6 +106,13 @@ function answerCommands(interaction) {
     case 'conversation':
       // Cada resposta certa, na ordem dos turnos; o turno seguinte só aparece depois da escolha.
       return payload.turns.flatMap(turn => tapId(`conversation-option-${turn.options.find(option => option.id === turn.correctOptionId).label}`));
+    case 'explainer':
+      // A pergunta só aparece no último passo: um toque em Avançar por passo que falta, e a alternativa certa.
+      // Rola e toca a cada passo: a altura da legenda muda e move o botão.
+      return [
+        ...payload.steps.slice(1).flatMap(() => tapCentered('id', 'explainer-next')),
+        ...tapId(`lesson-option-${payload.correctOptionId}`),
+      ];
     case 'bench': {
       // O alvo de alcance se cumpre pelos botões Aumentar ou Diminuir do controle, um passo por toque (BenchControlRow); o alvo é
       // sempre alcançável, porque o limite cabe na faixa e o botão para no extremo. O `match` mede uma imagem e fica fora.

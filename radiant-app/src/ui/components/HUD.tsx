@@ -230,7 +230,7 @@ export function HUD({
   const heartCount = t('widgetHeadsUpHearts', { count: visibleHearts, max: maxHearts });
   const accessibilityLabel = unlimited ? t('subscriptionUnlimitedLives')
     : minutes === null ? heartCount : t('widgetHeadsUpRefill', { hearts: heartCount, minutes });
-  const xp = new Intl.NumberFormat(locale).format(totalXp);
+  const xp = locale === 'es' ? formatCount(totalXp, locale) : new Intl.NumberFormat(locale).format(totalXp);
   const streak = formatCount(streakDays, locale);
   const heartsContent = unlimited ? (
     <UnlimitedHeartsDisplay hiddenFromAccessibility={Boolean(onHeartsPress)} />

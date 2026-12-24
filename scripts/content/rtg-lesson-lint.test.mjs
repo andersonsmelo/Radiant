@@ -3,8 +3,9 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { figureTargetsFileErrors, lintUnit, readFigureTargets, targetErrors } from './rtg-lesson-lint.mjs';
 
 const fixturePath = fileURLToPath(new URL('./fixtures/rtg-unit-fixture.json', import.meta.url));
@@ -1106,14 +1107,92 @@ test('termo de profissão: as sobras legítimas não reprovam', () => {
   assert.deepEqual(lintUnit(en, { locale: 'en-US', images: imagensReais }).filter(error => /termo de profissão/.test(error)), []);
 });
 
-test('termo de profissão: as 80 aulas-fonte atuais passam na regra', () => {
+test('termo de profissão: as 92 aulas-fonte atuais passam na regra', () => {
   const dir = fileURLToPath(new URL('../../content-manifest/rtg-2026/aulas/', import.meta.url));
   const arquivos = [
     ...readdirSync(dir).filter(name => name.endsWith('.json')).map(name => [name, 'pt-BR']),
     ...readdirSync(`${dir}en-US`).filter(name => name.endsWith('.json')).map(name => [`en-US/${name}`, 'en-US']),
   ];
-  assert.equal(arquivos.length, 80);
+  assert.equal(arquivos.length, 92);
   const achados = arquivos.flatMap(([arquivo, locale]) => lintUnit(aulaReal(arquivo), { locale, images: imagensReais })
     .filter(error => /termo de profissão/.test(error)).map(error => `${arquivo}: ${error}`));
   assert.deepEqual(achados, []);
+});
+
+// Formato `explainer` (trilha 15% maior): vídeo mudo com uma pausa por passo e uma pergunta no fim.
+function explainer(mutate = () => {}) {
+  const doc = JSON.parse(readFileSync(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'));
+  assert.deepEqual(lintUnit(doc), [], 'a unidade de formatos precisa passar antes do defeito');
+  mutate(doc.lessons[5].interactions.find(item => item.type === 'explainer'), doc);
+  return lintUnit(doc);
+}
+test('explainer: de 3 a 6 passos', () => {
+  // Fora da faixa, o número também desencontra das pausas: a regra da faixa precisa aparecer por si.
+  for (const mutate of [item => { item.steps.splice(2); }, item => { item.steps.push(...item.steps.slice(0, 3)); }, item => { delete item.steps; }]) {
+    const errors = explainer(mutate);
+    assert.ok(errors.some(error => /explainer: de 3 a 6 passos/.test(error)), errors.join('\n'));
+    expectOnly(errors, /explainer: (?:de 3 a 6 passos|\d passos para 4 pausas)/);
+  }
+});
+test('explainer: legenda de até 20 palavras, descrição de até 40, e uma não repete a outra', () => {
+  expectOnly(explainer(item => { item.steps[1].caption = 'palavra '.repeat(21); }), /steps\[1\]: explainer: legenda com mais de 20 palavras/);
+  expectOnly(explainer(item => { item.steps[1].description = 'palavra '.repeat(41); }), /steps\[1\]: explainer: descrição com mais de 40 palavras/);
+  expectOnly(explainer(item => { item.steps[1].description = item.steps[1].caption; }), /a descrição repete a legenda/);
+  expectOnly(explainer(item => { delete item.steps[1].description; }), /steps\[1\]\.description: texto ausente ou curto/);
+});
+test('explainer: vídeo do cadastro', () => {
+  expectOnly(explainer(item => { item.videoId = 'nao-existe'; }), /explainer: vídeo fora do cadastro: nao-existe/);
+  expectOnly(explainer(item => { delete item.videoId; }), /explainer: vídeo fora do cadastro: undefined/);
+});
+test('explainer: um passo por pausa do vídeo, nem a menos nem a mais', () => {
+  expectOnly(explainer(item => { item.steps.pop(); }), /explainer: 3 passos para 4 pausas do vídeo inverso-do-quadrado/);
+  expectOnly(explainer(item => { item.steps.push(item.steps[0]); }), /explainer: 5 passos para 4 pausas do vídeo inverso-do-quadrado/);
+});
+test('explainer: a pergunta segue a régua da múltipla escolha e não repete outro enunciado da aula', () => {
+  expectOnly(explainer(item => { item.options[0].correct = true; }), /question: exatamente 1 alternativa correta/);
+  expectOnly(explainer(item => { item.question = ''; }), /question\.prompt: texto ausente ou curto/);
+  expectOnly(explainer((item, doc) => { item.question = doc.lessons[5].checkpoint[0].prompt; }), /enunciado repetido/);
+});
+test('explainer: recusa chave fora da lista, no passo e no item', () => {
+  expectOnly(explainer(item => { item.steps[0].video = 'a.mp4'; }), /campo desconhecido: video$/);
+  expectOnly(explainer(item => { item.diagramId = 'inverso-do-quadrado'; }), /campo desconhecido: diagramId/);
+});
+
+const m01Es = JSON.parse(readFileSync(new URL('../../content-manifest/rtg-2026/aulas/es/m01.json', import.meta.url), 'utf8'));
+const lintEs = (mutate) => { const doc = structuredClone(m01Es); mutate(doc); return lintUnit(doc, { locale: 'es' }).join('\n'); };
+
+test('es: a m01 traduzida passa', () => assert.deepEqual(lintUnit(m01Es, { locale: 'es' }), []));
+test('es: barra lei, regionalismo e título de um país no texto da aula', () => {
+  assert.match(lintEs((doc) => { doc.lessons[0].concept.body += ' Lo pide el Real Decreto.'; }), /referência nacional "Real Decreto"/);
+  assert.match(lintEs((doc) => { doc.unit.summary = 'Usa el ordenador de la sala.'; }), /regionalismo "ordenador"/);
+  assert.match(lintEs((doc) => { doc.lessons[0].concept.body += ' Pregunta al tecnólogo médico.'; }), /termo de profissão "tecnólogo médico"/);
+});
+test('es: a fonte pode citar editora ou sociedade de um país pelo nome', () => {
+  assert.doesNotMatch(lintEs((doc) => { doc.sources[0].publisher = 'Sociedad Española de Física Médica'; }), /Española/);
+});
+test('es: barra "todas las anteriores" e veredito na reação da conversa', () => {
+  assert.match(lintEs((doc) => { doc.lessons[0].interactions.find((item) => item.options).options[0].label = 'Todas las anteriores'; }), /ninguna de las anteriores/);
+  // A m01 não tem conversa: o defeito entra na unidade sintética que tem todos os formatos.
+  for (const palabra of ['Correcto', 'Incorrecta', 'Acertaste', 'Te equivocaste']) {
+    const doc = JSON.parse(readFileSync(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'));
+    const verdicts = () => lintUnit(doc, { locale: 'es' }).filter((error) => /a reação não pode julgar/.test(error)).length;
+    assert.equal(verdicts(), 0);
+    doc.lessons.flatMap((lesson) => lesson.interactions).find((item) => item.type === 'conversation').turns[0].options[0].reply = `${palabra}, dice Lia.`;
+    assert.equal(verdicts(), 1, palabra);
+  }
+});
+test('linha de comando: --locale=es e a pasta aulas/es/ aplicam as regras do espanhol; fora dela, não', () => {
+  const doc = structuredClone(m01Es);
+  doc.unit.summary = 'Usa el ordenador de la sala.';
+  const dir = mkdtempSync(join(tmpdir(), 'rtg-es-'));
+  const run = (...args) => spawnSync(process.execPath, [script, ...args], { encoding: 'utf8' });
+  try {
+    mkdirSync(join(dir, 'aulas/es'), { recursive: true });
+    for (const name of ['aulas/es/m01.json', 'aulas/m01.json']) writeFileSync(join(dir, name), JSON.stringify(doc));
+    assert.match(run(join(dir, 'aulas/es/m01.json')).stdout, /regionalismo "ordenador"/);
+    assert.doesNotMatch(run(join(dir, 'aulas/m01.json')).stdout, /regionalismo/);
+    const forced = run('--locale=es', join(dir, 'aulas/m01.json'));
+    assert.match(forced.stdout, /regionalismo "ordenador"/);
+    assert.equal(forced.status, 1);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
