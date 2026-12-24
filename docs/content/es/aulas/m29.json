@@ -1,0 +1,2165 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m29",
+    "code": "M29",
+    "title": "Secuencias de RM, contraste y artefactos básicos",
+    "summary": "Profundiza en qué cambia en una imagen de RM: curvas T1 y T2, intervalos TR y TE, brillo de cada ponderación, supresión grasa y tres artefactos comunes con el equipo."
+  },
+  "sources": [
+    {
+      "id": "ridgway-2010-fisica-rm",
+      "title": "Cardiovascular magnetic resonance physics for clinicians: part I (J Cardiovasc Magn Reson, 2010)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016368/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para la señal de magnetización transversal, T1, T2, TR, TE y brillo de grasa y líquido en T1 y T2, sin reproducción de texto."
+    },
+    {
+      "id": "krupa-2015-artefatos-rm",
+      "title": "MRI artifacts and their management (artigo de revisão, PMC4340093)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340093/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para movimiento, metal, solapamiento y supresión grasa imperfecta, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-artefatos-de-metal-2024",
+      "title": "Managing hardware-related metal artifacts in MRI: current and evolving techniques (PMC11303499)",
+      "publisher": "PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303499/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para vacío de señal, acumulación de señal y distorsión junto al metal, y para el fallo de la supresión grasa por frecuencia cuando el metal altera el campo, sin reproducción de texto."
+    },
+    {
+      "id": "ucsd-fmri-estrutural",
+      "title": "Structural MRI Imaging (3T How To), Center for Functional MRI",
+      "publisher": "Universidade da Califórnia, San Diego",
+      "url": "https://fmri.ucsd.edu/Howto/3T/structure.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para el brillo de líquido, grasa y sustancias blanca y gris en T1 y T2, sin reproducción de texto."
+    },
+    {
+      "id": "mrimaster-liquido-suprimido",
+      "title": "FLAIR MRI: como o líquido aparece na imagem com o líquido suprimido",
+      "publisher": "MRI Master",
+      "url": "https://mrimaster.com/characterise-image-flair/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para el líquido oscuro y la sustancia gris más clara que la blanca en la imagen de base T2 con supresión de líquido, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-rm-cabeca",
+      "title": "MRI of the Head (Brain): imagem de qualidade depende de ficar parado",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/mri-brain",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página para el público; consultada para la relación entre calidad de imagen e inmovilidad y para quién analiza y comunica el resultado, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-preparo-rm",
+      "title": "How to Prepare for Your MRI Exam",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/how-to-prepare-for-mri-exam",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página para el público; consultada para ruido y protección auditiva, timbre de llamada, intercomunicador, inmovilidad y sensación de espacio cerrado, sin reproducción de texto."
+    },
+    {
+      "id": "narai-2022-movimento-rm",
+      "title": "Movement-related artefacts (MR-ART) dataset of matched motion-corrupted and clean structural MRI brain scans",
+      "publisher": "Scientific Data",
+      "url": "https://doi.org/10.1038/s41597-022-01694-8",
+      "accessedAt": "2026-11-24",
+      "use": "factual-reference",
+      "licenseNote": "Artículo bajo licencia CC BY 4.0. La figura 1 compara adquisiciones sin movimiento y con movimiento cefálico, con los créditos de los recortes en el registro de imágenes."
+    },
+    {
+      "id": "santini-2007-dobramento-rm",
+      "title": "MRI Aliasing.jpg: duas aquisições de uma esfera de teste",
+      "publisher": "Francesco Santini, Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/w/index.php?title=File:MRI_Aliasing.jpg&oldid=1268911842",
+      "accessedAt": "2026-11-24",
+      "use": "factual-reference",
+      "licenseNote": "Ejemplo de solapamiento con campo reducido. El autor dedicó la imagen al dominio público y el crédito consta en el registro de imágenes."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m29-01",
+      "code": "M29.01",
+      "title": "Dos curvas, dos tejidos",
+      "objective": "Hoy aprenderás a distinguir la recuperación T1 y el decaimiento T2 de dos tejidos en un gráfico.",
+      "competency": "Distinguir la recuperación T1 y el decaimiento T2 en dos tejidos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio del servicio de RM",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En nuestro cuestionario de práctica había un gráfico con dos curvas amarillas y dos azules, y lo leí todo al revés."
+          },
+          {
+            "speaker": "caio",
+            "text": "Suele pasar. Antes de hacer cálculos, pregunta hacia dónde va la curva: ¿sube o baja?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Una sube y la otra baja. ¿Qué te está diciendo cada curva sobre el tejido?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Subir y bajar, rápido y despacio",
+        "body": "Tras el pulso de RF corren dos relojes, con el tiempo en el eje horizontal. A la izquierda la magnetización longitudinal se recupera: es T1 y la curva sube. A la derecha la señal transversal decae: es T2 y la curva baja. En ambos gráficos, la curva amarilla muestra un tejido de tiempo corto y la azul uno de tiempo largo, como el líquido. Este esquema simplifica: ambas suben hasta la misma meseta, lo que vale solo aquí.",
+        "keyPoints": [
+          "Curva ascendente: recuperación, T1. Curva descendente: pérdida de señal, T2.",
+          "Tiempo corto: la curva llega rápido. Tiempo largo: tarda más.",
+          "En el mismo intervalo, un T1 corto llega al siguiente pulso con más magnetización. Un T2 largo aún conserva señal al leer el eco."
+        ],
+        "visual": "relaxacao-t1-t2"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos de RM, la magnetización se divide en dos componentes tras el pulso de RF. ¿Cuál gira y es captada por la bobina como señal?",
+          "options": [
+            {
+              "label": "La magnetización longitudinal, que se recupera a lo largo del campo",
+              "correct": false,
+              "feedback": "La magnetización longitudinal se recupera a lo largo del campo principal y no es lo que capta la bobina. Repasa qué componente gira."
+            },
+            {
+              "label": "El campo del imán principal, que permanece siempre encendido",
+              "correct": false,
+              "feedback": "El campo del imán principal es constante y no gira, por lo que no induce señal en la bobina. Repasa qué gira tras el pulso."
+            },
+            {
+              "label": "La magnetización transversal, que gira e induce voltaje",
+              "correct": true,
+              "feedback": "La magnetización transversal gira e induce voltaje en la bobina: esa es la señal que mide el equipo."
+            },
+            {
+              "label": "El helio líquido que enfría las bobinas del equipo",
+              "correct": false,
+              "feedback": "El helio líquido solo enfría el imán superconductor y no produce señal. Repasa qué gira después del pulso de RF."
+            }
+          ],
+          "help": "Piensa en la componente inclinada por el pulso que gira alrededor del campo magnético.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cada curva del esquema según el tiempo de relajación que muestra, tocando la etiqueta y luego el punto.",
+          "diagramId": "relaxacao-t1-t2",
+          "points": [
+            {
+              "label": "T1 corto",
+              "x": 0.0938,
+              "y": 0.6074,
+              "where": "a la izquierda, la curva que sube rápido hasta arriba"
+            },
+            {
+              "label": "T1 largo",
+              "x": 0.3344,
+              "y": 0.4065,
+              "where": "a la izquierda, la curva que sube despacio por debajo"
+            },
+            {
+              "label": "Meseta",
+              "x": 0.1531,
+              "y": 0.2333,
+              "where": "a la izquierda, la línea punteada en la parte superior"
+            },
+            {
+              "label": "T2 corto",
+              "x": 0.5813,
+              "y": 0.4629,
+              "where": "a la derecha, la curva que baja rápido cerca de cero"
+            },
+            {
+              "label": "T2 largo",
+              "x": 0.7438,
+              "y": 0.5411,
+              "where": "a la derecha, la curva que baja despacio y queda más alta"
+            }
+          ],
+          "feedbackCorrect": "Así es: la curva que llega rápido a la meseta es T1 corto, y la que decae despacio es T2 largo.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó fuera de lugar: revisa si la curva sube o baja, y si cambia rápido o despacio.",
+          "help": "Mira primero el gráfico: las curvas que suben muestran T1 y las que bajan muestran T2. Luego mira la rapidez.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada tiempo de relajación con lo que implica para la señal, según esta lección.",
+          "pairs": [
+            {
+              "left": "T1 corto",
+              "right": "Llega al siguiente pulso con más magnetización"
+            },
+            {
+              "left": "T1 largo",
+              "right": "Llega al siguiente pulso con menos magnetización"
+            },
+            {
+              "left": "T2 corto",
+              "right": "Conserva poca señal al leer el eco"
+            },
+            {
+              "left": "T2 largo",
+              "right": "Aún conserva señal al leer el eco"
+            }
+          ],
+          "feedbackCorrect": "Exacto: T1 indica cuánta magnetización se recupera entre pulsos, y T2 cuánta señal queda en la lectura.",
+          "feedbackIncorrect": "Revisa de nuevo: T1 describe la recuperación entre pulsos, mientras T2 describe cuánta señal queda al leer el eco.",
+          "help": "T1 es lo que sube entre pulsos. T2 es lo que baja hasta leer el eco.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre ambos gráficos.",
+          "statements": [
+            {
+              "text": "La curva ascendente muestra la recuperación de la magnetización longitudinal.",
+              "correct": true,
+              "feedback": "Verdadero: el ascenso representa la recuperación de la magnetización longitudinal y su constante es T1."
+            },
+            {
+              "text": "La curva descendente muestra la pérdida de señal de la magnetización transversal.",
+              "correct": true,
+              "feedback": "Verdadero: el descenso representa la pérdida de señal transversal y su constante es T2."
+            },
+            {
+              "text": "En un tejido con T2 largo, la señal transversal dura más tiempo.",
+              "correct": true,
+              "feedback": "Verdadero: un T2 largo significa que la curva baja despacio, así que la señal permanece más tiempo."
+            },
+            {
+              "text": "La meseta compartida por ambas curvas es una regla válida para todos los tejidos.",
+              "correct": false,
+              "feedback": "Falso: la meseta compartida es una simplificación que vale solo para este dibujo."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que sube de lo que baja y no tomaste la simplificación del dibujo por una regla universal.",
+          "feedbackIncorrect": "Relee el concepto: subir es T1, bajar es T2, y la meseta compartida pertenece solo al esquema.",
+          "help": "En cada afirmación, comprueba primero si habla de subir o de bajar.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda miró el gráfico izquierdo y dijo: \"La curva azul muestra la señal desvaneciéndose despacio\". ¿Qué hay que corregir en su frase?",
+          "options": [
+            {
+              "label": "Nada: toda curva azul muestra señal que se desvanece",
+              "correct": false,
+              "feedback": "El color solo distingue ambos tejidos. La dirección de la curva indica recuperación o decaimiento, y el gráfico izquierdo sube."
+            },
+            {
+              "label": "El gráfico izquierdo es recuperación: azul recupera despacio",
+              "correct": true,
+              "feedback": "En el gráfico izquierdo la curva sube, mostrando recuperación, por lo que el tejido azul se recupera despacio. La pérdida de señal está a la derecha."
+            },
+            {
+              "label": "La azul es la curva rápida y la amarilla es la lenta",
+              "correct": false,
+              "feedback": "En ambos gráficos, la azul es lenta y la amarilla es rápida. El error es confundir recuperación ascendente con pérdida de señal."
+            },
+            {
+              "label": "El gráfico izquierdo muestra T2 en lugar de T1",
+              "correct": false,
+              "feedback": "El gráfico izquierdo muestra la recuperación T1 ascendente. T2 corresponde al gráfico derecho, donde las curvas bajan."
+            }
+          ],
+          "help": "Revisa primero la dirección de la curva de la izquierda antes de mirar su color.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes leer ambas curvas",
+        "body": "Ahora distingues la curva ascendente (recuperación T1) de la descendente (decaimiento T2), y puedes decir qué tejido es rápido y cuál es lento. Recuerda que la meseta compartida es solo para este dibujo.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección, esos dos relojes pasan a una línea de tiempo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el esquema, el tejido azul tiene la curva lenta en ambos gráficos: sube despacio a la izquierda y baja despacio a la derecha. ¿Qué par de tiempos le corresponde?",
+          "options": [
+            {
+              "label": "T1 largo y T2 largo",
+              "correct": true,
+              "feedback": "Subir despacio significa T1 largo y bajar despacio significa T2 largo, como el líquido en el esquema."
+            },
+            {
+              "label": "T1 corto y T2 corto",
+              "correct": false,
+              "feedback": "Los tiempos cortos producen curvas rápidas. Las curvas azules son las lentas en ambos gráficos."
+            },
+            {
+              "label": "T1 largo y T2 corto",
+              "correct": false,
+              "feedback": "Un ascenso lento es T1 largo, pero un descenso lento es T2 largo, no T2 corto."
+            },
+            {
+              "label": "T1 corto y T2 largo",
+              "correct": false,
+              "feedback": "Un descenso lento es T2 largo, pero un ascenso lento es T1 largo, no T1 corto."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "En el esquema, el tejido amarillo llega pronto a la meseta a la izquierda y pierde señal pronto a la derecha. ¿Qué lectura le corresponde?",
+          "options": [
+            {
+              "label": "T1 y T2 más largos que los del tejido azul",
+              "correct": false,
+              "feedback": "Llegar pronto a la meseta y perder señal pronto indican tiempos cortos, no largos."
+            },
+            {
+              "label": "T1 y T2 más cortos que los del tejido azul",
+              "correct": true,
+              "feedback": "Recuperación rápida significa T1 corto y decaimiento rápido significa T2 corto, ambos menores que en el tejido azul."
+            },
+            {
+              "label": "T1 más corto y T2 más largo que el tejido azul",
+              "correct": false,
+              "feedback": "T1 corto es correcto, pero una señal que desaparece pronto significa T2 corto, no T2 largo."
+            },
+            {
+              "label": "T1 más largo y T2 más corto que el tejido azul",
+              "correct": false,
+              "feedback": "T2 corto es correcto, pero llegar pronto a la meseta significa T1 corto, no T1 largo."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si la curva del gráfico sube hacia arriba, muestra ...",
+          "item": {
+            "prompt": "En un gráfico, la curva sube hacia una meseta. ¿Qué muestra?",
+            "options": [
+              {
+                "label": "Pérdida de señal transversal, descrita por T2",
+                "correct": false,
+                "feedback": "La pérdida de señal es la curva que baja. La curva que sube muestra recuperación."
+              },
+              {
+                "label": "La frecuencia del pulso de radiofrecuencia",
+                "correct": false,
+                "feedback": "El gráfico representa la magnetización en el tiempo, no la frecuencia del pulso."
+              },
+              {
+                "label": "El ruido acústico que producen las bobinas de gradiente",
+                "correct": false,
+                "feedback": "El ruido acústico no aparece en estas curvas; grafican la magnetización en el tiempo."
+              },
+              {
+                "label": "Recuperación de la magnetización longitudinal (T1)",
+                "correct": true,
+                "feedback": "Una curva ascendente muestra la recuperación de la magnetización longitudinal, cuya constante es T1."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un artículo afirma: \"Cuanto más largo es el T2, más rápido desaparece la señal\". ¿Qué corrección alinea la frase con esta lección?",
+            "options": [
+              {
+                "label": "Cuanto más largo es el T2, más rápido recupera el tejido",
+                "correct": false,
+                "feedback": "La recuperación corresponde a T1. T2 describe cuánto dura la señal transversal."
+              },
+              {
+                "label": "Cuanto más largo es el T1, más rápido desaparece la señal",
+                "correct": false,
+                "feedback": "T1 describe recuperación, no pérdida de señal, así que la frase sigue siendo incorrecta."
+              },
+              {
+                "label": "Cuanto más largo es el T2, más lento desaparece la señal",
+                "correct": true,
+                "feedback": "Un T2 largo implica una curva que baja despacio, así que la señal transversal dura más."
+              },
+              {
+                "label": "La frase es exacta tal como está escrita",
+                "correct": false,
+                "feedback": "La frase invierte la relación: un T2 más largo hace que la señal dure más, no que desaparezca más rápido."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-02",
+      "code": "M29.02",
+      "title": "Los dos relojes: TR y TE",
+      "objective": "Hoy aprenderás a identificar qué marcan TR y TE en la línea de tiempo de una secuencia de pulsos.",
+      "competency": "Indicar qué marcan TR y TE en una línea de tiempo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio del servicio de RM",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La línea de tiempo del material tiene dos llaves y siempre confundo cuál es cuál."
+          },
+          {
+            "speaker": "lia",
+            "text": "Confúndelas menos: cada llave empieza en un punto y termina en otro. ¿Dónde están esos puntos?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira dónde empieza y dónde termina cada llave. Eso ayuda mucho más que memorizar su tamaño."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dos intervalos contados desde el pulso",
+        "body": "Cada repetición comienza con un pulso de excitación, mostrado como la barra amarilla. TE es el intervalo desde el pulso hasta el centro del eco: la llave corta. TR es el intervalo desde un pulso hasta el siguiente: la llave larga. En orden: pulso de excitación, inicio del decaimiento de señal, centro del eco cerrando TE y siguiente pulso cerrando TR. Ambos intervalos se cuentan desde el pulso. El tiempo avanza en horizontal y la intensidad en vertical.",
+        "keyPoints": [
+          "TE: del pulso al centro del eco. Es la llave corta.",
+          "TR: de un pulso al siguiente pulso. Es la llave larga."
+        ],
+        "visual": "linha-do-tempo-tr-te"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la unidad de fundamentos, ¿qué componente del equipo transmite los pulsos de radiofrecuencia que inician cada repetición?",
+          "options": [
+            {
+              "label": "La bobina de RF, que transmite el pulso y capta señal",
+              "correct": true,
+              "feedback": "La bobina de RF transmite el pulso de excitación y también detecta la señal que regresa."
+            },
+            {
+              "label": "Las bobinas de gradiente, que ubican la señal en el espacio",
+              "correct": false,
+              "feedback": "Las bobinas de gradiente varían el campo según la posición y producen el golpeteo. La bobina de RF transmite el pulso."
+            },
+            {
+              "label": "El imán principal, que mantiene el campo constante",
+              "correct": false,
+              "feedback": "El imán principal solo genera el campo intenso y constante. La bobina de RF transmite el pulso de excitación."
+            },
+            {
+              "label": "El helio líquido, que enfría el imán superconductor",
+              "correct": false,
+              "feedback": "El helio líquido enfría el imán y no transmite pulsos. Esa función es de la bobina de RF."
+            }
+          ],
+          "help": "Recuerda qué bobina transmite y recibe energía de radiofrecuencia.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los eventos de una repetición en la secuencia vista en esta lección.",
+          "items": [
+            "Pulso de excitación",
+            "La señal comienza a decaer",
+            "Centro del eco, cerrando TE",
+            "Siguiente pulso, cerrando TR"
+          ],
+          "feedbackCorrect": "Así es: el pulso abre la repetición, el eco cierra TE y el siguiente pulso cierra TR.",
+          "feedbackIncorrect": "Revisa la línea de tiempo: TE termina en el centro del eco, y TR solo termina en el siguiente pulso de excitación.",
+          "help": "Sigue la línea de tiempo de izquierda a derecha, empezando por el primer pulso.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la línea de tiempo.",
+          "statements": [
+            {
+              "text": "TE se cuenta desde el pulso de excitación hasta el centro del eco.",
+              "correct": true,
+              "feedback": "Verdadero: TE empieza en el pulso y termina en el centro del eco."
+            },
+            {
+              "text": "TR se cuenta desde el centro del eco hasta el siguiente pulso.",
+              "correct": false,
+              "feedback": "Falso: TR empieza en un pulso y llega hasta el siguiente pulso, abarcando también el eco."
+            },
+            {
+              "text": "La llave larga marca el intervalo de un pulso al siguiente.",
+              "correct": true,
+              "feedback": "Verdadero: la llave larga va de pulso a pulso y ese intervalo es TR."
+            },
+            {
+              "text": "TR y TE son simplemente dos nombres distintos para el mismo intervalo.",
+              "correct": false,
+              "feedback": "Falso: TE termina en el eco, mientras TR no termina hasta el siguiente pulso."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien el intervalo hasta el eco del intervalo de pulso a pulso.",
+          "feedbackIncorrect": "Relee el concepto: ambos intervalos empiezan en el pulso, pero terminan en puntos distintos.",
+          "help": "En cada afirmación, comprueba dónde empieza el intervalo y dónde termina.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa los espacios usando los términos del banco.",
+          "text": "{{1}} va del pulso al centro del eco, y {{2}} va de un pulso al siguiente pulso.",
+          "answers": [
+            "TE",
+            "TR"
+          ],
+          "distractors": [
+            "T1",
+            "T2"
+          ],
+          "feedbackCorrect": "Así es: TE va hasta el eco y TR va de pulso a pulso.",
+          "feedbackIncorrect": "T1 y T2 son tiempos del tejido. Los intervalos de la línea de tiempo son TE (hasta el eco) y TR (entre pulsos).",
+          "help": "¿Qué intervalo es la llave corta y cuál es la llave larga en el esquema?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un material, la línea de tiempo A tiene los pulsos mucho más separados que la línea B, pero el eco queda a la misma distancia del primer pulso en ambas. ¿Qué cambia entre A y B?",
+          "options": [
+            {
+              "label": "TR es mayor en A, y TE es igual en ambas",
+              "correct": true,
+              "feedback": "Pulsos más separados significan un TR mayor, y el eco a la misma distancia significa el mismo TE."
+            },
+            {
+              "label": "TE es mayor en A, y TR es igual en ambas",
+              "correct": false,
+              "feedback": "El eco está a la misma distancia del pulso en ambas, así que TE es igual. Cambia el espacio entre pulsos, TR."
+            },
+            {
+              "label": "Tanto TR como TE son mayores en la línea A",
+              "correct": false,
+              "feedback": "En A solo crece la separación entre pulsos. El eco sigue a la misma distancia, así que TE no cambia."
+            },
+            {
+              "label": "No cambia nada, porque el eco es igual en ambas",
+              "correct": false,
+              "feedback": "Un eco sin cambios solo mantiene igual a TE. Separar más los pulsos cambia TR."
+            }
+          ],
+          "help": "Revisa qué mide cada separación: de pulso a eco frente a de pulso a pulso.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes leer TR y TE",
+        "body": "Ahora sabes qué marca cada llave en la línea de tiempo: TE va del pulso al centro del eco y TR va de un pulso al siguiente. Tú solo lees estos intervalos; el protocolo los define.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala de control, eso es justo lo que reviso cuando la pantalla muestra dos valores de tiempo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la línea de tiempo, ¿qué marca la llave que va del primer pulso al siguiente pulso?",
+          "options": [
+            {
+              "label": "TE, el intervalo desde el pulso hasta el eco",
+              "correct": false,
+              "feedback": "TE termina en el eco, mucho antes del siguiente pulso. La llave que llega al siguiente pulso es otro intervalo."
+            },
+            {
+              "label": "El T1 del tejido, tiempo de recuperación longitudinal",
+              "correct": false,
+              "feedback": "T1 es una propiedad del tejido y no aparece como llave de la línea de tiempo. Esta llave es un intervalo del protocolo."
+            },
+            {
+              "label": "TR, el intervalo entre dos pulsos consecutivos",
+              "correct": true,
+              "feedback": "La llave de un pulso al siguiente marca el intervalo TR."
+            },
+            {
+              "label": "La duración del eco, desde su inicio hasta su fin",
+              "correct": false,
+              "feedback": "Esta llave no mide el ancho del eco: abarca desde un pulso hasta el siguiente."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "En el esquema, Duda midió desde el eco hasta el siguiente pulso y lo llamó TE. ¿Qué está mal en eso?",
+          "options": [
+            {
+              "label": "Nada: TE mide el tiempo restante después del eco",
+              "correct": false,
+              "feedback": "TE no mide lo que ocurre después del eco. Va desde el pulso hasta el centro del eco."
+            },
+            {
+              "label": "Ese tramo debe llamarse T1, tiempo de relajación",
+              "correct": false,
+              "feedback": "T1 es una propiedad del tejido, no un intervalo de la línea de tiempo. El error está en dónde empieza y termina TE."
+            },
+            {
+              "label": "TE debe medirse de pulso a pulso, igual que TR",
+              "correct": false,
+              "feedback": "De pulso a pulso es TR. TE termina en el centro del eco."
+            },
+            {
+              "label": "TE empieza en el pulso y termina en el centro del eco",
+              "correct": true,
+              "feedback": "TE comienza en el pulso de excitación y termina en el centro del eco, no después de él."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: TE empieza en el pulso y termina en el ...",
+          "item": {
+            "prompt": "¿Qué punto de la línea de tiempo cierra TE?",
+            "options": [
+              {
+                "label": "El siguiente pulso de excitación",
+                "correct": false,
+                "feedback": "El siguiente pulso cierra TR, no TE."
+              },
+              {
+                "label": "El centro del eco",
+                "correct": true,
+                "feedback": "TE va desde el pulso hasta el centro del eco."
+              },
+              {
+                "label": "El primer pulso de excitación",
+                "correct": false,
+                "feedback": "El primer pulso abre TE; no lo cierra."
+              },
+              {
+                "label": "El final de la meseta de recuperación",
+                "correct": false,
+                "feedback": "La meseta pertenece al gráfico de T1, no a un punto de esta línea de tiempo."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero dice: \"Si el eco llega más tarde después del pulso, el intervalo que aumenta es TR\". ¿Qué corrección corresponde?",
+            "options": [
+              {
+                "label": "Aumenta TE; TR sigue yendo de pulso a pulso",
+                "correct": true,
+                "feedback": "Un eco más tardío alarga el intervalo de pulso a eco, TE. TR sigue yendo de pulso a pulso."
+              },
+              {
+                "label": "Nada: un eco más tardío hace que aumente TR",
+                "correct": false,
+                "feedback": "TR solo cambia si varía la separación entre pulsos. Un eco más tardío cambia TE."
+              },
+              {
+                "label": "Aumenta T1 porque el tejido se recupera más lento",
+                "correct": false,
+                "feedback": "T1 es una propiedad del tejido y no cambia según el momento de lectura del eco."
+              },
+              {
+                "label": "Tanto TE como TR aumentan exactamente lo mismo",
+                "correct": false,
+                "feedback": "Retrasar solo el eco no cambia el espacio entre pulsos. Solo aumenta TE."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-03",
+      "code": "M29.03",
+      "title": "Reconocer la ponderación",
+      "objective": "Hoy aprenderás a reconocer una imagen ponderada en T1, una ponderada en T2 y una con supresión de líquido por el brillo del líquido y la grasa.",
+      "competency": "Reconocer T1, T2 y una imagen con supresión de líquido por el brillo del líquido y de la grasa.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Tres imágenes del mismo corte de cabeza y no tengo idea de cuál es cuál."
+          },
+          {
+            "speaker": "caio",
+            "text": "No mires todo a la vez. Elige una pista y compárala en las tres imágenes."
+          },
+          {
+            "speaker": "pixel",
+            "text": "El líquido dentro de la cabeza y la grasa alrededor cambian de brillo. ¿Qué más cambia?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El brillo revela la ponderación",
+        "body": "En esta actividad, el mismo corte de cabeza aparece en tres imágenes de RM. En la ponderada en T1, el líquido ventricular es oscuro, la grasa es brillante y la sustancia blanca es más clara que la gris. En la ponderada en T2, el líquido es brillante y la sustancia blanca es más oscura que la gris. La tercera tiene supresión de líquido (base T2): líquido oscuro y sustancia blanca más oscura que la gris. Aquí la grasa del cuero cabelludo también se ve oscura por supresión grasa, vista en la próxima lección. Tú reconoces la ponderación; el equipo decide qué significa la imagen.",
+        "keyPoints": [
+          "T1: líquido oscuro, grasa brillante, sustancia blanca más clara que la gris.",
+          "T2: líquido brillante, sustancia blanca más oscura que la gris.",
+          "Supresión de líquido (base T2): líquido oscuro y sustancia blanca más oscura que la gris."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos viste que una combinación de tiempos favorece la ponderación en T2. ¿Cuál es?",
+          "options": [
+            {
+              "label": "TR corto y TE corto",
+              "correct": false,
+              "feedback": "TR corto y TE corto favorecen la ponderación en T1. Repasa qué combinación hace brillar el líquido."
+            },
+            {
+              "label": "TR largo y TE corto",
+              "correct": false,
+              "feedback": "TR largo con TE corto no es la combinación T2 vista: T2 requiere también un TE largo."
+            },
+            {
+              "label": "Solo el pulso de RF fija la ponderación",
+              "correct": false,
+              "feedback": "La ponderación depende de los tiempos TR y TE, no solo de aplicar un pulso de RF. Repasa ambos intervalos."
+            },
+            {
+              "label": "TR largo y TE largo",
+              "correct": true,
+              "feedback": "TR largo y TE largo favorecen la ponderación en T2, donde el líquido aparece brillante."
+            }
+          ],
+          "help": "Recuerda los dos intervalos de tiempo y qué ponderación favorece cada par.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca los ventrículos en la imagen donde el líquido es oscuro y la sustancia blanca es más oscura que la sustancia gris.",
+          "imageId": "image:rtg-2026:m29:rm-ponderacoes-encefalo-01",
+          "regions": [
+            {
+              "label": "Ventrículos en la primera imagen",
+              "x": 0.1233,
+              "y": 0.3137,
+              "width": 0.0867,
+              "height": 0.3467
+            },
+            {
+              "label": "Ventrículos en la segunda imagen",
+              "x": 0.4708,
+              "y": 0.3066,
+              "width": 0.0892,
+              "height": 0.3538
+            },
+            {
+              "label": "Ventrículos en la tercera imagen",
+              "x": 0.79,
+              "y": 0.3184,
+              "width": 0.0867,
+              "height": 0.342,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Así es: el líquido oscuro con sustancia blanca más oscura que la gris identifica la imagen con supresión de líquido.",
+          "feedbackIncorrect": "Compara las dos imágenes con líquido oscuro: en una la sustancia blanca es más clara que la gris y en la otra es más oscura.",
+          "help": "Dos imágenes tienen líquido oscuro. Desempata comparando la sustancia blanca con la gris.",
+          "sourceIds": [
+            "ucsd-fmri-estrutural",
+            "mrimaster-liquido-suprimido"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada descripción de imagen en el grupo de ponderación que le corresponde.",
+          "categories": [
+            "Ponderada en T1",
+            "Ponderada en T2",
+            "Con supresión de líquido"
+          ],
+          "items": [
+            {
+              "label": "Líquido oscuro y grasa brillante",
+              "category": "Ponderada en T1"
+            },
+            {
+              "label": "Sustancia blanca más clara que la sustancia gris",
+              "category": "Ponderada en T1"
+            },
+            {
+              "label": "Ventrículos brillantes, casi blancos",
+              "category": "Ponderada en T2"
+            },
+            {
+              "label": "Líquido brillante y sustancia gris más clara que la blanca",
+              "category": "Ponderada en T2"
+            },
+            {
+              "label": "Líquido oscuro y sustancia blanca más oscura que la gris",
+              "category": "Con supresión de líquido"
+            }
+          ],
+          "feedbackCorrect": "Así es: el brillo del líquido separa T2 de las demás, y la sustancia blanca separa T1 de la supresión de líquido.",
+          "feedbackIncorrect": "Mira primero el líquido. Si el líquido es oscuro, compara la sustancia blanca con la sustancia gris.",
+          "help": "El líquido brillante señala T2. El líquido oscuro necesita una segunda pista.",
+          "sourceIds": [
+            "ucsd-fmri-estrutural",
+            "mrimaster-liquido-suprimido",
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Selecciona todas las acciones que te corresponden cuando una serie en pantalla no coincide con la solicitud.",
+          "options": [
+            {
+              "label": "Cambiar la ponderación en pantalla para igualar la solicitud",
+              "correct": false,
+              "feedback": "Cambiar la ponderación modifica el protocolo, lo cual no es tarea del estudiante."
+            },
+            {
+              "label": "Describir el brillo del líquido que ves al profesional de imagen",
+              "correct": true,
+              "feedback": "Describir lo que ves con palabras claras es exactamente tu papel."
+            },
+            {
+              "label": "Anotar en la historia clínica qué significa la diferencia",
+              "correct": false,
+              "feedback": "Decidir qué significa la imagen corresponde al equipo, no al estudiante. Tú describes."
+            },
+            {
+              "label": "Comparar lo que ves con lo que pide la hoja de protocolo",
+              "correct": true,
+              "feedback": "Comparar la imagen con la solicitud es una verificación, y cualquier discrepancia se lleva al equipo."
+            },
+            {
+              "label": "Repetir la serie por tu cuenta con un ajuste diferente",
+              "correct": false,
+              "feedback": "Decidir repetir y cambiar ajustes no depende del estudiante: decide el equipo."
+            },
+            {
+              "label": "Esperar al equipo antes de iniciar cualquier nueva serie",
+              "correct": true,
+              "feedback": "Esperar al equipo evita iniciar otra serie sin autorización."
+            }
+          ],
+          "feedbackCorrect": "Así es: describes, comparas y esperas, sin tocar el protocolo ni interpretar la imagen.",
+          "feedbackIncorrect": "Repasa qué le corresponde al estudiante: describir, comparar y esperar. Cambiar, repetir e interpretar corresponden al equipo.",
+          "help": "Pregunta por cada acción: ¿es describir y comprobar, o decidir e interpretar?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En simulación, la Sra. Celina realiza una serie de cabeza. La hoja de protocolo pide una imagen con supresión de líquido, pero en pantalla los ventrículos se ven brillantes. El profesional de imagen está en la sala de control.",
+          "prompt": "¿Qué haces ante esta discrepancia?",
+          "options": [
+            {
+              "label": "Cambiar la serie en pantalla a supresión de líquido tú mismo",
+              "correct": false,
+              "feedback": "Cambiar la serie modifica el protocolo, lo cual no es tarea del estudiante."
+            },
+            {
+              "label": "Dar la imagen por buena porque el líquido se ve con claridad",
+              "correct": false,
+              "feedback": "Ver el líquido no significa que se cumplió la solicitud: se pidió líquido oscuro."
+            },
+            {
+              "label": "Describir la diferencia al profesional de imagen y esperar",
+              "correct": true,
+              "feedback": "Describir la discrepancia y esperar mantiene la decisión en manos del equipo."
+            },
+            {
+              "label": "Suponer que la hoja está mal y editar la solicitud por tu cuenta",
+              "correct": false,
+              "feedback": "Modificar la solicitud por tu cuenta rompe la norma: cuando algo no coincide, lo describes y pides apoyo."
+            }
+          ],
+          "help": "Compara lo que pide la hoja de protocolo con lo que muestra la pantalla y piensa en quién decide.",
+          "sourceIds": [
+            "mrimaster-liquido-suprimido",
+            "ucsd-fmri-estrutural"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes reconocer la ponderación",
+        "body": "Ahora reconoces T1 por el líquido oscuro y la grasa brillante, T2 por el líquido brillante y la imagen de base T2 con supresión de líquido por el líquido oscuro con sustancia blanca más oscura que la gris. También sabes describir una discrepancia al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describir con claridad es la mitad del trabajo. La otra mitad corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una imagen de cabeza, los ventrículos son brillantes y la sustancia blanca es más oscura que la sustancia gris. ¿Qué ponderación corresponde?",
+          "options": [
+            {
+              "label": "Ponderada en T1, porque el líquido aparece brillante",
+              "correct": false,
+              "feedback": "En T1 el líquido es oscuro. El líquido brillante indica otra ponderación."
+            },
+            {
+              "label": "Ponderada en T2, porque el líquido aparece brillante",
+              "correct": true,
+              "feedback": "El líquido brillante con sustancia blanca más oscura que la gris corresponde a la ponderación en T2."
+            },
+            {
+              "label": "Con supresión de líquido, pues la sustancia blanca es oscura",
+              "correct": false,
+              "feedback": "En una imagen con supresión de líquido, el líquido es oscuro. Aquí es brillante."
+            },
+            {
+              "label": "Ninguna: solo la grasa permite conocer la ponderación",
+              "correct": false,
+              "feedback": "El brillo del líquido y el contraste entre sustancia blanca y gris también revelan la ponderación."
+            }
+          ],
+          "sourceIds": [
+            "ucsd-fmri-estrutural"
+          ]
+        },
+        {
+          "prompt": "En una imagen de cabeza, el líquido es oscuro y la grasa del cuero cabelludo es brillante. ¿Qué más esperas ver si es ponderada en T1?",
+          "options": [
+            {
+              "label": "Ventrículos tan brillantes como la grasa del cuero cabelludo",
+              "correct": false,
+              "feedback": "En T1 el líquido es oscuro. Ventrículos brillantes corresponderían a T2."
+            },
+            {
+              "label": "Sustancia blanca más oscura que la sustancia gris",
+              "correct": false,
+              "feedback": "En T1 la sustancia blanca es más clara que la gris, no más oscura."
+            },
+            {
+              "label": "Sustancia blanca más clara que la sustancia gris",
+              "correct": true,
+              "feedback": "En las imágenes ponderadas en T1, la sustancia blanca es más clara que la sustancia gris."
+            },
+            {
+              "label": "Líquido brillante en todas las regiones del encéfalo",
+              "correct": false,
+              "feedback": "En T1 el líquido aparece oscuro, no brillante."
+            }
+          ],
+          "sourceIds": [
+            "ucsd-fmri-estrutural"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en una imagen ponderada en T2, el líquido en los ventrículos aparece ...",
+          "item": {
+            "prompt": "¿Cómo aparece el líquido ventricular en una imagen ponderada en T2?",
+            "options": [
+              {
+                "label": "Brillante, destacando con claridad",
+                "correct": true,
+                "feedback": "En una imagen ponderada en T2, el líquido aparece brillante."
+              },
+              {
+                "label": "Oscuro, igual que en T1",
+                "correct": false,
+                "feedback": "El líquido es oscuro en T1. En T2 es brillante."
+              },
+              {
+                "label": "Ausente en la imagen",
+                "correct": false,
+                "feedback": "El líquido sigue en la imagen; solo cambia su brillo."
+              },
+              {
+                "label": "Del mismo tono que la sustancia gris",
+                "correct": false,
+                "feedback": "El líquido destaca frente al tejido cerebral: en T2 es brillante."
+              }
+            ],
+            "sourceIds": [
+              "ucsd-fmri-estrutural"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un corte de columna, el líquido dentro del conducto vertebral aparece brillante. ¿Qué ponderación corresponde?",
+            "options": [
+              {
+                "label": "Ponderada en T1, que hace brillante el líquido",
+                "correct": false,
+                "feedback": "En T1 el líquido es oscuro. El líquido brillante indica T2."
+              },
+              {
+                "label": "Con supresión de líquido, que hace brillante el líquido",
+                "correct": false,
+                "feedback": "En una imagen con supresión de líquido, el líquido aparece oscuro."
+              },
+              {
+                "label": "Imposible saberlo: cada región cambia la regla",
+                "correct": false,
+                "feedback": "El brillo del líquido ayuda a identificar la ponderación en cualquier región corporal."
+              },
+              {
+                "label": "Ponderada en T2, que hace brillante el líquido",
+                "correct": true,
+                "feedback": "El líquido brillante corresponde a la ponderación en T2."
+              }
+            ],
+            "sourceIds": [
+              "ucsd-fmri-estrutural"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-04",
+      "code": "M29.04",
+      "title": "Apagar la señal de la grasa",
+      "objective": "Hoy aprenderás a explicar qué cambia la supresión grasa en una imagen y qué puede interferir con ella.",
+      "competency": "Indicar qué cambia la supresión grasa en la imagen y qué puede interferir con ella.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Esta serie salió con toda la grasa oscura. ¿Alguien arruinó la imagen?"
+          },
+          {
+            "speaker": "duda",
+            "text": "¿La arruinó? Supuse que era a propósito, aunque no sé cómo se apaga la grasa."
+          },
+          {
+            "speaker": "lia",
+            "text": "Comparen las dos imágenes de abdomen y describan qué cambió. Luego piensen qué puede interferir con ese cambio."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Grasa brillante, grasa anulada",
+        "body": "En esta actividad, dos imágenes del mismo corte abdominal difieren solo por la supresión grasa. Sin supresión, la grasa bajo la piel es brillante. Con supresión grasa, la señal de la grasa se anula y se vuelve oscura. La supresión grasa por frecuencia depende de un campo magnético muy uniforme. El metal cercano distorsiona el campo, por lo que allí la grasa puede escapar a la supresión y dejar una banda brillante junto al objeto. Tú describes la banda y el objeto al equipo; no repites ni ajustas la serie.",
+        "keyPoints": [
+          "Supresión grasa: la señal de la grasa se anula y se vuelve oscura.",
+          "El metal cercano distorsiona el campo y la supresión puede fallar allí.",
+          "Banda brillante junto a un objeto: descríbela y avisa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿cómo aparecían la grasa del cuero cabelludo y el líquido ventricular en la imagen ponderada en T1?",
+          "options": [
+            {
+              "label": "Grasa oscura y líquido brillante",
+              "correct": false,
+              "feedback": "Eso invierte T1: en T1 la grasa es brillante y el líquido es oscuro."
+            },
+            {
+              "label": "Grasa brillante y líquido oscuro",
+              "correct": true,
+              "feedback": "En una imagen ponderada en T1, la grasa es brillante y el líquido es oscuro."
+            },
+            {
+              "label": "Grasa brillante y líquido brillante",
+              "correct": false,
+              "feedback": "En T1 el líquido es oscuro. Solo la grasa es brillante."
+            },
+            {
+              "label": "Grasa oscura y líquido oscuro",
+              "correct": false,
+              "feedback": "En T1 la grasa es brillante. Repasa qué tejido muestra señal brillante."
+            }
+          ],
+          "help": "Piensa en la imagen donde el líquido era la parte oscura.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "ucsd-fmri-estrutural"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Completa los espacios usando las palabras del banco.",
+          "text": "La supresión grasa {{1}} la señal de la grasa. Cerca de metal, una supresión fallida deja una banda {{2}} de grasa.",
+          "answers": [
+            "anula",
+            "brillante"
+          ],
+          "distractors": [
+            "refuerza",
+            "oscura",
+            "repite"
+          ],
+          "feedbackCorrect": "Así es: la supresión anula la señal de la grasa y, cuando falla cerca de metal, deja una banda brillante.",
+          "feedbackIncorrect": "Piensa en qué hace la supresión con la grasa y qué queda donde falla: grasa que sigue dando señal.",
+          "help": "Si la supresión falla, la grasa conserva su señal. ¿Cómo se ve en la imagen?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la grasa bajo la piel en la imagen donde se aplicó supresión grasa.",
+          "imageId": "image:rtg-2026:m29:rm-supressao-gordura-01",
+          "regions": [
+            {
+              "label": "Grasa bajo la piel, imagen 1",
+              "x": 0.25,
+              "y": 0.09571,
+              "width": 0.4834,
+              "height": 0.08
+            },
+            {
+              "label": "Grasa bajo la piel, imagen 2",
+              "x": 0.25,
+              "y": 0.59571,
+              "width": 0.4834,
+              "height": 0.08,
+              "correct": true
+            },
+            {
+              "label": "Columna, imagen 1",
+              "x": 0.425,
+              "y": 0.302558,
+              "width": 0.1666,
+              "height": 0.080467
+            },
+            {
+              "label": "Columna, imagen 2",
+              "x": 0.425,
+              "y": 0.802558,
+              "width": 0.1666,
+              "height": 0.080467
+            }
+          ],
+          "feedbackCorrect": "Así es: con supresión grasa, la señal de la grasa bajo la piel se anula y se vuelve oscura.",
+          "feedbackIncorrect": "Compara la grasa bajo la piel en ambas imágenes: donde permanece brillante, no se usó supresión.",
+          "help": "Busca la imagen donde la banda de grasa bajo la piel se volvió oscura.",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Evalúa qué debes hacer cuando aparece una banda brillante de grasa junto a un objeto en una serie con supresión grasa.",
+          "statements": [
+            {
+              "text": "Describes al equipo la banda brillante y el objeto cercano.",
+              "correct": true,
+              "feedback": "Verdadero: describir la banda y el objeto da al equipo la información necesaria para evaluar."
+            },
+            {
+              "text": "Repites la serie con otro ajuste hasta que la banda desaparezca.",
+              "correct": false,
+              "feedback": "Falso: ajustar y repetir la serie no es tarea del estudiante. Decide el equipo."
+            },
+            {
+              "text": "Concluyes que el objeto es seguro porque la imagen se ve legible.",
+              "correct": false,
+              "feedback": "Falso: una imagen legible no demuestra que un objeto sea seguro. Solo el equipo evalúa la seguridad."
+            },
+            {
+              "text": "El metal cercano es una causa posible de que la supresión grasa falle allí.",
+              "correct": true,
+              "feedback": "Verdadero: el metal distorsiona el campo magnético y puede hacer que la supresión grasa falle cerca."
+            }
+          ],
+          "feedbackCorrect": "Así es: describes el hallazgo, consideras el metal cercano como posibilidad y dejas la decisión al equipo.",
+          "feedbackIncorrect": "Relee el final del concepto: describes la banda y el objeto, sin ajustar, repetir ni sacar conclusiones.",
+          "help": "Pregunta por cada afirmación: ¿es describir y avisar, o decidir por tu cuenta?",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "En una serie de columna con supresión grasa del Sr. Otavio, aparece una banda brillante de grasa alrededor de un tornillo ya registrado en su historia clínica. Selecciona todo lo que coincide con esta lección.",
+          "options": [
+            {
+              "label": "La banda brillante demuestra que el tornillo se aflojó",
+              "correct": false,
+              "feedback": "La banda brillante es grasa sin suprimir y no demuestra que el tornillo se haya aflojado."
+            },
+            {
+              "label": "El tornillo puede distorsionar el campo y hacer fallar la supresión",
+              "correct": true,
+              "feedback": "Un tornillo es metálico y la supresión grasa puede fallar cerca de metal."
+            },
+            {
+              "label": "Ajustas la supresión grasa hasta que desaparezca la banda",
+              "correct": false,
+              "feedback": "Ajustar la supresión modifica el protocolo, lo cual no es tarea del estudiante."
+            },
+            {
+              "label": "Describes dónde está la banda y dejas que el equipo evalúe",
+              "correct": true,
+              "feedback": "Describir la ubicación y el aspecto de la banda y esperar al equipo es tu papel."
+            },
+            {
+              "label": "Como el tornillo figura en la historia clínica, no hace falta avisar",
+              "correct": false,
+              "feedback": "Que el tornillo conste en la historia clínica no evita avisar: toda marca nueva en la imagen se comunica al equipo."
+            }
+          ],
+          "feedbackCorrect": "Así es: relacionas la banda con el metal cercano y la describes, sin ajustar ni sacar conclusiones.",
+          "feedbackIncorrect": "Revisa qué te faltó o marcaste de más: el fallo cerca del metal y describirlo al equipo son las opciones que corresponden.",
+          "help": "Un tornillo es metálico. ¿Qué dijo esta lección sobre el metal junto a la supresión grasa?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes leer la supresión grasa",
+        "body": "Ahora sabes qué cambia la supresión grasa al oscurecer la grasa bajo la piel, y reconoces una banda brillante cerca de metal en una serie descrita como posible fallo de supresión. Lo informas al equipo sin ajustar nada.",
+        "line": {
+          "speaker": "caio",
+          "text": "Banda brillante junto a metal: describe dónde está y llama al profesional de imagen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una imagen con supresión grasa, la grasa bajo la piel se ve oscura. ¿Qué indica esto?",
+          "options": [
+            {
+              "label": "El paciente carece de grasa corporal en esa zona",
+              "correct": false,
+              "feedback": "La grasa oscura aquí no indica ausencia de grasa. Es el resultado esperado de la supresión grasa."
+            },
+            {
+              "label": "Hay metal situado cerca de la región explorada",
+              "correct": false,
+              "feedback": "La grasa oscura es el efecto esperado de la supresión. El metal haría lo contrario, dejando una banda brillante donde falla."
+            },
+            {
+              "label": "El paciente se movió durante la adquisición",
+              "correct": false,
+              "feedback": "El movimiento produce copias tenues repetidas de estructuras, no grasa oscura."
+            },
+            {
+              "label": "La señal de la grasa se anuló, como se esperaba",
+              "correct": true,
+              "feedback": "La supresión grasa anula la señal de la grasa y hace que aparezca oscura."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "¿En qué situación puede fallar la supresión grasa en una zona local?",
+          "options": [
+            {
+              "label": "Cuando el metal cercano distorsiona el campo magnético",
+              "correct": true,
+              "feedback": "El metal cercano distorsiona el campo y la supresión grasa puede fallar en esa zona."
+            },
+            {
+              "label": "Cuando el paciente respira despacio y con calma",
+              "correct": false,
+              "feedback": "Respirar despacio no hace fallar la supresión grasa. Un campo distorsionado por metal sí lo hace."
+            },
+            {
+              "label": "Cuando se alarga demasiado el intervalo TE",
+              "correct": false,
+              "feedback": "Cambiar TE modifica la ponderación, no la uniformidad del campo que requiere la supresión grasa."
+            },
+            {
+              "label": "Cuando la bobina está bien colocada sobre el paciente",
+              "correct": false,
+              "feedback": "Una bobina bien colocada ayuda a la calidad de imagen. El fallo proviene de un campo desigual, como junto a metal."
+            }
+          ],
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con supresión grasa, la grasa bajo la piel se vuelve ...",
+          "item": {
+            "prompt": "¿Cómo aparece la grasa bajo la piel en una imagen con supresión grasa?",
+            "options": [
+              {
+                "label": "Más brillante que en la imagen sin supresión",
+                "correct": false,
+                "feedback": "Sin supresión es brillante. Con supresión se vuelve oscura."
+              },
+              {
+                "label": "Duplicada en el lado opuesto de la imagen",
+                "correct": false,
+                "feedback": "La duplicación apunta a movimiento o solapamiento, no a supresión grasa."
+              },
+              {
+                "label": "Oscura, porque su señal fue anulada",
+                "correct": true,
+                "feedback": "La supresión grasa anula la señal de la grasa, por lo que se ve oscura."
+              },
+              {
+                "label": "Igual que en la imagen sin supresión",
+                "correct": false,
+                "feedback": "La supresión existe precisamente para cambiar la señal de la grasa y oscurecerla."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra región del cuerpo, en una serie con supresión grasa, aparece una banda brillante de grasa justo al lado de un clip. ¿Qué debes describir al equipo?",
+            "options": [
+              {
+                "label": "Que el paciente acumuló más grasa en esa zona",
+                "correct": false,
+                "feedback": "Una banda brillante es supresión fallida, no grasa extra, y el estudiante no saca conclusiones clínicas."
+              },
+              {
+                "label": "La banda brillante, el clip y el posible fallo",
+                "correct": true,
+                "feedback": "Describir la banda, el clip y el posible fallo de supresión da al equipo lo que necesita."
+              },
+              {
+                "label": "Que el clip es seguro porque la imagen salió bien",
+                "correct": false,
+                "feedback": "Una imagen legible no demuestra que un clip sea seguro. El equipo evalúa la seguridad."
+              },
+              {
+                "label": "Que la serie debe repetirse con un ajuste nuevo",
+                "correct": false,
+                "feedback": "Indicar o aplicar un ajuste nuevo es decisión del equipo, no del estudiante."
+              }
+            ],
+            "sourceIds": [
+              "pmc-artefatos-de-metal-2024",
+              "krupa-2015-artefatos-rm"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-05",
+      "code": "M29.05",
+      "title": "Tres artefactos comunes",
+      "objective": "Hoy aprenderás a reconocer signos de artefactos por movimiento, metal y solapamiento, y sabrás a quién avisar.",
+      "competency": "Reconocer artefactos por movimiento, metal y solapamiento, y saber a quién avisar.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Salieron tres imágenes extrañas en la práctica y quiero ponerle nombre a cada una enseguida."
+          },
+          {
+            "speaker": "caio",
+            "text": "Describe el artefacto antes de nombrarlo: ¿dónde está y qué aspecto tiene?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Y cuando aparece una marca que nadie esperaba, ¿qué va antes de cualquier nombre?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres signos, tres causas",
+        "body": "El movimiento puede volver borrosos los contornos y dejar copias tenues repetidas de una estructura en el corte, llamadas artefacto fantasma. Quedarse quieto ayuda a reducir estos artefactos. El metal deja un vacío de señal negro con un borde brillante y deformado alrededor. El artefacto de solapamiento (aliasing) ocurre cuando anatomía fuera del campo de visión aparece en el lado opuesto de la imagen. El metal inesperado en una imagen exige detenerse y avisar al equipo. Tú describes el artefacto y su ubicación; el equipo evalúa la causa y decide los pasos siguientes. Nunca repites la serie por tu cuenta.",
+        "keyPoints": [
+          "Movimiento: contornos borrosos o copias tenues repetidas (artefacto fantasma).",
+          "Metal: vacío de señal con borde brillante y deformado. Detente y avisa al equipo.",
+          "Solapamiento: anatomía fuera del campo de visión aparece en el lado opuesto."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué puede ocurrirle a la supresión grasa cerca de un objeto metálico?",
+          "options": [
+            {
+              "label": "Puede anular también la señal del hueso vecino",
+              "correct": false,
+              "feedback": "La lección mostró un fallo de supresión que deja grasa brillante, no una anulación adicional."
+            },
+            {
+              "label": "Puede fallar y dejar una banda brillante de grasa",
+              "correct": true,
+              "feedback": "Cerca del metal, el campo magnético se distorsiona y la supresión grasa puede fallar, dejando grasa brillante."
+            },
+            {
+              "label": "Empieza a funcionar aún mejor, con más contraste",
+              "correct": false,
+              "feedback": "El metal interfiere con la supresión. El campo desigual permite que la grasa conserve señal."
+            },
+            {
+              "label": "No cambia nada: el metal no afecta la supresión",
+              "correct": false,
+              "feedback": "El metal sí interfiere: distorsiona el campo y la supresión puede fallar en la zona cercana."
+            }
+          ],
+          "help": "Recuerda lo que indicó la lección anterior sobre la grasa brillante junto al metal.",
+          "sourceIds": [
+            "pmc-artefatos-de-metal-2024",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "¿Qué imagen muestra un vacío de señal oscuro con zonas muy brillantes alrededor junto a un implante?",
+          "options": [
+            {
+              "label": "Imagen A",
+              "imageId": "image:rtg-2026:m29:rm-artefato-movimento-axial-01",
+              "correct": false,
+              "feedback": "En la Imagen A, el movimiento volvió borrosos los contornos. Busca un vacío de señal con brillo concentrado alrededor."
+            },
+            {
+              "label": "Imagen B",
+              "imageId": "image:rtg-2026:m29:rm-artefato-metal-ombro-01",
+              "correct": true,
+              "feedback": "Así es. En la Imagen B, el metal del implante distorsiona la imagen, con vacíos de señal en zonas oscuras y acumulación de señal en zonas brillantes."
+            },
+            {
+              "label": "Imagen C",
+              "imageId": "image:rtg-2026:m29:rm-artefato-dobramento-esfera-01",
+              "correct": false,
+              "feedback": "En la Imagen C, partes de la esfera se proyectan sobre el borde opuesto al reducir el campo de visión. Eso es solapamiento."
+            }
+          ],
+          "help": "Compara cómo se distribuyen las zonas claras y oscuras y observa qué aparece alrededor de cada una.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024",
+            "narai-2022-movimento-rm",
+            "santini-2007-dobramento-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada artefacto descrito según la causa con la que se relaciona.",
+          "categories": [
+            "Movimiento del paciente",
+            "Objeto metálico",
+            "Anatomía fuera del FOV"
+          ],
+          "items": [
+            {
+              "label": "Copias tenues del brazo repetidas fuera del cuerpo",
+              "category": "Movimiento del paciente"
+            },
+            {
+              "label": "Mancha negra con borde brillante junto a un clip",
+              "category": "Objeto metálico"
+            },
+            {
+              "label": "Contorno del brazo reapareciendo al otro lado del tórax",
+              "category": "Anatomía fuera del FOV"
+            },
+            {
+              "label": "Banda brillante de grasa pegada a un tornillo",
+              "category": "Objeto metálico"
+            },
+            {
+              "label": "Copias repetidas de la cabeza tras mover el cuello",
+              "category": "Movimiento del paciente"
+            }
+          ],
+          "feedbackCorrect": "Así es: las copias repetidas corresponden a movimiento, las manchas negras o bandas brillantes junto a objetos a metal, y reaparecer al otro lado a solapamiento.",
+          "feedbackIncorrect": "Relee los tres signos del concepto: copias tenues, vacío de señal con borde o banda brillante junto a un objeto y anatomía en el lado opuesto.",
+          "help": "Pregúntate qué produjo cada artefacto: ¿movimiento del paciente, un objeto o el campo de visión?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso para cada afirmación sobre los tres artefactos.",
+          "statements": [
+            {
+              "text": "Las copias tenues repetidas de una estructura son señal de movimiento.",
+              "correct": true,
+              "feedback": "El movimiento durante la adquisición crea copias tenues repetidas llamadas artefacto fantasma."
+            },
+            {
+              "text": "El metal cerca de la región puede dejar una zona negra sin señal.",
+              "correct": true,
+              "feedback": "El metal puede dejar un vacío de señal negro acompañado de distorsión alrededor."
+            },
+            {
+              "text": "El solapamiento repite anatomía que ya estaba dentro del FOV.",
+              "correct": false,
+              "feedback": "El solapamiento proyecta en el lado opuesto anatomía que quedó fuera del campo de visión."
+            },
+            {
+              "text": "Quedarse quieto ayuda a reducir el artefacto fantasma por movimiento.",
+              "correct": true,
+              "feedback": "Mantener al paciente inmóvil reduce el artefacto fantasma causado por movimiento."
+            },
+            {
+              "text": "El solapamiento es señal de que el paciente se movió al explorar.",
+              "correct": false,
+              "feedback": "El solapamiento proviene de anatomía fuera del campo de visión, no del movimiento del paciente."
+            },
+            {
+              "text": "Si aparece metal inesperado, debes repetir la serie por tu cuenta.",
+              "correct": false,
+              "feedback": "Ante metal inesperado te detienes y avisas al equipo. Repetir no depende de ti."
+            },
+            {
+              "text": "Una mancha negra inesperada con borde brillante exige detenerse y avisar.",
+              "correct": true,
+              "feedback": "Un signo inesperado de metal exige detenerse y avisar al equipo para que evalúe."
+            }
+          ],
+          "feedbackCorrect": "Así es: relacionaste cada artefacto con su causa y sabes a quién avisar.",
+          "feedbackIncorrect": "Repasa las afirmaciones: cada una explica el motivo en su retroalimentación.",
+          "help": "Lee con calma cada afirmación antes de responder.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "En una serie de pelvis descrita para la Sra. Zuleica, aparece una zona negra con borde brillante cerca de su cintura y no figura ningún objeto en su historia clínica. Selecciona todo lo que haces.",
+          "options": [
+            {
+              "label": "Repetir la serie usando otro campo de visión",
+              "correct": false,
+              "feedback": "Repetir la serie o cambiar el campo de visión no es tu tarea y no corrige un artefacto metálico."
+            },
+            {
+              "label": "Detenerte y decir al profesional de imagen qué ves y dónde",
+              "correct": true,
+              "feedback": "Detenerte y describir da al equipo tanto el aspecto como la ubicación exacta."
+            },
+            {
+              "label": "Anotar \"metal\" como causa confirmada de inmediato",
+              "correct": false,
+              "feedback": "Registrar una causa confirmada corresponde al equipo, no al estudiante."
+            },
+            {
+              "label": "Esperar a que el equipo decida cómo continuar",
+              "correct": true,
+              "feedback": "Esperar evita iniciar otra serie antes de que decida quien tiene autorización."
+            },
+            {
+              "label": "Interrogar a la paciente sobre si ocultó un objeto metálico",
+              "correct": false,
+              "feedback": "Interrogar a la paciente no es tu papel; la verificación de seguridad corresponde al equipo."
+            }
+          ],
+          "feedbackCorrect": "Así es: te detienes, describes y esperas, dejando la causa en manos del equipo.",
+          "feedbackIncorrect": "Revisa qué te faltó o marcaste de más: detenerte, describir y esperar te corresponden; repetir, registrar una causa e interrogar son del equipo.",
+          "help": "Aparece una mancha negra inesperada: ¿cuál es tu primer paso?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya reconoces tres artefactos",
+        "body": "Ahora reconoces copias tenues como movimiento, vacío de señal con borde brillante como metal y anatomía del lado opuesto como solapamiento. También sabes que el metal inesperado exige detenerse y avisar al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tu trabajo es describir la marca. Nombrar la causa y decidir cómo seguir corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una serie de abdomen, una forma brillante se superpone al borde del cuerpo con el contorno exacto del brazo que quedó fuera del campo de visión en el otro lado. ¿Qué describes al profesional de imagen?",
+          "options": [
+            {
+              "label": "Que la paciente movió el brazo durante la serie",
+              "correct": false,
+              "feedback": "El movimiento deja copias tenues repetidas en el corte. Aquí hay un solo contorno que coincide con el brazo fuera del campo de visión."
+            },
+            {
+              "label": "Que hay un objeto metálico pegado al borde del cuerpo",
+              "correct": false,
+              "feedback": "El metal deja un vacío de señal con borde brillante. Aquí reaparece anatomía, no un vacío negro."
+            },
+            {
+              "label": "Que la forma coincide con el brazo del lado opuesto",
+              "correct": true,
+              "feedback": "Describir la forma y de dónde proviene orienta al equipo hacia un solapamiento; el equipo decide qué hacer con la serie."
+            },
+            {
+              "label": "Nada, porque esa forma es anatomía abdominal normal",
+              "correct": false,
+              "feedback": "La forma no pertenece al abdomen: coincide con el brazo fuera del campo de visión. Todo artefacto debe describirse al equipo."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "prompt": "Una serie muestra una mancha negra inesperada con un borde brillante y deformado. ¿Qué haces primero?",
+          "options": [
+            {
+              "label": "Repetir la serie con un campo de visión más amplio",
+              "correct": false,
+              "feedback": "Repetir la serie no es tu papel y el campo de visión no explica esta marca."
+            },
+            {
+              "label": "Anotar \"artefacto de movimiento\" y seguir el examen",
+              "correct": false,
+              "feedback": "Una mancha negra con borde brillante no es movimiento, y registrar una causa por tu cuenta no es tu papel."
+            },
+            {
+              "label": "Preguntar al paciente si ocultó algo metálico",
+              "correct": false,
+              "feedback": "Interrogar al paciente no es tu papel. La verificación de seguridad corresponde al equipo."
+            },
+            {
+              "label": "Detenerte y describir la marca y su lugar al equipo",
+              "correct": true,
+              "feedback": "Un signo inesperado de metal exige detenerse y avisar al equipo."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "pmc-artefatos-de-metal-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: junto al vacío de señal causado por metal, el borde se ve ...",
+          "item": {
+            "prompt": "Alrededor de un artefacto metálico, ¿cómo aparece el borde junto al vacío de señal?",
+            "options": [
+              {
+                "label": "Oscuro y recto, igual que el vacío de señal",
+                "correct": false,
+                "feedback": "El vacío es negro, pero el borde vecino se vuelve brillante y deformado por acumulación de señal."
+              },
+              {
+                "label": "Brillante y deformado, con acumulación de señal",
+                "correct": true,
+                "feedback": "El metal quita señal en un punto y la acumula al lado, haciendo el borde brillante y deformado."
+              },
+              {
+                "label": "Repetido en copias tenues a lo largo del corte",
+                "correct": false,
+                "feedback": "Las copias tenues repetidas son señal de movimiento, no del borde de un artefacto metálico."
+              },
+              {
+                "label": "Desplazado al borde opuesto de la imagen",
+                "correct": false,
+                "feedback": "Aparecer en el lado opuesto es solapamiento, no el borde de un artefacto metálico."
+              }
+            ],
+            "sourceIds": [
+              "pmc-artefatos-de-metal-2024"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un material dice: \"El artefacto fantasma en RM indica metal dentro del cuerpo del paciente\". ¿Qué corrección coincide con esta lección?",
+            "options": [
+              {
+                "label": "Nada: el artefacto fantasma y el metal son lo mismo",
+                "correct": false,
+                "feedback": "Son artefactos diferentes con causas distintas."
+              },
+              {
+                "label": "El artefacto fantasma corresponde a solapamiento, no a metal",
+                "correct": false,
+                "feedback": "El solapamiento es otro artefacto: anatomía fuera del campo de visión que aparece en el lado opuesto."
+              },
+              {
+                "label": "El artefacto fantasma es movimiento; el metal deja vacío",
+                "correct": true,
+                "feedback": "El artefacto fantasma proviene del movimiento. El metal deja un vacío de señal con distorsión."
+              },
+              {
+                "label": "El artefacto fantasma siempre prueba que hay un implante",
+                "correct": false,
+                "feedback": "El artefacto fantasma no indica un implante; se relaciona con el movimiento."
+              }
+            ],
+            "sourceIds": [
+              "krupa-2015-artefatos-rm",
+              "pmc-artefatos-de-metal-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m29-06",
+      "code": "M29.06",
+      "title": "Dentro del túnel del equipo de RM",
+      "objective": "Hoy aprenderás a preparar al paciente para el ruido, la duración y la inmovilidad, y a trasladar sus inquietudes al equipo.",
+      "competency": "Preparar al paciente para el ruido, la duración y la inmovilidad, y comunicar al equipo lo que observas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de preparación",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Zuleica",
+            "text": "¿Voy a estar mucho tiempo ahí adentro? Me preocupa no poder quedarme quieta."
+          },
+          {
+            "speaker": "duda",
+            "text": "Sé que el golpeteo puede ser molesto, pero no estoy segura de qué puedo decirle."
+          },
+          {
+            "speaker": "caio",
+            "text": "Comparte lo que el equipo ya indicó y nunca prometas lo que no te corresponde prometer. Todo lo demás va al profesional de imagen."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Ruido, inmovilidad y tiempo",
+        "body": "Dentro del túnel del equipo de RM, tres aspectos pesan en el paciente. El equipo produce golpeteos fuertes, por lo que se entrega protección auditiva. Moverse vuelve borrosa la imagen, por eso importa quedarse quieto. Algunas personas sienten encierro dentro del túnel; el profesional de imagen ve y escucha al paciente por el intercomunicador, y el paciente puede llamar al equipo con el timbre de llamada. Tú explicas solo lo que el equipo ya indicó, sin prometer duración ni resultados. Las dudas de duración van al profesional de imagen, y el equipo médico revisa y comunica los resultados.",
+        "keyPoints": [
+          "Ruido fuerte: se entrega protección auditiva.",
+          "Quedarse quieto importa: moverse vuelve borrosa la imagen.",
+          "Duración e imágenes: no prometes; responde el profesional de imagen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la unidad de fundamentos, ¿qué elemento sostiene el paciente en la mano para llamar al equipo durante una serie?",
+          "options": [
+            {
+              "label": "La tarjeta del implante",
+              "correct": false,
+              "feedback": "La tarjeta del implante se usa en la verificación antes de entrar a la sala, no para llamar al equipo."
+            },
+            {
+              "label": "La bobina receptora",
+              "correct": false,
+              "feedback": "La bobina capta señal y va cerca de la región explorada; no sirve para llamar al equipo."
+            },
+            {
+              "label": "Los tapones auditivos",
+              "correct": false,
+              "feedback": "Los tapones auditivos atenúan el ruido, pero no avisan al equipo. Repasa qué va en la mano del paciente."
+            },
+            {
+              "label": "El timbre de llamada",
+              "correct": true,
+              "feedback": "El timbre de llamada queda en la mano del paciente para que pueda avisar al equipo."
+            }
+          ],
+          "help": "Piensa en el elemento que se deja al alcance de la mano del paciente.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "La Sra. Zuleica pregunta por qué debe quedarse quieta. ¿En qué imagen el movimiento restó nitidez a los contornos?",
+          "options": [
+            {
+              "label": "Imagen A",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-referencia-01",
+              "correct": false,
+              "feedback": "Mira con detalle el contorno cerebral en ambas imágenes. En la Imagen B está más borroso."
+            },
+            {
+              "label": "Imagen B",
+              "imageId": "image:rtg-2026:m29:rm-movimento-sagital-artefato-01",
+              "correct": true,
+              "feedback": "Así es. En la Imagen B, el movimiento restó nitidez a los contornos."
+            }
+          ],
+          "help": "Compara la nitidez de los bordes y los pliegues cerebrales en ambas imágenes.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "radiologyinfo-preparo-rm",
+            "narai-2022-movimento-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Sra. Zuleica",
+          "prompt": "La Sra. Zuleica está ansiosa antes de su examen. Ayúdala sin prometer lo que no te corresponde prometer.",
+          "turns": [
+            {
+              "line": "¿Todo ese ruido no me va a lastimar los oídos? Me dijeron que el equipo hace mucho ruido.",
+              "options": [
+                {
+                  "label": "Es solo un zumbido suave que apenas va a notar, así que quédese tranquila.",
+                  "correct": false,
+                  "reply": "¿Apenas notarlo? Todo el mundo me dijo que suena muy fuerte."
+                },
+                {
+                  "label": "Puede sonar fuerte, por eso el equipo le ofrece protección auditiva.",
+                  "correct": true,
+                  "reply": "Ah, entonces hay tapones auditivos. Eso me deja más tranquila."
+                },
+                {
+                  "label": "Usted se acostumbra en unos minutos, solo trate de no prestarle atención.",
+                  "correct": false,
+                  "reply": "¿En unos minutos? No estoy segura de poder acostumbrarme."
+                }
+              ]
+            },
+            {
+              "line": "¿Y cuánto tiempo voy a tener que quedarme quieta ahí adentro?",
+              "options": [
+                {
+                  "label": "Le preguntaré a la profesional de imagen cuánto dura.",
+                  "correct": true,
+                  "reply": "Está bien, prefiero escucharlo directamente de ella."
+                },
+                {
+                  "label": "Solo diez minutos rápidos, le prometo que pasa muy pronto.",
+                  "correct": false,
+                  "reply": "¿Solo diez minutos? De verdad espero que sea así."
+                },
+                {
+                  "label": "Depende de usted: si se queda quieta, termina antes.",
+                  "correct": false,
+                  "reply": "¿Depende de mí? Ahora me siento todavía más nerviosa."
+                }
+              ]
+            },
+            {
+              "line": "¿Y si ya no aguanto quedarme quieta?",
+              "options": [
+                {
+                  "label": "Aguante hasta el final y después conversamos con calma.",
+                  "correct": false,
+                  "reply": "¿Hasta el final? ¿Y si empiezo a sentirme mal?"
+                },
+                {
+                  "label": "Puede moverse un poco; la imagen se corrige sola después.",
+                  "correct": false,
+                  "reply": "¿Entonces puedo moverme? Creí que debía quedarme completamente quieta."
+                },
+                {
+                  "label": "Presione el timbre de llamada y el equipo acudirá.",
+                  "correct": true,
+                  "reply": "Ah, hay un timbre de llamada. Lo tendré bien sujeto."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Así es: explicaste el ruido y el timbre de llamada, y dejaste la duración al profesional de imagen.",
+          "feedbackIncorrect": "Revisa la conversación: comparte solo lo indicado por el equipo, nunca prometas duración ni resultados y recuerda el timbre de llamada.",
+          "help": "Responde usando lo que el equipo ya indicó, sin prometer lo que no te corresponde.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada inquietud del paciente con lo que haces, según esta lección.",
+          "pairs": [
+            {
+              "left": "Preocupación por el ruido",
+              "right": "Explicar que se entrega protección auditiva"
+            },
+            {
+              "left": "Pregunta sobre la duración",
+              "right": "Llevar la pregunta al profesional de imagen"
+            },
+            {
+              "left": "Temor al espacio cerrado",
+              "right": "Mencionar el timbre de llamada y avisar al equipo"
+            },
+            {
+              "left": "Quiere saber qué muestran las imágenes",
+              "right": "Decir que el equipo responsable comunica resultados"
+            }
+          ],
+          "feedbackCorrect": "Así es: explicas lo que el equipo ya indicó y todo lo demás pasa al profesional de imagen.",
+          "feedbackIncorrect": "Revisa de nuevo: para el ruido hay protección auditiva, la duración corresponde al profesional de imagen, el temor al encierro requiere mencionar el timbre y los resultados son del equipo.",
+          "help": "Separa lo que puedes explicar de lo que debe pasar al equipo.",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En simulación, el Sr. Otavio comenta que es su primera RM y que sintió ansiedad en un estudio anterior. Evalúa cada afirmación.",
+          "statements": [
+            {
+              "text": "Lo escuchas y avisas al profesional de imagen antes de empezar.",
+              "correct": true,
+              "feedback": "Verdadero: comunicar su ansiedad al equipo antes de la serie ayuda a prepararse."
+            },
+            {
+              "text": "Le aseguras que esta vez no sentirá ninguna molestia.",
+              "correct": false,
+              "feedback": "Falso: prometer cero molestias excede tu papel y puede no cumplirse."
+            },
+            {
+              "text": "Le recuerdas que el timbre de llamada avisa al equipo si necesita ayuda.",
+              "correct": true,
+              "feedback": "Verdadero: el timbre de llamada es la forma de avisar al equipo durante la serie."
+            },
+            {
+              "text": "Le dices que puede moverse con libertad porque la imagen se corrige sola.",
+              "correct": false,
+              "feedback": "Falso: moverse vuelve borrosa la imagen y el equipo no la corrige de forma automática."
+            }
+          ],
+          "feedbackCorrect": "Escuchaste, mencionaste el timbre de llamada y evitaste promesas que no te corresponden.",
+          "feedbackIncorrect": "Relee el concepto: comparte lo indicado por el equipo, lleva inquietudes al profesional de imagen y evita promesas.",
+          "help": "Pregunta por cada afirmación: ¿es trasladar al equipo o hacer una promesa?",
+          "sourceIds": [
+            "radiologyinfo-preparo-rm",
+            "radiologyinfo-rm-cabeca"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes preparar al paciente para el túnel",
+        "body": "Ahora sabes explicar el ruido y la protección auditiva, por qué importa quedarse quieto y cómo funciona el timbre de llamada, sin prometer duración ni resultados. Todo lo demás va al profesional de imagen.",
+        "line": {
+          "speaker": "lia",
+          "text": "Preparar a un paciente es compartir lo que sabes y trasladar el resto."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un paciente pregunta cuánto va a durar la serie. ¿Qué respuesta te corresponde?",
+          "options": [
+            {
+              "label": "Decir que el profesional de imagen indica el tiempo y llamarlo",
+              "correct": true,
+              "feedback": "El profesional de imagen indica la duración del examen y tú lo llamas."
+            },
+            {
+              "label": "Dar una estimación aproximada para tranquilizar al paciente",
+              "correct": false,
+              "feedback": "Dar un tiempo que no sabes promete algo fuera de tu papel y puede resultar inexacto."
+            },
+            {
+              "label": "Decir que solo depende de qué tan quieto se quede adentro",
+              "correct": false,
+              "feedback": "La duración no depende solo del paciente y esa respuesta puede aumentar la ansiedad."
+            },
+            {
+              "label": "Decir que es mejor no preocuparse por el tiempo",
+              "correct": false,
+              "feedback": "Descartar la pregunta no ayuda. Llévala al profesional de imagen."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-preparo-rm"
+          ]
+        },
+        {
+          "prompt": "¿Qué ayuda a prevenir el quedarse quieto en una imagen de RM?",
+          "options": [
+            {
+              "label": "El vacío de señal negro que suele dejar el metal",
+              "correct": false,
+              "feedback": "El vacío de señal negro proviene del metal. Quedarse quieto no lo evita."
+            },
+            {
+              "label": "Borrosidad y copias tenues del artefacto fantasma",
+              "correct": true,
+              "feedback": "Moverse vuelve borrosa la imagen y crea copias tenues de artefacto fantasma; quedarse quieto ayuda a evitar ambos."
+            },
+            {
+              "label": "El solapamiento de anatomía fuera del campo de visión",
+              "correct": false,
+              "feedback": "El solapamiento proviene del campo de visión. Quedarse quieto no lo evita."
+            },
+            {
+              "label": "El golpeteo fuerte que suena durante la serie",
+              "correct": false,
+              "feedback": "El ruido proviene del equipo. Quedarse quieto no lo reduce; por eso se entrega protección auditiva."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-preparo-rm",
+            "radiologyinfo-rm-cabeca",
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si un paciente siente incomodidad en un espacio cerrado, puede avisar al equipo usando el ...",
+          "item": {
+            "prompt": "Un paciente dice que siente ansiedad en espacios cerrados. ¿Cómo puede avisar al equipo durante la serie?",
+            "options": [
+              {
+                "label": "Con los tapones auditivos, que atenúan el ruido",
+                "correct": false,
+                "feedback": "Los tapones auditivos atenúan el ruido; no llaman al equipo."
+              },
+              {
+                "label": "Con la bobina, que queda cerca del cuerpo",
+                "correct": false,
+                "feedback": "La bobina detecta señal; no llama al equipo."
+              },
+              {
+                "label": "Con el timbre de llamada, en su mano",
+                "correct": true,
+                "feedback": "El timbre de llamada en la mano del paciente avisa al equipo."
+              },
+              {
+                "label": "Con la puerta de la sala, empujándola",
+                "correct": false,
+                "feedback": "La puerta no es el medio de aviso: dentro del túnel el paciente presiona el timbre de llamada."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-preparo-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En simulación, un niño pregunta si la RM va a doler. ¿Qué respuesta te corresponde?",
+            "options": [
+              {
+                "label": "Asegurar que no dolerá nada para que se relaje",
+                "correct": false,
+                "feedback": "Garantizar ausencia total de dolor promete algo fuera de tu papel."
+              },
+              {
+                "label": "Decirle que debe ser valiente y quedarse quieto",
+                "correct": false,
+                "feedback": "Pedirle que sea valiente no ayuda ni explica nada."
+              },
+              {
+                "label": "Responder que depende de lo que muestre la imagen",
+                "correct": false,
+                "feedback": "La imagen no es el tema aquí, y solo el equipo responsable comunica resultados."
+              },
+              {
+                "label": "Explicar lo que sabes y consultar al profesional de imagen",
+                "correct": true,
+                "feedback": "Compartir lo que sabes y llevar el resto al profesional de imagen es tu papel."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-preparo-rm"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
