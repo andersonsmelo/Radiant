@@ -279,7 +279,7 @@ registra as lições no `AGENTS.md`.
 | INT-B4 | B — Antigravity | ACEITA em 2026-12-23 | `int/b4-privacidade-pt-rgpd` / PR 162, mesclada em `dad8a153` | Política em português com RGPD, Lei 58/2019 e CNPD. Publicada pelo controlador em 2026-12-23, hash conferido no servidor e pela URL |
 | INT-C5 | C — Codex | ACEITA em 2026-12-23 | `int/c5-ficha-pt-pt` / PR 163, mesclada em `f6248560` | Textos da ficha em `pt-PT`, com o nome `RadTech Daily`. Colados no console na versão 1.9.1; as novidades da 1.9.1 foram redigidas pelo controlador e aprovadas pelo dono |
 | INT-A4 | A — Opus 5.5 | ACEITA em 2026-12-23 | `claude/int-a4-nome-pt-pt-1-9-1-3af05c` / PR 164, mesclada em `2376f559` | `RadTech Daily` sob o ícone, nas telas e no widget em todo português fora do Brasil (o dono escolheu em 2026-12-23, mudando a I6 para Angola e Moçambique); versão 1.9.1, build 26, aprovada e liberada em 2026-12-24. Escolha da pasta de idioma medida no macOS, não num iPhone |
-| INT-C4 | C — Codex | A FAZER (lojas abertas em 2026-12-24) | — | Acompanhamento de duas semanas dos 12 países novos |
+| INT-C4 | C — Codex | ENTREGUE em 2026-12-24 (em rascunho) | `internacional/int-c4-acompanhamento` | Acompanhamento de duas semanas dos 12 países novos em [`acompanhamento-duas-semanas.md`](../store/internacional/acompanhamento-duas-semanas.md) |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
 
