@@ -93,12 +93,62 @@ Lido de volta depois de salvar:
   MOZ, NGA, NZL, PHL, PRT, USA, ZAF;
 - o app disponível nos sete de antes e em `PROCESSING_TO_AVAILABLE` nos sete novos.
 
+## Páginas públicas, lidas às 09h55 de 2026-12-24
+
+Lidas com `curl -sL` em `apps.apple.com/<cc>/app/id6797078156` (a URL sem o nome
+responde 301 para a URL com o nome; sem `-L` a leitura nunca vê 200). Às 08h45, logo
+depois da abertura, as sete respondiam 404. Às 09h55 as sete respondiam 200, com a
+versão 1.9.1 e o nome `RadTech Daily`.
+
+| País | Idioma da página | Assinaturas | Mensal | Anual |
+| --- | --- | --- | --- | --- |
+| África do Sul | `en-GB` | Unlimited Monthly / Annual | R 599,99 | R 2.999,99 |
+| Índia | `en-GB` | Unlimited Monthly / Annual | ₹ 2.999 | ₹ 14.999 |
+| Nigéria | `en-GB` | Unlimited Monthly / Annual | ₦ 49.900 | ₦ 249.900 |
+| Irlanda | `en-GB` | Unlimited Monthly / Annual | € 34,99 | € 169,99 |
+| Portugal | `pt-PT` | Ilimitado mensal / anual | 34,99 € | 169,99 € |
+| Angola | `en-GB` | Unlimited Monthly / Annual | USD 29,99 | USD 149,99 |
+| Moçambique | `en-GB` | Unlimited Monthly / Annual | USD 29,99 | USD 149,99 |
+
+- **Angola e Moçambique mostram a ficha em inglês**, com o subtítulo
+  `Radiography Study & Review`, e não a ficha `pt-PT`. A loja desses dois países não
+  serve a ficha em português. O ADR previa ficha em português neles.
+- Portugal mostra a ficha `pt-PT`, com o subtítulo `Radiologia em aulas curtas`.
+- O histórico de versões das sete páginas traz as notas antigas em português do
+  Brasil, com "Radiant" e "Radiant Ilimitado". Nota de versão publicada não se edita.
+
+## Preço de Angola e Moçambique corrigido no mesmo dia
+
+O dono considerou USD 29,99 e USD 149,99 altos demais para os dois países e pediu a
+comparação com a renda local. A conta, com dados de pesquisa na web (câmbios
+aproximados):
+
+| País | Salário mínimo | USD 29,99 por mês equivale a |
+| --- | --- | --- |
+| Angola | 100.000 Kz | cerca de 27% do mínimo, ~52 horas de trabalho |
+| Moçambique (serviços) | 10.845 MT | cerca de 17% do mínimo, ~33 horas |
+| Brasil, para comparar | R$ 1.621 | R$ 19,90 é 1,2% do mínimo, ~3 horas |
+
+Com ordem do dono ("Agendar US$ 1,99"), agendado no console em 2026-12-24, pelo
+"Planejar alteração de preço da assinatura", só com Angola e Moçambique marcados:
+
+| Assinatura | Antes | Novo, a partir de 2026-12-25 |
+| --- | --- | --- |
+| Mensal | USD 29,99 | USD 1,99 |
+| Anual | USD 149,99 | USD 14,99 |
+
+A confirmação do console listou só os dois países, com "Abaixa de $ 29,99 para
+$ 1,99" e "Abaixa de $ 149,99 para $ 14,99". Lido de volta pela API interna: nas duas
+assinaturas, Angola e Moçambique têm o preço de 2026-12-24 (29,99 e 149,99) e o de
+2026-12-25 (1,99 e 14,99). O console avisa que assinante ativo com preço mais alto
+passa a renovar pelo mais baixo. Até a virada do dia 25, as duas lojas vendem pelo
+preço antigo.
+
 ## O que não foi medido
 
-- **Páginas públicas dos sete países.** Às 08h45 (America/Bahia) de 2026-12-24, logo
-  depois da abertura, as sete respondiam 404 em
-  `apps.apple.com/<cc>/app/id6797078156`. Na onda 1 elas apareceram em menos de uma
-  hora. Idioma, nome, preço e versão de cada página ficam por ler.
+- **Preço novo na página pública de Angola e Moçambique.** Entra em 2026-12-25; não
+  lido.
+- **A mesma conta de renda para Índia e Nigéria.** Não feita.
 - **Nome sob o ícone e widget em português fora do Brasil.** Não visto em iPhone. A
   escolha da pasta de idioma foi medida no macOS (INT-A4).
 - **Compra em conta de qualquer um dos sete países.** Não feita.

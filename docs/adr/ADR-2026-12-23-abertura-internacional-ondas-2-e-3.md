@@ -58,6 +58,15 @@ Executado em 2026-12-24, com ordem do dono: 1.9.1 liberada e os sete países abe
 uma vez (África do Sul, Índia, Nigéria, Irlanda, Portugal, Angola e Moçambique).
 [Evidência](../evidence/2026-12-19-abertura-internacional/k-envio-1-9-1-e-ondas-2-3.md).
 
+Duas correções do dia da abertura, 2026-12-24:
+
+- **Preço de Angola e Moçambique.** Decisão do dono: USD 1,99 por mês e USD 14,99 por
+  ano, a partir de 2026-12-25, no lugar de USD 29,99 e USD 149,99. O valor da tabela
+  custava de 17% a 27% de um salário mínimo local por mês; no Brasil o preço é 1,2%.
+- **A ficha desses dois países é a inglesa.** A página pública de Angola e de
+  Moçambique mostra a ficha `en-GB`, não a `pt-PT`. O nome `RadTech Daily` é o mesmo
+  nas duas fichas; o texto em português só aparece em Portugal.
+
 ## O que segue aberto
 
 - A resposta "Competições" na classificação etária, com a Liga da semana no app.
