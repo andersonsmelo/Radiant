@@ -1,0 +1,2238 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m26",
+    "code": "M26",
+    "title": "Estudios con contraste y fluoroscopia",
+    "summary": "Sigue el bario y el contraste yodado en el cuerpo, nombra la cadena de fluoroscopia, ve cómo el modo pulsado y la retención cambian la exposición, aprende dónde ubicarte y sigue estudios digestivos y urinarios."
+  },
+  "sources": [
+    {
+      "id": "rinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para vías del bario y del contraste yodado, usos y eliminación del bario, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-trato-alto",
+      "title": "Upper GI Tract Imaging (Esophagram, Barium Swallow)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/uppergi",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para el estudio del tracto digestivo superior, la preparación y las heces claras tras el bario, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-colon",
+      "title": "Lower GI Tract Imaging (Barium Enema)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/lowergi",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para las etapas del estudio de colon y su preparación, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "rinfo-urografia",
+      "title": "Urography",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/urography",
+      "use": "factual-reference",
+      "licenseNote": "Página para pacientes; consultada para las funciones del profesional de imagen, el radiólogo y el médico solicitante, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "cun-urografia",
+      "title": "Intravenous urography",
+      "publisher": "Clínica Universidad de Navarra",
+      "url": "https://www.cun.es/en/diseases-treatments/diagnosis-procedures/intravenous-urography",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para las fases de la urografía y la filtración renal del contraste yodado, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "medlineplus-cistouretrografia",
+      "title": "Voiding cystourethrogram",
+      "publisher": "MedlinePlus (U.S. National Library of Medicine)",
+      "url": "https://medlineplus.gov/ency/article/003784.htm",
+      "use": "factual-reference",
+      "licenseNote": "Enciclopedia médica para pacientes; consultada para la sonda, el contraste en la vejiga y las fases de llenado y micción, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "niddk-trato-alto",
+      "title": "Upper GI Series",
+      "publisher": "NIDDK (National Institutes of Health)",
+      "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-series",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para el papel del profesional de imagen y del radiólogo y para el bario en las heces, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "kjp-espalhamento",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto con licencia CC BY-NC 4.0; consultado para radiación dispersa, lado del tubo, distancia, delantal, protector de tiroides y modo pulsado, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "imagewisely-fluoroscopia",
+      "title": "Fluoroscopy: diagnostic procedures",
+      "publisher": "Image Wisely",
+      "url": "https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/Diagnostic-Procedures",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientación profesional; consultada para retención de la última imagen, fluoroscopia pulsada y tiempo de haz activo, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "imagewisely-equipe",
+      "title": "Fluoroscopy: team performance",
+      "publisher": "Image Wisely",
+      "url": "https://www.imagewisely.org/Imaging-Modalities/Fluoroscopy/Team-Performance",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientación profesional; consultada para el pedal (mantener el pie en el pedal sin mirar el monitor es un error de principiante), con redacción propia.",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": "landauer-protecao-fluoro",
+      "title": "Occupational radiation safety in interventional radiology",
+      "publisher": "Landauer (blog técnico)",
+      "url": "https://www.landauer.com/blog/occupational-radiation-safety-interventional-radiology",
+      "use": "factual-reference",
+      "licenseNote": "Texto técnico de fabricante de dosímetros; consultado para la radiación dispersa en las piernas con tubo bajo la mesa y para barreras laterales, suspendidas y móviles, con redacción propia.",
+      "accessedAt": "2026-11-19"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m26-01",
+      "code": "M26.01",
+      "title": "Dos medios, dos caminos",
+      "objective": "Hoy aprenderás a seguir el recorrido que hace cada medio de contraste, bario o contraste yodado, en el cuerpo.",
+      "competency": "Distinguir el contraste de bario del contraste yodado y el recorrido de cada uno en el cuerpo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia del servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Hoy tenemos un examen con bario y otro con contraste intravenoso. ¿No son todos el mismo contraste?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Para nada. Cada medio entra por una vía distinta y sigue un camino diferente dentro del cuerpo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos cada uno en el diagrama. ¿Por dónde entra, adónde va y cómo sale?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dos medios, dos caminos",
+        "body": "En rayos X se usan dos medios de contraste. El bario, por boca o enema, llena el tubo digestivo y sale en las heces. El contraste yodado suele entrar por una vena, circula en la sangre y los riñones lo filtran hacia uréteres y vejiga. En angiografías también entra por arteria, y en algunos estudios se da por boca o enema. Aquí, amarillo y azul son convenciones del diagrama, no colores reales.",
+        "keyPoints": [
+          "Bario: por boca o enema, llena el tubo digestivo y sale en las heces.",
+          "Contraste yodado IV: pasa por la sangre y los riñones hacia el tracto urinario.",
+          "El servicio define qué medio de contraste usa cada examen."
+        ],
+        "visual": "contraste-no-corpo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de preparación y contraste, ¿cuál era tu papel respecto al medio de contraste de un examen?",
+          "options": [
+            {
+              "label": "Elegir el medio de contraste más adecuado para el paciente.",
+              "correct": false,
+              "feedback": "Elegir el medio es decisión del servicio, no tuya. Repasa los límites de tu papel."
+            },
+            {
+              "label": "Administrar el contraste cuando el equipo esté ocupado.",
+              "correct": false,
+              "feedback": "Administrar contraste no es una tarea del estudiante. Revisa qué corresponde a tu papel."
+            },
+            {
+              "label": "Verificar la preparación y avisar si algo no coincide.",
+              "correct": true,
+              "feedback": "Tú verificas y comunicas; el equipo clínico decide y administra el contraste."
+            },
+            {
+              "label": "Prescribir la dosis tras leer la solicitud de examen.",
+              "correct": false,
+              "feedback": "Prescribir corresponde al médico del equipo. Repasa quién toma cada decisión."
+            }
+          ],
+          "help": "Piensa en lo que puedes hacer sin elegir, prescribir ni administrar contraste.",
+          "sourceIds": [
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada frase según el medio de contraste que describe.",
+          "categories": [
+            "Bario",
+            "Contraste yodado IV"
+          ],
+          "items": [
+            {
+              "label": "Llena el interior del tubo digestivo",
+              "category": "Bario"
+            },
+            {
+              "label": "Entra por enema en un estudio de colon",
+              "category": "Bario"
+            },
+            {
+              "label": "Es tragado por el paciente",
+              "category": "Bario"
+            },
+            {
+              "label": "Viaja por la sangre hasta los riñones",
+              "category": "Contraste yodado IV"
+            },
+            {
+              "label": "Llena riñones, uréteres y vejiga",
+              "category": "Contraste yodado IV"
+            }
+          ],
+          "feedbackCorrect": "Separaste el medio que recorre el tubo digestivo del que pasa por la sangre y los riñones.",
+          "feedbackIncorrect": "Pregúntate por cada ítem: ¿el contraste permanece en el tubo digestivo o viaja por la sangre y los riñones?",
+          "help": "Un medio se traga; el otro entra por una vena.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada región del cuerpo con el medio de contraste y la vía usados en esta lección.",
+          "pairs": [
+            {
+              "left": "Esófago, estómago y duodeno",
+              "right": "Bario tragado"
+            },
+            {
+              "left": "Colon y recto",
+              "right": "Bario por enema rectal"
+            },
+            {
+              "left": "Riñones, uréteres y vejiga",
+              "right": "Contraste yodado IV filtrado por los riñones"
+            },
+            {
+              "left": "Vasos sanguíneos en una angiografía",
+              "right": "Contraste yodado en una vena o arteria"
+            }
+          ],
+          "feedbackCorrect": "Cada región quedó relacionada con el medio de contraste y la vía que la llenan.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el bario entra por boca o enema; el contraste yodado suele viajar por la sangre.",
+          "help": "Empieza por el medio que se traga y el que entra por el recto.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-trato-alto",
+            "rinfo-colon",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre los dos medios de contraste.",
+          "statements": [
+            {
+              "text": "El bario llena el tubo digestivo por dentro y sale en las heces.",
+              "correct": true,
+              "feedback": "Verdadero: el bario recorre el tubo digestivo y se expulsa en las heces."
+            },
+            {
+              "text": "El bario se inyecta en una vena para llenar el tubo digestivo.",
+              "correct": false,
+              "feedback": "Falso: el bario se administra por boca o enema, nunca por vía intravenosa."
+            },
+            {
+              "text": "Los riñones filtran el bario tragado antes de que salga del cuerpo.",
+              "correct": false,
+              "feedback": "Falso: el bario permanece en el tubo digestivo y sale en las heces; el contraste yodado IV es el que pasa por los riñones."
+            },
+            {
+              "text": "El contraste yodado IV que llena la vejiga pasó antes por los riñones.",
+              "correct": true,
+              "feedback": "Verdadero: inyectado en una vena, el contraste yodado es filtrado por los riñones y desciende por los uréteres."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste tanto la vía de entrada como la de salida de cada medio.",
+          "feedbackIncorrect": "Repasa el concepto: el bario sigue el tubo digestivo, mientras que el contraste yodado IV pasa por los riñones.",
+          "help": "Piensa en cuál de los dos medios se traga.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Dos días después de su estudio con bario, la Sra. Marta llama al servicio porque sus heces se ven claras. ¿Qué puedes informarle dentro de tu papel?",
+          "options": [
+            {
+              "label": "El bario sale en las heces y puede aclararlas unos días.",
+              "correct": true,
+              "feedback": "Exacto: el bario se elimina en las heces y puede volverlas claras durante algunos días."
+            },
+            {
+              "label": "Ese color muestra que el contraste se filtró en los riñones.",
+              "correct": false,
+              "feedback": "El bario no pasa por los riñones; sale en las heces. Repasa el recorrido del bario."
+            },
+            {
+              "label": "Hay que repetir el examen porque el bario quedó retenido.",
+              "correct": false,
+              "feedback": "Las heces claras por sí solas no indican repetir el examen. Repasa cómo sale el bario del cuerpo."
+            },
+            {
+              "label": "El bario nunca cambia el color de las heces tras un examen.",
+              "correct": false,
+              "feedback": "Sí puede aclarar las heces durante unos días. Revisa de nuevo cómo se elimina el bario."
+            }
+          ],
+          "help": "Piensa en cómo sale el bario del cuerpo.",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "rinfo-contraste"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Dos caminos en el cuerpo",
+        "body": "Ya puedes explicar que el bario recorre el tubo digestivo y sale en las heces, mientras que el contraste yodado IV pasa por la sangre y los riñones. El servicio decide qué medio se usa en cada examen.",
+        "line": {
+          "speaker": "lia",
+          "text": "Conocer el recorrido te ayuda a entender el examen. Elegir el medio de contraste corresponde al servicio."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El Sr. Jorge va a tragar contraste para un estudio de estómago. ¿Qué medio es y adónde va?",
+          "options": [
+            {
+              "label": "Bario, que llena el tubo digestivo y sale en las heces.",
+              "correct": true,
+              "feedback": "Exacto: el bario tragado recorre el tubo digestivo."
+            },
+            {
+              "label": "Contraste yodado, que viaja por la sangre a los riñones.",
+              "correct": false,
+              "feedback": "El contraste yodado IV es el que pasa por los riñones. Repasa el recorrido del bario."
+            },
+            {
+              "label": "Contraste yodado, que llena solo la vejiga tras filtrarse.",
+              "correct": false,
+              "feedback": "Llenar la vejiga es el camino del contraste yodado IV. Revisa de nuevo."
+            },
+            {
+              "label": "Bario, que se inyecta y se elimina en la orina.",
+              "correct": false,
+              "feedback": "El bario no se inyecta ni se elimina en la orina. Repasa su vía."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "prompt": "Antes de que el contraste llene la vejiga durante una urografía, ¿por dónde pasa primero?",
+          "options": [
+            {
+              "label": "Por el esófago y el estómago, igual que el bario.",
+              "correct": false,
+              "feedback": "Ese es el camino del bario tragado. Repasa el contraste yodado IV."
+            },
+            {
+              "label": "Por el colon, entrando por una sonda en el recto.",
+              "correct": false,
+              "feedback": "Esa es la vía del enema. Revisa el camino del contraste yodado en urografía."
+            },
+            {
+              "label": "Por los pulmones, que lo envían hacia la vejiga.",
+              "correct": false,
+              "feedback": "El contraste no va de los pulmones a la vejiga. Repasa el papel de los riñones."
+            },
+            {
+              "label": "Por la sangre y los riñones, que lo filtran.",
+              "correct": true,
+              "feedback": "Exacto: inyectado en una vena, el contraste yodado es filtrado por los riñones."
+            }
+          ],
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa los espacios: el bario llena el tubo ... y sale en las ...",
+          "item": {
+            "prompt": "¿Cómo sale del cuerpo el bario tragado?",
+            "options": [
+              {
+                "label": "En la orina, después de pasar por los riñones.",
+                "correct": false,
+                "feedback": "Eso describe al contraste yodado IV. Repasa el recorrido del bario."
+              },
+              {
+                "label": "En las heces.",
+                "correct": true,
+                "feedback": "Exacto: el bario se expulsa en las heces."
+              },
+              {
+                "label": "En el aire que el paciente espira.",
+                "correct": false,
+                "feedback": "El bario no se elimina por la respiración. Revisa de nuevo."
+              },
+              {
+                "label": "Permanece en el cuerpo para siempre.",
+                "correct": false,
+                "feedback": "El bario se expulsa del cuerpo. Repasa su vía de salida."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una compañera dice que el contraste yodado solo puede administrarse por vena. ¿Cómo lo corriges?",
+            "options": [
+              {
+                "label": "Solo puede darse por enema, nunca por una vena.",
+                "correct": false,
+                "feedback": "La vena es la vía más frecuente, no el enema únicamente. Revisa de nuevo."
+              },
+              {
+                "label": "Solo puede darse en una arteria, nunca por boca.",
+                "correct": false,
+                "feedback": "La arteria es una vía, no la única. Repasa las vías posibles."
+              },
+              {
+                "label": "Algunos exámenes dan contraste yodado por boca o enema.",
+                "correct": true,
+                "feedback": "Exacto: el contraste yodado también puede darse por vía oral o rectal en algunos exámenes."
+              },
+              {
+                "label": "Nada que corregir: siempre se administra solo por vena.",
+                "correct": false,
+                "feedback": "Hay exámenes que usan contraste yodado por boca o enema. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-contraste"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-02",
+      "code": "M26.02",
+      "title": "La cadena de fluoroscopia",
+      "objective": "Hoy aprenderás a nombrar el tubo, el receptor, el monitor y el pedal de fluoroscopia, y a explicar qué hace cada uno.",
+      "competency": "Nombrar tubo, receptor, monitor y pedal de fluoroscopia y explicar la función de cada componente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia, servicio docente",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Esto es la fluoroscopia: un video de rayos X en tiempo real que se ve en vivo en la pantalla."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Video de rayos X? Pero ¿qué produce realmente el video, el tubo o la pantalla?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Cada parte cumple una tarea precisa en la cadena. Ubiquemos cada pieza en el diagrama."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro piezas en la cadena",
+        "body": "En fluoroscopia, el tubo de rayos X emite el haz, que atraviesa la mesa y al paciente. En el lado opuesto, el receptor de imagen capta lo que pasó y lo convierte en señal. El monitor muestra esa señal como video en vivo, casi al instante. El pedal de fluoroscopia queda con quien opera y activa el haz; el pie va al pedal solo mientras se mira el monitor. En esta disposición, el tubo está bajo la mesa y el receptor sobre el paciente. En el orden enseñado aquí, la cadena va del pedal a la imagen.",
+        "keyPoints": [
+          "El tubo emite, el receptor capta y el monitor muestra.",
+          "El pedal de fluoroscopia queda con quien opera y activa el haz.",
+          "En esta disposición, el tubo está bajo la mesa y el receptor arriba."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la cadena de radiografía, ¿qué pieza queda detrás del paciente y registra el haz que lo atraviesa?",
+          "options": [
+            {
+              "label": "El tubo, que emite y registra a la vez.",
+              "correct": false,
+              "feedback": "El tubo solo emite el haz. Repasa qué componente registra la imagen."
+            },
+            {
+              "label": "El detector.",
+              "correct": true,
+              "feedback": "Exacto: el detector recibe el haz y registra la imagen."
+            },
+            {
+              "label": "El colimador, que delimita el campo.",
+              "correct": false,
+              "feedback": "El colimador limita el campo, pero no registra la imagen. Repasa la cadena de imagen."
+            },
+            {
+              "label": "El generador, que suministra la tensión.",
+              "correct": false,
+              "feedback": "El generador alimenta el tubo y no registra la imagen. Revisa de nuevo."
+            }
+          ],
+          "help": "Piensa en el componente que recibe el haz frente al tubo de rayos X.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las cuatro piezas de la cadena tocando una ficha y luego su punto correspondiente.",
+          "diagramId": "fluoroscopia-cadeia",
+          "points": [
+            {
+              "label": "Tubo",
+              "x": 0.3922,
+              "y": 0.7375,
+              "where": "bajo la mesa, la caja donde nace el cono amarillo",
+              "alvo": "Tubo de raios X (sob a mesa)"
+            },
+            {
+              "label": "Receptor",
+              "x": 0.3906,
+              "y": 0.4125,
+              "where": "arriba, la carcasa ancha situada sobre el paciente",
+              "alvo": "Receptor de imagem (acima do paciente)"
+            },
+            {
+              "label": "Monitor",
+              "x": 0.7688,
+              "y": 0.2104,
+              "where": "a la derecha, la pantalla montada en un soporte alto",
+              "alvo": "Monitor (num suporte)"
+            },
+            {
+              "label": "Pedal",
+              "x": 0.7781,
+              "y": 0.8396,
+              "where": "en el suelo, el pequeño interruptor junto a los zapatos",
+              "alvo": "Pedal (no chão)"
+            }
+          ],
+          "distractors": [],
+          "feedbackCorrect": "Cada componente quedó en su lugar dentro de la cadena.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó en el punto equivocado: recuerda que el haz nace abajo y sube.",
+          "help": "Sigue el cono amarillo: ¿dónde empieza y dónde termina?",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, ordena el recorrido del haz desde el pedal hasta la imagen.",
+          "items": [
+            "El operador presiona el pedal de fluoroscopia",
+            "El tubo emite el haz",
+            "El haz atraviesa la mesa y al paciente",
+            "El receptor capta el haz transmitido",
+            "El monitor muestra la imagen en video en vivo"
+          ],
+          "feedbackCorrect": "Del pedal a la imagen en pantalla, toda la cadena quedó en orden.",
+          "feedbackIncorrect": "Empieza por lo que enciende el haz y termina en lo que muestra la imagen.",
+          "help": "Primero algo activa el haz; al final, alguien ve la imagen.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-fluoroscopia",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada función según el momento de la cadena en que ocurre.",
+          "categories": [
+            "Antes de cruzar al paciente",
+            "Después de cruzar al paciente"
+          ],
+          "items": [
+            {
+              "label": "Emite el haz de rayos X",
+              "category": "Antes de cruzar al paciente"
+            },
+            {
+              "label": "Activa la emisión del haz",
+              "category": "Antes de cruzar al paciente"
+            },
+            {
+              "label": "Capta lo que atravesó",
+              "category": "Después de cruzar al paciente"
+            },
+            {
+              "label": "Muestra el video en vivo",
+              "category": "Después de cruzar al paciente"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que ocurre antes del paciente de lo que ocurre después.",
+          "feedbackIncorrect": "Sigue la cadena: activar y emitir pasan antes de que el haz llegue al paciente; captar y mostrar vienen después.",
+          "help": "El haz sale de un lado y se capta en el otro.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sr. Jorge",
+          "prompt": "El Sr. Jorge está acostado en la mesa y quiere saber cómo funciona el equipo. Responde como estudiante, dentro de tu papel.",
+          "turns": [
+            {
+              "line": "Disculpe, ¿esa pantalla es la que me envía la radiación?",
+              "options": [
+                {
+                  "label": "La pantalla solo muestra; el haz sale del tubo bajo la mesa.",
+                  "correct": true,
+                  "reply": "Ah, entonces la pantalla solo muestra un video de lo que atraviesa mi cuerpo."
+                },
+                {
+                  "label": "Sí, la pantalla también emite radiación, solo que mucho menos que el tubo.",
+                  "correct": false,
+                  "reply": "¿Mucho menos? Entonces, ¿todavía sale un poco desde la pantalla?"
+                },
+                {
+                  "label": "El receptor que está sobre usted es el que emite el haz hacia la mesa.",
+                  "correct": false,
+                  "reply": "¿La pieza de arriba? Pensé que solo miraba desde arriba."
+                }
+              ]
+            },
+            {
+              "line": "¿Y quién decide en qué momento se enciende el haz?",
+              "options": [
+                {
+                  "label": "El equipo se enciende automáticamente en cuanto usted se mueve sobre la mesa.",
+                  "correct": false,
+                  "reply": "¿Por sí solo? Entonces mejor me quedo completamente quieto."
+                },
+                {
+                  "label": "El monitor controla el haz y lo enciende cada vez que busca una vista nueva.",
+                  "correct": false,
+                  "reply": "¿La pantalla lo controla? No tenía idea de que mandara en el equipo."
+                },
+                {
+                  "label": "Quien opera presiona el pedal, siguiendo el protocolo del servicio.",
+                  "correct": true,
+                  "reply": "Entiendo, así que siempre hay alguien controlando el pedal."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Explicaste la cadena dentro de tu papel: el monitor muestra, el tubo emite y el operador controla el pedal.",
+          "feedbackIncorrect": "Repasa la cadena: el tubo emite, el receptor capta, el monitor muestra y el operador controla el pedal.",
+          "help": "Piensa qué pieza emite el haz y cuál solo muestra la imagen.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "rinfo-trato-alto",
+            "imagewisely-equipe"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "La cadena en orden",
+        "body": "Ya puedes nombrar el tubo, el receptor, el monitor y el pedal de fluoroscopia, e indicar la tarea de cada pieza: el tubo emite, el receptor capta, el monitor muestra y quien opera activa el haz con el pedal.",
+        "line": {
+          "speaker": "caio",
+          "text": "En cuanto sabes qué hace cada pieza, la sala de fluoroscopia deja de ser un misterio."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda señala la carcasa bajo la mesa que emite el haz. ¿Qué pieza de la cadena es?",
+          "options": [
+            {
+              "label": "El receptor, sobre el paciente.",
+              "correct": false,
+              "feedback": "El receptor capta el haz en lugar de emitirlo. Repasa la posición de cada pieza."
+            },
+            {
+              "label": "El tubo.",
+              "correct": true,
+              "feedback": "Exacto: el tubo de rayos X emite el haz."
+            },
+            {
+              "label": "El monitor, junto a la mesa.",
+              "correct": false,
+              "feedback": "El monitor muestra la imagen. Revisa de nuevo."
+            },
+            {
+              "label": "El pedal de fluoroscopia, en el suelo.",
+              "correct": false,
+              "feedback": "El pedal activa el haz desde el suelo. Repasa qué pieza lo emite."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "prompt": "En fluoroscopia, ¿qué hace el monitor?",
+          "options": [
+            {
+              "label": "Emite el haz que atraviesa al paciente.",
+              "correct": false,
+              "feedback": "El tubo emite el haz. Repasa el papel del monitor."
+            },
+            {
+              "label": "Capta el haz después de salir del paciente.",
+              "correct": false,
+              "feedback": "El receptor capta el haz. Revisa de nuevo."
+            },
+            {
+              "label": "Muestra video en vivo de lo que captó el receptor.",
+              "correct": true,
+              "feedback": "Exacto: el monitor presenta la señal captada como video en vivo."
+            },
+            {
+              "label": "Activa el haz de rayos X.",
+              "correct": false,
+              "feedback": "Esa es la función del pedal, controlado por quien opera. Repasa la cadena."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa los espacios: el haz sale del ... y es captado por el ...",
+          "item": {
+            "prompt": "En la disposición de esta lección, ¿de dónde sale el haz?",
+            "options": [
+              {
+                "label": "Del monitor, junto a la mesa.",
+                "correct": false,
+                "feedback": "El monitor solo muestra la imagen. Repasa dónde nace el haz."
+              },
+              {
+                "label": "Del receptor, sobre el paciente.",
+                "correct": false,
+                "feedback": "El receptor capta el haz. Revisa de nuevo."
+              },
+              {
+                "label": "Del pedal, en el suelo.",
+                "correct": false,
+                "feedback": "El pedal solo activa el haz. Repasa qué componente lo emite."
+              },
+              {
+                "label": "Del tubo, bajo la mesa.",
+                "correct": true,
+                "feedback": "Exacto: el tubo está bajo la mesa y dirige el haz hacia arriba."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero dice que el receptor activa el haz. ¿Cómo lo corriges?",
+            "options": [
+              {
+                "label": "El receptor solo capta; el tubo lo emite.",
+                "correct": true,
+                "feedback": "Exacto: el receptor capta lo que atravesó al paciente."
+              },
+              {
+                "label": "Nada que corregir: el receptor activa el haz.",
+                "correct": false,
+                "feedback": "El pedal activa el haz. Repasa la cadena."
+              },
+              {
+                "label": "El receptor emite un haz de rayos X más débil.",
+                "correct": false,
+                "feedback": "El receptor no emite ningún haz. Revisa de nuevo."
+              },
+              {
+                "label": "El monitor es el que activa el haz.",
+                "correct": false,
+                "feedback": "El monitor solo muestra la imagen. Repasa el papel de cada componente."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-03",
+      "code": "M26.03",
+      "title": "Pulsar y retener la imagen",
+      "objective": "Hoy aprenderás a explicar cómo la fluoroscopia pulsada, la retención de la última imagen y el tiempo de pedal cambian la exposición.",
+      "competency": "Explicar cómo la fluoroscopia pulsada, la retención de la última imagen y el tiempo de pedal modifican la exposición.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia, servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La imagen se quedó quieta en la pantalla. ¿Se trabó el equipo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "No se trabó: es la retención de la última imagen. Además, el haz puede ir por pulsos en vez de quedar encendido sin pausa."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira el diagrama: ¿cómo cambia el haz y qué conserva la pantalla?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Pulsos, retención de imagen y tiempo",
+        "body": "En fluoroscopia continua, el haz queda activo sin pausa. El tiempo corre en horizontal y el haz activo en vertical. En fluoroscopia pulsada, pulsos breves alternan con pausas sin haz: menos pulsos por segundo implican menos exposición. La retención de la última imagen deja el último cuadro en pantalla para revisarlo sin nueva exposición. Menos tiempo de haz activo significa menos exposición, por eso el pedal se pisa solo mirando el monitor. Estudios como el de deglución exigen más pulsos.",
+        "keyPoints": [
+          "Fluoroscopia pulsada: hay pausas sin haz entre pulsos.",
+          "Retención de la última imagen: permite revisar sin otra exposición.",
+          "Menos tiempo de haz activo significa menos exposición."
+        ],
+        "visual": "fluoroscopia-pulsada"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué pieza de la cadena muestra el video en vivo a quien opera?",
+          "options": [
+            {
+              "label": "El tubo, bajo la mesa.",
+              "correct": false,
+              "feedback": "El tubo emite el haz. Repasa qué pieza muestra la imagen."
+            },
+            {
+              "label": "El receptor, sobre el paciente.",
+              "correct": false,
+              "feedback": "El receptor capta el haz transmitido. Revisa de nuevo."
+            },
+            {
+              "label": "El monitor.",
+              "correct": true,
+              "feedback": "Exacto: el monitor muestra la señal captada como video en vivo."
+            },
+            {
+              "label": "El pedal, en el suelo.",
+              "correct": false,
+              "feedback": "El pedal enciende el haz. Repasa qué pieza muestra el video."
+            }
+          ],
+          "help": "Piensa en la pieza que mira quien opera el equipo.",
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre la fluoroscopia pulsada.",
+          "statements": [
+            {
+              "text": "En fluoroscopia pulsada, hay pausas sin haz entre los pulsos.",
+              "correct": true,
+              "feedback": "Verdadero: el haz se emite en pulsos cortos con pausas sin haz entre ellos."
+            },
+            {
+              "text": "Pulsar significa volver más intenso el mismo haz continuo, sin pausas.",
+              "correct": false,
+              "feedback": "Falso: pulsar activa el haz en pulsos breves con pausas, no más intenso sin interrupción."
+            },
+            {
+              "text": "Menos pulsos por segundo tienden a reducir la exposición.",
+              "correct": true,
+              "feedback": "Verdadero: espaciar más los pulsos deja menos tiempo total de haz activo."
+            },
+            {
+              "text": "La fluoroscopia pulsada mantiene el haz encendido durante las pausas.",
+              "correct": false,
+              "feedback": "Falso: el haz está apagado durante las pausas, y eso es lo que reduce la exposición."
+            }
+          ],
+          "feedbackCorrect": "Separaste el pulso de la pausa y viste cómo influye la frecuencia de pulsos en la exposición.",
+          "feedbackIncorrect": "Repasa el concepto: la fluoroscopia pulsada tiene pausas sin haz, y menos pulsos por segundo reducen la exposición.",
+          "help": "Piensa qué ocurre entre dos pulsos consecutivos.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Marca verdadero o falso en cada afirmación sobre pulsos, retención de la última imagen y tiempo de haz activo.",
+          "statements": [
+            {
+              "text": "La última imagen retenida puede revisarse sin nuevo haz.",
+              "correct": true,
+              "feedback": "Verdadero: con el haz apagado, la imagen retenida sigue en pantalla para revisarla."
+            },
+            {
+              "text": "Menos pulsos por segundo aumentan la exposición del paciente.",
+              "correct": false,
+              "feedback": "Falso: menos pulsos por segundo implican menos tiempo de haz activo, así que la exposición baja."
+            },
+            {
+              "text": "Menos tiempo de haz activo significa menos exposición.",
+              "correct": true,
+              "feedback": "Verdadero: un menor tiempo de haz activo reduce directamente la exposición."
+            },
+            {
+              "text": "Un estudio de deglución puede requerir más pulsos por segundo.",
+              "correct": true,
+              "feedback": "Verdadero: algunos exámenes, como el estudio de deglución, necesitan frecuencias de pulso mayores."
+            },
+            {
+              "text": "Revisar una imagen retenida exige hacer una nueva exposición.",
+              "correct": false,
+              "feedback": "Falso: una imagen retenida se revisa en el monitor sin otra exposición."
+            },
+            {
+              "text": "La tasa de pulsos por segundo es la misma en todo examen.",
+              "correct": false,
+              "feedback": "Falso: el ajuste varía según el examen y el servicio define la tasa."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste el ritmo y separaste lo que reduce la exposición de lo que no la reduce.",
+          "feedbackIncorrect": "Revisa cada comentario: las pausas, la retención de la última imagen y el tiempo de haz actúan cada uno a su manera.",
+          "help": "Lee cada frase con atención y pregúntate si el haz está encendido.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las medidas que reducen la exposición del paciente, según esta lección.",
+          "options": [
+            {
+              "label": "Mantener el pie en el pedal mientras se conversa sin mirar",
+              "correct": false,
+              "feedback": "Presionar el pedal mantiene el haz activo: conversar con el pedal pisado solo añade exposición."
+            },
+            {
+              "label": "Revisar la última imagen retenida en vez de pisar otra vez",
+              "correct": true,
+              "feedback": "La retención de la última imagen permite revisar sin otra exposición y ahorra dosis."
+            },
+            {
+              "label": "Reducir el tiempo total de haz activo",
+              "correct": true,
+              "feedback": "Menos tiempo de haz activo significa menos exposición."
+            },
+            {
+              "label": "Pisar el pedal más veces para ver más nítida la pantalla",
+              "correct": false,
+              "feedback": "Pisar más veces añade tiempo de haz activo en lugar de reducir la exposición."
+            },
+            {
+              "label": "Pausas sin haz entre pulsos en la fluoroscopia pulsada",
+              "correct": true,
+              "feedback": "Las pausas mantienen el haz apagado entre pulsos, lo que reduce la exposición."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste lo que reduce el tiempo de haz activo y dejaste fuera lo que lo aumenta.",
+          "feedbackIncorrect": "Pregúntate por cada opción: ¿recorta el tiempo de haz activo o lo aumenta?",
+          "help": "Busca acciones que acorten el tiempo en que el haz permanece activo.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia",
+            "imagewisely-equipe"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En el estudio de deglución del Sr. Jorge, el equipo usa más pulsos por segundo que en un estudio de estómago. Duda se sorprende. ¿Qué explicación coincide con la lección?",
+          "options": [
+            {
+              "label": "Menos pulsos bajan la exposición, pero ciertos estudios piden más.",
+              "correct": true,
+              "feedback": "Exacto: exámenes como el estudio de deglución necesitan más pulsos y el servicio define la tasa."
+            },
+            {
+              "label": "El equipo se equivocó: usar más pulsos nunca es adecuado.",
+              "correct": false,
+              "feedback": "Algunos estudios, como el de deglución, requieren más pulsos. Repasa el concepto."
+            },
+            {
+              "label": "Más pulsos mantienen el haz apagado por intervalos más largos.",
+              "correct": false,
+              "feedback": "Más pulsos significan más tiempo de haz activo, no menos. Revisa de nuevo."
+            },
+            {
+              "label": "La tasa de pulsos por segundo es idéntica en todos los exámenes.",
+              "correct": false,
+              "feedback": "La tasa de pulsos varía según el estudio y el servicio fija el ajuste. Repasa el concepto."
+            }
+          ],
+          "help": "Piensa en el movimiento rápido que debe registrar un estudio de deglución.",
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Pulsos, imágenes retenidas y tiempo",
+        "body": "Ya puedes explicar que la fluoroscopia pulsada intercala pausas sin haz, la retención de la última imagen permite revisar sin nueva exposición y un menor tiempo de haz activo reduce la exposición.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ahorrar dosis viene de pequeños hábitos repetidos cada vez que el pie toca el pedal."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En fluoroscopia pulsada, ¿qué ocurre con el haz entre un pulso y el siguiente?",
+          "options": [
+            {
+              "label": "Se apaga durante una pausa.",
+              "correct": true,
+              "feedback": "Exacto: entre los pulsos hay pausas sin haz."
+            },
+            {
+              "label": "Sigue encendido, solo que con menor intensidad.",
+              "correct": false,
+              "feedback": "El haz se apaga durante las pausas. Repasa cómo funciona el modo pulsado."
+            },
+            {
+              "label": "Sigue encendido y se vuelve más intenso para compensar.",
+              "correct": false,
+              "feedback": "El modo pulsado no refuerza el haz. Revisa de nuevo."
+            },
+            {
+              "label": "Cambia de lado y sale desde el receptor.",
+              "correct": false,
+              "feedback": "El haz no cambia de lado. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "prompt": "El equipo quiere volver a mirar la última imagen del estudio. ¿Cómo puede verla sin una nueva exposición?",
+          "options": [
+            {
+              "label": "Dejando el haz activo hasta que todos terminen de mirar.",
+              "correct": false,
+              "feedback": "Dejar el haz activo suma exposición. Repasa la retención de la última imagen."
+            },
+            {
+              "label": "Apagando por completo el equipo y volviéndolo a encender.",
+              "correct": false,
+              "feedback": "Reiniciar el equipo no recupera la imagen. Revisa de nuevo."
+            },
+            {
+              "label": "Revisando el último cuadro con retención de la última imagen.",
+              "correct": true,
+              "feedback": "Exacto: permanece en el monitor para revisarlo sin otra exposición."
+            },
+            {
+              "label": "Haciendo que el monitor emita un haz más débil.",
+              "correct": false,
+              "feedback": "El monitor solo muestra la imagen. Repasa su función."
+            }
+          ],
+          "sourceIds": [
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa el espacio: menos tiempo de haz activo significa ... exposición.",
+          "item": {
+            "prompt": "Según esta lección, ¿qué ocurre con la exposición cuando el tiempo de haz activo es menor?",
+            "options": [
+              {
+                "label": "Aumenta porque la imagen se ve menos nítida.",
+                "correct": false,
+                "feedback": "Un menor tiempo de haz activo reduce la exposición. Repasa la relación."
+              },
+              {
+                "label": "Disminuye.",
+                "correct": true,
+                "feedback": "Exacto: menos tiempo de haz activo significa menos exposición."
+              },
+              {
+                "label": "Se mantiene sin cambios.",
+                "correct": false,
+                "feedback": "El tiempo de haz activo modifica directamente la exposición. Revisa de nuevo."
+              },
+              {
+                "label": "Se duplica con cada pausa.",
+                "correct": false,
+                "feedback": "Las pausas reducen el tiempo de haz activo. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "imagewisely-fluoroscopia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una sala de práctica, el equipo comenta una imagen fija en el monitor sin hacer una nueva exposición. ¿Qué explicación encaja?",
+            "options": [
+              {
+                "label": "El haz sigue activo y nadie se dio cuenta.",
+                "correct": false,
+                "feedback": "El caso indica que no hay una nueva exposición. Repasa la retención de la última imagen."
+              },
+              {
+                "label": "El monitor guarda el cuadro y emite un haz.",
+                "correct": false,
+                "feedback": "El monitor nunca emite un haz. Revisa de nuevo."
+              },
+              {
+                "label": "Es una pausa esperando el siguiente pulso.",
+                "correct": false,
+                "feedback": "Una pausa pertenece a la emisión pulsada activa, pero aquí se soltó el pedal. Repasa el concepto."
+              },
+              {
+                "label": "Es la retención de la última imagen en pantalla.",
+                "correct": true,
+                "feedback": "Exacto: la última imagen retenida queda en pantalla sin un nuevo haz."
+              }
+            ],
+            "sourceIds": [
+              "imagewisely-fluoroscopia"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-04",
+      "code": "M26.04",
+      "title": "Dónde ubicarse en la sala",
+      "objective": "Hoy aprenderás a señalar dónde es más intensa la radiación dispersa y qué barreras y distancias protegen al equipo.",
+      "competency": "Identificar los puntos de mayor radiación dispersa y las barreras de protección en la sala de fluoroscopia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia con el haz activo",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Me pondré pegada a la mesa del lado del tubo para ver mejor al paciente."
+          },
+          {
+            "speaker": "caio",
+            "text": "Un momento. ¿De dónde viene realmente la radiación que nos llega cuando el haz está activo?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Veamos de dónde sale y dónde llega con más intensidad."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Radiación dispersa y barreras",
+        "body": "En fluoroscopia, la mayor parte de la radiación que llega al equipo es radiación dispersa que sale del paciente. Con el tubo bajo la mesa, la dispersión es más intensa del lado del tubo a la altura de las piernas y más débil sobre la mesa. Las barreras se suman: delantal plomado, protector de tiroides, cortina plomada lateral de la mesa y mampara plomada. La distancia también ayuda: en este modelo, la lectura baja con el cuadrado de la distancia, así que duplicarla deja una cuarta parte. El personal usa lo que define el servicio y el estudiante se ubica donde indique la supervisión.",
+        "keyPoints": [
+          "La radiación dispersa sale del paciente y es más intensa del lado del tubo.",
+          "Delantal plomado, protector de tiroides, cortina lateral y mampara se suman a la distancia.",
+          "Más débil no significa cero: el blindaje superior sigue importando."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de dosimetría usaste un modelo de fuente puntual. ¿Qué ocurre con la lectura cuando se duplica la distancia?",
+          "options": [
+            {
+              "label": "Cae a una cuarta parte de la lectura anterior.",
+              "correct": true,
+              "feedback": "Exacto: en este modelo, duplicar la distancia deja una cuarta parte de la lectura."
+            },
+            {
+              "label": "Cae a la mitad de la lectura anterior.",
+              "correct": false,
+              "feedback": "Reducir a la mitad corresponde a capas de blindaje, no a la distancia. Repasa la ley del inverso del cuadrado."
+            },
+            {
+              "label": "Se duplica porque la radiación se dispersa más.",
+              "correct": false,
+              "feedback": "La lectura disminuye al aumentar la distancia. Revisa de nuevo."
+            },
+            {
+              "label": "Sigue igual porque el haz no ha cambiado.",
+              "correct": false,
+              "feedback": "La lectura cambia con la distancia. Repasa el modelo."
+            }
+          ],
+          "help": "Piensa en el cuadrado de la distancia, que aplica en este modelo.",
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "En este modelo, la radiación dispersa sale del paciente como de una fuente puntual. Desde 1 m, encuentra el menor paso hacia atrás en la escala que ya baja la lectura por debajo de la mitad.",
+          "model": "inverse-square",
+          "start": 1,
+          "goal": {
+            "atLeast": 1.5,
+            "atMost": 1.5
+          },
+          "hints": {
+            "tooLow": "A 1 m la lectura sigue al 100 %: da el primer paso hacia atrás.",
+            "tooHigh": "Aquí la lectura ya está muy por debajo de la mitad, pero no es el paso más pequeño: acércate un paso."
+          },
+          "feedbackCorrect": "Exacto: en este modelo, pasar de 1 m a 1,5 m ya baja la lectura por debajo de la mitad, cerca de 44 %.",
+          "feedbackIncorrect": "Todavía no: compara la lectura de cada paso con la mitad y detente en el primero que caiga por debajo.",
+          "help": "Eleva al cuadrado cuántas veces creció la distancia y mira si supera 2.",
+          "sourceIds": [
+            "kjp-espalhamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "risk-hunt",
+          "role": "practice",
+          "prompt": "Con el haz activo, toca todas las zonas del diagrama a las que llega la radiación dispersa procedente del paciente.",
+          "diagramId": "sala-de-fluoroscopia-espalhada",
+          "regions": [
+            {
+              "label": "Piernas del operador tras la cortina",
+              "x": 0.5953,
+              "y": 0.6813,
+              "width": 0.0844,
+              "height": 0.2333,
+              "risk": false,
+              "feedback": "En el diagrama, los rayos intensos se detienen en la cortina plomada lateral de la mesa y no alcanzan las piernas.",
+              "alvo": "Pernas do operador, atrás do saiote"
+            },
+            {
+              "label": "Debajo de la mesa, lado del tubo",
+              "x": 0.3781,
+              "y": 0.6542,
+              "width": 0.1688,
+              "height": 0.1625,
+              "risk": true,
+              "feedback": "Los rayos gruesos pasan justo por allí: con el tubo bajo la mesa, la radiación dispersa es más intensa a la altura de las piernas.",
+              "alvo": "Abaixo da mesa, do lado do tubo"
+            },
+            {
+              "label": "Persona ubicada detrás de la mampara",
+              "x": 0.7531,
+              "y": 0.1021,
+              "width": 0.1266,
+              "height": 0.5188,
+              "risk": false,
+              "feedback": "En el diagrama ningún rayo llega hasta ese punto: la distancia y la mampara plomada reducen mucho lo que alcanza esa zona.",
+              "alvo": "Pessoa afastada, atrás do biombo"
+            },
+            {
+              "label": "Cuello del operador",
+              "x": 0.5999,
+              "y": 0.4528,
+              "width": 0.08,
+              "height": 0.08,
+              "risk": true,
+              "feedback": "Los rayos finos superiores siguen llegando al cuello: más débil no significa cero, y por eso existe el protector de tiroides.",
+              "alvo": "Pescoço do operador"
+            }
+          ],
+          "feedbackCorrect": "Señalaste dónde llega la radiación dispersa y dejaste fuera las zonas protegidas por distancia y barreras.",
+          "feedbackIncorrect": "Mira el diagrama de nuevo: toca donde los rayos alcanzan una parte del cuerpo o espacio abierto, no las zonas tras las barreras.",
+          "help": "Sigue cada rayo que sale del paciente hasta donde termina.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Selecciona todas las medidas que reducen la radiación dispersa que llega al equipo, según esta lección.",
+          "options": [
+            {
+              "label": "Quedarse junto al tubo para ver mejor usando un delantal",
+              "correct": false,
+              "feedback": "La radiación dispersa es más intensa cerca del tubo y el delantal solo no lo compensa. Ubícate donde indique la supervisión."
+            },
+            {
+              "label": "Aumentar la distancia al paciente cuando la supervisión lo permita",
+              "correct": true,
+              "feedback": "La distancia reduce la dispersión: en este modelo, duplicar la distancia deja una cuarta parte de la lectura."
+            },
+            {
+              "label": "Usar el delantal plomado y protector de tiroides del servicio",
+              "correct": true,
+              "feedback": "Las barreras que se visten blindan el torso y el cuello donde llega la radiación dispersa."
+            },
+            {
+              "label": "Omitir el protector de tiroides porque arriba la dispersión baja",
+              "correct": false,
+              "feedback": "Más débil no es cero: el protector de tiroides sigue aplicándose según el protocolo del servicio."
+            },
+            {
+              "label": "Ubicarse detrás de la mampara plomada cuando la supervisión indique",
+              "correct": true,
+              "feedback": "Una mampara plomada reduce mucho la radiación dispersa que llega a quien está detrás."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste la distancia y las barreras, y dejaste fuera acercarse a la fuente u omitir protección.",
+          "feedbackIncorrect": "Pregúntate por cada opción: ¿añade distancia o bloquea la dispersión, o aumenta la exposición?",
+          "help": "La distancia y las barreras reducen la exposición; acercarse u omitir blindaje no.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro",
+            "imagewisely-fluoroscopia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda lleva un delantal plomado y pregunta dónde ubicarse. Responde como estudiante compañero.",
+          "turns": [
+            {
+              "line": "Me voy a quedar pegada a la mesa del lado del tubo para ver mejor al paciente. ¿Te parece bien?",
+              "options": [
+                {
+                  "label": "Veamos dónde indica la supervisión y usemos las barreras del servicio.",
+                  "correct": true,
+                  "reply": "De acuerdo, le preguntaré a la Profa. Lia dónde debo ubicarme."
+                },
+                {
+                  "label": "Claro, usar un delantal plomado protege exactamente igual en cualquier lugar de la sala.",
+                  "correct": false,
+                  "reply": "Entonces me quedaré pegada a la mesa."
+                },
+                {
+                  "label": "Claro, la radiación dispersa es idéntica en toda la sala, así que da exactamente igual.",
+                  "correct": false,
+                  "reply": "¿Igual en toda la sala? Así resulta mucho más fácil."
+                }
+              ]
+            },
+            {
+              "line": "La dispersión sobre la mesa es más débil. ¿Puedo prescindir del protector de tiroides hoy?",
+              "options": [
+                {
+                  "label": "Claro, si el examen es breve, porque en poco tiempo no llega nada al cuello.",
+                  "correct": false,
+                  "reply": "Entonces hoy no me lo pongo, ya que este examen es rápido."
+                },
+                {
+                  "label": "No: más débil no es cero, y el protocolo fija el protector.",
+                  "correct": true,
+                  "reply": "De acuerdo, me pondré el protector de tiroides antes de entrar."
+                },
+                {
+                  "label": "Claro, porque el protector de tiroides solo bloquea la dispersión bajo la mesa.",
+                  "correct": false,
+                  "reply": "¿Solo desde abajo? Qué bien saberlo, entonces lo dejo fuera."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Confirmaste la ubicación con la supervisión y mantuviste el protector de tiroides aunque la dispersión sea más débil.",
+          "feedbackIncorrect": "Repasa la lección: la supervisión indica dónde ubicarse y más débil nunca significa cero.",
+          "help": "Piensa quién define tu ubicación y qué protege el protector de tiroides.",
+          "sourceIds": [
+            "kjp-espalhamento",
+            "imagewisely-fluoroscopia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Distancia y barreras",
+        "body": "Ya puedes señalar que la radiación dispersa es más intensa del lado del tubo y recordar que el delantal plomado, el protector de tiroides, la cortina plomada lateral de la mesa, la mampara plomada y la distancia se suman. La supervisión indica dónde ubicarte.",
+        "line": {
+          "speaker": "caio",
+          "text": "Saber de dónde viene la radiación es el primer paso para elegir dónde no estar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Con el tubo bajo la mesa, ¿en qué zona es más intensa la radiación dispersa?",
+          "options": [
+            {
+              "label": "Del lado del receptor, a la altura de la cabeza.",
+              "correct": false,
+              "feedback": "Sobre la mesa, la radiación dispersa es más débil. Repasa el lado del tubo."
+            },
+            {
+              "label": "Repartida por igual en toda la sala.",
+              "correct": false,
+              "feedback": "La radiación dispersa no es uniforme: depende de qué lado está el tubo. Revisa de nuevo."
+            },
+            {
+              "label": "Detrás de la mampara plomada, lejos del paciente.",
+              "correct": false,
+              "feedback": "Detrás de la mampara es donde llega menos dispersión. Repasa el diagrama."
+            },
+            {
+              "label": "Del lado del tubo, a la altura de las piernas.",
+              "correct": true,
+              "feedback": "Exacto: allí la dispersión es más intensa y sobre la mesa es más débil."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        },
+        {
+          "prompt": "¿Cuál de estos elementos es una barrera entre el equipo y la radiación dispersa?",
+          "options": [
+            {
+              "label": "El pedal de fluoroscopia del operador.",
+              "correct": false,
+              "feedback": "El pedal activa el haz y no bloquea la radiación dispersa. Repasa las barreras."
+            },
+            {
+              "label": "La cortina plomada lateral de la mesa.",
+              "correct": true,
+              "feedback": "Exacto: la cortina plomada fija al costado de la mesa frena la dispersión hacia las piernas."
+            },
+            {
+              "label": "El monitor de visualización.",
+              "correct": false,
+              "feedback": "El monitor muestra la imagen. Revisa de nuevo."
+            },
+            {
+              "label": "La tasa de pulsos por segundo.",
+              "correct": false,
+              "feedback": "La tasa de pulsos ajusta el haz; no es una barrera. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "kjp-espalhamento",
+            "landauer-protecao-fluoro"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa los espacios: la radiación dispersa sale del ... y es más intensa del lado del ...",
+          "item": {
+            "prompt": "¿Qué elemento protege el cuello del operador donde sigue llegando radiación dispersa?",
+            "options": [
+              {
+                "label": "La cortina plomada lateral de la mesa.",
+                "correct": false,
+                "feedback": "La cortina lateral protege el costado de la mesa, no el cuello. Repasa las barreras."
+              },
+              {
+                "label": "El pedal de fluoroscopia del operador.",
+                "correct": false,
+                "feedback": "El pedal activa el haz. Revisa de nuevo."
+              },
+              {
+                "label": "El protector de tiroides.",
+                "correct": true,
+                "feedback": "Exacto: blinda el cuello y la tiroides."
+              },
+              {
+                "label": "El monitor de visualización.",
+                "correct": false,
+                "feedback": "El monitor solo muestra la imagen. Repasa qué blinda el cuello."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda piensa ubicarse a 1 m de la mesa y la Profa. Lia le sugiere 2 m. En el modelo, ¿cómo cambia la lectura?",
+            "options": [
+              {
+                "label": "Cae a una cuarta parte de la lectura a 1 m.",
+                "correct": true,
+                "feedback": "Exacto: duplicar la distancia deja una cuarta parte de la lectura en este modelo."
+              },
+              {
+                "label": "Cae a la mitad de la lectura a 1 m.",
+                "correct": false,
+                "feedback": "Reducir a la mitad describe una capa de blindaje. Repasa la distancia."
+              },
+              {
+                "label": "Queda idéntica porque el haz es el mismo.",
+                "correct": false,
+                "feedback": "La lectura baja al aumentar la distancia. Revisa de nuevo."
+              },
+              {
+                "label": "Se duplica porque el área es mayor.",
+                "correct": false,
+                "feedback": "La lectura disminuye cuando crece la distancia. Repasa el modelo."
+              }
+            ],
+            "sourceIds": [
+              "kjp-espalhamento"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-05",
+      "code": "M26.05",
+      "title": "Estudios con contraste del tubo digestivo",
+      "objective": "Hoy aprenderás a ordenar el recorrido del bario tragado y a identificar tu papel al verificar la preparación.",
+      "competency": "Ordenar el recorrido del bario en los estudios del tubo digestivo y explicar qué corresponde al estudiante en la preparación.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia, estudio de estómago",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "¿Voy a beber ese líquido espeso? Escuché que se puede ver bajar por la pantalla."
+          },
+          {
+            "speaker": "caio",
+            "text": "Sí, claro. El radiólogo sigue el bario en el monitor mientras usted lo bebe."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y el ayuno y la preparación? ¿Quién verifica todo eso?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos el bario y veamos qué pasos te corresponden."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Recorrido del bario y preparación",
+        "body": "En un estudio del tracto digestivo superior, el paciente bebe bario, que baja por el esófago y el estómago hasta el duodeno mientras el radiólogo observa en pantalla. La mesa se inclina y se toman imágenes una vez que el bario recubre el tubo. En un estudio de colon, el bario entra por gravedad a través de una pequeña sonda rectal mientras el paciente adopta varias posiciones, y al final expulsa lo que queda. La preparación, como ayuno o preparación intestinal, viene del protocolo: tú verificas si se cumplió y avisas al equipo si faltó.",
+        "keyPoints": [
+          "Bario tragado: esófago, estómago y duodeno.",
+          "Estudio de colon: sonda rectal y varias posiciones corporales.",
+          "La preparación viene del protocolo; tú verificas y avisas al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la primera lección, ¿cómo sale del cuerpo el bario administrado por boca o por enema?",
+          "options": [
+            {
+              "label": "En la orina, a través de los riñones.",
+              "correct": false,
+              "feedback": "Ese es el camino del contraste yodado IV. Repasa el bario."
+            },
+            {
+              "label": "En el sudor a lo largo del día.",
+              "correct": false,
+              "feedback": "El bario no se elimina en el sudor. Revisa de nuevo."
+            },
+            {
+              "label": "Al espirarlo en forma de gas.",
+              "correct": false,
+              "feedback": "El bario no se espira. Repasa su vía de salida."
+            },
+            {
+              "label": "En las heces.",
+              "correct": true,
+              "feedback": "Exacto: el bario se expulsa en las heces."
+            }
+          ],
+          "help": "Piensa por dónde viajó el bario dentro del cuerpo.",
+          "sourceIds": [
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En un estudio del tracto digestivo superior, el bario baja por el esófago. Toca el siguiente órgano al que entra.",
+          "diagramId": "trato-digestivo",
+          "regions": [
+            {
+              "label": "Hígado",
+              "x": 0.346,
+              "y": 0.245,
+              "width": 0.154,
+              "height": 0.21,
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Estómago",
+              "x": 0.542,
+              "y": 0.36,
+              "width": 0.08,
+              "height": 0.14,
+              "correct": true,
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Intestino delgado",
+              "x": 0.471,
+              "y": 0.649,
+              "width": 0.138,
+              "height": 0.228,
+              "alvo": "Intestino delgado"
+            },
+            {
+              "label": "Intestino grueso",
+              "x": 0.335,
+              "y": 0.526,
+              "width": 0.08,
+              "height": 0.369,
+              "alvo": "Intestino grosso"
+            }
+          ],
+          "feedbackCorrect": "Exacto: después del esófago, el bario entra en el estómago y sigue hacia el duodeno.",
+          "feedbackIncorrect": "Esa no es la siguiente parada del bario tragado: sigue el recorrido hacia abajo desde el esófago.",
+          "help": "Sigue el conducto que baja desde el cuello: ¿en qué órgano desemboca?",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "niddk-trato-alto"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, ordena el recorrido del bario tragado.",
+          "items": [
+            "Boca, cuando el paciente bebe",
+            "Esófago",
+            "Estómago",
+            "Duodeno, inicio del intestino delgado"
+          ],
+          "feedbackCorrect": "El bario descendió en orden, desde la boca hasta el duodeno.",
+          "feedbackIncorrect": "Sigue el líquido hacia abajo, desde la boca hasta el inicio del intestino delgado.",
+          "help": "El bario sigue el mismo camino que los alimentos tragados.",
+          "sourceIds": [
+            "rinfo-trato-alto"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada acción según a quién corresponde en un estudio digestivo con contraste.",
+          "categories": [
+            "Tu tarea",
+            "Protocolo o equipo"
+          ],
+          "items": [
+            {
+              "label": "Verificar con el paciente si cumplió la preparación",
+              "category": "Tu tarea"
+            },
+            {
+              "label": "Avisar a los colegas si la preparación está incompleta",
+              "category": "Tu tarea"
+            },
+            {
+              "label": "Fijar las reglas de ayuno y preparación intestinal",
+              "category": "Protocolo o equipo"
+            },
+            {
+              "label": "Elegir el medio de contraste del examen",
+              "category": "Protocolo o equipo"
+            },
+            {
+              "label": "Decidir qué mezcla y volumen de bario administrar",
+              "category": "Protocolo o equipo"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que verificas y comunicas de lo que definen el protocolo y el equipo.",
+          "feedbackIncorrect": "Pregúntate por cada acción: ¿tú la verificas y comunicas, o define la preparación y el contraste?",
+          "help": "Tú verificas y avisas; elegir y definir corresponden al servicio.",
+          "sourceIds": [
+            "rinfo-trato-alto",
+            "rinfo-colon",
+            "rinfo-contraste"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Juzga cada afirmación sobre un estudio de colon con bario.",
+          "statements": [
+            {
+              "text": "En un estudio de colon, el bario entra por una pequeña sonda rectal.",
+              "correct": true,
+              "feedback": "Verdadero: una pequeña sonda rectal permite que el bario entre por gravedad."
+            },
+            {
+              "text": "El paciente gira y cambia de posición varias veces durante el estudio.",
+              "correct": true,
+              "feedback": "Verdadero: reposicionar al paciente permite observar el colon desde distintos ángulos."
+            },
+            {
+              "text": "Al finalizar, el paciente expulsa el bario que queda.",
+              "correct": true,
+              "feedback": "Verdadero: la mayor parte drena por la sonda y el paciente expulsa el resto en el baño."
+            },
+            {
+              "text": "En un estudio de estómago, el bario entra por una sonda rectal.",
+              "correct": false,
+              "feedback": "Falso: en un estudio de estómago el bario se traga; la sonda rectal se usa en el estudio de colon."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste el estudio de colon del estudio del tracto digestivo superior.",
+          "feedbackIncorrect": "Repasa el concepto: en el estudio de colon, el bario entra por sonda rectal y el paciente cambia varias veces de posición.",
+          "help": "Piensa por dónde entra el bario en cada estudio.",
+          "sourceIds": [
+            "rinfo-colon",
+            "rinfo-trato-alto"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Recorrido y preparación",
+        "body": "Ya ordenas el recorrido del bario tragado de la boca al duodeno, distingues un estudio de colon y explicas que la preparación viene del protocolo mientras tú verificas y avisas al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "La preparación es parte del examen. Verificarla con cuidado evita repetir estudios."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un estudio de colon, ¿cómo entra el bario en el cuerpo?",
+          "options": [
+            {
+              "label": "Por una pequeña sonda rectal, por gravedad.",
+              "correct": true,
+              "feedback": "Exacto: una pequeña sonda rectal permite que el bario entre por gravedad."
+            },
+            {
+              "label": "Tragado por boca, igual que en un estudio de estómago.",
+              "correct": false,
+              "feedback": "Tragar corresponde al estudio del tracto digestivo superior. Repasa el estudio de colon."
+            },
+            {
+              "label": "Inyectado en una vena del brazo.",
+              "correct": false,
+              "feedback": "El bario nunca se inyecta en una vena. Revisa de nuevo."
+            },
+            {
+              "label": "Inhalado a través de una mascarilla.",
+              "correct": false,
+              "feedback": "El bario no se inhala. Repasa la vía del estudio de colon."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-colon"
+          ]
+        },
+        {
+          "prompt": "El Sr. Jorge pregunta quién decide la preparación intestinal para su estudio de colon. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Yo decido según lo que usted prefiera ese día.",
+              "correct": false,
+              "feedback": "Definir la preparación corresponde al protocolo, no a ti. Repasa tu papel."
+            },
+            {
+              "label": "Usted decide por su cuenta al llegar al examen.",
+              "correct": false,
+              "feedback": "La preparación se define antes mediante el protocolo. Revisa de nuevo."
+            },
+            {
+              "label": "El protocolo la fija; yo verifico lo que se hizo.",
+              "correct": true,
+              "feedback": "Exacto: la preparación viene del protocolo y tú verificas y comunicas."
+            },
+            {
+              "label": "No hace falta limpieza, solo tiene que llegar al examen.",
+              "correct": false,
+              "feedback": "Sí se requiere preparación y el protocolo la define. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "rinfo-colon"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa el espacio: el bario tragado baja por el esófago y entra en el ...",
+          "item": {
+            "prompt": "En un estudio del tracto digestivo superior, ¿qué estructura sigue justo después del esófago?",
+            "options": [
+              {
+                "label": "El hígado, ubicado a su lado.",
+                "correct": false,
+                "feedback": "El hígado no forma parte del conducto que recorre el bario. Repasa el recorrido."
+              },
+              {
+                "label": "El estómago.",
+                "correct": true,
+                "feedback": "Exacto: después del esófago, el bario entra en el estómago."
+              },
+              {
+                "label": "El colon, rodeando el abdomen.",
+                "correct": false,
+                "feedback": "El colon llega mucho más adelante en el tubo digestivo. Revisa de nuevo."
+              },
+              {
+                "label": "La vejiga, en la pelvis.",
+                "correct": false,
+                "feedback": "La vejiga pertenece al sistema urinario. Repasa el recorrido del bario."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-trato-alto"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda dice que, en un estudio de estómago, el bario entra por una sonda rectal. ¿Cómo lo corriges?",
+            "options": [
+              {
+                "label": "Se traga; la sonda rectal es para el estudio de colon.",
+                "correct": true,
+                "feedback": "Exacto: el bario para un estudio de estómago se traga."
+              },
+              {
+                "label": "Nada que corregir: en el estómago también se usa sonda.",
+                "correct": false,
+                "feedback": "No: en un estudio de estómago el bario se traga. Repasa el concepto."
+              },
+              {
+                "label": "Se inyecta en una vena, pero solo para el estómago.",
+                "correct": false,
+                "feedback": "El bario nunca se inyecta en una vena. Revisa de nuevo."
+              },
+              {
+                "label": "Se inhala por mascarilla antes de empezar el examen.",
+                "correct": false,
+                "feedback": "El bario no se inhala. Repasa la vía de este estudio."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-trato-alto",
+              "rinfo-colon"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m26-06",
+      "code": "M26.06",
+      "title": "El tracto urinario y el equipo",
+      "objective": "Hoy aprenderás a seguir las fases de un estudio urinario y a comunicar lo que observas sin interpretar la imagen.",
+      "competency": "Seguir las fases de un estudio urinario y comunicar al equipo lo observado sin interpretar imágenes.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de fluoroscopia, estudio urinario",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "¿Me van a poner contraste en la vena y después tendré que orinar en medio del examen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Puede ser, y el equipo le avisará el momento exacto para ir."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos las fases del estudio y practiquemos qué le dices a ella."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Fases de un estudio urinario",
+        "body": "En una urografía, una imagen abdominal inicial revisa la zona; luego el contraste yodado entra por una vena y los riñones lo filtran. Imágenes seriadas siguen el contraste por riñones, uréteres y vejiga. Con la vejiga llena, el paciente orina y una imagen posmiccional muestra la vejiga vacía. En la cistouretrografía miccional, el contraste entra en la vejiga mediante una sonda, con imágenes en las fases de llenado y micción. El radiólogo interpreta las imágenes; tú comunicas lo que dice el paciente y lo que observas, sin interpretar.",
+        "keyPoints": [
+          "Urografía: imagen inicial, contraste IV, serie e imagen posmiccional.",
+          "Cistouretrografía miccional: sonda, llenado y micción.",
+          "El radiólogo interpreta las imágenes."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la unidad de preparación, un paciente te cuenta antes de la urografía que tuvo una reacción al contraste en otro examen. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Seguir el examen y comentarlo luego al cambio de turno.",
+              "correct": false,
+              "feedback": "La información de seguridad debe comunicarse antes de continuar. Repasa la evaluación previa."
+            },
+            {
+              "label": "Anotar sus palabras exactas y avisar al equipo antes de seguir.",
+              "correct": true,
+              "feedback": "Exacto: registras el dato y avisas al equipo para que evalúe antes de continuar."
+            },
+            {
+              "label": "Decidir cancelar el examen y pedirle al paciente que se retire.",
+              "correct": false,
+              "feedback": "Tomar esa decisión no es tu papel: el equipo clínico evalúa. Revisa de nuevo."
+            },
+            {
+              "label": "Anotar que no hubo reacción para no preocupar a nadie.",
+              "correct": false,
+              "feedback": "Registrar algo distinto oculta información vital. Repasa las reglas de registro."
+            }
+          ],
+          "help": "Recuerda la evaluación previa de seguridad: registras y comunicas.",
+          "sourceIds": [
+            "rinfo-contraste",
+            "rinfo-urografia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, ordena las fases de la urografía.",
+          "items": [
+            "Imagen abdominal inicial sin contraste",
+            "Inyección de contraste yodado en una vena",
+            "Imágenes seriadas mientras el contraste recorre el tracto urinario",
+            "El paciente orina cuando la vejiga está llena",
+            "Imagen posmiccional que muestra la vejiga vacía"
+          ],
+          "feedbackCorrect": "Todas las fases quedaron en orden, desde la imagen inicial hasta la posmiccional.",
+          "feedbackIncorrect": "Empieza por la imagen sin contraste y termina con la vejiga vacía.",
+          "help": "El contraste aparece solo tras la inyección y la vejiga vacía va al final.",
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Durante la fase de micción de una cistouretrografía miccional, el contraste sale de la vejiga. Toca la estructura por la que pasa.",
+          "diagramId": "bexiga-e-uretra",
+          "regions": [
+            {
+              "label": "Uréter derecho del paciente",
+              "x": 0.306,
+              "y": 0.058,
+              "width": 0.08,
+              "height": 0.133,
+              "alvo": "Ureter do lado direito do paciente"
+            },
+            {
+              "label": "Uréter izquierdo del paciente",
+              "x": 0.645,
+              "y": 0.058,
+              "width": 0.08,
+              "height": 0.133,
+              "alvo": "Ureter do lado esquerdo do paciente"
+            },
+            {
+              "label": "Vejiga",
+              "x": 0.256,
+              "y": 0.233,
+              "width": 0.488,
+              "height": 0.498,
+              "alvo": "Bexiga"
+            },
+            {
+              "label": "Uretra",
+              "x": 0.45,
+              "y": 0.7333,
+              "width": 0.1,
+              "height": 0.26,
+              "alvo": "Uretra",
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Exacto: durante la micción, el contraste sale de la vejiga a través de la uretra.",
+          "feedbackIncorrect": "Esa estructura no es el conducto de salida de la vejiga: busca el canal que sale de ella.",
+          "help": "Busca el conducto estrecho que sale de la base de la vejiga.",
+          "sourceIds": [
+            "medlineplus-cistouretrografia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "prompt": "La Sra. Marta está en un estudio urinario y te hace dos preguntas. Responde como estudiante, dentro de tu papel.",
+          "turns": [
+            {
+              "line": "Tengo muchas ganas de orinar. ¿Puedo ir al baño ahora?",
+              "options": [
+                {
+                  "label": "Aviso al equipo y le dirán el momento adecuado para ir.",
+                  "correct": true,
+                  "reply": "Está bien, esperaré aquí. ¡Por favor, avíseme pronto si puede!"
+                },
+                {
+                  "label": "Puede ir ahora mismo, el equipo espera hasta que usted vuelva sin problema.",
+                  "correct": false,
+                  "reply": "Qué bien, entonces iré un momento al baño."
+                },
+                {
+                  "label": "Aguante por su cuenta todo lo que pueda, sin comentarlo con ninguna persona.",
+                  "correct": false,
+                  "reply": "¿Sin decirle a nadie? Ya me cuesta mucho aguantar."
+                }
+              ]
+            },
+            {
+              "line": "¿Vio algo en la imagen? ¿Está todo bien conmigo?",
+              "options": [
+                {
+                  "label": "Por lo que vi en la pantalla, todo se ve normal, así que puede irse tranquila a casa.",
+                  "correct": false,
+                  "reply": "Qué alivio. ¿Quién me confirma eso de forma oficial?"
+                },
+                {
+                  "label": "El radiólogo revisa las imágenes y el informe va a su médico solicitante.",
+                  "correct": true,
+                  "reply": "Entiendo. Entonces esperaré los resultados con mi médico."
+                },
+                {
+                  "label": "Vi una pequeña sombra en su vejiga, aunque eso suele desaparecer solo sin mayor problema.",
+                  "correct": false,
+                  "reply": "¿Una sombra? Ay no, ¿qué significa eso?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Avisaste al equipo sobre el momento de orinar y dejaste la interpretación de las imágenes al radiólogo.",
+          "feedbackIncorrect": "Repasa la lección: el equipo coordina el momento de orinar y el radiólogo interpreta las imágenes.",
+          "help": "Piensa qué decides tú y qué solo comunicas.",
+          "sourceIds": [
+            "cun-urografia",
+            "rinfo-urografia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Juzga cada afirmación sobre la cistouretrografía miccional.",
+          "statements": [
+            {
+              "text": "En la cistouretrografía miccional, el contraste entra en la vejiga por una sonda.",
+              "correct": true,
+              "feedback": "Verdadero: una sonda delgada pasa por la uretra hasta la vejiga para introducir el contraste."
+            },
+            {
+              "text": "En la cistouretrografía miccional, el contraste se inyecta en una vena del brazo.",
+              "correct": false,
+              "feedback": "Falso: la inyección intravenosa pertenece a la urografía. En la cistouretrografía miccional entra por una sonda."
+            },
+            {
+              "text": "Se toman imágenes durante el llenado de la vejiga y durante la micción.",
+              "correct": true,
+              "feedback": "Verdadero: se obtienen imágenes mientras la vejiga se llena y nuevamente al vaciarse."
+            },
+            {
+              "text": "El estudiante le dice al paciente lo que muestran las imágenes.",
+              "correct": false,
+              "feedback": "Falso: el radiólogo interpreta las imágenes; el estudiante comunica observaciones."
+            }
+          ],
+          "feedbackCorrect": "Separaste la vía de la cistouretrografía miccional de la urografía y distinguiste tu papel del del radiólogo.",
+          "feedbackIncorrect": "Repasa el concepto: en la cistouretrografía miccional el contraste entra por sonda y la interpretación corresponde al radiólogo.",
+          "help": "Piensa por dónde entra el contraste en cada estudio.",
+          "sourceIds": [
+            "medlineplus-cistouretrografia",
+            "rinfo-urografia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Fases y comunicación",
+        "body": "Ya sigues las fases de la urografía y de la cistouretrografía miccional, trazas el recorrido del contraste y comunicas lo que dice el paciente y lo que observas dejando la interpretación al radiólogo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describir con claridad lo que observas es valioso. Dar resultados de imágenes no forma parte de tu papel."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la urografía, ¿qué hace el paciente después de que la vejiga se llena de contraste?",
+          "options": [
+            {
+              "label": "Bebe más agua para que la imagen final muestre la vejiga más llena.",
+              "correct": false,
+              "feedback": "La imagen final se toma con la vejiga vacía. Repasa las fases."
+            },
+            {
+              "label": "Orina y luego se toma una imagen posmiccional con vejiga vacía.",
+              "correct": true,
+              "feedback": "Exacto: el paciente orina y la imagen final muestra la vejiga vacía."
+            },
+            {
+              "label": "Traga bario y espera a que descienda por el cuerpo.",
+              "correct": false,
+              "feedback": "En la urografía no se usa bario. Revisa de nuevo."
+            },
+            {
+              "label": "Recibe una segunda inyección IV para reiniciar la serie.",
+              "correct": false,
+              "feedback": "No se aplica una segunda inyección para la imagen final. Repasa las fases."
+            }
+          ],
+          "sourceIds": [
+            "cun-urografia"
+          ]
+        },
+        {
+          "prompt": "¿Durante qué dos fases se obtienen imágenes en una cistouretrografía miccional?",
+          "options": [
+            {
+              "label": "Durante la inyección IV y al salir el contraste en las heces.",
+              "correct": false,
+              "feedback": "Eso no describe este estudio. Repasa las fases de la cistouretrografía miccional."
+            },
+            {
+              "label": "Solo antes de introducir el contraste, sin tomar ninguna después.",
+              "correct": false,
+              "feedback": "Se toman imágenes con el contraste dentro de la vejiga. Revisa de nuevo."
+            },
+            {
+              "label": "En el esófago y después en el estómago, uno tras otro.",
+              "correct": false,
+              "feedback": "El esófago y el estómago pertenecen al tubo digestivo. Repasa el tracto urinario."
+            },
+            {
+              "label": "Durante el llenado de la vejiga y durante la micción.",
+              "correct": true,
+              "feedback": "Exacto: se capturan imágenes mientras la vejiga se llena y mientras se vacía."
+            }
+          ],
+          "sourceIds": [
+            "medlineplus-cistouretrografia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa los espacios: en la urografía, el contraste entra por una ... y los ... lo filtran.",
+          "item": {
+            "prompt": "¿Cómo entra el contraste yodado en el cuerpo durante una urografía?",
+            "options": [
+              {
+                "label": "Por una vena.",
+                "correct": true,
+                "feedback": "Exacto: se inyecta en una vena y los riñones lo filtran."
+              },
+              {
+                "label": "Por boca, tragado como el bario.",
+                "correct": false,
+                "feedback": "Tragar corresponde a estudios digestivos con bario. Repasa la vía de la urografía."
+              },
+              {
+                "label": "Por una pequeña sonda en el recto.",
+                "correct": false,
+                "feedback": "La sonda rectal se usa en el estudio de colon. Revisa de nuevo."
+              },
+              {
+                "label": "Por una sonda directo en la vejiga.",
+                "correct": false,
+                "feedback": "Eso describe la cistouretrografía miccional. Repasa la vía de la urografía."
+              }
+            ],
+            "sourceIds": [
+              "cun-urografia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Después de la urografía, el Sr. Jorge pregunta si su examen mostró algo malo. ¿Qué debes responder?",
+            "options": [
+              {
+                "label": "Que la imagen parecía normal según lo que viste en pantalla.",
+                "correct": false,
+                "feedback": "Decir eso equivale a interpretar la imagen. Repasa tu papel."
+              },
+              {
+                "label": "Que no se preocupe porque estos exámenes casi siempre son normales.",
+                "correct": false,
+                "feedback": "Prometer un resultado está fuera de tu papel. Revisa de nuevo."
+              },
+              {
+                "label": "Que el radiólogo revisa las imágenes y envía el informe a su médico.",
+                "correct": true,
+                "feedback": "Exacto: tú no interpretas; el radiólogo revisa las imágenes."
+              },
+              {
+                "label": "Que la imagen mostró algo y se lo explicarás más adelante.",
+                "correct": false,
+                "feedback": "Insinuar un hallazgo sigue siendo interpretar. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "rinfo-urografia"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

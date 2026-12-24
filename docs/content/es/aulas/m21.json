@@ -1,0 +1,2212 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m21",
+    "code": "M21",
+    "title": "Radiobiología y dosimetría",
+    "summary": "Del fotón al ADN, de las tres magnitudes de dosis al dosímetro personal y al indicador del equipo, y de la distancia y el blindaje en números a detectar un registro de dosis inusual."
+  },
+  "sources": [
+    {
+      "id": "icrpaedia-grandezas",
+      "title": "Absorbed, Equivalent, and Effective Dose",
+      "publisher": "ICRPaedia (ICRP)",
+      "url": "https://icrpaedia.org/Absorbed,_Equivalent,_and_Effective_Dose",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "openstax-bio-32-2",
+      "title": "College Physics 2e, 32.2 Biological Effects of Ionizing Radiation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Material con licencia CC BY-NC-SA 4.0; consultado para datos factuales, redacción propia."
+    },
+    {
+      "id": "hps-dano-indireto",
+      "title": "Ask the Expert: indirect ionization and its effects on DNA",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/publicinformation/ate/q13187/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-dano-dna-2017",
+      "title": "Review article on DNA damage and repair by ionizing radiation (Int J Mol Sci 2017, 18:2749)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5751348/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-kap-pele",
+      "title": "Reference air kerma and kerma-area product as estimators of peak skin dose for fluoroscopically guided interventions",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145218/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-protecao-ir",
+      "title": "Radiation Protection in Interventional Radiology",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8817818/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-dosimetro-controle",
+      "title": "Ionising Radiation Exposure to Orthopaedic Trainees: The Effect of Sub-Specialty Training",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1963658/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "wiki-hvl",
+      "title": "Half-value layer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Half-value_layer",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos generales de física; fuente secundaria, por lo que el modelo declara sus límites."
+    },
+    {
+      "id": "wiki-inverso",
+      "title": "Inverse-square law",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inverse-square_law",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos generales de física; fuente secundaria, por lo que el modelo declara sus límites."
+    },
+    {
+      "id": "cdc-alara",
+      "title": "ALARA: time, distance and shielding",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-health/safety/alara.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "icrpaedia-efeitos",
+      "title": "Effects of Exposure",
+      "publisher": "ICRPaedia (ICRP)",
+      "url": "https://icrpaedia.org/Effects_of_Exposure",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-dosimetro-olho",
+      "title": "Characterization of Small Dosimeters Used for Measurement of Eye Lens Dose for Medical Staff during Fluoroscopic Examination",
+      "publisher": "PubMed Central (Diagnostics, 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7909523/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    },
+    {
+      "id": "ptw-diamentor",
+      "title": "DIAMENTOR RS-KDK (dose-area product chamber)",
+      "publisher": "PTW Dosimetry (fabricante)",
+      "url": "https://www.ptwdosimetry.com/en/products/diamentor-rs-kdk",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para datos factuales, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m21-01",
+      "code": "M21.01",
+      "title": "Del fotón al ADN",
+      "objective": "Hoy aprenderás a distinguir la acción directa de la acción indirecta de la radiación sobre el ADN y la rotura de cadena simple de la rotura de doble cadena.",
+      "competency": "Distinguir la acción directa e indirecta y la rotura de cadena simple y de doble cadena del ADN en un modelo simplificado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Profa. Lia, ¿la radiación atraviesa directamente el ADN como una bala?"
+          },
+          {
+            "speaker": "lia",
+            "text": "A veces impacta la molécula directamente. Pero las células contienen agua, y eso cambia la historia."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hoy seguiremos el recorrido del fotón hasta la cadena de ADN."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Directa, indirecta, simple y doble",
+        "body": "La radiación puede dañar el ADN de dos maneras. En la acción directa, ioniza la propia molécula de ADN. En la acción indirecta, actúa sobre el agua celular: el fotón golpea una molécula de agua, se forma un radical libre muy reactivo que alcanza el ADN y rompe una cadena. Los rayos X también dañan el ADN por esta vía. La rotura de cadena simple afecta una sola cadena y suele repararse con facilidad. La rotura de doble cadena corta ambas cadenas cerca una de la otra: es una lesión más grave y su reparación suele ser imprecisa. Este modelo celular no predice el desenlace de una persona.",
+        "keyPoints": [
+          "Directa: la radiación impacta el ADN. Indirecta: impacta el agua y un radical llega al ADN.",
+          "La rotura de cadena simple suele repararse; la de doble cadena suele repararse de forma imprecisa.",
+          "Es un modelo celular y no predice lo que ocurrirá en una persona."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M04 separaste las reacciones tisulares de los efectos estocásticos. ¿Cuál de estos es un ejemplo de reacción tisular?",
+          "options": [
+            {
+              "label": "Quemadura en la piel",
+              "correct": true,
+              "feedback": "Exacto: una quemadura en la piel solo aparece por encima de una dosis umbral."
+            },
+            {
+              "label": "Mayor riesgo de cáncer",
+              "correct": false,
+              "feedback": "Ese es un efecto estocástico: su probabilidad aumenta con la dosis, sin dosis umbral."
+            },
+            {
+              "label": "Efecto hereditario",
+              "correct": false,
+              "feedback": "Los efectos hereditarios también son estocásticos y se tratan como probabilidad."
+            },
+            {
+              "label": "Ningún efecto con cualquier dosis",
+              "correct": false,
+              "feedback": "En protección radiológica, se asume que incluso dosis pequeñas conllevan un pequeño aumento del riesgo."
+            }
+          ],
+          "help": "Piensa en el ejemplo que solo aparece por encima de una dosis umbral.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula el esquema del ADN tocando cada etiqueta y el punto que nombra.",
+          "diagramId": "dano-ao-dna",
+          "points": [
+            {
+              "label": "Impacto directo",
+              "x": 0.2,
+              "y": 0.667,
+              "where": "a la izquierda, punto rodeado en la cadena superior"
+            },
+            {
+              "label": "Agua alcanzada",
+              "x": 0.669,
+              "y": 0.292,
+              "where": "arriba a la derecha, círculo grande con dos pequeños"
+            },
+            {
+              "label": "Radical libre",
+              "x": 0.7063,
+              "y": 0.5292,
+              "where": "a la derecha, halo sobre el trazo discontinuo"
+            },
+            {
+              "label": "Rotura de cadena simple",
+              "x": 0.425,
+              "y": 0.817,
+              "where": "abajo, un solo corte en la cadena inferior"
+            },
+            {
+              "label": "Rotura de doble cadena",
+              "x": 0.8,
+              "y": 0.742,
+              "where": "a la derecha, ambas cadenas cortadas al mismo nivel"
+            }
+          ],
+          "distractors": [
+            "Reparación celular"
+          ],
+          "feedbackCorrect": "Muy bien: el impacto directo está en la cadena, el radical proviene del agua y la rotura de doble cadena corta ambas.",
+          "feedbackIncorrect": "Al menos una etiqueta está fuera de lugar: sigue el recorrido del radical desde el agua y cuenta cuántas cadenas corta cada lesión.",
+          "help": "Empieza por el punto donde la flecha del fotón alcanza la cadena superior.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena la acción indirecta según la secuencia enseñada en esta lección.",
+          "items": [
+            "Un fotón impacta una molécula de agua",
+            "Se forma un radical libre",
+            "El radical llega al ADN",
+            "La cadena de ADN se rompe"
+          ],
+          "feedbackCorrect": "Así es: del fotón al agua, del agua al radical y del radical a la cadena.",
+          "feedbackIncorrect": "Repasa el recorrido: el daño al ADN ocurre al final, después de que el radical se forma y alcanza la cadena.",
+          "help": "El radical solo se forma después de que el fotón impacta el agua.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre el daño al ADN.",
+          "statements": [
+            {
+              "text": "En la acción directa, la radiación ioniza la propia molécula de ADN.",
+              "correct": true,
+              "feedback": "Verdadero: en la vía directa, el fotón o la partícula impacta directamente el ADN."
+            },
+            {
+              "text": "Una rotura de cadena simple corta las dos cadenas de la molécula de ADN.",
+              "correct": false,
+              "feedback": "Falso: la rotura simple corta una cadena; cortar ambas cerca es una rotura de doble cadena."
+            },
+            {
+              "text": "Los rayos X también dañan el ADN de forma indirecta a través del agua celular.",
+              "correct": true,
+              "feedback": "Verdadero: los radicales libres formados en el agua de la célula alcanzan el ADN y lo dañan."
+            },
+            {
+              "text": "Toda rotura de doble cadena deja un daño que la célula jamás puede reparar.",
+              "correct": false,
+              "feedback": "Falso: las células tienen sistemas de reparación que pueden restaurar el ADN o cometer errores."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien qué hace cada vía y cuántas cadenas corta cada tipo de rotura.",
+          "feedbackIncorrect": "Relee el concepto: directa e indirecta difieren en la vía, mientras que simple y doble difieren en cuántas cadenas se rompen.",
+          "help": "Cuenta las cadenas rotas y pregúntate de dónde provino el daño.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Completa la frase sobre el esquema.",
+          "text": "En un esquema, un radical proveniente del agua corta una sola cadena del ADN: es una acción {{1}} que deja una rotura de {{2}}.",
+          "answers": [
+            "indirecta",
+            "cadena simple"
+          ],
+          "distractors": [
+            "directa",
+            "doble cadena",
+            "oblicua"
+          ],
+          "feedbackCorrect": "Exacto: el radical proviene del agua, por eso la acción es indirecta, y una sola cadena da una rotura de cadena simple.",
+          "feedbackIncorrect": "Observa de dónde vino el daño y cuántas cadenas se rompieron: el agua y un radical señalan acción indirecta.",
+          "help": "Origen en el agua y una sola cadena: dos pistas para dos espacios.",
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes distinguir la acción directa de la indirecta, seguir el radical desde el agua hasta el ADN y diferenciar rotura de cadena simple y de doble cadena sin predecir el desenlace de una persona.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección pondremos nombre y unidad a la energía que llega al tejido."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un esquema, un fotón impacta una molécula de agua y un radical llega al ADN. ¿Qué acción es esta?",
+          "options": [
+            {
+              "label": "Acción directa sobre el propio ADN",
+              "correct": false,
+              "feedback": "En la acción directa, el fotón impacta el ADN sin pasar por el agua."
+            },
+            {
+              "label": "Rotura de doble cadena por definición",
+              "correct": false,
+              "feedback": "Simple o doble depende de cuántas cadenas se rompen, no de la vía."
+            },
+            {
+              "label": "Acción indirecta mediante el agua celular",
+              "correct": true,
+              "feedback": "Exacto: el daño proviene de un radical formado en el agua."
+            },
+            {
+              "label": "Reparación del ADN guiada por el agua",
+              "correct": false,
+              "feedback": "La reparación es la respuesta celular al daño, no una etapa de la acción."
+            }
+          ],
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        },
+        {
+          "prompt": "¿Qué diferencia una rotura de doble cadena de una rotura de cadena simple?",
+          "options": [
+            {
+              "label": "Corta ambas cadenas y su reparación suele ser imprecisa",
+              "correct": true,
+              "feedback": "Exacto: dos cortes cercanos en cadenas opuestas son más graves y suelen repararse con imprecisión."
+            },
+            {
+              "label": "Siempre viene de acción directa y la simple de acción indirecta",
+              "correct": false,
+              "feedback": "Ambos tipos de rotura pueden resultar de cualquiera de las dos vías."
+            },
+            {
+              "label": "La rotura simple corta ambas cadenas y la doble corta solo una",
+              "correct": false,
+              "feedback": "Es al revés: la rotura de doble cadena corta ambas cadenas."
+            },
+            {
+              "label": "Solo ocurre en células que ya no se dividen en absoluto",
+              "correct": false,
+              "feedback": "El número de cadenas rotas no depende de si la célula se divide."
+            }
+          ],
+          "sourceIds": [
+            "hps-dano-indireto",
+            "pmc-dano-dna-2017"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la acción indirecta, el radical proviene del agua alcanzada por el...",
+          "item": {
+            "prompt": "En la acción indirecta, ¿de dónde proviene el radical que alcanza el ADN?",
+            "options": [
+              {
+                "label": "De la propia cadena de ADN",
+                "correct": false,
+                "feedback": "Esa es la vía directa, sin intervención de un radical del agua."
+              },
+              {
+                "label": "Del agua celular alcanzada por el fotón",
+                "correct": true,
+                "feedback": "Exacto: el fotón golpea el agua celular y forma el radical."
+              },
+              {
+                "label": "Del tubo de rayos X",
+                "correct": false,
+                "feedback": "El tubo produce el haz de rayos X, no radicales dentro de la célula."
+              },
+              {
+                "label": "Del núcleo del blanco de tungsteno",
+                "correct": false,
+                "feedback": "El blanco de tungsteno produce rayos X, no radicales celulares."
+              }
+            ],
+            "sourceIds": [
+              "hps-dano-indireto",
+              "pmc-dano-dna-2017"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero dice que el ADN solo se daña cuando un fotón lo golpea directamente. ¿Qué le respondes?",
+            "options": [
+              {
+                "label": "Cierto, el agua celular no interviene en el daño al ADN",
+                "correct": false,
+                "feedback": "El agua celular cumple un papel clave porque allí se forman radicales libres."
+              },
+              {
+                "label": "Solo existe daño indirecto; la acción directa no ocurre",
+                "correct": false,
+                "feedback": "Existen ambas vías de daño: la directa y la indirecta."
+              },
+              {
+                "label": "Solo la rotura doble viene del agua; la simple viene del fotón",
+                "correct": false,
+                "feedback": "Ambos tipos de rotura pueden provenir de cualquiera de las dos vías."
+              },
+              {
+                "label": "También existe acción indirecta a través del agua celular",
+                "correct": true,
+                "feedback": "Exacto: los radicales formados en el agua celular también alcanzan y dañan el ADN."
+              }
+            ],
+            "sourceIds": [
+              "hps-dano-indireto",
+              "pmc-dano-dna-2017"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-02",
+      "code": "M21.02",
+      "title": "Tres magnitudes de dosis",
+      "objective": "Hoy aprenderás a explicar qué responde cada dosis (absorbida, equivalente y efectiva), junto con sus unidades.",
+      "competency": "Indicar qué responden la dosis absorbida, la equivalente y la efectiva, junto con sus unidades.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El informe muestra gray y el registro del personal muestra sievert. ¿Son lo mismo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Parecen parientes cercanos, pero responden preguntas distintas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Separemos las tres preguntas."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres preguntas, tres dosis",
+        "body": "La dosis absorbida es la energía depositada por kilogramo de materia, en gray (Gy). La dosis equivalente multiplica la absorbida en un órgano por el factor de ponderación de la radiación (1 para fotones; mayor para partículas como las alfa), en sievert (Sv). La dosis efectiva suma esas equivalentes usando el factor de ponderación tisular, también en sievert. Los factores provienen de la ICRP. Son magnitudes de protección, no el riesgo individual.",
+        "keyPoints": [
+          "Absorbida: energía por kilogramo, en gray.",
+          "Equivalente: considera el tipo de radiación, en sievert.",
+          "Efectiva: considera varios órganos, en sievert."
+        ],
+        "visual": "grandezas-de-dose"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M04 los límites de dosis ocupacional y del público aparecieron en mSv. ¿De qué unidad es submúltiplo el mSv?",
+          "options": [
+            {
+              "label": "Sievert",
+              "correct": true,
+              "feedback": "Exacto: un milisievert equivale a la milésima parte de un sievert."
+            },
+            {
+              "label": "Gray",
+              "correct": false,
+              "feedback": "El gray mide dosis absorbida; los límites de protección radiológica usan sievert."
+            },
+            {
+              "label": "Becquerel",
+              "correct": false,
+              "feedback": "El becquerel mide la actividad de una fuente, no la dosis."
+            },
+            {
+              "label": "Culombio por kilogramo",
+              "correct": false,
+              "feedback": "Esa unidad mide exposición en aire, no límites de dosis."
+            }
+          ],
+          "help": "Los límites de protección radiológica usan la unidad de las magnitudes ponderadas.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada magnitud con la pregunta que responde.",
+          "pairs": [
+            {
+              "left": "Dosis absorbida",
+              "right": "¿Cuánta energía se depositó por kilogramo?"
+            },
+            {
+              "left": "Dosis equivalente",
+              "right": "¿Cómo pesa el tipo de radiación en un órgano?"
+            },
+            {
+              "left": "Dosis efectiva",
+              "right": "¿Cómo se suman varios órganos ponderados?"
+            },
+            {
+              "left": "Factor de radiación para fotones",
+              "right": "Vale 1"
+            }
+          ],
+          "feedbackCorrect": "Exacto: cada magnitud de dosis responde una pregunta distinta.",
+          "feedbackIncorrect": "Repasa el concepto: la absorbida cuenta solo energía, la equivalente pondera el tipo de radiación y la efectiva pondera órganos.",
+          "help": "Pregúntate por cada una: ¿pondera el tipo de radiación, los órganos o ninguno?",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "¿Qué unidad corresponde a cada magnitud? Clasifica cada tarjeta.",
+          "categories": [
+            "Gray (Gy)",
+            "Sievert (Sv)"
+          ],
+          "items": [
+            {
+              "label": "Energía depositada por kilogramo",
+              "category": "Gray (Gy)"
+            },
+            {
+              "label": "Dosis en un órgano ponderada por radiación",
+              "category": "Sievert (Sv)"
+            },
+            {
+              "label": "Dosis en un bloque de tejido sin pesos",
+              "category": "Gray (Gy)"
+            },
+            {
+              "label": "Suma ponderada de varios órganos",
+              "category": "Sievert (Sv)"
+            }
+          ],
+          "feedbackCorrect": "Exacto: la energía sin ponderar usa gray; todo lo que lleva pesos de radiación o de tejido usa sievert.",
+          "feedbackIncorrect": "Comprueba si la tarjeta aplica un factor de ponderación: sin peso va en gray; con pesos va en sievert.",
+          "help": "Cualquier magnitud que aplica un factor de ponderación se expresa en sievert.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Dos haces, uno de fotones y otro de partículas pesadas, depositan la misma energía por kilogramo en el mismo bloque de tejido. ¿Qué cambia entre ambos?",
+          "options": [
+            {
+              "label": "La dosis absorbida, que resulta mayor para las partículas",
+              "correct": false,
+              "feedback": "La energía por kilogramo es la misma, por lo que la dosis absorbida es igual."
+            },
+            {
+              "label": "La dosis equivalente, por el factor de las partículas",
+              "correct": true,
+              "feedback": "Exacto: la dosis absorbida es igual, pero la equivalente pondera el tipo de radiación."
+            },
+            {
+              "label": "El factor de ponderación de fotones, que deja de valer 1",
+              "correct": false,
+              "feedback": "El factor de ponderación de la radiación para fotones sigue valiendo 1."
+            },
+            {
+              "label": "El número de órganos sumados en la dosis efectiva",
+              "correct": false,
+              "feedback": "Esta comparación involucra un solo bloque de tejido, sin suma de órganos."
+            }
+          ],
+          "help": "La energía por kilogramo es idéntica. ¿Qué añade la magnitud siguiente?",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Evalúa cada afirmación sobre las magnitudes de dosis.",
+          "statements": [
+            {
+              "text": "La dosis efectiva representa el cuerpo completo, no un solo órgano.",
+              "correct": true,
+              "feedback": "Verdadero: suma las dosis equivalentes ponderadas de varios órganos."
+            },
+            {
+              "text": "La dosis absorbida en gray ya incluye el tipo de radiación y el peso tisular.",
+              "correct": false,
+              "feedback": "Falso: el gray solo expresa energía por kilogramo, sin factores de ponderación."
+            },
+            {
+              "text": "Para los fotones, el factor de ponderación de la radiación vale 1.",
+              "correct": true,
+              "feedback": "Verdadero: para fotones, la dosis equivalente en sievert tiene el mismo valor numérico que la absorbida en gray."
+            },
+            {
+              "text": "La dosis efectiva indica el riesgo exacto para una persona concreta.",
+              "correct": false,
+              "feedback": "Falso: los factores usan promedios de referencia para protección, no predicciones individuales."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien qué responde cada magnitud y cuáles son sus límites de uso.",
+          "feedbackIncorrect": "Relee el concepto: el gray no aplica pesos, el sievert sí aplica pesos y ninguna predice el riesgo de una persona.",
+          "help": "Recuerda qué suma o pondera cada magnitud.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes explicar qué responde cada dosis: absorbida en gray, equivalente y efectiva en sievert, recordando que sirven para protección radiológica y no para predecir el riesgo individual.",
+        "line": {
+          "speaker": "caio",
+          "text": "Ahora el informe del dosímetro empieza a tener mucho más sentido."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cuál es la unidad de la dosis absorbida y qué mide?",
+          "options": [
+            {
+              "label": "Sievert: energía depositada por kilogramo",
+              "correct": false,
+              "feedback": "El sievert se usa para magnitudes ponderadas, no para energía bruta por masa."
+            },
+            {
+              "label": "Gray: energía depositada por kilogramo",
+              "correct": true,
+              "feedback": "Exacto: un gray equivale a un julio por kilogramo."
+            },
+            {
+              "label": "Gray: suma ponderada de varios órganos",
+              "correct": false,
+              "feedback": "Una suma ponderada de órganos es la dosis efectiva, expresada en sievert."
+            },
+            {
+              "label": "Sievert: factor de ponderación de la radiación",
+              "correct": false,
+              "feedback": "Un factor de ponderación no tiene unidad de dosis; multiplica la dosis absorbida."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "prompt": "Un informe muestra una magnitud en sievert que suma varios órganos, cada uno con su factor. ¿Cuál es?",
+          "options": [
+            {
+              "label": "Dosis absorbida",
+              "correct": false,
+              "feedback": "La dosis absorbida se expresa en gray y no tiene suma ponderada."
+            },
+            {
+              "label": "Dosis equivalente",
+              "correct": false,
+              "feedback": "La dosis equivalente corresponde a un órgano, sin sumar tejidos."
+            },
+            {
+              "label": "Actividad de la fuente",
+              "correct": false,
+              "feedback": "La actividad se mide en becquerel y no es una magnitud de dosis."
+            },
+            {
+              "label": "Dosis efectiva",
+              "correct": true,
+              "feedback": "Exacto: la dosis efectiva suma dosis equivalentes ponderadas por tejido."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la dosis absorbida es la energía depositada por...",
+          "item": {
+            "prompt": "¿Con qué unidad se expresa la dosis absorbida?",
+            "options": [
+              {
+                "label": "Sievert",
+                "correct": false,
+                "feedback": "El sievert se usa para las magnitudes ponderadas."
+              },
+              {
+                "label": "Becquerel",
+                "correct": false,
+                "feedback": "El becquerel mide la actividad de una fuente."
+              },
+              {
+                "label": "Gray",
+                "correct": true,
+                "feedback": "Exacto: el gray, equivalente a un julio por kilogramo."
+              },
+              {
+                "label": "Hercio",
+                "correct": false,
+                "feedback": "El hercio mide frecuencia, no dosis."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-grandezas",
+              "openstax-bio-32-2"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un apunte afirma que la dosis efectiva predice lo que ocurrirá a un paciente concreto. ¿Cómo respondes?",
+            "options": [
+              {
+                "label": "Es una magnitud de protección, no un pronóstico individual",
+                "correct": true,
+                "feedback": "Exacto: sus factores de ponderación son promedios de referencia para protección."
+              },
+              {
+                "label": "Es cierto; la dosis efectiva predice el destino del paciente",
+                "correct": false,
+                "feedback": "La dosis efectiva no predice desenlaces individuales."
+              },
+              {
+                "label": "Es cierto, pero solo para fotones con factor igual a 1",
+                "correct": false,
+                "feedback": "Que el factor valga 1 no convierte la magnitud en un pronóstico individual."
+              },
+              {
+                "label": "Es falso porque la dosis efectiva se mide siempre en gray",
+                "correct": false,
+                "feedback": "La dosis efectiva se mide en sievert, no en gray."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-grandezas",
+              "openstax-bio-32-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-03",
+      "code": "M21.03",
+      "title": "El dosímetro personal",
+      "objective": "Hoy aprenderás dónde se coloca cada dosímetro, qué registra y qué nunca debes hacer con él.",
+      "competency": "Indicar dónde se coloca cada dosímetro, qué mide y qué no se debe hacer con él.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, antes del turno",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, ¿por qué llevas un dosímetro en el pecho y otro en el dedo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Cada uno registra una parte distinta del cuerpo. Y hay un tercero que nunca sale de la pared."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Descubramos a qué corresponde cada uno."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué dosímetro va en cada lugar",
+        "body": "El dosímetro personal registra la dosis de quien lo lleva durante un periodo de vigilancia; no bloquea la radiación. El dosímetro de cuerpo entero representa el tronco, el dosímetro de anillo registra la mano y el dosímetro de cristalino, cerca del ojo o en el cuello, ayuda a estimar la dosis en el cristalino. El dosímetro de control permanece lejos de las fuentes para medir la radiación de fondo. Con delantal plomado, las normas del servicio fijan su colocación y si se usa un segundo dosímetro; la figura muestra una disposición. Usa solo el tuyo y guárdalo lejos de fuentes fuera del turno.",
+        "keyPoints": [
+          "Registra la dosis de quien lo lleva y no protege contra la radiación.",
+          "Cada ubicación vigila una región: cuerpo entero, mano y cristalino.",
+          "El dosímetro de control queda guardado lejos de fuentes, nunca en el turno."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué factor de la dosis equivalente vale 1 para los fotones?",
+          "options": [
+            {
+              "label": "El factor de ponderación tisular de un órgano",
+              "correct": false,
+              "feedback": "Ese factor pondera cada órgano en la dosis efectiva."
+            },
+            {
+              "label": "La unidad gray",
+              "correct": false,
+              "feedback": "El gray es la unidad de dosis absorbida, no un factor de ponderación."
+            },
+            {
+              "label": "El factor de ponderación de la radiación",
+              "correct": true,
+              "feedback": "Exacto: pondera el tipo de radiación y vale 1 para los fotones."
+            },
+            {
+              "label": "La actividad de la fuente",
+              "correct": false,
+              "feedback": "La actividad se mide en becquerel y no pondera la dosis."
+            }
+          ],
+          "help": "Piensa en el factor que depende del tipo de radiación, no del órgano.",
+          "sourceIds": [
+            "icrpaedia-grandezas",
+            "openstax-bio-32-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula los dosímetros de la figura tocando cada etiqueta y su punto.",
+          "diagramId": "dosimetro-no-corpo",
+          "points": [
+            {
+              "label": "Dosímetro de cuerpo entero",
+              "x": 0.264,
+              "y": 0.6021,
+              "where": "en el pecho, delante del delantal azul",
+              "alvo": "Peito (tronco, sobre o avental)"
+            },
+            {
+              "label": "Dosímetro de anillo",
+              "x": 0.4844,
+              "y": 0.5979,
+              "where": "en la mano del brazo extendido",
+              "alvo": "Mão estendida (anel)"
+            },
+            {
+              "label": "Dosímetro de cristalino",
+              "x": 0.2953,
+              "y": 0.3083,
+              "where": "en la cabeza, sujeto a la patilla de las gafas",
+              "alvo": "Olho (haste dos óculos)"
+            },
+            {
+              "label": "Dosímetro de control",
+              "x": 0.712,
+              "y": 0.1711,
+              "where": "a la derecha, colgado en un tablero de pared",
+              "alvo": "Quadro de parede (referência)"
+            }
+          ],
+          "distractors": [
+            "Dosímetro de pie"
+          ],
+          "feedbackCorrect": "Muy bien: cuerpo entero, mano, cristalino y el dosímetro de control colgado en el tablero lejos del haz.",
+          "feedbackIncorrect": "Al menos una etiqueta está fuera de lugar: asocia cada dosímetro con la región del cuerpo que representa.",
+          "help": "Cuatro dosímetros: uno en el cuerpo, uno en la mano, uno en la cabeza y uno fuera del personal.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle",
+            "pmc-dosimetro-olho"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Marca todas las conductas que cumplen el uso adecuado del dosímetro personal.",
+          "options": [
+            {
+              "label": "Prestar tu dosímetro a un compañero que olvidó el suyo",
+              "correct": false,
+              "feedback": "El dosímetro es personal: la lectura debe corresponder a una sola persona."
+            },
+            {
+              "label": "Llevar únicamente tu propio dosímetro",
+              "correct": true,
+              "feedback": "Exacto: la lectura solo es válida para quien lo porta."
+            },
+            {
+              "label": "Cambiarlo de lugar por tu cuenta para bajar la lectura",
+              "correct": false,
+              "feedback": "La posición la fija el servicio; moverlo para reducir cifras altera el registro."
+            },
+            {
+              "label": "Colocarlo en la posición definida por el servicio",
+              "correct": true,
+              "feedback": "Exacto: con delantal plomado, por ejemplo, las normas del servicio definen su ubicación."
+            },
+            {
+              "label": "Dejarlo colgado en la sala de imagen durante el turno",
+              "correct": false,
+              "feedback": "Colgado en la sala registra la radiación del ambiente, no tu propia dosis."
+            },
+            {
+              "label": "Guardarlo lejos de fuentes de radiación fuera del turno",
+              "correct": true,
+              "feedback": "Exacto: cerca de una fuente registraría dosis que nadie recibió."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste las tres prácticas adecuadas y descartaste las que alteran la lectura.",
+          "feedbackIncorrect": "Relee el concepto: dosímetro personal únicamente, en la posición fijada por el servicio y guardado lejos de fuentes fuera del turno.",
+          "help": "La lectura debe reflejar a quien lo porta, en el lugar indicado por el servicio.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Evalúa cada afirmación sobre los dosímetros.",
+          "statements": [
+            {
+              "text": "El dosímetro de anillo registra la dosis en la mano de quien lo lleva.",
+              "correct": true,
+              "feedback": "Verdadero: el de anillo vigila la mano, mientras que el de cuerpo entero vigila el tronco."
+            },
+            {
+              "text": "El dosímetro de control debe llevarlo el personal que entra en la sala.",
+              "correct": false,
+              "feedback": "Falso: permanece guardado lejos de fuentes y mide solo la radiación de fondo."
+            },
+            {
+              "text": "Dejar un dosímetro solo en el haz es una buena forma de probarlo.",
+              "correct": false,
+              "feedback": "Falso: las pruebas competen al responsable; en el haz registra dosis que nadie recibió."
+            },
+            {
+              "text": "El servicio define si el dosímetro va sobre o debajo del delantal.",
+              "correct": true,
+              "feedback": "Verdadero: la figura muestra una disposición posible, no una regla universal."
+            }
+          ],
+          "feedbackCorrect": "Separaste el uso adecuado del dosímetro de las acciones que falsean la lectura.",
+          "feedbackIncorrect": "Repasa lo esencial: cada dosímetro vigila una región, el de control nunca se usa y la posición con delantal la fija el servicio.",
+          "help": "Piensa en qué mide cada dosímetro y quién define las reglas de colocación.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Completa la frase sobre un examen realizado fuera de la sala de rayos X.",
+          "text": "En una radiografía portátil en la unidad de hospitalización, el dosímetro {{1}} va con quien trabaja y el dosímetro de control queda {{2}}.",
+          "answers": [
+            "personal",
+            "guardado"
+          ],
+          "distractors": [
+            "compartido",
+            "en la cama",
+            "expuesto"
+          ],
+          "feedbackCorrect": "Exacto: el dosímetro personal acompaña siempre a quien trabaja, mientras el de control permanece guardado lejos de las fuentes.",
+          "feedbackIncorrect": "Piensa en el papel de cada uno: uno registra la dosis de una persona y el otro mide solo el fondo sin moverse de su lugar.",
+          "help": "¿Qué dosímetro pertenece a una persona y cuál nunca sale de donde se guarda?",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes indicar qué vigila cada dosímetro, dónde permanece el de control y qué nunca hacer con el tuyo: prestarlo, cambiarlo de posición por tu cuenta o dejarlo cerca de fuentes.",
+        "line": {
+          "speaker": "lia",
+          "text": "¿Y si una lectura parece inusual? Lo veremos en la última lección."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué parte del cuerpo representa el dosímetro de anillo?",
+          "options": [
+            {
+              "label": "El cuerpo completo",
+              "correct": false,
+              "feedback": "El cuerpo lo registra el dosímetro de cuerpo entero."
+            },
+            {
+              "label": "El cristalino",
+              "correct": false,
+              "feedback": "El cristalino lo vigila un dosímetro de cristalino cerca del ojo o en el cuello."
+            },
+            {
+              "label": "El aire de la sala de imagen",
+              "correct": false,
+              "feedback": "El anillo va en la mano de quien lo lleva y no mide el ambiente de la sala."
+            },
+            {
+              "label": "La mano de quien lo lleva",
+              "correct": true,
+              "feedback": "Exacto: el dosímetro de anillo registra la dosis en la mano."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle",
+            "pmc-dosimetro-olho"
+          ]
+        },
+        {
+          "prompt": "Un compañero propone llevar el dosímetro de control durante el turno porque está libre. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Debe quedar guardado lejos de fuentes, sin usarse",
+              "correct": true,
+              "feedback": "Exacto: llevarlo en el turno arruinaría su medición de la radiación de fondo."
+            },
+            {
+              "label": "Adelante, mide lo mismo que un dosímetro personal",
+              "correct": false,
+              "feedback": "El dosímetro de control no mide la dosis de ningún trabajador."
+            },
+            {
+              "label": "Adelante, siempre que sea solo para estudios breves",
+              "correct": false,
+              "feedback": "La duración del examen no cambia la función del dosímetro de control."
+            },
+            {
+              "label": "Adelante, si tu dosímetro quedó en el casillero",
+              "correct": false,
+              "feedback": "Sin tu propio dosímetro, debes avisar al responsable antes de entrar."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el dosímetro de cuerpo entero registra la dosis del...",
+          "item": {
+            "prompt": "¿Qué dosímetro registra la dosis del cuerpo, y no de una sola región pequeña?",
+            "options": [
+              {
+                "label": "Dosímetro de anillo",
+                "correct": false,
+                "feedback": "El de anillo registra la mano, no el cuerpo completo."
+              },
+              {
+                "label": "Dosímetro de cuerpo entero",
+                "correct": true,
+                "feedback": "Exacto: el dosímetro de cuerpo entero representa el cuerpo."
+              },
+              {
+                "label": "Dosímetro de control o referencia",
+                "correct": false,
+                "feedback": "Permanece guardado lejos de fuentes para medir la radiación de fondo."
+              },
+              {
+                "label": "Dosímetro de pie",
+                "correct": false,
+                "feedback": "Ese no forma parte de la disposición mostrada."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Tu dosímetro cayó al suelo de la sala de imagen durante el turno y pudo quedar expuesto. ¿Cuál es la acción adecuada?",
+            "options": [
+              {
+                "label": "Seguir usándolo sin contarle a nadie lo ocurrido",
+                "correct": false,
+                "feedback": "Sin informar, el registro puede incluir una lectura que nadie podrá explicar."
+              },
+              {
+                "label": "Cambiarlo por tu cuenta por el dosímetro de control",
+                "correct": false,
+                "feedback": "El de control queda guardado para el fondo; cambiarlo no te corresponde."
+              },
+              {
+                "label": "Avisar al responsable de protección y describir lo ocurrido",
+                "correct": true,
+                "feedback": "Exacto: haz una pausa, describe lo ocurrido y pide apoyo."
+              },
+              {
+                "label": "Desechar el dosímetro y terminar el turno sin uno",
+                "correct": false,
+                "feedback": "Sin dosímetro, debes informar antes de volver a entrar en la sala."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-04",
+      "code": "M21.04",
+      "title": "Lo que informa el equipo",
+      "objective": "Hoy aprenderás a leer el producto dosis-área como un indicador del equipo sin tratarlo como dosis del paciente.",
+      "competency": "Leer el producto dosis-área como indicador del equipo sin tratarlo como dosis del paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Después del examen apareció en la pantalla un número en Gy·cm². ¿Es esa la dosis del paciente?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. ¿Qué dos cosas crees que multiplica ese número?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "El cálculo de hoy involucra el tamaño del campo y la salida del tubo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un número del equipo",
+        "body": "El producto dosis-área (DAP, o producto kerma en aire-área) es un indicador del equipo que multiplica la radiación del haz por el área del campo. Una cámara en el colimador mide el haz. La unidad varía según el equipo, como Gy·cm² o µGy·m². Con igual salida, un campo mayor eleva la lectura. Como poca dosis en área grande y mucha en área pequeña dan igual número, no es dosis del paciente ni en piel.",
+        "keyPoints": [
+          "Multiplica la radiación del haz por el área del campo.",
+          "Es un indicador del equipo, no la dosis del paciente.",
+          "Las dudas sobre el valor se llevan a la persona responsable."
+        ],
+        "visual": "produto-dose-area"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿la dosis de quién registraba el dosímetro personal?",
+          "options": [
+            {
+              "label": "Del paciente que realiza el examen",
+              "correct": false,
+              "feedback": "El dosímetro personal vigila al miembro del personal que lo porta."
+            },
+            {
+              "label": "De quien lo lleva durante el periodo",
+              "correct": true,
+              "feedback": "Exacto: el dosímetro personal corresponde a una sola persona."
+            },
+            {
+              "label": "De toda la sala, sin persona asignada",
+              "correct": false,
+              "feedback": "Vigilar el fondo de la sala no es función del dosímetro personal."
+            },
+            {
+              "label": "De cualquiera que cruce la sala",
+              "correct": false,
+              "feedback": "La lectura solo corresponde a quien lo llevó puesto."
+            }
+          ],
+          "help": "Recuerda quién lleva el dosímetro y a quién corresponde la lectura.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con las palabras del banco.",
+          "text": "El producto dosis-área multiplica la radiación del haz por el {{1}} del campo, y la unidad mostrada varía según el {{2}}.",
+          "answers": [
+            "área",
+            "equipo"
+          ],
+          "distractors": [
+            "espesor",
+            "paciente",
+            "calor"
+          ],
+          "feedbackCorrect": "Exacto: radiación del haz por área del campo, en una unidad que varía según el equipo.",
+          "feedbackIncorrect": "Relee el concepto: el producto incluye el tamaño del campo y la unidad depende del equipo que la muestra.",
+          "help": "Lo que se multiplica por la radiación del haz es una medida del campo.",
+          "sourceIds": [
+            "pmc-kap-pele",
+            "ptw-diamentor"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Marca como verdadera o falsa cada afirmación sobre el producto dosis-área.",
+          "statements": [
+            {
+              "text": "El producto dosis-área es la dosis absorbida por el paciente.",
+              "correct": false,
+              "feedback": "Falso: es un indicador del equipo, no la dosis del paciente."
+            },
+            {
+              "text": "Con igual salida, un campo más amplio da un valor más alto.",
+              "correct": true,
+              "feedback": "Verdadero: el valor aumenta cuando crece el área del campo."
+            },
+            {
+              "text": "El número mostrado en pantalla es un indicador del equipo.",
+              "correct": true,
+              "feedback": "Verdadero: el sistema lo calcula a partir de la radiación del haz y el área."
+            },
+            {
+              "text": "Una sola lectura indica la dosis en piel de una persona.",
+              "correct": false,
+              "feedback": "Falso: la misma lectura puede provenir de distintas combinaciones de dosis y área."
+            },
+            {
+              "text": "La unidad mostrada puede variar de un equipo a otro.",
+              "correct": true,
+              "feedback": "Verdadero: Gy·cm² es un ejemplo, y distintos equipos pueden mostrar otra unidad."
+            },
+            {
+              "text": "Dos exámenes con igual valor dieron la misma dosis en cada punto.",
+              "correct": false,
+              "feedback": "Falso: poca dosis en un área grande y mucha en un área pequeña dan el mismo producto."
+            },
+            {
+              "text": "Con igual salida, colimar más cerrado reduce la lectura.",
+              "correct": true,
+              "feedback": "Verdadero: al disminuir el área del campo, disminuye el producto."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien un indicador del equipo de la dosis del paciente.",
+          "feedbackIncorrect": "Relee el concepto: el valor depende del haz y del área, y no revela la dosis en un punto concreto.",
+          "help": "Lee con calma cada afirmación antes de elegir.",
+          "sourceIds": [
+            "pmc-kap-pele",
+            "ptw-diamentor"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Después de un examen de práctica, la pantalla muestra el producto dosis-área. Duda pregunta: ¿entonces esa fue la dosis que el paciente recibió en la piel?",
+          "prompt": "¿Qué respondes dentro de tu rol como estudiante?",
+          "options": [
+            {
+              "label": "Sí, el valor mostrado es la dosis recibida en la piel",
+              "correct": false,
+              "feedback": "Ese número no indica la dosis recibida en la piel."
+            },
+            {
+              "label": "Sí, siempre que la unidad sea gray por centímetro cuadrado",
+              "correct": false,
+              "feedback": "La unidad no convierte un indicador del equipo en dosis del paciente."
+            },
+            {
+              "label": "No: es un indicador del equipo y el equipo humano lo interpreta",
+              "correct": true,
+              "feedback": "Exacto: explicas qué es el número y derivas la interpretación al equipo responsable."
+            },
+            {
+              "label": "No estoy seguro, así que calcularé la dosis del paciente desde ahí",
+              "correct": false,
+              "feedback": "Los estudiantes no calculan la dosis del paciente; eso corresponde al equipo responsable."
+            }
+          ],
+          "help": "Di qué es el número y quién interpreta el caso.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Marca todo lo que cambia la lectura del producto dosis-área en el equipo.",
+          "options": [
+            {
+              "label": "Ajustar el ancho de ventana en el monitor de visualización",
+              "correct": false,
+              "feedback": "La ventana cambia solo la visualización, no el haz ni el campo."
+            },
+            {
+              "label": "Abrir más el campo manteniendo la misma salida",
+              "correct": true,
+              "feedback": "Exacto: un área de campo mayor aumenta el producto."
+            },
+            {
+              "label": "Cambiar el brillo en la pantalla de visualización",
+              "correct": false,
+              "feedback": "El brillo pertenece a la pantalla, no al haz de radiación."
+            },
+            {
+              "label": "Aumentar la salida del haz con el mismo tamaño de campo",
+              "correct": true,
+              "feedback": "Exacto: más radiación sobre la misma área aumenta el producto."
+            }
+          ],
+          "feedbackCorrect": "Marcaste el tamaño del campo y la salida, que entran en el producto, y dejaste fuera los ajustes de pantalla.",
+          "feedbackIncorrect": "Repasa: el producto surge de la salida del haz y del área del campo; los cambios de visualización no lo afectan.",
+          "help": "Solo el haz y el campo entran en el cálculo.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes leer el producto dosis-área como un indicador del equipo que aumenta con la salida y el tamaño del campo, y derivar dudas al equipo responsable sin tratarlo como dosis del paciente.",
+        "line": {
+          "speaker": "caio",
+          "text": "Un número en la consola no es un informe de dosis, y ahora sabes explicar qué es realmente."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Dos exámenes de práctica muestran el mismo producto dosis-área. ¿Qué puedes concluir?",
+          "options": [
+            {
+              "label": "El paciente recibió igual dosis en piel en ambos exámenes",
+              "correct": false,
+              "feedback": "El valor no indica la dosis recibida en la piel."
+            },
+            {
+              "label": "El tamaño del campo fue idéntico en ambos exámenes",
+              "correct": false,
+              "feedback": "Tamaños de campo distintos pueden producir el mismo valor."
+            },
+            {
+              "label": "Solo que el indicador coincide; la dosis local puede variar",
+              "correct": true,
+              "feedback": "Exacto: el mismo valor puede venir de distintas combinaciones de dosis y área."
+            },
+            {
+              "label": "El equipo está descalibrado y requiere revisión técnica",
+              "correct": false,
+              "feedback": "Dos valores iguales no indican una falla del equipo."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "prompt": "Con la salida del tubo constante, se abre más el campo. ¿Qué ocurre con el valor mostrado?",
+          "options": [
+            {
+              "label": "Disminuye porque la radiación se reparte en más espacio",
+              "correct": false,
+              "feedback": "El producto integra sobre el área y no disminuye al abrir el campo."
+            },
+            {
+              "label": "Aumenta porque crece el área del campo",
+              "correct": true,
+              "feedback": "Exacto: el producto crece cuando aumenta el área del campo."
+            },
+            {
+              "label": "Queda igual porque solo importa la salida del tubo",
+              "correct": false,
+              "feedback": "El área del campo también forma parte del producto."
+            },
+            {
+              "label": "Pasa a ser la dosis absorbida del paciente",
+              "correct": false,
+              "feedback": "Cambiar el campo no convierte el indicador en dosis del paciente."
+            }
+          ],
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el producto dosis-área multiplica la radiación del haz por...",
+          "item": {
+            "prompt": "¿Cuál es la función del producto dosis-área durante un examen?",
+            "options": [
+              {
+                "label": "Indicar la dosis recibida en la piel del paciente",
+                "correct": false,
+                "feedback": "Ese valor no informa la dosis en piel."
+              },
+              {
+                "label": "Medir la calidad de imagen en el monitor",
+                "correct": false,
+                "feedback": "La calidad de imagen se describe por ruido, contraste y resolución."
+              },
+              {
+                "label": "Registrar la dosis del profesional de imagen en la sala",
+                "correct": false,
+                "feedback": "La dosis del personal la registra el dosímetro personal."
+              },
+              {
+                "label": "Servir como indicador del equipo, no dosis del paciente",
+                "correct": true,
+                "feedback": "Exacto: refleja la radiación del haz y el área del campo."
+              }
+            ],
+            "sourceIds": [
+              "pmc-kap-pele"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un familiar pregunta si el número en la pantalla es seguro para el paciente. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Explico qué es el indicador y derivo la pregunta al equipo",
+                "correct": true,
+                "feedback": "Exacto: explicas el concepto y derivas la consulta clínica al equipo responsable."
+              },
+              {
+                "label": "Digo que es seguro solo porque el número aparece en pantalla",
+                "correct": false,
+                "feedback": "Valorar la seguridad de un caso clínico excede el rol de estudiante."
+              },
+              {
+                "label": "Calculo la dosis del paciente y comparto mi resultado",
+                "correct": false,
+                "feedback": "Los estudiantes no calculan la dosis del paciente."
+              },
+              {
+                "label": "Le pido que no haga preguntas durante el examen",
+                "correct": false,
+                "feedback": "Las preguntas de los familiares se acogen con respeto y se derivan adecuadamente."
+              }
+            ],
+            "sourceIds": [
+              "pmc-kap-pele"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-05",
+      "code": "M21.05",
+      "title": "Distancia y blindaje en números",
+      "objective": "Hoy aprenderás a predecir cómo la distancia y las capas de blindaje cambian una lectura relativa en un modelo simplificado.",
+      "competency": "Predecir el efecto de duplicar la distancia y sumar capas de blindaje en un modelo simplificado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Todo el mundo sabe que alejarse ayuda. La pregunta es: ¿cuánto?"
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y el blindaje? ¿Cuánto reduce cada capa?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Probémoslo en el modelo, prediciendo antes de mover nada."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Distancia y capas, en fracciones",
+        "body": "En este modelo, una fuente puntual emite radiación y la lectura relativa cae con el cuadrado de la distancia (ley del inverso del cuadrado): a 2 m queda un cuarto de la lectura de 1 m, y a 3 m, un noveno. El blindaje se cuenta en capas hemirreductoras (CHR): cada capa deja pasar la mitad. Dos capas dejan un cuarto y tres dejan un octavo. Estas lecturas son fracciones del valor inicial, no dosis de nadie. Esto aplica solo a este modelo simplificado, no a un haz clínico real.",
+        "keyPoints": [
+          "Distancia: la lectura disminuye con el cuadrado de la distancia.",
+          "Cada capa hemirreductora deja pasar la mitad.",
+          "Lectura relativa solo en este modelo, no es una dosis."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿por qué el producto dosis-área no es la dosis del paciente?",
+          "options": [
+            {
+              "label": "Porque solo aplica a campos muy pequeños",
+              "correct": false,
+              "feedback": "El producto aplica a cualquier tamaño de campo."
+            },
+            {
+              "label": "Porque la lectura cambia de un examen de práctica a otro",
+              "correct": false,
+              "feedback": "Que varíe entre exámenes no explica la diferencia."
+            },
+            {
+              "label": "Porque su unidad se expresa siempre en sievert",
+              "correct": false,
+              "feedback": "Las unidades mostradas son como Gy·cm² y varían según el equipo."
+            },
+            {
+              "label": "Valores iguales pueden venir de dosis y áreas distintas",
+              "correct": true,
+              "feedback": "Exacto: dosis y área pueden compensarse entre sí sin cambiar el producto."
+            }
+          ],
+          "help": "Piensa en qué pueden ocultar dos lecturas idénticas.",
+          "sourceIds": [
+            "pmc-kap-pele"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "Aleja la fuente hasta que la lectura relativa baje de 10 % del valor inicial.",
+          "model": "inverse-square",
+          "start": 1,
+          "goal": {
+            "atLeast": 3.5
+          },
+          "hints": {
+            "tooLow": "La lectura sigue por encima de 10 %: aleja más la fuente del punto de medición.",
+            "tooHigh": "Te alejaste más de lo necesario: acerca un poco la fuente."
+          },
+          "feedbackCorrect": "Exacto: a partir de 3,5 m la lectura queda por debajo de 10 % del valor inicial en este modelo.",
+          "feedbackIncorrect": "Todavía no llegaste: la lectura cae con el cuadrado de la distancia, así que observa el valor al alejarte.",
+          "help": "A 3 m la lectura es un noveno. ¿Eso ya está por debajo de 10 %?",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "parameter-lab",
+          "role": "practice",
+          "prompt": "Añade capas hemirreductoras hasta que pase solo un octavo de la radiación.",
+          "model": "shielding",
+          "start": 0,
+          "goal": {
+            "atLeast": 3,
+            "atMost": 3
+          },
+          "hints": {
+            "tooLow": "Todavía pasa más de un octavo: añade más capas hemirreductoras.",
+            "tooHigh": "Te pasaste del objetivo: retira una capa hemirreductora."
+          },
+          "feedbackCorrect": "Exacto: tres capas hemirreductoras, dejando pasar la mitad cada una, dejan un octavo.",
+          "feedbackIncorrect": "Todavía no llegaste: cada capa deja pasar la mitad de la radiación que recibe.",
+          "help": "La mitad, la mitad de la mitad y la mitad una vez más.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Antes de ajustar el modelo, relaciona cada cambio con la lectura esperada.",
+          "pairs": [
+            {
+              "left": "Triplicar la distancia",
+              "right": "La lectura baja a un noveno"
+            },
+            {
+              "left": "Duplicar la distancia",
+              "right": "La lectura baja a un cuarto"
+            },
+            {
+              "left": "Añadir una capa",
+              "right": "Pasa la mitad"
+            },
+            {
+              "left": "Añadir cuatro capas",
+              "right": "Pasa un dieciseisavo"
+            }
+          ],
+          "feedbackCorrect": "Exacto: la distancia eleva el factor al cuadrado y cada capa divide entre dos.",
+          "feedbackIncorrect": "Inténtalo de nuevo: la distancia actúa al cuadrado y cada capa reduce a la mitad lo que le llega.",
+          "help": "Eleva al cuadrado el factor en distancia; divide entre dos por cada capa.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Evalúa cada afirmación sobre este modelo.",
+          "statements": [
+            {
+              "text": "En este modelo, a 4 m queda un dieciseisavo de la lectura de 1 m.",
+              "correct": true,
+              "feedback": "Verdadero: cuatro veces la distancia divide la lectura por cuatro al cuadrado, que es dieciséis."
+            },
+            {
+              "text": "Una lectura relativa de 25 % equivale a la dosis ocupacional mensual de alguien.",
+              "correct": false,
+              "feedback": "Falso: es una fracción de la lectura inicial en el modelo, no la dosis de ninguna persona."
+            },
+            {
+              "text": "En este modelo, tres capas dejan pasar menos radiación que dos.",
+              "correct": true,
+              "feedback": "Verdadero: cada capa añadida reduce lo que logra atravesar."
+            },
+            {
+              "text": "Esto funciona solo como modelo simplificado, no para haces reales.",
+              "correct": true,
+              "feedback": "Verdadero: el modelo simplifica la física y los haces reales no siguen estas fracciones de forma exacta."
+            }
+          ],
+          "feedbackCorrect": "Usaste el modelo teniendo presentes sus límites.",
+          "feedbackIncorrect": "Relee: la distancia y las capas dan fracciones de la lectura inicial solo dentro de este modelo.",
+          "help": "En distancia, eleva el factor al cuadrado; en capas, divide entre dos cada vez.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes predecir la fracción restante en el modelo al cambiar la distancia o añadir capas, recordando que son fracciones relativas y no una dosis.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ahora veamos qué hacer cuando un número real no encaja."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el modelo, la fuente pasa de 1 m a 3 m. ¿Qué fracción de la lectura inicial queda?",
+          "options": [
+            {
+              "label": "Un tercio",
+              "correct": false,
+              "feedback": "Eso sería una caída lineal con la distancia, no por inverso del cuadrado."
+            },
+            {
+              "label": "Un sexto",
+              "correct": false,
+              "feedback": "Ese valor no sigue la regla del inverso del cuadrado."
+            },
+            {
+              "label": "La mitad",
+              "correct": false,
+              "feedback": "La mitad corresponde a una capa hemirreductora, no a este cambio de distancia."
+            },
+            {
+              "label": "Un noveno",
+              "correct": true,
+              "feedback": "Exacto: la lectura disminuye con el cuadrado de la distancia."
+            }
+          ],
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "prompt": "En el modelo, ¿cuántas capas hemirreductoras dejan pasar un dieciseisavo de la radiación?",
+          "options": [
+            {
+              "label": "Dos",
+              "correct": false,
+              "feedback": "Dos capas dejan pasar un cuarto."
+            },
+            {
+              "label": "Cuatro",
+              "correct": true,
+              "feedback": "Exacto: dividir a la mitad cuatro veces deja un dieciseisavo."
+            },
+            {
+              "label": "Ocho",
+              "correct": false,
+              "feedback": "Ocho capas dejarían pasar muchísimo menos."
+            },
+            {
+              "label": "Dieciséis",
+              "correct": false,
+              "feedback": "Dieciséis es el denominador, no el número de capas: cuenta cuántas mitades dan un dieciseisavo."
+            }
+          ],
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: duplicar la distancia reduce la lectura a...",
+          "item": {
+            "prompt": "En un modelo de fuente puntual, la distancia se duplica. ¿Qué ocurre con la lectura?",
+            "options": [
+              {
+                "label": "Baja a un tercio",
+                "correct": false,
+                "feedback": "Un tercio no corresponde a elevar la distancia al cuadrado."
+              },
+              {
+                "label": "Permanece igual que antes",
+                "correct": false,
+                "feedback": "La distancia cambia la lectura de manera notable."
+              },
+              {
+                "label": "Baja a un cuarto",
+                "correct": true,
+                "feedback": "Exacto: duplicar la distancia deja un cuarto."
+              },
+              {
+                "label": "Aumenta al doble",
+                "correct": false,
+                "feedback": "Alejarse de la fuente disminuye la lectura, no la aumenta."
+              }
+            ],
+            "sourceIds": [
+              "wiki-inverso",
+              "wiki-hvl",
+              "cdc-alara"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el modelo, la lectura relativa marca 12,5 %. ¿Qué conclusión corresponde a tu rol de estudiante?",
+            "options": [
+              {
+                "label": "Es una fracción de la lectura inicial, no una dosis",
+                "correct": true,
+                "feedback": "Exacto: es solo una lectura relativa dentro del modelo."
+              },
+              {
+                "label": "Alguien recibió 12,5 % del límite de dosis anual",
+                "correct": false,
+                "feedback": "La lectura no se refiere a ningún límite ni a ninguna persona."
+              },
+              {
+                "label": "El blindaje del modelo falló al frenar el haz",
+                "correct": false,
+                "feedback": "12,5 % es el valor esperado para tres capas hemirreductoras."
+              },
+              {
+                "label": "El modelo aplica directamente a un haz clínico real",
+                "correct": false,
+                "feedback": "Este modelo simplificado no cubre haces clínicos reales."
+              }
+            ],
+            "sourceIds": [
+              "wiki-inverso",
+              "wiki-hvl",
+              "cdc-alara"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m21-06",
+      "code": "M21.06",
+      "title": "Leer un registro de dosis ocupacional",
+      "objective": "Hoy aprenderás a detectar una lectura inusual en un registro de dosis, detenerte y llevarla al responsable de protección radiológica.",
+      "competency": "Detectar una lectura inusual, detenerse y llevarla al responsable de protección radiológica.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de descanso del servicio",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Llegó el informe mensual. Mi lectura de cuerpo entero salió mucho más alta de lo habitual."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Podría estar averiado el dosímetro? ¿Se puede corregir el número?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Un momento. Primero, ¿qué puedes hacer realmente ante un número que no cuadra?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una lectura que destaca",
+        "body": "El registro de dosis ocupacional sigue la exposición de cada trabajador durante un periodo de vigilancia. Una lectura inusual frente a informes anteriores puede deberse a hábitos de trabajo o al manejo del dosímetro: tiempo de exposición, posición o dónde se guardó. Como estudiante, no justificas, editas ni descartas el valor. Te detienes, describes lo que sabes (fechas, posición del dosímetro y tareas) y llevas el registro al responsable de protección radiológica, quien investiga la causa revisando tanto la lectura como la rutina de trabajo.",
+        "keyPoints": [
+          "Lectura inusual: detente y describe lo que sabes.",
+          "Llévala al responsable de protección radiológica, quien investiga.",
+          "Nunca justifiques, edites ni descartes el valor por tu cuenta."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección 5, las lecturas del modelo eran:",
+          "options": [
+            {
+              "label": "Fracciones de la lectura inicial, no una dosis",
+              "correct": true,
+              "feedback": "Exacto: eran lecturas relativas válidas únicamente para el modelo."
+            },
+            {
+              "label": "La dosis recibida por un trabajador durante el mes",
+              "correct": false,
+              "feedback": "El modelo no representa la dosis de ninguna persona."
+            },
+            {
+              "label": "El límite de dosis ocupacional anual del trabajador",
+              "correct": false,
+              "feedback": "El modelo no trata sobre límites de dosis."
+            },
+            {
+              "label": "La dosis absorbida por el paciente durante un examen",
+              "correct": false,
+              "feedback": "El modelo no calcula la dosis del paciente."
+            }
+          ],
+          "help": "Recuerda qué indicaba el modelo sobre el significado de esos porcentajes.",
+          "sourceIds": [
+            "wiki-inverso",
+            "wiki-hvl",
+            "cdc-alara"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En el informe de este mes, las lecturas de cuerpo entero, cristalino y control son habituales, pero la del anillo es mucho mayor. Toca el lugar del cuerpo cuya lectura describirás al responsable.",
+          "diagramId": "dosimetro-no-corpo",
+          "regions": [
+            {
+              "label": "Pecho",
+              "x": 0.1952,
+              "y": 0.4909,
+              "width": 0.1317,
+              "height": 0.1757,
+              "alvo": "Peito (tronco, sobre o avental)"
+            },
+            {
+              "label": "Mano extendida",
+              "x": 0.394,
+              "y": 0.454,
+              "width": 0.1786,
+              "height": 0.1746,
+              "correct": true,
+              "alvo": "Mão estendida (anel)"
+            },
+            {
+              "label": "Ojo",
+              "x": 0.2147,
+              "y": 0.2772,
+              "width": 0.0937,
+              "height": 0.135,
+              "alvo": "Olho (haste dos óculos)"
+            },
+            {
+              "label": "Tablero de pared",
+              "x": 0.6052,
+              "y": 0.0208,
+              "width": 0.2256,
+              "height": 0.4573,
+              "alvo": "Quadro de parede (referência)"
+            }
+          ],
+          "feedbackCorrect": "Exacto: el anillo vigila la mano, y eso es lo que describes al responsable.",
+          "feedbackIncorrect": "Ese punto no corresponde al dosímetro de anillo: revisa qué lectura destacó y qué parte del cuerpo vigila.",
+          "help": "El anillo está en la mano del brazo extendido.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "prompt": "Caio recibió un informe con una lectura inusual. Ayúdalo a manejar la situación.",
+          "speaker": "caio",
+          "turns": [
+            {
+              "line": "Mi lectura de cuerpo entero salió mucho más alta que en meses anteriores. ¿Qué harías primero?",
+              "options": [
+                {
+                  "label": "Detenerte y llevar el informe al responsable de protección.",
+                  "correct": true,
+                  "reply": "De acuerdo, llevaré el informe hoy mismo."
+                },
+                {
+                  "label": "Esperar hasta el próximo mes para ver si la lectura se repite antes de avisar.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces esperaré al mes que viene."
+                },
+                {
+                  "label": "Atribuirlo a un dosímetro viejo y dejar pasar el asunto sin más.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces dejaré pasar el asunto."
+                }
+              ]
+            },
+            {
+              "line": "Hay un campo de observaciones en el registro. ¿Puedo ajustar el número a mi valor habitual?",
+              "options": [
+                {
+                  "label": "Ajústalo, siempre que anotes el motivo justo al lado.",
+                  "correct": false,
+                  "reply": "De acuerdo, lo ajustaré y anotaré el motivo."
+                },
+                {
+                  "label": "Ajústalo solo un poco para que se acerque a tu lectura habitual.",
+                  "correct": false,
+                  "reply": "De acuerdo, lo ajustaré solo un poco."
+                },
+                {
+                  "label": "Deja el valor intacto y entrégalo tal como está.",
+                  "correct": true,
+                  "reply": "De acuerdo, entregaré el número tal como está."
+                }
+              ]
+            },
+            {
+              "line": "Acabo de recordar que mi dosímetro quedó colgado dentro de la sala durante varios exámenes mientras yo estaba en la consola. ¿Lo cuento?",
+              "options": [
+                {
+                  "label": "Menciónalo solo si la lectura supera el límite anual de dosis.",
+                  "correct": false,
+                  "reply": "De acuerdo, solo lo mencionaré si supera el límite."
+                },
+                {
+                  "label": "Cuenta lo que recuerdas: fechas, lugar y tareas.",
+                  "correct": true,
+                  "reply": "De acuerdo, compartiré todos esos detalles."
+                },
+                {
+                  "label": "Omítelo: el responsable solo necesita el número del informe.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces solo llevaré el número."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Te detuviste, dejaste el valor intacto y compartiste lo que recordabas con el responsable.",
+          "feedbackIncorrect": "Repasa el turno: detente, describe lo que sabes y lleva el valor intacto al responsable de protección.",
+          "help": "Investigar la causa y revisar el dosímetro compete al responsable, no al estudiante.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Clasifica cada acción ante una lectura de dosis inusual.",
+          "categories": [
+            "Llevar al responsable",
+            "No hacer por tu cuenta"
+          ],
+          "items": [
+            {
+              "label": "Describir el periodo y la posición del dosímetro",
+              "category": "Llevar al responsable"
+            },
+            {
+              "label": "Entregar el registro con la lectura original",
+              "category": "Llevar al responsable"
+            },
+            {
+              "label": "Borrar la lectura del registro",
+              "category": "No hacer por tu cuenta"
+            },
+            {
+              "label": "Descartar la lectura como falla del dosímetro",
+              "category": "No hacer por tu cuenta"
+            },
+            {
+              "label": "Reducir el valor para que coincida con lo habitual",
+              "category": "No hacer por tu cuenta"
+            }
+          ],
+          "feedbackCorrect": "Separaste bien lo que va en el aviso de lo que nadie debe hacer por su cuenta.",
+          "feedbackIncorrect": "Pregúntate por cada acción: ¿informa los hechos al responsable o altera y justifica el valor por cuenta propia?",
+          "help": "Describir y entregar el original ayuda; borrar, editar o justificar solo, no.",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Evalúa cada afirmación sobre una lectura de dosis inusual.",
+          "statements": [
+            {
+              "text": "Una lectura alta por sí sola prueba que alguien superó el límite de dosis.",
+              "correct": false,
+              "feedback": "Falso: el número por sí solo no lo prueba; el responsable debe investigar."
+            },
+            {
+              "text": "El responsable revisa tanto la lectura como los hábitos de trabajo.",
+              "correct": true,
+              "feedback": "Verdadero: la investigación analiza ambos factores."
+            },
+            {
+              "text": "Un estudiante puede decidir por su cuenta la causa de una lectura alta.",
+              "correct": false,
+              "feedback": "Falso: la causa debe investigarse, no suponerse por un estudiante."
+            },
+            {
+              "text": "Describir lo que recuerdas del periodo ayuda en la revisión.",
+              "correct": true,
+              "feedback": "Verdadero: la posición, el lugar donde se guardó y las tareas ayudan a revisar el caso."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien lo que hace el estudiante de la función del responsable.",
+          "feedbackIncorrect": "Relee: el estudiante describe e informa; el responsable revisa el dosímetro y determina la causa.",
+          "help": "¿Quién investiga la causa?",
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Ante una lectura inusual, te detienes, describes lo que sabes y llevas el valor intacto al responsable de protección radiológica sin justificarlo, editarlo ni descartarlo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Detenerse y describir lo ocurrido también es protección radiológica."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una lectura del informe destaca frente a los valores habituales. ¿Cuál es el primer paso del estudiante?",
+          "options": [
+            {
+              "label": "Ajustar el valor a informes previos antes de hablar",
+              "correct": false,
+              "feedback": "Alterar el registro por tu cuenta oculta los hechos."
+            },
+            {
+              "label": "Explicar al equipo la causa como si fuera segura",
+              "correct": false,
+              "feedback": "Investigar la causa corresponde al responsable de protección."
+            },
+            {
+              "label": "Detenerse, describir y avisar al responsable",
+              "correct": true,
+              "feedback": "Exacto: el caso pasa a la persona encargada de investigar."
+            },
+            {
+              "label": "Esperar al próximo mes para comparar las lecturas",
+              "correct": false,
+              "feedback": "Esperar retrasa una revisión necesaria."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        },
+        {
+          "prompt": "¿Qué información ayuda a quien investigará la lectura?",
+          "options": [
+            {
+              "label": "Dónde estuvo el dosímetro y qué tareas se hicieron",
+              "correct": true,
+              "feedback": "Exacto: la ubicación y las tareas forman parte de la revisión."
+            },
+            {
+              "label": "Tu propia estimación de la dosis del paciente en el examen",
+              "correct": false,
+              "feedback": "Los estudiantes no calculan la dosis del paciente."
+            },
+            {
+              "label": "La suposición del estudiante sobre por qué salió alta",
+              "correct": false,
+              "feedback": "Las suposiciones no sustituyen los datos factuales."
+            },
+            {
+              "label": "Un número corregido para que parezca más habitual",
+              "correct": false,
+              "feedback": "El valor debe entregarse tal como está, sin ediciones."
+            }
+          ],
+          "sourceIds": [
+            "pmc-protecao-ir",
+            "pmc-dosimetro-controle"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: ante una lectura inusual, me detengo, describo y la llevo al...",
+          "item": {
+            "prompt": "Ante una lectura de dosis inusual, ¿a quién debes llevarla?",
+            "options": [
+              {
+                "label": "Al responsable de protección radiológica",
+                "correct": true,
+                "feedback": "Exacto: es quien investiga la lectura y las prácticas de trabajo."
+              },
+              {
+                "label": "Al paciente que realizó el examen",
+                "correct": false,
+                "feedback": "El paciente no participa en los registros de dosis del personal."
+              },
+              {
+                "label": "Al compañero del turno siguiente",
+                "correct": false,
+                "feedback": "Un compañero no investiga los registros de dosis."
+              },
+              {
+                "label": "A nadie hasta el próximo informe mensual",
+                "correct": false,
+                "feedback": "Esperar retrasa la investigación necesaria."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una compañera cree que su lectura es un error del dosímetro y quiere ignorarla. ¿Qué le sugieres?",
+            "options": [
+              {
+                "label": "Ignorarla, porque los dosímetros fallan con frecuencia",
+                "correct": false,
+                "feedback": "Descartar el valor oculta los hechos."
+              },
+              {
+                "label": "Llevar la lectura al responsable para su revisión",
+                "correct": true,
+                "feedback": "Exacto: revisar la lectura corresponde al responsable de protección."
+              },
+              {
+                "label": "Pedirle que edite el número directamente en el registro",
+                "correct": false,
+                "feedback": "Editar el registro no corresponde ni a ella ni a ti."
+              },
+              {
+                "label": "Cambiar el dosímetro y olvidar la lectura anterior",
+                "correct": false,
+                "feedback": "La lectura previa sigue en el registro y debe informarse."
+              }
+            ],
+            "sourceIds": [
+              "pmc-protecao-ir",
+              "pmc-dosimetro-controle"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

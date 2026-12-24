@@ -1,0 +1,2302 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m22",
+    "code": "M22",
+    "title": "Procesamiento, visualización e informática de la imagen",
+    "summary": "Qué hace el sistema antes de mostrar una imagen, cómo la exhibe el monitor y cómo viajan los estudios, incluidas copias y caídas del sistema, dentro de tu rol: observar, informar y seguir el procedimiento."
+  },
+  "sources": [
+    {
+      "id": "wikibooks-computer",
+      "title": "Basic Physics of Digital Radiography: The Computer",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Computer",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto consultado para datos factuales (histograma, tabla de consulta, filtros, compresión, PACS, RIS); sin reproducción de texto."
+    },
+    {
+      "id": "wikibooks-image",
+      "title": "Basic Physics of Digital Radiography: The Image",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Image",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto consultado para datos factuales (visualización, luz ambiental, ruido); sin reproducción de texto."
+    },
+    {
+      "id": "pmc-exposure-index",
+      "title": "Seibert JA, Morin RL. The standardized exposure index for digital radiography: an opportunity for optimization of radiation dose to the pediatric population",
+      "publisher": "Pediatric Radiology, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3076558/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado para datos factuales (análisis del histograma, región analizada, curva de conversión); sin reproducción de texto."
+    },
+    {
+      "id": "exam-prep-processing",
+      "title": "Image Processing and Post-processing (digital radiography study guide)",
+      "publisher": "Open Exam Prep",
+      "url": "https://open-exam-prep.com/study-guides/arrt-radiography/digital-imaging/image-processing-post-processing",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Guía de estudio abierta consultada para datos factuales (rango de interés, errores de histograma, realce de bordes y suavizado); sin reproducción de texto."
+    },
+    {
+      "id": "dicom-worklist",
+      "title": "DICOM PS3.4, Annex K: Basic Worklist Management Service",
+      "publisher": "NEMA, DICOM Standards Committee",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part04/sect_K.6.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Estándar internacional gratuito consultado para datos factuales; sin reproducción de texto."
+    },
+    {
+      "id": "dicom-about",
+      "title": "About DICOM: Overview",
+      "publisher": "DICOM Standards Committee (NEMA)",
+      "url": "https://www.dicomstandard.org/about",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para datos factuales; sin reproducción de texto."
+    },
+    {
+      "id": "dicom-deid",
+      "title": "DICOM PS3.15, Annex E: Attribute Confidentiality Profiles",
+      "publisher": "NEMA, DICOM Standards Committee",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part15/chapter_E.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Estándar internacional gratuito consultado para datos factuales (identificadores en el encabezado y texto incrustado en la imagen); sin reproducción de texto."
+    },
+    {
+      "id": "pmc-radiology-downtime",
+      "title": "Radiology department responses to system downtime and operations during a software transition (open-access article)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7891804",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado para datos factuales (procedimientos escritos de contingencia, escenarios por sistema, comunicación al equipo); sin reproducción de texto."
+    },
+    {
+      "id": "pmc-histogram-errors",
+      "title": "Lewis S, Pieterse T, Lawrence H. Retrospective evaluation of exposure indicators: a pilot study of exposure technique in digital radiography",
+      "publisher": "Journal of Medical Radiation Sciences, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6399191/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado para datos factuales (causas de error en el análisis del histograma: colimación, centraje, región anatómica incorrecta, metal); sin reproducción de texto."
+    },
+    {
+      "id": "aapm-tg270",
+      "title": "AAPM Report No. 270: Display Quality Assurance (Task Group 270)",
+      "publisher": "American Association of Physicists in Medicine",
+      "url": "https://www.aapm.org/pubs/reports/RPT_270.pdf",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Informe técnico abierto consultado para datos factuales (revisión visual con patrón de prueba, blancos de bajo contraste en tonos oscuros, luz ambiental y reflejos); sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m22-01",
+      "code": "M22.01",
+      "title": "Histograma y curva de presentación",
+      "objective": "Hoy aprenderás a explicar cómo el sistema encuentra el rango de interés y qué ocurre cuando interpreta mal el campo.",
+      "competency": "Explicar cómo el sistema encuentra el rango de interés y qué ocurre cuando interpreta mal el campo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen digital",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La imagen del simulador salió oscura, aunque Caio dice que la exposición estuvo bien. ¿Cómo puede verse oscura si llegó suficiente señal al detector?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Porque, antes de mostrar nada, el sistema decide qué valores representan la anatomía. Si elige mal ese rango, la pantalla la muestra mal."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Miremos el gráfico que usa el sistema para decidir. ¿Qué crees que cuenta?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El sistema busca el rango de la anatomía",
+        "body": "Un histograma cuenta píxeles por valor: la altura indica cuántos hay y el eje horizontal muestra el valor. Aquí, el valor sube con la exposición. A la izquierda está el pico de la zona colimada, casi sin señal. Al centro queda el grupo ancho de la anatomía: el rango de interés. A la derecha está el pico de radiación directa fuera del cuerpo. Una curva en S convierte ese rango en brillo. Un campo o región erróneos pueden desplazarlo.",
+        "keyPoints": [
+          "Rango de interés: valores de la anatomía, sin la zona colimada ni la radiación directa.",
+          "El sentido del valor depende del sistema: si baja con la exposición, los extremos se invierten.",
+          "Imagen extraña: describe el campo y el aspecto, y avisa al equipo."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05.04, una tabla de consulta (LUT) convierte valores de píxel en brillo en pantalla. ¿Qué recibe esa tabla como entrada?",
+          "options": [
+            {
+              "label": "El nombre del protocolo anatómico elegido",
+              "correct": false,
+              "feedback": "El protocolo orienta el procesamiento, pero la tabla de consulta convierte valores de píxel en brillo."
+            },
+            {
+              "label": "Los valores de píxel de la imagen",
+              "correct": true,
+              "feedback": "Exacto: la tabla de consulta toma cada valor de píxel y entrega un nivel de brillo para la pantalla."
+            },
+            {
+              "label": "La dosis de radiación que recibió el paciente",
+              "correct": false,
+              "feedback": "La tabla de consulta no conoce la dosis del paciente; trabaja directamente con los valores de píxel."
+            },
+            {
+              "label": "El tamaño del campo de visión (FOV) en centímetros",
+              "correct": false,
+              "feedback": "El campo de visión influye en el tamaño del píxel, no es la entrada que la tabla convierte."
+            }
+          ],
+          "help": "Piensa en qué almacena realmente la imagen en cada píxel.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "pmc-exposure-index"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula las partes del histograma y la curva tocando una etiqueta y su punto. En este esquema, el valor del píxel sube con la exposición.",
+          "diagramId": "histograma-e-lut",
+          "points": [
+            {
+              "label": "Zona colimada",
+              "x": 0.131,
+              "y": 0.375,
+              "where": "barra estrecha en el extremo izquierdo del eje"
+            },
+            {
+              "label": "Anatomía",
+              "x": 0.303,
+              "y": 0.492,
+              "where": "grupo ancho de barras en el centro del eje"
+            },
+            {
+              "label": "Radiación directa",
+              "x": 0.475,
+              "y": 0.625,
+              "where": "barra estrecha en el extremo derecho del eje"
+            },
+            {
+              "label": "Valores de interés",
+              "x": 0.409,
+              "y": 0.2,
+              "where": "extremo derecho del corchete azul en la parte superior"
+            },
+            {
+              "label": "Curva de conversión",
+              "x": 0.88,
+              "y": 0.207,
+              "where": "línea en S en el gráfico derecho, cerca del tramo alto"
+            }
+          ],
+          "distractors": [
+            "Dosis del paciente"
+          ],
+          "feedbackCorrect": "Muy bien: dos picos extremos sin anatomía, el grupo central y la curva que lo convierte en brillo.",
+          "feedbackIncorrect": "Al menos una etiqueta está mal ubicada: recuerda que el extremo de poca señal es la zona colimada y el de mucha señal es la radiación directa.",
+          "help": "En este gráfico, el valor sube con la exposición: poca señal en un extremo y mucha en el otro.",
+          "sourceIds": [
+            "pmc-exposure-index",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre cómo procesa el histograma el sistema.",
+          "statements": [
+            {
+              "text": "Una colimación deficiente puede hacer que el sistema elija mal el rango de interés.",
+              "correct": true,
+              "feedback": "Verdadero: un campo muy cerrado, muy abierto o descentrado causa errores frecuentes en el análisis del histograma."
+            },
+            {
+              "text": "Con un rango equivocado, la imagen puede verse oscura o clara pese a buena exposición.",
+              "correct": true,
+              "feedback": "Verdadero: la exposición del detector puede ser adecuada mientras la conversión a brillo sale mal."
+            },
+            {
+              "text": "La radiación directa fuera del cuerpo pertenece al rango de interés.",
+              "correct": false,
+              "feedback": "Falso: el rango de interés cubre solo la anatomía, excluyendo la zona colimada y la radiación directa."
+            },
+            {
+              "text": "La región anatómica elegida en el equipo no afecta el rango que encuentra el sistema.",
+              "correct": false,
+              "feedback": "Falso: elegir una región anatómica equivocada es una causa conocida de error en el rango de interés."
+            }
+          ],
+          "feedbackCorrect": "Relacionaste directamente la colimación y la región elegida con el rango que encuentra el sistema.",
+          "feedbackIncorrect": "Relee el concepto: el rango depende del campo y de la región elegida, y conserva solo la anatomía.",
+          "help": "Pregúntate por cada frase: ¿cambia el grupo de valores que el sistema trata como anatomía?",
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-exposure-index",
+            "pmc-histogram-errors"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Marca todas las situaciones que pueden hacer que el sistema interprete mal el rango de interés.",
+          "options": [
+            {
+              "label": "Campo colimado descentrado respecto a la región",
+              "correct": true,
+              "feedback": "Un campo colimado descentrado es una causa clásica de error en el rango de interés."
+            },
+            {
+              "label": "Una ventana más estrecha en la estación de visualización",
+              "correct": false,
+              "feedback": "La ventana actúa después, en la visualización; no cambia el rango que eligió el sistema."
+            },
+            {
+              "label": "Región anatómica equivocada elegida en el equipo",
+              "correct": true,
+              "feedback": "El sistema se apoya en la región seleccionada para analizar el histograma: región errónea, rango erróneo."
+            },
+            {
+              "label": "Dos exposiciones registradas en la misma placa de imagen",
+              "correct": true,
+              "feedback": "Una doble exposición mezcla valores de píxel en una misma placa y puede confundir el análisis."
+            },
+            {
+              "label": "Un nombre de paciente muy largo ingresado en el registro",
+              "correct": false,
+              "feedback": "El texto del registro nunca entra en el histograma de valores de píxel de la imagen."
+            }
+          ],
+          "feedbackCorrect": "Marcaste lo que altera los valores analizados y dejaste fuera lo que no los cambia.",
+          "feedbackIncorrect": "Relee el concepto: los errores vienen de lo que entra al histograma, como campo, región y exposiciones, no de la pantalla.",
+          "help": "Una causa válida debe cambiar los valores de píxel analizados, no solo cómo los muestra la pantalla.",
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-histogram-errors"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un equipo de otro fabricante hace que el valor del píxel baje cuando sube la exposición. ¿En qué extremo de su histograma queda el pico de radiación directa?",
+          "options": [
+            {
+              "label": "En el extremo de valores altos",
+              "correct": false,
+              "feedback": "En ese sistema invertido, el extremo de valores altos corresponde a la zona colimada, casi sin señal."
+            },
+            {
+              "label": "En el centro, dentro del grupo de anatomía",
+              "correct": false,
+              "feedback": "La radiación directa siempre aparece en un pico extremo, fuera del grupo de la anatomía."
+            },
+            {
+              "label": "En ninguno, porque no aparece en el gráfico",
+              "correct": false,
+              "feedback": "La radiación directa llega al detector y aparece en el histograma como un pico estrecho."
+            },
+            {
+              "label": "En el extremo de valores bajos",
+              "correct": true,
+              "feedback": "Exacto: si el valor del píxel baja al subir la exposición, la radiación máxima cae en el valor más bajo."
+            }
+          ],
+          "help": "Invierte el sentido: lo que antes era el extremo de mayor señal ahora recibe el valor numérico menor.",
+          "sourceIds": [
+            "pmc-exposure-index"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya entiendes qué eligió el sistema",
+        "body": "Ahora puedes explicar cómo el sistema ubica el rango de interés en el histograma y por qué un campo o región equivocados dejan la imagen muy oscura o muy clara. Si una imagen se ve extraña, la describes y llamas al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Describir con claridad el campo y el aspecto de la imagen ayuda muchísimo a quien va a investigar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué busca el sistema en el histograma de una imagen?",
+          "options": [
+            {
+              "label": "El rango de valores que representa la anatomía",
+              "correct": true,
+              "feedback": "Exacto: ubica el grupo de la anatomía para que la curva de brillo convierta ese rango."
+            },
+            {
+              "label": "El único píxel más brillante para fijar el brillo",
+              "correct": false,
+              "feedback": "El sistema evalúa todo un rango de valores, no un solo píxel brillante."
+            },
+            {
+              "label": "La dosis de radiación recibida por el paciente",
+              "correct": false,
+              "feedback": "El histograma grafica valores de píxel de la imagen y no mide directamente la dosis del paciente."
+            },
+            {
+              "label": "El valor del píxel más oscuro de toda la imagen",
+              "correct": false,
+              "feedback": "El valor más oscuro suele corresponder a la zona colimada, que queda fuera del rango de interés."
+            }
+          ],
+          "sourceIds": [
+            "pmc-exposure-index",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "prompt": "La exposición del detector fue adecuada, pero la imagen salió demasiado oscura. ¿Qué explicación encaja con esta lección?",
+          "options": [
+            {
+              "label": "La exposición fue adecuada, así que no puede verse oscura",
+              "correct": false,
+              "feedback": "Sí puede: la conversión a brillo depende del rango de interés elegido, no solo de la exposición."
+            },
+            {
+              "label": "La ventana de la estación alteró los valores guardados",
+              "correct": false,
+              "feedback": "La ventana cambia solo la visualización, no los valores guardados, y no causa un rango erróneo."
+            },
+            {
+              "label": "El rango de interés se leyó mal por campo o región",
+              "correct": true,
+              "feedback": "Exacto: un rango mal leído desplaza la conversión a brillo aun con exposición adecuada."
+            },
+            {
+              "label": "Los histogramas solo se usan en sistemas de película",
+              "correct": false,
+              "feedback": "Los histogramas pertenecen a los sistemas de radiografía digital tratados en esta lección."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "pmc-exposure-index",
+            "pmc-histogram-errors"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un histograma cuenta cuántos píxeles tienen cada...",
+          "item": {
+            "prompt": "¿Qué cuenta un histograma en una imagen digital?",
+            "options": [
+              {
+                "label": "Cuántas exposiciones se hicieron en el turno",
+                "correct": false,
+                "feedback": "Un histograma describe una sola imagen, no el total de exposiciones del turno."
+              },
+              {
+                "label": "Cuántos centímetros abarca el campo de visión",
+                "correct": false,
+                "feedback": "El campo de visión es una medida física, sin relación con lo que cuenta un histograma."
+              },
+              {
+                "label": "Cuántos píxeles comparten cada valor",
+                "correct": true,
+                "feedback": "Exacto: el gráfico muestra la frecuencia de cada valor de píxel en la imagen."
+              },
+              {
+                "label": "Cuántos pacientes esperan en la lista de trabajo",
+                "correct": false,
+                "feedback": "La lista de trabajo pertenece al flujo de programación, no al histograma de la imagen."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En simulación, la imagen del maniquí sale oscura y el campo colimado quedó muy descentrado. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Repito la exposición con mayor técnica por mi cuenta",
+                "correct": false,
+                "feedback": "Repetir por tu cuenta suma radiación innecesaria; el problema puede estar en el histograma, no en la técnica."
+              },
+              {
+                "label": "Describo el campo y el aspecto, y llamo al equipo",
+                "correct": true,
+                "feedback": "Exacto: describir lo ocurrido y pedir apoyo es tu rol; el equipo decide el siguiente paso."
+              },
+              {
+                "label": "Subo el brillo del monitor hasta que la imagen se vea bien",
+                "correct": false,
+                "feedback": "Ajustar el monitor oculta el síntoma sin corregir el error en el rango de interés."
+              },
+              {
+                "label": "La envío así y espero a ver si alguien reclama",
+                "correct": false,
+                "feedback": "Enviar la imagen sin informar deja que el problema avance a las etapas siguientes."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-02",
+      "code": "M22.02",
+      "title": "Realce de bordes y suavizado",
+      "objective": "Hoy aprenderás a distinguir el realce de bordes del suavizado y a indicar la contrapartida de cada uno.",
+      "competency": "Distinguir el realce de bordes del suavizado e identificar la contrapartida de cada uno.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen digital",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Apliqué un filtro a la imagen del simulador y el hueso quedó muy nítido, pero el fondo se volvió granulado. ¿Arruiné algo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "No la arruinaste; hiciste un intercambio. Todo filtro de imagen tiene un costo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira el mismo escalón de borde con tres tratamientos. ¿Qué cambia en cada perfil?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada filtro tiene un costo",
+        "body": "La figura muestra el mismo borde en tres perfiles. Eje horizontal: posición en el borde; eje vertical: valor del píxel. Arriba está el original, con una transición corta. En medio está el realce de bordes, que exagera el salto en el límite: los contornos se ven más nítidos, pero el ruido resalta más. Abajo está el suavizado, que ensancha la transición: baja el aspecto granulado, pero los detalles finos vecinos se funden. El protocolo del servicio define cuánto filtro aplicar.",
+        "keyPoints": [
+          "Realce de bordes: contornos más marcados, ruido más visible.",
+          "Suavizado: fondo más liso, detalles finos se funden entre sí.",
+          "La intensidad del filtro sigue el protocolo del servicio."
+        ],
+        "visual": "realce-e-suavizacao"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05.03 viste que la borrosidad reduce la nitidez. En un borde, ¿cómo se manifiesta esa pérdida de nitidez?",
+          "options": [
+            {
+              "label": "El borde se ve más brillante que el fondo circundante",
+              "correct": false,
+              "feedback": "Más brillo no equivale a menos nitidez; lo que cambia es el ancho de la transición."
+            },
+            {
+              "label": "El fondo alrededor del borde se ve mucho más granulado",
+              "correct": false,
+              "feedback": "El aspecto granulado es ruido, otro factor de calidad visto en M05.03."
+            },
+            {
+              "label": "La transición de claro a oscuro se extiende más",
+              "correct": true,
+              "feedback": "Exacto: un borde nítido cambia de claro a oscuro en poco espacio; uno borroso se extiende."
+            },
+            {
+              "label": "El borde desaparece por completo al subir el contraste",
+              "correct": false,
+              "feedback": "Subir el contraste no borra un borde ni mide la nitidez."
+            }
+          ],
+          "help": "Imagina tu mirada cruzando el borde del lado claro al lado oscuro.",
+          "sourceIds": [
+            "wikibooks-image",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada efecto visual según el filtro que lo produce.",
+          "categories": [
+            "Realce de bordes",
+            "Suavizado"
+          ],
+          "items": [
+            {
+              "label": "Hace que los contornos óseos se vean más nítidos",
+              "category": "Realce de bordes"
+            },
+            {
+              "label": "Reduce la textura granulada en el fondo",
+              "category": "Suavizado"
+            },
+            {
+              "label": "Hace que el moteado del fondo resalte más",
+              "category": "Realce de bordes"
+            },
+            {
+              "label": "Funde dos líneas finas vecinas en una sola",
+              "category": "Suavizado"
+            },
+            {
+              "label": "Exagera los saltos de tono justo en el límite",
+              "category": "Realce de bordes"
+            },
+            {
+              "label": "Ensancha la transición entre claro y oscuro",
+              "category": "Suavizado"
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad lo que marca contornos de lo que suaviza la imagen.",
+          "feedbackIncorrect": "Pregúntate por cada efecto: ¿marca más el borde o ensancha la transición y alisa el fondo?",
+          "help": "Un filtro acentúa los bordes; el otro promedia valores entre píxeles vecinos.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada filtro o ajuste con lo que produce.",
+          "pairs": [
+            {
+              "left": "Realce de bordes intenso",
+              "right": "Contornos marcados con fondo más granulado"
+            },
+            {
+              "left": "Suavizado intenso",
+              "right": "Fondo liso con detalles finos fundidos"
+            },
+            {
+              "left": "Perfil original de la figura",
+              "right": "Transición corta sin exagerar el borde"
+            },
+            {
+              "left": "Cuánto aplicar de cada filtro",
+              "right": "Sigue el protocolo definido por el servicio"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada filtro con su costo, el original con una transición corta y la intensidad con el protocolo.",
+          "feedbackIncorrect": "Relee el concepto: cada filtro intercambia una ventaja por un costo, y el protocolo fija la intensidad.",
+          "help": "Un filtro realza y el otro suaviza, y cada uno deja una contrapartida clara.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "exam-prep-processing"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En simulación, Duda aplica un suavizado intenso a una imagen granulada de un objeto de prueba. El fondo se ve limpio y liso, pero un alambre fino de prueba, antes muy visible, casi desaparece.",
+          "prompt": "¿Qué debe hacer Duda ahora?",
+          "options": [
+            {
+              "label": "Describir el efecto y preguntar a Caio qué protocolo aplica",
+              "correct": true,
+              "feedback": "Exacto: informa lo ocurrido y deja la elección del filtro al protocolo del servicio."
+            },
+            {
+              "label": "Subir el realce de bordes hasta que el alambre vuelva a verse",
+              "correct": false,
+              "feedback": "El realce puede recuperar el alambre, pero aumenta el ruido, y elegir filtros no le corresponde."
+            },
+            {
+              "label": "Enviar la imagen suavizada porque el fondo se ve muy limpio",
+              "correct": false,
+              "feedback": "Enviar la imagen sin informar deja pasar la pérdida de un detalle fino."
+            },
+            {
+              "label": "Repetir la exposición con mayor técnica para compensarlo",
+              "correct": false,
+              "feedback": "El alambre desapareció por el filtro, no por la exposición; repetir suma radiación sin motivo."
+            }
+          ],
+          "help": "El filtro ocultó el detalle fino; el protocolo del servicio fija el ajuste correcto.",
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "La misma adquisición se procesó de dos maneras. Evalúa cada afirmación.",
+          "statements": [
+            {
+              "text": "Con realce de bordes, el alambre se ve más nítido y el fondo más granulado.",
+              "correct": true,
+              "feedback": "Verdadero: el realce de bordes marca contornos y también hace más visible el ruido de fondo."
+            },
+            {
+              "text": "Con suavizado, el fondo se ve más limpio y líneas finas pueden fundirse.",
+              "correct": true,
+              "feedback": "Verdadero: el suavizado reduce el aspecto granulado a costa de la nitidez en detalles finos."
+            },
+            {
+              "text": "Con suavizado intenso, el granulado del fondo resalta mucho más que antes.",
+              "correct": false,
+              "feedback": "Falso: el suavizado reduce el granulado; el filtro que hace resaltar el ruido es el realce de bordes."
+            },
+            {
+              "text": "Cuánto aplicar de cada filtro sigue el protocolo del servicio.",
+              "correct": true,
+              "feedback": "Verdadero: la intensidad del filtro proviene del protocolo, y tú informas el efecto visual que observas."
+            }
+          ],
+          "feedbackCorrect": "Separaste qué gana cada filtro, qué cuesta y quién fija su intensidad.",
+          "feedbackIncorrect": "Relee el concepto: el realce acentúa bordes y ruido, el suavizado alisa y funde detalles, y el protocolo fija cuánto aplicar.",
+          "help": "Pregúntate por cada frase: ¿describe el realce de bordes, el suavizado o la norma del servicio?",
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya detectas la contrapartida del filtro",
+        "body": "Ahora puedes explicar qué hacen el realce de bordes y el suavizado en una imagen y qué cuesta cada uno. Tú informas el efecto visual que ves, mientras el protocolo del servicio define cuánto aplicar.",
+        "line": {
+          "speaker": "caio",
+          "text": "Ningún filtro es gratis: revisa siempre qué ganaste y qué cediste."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Dos líneas finas vecinas, bien separadas en el original, se funden en una sola tras el filtrado y el fondo se ve liso. ¿Qué filtro lo explica mejor?",
+          "options": [
+            {
+              "label": "Realce de bordes intenso",
+              "correct": false,
+              "feedback": "El realce marcaría contornos y dejaría el fondo más granulado, lo opuesto a este resultado."
+            },
+            {
+              "label": "Suavizado intenso",
+              "correct": true,
+              "feedback": "Exacto: el suavizado alisa el fondo y funde detalles finos cercanos entre sí."
+            },
+            {
+              "label": "Mayor exposición en el detector",
+              "correct": false,
+              "feedback": "Cambiar la exposición altera la señal que llega al detector; no funde líneas vecinas."
+            },
+            {
+              "label": "Cambio de ventana en la estación de visualización",
+              "correct": false,
+              "feedback": "Cambiar la ventana ajusta brillo y contraste en pantalla sin fundir detalles finos."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "prompt": "¿Cuál es el costo más probable de subir demasiado el realce de bordes?",
+          "options": [
+            {
+              "label": "Desaparecen detalles finos al ensancharse la transición",
+              "correct": false,
+              "feedback": "Ensanchar la transición de borde es el efecto del suavizado, no del realce de bordes."
+            },
+            {
+              "label": "Aumenta la exposición del detector junto con el filtro",
+              "correct": false,
+              "feedback": "El realce de bordes es posprocesamiento; nunca cambia la exposición que llegó al detector."
+            },
+            {
+              "label": "El archivo deja de guardar los valores originales de píxel",
+              "correct": false,
+              "feedback": "El realce cambia la presentación; los datos adquiridos permanecen guardados."
+            },
+            {
+              "label": "El ruido resalta más junto con los bordes marcados",
+              "correct": true,
+              "feedback": "Exacto: el realce de bordes marca contornos y vuelve más notorio el ruido al mismo tiempo."
+            }
+          ],
+          "sourceIds": [
+            "exam-prep-processing",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el realce de bordes marca los contornos, pero también hace resaltar más el...",
+          "item": {
+            "prompt": "Además de contornos más marcados, ¿qué otra cosa vuelve más visible el realce de bordes?",
+            "options": [
+              {
+                "label": "El ruido de la imagen",
+                "correct": true,
+                "feedback": "Exacto: el realce de bordes amplifica el ruido de la imagen junto con los bordes."
+              },
+              {
+                "label": "El tamaño del píxel",
+                "correct": false,
+                "feedback": "El tamaño del píxel proviene del campo de visión y la matriz; el filtro no lo modifica."
+              },
+              {
+                "label": "La dosis del paciente",
+                "correct": false,
+                "feedback": "La dosis del paciente no aparece como efecto de filtro en la imagen procesada."
+              },
+              {
+                "label": "El nombre del protocolo",
+                "correct": false,
+                "feedback": "El nombre del protocolo es un dato del encabezado, no un efecto visual del filtro."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una imagen de prueba, un alambre fino se ve nítido, pero el fondo está mucho más granulado que en el original. ¿Qué filtro se aplicó en exceso?",
+            "options": [
+              {
+                "label": "Suavizado",
+                "correct": false,
+                "feedback": "El suavizado alisaría el fondo y difuminaría el alambre, lo contrario de lo que ves."
+              },
+              {
+                "label": "Conversión a brillo en pantalla",
+                "correct": false,
+                "feedback": "La conversión a brillo no es uno de los dos filtros espaciales vistos en esta lección."
+              },
+              {
+                "label": "Compresión del archivo",
+                "correct": false,
+                "feedback": "La compresión cambia el tamaño del archivo y no acentúa bordes ni granulado."
+              },
+              {
+                "label": "Realce de bordes",
+                "correct": true,
+                "feedback": "Exacto: el realce de bordes marca el alambre y amplifica el aspecto granulado del fondo."
+              }
+            ],
+            "sourceIds": [
+              "exam-prep-processing"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-03",
+      "code": "M22.03",
+      "title": "El monitor de visualización",
+      "objective": "Hoy aprenderás a inspeccionar un patrón de prueba en el monitor y a reconocer la luz ambiental y los reflejos como problemas.",
+      "competency": "Inspeccionar un patrón de prueba del monitor y reconocer la luz ambiental y los reflejos como problemas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de visualización",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El archivo de la imagen está bien, pero en esta estación de visualización se ve lavado y plano. ¿Cambió el archivo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El archivo no cambió. Lo que cambia es lo que el monitor puede mostrar. Por eso revisamos el monitor primero."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hay un patrón de prueba diseñado justo para esto. ¿Qué crees que debe mostrar?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Inspeccionar el patrón e informar",
+        "body": "Los servicios revisan los monitores con un patrón de prueba. Los escalones de gris, del negro al blanco, deben distinguirse entre sí, sobre todo en los extremos oscuro y claro. Los cuadrados con un recuadro interior de bajo contraste muestran si el monitor revela diferencias sutiles, y los pares de líneas finas comprueban la nitidez. La luz ambiental se suma a la luz de la pantalla y lava los tonos oscuros; los reflejos producen el mismo efecto. Tu rol es observar e informar. La calibración del monitor corresponde a quien designe el servicio.",
+        "keyPoints": [
+          "Escalones distintos, recuadro interior visible y pares de líneas separados.",
+          "La luz ambiental y los reflejos ocultan los tonos oscuros.",
+          "Tu rol es observar e informar, no calibrar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05.04, la ventana cambia la visualización sin alterar los valores guardados. Si un monitor no distingue tonos de gris vecinos, ¿qué pasa con los datos guardados?",
+          "options": [
+            {
+              "label": "Los valores de píxel guardados cambian para igualar los tonos",
+              "correct": false,
+              "feedback": "Un monitor nunca reescribe el archivo de imagen; solo muestra lo que recibe."
+            },
+            {
+              "label": "Siguen intactos en el archivo; solo empeora la visualización",
+              "correct": true,
+              "feedback": "Exacto: el monitor limita lo que ves, mientras el archivo conserva los valores originales."
+            },
+            {
+              "label": "El archivo de imágenes borra los tonos que no puede mostrar",
+              "correct": false,
+              "feedback": "El archivo guarda los valores de píxel sin consultar qué puede mostrar un monitor concreto."
+            },
+            {
+              "label": "La dosis del paciente sube sola para compensar la pantalla",
+              "correct": false,
+              "feedback": "El monitor no tiene relación con la dosis, que ocurrió durante la adquisición."
+            }
+          ],
+          "help": "Piensa dónde viven realmente los valores de píxel: ¿en el archivo o en el cristal?",
+          "sourceIds": [
+            "wikibooks-image",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la parte del patrón de prueba que comprueba si cada tono de gris se distingue de su vecino, del negro al blanco.",
+          "diagramId": "monitor-e-padrao-de-teste",
+          "regions": [
+            {
+              "label": "Barra de escalones de gris",
+              "x": 0.2625,
+              "y": 0.4958,
+              "width": 0.6,
+              "height": 0.2167,
+              "correct": true
+            },
+            {
+              "label": "Cuadrado oscuro con recuadro interior",
+              "x": 0.2437,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Cuadrado claro con recuadro interior",
+              "x": 0.4188,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Pares de líneas finas",
+              "x": 0.5875,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Reflejo brillante en la esquina",
+              "x": 0.7844,
+              "y": 0.0708,
+              "width": 0.1625,
+              "height": 0.2167
+            }
+          ],
+          "feedbackCorrect": "Muy bien: cada escalón debe distinguirse de su vecino, sobre todo cerca del negro y del blanco.",
+          "feedbackIncorrect": "Esa zona evalúa otra cosa: busca la fila de tonos que va del negro al blanco.",
+          "help": "Busca la secuencia de cuadros que avanza del más oscuro al más claro.",
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Marca todo lo que debes informar al inspeccionar el patrón de prueba.",
+          "options": [
+            {
+              "label": "Dos escalones de gris vecinos que se ven idénticos",
+              "correct": true,
+              "feedback": "Cada escalón debe distinguirse de su vecino; dos escalones confundidos deben informarse."
+            },
+            {
+              "label": "La hora que marca el reloj de la estación en la esquina",
+              "correct": false,
+              "feedback": "El reloj del sistema no tiene relación con la calidad de visualización del monitor."
+            },
+            {
+              "label": "Un recuadro interior de bajo contraste que no aparece",
+              "correct": true,
+              "feedback": "Si el recuadro interior desaparece, el monitor puede ocultar diferencias sutiles de contraste."
+            },
+            {
+              "label": "Pares de líneas finas que se ven borrosos juntos",
+              "correct": true,
+              "feedback": "Los pares de líneas deben verse separados; si se ven borrosos indican pérdida de nitidez."
+            },
+            {
+              "label": "El color del marco de plástico alrededor de la pantalla",
+              "correct": false,
+              "feedback": "El color del marco no cambia la imagen diagnóstica que muestra la pantalla."
+            },
+            {
+              "label": "El reflejo de una ventana cruzando el monitor",
+              "correct": true,
+              "feedback": "Los reflejos lavan los tonos oscuros y siempre deben informarse."
+            }
+          ],
+          "feedbackCorrect": "Señalaste todo lo que afecta la visualización en pantalla y descartaste detalles ajenos.",
+          "feedbackIncorrect": "Relee el concepto: informa escalones confundidos, recuadros invisibles, líneas borrosas y reflejos, no el marco ni el reloj.",
+          "help": "Informa todo lo que pueda ocultar detalles de la imagen, no elementos fuera de ella.",
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "Caio revisa contigo el monitor de la estación de visualización. Guíalo sobre cómo informarlo.",
+          "turns": [
+            {
+              "line": "El recuadro interior de bajo contraste dentro del cuadrado oscuro apenas se ve en este monitor. ¿Qué haces?",
+              "options": [
+                {
+                  "label": "Subo el brillo hasta que el recuadro interior se distinga bien.",
+                  "correct": false,
+                  "reply": "Bien, subiré el brillo a ver si logra aparecer."
+                },
+                {
+                  "label": "Describo lo que vi y llamo al responsable del monitor.",
+                  "correct": true,
+                  "reply": "Entendido. Anotaré lo que viste y avisaré a la persona encargada."
+                },
+                {
+                  "label": "Lo dejo así porque el archivo de imagen está intacto y eso basta.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces seguiremos usando esta estación tal como está."
+                }
+              ]
+            },
+            {
+              "line": "La luz de la ventana da directo en la pantalla y produce reflejo en la esquina. ¿Podemos revisar imágenes así?",
+              "options": [
+                {
+                  "label": "Sigo revisando de todos modos e inclino la cabeza para mirar de lado.",
+                  "correct": false,
+                  "reply": "Me inclinaré hacia un costado y seguiré revisando, entonces."
+                },
+                {
+                  "label": "Giro el monitor hacia el otro lado del escritorio ahora mismo.",
+                  "correct": false,
+                  "reply": "Ayúdame a mover el escritorio hacia el otro rincón, entonces."
+                },
+                {
+                  "label": "Informo del reflejo y pido que la supervisión decida.",
+                  "correct": true,
+                  "reply": "Enviaré un aviso a la supervisión ahora mismo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Inspeccionaste, informaste con claridad y dejaste los ajustes del monitor y de la sala al personal designado.",
+          "feedbackIncorrect": "Repasa ese turno: tu rol es observar e informar, sin calibrar monitores ni reorganizar la sala por tu cuenta.",
+          "help": "Piensa en quién está autorizado para ajustar monitores y la iluminación de la sala.",
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "hotspot",
+          "role": "transfer",
+          "prompt": "En otra sala, la luz del techo se refleja en la pantalla y afecta más los tonos oscuros. Toca la parte del patrón que revisas primero para notar ese efecto.",
+          "diagramId": "monitor-e-padrao-de-teste",
+          "regions": [
+            {
+              "label": "Cuadrado oscuro con recuadro interior",
+              "x": 0.2437,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167,
+              "correct": true
+            },
+            {
+              "label": "Cuadrado claro con recuadro interior",
+              "x": 0.4188,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Pares de líneas finas",
+              "x": 0.5875,
+              "y": 0.1,
+              "width": 0.1625,
+              "height": 0.2167
+            },
+            {
+              "label": "Reflejo brillante en la esquina",
+              "x": 0.7844,
+              "y": 0.0708,
+              "width": 0.1625,
+              "height": 0.2167
+            }
+          ],
+          "feedbackCorrect": "Muy bien: el recuadro interior de bajo contraste dentro del cuadrado oscuro es el primero en desaparecer con luz ambiental intensa.",
+          "feedbackIncorrect": "Esa zona no evalúa contraste sutil en tonos oscuros: busca el blanco de bajo contraste en el cuadrado más oscuro.",
+          "help": "Piensa qué extremo de la escala de grises lava primero la luz ambiental.",
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Observas e informas",
+        "body": "Ahora puedes inspeccionar un patrón de prueba, reconocer la luz ambiental y los reflejos como problemas de visualización e informarlos con claridad. La calibración y los cambios en la sala corresponden al personal designado.",
+        "line": {
+          "speaker": "lia",
+          "text": "Mirar con atención e informar con claridad es justo lo que el equipo espera de ti."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Dos escalones de gris vecinos en el patrón de prueba se ven idénticos. ¿Qué debes hacer?",
+          "options": [
+            {
+              "label": "Ajustar el brillo del monitor hasta que se separen",
+              "correct": false,
+              "feedback": "Ajustar el monitor corresponde al personal designado y tocar controles puede ocultar un problema mayor."
+            },
+            {
+              "label": "Considerarlo bien porque el archivo guardado está intacto",
+              "correct": false,
+              "feedback": "Un archivo intacto no arregla la visualización: quien revisa el estudio depende de la pantalla."
+            },
+            {
+              "label": "Describir lo que vi y avisar a la supervisión",
+              "correct": true,
+              "feedback": "Exacto: informas el hallazgo para que el personal designado decida la calibración."
+            },
+            {
+              "label": "Borrar el archivo del patrón de prueba de la estación",
+              "correct": false,
+              "feedback": "Borrar el patrón no resuelve nada y elimina la herramienta de inspección."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg270"
+          ]
+        },
+        {
+          "prompt": "¿Por qué la luz ambiental dificulta ver los tonos oscuros?",
+          "options": [
+            {
+              "label": "Se suma a la luz de la pantalla y lava los tonos oscuros",
+              "correct": true,
+              "feedback": "Exacto: la luz de la sala eleva el brillo de las zonas negras y hace parecidos los tonos oscuros."
+            },
+            {
+              "label": "Cambia los valores de píxel guardados en el archivo",
+              "correct": false,
+              "feedback": "La luz de la sala actúa sobre la superficie de la pantalla y nunca cambia los valores guardados."
+            },
+            {
+              "label": "Reduce la exposición del detector en el examen original",
+              "correct": false,
+              "feedback": "La adquisición ya ocurrió; la luz de la sala de visualización no puede cambiarla."
+            },
+            {
+              "label": "Solo afecta los tonos blancos más brillantes de la pantalla",
+              "correct": false,
+              "feedback": "La luz ambiental perjudica sobre todo los tonos oscuros al reducir el contraste cerca del negro."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg270",
+            "wikibooks-image"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el recuadro interior de bajo contraste dentro de cada cuadrado debe ser...",
+          "item": {
+            "prompt": "¿Qué comprueba el recuadro interior de bajo contraste dentro de un cuadrado del patrón de prueba?",
+            "options": [
+              {
+                "label": "Si el archivo guarda mayor profundidad de bits por píxel",
+                "correct": false,
+                "feedback": "La profundidad de bits pertenece al archivo; el patrón evalúa el rendimiento del monitor."
+              },
+              {
+                "label": "Si la técnica de exposición correspondió a la región",
+                "correct": false,
+                "feedback": "La técnica de exposición no aparece en un patrón de prueba del monitor."
+              },
+              {
+                "label": "Si el nombre del paciente se muestra con nitidez",
+                "correct": false,
+                "feedback": "El patrón consta de tonos y líneas, sin datos de pacientes."
+              },
+              {
+                "label": "Si el monitor revela diferencias sutiles de tono",
+                "correct": true,
+                "feedback": "Exacto: ver el recuadro interior confirma que el monitor separa pequeños saltos de contraste."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg270"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la sala de visualización, una lámpara nueva se refleja directamente en el monitor. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Giro el monitor por mi cuenta para evitar el reflejo",
+                "correct": false,
+                "feedback": "Mover un equipo compartido por tu cuenta puede afectar el espacio de trabajo."
+              },
+              {
+                "label": "Informo del reflejo y dejo la decisión a la supervisión",
+                "correct": true,
+                "feedback": "Exacto: informas el reflejo y dejas que la supervisión decida cómo resolver la iluminación."
+              },
+              {
+                "label": "Lo ignoro porque el archivo de imagen no cambia",
+                "correct": false,
+                "feedback": "El archivo permanece intacto, pero el reflejo empeora lo que cualquiera ve en la pantalla."
+              },
+              {
+                "label": "Subo el brillo de la pantalla hasta tapar el reflejo",
+                "correct": false,
+                "feedback": "Subir el brillo no elimina el reflejo y sale de tu rol de informar."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg270",
+              "wikibooks-image"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-04",
+      "code": "M22.04",
+      "title": "Cómo viaja una solicitud",
+      "objective": "Hoy aprenderás a ordenar el recorrido desde el registro hasta la imagen archivada e indicar dónde nace cada traspaso de datos.",
+      "competency": "Ordenar el recorrido desde el registro hasta la imagen archivada e identificar dónde nace cada traspaso de datos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recepción y sala de imagen",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "Disculpe, mi médico pidió una radiografía y dijo que los resultados quedan en el sistema. ¿Cómo llega esa solicitud hasta el equipo?",
+            "name": "Sra. Marta"
+          },
+          {
+            "speaker": "duda",
+            "text": "No sé explicárselo con claridad, Sra. Marta. Déjeme preguntarle a Caio."
+          },
+          {
+            "speaker": "caio",
+            "text": "Son cinco etapas conectadas por traspasos de datos. Saber dónde nace cada dato te ayuda a detectar errores rápido."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cinco etapas, cuatro traspasos",
+        "body": "El registro y la solicitud anotan quién es el paciente y qué examen se pidió. La lista de trabajo (Modality Worklist) muestra esa solicitud en el equipo de rayos X sin volver a escribirla. El equipo añade los datos de adquisición a la imagen y envía el archivo DICOM. El archivo de imágenes, el sistema PACS, guarda el estudio. La estación de visualización lo recupera y muestra. Cada flecha es un traspaso: la solicitud llega tal como se registró y la imagen lleva esos datos en su encabezado DICOM. Por eso la verificación empieza en el origen.",
+        "keyPoints": [
+          "Registro, lista de trabajo, equipo de rayos X, archivo y estación.",
+          "El encabezado DICOM lleva la identificación y los datos de adquisición.",
+          "La solicitud llega exactamente como fue registrada."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05.05, el número de acceso aparece en el encabezado DICOM. ¿Qué identifica?",
+          "options": [
+            {
+              "label": "Una serie específica dentro de un examen",
+              "correct": false,
+              "feedback": "Cada serie tiene sus propios identificadores, distintos del número de acceso de la solicitud."
+            },
+            {
+              "label": "Al paciente en todos los exámenes que se ha hecho",
+              "correct": false,
+              "feedback": "El paciente se identifica por nombre e identificador de paciente en el nivel superior."
+            },
+            {
+              "label": "La solicitud de examen a nivel del estudio",
+              "correct": true,
+              "feedback": "Exacto: el número de acceso sigue la solicitud de examen e identifica ese estudio."
+            },
+            {
+              "label": "La instancia única de cada imagen individual",
+              "correct": false,
+              "feedback": "Cada imagen tiene su propio identificador único de instancia en el nivel más específico."
+            }
+          ],
+          "help": "Recuerda los cuatro niveles jerárquicos: paciente, estudio, serie e imagen.",
+          "sourceIds": [
+            "dicom-about",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula las cinco etapas del recorrido de la solicitud tocando cada etiqueta y su bloque.",
+          "diagramId": "fluxo-ris-pacs",
+          "points": [
+            {
+              "label": "Registro y solicitud",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "arriba a la izquierda, la hoja con un bolígrafo",
+              "alvo": "Cadastro e pedido"
+            },
+            {
+              "label": "Lista de trabajo",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "arriba en el centro, el cuadro con marcas de visto",
+              "alvo": "Lista de trabalho"
+            },
+            {
+              "label": "Equipo de rayos X",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "arriba a la derecha, el símbolo ámbar de radiación",
+              "alvo": "Equipamento de raios X"
+            },
+            {
+              "label": "Archivo de imágenes",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "abajo a la derecha, dos marcos superpuestos",
+              "alvo": "Arquivo de imagens"
+            },
+            {
+              "label": "Estación de visualización",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "abajo en el centro, la pantalla con una marca de visto",
+              "alvo": "Estação de visualização"
+            }
+          ],
+          "distractors": [
+            "Impresora de película"
+          ],
+          "feedbackCorrect": "Muy bien: la solicitud nace en el registro y termina como estudio visible tras pasar por el equipo y el archivo.",
+          "feedbackIncorrect": "Al menos una etiqueta está mal ubicada: sigue las flechas desde donde nace la solicitud hasta donde se ve el estudio.",
+          "help": "Empieza en el bloque donde se ingresa la solicitud y sigue las flechas.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena lo que aporta cada etapa al examen según la secuencia de esta lección.",
+          "items": [
+            "El registro y la solicitud anotan el paciente y el examen",
+            "La lista de trabajo muestra la solicitud en el equipo",
+            "El equipo de rayos X añade datos de adquisición a la imagen",
+            "El archivo de imágenes guarda el estudio completo",
+            "La estación de visualización recupera el estudio del archivo"
+          ],
+          "feedbackCorrect": "Muy bien: cada etapa aporta su parte y entrega el estudio a la siguiente.",
+          "feedbackIncorrect": "Revisa de nuevo: la solicitud nace en el registro y la estación solo puede recuperar un estudio ya archivado.",
+          "help": "Pregúntate en cada paso: ¿qué debe existir antes de que esto pueda ocurrir?",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer",
+            "dicom-about"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre cómo viajan los datos por el recorrido.",
+          "statements": [
+            {
+              "text": "El equipo recibe los datos de la solicitud tal como se ingresaron en el registro.",
+              "correct": true,
+              "feedback": "Verdadero: la lista de trabajo envía la solicitud sin volver a escribirla, con todo lo registrado."
+            },
+            {
+              "text": "La estación de visualización corrige sola un nombre mal escrito del registro.",
+              "correct": false,
+              "feedback": "Falso: la estación muestra lo que recibe; el personal autorizado debe corregir errores del registro."
+            },
+            {
+              "text": "La lista de trabajo añade los datos de adquisición directamente a la imagen.",
+              "correct": false,
+              "feedback": "Falso: el equipo de rayos X añade los datos de adquisición; la lista solo muestra la solicitud."
+            },
+            {
+              "text": "El archivo de imágenes es la etapa donde se origina la solicitud de examen.",
+              "correct": false,
+              "feedback": "Falso: la solicitud nace en el registro; el archivo solo guarda los estudios tras la adquisición."
+            }
+          ],
+          "feedbackCorrect": "Identificaste con exactitud dónde nace cada dato y hacia dónde viaja.",
+          "feedbackIncorrect": "Relee el concepto: cada dato nace en una etapa y avanza sin que las etapas siguientes lo corrijan.",
+          "help": "Pregúntate por cada frase: ¿en qué etapa se origina ese dato?",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-worklist",
+            "dicom-about"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "duda",
+          "prompt": "Duda está en la sala de imagen y necesita ayuda con una paciente simulada que no aparece en la lista de trabajo.",
+          "turns": [
+            {
+              "line": "La paciente está aquí, pero no veo su nombre en la lista de trabajo del equipo. ¿Puedo escribir un registro nuevo para no atrasarnos?",
+              "options": [
+                {
+                  "label": "Escribe solo su nombre y deja que el equipo complete el resto luego.",
+                  "correct": false,
+                  "reply": "Bien, escribiré solo su nombre y dejaré el resto en blanco."
+                },
+                {
+                  "label": "Elige en la lista de trabajo a alguien con un nombre parecido.",
+                  "correct": false,
+                  "reply": "Hay un nombre muy parecido aquí, así que elegiré ese."
+                },
+                {
+                  "label": "Informa que falta la solicitud y pide apoyo al equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo, describiré lo que veo y llamaré al equipo."
+                }
+              ]
+            },
+            {
+              "line": "El equipo dice que la solicitud ya está en la lista de trabajo. ¿Qué debo comprobar antes de exponer?",
+              "options": [
+                {
+                  "label": "Verifica dos identificadores de la paciente contra la pantalla.",
+                  "correct": true,
+                  "reply": "Le pediré su nombre completo y su fecha de nacimiento, entonces."
+                },
+                {
+                  "label": "Empieza de inmediato porque el equipo ya resolvió todo el problema.",
+                  "correct": false,
+                  "reply": "Si el equipo ya lo solucionó, empezaré el examen de una vez."
+                },
+                {
+                  "label": "Confía en el nombre en pantalla sin preguntarle nada más a la paciente.",
+                  "correct": false,
+                  "reply": "Como el nombre ya está en pantalla, no le preguntaré de nuevo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Te detuviste, informaste la solicitud faltante y verificaste dos identificadores antes de exponer.",
+          "feedbackIncorrect": "Repasa ese turno: una ausencia en la lista va al equipo, y verificar a la paciente contra la pantalla sigue siendo obligatorio antes de exponer.",
+          "help": "Piensa en quién puede crear o corregir registros y qué debes verificar antes de exponer.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya puedes rastrear la solicitud",
+        "body": "Ahora puedes ordenar las cinco etapas, decir qué aporta cada una y ubicar dónde nace cada dato. Un registro faltante o erróneo se informa al equipo en lugar de editarlo por tu cuenta.",
+        "line": {
+          "speaker": "caio",
+          "text": "Verificar en el origen ahorra muchas búsquedas al final del camino."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿En qué etapa nacen los datos de adquisición que lleva el encabezado DICOM de la imagen?",
+          "options": [
+            {
+              "label": "En la lista de trabajo",
+              "correct": false,
+              "feedback": "La lista de trabajo entrega la solicitud programada antes de que haya adquisición."
+            },
+            {
+              "label": "En el registro y la solicitud",
+              "correct": false,
+              "feedback": "El registro anota los datos del paciente y la solicitud, no los parámetros de adquisición."
+            },
+            {
+              "label": "En la estación de visualización",
+              "correct": false,
+              "feedback": "La estación recupera y muestra estudios terminados sin añadir datos de adquisición."
+            },
+            {
+              "label": "En el equipo de rayos X",
+              "correct": true,
+              "feedback": "Exacto: el equipo de rayos X adjunta los datos de adquisición a la imagen antes de enviarla."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-about"
+          ]
+        },
+        {
+          "prompt": "El nombre de un paciente se ingresó mal en el registro y nadie lo notó. ¿Con qué nombre llegará probablemente la imagen al archivo?",
+          "options": [
+            {
+              "label": "Con un nombre corregido solo por la estación",
+              "correct": false,
+              "feedback": "La estación solo recupera y muestra estudios; no corrige errores del registro."
+            },
+            {
+              "label": "Con el mismo nombre mal escrito del registro",
+              "correct": true,
+              "feedback": "Exacto: la solicitud viaja tal como se registró y la imagen lleva ese dato, por eso se verifica en el origen."
+            },
+            {
+              "label": "Con un nombre genérico elegido por el equipo",
+              "correct": false,
+              "feedback": "El equipo de rayos X usa los datos de la solicitud recibida y no inventa nombres."
+            },
+            {
+              "label": "Sin nombre, porque el archivo rechaza errores",
+              "correct": false,
+              "feedback": "El archivo guarda estudios con los datos recibidos en el encabezado sin juzgar la ortografía."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-worklist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la lista de trabajo muestra la solicitud programada en el...",
+          "item": {
+            "prompt": "¿En qué etapa aparece la solicitud para quien va a adquirir la imagen?",
+            "options": [
+              {
+                "label": "En el archivo de imágenes tras el examen",
+                "correct": false,
+                "feedback": "El archivo guarda estudios terminados; no muestra solicitudes al operador."
+              },
+              {
+                "label": "En la estación de visualización antes del examen",
+                "correct": false,
+                "feedback": "La estación de visualización muestra estudios solo después de existir las imágenes."
+              },
+              {
+                "label": "En el encabezado DICOM de una imagen no tomada",
+                "correct": false,
+                "feedback": "No hay imagen, ni por tanto encabezado DICOM, antes de la adquisición."
+              },
+              {
+                "label": "En la lista de trabajo del equipo de rayos X",
+                "correct": true,
+                "feedback": "Exacto: la lista de trabajo presenta la solicitud para seleccionar el examen."
+              }
+            ],
+            "sourceIds": [
+              "dicom-worklist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Qué etapa envía la imagen completada al archivo de imágenes?",
+            "options": [
+              {
+                "label": "La lista de trabajo",
+                "correct": false,
+                "feedback": "La lista de trabajo envía solicitudes al equipo y no transmite imágenes."
+              },
+              {
+                "label": "El equipo de rayos X",
+                "correct": true,
+                "feedback": "Exacto: el equipo añade los datos de adquisición y transmite el archivo DICOM."
+              },
+              {
+                "label": "La estación de visualización",
+                "correct": false,
+                "feedback": "La estación recupera estudios desde el archivo en lugar de enviar estudios nuevos."
+              },
+              {
+                "label": "El registro y la solicitud",
+                "correct": false,
+                "feedback": "El registro anota datos del paciente y del examen; nunca envía imágenes."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer",
+              "dicom-about"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-05",
+      "code": "M22.05",
+      "title": "Compresión y exportación",
+      "objective": "Hoy aprenderás a distinguir la compresión sin pérdida de la compresión con pérdida y a revisar los identificadores al exportar.",
+      "competency": "Distinguir la compresión sin pérdida de la compresión con pérdida y revisar los identificadores al exportar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de informática del servicio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Necesito compartir un estudio del simulador con la clase y el archivo es enorme. ¿Podemos reducir su tamaño?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Podemos, pero hay dos formas de comprimir y una descarta datos. Además, la copia conserva el nombre del paciente si no revisamos."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Observa las tres copias de la misma imagen y sus barras de tamaño. ¿Qué intercambia cada una?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Más pequeño, sin perder lo esencial",
+        "body": "La compresión reduce el tamaño del archivo, como muestran las barras. Sin pérdida, la imagen vuelve idéntica al original. Con pérdida, el archivo queda aún más pequeño, pero parte de los datos no regresa: en la figura, una compresión con pérdida intensa produce bloques. El servicio decide cuándo y cuánta pérdida se permite. Antes de exportar, revisa los identificadores en el encabezado DICOM y también en la propia imagen, donde puede haber texto incrustado.",
+        "keyPoints": [
+          "Sin pérdida: idéntica. Con pérdida: archivo más pequeño, pérdida permanente de datos.",
+          "El servicio define cuándo y cuánta compresión con pérdida se permite.",
+          "Revisa tanto el encabezado DICOM como la propia imagen."
+        ],
+        "visual": "compressao-de-imagem"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05.02, una matriz tiene N píxeles por lado. Sin compresión y con igual profundidad de bits, ¿qué pasa con el tamaño del archivo si la matriz pasa de 1000 a 2000 píxeles por lado?",
+          "options": [
+            {
+              "label": "El archivo ocupa el doble de espacio de almacenamiento",
+              "correct": false,
+              "feedback": "Cada lado se duplica y la imagen tiene dos dimensiones, así que el total se cuadruplica."
+            },
+            {
+              "label": "El archivo ocupa el mismo espacio de almacenamiento",
+              "correct": false,
+              "feedback": "Más píxeles implican más valores guardados, por lo que el archivo sin compresión crece."
+            },
+            {
+              "label": "El archivo ocupa la mitad de espacio de almacenamiento",
+              "correct": false,
+              "feedback": "Añadir píxeles nunca reduce el tamaño de un archivo de imagen sin compresión."
+            },
+            {
+              "label": "El archivo ocupa cuatro veces más espacio",
+              "correct": true,
+              "feedback": "Exacto: duplicar los píxeles en ambas direcciones produce cuatro veces más píxeles."
+            }
+          ],
+          "help": "Cuenta cuántos píxeles totales tiene la imagen cuando ambos lados se duplican.",
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con las palabras del banco.",
+          "text": "Con compresión {{1}}, la imagen vuelve idéntica; con compresión {{2}}, parte de los datos nunca regresa.",
+          "answers": [
+            "sin pérdida",
+            "con pérdida"
+          ],
+          "distractors": [
+            "manual",
+            "doble",
+            "automática"
+          ],
+          "feedbackCorrect": "Exacto: sin pérdida devuelve el original intacto, mientras que con pérdida cede parte de los datos.",
+          "feedbackIncorrect": "Fíjate en los nombres: una no pierde nada y restaura todo; la otra descarta datos.",
+          "help": "¿Qué tipo de compresión restaura la imagen bit a bit?",
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre compresión y copias exportadas.",
+          "statements": [
+            {
+              "text": "La compresión sin pérdida devuelve una imagen idéntica al original.",
+              "correct": true,
+              "feedback": "Sin pérdida conserva cada bit, por lo que la imagen restaurada coincide exactamente con la original."
+            },
+            {
+              "text": "La compresión con pérdida cambia fidelidad por un archivo menor.",
+              "correct": true,
+              "feedback": "Con pérdida descarta parte de los datos para ocupar menos espacio y transferir más rápido."
+            },
+            {
+              "text": "Quien exporta una copia elige por su cuenta la tasa de compresión.",
+              "correct": false,
+              "feedback": "El servicio fija la tasa de compresión y cuándo se permite la compresión con pérdida."
+            },
+            {
+              "text": "La compresión sin pérdida también reduce el tamaño del archivo.",
+              "correct": true,
+              "feedback": "Sin pérdida también achica el archivo, aunque menos que con pérdida, conservando todos los valores."
+            },
+            {
+              "text": "Al exportar, revisa si hay texto incrustado en la propia imagen.",
+              "correct": true,
+              "feedback": "El encabezado no es el único sitio: puede haber identificadores incrustados en la propia imagen."
+            },
+            {
+              "text": "Una vez limpio el encabezado, la imagen no requiere revisión visual.",
+              "correct": false,
+              "feedback": "La revisión visual sigue siendo necesaria porque puede quedar texto del paciente en los píxeles."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien cómo funciona la compresión de las reglas del servicio y la revisión de identificadores.",
+          "feedbackIncorrect": "Relee el concepto: sin pérdida frente a con pérdida, quién fija la tasa y dónde revisar la identificación.",
+          "help": "Lee cada afirmación con calma antes de tocar verdadero o falso.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-deid"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Duda está exportando un estudio de simulación para clase. El servicio le indicó usar el flujo de exportación anonimizada. Al abrir la copia, ve el nombre de la paciente simulada incrustado en una esquina de la imagen.",
+          "prompt": "¿Qué debe hacer Duda ahora?",
+          "options": [
+            {
+              "label": "Detenerse, describir lo que vio y pedir apoyo antes de enviar",
+              "correct": true,
+              "feedback": "Exacto: los identificadores incrustados exigen una decisión del servicio, e informar es su rol."
+            },
+            {
+              "label": "Enviar la copia porque el flujo ya limpió el encabezado DICOM",
+              "correct": false,
+              "feedback": "Limpiar el encabezado DICOM deja visible el nombre de la paciente en la esquina de la imagen."
+            },
+            {
+              "label": "Recortar esa esquina en pantalla y compartir una captura",
+              "correct": false,
+              "feedback": "Recortar por tu cuenta sale del flujo y puede ocultar un problema en la exportación."
+            },
+            {
+              "label": "Tapar el nombre en una aplicación de dibujo y enviar la copia",
+              "correct": false,
+              "feedback": "Editar imágenes médicas por tu cuenta no forma parte del rol de exportación."
+            }
+          ],
+          "help": "El nombre está incrustado en los píxeles de la imagen: ¿quién decide cómo tratarlo?",
+          "sourceIds": [
+            "dicom-deid",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Clasifica cada acción o regla: ¿es algo que haces tú o algo que define el servicio?",
+          "categories": [
+            "Lo haces tú",
+            "Lo define el servicio"
+          ],
+          "items": [
+            {
+              "label": "Tasa de compresión con pérdida",
+              "category": "Lo define el servicio"
+            },
+            {
+              "label": "Revisar si la copia tiene nombre incrustado",
+              "category": "Lo haces tú"
+            },
+            {
+              "label": "Qué estudios permiten compresión con pérdida",
+              "category": "Lo define el servicio"
+            },
+            {
+              "label": "Avisar al equipo si sigue visible la identificación",
+              "category": "Lo haces tú"
+            },
+            {
+              "label": "Método para retirar identificadores del paciente",
+              "category": "Lo define el servicio"
+            },
+            {
+              "label": "Seguir el flujo de exportación indicado",
+              "category": "Lo haces tú"
+            }
+          ],
+          "feedbackCorrect": "Separaste claramente lo que revisa quien exporta de lo que define el servicio.",
+          "feedbackIncorrect": "Pregúntate por cada elemento: ¿es una verificación y aviso, o una regla del servicio?",
+          "help": "Quien exporta revisa e informa; el servicio fija las normas y los métodos.",
+          "sourceIds": [
+            "wikibooks-computer",
+            "dicom-deid"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Exportas con cuidado",
+        "body": "Ahora puedes distinguir compresión sin pérdida de compresión con pérdida y revisar los identificadores en copias exportadas. Las tasas, la pérdida permitida y los métodos de anonimización los define el servicio; tú revisas e informas.",
+        "line": {
+          "speaker": "lia",
+          "text": "Copiar un estudio parece sencillo, pero el nombre del paciente suele colarse."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Al compararla píxel por píxel con el original, una copia comprimida muestra valores alterados. ¿Qué tipo de compresión se usó?",
+          "options": [
+            {
+              "label": "Compresión con pérdida",
+              "correct": true,
+              "feedback": "Exacto: la compresión con pérdida descarta parte de los datos y los valores no vuelven idénticos."
+            },
+            {
+              "label": "Compresión sin pérdida",
+              "correct": false,
+              "feedback": "La compresión sin pérdida restaura la imagen idéntica, valor por valor."
+            },
+            {
+              "label": "Realce de bordes intenso",
+              "correct": false,
+              "feedback": "El realce de bordes es un filtro de imagen, no compresión de archivos."
+            },
+            {
+              "label": "Una ventana de visualización estrecha",
+              "correct": false,
+              "feedback": "La ventana cambia solo la visualización y nunca altera los valores de píxel guardados."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "prompt": "Antes de enviar una copia exportada de un estudio, ¿qué debes revisar además del encabezado DICOM?",
+          "options": [
+            {
+              "label": "Si la ventana de visualización está estrecha",
+              "correct": false,
+              "feedback": "La ventana de visualización no tiene relación con los identificadores en una copia."
+            },
+            {
+              "label": "Si el monitor muestra cada escalón de gris",
+              "correct": false,
+              "feedback": "El monitor no altera los identificadores guardados dentro de la copia."
+            },
+            {
+              "label": "Si hay identificadores incrustados en la imagen",
+              "correct": true,
+              "feedback": "Exacto: la copia puede incluir texto incrustado en la imagen, y también debe revisarse."
+            },
+            {
+              "label": "Si la tasa de compresión es la más alta posible",
+              "correct": false,
+              "feedback": "El servicio fija la tasa y la compresión máxima no siempre es aceptable."
+            }
+          ],
+          "sourceIds": [
+            "dicom-deid"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con compresión sin pérdida, la imagen restaurada vuelve...",
+          "item": {
+            "prompt": "¿Qué devuelve la compresión sin pérdida al abrir el archivo?",
+            "options": [
+              {
+                "label": "Una imagen con parte de los datos eliminados",
+                "correct": false,
+                "feedback": "Eliminar datos originales define la compresión con pérdida, no la sin pérdida."
+              },
+              {
+                "label": "Un archivo siempre menor que cualquier otro método",
+                "correct": false,
+                "feedback": "El tamaño final depende del método, y sin pérdida no produce el archivo más pequeño."
+              },
+              {
+                "label": "Una imagen idéntica al original",
+                "correct": true,
+                "feedback": "Exacto: la compresión sin pérdida conserva intacto cada valor de píxel."
+              },
+              {
+                "label": "Una imagen sin el nombre del paciente",
+                "correct": false,
+                "feedback": "La compresión no retira identificadores del encabezado ni de la imagen."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Quién decide cuánta compresión con pérdida se permite para un estudio determinado?",
+            "options": [
+              {
+                "label": "El servicio, mediante sus normas",
+                "correct": true,
+                "feedback": "Exacto: quien exporta un estudio sigue las normas establecidas por el servicio."
+              },
+              {
+                "label": "Quien exporta la copia, cada vez",
+                "correct": false,
+                "feedback": "Quien exporta sigue el flujo asignado y no decide las tasas por su cuenta."
+              },
+              {
+                "label": "El fabricante del monitor de la estación",
+                "correct": false,
+                "feedback": "El fabricante del monitor no establece las reglas de compresión del servicio."
+              },
+              {
+                "label": "El archivo de imágenes por sí solo",
+                "correct": false,
+                "feedback": "El archivo guarda lo que recibe; la política de compresión la define el servicio."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-computer"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m22-06",
+      "code": "M22.06",
+      "title": "Cuando el sistema se cae",
+      "objective": "Hoy aprenderás a seguir el procedimiento escrito de contingencia del servicio sin improvisar la identificación del paciente.",
+      "competency": "Seguir el procedimiento escrito de contingencia del servicio sin improvisar la identificación del paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen, a media mañana",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Se cayó la lista de trabajo y la paciente simulada ya espera. Si escribo sus datos en el equipo, terminamos en un minuto."
+          },
+          {
+            "speaker": "caio",
+            "text": "Un minuto ahora, y la próxima semana alguien pasa horas buscando ese estudio. El servicio tiene un procedimiento escrito para esto."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Antes de hacer nada, pregunta: ¿qué etapa del recorrido dejó de funcionar?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "¿Caída del sistema? Sigue el procedimiento",
+        "body": "A veces ocurre una caída del sistema: la lista de trabajo no carga, el archivo no responde o la estación de visualización no abre. El servicio define un procedimiento escrito de contingencia, que puede cambiar según qué sistema falló. Tu rol es avisar a la supervisión, describir lo que ves y seguir el procedimiento indicado. Nunca improvises la identificación: no crees registros provisionales, no tomes prestados datos de otro paciente ni fusiones estudios. Conciliar registros después corresponde al personal designado.",
+        "keyPoints": [
+          "Procedimiento escrito de contingencia: definido por el servicio.",
+          "Avisar, describir y seguir el procedimiento.",
+          "Sin registros provisionales, sin datos prestados, sin fusionar estudios."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M22.04, la lista de trabajo muestra la solicitud en el equipo de rayos X. ¿Qué pierde el equipo si la lista no llega?",
+          "options": [
+            {
+              "label": "La capacidad de generar rayos X para el examen",
+              "correct": false,
+              "feedback": "La generación de rayos X no depende de la lista de trabajo en red."
+            },
+            {
+              "label": "El encabezado DICOM estándar de cada imagen nueva",
+              "correct": false,
+              "feedback": "El equipo sigue creando un encabezado con cada imagen; lo que falta es la solicitud."
+            },
+            {
+              "label": "La solicitud lista con los datos del examen",
+              "correct": true,
+              "feedback": "Exacto: sin la lista de trabajo, los datos de la solicitud programada no cargan en el equipo."
+            },
+            {
+              "label": "La ventana de visualización de la estación",
+              "correct": false,
+              "feedback": "La ventana de visualización pertenece a la estación, no al equipo de rayos X."
+            }
+          ],
+          "help": "Piensa en qué entrega la lista de trabajo al equipo de rayos X.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El archivo de imágenes dejó de responder. Toca el bloque del recorrido que ahora no tiene de dónde recuperar estudios.",
+          "diagramId": "fluxo-ris-pacs",
+          "regions": [
+            {
+              "label": "Registro y solicitud",
+              "x": 0.0563,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Cadastro e pedido"
+            },
+            {
+              "label": "Lista de trabajo",
+              "x": 0.3812,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Lista de trabalho"
+            },
+            {
+              "label": "Equipo de rayos X",
+              "x": 0.7063,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Equipamento de raios X"
+            },
+            {
+              "label": "Estación de visualización",
+              "x": 0.3812,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Estação de visualização"
+            }
+          ],
+          "feedbackCorrect": "Muy bien: la estación de visualización recupera estudios del archivo, así que si este cae no puede mostrarlos.",
+          "feedbackIncorrect": "Ese bloque no recupera estudios del archivo: busca la etapa que muestra las imágenes guardadas.",
+          "help": "Sigue la flecha que sale del archivo de imágenes.",
+          "sourceIds": [
+            "dicom-worklist",
+            "wikibooks-computer"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "lia",
+          "prompt": "Lia está contigo durante una caída del sistema mientras una paciente simulada espera.",
+          "turns": [
+            {
+              "line": "La lista de trabajo lleva diez minutos caída y la paciente espera. Duda quiere escribir sus datos directo en el equipo. ¿Qué dices?",
+              "options": [
+                {
+                  "label": "Escríbelos rápido y que alguien concilie el registro después.",
+                  "correct": false,
+                  "reply": "Escribir rápido adelanta el examen, pero ¿quién corrige el registro después?"
+                },
+                {
+                  "label": "Avisamos a la supervisión y seguimos el procedimiento.",
+                  "correct": true,
+                  "reply": "Buena idea. Avisaré a la supervisión y consultaré el procedimiento."
+                },
+                {
+                  "label": "Usa el registro del paciente anterior y cambia solo el nombre.",
+                  "correct": false,
+                  "reply": "Reutilizar el registro anterior ahorra tiempo, pero ¿qué identificadores quedarían ligados?"
+                }
+              ]
+            },
+            {
+              "line": "La paciente pregunta cuánto tardará la demora. ¿Cómo respondes?",
+              "options": [
+                {
+                  "label": "Le digo que el examen se canceló por la caída del sistema.",
+                  "correct": false,
+                  "reply": "Eso la preocupará, pero es lo que sé en este momento."
+                },
+                {
+                  "label": "Le aseguro que serán cinco minutos exactos y que espere tranquila.",
+                  "correct": false,
+                  "reply": "Cinco minutos es muy justo; ojalá podamos cumplirlo de verdad."
+                },
+                {
+                  "label": "El sistema se cayó y le avisaré cuando tenga novedades.",
+                  "correct": true,
+                  "reply": "Se lo diré justo así y volveré con novedades en cuanto sepa."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Avisaste a la supervisión, seguiste el procedimiento de contingencia e informaste a la paciente sin prometer plazos desconocidos.",
+          "feedbackIncorrect": "Repasa ese turno: ante una caída del sistema, avisa a la supervisión, sigue el procedimiento y no improvises datos ni prometas tiempos.",
+          "help": "Piensa en qué escribió el servicio para contingencias y qué puedes decir con honestidad a una paciente que espera.",
+          "sourceIds": [
+            "pmc-radiology-downtime",
+            "dicom-worklist"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Marca todo lo que debes hacer cuando se cae un sistema en el recorrido de la solicitud.",
+          "options": [
+            {
+              "label": "Avisar a la supervisión qué sistema dejó de funcionar",
+              "correct": true,
+              "feedback": "Avisar a la supervisión es el primer paso para que el equipo indique cómo seguir."
+            },
+            {
+              "label": "Escribir un registro provisional directo en el equipo",
+              "correct": false,
+              "feedback": "Crear un registro provisional improvisa la identificación y sale de tu rol."
+            },
+            {
+              "label": "Seguir el procedimiento escrito de contingencia",
+              "correct": true,
+              "feedback": "El procedimiento escrito define el camino aprobado ante cada caída del sistema."
+            },
+            {
+              "label": "Describir lo que muestra la pantalla sin suponer causas",
+              "correct": true,
+              "feedback": "Las descripciones claras y factuales ayudan al personal técnico a resolver la caída."
+            },
+            {
+              "label": "Tomar prestados datos de un paciente de nombre parecido",
+              "correct": false,
+              "feedback": "Usar datos de otro paciente vincula la imagen con una identidad equivocada."
+            }
+          ],
+          "feedbackCorrect": "Elegiste avisar, describir y seguir el procedimiento, rechazando toda improvisación.",
+          "feedbackIncorrect": "Relee el concepto: avisa, describe y sigue el procedimiento; quedan fuera los registros provisionales y los datos prestados.",
+          "help": "Marca acciones que protegen la identidad del paciente y dejan las decisiones al servicio.",
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Durante una caída del sistema, clasifica cada punto: ¿es algo que haces tú o algo que decide el servicio?",
+          "categories": [
+            "Lo haces tú",
+            "Lo decide el servicio"
+          ],
+          "items": [
+            {
+              "label": "Avisar a la supervisión de la caída",
+              "category": "Lo haces tú"
+            },
+            {
+              "label": "Qué procedimiento de contingencia aplica",
+              "category": "Lo decide el servicio"
+            },
+            {
+              "label": "Describir lo que muestra la pantalla",
+              "category": "Lo haces tú"
+            },
+            {
+              "label": "Cuándo volver al flujo habitual",
+              "category": "Lo decide el servicio"
+            },
+            {
+              "label": "Seguir el procedimiento indicado",
+              "category": "Lo haces tú"
+            },
+            {
+              "label": "Quién concilia los registros después",
+              "category": "Lo decide el servicio"
+            }
+          ],
+          "feedbackCorrect": "Separaste bien lo que hace quien está en sala de lo que define el servicio.",
+          "feedbackIncorrect": "Pregúntate por cada punto: ¿es avisar, describir y seguir, o una decisión propia del servicio?",
+          "help": "Tú actúas dentro del procedimiento; el servicio lo redacta y dirige.",
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sigues el procedimiento sin improvisar",
+        "body": "Ahora sabes cómo responder ante una caída del sistema: avisar a la supervisión, describir lo que ves, seguir el procedimiento escrito y nunca improvisar identificadores. Volver a la normalidad y conciliar registros corresponde al personal designado.",
+        "line": {
+          "speaker": "lia",
+          "text": "El día en que el sistema se cae, el procedimiento escrito es tu mejor aliado."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El archivo de imágenes acaba de caer y una paciente simulada espera. ¿Qué haces primero?",
+          "options": [
+            {
+              "label": "Guardo las imágenes en mi teléfono personal hasta que vuelva",
+              "correct": false,
+              "feedback": "Guardar imágenes en un teléfono personal expone datos del paciente e incumple las normas."
+            },
+            {
+              "label": "Creo un registro provisional para seguir con el examen",
+              "correct": false,
+              "feedback": "Los registros manuales provisionales improvisan la identificación del paciente."
+            },
+            {
+              "label": "Espero en silencio hasta que el archivo vuelva solo",
+              "correct": false,
+              "feedback": "Esperar en silencio impide que el equipo sepa que el sistema cayó."
+            },
+            {
+              "label": "Aviso a la supervisión y sigo el procedimiento",
+              "correct": true,
+              "feedback": "Exacto: avisar a la supervisión y seguir el procedimiento escrito es siempre el primer paso."
+            }
+          ],
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        },
+        {
+          "prompt": "¿Quién define el procedimiento de contingencia aplicable durante una caída del sistema?",
+          "options": [
+            {
+              "label": "Cada estudiante según el momento",
+              "correct": false,
+              "feedback": "El estudiante sigue el procedimiento aprobado en vez de inventar uno sobre la marcha."
+            },
+            {
+              "label": "El servicio, en un documento escrito",
+              "correct": true,
+              "feedback": "Exacto: el servicio establece el procedimiento de contingencia por escrito y tú lo sigues."
+            },
+            {
+              "label": "El fabricante del monitor de la estación",
+              "correct": false,
+              "feedback": "El fabricante del monitor no define los flujos de contingencia del servicio."
+            },
+            {
+              "label": "El estándar DICOM, idéntico en todo centro",
+              "correct": false,
+              "feedback": "DICOM define formatos de datos, no el flujo local de contingencia de cada servicio."
+            }
+          ],
+          "sourceIds": [
+            "pmc-radiology-downtime"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: ante una caída del sistema, aviso, describo y sigo el...",
+          "item": {
+            "prompt": "¿Qué sigues cuando se cae un sistema en el recorrido de la solicitud?",
+            "options": [
+              {
+                "label": "El atajo que parezca más rápido en ese instante",
+                "correct": false,
+                "feedback": "La rapidez no es el criterio; la seguridad depende de seguir la norma del servicio."
+              },
+              {
+                "label": "El procedimiento escrito de contingencia del servicio",
+                "correct": true,
+                "feedback": "Exacto: el servicio define el procedimiento por escrito y tú lo sigues."
+              },
+              {
+                "label": "La rutina del turno anterior recordada de memoria",
+                "correct": false,
+                "feedback": "Sigue el documento escrito vigente en lugar de confiar en la memoria de otro turno."
+              },
+              {
+                "label": "La rutina que viste antes en otro centro",
+                "correct": false,
+                "feedback": "Cada servicio define su propio procedimiento de contingencia, y los flujos pueden variar."
+              }
+            ],
+            "sourceIds": [
+              "pmc-radiology-downtime"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "La estación de visualización no abre, aunque el archivo sigue guardando imágenes. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Aviso a la supervisión y describo qué dejó de abrir",
+                "correct": true,
+                "feedback": "Exacto: avisas y describes, y el procedimiento del servicio orienta los pasos siguientes."
+              },
+              {
+                "label": "Repito la radiografía para tener otra copia de la imagen",
+                "correct": false,
+                "feedback": "Repetir un examen no arregla una estación bloqueada y suma radiación innecesaria."
+              },
+              {
+                "label": "Copio los estudios en una memoria USB personal",
+                "correct": false,
+                "feedback": "Copiar estudios en una memoria personal compromete la privacidad e incumple el procedimiento."
+              },
+              {
+                "label": "Fusiono los estudios del paciente en otro archivo",
+                "correct": false,
+                "feedback": "Fusionar estudios por tu cuenta sale de tu rol y arriesga mezclar registros."
+              }
+            ],
+            "sourceIds": [
+              "pmc-radiology-downtime"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

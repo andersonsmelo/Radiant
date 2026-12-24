@@ -813,9 +813,82 @@ Termos técnicos recorrentes encontrados na tradução em volume do lote 1 (`m02
 
 ---
 
+### 5.13 Adendo TRI-C3 — termos novos de `m15` a `m27` (`2026-12-23`)
+
+Termos técnicos recorrentes encontrados na tradução em volume do lote 2 (`m15`–`m27`) que ainda não possuíam entrada própria nas seções 5.1 a 5.12. Cada entrada traz fonte em espanhol e data de acesso (`2026-12-23` ou referência editorial), ou **`não verificado`** quando sem fonte primária confirmada.
+
+| Termo (pt-BR) | Termo (en-US) | Termo (es — espanhol neutro) | Unidade(s) / Aula(s) | Fonte em espanhol e data de acesso | Observação |
+| --- | --- | --- | --- | --- | --- |
+| Alvo de tungstênio | `tungsten target` | `blanco de tungsteno` | `m21` (`m21-01`) | **Bushong-ES** (Referência editorial) | Alinhado a `tungsteno` (§ 5.8.4). |
+| Milissievert (`mSv`) | `millisievert` | `milisievert` | `m21` (`m21-02`) | **OIEA-SSG46** (`2026-12-23`, 3×); **BIPM-SI** (`2026-12-23`) | Submúltiplo SI de `sievert`. |
+| Coulomb por quilograma / Joule por quilograma | `coulomb per kilogram` / `joule per kilogram` | `culombio por kilogramo` / `julio por kilogramo` | `m21` (`m21-02`) | **BIPM-SI** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Unidades derivadas do SI para exposição e kerma/dose absorvida. |
+| Microgray-metro quadrado (`µGy·m²`) | `µGy·m²` | `µGy·m²` | `m21` (`m21-04`) | **OIEA-SSG46** (`2026-12-23`); **BIPM-SI** (`2026-12-23`) | Unidade SI do produto kerma-área (`PKA`). |
+| Leitura relativa | `relative reading` | `lectura relativa` | `m21` (`m21-05`, `m21-06`) | **não verificado** | Saída normalizada no laboratório de inverso do quadrado e CSR. |
+| Faixa de interesse / Curva de apresentação | `range of interest` / `display curve` | `rango de interés` / `curva de presentación` | `m22` (`m22-01`) | **SEFM-PECCRD** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Mapeamento de histograma e curva de exibição digital. |
+| Pós-processamento | `post-processing` | `posprocesamiento` | `m22` (`m22-02`) | **Bushong-ES** (Referência editorial); **SEFM-PECCRD** (`2026-12-23`) | Grafado junto sem hífen conforme ortografia RAE (`pos-`). |
+| Pares de linhas (finas) | `fine line pairs` | `pares de líneas` (`pares de líneas finas`) | `m22` (`m22-03`) | **SEFM-PECCRD** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Padrão de resolução espacial em monitores e testes de CQ. |
+| Quadradinho interior de baixo contraste | `low-contrast inner patch` | `recuadro interior de bajo contraste` | `m22` (`m22-03`) | **não verificado** | Elemento descritivo do padrão de teste visual de monitor. |
+| Dados de aquisição | `acquisition data` | `datos de adquisición` | `m22` (`m22-04`) | **SEFM-PECCRD** (`2026-12-23`) | Metadados técnicos gerados pela modalidade. |
+| Fluxo de exportação anonimizada | `de-identified export workflow` | `flujo de exportación anonimizada` | `m22` (`m22-05`) | **não verificado** | Rotina de ensino/pesquisa sem identificadores do paciente. |
+| Cadastro provisório | `temporary registration` | `registro provisional` | `m22` (`m22-06`) | **não verificado** | Cadastro em contingência durante indisponibilidade de RIS/PACS. |
+| Etiqueta de identificação | `identification label` | `etiqueta de identificación` | `m23` (`m23-01`) | **não verificado** | Verificação visual de identificação na imagem. |
+| Trança de cabelo / Sensor de dedo | `hair braid` / `finger sensor` | `trenza de cabello` / `sensor de dedo` | `m23` (`m23-02`) | **não verificado** | Exemplos de artefato por objeto externo e dispositivo médico. |
+| Subexposição / Sobreexposição | `underexposure` / `overexposure` | `subexposición` / `sobreexposición` | `m23` (`m23-04`) | **OIEA-SSG46** (`2026-12-23`, 1× e 3×); **Bushong-ES** (Referência editorial) | Desvios de exposição avaliados pelo índice de exposição e ruído. |
+| Base pulmonar / Largura do campo | `lung base` / `field width` | `base pulmonar` / `ancho del campo` | `m23` (`m23-05`) | **Bontrager-ES** (Referência editorial); **DPTM** (`2026-12-23`, `base pulmonar`) | Critérios de cobertura e colimação em radiografia de tórax. |
+| Taxa de rejeição | `reject rate` | `tasa de rechazo` | `m23` (`m23-06`) | **SEFM-PECCRD** (`2026-12-23`) | Indicador de controle de qualidade no programa de rejeitadas. |
+| Ossos tarsais / metatarsais / Mediopé | `tarsals` / `metatarsals` / `midfoot` | `tarsianos` / `metatarsianos` / `mediopié` | `m24` (`m24-01`, `m24-06`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Grupos ósseos e região anatômica do pé. |
+| Tendão patelar / Deformidade | `patellar tendon` / `deformity` | `tendón rotuliano` / `deformidad` | `m24` (`m24-02`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Alinhado a `rótula` (§ 3). |
+| Movimento multiaxial / Entorse | `multiaxial motion` / `sprain` | `movimiento multiaxial` / `esguince` | `m24` (`m24-03`, `m24-06`) | **DPTM** (`2026-12-23`) | Mecânica articular do quadril e trauma de tornozelo. |
+| Celdillas etmoidales | `ethmoid air cells` | `celdillas etmoidales` | `m25` (`m25-04`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Cavidades do seio etmoidal em radiografia de crânio/seios. |
+| Adulto voluntário (não grávido) / Feto | `non-pregnant adult volunteer` / `fetus` | `adulto voluntario no embarazado` / `feto` | `m27` (`m27-02`, `m27-05`) | **OIEA-SSG46** (`2026-12-23`, `voluntario` 33×, `feto` 54×) | Imobilização assistida em pediatria e proteção em gestantes. |
+
+---
+
+### 5.14 Adendo TRI-C4 — termos novos de `m28` a `m32` e `s-*` (`2026-12-24`)
+
+Termos técnicos recorrentes encontrados na tradução em volume do lote 3 (`m28`–`m32` e especialidades `s-ir`, `s-md`, `s-mn`, `s-od`, `s-rm`, `s-rt`, `s-tc`, `s-us`) que ainda não possuíam entrada própria nas seções 5.1 a 5.13. Cada entrada traz fonte em espanhol e data de acesso (`2026-12-24` ou referência editorial), ou **`não verificado`** quando sem fonte primária confirmada.
+
+| Termo (pt-BR) | Termo (en-US) | Termo (es — espanhol neutro) | Unidade(s) / Aula(s) | Fonte em espanhol e data de acesso | Observação |
+| --- | --- | --- | --- | --- | --- |
+| Patamar / Tempo de relaxação | `plateau` / `relaxation time` | `meseta` / `tiempo de relajación` | `m29` (`m29-01`, `m29-02`) | **Bushong-ES** (Referência editorial) | Curvas de relaxação longitudinal e transversal em RM. |
+| Rotação interna | `inward rotation` | `rotación interna` | `m30` (`m30-03`) | **Bontrager-ES** (Referência editorial); **DPTM** (`2026-12-24`) | Posicionamento do fêmur proximal em DXA. |
+| Calha de espuma | `foam trough` | `canaleta de espuma` | `m31` (`m31-01`, `m31-02`) | **não verificado** | Suporte acolchoado em radiografia veterinária. |
+| Desalinhamento (de campo) / Padrão de teste do monitor | `misalignment` / `monitor test pattern` | `desalineación` / `patrón de prueba del monitor` | `m32` (`m32-03`, `m32-04`) | **SEFM-PECCRD** (`2026-12-24`) | Coincidência luz/radiação e controle visual de monitores. |
+| Pulso sonoro | `sound pulse` | `pulso sonoro` | `s-us` (`s-us-01`, `s-us-02`, `s-us-05`) | **Bushong-ES** (Referência editorial) | Emissão pulsada em ecografia. |
+| Angiotomografia | `CT angiography` | `angiografía por TC` | `s-tc` (`s-tc-06`) | **OIEA-SSG46** (`2026-12-24`, 2×); **RadInfo-ES** (`2026-12-24`) | Exame vascular por TC com contraste. |
+| Dados brutos / Reconstrução óssea / Imagens duplas | `raw data` / `bone reconstruction` / `double images` | `datos brutos` / `reconstrucción ósea` / `imágenes dobles` | `s-tc` (`s-tc-04`, `s-tc-06`–`s-tc-08`) | **SEFM-PECCRD** (`2026-12-24`, `datos brutos`); **Bushong-ES** (Referência editorial) | Reconstrução e artefato de movimento em TC. |
+| Raiz / Polpa / Arcada / Incisivos / Paladar | `root` / `pulp` / `arch` / `incisors` / `palate` | `raíz` / `pulpa` / `arcada` / `incisivos` / `paladar` | `s-od` (`s-od-01`–`s-od-04`, `s-od-07`) | **OIEA-SSG46** (`2026-12-24`, `arcada` 7×, `raíz` 7×); **DPTM** (`2026-12-24`) | Anatomia odontológica básica. |
+| Dentista / Extraoral / Cirurgia oral / Endodontia | `dentist` / `extraoral` / `oral surgery` / `endodontics` | `odontólogo` / `extraoral` / `cirugía oral` / `endodoncia` | `s-od` (`s-od-02`, `s-od-03`) | **OIEA-SSG46** (`2026-12-24`, `odontólogo` 2×); **DPTM** (`2026-12-24`) | Papel clínico e modalidades odontológicas. |
+| Corredor focal (zona focal) | `focal trough` | `pasillo focal` | `s-od` (`s-od-04`) | **não verificado** | Camada de nitidez em radiografia panorâmica odontológica. |
+| Tecnécio-99m / Flúor-18 / Iodo-131 / Molibdênio-99 | `technetium-99m` / `fluorine-18` / `iodine-131` / `molybdenum-99` | `tecnecio-99m` / `flúor-18` / `yodo-131` / `molibdeno-99` | `s-mn` (`s-mn-01`–`s-mn-04`) | **OIEA-GSR3** (`2026-12-24`); **DPTM** (`2026-12-24`) | Radionuclídeos centrais em medicina nuclear. |
+| Molécula carreadora | `carrier molecule` | `molécula portadora` | `s-mn` (`s-mn-02`) | **não verificado** | Componente químico que direciona o radionuclídeo no radiofármaco. |
+| Eluição / Cíclotron | `elution` / `cyclotron` | `elución` / `ciclotrón` | `s-mn` (`s-mn-02`) | **OIEA-SSG46** (`2026-12-24`, `elución` 1×, `ciclotrón` 4×) | Produção e extração de radiofármacos. |
+| Medidor de atividade (calibrador de dose) | `dose calibrator` | `calibrador de dosis` | `s-mn` (`s-mn-02`, `s-mn-03`, `s-mn-06`) | **OIEA-SSG46** (`2026-12-24`, 1×); **SEFM-PECCRD** (`2026-12-24`) | Medição de atividade antes da administração. |
+| Médico nuclear | `nuclear medicine physician` | `médico de medicina nuclear` | `s-mn` (`s-mn-01`, `s-mn-05`) | **OIEA-SSG46** (`2026-12-24`) | Papel médico específico da medicina nuclear. |
+| Colimador de furos paralelos / Cristal cintilador / Tubos fotomultiplicadores / Janela de energia | `parallel-hole collimator` / `scintillation crystal` / `photomultiplier tubes` / `energy window` | `colimador de orificios paralelos` / `cristal centelleador` / `tubos fotomultiplicadores` / `ventana de energía` | `s-mn` (`s-mn-02`, `s-mn-03`, `s-mn-06`, `s-mn-08`) | **Bushong-ES** (Referência editorial); **OIEA-SSG46** (`2026-12-24`, `centelleador`) | Cadeia de detecção da gammacámara. |
+| Medidor de taxa de dose / Monitor de contaminação de superfície | `dose rate meter` / `surface contamination survey meter` | `medidor de tasa de dosis` / `monitor de contaminación de superficie` | `s-mn` (`s-mn-02`, `s-mn-03`) | **OIEA-SSG46** (`2026-12-24`); **OIEA-GSR3** (`2026-12-24`) | Instrumentação de monitoração em medicina nuclear. |
+| Cintilografia / Imagem planar | `scintigraphy` / `planar imaging` | `gammagrafía` / `imagen planar` | `s-mn` (`s-mn-05`–`s-mn-07`) | **OIEA-SSG46** (`2026-12-24`, `gammagrafía` 14×); **DPTM** (`2026-12-24`) | `gammagrafía` é a forma padrão no OIEA e no DPTM. |
+| Uniformidade de baixas contagens / Centro de rotação | `low-count uniformity` / `center of rotation` | `uniformidad de bajas cuentas` / `centro de rotación` | `s-mn` (`s-mn-06`) | **OIEA-SSG46** (`2026-12-24`); **SEFM-PECCRD** (`2026-12-24`) | Controle de qualidade em gammacámara e SPECT. |
+| Pósitron / Aniquilação / Correção de atenuação / Corregistro | `positron` / `annihilation` / `attenuation correction` / `coregistration` | `positrón` / `aniquilación` / `corrección de atenuación` / `corregistro` | `s-mn` (`s-mn-07`) | **OIEA-SSG46** (`2026-12-24`, `aniquilación` 1×); **DPTM** (`2026-12-24`) | Fundamentos de PET e PET/TC. |
+| Órgão de risco | `organ at risk` | `órgano de riesgo` | `s-rt` (`s-rt-06`) | **OIEA-SSG46** (`2026-12-24`) | Forma por extenso de `OAR` (§ 5.4). |
+| Artéria ilíaca externa / Ligamento inguinal / Tronco celíaco | `external iliac artery` / `inguinal ligament` / `celiac trunk` | `arteria ilíaca externa` / `ligamento inguinal` / `tronco celíaco` | `s-ir` (`s-ir-01`) | **DPTM** (`2026-12-24`) | Anatomia vascular em radiologia intervencionista. |
+| Angiografia por subtração digital / Temporizador de fluoroscopia | `digital subtraction angiography` / `fluoroscopy timer` | `angiografía por sustracción digital` / `temporizador de fluoroscopia` | `s-ir` (`s-ir-02`, `s-ir-07`) | **RadInfo-ES** (`2026-12-24`); **OIEA-SSG46** (`2026-12-24`) | Modos de aquisição e controle de tempo em intervenção. |
+| Kerma no ar de referência acumulado / Dose de pico na pele | `cumulative reference air kerma` / `peak skin dose` | `kerma en aire de referencia acumulado` / `dosis pico en piel` | `s-ir` (`s-ir-02`, `s-ir-07`) | **OIEA-SSG46** (`2026-12-24`, `kerma en aire de referencia acumulado` 2×) | Indicadores de risco determinístico cutâneo em intervenção. |
+| Bainha vascular / Cateter-balão / Dispositivo de fechamento | `vascular sheath` / `balloon catheter` / `closure device` | `introductor` (`introductor vascular`) / `catéter con balón` / `dispositivo de cierre` | `s-ir` (`s-ir-03`) | **OIEA-SSG46** (`2026-12-24`, `introductor` 1×); **RadInfo-ES** (`2026-12-24`) | Materiais endovasculares básicos. |
+| Campo estéril / Equivalência em chumbo | `sterile field` / `lead equivalence` | `campo estéril` / `equivalente en plomo` | `s-ir` (`s-ir-04`) | **OIEA-SSG46** (`2026-12-24`); **OMS-SegPac** (`2026-12-24`) | Assepsia e blindagem pessoal na sala intervencionista. |
+| Entrada, pausa e saída (lista de verificação) | `sign in, time out, and sign out` | `entrada, pausa y salida` | `s-ir` (`s-ir-06`, `s-ir-08`) | **OMS-SegPac** (`2026-12-24`) | Fases da lista de verificação cirúrgica/intervencionista da OMS. |
+| Linha axilar anterior / Peitoral menor / Região retroareolar | `anterior axillary line` / `pectoralis minor` / `retroareolar region` | `línea axilar anterior` / `pectoral menor` / `región retroareolar` | `s-md` (`s-md-01`, `s-md-04`) | **DPTM** (`2026-12-24`); **Bontrager-ES** (Referência editorial) | Marcos anatômicos em mamografia. |
+| Efeito anódico / Dose glandular média / Vidro plumbífero | `anode heel effect` / `average glandular dose` / `lead glass` | `efecto talón anódico` / `dosis glandular media` / `vidrio plomado` | `s-md` (`s-md-02`) | **OIEA-SSG46** (`2026-12-24`, `dosis glandular media` 2×, `vidrio plomado` 6×); **Bushong-ES** (Referência editorial) | Física, dosimetria e blindagem em mamografia. |
+| Tela-filme / Detecção auxiliada por computador (`CAD`) | `screen-film` / `computer-aided detection (CAD)` | `pantalla-película` / `detección asistida (CAD)` | `s-md` (`s-md-05`) | **OIEA-SSG46** (`2026-12-24`, `pantalla-película` 8×); **RadInfo-ES** (`2026-12-24`) | Sistemas de imagem e apoio em mamografia. |
+| Compressão localizada / Ampliação geométrica | `spot compression` / `geometric magnification` | `compresión focalizada` / `magnificación geométrica` | `s-md` (`s-md-05`) | **RadInfo-ES** (`2026-12-24`); **Bontrager-ES** (Referência editorial) | Incidências complementares em mamografia. |
+| Calibração cruzada / Menor alteração significativa | `cross-calibration` / `least significant change` | `calibración cruzada` / `mínimo cambio significativo` | `s-md` (`s-md-06`, `s-md-07`) | **OIEA-SSG46** (`2026-12-24`, `calibración cruzada` 2×); **não verificado** para `mínimo cambio significativo` | Seguimento longitudinal em densitometria óssea (`DXA`). |
+| Diagrama mamário | `breast diagram` | `esquema mamario` | `s-md` (`s-md-08`) | **não verificado** | Esquema de registro de achados/cicatrizes na ficha de mamografia. |
+
+---
+
 ## 6. Lista consolidada de termos marcados como `"não verificado"`
 
-Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM, RadInfo-ES, BIPM-SI ou livro-texto em espanhol) e ficam marcados como **`não verificado`** (**76 linhas** na Seção 5: **34 linhas** na Seção 5.7 de UI/gamificação + **32 linhas** nas seções 5.6 e 5.8–5.11 + **10 linhas** no adendo TRI-C2 § 5.12) para revisão humana ou decisão de produto:
+Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM, RadInfo-ES, BIPM-SI ou livro-texto em espanhol) e ficam marcados como **`não verificado`** (**87 linhas** na Seção 5: **34 linhas** na Seção 5.7 de UI/gamificação + **32 linhas** nas seções 5.6 e 5.8–5.11 + **10 linhas** no adendo TRI-C2 § 5.12 + **6 linhas** no adendo TRI-C3 § 5.13 + **5 linhas** no adendo TRI-C4 § 5.14) para revisão humana ou decisão de produto:
 
 1. **Interface, navegação e gamificação (34 linhas da Seção 5.7 — convenção de UI do app):**
    `Estudiar`, `Perfil`, `Ruta (Ruta de estudio)`, `Unidad`, `Lección`, `Evaluación (Checkpoint)`, `Hito`, `Vidas` vs. `Corazones`, `Racha`, `Liga semanal / Clasificación`, `Repaso`, `Practicar / Práctica`, `Meta diaria`, `XP`, `Logros / Insignias`, `Decoraciones`, `<Nombre de la app> Ilimitado` *(decisão em aberto)*, `Muestra de 30 minutos`, `Restaurar compras / Gestionar suscripción`, `Ajustes`, `Recordatorio de estudio / Notificaciones`, `Copia de seguridad en iCloud`, `Efectos de sonido / Vibración`, `Créditos de imágenes`, `Pista / Explicación`, `Continuar / Omitir / Siguiente`, `Se recarga cada {minutes} min`, `Sala de imagen (situaciones de sala)`, `Evaluación / Evaluaciones`, `Marco Dorado`, `Insignia Cometa`, `Tarjeta Dorada`, `Recordatorios de estudio`, `Cuenta de Apple`.
@@ -840,6 +913,10 @@ Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM
    - `personal de traslado` (`camillero`/`celador`), `canal autorizado del servicio`, `autorizar un implante en RM / turno simulado`, `conducto de evacuación / botón de quench`, `práctica clínica supervisada`, `video de recuerdo`, `habilitación profesional` (`m11`, `m14`, `s-rm`, `s-us`, § 5.10).
 3. **Termos novos do adendo TRI-C2 sem fonte oficial confirmada (10 linhas da Seção 5.12):**
    `anotación digital` (`m02`), `proporción directa / proporción inversa` (`m03`), `zona de libre acceso` (`m04`), `inmovilizador mecánico` (`m04`), `reescalado` (`m05`, `m06`), `braille` (`m09`), `parche medicado` (`m11`, na linha híbrida com `bomba de insulina`), `bobina integrada` (`m11`), `arco en C portátil` e `cubrezapatos` (`m13`, na linha híbrida com `quirófano`), `reencapuchar` e `procesadora de películas` (`m14`).
+4. **Termos novos do adendo TRI-C3 sem fonte oficial confirmada (6 linhas da Seção 5.13):**
+   `lectura relativa` (`m21`), `recuadro interior de bajo contraste` (`m22`), `flujo de exportación anonimizada` (`m22`), `registro provisional` (`m22`), `etiqueta de identificación` (`m23`), `trenza de cabello / sensor de dedo` (`m23`).
+5. **Termos novos do adendo TRI-C4 sem fonte oficial confirmada (5 linhas da Seção 5.14):**
+   `canaleta de espuma` (`m31`), `pasillo focal` (`s-od`), `molécula portadora` (`s-mn`), `mínimo cambio significativo` (`s-md`, linha híbrida com `calibración cruzada`), `esquema mamario` (`s-md`).
 
 ---
 
