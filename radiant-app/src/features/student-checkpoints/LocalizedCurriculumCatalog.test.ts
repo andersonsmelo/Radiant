@@ -127,14 +127,14 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         expect(enCpItems).toBe(12);
     });
 
-    test('em es, as 40 unidades vêm em espanhol, com os IDs de pt-BR', () => {
+    test('em es, as 46 unidades vêm em espanhol, com os IDs de pt-BR', () => {
         const pt = getProductionCurriculumCatalog('pt-BR');
         const en = getProductionCurriculumCatalog('en-US');
         const es = getProductionCurriculumCatalog('es');
         const [ptTracks, enTracks, esTracks] = [pt, en, es].map(catalog => catalog.listTracks());
         expect(esTracks.map(track => track.id)).toEqual(ptTracks.map(track => track.id));
         expect(Object.keys(RTG_2026_ES_OVERLAYS).sort()).toEqual(esTracks.map(track => track.id.replace(/^track:/, 'batch:')).sort());
-        expect(esTracks).toHaveLength(40);
+        expect(esTracks).toHaveLength(46);
         esTracks.forEach((track, index) => {
             expect(track.title).not.toBe(enTracks[index].title);
             expect(track.title).not.toBe(ptTracks[index].title);
@@ -148,7 +148,7 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
     });
 
     test('em es, unidade sem tradução cai inteira no inglês, menos o marco de fim de unidade', () => {
-        // As 40 estão traduzidas; a queda vale para a próxima unidade nova. Aqui a m01 sai do índice de propósito.
+        // As 46 estão traduzidas; a queda vale para a próxima unidade nova. Aqui a m01 sai do índice de propósito.
         const semM01 = <T,>(porLote: Readonly<Record<string, T>>) =>
             Object.fromEntries(Object.entries(porLote).filter(([batchId]) => batchId !== 'batch:rtg-2026:m01'));
         jest.isolateModules(() => {
@@ -173,22 +173,22 @@ describe('LocalizedCurriculumCatalog (EUA-A4)', () => {
         jest.dontMock('./batches/locales/es/index');
     });
 
-    test('em es, o marco de fim de unidade é texto do app: sai em espanhol nas 40 unidades', () => {
+    test('em es, o marco de fim de unidade é texto do app: sai em espanhol nas 46 unidades', () => {
         const es = getProductionCurriculumCatalog('es');
         const rewards = es.listTracks().map(track => {
             const { nodes, title } = es.getJourneyTrackDefinition(track.id)!.units[0];
             const { title: rewardTitle, description } = nodes.find(node => node.type === 'reward')!;
             return [track.id, title, rewardTitle, description];
         });
-        expect(rewards).toHaveLength(40);
+        expect(rewards).toHaveLength(46);
         expect(rewards).toEqual(rewards.map(([id, title]) => [id, title, 'Unidad completada', `Completaste la unidad ${title}.`]));
     });
 
-    test('entrega os 40 nomes de unidades em en-US e cai em pt-BR para aulas sem tradução sem quebrar', () => {
+    test('entrega os 46 nomes de unidades em en-US e cai em pt-BR para aulas sem tradução sem quebrar', () => {
         const ptTracks = getProductionCurriculumCatalog('pt-BR').listTracks();
         const enTracks = getProductionCurriculumCatalog('en-US').listTracks();
-        expect(ptTracks).toHaveLength(40);
-        expect(enTracks).toHaveLength(40);
+        expect(ptTracks).toHaveLength(46);
+        expect(enTracks).toHaveLength(46);
 
         for (let i = 0; i < ptTracks.length; i += 1) {
             expect(enTracks[i].id).toBe(ptTracks[i].id);

@@ -1107,13 +1107,13 @@ test('termo de profissão: as sobras legítimas não reprovam', () => {
   assert.deepEqual(lintUnit(en, { locale: 'en-US', images: imagensReais }).filter(error => /termo de profissão/.test(error)), []);
 });
 
-test('termo de profissão: as 80 aulas-fonte atuais passam na regra', () => {
+test('termo de profissão: as 92 aulas-fonte atuais passam na regra', () => {
   const dir = fileURLToPath(new URL('../../content-manifest/rtg-2026/aulas/', import.meta.url));
   const arquivos = [
     ...readdirSync(dir).filter(name => name.endsWith('.json')).map(name => [name, 'pt-BR']),
     ...readdirSync(`${dir}en-US`).filter(name => name.endsWith('.json')).map(name => [`en-US/${name}`, 'en-US']),
   ];
-  assert.equal(arquivos.length, 80);
+  assert.equal(arquivos.length, 92);
   const achados = arquivos.flatMap(([arquivo, locale]) => lintUnit(aulaReal(arquivo), { locale, images: imagensReais })
     .filter(error => /termo de profissão/.test(error)).map(error => `${arquivo}: ${error}`));
   assert.deepEqual(achados, []);
