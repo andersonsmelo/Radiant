@@ -42,4 +42,31 @@ export const RTG_ANIMATIONS: Readonly<Record<string, RtgAnimation>> = {
       { startMs: 8833, endMs: 9467, still: require('../../../../assets/content/rtg-2026/animacoes/confirmacao-em-circuito-3.jpg') },
     ],
   },
+  "barreira-na-triagem": {
+    width: 1080, height: 810, durationMs: 9600,
+    video: require('../../../../assets/content/rtg-2026/animacoes/barreira-na-triagem.mp4'),
+    pauses: [
+      { startMs: 2567, endMs: 3200, still: require('../../../../assets/content/rtg-2026/animacoes/barreira-na-triagem-1.jpg') },
+      { startMs: 6033, endMs: 6667, still: require('../../../../assets/content/rtg-2026/animacoes/barreira-na-triagem-2.jpg') },
+      { startMs: 8900, endMs: 9600, still: require('../../../../assets/content/rtg-2026/animacoes/barreira-na-triagem-3.jpg') },
+    ],
+  },
+  "marca-na-matriz": {
+    width: 1080, height: 810, durationMs: 9600,
+    video: require('../../../../assets/content/rtg-2026/animacoes/marca-na-matriz.mp4'),
+    pauses: [
+      { startMs: 2500, endMs: 3133, still: require('../../../../assets/content/rtg-2026/animacoes/marca-na-matriz-1.jpg') },
+      { startMs: 5500, endMs: 6133, still: require('../../../../assets/content/rtg-2026/animacoes/marca-na-matriz-2.jpg') },
+      { startMs: 8900, endMs: 9600, still: require('../../../../assets/content/rtg-2026/animacoes/marca-na-matriz-3.jpg') },
+    ],
+  },
+  "tempo-em-comum": {
+    width: 1080, height: 810, durationMs: 9500,
+    video: require('../../../../assets/content/rtg-2026/animacoes/tempo-em-comum.mp4'),
+    pauses: [
+      { startMs: 2433, endMs: 3067, still: require('../../../../assets/content/rtg-2026/animacoes/tempo-em-comum-1.jpg') },
+      { startMs: 5433, endMs: 6067, still: require('../../../../assets/content/rtg-2026/animacoes/tempo-em-comum-2.jpg') },
+      { startMs: 8800, endMs: 9500, still: require('../../../../assets/content/rtg-2026/animacoes/tempo-em-comum-3.jpg') },
+    ],
+  },
 };
