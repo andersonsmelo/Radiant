@@ -26,10 +26,6 @@ export const Skottie = host('Skottie');
 export const Picture = host('Picture');
 export const Paint = host('Paint');
 export const BlendColor = host('BlendColor');
-export const Image = host('Image');
-
-/** Sem tocador nativo: `duration` 0 é o vídeo que ainda não abriu. O teste que precisa dele aberto troca o retorno. */
-export const useVideo = jest.fn((_source: string | null, _options?: unknown) => ({ currentFrame: { value: null }, currentTime: { value: 0 }, duration: 0 }));
 
 export const Skia = {
   RuntimeEffect: {
