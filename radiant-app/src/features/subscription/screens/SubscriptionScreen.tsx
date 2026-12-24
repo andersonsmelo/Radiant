@@ -36,13 +36,28 @@ type Notice =
     | { kind: 'manage-failed' }
     | null;
 
-/** Nunca interpreta displayPrice: o binário antigo simplesmente não mostra esta linha. */
+/**
+ * Escreve `value` no formato do preço da loja ("$49.99" → "$4.17"): símbolo, lado e separadores vêm de `displayPrice`,
+ * que segue a loja da conta, e não o idioma do app. `null` quando o texto não traz exatamente o número `price`.
+ */
+function inStoreFormat(displayPrice: string, price: number, value: number): string | null {
+    const written = displayPrice.match(/\d(?:[\d.,'’\s]*\d)?/)?.[0] ?? '';
+    const decimals = [2, 0].find(places => price.toFixed(places).replace('.', '') === written.replace(/\D/g, ''));
+    if (decimals === undefined) return null;
+    const [whole, cents] = value.toFixed(decimals).split('.');
+    const group = written.slice(0, cents ? -3 : undefined).match(/\D/)?.[0] ?? '';
+    const grouped = whole.replace(/\B(?=(\d{3})+$)/g, group);
+    return displayPrice.replace(written, () => cents ? `${grouped}${written.slice(-3, -2)}${cents}` : grouped);
+}
+
+/** O valor vem sempre de `price`; o binário antigo, sem ele, simplesmente não mostra esta linha. */
 function monthlyEquivalent(product: StoreProduct, locale: AppLocale): string | null {
     if (product.period !== 'annual' || typeof product.price !== 'number'
         || !Number.isFinite(product.price) || product.price < 0
         || typeof product.currencyCode !== 'string' || !/^[A-Z]{3}$/.test(product.currencyCode)) return null;
     try {
-        const price = new Intl.NumberFormat(locale, { style: 'currency', currency: product.currencyCode }).format(product.price / 12);
+        const price = inStoreFormat(product.displayPrice, product.price, product.price / 12)
+            ?? new Intl.NumberFormat(locale, { style: 'currency', currency: product.currencyCode }).format(product.price / 12);
         // O prefixo de moeda padrão do Intl em pt-BR usa um espaço inquebrável.
         return copyFor(locale)('subscriptionEquivalent', { price: locale === 'pt-BR' ? price.replace(/ /g, ' ') : price });
     } catch {

@@ -252,6 +252,19 @@ test('R3-A two-item alternatives retain origins and their guaranteed separator',
   assert.deepEqual(classes(scan('const values=condition ? ["jornada","hoje"] : ["Continuar","agora"]; <Text>{[...values].join(" — ")}</Text>')), ['dash', 'jargon']);
 });
 
+const LOCALES = 'src/features/student-checkpoints/batches/locales/';
+const lotWith = (file, prompt) => classes(scanCopySources({ [file]: `export const lote = {prompt: ${JSON.stringify(prompt)}};` }));
+
+test('jargon is Portuguese: a Spanish batch may say "jornada", but keeps the other classes', () => {
+  assert.deepEqual(lotWith(`${LOCALES}es/rtg-2026-m11.ts`, 'Al final de la jornada la sala está vacía.'), []);
+  assert.deepEqual(lotWith(`${LOCALES}es/rtg-2026-m11.ts`, 'La jornada — vacía'), ['dash']);
+});
+
+test('pt-BR and en-US batches stay under the jargon rule', () => {
+  assert.deepEqual(lotWith('src/features/student-checkpoints/batches/rtg-2026-m11.ts', 'Ao fim da jornada a sala está vazia.'), ['jargon']);
+  assert.deepEqual(lotWith(`${LOCALES}en-US/rtg-2026-m11.ts`, 'Open the checkpoint'), ['jargon']);
+});
+
 if (!process.env.COPY_STYLE_FIXTURES_ONLY) {
   test('UI copy stays within the measured file/class baseline', async () => {
     const { readCopySources } = await import('./copy-style-contract.mjs');

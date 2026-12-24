@@ -28,11 +28,37 @@ const PATTERNS = [
   [`${B}(?:autoridade|vigilância) sanitária${E}`, 'iu'],
 ];
 
+// Só em espanhol, do guia docs/content/es/guia-de-estilo-es.md, § 7.8. Somam-se às de cima, que valem em todo idioma.
+const PATTERNS_ES = [
+  [`${B}Real Decreto${E}`, 'iu'],
+  [`${B}RD\\s+\\d+(?:/\\d+)?`, 'u'],
+  [`${B}NOM-\\d+[\\p{L}\\p{N}-]*`, 'u'],
+  [`${B}Ley General de Salud${E}`, 'iu'],
+  // Lei de país só com número: "ley de Ohm" e "ley del inverso del cuadrado" são física.
+  [`${B}ley\\s+${NUM}`, 'iu'],
+  [`${B}(?:LOPDGDD|CSN|COFEPRIS|INVIMA|ANMAT|DIGESA|SEGRA|COPTESS|IMSS|ISSSTE|Fonasa|FONASA|EsSalud|ESSALUD|OSDE|PAMI|SNS|EPS)${E}`, 'u'],
+  [`${B}obras sociales${E}`, 'iu'],
+  [`${B}Ministerio de (?:Sanidad|Salud)${E}`, 'iu'],
+  [`${B}Secretaría de Salud${E}`, 'iu'],
+  [`${B}en (?:España|México)${E}`, 'iu'],
+  [`${B}(?:español(?:as?|es)?|mexican[oa]s?)${E}`, 'iu'],
+  // Moeda e unidade fora do SI.
+  ['(?:R\\$|US\\$|MX\\$|€|£)', 'u'],
+  [`${B}\\d+(?:[.,]\\d+)?\\s*(?:in|ft|lb|m?rem|rad|mCi)${E}`, 'u'],
+];
+const REGIONAL_ES = `${B}(?:vosotr[oa]s|ordenador(?:es)?|computadoras?|mandil(?:es)?|expedientes? clínicos?|checar|chequear|coger|pláticas?|laudos?)${E}`;
+
+/** Regionalismo do espanhol (guia, § 7.8), na ordem em que aparece. Nos outros idiomas, nada. */
+export function findRegionalisms(value, { locale } = {}) {
+  if (locale !== 'es' || typeof value !== 'string') return [];
+  return [...value.matchAll(new RegExp(REGIONAL_ES, 'giu'))].map((match) => match[0]);
+}
+
 /** Os trechos que citam lei, norma ou órgão nacional, na ordem em que aparecem. */
-export function findNationalReferences(value) {
+export function findNationalReferences(value, { locale } = {}) {
   if (typeof value !== 'string') return [];
   const found = [];
-  for (const [source, flags] of PATTERNS) {
+  for (const [source, flags] of locale === 'es' ? [...PATTERNS_ES, ...PATTERNS] : PATTERNS) {
     for (const match of value.matchAll(new RegExp(source, `g${flags}`))) {
       // "Lei Brasileira" e "brasileira" casam o mesmo trecho: fica o mais longo.
       if (!found.some((f) => match.index >= f.index && match.index < f.index + f.text.length)) {

@@ -128,8 +128,8 @@ describe('ConversationStepRenderer', () => {
 
     it('depois de conferir, cada fala do aluno diz certo ou errado com ícone e texto, e as opções não aceitam toque', () => {
         render(<Harness submitted initial='["o2","o4"]' />);
-        expect(screen.getByLabelText('Você: A dose é baixa., certo')).toBeTruthy();
-        expect(screen.getByLabelText('Você: Não precisa tirar nada., errado; a resposta certa era: Sim, tire o relógio.')).toBeTruthy();
+        expect(screen.getByLabelText('Você: A dose é baixa, certo')).toBeTruthy();
+        expect(screen.getByLabelText('Você: Não precisa tirar nada, errado; a resposta certa era: Sim, tire o relógio.')).toBeTruthy();
         expect(screen.getByTestId('conversation-verdict-correct', { includeHiddenElements: true })).toBeTruthy();
         expect(screen.getByTestId('conversation-verdict-incorrect', { includeHiddenElements: true })).toBeTruthy();
         expect(screen.getByText('Errado. Cabia: Sim, tire o relógio.')).toBeTruthy();

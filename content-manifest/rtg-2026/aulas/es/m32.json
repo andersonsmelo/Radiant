@@ -1,0 +1,2307 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m32",
+    "code": "M32",
+    "title": "Control de calidad de equipos y NRD",
+    "summary": "Conoce qué se evalúa en un equipo de rayos X (haz, alineación, detector y monitor), qué hacer si una prueba falla y para qué sirven y para qué no sirven los niveles de referencia para diagnóstico."
+  },
+  "sources": [
+    {
+      "id": "acpsem-2024-qa-radiografia-digital",
+      "title": "ACPSEM position paper: recommendations for a digital general X-ray quality assurance program",
+      "publisher": "Physical and Engineering Sciences in Medicine (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11408574/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "aapm-tg150-testes-de-detector",
+      "title": "Evaluation of cassette-based digital radiography detectors using standardized image quality metrics: AAPM TG-150 Draft Image Detector Tests",
+      "publisher": "Journal of Applied Clinical Medical Physics (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5874089/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "icrp-135-niveis-de-referencia",
+      "title": "ICRP Publication 135: Diagnostic Reference Levels in Medical Imaging",
+      "publisher": "ICRP",
+      "url": "https://www.icrp.org/publication.asp?id=icrp+publication+135",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional abierta (resumen y puntos clave); consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "icrpaedia-sistema-de-protecao-2",
+      "title": "System of radiation protection module 2",
+      "publisher": "ICRPaedia, ICRP",
+      "url": "https://icrpaedia.org/System_of_radiation_protection_module_2",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional abierta; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-nrd-radiografia-torax-abdome",
+      "title": "Typical and Local Diagnostic Reference Levels for Chest and Abdomen Radiography Examinations in Dubai Health Sector",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11766229/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "jacmp-2026-camada-semirredutora",
+      "title": "Beam quality assessment: Evaluating aluminum purity's effects",
+      "publisher": "Journal of Applied Clinical Medical Physics (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758990/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto (CC BY 4.0); consultado para la definición y medición de la capa hemirreductora, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-kap-definicao",
+      "title": "Reference air kerma and kerma-area product as estimators of peak skin dose for fluoroscopically guided interventions",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145218/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para la definición del producto dosis-área, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m32-01",
+      "code": "M32.01",
+      "title": "Aceptar, vigilar, reparar",
+      "objective": "Hoy aprenderás a distinguir qué pregunta responde cada prueba del ciclo del equipo: aceptación, constancia y tras mantenimiento.",
+      "competency": "Distinguir la prueba de aceptación, la prueba de constancia y la prueba tras mantenimiento según la pregunta que responde cada una.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X con un equipo recién instalado",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Acaba de llegar el nuevo equipo de rayos X para la sala 2. La agenda de mañana ya tiene pacientes programados en él."
+          },
+          {
+            "speaker": "lia",
+            "text": "Aún debe pasar las pruebas antes del primer paciente. Y las pruebas no terminan tras la instalación."
+          },
+          {
+            "speaker": "duda",
+            "text": "Espera, si ya se probó una vez, ¿por qué repetirlo? Yo solo lo probaría de nuevo si algo se estropeara."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres etapas, tres preguntas",
+        "body": "En la línea de tiempo, el marcador grande es la prueba de aceptación, hecha antes del uso clínico para verificar que el equipo instalado cumple las especificaciones y es seguro. También se fijan los valores de referencia antes del primer paciente. Los marcadores pequeños son pruebas de constancia, que repiten mediciones y las comparan con esos valores. La llave marca el mantenimiento, y el marcador mediano posterior es la prueba que confirma si el problema quedó resuelto.",
+        "keyPoints": [
+          "Aceptación: antes del uso clínico, cuando también se fijan los valores de referencia.",
+          "Constancia: repite mediciones y las compara con los valores de referencia.",
+          "Tras mantenimiento: confirma si el problema quedó resuelto."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda M14.01. Un resultado de control de calidad cae fuera de los estándares del servicio. ¿Quién realiza la acción correctiva?",
+          "options": [
+            {
+              "label": "Quien hizo la prueba, ajustando el equipo hasta que vuelva el valor",
+              "correct": false,
+              "feedback": "Modificar ajustes hasta que el número vuelva oculta la causa, y quien prueba informa en lugar de reparar."
+            },
+            {
+              "label": "Quien esté en la sala, anotando un valor mejor en la hoja",
+              "correct": false,
+              "feedback": "Registrar un número que nunca se midió falsifica el registro y no resuelve nada."
+            },
+            {
+              "label": "El equipo responsable, que investiga la causa y la corrige",
+              "correct": true,
+              "feedback": "Exacto: la acción correctiva aborda la causa raíz y la ejecuta el equipo responsable."
+            },
+            {
+              "label": "Nadie: la próxima prueba programada compensará la desviación",
+              "correct": false,
+              "feedback": "Una desviación no se corrige sola: sin acción correctiva, sigue afectando los exámenes."
+            }
+          ],
+          "help": "¿Quién aborda la causa raíz de un resultado fuera de rango?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula cuatro etapas en la línea de tiempo del equipo tocando una tarjeta y luego el punto correspondiente.",
+          "diagramId": "ciclo-de-testes",
+          "points": [
+            {
+              "label": "Aceptación",
+              "x": 0.15,
+              "y": 0.5417,
+              "where": "a la izquierda, el círculo amarillo grande con marca"
+            },
+            {
+              "label": "Constancia",
+              "x": 0.325,
+              "y": 0.5417,
+              "where": "el primer punto azul pequeño tras el círculo grande"
+            },
+            {
+              "label": "Mantenimiento",
+              "x": 0.6938,
+              "y": 0.275,
+              "where": "arriba a la derecha, la llave sobre la línea"
+            },
+            {
+              "label": "Tras mantenimiento",
+              "x": 0.8188,
+              "y": 0.5417,
+              "where": "al final de la línea, el círculo cian mediano"
+            }
+          ],
+          "distractors": [
+            "Retiro del equipo"
+          ],
+          "feedbackCorrect": "Bien hecho: el marcador grande inicia el ciclo del equipo, los puntos pequeños lo vigilan y el cian sigue a la reparación.",
+          "feedbackIncorrect": "Al menos una etiqueta está mal ubicada: el tamaño del marcador refleja el alcance del control y el círculo cian va tras la llave.",
+          "help": "Empieza por el marcador que abre la línea de tiempo, antes de cualquier examen.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "¿Qué etapa corresponde a cada situación? Clasifica cada tarjeta.",
+          "categories": [
+            "Aceptación",
+            "Constancia",
+            "Tras mantenimiento"
+          ],
+          "items": [
+            {
+              "label": "Equipo recién instalado, aún sin pacientes atendidos",
+              "category": "Aceptación"
+            },
+            {
+              "label": "Valores de referencia por fijar antes del primer uso clínico",
+              "category": "Aceptación"
+            },
+            {
+              "label": "Repetir las mismas mediciones a intervalos definidos",
+              "category": "Constancia"
+            },
+            {
+              "label": "Comparar el valor de hoy con los valores de referencia",
+              "category": "Constancia"
+            },
+            {
+              "label": "Detector recalibrado por el servicio técnico",
+              "category": "Tras mantenimiento"
+            },
+            {
+              "label": "Fallo reparado, y el servicio verifica si funcionó",
+              "category": "Tras mantenimiento"
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad la prueba que inicia el ciclo del equipo, los controles periódicos y la prueba que confirma una reparación.",
+          "feedbackIncorrect": "Pregúntate en cada tarjeta: ¿el equipo es nuevo, está en uso clínico habitual o acaba de ser reparado?",
+          "help": "Fíjate en qué necesita verificar cada caso: especificaciones iniciales, estabilidad en el tiempo o una reparación.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre las pruebas a lo largo del ciclo de vida de un equipo.",
+          "statements": [
+            {
+              "text": "Una prueba de constancia compara la lectura de hoy con los valores de referencia.",
+              "correct": true,
+              "feedback": "Verdadero: sin valores de referencia no hay con qué comparar, y la constancia parte de ellos."
+            },
+            {
+              "text": "Una vez que un equipo pasa la prueba de aceptación, ya no hacen falta pruebas futuras.",
+              "correct": false,
+              "feedback": "Falso: el desempeño puede variar con el uso, por eso se repiten las mediciones."
+            },
+            {
+              "text": "Después de un mantenimiento, una prueba confirma si el problema quedó resuelto.",
+              "correct": true,
+              "feedback": "Verdadero: una reparación solo se cierra cuando la prueba confirma que el fallo desapareció."
+            },
+            {
+              "text": "Quien colabora en la prueba puede ajustar el equipo hasta que vuelva el valor.",
+              "correct": false,
+              "feedback": "Falso: los ajustes corresponden al equipo responsable; quienes observan registran e informan."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste cuándo aplica cada prueba y qué corresponde a cada rol.",
+          "feedbackIncorrect": "Revisa el concepto: cada prueba responde una pregunta distinta y los estudiantes no ajustan equipos.",
+          "help": "Piensa en la pregunta concreta que debe responder cada prueba.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Simulación, servicio de radiografía. La lectura de constancia de hoy coincide con la de la semana pasada, pero está muy lejos del valor de referencia. Un compañero dice que coincidir con la semana pasada basta.",
+          "prompt": "¿Cómo interpretas esta situación?",
+          "options": [
+            {
+              "label": "Lo que cuenta es el valor de referencia: describir y avisar al equipo",
+              "correct": true,
+              "feedback": "Exacto: la constancia compara con los valores de referencia, y un desvío así se reporta al equipo responsable."
+            },
+            {
+              "label": "Coincidir con la semana pasada basta: registrar y seguir el turno",
+              "correct": false,
+              "feedback": "La lectura de la semana pasada ya podía estar desviada de la referencia, y la constancia compara contra la referencia."
+            },
+            {
+              "label": "Repetir la prueba hasta que una lectura se acerque a la referencia",
+              "correct": false,
+              "feedback": "Repetir hasta obtener un valor conveniente oculta la desviación y deja la causa sin resolver."
+            },
+            {
+              "label": "Ajustar el equipo por mi cuenta hasta alcanzar el valor de referencia",
+              "correct": false,
+              "feedback": "Ajustar el equipo está fuera del papel del estudiante: describe el desvío y deja que el equipo actúe."
+            }
+          ],
+          "help": "¿Contra qué compara la lectura de hoy una prueba de constancia?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes distinguir qué pregunta responde cada prueba: la aceptación verifica un equipo nuevo antes de usarlo y fija los valores de referencia, la constancia compara lecturas periódicas con ellos y la prueba tras mantenimiento confirma una reparación.",
+        "line": {
+          "speaker": "lia",
+          "text": "Aceptar, vigilar, reparar: tres etapas y unos valores de referencia que unen las tres."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un servicio quiere saber si el desempeño de un equipo de rayos X cambió desde que fue aceptado. ¿Qué prueba responde esa pregunta?",
+          "options": [
+            {
+              "label": "Una prueba de aceptación, repetida en cada turno",
+              "correct": false,
+              "feedback": "La aceptación inicia el ciclo del equipo y no se repite en cada turno."
+            },
+            {
+              "label": "Una prueba de constancia, comparada con la referencia",
+              "correct": true,
+              "feedback": "Exacto: la constancia repite mediciones y las compara con los valores de referencia iniciales."
+            },
+            {
+              "label": "Una prueba tras mantenimiento, hecha cada mes",
+              "correct": false,
+              "feedback": "La prueba tras mantenimiento sigue a una reparación, no a un calendario mensual rutinario."
+            },
+            {
+              "label": "Ninguna: si no hay quejas, el desempeño sigue igual",
+              "correct": false,
+              "feedback": "Suponer no es medir: el desempeño solo se vigila mediante pruebas."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "El servicio técnico acaba de recalibrar el detector en una sala de simulación. ¿Qué pregunta responde la prueba que se hace ahora?",
+          "options": [
+            {
+              "label": "¿Es el equipo nuevo y seguro para el primer uso clínico?",
+              "correct": false,
+              "feedback": "Esa es la pregunta de aceptación, respondida antes de atender al primer paciente."
+            },
+            {
+              "label": "¿Debe cambiarse el valor de referencia por uno nuevo?",
+              "correct": false,
+              "feedback": "Reemplazar la referencia no es el objetivo de la prueba; la prueba compara y verifica."
+            },
+            {
+              "label": "¿Está completa la hoja de registro de control de calidad?",
+              "correct": false,
+              "feedback": "El registro guarda los resultados, pero no es lo que mide la prueba en sí."
+            },
+            {
+              "label": "¿Quedó resuelto el fallo que motivó el mantenimiento?",
+              "correct": true,
+              "feedback": "Exacto: la prueba tras mantenimiento confirma si el problema fue solucionado."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: los valores de referencia se fijan antes de...",
+          "item": {
+            "prompt": "¿De dónde salen los valores de referencia usados en las pruebas posteriores?",
+            "options": [
+              {
+                "label": "Del inicio, antes del primer uso clínico",
+                "correct": true,
+                "feedback": "Exacto: antes del primer paciente se fijan las lecturas iniciales como base para controles futuros."
+              },
+              {
+                "label": "De la prueba de constancia de la semana anterior",
+                "correct": false,
+                "feedback": "La constancia usa los valores de referencia en lugar de crearlos."
+              },
+              {
+                "label": "Del mantenimiento, justo cuando se va el técnico",
+                "correct": false,
+                "feedback": "El mantenimiento puede exigir nuevas pruebas, pero los valores de referencia se fijan antes."
+              },
+              {
+                "label": "De la anotación más antigua que haya en la hoja",
+                "correct": false,
+                "feedback": "Una referencia proviene de pruebas iniciales formales, no de cualquier fila antigua."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la sala de mamografía de la simulación, el equipo repite las mismas mediciones cada mes y las compara con los valores del primer día. ¿Qué prueba es?",
+            "options": [
+              {
+                "label": "Aceptación",
+                "correct": false,
+                "feedback": "La aceptación se realiza una sola vez, antes del uso clínico."
+              },
+              {
+                "label": "Prueba tras mantenimiento",
+                "correct": false,
+                "feedback": "Esa prueba sigue a una reparación y no a un calendario mensual."
+              },
+              {
+                "label": "Constancia",
+                "correct": true,
+                "feedback": "Exacto: repetir las mismas mediciones y compararlas con la referencia es una prueba de constancia."
+              },
+              {
+                "label": "Acción correctiva",
+                "correct": false,
+                "feedback": "La acción correctiva corrige una causa, y aquí no apareció ninguna desviación."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-02",
+      "code": "M32.02",
+      "title": "Probar el haz",
+      "objective": "Hoy aprenderás a explicar qué verifican en el haz de rayos X las pruebas de tensión, tiempo, rendimiento y filtración.",
+      "competency": "Asociar tensión, tiempo, rendimiento y filtración con lo que verifica cada prueba en el haz de rayos X.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, con física médica",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy vino el físico médico a medir el haz en la sala 2. Observemos y tomemos notas."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Medir el haz? El panel de control ya muestra los valores que elegimos."
+          },
+          {
+            "speaker": "caio",
+            "text": "El panel muestra lo que se pidió. La prueba nos dice qué salió realmente del tubo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lo que pides frente a lo que entrega el tubo",
+        "body": "En el diagrama, el haz de rayos X baja desde el tubo, atraviesa láminas de filtro y llega a un medidor sobre la mesa conectado a una pantalla. Cada prueba compara lo solicitado con lo entregado por el tubo. Tensión: la tensión entregada debe coincidir con la seleccionada. Tiempo: el tiempo medido debe coincidir con el programado. Rendimiento: radiación emitida para una carga fija. Filtración: la capa hemirreductora (CHR), espesor de aluminio que reduce la lectura a la mitad, indica si la filtración basta; las láminas de filtro permiten hallarla. Poca filtración aumenta la exposición del paciente.",
+        "keyPoints": [
+          "El panel de control muestra lo solicitado; el medidor muestra lo que entregó el tubo.",
+          "Tensión, tiempo, rendimiento y filtración: una prueba para cada uno.",
+          "Las mediciones las realiza física médica o quien designe el servicio."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda M21.05. En este modelo simplificado, ¿qué hace una capa hemirreductora (CHR) con el haz que la atraviesa?",
+          "options": [
+            {
+              "label": "Deja pasar la mitad del haz incidente",
+              "correct": true,
+              "feedback": "Exacto: en este modelo simplificado, cada capa hemirreductora transmite la mitad del haz incidente."
+            },
+            {
+              "label": "Deja pasar una cuarta parte del haz incidente",
+              "correct": false,
+              "feedback": "Una cuarta parte es lo que queda tras dos capas hemirreductoras, no tras una."
+            },
+            {
+              "label": "Deja pasar todo el haz sin modificarlo",
+              "correct": false,
+              "feedback": "Sin atenuar el haz, la capa no serviría para verificar la filtración."
+            },
+            {
+              "label": "Bloquea por completo todo el haz de rayos X",
+              "correct": false,
+              "feedback": "Una capa hemirreductora reduce el haz a la mitad, no lo detiene por completo."
+            }
+          ],
+          "help": "¿Cuánto del haz queda después de una capa en este modelo?",
+          "sourceIds": [
+            "jacmp-2026-camada-semirredutora"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula las partes del diagrama de prueba del haz tocando una tarjeta y luego el punto correspondiente.",
+          "diagramId": "teste-de-feixe",
+          "points": [
+            {
+              "label": "Tubo de rayos X",
+              "x": 0.4797,
+              "y": 0.1437,
+              "where": "arriba, la caja con un punto amarillo dentro",
+              "alvo": "Tubo de raios X"
+            },
+            {
+              "label": "Colimador",
+              "x": 0.4813,
+              "y": 0.3563,
+              "where": "justo bajo la caja superior, donde se abre el haz",
+              "alvo": "Colimador"
+            },
+            {
+              "label": "Láminas de filtro",
+              "x": 0.4234,
+              "y": 0.5687,
+              "where": "a mitad del haz, tres tiras finas en un soporte",
+              "alvo": "Lâminas de filtro"
+            },
+            {
+              "label": "Medidor",
+              "x": 0.4266,
+              "y": 0.7917,
+              "where": "sobre la mesa, el dispositivo bajo alcanzado por el haz",
+              "alvo": "Medidor"
+            },
+            {
+              "label": "Pantalla",
+              "x": 0.6453,
+              "y": 0.6792,
+              "where": "a la derecha, el visor con tres barras de distinta altura",
+              "alvo": "Mostrador"
+            }
+          ],
+          "distractors": [
+            "Receptor de imagen"
+          ],
+          "feedbackCorrect": "Exacto: el haz sale del tubo, atraviesa las láminas de filtro y llega al medidor, que envía la lectura a la pantalla.",
+          "feedbackIncorrect": "Sigue el haz de arriba hacia abajo: qué lo emite, qué lo limita, qué lo atenúa y qué lo mide.",
+          "help": "Empieza arriba y sigue el recorrido del haz hacia abajo.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada prueba del haz con lo que verifica.",
+          "pairs": [
+            {
+              "left": "Prueba de tensión",
+              "right": "La tensión entregada coincide con el valor seleccionado"
+            },
+            {
+              "left": "Prueba de tiempo",
+              "right": "El tiempo medido coincide con el tiempo programado"
+            },
+            {
+              "left": "Prueba de rendimiento",
+              "right": "Radiación emitida para una carga fija"
+            },
+            {
+              "left": "Prueba de filtración",
+              "right": "Capa hemirreductora (CHR), que indica si la filtración basta"
+            }
+          ],
+          "feedbackCorrect": "Cada prueba conecta un parámetro que solicitas con lo que realmente entrega el tubo.",
+          "feedbackIncorrect": "Revisa el concepto: tensión y tiempo comparan lo entregado con lo pedido, rendimiento mide radiación emitida y filtración usa la CHR.",
+          "help": "Dos pruebas comparan lo entregado con lo programado; las otras dos evalúan emisión y calidad del haz.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "jacmp-2026-camada-semirredutora"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Evalúa cada afirmación sobre tu papel durante una prueba del haz.",
+          "statements": [
+            {
+              "text": "El panel muestra lo que se pidió, y el medidor muestra lo que entregó el tubo.",
+              "correct": true,
+              "feedback": "Verdadero: son dos lecturas distintas, y la prueba existe para compararlas."
+            },
+            {
+              "text": "Si el panel de control muestra el valor esperado, la prueba de tensión puede omitirse.",
+              "correct": false,
+              "feedback": "Falso: el panel solo muestra lo solicitado; únicamente la medición indica qué salió del tubo."
+            },
+            {
+              "text": "El estudiante observa la prueba y registra lo que el servicio indique.",
+              "correct": true,
+              "feedback": "Verdadero: observar y registrar corresponden al papel del estudiante, mientras la medición es del personal designado."
+            },
+            {
+              "text": "El estudiante puede ajustar el tubo hasta que el medidor marque el valor deseado.",
+              "correct": false,
+              "feedback": "Falso: ajustar equipos está fuera del papel del estudiante; describe lo que ves e infórmalo."
+            }
+          ],
+          "feedbackCorrect": "Separaste medir de ajustar y mantuviste claro cada papel.",
+          "feedbackIncorrect": "Revisa el concepto: el panel no reemplaza la medición y los estudiantes nunca ajustan equipos.",
+          "help": "Pregúntate quién mide y quién ajusta.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "En la sala 5, el panel de control muestra lo que se {{1}} y el medidor sobre la mesa lee lo que el tubo {{2}}.",
+          "answers": [
+            "solicitó",
+            "entregó"
+          ],
+          "distractors": [
+            "archivó",
+            "calibró",
+            "apagó"
+          ],
+          "feedbackCorrect": "Exacto: el panel muestra lo solicitado y el medidor lee lo que realmente salió del tubo.",
+          "feedbackIncorrect": "Piensa en qué indica cada lectura: el panel refleja lo elegido y el medidor refleja lo que produjo el tubo.",
+          "help": "Una lectura es lo que se eligió; la otra es lo que ocurrió en realidad.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes explicar qué verifica cada prueba del haz y por qué el panel de control no sustituye la medición directa. Medir y ajustar corresponden a física médica o a quien designe el servicio.",
+        "line": {
+          "speaker": "caio",
+          "text": "El panel te dice lo que pedimos. La medición te dice lo que hizo el tubo en realidad."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué prueba verifica si la duración real de la exposición coincide con el tiempo seleccionado en la consola?",
+          "options": [
+            {
+              "label": "La prueba de tiempo",
+              "correct": true,
+              "feedback": "Exacto: la prueba de tiempo compara la duración medida con el tiempo programado."
+            },
+            {
+              "label": "La prueba de tensión",
+              "correct": false,
+              "feedback": "La prueba de tensión compara la tensión entregada con la seleccionada, no el tiempo."
+            },
+            {
+              "label": "La prueba de rendimiento",
+              "correct": false,
+              "feedback": "La prueba de rendimiento mide la radiación emitida para una carga fija."
+            },
+            {
+              "label": "La prueba de filtración",
+              "correct": false,
+              "feedback": "La prueba de filtración usa la CHR, no la duración de la exposición."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "Un compañero dice que si el panel de control muestra el valor correcto, la prueba de filtración sobra. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Tiene razón: el panel ya resume todo sobre el haz",
+              "correct": false,
+              "feedback": "El panel muestra lo solicitado; no resume la calidad del haz."
+            },
+            {
+              "label": "La filtración solo cambia la imagen y no afecta al paciente",
+              "correct": false,
+              "feedback": "Poca filtración puede aumentar la exposición del paciente, no solo cambiar la imagen."
+            },
+            {
+              "label": "El panel no muestra filtración; solo la medición directa la verifica",
+              "correct": true,
+              "feedback": "Exacto: la filtración no se lee en el panel, y una filtración insuficiente aumenta la exposición del paciente."
+            },
+            {
+              "label": "La prueba de filtración solo importa cuando el equipo es nuevo",
+              "correct": false,
+              "feedback": "La filtración se vigila durante toda la vida del equipo, no solo al instalarlo."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: el panel muestra lo solicitado, y el medidor muestra...",
+          "item": {
+            "prompt": "En este diagrama, ¿qué muestra el medidor sobre la mesa?",
+            "options": [
+              {
+                "label": "Lo que pidió el panel",
+                "correct": false,
+                "feedback": "Eso se ve en el panel; el medidor lee el haz en sí, no la solicitud."
+              },
+              {
+                "label": "Lo que entregó el tubo",
+                "correct": true,
+                "feedback": "Exacto: el medidor mide el haz de rayos X que realmente llega hasta él."
+              },
+              {
+                "label": "Lo que recibió el paciente",
+                "correct": false,
+                "feedback": "No hay paciente en este montaje; el medidor lee el haz sobre la mesa."
+              },
+              {
+                "label": "Lo que seleccionó el colimador",
+                "correct": false,
+                "feedback": "El colimador da forma al campo, mientras el medidor mide la radiación incidente."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra sala de simulación, el físico médico mide la capa hemirreductora (CHR) del haz. ¿Qué pregunta ayuda a responder esta prueba?",
+            "options": [
+              {
+                "label": "Si la consola muestra el tiempo real de exposición",
+                "correct": false,
+                "feedback": "El tiempo de exposición tiene su propia prueba; la CHR evalúa la filtración del haz."
+              },
+              {
+                "label": "Si el detector tiene una línea de píxeles defectuosa",
+                "correct": false,
+                "feedback": "Una línea del detector aparece en la prueba de uniformidad, no en la CHR."
+              },
+              {
+                "label": "Si el paciente está bien posicionado en la mesa",
+                "correct": false,
+                "feedback": "El posicionamiento del paciente no es lo que mide la CHR."
+              },
+              {
+                "label": "Si el haz cuenta con filtración suficiente",
+                "correct": true,
+                "feedback": "Exacto: la capa hemirreductora indica si la filtración del haz es suficiente."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "jacmp-2026-camada-semirredutora"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-03",
+      "code": "M32.03",
+      "title": "¿Coinciden la luz y el haz?",
+      "objective": "Hoy aprenderás a reconocer cuándo el campo luminoso y el campo de radiación no coinciden, y a quién avisar.",
+      "competency": "Reconocer la desalineación entre el campo luminoso y el campo de radiación y reportarla al equipo responsable.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, prueba del colimador",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Mira el rectángulo de luz sobre el receptor de imagen: esa es el área que el equipo pretende irradiar."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si el haz cae un poco corrido hacia un lado? Nadie lo notaría a simple vista."
+          },
+          {
+            "speaker": "caio",
+            "text": "Por eso hacemos una prueba de alineación: la luz y la radiación deben caer en el mismo lugar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Luz y radiación en el mismo lugar",
+        "body": "El campo luminoso muestra el área que pretendes irradiar. El campo de radiación es el área donde realmente incide el haz de rayos X. Una prueba de alineación verifica si ambos campos y el receptor de imagen coinciden. En el diagrama, el contorno amarillo es el campo luminoso, el rectángulo azul es el campo de radiación y las marcas blancas señalan las esquinas y el centro de la luz. Si el haz se desplaza, una franja queda iluminada sin radiación y puede cortar anatomía, mientras otra se irradia fuera de la luz sin necesidad. Los estudiantes describen lo observado y avisan al equipo.",
+        "keyPoints": [
+          "Campo luminoso: donde pretendes irradiar.",
+          "Campo de radiación: donde realmente incide el haz.",
+          "Desalineación: describir y avisar, sin ajustar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, las pruebas del haz comparaban lo solicitado con otra cosa. ¿Con qué?",
+          "options": [
+            {
+              "label": "Con cómo se veía la imagen en el monitor",
+              "correct": false,
+              "feedback": "El aspecto en pantalla no es lo que miden las pruebas del haz."
+            },
+            {
+              "label": "Con lo que sintió el paciente durante el examen",
+              "correct": false,
+              "feedback": "La sensación del paciente no es lo que lee un medidor de radiación."
+            },
+            {
+              "label": "Con lo que el tubo entregó en realidad, medido",
+              "correct": true,
+              "feedback": "Exacto: la prueba compara lo solicitado contra lo que entregó el tubo."
+            },
+            {
+              "label": "Con lo que imprimió el fabricante en el manual",
+              "correct": false,
+              "feedback": "El manual da especificaciones, pero la prueba compara contra la medición directa."
+            }
+          ],
+          "help": "El medidor sobre la mesa lee algo. ¿Qué es?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El campo de radiación se desplazó respecto al campo luminoso. Toca la franja donde la luz marca el área, pero la radiación no llega.",
+          "diagramId": "coincidencia-de-campo",
+          "regions": [
+            {
+              "label": "Franja amarillenta a la izquierda",
+              "x": 0.2,
+              "y": 0.3167,
+              "width": 0.1625,
+              "height": 0.375,
+              "correct": true
+            },
+            {
+              "label": "Zona oscura arriba a la derecha",
+              "x": 0.6438,
+              "y": 0.125,
+              "width": 0.225,
+              "height": 0.1667
+            },
+            {
+              "label": "Zona azul en el centro",
+              "x": 0.3781,
+              "y": 0.3167,
+              "width": 0.2438,
+              "height": 0.375
+            },
+            {
+              "label": "Franja azul a la derecha",
+              "x": 0.6375,
+              "y": 0.3167,
+              "width": 0.1625,
+              "height": 0.375
+            },
+            {
+              "label": "Zona oscura abajo a la izquierda",
+              "x": 0.1313,
+              "y": 0.7333,
+              "width": 0.2313,
+              "height": 0.1417
+            }
+          ],
+          "feedbackCorrect": "Exacto: la luz señala esa franja como parte del campo, pero el haz nunca llega hasta ella.",
+          "feedbackIncorrect": "No es esa región: busca la franja que tiene luz sin haz, no haz sin luz.",
+          "help": "Compara franja por franja dónde cae la luz y dónde cae la radiación.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre lo que muestra el diagrama.",
+          "statements": [
+            {
+              "text": "El campo luminoso muestra el área que se pretende irradiar.",
+              "correct": true,
+              "feedback": "Verdadero: es la guía visual del equipo sobre dónde debe caer el haz."
+            },
+            {
+              "text": "Con un campo de radiación desplazado, parte de la región solicitada puede quedar fuera del haz.",
+              "correct": true,
+              "feedback": "Verdadero: donde hay luz sin haz, la anatomía puede quedar cortada en la imagen."
+            },
+            {
+              "text": "La desalineación solo importa si el campo luminoso es más pequeño que el receptor de imagen.",
+              "correct": false,
+              "feedback": "Falso: cualquier desplazamiento separa la luz y la radiación sin importar el tamaño del campo."
+            },
+            {
+              "text": "En el diagrama, el haz incide en una franja que la luz no muestra.",
+              "correct": true,
+              "feedback": "Verdadero: a la derecha, la radiación cae fuera del contorno amarillo donde nadie la esperaba."
+            }
+          ],
+          "feedbackCorrect": "Leíste el diagrama con claridad: separar la luz y la radiación cambia lo que queda expuesto.",
+          "feedbackIncorrect": "Revisa el concepto: el campo luminoso es lo que pretendes y el campo de radiación es donde incide el haz.",
+          "help": "Compara el contorno amarillo con el rectángulo azul en el diagrama.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Cuando aparece una desalineación, clasifica cada acción: ¿corresponde al estudiante o al equipo responsable?",
+          "categories": [
+            "Papel del estudiante",
+            "Papel del equipo responsable"
+          ],
+          "items": [
+            {
+              "label": "Describir qué lado y qué franja no coinciden",
+              "category": "Papel del estudiante"
+            },
+            {
+              "label": "Avisar a tu supervisión sobre lo observado",
+              "category": "Papel del estudiante"
+            },
+            {
+              "label": "Registrar el hallazgo según indique el servicio",
+              "category": "Papel del estudiante"
+            },
+            {
+              "label": "Ajustar el colimador hasta alinear los bordes",
+              "category": "Papel del equipo responsable"
+            },
+            {
+              "label": "Investigar qué causó el desplazamiento",
+              "category": "Papel del equipo responsable"
+            },
+            {
+              "label": "Decidir si la sala continúa en servicio",
+              "category": "Papel del equipo responsable"
+            }
+          ],
+          "feedbackCorrect": "Dejaste describir, avisar y registrar con el estudiante, y ajustar, investigar y decidir con el equipo.",
+          "feedbackIncorrect": "Pregúntate en cada acción: ¿documenta lo observado, o modifica el equipo y decide el estado de la sala?",
+          "help": "El estudiante observa y avisa; ajustar equipos y autorizar salas corresponde al personal designado.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "En otra sala de simulación, Duda revisa contigo una imagen de prueba de alineación. Ayúdala a interpretarla y actuar.",
+          "turns": [
+            {
+              "line": "Las marcas de las esquinas de la luz están en un sitio, y el rectángulo expuesto cayó corrido a un lado. ¿Qué significa eso?",
+              "options": [
+                {
+                  "label": "El haz cayó fuera del área iluminada: ambos no coinciden.",
+                  "correct": true,
+                  "reply": "Entonces un lado se irradió fuera de la luz y el otro quedó sin recibir el haz."
+                },
+                {
+                  "label": "Nada: el rectángulo expuesto suele salir algo más grande que la luz.",
+                  "correct": false,
+                  "reply": "Hmm, pero no se agrandó. Todo el rectángulo se corrió hacia un lado."
+                },
+                {
+                  "label": "Es un fallo del detector, ya que la imagen de prueba debe verse lisa.",
+                  "correct": false,
+                  "reply": "No veo ninguna línea ni mancha, solo el rectángulo descentrado."
+                }
+              ]
+            },
+            {
+              "line": "¿Y ahora qué hacemos? La siguiente persona de la agenda está por entrar en esta sala.",
+              "options": [
+                {
+                  "label": "Seguir con la agenda: un desvío pequeño como ese no afectará el examen.",
+                  "correct": false,
+                  "reply": "Aun así, toda una franja se irradió donde nadie podía verla con la luz."
+                },
+                {
+                  "label": "Registrar lo que vi y avisar a la supervisión antes de pasar a nadie.",
+                  "correct": true,
+                  "reply": "Voy contigo y llevo la imagen de prueba para poder mostrarla."
+                },
+                {
+                  "label": "Ajustar el colimador rápido antes de que entre la siguiente persona a la sala.",
+                  "correct": false,
+                  "reply": "Espera, nunca toqué esa calibración. ¿Tú sabes cómo hacerla?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: identificaste el desplazamiento como desalineación entre luz y haz, y avisaste a la supervisión sin tocar el equipo.",
+          "feedbackIncorrect": "Revisa los turnos: un rectángulo desplazado respecto a las marcas indica desalineación, y los estudiantes registran y avisan sin ajustar.",
+          "help": "Compara dónde cayó la luz con dónde incidió el haz, y recuerda quién ajusta el equipo.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes reconocer la desalineación entre luz y radiación en el diagrama: una franja queda iluminada sin radiación y otra se irradia fuera de la luz. La describes, avisas al equipo y les dejas los ajustes.",
+        "line": {
+          "speaker": "caio",
+          "text": "La luz promete un área. La prueba verifica si el haz cumple esa promesa."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una prueba de alineación, ¿qué representa el campo luminoso?",
+          "options": [
+            {
+              "label": "El área donde realmente incidió el haz de rayos X",
+              "correct": false,
+              "feedback": "Ese es el campo de radiación, que la prueba compara con la luz."
+            },
+            {
+              "label": "El área del detector que almacena la imagen",
+              "correct": false,
+              "feedback": "El receptor de imagen es un componente distinto cuya alineación también se verifica."
+            },
+            {
+              "label": "El área que se pretende irradiar",
+              "correct": true,
+              "feedback": "Exacto: es la guía del equipo sobre dónde debe caer el haz."
+            },
+            {
+              "label": "La dosis que recibe el paciente",
+              "correct": false,
+              "feedback": "El campo luminoso es un área, no una dosis de radiación."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "En el diagrama, el campo de radiación está desplazado respecto al campo luminoso. ¿Qué consecuencia coincide con lo mostrado?",
+          "options": [
+            {
+              "label": "Parte del área solicitada queda sin haz y otra cae fuera de la luz",
+              "correct": true,
+              "feedback": "Exacto: el desplazamiento deja una franja solo iluminada y otra irradiada fuera de la luz."
+            },
+            {
+              "label": "La imagen siempre mejora porque el campo más ancho capta más anatomía",
+              "correct": false,
+              "feedback": "El campo no se ensanchó; se desplazó, así que la anatomía puede quedar cortada."
+            },
+            {
+              "label": "Nada cambia porque ambos campos conservan exactamente las mismas medidas",
+              "correct": false,
+              "feedback": "Tener el mismo tamaño no basta: al desplazarse, el haz cae en el lugar equivocado."
+            },
+            {
+              "label": "La radiación dispersa deja de producirse en la sala durante la exposición",
+              "correct": false,
+              "feedback": "Un desplazamiento de campo no elimina la radiación dispersa ni es esa su consecuencia."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: el campo luminoso muestra el área que pretendes...",
+          "item": {
+            "prompt": "¿Qué campo muestra dónde incide realmente el haz de rayos X?",
+            "options": [
+              {
+                "label": "El campo luminoso",
+                "correct": false,
+                "feedback": "El campo luminoso muestra dónde apuntas, no dónde incidió realmente el haz."
+              },
+              {
+                "label": "El campo de radiación",
+                "correct": true,
+                "feedback": "Exacto: es el área donde realmente incide el haz de rayos X."
+              },
+              {
+                "label": "La marca de esquina",
+                "correct": false,
+                "feedback": "La marca solo señala la esquina del campo luminoso."
+              },
+              {
+                "label": "El receptor de imagen",
+                "correct": false,
+                "feedback": "El receptor captura la imagen; no es el nombre del campo expuesto."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra sala de simulación, un profesional de imagen nota que el haz parece caer más a un lado que la luz. ¿Qué debe hacerse?",
+            "options": [
+              {
+                "label": "Girar el colimador hasta que la luz coincida",
+                "correct": false,
+                "feedback": "Ajustar el colimador no es una tarea del estudiante."
+              },
+              {
+                "label": "Abrir más el campo solo para ir sobre seguro",
+                "correct": false,
+                "feedback": "Abrir el campo expone tejido adicional innecesariamente y oculta la desalineación."
+              },
+              {
+                "label": "Seguir atendiendo pacientes porque la luz se ve bien",
+                "correct": false,
+                "feedback": "La luz puede verse normal mientras el haz cae en otro sitio; eso debe reportarse."
+              },
+              {
+                "label": "Describir lo observado y avisar al equipo responsable",
+                "correct": true,
+                "feedback": "Exacto: observar e informar corresponde al estudiante, y el ajuste al equipo."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-04",
+      "code": "M32.04",
+      "title": "El detector y el monitor",
+      "objective": "Hoy aprenderás a detectar qué rompe la uniformidad en una imagen de prueba del detector y a revisar un patrón de monitor sin calibrarlo.",
+      "competency": "Reconocer un fallo de uniformidad del detector y revisar un patrón de prueba del monitor, informando sin calibrar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, control de calidad de rutina",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Estoy haciendo la prueba del detector: un haz de rayos X uniforme sin ningún paciente delante."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Sin paciente? ¿Eso no va a dar simplemente una imagen vacía?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Vacía, sí, y lisa. Ese es el punto: cualquier cosa que no sea lisa viene del equipo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una imagen lisa y un patrón legible",
+        "body": "Una prueba de uniformidad expone el detector a un haz uniforme sin paciente; como mucho, se coloca una placa plana uniforme en el haz. La imagen debe verse lisa y pareja en toda su extensión. Cualquier línea, banda o mancha no es anatomía, y la no uniformidad puede simular u ocultar un hallazgo clínico. Los resultados se comparan con los valores de referencia. En el monitor, un patrón de prueba verifica si los extremos de grises se distinguen, si los bordes blanco y negro son nítidos y si el texto es legible con iluminación adecuada. Observas e informas; calibrar corresponde a quien designe el servicio.",
+        "keyPoints": [
+          "Uniformidad: haz uniforme, sin paciente, imagen lisa.",
+          "Cualquier marca en una imagen uniforme proviene del equipo.",
+          "Monitor: revisar el patrón, informar fallos y nunca calibrar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, el campo de radiación se desplazó respecto al campo luminoso. ¿Quién ajusta el colimador?",
+          "options": [
+            {
+              "label": "El estudiante, hasta que los bordes vuelvan a coincidir",
+              "correct": false,
+              "feedback": "Ajustar el colimador no es tarea del estudiante; los estudiantes describen lo que ven."
+            },
+            {
+              "label": "El equipo responsable del equipamiento",
+              "correct": true,
+              "feedback": "Exacto: el estudiante describe y avisa, y el equipo responsable realiza el ajuste."
+            },
+            {
+              "label": "El paciente, cambiando su posición en la mesa",
+              "correct": false,
+              "feedback": "Reposicionar al paciente no corrige dónde incide el haz."
+            },
+            {
+              "label": "Nadie: recortar la imagen lo corrige después",
+              "correct": false,
+              "feedback": "Recortar tras la exposición no cambia dónde ya incidió el haz."
+            }
+          ],
+          "help": "¿Quién ajusta el equipo y quién observa e informa?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Este diagrama de tórax incluye tres marcas del equipo. En una prueba de uniformidad sin paciente no hay anatomía. Toca la región que pertenece al cuerpo, no al equipo.",
+          "diagramId": "artefatos-do-detector",
+          "regions": [
+            {
+              "label": "Línea fina arriba a la derecha",
+              "x": 0.7415,
+              "y": 0.06,
+              "width": 0.08,
+              "height": 0.2
+            },
+            {
+              "label": "Bandas brillantes en el borde izquierdo",
+              "x": 0.138,
+              "y": 0.042,
+              "width": 0.09,
+              "height": 0.917
+            },
+            {
+              "label": "Zona oscura en el centro, a la derecha",
+              "x": 0.609,
+              "y": 0.292,
+              "width": 0.125,
+              "height": 0.25,
+              "correct": true
+            },
+            {
+              "label": "Contorno tenue abajo a la derecha",
+              "x": 0.584,
+              "y": 0.671,
+              "width": 0.169,
+              "height": 0.308
+            }
+          ],
+          "feedbackCorrect": "Exacto: esa región oscura es pulmón, que desaparece sin paciente; las demás marcas no provienen del cuerpo.",
+          "feedbackIncorrect": "Esa marca no depende de un paciente: busca la región que solo existe cuando hay un cuerpo en el haz.",
+          "help": "¿Qué rasgo aparece solo cuando hay un cuerpo en la trayectoria del haz?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todo lo que corresponde a una prueba de uniformidad del detector.",
+          "options": [
+            {
+              "label": "Dejar una llave u otro objeto sobre el detector al exponer",
+              "correct": false,
+              "feedback": "Un objeto en el haz rompe la uniformidad por sí solo y arruina la prueba."
+            },
+            {
+              "label": "Exponer el detector a un haz uniforme sin paciente",
+              "correct": true,
+              "feedback": "La prueba requiere un haz parejo para que la imagen sea lisa si el detector está bien."
+            },
+            {
+              "label": "Esperar una imagen lisa y pareja en todo el campo",
+              "correct": true,
+              "feedback": "Una exposición uniforme debe producir una imagen muy pareja de borde a borde."
+            },
+            {
+              "label": "Borrar la imagen si sale una banda para no anotarla",
+              "correct": false,
+              "feedback": "Borrar oculta el fallo: toda banda debe describirse, registrarse e informarse."
+            },
+            {
+              "label": "Comparar el resultado con los valores de referencia",
+              "correct": true,
+              "feedback": "Comparar con los valores de referencia revela si el detector cambió con el tiempo."
+            },
+            {
+              "label": "Recalibrar el detector por tu cuenta si sale una mancha",
+              "correct": false,
+              "feedback": "Ajustar el detector está fuera del papel del estudiante: describe la mancha y avisa al equipo."
+            }
+          ],
+          "feedbackCorrect": "Elegiste los tres pilares de la prueba y dejaste fuera todo lo que la arruina o sale de tu papel.",
+          "feedbackIncorrect": "Revisa el concepto: usa haz uniforme sin paciente, espera imagen lisa, compara con la referencia y nunca ajustes equipos.",
+          "help": "Piensa en qué permite detectar un fallo del detector y qué queda fuera del papel del estudiante.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "Caio realiza controles de calidad de rutina contigo. Ayúdalo a gestionar el informe.",
+          "turns": [
+            {
+              "line": "En la imagen de uniformidad aparece una banda más brillante a un lado. Seguro es solo polvo. ¿Qué hacemos?",
+              "options": [
+                {
+                  "label": "Describir dónde está la banda y avisar al físico médico.",
+                  "correct": true,
+                  "reply": "Anotaré el lado y la forma de la banda y contactaré al físico médico ahora."
+                },
+                {
+                  "label": "Limpiar el detector con un paño y repetir la exposición de inmediato.",
+                  "correct": false,
+                  "reply": "Voy por un paño entonces, y veremos si la banda desaparece en el próximo disparo."
+                },
+                {
+                  "label": "Borrar la imagen: con polvo en el detector, esta prueba ni cuenta.",
+                  "correct": false,
+                  "reply": "La borro entonces y seguimos adelante sin registrar nada al respecto."
+                }
+              ]
+            },
+            {
+              "line": "En el patrón de prueba del monitor, los bordes entre blanco y negro se ven borrosos. ¿Puedo revisar una imagen ahí?",
+              "options": [
+                {
+                  "label": "Subir el brillo del monitor hasta que la borrosidad desaparezca de la pantalla.",
+                  "correct": false,
+                  "reply": "Ajustaré el brillo ahora mismo para ver si así se aclara."
+                },
+                {
+                  "label": "Seguir revisando así y compensarlo ajustando la ventana en la estación.",
+                  "correct": false,
+                  "reply": "De acuerdo, seguiré usándolo y ajustaré el ancho y el nivel de ventana."
+                },
+                {
+                  "label": "Describir lo que vi y avisar a quien designe el servicio.",
+                  "correct": true,
+                  "reply": "Anotaré la borrosidad en los bordes y llamaré a la persona designada para el monitor."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: describiste e informaste en ambos casos sin limpiar, borrar ni calibrar.",
+          "feedbackIncorrect": "Revisa los turnos: ni la banda ni la borrosidad se resuelven por cuenta propia; describe lo visto y avisa.",
+          "help": "En ambas situaciones, el papel del estudiante es describir y avisar.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En otra sala de simulación, evalúa cada afirmación sobre el patrón de prueba del monitor.",
+          "statements": [
+            {
+              "text": "El patrón verifica si los bordes entre blanco y negro se separan con nitidez sin borrosidad.",
+              "correct": true,
+              "feedback": "Verdadero: las transiciones borrosas entre blanco y negro son un hallazgo que debe informarse."
+            },
+            {
+              "text": "El texto del patrón de prueba debe permanecer legible en la pantalla.",
+              "correct": true,
+              "feedback": "Verdadero: un texto ilegible indica que la pantalla no reproduce el detalle como corresponde."
+            },
+            {
+              "text": "Si el patrón de prueba falla, el estudiante calibra el monitor en el momento.",
+              "correct": false,
+              "feedback": "Falso: la calibración corresponde a quien designe el servicio; los estudiantes observan e informan."
+            },
+            {
+              "text": "Si el cuadro casi negro se confunde con el fondo negro, el patrón falló.",
+              "correct": true,
+              "feedback": "Verdadero: el patrón verifica que los extremos de la escala de grises se distingan, y ese tono desapareció."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste la revisión del monitor enfocada en observar e informar, sin calibrar.",
+          "feedbackIncorrect": "Revisa el concepto: el patrón comprueba extremos de grises, bordes nítidos y texto legible, mientras otra persona calibra.",
+          "help": "¿Qué verifica el patrón de prueba y quién realiza la calibración?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Sabes que sin un objeto en el haz, una imagen de prueba del detector debe ser lisa y cualquier marca proviene del equipo. En un monitor, revisas el patrón de prueba, informas lo que falla y dejas la calibración al personal designado.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una imagen lisa y un patrón legible. Todo lo que salga de ahí, lo describes y lo escalas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cómo debe verse la imagen de una prueba de uniformidad del detector?",
+          "options": [
+            {
+              "label": "Con los pulmones y costillas de un paciente adulto estándar",
+              "correct": false,
+              "feedback": "No hay paciente durante la prueba, así que no aparece anatomía."
+            },
+            {
+              "label": "Con una banda brillante repetida en cada columna de píxeles",
+              "correct": false,
+              "feedback": "Las bandas son fallos, no el resultado esperado en un detector sano."
+            },
+            {
+              "label": "Con un degradado suave que se desvanece del centro a los bordes",
+              "correct": false,
+              "feedback": "Un degradado sería un fallo de uniformidad, no la imagen esperada."
+            },
+            {
+              "label": "Como una imagen lisa y pareja en toda la superficie",
+              "correct": true,
+              "feedback": "Exacto: sin objetos en la trayectoria, la imagen debe verse pareja en toda el área."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital",
+            "aapm-tg150-testes-de-detector"
+          ]
+        },
+        {
+          "prompt": "¿Por qué una banda brillante en una imagen de uniformidad merece atención aunque no hubiera paciente?",
+          "options": [
+            {
+              "label": "Porque la prueba solo aprueba si la imagen final se ve estética",
+              "correct": false,
+              "feedback": "La prueba busca fallos, no apariencia estética."
+            },
+            {
+              "label": "Porque podría simular u ocultar un hallazgo clínico real",
+              "correct": true,
+              "feedback": "Exacto: esa misma marca superpuesta en la imagen de un paciente podría interferir en la interpretación."
+            },
+            {
+              "label": "Porque la banda aumenta la dosis de radiación del siguiente paciente",
+              "correct": false,
+              "feedback": "La banda es un defecto de imagen; no aumenta directamente la dosis del examen siguiente."
+            },
+            {
+              "label": "Porque sin paciente ninguna marca tiene importancia en la práctica",
+              "correct": false,
+              "feedback": "Precisamente porque no hay paciente, cualquier marca demuestra un problema en el equipo."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en una prueba de uniformidad, el detector se expone sin...",
+          "item": {
+            "prompt": "¿Qué se permite en la trayectoria del haz durante una prueba de uniformidad?",
+            "options": [
+              {
+                "label": "Como mucho, una placa plana completamente uniforme",
+                "correct": true,
+                "feedback": "Exacto: con un haz uniforme, un detector en buen estado produce una imagen lisa."
+              },
+              {
+                "label": "Un paciente simulado en posición estándar",
+                "correct": false,
+                "feedback": "Un paciente mostraría anatomía en lugar de evaluar la uniformidad del detector."
+              },
+              {
+                "label": "Un objeto metálico pequeño puesto como comparación",
+                "correct": false,
+                "feedback": "Un objeto proyectaría una sombra que la prueba no está diseñada para evaluar."
+              },
+              {
+                "label": "Un guante plomado apoyado en el centro del panel",
+                "correct": false,
+                "feedback": "Cubrir solo el centro bloquea el haz ahí y arruina la uniformidad."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "aapm-tg150-testes-de-detector"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Física médica compara la imagen de uniformidad de hoy con la imagen de referencia. ¿Cuál es el objetivo de esa comparación?",
+            "options": [
+              {
+                "label": "Elegir los factores técnicos para el próximo paciente",
+                "correct": false,
+                "feedback": "La técnica de un paciente no se elige a partir de una prueba de control de calidad."
+              },
+              {
+                "label": "Omitir la próxima prueba de constancia programada",
+                "correct": false,
+                "feedback": "Comparar forma parte de la prueba de constancia, no la sustituye."
+              },
+              {
+                "label": "Ver si el detector cambió respecto a la referencia",
+                "correct": true,
+                "feedback": "Exacto: comparar con la referencia revela desviaciones o fallos nuevos con el tiempo."
+              },
+              {
+                "label": "Decidir qué detector se ve más limpio en pantalla",
+                "correct": false,
+                "feedback": "La prueba evalúa cambios en el desempeño, no apariencia."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital",
+              "aapm-tg150-testes-de-detector"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-05",
+      "code": "M32.05",
+      "title": "Niveles de referencia para diagnóstico",
+      "objective": "Hoy aprenderás a explicar qué es un nivel de referencia para diagnóstico (NRD) y qué no es.",
+      "competency": "Explicar qué es y qué no es un nivel de referencia para diagnóstico (NRD), y con qué valor se compara.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de reuniones del servicio, con el físico médico",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "El servicio comparó el valor típico de cada sala para el mismo examen. Echen un vistazo al gráfico."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Entonces la barra más alta es la sala que lo hace mal? ¿Y qué pasa con un paciente que superó la línea?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Espera, Duda. Veamos qué responde este gráfico y qué no responde."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una referencia para comparar salas",
+        "body": "Un nivel de referencia para diagnóstico (NRD) ayuda a optimizar la protección radiológica en imagen médica. Se compara el valor típico de una sala o servicio, su mediana, en un examen estándar frente al NRD, nunca la dosis de un solo paciente. Un NRD no es un límite de dosis ni divide buenas y malas prácticas. En un estudio de radiografía, el valor típico de cada servicio fue su mediana de producto dosis-área (DAP). En el gráfico, cada barra representa una sala y su altura muestra el valor típico. La línea punteada deja tres cuartas partes debajo, y los valores por encima inician una investigación de causas.",
+        "keyPoints": [
+          "Compara el valor típico de una sala, nunca la dosis de un solo paciente.",
+          "No es un límite de dosis.",
+          "Por encima de la línea: investigar causas sin buscar culpables."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda M21.04. ¿Qué indicador del equipo multiplica la radiación del haz por el área del campo irradiado?",
+          "options": [
+            {
+              "label": "El dosímetro de control",
+              "correct": false,
+              "feedback": "El dosímetro de control registra la radiación de fondo, no el campo de rayos X."
+            },
+            {
+              "label": "La capa hemirreductora",
+              "correct": false,
+              "feedback": "La capa hemirreductora refleja la filtración del haz, no el área del campo."
+            },
+            {
+              "label": "El valor de píxel",
+              "correct": false,
+              "feedback": "Los valores de píxel pertenecen a la imagen digital, no al haz."
+            },
+            {
+              "label": "El producto dosis-área",
+              "correct": true,
+              "feedback": "Exacto: el producto dosis-área (DAP) combina la radiación del haz con el área del campo irradiado."
+            }
+          ],
+          "help": "¿Qué indicador de dosis del equipo incluye el área del campo en su cálculo?",
+          "sourceIds": [
+            "pmc-kap-definicao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula el gráfico: cada barra es el valor típico de una sala. Toca una tarjeta y luego el punto correspondiente.",
+          "diagramId": "nivel-de-referencia",
+          "points": [
+            {
+              "label": "Nivel de referencia",
+              "x": 0.3125,
+              "y": 0.375,
+              "where": "la línea punteada horizontal que cruza el gráfico"
+            },
+            {
+              "label": "Salas sobre el nivel",
+              "x": 0.8594,
+              "y": 0.175,
+              "where": "las tres barras amarillas del lado derecho"
+            },
+            {
+              "label": "Salas bajo el nivel",
+              "x": 0.4219,
+              "y": 0.625,
+              "where": "las barras azules del centro debajo de la línea"
+            },
+            {
+              "label": "Valor típico más bajo",
+              "x": 0.1656,
+              "y": 0.775,
+              "where": "la primera barra a la izquierda, la más corta"
+            }
+          ],
+          "distractors": [
+            "Límite de dosis",
+            "Dosis de un solo paciente"
+          ],
+          "feedbackCorrect": "Exacto: la línea es el nivel de referencia y las barras son salas, no pacientes individuales ni un límite de dosis.",
+          "feedbackIncorrect": "Al menos una etiqueta está mal ubicada: la línea es una referencia de comparación y cada barra representa una sala.",
+          "help": "Empieza por la línea punteada y el color de las barras que la superan.",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre un nivel de referencia para diagnóstico (NRD).",
+          "statements": [
+            {
+              "text": "Un NRD es un límite estricto de dosis que ninguna sala puede superar jamás.",
+              "correct": false,
+              "feedback": "Falso: no es un límite de dosis; es una referencia para investigación y optimización."
+            },
+            {
+              "text": "El valor comparado es el valor típico de una sala en un examen estándar.",
+              "correct": true,
+              "feedback": "Verdadero: se compara la mediana de una sala o servicio, no el valor de un paciente individual."
+            },
+            {
+              "text": "Un NRD se usa para juzgar si la dosis de un paciente individual fue adecuada.",
+              "correct": false,
+              "feedback": "Falso: un NRD no se aplica a un paciente individual."
+            },
+            {
+              "text": "Una sala ubicada por encima de la línea es una señal para investigar las causas.",
+              "correct": true,
+              "feedback": "Verdadero: por encima de la línea, el equipo investiga qué explica ese valor sin asumir culpa."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste claro el NRD como una referencia por sala, no como un límite ni un juicio sobre un paciente individual.",
+          "feedbackIncorrect": "Revisa el concepto: un NRD compara valores típicos de salas, no es un límite de dosis y no aplica a un solo paciente.",
+          "help": "¿Qué se compara contra la línea: un paciente o una sala?",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Marca verdadero o falso para cada afirmación sobre los niveles de referencia para diagnóstico.",
+          "statements": [
+            {
+              "text": "Un NRD ayuda a optimizar la protección radiológica en la exposición médica.",
+              "correct": true,
+              "feedback": "Es una herramienta que apoya la optimización, no un fin en sí mismo."
+            },
+            {
+              "text": "Todo paciente individual debe quedar por debajo del nivel de referencia para diagnóstico.",
+              "correct": false,
+              "feedback": "Un NRD no aplica a pacientes individuales; compara valores típicos de salas."
+            },
+            {
+              "text": "En este gráfico, la línea deja tres cuartas partes de las salas por debajo.",
+              "correct": true,
+              "feedback": "Nueve de las doce barras quedan bajo la línea: tres cuartas partes del grupo."
+            },
+            {
+              "text": "Estar por debajo de la línea demuestra que un servicio ofrece buena calidad de imagen.",
+              "correct": false,
+              "feedback": "Un NRD no separa buena y mala práctica; estar debajo no demuestra calidad."
+            },
+            {
+              "text": "La línea se usa para decidir si un paciente necesita repetir un examen.",
+              "correct": false,
+              "feedback": "La línea es una referencia del servicio y nunca decide un examen individual."
+            },
+            {
+              "text": "Por encima de la línea, el servicio investiga qué origina la diferencia.",
+              "correct": true,
+              "feedback": "Un NRD funciona como nivel de investigación: superarlo motiva a revisar causas."
+            },
+            {
+              "text": "El valor de cada sala es la mediana de muchos exámenes, no una sola exposición.",
+              "correct": true,
+              "feedback": "Usar la mediana de muchos exámenes evita distorsiones por pocas lecturas extremas."
+            }
+          ],
+          "feedbackCorrect": "Buen ritmo: separaste qué es un NRD de lo que no es durante toda la ronda.",
+          "feedbackIncorrect": "Revisa las afirmaciones: un NRD compara salas, no es un límite de dosis y no aplica a un solo paciente.",
+          "help": "Lee cada afirmación con atención: ¿habla de salas o de un paciente?",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda vio el gráfico del servicio y volvió llena de preguntas. Ayuda a guiar la conversación.",
+          "turns": [
+            {
+              "line": "Mi sala quedó por encima de la línea en este examen. ¿Significa que estoy haciendo algo mal?",
+              "options": [
+                {
+                  "label": "No necesariamente: por encima de la línea, el equipo investiga causas.",
+                  "correct": true,
+                  "reply": "Ah, entonces el objetivo es entender qué explica el valor, no señalar culpables."
+                },
+                {
+                  "label": "Sí: pasar la línea significa que la sala rompió un límite y debe cerrar.",
+                  "correct": false,
+                  "reply": "Vaya, ¿entonces debo avisar que la sala queda prohibida para exámenes?"
+                },
+                {
+                  "label": "No: la línea solo aplica a pacientes más grandes, no a tu sala de imagen.",
+                  "correct": false,
+                  "reply": "Hmm, ¿entonces la línea solo depende de la contextura de las personas?"
+                }
+              ]
+            },
+            {
+              "line": "Un familiar preguntó si el paciente de hoy superó el nivel de referencia. ¿Qué le digo?",
+              "options": [
+                {
+                  "label": "Que sí lo superó, ya que toda la sala está por encima de la línea en esto.",
+                  "correct": false,
+                  "reply": "Le diré entonces que el paciente de hoy superó el nivel."
+                },
+                {
+                  "label": "Que ese nivel no aplica a un paciente y el equipo puede responderle.",
+                  "correct": true,
+                  "reply": "Entendido: el nivel es para el servicio, y pasaré su pregunta al equipo."
+                },
+                {
+                  "label": "Que quedó por debajo, pues el paciente tiene contextura estándar y eso basta.",
+                  "correct": false,
+                  "reply": "¿Entonces puedo tranquilizarla basándome solo en el tamaño del paciente?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: los valores por encima de la línea motivan una investigación, y un NRD nunca responde por un paciente individual.",
+          "feedbackIncorrect": "Revisa los turnos: un NRD no es un límite, no demuestra error y no aplica a un solo paciente.",
+          "help": "Piensa en qué compara un NRD y qué no puede decirte.",
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes explicar que un nivel de referencia para diagnóstico ayuda a optimizar la protección comparando el valor típico de una sala con otras, y que no es un límite de dosis ni una regla para un paciente individual. Por encima de la línea, el equipo investiga.",
+        "line": {
+          "speaker": "lia",
+          "text": "La línea compara salas. No dice nada sobre el paciente individual de hoy."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué valor se compara contra un nivel de referencia para diagnóstico (NRD)?",
+          "options": [
+            {
+              "label": "El valor típico de una sala en un examen estándar",
+              "correct": true,
+              "feedback": "Exacto: se compara la mediana de una sala o servicio, nunca la dosis de un solo paciente."
+            },
+            {
+              "label": "La dosis más alta medida jamás en un paciente del servicio",
+              "correct": false,
+              "feedback": "Un NRD usa el valor típico, no el caso extremo más alto."
+            },
+            {
+              "label": "La dosis de cada paciente individual atendido en la sala",
+              "correct": false,
+              "feedback": "Un NRD no se aplica a pacientes individuales."
+            },
+            {
+              "label": "El límite de dosis ocupacional del personal del servicio",
+              "correct": false,
+              "feedback": "Los límites de dosis ocupacional son un concepto distinto y no aplican aquí."
+            }
+          ],
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "pmc-nrd-radiografia-torax-abdome"
+          ]
+        },
+        {
+          "prompt": "Un compañero llama al NRD el límite de dosis del paciente. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Es un límite, aunque solo para pacientes pediátricos y jóvenes",
+              "correct": false,
+              "feedback": "Un NRD nunca es un límite de dosis, a ninguna edad."
+            },
+            {
+              "label": "Es un límite, y toda sala por encima debe cerrar de inmediato",
+              "correct": false,
+              "feedback": "Incluso por encima de la línea, un NRD no es un límite ni saca una sala de servicio por sí solo."
+            },
+            {
+              "label": "No significa nada: solo adorna el informe anual",
+              "correct": false,
+              "feedback": "Un NRD cumple una función real: ayuda a optimizar la protección radiológica."
+            },
+            {
+              "label": "No es un límite: es un nivel de investigación entre salas",
+              "correct": true,
+              "feedback": "Exacto: un NRD apoya la optimización y no fija un límite de dosis para pacientes."
+            }
+          ],
+          "sourceIds": [
+            "icrp-135-niveis-de-referencia",
+            "icrpaedia-sistema-de-protecao-2"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: un nivel de referencia para diagnóstico no es un límite de...",
+          "item": {
+            "prompt": "¿Qué NO es un nivel de referencia para diagnóstico?",
+            "options": [
+              {
+                "label": "Una herramienta de optimización",
+                "correct": false,
+                "feedback": "En realidad sí es una herramienta diseñada para optimizar la protección radiológica."
+              },
+              {
+                "label": "Un límite de dosis",
+                "correct": true,
+                "feedback": "Exacto: ayuda a los equipos a investigar y optimizar, en lugar de fijar un límite de dosis."
+              },
+              {
+                "label": "Una referencia para comparar salas",
+                "correct": false,
+                "feedback": "Comparar valores típicos entre salas es justamente su función."
+              },
+              {
+                "label": "Un nivel de investigación",
+                "correct": false,
+                "feedback": "Funciona como nivel de investigación: superarlo motiva a revisar las causas."
+              }
+            ],
+            "sourceIds": [
+              "icrp-135-niveis-de-referencia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la sala de TC de la simulación, el valor típico de la sala está por encima de la línea de NRD del servicio. ¿Cuál es la lectura adecuada?",
+            "options": [
+              {
+                "label": "La sala rompió un límite de dosis y debe dejar de operar",
+                "correct": false,
+                "feedback": "Un NRD no es un límite de dosis."
+              },
+              {
+                "label": "Todos los pacientes en esa sala recibieron una dosis inadecuada",
+                "correct": false,
+                "feedback": "Un NRD no dice nada sobre pacientes individuales."
+              },
+              {
+                "label": "Es señal de investigar causas, sin probar que haya error",
+                "correct": true,
+                "feedback": "Exacto: estar por encima de la línea motiva una investigación sin demostrar automáticamente un error."
+              },
+              {
+                "label": "El estudiante debe ajustar el equipo para bajar la línea",
+                "correct": false,
+                "feedback": "Ajustar un equipo no mueve la línea de referencia, y los estudiantes no ajustan equipos."
+              }
+            ],
+            "sourceIds": [
+              "icrp-135-niveis-de-referencia",
+              "pmc-nrd-radiografia-torax-abdome"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m32-06",
+      "code": "M32.06",
+      "title": "Cuando falla una prueba",
+      "objective": "Hoy aprenderás a registrar una prueba fuera de rango, avisar al equipo y seguir las normas del servicio sin tocar ajustes del equipo.",
+      "competency": "Registrar una prueba fuera del estándar, avisar al equipo y seguir la norma del servicio sin ajustar el equipo ni autorizar la sala.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, inicio del turno",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La prueba de constancia de hoy salió fuera del rango en la hoja de registro. El primer paciente de la agenda ya llegó."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Repito la prueba hasta que pase para no atrasar la agenda?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Piensa en qué puede decidir cada persona aquí y qué solo tú puedes reportar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Registrar, avisar, seguir la norma",
+        "body": "Cuando una prueba cae fuera de especificación, documenta lo observado en el registro que exige el servicio: qué prueba se hizo, el valor medido, el valor de referencia y la fecha. Luego avisa a tu supervisión o a quien responda por el equipo. El servicio define si un equipo sale de uso, cuándo y quién lo decide; los estudiantes nunca autorizan una sala ni ajustan equipos. El equipo responsable investiga la causa y el servicio técnico repara. Tras reparar, la prueba se repite y se registra. Ante cualquier duda, detente y pide apoyo.",
+        "keyPoints": [
+          "Registra lo que viste y avisa; las reparaciones corresponden al equipo.",
+          "El servicio define la norma para sacar un equipo de uso.",
+          "Repetir la prueba tras la reparación cierra el ciclo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección de prueba del haz. El panel pidió un valor, pero el medidor mostró otro. ¿Qué sugiere eso?",
+          "options": [
+            {
+              "label": "El medidor siempre varía un poco, así que solo cuenta el panel",
+              "correct": false,
+              "feedback": "El panel muestra lo solicitado, mientras la medición indica qué salió del tubo."
+            },
+            {
+              "label": "El tubo entregó algo distinto, y el equipo debe saberlo",
+              "correct": true,
+              "feedback": "Exacto: la prueba compara lo pedido con lo entregado, y cualquier diferencia se informa al equipo."
+            },
+            {
+              "label": "El próximo paciente recibirá el promedio de ambos valores",
+              "correct": false,
+              "feedback": "No existe un promedio entre lo pedido y lo emitido: importa lo que el tubo entrega realmente."
+            },
+            {
+              "label": "Nada: los valores distintos son habituales y no se registran",
+              "correct": false,
+              "feedback": "Una diferencia entre lo pedido y lo entregado es justo lo que la prueba busca detectar y registrar."
+            }
+          ],
+          "help": "¿Qué dos cosas compara la prueba: el panel y qué más?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El servicio técnico usó la llave hoy para reparar el equipo. Toca el marcador de prueba que confirma si la reparación resolvió el fallo.",
+          "diagramId": "ciclo-de-testes",
+          "regions": [
+            {
+              "label": "Círculo amarillo grande",
+              "x": 0.0906,
+              "y": 0.4625,
+              "width": 0.1188,
+              "height": 0.1583
+            },
+            {
+              "label": "Círculos azules pequeños",
+              "x": 0.2813,
+              "y": 0.4875,
+              "width": 0.35,
+              "height": 0.1083
+            },
+            {
+              "label": "Llave",
+              "x": 0.6219,
+              "y": 0.1792,
+              "width": 0.1438,
+              "height": 0.1917
+            },
+            {
+              "label": "Círculo cian mediano",
+              "x": 0.7766,
+              "y": 0.4854,
+              "width": 0.0844,
+              "height": 0.1125,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Exacto: el marcador justo después de la llave es la prueba que verifica que el problema quedó resuelto.",
+          "feedbackIncorrect": "Esa no es la prueba tras reparación: busca el marcador ubicado inmediatamente después de la llave.",
+          "help": "Encuentra el marcador que aparece justo después de la reparación en la línea de tiempo.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todo lo que corresponde incluir en el registro de una prueba fuera de rango.",
+          "options": [
+            {
+              "label": "Un valor modificado para que encaje dentro del rango",
+              "correct": false,
+              "feedback": "Registrar un valor que nunca se midió falsifica el registro y borra la desviación."
+            },
+            {
+              "label": "Qué prueba se realizó y en qué fecha",
+              "correct": true,
+              "feedback": "Sin el nombre de la prueba y la fecha, el equipo no puede situar la desviación en el tiempo."
+            },
+            {
+              "label": "El valor medido y el valor de referencia",
+              "correct": true,
+              "feedback": "Ver ambos valores juntos muestra al equipo qué tan grande es la desviación."
+            },
+            {
+              "label": "Tu suposición sobre la causa, escrita como un hecho",
+              "correct": false,
+              "feedback": "El equipo investiga la causa; anotar una suposición como hecho genera confusión."
+            },
+            {
+              "label": "Lo que observaste y a quién avisaste",
+              "correct": true,
+              "feedback": "Registrar a quién se avisó confirma que el hallazgo llegó a quienes deciden."
+            },
+            {
+              "label": "La prueba repetida tras la reparación, una vez hecha",
+              "correct": true,
+              "feedback": "La prueba tras mantenimiento cierra el ciclo y confirma que el problema quedó resuelto."
+            }
+          ],
+          "feedbackCorrect": "Registraste lo medido, observado e informado, dejando fuera suposiciones y cifras alteradas.",
+          "feedbackIncorrect": "Revisa el concepto: registra lo realmente medido y observado, nunca valores alterados ni causas supuestas.",
+          "help": "¿Qué necesita el equipo en un registro para entender la desviación sin inventar datos?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "Caio y tú tienen una prueba fuera de rango y un paciente esperando. Ayúdalo a seguir los pasos.",
+          "turns": [
+            {
+              "line": "La supervisora salió y no contesta el teléfono. El primer paciente ya llegó. ¿Lo hago pasar?",
+              "options": [
+                {
+                  "label": "Hazlo pasar: sin la supervisora presente, nosotros dos tomamos la decisión.",
+                  "correct": false,
+                  "reply": "De acuerdo entonces, lo haré pasar y seguiremos avanzando con la agenda."
+                },
+                {
+                  "label": "Primero, averigua quién cubre la sala mientras ella no está.",
+                  "correct": true,
+                  "reply": "Tiene sentido: debe haber alguien designado. Revisaré la lista del turno."
+                },
+                {
+                  "label": "Repite la prueba hasta que el valor vuelva al rango y luego hazlo pasar.",
+                  "correct": false,
+                  "reply": "¿Entonces puedo repetirla hasta que aparezca un número mejor?"
+                }
+              ]
+            },
+            {
+              "line": "La supervisora pidió servicio técnico. ¿Qué debo anotar en el registro?",
+              "options": [
+                {
+                  "label": "Solo el valor esperado, para que la hoja de control quede limpia y ordenada.",
+                  "correct": false,
+                  "reply": "Anotaré el valor esperado entonces y dejaré fuera el valor real."
+                },
+                {
+                  "label": "Solo anota que la prueba pasó al segundo intento y omite el resto de datos.",
+                  "correct": false,
+                  "reply": "Registraré que pasó al repetirla entonces y cerraré la hoja."
+                },
+                {
+                  "label": "La prueba, el valor medido, la referencia, la fecha y a quién se avisó.",
+                  "correct": true,
+                  "reply": "Anotaré todo eso ahora y dejaré espacio para la prueba tras reparación."
+                }
+              ]
+            },
+            {
+              "line": "El servicio técnico terminó la reparación. ¿El equipo ya puede atender pacientes?",
+              "options": [
+                {
+                  "label": "Sí, siempre que el equipo se vea normal a simple vista, igual que antes.",
+                  "correct": false,
+                  "reply": "Haré pasar al primer paciente entonces, ya que todo se ve normal."
+                },
+                {
+                  "label": "Solo tras la prueba de confirmación y la autorización del servicio.",
+                  "correct": true,
+                  "reply": "De acuerdo: esperaré la prueba y la autorización de quien designe el servicio."
+                },
+                {
+                  "label": "Sí, porque el servicio técnico ya vino y terminó todo su trabajo.",
+                  "correct": false,
+                  "reply": "Volveré a abrir la sala entonces, pues el servicio técnico ya pasó."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: buscar a quien cubre el turno, registrar las lecturas reales y esperar la prueba de confirmación y la autorización.",
+          "feedbackIncorrect": "Revisa los turnos: los estudiantes no repiten hasta aprobar, no alteran registros ni autorizan el uso de salas.",
+          "help": "En los tres pasos, decidir el estado de la sala no corresponde al estudiante.",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En otro servicio de la simulación, evalúa cada afirmación sobre una prueba fallida.",
+          "statements": [
+            {
+              "text": "Si la lectura parece cercana al estándar, el estudiante puede autorizar la sala.",
+              "correct": false,
+              "feedback": "Falso: autorizar una sala corresponde a quien designe el servicio, sin importar cuán cerca esté el valor."
+            },
+            {
+              "text": "Después de la reparación, la prueba se repite y el resultado se anota en el registro.",
+              "correct": true,
+              "feedback": "Verdadero: repetir la prueba confirma que el fallo se resolvió y queda en el registro."
+            },
+            {
+              "text": "Quien designe el servicio decide si un equipo sale de uso.",
+              "correct": true,
+              "feedback": "Verdadero: el servicio fija la norma y designa quién decide; los estudiantes avisan."
+            },
+            {
+              "text": "Un compañero puede borrar una lectura fuera de rango porque solo fue un mal día.",
+              "correct": false,
+              "feedback": "Falso: la lectura permanece en el registro y la analiza el equipo, no quien midió."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste claros los papeles del estudiante, el servicio y el equipo en un entorno nuevo.",
+          "feedbackIncorrect": "Revisa el concepto: los estudiantes registran y avisan, mientras el personal designado decide sobre la sala.",
+          "help": "¿Qué puede hacer el estudiante y qué solo decide el personal designado?",
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes documentar una prueba fuera de rango con lo medido, observado e informado, y seguir las normas del servicio. Autorizar la sala y ajustar el equipo corresponden al personal designado, y repetir la prueba cierra el ciclo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Registrar, avisar y esperar la decisión: así es como las pruebas cumplen su función de proteger a los pacientes."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Tras una reparación del equipo en la simulación, ¿qué cierra el ciclo del fallo en el registro de control de calidad?",
+          "options": [
+            {
+              "label": "Una charla en el pasillo con el técnico de servicio",
+              "correct": false,
+              "feedback": "Una conversación informal no reemplaza la confirmación documentada."
+            },
+            {
+              "label": "La prueba repetida, con su resultado registrado",
+              "correct": true,
+              "feedback": "Exacto: la prueba tras mantenimiento confirma que el fallo se resolvió y queda registrada."
+            },
+            {
+              "label": "El criterio propio del estudiante de que se ve bien",
+              "correct": false,
+              "feedback": "Los estudiantes no toman esa decisión, y mirar a simple vista no reemplaza una prueba."
+            },
+            {
+              "label": "Cambiar el valor de referencia por la nueva lectura",
+              "correct": false,
+              "feedback": "Alterar la referencia para que encaje una lectura desviada oculta el problema."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "¿Quién decide si un equipo con una prueba fuera de rango se retira de servicio?",
+          "options": [
+            {
+              "label": "El estudiante que realizó la prueba",
+              "correct": false,
+              "feedback": "El estudiante observa, registra y avisa, sin tomar esa decisión."
+            },
+            {
+              "label": "El paciente que espera para el examen",
+              "correct": false,
+              "feedback": "Un paciente en espera no decide el estado del equipamiento."
+            },
+            {
+              "label": "Quien designe el servicio, según las normas",
+              "correct": true,
+              "feedback": "Exacto: tanto la norma como la decisión corresponden al servicio, y los estudiantes informan."
+            },
+            {
+              "label": "Quien tenga la agenda más llena en ese turno",
+              "correct": false,
+              "feedback": "La presión de la agenda no define la decisión; la norma del servicio sí."
+            }
+          ],
+          "sourceIds": [
+            "acpsem-2024-qa-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la lectura que va al registro es el valor que se...",
+          "item": {
+            "prompt": "La prueba de hoy arrojó una lectura fuera de rango. ¿Qué valor anotas en el registro?",
+            "options": [
+              {
+                "label": "El esperado, para que la hoja cuadre bien",
+                "correct": false,
+                "feedback": "Anotar el número esperado borra la desviación que el equipo necesita ver."
+              },
+              {
+                "label": "El promedio entre el valor medido y el esperado",
+                "correct": false,
+                "feedback": "Nadie midió un promedio, y eso oculta cuánto se desvió la lectura."
+              },
+              {
+                "label": "El valor medido, junto al valor de referencia",
+                "correct": true,
+                "feedback": "Exacto: registrar el valor medido junto a la referencia muestra claramente la desviación."
+              },
+              {
+                "label": "Ninguno, hasta que llegue el servicio técnico",
+                "correct": false,
+                "feedback": "Dejarlo en blanco hace desaparecer la desviación hasta que alguien vuelva a probar."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero sugiere borrar una lectura fuera de rango de la planilla porque fue solo un mal día. ¿Qué respondes?",
+            "options": [
+              {
+                "label": "Por mí está bien, siempre que me avises antes",
+                "correct": false,
+                "feedback": "Avisar antes no vuelve aceptable borrar un resultado medido."
+              },
+              {
+                "label": "Bórrala, pero anota la causa que te parezca más probable",
+                "correct": false,
+                "feedback": "Borrar la lectura priva al equipo de los datos que necesita."
+              },
+              {
+                "label": "Déjala así hasta fin de mes y decidimos más adelante",
+                "correct": false,
+                "feedback": "Esperar no cambia la norma: la lectura queda en el registro y se avisa al equipo."
+              },
+              {
+                "label": "El valor queda en el registro y el equipo lo revisa",
+                "correct": true,
+                "feedback": "Exacto: el registro conserva lo medido y el equipo lo evalúa."
+              }
+            ],
+            "sourceIds": [
+              "acpsem-2024-qa-radiografia-digital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

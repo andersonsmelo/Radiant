@@ -1,0 +1,2294 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m17",
+    "code": "M17",
+    "title": "Seguridad del paciente en la sala de imagen",
+    "summary": "Lleva la seguridad a la sala de imagen: fallas de identificación, caídas y transferencias, limpieza entre pacientes y señales de alerta, siempre reconociendo, haciendo una pausa y llamando al equipo."
+  },
+  "sources": [
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology y European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribución: ESR y EFRS (2019). Síntesis original y actividades adaptadas al español neutro; no es copia directa; sin respaldo de los autores."
+    },
+    {
+      "id": "vic-quedas-hospital",
+      "title": "Falls (older people in hospital)",
+      "publisher": "Department of Health, State Government of Victoria, Australia",
+      "url": "https://health.vic.gov.au/older-people-in-hospital/falls-mobility-and-self-care/falls",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada sobre riesgos del entorno, frenos bloqueados y solicitud de ayuda; sin reproducción de texto."
+    },
+    {
+      "id": "ott-emergencia-radiologia-2011",
+      "title": "Patients' Instability, Emergency Response, and Outcomes in the Radiology Department",
+      "publisher": "American Journal of Critical Care (2011), vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3667404",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado sobre señales de activación de emergencia y llamado por cualquier persona presente; sin reproducción de texto."
+    },
+    {
+      "id": "pmc-movimento-paciente-dor-2023",
+      "title": "Radiographers' decision-making processes in the movement of pain-afflicted adult trauma patients in planar diagnostic imaging",
+      "publisher": "Vía PubMed Central (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10500107/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado sobre la explicación del procedimiento al paciente y recursos de transferencia; sin reproducción de texto."
+    },
+    {
+      "id": "openstax-transferencia-2023",
+      "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Material CC BY-NC-SA 4.0 consultado solo para hechos sobre cantidad de personal y solicitud de ayuda adicional; sin reproducir texto ni figuras."
+    },
+    {
+      "id": "bcit-transferencias-2015",
+      "title": "Clinical Procedures for Safer Patient Care, 3.7 Patient Transfers",
+      "publisher": "British Columbia Institute of Technology (BCIT), vía eCampusOntario Pressbooks",
+      "url": "https://ecampusontario.pressbooks.pub/clinicalskills/chapter/3-7-transfers-and-ambulation/",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribución: BCIT (2015). Consultado sobre dos identificadores del paciente, personal necesario, explicación, cuidado de líneas, frenos y confort; síntesis original, sin respaldo."
+    },
+    {
+      "id": "odeh-superficies-radiologia-2023",
+      "title": "Radiology Department: A Potential Source of Multidrug-Resistant Microorganisms: A Cross-Sectional Study at Tertiary Hospital",
+      "publisher": "Odeh, Abatli y Qadi, Canadian Journal of Infectious Diseases and Medical Microbiology (2023), vía Europe PMC (PMC10749721)",
+      "url": "https://europepmc.org/article/PMC/PMC10749721",
+      "accessedAt": "2026-11-19",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribución: Odeh, Abatli y Qadi (2023). Consultado sobre teclados y manillas de puertas como superficies de alto contacto; síntesis original, sin respaldo."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m17-01",
+      "code": "M17.01",
+      "title": "Cuando falla la identificación",
+      "objective": "Hoy aprenderás a hacer una pausa y llamar al equipo cuando la verificación de identidad no coincide o el paciente no puede responder.",
+      "competency": "Actuar cuando la pulsera, la solicitud y la respuesta del paciente no bastan para verificar la identidad, o cuando el paciente no puede responder.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de TC",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "El Sr. Jorge llegó en camilla, muy somnoliento. Su pulsera coincide con la solicitud, pero solo murmura cuando lo llamo."
+          },
+          {
+            "speaker": "duda",
+            "text": "Entonces ya sabemos quién es, ¿verdad? El nombre en la pulsera es el mismo que figura en la solicitud."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Cuando la persona no puede responder, ¿qué parte de la verificación de identidad falta?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuando el paciente no puede confirmar",
+        "body": "La verificación de rutina pide al paciente que diga su nombre completo y fecha de nacimiento para compararlos con la pulsera. Esa verificación depende de su respuesta. Si la persona está somnolienta, no responde o no lleva pulsera, la verificación está incompleta. Un cartel con el nombre sobre la cama no la reemplaza, porque puede estar equivocado. El servicio define cómo verificar la identidad en esos casos: haz una pausa, describe lo que falta y llama al equipo. La identidad se verifica antes de cada procedimiento, no solo en recepción.",
+        "keyPoints": [
+          "Sin respuesta del paciente o sin pulsera, la verificación está incompleta.",
+          "El servicio define cómo verificar a un paciente que no puede responder."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la recepción simulada esperan juntas dos pacientes de apellido Lima. ¿Qué verificación permite distinguirlas?",
+          "options": [
+            {
+              "label": "Llamar \"Sra. Lima\" y ver quién se pone de pie primero",
+              "correct": false,
+              "feedback": "Quien se ponga de pie primero podría ser la otra Sra. Lima: llamar solo por el apellido no las diferencia."
+            },
+            {
+              "label": "Pedir nombre completo y fecha de nacimiento, y cotejar la pulsera",
+              "correct": true,
+              "feedback": "Ambos identificadores, comparados con la pulsera de cada una, permiten distinguir a las dos pacientes."
+            },
+            {
+              "label": "Llamar a quien llegó antes, ya que la fila sigue un orden",
+              "correct": false,
+              "feedback": "El orden de llegada no verifica la identidad: la comprobación se basa en los identificadores de la persona."
+            },
+            {
+              "label": "Pedir a una paciente que confirme el apellido de la otra",
+              "correct": false,
+              "feedback": "Un paciente no confirma la identidad de otro: cada persona debe verificarse con sus propios datos."
+            }
+          ],
+          "help": "Piensa en los identificadores que solo esa persona puede dar sobre sí misma.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las cuatro fuentes usadas en la verificación de identidad tocando cada rótulo y su lugar en la escena.",
+          "diagramId": "conferencia-de-identidade",
+          "points": [
+            {
+              "label": "Pulsera de identificación",
+              "x": 0.3223,
+              "y": 0.5237,
+              "where": "la banda azul corta en el brazo de quien está acostado",
+              "alvo": "Pulseira no punho"
+            },
+            {
+              "label": "Solicitud impresa",
+              "x": 0.4862,
+              "y": 0.3921,
+              "where": "una hoja con líneas en manos de quien está de pie",
+              "alvo": "Pedido impresso"
+            },
+            {
+              "label": "Registro en pantalla",
+              "x": 0.8581,
+              "y": 0.3293,
+              "where": "arriba a la derecha, el monitor azul sobre un soporte",
+              "alvo": "Registro na tela"
+            },
+            {
+              "label": "Respuesta verbal",
+              "x": 0.16,
+              "y": 0.3984,
+              "where": "a la izquierda, la cabeza redonda apoyada en la camilla",
+              "alvo": "Fala do paciente (cabeça)"
+            }
+          ],
+          "distractors": [
+            "Cartel sobre la cama"
+          ],
+          "feedbackCorrect": "Así es: se cotejan pulsera, solicitud, pantalla y respuesta verbal del paciente, y el cartel sobre la cama queda fuera.",
+          "feedbackIncorrect": "Algún rótulo está en el lugar equivocado: vuelve a intentarlo pensando qué aporta cada fuente sobre la persona.",
+          "help": "Empieza por lo que está sujeto directamente al paciente.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda está contigo en la sala. Ayúdala a decidir qué hacer con el Sr. Jorge, que llegó somnoliento y no responde a su nombre.",
+          "turns": [
+            {
+              "line": "El Sr. Jorge está somnoliento y solo murmura. Su pulsera coincide con la hoja. ¿Puedo iniciar el examen?",
+              "options": [
+                {
+                  "label": "Sigue adelante, la pulsera y la solicitud ya nos dicen quién es.",
+                  "correct": false,
+                  "reply": "De acuerdo, lo pasaré a la mesa ahora."
+                },
+                {
+                  "label": "Sigue adelante, siempre que murmure algo cuando lo llamas por su nombre.",
+                  "correct": false,
+                  "reply": "Lo llamaré por su nombre para ver si murmura."
+                },
+                {
+                  "label": "Todavía no: falta su respuesta, así que pidamos apoyo al equipo.",
+                  "correct": true,
+                  "reply": "Entendido, avisaré al equipo y esperaré indicaciones."
+                }
+              ]
+            },
+            {
+              "line": "Su acompañante dice: \"Sí, es Jorge, hagan el examen\". ¿Qué le respondemos?",
+              "options": [
+                {
+                  "label": "Agradecerle y explicarle que el equipo verifica la identidad.",
+                  "correct": true,
+                  "reply": "Claro, entonces esperaremos al equipo."
+                },
+                {
+                  "label": "Aceptar su palabra y empezar, ya que conoce muy bien al paciente.",
+                  "correct": false,
+                  "reply": "Empecemos el examen ahora mismo, entonces."
+                },
+                {
+                  "label": "Pedirle que escriba su nombre en la hoja de la solicitud y la firme.",
+                  "correct": false,
+                  "reply": "Buscaré un bolígrafo para que lo anote."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: sin la respuesta del paciente, haces una pausa y dejas que el equipo verifique la identidad según el protocolo.",
+          "feedbackIncorrect": "Revisa cada turno: cuando la verificación está incompleta, la palabra de terceros no la sustituye y se llama al equipo.",
+          "help": "Piensa en quién define cómo verificar la identidad cuando el paciente no responde.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada situación de llegada en el grupo que corresponde.",
+          "categories": [
+            "Verificar y continuar",
+            "Pausar y avisar al equipo"
+          ],
+          "items": [
+            {
+              "label": "Paciente dice nombre y fecha que coinciden con la pulsera",
+              "category": "Verificar y continuar"
+            },
+            {
+              "label": "Paciente ya verificado en recepción, listo para iniciar",
+              "category": "Verificar y continuar"
+            },
+            {
+              "label": "Paciente somnoliento que no logra responder preguntas",
+              "category": "Pausar y avisar al equipo"
+            },
+            {
+              "label": "La muñeca del paciente no tiene pulsera colocada",
+              "category": "Pausar y avisar al equipo"
+            },
+            {
+              "label": "El apellido en la pulsera difiere de la solicitud",
+              "category": "Pausar y avisar al equipo"
+            }
+          ],
+          "feedbackCorrect": "Separaste las verificaciones completas de las situaciones que exigen avisar al equipo.",
+          "feedbackIncorrect": "Pregúntate en cada caso: ¿se completan ambos lados de la verificación, o falta algo o no coincide?",
+          "help": "Fíjate en si el paciente responde y si la pulsera está presente y coincide.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Una paciente dormida llega en camilla a una RM simulada. Decide si cada afirmación sobre su identificación es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "Cotejar la pulsera con la solicitud completa la verificación aunque ella no responda.",
+              "correct": false,
+              "feedback": "Falta la parte que depende de la paciente: sin su respuesta, describe lo que falta y llama al equipo."
+            },
+            {
+              "text": "Cuando la paciente no puede responder, describe lo que falta y llama al equipo.",
+              "correct": true,
+              "feedback": "Describir qué falta y pedir apoyo es la conducta adecuada ante una verificación incompleta."
+            },
+            {
+              "text": "La tarjeta con el nombre sujeta a la camilla prueba quién está acostada allí.",
+              "correct": false,
+              "feedback": "Una tarjeta en la camilla o cama puede estar equivocada: nunca sustituye verificar paciente y pulsera."
+            },
+            {
+              "text": "Aunque ya se haya verificado antes, se vuelve a confirmar antes del procedimiento.",
+              "correct": true,
+              "feedback": "La identidad se confirma antes de cada procedimiento, no solo en el ingreso inicial."
+            }
+          ],
+          "feedbackCorrect": "Trataste la verificación incompleta como motivo para hacer una pausa y no para suponer.",
+          "feedbackIncorrect": "Relee el concepto: la verificación solo se completa con el paciente y la pulsera juntos, y las dudas pasan al equipo.",
+          "help": "Pregúntate si cada frase completa la verificación o solo parece hacerlo.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Reconoces cuándo falla una verificación",
+        "body": "Ahora identificas cuándo un paciente no puede responder o carece de pulsera, sabes que carteles y acompañantes no sustituyen la verificación y llamas al equipo en lugar de suponer.",
+        "line": {
+          "speaker": "lia",
+          "text": "Hacer una pausa para verificar toma un minuto. Suponer puede costar mucho más."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La acompañante del Sr. Jorge dice: \"Es él, sigan\". El Sr. Jorge está dormido y sin pulsera. ¿Cuál es tu papel?",
+          "options": [
+            {
+              "label": "Iniciar el examen porque alguien que lo conoce confirmó su nombre",
+              "correct": false,
+              "feedback": "La palabra de un acompañante no completa la verificación cuando faltan pulsera y respuesta."
+            },
+            {
+              "label": "Escribir su nombre en una pulsera nueva con ayuda de la acompañante",
+              "correct": false,
+              "feedback": "Crear o modificar identificaciones por tu cuenta queda fuera del papel del estudiante."
+            },
+            {
+              "label": "Pausar y avisar al equipo que faltan su pulsera y su respuesta",
+              "correct": true,
+              "feedback": "Describir lo que falta y pedir apoyo es el paso adecuado cuando la verificación está incompleta."
+            },
+            {
+              "label": "Esperar a que despierte por sí solo antes de avisar a alguien",
+              "correct": false,
+              "feedback": "Esperar sin avisar deja el problema sin resolver: el equipo debe saberlo de inmediato."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "¿En qué situación la verificación de identidad está completa para continuar?",
+          "options": [
+            {
+              "label": "La Sra. Marta duerme y su pulsera coincide con la solicitud",
+              "correct": false,
+              "feedback": "Sin su respuesta, la verificación está incompleta aunque coincida la pulsera."
+            },
+            {
+              "label": "Una acompañante da su nombre y el Sr. Jorge no lleva pulsera",
+              "correct": false,
+              "feedback": "La palabra de terceros no reemplaza la pulsera ni la respuesta del paciente."
+            },
+            {
+              "label": "El Sr. Jorge dice su nombre y fecha de nacimiento, y coinciden",
+              "correct": true,
+              "feedback": "Dos identificadores dichos por el paciente y cotejados con la pulsera completan la verificación."
+            },
+            {
+              "label": "El cartel sobre la cama muestra el mismo nombre de la solicitud",
+              "correct": false,
+              "feedback": "Un cartel sobre la cama puede estar desactualizado o equivocado y nunca verifica identidad."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si el paciente no puede responder, la verificación de identidad está...",
+          "item": {
+            "prompt": "El Sr. Jorge no responde cuando lo llamas por su nombre. ¿Cuál es el siguiente paso?",
+            "options": [
+              {
+                "label": "Continuar, ya que la pulsera muestra el nombre correcto",
+                "correct": false,
+                "feedback": "Una pulsera que coincide sin respuesta del paciente deja la verificación incompleta."
+              },
+              {
+                "label": "Avisar al equipo que no responde y esperar indicaciones",
+                "correct": true,
+                "feedback": "Describir lo que falta y esperar orientación del equipo resuelve la duda de forma segura."
+              },
+              {
+                "label": "Preguntar al paciente de la camilla vecina si reconoce al Sr. Jorge",
+                "correct": false,
+                "feedback": "Otro paciente no puede verificar la identidad de nadie."
+              },
+              {
+                "label": "Revisar el cartel colocado sobre la cama y seguir adelante",
+                "correct": false,
+                "feedback": "El cartel sobre la cama puede estar equivocado y nunca reemplaza la verificación."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra sala, una paciente responde con claridad, pero su pulsera está borrosa e ilegible. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Anotar en un papel el nombre que te dice y continuar",
+                "correct": false,
+                "feedback": "Confiar solo en su respuesta deja la pulsera sin verificar."
+              },
+              {
+                "label": "Seguir con el examen porque respondió con claridad suficiente",
+                "correct": false,
+                "feedback": "Su respuesta es solo una parte: la pulsera también debe poder cotejarse."
+              },
+              {
+                "label": "Pedir a Duda que adivine las letras borrosas de la pulsera",
+                "correct": false,
+                "feedback": "Adivinar letras borrosas es suponer, no verificar."
+              },
+              {
+                "label": "Hacer una pausa y avisar al equipo sobre la pulsera ilegible",
+                "correct": true,
+                "feedback": "Una pulsera ilegible no permite cotejar los datos: describe el problema y pide apoyo."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-02",
+      "code": "M17.02",
+      "title": "Antes de que alguien caiga",
+      "objective": "Hoy aprenderás a detectar riesgos de caída en la sala de imagen y corregir lo que corresponde a tu papel antes de mover al paciente.",
+      "competency": "Reconocer riesgos del entorno que favorecen caídas y corregir lo que corresponde al estudiante antes de mover al paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen, antes de una transferencia",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La Sra. Marta va a pasar de la camilla a la mesa. Estaba por pedirle que se levantara."
+          },
+          {
+            "speaker": "caio",
+            "text": "Un momento. Revisa la sala antes de mirarla a ella. ¿Qué está desbloqueado, resbaloso o tenso?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Una caída casi siempre empieza antes de que alguien se mueva. ¿Dónde están las señales?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Revisa la sala antes de mover",
+        "body": "Las caídas hospitalarias ocurren cuando factores del paciente se combinan con riesgos de la sala. Los riesgos del entorno incluyen desorden, tubos o líquidos en el suelo, equipos que requieren reparación y ruedas sin freno. Antes de mover a un paciente, revisa la sala y corrige lo que corresponde a tu papel: bloquea las ruedas y retira obstáculos. Las líneas de infusión, sondas y drenajes deben permanecer seguros para no traccionarse: si una línea está tensa, llama al equipo. En la escena de esta lección, una rueda bloqueada tiene el bloque de freno bajado.",
+        "keyPoints": [
+          "Corrige los riesgos del entorno antes de cualquier movimiento.",
+          "Las líneas de infusión, sondas y drenajes corresponden al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La Sra. Marta llega a la sala desde otro servicio. ¿Qué verificación de la lección anterior sigue vigente antes de cualquier procedimiento?",
+          "options": [
+            {
+              "label": "Comprobar el nombre impreso en el cartel sobre su cama",
+              "correct": false,
+              "feedback": "Un cartel sobre la cama puede estar equivocado, así que no cuenta como verificación."
+            },
+            {
+              "label": "Cotejar nombre y fecha de nacimiento dichos por ella con su pulsera",
+              "correct": true,
+              "feedback": "Dos identificadores verbales cotejados con la pulsera es la verificación que se repite antes de cada procedimiento."
+            },
+            {
+              "label": "Confiar en la verificación hecha en recepción y continuar",
+              "correct": false,
+              "feedback": "La regla es verificar antes de cada procedimiento: el registro en recepción no basta."
+            },
+            {
+              "label": "Pedir a su acompañante que diga su nombre y seguir",
+              "correct": false,
+              "feedback": "La palabra de un acompañante no sustituye verificar al paciente y la pulsera."
+            }
+          ],
+          "help": "Recuerda qué datos comparas y con quién.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada hallazgo en la sala: algo que corriges tú ahora o algo que requiere al equipo.",
+          "categories": [
+            "Lo corrijo yo",
+            "Llamo al equipo"
+          ],
+          "items": [
+            {
+              "label": "Rueda de la camilla sin freno junto a la mesa",
+              "category": "Lo corrijo yo"
+            },
+            {
+              "label": "Silla colocada entre la camilla y la mesa",
+              "category": "Lo corrijo yo"
+            },
+            {
+              "label": "Líquido derramado en el suelo junto a la mesa",
+              "category": "Lo corrijo yo"
+            },
+            {
+              "label": "Drenaje quirúrgico sujeto a la barandilla lateral",
+              "category": "Llamo al equipo"
+            },
+            {
+              "label": "Bolsa de drenaje en el suelo, aún conectada",
+              "category": "Llamo al equipo"
+            }
+          ],
+          "feedbackCorrect": "Separaste los riesgos del entorno que puedes resolver de las líneas y drenajes conectados al paciente.",
+          "feedbackIncorrect": "Pregúntate sobre cada elemento: ¿pertenece al entorno que puedes corregir o está conectado al paciente?",
+          "help": "Todo lo conectado al cuerpo del paciente queda fuera de tus ajustes.",
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando las palabras del banco.",
+          "text": "Las ruedas de la camilla quedan {{1}}, y una línea de infusión tensa exige llamar al {{2}}.",
+          "answers": [
+            "bloqueadas",
+            "equipo"
+          ],
+          "distractors": [
+            "desbloqueadas",
+            "paciente",
+            "entorno"
+          ],
+          "feedbackCorrect": "Exacto: bloquear las ruedas es tu tarea y atender la línea de infusión corresponde al equipo.",
+          "feedbackIncorrect": "Piensa qué mantiene firme la camilla y quién gestiona las líneas conectadas al paciente.",
+          "help": "Una parte es tu revisión de la sala y la otra pertenece a quienes cuidan las líneas clínicas.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "La camilla está junto a la mesa. Toca cada riesgo que podría causar una caída o traccionar una línea.",
+          "diagramId": "transferencia-maca-mesa",
+          "regions": [
+            {
+              "label": "Rueda con el bloque azul bajado",
+              "x": 0.1459,
+              "y": 0.6333,
+              "width": 0.08,
+              "height": 0.1479,
+              "risk": false,
+              "feedback": "Con el bloque bajado, esta rueda está bloqueada: la camilla no se desplazará al cargar peso.",
+              "alvo": "Roda da maca com o bloco pousado (sob a cabeceira)"
+            },
+            {
+              "label": "Rueda con el bloque azul levantado",
+              "x": 0.4787,
+              "y": 0.6583,
+              "width": 0.08,
+              "height": 0.2125,
+              "risk": true,
+              "feedback": "Con el bloque levantado, esta rueda está libre: la camilla puede deslizarse cuando la paciente se apoye.",
+              "alvo": "Roda da maca com o bloco erguido (do lado dos pés)"
+            },
+            {
+              "label": "Tabla apoyada en el pedestal",
+              "x": 0.7812,
+              "y": 0.4021,
+              "width": 0.1531,
+              "height": 0.3208,
+              "risk": false,
+              "feedback": "Apoyada contra el pedestal y fuera del paso, la tabla no estorba: solo se usa si el método del servicio la requiere.",
+              "alvo": "Prancha de transferência encostada no pedestal"
+            },
+            {
+              "label": "Línea de infusión tensa hacia el brazo",
+              "x": 0.1405,
+              "y": 0.2746,
+              "width": 0.08,
+              "height": 0.08,
+              "risk": true,
+              "feedback": "Una línea de infusión tensa puede desprender el acceso venoso al moverse: avisa al equipo sin tocarla.",
+              "alvo": "Linha do soro esticada até a paciente"
+            }
+          ],
+          "feedbackCorrect": "Detectaste ambos riesgos y dejaste sin marcar los elementos seguros.",
+          "feedbackIncorrect": "Vuelve a observar la escena: faltó marcar un riesgo o seleccionaste un elemento seguro.",
+          "help": "Busca qué puede rodar al apoyar peso y qué podría traccionarse del brazo de la paciente.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "El Sr. Jorge está en una camilla, listo para pasar a la mesa de TC. Selecciona todas las acciones dentro de tu papel antes de moverlo.",
+          "options": [
+            {
+              "label": "Pedirle que se ponga de pie solo para ahorrar tiempo",
+              "correct": false,
+              "feedback": "Pedirle que se levante solo aumenta el riesgo de caída: el movimiento solo empieza con el equipo."
+            },
+            {
+              "label": "Desconectar la vía intravenosa de su brazo para facilitar el paso",
+              "correct": false,
+              "feedback": "Desconectar un acceso venoso está fuera del papel del estudiante: el equipo maneja la línea."
+            },
+            {
+              "label": "Bloquear las ruedas de la camilla antes de apoyar peso",
+              "correct": true,
+              "feedback": "Las ruedas bloqueadas mantienen firme la camilla cuando él traslada su peso."
+            },
+            {
+              "label": "Comenzar la transferencia antes de que llegue el resto del equipo",
+              "correct": false,
+              "feedback": "La transferencia solo inicia con el equipo presente: moverlo solo deja al paciente sin soporte."
+            },
+            {
+              "label": "Retirar cualquier obstáculo del suelo en el recorrido",
+              "correct": true,
+              "feedback": "Despejar el suelo y eliminar riesgos de tropiezo forma parte de tu revisión de seguridad."
+            },
+            {
+              "label": "Avisar al equipo si la línea de infusión está tensa",
+              "correct": true,
+              "feedback": "Una línea tensa puede traccionar el acceso venoso, y corresponde al equipo ajustarla."
+            }
+          ],
+          "feedbackCorrect": "Elegiste las revisiones del entorno dentro de tu papel y dejaste la vía intravenosa y el traslado al equipo.",
+          "feedbackIncorrect": "Relee el concepto: tú preparas la sala, mientras las líneas del paciente y la transferencia corresponden al equipo.",
+          "help": "Separa lo que pertenece a la sala de lo que está conectado al paciente.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Revisas la sala antes de mover",
+        "body": "Ahora detectas ruedas libres, obstáculos, líquidos en el suelo y líneas tensas, corriges lo que corresponde a tu papel y llamas al equipo ante cualquier riesgo conectado al paciente.",
+        "line": {
+          "speaker": "caio",
+          "text": "La caída más fácil de evitar es la que la propia sala estaba a punto de provocar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Hay una silla entre la camilla y la mesa, y un paño mojado en el suelo. ¿Qué haces antes de mover al paciente?",
+          "options": [
+            {
+              "label": "Pedir al paciente que pase por encima con mucho cuidado",
+              "correct": false,
+              "feedback": "Pedir cuidado no elimina el obstáculo ni el riesgo de resbalón."
+            },
+            {
+              "label": "Continuar porque el equipo ya está listo junto a la mesa",
+              "correct": false,
+              "feedback": "Tener al equipo listo no vuelve seguro un paso obstruido: los riesgos se retiran primero."
+            },
+            {
+              "label": "Apartar la silla sin ocuparte del suelo mojado",
+              "correct": false,
+              "feedback": "El suelo mojado también es un riesgo de caída y debe secarse antes."
+            },
+            {
+              "label": "Retirar la silla y secar el suelo antes de cualquier movimiento",
+              "correct": true,
+              "feedback": "Los obstáculos y líquidos son riesgos del entorno que corriges antes de mover a nadie."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "prompt": "La camilla está pegada a la mesa, pero con una rueda libre. ¿Cuál es el riesgo y tu acción?",
+          "options": [
+            {
+              "label": "La camilla puede deslizarse; bloquea la rueda primero",
+              "correct": true,
+              "feedback": "Una rueda libre deja que la camilla se separe: bloquéala antes de apoyar peso."
+            },
+            {
+              "label": "No hay riesgo porque la camilla toca el borde de la mesa",
+              "correct": false,
+              "feedback": "Estar apoyada no significa bloqueada: la camilla aún puede rodar al recibir peso."
+            },
+            {
+              "label": "El único riesgo es la vía intravenosa; informa la rueda después",
+              "correct": false,
+              "feedback": "Una rueda sin freno es un riesgo de la sala que corriges antes de mover al paciente."
+            },
+            {
+              "label": "Los frenos solo importan al trasladar la camilla por el pasillo",
+              "correct": false,
+              "feedback": "Una rueda desbloqueada también es peligrosa cuando la camilla está detenida junto a la mesa."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: antes de mover al paciente, primero reviso la...",
+          "item": {
+            "prompt": "¿Cuál de estos es un riesgo de la sala que corriges antes de mover al paciente?",
+            "options": [
+              {
+                "label": "Un objeto en el paso entre la camilla y la mesa",
+                "correct": true,
+                "feedback": "Un obstáculo en el recorrido es un riesgo del entorno que despejas antes de mover."
+              },
+              {
+                "label": "La vía intravenosa ya conectada al brazo del paciente",
+                "correct": false,
+                "feedback": "La vía intravenosa forma parte de la atención: no la retires y avisa al equipo si está tensa."
+              },
+              {
+                "label": "La pulsera de identificación que ya fue verificada",
+                "correct": false,
+                "feedback": "La pulsera sirve para identificar al paciente, no es un riesgo de caída."
+              },
+              {
+                "label": "El nombre del paciente impreso en la solicitud de examen",
+                "correct": false,
+                "feedback": "El nombre en la solicitud no constituye un riesgo de caída."
+              }
+            ],
+            "sourceIds": [
+              "vic-quedas-hospital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la sala de rayos X, un paciente pasa de una silla de ruedas a la mesa. ¿Qué precaución sigue aplicando?",
+            "options": [
+              {
+                "label": "Dejar las ruedas de la silla libres para que ruede con suavidad",
+                "correct": false,
+                "feedback": "Las ruedas libres permiten que la silla se deslice hacia atrás en cuanto el paciente se apoya."
+              },
+              {
+                "label": "Bloquear los frenos de la silla de ruedas antes de apoyarse",
+                "correct": true,
+                "feedback": "Bloquear los frenos de equipos con ruedas aplica a la silla de ruedas igual que a la camilla."
+              },
+              {
+                "label": "Pedir al paciente que se pase solo para ganar tiempo",
+                "correct": false,
+                "feedback": "Pasarse solo eleva el riesgo de caída: el equipo colabora en la transferencia."
+              },
+              {
+                "label": "Retirar la silla solo después de que el paciente esté acostado",
+                "correct": false,
+                "feedback": "Apartarla después no protege la transferencia: la silla debe estar bloqueada antes del apoyo."
+              }
+            ],
+            "sourceIds": [
+              "vic-quedas-hospital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-03",
+      "code": "M17.03",
+      "title": "Pasar de la camilla a la mesa",
+      "objective": "Hoy aprenderás a ordenar los pasos de una transferencia en equipo revisando ruedas, líneas y acceso venoso.",
+      "competency": "Ordenar una transferencia en equipo protegiendo ruedas, sondas, drenajes y acceso venoso, sin mover al paciente solo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de TC, momento de la transferencia",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy el equipo de transferencia lo forman tú, Caio y Duda. Yo solo observaré."
+          },
+          {
+            "speaker": "caio",
+            "text": "La Sra. Marta tiene una vía intravenosa en el brazo y quiere ayudar a deslizarse. ¿Quién marca el conteo?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Antes de contar: ¿qué verifica cada persona y en qué orden?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Transferir es trabajo en equipo",
+        "body": "Pasar a un paciente de la camilla a la mesa es trabajo en equipo: el servicio define el método y el personal necesario. En este orden: explica qué ocurrirá y acuerda el conteo, bloquea las ruedas, verifica con el equipo que las líneas y sondas estén seguras y despejadas, desliza en conjunto y comprueba el confort del paciente. Cuando se usa, la tabla de transferencia cubre el espacio entre camilla y mesa.",
+        "keyPoints": [
+          "Nunca solo: el equipo realiza la transferencia en conjunto.",
+          "Ruedas bloqueadas y líneas seguras antes del deslizamiento."
+        ],
+        "visual": "transferencia-maca-mesa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué situación de la escena podría desprender el acceso venoso al moverse el paciente?",
+          "options": [
+            {
+              "label": "Una rueda bloqueada de la camilla junto a la mesa",
+              "correct": false,
+              "feedback": "Una rueda bloqueada mantiene estable la camilla y no tira de la vía intravenosa."
+            },
+            {
+              "label": "Una línea de infusión tensa hacia el brazo del paciente",
+              "correct": true,
+              "feedback": "Una línea tensa puede desprender el acceso venoso; por eso el equipo la ajusta antes del movimiento."
+            },
+            {
+              "label": "Una tabla de transferencia guardada contra el pedestal",
+              "correct": false,
+              "feedback": "Una tabla guardada no está conectada al paciente ni afecta la vía intravenosa."
+            },
+            {
+              "label": "Una barandilla lateral bajada junto al paciente",
+              "correct": false,
+              "feedback": "La barandilla lateral no está conectada al acceso venoso de su brazo."
+            }
+          ],
+          "help": "Recuerda qué riesgo de la escena anterior informaste al equipo.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de la transferencia de camilla a mesa en la secuencia enseñada en esta lección.",
+          "items": [
+            "Explicar qué ocurrirá al paciente y acordar el conteo con el equipo",
+            "Bloquear las ruedas de la camilla",
+            "Verificar con el equipo que líneas y sondas estén seguras y despejadas",
+            "Deslizar al paciente en conjunto al conteo acordado",
+            "Acomodar al paciente en la mesa y verificar su confort"
+          ],
+          "feedbackCorrect": "Acertaste el orden: explicar y acordar el conteo, bloquear ruedas, revisar líneas, deslizar juntos y comprobar el confort.",
+          "feedbackIncorrect": "Revisa la secuencia: el deslizamiento ocurre solo después de explicar, bloquear las ruedas y revisar las líneas.",
+          "help": "El deslizamiento solo puede ocurrir cuando todo lo demás está listo.",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023",
+            "pmc-movimento-paciente-dor-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El equipo está listo para deslizar. Toca la rueda de la camilla que aún no está bloqueada.",
+          "diagramId": "transferencia-maca-mesa",
+          "regions": [
+            {
+              "label": "Rueda bajo la cabecera de la camilla",
+              "x": 0.1459,
+              "y": 0.6333,
+              "width": 0.08,
+              "height": 0.1479,
+              "alvo": "Roda da maca com o bloco pousado (sob a cabeceira)"
+            },
+            {
+              "label": "Rueda en los pies de la camilla",
+              "x": 0.4787,
+              "y": 0.6583,
+              "width": 0.08,
+              "height": 0.2125,
+              "correct": true,
+              "alvo": "Roda da maca com o bloco erguido (do lado dos pés)"
+            },
+            {
+              "label": "Espacio entre camilla y mesa",
+              "x": 0.5203,
+              "y": 0.3833,
+              "width": 0.1609,
+              "height": 0.0938,
+              "alvo": "Vão entre maca e mesa"
+            },
+            {
+              "label": "Tabla de transferencia",
+              "x": 0.7812,
+              "y": 0.4021,
+              "width": 0.1531,
+              "height": 0.3208,
+              "alvo": "Prancha de transferência encostada no pedestal"
+            }
+          ],
+          "feedbackCorrect": "Buen ojo: el bloque de esa rueda está levantado, así que está libre y debe bloquearse antes de deslizar.",
+          "feedbackIncorrect": "Compara ambas ruedas: una tiene el bloque de freno bajado y la otra no.",
+          "help": "Compara la posición del bloque de freno en cada rueda.",
+          "sourceIds": [
+            "vic-quedas-hospital",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El equipo está listo y van a deslizar a la Sra. Marta hacia la mesa. Notas que su línea de infusión está tensa entre el soporte y su brazo. Nadie lo ha mencionado. Caio está del otro lado de la camilla.",
+          "prompt": "¿Qué haces antes de deslizar?",
+          "options": [
+            {
+              "label": "Deslizar rápido antes de que la paciente note la línea tensa",
+              "correct": false,
+              "feedback": "Deslizar con una línea tensa puede desprender el acceso venoso, y seguir así no es seguro."
+            },
+            {
+              "label": "Desconectar la línea del brazo de la Sra. Marta para facilitarlo",
+              "correct": false,
+              "feedback": "Desconectar un acceso venoso está fuera del papel del estudiante: el equipo maneja la línea."
+            },
+            {
+              "label": "Pedir a la paciente que sostenga la línea con su mano libre",
+              "correct": false,
+              "feedback": "Pasar el problema a la paciente no quita la tensión ni elimina el riesgo."
+            },
+            {
+              "label": "Pedir una pausa y avisar al equipo sobre la línea tensa",
+              "correct": true,
+              "feedback": "Hacer una pausa y avisar permite al equipo ajustar la línea con seguridad antes de deslizar."
+            }
+          ],
+          "help": "¿Quién maneja la línea de infusión y qué se hace antes de iniciar el deslizamiento?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "La Sra. Marta está en la mesa y terminó el examen. Decide si cada afirmación sobre volver a la camilla es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "En la transferencia de regreso, las ruedas de la camilla deben bloquearse de nuevo.",
+              "correct": true,
+              "feedback": "La camilla también debe estar bloqueada al regreso, antes de trasladar cualquier peso."
+            },
+            {
+              "text": "Como ya se trasladó una vez, al volver se omite explicar qué va a ocurrir.",
+              "correct": false,
+              "feedback": "Explicar antes de cada movimiento también aplica al regreso: el paciente debe saber qué viene."
+            },
+            {
+              "text": "Si falta alguien en el equipo, el estudiante desliza solo para no retrasar el turno.",
+              "correct": false,
+              "feedback": "La transferencia siempre es en equipo: si falta personal, se espera y se pide apoyo."
+            },
+            {
+              "text": "Si falta personal o material exigido por el método del servicio, la transferencia espera.",
+              "correct": true,
+              "feedback": "Esperar y solicitar apoyo evita maniobras improvisadas que pueden causar lesiones."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste las mismas precauciones y el trabajo en equipo también al regreso.",
+          "feedbackIncorrect": "Relee el concepto: las reglas para pasar a la mesa aplican al volver, y nunca se transfiere en solitario.",
+          "help": "¿Las precauciones de la primera transferencia siguen aplicando al regreso?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "openstax-transferencia-2023",
+            "pmc-movimento-paciente-dor-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conoces la secuencia de transferencia",
+        "body": "Ahora ordenas una transferencia en equipo, bloqueas las ruedas, revisas las líneas junto al equipo antes de deslizar y pides una pausa si falta personal o material.",
+        "line": {
+          "speaker": "lia",
+          "text": "La prisa no forma parte de ningún paso de una transferencia de paciente."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cuándo debe esperar una transferencia mientras llamas al equipo?",
+          "options": [
+            {
+              "label": "Cuando el protocolo del servicio exige más personal del presente",
+              "correct": true,
+              "feedback": "El método del servicio define cuántas personas hacen falta: si faltan, se espera."
+            },
+            {
+              "label": "Cuando el paciente pregunta cuánto durará el examen",
+              "correct": false,
+              "feedback": "Una pregunta del paciente no impide transferir: respondes con calma y continúas."
+            },
+            {
+              "label": "Cuando las ruedas de la camilla ya están bloqueadas y firmes",
+              "correct": false,
+              "feedback": "Las ruedas bloqueadas permiten avanzar con seguridad en lugar de esperar."
+            },
+            {
+              "label": "Cuando la identidad está verificada y los pasos ya se explicaron",
+              "correct": false,
+              "feedback": "Verificar y explicar preceden al movimiento y preparan para avanzar."
+            }
+          ],
+          "sourceIds": [
+            "openstax-transferencia-2023",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "prompt": "Terminó el deslizamiento y la paciente ya está en la mesa. ¿Cuál es el último paso de la transferencia?",
+          "options": [
+            {
+              "label": "Retirar la camilla y llamar de inmediato al siguiente paciente",
+              "correct": false,
+              "feedback": "Pasar al siguiente paciente omite el cuidado final de esta transferencia."
+            },
+            {
+              "label": "Repetir el deslizamiento una vez más para comprobar si salió bien",
+              "correct": false,
+              "feedback": "Repetir la transferencia somete al paciente a un esfuerzo innecesario."
+            },
+            {
+              "label": "Pedir a la paciente que se acomode sola en la mesa como pueda",
+              "correct": false,
+              "feedback": "Dejar el ajuste a la paciente quita al equipo el cuidado de su posición y confort."
+            },
+            {
+              "label": "Acomodar bien a la paciente y comprobar que esté cómoda",
+              "correct": true,
+              "feedback": "Acomodar y comprobar el confort completa la transferencia antes de iniciar el examen."
+            }
+          ],
+          "sourceIds": [
+            "bcit-transferencias-2015"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: antes de deslizar, bloqueo las... y verifico las...",
+          "item": {
+            "prompt": "¿Qué paso va primero en una transferencia, según el orden enseñado en esta lección?",
+            "options": [
+              {
+                "label": "Deslizar al paciente en conjunto al conteo acordado",
+                "correct": false,
+                "feedback": "El deslizamiento va después, tras explicar y revisar ruedas y líneas."
+              },
+              {
+                "label": "Comprobar el confort del paciente al finalizar",
+                "correct": false,
+                "feedback": "Ese es el último paso, no el primero."
+              },
+              {
+                "label": "Explicar qué ocurrirá y acordar el conteo",
+                "correct": true,
+                "feedback": "Primero el paciente y el equipo acuerdan qué ocurrirá y en qué momento."
+              },
+              {
+                "label": "Bloquear las ruedas y revisar las líneas con el equipo",
+                "correct": false,
+                "feedback": "Eso ocurre después de explicar y acordar el conteo."
+              }
+            ],
+            "sourceIds": [
+              "bcit-transferencias-2015",
+              "pmc-movimento-paciente-dor-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una sala de rayos X, un paciente pasa de camilla a mesa con tabla de transferencia. ¿Qué precaución sigue aplicando?",
+            "options": [
+              {
+                "label": "Usar la tabla solo, ya que reemplaza a otros miembros del equipo",
+                "correct": false,
+                "feedback": "La tabla facilita el deslizamiento, pero nunca sustituye al equipo."
+              },
+              {
+                "label": "Omitir bloquear las ruedas porque la tabla sujeta la camilla",
+                "correct": false,
+                "feedback": "La tabla no bloquea la camilla: las ruedas siguen debiendo bloquearse."
+              },
+              {
+                "label": "Seguir el método del servicio, con el equipo y ruedas bloqueadas",
+                "correct": true,
+                "feedback": "El protocolo define el método, y el equipo y las ruedas bloqueadas siguen aplicando con tabla."
+              },
+              {
+                "label": "Dejar la línea de infusión tensa porque el paso es muy rápido",
+                "correct": false,
+                "feedback": "Una línea tensa igual puede desprender el acceso venoso, con tabla o sin ella."
+              }
+            ],
+            "sourceIds": [
+              "bcit-transferencias-2015",
+              "openstax-transferencia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-04",
+      "code": "M17.04",
+      "title": "Limpieza entre pacientes",
+      "objective": "Hoy aprenderás a identificar las superficies de la sala de imagen que debe cubrir la limpieza entre pacientes.",
+      "competency": "Identificar las superficies de contacto y limpiar entre pacientes con el desinfectante y el tiempo de contacto definidos por el servicio.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de rayos X, entre dos pacientes",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La paciente acaba de salir. Limpio la mesa y estamos listos, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "La mesa es solo un punto. Piensa en todo lo que tocaron sus manos o las tuyas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué puntos de la sala pasan de mano en mano entre un paciente y el siguiente?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Limpiar lo que pasa de mano en mano",
+        "body": "Entre un paciente y el siguiente, las superficies se limpian tras cada examen, no solo cuando hay suciedad visible. El apoyo para el mentón, el soporte de tórax, los marcadores de lado, el tubo de rayos X y el receptor de imagen pueden transmitir microorganismos al próximo paciente. Las manillas de las puertas y el teclado de la consola de control, que tocas después de posicionar, también entran en la rutina. El servicio define el desinfectante y el tiempo de contacto: sigue el protocolo, no el olor ni la prisa.",
+        "keyPoints": [
+          "Limpia entre todos los pacientes, no solo cuando ves suciedad.",
+          "El servicio define el desinfectante y el tiempo de contacto."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La tabla de transferencia tocó al paciente anterior durante el traslado. Antes de usarla con el siguiente, ¿qué necesita?",
+          "options": [
+            {
+              "label": "Nada, porque la tabla solo desliza y no hace contacto real",
+              "correct": false,
+              "feedback": "La tabla toca al paciente: toda superficie de contacto entra en la rutina de limpieza."
+            },
+            {
+              "label": "Limpieza como cualquier superficie de contacto, según protocolo",
+              "correct": true,
+              "feedback": "Toda superficie que tuvo contacto con un paciente se limpia entre pacientes según el protocolo del servicio."
+            },
+            {
+              "label": "Darla vuelta para que el próximo paciente use el otro lado",
+              "correct": false,
+              "feedback": "Dar vuelta la tabla no elimina nada: la limpieza es lo que corta la transmisión."
+            },
+            {
+              "label": "Esperar hasta el final del turno para limpiar todas las superficies",
+              "correct": false,
+              "feedback": "Esperar al final del turno traslada contaminación de un paciente al siguiente."
+            }
+          ],
+          "help": "Piensa qué ocurre con cualquier superficie que toca un paciente.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El Sr. Jorge se hizo una radiografía de pie sujetándose con las manos y luego otra acostado. Toca las dos superficies que tocó directamente y deben limpiarse.",
+          "diagramId": "pontos-de-contato-da-sala",
+          "regions": [
+            {
+              "label": "Manilla de la puerta",
+              "x": 0.065,
+              "y": 0.247,
+              "width": 0.1133,
+              "height": 0.125,
+              "alvo": "Maçaneta da porta"
+            },
+            {
+              "label": "Soporte del receptor vertical",
+              "x": 0.2137,
+              "y": 0.3495,
+              "width": 0.1971,
+              "height": 0.1044,
+              "correct": true,
+              "alvo": "Apoio do receptor vertical"
+            },
+            {
+              "label": "Mesa de examen",
+              "x": 0.3809,
+              "y": 0.5824,
+              "width": 0.3134,
+              "height": 0.1706,
+              "correct": true,
+              "alvo": "Mesa de exame"
+            },
+            {
+              "label": "Asa del tubo de rayos X",
+              "x": 0.4514,
+              "y": 0.3858,
+              "width": 0.1121,
+              "height": 0.104,
+              "alvo": "Manopla do tubo"
+            },
+            {
+              "label": "Teclado de la consola de control",
+              "x": 0.7533,
+              "y": 0.6218,
+              "width": 0.1817,
+              "height": 0.0971,
+              "alvo": "Teclado do comando"
+            }
+          ],
+          "feedbackCorrect": "Exacto: el soporte del receptor vertical y la mesa de examen tuvieron contacto directo con el paciente y deben limpiarse.",
+          "feedbackIncorrect": "Busca dónde apoyó sus manos de pie y dónde descansó su cuerpo al acostarse.",
+          "help": "Sigue su recorrido en la sala: primero de pie y luego acostado.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada superficie según quién suele tocarla durante un examen.",
+          "categories": [
+            "Tocada por el paciente",
+            "Tocada por quien opera"
+          ],
+          "items": [
+            {
+              "label": "Mesa de examen",
+              "category": "Tocada por el paciente"
+            },
+            {
+              "label": "Barra de apoyo del receptor vertical",
+              "category": "Tocada por el paciente"
+            },
+            {
+              "label": "Apoyo para el mentón",
+              "category": "Tocada por el paciente"
+            },
+            {
+              "label": "Teclado de la consola de control",
+              "category": "Tocada por quien opera"
+            },
+            {
+              "label": "Asa del tubo de rayos X",
+              "category": "Tocada por quien opera"
+            }
+          ],
+          "feedbackCorrect": "Separaste las superficies de contacto directo del paciente de las superficies de alto contacto del operador.",
+          "feedbackIncorrect": "Pregúntate sobre cada superficie: ¿quién la toca durante el examen, el paciente o quien opera el equipo?",
+          "help": "Imagina dónde van las manos del paciente y las tuyas.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Selecciona todas las acciones que forman parte de la limpieza de la sala entre un paciente y el siguiente.",
+          "options": [
+            {
+              "label": "Limpiar solo cuando haya suciedad o manchas visibles",
+              "correct": false,
+              "feedback": "La limpieza aplica entre todos los pacientes, y la contaminación no siempre es visible."
+            },
+            {
+              "label": "Limpiar la mesa y todo apoyo que haya tocado el paciente",
+              "correct": true,
+              "feedback": "Las superficies de contacto del paciente son el núcleo de la limpieza entre exámenes."
+            },
+            {
+              "label": "Elegir el limpiador que tenga el olor más fuerte",
+              "correct": false,
+              "feedback": "El desinfectante lo define el protocolo del servicio, nunca la intensidad del olor."
+            },
+            {
+              "label": "Incluir manillas de puertas y teclados tocados con las manos",
+              "correct": true,
+              "feedback": "Las manos transfieren microorganismos a esas superficies, por lo que entran en la rutina."
+            },
+            {
+              "label": "Omitir la limpieza si el paciente anterior parecía sano",
+              "correct": false,
+              "feedback": "La apariencia no revela qué transporta una superficie: la limpieza aplica a todos los pacientes."
+            },
+            {
+              "label": "Usar el desinfectante y el tiempo de contacto del protocolo",
+              "correct": true,
+              "feedback": "El servicio define tanto el producto como el tiempo de contacto, y tú sigues ese protocolo."
+            }
+          ],
+          "feedbackCorrect": "Elegiste las superficies y el protocolo adecuados, descartando atajos y suposiciones.",
+          "feedbackIncorrect": "Relee el concepto: limpia entre todos los pacientes, cubre las superficies de contacto y respeta producto y tiempo de contacto.",
+          "help": "Piensa qué aplica a todos los pacientes y quién define el producto de limpieza.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En una sala de ecografía, un transductor se usó con varios pacientes. Decide si cada afirmación es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "El transductor pasa por limpieza y desinfección después de cada examen.",
+              "correct": true,
+              "feedback": "El transductor tiene contacto directo con el paciente, por lo que se limpia tras cada examen."
+            },
+            {
+              "text": "Un frasco de gel ecográfico multipaciente no contamina porque el gel es limpio.",
+              "correct": false,
+              "feedback": "Los frascos de gel multipaciente pueden transmitir infecciones y también requieren control de infecciones."
+            },
+            {
+              "text": "El servicio define el producto y el tiempo de contacto para el transductor.",
+              "correct": true,
+              "feedback": "Como en las demás superficies, el protocolo del servicio define el producto y el tiempo de contacto."
+            }
+          ],
+          "feedbackCorrect": "Aplicaste el principio de limpieza entre pacientes a otra modalidad de imagen.",
+          "feedbackIncorrect": "Relee el concepto: el contacto con el paciente exige limpieza entre exámenes según el protocolo del servicio.",
+          "help": "El principio es el mismo que en la mesa: contacto, limpieza y protocolo.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sabes qué debe cubrir la limpieza",
+        "body": "Ahora identificas las superficies de contacto, incluidas las que tocan tus manos, limpias entre todos los pacientes y respetas el desinfectante y el tiempo de contacto del servicio.",
+        "line": {
+          "speaker": "caio",
+          "text": "Una sala verdaderamente limpia es aquella por la que el próximo paciente nunca tiene que preocuparse."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Posicionaste al Sr. Jorge y luego escribiste en el teclado de la consola de control. Antes del siguiente paciente, ¿debe limpiarse el teclado?",
+          "options": [
+            {
+              "label": "No, porque el paciente nunca tocó el teclado",
+              "correct": false,
+              "feedback": "Tus manos tocaron al paciente y luego el teclado, llevando el contacto hasta allí."
+            },
+            {
+              "label": "Sí, porque las manos transfieren el contacto a las teclas",
+              "correct": true,
+              "feedback": "Como tus manos tocan el teclado después de posicionar, entra en la rutina de limpieza."
+            },
+            {
+              "label": "Solo al final del turno junto con el resto de la sala",
+              "correct": false,
+              "feedback": "Esperar hasta el final del turno deja pasar contaminación de un paciente a otro."
+            },
+            {
+              "label": "Solo si hay suciedad o manchas visibles en las teclas",
+              "correct": false,
+              "feedback": "La contaminación no siempre es visible y la limpieza no depende de ver suciedad."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "odeh-superficies-radiologia-2023"
+          ]
+        },
+        {
+          "prompt": "Duda quiere usar un rociador sobrante de otra sala y secar la mesa enseguida para ganar tiempo. ¿Qué sugieres?",
+          "options": [
+            {
+              "label": "Aceptar, ya que cualquier limpiador funciona una vez seca la mesa",
+              "correct": false,
+              "feedback": "El producto y el tiempo de contacto salen del protocolo: secar enseguida acorta ese tiempo."
+            },
+            {
+              "label": "Aplicar más producto para compensar el menor tiempo",
+              "correct": false,
+              "feedback": "Rociar más producto no reemplaza el tiempo de contacto que exige el protocolo."
+            },
+            {
+              "label": "Dejar la mesa sin limpiar hasta la mañana siguiente",
+              "correct": false,
+              "feedback": "Omitir la limpieza transmite contaminación de un paciente al siguiente."
+            },
+            {
+              "label": "Seguir el desinfectante y el tiempo de contacto del protocolo",
+              "correct": true,
+              "feedback": "El protocolo define el desinfectante y el tiempo de contacto, y ante cualquier duda se pide apoyo."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la limpieza entre pacientes aplica a...",
+          "item": {
+            "prompt": "¿Cuál de estas superficies entra en la limpieza entre pacientes?",
+            "options": [
+              {
+                "label": "La mesa de examen donde se acostó el paciente",
+                "correct": true,
+                "feedback": "Tuvo contacto directo con el paciente, así que la limpieza debe cubrirla."
+              },
+              {
+                "label": "Solo el suelo del pasillo principal",
+                "correct": false,
+                "feedback": "El suelo del pasillo no es una superficie de contacto del examen."
+              },
+              {
+                "label": "Solo las placas del techo dentro de la sala",
+                "correct": false,
+                "feedback": "Ni pacientes ni operadores tocan el techo."
+              },
+              {
+                "label": "Ninguna, si el paciente mantuvo puesta su ropa",
+                "correct": false,
+                "feedback": "La ropa no elimina el contacto con la superficie y la limpieza aplica a todos."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En TC simulada, el paciente se acostó en la mesa y apoyó la cabeza en el soporte. Antes del siguiente, ¿qué se limpia?",
+            "options": [
+              {
+                "label": "Solo la sábana, porque se cambiará de todos modos",
+                "correct": false,
+                "feedback": "Cambiar la sábana no desinfecta la mesa ni el soporte de cabeza debajo."
+              },
+              {
+                "label": "Tanto la mesa como el soporte de cabeza, según protocolo",
+                "correct": true,
+                "feedback": "Toda superficie que tuvo contacto con el paciente se limpia según el protocolo del servicio."
+              },
+              {
+                "label": "Nada, porque el estudio duró solo unos minutos",
+                "correct": false,
+                "feedback": "La limpieza entre pacientes aplica sin importar lo breve que sea el examen."
+              },
+              {
+                "label": "Solo el soporte de cabeza, si el paciente parecía sudoroso",
+                "correct": false,
+                "feedback": "La apariencia no muestra qué transporta una superficie: la mesa también debe limpiarse."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-05",
+      "code": "M17.05",
+      "title": "Señales de alerta en la sala",
+      "objective": "Hoy aprenderás a reconocer una señal de alerta, detener el examen, pedir ayuda y ubicar cada recurso de emergencia en la sala.",
+      "competency": "Reconocer un cambio agudo en un paciente, detenerse, pedir ayuda por el canal del servicio y localizar los recursos de emergencia de la sala.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control de TC",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "A mitad de la exploración, el Sr. Jorge dejó de responder por el intercomunicador."
+          },
+          {
+            "speaker": "caio",
+            "text": "Desde la sala de control apenas se le ve el rostro. ¿Qué otras señales indican que algo cambió?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Y si necesitas ayuda ahora mismo, ¿sabes dónde está cada recurso?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reconocer, detenerse y llamar",
+        "body": "Algunas señales exigen llamar al equipo de inmediato: pérdida súbita de conciencia o colapso, convulsión, falta de aire nueva, cambio repentino del color de la piel como palidez y sangrado sin control. Tú reconoces la señal, detienes el examen y llamas: no evalúas signos vitales ni aplicas tratamiento. En muchos servicios, cualquier persona presente puede activar al equipo usando el número visible. Conoce la sala antes de necesitarla: puerta de salida, botón de llamada, teléfono con números de emergencia, toma de oxígeno y carro de emergencias. El equipo opera el oxígeno y el carro.",
+        "keyPoints": [
+          "Ante cualquier señal de alerta: detenerse y pedir ayuda.",
+          "Tú ubicas los recursos; el equipo los utiliza."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Acostada en la camilla, la Sra. Marta queda flácida de repente y no responde a su nombre. ¿Qué principio de esta unidad aplica ahora?",
+          "options": [
+            {
+              "label": "Continuar el examen porque su pulsera ya coincidió",
+              "correct": false,
+              "feedback": "Una pulsera verificada no atiende un cambio agudo en su estado."
+            },
+            {
+              "label": "Detenerte, describir lo observado y llamar al equipo",
+              "correct": true,
+              "feedback": "Detenerte, describir lo que viste y llamar al equipo es la conducta adecuada ante algo que excede tu papel."
+            },
+            {
+              "label": "Sentar a la paciente para ver si se reanima",
+              "correct": false,
+              "feedback": "Mover a una paciente solo está fuera del papel del estudiante y puede aumentar el riesgo."
+            },
+            {
+              "label": "Esperar unos minutos en silencio para ver si se le pasa",
+              "correct": false,
+              "feedback": "Esperar sin llamar retrasa la ayuda que la paciente necesita."
+            }
+          ],
+          "help": "Recuerda qué hiciste cuando la verificación de identidad no coincidía.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta los cinco recursos en la pared de la sala de imagen tocando cada rótulo y su ubicación.",
+          "diagramId": "itens-de-emergencia-da-sala",
+          "points": [
+            {
+              "label": "Puerta de salida",
+              "x": 0.1253,
+              "y": 0.4532,
+              "where": "a la izquierda, abertura alta con flecha amarilla arriba",
+              "alvo": "Porta de saída"
+            },
+            {
+              "label": "Carro de emergencias",
+              "x": 0.3229,
+              "y": 0.6993,
+              "where": "en el suelo, cajonera con ruedas y equipo azul encima",
+              "alvo": "Carrinho de emergência"
+            },
+            {
+              "label": "Toma de oxígeno",
+              "x": 0.5245,
+              "y": 0.4698,
+              "where": "en la pared, el panel cuadrado con un círculo verde",
+              "alvo": "Saída de oxigênio"
+            },
+            {
+              "label": "Botón de llamada",
+              "x": 0.6952,
+              "y": 0.4311,
+              "where": "en lo alto, el disco amarillo con un cordón colgando",
+              "alvo": "Botão de chamada"
+            },
+            {
+              "label": "Teléfono",
+              "x": 0.867,
+              "y": 0.5641,
+              "where": "a la derecha, el aparato con teclado numérico en la pared",
+              "alvo": "Telefone da parede"
+            }
+          ],
+          "distractors": [
+            "Extintor"
+          ],
+          "feedbackCorrect": "Muy bien: sabes cómo pedir ayuda y dónde se encuentran los recursos de emergencia del equipo.",
+          "feedbackIncorrect": "Algún rótulo está mal ubicado: fíjate en el aspecto de cada elemento y para qué sirve.",
+          "help": "Piensa para qué sirve cada recurso y cómo suele verse en la pared de una sala hospitalaria.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011",
+            "vic-quedas-hospital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Marca verdadero o falso en cada afirmación sobre las señales de alerta y pedir ayuda.",
+          "statements": [
+            {
+              "text": "Llamar por el número de emergencia visible no es exclusivo de los médicos.",
+              "correct": true,
+              "feedback": "Cuando el número de emergencia está visible para todos, cualquiera en la sala puede activar al equipo."
+            },
+            {
+              "text": "Si un paciente parece desmayarse, espera unos minutos a ver si se pasa.",
+              "correct": false,
+              "feedback": "Esperar retrasa la atención: una señal de alerta exige llamar de inmediato."
+            },
+            {
+              "text": "La pérdida súbita de conciencia es una señal que exige llamar al equipo.",
+              "correct": true,
+              "feedback": "La pérdida de conciencia es un motivo claro para detenerse y llamar al equipo."
+            },
+            {
+              "text": "El estudiante utiliza el carro de emergencias para tratar al paciente.",
+              "correct": false,
+              "feedback": "El carro de emergencias corresponde al equipo: tú reconoces, te detienes y llamas sin tratar."
+            },
+            {
+              "text": "Evalúas signos vitales por tu cuenta y decides si el examen continúa.",
+              "correct": false,
+              "feedback": "Medir signos vitales y decidir si continuar corresponde al equipo, no al estudiante."
+            },
+            {
+              "text": "Un cambio súbito en el color de la piel es señal para avisar al equipo.",
+              "correct": true,
+              "feedback": "La palidez o cambio súbito de color es una señal de alerta que exige llamar."
+            },
+            {
+              "text": "Un sangrado sin control es una señal de alerta que requiere al equipo.",
+              "correct": true,
+              "feedback": "Un sangrado que no cede está entre las señales que requieren llamado inmediato."
+            },
+            {
+              "text": "La falta de aire nueva es una molestia menor que no requiere aviso.",
+              "correct": false,
+              "feedback": "La falta de aire nueva es una señal de alerta que exige llamar al equipo."
+            }
+          ],
+          "feedbackCorrect": "Separaste las señales que exigen llamado inmediato de las acciones fuera del papel del estudiante.",
+          "feedbackIncorrect": "Revisa las afirmaciones: cada nota explica qué activa un llamado y qué corresponde al equipo.",
+          "help": "Lee cada afirmación con atención antes de responder.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "caio",
+          "prompt": "En TC simulada, el Sr. Jorge queda flácido de repente y deja de responder al intercomunicador. Coordina los pasos con Caio en la consola.",
+          "turns": [
+            {
+              "line": "El Sr. Jorge quedó flácido y ya no responde. Solo faltan unos segundos de exploración. ¿Qué hacemos?",
+              "options": [
+                {
+                  "label": "Termino la serie, solo faltan unos segundos, y después lo reviso.",
+                  "correct": false,
+                  "reply": "Entonces esperaré aquí a tu lado hasta que termine la serie."
+                },
+                {
+                  "label": "Detengo el estudio ahora y llamamos al equipo.",
+                  "correct": true,
+                  "reply": "Lo detengo ahora. ¿Llamas a la línea de emergencias del servicio?"
+                },
+                {
+                  "label": "Entro y lo siento en la mesa para comprobar si reacciona.",
+                  "correct": false,
+                  "reply": "Entraré contigo para ayudarte a sentarlo."
+                }
+              ]
+            },
+            {
+              "line": "El equipo contestó. ¿Qué les informas?",
+              "options": [
+                {
+                  "label": "Que se desmayó porque se le bajó la presión arterial.",
+                  "correct": false,
+                  "reply": "Les transmitiré eso entonces."
+                },
+                {
+                  "label": "Que vamos a esperar a que se sienta mejor y volveremos a llamar.",
+                  "correct": false,
+                  "reply": "De acuerdo, cuelgo y esperamos."
+                },
+                {
+                  "label": "Lo que vi, cuándo comenzó y en qué sala estamos.",
+                  "correct": true,
+                  "reply": "Entendido, les diré que ocurrió recién en la sala dos."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: detuviste el estudio, llamaste al equipo e informaste lo observado sin dar un diagnóstico.",
+          "feedbackIncorrect": "Revisa cada turno: una señal de alerta exige detenerse y llamar, y el informe se limita a lo observado sin diagnosticar.",
+          "help": "¿Quién decide si el examen continúa y qué hechos concretos conoces realmente?",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "En otra sala, una paciente sentada en la mesa se pone pálida y dice que se va a desmayar. Selecciona todas las acciones dentro de tu papel.",
+          "options": [
+            {
+              "label": "Darle un vaso de agua y esperar a que se le pase",
+              "correct": false,
+              "feedback": "Ofrecer agua queda fuera del papel del estudiante, y esperar retrasa la ayuda."
+            },
+            {
+              "label": "Llamar al equipo por el canal indicado del servicio",
+              "correct": true,
+              "feedback": "Llamar al equipo es la acción esencial cuando aparece una señal de alerta."
+            },
+            {
+              "label": "Continuar el examen si ella dice que se siente mejor",
+              "correct": false,
+              "feedback": "Solo el equipo clínico decide si el examen debe continuar."
+            },
+            {
+              "label": "Permanecer donde puedas verla y no dejarla sola",
+              "correct": true,
+              "feedback": "Mantener a la paciente a la vista hasta que llegue ayuda forma parte del cuidado seguro."
+            },
+            {
+              "label": "Tomarle la presión arterial y decidir si seguir",
+              "correct": false,
+              "feedback": "Medir signos vitales y decidir sobre el examen corresponde al equipo, no al estudiante."
+            },
+            {
+              "label": "Informar al equipo lo que viste y cuándo comenzó",
+              "correct": true,
+              "feedback": "Comunicar lo sucedido y la hora de inicio ayuda de inmediato al equipo que acude."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste el papel del estudiante: reconocer la señal, no dejar sola a la paciente y llamar al equipo.",
+          "feedbackIncorrect": "Relee el concepto: tú reconoces, te detienes y llamas, mientras la evaluación y decisiones clínicas quedan con el equipo.",
+          "help": "Separa lo que ayuda al equipo a responder de lo que es una decisión clínica.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sabes detenerte y llamar",
+        "body": "Ahora reconoces señales de alerta, detienes el examen, pides ayuda por el canal del servicio, permaneces con el paciente y sabes dónde se ubican los recursos de emergencia.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber dónde está cada recurso te ayuda a pedir la ayuda adecuada más rápido."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una paciente comienza a tener una convulsión sobre la mesa de rayos X. ¿Cuál es tu primera acción?",
+          "options": [
+            {
+              "label": "Sujetar con fuerza a la paciente para que deje de moverse",
+              "correct": false,
+              "feedback": "Inmovilizar físicamente a un paciente queda fuera del papel del estudiante: el equipo dirige la atención."
+            },
+            {
+              "label": "Terminar rápido el examen mientras la paciente permanece quieta",
+              "correct": false,
+              "feedback": "Continuar el examen no es tu decisión: una convulsión exige un llamado inmediato."
+            },
+            {
+              "label": "Llamar al equipo por el canal del servicio y quedarte a la vista",
+              "correct": true,
+              "feedback": "Llamar al equipo y permanecer con la paciente es el papel del estudiante ante una señal de alerta."
+            },
+            {
+              "label": "Buscar medicación de emergencia en los cajones del carro",
+              "correct": false,
+              "feedback": "Administrar medicación está fuera del papel del estudiante, y el carro corresponde al equipo."
+            }
+          ],
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "prompt": "En este servicio simulado, el número de emergencias está visible para todos. ¿Quién puede llamar si un paciente pierde la conciencia?",
+          "options": [
+            {
+              "label": "Cualquier persona presente en la sala, usando el número visible",
+              "correct": true,
+              "feedback": "Cuando el número de emergencias está visible para todo el personal, cualquiera presente puede activar al equipo."
+            },
+            {
+              "label": "Solo el médico responsable del examen que está en curso",
+              "correct": false,
+              "feedback": "Activar la ayuda de emergencia no está limitado a los médicos."
+            },
+            {
+              "label": "Solo el profesional de imagen con más antigüedad en la sala",
+              "correct": false,
+              "feedback": "Pedir ayuda nunca depende de la antigüedad laboral."
+            },
+            {
+              "label": "Solo alguien capacitado para usar el carro de emergencias",
+              "correct": false,
+              "feedback": "No hace falta saber operar el carro de emergencias para realizar la llamada."
+            }
+          ],
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando detecto una señal de alerta, me detengo y...",
+          "item": {
+            "prompt": "¿Cuál de estas acciones corresponde al estudiante ante una señal de alerta?",
+            "options": [
+              {
+                "label": "Llamar al equipo por el canal del servicio",
+                "correct": true,
+                "feedback": "Llamar al equipo es exactamente tu papel cuando surge una señal de alerta."
+              },
+              {
+                "label": "Decidir si el examen debe continuar",
+                "correct": false,
+                "feedback": "Decidir si continuar corresponde al equipo, no al estudiante."
+              },
+              {
+                "label": "Abrir y usar el carro de emergencias de la sala",
+                "correct": false,
+                "feedback": "El carro de emergencias lo opera el equipo, no el estudiante."
+              },
+              {
+                "label": "Medir signos vitales para clasificar el estado del paciente",
+                "correct": false,
+                "feedback": "Medir signos vitales y clasificar el cuadro clínico corresponde al equipo."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una RM simulada, un niño acompañado de su madre se pone de repente muy pálido y silencioso. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Esperar a que la madre diga algo antes de decidir",
+                "correct": false,
+                "feedback": "Esperar retrasa la alerta: reconocer la señal de alerta es tu responsabilidad."
+              },
+              {
+                "label": "Pedir a la madre que le dé algo de beber al niño enseguida",
+                "correct": false,
+                "feedback": "Ofrecer líquidos queda fuera de tu papel y retrasa la llamada de ayuda."
+              },
+              {
+                "label": "Detener el examen y llamar al equipo por el canal del servicio",
+                "correct": true,
+                "feedback": "La palidez súbita y el cambio de conducta son señales de alerta: detente y llama."
+              },
+              {
+                "label": "Seguir explorando porque el niño está muy quieto",
+                "correct": false,
+                "feedback": "Continuar no es tu decisión: esa señal de alerta exige detenerte y llamar."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m17-06",
+      "code": "M17.06",
+      "title": "Un turno seguro",
+      "objective": "Hoy integrarás verificación de identidad, transferencias, limpieza y señales de alerta en una sala de imagen nueva.",
+      "competency": "Integrar identidad, revisión del entorno, transferencia en equipo, limpieza y señales de alerta en un turno nuevo: reconocer, pausar y llamar.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Turno simulado, sala de imagen nueva",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy esta sala es nueva para ustedes. Dejaré que el turno avance."
+          },
+          {
+            "speaker": "caio",
+            "text": "El primer paciente llega en diez minutos. Revisen la sala antes de mirar la agenda."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué pregunta de cada lección llevas contigo al entrar en la sala de imagen?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cinco hábitos, una actitud",
+        "body": "Un turno seguro integra todo lo visto en esta unidad. Con la sala revisada y despejada en lo que te corresponde, llega el paciente: verificas su identidad, lo transfieres a la mesa en equipo y observas con atención cualquier señal de alerta. Entre un paciente y el siguiente, limpias las superficies de contacto según el protocolo del servicio. En cualquier momento, si algo no coincide o aparece una señal de alerta, la actitud es la misma: reconocer, detenerse y llamar. Las decisiones clínicas corresponden al equipo.",
+        "keyPoints": [
+          "Revisar la sala, verificar identidad, transferir en equipo, observar y limpiar.",
+          "Reconocer, detenerse y llamar en cada etapa."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La Sra. Marta está en la camilla y se pone pálida mientras preparas la sala. ¿Qué va primero?",
+          "options": [
+            {
+              "label": "Terminar de ordenar la sala antes de ocuparte de ella",
+              "correct": false,
+              "feedback": "Ordenar la sala nunca tiene prioridad sobre una señal de alerta."
+            },
+            {
+              "label": "Pedirle que se recueste cómoda y esperar un minuto",
+              "correct": false,
+              "feedback": "Esperar sin llamar retrasa la ayuda necesaria."
+            },
+            {
+              "label": "Llamar al equipo por el canal del servicio y estar a la vista",
+              "correct": true,
+              "feedback": "Reconocer la señal, llamar al equipo y permanecer a la vista es tu papel."
+            },
+            {
+              "label": "Medir sus signos vitales y decidir sobre el examen",
+              "correct": false,
+              "feedback": "Evaluar signos vitales y decidir sobre el examen corresponde al equipo, no al estudiante."
+            }
+          ],
+          "help": "Recuerda qué pidió la lección anterior ante una señal de alerta.",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En esta sala nueva, el Sr. Jorge pierde la conciencia sobre la mesa. Toca los dos recursos de la pared que usas para llamar al equipo.",
+          "diagramId": "itens-de-emergencia-da-sala",
+          "regions": [
+            {
+              "label": "Puerta de salida",
+              "x": 0.0481,
+              "y": 0.1354,
+              "width": 0.1582,
+              "height": 0.6268,
+              "alvo": "Porta de saída"
+            },
+            {
+              "label": "Carro de emergencias",
+              "x": 0.2282,
+              "y": 0.5052,
+              "width": 0.1894,
+              "height": 0.3882,
+              "alvo": "Carrinho de emergência"
+            },
+            {
+              "label": "Toma de oxígeno",
+              "x": 0.4423,
+              "y": 0.3398,
+              "width": 0.1643,
+              "height": 0.2599,
+              "alvo": "Saída de oxigênio"
+            },
+            {
+              "label": "Botón de llamada",
+              "x": 0.6228,
+              "y": 0.3044,
+              "width": 0.1478,
+              "height": 0.3948,
+              "correct": true,
+              "alvo": "Botão de chamada"
+            },
+            {
+              "label": "Teléfono de pared",
+              "x": 0.7821,
+              "y": 0.399,
+              "width": 0.1698,
+              "height": 0.3303,
+              "correct": true,
+              "alvo": "Telefone da parede"
+            }
+          ],
+          "feedbackCorrect": "Así es: el botón de llamada y el teléfono de pared piden ayuda, mientras el carro y el oxígeno quedan para el equipo.",
+          "feedbackIncorrect": "Separa los elementos que usas para pedir ayuda del equipo que utiliza el personal al llegar.",
+          "help": "¿Qué recursos utiliza el estudiante y cuáles corresponden al equipo que acude?",
+          "sourceIds": [
+            "ott-emergencia-radiologia-2011",
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "prompt": "La Sra. Marta acaba de terminar su examen en la mesa y tiene prisa. Conduce la conversación de forma segura.",
+          "turns": [
+            {
+              "line": "¿Ya terminamos? Puedo bajar yo sola, no hace falta llamar a nadie.",
+              "options": [
+                {
+                  "label": "De acuerdo, usted conoce mejor su cuerpo; baje con mucho cuidado.",
+                  "correct": false,
+                  "reply": "Entonces bajaré por mi cuenta ahora mismo."
+                },
+                {
+                  "label": "Esperemos al equipo con las ruedas de la camilla bloqueadas.",
+                  "correct": true,
+                  "reply": "Está bien, esperaré, aunque tengo un poco de prisa."
+                },
+                {
+                  "label": "Si tiene prisa, puedo sostenerla del brazo y ayudarle a bajar.",
+                  "correct": false,
+                  "reply": "Qué bien, entonces ayúdeme a bajar."
+                }
+              ]
+            },
+            {
+              "line": "Sabe, ahora me siento un poco mareada.",
+              "options": [
+                {
+                  "label": "Llamaré al equipo ahora y usted no quedará sola.",
+                  "correct": true,
+                  "reply": "Gracias, no quiero quedarme sola."
+                },
+                {
+                  "label": "Debe ser por la prisa: si baja despacio, se le pasará enseguida.",
+                  "correct": false,
+                  "reply": "De acuerdo, bajaré despacio."
+                },
+                {
+                  "label": "Puede tomarse la presión arterial en aquel aparato que está allí.",
+                  "correct": false,
+                  "reply": "Iré a medirla allí entonces."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: la transferencia sigue siendo en equipo, y el mareo exige avisar al equipo y permanecer con ella.",
+          "feedbackIncorrect": "Revisa cada turno: la prisa de la paciente no cambia la transferencia en equipo, y el mareo exige avisar al equipo sin hacer mediciones.",
+          "help": "¿Quién realiza la transferencia y qué haces cuando un paciente se siente mal de pronto?",
+          "sourceIds": [
+            "bcit-transferencias-2015",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas del turno según lo enseñado en esta lección, desde preparar la sala hasta dejarla lista para el siguiente paciente.",
+          "items": [
+            "Revisar la sala y corregir lo que te corresponde, como ruedas y obstáculos",
+            "Verificar la identidad del paciente cotejando sus datos con la pulsera",
+            "Transferir al paciente a la mesa en equipo con las líneas revisadas",
+            "Observar al paciente durante el examen ante cualquier señal de alerta",
+            "Limpiar las superficies de contacto según el protocolo del servicio"
+          ],
+          "feedbackCorrect": "Armaste el flujo completo del turno: revisión de sala, identificación, transferencia en equipo, observación y limpieza.",
+          "feedbackIncorrect": "Revisa la secuencia: la sala se revisa antes de la llegada y la limpieza cierra el ciclo antes del próximo paciente.",
+          "help": "Piensa qué debe estar listo antes de que el paciente entre en la sala.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "bcit-transferencias-2015",
+            "vic-quedas-hospital",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "El turno va retrasado y la sala de espera está llena. Decide si cada afirmación sobre lo que no cambia es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "Cuando el turno va muy retrasado, la limpieza entre pacientes puede esperar al final de la jornada.",
+              "correct": false,
+              "feedback": "La limpieza aplica entre todos los pacientes: el retraso nunca la pospone hasta el final del día."
+            },
+            {
+              "text": "Una señal de alerta en cualquier etapa exige la misma respuesta: pausar y llamar.",
+              "correct": true,
+              "feedback": "Reconocer, hacer una pausa y llamar aplica en todas las fases del turno."
+            },
+            {
+              "text": "Si el equipo está ocupado, el estudiante espera apoyo y no decide sobre el examen.",
+              "correct": true,
+              "feedback": "Las decisiones corresponden al equipo: el estudiante espera apoyo y acompaña al paciente."
+            },
+            {
+              "text": "La identidad se verifica antes de cada procedimiento, incluso con la agenda atrasada.",
+              "correct": true,
+              "feedback": "Verificar la identidad antes de cada procedimiento nunca depende del reloj."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste intactos todos los hábitos de seguridad bajo presión de tiempo y dejaste las decisiones clínicas al equipo.",
+          "feedbackIncorrect": "Relee el concepto: la presión del reloj no modifica los hábitos de seguridad, y las decisiones clínicas pertenecen al equipo.",
+          "help": "¿Ir retrasado te permite omitir alguna etapa de un turno seguro?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Integras todos los hábitos en un turno",
+        "body": "Ahora revisas la sala, verificas identidad, transfieres en equipo, observas con atención, limpias entre pacientes y reconoces, te detienes y llamas ante cualquier señal de alerta.",
+        "line": {
+          "speaker": "lia",
+          "text": "Un turno seguro se construye con pequeñas pausas en los momentos precisos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué respuesta aplica en casi toda esta unidad cuando algo no coincide o cambia de repente?",
+          "options": [
+            {
+              "label": "Resolverlo solo para que el turno no se retrase",
+              "correct": false,
+              "feedback": "Resolverlo solo está fuera del papel del estudiante y oculta el problema."
+            },
+            {
+              "label": "Esperar a que el paciente se queje antes de avisar",
+              "correct": false,
+              "feedback": "Esperar una queja retrasa la ayuda necesaria."
+            },
+            {
+              "label": "Anotarlo para el final del turno y seguir avanzando",
+              "correct": false,
+              "feedback": "Dejarlo para después mantiene activo el riesgo en el momento."
+            },
+            {
+              "label": "Pausar, describir lo que viste y llamar al equipo",
+              "correct": true,
+              "feedback": "Pausar, describir y llamar al equipo aplica en identificación, caídas, limpieza y señales de alerta."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "ott-emergencia-radiologia-2011"
+          ]
+        },
+        {
+          "prompt": "Al entrar en una sala de imagen nueva, ¿qué haces antes de que llegue el paciente?",
+          "options": [
+            {
+              "label": "Esperar a que llegue el paciente para mirar alrededor",
+              "correct": false,
+              "feedback": "Esperar deja sin detectar riesgos del entorno hasta que el traslado ya comenzó."
+            },
+            {
+              "label": "Revisar la sala y corregir lo que corresponde a tu papel",
+              "correct": true,
+              "feedback": "Revisar la sala antes de la llegada permite eliminar riesgos del entorno con antelación."
+            },
+            {
+              "label": "Empezar a llamar pacientes de la fila para ganar tiempo",
+              "correct": false,
+              "feedback": "Hacer pasar pacientes antes de revisar la sala deja activos los riesgos."
+            },
+            {
+              "label": "Verificar la pulsera de alguien que todavía no llegó",
+              "correct": false,
+              "feedback": "No puedes verificar una pulsera antes de que la persona esté presente."
+            }
+          ],
+          "sourceIds": [
+            "vic-quedas-hospital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en cualquier etapa del turno, ante una señal de alerta, yo...",
+          "item": {
+            "prompt": "El turno va retrasado y la paciente empieza a sentirse mareada. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Seguir con el examen para recuperar el tiempo perdido",
+                "correct": false,
+                "feedback": "Ir retrasado nunca cambia cómo respondes ante una señal de alerta."
+              },
+              {
+                "label": "Llamar al equipo y permanecer junto a la paciente",
+                "correct": true,
+                "feedback": "Reconocer, llamar y permanecer a la vista es el papel del estudiante."
+              },
+              {
+                "label": "Medir signos vitales y decidir por tu cuenta",
+                "correct": false,
+                "feedback": "Medir signos vitales y decidir corresponde al equipo, no al estudiante."
+              },
+              {
+                "label": "Pedir a la paciente que se ponga de pie para ver si mejora",
+                "correct": false,
+                "feedback": "Hacer que una paciente mareada se ponga de pie sola aumenta el riesgo de caída."
+              }
+            ],
+            "sourceIds": [
+              "ott-emergencia-radiologia-2011"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra sala, un paciente llega sin pulsera y las ruedas de la camilla están libres. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Seguir con el examen porque el paciente parece estar bien",
+                "correct": false,
+                "feedback": "El buen aspecto no reemplaza la verificación de identidad ni los frenos bloqueados."
+              },
+              {
+                "label": "Bloquear las ruedas y avisar al equipo sobre la falta de pulsera",
+                "correct": true,
+                "feedback": "Corregir lo que corresponde a tu papel e informar lo que falta define un turno seguro."
+              },
+              {
+                "label": "Escribir el nombre del paciente en una pulsera y continuar",
+                "correct": false,
+                "feedback": "Crear una identificación por tu cuenta está fuera del papel del estudiante."
+              },
+              {
+                "label": "Pedir al paciente que se levante enseguida para ganar tiempo",
+                "correct": false,
+                "feedback": "Eso aumenta el riesgo de caída."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019",
+              "vic-quedas-hospital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2407 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-od",
+    "code": "S-OD",
+    "title": "Radiografía dental",
+    "summary": "Dientes y arcadas, equipos, radiografía dental intraoral, imagen panorámica, tomografía computarizada de haz cónico y protección radiológica dentro del alcance de quien está en formación."
+  },
+  "sources": [
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, mujeres embarazadas, zona controlada, vigilancia); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "International Atomic Energy Agency (IAEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "WHO Collaborating Centre for Patient Safety Solutions",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dos identificadores sin el número de habitación; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "fda-ada-2012",
+      "title": "Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure",
+      "publisher": "FDA y ADA",
+      "url": "https://www.fda.gov/media/84818/download",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Documento de 2012 consultado para hechos, sin reproducción de texto. Las orientaciones sobre delantal plomado y protector de tiroides se actualizaron después; véase la página de la ADA."
+    },
+    {
+      "id": "ada-raios-x-2024",
+      "title": "X-rays/Radiographs",
+      "publisher": "American Dental Association",
+      "url": "https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/x-rays-radiographs",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para hechos, sin reproducción de texto."
+    },
+    {
+      "id": "rondon-2014",
+      "title": "Common positioning errors in panoramic radiography: A review",
+      "publisher": "Imaging Science in Dentistry (Rondon, Pereira, do Nascimento)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972400",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto bajo CC BY-NC 3.0; consultado para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "vanacker-2019",
+      "title": "A reject analysis of cone-beam CTs in under-aged patients",
+      "publisher": "Dentomaxillofacial Radiology (Van Acker et al.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6476357",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para el uso del menor campo de visión compatible con la aplicación clínica, aplicando criterios de SEDENTEXCT."
+    },
+    {
+      "id": "hpa-crce-010-2010",
+      "title": "Guidance on the Safe Use of Dental Cone Beam CT (Computed Tomography) Equipment, HPA-CRCE-010",
+      "publisher": "Health Protection Agency (Reino Unido)",
+      "url": "https://www.scottishdental.nhs.scot/wp-content/uploads/2014/10/HPA-CRCE-010_for_website.pdf",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Documento de 2010 consultado para la comparación de dosis y el papel del campo de visión, sin reproducción de texto."
+    },
+    {
+      "id": "teachme-dentition",
+      "title": "The Dentition",
+      "publisher": "TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/head/other/child-adult-dentition",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa consultada para corona, raíz, ápice, grupos dentarios y arcadas, sin reproducción de texto."
+    },
+    {
+      "id": "cleveland-dental-xrays",
+      "title": "Dental X-Rays",
+      "publisher": "Cleveland Clinic",
+      "url": "https://my.clevelandclinic.org/health/diagnostics/11199-dental-x-rays",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para lo que muestran las radiografías interproximal, periapical, oclusal y panorámica, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-od-01",
+      "code": "S-OD.01",
+      "title": "Dientes y arcadas en la imagen",
+      "objective": "Hoy aprenderás a nombrar los grupos dentarios y las estructuras de soporte en una descripción de imagen.",
+      "competency": "Nombrar grupos dentarios y estructuras de soporte en una descripción.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Pedí ver una radiografía dental y solo vi manchas claras y oscuras. ¿Por dónde empiezo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Por el vocabulario. Sin los nombres no puedes describir nada."
+          },
+          {
+            "speaker": "caio",
+            "text": "Y describir es lo que hacemos. Decir lo que está ahí, sin inventar una historia."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Nombres que organizan una descripción",
+        "body": "Cada diente tiene una corona y una raíz. La punta de la raíz es el ápice, y el hueso que rodea la raíz sostiene el diente. La arcada superior pertenece al maxilar; la inferior, a la mandíbula. Adelante están los incisivos; en las esquinas de la boca, los caninos. Detrás de los caninos vienen los premolares y, al fondo de la boca, los molares. En la imagen describimos lo que aparece: qué grupo, qué arcada y qué lado del paciente. Decir qué significa para la salud de la persona no es papel de quien opera el equipo.",
+        "keyPoints": [
+          "El ápice es la punta de la raíz; el hueso que la rodea sostiene el diente.",
+          "De adelante hacia atrás: incisivos, caninos, premolares y molares.",
+          "Describe la imagen indicando el lado del paciente, sin interpretar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de colimación (M06.04) viste qué hace la colimación. ¿Qué opción describe ese ajuste?",
+          "options": [
+            {
+              "label": "Restringir el haz al área de interés.",
+              "correct": true,
+              "feedback": "Sí: la colimación limita el haz a la región de interés, y la dosis acompaña ese ajuste."
+            },
+            {
+              "label": "Ampliar el haz para cubrir toda la cara.",
+              "correct": false,
+              "feedback": "Eso es lo opuesto a colimar. Repasa qué hace el ajuste sobre el área irradiada."
+            },
+            {
+              "label": "Cambiar el receptor por otro más lento.",
+              "correct": false,
+              "feedback": "El receptor es otra pieza del sistema. La colimación actúa sobre el haz."
+            },
+            {
+              "label": "Pedir al paciente que permanezca quieto.",
+              "correct": false,
+              "feedback": "Permanecer quieto ayuda a la nitidez, pero no es colimación. Piensa en el tamaño del haz."
+            }
+          ],
+          "help": "Colimar es limitar. ¿Limitar qué?",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada estructura con su descripción.",
+          "pairs": [
+            {
+              "left": "Ápice",
+              "right": "Punta de la raíz del diente"
+            },
+            {
+              "left": "Raíz",
+              "right": "Parte del diente que queda dentro del hueso"
+            },
+            {
+              "left": "Mandíbula",
+              "right": "Hueso de la arcada inferior"
+            },
+            {
+              "left": "Maxilar",
+              "right": "Hueso de la arcada superior"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada nombre con su lugar, desde la raíz hasta las arcadas.",
+          "feedbackIncorrect": "Revisa de nuevo: ve de abajo hacia arriba, desde la punta de la raíz hasta los huesos de ambas arcadas.",
+          "help": "Dos de las estructuras son huesos. ¿Cuál está arriba?",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con palabras del banco.",
+          "text": "La punta de la raíz se llama {{1}}, y el hueso de la arcada inferior es la {{2}}.",
+          "answers": [
+            "ápice",
+            "mandíbula"
+          ],
+          "distractors": [
+            "pulpa",
+            "maxilar",
+            "corona",
+            "ligamento"
+          ],
+          "feedbackCorrect": "El ápice es la punta de la raíz, y la mandíbula es el hueso inferior.",
+          "feedbackIncorrect": "Relee el concepto: una palabra nombra la punta de la raíz y la otra, el hueso de la arcada inferior. El maxilar es el superior.",
+          "help": "¿Dónde termina la raíz? ¿Y qué hueso está abajo?",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Una descripción simulada menciona los dientes detrás de los caninos en el lado derecho del paciente. ¿Qué grupos incluye?",
+          "options": [
+            {
+              "label": "Solo los incisivos.",
+              "correct": false,
+              "feedback": "Los incisivos están adelante, antes de los caninos. Repasa el orden de los grupos."
+            },
+            {
+              "label": "Premolares y molares.",
+              "correct": true,
+              "feedback": "Sí: detrás de los caninos vienen los premolares y, al fondo, los molares."
+            },
+            {
+              "label": "Incisivos y premolares.",
+              "correct": false,
+              "feedback": "Los premolares están detrás de los caninos, pero los incisivos están adelante. Revisa de nuevo."
+            },
+            {
+              "label": "Solo los ápices de los dientes.",
+              "correct": false,
+              "feedback": "El ápice es parte de un diente, no un grupo dentario. Busca los grupos."
+            }
+          ],
+          "help": "Piensa en el orden de los grupos, de adelante hacia el fondo de la boca.",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, Lia muestra una imagen ficticia y te pide describirla en voz alta para practicar el vocabulario.",
+          "prompt": "En una imagen ficticia hay un área oscura junto al ápice de un molar inferior del lado izquierdo del paciente. ¿Qué frase solo describe?",
+          "options": [
+            {
+              "label": "El molar inferior izquierdo del paciente tiene una infección.",
+              "correct": false,
+              "feedback": "Eso es un diagnóstico y no te corresponde. Describe lo que ves."
+            },
+            {
+              "label": "Este diente necesita un tratamiento de conducto ahora.",
+              "correct": false,
+              "feedback": "Indicar tratamiento no es función del operador. Vuelve a describir ubicación y aspecto."
+            },
+            {
+              "label": "Este diente debe extraerse hoy mismo.",
+              "correct": false,
+              "feedback": "Decidir la conducta clínica no es tu papel. Revisa qué incluye una descripción."
+            },
+            {
+              "label": "Área oscura junto al ápice del molar, lado izquierdo.",
+              "correct": true,
+              "feedback": "Describiste ubicación y aspecto sin sacar ninguna conclusión."
+            }
+          ],
+          "help": "Describir es decir dónde y cómo aparece algo, no por qué.",
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describir con los nombres correctos",
+        "body": "Ahora nombras ápice, raíz, mandíbula y maxilar, ordenas los grupos dentarios de adelante hacia atrás y describes sin interpretar. Interpretar la imagen corresponde a quien tiene esa responsabilidad.",
+        "line": {
+          "speaker": "lia",
+          "text": "El nombre correcto, el lado del paciente y ninguna conclusión. Eso ya es una buena descripción."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una descripción, ¿cómo se llama la punta de la raíz de un diente?",
+          "options": [
+            {
+              "label": "Ápice",
+              "correct": true,
+              "feedback": "Sí: el ápice es la punta de la raíz."
+            },
+            {
+              "label": "Corona",
+              "correct": false,
+              "feedback": "La corona es la parte opuesta a la raíz. Revisa dónde está la punta de la raíz."
+            },
+            {
+              "label": "Maxilar",
+              "correct": false,
+              "feedback": "El maxilar es un hueso, no parte de un diente. Busca una parte de la raíz."
+            },
+            {
+              "label": "Incisivo",
+              "correct": false,
+              "feedback": "Un incisivo es un grupo dentario, no una parte del diente. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        },
+        {
+          "prompt": "¿Qué dos grupos dentarios se ubican detrás de los caninos en la arcada?",
+          "options": [
+            {
+              "label": "Incisivos y molares",
+              "correct": false,
+              "feedback": "Los molares están al fondo, pero los incisivos están delante de los caninos."
+            },
+            {
+              "label": "Incisivos y ápices",
+              "correct": false,
+              "feedback": "Un ápice no es un grupo dentario, y los incisivos están adelante."
+            },
+            {
+              "label": "Premolares y molares",
+              "correct": true,
+              "feedback": "Sí: los premolares y los molares se ubican detrás de los caninos."
+            },
+            {
+              "label": "Mandíbula y maxilar",
+              "correct": false,
+              "feedback": "Esos son los huesos de las arcadas, no grupos dentarios."
+            }
+          ],
+          "sourceIds": [
+            "teachme-dentition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la arcada inferior pertenece a la...",
+          "item": {
+            "prompt": "Los dientes se ubican en la arcada superior o en la inferior. ¿Qué hueso forma la arcada superior?",
+            "options": [
+              {
+                "label": "La mandíbula",
+                "correct": false,
+                "feedback": "La mandíbula forma la arcada inferior. Repasa la ubicación."
+              },
+              {
+                "label": "El maxilar",
+                "correct": true,
+                "feedback": "Sí: el maxilar forma la arcada superior."
+              },
+              {
+                "label": "El ápice",
+                "correct": false,
+                "feedback": "El ápice es la punta de la raíz de un diente. No es un hueso de la arcada."
+              },
+              {
+                "label": "La pulpa",
+                "correct": false,
+                "feedback": "La pulpa está dentro del diente y no es un hueso."
+              }
+            ],
+            "sourceIds": [
+              "teachme-dentition"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una descripción simulada, ¿qué frase nombra una ubicación sin interpretar?",
+            "options": [
+              {
+                "label": "El hueso del lado derecho del paciente está enfermo.",
+                "correct": false,
+                "feedback": "Decir que algo está enfermo es interpretar. Describe la ubicación."
+              },
+              {
+                "label": "La raíz del molar necesita tratamiento.",
+                "correct": false,
+                "feedback": "Indicar tratamiento no es función del operador."
+              },
+              {
+                "label": "El molar del lado derecho del paciente se va a caer.",
+                "correct": false,
+                "feedback": "Eso es un pronóstico y no te corresponde."
+              },
+              {
+                "label": "Hueso alrededor de la raíz, lado derecho del paciente.",
+                "correct": true,
+                "feedback": "Nombraste la ubicación sin sacar ninguna conclusión."
+              }
+            ],
+            "sourceIds": [
+              "teachme-dentition"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-02",
+      "code": "S-OD.02",
+      "title": "Equipos de imagen dental",
+      "objective": "Hoy aprenderás a distinguir los equipos intraoral, panorámico y de haz cónico por lo que produce cada uno.",
+      "competency": "Distinguir equipo intraoral, panorámico y tomógrafo de haz cónico por lo que produce cada uno.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Aquí hay tres equipos y todos son para odontología. ¿Por qué no usan siempre el mismo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Porque cada uno entrega una imagen distinta. Cuidado: el servicio indica el examen, no nosotros."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces separemos qué produce cada equipo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres equipos, tres imágenes",
+        "body": "El equipo intraoral usa un receptor dentro de la boca y muestra pocos dientes con detalle. El equipo panorámico es extraoral: gira alrededor de la cabeza y registra los dientes y los maxilares en una imagen plana. La tomografía computarizada de haz cónico (CBCT) produce una imagen tridimensional de la mandíbula y las estructuras faciales, usada en cirugía oral, ortodoncia y endodoncia. Qué equipo usar en cada paciente es decisión del servicio, no del estudiante.",
+        "keyPoints": [
+          "Intraoral: pocos dientes, con detalle.",
+          "Panorámico: dientes y maxilares en una imagen plana.",
+          "Haz cónico: una imagen tridimensional."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de geometría (M06.01) viste las partes del sistema. ¿Qué parte recibe la radiación que atraviesa al paciente y forma la imagen?",
+          "options": [
+            {
+              "label": "El receptor de imagen.",
+              "correct": true,
+              "feedback": "Sí: el receptor registra la radiación que atravesó al paciente."
+            },
+            {
+              "label": "El colimador.",
+              "correct": false,
+              "feedback": "El colimador limita el haz antes de llegar al paciente. El receptor está del otro lado."
+            },
+            {
+              "label": "El cabezal del equipo.",
+              "correct": false,
+              "feedback": "El cabezal produce y emite el haz. No registra la imagen."
+            },
+            {
+              "label": "El delantal plomado.",
+              "correct": false,
+              "feedback": "El delantal es protección, no captura de imagen. Repasa las partes del sistema."
+            }
+          ],
+          "help": "Piensa en qué queda del lado opuesto al haz.",
+          "sourceIds": [
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada característica según el equipo que describe.",
+          "categories": [
+            "Intraoral",
+            "Panorámico",
+            "Haz cónico"
+          ],
+          "items": [
+            {
+              "label": "Receptor dentro de la boca",
+              "category": "Intraoral"
+            },
+            {
+              "label": "Muestra pocos dientes con detalle",
+              "category": "Intraoral"
+            },
+            {
+              "label": "Imagen plana de dientes y maxilares juntos",
+              "category": "Panorámico"
+            },
+            {
+              "label": "Gira alrededor de la cabeza, fuera de la boca",
+              "category": "Panorámico"
+            },
+            {
+              "label": "Imagen tridimensional de la cara",
+              "category": "Haz cónico"
+            },
+            {
+              "label": "Entrega un volumen en lugar de una imagen plana",
+              "category": "Haz cónico"
+            }
+          ],
+          "feedbackCorrect": "Cada característica quedó con el equipo que la produce.",
+          "feedbackIncorrect": "Pregúntate sobre cada elemento: ¿la imagen es pequeña y detallada, plana y amplia o tridimensional?",
+          "help": "¿Qué equipo entrega un volumen en lugar de una imagen plana?",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Una solicitud simulada pide una imagen tridimensional de la mandíbula y la cara. ¿Qué equipo produce este tipo de imagen?",
+          "options": [
+            {
+              "label": "El equipo intraoral.",
+              "correct": false,
+              "feedback": "El equipo intraoral muestra pocos dientes en una imagen plana. Revisa qué produce cada uno."
+            },
+            {
+              "label": "El equipo panorámico.",
+              "correct": false,
+              "feedback": "El equipo panorámico hace una imagen amplia y plana. Busca el equipo que entrega un volumen."
+            },
+            {
+              "label": "La TC de haz cónico.",
+              "correct": true,
+              "feedback": "Sí: es el equipo que produce una imagen tridimensional."
+            },
+            {
+              "label": "Ningún equipo dental lo hace.",
+              "correct": false,
+              "feedback": "La tomografía de haz cónico existe justamente para esto. Repasa el concepto."
+            }
+          ],
+          "help": "Busca la palabra tridimensional.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "El Sr. Jorge, paciente simulado, ve los tres equipos y se pregunta en qué se diferencian.",
+          "prompt": "En la simulación, el Sr. Jorge pregunta: \"¿Por qué no hacen directamente la tomografía para todo?\". ¿Qué respuesta es la más adecuada?",
+          "options": [
+            {
+              "label": "Decir que la TC es siempre la mejor opción.",
+              "correct": false,
+              "feedback": "Eso no es cierto, y la elección no es tuya. Repasa qué produce cada equipo."
+            },
+            {
+              "label": "Explicar qué hace cada uno y quién lo solicita.",
+              "correct": true,
+              "feedback": "Informaste sin decidir: el odontólogo y el servicio eligen el examen."
+            },
+            {
+              "label": "Prometerle que mañana le harán la tomografía.",
+              "correct": false,
+              "feedback": "Tú no eliges el examen. El odontólogo lo solicita, a través del servicio."
+            },
+            {
+              "label": "Decir que no sabes y cambiar de tema.",
+              "correct": false,
+              "feedback": "Evitar la pregunta no ayuda. Puedes explicar qué produce cada equipo."
+            }
+          ],
+          "help": "Tú explicas el equipo; otra persona solicita el examen.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "¿Qué afirmación sobre el equipo panorámico es correcta?",
+          "options": [
+            {
+              "label": "Es intraoral y usa un receptor dentro de la boca del paciente.",
+              "correct": false,
+              "feedback": "El equipo intraoral es el que usa un receptor dentro de la boca. Repasa la diferencia."
+            },
+            {
+              "label": "Produce una imagen tridimensional de la cara.",
+              "correct": false,
+              "feedback": "Esa es la tomografía computarizada de haz cónico. Revisa de nuevo."
+            },
+            {
+              "label": "Muestra un solo diente, con mayor detalle y en volumen.",
+              "correct": false,
+              "feedback": "El volumen viene de la CBCT y pocos dientes con detalle, del intraoral. La panorámica es amplia y plana."
+            },
+            {
+              "label": "Es extraoral y registra las arcadas en una imagen plana.",
+              "correct": true,
+              "feedback": "Sí: el equipo panorámico queda fuera de la boca y muestra ambas arcadas en una imagen plana."
+            }
+          ],
+          "help": "Gira alrededor de la cabeza.",
+          "sourceIds": [
+            "cleveland-dental-xrays"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Qué produce cada equipo",
+        "body": "Ahora distingues los equipos intraoral, panorámico y de haz cónico por lo que entrega cada uno, y sabes que la elección del equipo corresponde al servicio.",
+        "line": {
+          "speaker": "caio",
+          "text": "Si sabes qué entrega cada equipo, puedes explicárselo mejor al paciente. Y dejas la decisión a los responsables."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué equipo registra dientes y maxilares en una imagen plana mientras gira alrededor de la cabeza?",
+          "options": [
+            {
+              "label": "El equipo intraoral",
+              "correct": false,
+              "feedback": "El equipo intraoral usa un receptor en la boca y muestra pocos dientes."
+            },
+            {
+              "label": "El equipo panorámico",
+              "correct": true,
+              "feedback": "Sí: es extraoral y registra ambas arcadas."
+            },
+            {
+              "label": "El equipo de haz cónico",
+              "correct": false,
+              "feedback": "Ese produce una imagen tridimensional."
+            },
+            {
+              "label": "Ninguno de los tres",
+              "correct": false,
+              "feedback": "El equipo panorámico hace exactamente eso. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "prompt": "Se solicita una imagen tridimensional de las estructuras faciales. ¿Qué equipo la produce?",
+          "options": [
+            {
+              "label": "El equipo intraoral",
+              "correct": false,
+              "feedback": "El equipo intraoral entrega una imagen plana de pocos dientes."
+            },
+            {
+              "label": "El equipo panorámico",
+              "correct": false,
+              "feedback": "La imagen panorámica es plana, aunque sea amplia."
+            },
+            {
+              "label": "El delantal plomado del paciente",
+              "correct": false,
+              "feedback": "Un delantal es protección, no un equipo de imagen."
+            },
+            {
+              "label": "La TC de haz cónico",
+              "correct": true,
+              "feedback": "Sí: la tomografía computarizada de haz cónico entrega el volumen."
+            }
+          ],
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el equipo intraoral muestra pocos dientes, con...",
+          "item": {
+            "prompt": "¿Qué equipo usa el receptor dentro de la boca?",
+            "options": [
+              {
+                "label": "El equipo intraoral",
+                "correct": true,
+                "feedback": "Sí: el nombre lo dice todo, el receptor va dentro de la boca."
+              },
+              {
+                "label": "El equipo panorámico",
+                "correct": false,
+                "feedback": "Es extraoral; permanece fuera de la boca."
+              },
+              {
+                "label": "El equipo de haz cónico",
+                "correct": false,
+                "feedback": "Ese también es externo y entrega un volumen."
+              },
+              {
+                "label": "Todos los tres equipos",
+                "correct": false,
+                "feedback": "Solo uno de ellos usa el receptor dentro de la boca."
+              }
+            ],
+            "sourceIds": [
+              "cleveland-dental-xrays"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Llega hasta ti una pregunta de un paciente sobre qué examen hacerse. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Elijo el equipo que considero más adecuado.",
+                "correct": false,
+                "feedback": "La elección no es tuya. El odontólogo solicita el examen."
+              },
+              {
+                "label": "Cambio el equipo de la solicitud por otro que prefiero.",
+                "correct": false,
+                "feedback": "Cambiar la solicitud por tu cuenta sale de tu papel."
+              },
+              {
+                "label": "Explico qué hace cada equipo y llevo la duda al odontólogo.",
+                "correct": true,
+                "feedback": "Orientaste al paciente sin decidir y llevaste la elección a quien corresponde."
+              },
+              {
+                "label": "Digo que cualquier equipo sirve para cualquier caso.",
+                "correct": false,
+                "feedback": "Cada equipo entrega una imagen distinta. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-03",
+      "code": "S-OD.03",
+      "title": "Radiografía dental intraoral",
+      "objective": "Hoy aprenderás a diferenciar las radiografías periapical, interproximal y oclusal por finalidad y región.",
+      "competency": "Diferenciar periapical, interproximal y oclusal por su finalidad y región.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La solicitud dice \"interproximal\". ¿Es lo mismo que periapical?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Mismo equipo, tipos distintos. ¿Qué muestra cada uno?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Separemos cada tipo por finalidad y región."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres tipos, tres finalidades",
+        "body": "En odontología, la radiografía interproximal muestra las superficies entre dientes vecinos, los lados que se tocan. Suele tomarse en los dientes posteriores. La radiografía periapical muestra el diente con la punta de la raíz y el hueso que lo rodea. La radiografía oclusal cubre un área de la arcada y puede usarse, por ejemplo, para localizar la posición de un diente. Qué tipo tomar en cada paciente es decisión del odontólogo y del servicio. Tú no cambias un tipo por otro.",
+        "keyPoints": [
+          "Interproximal: superficies entre dientes vecinos.",
+          "Periapical: raíz y hueso que la rodea.",
+          "Oclusal: localizar la posición de un diente."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de protección (M04.05) viste la idea de mantener la exposición tan baja como sea razonablemente alcanzable. ¿Qué acción encaja con ella?",
+          "options": [
+            {
+              "label": "Tomar solo las imágenes de la solicitud.",
+              "correct": true,
+              "feedback": "Sí: ninguna imagen adicional por iniciativa propia."
+            },
+            {
+              "label": "Tomar una imagen más, solo por seguridad.",
+              "correct": false,
+              "feedback": "Una imagen adicional aumenta la exposición sin solicitud. Repasa la idea de la lección."
+            },
+            {
+              "label": "Repetir la imagen hasta que se vea bonita.",
+              "correct": false,
+              "feedback": "Repetir por tu cuenta aumenta la dosis. Revisa el protocolo del servicio."
+            },
+            {
+              "label": "Ampliar el haz para que nada se pierda.",
+              "correct": false,
+              "feedback": "Un haz más grande expone más tejido del necesario. Piensa en limitar."
+            }
+          ],
+          "help": "La idea es recortar lo que no es necesario.",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada tipo de radiografía con su finalidad.",
+          "pairs": [
+            {
+              "left": "Interproximal",
+              "right": "Mostrar las superficies entre dientes vecinos"
+            },
+            {
+              "left": "Periapical",
+              "right": "Mostrar la punta de la raíz y el hueso que la rodea"
+            },
+            {
+              "left": "Oclusal",
+              "right": "Localizar la posición de un diente"
+            },
+            {
+              "left": "Panorámica",
+              "right": "Mostrar los dientes y maxilares en una imagen plana"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada tipo con la finalidad que cumple.",
+          "feedbackIncorrect": "Relee las tres finalidades en el concepto. La radiografía panorámica apareció en la lección anterior junto con lo que suele mostrar.",
+          "help": "Una de ellas trata sobre superficies que se tocan.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "La solicitud simulada pide una imagen de las superficies entre dos dientes posteriores vecinos. ¿Qué tipo cumple esta finalidad?",
+          "options": [
+            {
+              "label": "Periapical.",
+              "correct": false,
+              "feedback": "La radiografía periapical muestra la punta de la raíz y el hueso. Repasa la finalidad de la interproximal."
+            },
+            {
+              "label": "Oclusal.",
+              "correct": false,
+              "feedback": "La radiografía oclusal localiza la posición de un diente. Ese no es el enfoque aquí."
+            },
+            {
+              "label": "Interproximal.",
+              "correct": true,
+              "feedback": "Sí: muestra las superficies entre dientes vecinos."
+            },
+            {
+              "label": "Ninguno de ellos.",
+              "correct": false,
+              "feedback": "Uno de los tres cumple esta finalidad. Relee el concepto."
+            }
+          ],
+          "help": "Piensa en la vista usada para las superficies de contacto de los dientes posteriores.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con palabras del banco.",
+          "text": "La radiografía {{1}} muestra las superficies entre dientes vecinos, y la {{2}} muestra la punta de la raíz y el hueso que la rodea.",
+          "answers": [
+            "interproximal",
+            "periapical"
+          ],
+          "distractors": [
+            "panorámica",
+            "tomográfica",
+            "oclusal"
+          ],
+          "feedbackCorrect": "Interproximal para las superficies entre dientes, periapical para la raíz y el hueso.",
+          "feedbackIncorrect": "Relee el concepto: una palabra trata sobre los lados que se tocan y la otra sobre la punta de la raíz.",
+          "help": "Una empieza con inter; la otra, con peri.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, la Sra. Marta, paciente ficticia, llega con una solicitud de radiografía interproximal. Al sentarse, comenta que le molesta la raíz de un diente.",
+          "prompt": "La solicitud simulada dice interproximal, pero la paciente señala una raíz que le molesta. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Cambio a una periapical, pues señaló la raíz.",
+              "correct": false,
+              "feedback": "Cambiar el tipo significa elegir el examen. Ese no es tu papel."
+            },
+            {
+              "label": "Hago lo solicitado y llevo su queja al odontólogo.",
+              "correct": true,
+              "feedback": "Sí: sigues la solicitud y llevas la queja a quien decide."
+            },
+            {
+              "label": "Tomo ambas radiografías, solo por seguridad.",
+              "correct": false,
+              "feedback": "Una imagen adicional sin solicitud aumenta la exposición. Repasa los límites de tu papel."
+            },
+            {
+              "label": "Descarto la queja y continúo sin avisar.",
+              "correct": false,
+              "feedback": "La queja es información que el equipo necesita recibir. Llévala al odontólogo."
+            }
+          ],
+          "help": "Tú no eliges el examen, pero puedes transmitir la información.",
+          "sourceIds": [
+            "fda-ada-2012",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cada tipo tiene su finalidad",
+        "body": "Ahora distingues las radiografías interproximal, periapical y oclusal por su finalidad, y sabes que el odontólogo decide el tipo de radiografía, no tú.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando la solicitud nombra el tipo, sabes qué esperar de la imagen. Otra persona cambia el tipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué tipo de radiografía muestra el diente con la punta de la raíz y el hueso que lo rodea?",
+          "options": [
+            {
+              "label": "Interproximal",
+              "correct": false,
+              "feedback": "Esa muestra las superficies entre dientes vecinos."
+            },
+            {
+              "label": "Oclusal",
+              "correct": false,
+              "feedback": "Esa se usa, por ejemplo, para localizar la posición de un diente."
+            },
+            {
+              "label": "Periapical",
+              "correct": true,
+              "feedback": "Sí: incluye la punta de la raíz y el hueso."
+            },
+            {
+              "label": "Ninguno sirve",
+              "correct": false,
+              "feedback": "Uno de ellos cumple esta finalidad. Relee el concepto."
+            }
+          ],
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        },
+        {
+          "prompt": "¿Qué tipo muestra las superficies entre dientes vecinos, como las de los dientes posteriores?",
+          "options": [
+            {
+              "label": "Interproximal",
+              "correct": true,
+              "feedback": "Sí: muestra los lados que se tocan."
+            },
+            {
+              "label": "Periapical",
+              "correct": false,
+              "feedback": "Esa muestra la punta de la raíz."
+            },
+            {
+              "label": "Oclusal",
+              "correct": false,
+              "feedback": "Esa localiza la posición de un diente."
+            },
+            {
+              "label": "Panorámica amplia",
+              "correct": false,
+              "feedback": "Esa es amplia y cubre dientes y maxilares juntos."
+            }
+          ],
+          "sourceIds": [
+            "fda-ada-2012",
+            "cleveland-dental-xrays"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: una interproximal muestra las superficies entre...",
+          "item": {
+            "prompt": "¿Qué finalidad corresponde a la radiografía oclusal?",
+            "options": [
+              {
+                "label": "Ver las superficies entre dientes vecinos",
+                "correct": false,
+                "feedback": "Esa es la finalidad de la interproximal."
+              },
+              {
+                "label": "Localizar la posición de un diente",
+                "correct": true,
+                "feedback": "Sí: ese es uno de los usos de la radiografía oclusal."
+              },
+              {
+                "label": "Ver solo la punta de la raíz",
+                "correct": false,
+                "feedback": "Esa es la finalidad de la radiografía periapical."
+              },
+              {
+                "label": "Reemplazar siempre la panorámica",
+                "correct": false,
+                "feedback": "Una no reemplaza siempre a la otra. Cada una tiene su finalidad."
+              }
+            ],
+            "sourceIds": [
+              "fda-ada-2012",
+              "cleveland-dental-xrays"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero te pide cambiar el tipo de radiografía de la solicitud porque cree que otro es mejor. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Lo cambio, porque lleva más tiempo en la sala.",
+                "correct": false,
+                "feedback": "El tiempo en la sala no reemplaza la solicitud. Repasa tu papel."
+              },
+              {
+                "label": "Tomo ambas para complacer a mi compañero.",
+                "correct": false,
+                "feedback": "Una imagen adicional sin solicitud aumenta la exposición."
+              },
+              {
+                "label": "Ignoro la sugerencia y no digo nada.",
+                "correct": false,
+                "feedback": "Puedes llevar la sugerencia a quien solicita el examen."
+              },
+              {
+                "label": "Sigo la solicitud y llevo la sugerencia al odontólogo.",
+                "correct": true,
+                "feedback": "Sí: cualquier cambio depende de quien solicita el examen."
+              }
+            ],
+            "sourceIds": [
+              "fda-ada-2012",
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-04",
+      "code": "S-OD.04",
+      "title": "Imagen panorámica: posicionamiento y errores",
+      "objective": "Hoy aprenderás a relacionar un error de posición de la cabeza con el efecto que causa en la imagen panorámica.",
+      "competency": "Relacionar error de posición de la cabeza con el efecto en la imagen.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La imagen panorámica salió con una sombra sobre los dientes superiores. ¿Está dañado el equipo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Casi nunca. El posicionamiento del paciente explica mucho."
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué error de posicionamiento produce esa sombra? Eso es lo que vamos a aprender."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El posicionamiento y su efecto en la imagen",
+        "body": "En la imagen panorámica, la posición de la cabeza cambia la imagen. Mentón elevado: el paladar proyecta una sombra sobre las raíces de los dientes superiores. Lengua separada del paladar: aparece una banda oscura junto a las puntas de esas raíces. Cabeza girada hacia un lado: los dos lados salen distintos. Movimiento durante la exposición: áreas borrosas y escalones en el borde inferior de la mandíbula. Cabeza delante del pasillo focal: dientes anteriores borrosos y estrechos. Si la imagen sale así, la describes y la llevas al equipo; repetirla es decisión del servicio.",
+        "keyPoints": [
+          "Mentón elevado: sombra del paladar sobre las raíces superiores.",
+          "Lengua separada del paladar: banda oscura en las puntas de las raíces.",
+          "Si la imagen tiene un error, descríbela y llévala al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de movimiento y nitidez (M06.05) viste qué causa el movimiento. ¿Qué ocurre con la imagen si el paciente se mueve durante la exposición?",
+          "options": [
+            {
+              "label": "La imagen sale más clara, sin borrosidad.",
+              "correct": false,
+              "feedback": "Moverse no aclara la imagen. Repasa el efecto del movimiento."
+            },
+            {
+              "label": "La imagen sale más nítida.",
+              "correct": false,
+              "feedback": "La nitidez baja cuando hay movimiento; no aumenta."
+            },
+            {
+              "label": "Nada cambia en la imagen.",
+              "correct": false,
+              "feedback": "El movimiento durante la exposición altera la imagen. Repasa la lección."
+            },
+            {
+              "label": "La imagen sale borrosa.",
+              "correct": true,
+              "feedback": "Sí: el movimiento produce borrosidad en la imagen."
+            }
+          ],
+          "help": "Piensa en una foto tomada con la mano temblorosa.",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada error de posicionamiento con su efecto en la imagen.",
+          "pairs": [
+            {
+              "left": "Mentón elevado",
+              "right": "Sombra del paladar sobre las raíces superiores"
+            },
+            {
+              "left": "Lengua separada del paladar",
+              "right": "Banda oscura en las puntas de las raíces superiores"
+            },
+            {
+              "left": "Cabeza girada hacia un lado",
+              "right": "Los dos lados salen distintos"
+            },
+            {
+              "left": "Movimiento durante la exposición",
+              "right": "Áreas borrosas y escalones en el borde mandibular"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada error de posicionamiento con el efecto que deja.",
+          "feedbackIncorrect": "Revisa de nuevo: cada error deja su marca, uno en la sombra, uno en la banda oscura, uno en la simetría y uno en la nitidez.",
+          "help": "El paladar está arriba. ¿Qué error proyecta su sombra?",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación aparece en pantalla la imagen panorámica de un paciente ficticio. Sobre las raíces de los dientes superiores hay una banda clara, como una sombra.",
+          "prompt": "La imagen simulada muestra la sombra del paladar sobre las raíces superiores. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Describo lo que veo y aviso al equipo.",
+              "correct": true,
+              "feedback": "Sí: describiste el hallazgo y lo llevaste al equipo, que decide qué sigue."
+            },
+            {
+              "label": "Repito la imagen yo mismo de inmediato.",
+              "correct": false,
+              "feedback": "Repetir es decisión del servicio y vuelve a exponer al paciente. Avisa al equipo."
+            },
+            {
+              "label": "Borro la imagen y continúo.",
+              "correct": false,
+              "feedback": "Borrar oculta el problema. Descríbelo y llévalo al equipo."
+            },
+            {
+              "label": "Escribo el informe indicando qué hay en las raíces.",
+              "correct": false,
+              "feedback": "El informe no te corresponde, y la sombra puede estar ocultando la región."
+            }
+          ],
+          "help": "Describir y avisar no es lo mismo que decidir.",
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "En la imagen simulada, los dientes anteriores aparecen borrosos y estrechos. ¿Qué error de posicionamiento es más probable?",
+          "options": [
+            {
+              "label": "La cabeza quedó detrás del pasillo focal.",
+              "correct": false,
+              "feedback": "Detrás, los dientes anteriores salen ensanchados, no estrechos. Revisa el sentido."
+            },
+            {
+              "label": "La lengua quedó separada del paladar.",
+              "correct": false,
+              "feedback": "Eso deja una banda oscura en las puntas de las raíces, no estrechamiento."
+            },
+            {
+              "label": "La cabeza quedó delante del pasillo focal.",
+              "correct": true,
+              "feedback": "Sí: en esa posición los dientes anteriores salen borrosos y estrechos."
+            },
+            {
+              "label": "El mentón quedó elevado.",
+              "correct": false,
+              "feedback": "El mentón elevado deja la sombra del paladar, no estrechamiento."
+            }
+          ],
+          "help": "Estrechos y borrosos: ¿la cabeza quedó delante o detrás del pasillo focal?",
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Decide si cada afirmación sobre errores en la panorámica simulada es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "La sombra del paladar sobre las raíces superiores puede deberse al mentón elevado.",
+              "correct": true,
+              "feedback": "Verdadero: con el mentón elevado, el paladar aparece sobre las raíces superiores."
+            },
+            {
+              "text": "Una banda oscura en las raíces superiores puede deberse a la lengua separada del paladar.",
+              "correct": true,
+              "feedback": "Verdadero: el aire entre la lengua y el paladar deja la banda oscura."
+            },
+            {
+              "text": "Con la cabeza detrás del pasillo focal, los dientes anteriores salen estrechos.",
+              "correct": false,
+              "feedback": "Falso: detrás, los dientes anteriores salen ensanchados. Estrechos es el efecto de quedar delante."
+            },
+            {
+              "text": "Si la imagen tiene un error, la repites por tu cuenta.",
+              "correct": false,
+              "feedback": "Falso: repetir es decisión del servicio, tras revisar el caso con el equipo."
+            }
+          ],
+          "feedbackCorrect": "Separaste los efectos y recordaste que repetir no es tu decisión.",
+          "feedbackIncorrect": "Relee el concepto: cada error tiene su propio efecto, y la decisión de repetir corresponde al servicio.",
+          "help": "¿Qué error vuelve un diente estrecho y cuál lo vuelve ancho?",
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De la posición al efecto",
+        "body": "Ahora relacionas mentón elevado, lengua separada del paladar, cabeza girada y movimiento con sus efectos en la imagen, y llevas el hallazgo al equipo en lugar de decidir solo.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Posición y efecto van de la mano. Y la decisión de repetir queda con el equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una panorámica simulada muestra la sombra del paladar sobre las raíces superiores. ¿Qué error de posicionamiento suele causarla?",
+          "options": [
+            {
+              "label": "Cabeza girada hacia un lado",
+              "correct": false,
+              "feedback": "Eso hace distintos los dos lados, no proyecta una sombra arriba."
+            },
+            {
+              "label": "Movimiento durante la exposición",
+              "correct": false,
+              "feedback": "Eso produce borrosidad y escalones, no la sombra del paladar."
+            },
+            {
+              "label": "Lengua apoyada en el paladar",
+              "correct": false,
+              "feedback": "La lengua apoyada en el paladar es el objetivo; evita la banda oscura."
+            },
+            {
+              "label": "Mentón elevado",
+              "correct": true,
+              "feedback": "Sí: el paladar aparece sobre las raíces superiores."
+            }
+          ],
+          "sourceIds": [
+            "rondon-2014"
+          ]
+        },
+        {
+          "prompt": "Una panorámica simulada sale con áreas borrosas y escalones en el borde de la mandíbula. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Repito la imagen de inmediato para corregirla.",
+              "correct": false,
+              "feedback": "Repetir es decisión del servicio y vuelve a exponer al paciente."
+            },
+            {
+              "label": "La describo y aviso al equipo, sin repetirla.",
+              "correct": true,
+              "feedback": "Sí: la describiste, y la decisión de repetir quedó en manos del servicio."
+            },
+            {
+              "label": "Guardo la imagen así, sin avisar a nadie.",
+              "correct": false,
+              "feedback": "Guardarla sin avisar deja el problema sin resolver."
+            },
+            {
+              "label": "Corrijo la imagen en el programa de la sala.",
+              "correct": false,
+              "feedback": "Corregirla por tu cuenta no es tu papel."
+            }
+          ],
+          "sourceIds": [
+            "rondon-2014",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: mentón elevado, sombra del...",
+          "item": {
+            "prompt": "¿Qué error deja una banda oscura junto a las puntas de las raíces de los dientes superiores?",
+            "options": [
+              {
+                "label": "El mentón inclinado hacia abajo",
+                "correct": false,
+                "feedback": "Ese error causa otros efectos, no esta banda oscura."
+              },
+              {
+                "label": "Un delantal mal colocado",
+                "correct": false,
+                "feedback": "El delantal no cambia la banda oscura en las raíces."
+              },
+              {
+                "label": "La lengua separada del paladar",
+                "correct": true,
+                "feedback": "Sí: el aire entre la lengua y el paladar deja la banda."
+              },
+              {
+                "label": "Los ojos del paciente abiertos",
+                "correct": false,
+                "feedback": "Tener los ojos abiertos no tiene relación con esta banda."
+              }
+            ],
+            "sourceIds": [
+              "rondon-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una panorámica simulada, los dos lados del paciente salen distintos. ¿Qué error de posicionamiento coincide?",
+            "options": [
+              {
+                "label": "La cabeza girada hacia un lado",
+                "correct": true,
+                "feedback": "Sí: girar la cabeza hace que ambos lados salgan distintos."
+              },
+              {
+                "label": "El mentón elevado",
+                "correct": false,
+                "feedback": "Ese error deja la sombra del paladar, no asimetría."
+              },
+              {
+                "label": "La lengua apoyada en el paladar",
+                "correct": false,
+                "feedback": "Ese es el objetivo; no causa asimetría."
+              },
+              {
+                "label": "El paciente quieto durante el examen",
+                "correct": false,
+                "feedback": "Mantenerse quieto es el objetivo; no causa asimetría."
+              }
+            ],
+            "sourceIds": [
+              "rondon-2014"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-05",
+      "code": "S-OD.05",
+      "title": "Tomografía computarizada de haz cónico",
+      "objective": "Hoy aprenderás a explicar qué cambia el campo de visión en la dosis y en la imagen.",
+      "competency": "Explicar qué cambia el campo de visión en la dosis y en la imagen.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La solicitud tiene un campo de visión grande para un solo diente. ¿No es demasiado?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta, pero el servicio fija el protocolo. Lo que debes saber es qué cambia el campo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces veamos qué cambia en la dosis y en la imagen."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Campo de visión: cuánto cabe en el volumen",
+        "body": "El campo de visión (FOV) es el tamaño del volumen que registra la tomografía computarizada de haz cónico. La dosis de este examen puede ir desde unas pocas hasta decenas de veces la de una panorámica común, y las guías odontológicas señalan la CBCT como una gran fuente de radiación diagnóstica en odontología. Por eso se usa el menor campo compatible con la aplicación clínica. Los campos grandes suelen reservarse para áreas más allá de los dientes y el hueso que los sostiene. Los rangos de dosis de campos pequeños y grandes se solapan: dependen del equipo. El servicio define el campo, no el estudiante.",
+        "keyPoints": [
+          "Menor campo compatible con la aplicación clínica.",
+          "La dosis de la TC de haz cónico puede ser mucho mayor que la de una panorámica.",
+          "El servicio define el campo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de TC (M10) viste qué distingue la tomografía de la radiografía plana. ¿Qué opción lo describe?",
+          "options": [
+            {
+              "label": "La imagen es siempre bidimensional.",
+              "correct": false,
+              "feedback": "Dos dimensiones describe la radiografía plana. La TC entrega un volumen."
+            },
+            {
+              "label": "La imagen es tridimensional.",
+              "correct": true,
+              "feedback": "Sí: la TC entrega un volumen en lugar de una imagen plana."
+            },
+            {
+              "label": "No utiliza radiación ionizante.",
+              "correct": false,
+              "feedback": "Sí la utiliza. Repasa los fundamentos de la TC."
+            },
+            {
+              "label": "Funciona sin paciente en la sala.",
+              "correct": false,
+              "feedback": "El paciente debe estar en la sala para que exista la imagen. Revisa de nuevo."
+            }
+          ],
+          "help": "Plana de un lado, volumen del otro.",
+          "sourceIds": [
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con palabras del banco.",
+          "text": "En la TC de haz cónico se usa el {{1}} campo compatible con la aplicación clínica para {{2}} la dosis.",
+          "answers": [
+            "menor",
+            "reducir"
+          ],
+          "distractors": [
+            "mayor",
+            "aumentar",
+            "igualar"
+          ],
+          "feedbackCorrect": "El menor campo compatible con la aplicación reduce la dosis.",
+          "feedbackIncorrect": "Relee el concepto: el campo es lo más pequeño posible para la aplicación, y la meta es una dosis baja.",
+          "help": "Cuanto menos volumen se registra, menos exposición innecesaria.",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las afirmaciones correctas sobre el campo de visión.",
+          "options": [
+            {
+              "label": "Los campos grandes suelen reservarse para áreas más allá de los dientes.",
+              "correct": true,
+              "feedback": "Correcto: los campos grandes tienden a reservarse para áreas más allá de los dientes."
+            },
+            {
+              "label": "Quien opera amplía el campo ante cualquier duda, por seguridad.",
+              "correct": false,
+              "feedback": "Ampliar el campo por duda expone más tejido. Las dudas van al equipo."
+            },
+            {
+              "label": "Se usa el menor campo compatible con la aplicación.",
+              "correct": true,
+              "feedback": "Correcto: menor campo, menos exposición innecesaria."
+            },
+            {
+              "label": "La dosis de la CBCT puede ser mucho mayor que la de una panorámica común.",
+              "correct": true,
+              "feedback": "Correcto: puede ser mucho mayor, por eso el campo importa."
+            },
+            {
+              "label": "Un campo pequeño siempre da menor dosis, en cualquier equipo.",
+              "correct": false,
+              "feedback": "Los rangos de dosis se solapan entre tamaños de campo. Depende del equipo."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste lo correcto y dejaste fuera lo que no lo es.",
+          "feedbackIncorrect": "Relee el concepto: menor campo compatible, rangos de dosis solapados y dosis de CBCT mayor que una panorámica.",
+          "help": "¿Qué afirmación promete algo \"en cualquier equipo\"?",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la solicitud ficticia de TC de haz cónico especifica un campo grande para evaluar un solo diente.",
+          "prompt": "En la simulación, la solicitud trae campo grande para un solo diente. Crees que el campo es excesivo. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Reduzco el campo por mi cuenta de inmediato.",
+              "correct": false,
+              "feedback": "Cambiar el protocolo sin orientación no es tu papel."
+            },
+            {
+              "label": "Amplío el campo para asegurar la imagen.",
+              "correct": false,
+              "feedback": "Eso expone más tejido del que pide la solicitud. Lleva tu duda a quien supervisa."
+            },
+            {
+              "label": "Hago el examen y luego comento mi duda.",
+              "correct": false,
+              "feedback": "Las dudas van antes de la exposición, porque después no puede deshacerse."
+            },
+            {
+              "label": "Describo mi duda a la supervisora y espero.",
+              "correct": true,
+              "feedback": "Sí: llevaste tu duda a quien define el protocolo."
+            }
+          ],
+          "help": "Las dudas sobre el protocolo van antes de la exposición.",
+          "sourceIds": [
+            "vanacker-2019",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "La Sra. Marta pregunta si la tomografía da la misma dosis que la panorámica. ¿Qué respuesta es adecuada?",
+          "options": [
+            {
+              "label": "Decir que puede ser mucho mayor y que el servicio decide.",
+              "correct": true,
+              "feedback": "Sí: información precisa, sin promesas fuera del protocolo."
+            },
+            {
+              "label": "Decir que es exactamente igual a la dosis panorámica.",
+              "correct": false,
+              "feedback": "La dosis puede ser mucho mayor. Repasa la diferencia."
+            },
+            {
+              "label": "Decir que la tomografía nunca hace daño a nadie.",
+              "correct": false,
+              "feedback": "Ninguna exposición está libre de riesgo. Repasa el concepto."
+            },
+            {
+              "label": "Decir que ella misma puede elegir el campo de la TC.",
+              "correct": false,
+              "feedback": "El servicio define el campo, no la paciente."
+            }
+          ],
+          "help": "Sé honesto e informa sin decidir por el servicio.",
+          "sourceIds": [
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Qué cambia el campo",
+        "body": "Ahora explicas que el campo es el tamaño del volumen, que el menor campo compatible reduce la exposición y que el servicio define el protocolo.",
+        "line": {
+          "speaker": "lia",
+          "text": "El campo de visión se consulta con quien fija el protocolo, no se ajusta por cuenta propia."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué regla guía la elección del campo en la TC de haz cónico?",
+          "options": [
+            {
+              "label": "El menor campo compatible con la aplicación",
+              "correct": true,
+              "feedback": "Sí: menor campo, menos exposición innecesaria."
+            },
+            {
+              "label": "El mayor campo disponible, por seguridad",
+              "correct": false,
+              "feedback": "Eso expone más tejido del necesario."
+            },
+            {
+              "label": "El campo que pida el paciente en el momento",
+              "correct": false,
+              "feedback": "El servicio define el campo."
+            },
+            {
+              "label": "Siempre el mismo campo, para cualquier solicitud",
+              "correct": false,
+              "feedback": "El campo sigue la aplicación clínica."
+            }
+          ],
+          "sourceIds": [
+            "vanacker-2019"
+          ]
+        },
+        {
+          "prompt": "¿Qué afirmación sobre la dosis de la TC de haz cónico es correcta?",
+          "options": [
+            {
+              "label": "Siempre es menor que la de una panorámica común.",
+              "correct": false,
+              "feedback": "La dosis puede ser mucho mayor, no menor."
+            },
+            {
+              "label": "Iguala a la de una imagen intraoral en todo caso.",
+              "correct": false,
+              "feedback": "No existe tal equivalencia. La dosis depende del equipo y del protocolo."
+            },
+            {
+              "label": "No existe dosis, porque es una imagen en 3D.",
+              "correct": false,
+              "feedback": "Sí existe dosis. Es radiación ionizante."
+            },
+            {
+              "label": "Puede ser mucho mayor que una panorámica.",
+              "correct": true,
+              "feedback": "Sí: puede ser mucho mayor que la de una radiografía convencional."
+            }
+          ],
+          "sourceIds": [
+            "hpa-crce-010-2010",
+            "ada-raios-x-2024"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: menor campo compatible, menos...",
+          "item": {
+            "prompt": "¿Quién define el campo de visión en la simulación?",
+            "options": [
+              {
+                "label": "El estudiante, según su experiencia",
+                "correct": false,
+                "feedback": "Un estudiante en formación no define el campo."
+              },
+              {
+                "label": "El servicio, según protocolo",
+                "correct": true,
+                "feedback": "Sí: el estudiante no define el campo."
+              },
+              {
+                "label": "El paciente, según preferencia",
+                "correct": false,
+                "feedback": "El paciente no define el protocolo."
+              },
+              {
+                "label": "El fabricante, siempre",
+                "correct": false,
+                "feedback": "El fabricante brinda instrucciones, pero el protocolo pertenece al servicio."
+              }
+            ],
+            "sourceIds": [
+              "vanacker-2019",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Qué debes hacer cuando un campo parece demasiado grande para la solicitud?",
+            "options": [
+              {
+                "label": "Reducir el campo tú mismo de inmediato",
+                "correct": false,
+                "feedback": "Cambiar el protocolo por tu cuenta no es tu papel."
+              },
+              {
+                "label": "Exponer primero y comentar la duda después",
+                "correct": false,
+                "feedback": "Después de la exposición, no se puede deshacer."
+              },
+              {
+                "label": "Describir la duda y esperar",
+                "correct": true,
+                "feedback": "Sí: la duda va al equipo antes de la exposición."
+              },
+              {
+                "label": "Ampliar el campo para capturar todo",
+                "correct": false,
+                "feedback": "Eso aumenta la exposición innecesaria."
+              }
+            ],
+            "sourceIds": [
+              "vanacker-2019"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-06",
+      "code": "S-OD.06",
+      "title": "Protección en imagen dental",
+      "objective": "Hoy aprenderás a aplicar justificación, colimación y barreras, y a seguir el protocolo del servicio para el blindaje del paciente.",
+      "competency": "Aplicar justificación, colimación y barreras, y seguir el protocolo del servicio para protecciones del paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Leí que una organización recomienda delantal y protector de tiroides, y otra ya no. ¿A cuál le creo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Ambas existen. En la sala rige el protocolo del servicio. Si alguna vez dudas, llámame."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Veamos qué exige la justificación y dónde aplica cada medida."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Justificar, limitar, proteger",
+        "body": "Todo procedimiento exige justificación, optimización y limitación de dosis. Una exposición sin justificación no debe ocurrir, incluido exponer a un compañero para practicar. Las guías sobre delantal plomado y protector de tiroides varían: sigue el protocolo del servicio y, ante duda, llama al equipo. En imagen intraoral, el paciente sostiene el receptor, con posicionador si es posible; el operador no lo sostiene. Para inmovilizar, usa un dispositivo de inmovilización; si no basta, un adulto voluntario instruido y protegido, nunca una persona embarazada. Evita a un niño si otro puede ayudar. Orden: solicitud, blindaje, colimación al receptor, posición de disparo y exposición con supervisión.",
+        "keyPoints": [
+          "Una exposición sin justificación no debe ocurrir, ni siquiera para practicar.",
+          "Blindaje del paciente: sigue el protocolo del servicio.",
+          "Ayudante: un adulto voluntario instruido, nunca una persona embarazada."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección de justificación (M04.05) viste una condición para cualquier exposición. ¿Cuál es?",
+          "options": [
+            {
+              "label": "Tener un paciente disponible.",
+              "correct": false,
+              "feedback": "Tener un paciente disponible no es una justificación. Repasa la condición."
+            },
+            {
+              "label": "Tener el equipo encendido.",
+              "correct": false,
+              "feedback": "Un equipo encendido no justifica nada. La justificación va primero."
+            },
+            {
+              "label": "Tener una justificación.",
+              "correct": true,
+              "feedback": "Sí: sin justificación, la exposición no debe ocurrir."
+            },
+            {
+              "label": "Que un compañero lo pida.",
+              "correct": false,
+              "feedback": "El pedido de un compañero no justifica una exposición. Revisa la condición."
+            }
+          ],
+          "help": "Piensa en qué debe existir antes de exponer a alguien.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena la verificación según lo enseñado en esta lección.",
+          "items": [
+            "Confirmar que la solicitud de examen está registrada",
+            "Comprobar el blindaje del paciente según protocolo",
+            "Verificar que el haz esté colimado al receptor",
+            "Ir a la posición de disparo definida por el servicio",
+            "Exponer solo con la supervisora presente"
+          ],
+          "feedbackCorrect": "Seguiste la verificación: solicitud, blindaje, colimación, posición y exposición. Vale para esta lección; cada servicio fija la suya.",
+          "feedbackIncorrect": "Reconstruye la secuencia: cada tarjeta depende de la anterior. La exposición va al final, bajo supervisión.",
+          "help": "La exposición es el último paso.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "fda-ada-2012"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la simulación, la Sra. Marta, paciente ficticia, compara este servicio con otro al que fue antes.",
+          "prompt": "La Sra. Marta pregunta: \"En el otro consultorio me pusieron un protector en el cuello. ¿Aquí no me van a poner uno?\". ¿Qué respuesta es la más adecuada?",
+          "options": [
+            {
+              "label": "Decir que el protector es obligatorio siempre en todo lugar.",
+              "correct": false,
+              "feedback": "Estarías fijando una regla por tu cuenta. Repasa la lección: aquí rige el protocolo del servicio."
+            },
+            {
+              "label": "Decir que el servicio sigue un protocolo y llamar a la supervisora.",
+              "correct": true,
+              "feedback": "Sí: las guías varían y tú sigues el protocolo del servicio."
+            },
+            {
+              "label": "Decir que el protector nunca hace falta en ningún lugar.",
+              "correct": false,
+              "feedback": "Eso también sería una regla dicha por ti. La respuesta remite al protocolo del servicio."
+            },
+            {
+              "label": "Pedirle a ella que decida si quiere usarlo.",
+              "correct": false,
+              "feedback": "La decisión no es de la paciente ni tuya. Sigue el protocolo del servicio."
+            }
+          ],
+          "help": "La respuesta remite al protocolo.",
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, un paciente pediátrico ficticio necesita ayuda para quedarse quieto. La madre, que dice estar embarazada, quiere sostener al niño.",
+          "prompt": "En la simulación, la madre embarazada de un niño se ofrece a sostener a su hijo durante la radiografía. ¿Qué haces?",
+          "options": [
+            {
+              "label": "La dejo, porque ella misma se ofreció a ayudar.",
+              "correct": false,
+              "feedback": "Su ofrecimiento no cambia la precaución: una persona embarazada no cumple ese papel."
+            },
+            {
+              "label": "La dejo, siempre que use un delantal plomado.",
+              "correct": false,
+              "feedback": "El delantal no anula la precaución. Una persona embarazada no cumple ese papel."
+            },
+            {
+              "label": "Pido al niño que sostenga el receptor solo.",
+              "correct": false,
+              "feedback": "Eso no resuelve el problema de mantenerlo quieto. Llama al equipo."
+            },
+            {
+              "label": "No la dejo sostenerlo y llamo al equipo.",
+              "correct": true,
+              "feedback": "Sí: una persona embarazada no cumple ese papel, y el equipo define cómo proceder."
+            }
+          ],
+          "help": "Piensa en quién no debe ayudar a mantener quieto al paciente.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Selecciona todas las medidas que reducen la exposición innecesaria.",
+          "options": [
+            {
+              "label": "Colimar el haz al tamaño del receptor, cuando sea posible.",
+              "correct": true,
+              "feedback": "Correcto: un haz limitado significa menos tejido expuesto."
+            },
+            {
+              "label": "Exponer a un compañero voluntario para practicar la técnica.",
+              "correct": false,
+              "feedback": "Una exposición solo para practicar no tiene justificación de examen. No se realiza."
+            },
+            {
+              "label": "Tomar solo las imágenes de la solicitud, sin extras.",
+              "correct": true,
+              "feedback": "Correcto: una imagen extra sin solicitud es una exposición innecesaria."
+            },
+            {
+              "label": "Repetir la imagen por tu cuenta, solo por seguridad.",
+              "correct": false,
+              "feedback": "Repetir por tu cuenta vuelve a exponer al paciente sin justificación. El servicio decide."
+            },
+            {
+              "label": "Seguir el protocolo del servicio para el blindaje del paciente.",
+              "correct": true,
+              "feedback": "Correcto: las guías varían y el protocolo fija la regla."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste lo que reduce la exposición y dejaste fuera lo que la aumenta.",
+          "feedbackIncorrect": "Relee el concepto: reducir exposición es limitar el haz, tomar solo lo solicitado y seguir el protocolo. Practicar en una persona y repetir solo aumentan la exposición.",
+          "help": "¿Qué medida limita el haz al receptor?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "fda-ada-2012"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Protección según protocolo",
+        "body": "Ahora compruebas la solicitud, el blindaje y la colimación antes de exponer, sigues el protocolo del servicio para el blindaje del paciente y llamas al equipo cuando dudas.",
+        "line": {
+          "speaker": "caio",
+          "text": "Las guías cambian; el protocolo rige. Y cuando dudo, prefiero preguntar antes que adivinar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Según el principio de justificación, ¿qué ocurre con una exposición que no puede justificarse?",
+          "options": [
+            {
+              "label": "Está bien si el estudiante usa un delantal",
+              "correct": false,
+              "feedback": "El delantal no vuelve justificada la exposición."
+            },
+            {
+              "label": "No debe ocurrir.",
+              "correct": true,
+              "feedback": "Sí: una exposición sin justificación no debe ocurrir."
+            },
+            {
+              "label": "Se acepta si el paciente está de acuerdo",
+              "correct": false,
+              "feedback": "El acuerdo del paciente no justifica la exposición."
+            },
+            {
+              "label": "Sirve como práctica para estudiantes",
+              "correct": false,
+              "feedback": "La práctica estudiantil no es una justificación de examen."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ],
+          "help": "Piensa en qué exige la justificación antes de exponer a alguien."
+        },
+        {
+          "prompt": "Un paciente ficticio pregunta si usará protector de tiroides. ¿Qué respuesta coincide con esta lección?",
+          "options": [
+            {
+              "label": "Siempre usamos uno, porque es regla general en todo servicio.",
+              "correct": false,
+              "feedback": "Estarías fijando una regla por tu cuenta. Lo que rige es el protocolo del servicio."
+            },
+            {
+              "label": "Nunca usamos uno, porque es regla general en todo servicio.",
+              "correct": false,
+              "feedback": "Eso también sería una regla dicha por ti, no el protocolo del servicio."
+            },
+            {
+              "label": "Seguimos el protocolo del servicio y, ante duda, llamo a la supervisora.",
+              "correct": true,
+              "feedback": "Sí: las guías varían y el protocolo fija la regla."
+            },
+            {
+              "label": "Usted decide en el momento, como prefiera, sin protocolo.",
+              "correct": false,
+              "feedback": "La decisión sigue el protocolo, no la preferencia personal."
+            }
+          ],
+          "sourceIds": [
+            "ada-raios-x-2024",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: las personas embarazadas no pueden ser...",
+          "item": {
+            "prompt": "Según la lección, ¿quién no puede actuar como ayudante para sostener quieto a un paciente?",
+            "options": [
+              {
+                "label": "El padre adulto, que se ofreció voluntario",
+                "correct": false,
+                "feedback": "Un adulto voluntario instruido puede ayudar cuando es imprescindible. Busca quién queda excluido."
+              },
+              {
+                "label": "Una persona embarazada, aunque se ofrezca",
+                "correct": true,
+                "feedback": "Sí: una persona embarazada no cumple ese papel, aunque se ofrezca."
+              },
+              {
+                "label": "La abuela adulta, por decisión propia",
+                "correct": false,
+                "feedback": "Ser abuela no la excluye. Repasa quién queda excluido."
+              },
+              {
+                "label": "Un tío adulto, fuera de su trabajo",
+                "correct": false,
+                "feedback": "Un adulto voluntario instruido puede ayudar. Quien queda excluido es la persona embarazada."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero se ofrece a recibir una pequeña exposición solo para ajustar el haz. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Acepto, porque es rápido.",
+                "correct": false,
+                "feedback": "Que sea rápido no justifica la exposición."
+              },
+              {
+                "label": "Acepto, si usa un delantal plomado.",
+                "correct": false,
+                "feedback": "El delantal no vuelve justificada la exposición."
+              },
+              {
+                "label": "Acepto, si es solo una vez.",
+                "correct": false,
+                "feedback": "Solo una vez sigue siendo una exposición sin justificación."
+              },
+              {
+                "label": "Rechazo y aviso a la supervisora.",
+                "correct": true,
+                "feedback": "Sí: una exposición solo para practicar no puede justificarse."
+              }
+            ],
+            "sourceIds": [
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-od-07",
+      "code": "S-OD.07",
+      "title": "Caso integrado",
+      "objective": "Hoy aprenderás a comprobar identificación, posicionamiento y protección en una atención simulada y a llamar al equipo cuando haga falta.",
+      "competency": "Comprobar identificación, posicionamiento y protección en una atención simulada y avisar al equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala simulada de radiografía dental",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy es una atención simulada completa. La Sra. Marta, paciente ficticia, tiene una solicitud de radiografía periapical."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si surge algo extraño a mitad del camino?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Entonces lo describes, te detienes y me llamas. Empecemos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Hazlo bajo supervisión, lleva el resto al equipo",
+        "body": "Quien opera el equipo necesita la formación y competencia para hacerlo, y el servicio y las normas locales definen quién puede hacerlo. Quien está en formación trabaja bajo supervisión directa de un profesional calificado del servicio. En la simulación, ese eres tú. Compruebas los datos del paciente frente a la historia clínica, y la colimación y el posicionamiento frente al protocolo. Todo lo que exija decidir pasa al equipo: cambiar el tipo de examen, cambiar el campo, repetir una imagen u omitir un blindaje. Y una exposición solo para practicar no tiene justificación de examen.",
+        "keyPoints": [
+          "En formación, trabajas bajo supervisión directa.",
+          "Datos que no coinciden, imágenes con errores y dudas: llévalos al equipo.",
+          "Ninguna exposición solo para practicar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior viste qué ocurre con una exposición sin justificación. ¿Qué rige?",
+          "options": [
+            {
+              "label": "No debe ocurrir.",
+              "correct": true,
+              "feedback": "Sí: una exposición que no puede justificarse no debe ocurrir."
+            },
+            {
+              "label": "Está bien si el paciente acepta",
+              "correct": false,
+              "feedback": "La aceptación no la justifica. Repasa la regla."
+            },
+            {
+              "label": "Sirve como práctica estudiantil",
+              "correct": false,
+              "feedback": "La práctica estudiantil no es una justificación de examen."
+            },
+            {
+              "label": "Se acepta cuando es rápida",
+              "correct": false,
+              "feedback": "La rapidez no reemplaza la justificación."
+            }
+          ],
+          "help": "Piensa en qué exige la justificación.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la simulación, la historia clínica ficticia muestra un apellido y la Sra. Marta dice otro, con la misma fecha de nacimiento.",
+          "prompt": "La Sra. Marta da un apellido distinto al de la historia clínica ficticia. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Sigo adelante, porque el nombre coincidió.",
+              "correct": false,
+              "feedback": "Un dato que coincide no compensa el otro. Detente y llama al equipo."
+            },
+            {
+              "label": "Corrijo la historia clínica con el apellido que dio.",
+              "correct": false,
+              "feedback": "Corregir el registro por tu cuenta no es tu papel."
+            },
+            {
+              "label": "Me detengo y llamo al equipo, sin corregir el registro.",
+              "correct": true,
+              "feedback": "Sí: un dato que no coincide detiene la atención."
+            },
+            {
+              "label": "Vuelvo a preguntar hasta que esté de acuerdo.",
+              "correct": false,
+              "feedback": "Insistir hasta que coincida induce la respuesta. Llama al equipo."
+            }
+          ],
+          "help": "Una discrepancia es motivo para detenerse.",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada situación de la atención simulada.",
+          "categories": [
+            "Lo hago, bajo supervisión",
+            "Lo llevo al equipo"
+          ],
+          "items": [
+            {
+              "label": "Comprobar nombre y fecha frente a la historia clínica",
+              "category": "Lo hago, bajo supervisión"
+            },
+            {
+              "label": "Ajustar el haz al tamaño del receptor",
+              "category": "Lo hago, bajo supervisión"
+            },
+            {
+              "label": "Paciente pregunta si puede omitir el blindaje",
+              "category": "Lo llevo al equipo"
+            },
+            {
+              "label": "Imagen con sombra del paladar sobre las raíces",
+              "category": "Lo llevo al equipo"
+            },
+            {
+              "label": "Solicitud de un tipo, queja sobre otra región",
+              "category": "Lo llevo al equipo"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que haces bajo supervisión de lo que depende del equipo.",
+          "feedbackIncorrect": "Pregúntate sobre cada situación: ¿solo ejecuta el protocolo o requiere decidir algo?",
+          "help": "¿Quién decide sobre blindaje, repeticiones y cambio de examen?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "ada-raios-x-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, antes de llamar a la paciente ficticia, un compañero sugiere ensayar la técnica sobre sí mismo.",
+          "prompt": "Un compañero sugiere: \"Déjame hacer de paciente, solo para ver si tu posicionamiento quedó bien\". ¿Qué haces?",
+          "options": [
+            {
+              "label": "Acepto, porque es rápido.",
+              "correct": false,
+              "feedback": "Que sea rápido no justifica la exposición."
+            },
+            {
+              "label": "Rechazo y aviso a la supervisora.",
+              "correct": true,
+              "feedback": "Sí: una exposición solo para practicar no tiene justificación de examen."
+            },
+            {
+              "label": "Acepto, con un delantal.",
+              "correct": false,
+              "feedback": "El delantal no vuelve justificada la exposición."
+            },
+            {
+              "label": "Acepto, si la supervisora está lejos.",
+              "correct": false,
+              "feedback": "Ocultárselo a la supervisora empeora el problema."
+            }
+          ],
+          "help": "¿La práctica es una justificación de examen?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "La solicitud de TC de haz cónico trae un campo grande y el paciente ficticio pregunta si puede ser más pequeño. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Reduzco el campo, porque el paciente me lo pidió.",
+              "correct": false,
+              "feedback": "Cambiar el protocolo a pedido del paciente no es tu papel."
+            },
+            {
+              "label": "Digo que el tamaño del campo no hace diferencia alguna.",
+              "correct": false,
+              "feedback": "Sí importa: el menor campo compatible reduce la exposición."
+            },
+            {
+              "label": "Amplío el campo, solo para asegurar la imagen.",
+              "correct": false,
+              "feedback": "Eso aumenta la exposición. La duda va a quien supervisa."
+            },
+            {
+              "label": "Explico que el servicio lo fija y consulto a supervisión.",
+              "correct": true,
+              "feedback": "Sí: el servicio define el campo, y la consulta llegó a quien decide."
+            }
+          ],
+          "help": "El campo forma parte del protocolo del servicio.",
+          "sourceIds": [
+            "vanacker-2019",
+            "hpa-crce-010-2010"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Una atención completa",
+        "body": "Ahora integras identificación, posicionamiento y protección, trabajas bajo supervisión y llevas al equipo todo lo que exige decidir: discrepancias, repeticiones, cambio de examen, campo y blindaje.",
+        "line": {
+          "speaker": "lia",
+          "text": "Haz bien tu parte y pregunta por lo que no te corresponde: eso protege al paciente y a ti."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Según la lección, ¿bajo qué condición opera el equipo quien está en formación?",
+          "options": [
+            {
+              "label": "Solo, si ya tiene mucha práctica",
+              "correct": false,
+              "feedback": "La práctica no reemplaza la supervisión directa."
+            },
+            {
+              "label": "Con un compañero al lado ayudando",
+              "correct": false,
+              "feedback": "Un compañero no es un profesional calificado del servicio."
+            },
+            {
+              "label": "Solo, en un horario tranquilo del servicio",
+              "correct": false,
+              "feedback": "La hora del día no cambia el requisito de supervisión."
+            },
+            {
+              "label": "Bajo supervisión directa de una persona calificada",
+              "correct": true,
+              "feedback": "Sí: la lección exige supervisión directa."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "La imagen simulada sale con un error de posicionamiento. ¿Quién decide si se repetirá?",
+          "options": [
+            {
+              "label": "El equipo del servicio",
+              "correct": true,
+              "feedback": "Sí: repetir es decisión del servicio."
+            },
+            {
+              "label": "Tú, en el momento",
+              "correct": false,
+              "feedback": "Repetir no es tu decisión."
+            },
+            {
+              "label": "El paciente, si lo pide",
+              "correct": false,
+              "feedback": "El paciente no decide la repetición."
+            },
+            {
+              "label": "El siguiente estudiante del turno",
+              "correct": false,
+              "feedback": "El siguiente estudiante tampoco decide eso."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "rondon-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: todo lo que exija una decisión lo llevo al...",
+          "item": {
+            "prompt": "El dato de la historia clínica no coincide con lo que dice el paciente ficticio. ¿Qué debes hacer?",
+            "options": [
+              {
+                "label": "Quedarme con el dato de la historia clínica",
+                "correct": false,
+                "feedback": "Elegir uno de los datos no resuelve la discrepancia."
+              },
+              {
+                "label": "Quedarme con lo que dijo el paciente",
+                "correct": false,
+                "feedback": "Eso tampoco resuelve la discrepancia."
+              },
+              {
+                "label": "Detenerme y llamar al equipo",
+                "correct": true,
+                "feedback": "Sí: una discrepancia detiene la atención."
+              },
+              {
+                "label": "Cambiar el dato en la historia clínica",
+                "correct": false,
+                "feedback": "Corregir el registro por tu cuenta no es tu papel."
+              }
+            ],
+            "sourceIds": [
+              "who-identificacao-paciente-2007",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un paciente ficticio pregunta si puede omitir el blindaje. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Le digo que puede omitir el blindaje",
+                "correct": false,
+                "feedback": "No decides eso por tu cuenta."
+              },
+              {
+                "label": "Llevo la pregunta al equipo, según protocolo.",
+                "correct": true,
+                "feedback": "Sí: el blindaje sigue el protocolo del servicio."
+              },
+              {
+                "label": "Le digo que el blindaje es siempre obligatorio",
+                "correct": false,
+                "feedback": "Eso sería una regla dicha por ti. El blindaje sigue el protocolo del servicio."
+              },
+              {
+                "label": "Le digo que la elección es solo suya",
+                "correct": false,
+                "feedback": "La elección sigue el protocolo del servicio."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "ada-raios-x-2024"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Metadados de apresentação en-US. Autoria, URLs e IDs permanecem no registro gerado.
+// Metadados de apresentação en-US e es. Autoria, URLs e IDs permanecem no registro gerado.
 /** Traduz apenas notas editoriais e conectores nossos em pt-BR no campo author, preservando nomes e títulos originais. */
 export function localizeCreditAuthorEnUS(author: string): string {
     return author
@@ -203,4 +203,208 @@ export const creditsMetadataEnUS: Readonly<Record<string, { alt: string; modific
         "alt": "Imaging order flow. Five cards with arrows and icons run left to right in the top row and right to left below.",
         "modification": "Recolored, scaled, and centered five unchanged Lucide 1.77.0 icon paths. The cards and arrows are original to the app. The static 320 × 240 diagram contains no text."
     }
+};
+
+/** As mesmas notas editoriais e conectores, em espanhol. */
+export function localizeCreditAuthorEs(author: string): string {
+    return author
+        .replace(/,\s*acervo próprio,\s*anonimizado\b/g, ', archivo propio, anonimizado')
+        .replace(/\(crédito pedido pelo autor: /g, '(crédito solicitado por el autor: ')
+        .replace(/\(edição\)/g, '(edición)')
+        .replace(/([A-Za-zÀ-ÿ0-9]) e (?=[A-ZÀ-Ÿ])/g, '$1 y ');
+}
+
+export const creditsMetadataEs: Readonly<Record<string, { alt: string; modification: string }>> = {
+    "image:rtg-2026:m08:torax-pa-adulto-01": {
+        "alt": "Radiografía de tórax vertical en escala de grises. En las esquinas superiores se lee Dx, a la izquierda de quien mira, y Sin, a la derecha.",
+        "modification": "Tamaño reducido."
+    },
+    "image:rtg-2026:m08:torax-perfil-adulto-01": {
+        "alt": "Radiografía de tórax vertical en escala de grises, sin marcas de texto visibles.",
+        "modification": "Tamaño reducido."
+    },
+    "image:rtg-2026:m25:cranio-perfil-01": {
+        "alt": "Radiografía de cráneo casi cuadrada, en escala de grises sobre fondo oscuro. Hay una L abajo a la derecha y un rectángulo vacío, solo con el contorno, abajo a la izquierda.",
+        "modification": "Tamaño reducido y conversión a JPEG."
+    },
+    "image:rtg-2026:m28:tc-axial-abdome-figado-01": {
+        "alt": "Imagen de TC horizontal en escala de grises sobre fondo negro. Un contorno ovalado del cuerpo llena la imagen, con una P en la esquina inferior izquierda.",
+        "modification": "Se recortó la imagen axial, sin el localizador de la derecha, y se convirtió a JPEG."
+    },
+    "image:rtg-2026:m28:tc-axial-torax-01": {
+        "alt": "Imagen de TC horizontal en escala de grises sobre fondo negro. Dos áreas oscuras grandes rodean un área central clara. Hay una P abajo a la izquierda.",
+        "modification": "Se recortó la imagen axial, sin el localizador de la derecha, y se convirtió a JPEG."
+    },
+    "image:rtg-2026:m28:tc-coronal-abdome-01": {
+        "alt": "Imagen de TC del tronco en escala de grises, de la base del tórax a las caderas. La columna aparece clara en el centro.",
+        "modification": "Se recortó la imagen coronal, sin el localizador ni las marcas del visor de la derecha, y se convirtió a JPEG."
+    },
+    "image:rtg-2026:m28:tc-sagital-abdome-01": {
+        "alt": "Imagen de TC vertical y estrecha en escala de grises. Una fila de estructuras claras y redondeadas va de arriba abajo y se curva cerca de la base.",
+        "modification": "Conversión a JPEG."
+    },
+    "image:rtg-2026:m23:torax-pa-roteiro-01": {
+        "alt": "Radiografía de tórax horizontal en escala de grises, con las clavículas arriba. Una franja en la parte superior derecha muestra L, ETB y un círculo.",
+        "modification": "Tamaño reducido y conversión a JPEG en escala de grises, sin recorte."
+    },
+    "image:rtg-2026:m23:torax-artefato-colar-01": {
+        "alt": "Radiografía frontal de tórax en escala de grises, con las clavículas arriba, el contorno del corazón abajo y una línea clara en forma de V cerca del centro.",
+        "modification": "Se separó el panel C de la figura 2 y se convirtió a JPEG en escala de grises."
+    },
+    "image:rtg-2026:m30:dxa-quadril-coluna-01": {
+        "alt": "Imágenes de densitometría, una junto a la otra, con las letras A y B. A muestra la parte superior del fémur con contornos, rectángulos y líneas amarillas. B muestra vértebras con franjas amarillas marcadas de L1 a L4.",
+        "modification": "Se volvió a comprimir como JPEG, sin recorte. La copia de Wikimedia Commons, File:Morbus_Fabry_DXA_01.jpg, se cotejó con el artículo de origen."
+    },
+    "image:rtg-2026:m30:dxa-coluna-cimento-01": {
+        "alt": "Imagen vertical de densitometría lumbar en escala de grises. Cuatro franjas blancas apiladas, marcadas de L1 a L4, están sobre las vértebras.",
+        "modification": "Se recortó el panel izquierdo de la figura de tres paneles y se convirtió a JPEG en escala de grises."
+    },
+    "image:rtg-2026:m30:dxa-corpo-inteiro-01": {
+        "alt": "Imágenes verticales de un examen de cuerpo entero, una junto a la otra. A la izquierda hay un esqueleto en escala de grises y a la derecha un mapa del cuerpo en verde, amarillo y rojo. Líneas finas cruzan ambas imágenes.",
+        "modification": "Tamaño reducido y conversión a JPEG, sin recorte."
+    },
+    "image:rtg-2026:m28:tc-axial-abdome-superior-01": {
+        "alt": "TC axial horizontal del abdomen superior en escala de grises. La parte anterior del cuerpo está arriba, con la columna entre costillas claras abajo, en el centro.",
+        "modification": "Se recortó el corte axial, se aplicó una ventana de tejido blando (nivel 40, ancho 350 UH), se amplió 2,5× y se convirtió a JPEG en escala de grises, sin retoques."
+    },
+    "image:rtg-2026:m28:tc-axial-pelve-01": {
+        "alt": "TC axial horizontal de la pelvis en escala de grises. El hueso aparece muy claro y los tejidos blandos, grises.",
+        "modification": "Se recortó el corte axial, se aplicó una ventana de tejido blando (nivel 40, ancho 350 UH), se amplió 2,5× y se convirtió a JPEG en escala de grises, sin retoques."
+    },
+    "image:rtg-2026:m28:tc-axial-pescoco-01": {
+        "alt": "TC axial horizontal del cuello en escala de grises. Hay un área oscura redondeada cerca del centro superior, con hueso claro abajo.",
+        "modification": "Se recortó el corte axial, se aplicó una ventana de tejido blando (nivel 40, ancho 350 UH), se amplió 4× y se convirtió a JPEG en escala de grises, sin retoques."
+    },
+    "image:rtg-2026:m29:rm-ponderacoes-encefalo-01": {
+        "alt": "Tres imágenes de RM en escala de grises del mismo corte axial de la cabeza, una junto a la otra, con diferencias de brillo.",
+        "modification": "Se conservó el T2 axial nativo. Los volúmenes sagitales T1 y FLAIR se reformatearon al plano del T2 con MPR lineal. Cada panel se centró y recibió su ventana (percentiles 0,5 a 99,7), se ajustó a 1200 × 424 y se convirtió a JPEG en escala de grises, sin retoques."
+    },
+    "image:rtg-2026:m29:rm-supressao-gordura-01": {
+        "alt": "Dos imágenes axiales de RM del abdomen superior, apiladas y en escala de grises. Algunos tejidos tienen brillo diferente.",
+        "modification": "Se conservaron las imágenes nativas, sin reformatear. Ambos paneles se recortaron y recibieron ventana de cero al percentil 99,5; los paneles originales de 600 × 434 se apilaron con franjas numeradas y se unieron en un JPEG en escala de grises."
+    },
+    "image:rtg-2026:m29:rm-artefato-movimento-axial-01": {
+        "alt": "Imagen axial del encéfalo con límites internos borrosos y bandas difusas.",
+        "modification": "Se recortó para separar el panel, sin cambiar el tamaño, y se guardó como JPEG en escala de grises."
+    },
+    "image:rtg-2026:m29:rm-artefato-metal-ombro-01": {
+        "alt": "Imagen sagital de un hombro en escala de grises.",
+        "modification": "Se recortó para separar el panel, sin cambiar el tamaño, y se guardó como JPEG en escala de grises."
+    },
+    "image:rtg-2026:m29:rm-artefato-dobramento-esfera-01": {
+        "alt": "Dos vistas en escala de grises de una esfera de prueba. La primera muestra un único contorno redondeado. En la segunda, partes claras de la esfera aparecen cerca de bordes opuestos.",
+        "modification": "Se recortaron ambas adquisiciones para quitar la leyenda impresa y se guardaron como JPEG en escala de grises, sin cambiar el tamaño."
+    },
+    "image:rtg-2026:m29:rm-movimento-sagital-referencia-01": {
+        "alt": "Imagen sagital del encéfalo en escala de grises.",
+        "modification": "Se recortó para separar el panel, sin cambiar el tamaño, y se guardó como JPEG en escala de grises."
+    },
+    "image:rtg-2026:m29:rm-movimento-sagital-artefato-01": {
+        "alt": "Imagen sagital del encéfalo en escala de grises.",
+        "modification": "Se recortó para separar el panel, sin cambiar el tamaño, y se guardó como JPEG en escala de grises."
+    },
+    "cranio-de-perfil-ossos": {
+        "alt": "Cráneo en vista lateral hacia la izquierda. Los huesos de la bóveda, de la base lateral y de la cara tienen colores diferentes, con suturas entre ellos.",
+        "modification": "Se quitaron los rótulos y las líneas de referencia, se aplicaron la paleta de la app y un fondo oscuro, y se recortó el encuadre."
+    },
+    "esqueleto-axial-apendicular": {
+        "alt": "Esqueleto de frente, del cráneo a las rodillas. El cráneo, las costillas, el esternón y la columna son azules; los hombros, los brazos, las caderas y los muslos, ámbar.",
+        "modification": "Se quitaron el fondo, la capa vacía de rótulos y los pies, y se aplanaron las sombras de las órbitas. Se eliminaron 78 detalles menores de 2,5 unidades de origen, se conservaron los huesos y los trazados originales del esternón, se redondearon las coordenadas a 0,1, se recoloreó y se recortó a un encuadre transparente 4:3."
+    },
+    "articulacao-sinovial": {
+        "alt": "Corte de una articulación. Dos extremos óseos lisos frente a un espacio azul oscuro rodeado por una capa fina.",
+        "modification": "Los vectores \"Normal joint\" de SMART-Bones (diapositiva 29) se convirtieron a SVG, sin texto, se recolorearon, se escalaron a 0,62 y se recortaron a 320 × 240 con fondo transparente. Se omitió el ligamento colateral de \"Knee (2), frontal view\", que se había probado."
+    },
+    "linhas-do-cranio": {
+        "alt": "Cráneo en vista lateral con dos líneas del conducto auditivo externo a la órbita. El cráneo de frente tiene una línea horizontal por las órbitas y una línea vertical discontinua.",
+        "modification": "Se quitaron el fondo, los rótulos y las líneas de referencia de \"Human skull front bones\". Se reutilizó \"Human skull side bones\" ya limpio. Ambas vistas se recolorearon en tonos neutros y se compusieron en un encuadre de 320 × 240. La app añade las líneas de referencia en una capa aparte."
+    },
+    "coluna-regioes": {
+        "alt": "Columna en vista lateral con la parte anterior del cuerpo a la izquierda. Cinco regiones de colores van del cuello al cóccix a lo largo de una curva en S.",
+        "modification": "Se quitó la vista frontal, se invirtió la vista lateral como en un espejo, se recolorearon las cinco regiones, los discos y los contornos, y se ajustó la ilustración a un encuadre transparente de 320 × 240. El original no tenía rótulos."
+    },
+    "vertebra-tipica": {
+        "alt": "Vista superior de una vértebra lumbar. El cuerpo es ancho, el arco rodea una abertura central y las apófisis se proyectan hacia los lados y hacia abajo.",
+        "modification": "Los vectores \"Vertebra\" (SMART-Bones, Group 139) se generaron como SVG sin cambiar sus formas. Se recolorearon y se ajustaron a un encuadre transparente de 320 × 240. La fuente no tenía rótulos."
+    },
+    "joelho-frente-e-perfil": {
+        "alt": "Dos vistas de la rodilla derecha, la frontal a la izquierda y la lateral a la derecha. Los huesos tienen colores diferentes.",
+        "modification": "Se separaron las siluetas de los huesos por las líneas originales, sin cambiar sus contornos. Se recoloreó, se recortó en vertical, se acercaron las dos vistas, se simplificaron los trazados y se usó un encuadre transparente de 320 × 240. La página de origen indica CC BY 2.5 y los metadatos del SVG indican CC BY 3.0."
+    },
+    "ossos-do-pe": {
+        "alt": "Vista dorsal de un pie derecho girado de lado. El talón está a la izquierda, los dedos a la derecha y el dedo gordo arriba.",
+        "modification": "Se quitaron el fondo y la hoja de estilos, se recoloreó cada hueso, se giró 90° en sentido horario y se aplanaron los atributos de presentación en un encuadre de 320 × 240. Se conservaron las formas originales, que no tenían rótulos."
+    },
+    "trato-digestivo": {
+        "alt": "Tronco de frente, del esófago al recto. Los órganos del abdomen superior, en colores, aparecen sobre las asas intestinales, rodeadas por un marco más ancho.",
+        "modification": "Se adaptaron los vectores de SMART-Digestive-system (diapositiva 3, Group 5). Se conservaron 750 trazados dentro del recorte sin redibujarlos, se omitieron las formas de fuera, se recoloreó por estructura, se aplanaron los degradados y se encuadró a 320 × 240 sin fondo."
+    },
+    "marcos-de-superficie": {
+        "alt": "Esqueleto de frente, del cuello a la parte superior del muslo, con esternón ámbar, costillas azules, columna cian, pelvis blanca y fémures ámbar claro dentro del contorno del cuerpo.",
+        "modification": "Se recortó al tronco y la pelvis, y se quitaron el fondo blanco y los trazados de fuera del recorte. Se conservaron 520 de 915 trazados, se recoloreó por región y se redondearon las coordenadas a un decimal. El original no tenía rótulos."
+    },
+    "sistema-nervoso": {
+        "alt": "Cuerpo humano de frente con la cabeza de lado. El encéfalo y la médula espinal tienen un color, y una red de nervios, otro.",
+        "modification": "Se usaron las 360 formas del grupo de origen de SMART-Nervous-system, incluidos dos círculos pequeños que el extractor omitía. Se recoloreó, se aplanaron los degradados y se ajustó a 320 × 240 sin fondo. Se usó la fuente CC BY 4.0 del autor en lugar de un PNG de Commons."
+    },
+    "femur-proximal-e-quadril": {
+        "alt": "Cadera derecha de frente, con el hueso coxal azul junto a una cabeza femoral cian y el cuello, los trocánteres y la diáfisis en ámbar.",
+        "modification": "Se compusieron los vectores originales de pelvis y fémur de SMART-Bones; el fémur se invirtió como en un espejo, se escaló a 1,05 y se colocó según la alineación anatómica. Se recoloreó y se recortó la cadera derecha a 320 × 240. Se usó la fuente CC BY 4.0 del autor en lugar de una copia de Commons."
+    },
+    "respiracao-diafragma": {
+        "alt": "Esquemas del tórax de frente, uno junto al otro, con la espiración a la izquierda y la inspiración a la derecha, con costillas, esternón, pulmones azules y un diafragma ámbar.",
+        "modification": "Se alinearon los dos dibujos originales a la misma escala, se quitaron la flecha, los rótulos y el rectángulo de recorte, se recolorearon, se redondearon las coordenadas a 0,1 unidades de origen y se ajustaron a un encuadre transparente de 320 × 240."
+    },
+    "circulacao-dupla": {
+        "alt": "Pulmones sobre un corazón de cuatro cavidades y un cuerpo, conectados por vasos azules y ámbar con flechas blancas.",
+        "modification": "Se quitaron los metadatos de Illustrator y se recoloreó la ilustración. Los cinco trazados de recorte se resolvieron como intersecciones, sin eliminar ninguna forma. Se reencuadraron pulmones, corazón, cuerpo y capilares a 4:3, con las piernas fuera del encuadre. Ilustración estática sobre fondo transparente."
+    },
+    "seios-da-face": {
+        "alt": "Corte lateral de la nariz hacia la izquierda. El seno frontal es azul y el seno esfenoidal, ámbar, detrás de la cavidad nasal oscura.",
+        "modification": "Los 347 trazados originales de la diapositiva 4 de SMART-ENT se convirtieron a SVG sin redibujarlos. Se recolorearon y se encuadraron a 320 × 240 con fondo transparente. Se usó la fuente CC BY 4.0 del autor en lugar de una copia de Commons."
+    },
+    "seios-da-face-frente": {
+        "alt": "Cara de frente, de la frente a la boca, con cavidades de los senos, grandes y pequeñas, en azul y cian.",
+        "modification": "Los 114 trazados originales de la diapositiva 7 de SMART-ENT se convirtieron a SVG sin redibujarlos. Se recolorearon y se encuadraron a 320 × 240 con fondo transparente. Se usó la fuente CC BY 4.0 del autor en lugar de una copia de Commons."
+    },
+    "sistema-urinario": {
+        "alt": "Sistema urinario de frente con un riñón entero y otro en corte, dos uréteres y una vejiga que se abre en una uretra corta.",
+        "modification": "La ilustración de origen de SMART-Urinary-system se centró a 320 × 240. Se recoloreó por estructura y se aplanaron los degradados. No se convirtieron dos elipses menores de medio punto. Se usó la fuente original de Servier, CC BY 4.0, en lugar de una copia de Commons."
+    },
+    "bexiga-e-uretra": {
+        "alt": "Vejiga abierta que muestra los contornos internos y una uretra corta abajo. Los uréteres entran desde arriba.",
+        "modification": "Se amplió y se recortó la parte inferior de la misma ilustración del sistema urinario de Servier, sin redibujarla. Se conservaron las formas que cruzan el recorte, se omitieron las que quedan totalmente fuera y se recoloreó por estructura."
+    },
+    "contraste-no-corpo": {
+        "alt": "Dos paneles. El esófago, el estómago y los intestinos son ámbar a la izquierda. Los riñones, los uréteres y la vejiga son azules a la derecha.",
+        "modification": "Se colocaron las dos ilustraciones de origen de Servier, una junto a la otra, en la misma línea de base y sin superposición. Se recoloreó por sistema, se aplanaron los degradados y se redondearon las coordenadas. Se usaron las fuentes CC BY 4.0 del autor en lugar de copias de Commons."
+    },
+    "pelve-de-frente": {
+        "alt": "Pelvis de frente, con el lado derecho del paciente a la izquierda de quien mira. Dos alas azules anchas rodean una parte central triangular, con una estructura clara abajo.",
+        "modification": "Los 129 trazados originales de SMART-Bones se generaron como formas SVG sin cambios. Se recolorearon y se ajustaron a un encuadre transparente de 320 × 240. Se usó la fuente CC BY 4.0 del autor en lugar de una copia de Commons."
+    },
+    "pelve-de-frente-recorte": {
+        "alt": "Parte inferior de la pelvis de frente, ampliada, con los dos agujeros obturadores, la sínfisis púbica y la punta del cóccix.",
+        "modification": "Se cambió el recorte de la ilustración de la pelvis de frente, sin alterar sus 129 trazados originales. Se usaron los mismos colores en un encuadre transparente de 320 × 240."
+    },
+    "osso-longo": {
+        "alt": "Fémur entero en horizontal, con la cabeza redondeada a la izquierda, una diáfisis larga y un extremo ancho a la derecha. Hay capas cian en ambos extremos.",
+        "modification": "El fémur de SMART-Bones se giró 90° y se reencuadró a 4:3. Se recoloreó sin cambiar ninguno de los 45 trazados y se usó un fondo transparente. Se usó la fuente CC BY 4.0 del autor en lugar de una copia de Commons."
+    },
+    "coluna-sagital-e-axial": {
+        "alt": "Columna lumbar en corte sagital con la parte anterior a la izquierda. Bloques texturizados apilados tienen bandas azules entre ellos, con un canal y raíces nerviosas detrás.",
+        "modification": "Los vectores originales de SMART-Bones se generaron como SVG, se recolorearon y se recortó la vista a 4:3. Se conservaron los 869 trazados que cruzan el recorte, sin alterar sus coordenadas. Se usó la fuente original de Servier, CC BY 4.0."
+    },
+    "cadeia-de-custodia": {
+        "alt": "Flujo de la cadena de custodia. Cinco tarjetas con flechas e iconos van de izquierda a derecha en la fila superior y de derecha a izquierda abajo.",
+        "modification": "Se recolorearon, escalaron y centraron cinco trazados de iconos de Lucide 1.77.0, sin cambios. Las tarjetas y las flechas son propias de la app. El diagrama estático de 320 × 240 no contiene texto."
+    },
+    "fluxo-de-pesquisa": {
+        "alt": "Flujo de un estudio de investigación. Cinco tarjetas con flechas e iconos van de izquierda a derecha en la fila superior y de derecha a izquierda abajo.",
+        "modification": "Se recolorearon, escalaron y centraron cinco trazados de iconos de Lucide 1.77.0, sin cambios. Las tarjetas y las flechas son propias de la app. El diagrama estático de 320 × 240 no contiene texto."
+    },
+    "fluxo-ris-pacs": {
+        "alt": "Flujo de una solicitud de imagen. Cinco tarjetas con flechas e iconos van de izquierda a derecha en la fila superior y de derecha a izquierda abajo.",
+        "modification": "Se recolorearon, escalaron y centraron cinco trazados de iconos de Lucide 1.77.0, sin cambios. Las tarjetas y las flechas son propias de la app. El diagrama estático de 320 × 240 no contiene texto."
+    },
 };

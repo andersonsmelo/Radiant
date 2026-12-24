@@ -7,7 +7,7 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import appContract from './load-app-contract.cjs';
-import { renderRtgBatches, readRtgImages, readRtgLocaleSources, readRtgSources, staleRtgFiles } from './build-rtg-batches.mjs';
+import { renderRtgBatches, readRtgAnimations, readRtgImages, readRtgLocaleSources, readRtgSources, staleRtgFiles } from './build-rtg-batches.mjs';
 import { readFiguras } from './rtg-figuras.mjs';
 
 const script = fileURLToPath(new URL('./build-rtg-batches.mjs', import.meta.url));
@@ -32,7 +32,7 @@ async function workspace(t) {
 test('gera um lote por unidade, o índice e as apresentações, de forma reprodutível', () => {
   const first = renderRtgBatches([{ file: 'm01.json', doc: fixture() }]);
   const second = renderRtgBatches([{ file: 'm01.json', doc: fixture() }]);
-  assert.deepEqual([...first.files.keys()], ['rtg-2026-m01.ts', 'index.ts', 'entries.ts', 'rtgImages.ts']);
+  assert.deepEqual([...first.files.keys()], ['rtg-2026-m01.ts', 'index.ts', 'entries.ts', 'rtgImages.ts', 'rtgAnimations.ts']);
   assert.deepEqual([...first.files], [...second.files]);
   assert.deepEqual(first.units.map(({ unit, batchId, lessons, checkpointItems }) => ({ unit, batchId, lessons, checkpointItems })),
     [{ unit: 'm01', batchId: 'batch:rtg-2026:m01', lessons: 6, checkpointItems: 12 }]);
@@ -48,7 +48,7 @@ test('gera um lote por unidade, o índice e as apresentações, de forma reprodu
 test('sem aula-fonte gera índice e apresentações vazios, e ainda assim válidos', () => {
   const { files, units } = renderRtgBatches([]);
   assert.deepEqual(units, []);
-  assert.deepEqual([...files.keys()], ['index.ts', 'entries.ts', 'rtgImages.ts']);
+  assert.deepEqual([...files.keys()], ['index.ts', 'entries.ts', 'rtgImages.ts', 'rtgAnimations.ts']);
   assert.match(files.get('index.ts'), /RTG_2026_BATCHES: readonly ProductionBatchV1\[\] = \[\];/);
   assert.match(files.get('entries.ts'), /= \{\};/);
 });
@@ -106,7 +106,7 @@ test('--check passa logo após gerar e falha quando a aula-fonte muda, um arquiv
   await writeFile(path.join(source, 'm01.json'), fixtureText);
   const written = run(`--source=${source}`, `--out=${out}`);
   assert.equal(written.status, 0, written.stderr);
-  assert.deepEqual((await readdir(out)).sort(), ['entries.ts', 'index.ts', 'rtg-2026-m01.ts', 'rtgImages.ts']);
+  assert.deepEqual((await readdir(out)).sort(), ['entries.ts', 'index.ts', 'rtg-2026-m01.ts', 'rtgAnimations.ts', 'rtgImages.ts']);
   assert.equal(run('--check', `--source=${source}`, `--out=${out}`).status, 0);
 
   const edited = fixture();
@@ -123,7 +123,7 @@ test('--check passa logo após gerar e falha quando a aula-fonte muda, um arquiv
   assert.match(run('--check', `--source=${source}`, `--out=${out}`).stderr, /rtg-2026-m02\.ts \(sem aula-fonte\)/);
   // Gerar de novo remove o lote órfão; o índice volta a bater.
   assert.equal(run(`--source=${source}`, `--out=${out}`).status, 0);
-  assert.deepEqual((await readdir(out)).sort(), ['entries.ts', 'index.ts', 'rtg-2026-m01.ts', 'rtgImages.ts']);
+  assert.deepEqual((await readdir(out)).sort(), ['entries.ts', 'index.ts', 'rtg-2026-m01.ts', 'rtgAnimations.ts', 'rtgImages.ts']);
   await rm(path.join(out, 'index.ts'));
   assert.match(run('--check', `--source=${source}`, `--out=${out}`).stderr, /index\.ts \(ausente\)/);
 });
@@ -262,4 +262,77 @@ test('recusa imagem acima de 150 KiB e cadastro acima de 15 MiB somados', async 
 
 test('as duas imagens reais cabem no orçamento', async () => {
   assert.equal((await readRtgImages()).length >= 2, true);
+});
+
+test('es: gera só a unidade que tem aula, sem mexer no inglês, e recusa gabarito divergente', () => {
+  const pt = [{ file: 'm01.json', doc: fixture() }];
+  const en = { 'en-US': { units: [{ file: 'm01.json', doc: fixture() }], presentations: {} } };
+  const esDoc = fixture();
+  esDoc.unit.title = 'Entrar en la profesión';
+  const es = doc => ({ es: { units: [{ file: 'm01.json', doc }], presentations: {}, imageAlts: {} } });
+  const built = renderRtgBatches(pt, [], [], { ...en, ...es(esDoc) });
+  const onlyEn = renderRtgBatches(pt, [], [], en);
+  for (const [name, content] of onlyEn.files) assert.equal(built.files.get(name), content, name);
+  assert.deepEqual([...built.files.keys()].filter(name => !onlyEn.files.has(name)).sort(),
+    ['locales/es/index.ts', 'locales/es/presentations.ts', 'locales/es/rtg-2026-m01.ts']);
+  const lot = built.files.get('locales/es/rtg-2026-m01.ts');
+  assert.match(lot, /RTG_2026_M01_ES: RtgUnitLocaleOverlay/);
+  assert.match(lot, /"locale": "es"/);
+  assert.match(lot, /Completaste la unidad Entrar en la profesión\./);
+  assert.match(lot, /Todavía no\. Relee la pregunta/);
+  assert.doesNotMatch(lot, /Múltipla escolha|Multiple choice|Unidade concluída|Unit complete/);
+
+  const broken = structuredClone(esDoc);
+  const options = broken.lessons[0].interactions[0].options;
+  const right = options.findIndex(o => o.correct);
+  options[right].correct = false;
+  options[(right + 1) % options.length].correct = true;
+  assert.throws(() => renderRtgBatches(pt, [], [], es(broken)), /rtg-parity-source:es:m01\.json/);
+});
+
+// Vídeo da animação explicativa (TRI-A5): cadastro, arquivos e tempos.
+test('cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra', async t => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'rtg-animations-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const registry = path.join(dir, 'animacoes.json');
+  const put = async (name, size) => { const bytes = Buffer.alloc(size, 1); await writeFile(path.join(dir, name), bytes); return createHash('sha256').update(bytes).digest('hex'); };
+  await put('quadro.jpg', 150 * 1024);
+  const base = { id: 'cena', file: 'cena.mp4', sha256Asset: await put('cena.mp4', 800 * 1024), width: 1080, height: 810, durationMs: 9000,
+    pauses: [1000, 4000, 8000].map(startMs => ({ startMs, endMs: startMs + 1000, still: 'quadro.jpg' })) };
+  const read = async (...entries) => { await writeFile(registry, JSON.stringify(entries)); return readRtgAnimations(registry, dir); };
+  const withPause = change => ({ ...base, pauses: [base.pauses[0], { ...base.pauses[1], ...change }, base.pauses[2]] });
+
+  assert.equal((await read(base)).length, 1, 'exatamente 800 KiB de vídeo e 150 KiB de quadro passam');
+  await assert.rejects(read(base, base), /rtg-animation-id:cena/);
+  await assert.rejects(read({ ...base, file: 'outra.mp4' }), /rtg-animation-missing:cena/);
+  await assert.rejects(read({ ...base, sha256Asset: 'a'.repeat(64) }), /rtg-animation-sha:cena/);
+  await assert.rejects(read({ ...base, sha256Asset: await put('cena.mp4', 800 * 1024 + 1) }), /rtg-animation-too-large:cena/);
+  await put('cena.mp4', 800 * 1024);
+  await assert.rejects(read(withPause({ still: 'sumiu.jpg' })), /rtg-animation-still-missing:cena:sumiu\.jpg/);
+  await assert.rejects(read(withPause({ still: undefined })), /rtg-animation-still-missing:cena:undefined/);
+  await put('pesado.jpg', 150 * 1024 + 1);
+  await assert.rejects(read(withPause({ still: 'pesado.jpg' })), /rtg-animation-still-too-large:cena:pesado\.jpg/);
+  await assert.rejects(read(withPause({ endMs: 4000 })), /rtg-animation-pauses:cena/, 'pausa sem duração');
+  await assert.rejects(read(withPause({ startMs: 1500 })), /rtg-animation-pauses:cena/, 'pausa que começa antes de a anterior acabar');
+  await assert.rejects(read(withPause({ startMs: '4000' })), /rtg-animation-pauses:cena/, 'tempo em texto');
+  await assert.rejects(read({ ...base, durationMs: 8999 }), /rtg-animation-pauses:cena/, 'pausa além do fim do vídeo');
+  assert.deepEqual(await readRtgAnimations(path.join(dir, 'nao-existe.json'), dir), []);
+});
+
+test('gera o cadastro de vídeos do app com require local, tempos e quadro parado de cada pausa', async () => {
+  const animations = await readRtgAnimations();
+  const { files } = renderRtgBatches([], [], [], null, animations);
+  const text = files.get('rtgAnimations.ts');
+  assert.match(text, /video: require\('\.\.\/\.\.\/\.\.\/\.\.\/assets\/content\/rtg-2026\/animacoes\/mediana-em-fila\.mp4'\)/);
+  assert.match(text, /\{ startMs: 2100, endMs: 2733, still: require\('[^']+\/mediana-em-fila-1\.jpg'\) \}/);
+  assert.equal(text.match(/startMs: \d/g).length, animations.flatMap(({ pauses }) => pauses).length);
+  assert.doesNotMatch(text, /uri/, 'o vídeo nunca vem de uma URL remota');
+});
+
+test('o gerador recusa a aula com número de passos diferente do de pausas', async () => {
+  const doc = JSON.parse(await readFile(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'));
+  assert.doesNotThrow(() => renderRtgBatches([{ file: 'm01.json', doc }]));
+  doc.lessons[5].interactions.find(item => item.type === 'explainer').steps.pop();
+  assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc }]), /3 passos para 4 pausas/);
+  assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc }], [], [], null, []), /vídeo fora do cadastro: inverso-do-quadrado/, 'vale o cadastro recebido');
 });

@@ -38,6 +38,46 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
+## Trilha 15% maior, formatos novos e espanhol — 46 unidades em rascunho, falta o merge e a build, medido em 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas (da #165 à #189), e o merge é do dono.
+
+- **Unidades novas:** M33 a M38 estão no app nos três idiomas (PR #187): 46 unidades e
+  291 aulas por idioma. Poucas aulas foram vistas na tela; as demais têm só o
+  verificador e os testes.
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e sete cenas no
+  registro (PRs #175, #185 e #186), **todas aceitas pelo dono** em 2026-12-24. **Não
+  visto:** aparelho, build de produção e Android (fica no quadro parado). Levar isso às
+  lojas pede build nova.
+- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`, desligada por padrão. O
+  app foi percorrido em espanhol no simulador (PR #188, 73 capturas, 17 achados):
+  tratamento, vírgula decimal e layout sem achado. **Não ligar a flag antes de entrarem
+  as PRs #170 e #181** (abaixo): sem elas o retorno do erro sai com "certo" e "errado" em
+  português e a "Sra. Marta" aparece com o retrato do senhor. **A #170 conflita com a
+  pilha** num arquivo de teste. Dez achados do percurso foram corrigidos (PR #189), e a
+  correção muda também o português e o inglês: o preço mensal equivalente do plano anual
+  passa a seguir o formato do preço da loja. Seguem sem correção: as abas em inglês no
+  leitor de tela e a página de privacidade em inglês. Sem leitura de falante nativo; 87 termos do glossário "não
+  verificado".
+- **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
+  iniciada parou na M17; com M14, na M02), visto de novo no percurso em espanhol. Medido
+  só no cliente de desenvolvimento; a causa foi lida, não testada. O defeito já existe
+  sem as unidades novas.
+- **Falta, tudo do dono:** o merge da pilha; build com os textos nativos em espanhol;
+  nome do app em espanhol e páginas legais, sem decisão. Não há task de executor aberta.
+- **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
+  "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
+  o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
+  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
+  errado, sem decisão.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
 ## Trilha dobrada (1.7) — fases A, B e lotes 1 a 4 da C em branches; figuras em troca, medido em 2026-11-19
 
 O dono pediu em 2026-11-18 a trilha `rtg-2026` com o dobro do tamanho (cerca de 48

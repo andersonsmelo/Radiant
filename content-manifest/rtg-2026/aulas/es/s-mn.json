@@ -1,0 +1,2753 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-mn",
+    "code": "S-MN",
+    "title": "Profundización en medicina nuclear",
+    "summary": "Física, recorrido del radiofármaco, detección, protección, preparación, calidad, equipos híbridos y trazabilidad en simulación supervisada. No habilita para manipular ni administrar radiofármacos."
+  },
+  "sources": [
+    {
+      "id": "radiologyinfo-medicina-nuclear",
+      "title": "General Nuclear Medicine",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/gennuclear",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Material protegido; consultado para datos factuales, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-pet-ct",
+      "title": "Positron Emission Tomography - Computed Tomography (PET/CT)",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/pet",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Material protegido; consultado para datos factuales, con redacción propia."
+    },
+    {
+      "id": "nibib-medicina-nuclear",
+      "title": "Nuclear Medicine",
+      "publisher": "NIBIB/NIH",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para datos factuales, con redacción propia."
+    },
+    {
+      "id": "wna-radioisotopos",
+      "title": "Radioisotopes in Medicine",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/radioisotopes-research/radioisotopes-in-medicine",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Biblioteca informativa; consultada para datos factuales, con redacción propia."
+    },
+    {
+      "id": "who-radiacao-ionizante",
+      "title": "Ionizing radiation and health effects",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Nota descriptiva institucional; consultada para datos factuales, con redacción propia."
+    },
+    {
+      "id": "hps-acao-indireta",
+      "title": "Ask the Experts: indirect ionization and its effects on the DNA (George Chabot, 2019)",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/publicinformation/ate/q13187/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Respuesta de sociedad científica; consultada para datos factuales, con redacción propia."
+    },
+    {
+      "id": "cdc-contaminacao-exposicao",
+      "title": "Radiation Contamination Versus Exposure",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-emergencies/infographic/contamination-versus-exposure.html",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para datos factuales, con redacción propia."
+    },
+    {
+      "id": "vumc-emergencias-mn",
+      "title": "Nuclear Medicine: Radioactive Material Emergency Procedures (Vanderbilt Clarksville Hospital)",
+      "publisher": "Vanderbilt University Medical Center",
+      "url": "https://www.vumc.org/safety/sites/default/files/public_files/rad/vch/nuclear-medicine-emergency-procedures-vch.pdf",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Procedimiento hospitalario usado solo como ejemplo de la lógica general; rige el programa de protección radiológica del servicio."
+    },
+    {
+      "id": "iaea-srs-40",
+      "title": "Applying Radiation Safety Standards in Nuclear Medicine (Safety Reports Series No. 40)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub1207_web.pdf",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Publicación sustituida por la guía SSG-46 del OIEA; usada solo para principios generales de derrames y vigilancia de ropa. Consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "peterson-detectores-spect",
+      "title": "SPECT detectors: the Anger Camera and beyond (Peterson e Furenlid, Phys Med Biol, 2011)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3178269/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos factuales, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "willowson-spect-ct",
+      "title": "Evolving SPECT-CT technology (Willowson e Bailey, Br J Radiol, 2024)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274653/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos factuales, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "pettinato-artefatos-pet-ct",
+      "title": "Artefacts of PET/CT images (Pettinato e colaboradores, Biomed Imaging Interv J, 2006)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3097808/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos factuales, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, pacientes embarazadas, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-residuos-saude-modulo-18",
+      "title": "Training modules in health care waste management, Module 18: Management of chemical, cytotoxic, pharmaceutical and radioactive wastes",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-in-hcf/training-modules-in-health-care-waste-management/module-18---management-of-chemical-cytotoxic-pharmaceutical-and-radioactive-wastes.pdf?sfvrsn=c2ac154f_2",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Etiquetado y almacenamiento de desechos radiactivos; consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-mn-01",
+      "code": "S-MN.01",
+      "title": "Átomo inestable, semivida y daño",
+      "objective": "Hoy explicarás la semivida como física y distinguirás la acción directa de la acción indirecta de la radiación en la célula.",
+      "competency": "Relacionar decaimiento, unidades y daño biológico, sin cálculos para pacientes.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de estudio del servicio de medicina nuclear",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En el panorama general entendí que el paciente es la fuente. ¿Pero qué hace que ese átomo emita y por qué la emisión disminuye?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Aquí cada material tiene su propio reloj. Uno cuenta en horas, otro en minutos, y eso cambia toda la rutina."
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes del reloj, una pregunta: cuando la radiación entra en una célula, ¿con qué se encuentra?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Inestable, decae, ioniza",
+        "body": "Un radionúclido es un átomo inestable: se desintegra de forma espontánea y libera su exceso de energía como radiación ionizante. La semivida es el tiempo en que la actividad cae a la mitad por decaimiento. El tecnecio-99m tiene 6 horas; el flúor-18, 110 minutos. La actividad se mide en becquerel, un decaimiento por segundo; la dosis absorbida, en gray; la dosis efectiva, en sievert. En la célula, la acción es directa cuando la ionización ocurre en el ADN o muy cerca, e indirecta cuando actúa sobre el agua y forma radicales libres. Los efectos agudos tienen umbral; en los de largo plazo, la dosis aumenta la probabilidad.",
+        "keyPoints": [
+          "Con cada semivida, la actividad cae a la mitad.",
+          "Directa: en el ADN o cerca de él. Indirecta: mediante el agua y los radicales libres.",
+          "Los efectos agudos tienen umbral; en los de largo plazo, la dosis cambia la probabilidad."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Del panorama general de medicina nuclear: durante la adquisición de imágenes, ¿de dónde proviene la radiación que registra la gammacámara?",
+          "options": [
+            {
+              "label": "De un tubo de rayos X dentro de la cámara",
+              "correct": false,
+              "feedback": "Así funciona la radiografía. Repasa: en esta modalidad el equipo solo detecta."
+            },
+            {
+              "label": "De las paredes blindadas de la sala de imagen",
+              "correct": false,
+              "feedback": "El blindaje contiene la radiación, no produce la señal. Revisa dónde está el material radiactivo."
+            },
+            {
+              "label": "Del material administrado al paciente",
+              "correct": true,
+              "feedback": "Exacto. El radiofármaco emite desde el interior del cuerpo. Ahora veamos por qué emite ese átomo."
+            },
+            {
+              "label": "Del cristal, que emite y luego recoge",
+              "correct": false,
+              "feedback": "La cámara no emite la señal de la imagen. Repasa la diferencia entre lo que emite y lo que detecta."
+            }
+          ],
+          "help": "Piensa en cuál es la fuente en esta modalidad, comparándola con la radiografía.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "nibib-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Un frasco didáctico, fuera de cualquier atención clínica, contiene un radionúclido ficticio con semivida de 2 horas y 80 unidades de actividad. ¿Cuánto queda después de 6 horas solo por decaimiento?",
+          "options": [
+            {
+              "label": "5 unidades",
+              "correct": false,
+              "feedback": "Cinco unidades equivalen a cuatro semividas, es decir, 8 horas. Rehace la cuenta para 6 horas."
+            },
+            {
+              "label": "10 unidades",
+              "correct": true,
+              "feedback": "Exacto. En 6 horas caben tres semividas de 2 horas: 80, 40, 20 y 10. Esto aplica solo a este ejemplo didáctico."
+            },
+            {
+              "label": "20 unidades",
+              "correct": false,
+              "feedback": "Veinte unidades equivalen a dos semividas, es decir, 4 horas. Falta un paso más para llegar a 6 horas."
+            },
+            {
+              "label": "40 unidades",
+              "correct": false,
+              "feedback": "Cuarenta unidades equivalen a una semivida, es decir, 2 horas. Comprueba cuántas caben en 6 horas."
+            }
+          ],
+          "help": "Cuenta cuántas semividas caben en el intervalo y divide entre dos, un paso a la vez.",
+          "sourceIds": [
+            "who-radiacao-ionizante"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término con lo que indica.",
+          "pairs": [
+            {
+              "left": "Becquerel",
+              "right": "Actividad: un decaimiento por segundo"
+            },
+            {
+              "left": "Gray",
+              "right": "Dosis absorbida"
+            },
+            {
+              "left": "Sievert",
+              "right": "Dosis efectiva, que estima el potencial de daño"
+            },
+            {
+              "left": "Semivida",
+              "right": "Tiempo para que la actividad caiga a la mitad"
+            }
+          ],
+          "feedbackCorrect": "Cada término está en su lugar: el becquerel describe el material que decae; el gray y el sievert describen la dosis; la semivida describe el tiempo.",
+          "feedbackIncorrect": "Repasa el concepto: empieza separando lo que describe al material, lo que describe la dosis y lo que describe el tiempo.",
+          "help": "Solo uno de los términos es una medida de tiempo. Dos de ellos tratan sobre dosis.",
+          "sourceIds": [
+            "who-radiacao-ionizante"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Durante el repaso, Duda compara dos esquemas. En el primero, un electrón puesto en movimiento ioniza un átomo en la propia cadena del ADN. En el segundo, la radiación actúa sobre el agua de la célula y forma un radical libre, y ese radical rompe un enlace en la cadena.",
+          "prompt": "¿Cómo deben clasificarse los dos esquemas según la lección?",
+          "options": [
+            {
+              "label": "Ambos son directos, porque el ADN resultó afectado",
+              "correct": false,
+              "feedback": "El resultado es parecido, pero la vía es distinta. Revisa qué actúa en el segundo esquema."
+            },
+            {
+              "label": "Ambos son indirectos, porque intervienen electrones",
+              "correct": false,
+              "feedback": "La clasificación no depende de eso. Repasa el papel del agua en el segundo esquema."
+            },
+            {
+              "label": "El primero es indirecto y el segundo es directo",
+              "correct": false,
+              "feedback": "La clasificación está invertida. Repasa: ¿qué esquema necesita del agua para causar el daño?"
+            },
+            {
+              "label": "El primero es directo y el segundo es indirecto",
+              "correct": true,
+              "feedback": "Exacto. La ionización en la cadena es acción directa; el daño causado por un radical libre formado en el agua es acción indirecta."
+            }
+          ],
+          "help": "Pregúntate en cada esquema: ¿la ionización ocurrió en el ADN o en una especie química intermedia?",
+          "sourceIds": [
+            "hps-acao-indireta"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una compañera de radiografía afirma: \"Todo efecto de la radiación tiene un umbral. Por debajo de él, el riesgo es cero\". ¿Qué te permite responder la lección?",
+          "options": [
+            {
+              "label": "Vale para efectos agudos; en largo plazo, la dosis cambia la probabilidad",
+              "correct": true,
+              "feedback": "Exacto. Los efectos agudos aparecen por encima de un umbral. Los de largo plazo no son seguros y su probabilidad aumenta con la dosis."
+            },
+            {
+              "label": "Vale para efectos a largo plazo; los agudos surgen con cualquier dosis",
+              "correct": false,
+              "feedback": "La relación está invertida. Repasa qué tipo de efecto tiene umbral."
+            },
+            {
+              "label": "Vale para todos los efectos, ya sean agudos o de largo plazo",
+              "correct": false,
+              "feedback": "Esa afirmación ignora los efectos de largo plazo. Revisa qué cambia con la dosis en ellos."
+            },
+            {
+              "label": "No vale para ninguno, porque ningún efecto depende de la dosis",
+              "correct": false,
+              "feedback": "La dosis importa en ambos casos, de maneras distintas. Repasa el final del concepto."
+            }
+          ],
+          "help": "Separa los dos tipos de efecto antes de responder.",
+          "sourceIds": [
+            "who-radiacao-ionizante"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Reloj y célula",
+        "body": "Ahora puedes explicar la semivida en un ejemplo de física, leer las unidades básicas y describir cómo la radiación daña la célula de forma directa o indirecta.",
+        "line": {
+          "speaker": "lia",
+          "text": "La semivida aquí es física de estudio. La actividad de cada paciente corresponde a la prescripción del médico de medicina nuclear."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un ejemplo didáctico, una muestra ficticia de laboratorio tiene una semivida de 30 minutos. Después de 1 hora, ¿qué fracción de la actividad inicial queda solo por decaimiento?",
+          "options": [
+            {
+              "label": "La mitad de la actividad",
+              "correct": false,
+              "feedback": "La mitad es lo que queda tras una semivida, es decir, 30 minutos. En 1 hora caben más."
+            },
+            {
+              "label": "Una cuarta parte de la actividad",
+              "correct": true,
+              "feedback": "Exacto. En 1 hora caben dos semividas: la mitad de la mitad es una cuarta parte."
+            },
+            {
+              "label": "Una octava parte de la actividad",
+              "correct": false,
+              "feedback": "Una octava parte requiere tres semividas, es decir, 90 minutos. Rehace la cuenta para 1 hora."
+            },
+            {
+              "label": "Ninguna actividad restante",
+              "correct": false,
+              "feedback": "La actividad cae a la mitad en cada periodo y no llega a cero en este cálculo. Repasa la definición."
+            }
+          ],
+          "sourceIds": [
+            "who-radiacao-ionizante"
+          ]
+        },
+        {
+          "prompt": "¿Por qué el agua de la célula entra en la explicación del daño por radiación?",
+          "options": [
+            {
+              "label": "Blinda el ADN y anula la ionización",
+              "correct": false,
+              "feedback": "El agua no protege de esa manera: participa en el daño. Repasa la vía indirecta."
+            },
+            {
+              "label": "Acumula el radionúclido en el núcleo",
+              "correct": false,
+              "feedback": "La acumulación es otro tema. Revisa qué produce la radiación al actuar sobre el agua."
+            },
+            {
+              "label": "La radiación forma en ella radicales muy reactivos",
+              "correct": true,
+              "feedback": "Exacto. Los radicales libres formados en el agua pueden romper enlaces de la cadena del ADN: esa es la acción indirecta."
+            },
+            {
+              "label": "Emite los rayos gamma que llegan a la cámara",
+              "correct": false,
+              "feedback": "Quien emite es el radiofármaco, no el agua. Repasa qué ocurre dentro de la célula."
+            }
+          ],
+          "sourceIds": [
+            "hps-acao-indireta"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con cada semivida, la actividad del material cae...",
+          "item": {
+            "prompt": "Una muestra didáctica comienza con 100 unidades de actividad. ¿Cuánto queda después de exactamente una semivida?",
+            "options": [
+              {
+                "label": "25 unidades",
+                "correct": false,
+                "feedback": "Veinticinco es lo que queda tras dos semividas. Aquí solo hay una."
+              },
+              {
+                "label": "75 unidades",
+                "correct": false,
+                "feedback": "Una semivida no quita una cuarta parte: reduce la actividad a la mitad. Repasa la definición."
+              },
+              {
+                "label": "90 unidades",
+                "correct": false,
+                "feedback": "La caída en una semivida es mayor que esa. Revisa de nuevo el nombre del concepto."
+              },
+              {
+                "label": "50 unidades",
+                "correct": true,
+                "feedback": "Exacto. Una semivida reduce la actividad a la mitad: de 100 a 50."
+              }
+            ],
+            "sourceIds": [
+              "who-radiacao-ionizante"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un texto de física indica que el yodo-131 tiene una semivida de 8 días. En una muestra de laboratorio, fuera de cualquier atención clínica, ¿qué fracción de la actividad queda tras 24 días?",
+            "options": [
+              {
+                "label": "Una octava parte",
+                "correct": true,
+                "feedback": "Exacto. En 24 días caben tres semividas de 8 días: la mitad, una cuarta parte y una octava parte."
+              },
+              {
+                "label": "Una tercera parte",
+                "correct": false,
+                "feedback": "La caída no se divide por el número de periodos. Repasa: cada periodo la reduce a la mitad."
+              },
+              {
+                "label": "Una cuarta parte",
+                "correct": false,
+                "feedback": "Una cuarta parte es lo que queda después de 16 días. Falta un periodo más para llegar a 24."
+              },
+              {
+                "label": "La mitad",
+                "correct": false,
+                "feedback": "La mitad es lo que queda después de 8 días. Cuenta cuántos periodos caben en 24 días."
+              }
+            ],
+            "sourceIds": [
+              "who-radiacao-ionizante"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Curva de decaimiento con marcas en cada semivida, sin unidad clínica",
+        "Célula con dos caminos hacia el ADN: ionización en la cadena y radical libre formado en el agua"
+      ]
+    },
+    {
+      "id": "s-mn-02",
+      "code": "S-MN.02",
+      "title": "El recorrido del radiofármaco",
+      "objective": "Hoy ordenarás el recorrido del radiofármaco, desde su origen hasta la administración, y señalarás quién realiza cada paso.",
+      "competency": "Ordenar el recorrido del radiofármaco sin asumir tareas de personal autorizado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Pasillo entre la recepción y el laboratorio",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Llegó el paquete de la mañana. Antes de abrir nada, hay una inspección y hay un registro."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Puedo llevarlo al laboratorio? Solo para ayudar, hoy todos van con prisa."
+          },
+          {
+            "speaker": "lia",
+            "text": "Querer ayudar está bien. Pero en este recorrido, ¿quién está autorizado a tocar qué?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del origen al paciente",
+        "body": "Un radiofármaco une una molécula portadora a un átomo radiactivo. El tecnecio-99m viene de un generador: el molibdeno-99 (semivida de 66 horas) decae en él, y una solución salina lo extrae por elución. El flúor-18 viene de un ciclotrón para la FDG; como decae rápido, debe estar a unas dos horas de un ciclotrón. Orden en el servicio: inspeccionar y registrar el paquete, preparar en laboratorio, medir en el calibrador de dosis, verificar control de calidad, prescripción e identificación, administrar y esperar. Todo corresponde a personal capacitado y autorizado. El estudiante observa; ante algo anómalo, no toca y avisa.",
+        "keyPoints": [
+          "Generador y elución para el tecnecio-99m; ciclotrón para el flúor-18.",
+          "La actividad se mide antes de la administración.",
+          "El estudiante observa y avisa: no manipula ni administra."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: el tecnecio-99m tiene una semivida de 6 horas y el flúor-18, de 110 minutos. ¿Cuál pierde la mitad de su actividad en menos tiempo?",
+          "options": [
+            {
+              "label": "El tecnecio-99m, con 6 horas",
+              "correct": false,
+              "feedback": "Seis horas es un intervalo más largo que 110 minutos. Convierte a la misma unidad y compara."
+            },
+            {
+              "label": "Ambos tardan exactamente el mismo tiempo",
+              "correct": false,
+              "feedback": "Cada radionúclido tiene su propia semivida. Repasa los dos valores del enunciado."
+            },
+            {
+              "label": "Ninguno decae antes de realizar el examen",
+              "correct": false,
+              "feedback": "El decaimiento no espera al examen: ocurre todo el tiempo. Repasa la definición de semivida."
+            },
+            {
+              "label": "El flúor-18, con 110 minutos",
+              "correct": true,
+              "feedback": "Exacto. Son menos de dos horas frente a seis. Esa presión de tiempo explica buena parte del recorrido de hoy."
+            }
+          ],
+          "help": "Pon ambos tiempos en la misma unidad antes de comparar.",
+          "sourceIds": [
+            "wna-radioisotopos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término con su función en el origen del radiofármaco.",
+          "pairs": [
+            {
+              "left": "Generador",
+              "right": "El molibdeno-99 decae en tecnecio-99m"
+            },
+            {
+              "left": "Elución",
+              "right": "Una solución salina extrae el tecnecio-99m"
+            },
+            {
+              "left": "Ciclotrón",
+              "right": "Produce el flúor-18"
+            },
+            {
+              "left": "FDG",
+              "right": "Principal radiofármaco de PET, elaborado con flúor-18"
+            }
+          ],
+          "feedbackCorrect": "Así es: dentro del generador decae el molibdeno-99, la elución extrae el tecnecio-99m y el ciclotrón produce el flúor-18 usado en la FDG.",
+          "feedbackIncorrect": "Repasa el concepto: dos términos pertenecen a la ruta del tecnecio-99m y dos a la del flúor-18. Separa primero las rutas.",
+          "help": "Piensa en dos rutas: una comienza con molibdeno y la otra con flúor.",
+          "sourceIds": [
+            "wna-radioisotopos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el recorrido en el servicio, realizado por personal autorizado, en el orden enseñado en esta lección.",
+          "items": [
+            "Inspeccionar y registrar el paquete recibido",
+            "Preparar el radiofármaco en el laboratorio",
+            "Medir la actividad en el calibrador de dosis",
+            "Verificar control de calidad, prescripción e identificación",
+            "Administrar y esperar el tiempo de captación"
+          ],
+          "feedbackCorrect": "El orden de la lección: llega, se prepara, se mide, se verifica y solo entonces se administra. La verificación está a la puerta de la administración.",
+          "feedbackIncorrect": "Revisa de nuevo: nada se prepara antes de la inspección, y nada se administra antes de medir y verificar.",
+          "help": "En cada paso, pregúntate qué debe haber ocurrido antes.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante la simulación, llega un paquete con la caja abollada y una mancha húmeda en una esquina. Caio está al teléfono al otro lado del pasillo. Duda siente curiosidad y dice: \"Abrámoslo para ver si el frasco está intacto\".",
+          "prompt": "¿Qué haces en este momento?",
+          "options": [
+            {
+              "label": "Lo abres sobre la mesa, con guantes, para mirar el frasco",
+              "correct": false,
+              "feedback": "Abrirlo es manipularlo, y esa tarea pertenece a personal capacitado y autorizado. Repasa tu papel en este recorrido."
+            },
+            {
+              "label": "No lo tocas, mantienes distancia y avisas a Caio y al responsable",
+              "correct": true,
+              "feedback": "Exacto. La integridad y la contaminación del paquete las verifica personal autorizado, y el responsable de protección radiológica debe saberlo."
+            },
+            {
+              "label": "Secas la mancha con papel absorbente y anotas la hora",
+              "correct": false,
+              "feedback": "Limpiar requiere formación y técnica, y no es tarea de un estudiante. Revisa qué hacer cuando ves algo anómalo."
+            },
+            {
+              "label": "Mueves la caja a una esquina donde no estorbe a nadie",
+              "correct": false,
+              "feedback": "Mover el paquete también es tarea de personal autorizado. Repasa: ante algo anómalo, no tocar y avisar."
+            }
+          ],
+          "help": "Piensa en quién está autorizado para cada acción en este recorrido.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una clínica ficticia planea ofrecer PET con FDG en una ciudad muy lejos de cualquier ciclotrón. Según esta lección, ¿cuál es el problema del plan?",
+          "options": [
+            {
+              "label": "El generador de molibdeno-99 no cabe en la sala",
+              "correct": false,
+              "feedback": "El generador pertenece a la ruta del tecnecio-99m, no a la de la FDG. Repasa de dónde viene el flúor-18."
+            },
+            {
+              "label": "La FDG solo funciona con solución salina fresca",
+              "correct": false,
+              "feedback": "La solución salina se usa para la elución del tecnecio-99m. Revisa la ruta del flúor-18."
+            },
+            {
+              "label": "El flúor-18 decae rápido durante el traslado",
+              "correct": true,
+              "feedback": "Exacto. Con una semivida de 110 minutos, la FDG debe estar a unas dos horas de un ciclotrón."
+            },
+            {
+              "label": "La gammacámara nunca acepta flúor en ningún caso",
+              "correct": false,
+              "feedback": "El problema que señala la lección es el tiempo de transporte, no el equipo. Repasa la semivida del flúor-18."
+            }
+          ],
+          "help": "Piensa en el reloj del material durante el transporte.",
+          "sourceIds": [
+            "wna-radioisotopos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cada paso tiene responsable",
+        "body": "Ahora puedes explicar de dónde provienen el tecnecio-99m y el flúor-18, ordenar el recorrido en el servicio y señalar que tu papel es observar y avisar.",
+        "line": {
+          "speaker": "caio",
+          "text": "Ver el recorrido completo es lo que te permite notar cuando un paso no ocurrió."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Antes de la administración, el profesional autorizado verifica un conjunto de elementos. ¿Cuál coincide con la lección?",
+          "options": [
+            {
+              "label": "Control de calidad, prescripción e identificación",
+              "correct": true,
+              "feedback": "Exacto. Esos tres elementos los verifica quien administra, antes de administrar."
+            },
+            {
+              "label": "Peso del frasco, marca de la jeringa y color de etiqueta",
+              "correct": false,
+              "feedback": "Esos detalles no forman la verificación enseñada aquí. Repasa qué viene justo antes de la administración."
+            },
+            {
+              "label": "Colimador, ventana de energía y radiación de fondo",
+              "correct": false,
+              "feedback": "Esos elementos pertenecen al equipo de imagen. Revisa qué se verifica sobre el material y el paciente."
+            },
+            {
+              "label": "Sala de espera, acompañante y hora de la cita",
+              "correct": false,
+              "feedback": "Eso organiza la visita, pero no demuestra que el material correcto vaya a la persona correcta. Repasa el último paso previo."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "¿Qué instrumento se usa para medir la actividad del radiofármaco antes de administrarlo al paciente?",
+          "options": [
+            {
+              "label": "El monitor de contaminación de superficie",
+              "correct": false,
+              "feedback": "Ese monitor busca material donde no debe estar. Repasa qué instrumento aparece en el recorrido."
+            },
+            {
+              "label": "El dosímetro personal llevado en el tórax",
+              "correct": false,
+              "feedback": "El dosímetro personal registra la dosis del trabajador. Revisa de nuevo el paso de medición."
+            },
+            {
+              "label": "La gammacámara, durante la adquisición",
+              "correct": false,
+              "feedback": "La adquisición ocurre después de la administración. La medición sucede antes."
+            },
+            {
+              "label": "El calibrador de dosis del servicio",
+              "correct": true,
+              "feedback": "Exacto. La actividad se mide previamente en el calibrador de dosis, usando la geometría adecuada."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el tecnecio-99m sale del generador por elución, usando...",
+          "item": {
+            "prompt": "¿Cómo se extrae el tecnecio-99m del generador cuando el servicio lo necesita?",
+            "options": [
+              {
+                "label": "Una solución salina lo lava hacia afuera",
+                "correct": true,
+                "feedback": "Exacto. La elución usa solución salina para extraer el tecnecio-99m formado en el generador."
+              },
+              {
+                "label": "Un ciclotrón lo separa del molibdeno",
+                "correct": false,
+                "feedback": "El ciclotrón es la ruta del flúor-18. Repasa qué ocurre dentro del generador."
+              },
+              {
+                "label": "El frasco se calienta hasta evaporarse",
+                "correct": false,
+                "feedback": "La lección no menciona calentamiento. Revisa de nuevo el significado de elución."
+              },
+              {
+                "label": "El molibdeno se filtra en el colimador",
+                "correct": false,
+                "feedback": "El colimador está en la cámara, no en el generador. Repasa la ruta del tecnecio-99m."
+              }
+            ],
+            "sourceIds": [
+              "wna-radioisotopos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un turno con mucha carga, un compañero estudiante sugiere: \"Voy a fraccionar esta dosis para adelantar. Solo sigo lo que vi ayer\". ¿Qué respalda la lección?",
+            "options": [
+              {
+                "label": "Está bien, siempre que otro estudiante mire",
+                "correct": false,
+                "feedback": "Observar no otorga autorización. Repasa quién puede manipular fuentes en el servicio."
+              },
+              {
+                "label": "Solo personal capacitado y autorizado manipula",
+                "correct": true,
+                "feedback": "Exacto. El servicio debe asegurar que solo personal capacitado y autorizado manipule fuentes. Avisa al equipo sobre la propuesta."
+              },
+              {
+                "label": "Está bien si el turno va realmente atrasado",
+                "correct": false,
+                "feedback": "La prisa no cambia quién está autorizado. Revisa de nuevo el papel del estudiante."
+              },
+              {
+                "label": "Está bien si usa guantes y bata de manga larga",
+                "correct": false,
+                "feedback": "Una barrera no sustituye la autorización. Repasa lo que dice la lección sobre cada paso del recorrido."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos rutas de origen, generador y ciclotrón, que llegan al mismo recorrido en el servicio",
+        "Línea del recorrido con un candado en cada etapa reservada a personal autorizado"
+      ]
+    },
+    {
+      "id": "s-mn-03",
+      "code": "S-MN.03",
+      "title": "Del fotón a la señal",
+      "objective": "Hoy ordenarás la cadena de detección de la gammacámara y distinguirás los instrumentos de medición del servicio.",
+      "competency": "Ordenar la cadena de detección y asociar cada instrumento con su pregunta.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen, con gammacámara en mantenimiento programado",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Sin la cubierta se ven las capas del cabezal detector. ¿Por qué tantas piezas, si solo registra lo que llega?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Porque el fotón no se vuelve imagen de inmediato. Y algunos equipos de la sala ni siquiera hacen imágenes: cada uno responde una pregunta."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos un fotón: ¿qué atraviesa primero y qué le ocurre en cada capa?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una cadena de detección",
+        "body": "En la gammacámara, el colimador, por lo general de orificios paralelos, deja pasar solo fotones con ciertos ángulos, lo que limita la sensibilidad. El cristal centelleador convierte la energía del fotón en luz. Los tubos fotomultiplicadores convierten esa luz en señal eléctrica. El sistema calcula la posición a partir de sus señales y la energía a partir de su suma; la ventana de energía rechaza los fotones que perdieron energía por dispersión. El servicio cuenta además con otros instrumentos: el calibrador de dosis mide el material, el medidor de tasa de dosis mide la radiación en áreas de trabajo y el monitor de contaminación busca material donde no debe estar.",
+        "keyPoints": [
+          "Colimador, cristal, tubos fotomultiplicadores y cálculo de posición y energía.",
+          "La ventana de energía rechaza el fotón dispersado.",
+          "Cada instrumento responde una pregunta diferente."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De lecciones anteriores: ¿qué sale del paciente y llega a la gammacámara en un examen con tecnecio-99m?",
+          "options": [
+            {
+              "label": "Rayos X de un tubo bajo la mesa",
+              "correct": false,
+              "feedback": "Ningún tubo forma esta imagen. Repasa cuál es la fuente en medicina nuclear."
+            },
+            {
+              "label": "Luz producida dentro del cuerpo",
+              "correct": false,
+              "feedback": "La luz aparece después, dentro del cristal. Revisa qué sale del cuerpo."
+            },
+            {
+              "label": "Fotones gamma emitidos por el material",
+              "correct": true,
+              "feedback": "Exacto. El tecnecio-99m emite fotones gamma que salen del cuerpo. Hoy seguimos ese fotón dentro de la cámara."
+            },
+            {
+              "label": "Gotas de radiofármaco que se evaporan",
+              "correct": false,
+              "feedback": "El material permanece en el cuerpo; lo que llega al detector es radiación. Repasa qué libera el átomo inestable."
+            }
+          ],
+          "help": "Recuerda qué libera el átomo inestable al decaer.",
+          "sourceIds": [
+            "wna-radioisotopos",
+            "peterson-detectores-spect"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el recorrido de la señal dentro de la gammacámara en el orden enseñado en esta lección.",
+          "items": [
+            "El fotón gamma sale del paciente",
+            "El colimador deja pasar solo ciertos ángulos",
+            "El cristal convierte la energía del fotón en luz",
+            "Los tubos fotomultiplicadores producen la señal eléctrica",
+            "El sistema calcula posición y energía"
+          ],
+          "feedbackCorrect": "Ese es el camino: primero el fotón se selecciona por ángulo, luego se convierte en luz, la luz en señal eléctrica y la señal en posición y energía.",
+          "feedbackIncorrect": "Revisa de nuevo: el cristal solo recibe lo que pasó por el colimador, y nada se calcula antes de que exista señal eléctrica.",
+          "help": "Pregúntate qué forma toma la información en cada paso: fotón, luz o señal eléctrica.",
+          "sourceIds": [
+            "peterson-detectores-spect"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento con la pregunta o tarea que atiende.",
+          "pairs": [
+            {
+              "left": "Colimador",
+              "right": "Limita el ángulo de entrada de los fotones"
+            },
+            {
+              "left": "Ventana de energía",
+              "right": "Rechaza fotones que perdieron energía por dispersión"
+            },
+            {
+              "left": "Calibrador de dosis",
+              "right": "Mide la actividad antes de la administración"
+            },
+            {
+              "left": "Monitor de contaminación",
+              "right": "Busca material radiactivo donde no debe estar"
+            }
+          ],
+          "feedbackCorrect": "Exacto: dos elementos forman parte de la creación de la imagen y dos son instrumentos que apoyan la rutina y la protección.",
+          "feedbackIncorrect": "Repasa el concepto: separa lo que actúa dentro de la cámara de lo que es un instrumento independiente. Luego enlaza por función.",
+          "help": "Dos elementos pertenecen a la cámara; los otros dos se usan fuera de la adquisición.",
+          "sourceIds": [
+            "peterson-detectores-spect",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, un monitor de contaminación de superficie muestra una lectura más alta que la registrada antes en el mismo punto limpio, y la pantalla parpadea. No hay nadie de turno cerca. El estudiante a tu lado dice: \"Debe estar averiado. Apágalo y vuelve a encenderlo\".",
+          "prompt": "¿Qué haces ante esta lectura?",
+          "options": [
+            {
+              "label": "Reinicias el monitor y usas la nueva lectura si baja",
+              "correct": false,
+              "feedback": "Reiniciarlo podría ocultar un problema real, sea de contaminación o del equipo. Repasa quién evalúa esta duda."
+            },
+            {
+              "label": "Registras el valor más bajo para no alarmar al servicio",
+              "correct": false,
+              "feedback": "Elegir el valor conveniente borra información que el equipo necesita. Revisa qué debes describir."
+            },
+            {
+              "label": "Limpias el punto con papel y mides hasta que baje",
+              "correct": false,
+              "feedback": "Limpiar requiere formación y técnica, y no es tarea de un estudiante. Repasa qué hacer ante la duda."
+            },
+            {
+              "label": "Dejas de usar el monitor, describes lo visto y llamas al equipo",
+              "correct": true,
+              "feedback": "Exacto. La sospecha de avería o contaminación se comunica al responsable de protección radiológica, y el programa del servicio define qué probar."
+            }
+          ],
+          "help": "Hay dos explicaciones posibles y ninguna te corresponde decidirla solo.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Al final del turno surge una duda: \"¿Podría esta bata tener material radiactivo?\". ¿Qué instrumento del servicio responde esa pregunta?",
+          "options": [
+            {
+              "label": "El monitor de contaminación de superficie",
+              "correct": true,
+              "feedback": "Exacto. La ropa que pueda estar contaminada forma parte de la vigilancia de contaminación, realizada con este tipo de monitor."
+            },
+            {
+              "label": "El calibrador de dosis del laboratorio",
+              "correct": false,
+              "feedback": "Ese instrumento mide el material que se va a administrar. Repasa qué pregunta responde cada uno."
+            },
+            {
+              "label": "La gammacámara, en una adquisición rápida",
+              "correct": false,
+              "feedback": "La cámara obtiene imágenes del paciente; no es el instrumento para la ropa. Revisa la lista de la lección."
+            },
+            {
+              "label": "El colimador, retirado de la gammacámara",
+              "correct": false,
+              "feedback": "El colimador solo selecciona ángulos y no mide nada por sí solo. Repasa la cadena de detección."
+            }
+          ],
+          "help": "Compara la pregunta sobre la bata con la pregunta que responde cada instrumento.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Siguiendo al fotón",
+        "body": "Ahora puedes seguir al fotón por la gammacámara hasta que se convierte en posición y energía, y decir qué instrumento responde cada pregunta en la rutina del servicio.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Antes de mirar un equipo, pregunta: ¿qué pregunta responde?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un fotón se dispersó en el cuerpo y llega a la cámara con menos energía de la esperada. ¿Qué hace la ventana de energía con él?",
+          "options": [
+            {
+              "label": "Restaura la energía que falta",
+              "correct": false,
+              "feedback": "La ventana no modifica el fotón: selecciona. Repasa qué ocurre con los fotones fuera de rango."
+            },
+            {
+              "label": "Cambia su ángulo para que entre",
+              "correct": false,
+              "feedback": "El ángulo es función del colimador. Revisa qué evalúa la ventana."
+            },
+            {
+              "label": "Rechaza ese evento de la imagen",
+              "correct": true,
+              "feedback": "Exacto. La ventana de energía descarta los fotones que perdieron energía al dispersarse."
+            },
+            {
+              "label": "Suma el evento a otro fotón",
+              "correct": false,
+              "feedback": "La suma mencionada en la lección es la suma de las señales de los fotomultiplicadores. Repasa la función de la ventana."
+            }
+          ],
+          "sourceIds": [
+            "peterson-detectores-spect"
+          ]
+        },
+        {
+          "prompt": "Duda pregunta por qué no todos los fotones llegan al cristal si el paciente emite en todas direcciones. ¿Cuál es la explicación?",
+          "options": [
+            {
+              "label": "El colimador bloquea los de ángulo inadecuado",
+              "correct": true,
+              "feedback": "Exacto. El colimador restringe los ángulos de entrada; esa es la concesión que impone sobre la sensibilidad."
+            },
+            {
+              "label": "Los tubos fotomultiplicadores absorben los fotones",
+              "correct": false,
+              "feedback": "Están después del cristal y trabajan con luz. Repasa qué viene antes del cristal."
+            },
+            {
+              "label": "La ventana de energía actúa antes del colimador",
+              "correct": false,
+              "feedback": "La ventana usa la señal ya formada, después del cristal. Revisa el orden de la cadena."
+            },
+            {
+              "label": "El cristal devuelve los fotones hacia el paciente",
+              "correct": false,
+              "feedback": "El cristal convierte la energía absorbida en luz. Repasa qué limita la entrada."
+            }
+          ],
+          "sourceIds": [
+            "peterson-detectores-spect"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la gammacámara, el cristal convierte la energía del fotón en...",
+          "item": {
+            "prompt": "¿En qué componente de la gammacámara la energía del fotón se convierte en luz?",
+            "options": [
+              {
+                "label": "El colimador de orificios paralelos",
+                "correct": false,
+                "feedback": "El colimador solo selecciona ángulos. Repasa qué viene justo después de él."
+              },
+              {
+                "label": "La ventana de energía",
+                "correct": false,
+                "feedback": "La ventana trabaja con la señal ya calculada. Revisa dónde se genera la luz."
+              },
+              {
+                "label": "El cristal centelleador",
+                "correct": true,
+                "feedback": "Exacto. El cristal centelleador convierte la energía absorbida en luz."
+              },
+              {
+                "label": "La mesa de examen del paciente",
+                "correct": false,
+                "feedback": "La mesa solo sostiene al paciente. Repasa la cadena dentro del cabezal detector."
+              }
+            ],
+            "sourceIds": [
+              "peterson-detectores-spect"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la vigilancia periódica, el responsable de protección radiológica quiere saber cuánta radiación hay en un punto de la sala donde se guardan fuentes. ¿Qué instrumento responde esa pregunta?",
+            "options": [
+              {
+                "label": "El calibrador de dosis",
+                "correct": false,
+                "feedback": "Ese mide el material colocado en su interior, no un punto de la sala. Repasa la función de cada instrumento."
+              },
+              {
+                "label": "El medidor de tasa de dosis",
+                "correct": true,
+                "feedback": "Exacto. La vigilancia radiológica usa este tipo de medidor para medir la radiación en áreas de trabajo."
+              },
+              {
+                "label": "El cristal de la gammacámara",
+                "correct": false,
+                "feedback": "El cristal forma parte de la generación de imágenes. Revisa los instrumentos de protección."
+              },
+              {
+                "label": "El colimador de la cámara",
+                "correct": false,
+                "feedback": "El colimador no mide radiación en una sala. Repasa la última frase del concepto."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte del cabezal detector con el fotón atravesando colimador, cristal y tubos fotomultiplicadores",
+        "Cuadro con tres instrumentos y la pregunta que responde cada uno"
+      ]
+    },
+    {
+      "id": "s-mn-04",
+      "code": "S-MN.04",
+      "title": "Protección, contaminación y desechos",
+      "objective": "Hoy actuarás ante una sospecha de contaminación y explicarás cómo se segregan y etiquetan los desechos radiactivos.",
+      "competency": "Detenerte, proteger, avisar y reconocer la rutina de vigilancia y los requisitos de desechos sin actuar solo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de administración, al final de la rutina simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Quedó una gota en el suelo, cerca del carrito. Si la limpio con una toalla de papel nadie tiene que detener el turno, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Calma, Duda. Una gota donde no debe estar no es algo que se resuelva con prisa."
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué harías primero y quién más está en esta sala ahora mismo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Detenerte, despejar, avisar",
+        "body": "Quien manipula o administra usa guantes, bata de manga larga y dosímetros de cuerpo entero y extremidades. Cuerpo, ropa y superficies se vigilan rutinariamente y ante sospecha de contaminación. Ante posible derrame: detente, avisa cerca, aleja a terceros, limita el tránsito y llama al equipo y al responsable de protección radiológica. Rige el plan del servicio; personal capacitado limpia y verifica. Los desechos radiactivos se segregan por semivida, forma física y química y peligro, y se etiquetan con contenido, radionúclido y fechas de almacenamiento y liberación, en zona señalizada. Se almacenan para decaimiento (tecnecio-99m: unas 10 semividas) y se miden antes de liberarlos. El estudiante no decide su eliminación.",
+        "keyPoints": [
+          "Detenerte, avisar, despejar la zona y llamar al equipo y al responsable.",
+          "Vigilancia rutinaria y de nuevo ante cualquier sospecha de contaminación.",
+          "Los desechos siguen segregación, etiquetado y el plan del servicio."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Del panorama general: cayó una gota de radiofármaco en la manga de una bata. ¿Qué tipo de situación es esta?",
+          "options": [
+            {
+              "label": "Solo exposición, como en cualquier radiografía",
+              "correct": false,
+              "feedback": "Una radiografía no deja material sobre la persona. Repasa qué define a la gota en la manga."
+            },
+            {
+              "label": "Contaminación: material donde no debe estar",
+              "correct": true,
+              "feedback": "Exacto. El material radiactivo en contacto con la ropa es contaminación."
+            },
+            {
+              "label": "Ni exposición ni contaminación radiactiva",
+              "correct": false,
+              "feedback": "Hay material radiactivo en la ropa y eso tiene un nombre. Revisa la diferencia enseñada."
+            },
+            {
+              "label": "Radiación de fondo normal de la sala",
+              "correct": false,
+              "feedback": "La radiación de fondo existe sin este evento. Repasa qué cambia cuando el material queda fuera de lugar."
+            }
+          ],
+          "help": "Pregúntate si hay material radiactivo sobre la ropa o solo energía que la atraviesa.",
+          "sourceIds": [
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena tus acciones como estudiante en el orden enseñado en esta lección cuando se sospecha un derrame.",
+          "items": [
+            "Detener lo que estás haciendo",
+            "Avisar a las personas cercanas",
+            "Alejar a quienes no participan y limitar el tránsito",
+            "Llamar al equipo y al responsable de protección radiológica"
+          ],
+          "feedbackCorrect": "Ese es el orden de la lección: detenerte, avisar, despejar y llamar, sin demora. Personal capacitado se encarga de la limpieza y en el servicio rige su plan.",
+          "feedbackIncorrect": "Repasa el concepto: primero te detienes. Luego vienen las personas cercanas y el aviso completa la secuencia sin demora.",
+          "help": "Piensa en quién podría pisar ahí mientras llega la ayuda.",
+          "sourceIds": [
+            "vumc-emergencias-mn",
+            "iaea-srs-40",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada criterio de segregación de desechos con los grupos que separa.",
+          "pairs": [
+            {
+              "left": "Semivida física",
+              "right": "Corta o larga"
+            },
+            {
+              "left": "Forma física",
+              "right": "Sólidos, líquidos, ropa de cama"
+            },
+            {
+              "left": "Forma química",
+              "right": "Acuosa u orgánica"
+            },
+            {
+              "left": "Peligro del contenido",
+              "right": "Infeccioso o tóxico"
+            }
+          ],
+          "feedbackCorrect": "Exacto. Segregar así ayuda al servicio a controlar el almacenamiento y el tiempo de decaimiento de cada grupo.",
+          "feedbackIncorrect": "Repasa los cuatro criterios: tiempo, forma física, forma química y peligro del contenido. Relaciona cada uno con la palabra que corresponde.",
+          "help": "Piensa en qué aspecto del material observa cada criterio.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-residuos-saude-modulo-18"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, ves un pequeño charco transparente debajo del carrito en la sala de administración, junto a una jeringa caída. Un compañero estudiante camina hacia el carrito y la Sra. Marta, la paciente simulada, está sentada a dos pasos. Caio está en otra sala.",
+          "prompt": "¿Qué haces en primer lugar?",
+          "options": [
+            {
+              "label": "Cubres el charco con papel y lo limpias con guantes",
+              "correct": false,
+              "feedback": "Limpiar requiere formación y técnica, y no es tarea de un estudiante. Repasa la secuencia de la lección."
+            },
+            {
+              "label": "Tomas el monitor y mides solo antes de avisar a nadie",
+              "correct": false,
+              "feedback": "Medir sin avisar deja a las personas en el camino. Repasa quién debe enterarse primero."
+            },
+            {
+              "label": "Te detienes, avisas, alejas a las personas y llamas al equipo",
+              "correct": true,
+              "feedback": "Exacto. Las personas se mantienen lejos del punto, y el equipo y el responsable de protección radiológica asumen la medición y limpieza."
+            },
+            {
+              "label": "Recoges la jeringa y lo informas todo al final del turno",
+              "correct": false,
+              "feedback": "Tocar la jeringa es manipularla, y esperar deja abierto el riesgo. Revisa qué va primero."
+            }
+          ],
+          "help": "Mira primero quién está cerca antes de mirar el charco.",
+          "sourceIds": [
+            "vumc-emergencias-mn",
+            "iaea-srs-40",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Al final del turno simulado, encuentras una jeringa en una bolsa de basura común en el pasillo de salida. Nadie sabe si se usó ni con qué material. Un compañero estudiante sugiere resolverlo para que nadie tenga problemas.",
+          "prompt": "¿Qué haces con esta jeringa?",
+          "options": [
+            {
+              "label": "La dejas ahí, alejas a otros y avisas al responsable",
+              "correct": true,
+              "feedback": "Exacto. De dónde vino ese material y adónde va son decisiones del equipo y del responsable de protección radiológica, no tuyas."
+            },
+            {
+              "label": "La pasas al recipiente de desechos con unas pinzas",
+              "correct": false,
+              "feedback": "Parece cuidadoso, pero implica decidir el destino de un desecho por tu cuenta. Repasa a quién corresponde esa decisión."
+            },
+            {
+              "label": "Cierras la bolsa y la llevas a la basura común del servicio",
+              "correct": false,
+              "feedback": "Eso deja salir un posible desecho radiactivo del control del servicio. Revisa qué exige el servicio."
+            },
+            {
+              "label": "La dejas tal cual, pues una jeringa sin marca no es desecho",
+              "correct": false,
+              "feedback": "Sin saber qué es, no puedes descartarlo. Repasa qué hacer ante la duda."
+            }
+          ],
+          "help": "Piensa en quién controla qué entra y sale como desecho en el servicio.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-residuos-saude-modulo-18"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Las personas primero",
+        "body": "Ahora puedes actuar ante una sospecha de contaminación sin intentar resolverlo solo, y reconocer cómo se segregan, etiquetan y almacenan los desechos.",
+        "line": {
+          "speaker": "caio",
+          "text": "Avisar a tiempo nunca atrasa el turno. Una gota oculta sí lo hace."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un compañero estudiante pregunta cuándo se vigilan el cuerpo, la ropa y las superficies que puedan estar contaminadas. ¿Qué enseñó la lección?",
+          "options": [
+            {
+              "label": "Después de confirmar que hubo derrame",
+              "correct": false,
+              "feedback": "Esperar la confirmación dejaría fuera las revisiones rutinarias y las sospechas. Repasa cuándo se vigila."
+            },
+            {
+              "label": "Al final del año, al cerrar el informe",
+              "correct": false,
+              "feedback": "Un informe anual es otra cosa. Revisa de nuevo la rutina de vigilancia."
+            },
+            {
+              "label": "Cuando se cambia el dosímetro personal",
+              "correct": false,
+              "feedback": "El recambio es para el dosímetro personal, según el calendario del servicio. Repasa la vigilancia de cuerpo y superficies."
+            },
+            {
+              "label": "De forma rutinaria y ante cualquier sospecha",
+              "correct": true,
+              "feedback": "Exacto. La vigilancia es sistemática, según el calendario del servicio, y también se realiza ante cualquier sospecha, con registro."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "La etiqueta de un recipiente de desechos muestra el contenido y el radionúclido. ¿Qué otra información enseñada en esta lección debe figurar?",
+          "options": [
+            {
+              "label": "Fecha de almacenamiento y fecha prevista de liberación",
+              "correct": true,
+              "feedback": "Exacto. Las fechas permiten controlar el tiempo de almacenamiento hasta la liberación prevista."
+            },
+            {
+              "label": "Teléfono del proveedor de molibdeno-99 del servicio",
+              "correct": false,
+              "feedback": "Ese dato no figura entre los que identifican el recipiente. Repasa el final del concepto."
+            },
+            {
+              "label": "Marca de los guantes usados en el procedimiento",
+              "correct": false,
+              "feedback": "Los guantes pueden ser el contenido, pero la marca no importa. Revisa qué incluye la etiqueta."
+            },
+            {
+              "label": "Nombre del estudiante que presenció la eliminación",
+              "correct": false,
+              "feedback": "Ese dato no identifica al desecho. Repasa qué cambia con el tiempo en este material."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-residuos-saude-modulo-18"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: una gota donde no debe estar la limpia...",
+          "item": {
+            "prompt": "En una simulación, hay una gota en el suelo de la sala de administración. ¿Quién se encarga de la limpieza?",
+            "options": [
+              {
+                "label": "Quien la vio primero, para ahorrar tiempo",
+                "correct": false,
+                "feedback": "Verla primero no otorga formación. Repasa el papel de quien detecta la gota."
+              },
+              {
+                "label": "El equipo de limpieza general del edificio",
+                "correct": false,
+                "feedback": "Este material requiere personal capacitado en protección radiológica. Revisa el concepto."
+              },
+              {
+                "label": "El estudiante, con guantes desechables",
+                "correct": false,
+                "feedback": "Los guantes no sustituyen la formación ni la autorización. Repasa qué hace el estudiante."
+              },
+              {
+                "label": "Personal capacitado, con el responsable",
+                "correct": true,
+                "feedback": "Exacto. La limpieza y la verificación corresponden a personal capacitado, según el plan del servicio."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "who-residuos-saude-modulo-18",
+              "vumc-emergencias-mn",
+              "iaea-srs-40"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero estudiante dice: \"Este guante tocó tecnecio-99m, pero su semivida es corta. Puedo tirarlo a la basura común porque igual desaparecerá\". ¿Qué respalda la lección?",
+            "options": [
+              {
+                "label": "Está bien si espera seis horas primero",
+                "correct": false,
+                "feedback": "Una semivida no autoriza la liberación y la decisión no es suya. Repasa quién fija el tiempo de almacenamiento."
+              },
+              {
+                "label": "Está bien, pues semivida corta no requiere control",
+                "correct": false,
+                "feedback": "Una semivida corta es un criterio de segregación, no una exención de control. Revisa la lección."
+              },
+              {
+                "label": "La eliminación sigue el plan; avisa al equipo",
+                "correct": true,
+                "feedback": "Exacto. La segregación, el tiempo de almacenamiento y la liberación siguen el procedimiento del servicio, no una decisión individual."
+              },
+              {
+                "label": "Está bien si lo anota en su propia hoja",
+                "correct": false,
+                "feedback": "Anotarlo no hace correcta la eliminación. Repasa dónde se registran los desechos y quién es responsable."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "who-residuos-saude-modulo-18"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Sala con el charco al centro y flechas de alejamiento de las personas antes de que llegue el equipo",
+        "Etiqueta ficticia de recipiente de desechos con los campos enseñados"
+      ]
+    },
+    {
+      "id": "s-mn-05",
+      "code": "S-MN.05",
+      "title": "Preparación del paciente, indicaciones y posicionamiento",
+      "objective": "Hoy recopilarás datos de preparación del paciente, los pasarás al equipo y explicarás al paciente qué esperar durante el posicionamiento.",
+      "competency": "Recopilar y transmitir información de preparación sin juzgar la conducta.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recepción y sala de preparación del servicio",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Mi médico mencionó ayuno, pero tomé una pastilla con un sorbo de jugo. Y después voy a recoger a mi nieto. ¿Hay algún problema?"
+          },
+          {
+            "speaker": "duda",
+            "text": "No sé cómo responder a eso. Pero siento que tengo que decirle algo."
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué puedes hacer bien ahora mismo, sin responder en lugar del médico de medicina nuclear?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Escucha, anota, transmite",
+        "body": "El servicio instruye por escrito y verbalmente a pacientes, acompañantes y pacientes en lactancia. Ayudas a recopilar: embarazo conocido o posible, lactancia, medicamentos, vitaminas, productos herbales, alergias y enfermedad reciente. Secuencia: preguntar, anotar sin interpretar, pasar al equipo y esperar indicaciones. El equipo decide; el embarazo va al médico de medicina nuclear. La PET de cuerpo completo suele requerir horas de ayuno, solo agua, sin bebidas azucaradas ni calóricas, pues comer altera la distribución; pacientes con diabetes reciben indicaciones especiales. Se retiran joyas y accesorios porque pueden interferir; el paciente permanece quieto; la cámara se acerca mucho. El miedo a espacios cerrados se informa al profesional de imagen.",
+        "keyPoints": [
+          "Preguntar, anotar, pasar al equipo, esperar.",
+          "Embarazo, lactancia y ayuno: no juzgas.",
+          "Se retiran joyas, el paciente permanece quieto y el miedo se comunica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Del panorama general: después de recibir el radiofármaco, ¿dónde espera el paciente hasta el momento de la imagen?",
+          "options": [
+            {
+              "label": "En recepción, junto con las personas que esperan atención",
+              "correct": false,
+              "feedback": "Tras la administración, el paciente ya es una fuente. Repasa el espacio dedicado a pacientes inyectados."
+            },
+            {
+              "label": "En la sala de espera reservada para pacientes inyectados",
+              "correct": true,
+              "feedback": "Exacto. El servicio destina una sala de espera específica y señalizada para pacientes inyectados."
+            },
+            {
+              "label": "En el laboratorio, junto a las fuentes que están en uso",
+              "correct": false,
+              "feedback": "El laboratorio es para manipular y almacenar fuentes. Revisa dónde permanece el paciente."
+            },
+            {
+              "label": "En cualquier pasillo, sin un espacio definido para ello",
+              "correct": false,
+              "feedback": "El servicio dispone de un espacio dedicado para esa espera. Repasa qué sigue a la administración."
+            }
+          ],
+          "help": "Recuerda que tras la administración el paciente empieza a emitir radiación.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada indicación de preparación con el motivo o seguimiento enseñado.",
+          "pairs": [
+            {
+              "left": "Ayuno antes de PET de cuerpo completo",
+              "right": "Comer puede cambiar adónde va el material"
+            },
+            {
+              "left": "Beber solo agua durante la preparación",
+              "right": "Evita bebidas azucaradas o calóricas"
+            },
+            {
+              "left": "Paciente con diabetes",
+              "right": "Recibe indicaciones especiales del servicio"
+            },
+            {
+              "left": "Joyas y accesorios",
+              "right": "Pueden interferir y se retiran"
+            }
+          ],
+          "feedbackCorrect": "Exacto. Cada indicación tiene un motivo, y eso te ayuda a explicar lo que definió el equipo sin improvisar.",
+          "feedbackIncorrect": "Repasa el concepto: dos pares tratan sobre comida y bebida, uno sobre una condición de salud y otro sobre objetos en el cuerpo.",
+          "help": "Busca primero el par que trata sobre objetos en el cuerpo.",
+          "sourceIds": [
+            "radiologyinfo-pet-ct",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para recopilar la información de preparación en el orden enseñado en esta lección.",
+          "items": [
+            "Preguntar sobre embarazo, lactancia, medicamentos y alergias",
+            "Anotar lo que dijo el paciente, sin interpretar",
+            "Pasar la información al equipo responsable",
+            "Esperar las indicaciones del equipo antes de seguir"
+          ],
+          "feedbackCorrect": "Esa es la secuencia: el relato llega al equipo con las palabras del paciente y la decisión queda en manos de quien corresponde.",
+          "feedbackIncorrect": "Revisa de nuevo: el equipo solo puede decidir bien con lo anotado, y nada avanza antes de sus indicaciones.",
+          "help": "Piensa en quién necesita la información antes del siguiente paso.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La Sra. Marta, de 41 años, acude a una gammagrafía. Mientras revisas el formulario con ella, dice en voz baja: \"Tengo retraso menstrual, pero seguro son nervios. No se lo dije a nadie\". La administración está programada en diez minutos.",
+          "prompt": "¿Qué haces con lo que te contó?",
+          "options": [
+            {
+              "label": "La tranquilizas diciendo que la dosis es baja y sigues",
+              "correct": false,
+              "feedback": "Evaluar el riesgo no es tu función y dejaría al equipo sin saberlo. Repasa a quién va esta información."
+            },
+            {
+              "label": "Le pides que reprograme cuando esté segura del retraso",
+              "correct": false,
+              "feedback": "Reprogramar es decisión del equipo, no tuya. Revisa qué hacer con lo que dijo."
+            },
+            {
+              "label": "Preguntas la fecha y decides si el retraso parece relevante",
+              "correct": false,
+              "feedback": "Juzgar la probabilidad de embarazo no es función del estudiante. Repasa el orden enseñado."
+            },
+            {
+              "label": "Lo anotas, avisas al equipo y esperas indicaciones",
+              "correct": true,
+              "feedback": "Exacto. Un posible embarazo se informa al equipo antes de avanzar: justificar el procedimiento corresponde al médico de medicina nuclear, con consentimiento de la paciente."
+            }
+          ],
+          "help": "Piensa en quién debe saber esto antes de la administración.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Al salir, un paciente pregunta si hoy podrá cargar a su hijo de 2 años después del examen. ¿Cuál es la respuesta adecuada?",
+          "options": [
+            {
+              "label": "Sí, el material ya habrá salido de su cuerpo",
+              "correct": false,
+              "feedback": "La eliminación lleva horas o días, y esa respuesta pertenece al equipo. Repasa qué hacer con la pregunta."
+            },
+            {
+              "label": "Llevar la pregunta al equipo, que le dará indicaciones",
+              "correct": true,
+              "feedback": "Exacto. El servicio entrega indicaciones por escrito y de forma verbal, con especial atención a niños y mujeres embarazadas."
+            },
+            {
+              "label": "No, y debe evitar al niño durante todo un mes",
+              "correct": false,
+              "feedback": "Estarías inventando un plazo y una regla que la lección no dio. Revisa quién da las indicaciones."
+            },
+            {
+              "label": "Sugerirle que busque la respuesta en internet luego",
+              "correct": false,
+              "feedback": "Dar indicaciones es deber del servicio, no del paciente. Repasa de dónde provienen las indicaciones."
+            }
+          ],
+          "help": "Pregúntate quién tiene el deber de indicar las precauciones con familiares.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tú llevas la información",
+        "body": "Ahora puedes recopilar lo importante, pasarlo al equipo sin juzgar y explicar qué sentirá y hará el paciente durante la adquisición.",
+        "line": {
+          "speaker": "lia",
+          "text": "Nadie espera que sepas la respuesta. Esperan que la información no se pierda en el camino."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El Sr. Jorge, con PET programada a las 09:00, te comenta a las 08:00 que tomó café con azúcar a primera hora. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Le dices que un poco de azúcar no cambia nada",
+              "correct": false,
+              "feedback": "Esa valoración no te corresponde y una bebida calórica puede importar. Repasa el orden para recopilar información."
+            },
+            {
+              "label": "Cancelas el examen y lo reprogramas para mañana",
+              "correct": false,
+              "feedback": "Cancelar es decisión del equipo. Revisa qué sigue después de anotarlo."
+            },
+            {
+              "label": "Lo anotas y avisas primero al equipo",
+              "correct": true,
+              "feedback": "Exacto. Comer o beber algo calórico puede cambiar la distribución del material, y el equipo decide cómo proceder."
+            },
+            {
+              "label": "Pides esperar una hora sin decir nada al equipo",
+              "correct": false,
+              "feedback": "Ocultar lo que dijo deja al equipo sin esa información. Repasa el papel del estudiante."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-pet-ct"
+          ]
+        },
+        {
+          "prompt": "Durante la adquisición, la cámara baja muy cerca del rostro de un paciente y dice que siente falta de aire por miedo. ¿Cómo actúas en la simulación?",
+          "options": [
+            {
+              "label": "Le pides que aguante, porque ya casi termina",
+              "correct": false,
+              "feedback": "Minimizar el miedo deja sin aviso al profesional de imagen. Repasa a quién va esa información."
+            },
+            {
+              "label": "Alejas la cámara con tus propias manos",
+              "correct": false,
+              "feedback": "Operar el equipo no es tu tarea. Revisa quién conduce la adquisición."
+            },
+            {
+              "label": "Le dices que se levante y salga de la sala",
+              "correct": false,
+              "feedback": "Detener el examen por tu cuenta no es tu función. Repasa quién debe saber lo que siente."
+            },
+            {
+              "label": "Avisas ya al profesional de imagen y te quedas cerca",
+              "correct": true,
+              "feedback": "Exacto. Quien realiza el examen necesita saber sobre el miedo a espacios cerrados para acompañar al paciente y ajustar con el equipo."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: ante lactancia y embarazo, el estudiante recopila la información y...",
+          "item": {
+            "prompt": "Al completar el formulario, una paciente dice que está amamantando a su bebé de tres meses. ¿Cuál es tu parte?",
+            "options": [
+              {
+                "label": "Pasarlo al equipo, que le da indicaciones",
+                "correct": true,
+                "feedback": "Exacto. El servicio debe instruir por escrito y verbalmente a la paciente en lactancia antes, durante y después del procedimiento."
+              },
+              {
+                "label": "Indicarle cuántos días suspender la lactancia",
+                "correct": false,
+                "feedback": "Ese plazo no te corresponde darlo. Repasa quién instruye a la paciente en lactancia."
+              },
+              {
+                "label": "Decirle que extraiga y guarde leche ahora",
+                "correct": false,
+                "feedback": "Esa conversación corresponde al equipo médico. Revisa de nuevo cuál es tu parte."
+              },
+              {
+                "label": "No anotarlo, pues la lactancia no cambia nada",
+                "correct": false,
+                "feedback": "La lactancia es información que el equipo necesita. Repasa la lista de lo que se recopila."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014",
+              "radiologyinfo-medicina-nuclear"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El Sr. Jorge llega a su gammagrafía con reloj y una cadena de plata. Antes de entrar a la sala, ¿qué le explicas en la simulación?",
+            "options": [
+              {
+                "label": "Que el metal solo importa en resonancia magnética",
+                "correct": false,
+                "feedback": "La lección enseñó lo contrario para este examen. Repasa qué ocurre con joyas y accesorios."
+              },
+              {
+                "label": "Que puede dejarse todo si permanece bien quieto",
+                "correct": false,
+                "feedback": "Permanecer quieto es importante, pero no resuelve los accesorios. Revisa las indicaciones."
+              },
+              {
+                "label": "Que los accesorios se retiran porque pueden interferir",
+                "correct": true,
+                "feedback": "Exacto. Las joyas y accesorios suelen retirarse porque pueden interferir en el examen. Sigue el protocolo del servicio."
+              },
+              {
+                "label": "Que el examen deberá posponerse para otro día",
+                "correct": false,
+                "feedback": "Retirar un accesorio no requiere posponer nada. Repasa la parte de posicionamiento."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-medicina-nuclear"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Flujo con cuatro cuadros: preguntar, anotar, pasar al equipo, esperar",
+        "Tarjeta ficticia de preparación con los campos que el estudiante ayuda a recopilar"
+      ]
+    },
+    {
+      "id": "s-mn-06",
+      "code": "S-MN.06",
+      "title": "Gammagrafía, SPECT y calidad",
+      "objective": "Hoy explicarás para qué sirve cada prueba, cuándo la prevé el programa del servicio y qué hacer si un resultado sale fuera de tolerancia.",
+      "competency": "Asociar pruebas de calidad con su finalidad y momento según el programa del servicio, y detenerte y avisar ante fallos.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de imagen, antes del primer paciente",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "En este servicio, la prueba diaria va antes de la agenda. Lo primero aquí es probar la cámara."
+          },
+          {
+            "speaker": "duda",
+            "text": "Pero la prueba salió bien ayer. ¿Qué pudo haber cambiado desde ayer?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. Cada prueba responde una pregunta. Y si la respuesta sale mal, ¿qué haces con ella?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada prueba, una pregunta",
+        "body": "En SPECT, a diferencia de la imagen planar, los cabezales giran, recogen proyecciones en muchos ángulos y el equipo reconstruye en 3D. El programa del servicio define cuándo hacer cada prueba, y cada una tiene su pregunta. Uniformidad de bajas cuentas: ¿responde igual todo el campo? Ventana de energía: ¿está centrada para cada radionúclido? Radiación de fondo: ¿cuáles son las cuentas? Centro de rotación: ¿está alineado el giro SPECT? El calibrador de dosis también se prueba, por ejemplo en repetibilidad. Fuera de tolerancia, no ajustes: detente, registra y avisa al equipo y al responsable de protección radiológica. Tras una reparación, el físico médico define qué pruebas repetir.",
+        "keyPoints": [
+          "SPECT: proyecciones en muchos ángulos, reconstruidas en 3D.",
+          "Cada prueba responde una pregunta; el programa del servicio define cuándo hacerla.",
+          "Fuera de tolerancia: detenerte, registrar, avisar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección de detección: ¿qué hace la ventana de energía en la gammacámara?",
+          "options": [
+            {
+              "label": "Ajusta el brillo de la imagen en pantalla",
+              "correct": false,
+              "feedback": "El nombre confunde: no es un ajuste de pantalla. Repasa la cadena de detección."
+            },
+            {
+              "label": "Limita el ángulo de entrada de los fotones",
+              "correct": false,
+              "feedback": "El ángulo es función del colimador. Revisa qué selecciona la ventana."
+            },
+            {
+              "label": "Gira los cabezales alrededor del paciente",
+              "correct": false,
+              "feedback": "El giro es el movimiento del equipo en SPECT. Repasa la función de la ventana."
+            },
+            {
+              "label": "Rechaza los fotones que perdieron energía",
+              "correct": true,
+              "feedback": "Exacto. Selecciona el rango correcto y elimina fotones dispersados. Hoy verás cómo se prueba."
+            }
+          ],
+          "help": "Recuerda qué le ocurre a un fotón que sufrió dispersión.",
+          "sourceIds": [
+            "peterson-detectores-spect"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "¿Qué hace la SPECT que no hace una gammagrafía planar fija en un solo ángulo?",
+          "options": [
+            {
+              "label": "Reconstruye en 3D desde muchos ángulos",
+              "correct": true,
+              "feedback": "Exacto. Los cabezales giran, recogen proyecciones y el equipo reconstruye la distribución en tres dimensiones."
+            },
+            {
+              "label": "Emite un haz que atraviesa al paciente",
+              "correct": false,
+              "feedback": "La cámara sigue solo detectando, incluso al girar. Repasa qué emite."
+            },
+            {
+              "label": "Prescinde del radiofármaco usando solo el giro",
+              "correct": false,
+              "feedback": "Sin material en el cuerpo no hay señal que detectar. Revisa de dónde proviene la imagen."
+            },
+            {
+              "label": "Elimina el colimador y toda la cadena de señal",
+              "correct": false,
+              "feedback": "La cadena es la misma; lo que cambia es recoger desde muchos ángulos. Repasa el concepto."
+            }
+          ],
+          "help": "Compara lo que hace el cabezal detector en cada caso.",
+          "sourceIds": [
+            "peterson-detectores-spect",
+            "nibib-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada prueba de calidad con la pregunta que responde.",
+          "pairs": [
+            {
+              "left": "Uniformidad",
+              "right": "¿Es igual la respuesta en todo el campo de visión?"
+            },
+            {
+              "left": "Ventana de energía",
+              "right": "¿Está centrada para el radionúclido en uso?"
+            },
+            {
+              "left": "Radiación de fondo",
+              "right": "¿Cuáles son las cuentas de la sala?"
+            },
+            {
+              "left": "Centro de rotación",
+              "right": "¿Está alineado el giro de SPECT?"
+            }
+          ],
+          "feedbackCorrect": "Exacto. Conocer la pregunta de cada prueba te ayuda a entender qué indica un resultado anómalo.",
+          "feedbackIncorrect": "Repasa el concepto: lee el nombre de la prueba y busca la pregunta con la misma idea: campo, energía, sala o giro.",
+          "help": "Una de las pruebas solo tiene sentido para un equipo que gira. Empieza por esa.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Antes del primer paciente en la simulación, la pantalla de la prueba de uniformidad muestra un resultado fuera de la tolerancia anotada en la hoja de registro. Caio salió a atender una llamada y recepción ya avisó que la agenda va atrasada. Un compañero menciona que ayer salió bien.",
+          "prompt": "¿Qué haces con este resultado?",
+          "options": [
+            {
+              "label": "Repites la prueba hasta que pase y anotas solo la última",
+              "correct": false,
+              "feedback": "Guardar solo el mejor resultado borra lo que el equipo necesita ver. Repasa qué hacer cuando una prueba falla."
+            },
+            {
+              "label": "Ajustas el valor de referencia para aceptar el de hoy",
+              "correct": false,
+              "feedback": "Cambiar la referencia oculta el fallo y no es tu decisión. Revisa qué debes hacer."
+            },
+            {
+              "label": "Te detienes, registras lo visto y avisas al equipo ahora",
+              "correct": true,
+              "feedback": "Exacto. El resultado queda tal como apareció, y el equipo y el responsable de protección radiológica deciden los siguientes pasos."
+            },
+            {
+              "label": "Sigues con la agenda, porque el resultado de ayer aún vale",
+              "correct": false,
+              "feedback": "El resultado de ayer no garantiza el estado de hoy. Repasa qué hacer ante una prueba fallida."
+            }
+          ],
+          "help": "Piensa en quién debe conocer el resultado antes de iniciar la agenda.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En el laboratorio simulado, la hoja de registro del calibrador de dosis indica una tolerancia de repetibilidad de más o menos 5 %. La lectura de hoy con la fuente de referencia quedó fuera de ese rango. Acompañas al compañero encargado, quien salió unos minutos.",
+          "prompt": "¿Cuál es la conducta correcta?",
+          "options": [
+            {
+              "label": "Corriges la cuenta mentalmente y sigues usándolo",
+              "correct": false,
+              "feedback": "Compensar por tu cuenta oculta el problema. Repasa qué hacer ante un resultado fuera de tolerancia."
+            },
+            {
+              "label": "Anotas el valor más cercano al rango para evitar atrasos",
+              "correct": false,
+              "feedback": "Eso altera el registro, y el registro debe mostrar lo ocurrido. Revisa la conducta."
+            },
+            {
+              "label": "Usas otro calibrador sin avisarle a nadie del servicio",
+              "correct": false,
+              "feedback": "El problema seguiría ahí para el próximo uso. Repasa quién debe enterarse."
+            },
+            {
+              "label": "No lo usas; avisas al compañero y al responsable",
+              "correct": true,
+              "feedback": "Exacto. La regla es la misma para todo equipo: fuera de tolerancia, detenerte, registrar lo visto y avisar."
+            }
+          ],
+          "help": "Compara esta situación con lo que harías con la gammacámara.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Las pruebas son para escucharlas",
+        "body": "Ahora puedes decir qué pregunta cada prueba, cuándo la exige el programa del servicio y qué hacer cuando la respuesta sale mal: detenerte, registrar y avisar.",
+        "line": {
+          "speaker": "caio",
+          "text": "Una prueba fuera de rango es el equipo avisándonos. Escuchamos y lo transmitimos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué no puede omitirse la prueba de uniformidad de hoy porque la de ayer salió bien?",
+          "options": [
+            {
+              "label": "Muestra el estado de hoy; el programa del servicio fija cuándo",
+              "correct": true,
+              "feedback": "Exacto. La prueba verifica el estado del equipo en ese momento, y el programa de garantía de calidad define cuándo realizarla."
+            },
+            {
+              "label": "El resultado de ayer sirve mientras nadie se queje del examen",
+              "correct": false,
+              "feedback": "El resultado de ayer no dice nada sobre el equipo hoy. Repasa qué verifica la prueba."
+            },
+            {
+              "label": "Cada profesional de imagen de turno decide solo qué probar",
+              "correct": false,
+              "feedback": "Cuándo probar no queda a criterio individual de cada profesional de imagen. Revisa quién lo define."
+            },
+            {
+              "label": "Repetir la prueba solo atrasa la agenda del día",
+              "correct": false,
+              "feedback": "Un atraso de agenda no dispensa una prueba. Repasa qué protege esa verificación."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        },
+        {
+          "prompt": "Tras una reparación de la cámara, ¿quién determina qué pruebas pertinentes deben hacerse antes de volver al uso rutinario?",
+          "options": [
+            {
+              "label": "El estudiante que acompañó al servicio técnico",
+              "correct": false,
+              "feedback": "Esa decisión no corresponde al estudiante. Repasa el final del concepto."
+            },
+            {
+              "label": "La recepción, según lo llena que esté la agenda",
+              "correct": false,
+              "feedback": "La agenda no define pruebas. Revisa quién es responsable de la calidad y protección."
+            },
+            {
+              "label": "El físico médico, según el programa del servicio",
+              "correct": true,
+              "feedback": "Exacto. Tras una reparación o sospecha de fallo, el físico médico determina las pruebas pertinentes según el programa de calidad."
+            },
+            {
+              "label": "El fabricante, sin informar nada al servicio",
+              "correct": false,
+              "feedback": "El fabricante orienta, pero la decisión recae en alguien del servicio. Repasa quién responde allí."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-srs-40"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: no ajustamos un resultado fuera de tolerancia; nos detenemos, registramos y...",
+          "item": {
+            "prompt": "En la simulación, la prueba diaria de ventana de energía sale fuera de rango. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Avisas al equipo y al responsable de protección",
+                "correct": true,
+                "feedback": "Exacto. Después de detenerte y registrar lo visto, la información pasa a quienes deciden."
+              },
+              {
+                "label": "Cambias el rango en pantalla para que apruebe",
+                "correct": false,
+                "feedback": "Cambiar el rango oculta el fallo. Repasa la frase inicial."
+              },
+              {
+                "label": "Lo ignoras, pues otra prueba sí aprobó hoy",
+                "correct": false,
+                "feedback": "Cada prueba responde una pregunta distinta. Revisa la regla de nuevo."
+              },
+              {
+                "label": "Esperas a que termine la agenda para comentarlo",
+                "correct": false,
+                "feedback": "La información debe llegar antes de los exámenes. Repasa qué sigue tras detenerte."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-srs-40"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Hoy el servicio usará un radionúclido diferente al habitual. ¿Qué debe verificar la prueba de ventana de energía en este caso?",
+            "options": [
+              {
+                "label": "Si el paciente lleva más horas de ayuno",
+                "correct": false,
+                "feedback": "El ayuno es preparación del paciente, no una prueba del equipo. Repasa la pregunta de esta prueba."
+              },
+              {
+                "label": "Si el colimador en uso no tiene daños",
+                "correct": false,
+                "feedback": "Los daños del colimador tienen su propia revisión. Revisa a qué apunta la palabra energía."
+              },
+              {
+                "label": "Si la sala tiene menor radiación de fondo",
+                "correct": false,
+                "feedback": "La radiación de fondo es otra prueba con otra pregunta. Repasa la función de la ventana."
+              },
+              {
+                "label": "Si la ventana está centrada para este material",
+                "correct": true,
+                "feedback": "Exacto. La ventana se verifica para cada radionúclido empleado en la rutina."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-srs-40"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Comparación entre planar, con un cabezal fijo, y SPECT, con cabezales girando",
+        "Cuadro de pruebas de calidad con la pregunta que responde cada una"
+      ]
+    },
+    {
+      "id": "s-mn-07",
+      "code": "S-MN.07",
+      "title": "PET/TC y SPECT/TC",
+      "objective": "Hoy explicarás qué hace la TC en los exámenes híbridos y reconocerás qué puede desalinear las dos series.",
+      "competency": "Explicar el papel de la TC en el examen híbrido y avisar al equipo sobre lo que puede perjudicarlo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de PET/TC, durante la preparación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si la PET ya muestra la señal, ¿por qué hacer una TC junto con ella? ¿No es radiación extra sin motivo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Sin ella, esta imagen no tendría dónde apoyarse. Y mira la sala de captación: quien lleva media hora ahí apenas habla o se mueve."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Dos preguntas para hoy: ¿qué hace la TC aquí y qué ocurre si las dos series no se alinean?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dos series, una alineación",
+        "body": "En PET, cada positrón encuentra un electrón; se aniquilan y producen dos fotones gamma en direcciones opuestas, registrados por los detectores. En exámenes híbridos, la TC cumple dos funciones: corrección de atenuación y localización anatómica. Ambas series deben coincidir: el servicio verifica el corregistro. La respiración puede desalinearlas; el metal (implante, marcapasos o catéter de quimioterapia) puede causar artefactos en la corrección. En PET con FDG suele haber reposo de 30 a 60 minutos sin moverse ni hablar; la TC dura menos de 2 minutos y la PET, 20 a 30. Los brazos elevados reducen el truncamiento cuando el cuerpo excede el campo menor de la TC.",
+        "keyPoints": [
+          "La TC corrige la atenuación y sitúa la señal en la anatomía.",
+          "La respiración y el metal pueden alterar el examen híbrido.",
+          "¿Viste desalineación o supiste de un metal? Avisa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué recogen los cabezales de SPECT al girar alrededor del paciente?",
+          "options": [
+            {
+              "label": "Proyecciones desde muchos ángulos",
+              "correct": true,
+              "feedback": "Exacto. Luego el equipo las reconstruye en 3D. Hoy una TC se suma a esa misma sesión."
+            },
+            {
+              "label": "Imágenes de TC del propio paciente",
+              "correct": false,
+              "feedback": "La TC es otra modalidad; el detector de SPECT registra lo que emite el material. Repasa qué permite obtener el giro."
+            },
+            {
+              "label": "Rayos X salidos del propio cristal",
+              "correct": false,
+              "feedback": "El cristal no emite rayos X. Revisa qué llega hasta él."
+            },
+            {
+              "label": "Nuevas dosis de radiofármaco",
+              "correct": false,
+              "feedback": "La cámara no administra nada. Repasa el papel del giro en SPECT."
+            }
+          ],
+          "help": "Recuerda qué necesita el equipo para reconstruir un volumen.",
+          "sourceIds": [
+            "peterson-detectores-spect"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena lo que ocurre antes de que la PET registre un evento, en el orden enseñado en esta lección.",
+          "items": [
+            "El radionúclido emite un positrón",
+            "El positrón se encuentra con un electrón",
+            "Ambos se aniquilan",
+            "Dos fotones gamma viajan en direcciones opuestas",
+            "Los detectores registran ambos fotones"
+          ],
+          "feedbackCorrect": "Ese es el camino: del positrón a la aniquilación, y de ahí a los dos fotones que registran los detectores.",
+          "feedbackIncorrect": "Revisa de nuevo: sin encuentro con el electrón no hay aniquilación, y sin ella no hay par de fotones.",
+          "help": "Lo que detecta la PET no es el positrón en sí.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "wna-radioisotopos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término de examen híbrido con su significado.",
+          "pairs": [
+            {
+              "left": "Corrección de atenuación",
+              "right": "La TC da la base para ajustar la señal de PET o SPECT"
+            },
+            {
+              "left": "Localización anatómica",
+              "right": "Sitúa la señal en las estructuras vistas en la TC"
+            },
+            {
+              "left": "Corregistro",
+              "right": "Coincidencia entre las imágenes de ambas modalidades"
+            },
+            {
+              "left": "Truncamiento",
+              "right": "Parte del cuerpo queda fuera del campo menor de la TC"
+            }
+          ],
+          "feedbackCorrect": "Exacto. Dos términos son funciones de la TC; los otros dos tratan sobre cómo encajan o no ambas series.",
+          "feedbackIncorrect": "Repasa el concepto: separa lo que hace la TC de lo que puede fallar al superponer las series.",
+          "help": "Uno de los términos solo aparece cuando el cuerpo no cabe en el campo.",
+          "sourceIds": [
+            "pettinato-artefatos-pet-ct",
+            "willowson-spect-ct",
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El Sr. Jorge ya está acostado para la PET/TC simulada. Mientras acomodas la sábana, dice: \"Ah, y tengo un marcapasos desde hace dos años. Creo que olvidé mencionarlo\". El formulario no dice nada y Caio está en la sala de control.",
+          "prompt": "¿Qué haces con esta información?",
+          "options": [
+            {
+              "label": "Sigues adelante, pues el metal solo importa en RM",
+              "correct": false,
+              "feedback": "El metal también puede importar aquí: puede afectar la TC y la corrección de atenuación. Repasa el concepto."
+            },
+            {
+              "label": "Lo anotas para que el equipo lo lea tras adquirir",
+              "correct": false,
+              "feedback": "Después de la adquisición, la información ya no ayuda en la preparación. Repasa cuándo debe saberlo el equipo."
+            },
+            {
+              "label": "Avisas a Caio ahora, antes de iniciar la adquisición",
+              "correct": true,
+              "feedback": "Exacto. Un marcapasos es información que el equipo necesita de antemano, y la decisión sobre cómo proceder es suya."
+            },
+            {
+              "label": "Preguntas el modelo y decides si el metal importa",
+              "correct": false,
+              "feedback": "Juzgar el tamaño del metal no es tu decisión. Revisa a quién va esa información."
+            }
+          ],
+          "help": "Pregúntate quién necesita esta información y hasta cuándo aún puede ayudar.",
+          "sourceIds": [
+            "pettinato-artefatos-pet-ct",
+            "radiologyinfo-pet-ct"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una pantalla simulada de SPECT/TC, notas que la serie de SPECT parece desplazada respecto a la TC. El paciente ficticio ya bajó de la mesa y va hacia el vestidor. No tienes forma de saber la causa.",
+          "prompt": "¿Cuál es la conducta correcta?",
+          "options": [
+            {
+              "label": "Arrastras la serie en pantalla hasta alinear ambas",
+              "correct": false,
+              "feedback": "Mover la serie oculta lo ocurrido y no es tu tarea. Repasa qué hacer ante la duda."
+            },
+            {
+              "label": "Describes lo visto y avisas al equipo de inmediato",
+              "correct": true,
+              "feedback": "Exacto. El equipo evalúa la causa y decide el siguiente paso, incluso mientras el paciente aún está cerca."
+            },
+            {
+              "label": "Le dices al paciente que falló y debe repetirse",
+              "correct": false,
+              "feedback": "Comunicar resultados o repeticiones no es tu función. Revisa quién decide."
+            },
+            {
+              "label": "Borras la serie y preparas una nueva adquisición",
+              "correct": false,
+              "feedback": "Borrar destruye la evidencia y repetir un examen es decisión del equipo. Repasa la conducta."
+            }
+          ],
+          "help": "Recuerda que no necesitas conocer la causa para actuar bien.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Dos series, una historia",
+        "body": "Ahora puedes explicar por qué la TC acompaña a la PET o la SPECT, qué puede desalinear las series y qué llevar al equipo sin intentar corregirlo en pantalla.",
+        "line": {
+          "speaker": "pixel",
+          "text": "En un examen híbrido, la TC trabaja para la otra serie: corrige y localiza."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué preocupa la respiración del paciente a quien apoya en un examen de PET/TC?",
+          "options": [
+            {
+              "label": "Hace que el radiofármaco salga por los pulmones",
+              "correct": false,
+              "feedback": "La respiración no elimina el material del cuerpo de ese modo. Repasa qué cambia entre las dos series."
+            },
+            {
+              "label": "Detiene al instante el giro del tubo de la TC",
+              "correct": false,
+              "feedback": "La respiración no actúa sobre el tubo. Revisa qué puede provocar desalineación."
+            },
+            {
+              "label": "Reduce a la mitad la energía de los fotones",
+              "correct": false,
+              "feedback": "La energía no cambia con la respiración. Repasa qué altera entre las dos series."
+            },
+            {
+              "label": "Puede desalinear las dos series del examen",
+              "correct": true,
+              "feedback": "Exacto. El movimiento respiratorio puede causar desalineación entre los cortes de TC y PET."
+            }
+          ],
+          "sourceIds": [
+            "pettinato-artefatos-pet-ct"
+          ]
+        },
+        {
+          "prompt": "El campo de la TC es menor que el de la PET. ¿Por qué el paciente suele mantener los brazos elevados en PET/TC?",
+          "options": [
+            {
+              "label": "Para acortar la espera de captación",
+              "correct": false,
+              "feedback": "La posición de los brazos no cambia ese tiempo. Repasa qué causa el campo menor de la TC."
+            },
+            {
+              "label": "Para reducir el truncamiento en la imagen",
+              "correct": true,
+              "feedback": "Exacto. Con los brazos elevados, menos partes del cuerpo quedan fuera del campo menor de la TC. El protocolo del servicio define la posición."
+            },
+            {
+              "label": "Para bajar la radiación de fondo de la sala",
+              "correct": false,
+              "feedback": "La radiación de fondo no depende de los brazos del paciente. Revisa qué limita el campo."
+            },
+            {
+              "label": "Para que el material salga antes del cuerpo",
+              "correct": false,
+              "feedback": "La postura no acelera la eliminación. Repasa qué puede quedar fuera del campo."
+            }
+          ],
+          "sourceIds": [
+            "pettinato-artefatos-pet-ct"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la aniquilación, los dos fotones salen en...",
+          "item": {
+            "prompt": "¿Cómo salen los dos fotones gamma tras la aniquilación del positrón y el electrón?",
+            "options": [
+              {
+                "label": "En la misma dirección, uno detrás del otro",
+                "correct": false,
+                "feedback": "No viajan juntos. Repasa la frase inicial."
+              },
+              {
+                "label": "En direcciones opuestas, al mismo tiempo",
+                "correct": true,
+                "feedback": "Exacto. El par sale en direcciones opuestas y los detectores de PET registran esos fotones."
+              },
+              {
+                "label": "En ángulo recto, uno hacia cada costado",
+                "correct": false,
+                "feedback": "La lección describe otra geometría. Revisa el concepto de nuevo."
+              },
+              {
+                "label": "En cualquier dirección, sin relación entre sí",
+                "correct": false,
+                "feedback": "Sí existe relación entre ambos. Repasa el paso de aniquilación."
+              }
+            ],
+            "sourceIds": [
+              "nibib-medicina-nuclear"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero pregunta para qué sirve la TC en SPECT/TC, si la gammagrafía sola también produce imágenes. ¿Qué respondes?",
+            "options": [
+              {
+                "label": "Sirve para administrar el material radiactivo",
+                "correct": false,
+                "feedback": "La TC no administra nada. Repasa sus dos funciones en el examen híbrido."
+              },
+              {
+                "label": "Sirve para girar los cabezales de la SPECT",
+                "correct": false,
+                "feedback": "El giro pertenece al propio equipo de SPECT. Revisa qué aporta la TC."
+              },
+              {
+                "label": "Corrige la atenuación y localiza la señal",
+                "correct": true,
+                "feedback": "Exacto. La TC da la base para corregir la atenuación y sitúa la señal en la anatomía."
+              },
+              {
+                "label": "Sustituye por completo a la SPECT",
+                "correct": false,
+                "feedback": "Ambas series trabajan juntas. Repasa por qué deben alinearse."
+              }
+            ],
+            "sourceIds": [
+              "willowson-spect-ct"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Aniquilación en el centro de un anillo de detectores, con dos fotones en direcciones opuestas",
+        "Dos capas, TC y PET, alineadas y desalineadas, sin hallazgo clínico representado"
+      ]
+    },
+    {
+      "id": "s-mn-08",
+      "code": "S-MN.08",
+      "title": "Trazabilidad: encontrar el fallo",
+      "objective": "Hoy compararás registros ficticios, localizarás el paso en que falló el proceso y llevarás el hallazgo al equipo.",
+      "competency": "Localizar fallos de proceso en registros ficticios y llevarlos al equipo sin corregir.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Mesa de registros del servicio simulado",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy no verás pacientes. Leerás dos registros ficticios y me dirás dónde se rompió el recorrido."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si encuentro un campo en blanco? ¿No puedo llenar lo que habría correspondido?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Un registro dice lo que ocurrió, no lo que debió ocurrir. Quédate con esa diferencia."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada paso deja rastro",
+        "body": "Cada paso deja registro, en orden: inspección del paquete; pruebas de calidad de la cámara (fecha, resultado y responsable); control de calidad del radiofármaco antes de administrar; actividad prescrita y administrada con identificación; desechos con fechas y firma. Para hallar el fallo, busca el primer paso sin registro, fuera de orden o discordante. Ante sospecha de paciente u órgano equivocado o actividad distinta de la prescrita, no corrijas nada: descríbelo y avisa al equipo y al responsable de protección radiológica. La dirección y el equipo investigan, documentan e informan al paciente y al médico; un evento significativo va a la autoridad reguladora según las normas locales.",
+        "keyPoints": [
+          "Un registro dice lo que ocurrió, no lo que debió ocurrir.",
+          "Busca el primer paso sin registro, fuera de orden o discordante.",
+          "El estudiante lo señala; los responsables investigan y documentan."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección sobre el recorrido: ¿qué verificación realiza el profesional autorizado justo antes de administrar el radiofármaco?",
+          "options": [
+            {
+              "label": "Colimador, cristal y tubos fotomultiplicadores",
+              "correct": false,
+              "feedback": "Esos son componentes de la cámara. Repasa el paso que va justo antes de administrar."
+            },
+            {
+              "label": "Hora de recepción y tipo de acompañante",
+              "correct": false,
+              "feedback": "Esos datos no aseguran que el material correcto vaya a la persona correcta. Revisa el recorrido."
+            },
+            {
+              "label": "Control de calidad, prescripción e identidad",
+              "correct": true,
+              "feedback": "Exacto. Es la verificación que vincula el material, la prescripción y la persona. Hoy la buscarás en los registros."
+            },
+            {
+              "label": "Ubicación de desechos, fechas y firma de cierre",
+              "correct": false,
+              "feedback": "Ese es el registro de desechos, al final del recorrido. Repasa qué va antes de la administración."
+            }
+          ],
+          "help": "Piensa en qué debe ser correcto sobre el material y sobre la persona.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los registros del flujo de trabajo en el orden enseñado en esta lección.",
+          "items": [
+            "Inspección del paquete",
+            "Pruebas de calidad de la cámara",
+            "Control de calidad del radiofármaco",
+            "Actividad prescrita y administrada, con identificación",
+            "Desechos, con fechas y firma"
+          ],
+          "feedbackCorrect": "Ese es el orden de la lección: desde el material que llega hasta los desechos almacenados. Leer en este orden te ayuda a hallar la primera ruptura.",
+          "feedbackIncorrect": "Repasa el concepto: empieza con lo que llega al servicio y termina con lo que sobra. El paciente aparece tras las verificaciones.",
+          "help": "Pregúntate qué debe quedar registrado antes de que ocurra cualquier administración.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Compara los hallazgos en los registros ficticios y relaciona cada uno con el paso donde falló el registro.",
+          "pairs": [
+            {
+              "left": "Caja abollada, sin anotación alguna",
+              "right": "Inspección del paquete"
+            },
+            {
+              "left": "Uniformidad de hoy sin fecha ni responsable",
+              "right": "Pruebas de calidad de la cámara"
+            },
+            {
+              "left": "Actividad administrada en blanco",
+              "right": "Registro de administración"
+            },
+            {
+              "left": "Recipiente sin fecha de almacenamiento",
+              "right": "Registro de desechos"
+            }
+          ],
+          "feedbackCorrect": "Exacto. Nombrar el paso hace útil el aviso: el equipo sabe exactamente dónde mirar.",
+          "feedbackIncorrect": "Repasa el concepto: lee el hallazgo y pregúntate en qué punto del recorrido debió registrarse ese dato.",
+          "help": "Busca en el hallazgo la palabra que apunta al momento del recorrido.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En un registro ficticio, la jeringa figura a nombre de la Sra. Marta, pero el paciente que acaba de salir de la sala de administración lleva una pulsera con otro nombre. En la misma hoja hay un campo en blanco donde podría corregirse el nombre. Duda te mira.",
+          "prompt": "¿Qué hacen ustedes ahora?",
+          "options": [
+            {
+              "label": "Cambian el nombre en el registro para que coincida",
+              "correct": false,
+              "feedback": "Corregirlo por su cuenta borra el rastro de un evento potencialmente grave. Repasa qué hace el estudiante."
+            },
+            {
+              "label": "Se detienen, lo describen y llaman al equipo y responsable",
+              "correct": true,
+              "feedback": "Exacto. Una sospecha de paciente equivocado la investigan los responsables del servicio, y el registro queda tal como está."
+            },
+            {
+              "label": "Buscan al paciente y le piden volver para verificar",
+              "correct": false,
+              "feedback": "Abordar así al paciente por su cuenta pasa por encima del equipo. Revisa quién toma el mando."
+            },
+            {
+              "label": "Esperan al fin del turno, pues quizá solo sea confusión",
+              "correct": false,
+              "feedback": "Un paciente equivocado es un fallo que requiere respuesta inmediata. Repasa la conducta de la lección."
+            }
+          ],
+          "help": "Piensa en qué ocurre con la investigación si el documento cambia antes de empezar.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Dos registros ficticios están lado a lado. Registro A: control de calidad del radiofármaco registrado a las 07:50 y administración a las 08:20. Registro B: administración a las 08:10 y control de calidad del radiofármaco registrado a las 09:00. Ambos tienen identificación y actividad completos.",
+          "prompt": "¿Qué registro muestra el fallo de proceso y qué haces?",
+          "options": [
+            {
+              "label": "Registro A: 30 minutos es mucho; rehaces las horas",
+              "correct": false,
+              "feedback": "El problema no es la diferencia de horas, y rehacer horas altera un registro. Repasa el orden enseñado."
+            },
+            {
+              "label": "Ambos: no se registran horas; las borras",
+              "correct": false,
+              "feedback": "La hora es parte del rastro y borrar nunca es la respuesta. Revisa qué comparar."
+            },
+            {
+              "label": "Ninguno: basta con tener ambos datos en la hoja",
+              "correct": false,
+              "feedback": "Tener ambos datos no basta: aquí el orden importa. Repasa qué va antes de la administración."
+            },
+            {
+              "label": "Registro B: control tras administrar; avisas al equipo",
+              "correct": true,
+              "feedback": "Exacto. El control de calidad debe hacerse y registrarse antes de administrar. Señalas el hallazgo sin tocar el documento."
+            }
+          ],
+          "help": "Lee las horas en ambos registros y compáralas con el orden enseñado.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Quien lo señala también protege",
+        "body": "Ahora puedes leer un registro en el orden del recorrido, encontrar el primer fallo y llevar el hallazgo al equipo sin cambiar nada de lo escrito.",
+        "line": {
+          "speaker": "lia",
+          "text": "Encontrar la ruptura es trabajo de quien presta atención. Arreglar el papel no lo es."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un registro ficticio hay prescripción e identificación, pero la actividad administrada está en blanco y el examen ya terminó. ¿Cuál es la conducta correcta?",
+          "options": [
+            {
+              "label": "Señalar el campo vacío al equipo y no llenarlo",
+              "correct": true,
+              "feedback": "Exacto. El vacío es información para el equipo, y quien responde por el registro decide qué hacer con él."
+            },
+            {
+              "label": "Copiar el valor prescrito para cerrar el registro",
+              "correct": false,
+              "feedback": "Prescrito y administrado son datos distintos, y copiar inventa un registro. Repasa qué dice el registro."
+            },
+            {
+              "label": "Estimar el valor y anotarlo a lápiz hasta revisar",
+              "correct": false,
+              "feedback": "Estimar también es rellenarlo por tu cuenta. Revisa de nuevo cuál es tu parte."
+            },
+            {
+              "label": "Dejarlo así, pues los registros no son tarea tuya",
+              "correct": false,
+              "feedback": "No lo llenas, pero tampoco lo ignoras. Repasa quién debe saber sobre ese vacío."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "Cuando una exposición médica difiere de lo previsto, ¿quién es responsable de la investigación según la lección?",
+          "options": [
+            {
+              "label": "El transportista que entregó el material",
+              "correct": false,
+              "feedback": "El transportista solo maneja el paquete. Repasa quién responde dentro del servicio."
+            },
+            {
+              "label": "El estudiante que encontró la discrepancia",
+              "correct": false,
+              "feedback": "Tu papel es señalarla. Revisa quién investiga."
+            },
+            {
+              "label": "La dirección del servicio y el equipo",
+              "correct": true,
+              "feedback": "Exacto. Ellos investigan, documentan, previenen la repetición e informan al paciente y al médico."
+            },
+            {
+              "label": "La recepción, al confirmar la agenda del día",
+              "correct": false,
+              "feedback": "La recepción no investiga eventos. Repasa el final del concepto."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando falta un registro, el estudiante no lo llena; en su lugar...",
+          "item": {
+            "prompt": "En un registro ficticio falta la vigilancia de superficies de hoy. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Escribes \"sin contaminación\" para ponerlo al día",
+                "correct": false,
+                "feedback": "Eso inventa un resultado. Repasa la frase inicial."
+              },
+              {
+                "label": "Copias el resultado de ayer en la casilla de hoy",
+                "correct": false,
+                "feedback": "El resultado de ayer no dice nada sobre hoy. Revisa qué debe mostrar el registro."
+              },
+              {
+                "label": "Haces la medición tú mismo y llenas el campo",
+                "correct": false,
+                "feedback": "Medir y registrar corresponde a quien fue designado. Repasa tu papel."
+              },
+              {
+                "label": "Señalas el vacío al equipo y no llenas nada",
+                "correct": true,
+                "feedback": "Exacto. El vacío es un hallazgo: lo describes y lo llevas a quien responde por la vigilancia."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el registro ficticio de desechos, dos recipientes tienen la misma fecha, pero uno no indica el radionúclido. ¿Qué muestra la comparación y qué haces?",
+            "options": [
+              {
+                "label": "Nada grave: la misma fecha permite deducirlo",
+                "correct": false,
+                "feedback": "Una fecha igual no te dice cuál es el radionúclido. Repasa qué incluye el registro de desechos."
+              },
+              {
+                "label": "Falta un dato del desecho; lo señalas al equipo",
+                "correct": true,
+                "feedback": "Exacto. El radionúclido forma parte del registro y el vacío va a quien responde por él, sin que tú lo llenes."
+              },
+              {
+                "label": "Falta un dato; lo copias del recipiente vecino",
+                "correct": false,
+                "feedback": "No sabes si ambos tienen el mismo contenido. Revisa de nuevo cuál es tu parte."
+              },
+              {
+                "label": "Sobra un recipiente; lo llevas para eliminación",
+                "correct": false,
+                "feedback": "La eliminación no es decisión tuya y nada sobra. Repasa qué muestra en realidad el hallazgo."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Ruta con cinco registros y un marcador en la primera etapa con fallo",
+        "Dos registros ficticios lado a lado, con las horas destacadas para comparación"
+      ]
+    }
+  ]
+}
