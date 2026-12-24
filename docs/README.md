@@ -60,6 +60,9 @@ Quando documentos divergirem, use esta ordem:
 
 - [Plano por tasks](plans/2026-12-19-abertura-internacional.md), para três IAs em
   paralelo, com decisões do dono, portas e quadro das tasks.
+- [Acompanhamento das duas primeiras semanas](store/internacional/acompanhamento-duas-semanas.md),
+  com fontes reais, rotina por onda (Dias 0 a 14), conferência das 12 páginas
+  públicas e limites objetivos de reversão por país.
 
 ### Conteúdo — reinício de 2026-11-02
 
