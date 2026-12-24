@@ -1,0 +1,2186 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m20",
+    "code": "M20",
+    "title": "Sistemas del cuerpo en funcionamiento",
+    "summary": "Cómo funcionan la respiración, la circulación, la digestión, la eliminación y el control nervioso en lo que importa para adquirir imágenes, sin enseñar enfermedades ni decisiones clínicas."
+  },
+  "sources": [
+    {
+      "id": "osx-respiracao",
+      "title": "Anatomy and Physiology 2e, 22.3 The process of breathing",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-coracao",
+      "title": "Anatomy and Physiology 2e, 19.1 Heart anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-digestorio-visao",
+      "title": "Anatomy and Physiology 2e, 23.1 Overview of the digestive system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-digestorio-processos",
+      "title": "Anatomy and Physiology 2e, 23.2 Digestive system processes and regulation",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-2-digestive-system-processes-and-regulation",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-esofago",
+      "title": "Anatomy and Physiology 2e, 23.3 The mouth, pharynx, and esophagus",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-estomago",
+      "title": "Anatomy and Physiology 2e, 23.4 The stomach",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-intestinos",
+      "title": "Anatomy and Physiology 2e, 23.5 The small and large intestines",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-acessorios",
+      "title": "Anatomy and Physiology 2e, 23.6 Accessory organs in digestion: the liver, pancreas, and gallbladder",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-urina",
+      "title": "Anatomy and Physiology 2e, 25.2 Gross anatomy of urine transport",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-nervoso",
+      "title": "Anatomy and Physiology 2e, 12.1 Basic structure and function of the nervous system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "osx-endocrino",
+      "title": "Anatomy and Physiology 2e, 17.1 An overview of the endocrine system",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Safety in X-ray, interventional radiology and nuclear medicine procedures: contrast materials",
+      "publisher": "RadiologyInfo.org",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional abierta consultada para hechos; sin reproducción de texto."
+    },
+    {
+      "id": "pmc-peristalse",
+      "title": "Variations of MRI-assessed peristaltic motions during radiation therapy (2018)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6201905",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado para hechos (resumen e introducción); sin reproducción de texto."
+    },
+    {
+      "id": "osx-rim",
+      "title": "Anatomy and Physiology 2e, 25.3 Gross anatomy of the kidney",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Consultado para hechos, redacción propia; el libro declara licencia CC BY-NC-SA 4.0 y no se reprodujo ningún texto."
+    },
+    {
+      "id": "pmc-diafragma-us",
+      "title": "Ultrasound assessment of diaphragm function (Boussuges et al., World Journal of Clinical Cases, 2020)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7322428",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto consultado para hechos; sin reproducción de texto."
+    },
+    {
+      "id": "dovepress-contraste-renal",
+      "title": "Update on the renal toxicity of iodinated contrast drugs used in clinical medicine (Andreucci et al., 2017)",
+      "publisher": "Drug, Healthcare and Patient Safety (Dove Medical Press)",
+      "url": "https://www.dovepress.com/update-on-the-renal-toxicity-of-iodinated-contrast-drugs-used-in-clini-peer-reviewed-article-DHPS",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto (CC BY-NC 3.0) consultado para hechos; sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m20-01",
+      "code": "M20.01",
+      "title": "Respirar",
+      "objective": "Hoy aprenderás a describir qué hacen el diafragma y las costillas durante la inspiración y la espiración tranquila.",
+      "competency": "Describir qué hacen el diafragma y las costillas durante la inspiración y la espiración tranquila, y explicar por qué entra y sale el aire.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de anatomía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Respiré hondo y sentí subir mis costillas. ¿Qué hace entrar el aire en realidad: los pulmones o el tórax?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Buena pregunta. Los pulmones no tienen músculos propios para eso. Observa qué se mueve a su alrededor."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Comparemos el tórax cuando entra aire y cuando sale. Fíjate en qué cambia de un dibujo al otro."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El espacio crece, el aire entra",
+        "body": "En la inspiración, el diafragma se contrae y baja, mientras los músculos entre las costillas las elevan hacia arriba y afuera. El tórax se expande, los pulmones lo siguen y su presión interna cae debajo de la exterior, así que entra aire. En la espiración tranquila, esos músculos se relajan, los pulmones vuelven a su tamaño inicial y el aire sale. Compara ambos dibujos: la línea ámbar del diafragma está más baja y plana al inspirar.",
+        "keyPoints": [
+          "Inspiración: el diafragma desciende y las costillas se elevan.",
+          "Espiración tranquila: los músculos se relajan y el aire sale."
+        ],
+        "visual": "respiracao-diafragma"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la ruta sobre organización del cuerpo viste qué hace cada sistema. ¿Cuál lleva oxígeno a la sangre y retira de ella el dióxido de carbono?",
+          "options": [
+            {
+              "label": "El sistema respiratorio",
+              "correct": true,
+              "feedback": "Sí: en los pulmones, el oxígeno pasa a la sangre y el dióxido de carbono sale."
+            },
+            {
+              "label": "El sistema digestivo",
+              "correct": false,
+              "feedback": "El sistema digestivo procesa los alimentos; el intercambio de gases no es su función."
+            },
+            {
+              "label": "El sistema urinario",
+              "correct": false,
+              "feedback": "El sistema urinario elimina desechos de la sangre en la orina, no a través del aire."
+            },
+            {
+              "label": "El sistema esquelético",
+              "correct": false,
+              "feedback": "El sistema esquelético sostiene el cuerpo y no realiza intercambio de gases."
+            }
+          ],
+          "help": "Piensa en el sistema que recibe el aire que inhalas.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de la inspiración según lo enseñado en esta lección.",
+          "items": [
+            "Los músculos de la respiración se contraen",
+            "El diafragma desciende y las costillas se elevan hacia afuera",
+            "El tórax se expande y los pulmones lo acompañan",
+            "La presión dentro de los pulmones baja respecto al aire exterior",
+            "El aire entra en los pulmones"
+          ],
+          "feedbackCorrect": "Sí: los músculos se contraen, el tórax se expande, baja la presión y recién entonces entra el aire.",
+          "feedbackIncorrect": "Relee el concepto: el aire entra al final, como consecuencia de la caída de presión.",
+          "help": "Empieza por la causa: ¿qué debe actuar antes de que cambie el tamaño del tórax?",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre los movimientos de la respiración.",
+          "statements": [
+            {
+              "text": "Durante la inspiración, el diafragma se contrae y desciende.",
+              "correct": true,
+              "feedback": "Verdadero: al descender, el diafragma aumenta el espacio dentro del tórax."
+            },
+            {
+              "text": "Durante la inspiración, el tórax se expande y los pulmones lo siguen.",
+              "correct": true,
+              "feedback": "Verdadero: los pulmones se expanden junto con el tórax y entra aire."
+            },
+            {
+              "text": "En la inspiración, los músculos elevan las costillas hacia arriba y afuera.",
+              "correct": true,
+              "feedback": "Verdadero: ese movimiento de elevación ensancha la caja torácica."
+            },
+            {
+              "text": "En la espiración tranquila, el diafragma se contrae con fuerza para sacar aire.",
+              "correct": false,
+              "feedback": "Falso: en la espiración tranquila los músculos se relajan y el aire sale sin esfuerzo."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que se contrae en la inspiración de lo que simplemente se relaja en la espiración tranquila.",
+          "feedbackIncorrect": "Relee el concepto: la inspiración resulta de la contracción muscular, mientras que la espiración tranquila proviene de la relajación.",
+          "help": "Recuerda qué hace cada músculo al inspirar y si la espiración tranquila exige esfuerzo.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Compara ambos dibujos y toca una estructura movida por acción muscular para expandir el tórax.",
+          "diagramId": "respiracao-diafragma",
+          "regions": [
+            {
+              "label": "Diafragma",
+              "alvo": "Diafragma na expiração",
+              "x": 0.1,
+              "y": 0.53,
+              "width": 0.24,
+              "height": 0.21,
+              "correct": true
+            },
+            {
+              "label": "Pulmón derecho del paciente",
+              "alvo": "Pulmão do lado direito do paciente",
+              "x": 0.572,
+              "y": 0.19,
+              "width": 0.13,
+              "height": 0.25
+            },
+            {
+              "label": "Pulmón izquierdo del paciente",
+              "alvo": "Pulmão do lado esquerdo do paciente",
+              "x": 0.77,
+              "y": 0.19,
+              "width": 0.14,
+              "height": 0.25
+            },
+            {
+              "label": "Costillas derechas del paciente",
+              "alvo": "Costelas do lado direito do paciente",
+              "x": 0.495,
+              "y": 0.64,
+              "width": 0.085,
+              "height": 0.2,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Sí: el diafragma desciende y las costillas se elevan por acción muscular, expandiendo el tórax.",
+          "feedbackIncorrect": "Esa estructura no se mueve por músculo propio: los pulmones solo acompañan al tórax.",
+          "help": "Recuerda lo que dijo Caio sobre los pulmones y busca qué se mueve a su alrededor.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "La Sra. Marta, paciente simulada, pregunta por qué el aire sale solo cuando se relaja después de inspirar. ¿Qué le explicas?",
+          "options": [
+            {
+              "label": "El diafragma sube con fuerza y exprime los pulmones para sacar el aire.",
+              "correct": false,
+              "feedback": "En la espiración tranquila, el diafragma se relaja; no exprime con fuerza."
+            },
+            {
+              "label": "Las costillas suben y empujan el aire de vuelta hacia afuera del tórax.",
+              "correct": false,
+              "feedback": "Las costillas suben en la inspiración; en la espiración tranquila vuelven al reposo."
+            },
+            {
+              "label": "La presión pulmonar baja y jala el aire hacia afuera desde el pecho.",
+              "correct": false,
+              "feedback": "Es al revés: la presión pulmonar supera a la presión exterior y el aire sale."
+            },
+            {
+              "label": "Los músculos se relajan y los pulmones vuelven a su tamaño de reposo.",
+              "correct": true,
+              "feedback": "Sí: la espiración tranquila no exige esfuerzo, solo relajación muscular y retorno pulmonar."
+            }
+          ],
+          "help": "Piensa en qué ocurre con los músculos cuando termina la contracción.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explicas la respiración",
+        "body": "Ahora puedes describir qué hacen el diafragma y las costillas durante la inspiración, por qué entra el aire y cómo sale en la espiración tranquila.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando un paciente pregunte cómo funciona la respiración, ya tienes la explicación en orden claro."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Cuando se contraen los músculos entre las costillas durante la inspiración, ¿qué sucede con ellas?",
+          "options": [
+            {
+              "label": "Se elevan hacia arriba y afuera, ensanchando el tórax.",
+              "correct": true,
+              "feedback": "Sí: elevar las costillas aumenta el espacio dentro del tórax."
+            },
+            {
+              "label": "Bajan hacia adentro, estrechando la caja torácica.",
+              "correct": false,
+              "feedback": "Bajar hacia adentro achicaría el tórax; en la inspiración el tórax se expande."
+            },
+            {
+              "label": "Quedan quietas mientras solo el diafragma expande el tórax.",
+              "correct": false,
+              "feedback": "Las costillas también se mueven; el diafragma no actúa solo."
+            },
+            {
+              "label": "Giran hacia atrás sin cambiar el tamaño del tórax.",
+              "correct": false,
+              "feedback": "El movimiento de las costillas sí modifica el tamaño del tórax."
+            }
+          ],
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "prompt": "¿Por qué entra aire en los pulmones durante la inspiración?",
+          "options": [
+            {
+              "label": "Los pulmones se contraen y succionan aire por la tráquea.",
+              "correct": false,
+              "feedback": "Los pulmones acompañan al tórax que se expande; no se contraen para succionar aire."
+            },
+            {
+              "label": "El diafragma sube y empuja el aire dentro de los pulmones.",
+              "correct": false,
+              "feedback": "Durante la inspiración el diafragma desciende, no sube."
+            },
+            {
+              "label": "El tórax se expande y baja la presión en los pulmones.",
+              "correct": true,
+              "feedback": "Sí: el aire pasa de mayor presión afuera a menor presión dentro de los pulmones."
+            },
+            {
+              "label": "Las costillas bajan y fuerzan el aire dentro del tórax.",
+              "correct": false,
+              "feedback": "Las costillas se elevan durante la inspiración en lugar de bajar."
+            }
+          ],
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando el diafragma desciende, el espacio dentro del tórax...",
+          "item": {
+            "prompt": "Cuando el diafragma se contrae y desciende, el espacio dentro del tórax:",
+            "options": [
+              {
+                "label": "Se reduce.",
+                "correct": false,
+                "feedback": "Reducirse ocurre cuando los músculos se relajan durante la espiración."
+              },
+              {
+                "label": "Aumenta.",
+                "correct": true,
+                "feedback": "Sí: al descender, el diafragma aumenta el espacio dentro del tórax."
+              },
+              {
+                "label": "Sigue igual.",
+                "correct": false,
+                "feedback": "Sí cambia, y ese cambio es justamente la razón por la cual entra el aire."
+              },
+              {
+                "label": "Cambia solo en las costillas.",
+                "correct": false,
+                "feedback": "Las costillas ayudan, pero el diafragma por sí solo amplía el espacio torácico."
+              }
+            ],
+            "sourceIds": [
+              "osx-respiracao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El Sr. Jorge, paciente simulado, respira tranquilo y luego suelta el aire sin esfuerzo. ¿Qué descripción corresponde a esta espiración?",
+            "options": [
+              {
+                "label": "Músculos relajados, pulmones volviendo a reposo.",
+                "correct": true,
+                "feedback": "Sí: en la espiración tranquila el aire sale sin esfuerzo al volver los pulmones a reposo."
+              },
+              {
+                "label": "Diafragma contrayéndose fuerte, pulmones apretados.",
+                "correct": false,
+                "feedback": "La espiración tranquila no necesita una contracción fuerte."
+              },
+              {
+                "label": "Costillas subiendo y tórax expandiéndose afuera.",
+                "correct": false,
+                "feedback": "Costillas subiendo y tórax en expansión describen la inspiración."
+              },
+              {
+                "label": "Diafragma bajando y presión pulmonar cayendo.",
+                "correct": false,
+                "feedback": "Diafragma descendiendo y caída de presión describen la inspiración."
+              }
+            ],
+            "sourceIds": [
+              "osx-respiracao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-02",
+      "code": "M20.02",
+      "title": "Corazón y circulación",
+      "objective": "Hoy aprenderás a seguir el recorrido de la sangre por ambos circuitos de la circulación y las cavidades del corazón.",
+      "competency": "Seguir la sangre por la circulación pulmonar y sistémica, indicando qué cavidad envía o recibe cada tramo y qué tipo de sangre lleva.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula con un diagrama del corazón",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿El corazón es una bomba o dos? Este diagrama muestra dos circuitos."
+          },
+          {
+            "speaker": "caio",
+            "text": "Son dos circuitos, y el corazón tiene un lado para cada uno. Sigue los colores paso a paso."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué lado envía sangre a los pulmones y cuál la envía al cuerpo? Vamos a trazarlo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dos circuitos, un corazón",
+        "body": "El corazón tiene cuatro cavidades: las aurículas reciben sangre y los ventrículos la bombean. El lado derecho envía sangre pobre en oxígeno a los pulmones por la arteria pulmonar: la circulación pulmonar, más corta. La sangre rica en oxígeno vuelve al lado izquierdo, que la envía al cuerpo por la aorta: la circulación sistémica, más extensa. Desde el cuerpo, regresa a la aurícula derecha. En el diagrama, azul es sangre pobre en oxígeno y amarillo, rica.",
+        "keyPoints": [
+          "Lado derecho: pulmones. Lado izquierdo: cuerpo.",
+          "En el diagrama, azul es pobre y amarillo es rica en oxígeno."
+        ],
+        "visual": "circulacao-dupla"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, el aire llegó a los pulmones. ¿Qué toma la sangre del aire en los pulmones?",
+          "options": [
+            {
+              "label": "Dióxido de carbono",
+              "correct": false,
+              "feedback": "El dióxido de carbono va en sentido contrario: pasa de la sangre hacia el aire."
+            },
+            {
+              "label": "Nutrientes",
+              "correct": false,
+              "feedback": "Los nutrientes pasan a la sangre desde el sistema digestivo."
+            },
+            {
+              "label": "Oxígeno",
+              "correct": true,
+              "feedback": "Sí: en los pulmones, el oxígeno pasa del aire a la sangre."
+            },
+            {
+              "label": "Bilis",
+              "correct": false,
+              "feedback": "La bilis se produce en el hígado y no proviene del aire."
+            }
+          ],
+          "help": "Piensa en el gas que el cuerpo necesita incorporar del aire.",
+          "sourceIds": [
+            "osx-respiracao",
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Sigue el recorrido de la sangre en el orden enseñado en esta lección, empezando en el ventrículo derecho.",
+          "items": [
+            "Ventrículo derecho",
+            "Pulmones",
+            "Aurícula izquierda",
+            "Ventrículo izquierdo",
+            "Cuerpo"
+          ],
+          "feedbackCorrect": "Sí: ventrículo derecho, pulmones, aurícula izquierda, ventrículo izquierdo y cuerpo.",
+          "feedbackIncorrect": "Relee el concepto: la sangre pasa por los pulmones antes de entrar al lado izquierdo.",
+          "help": "Después de los pulmones, la sangre vuelve al lado opuesto del corazón.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "La arteria {{1}} lleva sangre a los pulmones, y la {{2}} lleva sangre al cuerpo.",
+          "answers": [
+            "pulmonar",
+            "aorta"
+          ],
+          "distractors": [
+            "vena cava",
+            "femoral",
+            "renal"
+          ],
+          "feedbackCorrect": "Sí: la arteria pulmonar lleva sangre a los pulmones y la aorta la lleva al cuerpo.",
+          "feedbackIncorrect": "Relee el concepto: el circuito menor va a los pulmones y el mayor va al cuerpo por la aorta.",
+          "help": "Una lleva la sangre hacia los pulmones y la otra la lleva hacia el cuerpo.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca el órgano que bombea la sangre por ambos circuitos.",
+          "diagramId": "circulacao-dupla",
+          "regions": [
+            {
+              "label": "Pulmones",
+              "alvo": "Pulmões",
+              "x": 0.39,
+              "y": 0.02,
+              "width": 0.19,
+              "height": 0.22
+            },
+            {
+              "label": "Corazón",
+              "alvo": "Coração",
+              "x": 0.4,
+              "y": 0.34,
+              "width": 0.2,
+              "height": 0.25,
+              "correct": true
+            },
+            {
+              "label": "Cuerpo",
+              "alvo": "Corpo",
+              "x": 0.41,
+              "y": 0.78,
+              "width": 0.17,
+              "height": 0.19
+            }
+          ],
+          "feedbackCorrect": "Sí: el corazón bombea la sangre por ambos circuitos, con un lado dedicado a cada uno.",
+          "feedbackIncorrect": "Ese no es el órgano que bombea la sangre: tiene cuatro cavidades y está entre ambos circuitos.",
+          "help": "Recuerda qué órgano contiene aurículas y ventrículos.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda sigue una gota de sangre que vuelve del cuerpo al corazón. ¿Qué tipo de sangre es y a qué cavidad llega?",
+          "options": [
+            {
+              "label": "Rica en oxígeno, a la aurícula izquierda.",
+              "correct": false,
+              "feedback": "La sangre rica en oxígeno en la aurícula izquierda viene de los pulmones, no del cuerpo."
+            },
+            {
+              "label": "Pobre en oxígeno, a la aurícula derecha.",
+              "correct": true,
+              "feedback": "Sí: la sangre que vuelve del cuerpo es pobre en oxígeno y llega a la aurícula derecha."
+            },
+            {
+              "label": "Pobre en oxígeno, al ventrículo izquierdo.",
+              "correct": false,
+              "feedback": "El ventrículo izquierdo bombea sangre al cuerpo; no recibe la que vuelve de él."
+            },
+            {
+              "label": "Rica en oxígeno, a la aurícula derecha.",
+              "correct": false,
+              "feedback": "Tras pasar por el cuerpo, la sangre ya cedió oxígeno, así que ya no es rica en oxígeno."
+            }
+          ],
+          "help": "Recuerda qué aurícula recibe la sangre que regresa del cuerpo.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sigues el recorrido de la sangre",
+        "body": "Ahora puedes seguir la sangre por ambos circuitos, indicar qué cavidad envía y recibe cada tramo e interpretar los colores del diagrama.",
+        "line": {
+          "speaker": "lia",
+          "text": "En un diagrama, empieza por el color y el lado del corazón. Todo lo demás encaja solo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué tipo de sangre lleva la arteria pulmonar y hacia dónde va?",
+          "options": [
+            {
+              "label": "Sangre rica en oxígeno, hacia el cuerpo.",
+              "correct": false,
+              "feedback": "La sangre rica en oxígeno va al cuerpo por la aorta desde el lado izquierdo."
+            },
+            {
+              "label": "Sangre pobre en oxígeno, hacia los pulmones.",
+              "correct": true,
+              "feedback": "Sí: la arteria pulmonar lleva sangre pobre en oxígeno desde el lado derecho a los pulmones."
+            },
+            {
+              "label": "Sangre rica en oxígeno, hacia los pulmones.",
+              "correct": false,
+              "feedback": "La sangre se enriquece en oxígeno después de pasar por los pulmones, no antes."
+            },
+            {
+              "label": "Sangre pobre en oxígeno, hacia el cuerpo.",
+              "correct": false,
+              "feedback": "Al cuerpo va sangre rica en oxígeno por la aorta; la pobre en oxígeno va a los pulmones."
+            }
+          ],
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "prompt": "¿Qué cavidad del corazón bombea sangre hacia el cuerpo por la aorta?",
+          "options": [
+            {
+              "label": "El ventrículo derecho",
+              "correct": false,
+              "feedback": "El ventrículo derecho envía sangre hacia los pulmones."
+            },
+            {
+              "label": "La aurícula izquierda",
+              "correct": false,
+              "feedback": "La aurícula izquierda recibe sangre de los pulmones y no la bombea al cuerpo."
+            },
+            {
+              "label": "La aurícula derecha",
+              "correct": false,
+              "feedback": "La aurícula derecha recibe la sangre que vuelve del cuerpo."
+            },
+            {
+              "label": "El ventrículo izquierdo",
+              "correct": true,
+              "feedback": "Sí: el ventrículo izquierdo bombea sangre hacia el cuerpo a través de la aorta."
+            }
+          ],
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la sangre pasa por los pulmones para tomar...",
+          "item": {
+            "prompt": "¿Por qué pasa la sangre por los pulmones?",
+            "options": [
+              {
+                "label": "Para tomar oxígeno y liberar dióxido de carbono.",
+                "correct": true,
+                "feedback": "Sí: en los pulmones, la sangre incorpora oxígeno y libera dióxido de carbono."
+              },
+              {
+                "label": "Para tomar nutrientes y liberar oxígeno.",
+                "correct": false,
+                "feedback": "Los nutrientes vienen del sistema digestivo, no de los pulmones."
+              },
+              {
+                "label": "Para tomar dióxido de carbono y liberar oxígeno.",
+                "correct": false,
+                "feedback": "Eso está invertido: la sangre toma oxígeno y libera dióxido de carbono."
+              },
+              {
+                "label": "Para tomar bilis y liberar nutrientes.",
+                "correct": false,
+                "feedback": "La bilis se produce en el hígado y no participa en el intercambio pulmonar."
+              }
+            ],
+            "sourceIds": [
+              "osx-coracao",
+              "osx-respiracao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda señala el circuito menor en otro diagrama similar. ¿Con qué conecta al corazón?",
+            "options": [
+              {
+                "label": "Con todo el cuerpo.",
+                "correct": false,
+                "feedback": "El circuito mayor va a todo el cuerpo a través de la aorta."
+              },
+              {
+                "label": "Con el estómago.",
+                "correct": false,
+                "feedback": "El estómago no es uno de los dos grandes circuitos del diagrama."
+              },
+              {
+                "label": "Con los pulmones.",
+                "correct": true,
+                "feedback": "Sí: la circulación pulmonar conecta el lado derecho del corazón con los pulmones."
+              },
+              {
+                "label": "Con los riñones.",
+                "correct": false,
+                "feedback": "Los riñones reciben sangre a través de la circulación sistémica."
+              }
+            ],
+            "sourceIds": [
+              "osx-coracao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-03",
+      "code": "M20.03",
+      "title": "El camino del alimento",
+      "objective": "Hoy aprenderás a ordenar los órganos del tubo digestivo e indicar la función de cada uno.",
+      "competency": "Ordenar los órganos del tubo digestivo, indicar la función de cada uno y distinguir los que atraviesa el alimento de los que solo envían secreciones.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula de anatomía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿El alimento pasa por el hígado? Siempre creí que sí porque el hígado es enorme."
+          },
+          {
+            "speaker": "caio",
+            "text": "Es grande, pero cumple otra función. Ayuda mucho separar el tubo mismo de los órganos que lo asisten."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Armamos el recorrido y relacionamos cada órgano con su tarea?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un tubo y sus ayudantes",
+        "body": "El alimento recorre un tubo continuo: esófago, estómago, intestino delgado, intestino grueso y ano. Ondas musculares llamadas peristaltismo lo empujan hacia adelante. El estómago almacena y mezcla el alimento. Casi toda la absorción de nutrientes ocurre en el intestino delgado. El intestino grueso absorbe el agua restante y forma las heces. El hígado y el páncreas están fuera del tubo digestivo: el hígado produce bilis, que ayuda a digerir grasas, y el páncreas produce enzimas digestivas. Ambos envían sus secreciones al intestino delgado.",
+        "keyPoints": [
+          "El alimento recorre el tubo, no pasa por el hígado ni por el páncreas.",
+          "La absorción de nutrientes ocurre sobre todo en el intestino delgado."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Tras la digestión, los nutrientes pasan a la sangre. ¿Qué sistema de la lección anterior los lleva a los tejidos del cuerpo?",
+          "options": [
+            {
+              "label": "El sistema respiratorio",
+              "correct": false,
+              "feedback": "El sistema respiratorio aporta oxígeno a la sangre, no distribuye nutrientes."
+            },
+            {
+              "label": "El sistema urinario",
+              "correct": false,
+              "feedback": "El sistema urinario elimina desechos de la sangre; no distribuye nutrientes."
+            },
+            {
+              "label": "El sistema cardiovascular",
+              "correct": true,
+              "feedback": "Sí: el corazón y la sangre llevan nutrientes y oxígeno a los tejidos del cuerpo."
+            },
+            {
+              "label": "El sistema nervioso",
+              "correct": false,
+              "feedback": "El sistema nervioso conduce señales, no nutrientes."
+            }
+          ],
+          "help": "Piensa en el sistema formado por el corazón y la sangre.",
+          "sourceIds": [
+            "osx-coracao",
+            "osx-digestorio-processos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las seis partes del sistema digestivo tocando cada ficha y su punto correspondiente.",
+          "diagramId": "trato-digestivo",
+          "points": [
+            {
+              "label": "Esófago",
+              "x": 0.513,
+              "y": 0.122,
+              "where": "tubo estrecho que baja arriba en el centro del tronco",
+              "alvo": "Esôfago"
+            },
+            {
+              "label": "Hígado",
+              "x": 0.405,
+              "y": 0.333,
+              "where": "masa grande arriba, al lado derecho del paciente",
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Estómago",
+              "x": 0.585,
+              "y": 0.34,
+              "where": "bolsa curva arriba, al lado izquierdo del paciente",
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Páncreas",
+              "x": 0.464,
+              "y": 0.552,
+              "where": "órgano cian ubicado debajo de la bolsa curva",
+              "alvo": "Pâncreas"
+            },
+            {
+              "label": "Intestino delgado",
+              "x": 0.537,
+              "y": 0.781,
+              "where": "asas enrolladas en el centro del abdomen",
+              "alvo": "Intestino delgado"
+            },
+            {
+              "label": "Intestino grueso",
+              "x": 0.376,
+              "y": 0.781,
+              "where": "tubo ancho en marco que sube por el lado derecho",
+              "alvo": "Intestino grosso"
+            }
+          ],
+          "distractors": [
+            "Vejiga"
+          ],
+          "feedbackCorrect": "Sí: etiquetaste tanto el tubo por donde pasa el alimento como los órganos que solo envían secreciones.",
+          "feedbackIncorrect": "Al menos una ficha está mal ubicada: relee el concepto y revisa la posición de cada órgano en el diagrama.",
+          "help": "Empieza por el tubo estrecho arriba y sigue hacia abajo el camino del alimento.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-acessorios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los órganos según lo enseñado en esta lección, siguiendo el camino del alimento.",
+          "items": [
+            "Esófago",
+            "Estómago",
+            "Intestino delgado",
+            "Intestino grueso",
+            "Ano"
+          ],
+          "feedbackCorrect": "Sí: esófago, estómago, intestino delgado, intestino grueso y ano.",
+          "feedbackIncorrect": "Relee el concepto: el alimento pasa por el tubo estrecho, la bolsa y ambos intestinos, en ese orden.",
+          "help": "El alimento entra desde arriba por el tubo más estrecho.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-esofago"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada órgano del tubo digestivo con su función.",
+          "pairs": [
+            {
+              "left": "Esófago",
+              "right": "Lleva el alimento al estómago mediante ondas musculares"
+            },
+            {
+              "left": "Estómago",
+              "right": "Almacena y mezcla el alimento"
+            },
+            {
+              "left": "Intestino delgado",
+              "right": "Absorbe la mayor parte de los nutrientes"
+            },
+            {
+              "left": "Intestino grueso",
+              "right": "Absorbe el agua restante y forma las heces"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada órgano del tubo con lo que hace.",
+          "feedbackIncorrect": "Relee el concepto: el esófago transporta, el estómago mezcla, el intestino delgado absorbe nutrientes y el grueso absorbe el agua restante.",
+          "help": "Piensa en qué ocurre al inicio, en medio y al final del tubo digestivo.",
+          "sourceIds": [
+            "osx-esofago",
+            "osx-estomago",
+            "osx-intestinos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Mirando un diagrama nuevo, Duda pregunta: ¿el alimento pasa por este órgano o solo envía secreciones al tubo? Clasifica cada órgano.",
+          "categories": [
+            "El alimento pasa por él",
+            "Solo envía secreciones"
+          ],
+          "items": [
+            {
+              "label": "Esófago",
+              "category": "El alimento pasa por él"
+            },
+            {
+              "label": "Hígado",
+              "category": "Solo envía secreciones"
+            },
+            {
+              "label": "Estómago",
+              "category": "El alimento pasa por él"
+            },
+            {
+              "label": "Páncreas",
+              "category": "Solo envía secreciones"
+            },
+            {
+              "label": "Intestino grueso",
+              "category": "El alimento pasa por él"
+            }
+          ],
+          "feedbackCorrect": "Separaste el tubo por donde pasa el alimento de los órganos que solo envían secreciones.",
+          "feedbackIncorrect": "En cada órgano, pregúntate: ¿forma parte del tubo que recorre el alimento o se ubica junto a él?",
+          "help": "Recuerda qué órganos se sitúan fuera del tubo digestivo continuo.",
+          "sourceIds": [
+            "osx-digestorio-visao",
+            "osx-acessorios"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conoces el camino del alimento",
+        "body": "Ahora puedes ordenar los órganos del tubo digestivo, indicar la función de cada uno y separar el tubo de los órganos que solo envían secreciones.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber qué órganos forman el tubo y cuáles lo asisten evita muchas confusiones en imágenes abdominales."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué empuja el alimento a lo largo del tubo digestivo?",
+          "options": [
+            {
+              "label": "La gravedad, que hace caer el alimento hasta el final del tubo.",
+              "correct": false,
+              "feedback": "La gravedad no explica el recorrido: las ondas musculares empujan el alimento."
+            },
+            {
+              "label": "La bilis, que arrastra el alimento hasta el ano.",
+              "correct": false,
+              "feedback": "La bilis ayuda a digerir grasas; no empuja el alimento hacia adelante."
+            },
+            {
+              "label": "Ondas de contracción en la pared muscular del tubo.",
+              "correct": true,
+              "feedback": "Sí: el peristaltismo impulsa el alimento incluso sin ayuda de la gravedad."
+            },
+            {
+              "label": "La presión del aire tragado empujando el alimento.",
+              "correct": false,
+              "feedback": "El aire tragado no es lo que mueve el alimento por el tubo."
+            }
+          ],
+          "sourceIds": [
+            "osx-digestorio-processos",
+            "osx-esofago"
+          ]
+        },
+        {
+          "prompt": "¿Qué órgano está fuera del tubo y envía enzimas digestivas al intestino delgado?",
+          "options": [
+            {
+              "label": "El páncreas",
+              "correct": true,
+              "feedback": "Sí: el páncreas produce enzimas y las envía al intestino delgado."
+            },
+            {
+              "label": "El estómago",
+              "correct": false,
+              "feedback": "El estómago forma parte del tubo; el alimento pasa por él."
+            },
+            {
+              "label": "El esófago",
+              "correct": false,
+              "feedback": "El esófago forma parte del tubo y lleva el alimento al estómago."
+            },
+            {
+              "label": "El intestino grueso",
+              "correct": false,
+              "feedback": "El intestino grueso forma parte del tubo y absorbe el agua restante."
+            }
+          ],
+          "sourceIds": [
+            "osx-acessorios"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el alimento llega al estómago desde el...",
+          "item": {
+            "prompt": "¿Qué órgano lleva el alimento desde la garganta hasta el estómago?",
+            "options": [
+              {
+                "label": "El intestino delgado",
+                "correct": false,
+                "feedback": "El intestino delgado viene después del estómago."
+              },
+              {
+                "label": "El esófago",
+                "correct": true,
+                "feedback": "Sí: el esófago es el tubo que conecta la garganta con el estómago."
+              },
+              {
+                "label": "El hígado",
+                "correct": false,
+                "feedback": "El hígado está fuera del tubo y el alimento no pasa por él."
+              },
+              {
+                "label": "El páncreas",
+                "correct": false,
+                "feedback": "El páncreas está fuera del tubo y solo envía enzimas."
+              }
+            ],
+            "sourceIds": [
+              "osx-esofago"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El Sr. Jorge, paciente simulado, pregunta si el alimento pasa por el hígado. ¿Qué le explicas?",
+            "options": [
+              {
+                "label": "Sí: el hígado viene justo después del estómago en el recorrido.",
+                "correct": false,
+                "feedback": "Después del estómago sigue el intestino delgado, no el hígado."
+              },
+              {
+                "label": "Sí: en el hígado se absorben casi todos los nutrientes del alimento.",
+                "correct": false,
+                "feedback": "La mayoría de los nutrientes se absorben en el intestino delgado."
+              },
+              {
+                "label": "No: el hígado solo almacena comida antes de enviarla al estómago.",
+                "correct": false,
+                "feedback": "El estómago almacena y mezcla el alimento, no el hígado."
+              },
+              {
+                "label": "No: está fuera del tubo y solo envía bilis al intestino delgado.",
+                "correct": true,
+                "feedback": "Sí: el hígado produce bilis y la envía al intestino delgado sin que entre alimento en él."
+              }
+            ],
+            "sourceIds": [
+              "osx-acessorios",
+              "osx-digestorio-visao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-04",
+      "code": "M20.04",
+      "title": "Filtrar y eliminar",
+      "objective": "Hoy aprenderás a nombrar riñones, uréteres, vejiga y uretra y a seguir el recorrido de la orina.",
+      "competency": "Nombrar las estructuras del sistema urinario, indicar qué hace cada una y seguir el recorrido de la orina hasta el exterior.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de anatomía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Este diagrama muestra dos tubos azules delgados que salen de los riñones. ¿Adónde van?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Llegan a la siguiente parada, y cada tramo tiene nombre y función. Empieza por lo que filtra."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Seguimos la orina de principio a fin y nombramos cada tramo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del riñón al exterior",
+        "body": "Los riñones filtran la sangre y producen orina. Desde cada riñón, la orina baja por un uréter, un tubo que la impulsa con ondas musculares. La vejiga almacena la orina hasta que sale por la uretra. El recorrido es: riñón, uréter, vejiga y uretra. Parte del medio de contraste inyectado por vía intravenosa sale en la orina: es una función renal normal, y las dudas sobre un paciente específico corresponden al equipo. En la mayoría de las personas, el riñón derecho está algo más bajo que el izquierdo; en este diagrama ambos aparecen casi a la misma altura.",
+        "keyPoints": [
+          "Riñón, uréter, vejiga, uretra: el recorrido de la orina.",
+          "El riñón filtra, el uréter conduce, la vejiga almacena y la uretra elimina."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "La sangre de la circulación sistémica llega a todos los órganos. ¿Qué sistema recibe parte de esa sangre para retirar desechos y equilibrar el agua?",
+          "options": [
+            {
+              "label": "El sistema digestivo",
+              "correct": false,
+              "feedback": "El sistema digestivo procesa alimentos; no filtra la sangre."
+            },
+            {
+              "label": "El sistema urinario",
+              "correct": true,
+              "feedback": "Sí: el sistema urinario filtra la sangre y elimina desechos en la orina."
+            },
+            {
+              "label": "El sistema respiratorio",
+              "correct": false,
+              "feedback": "El sistema respiratorio intercambia gases en vez de filtrar desechos del agua corporal."
+            },
+            {
+              "label": "El sistema nervioso",
+              "correct": false,
+              "feedback": "El sistema nervioso conduce señales; no filtra la sangre."
+            }
+          ],
+          "help": "Piensa en el sistema que produce la orina.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres partes del sistema urinario tocando cada ficha y su punto correspondiente.",
+          "diagramId": "sistema-urinario",
+          "points": [
+            {
+              "label": "Riñón derecho del paciente",
+              "x": 0.36,
+              "y": 0.18,
+              "alvo": "Rim do lado direito do paciente",
+              "where": "a la izquierda de quien mira, órgano entero y ovalado"
+            },
+            {
+              "label": "Uréter izquierdo del paciente",
+              "x": 0.572,
+              "y": 0.5,
+              "alvo": "Ureter do lado esquerdo do paciente",
+              "where": "tubo azul claro que sale del órgano abierto a la derecha"
+            },
+            {
+              "label": "Vejiga",
+              "x": 0.5,
+              "y": 0.77,
+              "alvo": "Bexiga",
+              "where": "bolsa azul ancha y abierta abajo en el centro pélvico"
+            }
+          ],
+          "feedbackCorrect": "Sí: etiquetaste lo que filtra, lo que conduce y lo que almacena la orina.",
+          "feedbackIncorrect": "Al menos una ficha está mal ubicada: relee el concepto y sigue el recorrido de la orina en el diagrama.",
+          "help": "Sigue el tubo azul claro: sale de un órgano ovalado y desemboca en una bolsa.",
+          "sourceIds": [
+            "osx-urina",
+            "osx-rim"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada estructura con lo que hace.",
+          "pairs": [
+            {
+              "left": "Riñón",
+              "right": "Filtra la sangre y produce la orina"
+            },
+            {
+              "left": "Uréter",
+              "right": "Conduce la orina del riñón a la vejiga"
+            },
+            {
+              "left": "Vejiga",
+              "right": "Almacena la orina hasta su salida"
+            },
+            {
+              "left": "Uretra",
+              "right": "Conduce la orina hacia fuera del cuerpo"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada estructura con su función en el recorrido urinario.",
+          "feedbackIncorrect": "Relee el concepto: el riñón filtra, el uréter conduce a la vejiga, la vejiga almacena y la uretra elimina.",
+          "help": "Cuatro funciones distintas: filtrar, conducir, almacenar y eliminar.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el recorrido de la orina según lo enseñado en esta lección.",
+          "items": [
+            "Riñón",
+            "Uréter",
+            "Vejiga",
+            "Uretra",
+            "Exterior del cuerpo"
+          ],
+          "feedbackCorrect": "Sí: riñón, uréter, vejiga, uretra y finalmente exterior del cuerpo.",
+          "feedbackIncorrect": "Relee el concepto: la orina entra en la uretra solo después de almacenarse en la vejiga.",
+          "help": "Empieza donde se filtra la sangre y termina fuera del cuerpo.",
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda explica el sistema urinario a un paciente simulado. Evalúa cada afirmación que hace.",
+          "statements": [
+            {
+              "text": "Los riñones filtran la sangre y parte del contraste inyectado sale en orina.",
+              "correct": true,
+              "feedback": "Verdadero: filtrar la sangre y eliminar sustancias en la orina son funciones renales normales."
+            },
+            {
+              "text": "La orina va directo del riñón a la uretra, saltándose la vejiga.",
+              "correct": false,
+              "feedback": "Falso: la orina baja por el uréter y se almacena en la vejiga antes de pasar a la uretra."
+            },
+            {
+              "text": "Dos uréteres llevan la orina, uno desde cada riñón, hacia la vejiga.",
+              "correct": true,
+              "feedback": "Verdadero: cada riñón tiene su propio uréter y ambos llegan a la vejiga."
+            },
+            {
+              "text": "Los uréteres filtran la sangre y producen la orina.",
+              "correct": false,
+              "feedback": "Falso: el riñón filtra la sangre y produce la orina; el uréter solo la conduce."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que filtra la sangre de lo que conduce la orina y reconociste el papel renal con el contraste.",
+          "feedbackIncorrect": "Relee el concepto: el riñón filtra la sangre y los uréteres conducen la orina hacia la vejiga.",
+          "help": "Distingue lo que filtra la sangre de lo que únicamente transporta orina.",
+          "sourceIds": [
+            "osx-urina",
+            "radiologyinfo-contraste",
+            "dovepress-contraste-renal"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sigues el recorrido de la orina",
+        "body": "Ahora puedes nombrar riñones, uréteres, vejiga y uretra, indicar qué hace cada uno y explicar como función normal por qué parte del contraste IV sale en la orina.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explica el recorrido con calma; cualquier duda sobre el caso particular de un paciente corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué estructura almacena la orina hasta que se elimina?",
+          "options": [
+            {
+              "label": "El riñón",
+              "correct": false,
+              "feedback": "El riñón filtra la sangre y produce orina; otra estructura la almacena."
+            },
+            {
+              "label": "El uréter",
+              "correct": false,
+              "feedback": "El uréter lleva la orina del riñón a la vejiga sin almacenarla."
+            },
+            {
+              "label": "La uretra",
+              "correct": false,
+              "feedback": "La uretra conduce la orina hacia el exterior sin almacenarla."
+            },
+            {
+              "label": "La vejiga",
+              "correct": true,
+              "feedback": "Sí: la vejiga almacena la orina hasta que sale por la uretra."
+            }
+          ],
+          "sourceIds": [
+            "osx-urina"
+          ]
+        },
+        {
+          "prompt": "El riñón filtra la sangre. ¿Qué sale de él hacia la vejiga y por qué conducto?",
+          "options": [
+            {
+              "label": "Sangre filtrada, por la uretra.",
+              "correct": false,
+              "feedback": "La uretra está después de la vejiga, y del riñón sale orina, no sangre."
+            },
+            {
+              "label": "Orina, por el uréter.",
+              "correct": true,
+              "feedback": "Sí: la orina baja desde cada riñón por un uréter hacia la vejiga."
+            },
+            {
+              "label": "Orina, por la uretra.",
+              "correct": false,
+              "feedback": "La uretra lleva la orina al exterior desde la vejiga; del riñón baja por el uréter."
+            },
+            {
+              "label": "Sangre filtrada, por el uréter.",
+              "correct": false,
+              "feedback": "La sangre filtrada sigue en circulación; por el uréter baja la orina."
+            }
+          ],
+          "sourceIds": [
+            "osx-urina"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el riñón filtra la... y produce orina.",
+          "item": {
+            "prompt": "¿Qué filtra el riñón para producir orina?",
+            "options": [
+              {
+                "label": "La sangre",
+                "correct": true,
+                "feedback": "Sí: el riñón filtra la sangre y produce orina."
+              },
+              {
+                "label": "El aire",
+                "correct": false,
+                "feedback": "El aire llega a los pulmones, no a los riñones."
+              },
+              {
+                "label": "El alimento",
+                "correct": false,
+                "feedback": "El alimento recorre el tubo digestivo, no los riñones."
+              },
+              {
+                "label": "La bilis",
+                "correct": false,
+                "feedback": "La bilis se produce en el hígado y no la filtran los riñones."
+              }
+            ],
+            "sourceIds": [
+              "osx-urina"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda dice que el uréter conecta la vejiga con el exterior del cuerpo. ¿Cuál es la corrección?",
+            "options": [
+              {
+                "label": "El uréter lleva al exterior y la uretra une riñón y vejiga.",
+                "correct": false,
+                "feedback": "Está al revés: el uréter baja desde el riñón y la uretra sale de la vejiga."
+              },
+              {
+                "label": "El uréter une ambos riñones y la uretra une vejiga y ano.",
+                "correct": false,
+                "feedback": "Los uréteres no unen los riñones entre sí, y la uretra no desemboca en el ano."
+              },
+              {
+                "label": "La uretra lleva orina afuera; el uréter une riñón y vejiga.",
+                "correct": true,
+                "feedback": "Sí: el uréter conduce la orina del riñón a la vejiga, y la uretra la lleva al exterior."
+              },
+              {
+                "label": "No hace falta corregir: uréter y uretra nombran lo mismo.",
+                "correct": false,
+                "feedback": "Son dos estructuras distintas con funciones diferentes."
+              }
+            ],
+            "sourceIds": [
+              "osx-urina"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-05",
+      "code": "M20.05",
+      "title": "Control y regulación",
+      "objective": "Hoy aprenderás a separar el sistema nervioso central del periférico y a distinguir señales nerviosas de hormonas.",
+      "competency": "Separar el sistema nervioso central y el periférico, indicar qué hacen nervios sensitivos y motores y distinguir señales nerviosas de hormonas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula con un diagrama del cuerpo",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si el encéfalo controla todo, ¿cómo llega la orden a mi brazo? ¿Y una hormona es lo mismo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Son dos formas de enviar un mensaje: una rápida y otra más lenta. Veamos qué hace cada una."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Separemos primero lo central de lo periférico, y luego comparemos ambos tipos de mensajes."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Central, periférico y mensajeros",
+        "body": "El sistema nervioso central incluye el encéfalo y la médula espinal. El sistema nervioso periférico son los nervios que conectan el sistema central con el resto del cuerpo. Los nervios sensitivos llevan información hacia adentro; los nervios motores llevan la respuesta, como la contracción muscular. En una respuesta, la piel capta un estímulo, un nervio sensitivo lo lleva al sistema central para procesarlo y un nervio motor envía la orden al músculo. Las señales nerviosas actúan en milisegundos y cesan rápido. Las hormonas son mensajeros químicos de glándulas que viajan por la sangre y tardan segundos u horas en actuar.",
+        "keyPoints": [
+          "Central: encéfalo y médula espinal. Periférico: nervios.",
+          "Las señales nerviosas son rápidas; las hormonas viajan por la sangre."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En esta lección, un mensajero viaja por la sangre. Según la lección del corazón, ¿qué lado envía sangre a todo el cuerpo y por qué vaso?",
+          "options": [
+            {
+              "label": "El lado izquierdo, por la aorta",
+              "correct": true,
+              "feedback": "Sí: el lado izquierdo envía sangre al cuerpo por la aorta, transportando también hormonas."
+            },
+            {
+              "label": "El lado derecho, por la arteria pulmonar",
+              "correct": false,
+              "feedback": "El lado derecho envía sangre a los pulmones, no a todo el cuerpo."
+            },
+            {
+              "label": "El lado derecho, por la aorta",
+              "correct": false,
+              "feedback": "La aorta sale del lado izquierdo; el lado derecho envía sangre a los pulmones."
+            },
+            {
+              "label": "El lado izquierdo, por la arteria pulmonar",
+              "correct": false,
+              "feedback": "La arteria pulmonar sale del lado derecho y va hacia los pulmones."
+            }
+          ],
+          "help": "Recuerda qué circuito lleva la sangre desde los pulmones hacia todo el cuerpo.",
+          "sourceIds": [
+            "osx-coracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca una estructura que pertenezca al sistema nervioso central.",
+          "diagramId": "sistema-nervoso",
+          "regions": [
+            {
+              "label": "Encéfalo",
+              "x": 0.461,
+              "y": 0.0658,
+              "width": 0.08,
+              "height": 0.08,
+              "correct": true,
+              "alvo": "Encéfalo"
+            },
+            {
+              "label": "Nervios del brazo derecho",
+              "x": 0.361,
+              "y": 0.4885,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Nervos do braço direito do paciente"
+            },
+            {
+              "label": "Nervios de la pierna derecha",
+              "x": 0.428,
+              "y": 0.6995,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Nervos da perna direita do paciente"
+            }
+          ],
+          "feedbackCorrect": "Sí: el encéfalo y la médula espinal forman el sistema nervioso central.",
+          "feedbackIncorrect": "Los nervios que van al brazo y la pierna pertenecen al sistema periférico: busca el encéfalo.",
+          "help": "Piensa en qué está en el eje central del cuerpo y qué se ramifica hacia los miembros.",
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada rasgo: ¿describe un mensaje nervioso o un mensaje hormonal?",
+          "categories": [
+            "Mensaje nervioso",
+            "Mensaje hormonal"
+          ],
+          "items": [
+            {
+              "label": "Llega en milisegundos",
+              "category": "Mensaje nervioso"
+            },
+            {
+              "label": "Viaja por la sangre hasta las células diana",
+              "category": "Mensaje hormonal"
+            },
+            {
+              "label": "Cesa en cuanto termina la señal",
+              "category": "Mensaje nervioso"
+            },
+            {
+              "label": "Proviene de glándulas",
+              "category": "Mensaje hormonal"
+            },
+            {
+              "label": "Usa nervios para llegar a su destino",
+              "category": "Mensaje nervioso"
+            },
+            {
+              "label": "Puede tardar horas en hacer efecto",
+              "category": "Mensaje hormonal"
+            }
+          ],
+          "feedbackCorrect": "Separaste el mensaje rápido que usa nervios del mensaje químico transportado por la sangre.",
+          "feedbackIncorrect": "En cada rasgo, pregúntate: ¿habla de nervios y rapidez, o de sangre y glándulas?",
+          "help": "Piensa en qué transporta el mensaje y cuánto tarda en actuar.",
+          "sourceIds": [
+            "osx-nervoso",
+            "osx-endocrino"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre el sistema nervioso y las hormonas.",
+          "statements": [
+            {
+              "text": "El encéfalo y la médula espinal forman el sistema nervioso central.",
+              "correct": true,
+              "feedback": "El sistema nervioso central está formado por el encéfalo y la médula espinal."
+            },
+            {
+              "text": "Los nervios del brazo pertenecen al sistema nervioso central.",
+              "correct": false,
+              "feedback": "Los nervios pertenecen al sistema periférico, que conecta el sistema central con el cuerpo."
+            },
+            {
+              "text": "Los nervios motores llevan la orden para que un músculo se contraiga.",
+              "correct": true,
+              "feedback": "Los nervios motores llevan la respuesta, como la contracción de un músculo."
+            },
+            {
+              "text": "Los nervios sensitivos llevan información captada al sistema central.",
+              "correct": true,
+              "feedback": "Los nervios sensitivos conducen la información entrante hacia el sistema central."
+            },
+            {
+              "text": "Las hormonas viajan por los nervios hasta sus células diana.",
+              "correct": false,
+              "feedback": "Las hormonas viajan por la sangre, no a lo largo de los nervios."
+            },
+            {
+              "text": "Una señal nerviosa suele tardar horas en producir un efecto.",
+              "correct": false,
+              "feedback": "Las señales nerviosas actúan en milisegundos; tardar horas es propio de las hormonas."
+            },
+            {
+              "text": "Las hormonas son mensajeros químicos transportados por la sangre.",
+              "correct": true,
+              "feedback": "Las hormonas son mensajeros químicos que la sangre lleva por todo el cuerpo."
+            }
+          ],
+          "feedbackCorrect": "Sí: separaste lo central de lo periférico y las señales nerviosas de las hormonas.",
+          "feedbackIncorrect": "Revisa las afirmaciones: cada una muestra su propia explicación.",
+          "help": "Lee cada afirmación con atención antes de elegir.",
+          "sourceIds": [
+            "osx-nervoso",
+            "osx-endocrino"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "El Sr. Jorge, paciente simulado, siente fría la mesa de examen bajo su mano y la retira. Ordena el recorrido de la señal según lo enseñado.",
+          "items": [
+            "La piel capta el estímulo",
+            "Un nervio sensitivo lleva la información al sistema central",
+            "El sistema central procesa la información",
+            "Un nervio motor lleva la respuesta al músculo",
+            "El músculo se contrae"
+          ],
+          "feedbackCorrect": "Sí: la información sube por un nervio sensitivo, el sistema central la procesa y un nervio motor lleva la respuesta.",
+          "feedbackIncorrect": "Relee el concepto: los nervios sensitivos llevan información al sistema central y los motores llevan la respuesta al músculo.",
+          "help": "Primero llega la información al sistema central; solo después sale la respuesta.",
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Separas los mensajeros del cuerpo",
+        "body": "Ahora puedes separar el sistema nervioso central del periférico, explicar qué hacen los nervios sensitivos y motores y distinguir las señales nerviosas de las hormonas.",
+        "line": {
+          "speaker": "lia",
+          "text": "En un diagrama, ubica primero el sistema central. Todo lo que se ramifica desde él es periférico."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué par de estructuras forma el sistema nervioso central?",
+          "options": [
+            {
+              "label": "La médula espinal y los nervios del brazo",
+              "correct": false,
+              "feedback": "Los nervios del brazo son periféricos; solo la médula espinal es central en ese par."
+            },
+            {
+              "label": "El encéfalo y los nervios de la pierna",
+              "correct": false,
+              "feedback": "Los nervios de la pierna son periféricos; solo el encéfalo es central en ese par."
+            },
+            {
+              "label": "Los nervios sensitivos y los nervios motores",
+              "correct": false,
+              "feedback": "Los nervios sensitivos y motores pertenecen al sistema periférico, no al central."
+            },
+            {
+              "label": "El encéfalo y la médula espinal",
+              "correct": true,
+              "feedback": "Sí: el encéfalo y la médula espinal forman el sistema nervioso central."
+            }
+          ],
+          "sourceIds": [
+            "osx-nervoso"
+          ]
+        },
+        {
+          "prompt": "¿Qué mensajero llega a las células diana a través de la sangre?",
+          "options": [
+            {
+              "label": "Una señal nerviosa",
+              "correct": false,
+              "feedback": "Una señal nerviosa viaja por los nervios, no por la sangre."
+            },
+            {
+              "label": "Una hormona",
+              "correct": true,
+              "feedback": "Sí: una hormona es un mensajero químico transportado por la sangre."
+            },
+            {
+              "label": "Un nervio motor",
+              "correct": false,
+              "feedback": "Un nervio motor lleva órdenes al músculo en lugar de viajar por la sangre."
+            },
+            {
+              "label": "Un nervio sensitivo",
+              "correct": false,
+              "feedback": "Un nervio sensitivo lleva información al sistema central en lugar de usar la sangre."
+            }
+          ],
+          "sourceIds": [
+            "osx-endocrino"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: los nervios que llevan la orden al músculo son los...",
+          "item": {
+            "prompt": "¿Qué nervios llevan la orden para que un músculo se contraiga?",
+            "options": [
+              {
+                "label": "Nervios sensitivos",
+                "correct": false,
+                "feedback": "Los nervios sensitivos llevan información hacia el sistema central, en sentido opuesto."
+              },
+              {
+                "label": "Hormonas",
+                "correct": false,
+                "feedback": "Las hormonas viajan por la sangre, no a través de nervios."
+              },
+              {
+                "label": "Nervios motores",
+                "correct": true,
+                "feedback": "Sí: los nervios motores llevan la respuesta hasta el músculo."
+              },
+              {
+                "label": "La médula espinal",
+                "correct": false,
+                "feedback": "La médula espinal pertenece al sistema central; los nervios llevan la orden al músculo."
+              }
+            ],
+            "sourceIds": [
+              "osx-nervoso"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda dice que las hormonas y las señales nerviosas son lo mismo. ¿Qué diferencia principal señalas?",
+            "options": [
+              {
+                "label": "La hormona viaja por sangre y actúa más lento que la señal.",
+                "correct": true,
+                "feedback": "Sí: las hormonas viajan en la sangre y actúan más lento, mientras las señales nerviosas son muy rápidas."
+              },
+              {
+                "label": "La hormona viaja por nervios y actúa más rápido que la señal.",
+                "correct": false,
+                "feedback": "Es al revés: las hormonas viajan por la sangre y actúan más lentamente."
+              },
+              {
+                "label": "Ambas viajan por sangre, pero la hormona produce más efecto.",
+                "correct": false,
+                "feedback": "Las señales nerviosas viajan por nervios, no por la sangre."
+              },
+              {
+                "label": "La señal viene de glándulas y la hormona viene del encéfalo.",
+                "correct": false,
+                "feedback": "Las hormonas provienen de glándulas y las señales nerviosas del sistema nervioso."
+              }
+            ],
+            "sourceIds": [
+              "osx-nervoso",
+              "osx-endocrino"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m20-06",
+      "code": "M20.06",
+      "title": "Los sistemas juntos en el examen",
+      "objective": "Hoy aprenderás a relacionar respiración, movimiento digestivo y preparación con lo que cambia en la adquisición, sin decidir conductas clínicas.",
+      "competency": "Relacionar respiración, movimiento digestivo y preparación con la adquisición, diferenciando lo que explica el estudiante y lo que define el servicio.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Servicio docente, antes de la simulación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El paciente se queda completamente quieto y, aun así, ¿una imagen de abdomen puede salir borrosa?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Quieto por fuera, en movimiento por dentro. El cuerpo nunca se detiene: respira y el tubo digestivo sigue trabajando."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Juntemos las lecciones y veamos qué explicas tú frente a lo que define el servicio."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El cuerpo no se detiene al adquirir",
+        "body": "Incluso acostado y quieto, el paciente respira: el diafragma sube y baja, moviendo los órganos debajo de él. El tubo digestivo también se mueve por ondas en su pared. Por eso el servicio define las instrucciones de respiración: tú orientas al paciente y observas cómo responde. La preparación del examen, como el ayuno, también la define el servicio: tú verificas la historia clínica. Si algo no coincide, describe lo observado y pide apoyo.",
+        "keyPoints": [
+          "La respiración y las ondas digestivas mueven órganos abdominales.",
+          "Instrucciones de respiración y ayuno: los define el servicio."
+        ],
+        "visual": "trato-digestivo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la primera lección viste que el aire entra cuando el tórax se expande. ¿Qué movimiento del diafragma expande el tórax?",
+          "options": [
+            {
+              "label": "Se relaja y sube.",
+              "correct": false,
+              "feedback": "Relajarse y subir ocurre durante la espiración tranquila."
+            },
+            {
+              "label": "Se contrae y baja.",
+              "correct": true,
+              "feedback": "Sí: al contraerse y bajar, el diafragma amplía el espacio dentro del tórax."
+            },
+            {
+              "label": "Queda quieto mientras bajan las costillas.",
+              "correct": false,
+              "feedback": "Si las costillas bajaran, el tórax se reduciría."
+            },
+            {
+              "label": "Se contrae y sube.",
+              "correct": false,
+              "feedback": "Cuando el diafragma se contrae, desciende en lugar de subir."
+            }
+          ],
+          "help": "Recuerda qué hace el diafragma durante la inspiración.",
+          "sourceIds": [
+            "osx-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca el órgano que está fuera del tubo digestivo y se mueve sobre todo con la respiración, sin ondas propias en su pared.",
+          "diagramId": "trato-digestivo",
+          "regions": [
+            {
+              "label": "Estómago",
+              "x": 0.542,
+              "y": 0.36,
+              "width": 0.08,
+              "height": 0.14,
+              "alvo": "Estômago"
+            },
+            {
+              "label": "Hígado",
+              "x": 0.346,
+              "y": 0.245,
+              "width": 0.154,
+              "height": 0.21,
+              "correct": true,
+              "alvo": "Fígado"
+            },
+            {
+              "label": "Intestino delgado",
+              "x": 0.471,
+              "y": 0.649,
+              "width": 0.138,
+              "height": 0.228,
+              "alvo": "Intestino delgado"
+            }
+          ],
+          "feedbackCorrect": "Sí: el hígado está fuera del tubo, no tiene ondas musculares propias y se mueve sobre todo con la respiración.",
+          "feedbackIncorrect": "Ese órgano forma parte del tubo y tiene ondas musculares en su pared: busca el que está fuera del tubo.",
+          "help": "Recuerda la lección del camino del alimento: ¿qué órganos forman el tubo y cuáles están junto a él?",
+          "sourceIds": [
+            "pmc-peristalse",
+            "osx-acessorios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "prompt": "La Sra. Marta es paciente simulada y se prepara para una adquisición de abdomen. Conversa con ella.",
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "turns": [
+            {
+              "line": "Me dijeron que tendré que contener la respiración. Me confundo. ¿Qué debo hacer?",
+              "options": [
+                {
+                  "label": "Respire como le resulte cómodo, la imagen sale igual de todos modos, no se preocupe.",
+                  "correct": false,
+                  "reply": "¿Entonces puedo respirar como yo quiera?"
+                },
+                {
+                  "label": "Le avisaré cuándo empezar y parar según el protocolo, y observaré de cerca.",
+                  "correct": true,
+                  "reply": "De acuerdo, entonces esperaré su aviso."
+                },
+                {
+                  "label": "Aguante el aire todo el tiempo que pueda, porque cuanto más aguante, mejor saldrá.",
+                  "correct": false,
+                  "reply": "Mmm, intentaré aguantar bastante tiempo entonces."
+                }
+              ]
+            },
+            {
+              "line": "La última vez me quedé muy quieta y aun así dijeron que salió movida. ¿Cómo es posible?",
+              "options": [
+                {
+                  "label": "Por dentro el cuerpo sigue moviéndose: la respiración y el intestino mueven órganos.",
+                  "correct": true,
+                  "reply": "Ah, así que igual se mueven cosas aunque me quede quieta. No lo sabía."
+                },
+                {
+                  "label": "Seguro fue un fallo del equipo, porque nada se mueve por dentro si alguien está quieto.",
+                  "correct": false,
+                  "reply": "¿Entonces el problema era el equipo y no yo?"
+                },
+                {
+                  "label": "Debe haberse movido sin notarlo; esta vez quédese rígida y no respire nada al adquirir.",
+                  "correct": false,
+                  "reply": "¿No respirar nada? No creo que pueda hacer eso."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Sí: explicaste las instrucciones de respiración del servicio y por qué el abdomen se mueve por dentro.",
+          "feedbackIncorrect": "Revisa la conversación: el servicio define las instrucciones de respiración, tú explicas y observas, y el movimiento interno continúa.",
+          "help": "Piensa en qué explicas tú y qué hace el cuerpo incluso cuando la persona está quieta.",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre respiración, movimiento y preparación durante una adquisición de abdomen.",
+          "statements": [
+            {
+              "text": "El servicio define las instrucciones de respiración; el estudiante explica y observa.",
+              "correct": true,
+              "feedback": "Verdadero: el estudiante indica al paciente qué hacer y observa cómo responde."
+            },
+            {
+              "text": "Si un paciente comió antes del examen, el estudiante decide si continuar.",
+              "correct": false,
+              "feedback": "Falso: el estudiante informa lo que escuchó y el equipo decide cómo proceder."
+            },
+            {
+              "text": "La respiración y las ondas del tubo digestivo mueven órganos abdominales.",
+              "correct": true,
+              "feedback": "Verdadero: ambos movimientos desplazan órganos incluso con el paciente acostado."
+            },
+            {
+              "text": "Cuando el paciente permanece quieto, ningún órgano del abdomen se mueve.",
+              "correct": false,
+              "feedback": "Falso: la respiración y las ondas del tubo digestivo continúan durante la adquisición."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que explica el estudiante de lo que define el servicio.",
+          "feedbackIncorrect": "Relee el concepto: las instrucciones de respiración y la preparación las define el servicio, y tú explicas y observas.",
+          "help": "Distingue lo que el estudiante explica y observa de lo que establece el servicio.",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, el Sr. Jorge se confunde con las instrucciones de respiración y suelta el aire antes de tiempo. La imagen saldría borrosa.",
+          "prompt": "¿Qué debes hacer ahora?",
+          "options": [
+            {
+              "label": "Pedirle que contenga el aire mucho más tiempo al reintentar hasta terminar.",
+              "correct": false,
+              "feedback": "Cambiar la duración de la apnea es decisión del servicio, no del estudiante."
+            },
+            {
+              "label": "Cambiar el método respiratorio del protocolo por uno más sencillo para él.",
+              "correct": false,
+              "feedback": "El método de respiración viene del protocolo; cambiarlo está fuera del rol de estudiante."
+            },
+            {
+              "label": "Detenerte, describir lo ocurrido a tu supervisión y pedir orientación.",
+              "correct": true,
+              "feedback": "Sí: ante un imprevisto, te detienes, describes lo ocurrido y pides orientación."
+            },
+            {
+              "label": "Seguir con el examen y avisar al equipo recién al terminar el turno.",
+              "correct": false,
+              "feedback": "Esperar hasta el final deja el problema sin resolver cuando importa."
+            }
+          ],
+          "help": "Cuando algo no sale según lo definido por el servicio, ¿cuál es el primer paso?",
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conectas los sistemas del cuerpo",
+        "body": "Ahora puedes explicar por qué el abdomen se mueve durante la adquisición, transmitir las instrucciones de respiración y dejar la preparación y las decisiones clínicas al servicio.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explicar y observar es tu papel. Definir la preparación y la conducta clínica corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Quién define las instrucciones de respiración y la preparación de un examen, como el ayuno?",
+          "options": [
+            {
+              "label": "El estudiante, según su experiencia.",
+              "correct": false,
+              "feedback": "El estudiante explica y observa en lugar de definir instrucciones o preparación."
+            },
+            {
+              "label": "El servicio, mediante su protocolo.",
+              "correct": true,
+              "feedback": "Sí: el servicio establece las instrucciones y la preparación, y el estudiante explica y verifica."
+            },
+            {
+              "label": "El paciente, según su preferencia.",
+              "correct": false,
+              "feedback": "El paciente recibe orientación, pero no define instrucciones ni preparación."
+            },
+            {
+              "label": "Cualquier compañero presente en la sala.",
+              "correct": false,
+              "feedback": "Un compañero no define el protocolo del servicio."
+            }
+          ],
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        },
+        {
+          "prompt": "¿Por qué puede moverse el abdomen durante la adquisición aunque el paciente permanezca quieto?",
+          "options": [
+            {
+              "label": "Solo el diafragma se mueve y todo lo demás queda fijo.",
+              "correct": false,
+              "feedback": "El diafragma desplaza órganos y el tubo digestivo también se mueve."
+            },
+            {
+              "label": "Solo el tubo digestivo se mueve y respirar no influye.",
+              "correct": false,
+              "feedback": "La respiración también desplaza los órganos abdominales."
+            },
+            {
+              "label": "Nada se mueve: la borrosidad siempre viene del equipo.",
+              "correct": false,
+              "feedback": "El cuerpo sigue moviéndose durante la adquisición y eso puede generar borrosidad."
+            },
+            {
+              "label": "La respiración y las ondas digestivas mueven órganos.",
+              "correct": true,
+              "feedback": "Sí: tanto la respiración como las ondas del tubo digestivo desplazan órganos abdominales."
+            }
+          ],
+          "sourceIds": [
+            "pmc-peristalse",
+            "pmc-diafragma-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la respiración desplaza... en el abdomen.",
+          "item": {
+            "prompt": "¿Qué mueve la respiración en el abdomen durante la adquisición?",
+            "options": [
+              {
+                "label": "Los órganos justo debajo del diafragma.",
+                "correct": true,
+                "feedback": "Sí: al subir y bajar el diafragma, los órganos ubicados justo debajo se mueven con él."
+              },
+              {
+                "label": "Solo el alimento dentro del estómago.",
+                "correct": false,
+                "feedback": "La respiración mueve los órganos mismos, no solo el alimento dentro del estómago."
+              },
+              {
+                "label": "Solo la orina dentro de la vejiga.",
+                "correct": false,
+                "feedback": "La orina en la vejiga no es lo que desplaza la respiración."
+              },
+              {
+                "label": "Nada, porque el abdomen permanece fijo.",
+                "correct": false,
+                "feedback": "El abdomen no permanece fijo: acompaña el movimiento del diafragma."
+              }
+            ],
+            "sourceIds": [
+              "pmc-peristalse",
+              "pmc-diafragma-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un examen simulado, Duda ve que las asas intestinales cambian de forma entre dos imágenes aunque el paciente no se movió. Además de respirar, ¿qué lo explica?",
+            "options": [
+              {
+                "label": "La bilis empujando las asas intestinales hacia afuera.",
+                "correct": false,
+                "feedback": "La bilis ayuda a digerir grasas; no mueve las asas intestinales."
+              },
+              {
+                "label": "Las ondas musculares en la pared del tubo digestivo.",
+                "correct": true,
+                "feedback": "Sí: la pared del tubo tiene ondas propias que siguen activas aun con el paciente quieto."
+              },
+              {
+                "label": "El páncreas contrayéndose y apretando las asas.",
+                "correct": false,
+                "feedback": "El páncreas está fuera del tubo y envía enzimas; no mueve las asas intestinales."
+              },
+              {
+                "label": "Un fallo del equipo, porque un cuerpo quieto no se mueve.",
+                "correct": false,
+                "feedback": "El cuerpo se mueve por dentro incluso quieto: respiración y ondas digestivas continúan."
+              }
+            ],
+            "sourceIds": [
+              "pmc-peristalse",
+              "osx-digestorio-processos"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

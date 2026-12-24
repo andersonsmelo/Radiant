@@ -12,6 +12,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Entrar en la profesión y cuidar al paciente."
     }
   },
+  "batch:rtg-2026:m17": {
+    "title": "Seguridad del paciente en la sala de imagen",
+    "description": "Lleva la seguridad a la sala de imagen: fallas de identificación, caídas y transferencias, limpieza entre pacientes y señales de alerta, siempre reconociendo, haciendo una pausa y llamando al equipo.",
+    "unitTitle": "Seguridad del paciente en la sala de imagen",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Seguridad del paciente en la sala de imagen."
+    }
+  },
   "batch:rtg-2026:m02": {
     "title": "Cuerpo, orientación y lenguaje",
     "description": "Aprende a usar la posición anatómica, la lateralidad, los marcadores de lado, los planos, las cavidades y las regiones para orientar una imagen nueva por tu cuenta.",
@@ -19,6 +28,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Cuerpo, orientación y lenguaje."
+    }
+  },
+  "batch:rtg-2026:m18": {
+    "title": "Esqueleto, articulaciones y referencias de superficie",
+    "description": "Los nombres del esqueleto que el posicionamiento requiere: grupos axial y apendicular, hueso largo, regiones de la columna, articulaciones y referencias de tronco y pelvis, avisando antes de tocar.",
+    "unitTitle": "Esqueleto, articulaciones y referencias de superficie",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Esqueleto, articulaciones y referencias de superficie."
     }
   },
   "batch:rtg-2026:m03": {
@@ -30,6 +48,33 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Bases cuantitativas y físicas."
     }
   },
+  "batch:rtg-2026:m19": {
+    "title": "Electricidad, tubo de rayos X y generador",
+    "description": "Mira dentro del equipo: de dónde proviene la alta tensión, qué hacen el filamento y el ánodo dentro del tubo de rayos X, qué muestra el espectro y cómo cuidar el tubo.",
+    "unitTitle": "Electricidad, tubo de rayos X y generador",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Electricidad, tubo de rayos X y generador."
+    }
+  },
+  "batch:rtg-2026:m15": {
+    "title": "Células, tejidos y funciones del cuerpo",
+    "description": "Explora las partes de la célula, la división celular, los cuatro tejidos básicos, los niveles de organización y por qué varía la radiosensibilidad entre tejidos, con conceptos generales y sin pronósticos individuales.",
+    "unitTitle": "Células, tejidos y funciones del cuerpo",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Células, tejidos y funciones del cuerpo."
+    }
+  },
+  "batch:rtg-2026:m20": {
+    "title": "Sistemas del cuerpo en funcionamiento",
+    "description": "Cómo funcionan la respiración, la circulación, la digestión, la eliminación y el control nervioso en lo que importa para adquirir imágenes, sin enseñar enfermedades ni decisiones clínicas.",
+    "unitTitle": "Sistemas del cuerpo en funcionamiento",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Sistemas del cuerpo en funcionamiento."
+    }
+  },
   "batch:rtg-2026:m04": {
     "title": "Radiación, interacción y protección",
     "description": "De la producción de rayos X al detector: interacciones con la materia, efectos biológicos, principios de protección radiológica y cuándo detenerse y llamar al equipo.",
@@ -37,6 +82,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Radiación, interacción y protección."
+    }
+  },
+  "batch:rtg-2026:m21": {
+    "title": "Radiobiología y dosimetría",
+    "description": "Del fotón al ADN, de las tres magnitudes de dosis al dosímetro personal y al indicador del equipo, y de la distancia y el blindaje en números a detectar un registro de dosis inusual.",
+    "unitTitle": "Radiobiología y dosimetría",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Radiobiología y dosimetría."
     }
   },
   "batch:rtg-2026:m05": {
@@ -48,6 +102,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Formación de la imagen digital."
     }
   },
+  "batch:rtg-2026:m22": {
+    "title": "Procesamiento, visualización e informática de la imagen",
+    "description": "Qué hace el sistema antes de mostrar una imagen, cómo la exhibe el monitor y cómo viajan los estudios, incluidas copias y caídas del sistema, dentro de tu rol: observar, informar y seguir el procedimiento.",
+    "unitTitle": "Procesamiento, visualización e informática de la imagen",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Procesamiento, visualización e informática de la imagen."
+    }
+  },
   "batch:rtg-2026:m06": {
     "title": "Geometría, técnica y calidad de imagen",
     "description": "De la geometría de fuente, objeto y detector a la evaluación de la imagen: cómo la distancia, la alineación, la exposición, el campo y el movimiento cambian la calidad y cuándo llamar al equipo.",
@@ -55,6 +118,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Geometría, técnica y calidad de imagen."
+    }
+  },
+  "batch:rtg-2026:m23": {
+    "title": "Lectura crítica de la imagen y análisis de rechazadas",
+    "description": "Una rutina de lectura en radiografías reales de tórax, ejemplos de artefactos por objetos y del equipo, bancos de exposición y colimación, y el registro de causas de imágenes rechazadas.",
+    "unitTitle": "Lectura crítica de la imagen y análisis de rechazadas",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Lectura crítica de la imagen y análisis de rechazadas."
     }
   },
   "batch:rtg-2026:m07": {
@@ -66,6 +138,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Posicionamiento musculoesquelético."
     }
   },
+  "batch:rtg-2026:m24": {
+    "title": "Miembro inferior, pelvis y columna",
+    "description": "Hasta el hueso: grupos del pie y huesos del tobillo, partes de la rodilla, fémur proximal, pelvis y vértebra, además de leer la región solicitada y pedir apoyo.",
+    "unitTitle": "Miembro inferior, pelvis y columna",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Miembro inferior, pelvis y columna."
+    }
+  },
   "batch:rtg-2026:m08": {
     "title": "Tórax, abdomen y cabeza",
     "description": "Conecta las estructuras del tórax, el abdomen y el cráneo con las proyecciones introductorias, los criterios de inspiración, rotación y cobertura y la adaptación segura, desde la solicitud hasta la revisión de la imagen.",
@@ -75,6 +156,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Tórax, abdomen y cabeza."
     }
   },
+  "batch:rtg-2026:m25": {
+    "title": "Cráneo, huesos faciales, equipo portátil y trauma",
+    "description": "Nombra los huesos, las líneas de referencia y los senos de la cabeza, distingue la radiografía frontal de la lateral y organiza exámenes portátiles y en trauma con el equipo al mando.",
+    "unitTitle": "Cráneo, huesos faciales, equipo portátil y trauma",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Cráneo, huesos faciales, equipo portátil y trauma."
+    }
+  },
   "batch:rtg-2026:m09": {
     "title": "Preparación del paciente, contraste y cuidado ampliado",
     "description": "Lee el protocolo, verifica la preparación del paciente, comunica factores de riesgo al equipo y reconoce una posible reacción al contraste, siempre sin prescribir, elegir ni administrar.",
@@ -82,6 +172,33 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Preparación del paciente, contraste y cuidado ampliado."
+    }
+  },
+  "batch:rtg-2026:m26": {
+    "title": "Estudios con contraste y fluoroscopia",
+    "description": "Sigue el bario y el contraste yodado en el cuerpo, nombra la cadena de fluoroscopia, ve cómo el modo pulsado y la retención cambian la exposición, aprende dónde ubicarte y sigue estudios digestivos y urinarios.",
+    "unitTitle": "Estudios con contraste y fluoroscopia",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Estudios con contraste y fluoroscopia."
+    }
+  },
+  "batch:rtg-2026:m16": {
+    "title": "La condición del paciente durante la adquisición",
+    "description": "Practica cómo responder ante dolor, falta de aire, posible embarazo, aislamiento e imágenes fuera del estándar. Adapta lo que permite el protocolo y detente para pedir apoyo cuando tengas dudas.",
+    "unitTitle": "La condición del paciente durante la adquisición",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad La condición del paciente durante la adquisición."
+    }
+  },
+  "batch:rtg-2026:m27": {
+    "title": "Pacientes pediátricos, adultos mayores y embarazadas",
+    "description": "Cómo se adapta la sala para tres grupos: niños (habla clara, apoyo suave y colimación ajustada), adultos mayores (habla, piel y suelo seguros) y pacientes embarazadas con examen aprobado por el equipo.",
+    "unitTitle": "Pacientes pediátricos, adultos mayores y embarazadas",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Pacientes pediátricos, adultos mayores y embarazadas."
     }
   },
   "batch:rtg-2026:m10": {

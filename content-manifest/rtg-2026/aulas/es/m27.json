@@ -1,0 +1,2357 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m27",
+    "code": "M27",
+    "title": "Pacientes pediátricos, adultos mayores y embarazadas",
+    "summary": "Cómo se adapta la sala para tres grupos: niños (habla clara, apoyo suave y colimación ajustada), adultos mayores (habla, piel y suelo seguros) y pacientes embarazadas con examen aprobado por el equipo."
+  },
+  "sources": [
+    {
+      "id": "r101-ped",
+      "title": "Pediatric Radiography: Techniques, Positioning, and Dose Reduction",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/pediatric-radiography-techniques",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta de enseñanza de radiografía; consultada para hechos sobre comunicación según edad, inmovilización y protección de quien sujeta, sin reproducción de texto."
+    },
+    {
+      "id": "r101-shield",
+      "title": "Patient Contact Shielding in X-Ray Imaging: Current Guidance",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/patient-shielding-radiography-obsolete",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta de enseñanza; consultada para hechos sobre colimación, embarazo, repetición y política del servicio, sin reproducción de texto."
+    },
+    {
+      "id": "r101-hip",
+      "title": "Hip X-Ray Positioning: AP, Frog-Leg Lateral, Cross-Table, and Dunn Methods",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/hip-xray-positioning",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta de enseñanza; consultada para el cuidado de la piel frágil y el movimiento del adulto mayor, sin reproducción de texto."
+    },
+    {
+      "id": "who-falls",
+      "title": "Falls (fact sheet)",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la OMS; consultada para hechos sobre factores de riesgo de caída, sin reproducción de texto."
+    },
+    {
+      "id": "who-ageing",
+      "title": "Ageing and health (fact sheet)",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la OMS; consultada para hechos sobre pérdida auditiva, visión y caídas en edad avanzada, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-hearing",
+      "title": "Patient–healthcare provider communication and age-related hearing loss: a qualitative study of patients' perspectives",
+      "publisher": "Irish Journal of Medical Science (2023), PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808372/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para hechos sobre comunicación con adultos mayores con audición reducida, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-geri-chest",
+      "title": "Geriatric Chest Imaging: When and How to Image the Elderly Lung, Age-Related Changes, and Common Pathologies",
+      "publisher": "Radiology Research and Practice (2013), PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3713368/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para hechos sobre tiempo, asistencia y apoyo en el posicionamiento del adulto mayor, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m27-01",
+      "code": "M27.01",
+      "title": "Hablar con niños y acompañantes",
+      "objective": "Hoy aprenderás a adaptar tu explicación a la edad del niño y a coordinar con el equipo el papel de la madre, padre o tutor.",
+      "competency": "Ajustar el lenguaje a la edad del niño y acordar con el equipo el papel del acompañante en la sala.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "Mi hijo Teo tiene cuatro años y llegó llorando. No entiende por qué tiene que acostarse solo."
+          },
+          {
+            "speaker": "caio",
+            "text": "Con un niño, el examen empieza con la conversación. El equipo viene después."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Qué le digo a un niño de cuatro años? ¿Y dónde debería ubicarse su papá?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Dos preguntas: cómo hablar en cada edad y quién permanece en la sala con el niño."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada edad requiere su propia conversación",
+        "body": "La forma de hablar cambia con la edad. Con un lactante, habla sobre todo con su madre, padre o tutor y explica cada paso. El niño pequeño entiende frases simples y concretas; evita preguntas de sí o no que invitan a negarse. Con preescolares, convertir el examen en un juego ayuda, siempre con explicaciones verdaderas. El adolescente escucha la explicación directamente y decide si quiere a su madre, padre o tutor cerca. El servicio y el equipo deciden quién permanece en la sala durante la exposición: esa persona usa protección y queda fuera del haz.",
+        "keyPoints": [
+          "La edad guía tus palabras: habla con la madre, padre o tutor de un lactante, y directo al adolescente.",
+          "Niño pequeño: frases simples y concretas, sin preguntas de sí o no.",
+          "Quién permanece en la sala: el equipo decide, con protección y fuera del haz."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección sobre dolor, ¿qué hacías antes de tocar al paciente?",
+          "options": [
+            {
+              "label": "Tocarlo enseguida para terminar más rápido",
+              "correct": false,
+              "feedback": "Tocar sin avisar sobresalta al paciente y puede empeorar el dolor; la lección sobre dolor indicaba avisar antes."
+            },
+            {
+              "label": "Explicar cada paso y avisar antes de tocar",
+              "correct": true,
+              "feedback": "Sí: explicar cada paso y avisar antes de tocar sirve con el dolor y también con pacientes pediátricos."
+            },
+            {
+              "label": "Esperar a que el paciente pregunte qué sigue",
+              "correct": false,
+              "feedback": "Esperar una pregunta deja al paciente con incertidumbre; quien conduce el examen explica de antemano."
+            },
+            {
+              "label": "Explicar solo después de terminar el posicionamiento",
+              "correct": false,
+              "feedback": "Explicar después deja la sorpresa en medio del posicionamiento; la explicación va primero."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Piensa en qué tranquiliza a alguien que siente dolor al ser tocado."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada grupo de edad con la forma de comunicación enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Lactante",
+              "right": "Hablar sobre todo con la madre, padre o tutor, explicando cada paso"
+            },
+            {
+              "left": "Niño pequeño",
+              "right": "Usar frases simples y concretas, sin preguntas de sí o no"
+            },
+            {
+              "left": "Preescolar",
+              "right": "Convertir el examen en un juego con explicación verdadera"
+            },
+            {
+              "left": "Adolescente",
+              "right": "Explicarle directo y preguntar si quiere a su madre, padre o tutor cerca"
+            }
+          ],
+          "feedbackCorrect": "Cada edad exige su propio enfoque: del lactante, que depende de su madre, padre o tutor, al adolescente, que escucha directo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el lactante depende de su madre, padre o tutor, el adolescente escucha directo y el niño pequeño necesita frases simples.",
+          "help": "Pregúntate quién entiende la explicación en cada edad.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Antes de la exposición, una persona en esta escena requiere que avises al equipo. Tócala.",
+          "diagramId": "contencao-pediatrica",
+          "regions": [
+            {
+              "label": "Acompañante en la cabecera",
+              "x": 0.0058,
+              "y": 0.1815,
+              "width": 0.1897,
+              "height": 0.5877,
+              "alvo": "Acompanhante à cabeceira"
+            },
+            {
+              "label": "Banda sobre las piernas",
+              "x": 0.45,
+              "y": 0.5333,
+              "width": 0.1031,
+              "height": 0.1604,
+              "alvo": "Faixa sobre as pernas"
+            },
+            {
+              "label": "Persona junto a los pies de la mesa",
+              "x": 0.7594,
+              "y": 0.1104,
+              "width": 0.1734,
+              "height": 0.8896,
+              "correct": true,
+              "alvo": "Pessoa junto aos pés da mesa"
+            },
+            {
+              "label": "Campo luminoso",
+              "x": 0.2683,
+              "y": 0.4815,
+              "width": 0.1487,
+              "height": 0.1133,
+              "alvo": "Campo de luz"
+            }
+          ],
+          "feedbackCorrect": "Sí: quien permanece en la sala durante la exposición usa la protección definida por el servicio y queda fuera del haz; sin protección, avisa al equipo antes de exponer.",
+          "feedbackIncorrect": "Esa zona no requiere aviso. Compara qué lleva puesto cada persona y quién queda al alcance de la radiación dispersa sin protección.",
+          "help": "Compara qué viste cada persona en la escena y dónde está ubicada.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Sr. Jorge",
+          "prompt": "El Sr. Jorge es el padre de Teo, de cuatro años, y está angustiado. Ayuda a aclarar su papel sin prometer lo que decide el equipo.",
+          "turns": [
+            {
+              "line": "Teo no quiere acostarse. ¿Me quedo con él o salgo? Haré lo que usted necesite.",
+              "options": [
+                {
+                  "label": "Quédese con él; un padre siempre puede estar dentro de la sala de imagen.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces me quedaré a su lado todo el tiempo."
+                },
+                {
+                  "label": "El equipo confirma si usted se queda y con qué protección.",
+                  "correct": true,
+                  "reply": "Está bien, esperaré a que el equipo me indique."
+                },
+                {
+                  "label": "Mejor salga; los niños se calman más rápido solos, sin sus padres.",
+                  "correct": false,
+                  "reply": "Se va a asustar muchísimo sin mí allí."
+                }
+              ]
+            },
+            {
+              "line": "¿Qué le digo? Me pregunta todo el tiempo si le va a doler.",
+              "options": [
+                {
+                  "label": "Dígale que no sentirá nada para que se calme lo antes posible.",
+                  "correct": false,
+                  "reply": "¿Entonces solo le digo eso y nada más?"
+                },
+                {
+                  "label": "Dígale que se quede quieto y callado, sin explicarle nada más.",
+                  "correct": false,
+                  "reply": "Va a llorar aún más fuerte si solo le doy órdenes."
+                },
+                {
+                  "label": "Cuéntele qué va a pasar con frases simples y verdaderas.",
+                  "correct": true,
+                  "reply": "Entiendo. Se lo explicaré de forma sencilla."
+                }
+              ]
+            },
+            {
+              "line": "¿Puedo sujetarle el brazo cuando se encienda el equipo?",
+              "options": [
+                {
+                  "label": "Sí, sujételo firme con las dos manos donde mejor alcance.",
+                  "correct": false,
+                  "reply": "De acuerdo, lo sujetaré firme donde alcance."
+                },
+                {
+                  "label": "Sujételo, pero sin delantal para que el niño no se asuste.",
+                  "correct": false,
+                  "reply": "Está bien, sin delantal entonces para que no sienta miedo."
+                },
+                {
+                  "label": "Si el equipo lo aprueba, con delantal y fuera del campo.",
+                  "correct": true,
+                  "reply": "De acuerdo, esperaré para hablar con el equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Coordinaste el papel del padre con el equipo y lo orientaste para hablar con su hijo en frases simples y verdaderas.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el papel de quien permanece en la sala se confirma con el equipo y el niño escucha explicaciones simples y verdaderas.",
+          "help": "¿Qué puedes explicar directamente y qué depende del equipo?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Juzga cada afirmación sobre hablar con niños de distintas edades.",
+          "statements": [
+            {
+              "text": "Con un niño pequeño, preguntarle si quiere empezar es una buena forma de invitarlo.",
+              "correct": false,
+              "feedback": "Las preguntas de sí o no invitan a negarse; en su lugar, dile en una frase simple qué va a pasar."
+            },
+            {
+              "text": "Con un adolescente, dirige tu explicación a él y no solo a su madre, padre o tutor.",
+              "correct": true,
+              "feedback": "Verdadero: el adolescente es el paciente, escucha la explicación directo y decide si quiere a su madre, padre o tutor cerca."
+            },
+            {
+              "text": "Con un lactante, hablas sobre todo con su madre, padre o tutor, paso a paso.",
+              "correct": true,
+              "feedback": "Verdadero: un lactante no puede seguir explicaciones verbales, así que su madre, padre o tutor recibe cada paso."
+            },
+            {
+              "text": "Decirle a un preescolar que no pasará nada ayuda a mantenerlo tranquilo.",
+              "correct": false,
+              "feedback": "Incluso al hacerlo lúdico, mantén la explicación verdadera; las promesas falsas rompen la confianza."
+            }
+          ],
+          "feedbackCorrect": "Separaste las frases que invitan a la negativa de las explicaciones verdaderas adaptadas a cada edad.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: frases simples y verdaderas para niños pequeños, pasos dirigidos a madre, padre o tutor en lactantes y trato directo con adolescentes.",
+          "help": "Piensa quién entiende la explicación y quién escucha la pregunta.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conversar antes de usar el equipo",
+        "body": "Ya adaptas tus palabras a la edad del niño, incluyes a la madre, padre o tutor y confirmas con el equipo quién permanece en la sala y qué protección usa.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una buena conversación ahorra tiempo y evita exposiciones repetidas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un niño de dos años se niega a acostarse en la mesa. ¿Qué frase coincide con lo enseñado en esta lección?",
+          "options": [
+            {
+              "label": "¿Quieres acostarte ahora?",
+              "correct": false,
+              "feedback": "Una pregunta de sí o no invita a negarse, y un niño de dos años puede decir que no fácilmente."
+            },
+            {
+              "label": "Si no te acuestas, no vamos a terminar nunca.",
+              "correct": false,
+              "feedback": "Las amenazas no explican nada y aumentan el miedo; usa una frase simple y verdadera."
+            },
+            {
+              "label": "Quédate quieto, es rápido, no hay nada que explicar.",
+              "correct": false,
+              "feedback": "Decir que no hay nada que explicar deja al niño fuera de la conversación que lo ayuda a calmarse."
+            },
+            {
+              "label": "Vamos a acostarnos en la mesa ahora y voy contando cada paso.",
+              "correct": true,
+              "feedback": "Sí: una frase simple y concreta que explica cada paso a medida que ocurre."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "Un adolescente llega con su madre para un examen. ¿A quién le explicas el procedimiento?",
+          "options": [
+            {
+              "label": "Directo a él, y le pregunto si quiere a su madre cerca.",
+              "correct": true,
+              "feedback": "Sí: el adolescente es el paciente, recibe la explicación directamente y decide si quiere a su madre cerca."
+            },
+            {
+              "label": "Solo a la madre, porque el paciente es menor de edad.",
+              "correct": false,
+              "feedback": "Hablar solo con la madre deja fuera al paciente; explica directamente al adolescente."
+            },
+            {
+              "label": "A nadie, porque ya sabe cómo funcionan los exámenes.",
+              "correct": false,
+              "feedback": "Sin una explicación no sabe qué esperar ni por qué; explícale directamente antes."
+            },
+            {
+              "label": "A ambos, pero solo después de terminar la exposición.",
+              "correct": false,
+              "feedback": "Explicar después de la exposición es demasiado tarde; la explicación siempre va antes."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con un lactante, hablo sobre todo con...",
+          "item": {
+            "prompt": "Con un lactante, ¿con quién hablas principalmente y cómo?",
+            "options": [
+              {
+                "label": "Con el lactante, usando explicaciones técnicas largas",
+                "correct": false,
+                "feedback": "Un lactante no puede seguir la explicación, y la jerga técnica no ayuda a nadie."
+              },
+              {
+                "label": "Con nadie, para que la sala de imagen quede en silencio",
+                "correct": false,
+                "feedback": "El silencio no explica nada; la madre, padre o tutor necesita conocer cada paso."
+              },
+              {
+                "label": "Con la madre, padre o tutor, explicando cada paso",
+                "correct": true,
+                "feedback": "Sí: la madre, padre o tutor recibe la explicación de cada paso."
+              },
+              {
+                "label": "Con la madre, padre o tutor, pero solo al final",
+                "correct": false,
+                "feedback": "Explicar solo al final es demasiado tarde; repasa cada paso de antemano."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una abuela quiere entrar en la sala para calmar a su nieto. ¿Cómo debe responder el estudiante?",
+            "options": [
+              {
+                "label": "Pase; los abuelos siempre pueden quedarse adentro.",
+                "correct": false,
+                "feedback": "El parentesco por sí solo no autoriza entrar; el papel y la protección se confirman con el equipo."
+              },
+              {
+                "label": "Confirmaré con el equipo su papel y su protección.",
+                "correct": true,
+                "feedback": "Sí: toda persona que permanezca tiene su papel y protección confirmados con el equipo."
+              },
+              {
+                "label": "Mejor espere afuera sin consultar con el equipo.",
+                "correct": false,
+                "feedback": "Decidir por tu cuenta salta al equipo y puede apartar a un acompañante útil."
+              },
+              {
+                "label": "Pase, pero espere hasta después de la primera exposición.",
+                "correct": false,
+                "feedback": "Entrar después de la exposición impide acordar antes su papel y su protección."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-02",
+      "code": "M27.02",
+      "title": "Sujeción e inmovilización",
+      "objective": "Hoy aprenderás el orden de opciones para mantener quieto a un niño y los límites que la inmovilización nunca cruza.",
+      "competency": "Reconocer qué mantiene quieto al niño con la menor restricción, los cuidados con quien sujeta y los límites de la inmovilización.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Teo no se queda quieto. ¿Puedo apretar bien fuerte la banda de inmovilización para asegurarme?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Inmovilizar no es sujetar a la fuerza. La pregunta es: ¿cuál es el apoyo más suave que funciona?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Y en esa decisión, Duda, ¿cuál es tu papel?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Armemos la escala de opciones, de la más suave a la más restrictiva."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El apoyo más suave que funciona",
+        "body": "Mantener quieto al niño evita repetir exposiciones, y se empieza por el apoyo menos restrictivo que funcione: primero explicar y tranquilizar, luego usar un soporte de espuma o una banda de inmovilización aprobados por el servicio, y recurrir a sujetar con las manos solo si hace falta. Si alguien sujeta al niño, rigen las mismas normas: adulto voluntario no embarazado, nunca otro paciente, con delantal plomado y todo su cuerpo fuera del haz. Nunca fijes una banda sobre una lesión, nunca limites la respiración o la circulación ni dejes solo al niño en un soporte. El equipo elige el recurso según el protocolo.",
+        "keyPoints": [
+          "De lo más suave a lo más restrictivo: conversación, soporte o banda, luego sujeción manual.",
+          "Quien sujeta al niño: adulto voluntario no embarazado, protegido y fuera del haz.",
+          "Inmovilizar nunca es fuerza: sin presión sobre lesiones, sin limitar la respiración y sin dejarlo solo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué forma de hablar corresponde a la edad de un niño pequeño?",
+          "options": [
+            {
+              "label": "Una pregunta de sí o no para que pueda elegir",
+              "correct": false,
+              "feedback": "Las preguntas de sí o no invitan a negarse; un niño pequeño necesita una frase simple y concreta."
+            },
+            {
+              "label": "Una explicación larga solo para su madre, padre o tutor",
+              "correct": false,
+              "feedback": "La madre, padre o tutor participa, pero el niño pequeño también escucha frases simples dirigidas a él."
+            },
+            {
+              "label": "Una frase simple que diga qué va a suceder",
+              "correct": true,
+              "feedback": "Sí: una frase simple, concreta y verdadera sobre lo que viene."
+            },
+            {
+              "label": "Guardar silencio hasta que se calme por sí solo",
+              "correct": false,
+              "feedback": "El silencio no explica nada y puede aumentar el miedo."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Recuerda cómo entiende una explicación un niño pequeño."
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca los dos elementos de apoyo en esta escena que ayudan a mantener quieto al niño sin que nadie lo sujete con las manos.",
+          "diagramId": "contencao-pediatrica",
+          "regions": [
+            {
+              "label": "Mano del acompañante",
+              "x": 0.1124,
+              "y": 0.4467,
+              "width": 0.1402,
+              "height": 0.1844,
+              "alvo": "Mão do acompanhante"
+            },
+            {
+              "label": "Banda sobre las piernas",
+              "x": 0.45,
+              "y": 0.5333,
+              "width": 0.1031,
+              "height": 0.1604,
+              "correct": true,
+              "alvo": "Faixa sobre as pernas"
+            },
+            {
+              "label": "Campo luminoso",
+              "x": 0.2683,
+              "y": 0.4815,
+              "width": 0.1487,
+              "height": 0.1133,
+              "alvo": "Campo de luz"
+            },
+            {
+              "label": "Soporte de espuma",
+              "x": 0.6297,
+              "y": 0.5813,
+              "width": 0.0922,
+              "height": 0.1479,
+              "correct": true,
+              "alvo": "Apoio de espuma"
+            },
+            {
+              "label": "Persona junto a los pies de la mesa",
+              "x": 0.7594,
+              "y": 0.1104,
+              "width": 0.1734,
+              "height": 0.8896,
+              "alvo": "Pessoa junto aos pés da mesa"
+            }
+          ],
+          "feedbackCorrect": "La banda de inmovilización y el soporte de espuma mantienen la posición sin acercar manos al haz; son los apoyos más suaves que aprueba y elige el equipo.",
+          "feedbackIncorrect": "Busca objetos que apoyen o sujeten el cuerpo, no personas ni luz: dos recursos en la escena funcionan sin sujeción manual.",
+          "help": "Piensa qué permanece en su lugar aunque nadie toque al niño.",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada acción según el orden de opciones enseñado en esta lección.",
+          "categories": [
+            "Primera opción",
+            "Solo si hace falta",
+            "Nunca"
+          ],
+          "items": [
+            {
+              "label": "Explicar y calmar al niño de antemano",
+              "category": "Primera opción"
+            },
+            {
+              "label": "Soporte de espuma o banda aprobados por el servicio",
+              "category": "Primera opción"
+            },
+            {
+              "label": "Adulto voluntario con delantal plomado sujetando al niño",
+              "category": "Solo si hace falta"
+            },
+            {
+              "label": "Banda apretada fijada sobre la zona lesionada",
+              "category": "Nunca"
+            },
+            {
+              "label": "Dejar al niño solo en un soporte",
+              "category": "Nunca"
+            },
+            {
+              "label": "Pedir a otro paciente que sujete al niño",
+              "category": "Nunca"
+            }
+          ],
+          "feedbackCorrect": "Ordenaste las opciones de lo más suave a lo más restrictivo y separaste lo que está prohibido.",
+          "feedbackIncorrect": "Pregúntate por cada acción: ¿es la opción más suave, se usa solo si hace falta o es insegura y prohibida?",
+          "help": "¿Qué viene primero: conversar y usar elementos de apoyo, o sujetar con las manos?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Selecciona todas las acciones seguras si el niño sigue moviéndose aunque la banda ya está colocada.",
+          "options": [
+            {
+              "label": "Avisar al equipo y esperar su elección de apoyo",
+              "correct": true,
+              "feedback": "El equipo elige el recurso de inmovilización; tú describes lo que ves y esperas."
+            },
+            {
+              "label": "Apretar más la banda hasta que el niño deje de moverse",
+              "correct": false,
+              "feedback": "Apretar más usa fuerza y puede restringir la respiración o la circulación."
+            },
+            {
+              "label": "Verificar que respira bien y que la banda no aprieta",
+              "correct": true,
+              "feedback": "Ningún recurso de inmovilización puede interferir con la respiración ni la circulación."
+            },
+            {
+              "label": "Pedir a otro paciente de la zona que sujete las piernas",
+              "correct": false,
+              "feedback": "Otro paciente nunca sujeta al niño; hacerlo lo expone sin necesidad."
+            },
+            {
+              "label": "No dejar solo al niño en el soporte, ni por un segundo",
+              "correct": true,
+              "feedback": "Un niño en un soporte de inmovilización nunca queda solo; alguien permanece con él todo el tiempo."
+            },
+            {
+              "label": "Poner tu mano en el campo luminoso para fijar el brazo",
+              "correct": false,
+              "feedback": "Ninguna parte del cuerpo de quien ayuda entra jamás en el haz primario."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste las acciones que protegen al niño y dejaste fuera la fuerza y las manos en el haz.",
+          "feedbackIncorrect": "Repasa los límites: nada de fuerza, nada de limitar la respiración, nunca dejar al niño solo, nada de manos en el haz ni usar a otro paciente.",
+          "help": "¿Qué acciones describen, verifican o acompañan al niño en vez de forzar?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Un niño con dolor en el brazo llega para un examen. Juzga cada afirmación sobre mantener el brazo quieto.",
+          "statements": [
+            {
+              "text": "El equipo elige el recurso de inmovilización y tú describes lo que observas.",
+              "correct": true,
+              "feedback": "Verdadero: el equipo elige el dispositivo y tu papel es observar, describir y asistir."
+            },
+            {
+              "text": "Puedes fijar la banda directamente sobre la zona dolorida para sujetar el brazo.",
+              "correct": false,
+              "feedback": "Nunca fijes una banda sobre una zona lesionada; la presión aumenta el dolor y el riesgo."
+            },
+            {
+              "text": "Dejar solo al niño en el soporte mientras ajustas el panel es seguro.",
+              "correct": false,
+              "feedback": "Nunca se deja solo a un niño en un dispositivo de inmovilización, ni siquiera un instante."
+            }
+          ],
+          "feedbackCorrect": "Respetaste los límites de seguridad: nunca colocar bandas sobre una lesión ni dejar solo al niño.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el equipo elige el apoyo, las bandas nunca cruzan una lesión y el niño siempre queda acompañado.",
+          "help": "¿Quién elige el dispositivo y qué no debe cubrir nunca una banda?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Inmovilizar con cuidado",
+        "body": "Ya conoces la escala de apoyos, quién puede sujetar al niño con protección y los límites que la inmovilización nunca cruza. El equipo elige el recurso.",
+        "line": {
+          "speaker": "caio",
+          "text": "Apoyo suave, y la vista en el niño todo el tiempo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cuál de estas es la primera opción para mantener quieto a un niño?",
+          "options": [
+            {
+              "label": "Pedir a otro paciente que ayude a sujetar al niño",
+              "correct": false,
+              "feedback": "Otro paciente nunca sujeta a un niño; quedaría expuesto innecesariamente."
+            },
+            {
+              "label": "Apretar la banda hasta que el niño deje de resistirse",
+              "correct": false,
+              "feedback": "Apretar usa fuerza; el apoyo debe ser suave y nunca limitar la respiración."
+            },
+            {
+              "label": "Tranquilizarlo y usar un soporte aprobado por el servicio",
+              "correct": true,
+              "feedback": "Sí: la conversación y un elemento de apoyo aprobado van antes de la sujeción manual."
+            },
+            {
+              "label": "Sujetar al niño con las manos desde el comienzo",
+              "correct": false,
+              "feedback": "La sujeción manual se usa solo cuando los apoyos más suaves no bastan."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "¿Qué situación no permite nunca la inmovilización?",
+          "options": [
+            {
+              "label": "Una banda holgada sobre las piernas que no aprieta",
+              "correct": false,
+              "feedback": "Una banda suave que no aprieta ni limita la respiración se mantiene dentro de límites seguros."
+            },
+            {
+              "label": "Un soporte de espuma aprobado colocado junto al cuerpo",
+              "correct": false,
+              "feedback": "Un soporte de espuma aprobado es el apoyo suave que precede a la sujeción manual."
+            },
+            {
+              "label": "Una madre, padre o tutor con protección junto a la mesa, fuera del haz",
+              "correct": false,
+              "feedback": "Con papel acordado, delantal plomado y cuerpo fuera del haz, puede ayudar según el protocolo del servicio."
+            },
+            {
+              "label": "Una banda en el tórax tan apretada que acorta la respiración",
+              "correct": true,
+              "feedback": "Sí: ningún apoyo puede interferir con la respiración; una banda apretada es uso de fuerza."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si el niño sigue moviéndose, primero...",
+          "item": {
+            "prompt": "El niño sigue moviéndose incluso con la banda puesta. ¿Cuál es el primer paso del estudiante?",
+            "options": [
+              {
+                "label": "Apretar más la banda hasta que pare",
+                "correct": false,
+                "feedback": "Apretar más usa fuerza y puede restringir la respiración o la circulación."
+              },
+              {
+                "label": "Pedir a otro paciente que ayude a sujetarlo",
+                "correct": false,
+                "feedback": "Otro paciente nunca sujeta al niño."
+              },
+              {
+                "label": "Sujetar al niño dentro del campo luminoso",
+                "correct": false,
+                "feedback": "Ninguna parte del cuerpo de quien ayuda entra en el haz."
+              },
+              {
+                "label": "Describirlo al equipo y esperar indicaciones",
+                "correct": true,
+                "feedback": "Sí: describes lo que ves y esperas, porque el equipo elige el apoyo."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un padre quiere sujetar a su hijo, no lleva delantal y acerca la mano al campo luminoso. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Dejarlo, porque es el padre y conoce bien a su hijo",
+                "correct": false,
+                "feedback": "Ser el padre no sustituye el delantal plomado ni saca su mano del haz."
+              },
+              {
+                "label": "Avisar antes al equipo: delantal y manos fuera del haz",
+                "correct": true,
+                "feedback": "Sí: el delantal plomado y mantener las manos fuera del haz se confirman con el equipo antes de exponer."
+              },
+              {
+                "label": "Exponer rápido para que el examen termine cuanto antes",
+                "correct": false,
+                "feedback": "Exponer así coloca su mano directamente dentro del haz."
+              },
+              {
+                "label": "Enviarlo solo al pasillo sin avisar al equipo",
+                "correct": false,
+                "feedback": "Decidir solo pasa por alto al equipo, que coordina el papel de la madre, padre o tutor."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-03",
+      "code": "M27.03",
+      "title": "Campo pequeño, tiempo corto",
+      "objective": "Hoy aprenderás a detectar un campo demasiado abierto en un niño y a verificar una colimación ajustada antes de exponer.",
+      "competency": "Reconocer un campo abierto más allá de la región de interés en un niño y verificar el campo ajustado a la región del protocolo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abrí mucho el campo para que no se corte nada. ¿No es más seguro así?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Todo lo que entra en el campo fuera de lo que pide la solicitud recibe radiación innecesaria."
+          },
+          {
+            "speaker": "lia",
+            "text": "Cuerpo pequeño, región pequeña. ¿Y quién define esa región?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Comparemos un campo abierto con un campo bien colimado."
+          }
+        ]
+      },
+      "concept": {
+        "title": "El campo se ajusta a la anatomía",
+        "body": "El cuerpo de un niño es pequeño, así que un campo abierto expone partes que la solicitud de examen no incluye. Antes de exponer, colima el campo a la región de interés definida por el protocolo del servicio y nunca más allá de esa anatomía. El estudiante no elige la región: la solicitud y el protocolo la definen. Tu tarea es verificar el campo luminoso sobre el niño. El tiempo corto también cuenta: cuando el niño está tranquilo y bien apoyado, obtienes la imagen a la primera en lugar de repetir la exposición.",
+        "keyPoints": [
+          "Colima el campo a la región definida por la solicitud y el protocolo.",
+          "Verifica el campo luminoso antes de realizar la exposición.",
+          "Obtener la imagen a la primera evita una exposición repetida."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué viene antes de sujetar a un niño con las manos?",
+          "options": [
+            {
+              "label": "Pedir ayuda a otro paciente de la zona",
+              "correct": false,
+              "feedback": "Otro paciente nunca sujeta al niño."
+            },
+            {
+              "label": "Apretar más la banda hasta que se quede quieto",
+              "correct": false,
+              "feedback": "Apretar usa fuerza; elige el apoyo más suave que funcione."
+            },
+            {
+              "label": "Llamar a más personas a la sala de imagen",
+              "correct": false,
+              "feedback": "Traer más personas aumenta quién se expone; empieza por el apoyo más suave."
+            },
+            {
+              "label": "Un soporte o banda de inmovilización aprobados",
+              "correct": true,
+              "feedback": "Sí: un soporte o una banda de inmovilización aprobados preceden a la sujeción manual."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ],
+          "help": "Recuerda la escala desde el apoyo más suave al más restrictivo."
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Ambos niños tienen una solicitud de radiografía de tórax. Toca las partes del cuerpo que quedaron en el haz aunque la solicitud no las incluye.",
+          "diagramId": "colimacao-pediatrica",
+          "regions": [
+            {
+              "label": "Niño de la izquierda: piernas",
+              "x": 0.5878,
+              "y": 0.5654,
+              "width": 0.3414,
+              "height": 0.2837,
+              "correct": true,
+              "alvo": "Pernas da criança da esquerda"
+            },
+            {
+              "label": "Niño de la izquierda: cabeza",
+              "x": 0.1954,
+              "y": 0.4383,
+              "width": 0.1579,
+              "height": 0.2448,
+              "correct": true,
+              "alvo": "Cabeça da criança da esquerda"
+            },
+            {
+              "label": "Niño de la derecha: tórax",
+              "x": 0.6756,
+              "y": 0.1489,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Tórax da criança da direita"
+            },
+            {
+              "label": "Niño de la derecha: abdomen y pelvis",
+              "x": 0.8402,
+              "y": 0.1932,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Abdome e pelve da criança da direita"
+            }
+          ],
+          "feedbackCorrect": "Sí: el campo abierto de la izquierda alcanza la cabeza y las piernas, que una solicitud de tórax no incluye. Esto aplica solo a este diagrama.",
+          "feedbackIncorrect": "Esa zona no fue expuesta fuera de la solicitud: o es el tórax solicitado o quedó fuera del haz. Mira el campo abierto que excede el tórax.",
+          "help": "Compara ambos rectángulos del campo luminoso con la anatomía solicitada.",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "La solicitud es de radiografía de tórax. Juzga cada afirmación sobre los dos campos del diagrama.",
+          "statements": [
+            {
+              "text": "Un campo de cabeza a pies expone partes que la solicitud no incluye.",
+              "correct": true,
+              "feedback": "Verdadero: un campo abierto alcanza anatomía fuera de la región de interés."
+            },
+            {
+              "text": "El estudiante decide qué región radiografiar al ver al niño pequeño.",
+              "correct": false,
+              "feedback": "La región viene de la solicitud de examen y del protocolo del servicio; el estudiante colima el campo a ella."
+            },
+            {
+              "text": "Es preferible un campo amplio porque evita recortar la región.",
+              "correct": false,
+              "feedback": "Un campo bien colimado ya cubre la región; un campo excesivo solo agrega exposición innecesaria."
+            },
+            {
+              "text": "Verificar el campo luminoso antes de exponer forma parte de tu trabajo.",
+              "correct": true,
+              "feedback": "Verdadero: el campo luminoso muestra lo que cubrirá el campo de radiación, y lo verificas antes de exponer."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste la colimación ajustada del campo abierto y dejaste la decisión de la región con la solicitud y el protocolo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el campo se ajusta a la región solicitada y el estudiante lo verifica en lugar de elegir la región.",
+          "help": "¿Quién define la región y qué añade un campo demasiado abierto?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "El campo se colima a la {{1}} de interés definida por el {{2}} antes de exponer.",
+          "answers": [
+            "región",
+            "protocolo"
+          ],
+          "distractors": [
+            "niño",
+            "estudiante",
+            "temporizador"
+          ],
+          "feedbackCorrect": "Sí: el campo se ajusta a la región de interés definida por el protocolo.",
+          "feedbackIncorrect": "Piensa qué cubre el campo y qué lo define: no es el estudiante, sino el protocolo del servicio.",
+          "help": "El campo cubre una parte del cuerpo; ¿qué especifica qué parte es?",
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "A un niño de dos años le harán una radiografía de tórax. Selecciona todo lo que verificas antes de exponer.",
+          "options": [
+            {
+              "label": "El campo luminoso cubre la región definida por protocolo",
+              "correct": true,
+              "feedback": "El campo luminoso coincide con la región de interés definida por el protocolo del servicio."
+            },
+            {
+              "label": "Ninguna parte de quien ayuda está dentro del haz",
+              "correct": true,
+              "feedback": "Quien colabora mantiene todo su cuerpo fuera del haz."
+            },
+            {
+              "label": "El campo queda abierto hasta los pies por si acaso",
+              "correct": false,
+              "feedback": "Un campo abierto expone partes que la solicitud de examen no incluye."
+            },
+            {
+              "label": "El niño está tranquilo, apoyado y vigilado todo el tiempo",
+              "correct": true,
+              "feedback": "Un niño tranquilo y apoyado ayuda a lograr la imagen a la primera sin repetir."
+            },
+            {
+              "label": "Cambiar el examen por otro si el campo parece grande",
+              "correct": false,
+              "feedback": "Cambiar el examen no es decisión del estudiante; colima a la región o avisa al equipo."
+            }
+          ],
+          "feedbackCorrect": "Verificaste el campo luminoso, a quien ayuda y al niño, y dejaste fuera abrir el campo o cambiar el examen.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: colima a la región del protocolo, mantén fuera del haz a quien ayuda y deja las decisiones de examen al equipo.",
+          "help": "¿Qué verificas en el campo, en quien ayuda y en el niño?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El campo se ajusta al niño",
+        "body": "Ya detectas un campo demasiado abierto, verificas la colimación ajustada a la región del protocolo y preparas la sala para lograr la imagen a la primera.",
+        "line": {
+          "speaker": "lia",
+          "text": "Campo ajustado, verificación rápida, niño tranquilo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué ocurre cuando se abre el campo más allá de la región de interés en un niño?",
+          "options": [
+            {
+              "label": "Se exponen partes extra del cuerpo sin necesidad",
+              "correct": true,
+              "feedback": "Sí: un campo abierto expone anatomía que la solicitud de examen no incluye."
+            },
+            {
+              "label": "La imagen sale más nítida en la región solicitada",
+              "correct": false,
+              "feedback": "Abrir más el campo no mejora la región; solo expone más tejido."
+            },
+            {
+              "label": "Baja la probabilidad de repetir la imagen",
+              "correct": false,
+              "feedback": "Un campo excesivo no evita repeticiones; sí lo hacen el buen apoyo y la calma."
+            },
+            {
+              "label": "Ya no se necesitan elementos de apoyo",
+              "correct": false,
+              "feedback": "Que un niño necesite apoyo no depende del tamaño del campo."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        },
+        {
+          "prompt": "¿Qué define la región que debe cubrir el campo luminoso?",
+          "options": [
+            {
+              "label": "El estudiante, calculando a ojo sobre el niño",
+              "correct": false,
+              "feedback": "El estudiante verifica el campo, mientras que la solicitud de examen define la región."
+            },
+            {
+              "label": "La madre, padre o tutor que acompaña al niño",
+              "correct": false,
+              "feedback": "La madre, padre o tutor ayuda en la comunicación, pero no define la anatomía a radiografiar."
+            },
+            {
+              "label": "La solicitud de examen y el protocolo del servicio",
+              "correct": true,
+              "feedback": "Sí: la solicitud y el protocolo especifican la región y tú colimas a ella."
+            },
+            {
+              "label": "El niño, según dónde sienta molestia",
+              "correct": false,
+              "feedback": "Dónde siente molestia el niño es útil de anotar, pero no define la región solicitada."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: colima el campo a la región de interés y nunca más allá de esa...",
+          "item": {
+            "prompt": "¿Cuál es el objetivo de colimar el campo a la región de interés en un niño?",
+            "options": [
+              {
+                "label": "Mantener quieto al niño sin usar soportes",
+                "correct": false,
+                "feedback": "La colimación no inmoviliza; los elementos de apoyo aprobados lo hacen."
+              },
+              {
+                "label": "Exponer solo la región incluida en la solicitud",
+                "correct": true,
+                "feedback": "Sí: una colimación ajustada cubre únicamente la región de interés."
+              },
+              {
+                "label": "Evitar verificar el campo luminoso antes de exponer",
+                "correct": false,
+                "feedback": "Sigue siendo necesario verificar el campo luminoso antes de exponer."
+              },
+              {
+                "label": "Cambiar el examen solicitado por uno más corto",
+                "correct": false,
+                "feedback": "Cambiar el examen es decisión del equipo, no un ajuste del campo."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda abre mucho el campo \"por si acaso\" en un niño. ¿Qué le sugieres?",
+            "options": [
+              {
+                "label": "Dejarlo amplio, porque resulta más seguro",
+                "correct": false,
+                "feedback": "Un campo abierto expone partes fuera de la solicitud de examen."
+              },
+              {
+                "label": "Cerrar tanto el campo que recorte la anatomía",
+                "correct": false,
+                "feedback": "Cerrar más allá de la región puede recortar anatomía que exige la solicitud."
+              },
+              {
+                "label": "Omitir la verificación del campo luminoso y exponer",
+                "correct": false,
+                "feedback": "El campo luminoso es tu verificación antes de realizar la exposición."
+              },
+              {
+                "label": "Colimar el campo a la región del protocolo",
+                "correct": true,
+                "feedback": "Sí: colima a la región definida por el protocolo y verifícalo con el campo luminoso."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-04",
+      "code": "M27.04",
+      "title": "El adulto mayor",
+      "objective": "Hoy aprenderás a detectar riesgos de caída y a adaptar el habla y el apoyo para un adulto mayor durante el posicionamiento.",
+      "competency": "Reconocer piel frágil, audición, visión y equilibrio como parte del posicionamiento y adaptar el trato sin forzar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Por favor, hábleme de frente. Mi oído ya no es el de antes y la vista también se me cansa."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Entonces debo hablar más alto?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Gritar distorsiona tu voz. Piensa qué ayuda de verdad: ponte de frente, habla despacio y fíjate dónde pisa."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Audición, visión, piel y equilibrio: cuatro aspectos para verificar antes de posicionar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Posicionar teniendo en cuenta la edad",
+        "body": "Con la edad, la audición y la visión suelen disminuir, el equilibrio se vuelve menos firme y la piel puede ser piel frágil. Al posicionar, convierte eso en acción: ponte de frente al paciente, habla despacio y claro sin gritar, usa palabras sencillas y confirma que entendió. Mantén la sala bien iluminada y el paso libre de alfombras sueltas u obstáculos. Toca y moviliza con suavidad, sin tirar de la piel, con ayuda del equipo según el protocolo. Si no puede mantener la posición estándar, nunca fuerces: describe lo que ves y pide apoyo al equipo.",
+        "keyPoints": [
+          "Audición: de frente, despacio, sin gritar y confirmando comprensión.",
+          "Visión y equilibrio: sala bien iluminada y paso despejado.",
+          "Piel frágil: movilizar con suavidad junto con el equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección sobre dolor, ¿qué haces cuando a un paciente le duele al moverse?",
+          "options": [
+            {
+              "label": "Preguntar qué puede hacer y nunca forzar",
+              "correct": true,
+              "feedback": "Sí: preguntar qué puede hacer el paciente y nunca forzar es la base del cuidado ante el dolor."
+            },
+            {
+              "label": "Mover la extremidad despacio a la posición estándar",
+              "correct": false,
+              "feedback": "Forzar contra el dolor es justo lo que la lección sobre dolor pide evitar."
+            },
+            {
+              "label": "Pedirle que aguante un poco porque es rápido",
+              "correct": false,
+              "feedback": "Pedir que aguante el dolor ignora sus límites y puede agravar una lesión."
+            },
+            {
+              "label": "Retirar el yeso para facilitar el posicionamiento",
+              "correct": false,
+              "feedback": "Nunca retiras un yeso ni una férula por tu cuenta."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "r101-hip"
+          ],
+          "help": "Recuerda si fuerzas contra el dolor o preguntas primero."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada cambio asociado a la edad con la adaptación enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Audición reducida",
+              "right": "Ponerse de frente, hablar despacio sin gritar y confirmar comprensión"
+            },
+            {
+              "left": "Visión reducida",
+              "right": "Mantener bien iluminada la sala en el camino hacia el receptor"
+            },
+            {
+              "left": "Piel frágil",
+              "right": "Movilizar con suavidad sin tirar, con ayuda del equipo"
+            },
+            {
+              "left": "Equilibrio inestable",
+              "right": "Retirar alfombras sueltas y obstáculos del paso"
+            }
+          ],
+          "feedbackCorrect": "Convertiste cada cambio asociado a la edad en una acción concreta dentro de la sala de imagen.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la audición pide ponerse de frente y bajar el ritmo, la visión pide luz, la piel frágil pide trato suave y el equilibrio pide paso libre.",
+          "help": "Pregúntate a qué sentido o riesgo de seguridad responde cada adaptación.",
+          "sourceIds": [
+            "pmc-hearing",
+            "who-ageing",
+            "who-falls",
+            "r101-hip"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las acciones que ayudan a un adulto mayor con audición reducida a entender el examen.",
+          "options": [
+            {
+              "label": "Ubicarte de frente para que pueda ver tu rostro",
+              "correct": true,
+              "feedback": "Ponerse de frente permite usar apoyos visuales para complementar lo que escucha."
+            },
+            {
+              "label": "Elevar la voz casi hasta gritar",
+              "correct": false,
+              "feedback": "Gritar suele distorsionar el habla para quien tiene audición reducida; habla despacio y claro."
+            },
+            {
+              "label": "Hablar despacio y hacer pausas entre ideas",
+              "correct": true,
+              "feedback": "Las pausas dan tiempo para procesar el mensaje, mientras que la prisa dificulta seguirlo."
+            },
+            {
+              "label": "Usar palabras sencillas en vez de términos técnicos",
+              "correct": true,
+              "feedback": "Los términos técnicos son lo primero que se pierde en la conversación."
+            },
+            {
+              "label": "Hablar de espaldas mientras preparas el equipo",
+              "correct": false,
+              "feedback": "De espaldas no puede ver tu rostro ni seguir tus palabras."
+            },
+            {
+              "label": "Invitarlo a avisar si algo no quedó claro",
+              "correct": true,
+              "feedback": "Pedir que avise abre espacio para repetir o reformular."
+            }
+          ],
+          "feedbackCorrect": "Elegiste lo que facilita la escucha clara y dejaste fuera gritar o hablar de espaldas.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: ponte de frente, habla despacio sin gritar, usa lenguaje sencillo y confirma comprensión.",
+          "help": "¿Qué ayuda al paciente a oírte y verte a la vez, en lugar de subir el volumen?",
+          "sourceIds": [
+            "pmc-hearing"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "La Sra. Marta va a ponerse de pie frente al receptor vertical. Toca cada peligro de la escena que aumenta su riesgo de caída.",
+          "diagramId": "idoso-apoios-e-riscos",
+          "regions": [
+            {
+              "label": "Barra de apoyo junto al receptor",
+              "x": 0.325,
+              "y": 0.3235,
+              "width": 0.1391,
+              "height": 0.08,
+              "risk": false,
+              "feedback": "La barra de apoyo firme junto al receptor le da de dónde sujetarse; es un apoyo, no un peligro.",
+              "alvo": "Barra de apoio junto ao receptor"
+            },
+            {
+              "label": "Escalón en el suelo",
+              "x": 0.4141,
+              "y": 0.6646,
+              "width": 0.1469,
+              "height": 0.1271,
+              "risk": true,
+              "feedback": "Un escalón en el suelo es un obstáculo para tropezar si hay equilibrio inestable; el equipo despeja el paso antes del examen.",
+              "alvo": "Degrau no chão"
+            },
+            {
+              "label": "Banco a un costado",
+              "x": 0.0766,
+              "y": 0.4521,
+              "width": 0.1141,
+              "height": 0.2021,
+              "risk": false,
+              "feedback": "El banco está a un lado, fuera del paso, así que aquí no es un obstáculo. Si necesita sentarse, el equipo verifica que esté firme.",
+              "alvo": "Banco ao lado"
+            },
+            {
+              "label": "Alfombra con esquina suelta",
+              "x": 0.6031,
+              "y": 0.7417,
+              "width": 0.1641,
+              "height": 0.0958,
+              "risk": true,
+              "feedback": "Una esquina doblada de alfombra puede enganchar un pie; el suelo irregular aumenta el riesgo de caída.",
+              "alvo": "Tapete com a ponta solta"
+            },
+            {
+              "label": "Andador fuera de alcance",
+              "x": 0.8078,
+              "y": 0.525,
+              "width": 0.1688,
+              "height": 0.3729,
+              "risk": true,
+              "feedback": "Ella depende de su andador para afirmarse y quedó fuera de alcance; avisa al equipo antes de que camine hacia él y sigue el protocolo.",
+              "alvo": "Andador longe da pessoa"
+            }
+          ],
+          "feedbackCorrect": "Sí: detectaste el escalón, la alfombra suelta y el andador fuera de alcance, y dejaste la barra de apoyo y el banco.",
+          "feedbackIncorrect": "Revisa la escena de nuevo: faltó señalar un obstáculo del suelo o el andador, o tocaste un apoyo útil como riesgo.",
+          "help": "Busca riesgos de tropiezo y lo que debería estar a su alcance.",
+          "sourceIds": [
+            "who-falls",
+            "pmc-geri-chest"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "prompt": "La Sra. Marta, adulta mayor, está en una camilla, tiene audición reducida y piel frágil en los brazos. Guía su paso a la mesa de examen.",
+          "turns": [
+            {
+              "line": "¿Qué dijo? No logré escucharlo bien; hay mucho ruido aquí.",
+              "options": [
+                {
+                  "label": "Se lo repetiré mucho más alto, casi gritando, hasta que logre oírme.",
+                  "correct": false,
+                  "reply": "Cuando la gente grita, escucho todavía peor porque el sonido se distorsiona."
+                },
+                {
+                  "label": "Me acerco, me pongo de frente y le hablo más despacio.",
+                  "correct": true,
+                  "reply": "Así puedo ver su rostro y seguirle mucho mejor."
+                },
+                {
+                  "label": "No importa, una compañera vendrá a explicarle todo un poco más tarde.",
+                  "correct": false,
+                  "reply": "Preferiría entender antes de que empiecen a moverme."
+                }
+              ]
+            },
+            {
+              "line": "Tengo la piel muy fina en los brazos y se rasga fácil. Tenga cuidado al moverme.",
+              "options": [
+                {
+                  "label": "Aviso al equipo y la moveremos despacio.",
+                  "correct": true,
+                  "reply": "Eso me deja mucho más tranquila, muchas gracias."
+                },
+                {
+                  "label": "No se preocupe, tiraré rápido de su brazo porque así es más ágil.",
+                  "correct": false,
+                  "reply": "Que tiren rápido de mi brazo de verdad me pone nerviosa."
+                },
+                {
+                  "label": "Entonces pásese usted sola para que nadie le toque la piel.",
+                  "correct": false,
+                  "reply": "No puedo sola; tengo miedo de caerme."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Te pusiste de frente, hablaste despacio, cuidaste su piel frágil y coordinaste el movimiento con el equipo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la audición reducida pide ponerse de frente y hablar despacio, y la piel frágil pide movimiento suave con el equipo.",
+          "help": "¿Cómo escucha mejor ella y qué evita que la piel fina se rasgue?",
+          "sourceIds": [
+            "pmc-hearing",
+            "r101-hip"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "La persona completa antes que la posición",
+        "body": "Consideras audición, visión, piel frágil y equilibrio como parte del posicionamiento, adaptas el habla y el apoyo y, cuando la posición estándar no es posible, describes lo que ves y pides ayuda al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Una buena posición es la que el paciente puede mantener con seguridad y sin lastimarse."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un adulto mayor tiene dificultad para oír. ¿Qué enfoque ayuda más?",
+          "options": [
+            {
+              "label": "Ponerse de frente, hablar despacio y sin gritar",
+              "correct": true,
+              "feedback": "Sí: ponte de frente al paciente, habla despacio sin gritar y confirma que entendió."
+            },
+            {
+              "label": "Hablar muy fuerte desde el otro extremo de la sala",
+              "correct": false,
+              "feedback": "Gritar desde lejos distorsiona la voz y oculta tu rostro."
+            },
+            {
+              "label": "Hablar rápido para que el examen termine pronto",
+              "correct": false,
+              "feedback": "Hablar rápido quita el tiempo necesario para comprender."
+            },
+            {
+              "label": "Hablar solo con su acompañante sin mirarlo",
+              "correct": false,
+              "feedback": "Él es el paciente y merece recibir la explicación directamente."
+            }
+          ],
+          "sourceIds": [
+            "pmc-hearing"
+          ]
+        },
+        {
+          "prompt": "¿Qué condición de la sala aumenta el riesgo de caída en alguien con equilibrio inestable?",
+          "options": [
+            {
+              "label": "Una barra de apoyo firme junto al receptor",
+              "correct": false,
+              "feedback": "Una barra de apoyo firme ayuda al paciente a mantenerse estable."
+            },
+            {
+              "label": "Una alfombra con una esquina suelta en el paso",
+              "correct": true,
+              "feedback": "Sí: una esquina suelta puede enganchar un pie y provocar una caída."
+            },
+            {
+              "label": "Un banco fuera del paso junto al receptor",
+              "correct": false,
+              "feedback": "Un banco fuera del paso ofrece dónde sentarse sin estorbar el camino."
+            },
+            {
+              "label": "Buena iluminación en el camino hacia el receptor",
+              "correct": false,
+              "feedback": "Una buena iluminación ayuda a quien tiene visión reducida a ver dónde pisa."
+            }
+          ],
+          "sourceIds": [
+            "who-falls"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: para alguien con equilibrio inestable, mantén el paso libre de...",
+          "item": {
+            "prompt": "¿Qué acción ayuda a un adulto mayor con equilibrio inestable?",
+            "options": [
+              {
+                "label": "Retirar alfombras sueltas y obstáculos del paso",
+                "correct": true,
+                "feedback": "Sí: un paso despejado sin alfombras sueltas reduce el riesgo de caída."
+              },
+              {
+                "label": "Pedirle que se apure para que el examen dure menos",
+                "correct": false,
+                "feedback": "Apresurar al paciente aumenta el riesgo de caída."
+              },
+              {
+                "label": "Alejar su apoyo para que se mantenga independiente",
+                "correct": false,
+                "feedback": "Quitar el apoyo deja al paciente sin dónde afirmarse."
+              },
+              {
+                "label": "Dejar una alfombra suelta para acolchar el suelo",
+                "correct": false,
+                "feedback": "Una alfombra suelta es un riesgo de tropiezo, no protección."
+              }
+            ],
+            "sourceIds": [
+              "who-falls"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un adulto mayor con piel frágil necesita cambiar de posición en la mesa. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Tirar rápido de su brazo para ahorrar tiempo",
+                "correct": false,
+                "feedback": "Tirar del brazo puede rasgar la piel frágil."
+              },
+              {
+                "label": "Decirle que se dé vuelta rápido por sí solo",
+                "correct": false,
+                "feedback": "Apresurarlo aumenta tanto el riesgo de caída como el de rasgar la piel."
+              },
+              {
+                "label": "Moverlo despacio y con suavidad junto con el equipo",
+                "correct": true,
+                "feedback": "Sí: mover despacio y con suavidad con apoyo del equipo protege la piel frágil."
+              },
+              {
+                "label": "Omitir el cambio de posición por tu cuenta",
+                "correct": false,
+                "feedback": "Omitir el cambio de posición no es decisión del estudiante; describe lo que ves y pide apoyo al equipo."
+              }
+            ],
+            "sourceIds": [
+              "r101-hip"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-05",
+      "code": "M27.05",
+      "title": "La paciente embarazada con examen aprobado",
+      "objective": "Hoy aprenderás qué cambia en la sala de imagen una vez que el equipo aprueba un examen en una paciente embarazada.",
+      "competency": "Indicar qué cambia en la sala tras aprobarse el examen de una embarazada: abdomen fuera del haz, blindaje de contacto del servicio y trato sin promesas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Paula",
+            "text": "El equipo me explicó que necesito este examen aunque esté embarazada. Aun así, no dejo de pensar en mi bebé."
+          },
+          {
+            "speaker": "duda",
+            "text": "Entonces la decisión ya está tomada. ¿Qué hago diferente ahora dentro de la sala?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El equipo tomó la decisión clínica. Tu trabajo empieza justo después."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira el diagrama: ¿qué cubre el campo y qué deja afuera?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué cambia después de la decisión",
+        "body": "El equipo decide si realizar, posponer o cambiar el examen según el protocolo del servicio. Una vez aprobado, colima a la región solicitada para dejar el abdomen fuera del haz. El servicio define el blindaje de contacto. Explica cada paso con calma y sin promesas. Si el campo parece alcanzar el abdomen, detente y pide apoyo al equipo. En el diagrama, el campo sólido cubre solo el tórax; el discontinuo es demasiado amplio y llega al abdomen.",
+        "keyPoints": [
+          "El equipo decide si realizar, posponer o cambiar el examen.",
+          "La colimación ajustada a la región solicitada deja el abdomen fuera del haz.",
+          "El servicio define la política de blindaje de contacto."
+        ],
+        "visual": "gestante-campo-e-feixe"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior sobre embarazo, una paciente menciona un retraso menstrual. ¿Qué va antes de cualquier exposición?",
+          "options": [
+            {
+              "label": "Exponer enseguida porque el examen está solicitado",
+              "correct": false,
+              "feedback": "Exponer sin detenerse ignora un posible embarazo, que debe consultarse antes con el equipo."
+            },
+            {
+              "label": "Hacer una pausa y avisar de inmediato al equipo",
+              "correct": true,
+              "feedback": "Sí: hacer una pausa y avisar al equipo siempre va antes de cualquier exposición."
+            },
+            {
+              "label": "Decidir por tu cuenta si conviene seguir adelante",
+              "correct": false,
+              "feedback": "Decidir realizar o posponer corresponde al equipo, no al estudiante."
+            },
+            {
+              "label": "Reescribir su respuesta de otro modo y continuar",
+              "correct": false,
+              "feedback": "Cambiar lo que dijo la paciente altera su registro y deja la duda sin resolver."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "Recuerda qué exige toda posibilidad de embarazo antes de exponer."
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "El {{1}} decide si realizar, posponer o cambiar el examen, y el {{2}} define el blindaje de contacto.",
+          "answers": [
+            "equipo",
+            "servicio"
+          ],
+          "distractors": [
+            "estudiante",
+            "paciente",
+            "acompañante"
+          ],
+          "feedbackCorrect": "Sí: el equipo decide sobre el examen y el servicio define la política de blindaje de contacto.",
+          "feedbackIncorrect": "Piensa quién toma cada decisión: no es el estudiante, ni la paciente, ni el acompañante, y el blindaje de contacto sigue la política del servicio.",
+          "help": "¿Quién decide sobre el examen y quién fija la política de blindaje de contacto?",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre una paciente embarazada con examen aprobado por el equipo.",
+          "statements": [
+            {
+              "text": "El equipo decide si realizar el examen, no el estudiante.",
+              "correct": true,
+              "feedback": "Decidir si realizar, posponer o cambiar el examen corresponde al equipo."
+            },
+            {
+              "text": "El estudiante puede posponer el examen solo por precaución.",
+              "correct": false,
+              "feedback": "Posponer es decisión del equipo; el estudiante describe la inquietud y pide apoyo."
+            },
+            {
+              "text": "Colimar a la región solicitada mantiene el abdomen fuera del haz.",
+              "correct": true,
+              "feedback": "El buen posicionamiento y la colimación ajustada dejan el abdomen fuera del haz."
+            },
+            {
+              "text": "La política de blindaje de contacto es igual en todo servicio.",
+              "correct": false,
+              "feedback": "El blindaje de contacto lo define cada servicio, y las prácticas varían entre servicios."
+            },
+            {
+              "text": "Explicar con calma qué sucederá forma parte del cuidado.",
+              "correct": true,
+              "feedback": "Una explicación tranquila acompaña a la paciente sin prometer fuera de tu papel."
+            },
+            {
+              "text": "Puedes prometer a la paciente que el examen tiene riesgo cero.",
+              "correct": false,
+              "feedback": "Hacer esa promesa está fuera del papel del estudiante; lleva su inquietud al equipo."
+            },
+            {
+              "text": "Si pregunta por su bebé, cambia el examen a uno sin radiación.",
+              "correct": false,
+              "feedback": "Cambiar la modalidad del examen es decisión del equipo, no del estudiante."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que corresponde al equipo, lo que define el servicio y lo que manejas en la sala.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el equipo decide el examen, el servicio define el blindaje de contacto y tú cuidas el posicionamiento y la comunicación tranquila.",
+          "help": "En cada frase, pregúntate si corresponde al equipo, al servicio o a ti.",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Paula está posicionada para una radiografía PA de tórax y el equipo aprobó el examen. Ella pregunta si el haz alcanzará su vientre. Al mirar el campo luminoso, parece cubrir parte de su abdomen.",
+          "prompt": "¿Qué haces como estudiante?",
+          "options": [
+            {
+              "label": "Exponer tal como está porque el equipo ya aprobó el examen",
+              "correct": false,
+              "feedback": "La aprobación del examen nunca reemplaza verificar el campo luminoso antes de exponer."
+            },
+            {
+              "label": "Prometerle a Paula que el haz no llegará hasta su bebé",
+              "correct": false,
+              "feedback": "Hacer promesas está fuera del papel del estudiante, más aún si el campo luminoso parece cubrir el abdomen."
+            },
+            {
+              "label": "Hacer una pausa, describir el campo al equipo y esperar",
+              "correct": true,
+              "feedback": "Sí: detente antes de exponer, describe lo que ves y deja que el equipo verifique el campo."
+            },
+            {
+              "label": "Posponer el examen porque el vientre quedó en el campo",
+              "correct": false,
+              "feedback": "Posponer es decisión del equipo; tú describes el campo y pides apoyo."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "¿Quién verifica un campo que parece desviado y quién decide posponer un examen?"
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Paula",
+          "prompt": "Paula está embarazada, el equipo aprobó su examen y está preocupada por su bebé. Conduce la conversación sin prometer fuera de tu papel.",
+          "turns": [
+            {
+              "line": "¿Van a hacer el examen estando embarazada? ¿Eso no le hará daño a mi bebé?",
+              "options": [
+                {
+                  "label": "No hace ningún daño, quédese tranquila, se lo garantizo.",
+                  "correct": false,
+                  "reply": "¿Me lo garantiza así de rápido? Eso me inquieta todavía más."
+                },
+                {
+                  "label": "El equipo aprobó el examen; puedo explicarle cada paso.",
+                  "correct": true,
+                  "reply": "Está bien, por favor explíqueme qué va a suceder."
+                },
+                {
+                  "label": "Si usted siente preocupación, podemos cancelar el examen ahora.",
+                  "correct": false,
+                  "reply": "¿Cancelarlo así sin más? Solo quería entender cómo funciona."
+                }
+              ]
+            },
+            {
+              "line": "¿Me van a poner un delantal plomado sobre el abdomen?",
+              "options": [
+                {
+                  "label": "Sí, siempre ponemos un delantal plomado sobre el abdomen de toda embarazada.",
+                  "correct": false,
+                  "reply": "¿Siempre? ¿Entonces no existe ninguna excepción?"
+                },
+                {
+                  "label": "No, nunca usamos un delantal plomado sobre el abdomen de una embarazada.",
+                  "correct": false,
+                  "reply": "¿Nunca? Una amiga me contó que usó uno durante el suyo."
+                },
+                {
+                  "label": "El servicio fija esa política, así que consultaré al equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo, esperaré a escuchar lo que indique el equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Tranquilizaste a la paciente con calma, derivaste la decisión del examen y el blindaje de contacto al equipo y no hiciste promesas fuera de tu papel.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el equipo decide el examen, el servicio define el blindaje de contacto y tú explicas sin prometer.",
+          "help": "¿Qué debes evitar prometer y qué llevas al equipo?",
+          "sourceIds": [
+            "r101-shield"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Después de la decisión del equipo",
+        "body": "Ya sabes qué cambia en la sala: mantener el abdomen fuera del haz con posicionamiento y colimación, seguir la política de blindaje de contacto del servicio y hablar con calma sin promesas.",
+        "line": {
+          "speaker": "lia",
+          "text": "El equipo decide sobre el examen y tú cuidas todo lo que ocurre dentro de la sala."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Quién decide si realizar, posponer o cambiar un examen en una paciente embarazada?",
+          "options": [
+            {
+              "label": "El equipo, siguiendo el protocolo del servicio",
+              "correct": true,
+              "feedback": "Sí: la decisión corresponde al equipo según el protocolo del servicio."
+            },
+            {
+              "label": "El estudiante, después de conversar con la paciente",
+              "correct": false,
+              "feedback": "El estudiante comunica y describe inquietudes, mientras que el equipo toma la decisión."
+            },
+            {
+              "label": "La paciente sola justo al momento de exponer",
+              "correct": false,
+              "feedback": "La paciente participa en la conversación, pero no toma sola la decisión clínica de imagen."
+            },
+            {
+              "label": "El acompañante, si nota ansiosa a la paciente",
+              "correct": false,
+              "feedback": "El acompañante apoya a la paciente, mientras que la decisión clínica pertenece al equipo."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ]
+        },
+        {
+          "prompt": "Paula pregunta si el examen es seguro para su bebé. ¿Qué respuesta corresponde al papel del estudiante?",
+          "options": [
+            {
+              "label": "Garantizar que el examen no conlleva ningún riesgo",
+              "correct": false,
+              "feedback": "Garantizar la ausencia de riesgo está fuera del papel del estudiante."
+            },
+            {
+              "label": "Decirle que el examen debería cancelarse",
+              "correct": false,
+              "feedback": "Cancelar el examen es una decisión del equipo."
+            },
+            {
+              "label": "Explicar cada paso y avisar al equipo",
+              "correct": true,
+              "feedback": "Sí: explica con calma qué ocurrirá y lleva su consulta al equipo sin hacer promesas."
+            },
+            {
+              "label": "Cambiar de tema hasta que se le olvide",
+              "correct": false,
+              "feedback": "Cambiar de tema desatiende la inquietud de la paciente."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: una vez que el equipo aprueba el examen, mantengo el abdomen fuera del...",
+          "item": {
+            "prompt": "Una vez aprobado el examen por el equipo, ¿qué exige proteger el abdomen en el posicionamiento y el campo?",
+            "options": [
+              {
+                "label": "Abrir mucho el campo para que no se corte nada",
+                "correct": false,
+                "feedback": "Un campo abierto expone partes que no fueron solicitadas."
+              },
+              {
+                "label": "Omitir la verificación del campo luminoso al exponer",
+                "correct": false,
+                "feedback": "Verificar el campo luminoso sigue siendo esencial antes de exponer."
+              },
+              {
+                "label": "Mantener el abdomen fuera del haz con colimación ajustada",
+                "correct": true,
+                "feedback": "Sí: un buen posicionamiento y la colimación ajustada dejan el abdomen fuera del haz."
+              },
+              {
+                "label": "Cambiar el examen si el campo parece demasiado grande",
+                "correct": false,
+                "feedback": "Cambiar el examen corresponde al equipo."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una compañera dice que pospondrá por precaución el examen de una paciente embarazada. ¿Qué señalas?",
+            "options": [
+              {
+                "label": "Buena idea; posponer es siempre la opción más segura",
+                "correct": false,
+                "feedback": "Posponer no siempre es más seguro, y esa decisión pertenece al equipo."
+              },
+              {
+                "label": "Posponer es decisión del equipo, no de un estudiante",
+                "correct": true,
+                "feedback": "Sí: realizar, posponer o cambiar un examen siempre es decisión del equipo."
+              },
+              {
+                "label": "Posponer funciona solo si la paciente está de acuerdo",
+                "correct": false,
+                "feedback": "La opinión de la paciente importa en el diálogo, pero la decisión clínica corresponde al equipo."
+              },
+              {
+                "label": "Cambia tú mismo el examen para que ella no lo posponga",
+                "correct": false,
+                "feedback": "Cambiar el examen también está fuera del papel del estudiante."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m27-06",
+      "code": "M27.06",
+      "title": "Tres pacientes, tres adaptaciones",
+      "objective": "Hoy aprenderás a asociar cada paciente con su adaptación adecuada y a reconocer qué sigue siendo decisión del equipo.",
+      "competency": "Integrar las adaptaciones para niños, adultos mayores y pacientes embarazadas, y reconocer qué decide el equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía simulada",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Turno de mañana: un niño de tres años, una mujer de ochenta y una paciente embarazada con examen aprobado."
+          },
+          {
+            "speaker": "duda",
+            "text": "Tres pacientes, tres necesidades distintas. Confundo qué adaptación corresponde a quién."
+          },
+          {
+            "speaker": "caio",
+            "text": "Haz una pregunta sobre cada adaptación: ¿qué problema resuelve?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Juntemos las cinco lecciones."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada paciente, un enfoque adaptado",
+        "body": "Cada paciente transforma la sala de imagen a su manera. En un niño: adapta el habla a su edad, usa el apoyo más suave que funcione, nunca uses fuerza y colima a la región. En un adulto mayor: ponte de frente y habla despacio, cuida la piel frágil, ilumina bien la sala y despeja el paso. En una paciente embarazada: colima bien para dejar el abdomen fuera del haz. En todos los casos, el equipo decide si realizar, posponer o cambiar el examen, el servicio define el blindaje de contacto y ante la duda te detienes, describes y pides apoyo.",
+        "keyPoints": [
+          "Niño: habla según la edad, apoyo suave, colimación ajustada.",
+          "Adulto mayor: habla de frente, cuidado de piel frágil, paso despejado.",
+          "Paciente embarazada: abdomen fuera del haz; examen y blindaje de contacto no los decide el estudiante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿quién define si se usa blindaje de contacto sobre el abdomen de una paciente embarazada?",
+          "options": [
+            {
+              "label": "El estudiante, según cómo se ubique la paciente",
+              "correct": false,
+              "feedback": "El estudiante cuida el posicionamiento, pero no define la política de blindaje de contacto."
+            },
+            {
+              "label": "La paciente, justo al comenzar el examen",
+              "correct": false,
+              "feedback": "La paciente participa en la conversación, pero el blindaje de contacto no se elige sobre la marcha."
+            },
+            {
+              "label": "El acompañante, si permanece en la sala",
+              "correct": false,
+              "feedback": "Un acompañante apoya a la paciente y no define la política de blindaje."
+            },
+            {
+              "label": "El servicio, mediante su protocolo",
+              "correct": true,
+              "feedback": "Sí: el blindaje de contacto lo define el protocolo del servicio."
+            }
+          ],
+          "sourceIds": [
+            "r101-shield"
+          ],
+          "help": "Recuerda quién define la política de blindaje y quién decide sobre el examen."
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada práctica de cuidado en el grupo de pacientes al que más aplica.",
+          "categories": [
+            "Niño",
+            "Adulto mayor",
+            "Paciente embarazada"
+          ],
+          "items": [
+            {
+              "label": "Frases simples, sin preguntas de sí o no",
+              "category": "Niño"
+            },
+            {
+              "label": "Banda o soporte de espuma, nunca fuerza",
+              "category": "Niño"
+            },
+            {
+              "label": "Hablar de frente, despacio y sin gritar",
+              "category": "Adulto mayor"
+            },
+            {
+              "label": "Paso despejado sin alfombras sueltas y buena luz",
+              "category": "Adulto mayor"
+            },
+            {
+              "label": "Dejar el abdomen fuera del haz mediante colimación",
+              "category": "Paciente embarazada"
+            },
+            {
+              "label": "Llevar las inquietudes sobre el bebé al equipo",
+              "category": "Paciente embarazada"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada práctica de cuidado con el grupo de pacientes cuya necesidad atiende.",
+          "feedbackIncorrect": "Pregúntate qué riesgo atiende cada práctica: movimiento, caída o exposición del abdomen.",
+          "help": "Piensa qué problema resuelve cada acción y quién enfrenta ese riesgo.",
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "who-falls",
+            "r101-shield"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "La Sra. Marta tiene equilibrio inestable y llegó con el apoyo que usa para caminar, que quedó fuera de alcance. Toca ese apoyo.",
+          "diagramId": "idoso-apoios-e-riscos",
+          "regions": [
+            {
+              "label": "Barra de apoyo",
+              "x": 0.325,
+              "y": 0.3235,
+              "width": 0.1391,
+              "height": 0.08,
+              "alvo": "Barra de apoio junto ao receptor"
+            },
+            {
+              "label": "Banco",
+              "x": 0.0766,
+              "y": 0.4521,
+              "width": 0.1141,
+              "height": 0.2021,
+              "alvo": "Banco ao lado"
+            },
+            {
+              "label": "Escalón",
+              "x": 0.4141,
+              "y": 0.6646,
+              "width": 0.1469,
+              "height": 0.1271,
+              "alvo": "Degrau no chão"
+            },
+            {
+              "label": "Alfombra",
+              "x": 0.6031,
+              "y": 0.7417,
+              "width": 0.1641,
+              "height": 0.0958,
+              "alvo": "Tapete com a ponta solta"
+            },
+            {
+              "label": "Andador",
+              "x": 0.8078,
+              "y": 0.525,
+              "width": 0.1688,
+              "height": 0.3729,
+              "correct": true,
+              "alvo": "Andador longe da pessoa"
+            }
+          ],
+          "feedbackCorrect": "Sí: su andador quedó fuera de alcance; avisa al equipo antes de que camine hacia él y sigue el protocolo del servicio.",
+          "feedbackIncorrect": "Ese elemento no es el apoyo para caminar que ella trajo consigo. Busca su propio apoyo fuera de alcance.",
+          "help": "Separa los elementos fijos de la sala del apoyo que ella trajo consigo.",
+          "sourceIds": [
+            "who-falls",
+            "pmc-geri-chest"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "lia",
+          "prompt": "Lia quiere escuchar cómo organizas lo que comunicas al equipo cuando llegan tres pacientes al mismo tiempo.",
+          "turns": [
+            {
+              "line": "La paciente embarazada con examen aprobado llega junto con el niño de tres años que necesita apoyo. ¿Por dónde empiezas?",
+              "options": [
+                {
+                  "label": "Atiendo a quien entró primero y resuelvo el resto después.",
+                  "correct": false,
+                  "reply": "Entonces el orden depende solo de quién llegó primero."
+                },
+                {
+                  "label": "Consulto al equipo el orden y qué necesita cada caso.",
+                  "correct": true,
+                  "reply": "Así que coordinas con el equipo antes de empezar."
+                },
+                {
+                  "label": "Atiendo a ambos solo para no interrumpir al equipo ahora.",
+                  "correct": false,
+                  "reply": "¿Por tu cuenta? Cuéntame cómo manejarías eso."
+                }
+              ]
+            },
+            {
+              "line": "La abuela de ochenta años del niño quiere sujetarlo y se siente mareada. ¿Qué le dices al equipo?",
+              "options": [
+                {
+                  "label": "Aviso al equipo que está mareada y que ellos decidan.",
+                  "correct": true,
+                  "reply": "Entendido. Y mientras deciden, ¿dónde espera ella?"
+                },
+                {
+                  "label": "La dejo sujetarlo de pie y sin delantal para avanzar rápido.",
+                  "correct": false,
+                  "reply": "¿De pie y sin delantal solo para ahorrar tiempo?"
+                },
+                {
+                  "label": "Le pido que espere de pie en el pasillo sin ningún apoyo cerca.",
+                  "correct": false,
+                  "reply": "¿De pie sola en el pasillo? Piensa bien en eso."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Llevaste al equipo el orden de atención y el mareo de la acompañante en lugar de decidir por tu cuenta.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la prioridad y el papel de quien acompaña se coordinan con el equipo, y alguien mareado no sujeta a un niño sin aprobación del equipo.",
+          "help": "¿Qué coordinas con el equipo y qué decides por tu cuenta?",
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield",
+            "who-falls"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Un abuelo de ochenta años quiere acompañar a su nieta de tres años. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "El equipo confirma su papel y su protección antes de permanecer en la sala.",
+              "correct": true,
+              "feedback": "Verdadero: toda persona que permanece tiene su papel y protección confirmados con el equipo."
+            },
+            {
+              "text": "Si su equilibrio es inestable, mantén su paso libre de alfombras sueltas.",
+              "correct": true,
+              "feedback": "Verdadero: una alfombra suelta en el suelo es un riesgo de caída para alguien con equilibrio inestable."
+            },
+            {
+              "text": "Puede sujetar a su nieta sin delantal plomado si es solo un momento.",
+              "correct": false,
+              "feedback": "Quien sujeta a un niño usa delantal plomado y mantiene su cuerpo fuera del haz, incluso un instante."
+            },
+            {
+              "text": "Ponerse de frente y hablar despacio ayuda si tiene audición reducida.",
+              "correct": true,
+              "feedback": "Verdadero: ponerse de frente y hablar despacio sin gritar ayuda cuando la audición está reducida."
+            }
+          ],
+          "feedbackCorrect": "Combinaste el papel acordado del acompañante, la protección plomada, la prevención de caídas y el habla adaptada.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: confirma papel y protección, despeja el paso, exige delantal al sujetar y habla de frente y despacio.",
+          "help": "Él es a la vez acompañante y adulto mayor: ¿qué cuidados aplican a ambos papeles?",
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "who-falls"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tres pacientes, una sala",
+        "body": "Ya asocias cada paciente con su adaptación adecuada y mantienes las decisiones del equipo con el equipo: decidir el examen y fijar el blindaje de contacto. Ante la duda, detente, describe y pide apoyo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Adaptar significa cuidar a la persona que tienes delante, dentro de lo que decidió el equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué regla aplica a los tres grupos de pacientes en esta unidad?",
+          "options": [
+            {
+              "label": "El estudiante cambia el examen cuando le parece mejor",
+              "correct": false,
+              "feedback": "Cambiar el examen nunca es decisión del estudiante en ninguno de los tres casos."
+            },
+            {
+              "label": "El equipo decide si realizar, posponer o cambiar el examen",
+              "correct": true,
+              "feedback": "Sí: en los tres grupos, la decisión clínica sobre el examen corresponde al equipo."
+            },
+            {
+              "label": "La política de blindaje de contacto es igual en todas partes",
+              "correct": false,
+              "feedback": "El blindaje de contacto lo define cada servicio y varía entre servicios."
+            },
+            {
+              "label": "La fuerza es el apoyo más rápido si alguien no colabora",
+              "correct": false,
+              "feedback": "La inmovilización nunca utiliza fuerza."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "r101-shield"
+          ]
+        },
+        {
+          "prompt": "¿Qué par relaciona al paciente con la adaptación adecuada?",
+          "options": [
+            {
+              "label": "Adulto mayor con audición reducida: de frente, despacio",
+              "correct": true,
+              "feedback": "Sí: ponerse de frente y hablar despacio sin gritar ayuda cuando la audición está reducida."
+            },
+            {
+              "label": "Niño pequeño: hacer una pregunta de sí o no para empezar",
+              "correct": false,
+              "feedback": "Las preguntas de sí o no invitan a negarse."
+            },
+            {
+              "label": "Paciente embarazada: abrir mucho el campo por si acaso",
+              "correct": false,
+              "feedback": "Un campo abierto expone partes fuera de la solicitud de examen."
+            },
+            {
+              "label": "Adulto mayor con piel frágil: tirar de su brazo",
+              "correct": false,
+              "feedback": "Tirar del brazo puede rasgar la piel frágil."
+            }
+          ],
+          "sourceIds": [
+            "r101-ped",
+            "pmc-hearing",
+            "r101-hip"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: ante la duda, me detengo, describo y...",
+          "item": {
+            "prompt": "Cuando tienes una duda sobre uno de estos pacientes, ¿cuál es el paso del estudiante?",
+            "options": [
+              {
+                "label": "Decidir por tu cuenta para ahorrar tiempo en la sala",
+                "correct": false,
+                "feedback": "Decidir por tu cuenta pasa por alto al equipo."
+              },
+              {
+                "label": "Esperar a que la inquietud pase sin decirle a nadie",
+                "correct": false,
+                "feedback": "La duda no se resuelve sola, y esperar puede poner en riesgo al paciente."
+              },
+              {
+                "label": "Hacer una pausa, describir lo que ves y pedir apoyo al equipo",
+                "correct": true,
+                "feedback": "Sí: detenerse, describir y pedir apoyo es el paso del estudiante."
+              },
+              {
+                "label": "Seguir adelante con el examen y anotar la duda luego",
+                "correct": false,
+                "feedback": "Seguir adelante deja la inquietud sin atender hasta después de exponer."
+              }
+            ],
+            "sourceIds": [
+              "r101-shield"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un lactante llega con su padre, quien aprieta mucho la banda \"por si acaso\". ¿Qué haces?",
+            "options": [
+              {
+                "label": "Dejarla así, porque el padre conoce mejor a su hijo",
+                "correct": false,
+                "feedback": "El padre participa, pero una banda nunca puede limitar la respiración ni la circulación."
+              },
+              {
+                "label": "Apretarla más para que el lactante no se mueva nada",
+                "correct": false,
+                "feedback": "Apretar usa fuerza y puede restringir la respiración del lactante."
+              },
+              {
+                "label": "Pedirle que afloje la banda y avisar al equipo",
+                "correct": true,
+                "feedback": "Sí: pide que la afloje y avisa al equipo, porque una banda nunca debe apretar."
+              },
+              {
+                "label": "Quitar la banda y sujetar al lactante sin delantal",
+                "correct": false,
+                "feedback": "Sujetar sin delantal plomado expone a quien sujeta."
+              }
+            ],
+            "sourceIds": [
+              "r101-ped"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
