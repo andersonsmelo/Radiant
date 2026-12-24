@@ -1,0 +1,59 @@
+TRI-A11 — os mesmos oito arquivos com a correção (Node v20.20.2)
+
+      ✓ em espanhol, o que falta concorda com a contagem: ["aula-a"] (65 ms)
+      ✓ em espanhol, o que falta concorda com a contagem: [] (53 ms)
+      ✓ bloqueada explica só as aulas necessárias e não abre histórico nem runtime (54 ms)
+    ✓ o botão de fechar não tem o caractere ✕ (54 ms)
+    ✓ o equivalente mensal sai no formato do preço da loja: $49.99 (54 ms)
+    ✓ o equivalente mensal sai no formato do preço da loja: 49,99 € (53 ms)
+    ✓ o equivalente mensal sai no formato do preço da loja: $1,199.00 (54 ms)
+    ✓ o equivalente mensal sai no formato do preço da loja: $ 199.900 (54 ms)
+    ✓ o equivalente mensal sai no formato do preço da loja: ¥5,000 (55 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {} (55 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":22.99} (53 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"currencyCode":"USD"} (55 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":null,"currencyCode":"USD"} (54 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":null,"currencyCode":"USD"} (54 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":-1,"currencyCode":"USD"} (53 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":22.99,"currencyCode":""} (53 ms)
+    ✓ não inventa equivalente mensal com metadados insuficientes ou inválidos: {"price":22.99,"currencyCode":"invalid"} (54 ms)
+    ✓ atualiza também o equivalente anual quando a moeda da loja muda (60 ms)
+  SubscriptionScreen — T11 fix1 rótulo acessível do equivalente mensal
+    ✓ anuncia preço anual e equivalente mensal exatamente uma vez, preservando o mensal (54 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {} (55 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":22.99} (53 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"currencyCode":"USD"} (56 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":null,"currencyCode":"USD"} (53 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":null,"currencyCode":"USD"} (57 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":-1,"currencyCode":"USD"} (54 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":22.99,"currencyCode":""} (54 ms)
+    ✓ omite equivalente no rótulo acessível sem metadados válidos: {"price":22.99,"currencyCode":"invalid"} (55 ms)
+    ✓ com o plano anual, o detalhe mostra o valor por mês calculado do preço do StoreKit (58 ms)
+    ✓ true-false em pt-BR: o retorno separa o que foi marcado do resultado (15 ms)
+    ✓ true-false em en-US: o retorno separa o que foi marcado do resultado (14 ms)
+    ✓ true-false em es: o retorno separa o que foi marcado do resultado (15 ms)
+    ✓ em espanhol o gênero segue marco, insignia e tarjeta, e não moldura, selo e cartão (54 ms)
+    ✓ depois de conferir, cada fala do aluno diz certo ou errado com ícone e texto, e as opções não aceitam toque (3 ms)
+    ✓ estima 1 itens sem alterar a fila (5 ms)
+    ✓ estima 2 itens sem alterar a fila (11 ms)
+    ✓ estima 3 itens sem alterar a fila (13 ms)
+    ✓ em espanhol, a estimativa de 1 item(ns) concorda: Cerca de 1 minuto. (5 ms)
+    ✓ em espanhol, a estimativa de 3 item(ns) concorda: Cerca de 2 minutos. (11 ms)
+    ✓ em es, com 1 estrelas, o valor lido é "1 estrella" (2 ms)
+    ✓ em es, com 3 estrelas, o valor lido é "3 estrellas" (3 ms)
+    ✓ em en-US, com 1 estrelas, o valor lido é "1 star" (3 ms)
+    ✓ em en-US, com 3 estrelas, o valor lido é "3 stars" (5 ms)
+    ✓ respostas que já têm ponto final não emendam em ".;" (9 ms)
+Test Suites: 8 passed, 8 total
+Tests:       255 passed, 255 total
+
+Gate inteiro: EXPO_NO_DOTENV=1 npm run quality, saída 0
+Test Suites: 309 passed, 309 total
+Tests:       4805 passed, 4805 total
+✅ Visual QA passed without unapproved regressions.
+
+Conteúdo
+  "ok": true,
+  "mode": "check",
+OK content-manifest/rtg-2026/aulas/es/m36.json
+validateSourceParity es x pt-BR e es x en-US (m36): [] e []

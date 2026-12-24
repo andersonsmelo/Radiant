@@ -7,7 +7,7 @@ export const RTG_2026_M36_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m36",
   "contentVersion": "rtg-2026-m36-v1",
   "locale": "es",
-  "materialSha256": "f2a04d1733992cdb7f850fb58d63b17d53eff37644c3f8da660a91885113bea6",
+  "materialSha256": "58b1efb0a457a6dfb7ba6820ac39921e3b5c262bf5a9bd89f90580bb79f66825",
   "presentation": {
     "title": "Del informe a la mejora",
     "description": "Sigue un intercambio detectado a tiempo hasta evaluar un cambio en el servicio.",
@@ -126,7 +126,7 @@ export const RTG_2026_M36_ES: RtgUnitLocaleOverlay = {
         "prompt": "¿Cómo puede Duda contar el intercambio en el turno?",
         "turns": {
           "turn:rtg-2026:m36:aula-01:i3:1": {
-            "line": "Nadie recibió la solicitud. ¿La omito?",
+            "line": "Nadie recibió la solicitud. ¿Omito el episodio?",
             "options": {
               "option:rtg-2026:m36:aula-01:i3:1a": {
                 "label": "Borra el episodio.",
