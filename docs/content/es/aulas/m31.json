@@ -1,0 +1,2360 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m31",
+    "code": "M31",
+    "title": "Otros campos: veterinaria, forense e investigación",
+    "summary": "La misma técnica para otros fines: radiografía de animales, imágenes como evidencia, investigación con participantes y radiografía de objetos, y cómo cambia tu papel."
+  },
+  "sources": [
+    {
+      "id": "hps-segurar",
+      "title": "Ask the Experts: holding patients during veterinary x-ray examinations",
+      "publisher": "Health Physics Society",
+      "url": "https://hps.org/publicinformation/ate/q8775/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de sociedad profesional que resume recomendaciones; consultada solo para principios físicos de protección de quien sujeta (sujeción mecánica o sedación primero, delantal y guantes, ninguna parte del cuerpo en el haz útil), con redacción propia. Las normas sobre quién puede sujetar no se tomaron como universales."
+    },
+    {
+      "id": "dvm360-basico",
+      "title": "Radiation safety basics",
+      "publisher": "dvm360",
+      "url": "https://dvm360.com/view/radiation-safety-basics",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de divulgación profesional; consultado para elementos de apoyo en lugar de manos, protección personal y distancia, con redacción propia."
+    },
+    {
+      "id": "vpn-seguranca",
+      "title": "Ensuring radiation safety in the practice",
+      "publisher": "Veterinary Practice News",
+      "url": "https://www.veterinarypracticenews.com/?p=45872",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de divulgación profesional; consultado para sedación y técnicas sin manos, con redacción propia."
+    },
+    {
+      "id": "idexx-posicionamento",
+      "title": "Avoid common pitfalls in veterinary imaging",
+      "publisher": "IDEXX",
+      "url": "https://www.idexx.com/en/veterinary/diagnostic-imaging-telemedicine-consultants/avoid-common-pitfalls-in-veterinary-imaging/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de servicio de diagnóstico veterinario; consultada para canaletas, espumas, sacos de arena y cintas como elementos de apoyo, para el movimiento como causa frecuente de repetición y para cómo los apoyos reducen la sujeción manual, con redacción propia."
+    },
+    {
+      "id": "swgde-integridade",
+      "title": "Best Practices for Maintaining the Integrity of Digital and Multimedia Evidence (SWGDE 17-I-001)",
+      "publisher": "SWGDE",
+      "url": "https://www.swgde.org/documents/published-complete-listing/17-i-001-best-practices-for-maintaining-the-integrity-of-imagery",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Documento de buenas prácticas de libre acceso; consultado para cadena de custodia, original sin alteraciones y acceso limitado, con redacción propia."
+    },
+    {
+      "id": "review-forense-2025",
+      "title": "Revisão sistemática sobre imagem forense (Diagnostics, 2025, PMC12154265)",
+      "publisher": "Diagnostics, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154265",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto leído en texto completo vía Europe PMC; consultado para imagen como registro de evidencia y riesgo para la admisibilidad cuando faltan protocolos, con redacción propia."
+    },
+    {
+      "id": "helsinki-wma",
+      "title": "WMA Declaration of Helsinki: ethical principles for medical research involving human participants",
+      "publisher": "World Medical Association",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Declaración internacional de libre acceso; consultada para aprobación del protocolo por un comité de ética en investigación, participación voluntaria y protección de la privacidad, con redacción propia."
+    },
+    {
+      "id": "who-erc",
+      "title": "Research Ethics Review Committee: informed consent templates",
+      "publisher": "Organização Mundial da Saúde",
+      "url": "https://www.who.int/groups/research-ethics-review-committee/guidelines-on-submitting-research-proposals-for-ethics-review/templates-for-informed-consent-forms",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para la revisión ética de investigaciones con participantes humanos y la estructura del consentimiento informado, con redacción propia."
+    },
+    {
+      "id": "art-test-raiosx",
+      "title": "X-ray imaging: an old but gold technique for art analysis",
+      "publisher": "Art-Test",
+      "url": "https://www.art-test.com/en/xray-imaging-an-old-by-gold-technique-for-art-analysis-let-discover-it-together/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de laboratorio de análisis de arte; consultada para densidad, absorción y capas ocultas en pinturas, con redacción propia."
+    },
+    {
+      "id": "wiki-patrimonio",
+      "title": "Cultural property radiography",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cultural_property_radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Fuente enciclopédica complementaria, nunca única para hechos de seguridad; consultada para el uso en pinturas y la protección del equipo, con redacción propia."
+    },
+    {
+      "id": "weeklysafety-ind",
+      "title": "Industrial radiography",
+      "publisher": "Weekly Safety",
+      "url": "https://weeklysafety.com/blog/industrial-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de seguridad laboral; consultada para el aislamiento y desalojo de la zona controlada, señales de advertencia y disminución de la intensidad con la distancia, con redacción propia."
+    },
+    {
+      "id": "wiki-cadeia-custodia",
+      "title": "Chain of custody",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_custody",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Fuente enciclopédica complementaria; consultada para la definición de cadena de custodia (quién tuvo el material, por cuánto tiempo, entregas firmadas, resguardo seguro) y cómo una cadena rota pone la evidencia en duda, con redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m31-01",
+      "code": "M31.01",
+      "title": "El paciente que no colabora",
+      "objective": "Hoy aprenderás a explicar qué cambia en el examen de un animal y a quién corresponde cada decisión.",
+      "competency": "Reconocer qué cambia en la radiografía veterinaria: elementos de apoyo en lugar de manos, tutor fuera del haz y decisiones del veterinario.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía veterinaria",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Un perro no entiende \"quédate quieto\". ¿Cómo consigue el equipo la imagen sin que alguien sujete a Thor todo el tiempo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Con elementos de apoyo. Y fíjate: sedar o sujetar al animal es decisión del veterinario, no nuestra."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hoy: ¿qué mantiene a Thor en su lugar y qué le corresponde a cada persona en la sala?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuando el paciente no puede seguir indicaciones",
+        "body": "Un animal no entiende la indicación de quedarse quieto, y el movimiento produce borrosidad en la imagen, una causa frecuente de repetición. Por eso el equipo prefiere elementos de apoyo: sacos de arena sobre las patas, una canaleta de espuma bajo el tronco y cinta, según indique el equipo. Mantienen al animal en su sitio sin que nadie quede junto al haz de rayos X. Si está agitado o con dolor, el veterinario decide sobre sedación y sujeción. Bajo supervisión, el estudiante avisa al equipo y tranquiliza al tutor, sin prometer nunca un buen resultado.",
+        "keyPoints": [
+          "Elementos de apoyo en lugar de manos: el animal queda quieto sin nadie cerca del haz.",
+          "La sedación y la sujeción son decisiones del veterinario.",
+          "El estudiante avisa al equipo y tranquiliza al tutor sin prometer resultados."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M04 aprendiste cuándo alguien puede permanecer en la sala durante una exposición. ¿Cuál era la condición?",
+          "options": [
+            {
+              "label": "Cuando la persona lo pide y promete quedarse quieta",
+              "correct": false,
+              "feedback": "Una promesa no basta: permanecer en la sala solo se permite cuando la persona es necesaria para el examen."
+            },
+            {
+              "label": "Cuando no hay otros pacientes esperando en la sala",
+              "correct": false,
+              "feedback": "Los otros pacientes no son la regla; la regla es si la presencia de la persona es imprescindible."
+            },
+            {
+              "label": "Cuando la persona es imprescindible para el examen",
+              "correct": true,
+              "feedback": "Exacto: solo permanecen en la sala quienes son necesarios para el examen."
+            },
+            {
+              "label": "Cuando la persona ya se hizo el mismo examen antes",
+              "correct": false,
+              "feedback": "Haberse hecho el examen antes no convierte a alguien en imprescindible para esta exposición."
+            }
+          ],
+          "help": "Piensa en quién es realmente necesario en la sala durante una exposición.",
+          "sourceIds": [
+            "hps-segurar"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Para mantener las manos fuera del haz, el equipo colocó elementos de apoyo alrededor del perro. Toca el apoyo que sostiene su tronco de lado.",
+          "diagramId": "radiografia-veterinaria",
+          "regions": [
+            {
+              "label": "Persona sin delantal junto a la mesa",
+              "x": 0.3334,
+              "y": 0.4313,
+              "width": 0.08,
+              "height": 0.4688,
+              "alvo": "Pessoa sem avental ao lado da mesa"
+            },
+            {
+              "label": "Manos de la persona con delantal",
+              "x": 0.7022,
+              "y": 0.584,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Mãos da pessoa de avental"
+            },
+            {
+              "label": "Canaleta de espuma",
+              "x": 0.4641,
+              "y": 0.5729,
+              "width": 0.1938,
+              "height": 0.1521,
+              "correct": true,
+              "alvo": "Calha de espuma"
+            },
+            {
+              "label": "Tubo de rayos X",
+              "x": 0.5156,
+              "y": 0.3604,
+              "width": 0.1109,
+              "height": 0.1333,
+              "alvo": "Tubo de raios X"
+            }
+          ],
+          "feedbackCorrect": "Bien: la canaleta de espuma sostiene el tronco para que nadie tenga que quedarse junto al haz.",
+          "feedbackIncorrect": "Eso no es un elemento de apoyo: busca lo que está bajo el tronco del perro en lugar de una mano.",
+          "help": "Busca lo que toca el cuerpo del perro y no es una persona.",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "prompt": "La Sra. Vera es la tutora de Thor y está inquieta en la puerta de la sala. Conduce la conversación sin prometer nada que decida el equipo.",
+          "turns": [
+            {
+              "line": "¿Puedo quedarme sujetando a Thor? Conmigo está mucho más tranquilo.",
+              "options": [
+                {
+                  "label": "Claro, puede quedarse junto a él todo el tiempo, incluso sin delantal.",
+                  "correct": false,
+                  "reply": "Entonces me quedo bien cerca de él, sin problema."
+                },
+                {
+                  "label": "Entiendo. El veterinario decide cómo se sujeta; avisaré al equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo. ¿Espero donde me indiquen?"
+                },
+                {
+                  "label": "No, aquí solo va a estorbar. Por favor, espere afuera de una vez.",
+                  "correct": false,
+                  "reply": "Vaya, yo solo quería ayudar a mi perro."
+                }
+              ]
+            },
+            {
+              "line": "¿Me puede garantizar que la imagen saldrá bien al primer intento?",
+              "options": [
+                {
+                  "label": "Se lo garantizo, este equipo casi nunca falla, no se preocupe en absoluto.",
+                  "correct": false,
+                  "reply": "Qué alivio, entonces puedo quedarme tranquila."
+                },
+                {
+                  "label": "Eso no me corresponde, por favor pregúntele a otra persona de la clínica.",
+                  "correct": false,
+                  "reply": "Entonces, ¿con quién debo hablar?"
+                },
+                {
+                  "label": "No puedo prometer resultados; el equipo hará lo posible y la orientará.",
+                  "correct": true,
+                  "reply": "Está bien, solo quería entender cómo funciona."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: tranquilizaste a la tutora, dejaste la sujeción al veterinario y no prometiste resultados.",
+          "feedbackIncorrect": "Revisa la conversación: la sujeción y la sedación corresponden al veterinario, y los estudiantes no prometen resultados a los tutores.",
+          "help": "¿Quién decide cómo se mantiene quieto el animal y qué puede prometer un estudiante?",
+          "sourceIds": [
+            "vpn-seguranca",
+            "hps-segurar"
+          ],
+          "name": "Sra. Vera"
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la radiografía veterinaria.",
+          "statements": [
+            {
+              "text": "Los elementos de apoyo mantienen quieto al animal sin dejar a una persona cerca del haz.",
+              "correct": true,
+              "feedback": "Verdadero: los sacos de arena y la canaleta de espuma mantienen la posición sin que nadie se acerque al haz."
+            },
+            {
+              "text": "El estudiante decide si un animal agitado debe recibir sedación.",
+              "correct": false,
+              "feedback": "Falso: la sedación es decisión del veterinario; el estudiante avisa al equipo sobre la agitación."
+            },
+            {
+              "text": "Tras una imagen borrosa, el estudiante garantiza al tutor que la siguiente saldrá nítida.",
+              "correct": false,
+              "feedback": "Falso: los estudiantes nunca prometen resultados; el equipo veterinario orienta al tutor."
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad qué hacen los elementos de apoyo de las funciones del veterinario y del estudiante.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: los elementos de apoyo sujetan al animal, el veterinario decide la sedación y nunca se prometen resultados.",
+          "help": "En cada afirmación, pregúntate: ¿de quién es esta decisión?",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento",
+            "vpn-seguranca"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Llega una gata asustada para una radiografía. Selecciona todo lo que corresponde a tu papel como estudiante.",
+          "options": [
+            {
+              "label": "Decidir si debe recibir un sedante",
+              "correct": false,
+              "feedback": "La sedación es decisión del veterinario; un estudiante nunca decide ni ofrece medicación."
+            },
+            {
+              "label": "Avisar al veterinario que está agitada",
+              "correct": true,
+              "feedback": "Avisar al equipo es tu papel para que el veterinario decida cómo manejar a la gata."
+            },
+            {
+              "label": "Prometer al tutor que la gata estará bien",
+              "correct": false,
+              "feedback": "Un estudiante no promete resultados ni estado clínico al tutor."
+            },
+            {
+              "label": "Ayudar con los elementos de apoyo indicados",
+              "correct": true,
+              "feedback": "Los elementos de apoyo mantienen a la gata en su lugar; ayudas a colocarlos bajo supervisión del equipo."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste lo que corresponde al papel del estudiante y dejaste fuera las decisiones clínicas y las promesas.",
+          "feedbackIncorrect": "Revisa de nuevo: el estudiante avisa al equipo y ayuda con los elementos de apoyo, dejando fuera sedación y promesas.",
+          "help": "¿Qué es decisión del veterinario y qué es ayuda supervisada?",
+          "sourceIds": [
+            "vpn-seguranca",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes qué cambia con un animal",
+        "body": "Ahora puedes señalar los elementos de apoyo que reemplazan las manos, reconocer que la sedación y la sujeción corresponden al veterinario y hablar con los tutores sin prometer resultados.",
+        "line": {
+          "speaker": "lia",
+          "text": "Con un animal, los elementos de apoyo van antes que las manos. Y quien decide es el veterinario."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un perro agitado no mantiene la posición. ¿Quién decide si recibe sedación?",
+          "options": [
+            {
+              "label": "El veterinario que atiende al animal",
+              "correct": true,
+              "feedback": "Correcto: la sedación es decisión del veterinario."
+            },
+            {
+              "label": "El estudiante que está junto a la mesa",
+              "correct": false,
+              "feedback": "El estudiante avisa al equipo, pero no decide sobre sedación."
+            },
+            {
+              "label": "El tutor, que conoce mejor al animal",
+              "correct": false,
+              "feedback": "El tutor aporta antecedentes, pero no toma la decisión clínica."
+            },
+            {
+              "label": "El profesional de imagen que opera el equipo",
+              "correct": false,
+              "feedback": "Operar el equipo de rayos X no incluye decidir sobre sedación."
+            }
+          ],
+          "sourceIds": [
+            "vpn-seguranca"
+          ]
+        },
+        {
+          "prompt": "¿Por qué el equipo prefiere elementos de apoyo antes que sujetar al animal con las manos?",
+          "options": [
+            {
+              "label": "Porque así todas las imágenes salen siempre sin movimiento",
+              "correct": false,
+              "feedback": "Los elementos de apoyo reducen el movimiento, pero no garantizan cero movimiento siempre."
+            },
+            {
+              "label": "Porque el animal queda quieto sin nadie cerca del haz",
+              "correct": true,
+              "feedback": "Correcto: los elementos de apoyo evitan que alguien deba permanecer junto al haz."
+            },
+            {
+              "label": "Porque el animal no siente dolor mientras está sobre ellos",
+              "correct": false,
+              "feedback": "Los elementos de apoyo no son anestésicos; sirven para mantener la posición corporal."
+            },
+            {
+              "label": "Porque así el tutor ya no necesita ir a la clínica",
+              "correct": false,
+              "feedback": "El tutor sigue trayendo al animal; los elementos de apoyo sirven para la protección radiológica."
+            }
+          ],
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: quien decide la sedación de un animal agitado es...",
+          "item": {
+            "prompt": "Un gato se resiste sobre la mesa. ¿Quién decide qué hacer a continuación con el animal?",
+            "options": [
+              {
+                "label": "El tutor, que conoce mejor al gato",
+                "correct": false,
+                "feedback": "El tutor aporta contexto útil, pero no toma decisiones clínicas."
+              },
+              {
+                "label": "El estudiante que está más cerca de él",
+                "correct": false,
+                "feedback": "El estudiante avisa al equipo en lugar de tomar la decisión."
+              },
+              {
+                "label": "El veterinario responsable",
+                "correct": true,
+                "feedback": "Correcto: las decisiones de manejo y sedación corresponden al veterinario."
+              },
+              {
+                "label": "El compañero que llegó primero",
+                "correct": false,
+                "feedback": "Llegar primero no otorga autoridad para tomar decisiones clínicas."
+              }
+            ],
+            "sourceIds": [
+              "vpn-seguranca"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra clínica, una tutora te pide garantizar que la radiografía de su perro no fallará. ¿Cuál es tu papel?",
+            "options": [
+              {
+                "label": "Garantizar el resultado solo para ayudarla a calmarse",
+                "correct": false,
+                "feedback": "Garantizar el resultado promete algo que no controlas."
+              },
+              {
+                "label": "Decir que, si falla, será culpa del propio perro",
+                "correct": false,
+                "feedback": "Culpar al animal no tranquiliza ni informa a la tutora."
+              },
+              {
+                "label": "Evitar responder y salir de la sala en silencio",
+                "correct": false,
+                "feedback": "Marcharse deja a la tutora sin acompañamiento."
+              },
+              {
+                "label": "Tranquilizarla sin promesas; el equipo la orienta",
+                "correct": true,
+                "feedback": "Correcto: tranquiliza a la tutora sin prometer resultados y remite al equipo."
+              }
+            ],
+            "sourceIds": [
+              "vpn-seguranca"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-02",
+      "code": "M31.02",
+      "title": "Proteger a quien sujeta al animal",
+      "objective": "Hoy aprenderás a explicar quién puede quedarse cerca de un animal durante la exposición y cómo se protege esa persona.",
+      "competency": "Aplicar distancia, elementos de apoyo y protección cuando alguien debe quedarse en la sala durante una radiografía veterinaria.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía veterinaria",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Thor ya tiene elementos de apoyo, pero la Sra. Vera quiere quedarse junto a él. ¿Puede hacerlo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Solo se quedan las personas necesarias. Y si alguien debe sujetar, el servicio lo designa y lo protege."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira toda la sala: ¿quién está cerca del haz, quién está lejos y quién lleva delantal plomado?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Quién sujeta y cómo se protege",
+        "body": "Primero se intenta la imagen sin manos, con elementos de apoyo y, si el veterinario lo decide, sedación. Si aun así alguien debe sujetar al animal, el servicio designa quién puede quedarse y qué protección usa. Quien sujeta lleva delantal plomado y guantes plomados, y mantiene manos y cuerpo fuera del haz útil. Nadie sostiene el chasis con la mano, ni siquiera con guantes. Quien no es necesario para la exposición, como el tutor cuando los apoyos bastan, espera fuera de la sala, lejos de la radiación dispersa. Ante cualquier duda, detente y llama al equipo.",
+        "keyPoints": [
+          "Elementos de apoyo primero; el servicio decide quién puede quedarse y sujetar.",
+          "Quien sujeta usa delantal y guantes plomados y mantiene manos y cuerpo fuera del haz útil.",
+          "Quien no es necesario espera fuera de la sala, lejos de la radiación dispersa."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué usa el equipo para mantener quieto al animal sin una persona junto al haz?",
+          "options": [
+            {
+              "label": "Al tutor sujetándolo muy de cerca",
+              "correct": false,
+              "feedback": "Mantener al tutor cerca del haz es justo lo que evitan los elementos de apoyo."
+            },
+            {
+              "label": "Elementos de apoyo como sacos de arena y canaletas",
+              "correct": true,
+              "feedback": "Exacto: los elementos de apoyo mantienen quieto al animal sin dejar a nadie junto al haz."
+            },
+            {
+              "label": "Un sedante elegido solo por el estudiante",
+              "correct": false,
+              "feedback": "La sedación es siempre decisión del veterinario, nunca del estudiante."
+            },
+            {
+              "label": "Un compañero sin protección por un momento breve",
+              "correct": false,
+              "feedback": "Los elementos de apoyo existen para evitar exponer a nadie sin protección cerca del haz."
+            }
+          ],
+          "help": "Recuerda qué mantiene a Thor en su sitio sin usar manos.",
+          "sourceIds": [
+            "dvm360-basico",
+            "idexx-posicionamento"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Dos personas en esta escena no llevan delantal plomado. Toca a la que está más expuesta a la radiación dispersa.",
+          "diagramId": "radiografia-veterinaria",
+          "regions": [
+            {
+              "label": "Persona sin delantal junto a la puerta",
+              "x": 0.1547,
+              "y": 0.1667,
+              "width": 0.1203,
+              "height": 0.475,
+              "alvo": "Pessoa sem avental junto à porta"
+            },
+            {
+              "label": "Persona sin delantal junto a la mesa",
+              "x": 0.3334,
+              "y": 0.4313,
+              "width": 0.08,
+              "height": 0.4688,
+              "correct": true,
+              "alvo": "Pessoa sem avental ao lado da mesa"
+            },
+            {
+              "label": "Manos de la persona con delantal",
+              "x": 0.7022,
+              "y": 0.584,
+              "width": 0.08,
+              "height": 0.08,
+              "alvo": "Mãos da pessoa de avental"
+            },
+            {
+              "label": "Canaleta de espuma",
+              "x": 0.4641,
+              "y": 0.5729,
+              "width": 0.1938,
+              "height": 0.1521,
+              "alvo": "Calha de espuma"
+            }
+          ],
+          "feedbackCorrect": "Correcto: estar justo junto a la mesa sin delantal expone a esa persona a la radiación dispersa, mientras quien está en la puerta queda más lejos del animal.",
+          "feedbackIncorrect": "Esa región no es la más expuesta: busca a la persona sin delantal que está más cerca del animal.",
+          "help": "Compara qué tan lejos del animal está cada persona sin delantal.",
+          "sourceIds": [
+            "dvm360-basico",
+            "hps-segurar"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica a cada persona según las reglas de esta lección para sujetar a un animal.",
+          "categories": [
+            "Puede sujetar",
+            "No debe sujetar"
+          ],
+          "items": [
+            {
+              "label": "Compañero designado con delantal y guantes plomados",
+              "category": "Puede sujetar"
+            },
+            {
+              "label": "Compañero sin delantal ni guantes plomados",
+              "category": "No debe sujetar"
+            },
+            {
+              "label": "Tutor cuando los elementos de apoyo son suficientes",
+              "category": "No debe sujetar"
+            },
+            {
+              "label": "Compañero con guantes sosteniendo el chasis con la mano",
+              "category": "No debe sujetar"
+            },
+            {
+              "label": "Compañero designado y protegido, con manos fuera del haz",
+              "category": "Puede sujetar"
+            }
+          ],
+          "feedbackCorrect": "Aplicaste todas las condiciones: designado por el servicio, protegido y con manos y cuerpo fuera del haz útil.",
+          "feedbackIncorrect": "Revisa las reglas: quien sujeta debe ser necesario, designado, usar delantal y guantes plomados, y mantener las manos lejos del chasis y del haz.",
+          "help": "Revisa cada caso: ¿es necesario, está protegido y queda fuera del haz?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con palabras del banco.",
+          "text": "Quien deba sujetar al animal usa delantal y {{1}} y mantiene manos y cuerpo {{2}} del haz útil.",
+          "answers": [
+            "guantes",
+            "fuera"
+          ],
+          "distractors": [
+            "gafas",
+            "dentro",
+            "cerca"
+          ],
+          "feedbackCorrect": "Correcto: delantal y guantes, con manos y cuerpo fuera del haz útil.",
+          "feedbackIncorrect": "Piensa en la protección de las manos y la posición del cuerpo: ninguna parte del cuerpo puede entrar en el haz útil.",
+          "help": "¿Qué protege las manos y dónde debe quedar el cuerpo respecto al haz?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Van a radiografiar a una gata asustada y la tutora se ofrece a ayudar. Evalúa cada afirmación.",
+          "statements": [
+            {
+              "text": "Los elementos de apoyo van primero, y el veterinario decide sobre la sedación.",
+              "correct": true,
+              "feedback": "Verdadero: los elementos de apoyo van primero y la sedación corresponde al veterinario."
+            },
+            {
+              "text": "La tutora puede quedarse junto a la mesa durante la exposición si promete no moverse.",
+              "correct": false,
+              "feedback": "Falso: quien no es necesario para el examen espera fuera de la sala, lejos de la radiación dispersa."
+            },
+            {
+              "text": "Si alguien debe sujetar a la gata, sus manos y su cuerpo quedan fuera del haz útil.",
+              "correct": true,
+              "feedback": "Verdadero: ninguna parte del cuerpo de quien sujeta entra jamás en el haz útil."
+            },
+            {
+              "text": "Quien sujeta puede sostener el chasis con la mano si lleva guantes plomados.",
+              "correct": false,
+              "feedback": "Falso: nadie sostiene el chasis con la mano, ni siquiera con guantes plomados."
+            }
+          ],
+          "feedbackCorrect": "Aplicaste las reglas de seguridad de la sujeción a un nuevo caso veterinario.",
+          "feedbackIncorrect": "Revisa la lección: los apoyos van primero, quienes no son necesarios salen y ninguna parte del cuerpo entra en el haz útil.",
+          "help": "Pregúntate en cada frase: ¿alguien entra en el haz o permanece cerca sin necesidad?",
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes quién sujeta y quién sale",
+        "body": "Ahora puedes explicar quién puede sujetar a un animal, cómo se protege esa persona y dónde espera el tutor.",
+        "line": {
+          "speaker": "caio",
+          "text": "Apoyos primero, manos solo si hace falta. Y las manos siempre fuera del haz."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Quién puede sujetar al animal cuando los elementos de apoyo no bastan?",
+          "options": [
+            {
+              "label": "Cualquier persona en la sala que se ofrezca a ayudar",
+              "correct": false,
+              "feedback": "Ofrecerse no basta; la persona debe cumplir las condiciones de seguridad."
+            },
+            {
+              "label": "La tutora, porque conoce bien al animal",
+              "correct": false,
+              "feedback": "Conocer al animal no la convierte en personal designado y protegido."
+            },
+            {
+              "label": "Un compañero protegido y designado por el servicio",
+              "correct": true,
+              "feedback": "Correcto: quien sujeta es designado por el servicio y usa delantal y guantes plomados."
+            },
+            {
+              "label": "Un compañero con guantes sujetando el chasis",
+              "correct": false,
+              "feedback": "Nadie sostiene el chasis con la mano, ni siquiera con guantes plomados."
+            }
+          ],
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        },
+        {
+          "prompt": "¿Dónde espera el tutor durante la exposición, según esta lección?",
+          "options": [
+            {
+              "label": "Junto a la mesa, justo detrás del animal",
+              "correct": false,
+              "feedback": "Permanecer junto a la mesa expone al tutor a radiación dispersa sin necesidad."
+            },
+            {
+              "label": "En la puerta abierta, mirando el examen",
+              "correct": false,
+              "feedback": "Una puerta abierta mantiene al tutor demasiado cerca y no ofrece blindaje."
+            },
+            {
+              "label": "Junto al tubo para ver el campo de luz",
+              "correct": false,
+              "feedback": "Estar junto al tubo coloca al tutor aún más cerca de la fuente."
+            },
+            {
+              "label": "Fuera de la sala, lejos de la radiación dispersa",
+              "correct": true,
+              "feedback": "Correcto: quien no es necesario para el examen espera fuera de la sala."
+            }
+          ],
+          "sourceIds": [
+            "hps-segurar",
+            "dvm360-basico"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: las manos de quien sujeta a un animal deben quedar siempre...",
+          "item": {
+            "prompt": "Respecto al haz útil, ¿dónde deben quedar las manos de quien sujeta al animal?",
+            "options": [
+              {
+                "label": "Dentro de él, solo por unos segundos",
+                "correct": false,
+                "feedback": "Ni siquiera por unos segundos: las manos nunca entran en el haz útil."
+              },
+              {
+                "label": "Fuera de él, en todo momento",
+                "correct": true,
+                "feedback": "Correcto: manos y cuerpo permanecen siempre fuera del haz útil."
+              },
+              {
+                "label": "En su borde, llevando guantes",
+                "correct": false,
+                "feedback": "Con guantes o sin ellos, el borde del haz está demasiado cerca."
+              },
+              {
+                "label": "Dentro de él, sosteniendo el chasis",
+                "correct": false,
+                "feedback": "Nadie sostiene el chasis con la mano, ni siquiera con guantes."
+              }
+            ],
+            "sourceIds": [
+              "hps-segurar",
+              "dvm360-basico"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante el examen de un conejo, un compañero sin delantal plomado se ofrece a sujetarlo \"solo un segundo\". ¿Qué haces?",
+            "options": [
+              {
+                "label": "Detienes, avisas al equipo y dejas que designe a quien sujeta",
+                "correct": true,
+                "feedback": "Correcto: detente y llama al equipo siempre que la seguridad esté en duda."
+              },
+              {
+                "label": "Aceptas, porque es breve y el conejo es pequeño",
+                "correct": false,
+                "feedback": "Incluso una exposición breve sin blindaje expone a esa persona."
+              },
+              {
+                "label": "Le prestas tu delantal y retrocedes hacia la puerta abierta",
+                "correct": false,
+                "feedback": "Improvisar protección por tu cuenta no cumple la regla de designación."
+              },
+              {
+                "label": "Le pides al tutor que sujete, ya que es mucho más rápido",
+                "correct": false,
+                "feedback": "El tutor no es una persona designada ni debidamente protegida."
+              }
+            ],
+            "sourceIds": [
+              "hps-segurar"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-03",
+      "code": "M31.03",
+      "title": "La cadena de custodia",
+      "objective": "Hoy aprenderás a ordenar los eslabones que mantienen la trazabilidad de un material y a rotular cada uno en el diagrama.",
+      "competency": "Ordenar los eslabones que mantienen la trazabilidad de un material en un flujo forense.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Servicio de imagen, caso forense simulado",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Acaba de llegar un objeto sellado del equipo forense para radiografiar. Antes de abrir nada, revisa la etiqueta."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Por qué tanta formalidad? Es solo una radiografía."
+          },
+          {
+            "speaker": "lia",
+            "text": "La imagen solo sirve si podemos demostrar por dónde pasó el objeto: quién lo manipuló y cuándo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Rastrear por dónde pasó el material",
+        "body": "En casos forenses, una imagen puede convertirse en evidencia, y solo es válida si se demuestra por dónde pasó el material. La cadena de custodia es el registro continuo de quién tuvo el objeto, cuándo y para qué, con firma de quien recibe en cada traspaso. En la secuencia de esta lección: el objeto llega sellado y etiquetado; quien recibe firma la entrega; se adquiere la imagen; se registra cada acción; y el objeto y la imagen original se guardan en un armario cerrado con llave y acceso restringido. Un eslabón faltante pone todo en duda. El servicio define los detalles.",
+        "keyPoints": [
+          "Cadena de custodia: registro continuo de quién tuvo el material.",
+          "En este diagrama: sello, entrega firmada, imagen, registro y guarda bajo llave.",
+          "Sello roto o eslabón faltante: detente y avisa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿cuál era la regla sobre el chasis durante la exposición?",
+          "options": [
+            {
+              "label": "Puede sostenerse con la mano si se usan guantes",
+              "correct": false,
+              "feedback": "Ni siquiera con guantes: nadie sostiene el chasis con la mano."
+            },
+            {
+              "label": "Solo el tutor puede sostenerlo con el brazo extendido",
+              "correct": false,
+              "feedback": "El tutor espera afuera; nadie sostiene el chasis con la mano."
+            },
+            {
+              "label": "Nadie lo sostiene con la mano, ni siquiera con guantes",
+              "correct": true,
+              "feedback": "Exacto: las manos nunca sostienen el chasis durante una exposición."
+            },
+            {
+              "label": "El estudiante debe sostenerlo si lleva delantal",
+              "correct": false,
+              "feedback": "Los estudiantes tampoco sostienen nunca el chasis con la mano."
+            }
+          ],
+          "help": "Recuerda la regla sobre las manos y el chasis.",
+          "sourceIds": [
+            "dvm360-basico"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula los cinco eslabones de la cadena de custodia tocando una tarjeta y su punto correspondiente.",
+          "diagramId": "cadeia-de-custodia",
+          "points": [
+            {
+              "label": "Envase sellado",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "arriba a la izquierda, la caja cerrada",
+              "alvo": "Invólucro lacrado"
+            },
+            {
+              "label": "Entrega firmada",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "arriba al centro, las dos manos estrechadas",
+              "alvo": "Entrega assinada"
+            },
+            {
+              "label": "Adquisición de la imagen",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "arriba a la derecha, el marco ámbar con una línea",
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "Libro de registro",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "abajo a la derecha, el cuaderno con un bolígrafo",
+              "alvo": "Livro de registro"
+            },
+            {
+              "label": "Armario cerrado con llave",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "abajo al centro, la carpeta con un candado",
+              "alvo": "Armário trancado"
+            }
+          ],
+          "distractors": [
+            "Conclusión del caso"
+          ],
+          "feedbackCorrect": "Correcto: cinco eslabones, desde el envase sellado hasta el armario cerrado con llave, dejando constancia de quién tuvo el material.",
+          "feedbackIncorrect": "Al menos un eslabón está fuera de lugar: revisa qué registra cada bloque en el recorrido del material.",
+          "help": "Empieza por lo que llega sellado y termina por lo que queda bajo llave.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los eslabones de la cadena de custodia en la secuencia enseñada en esta lección.",
+          "items": [
+            "El objeto llega sellado y con etiqueta",
+            "Quien recibe firma la entrega",
+            "Se adquiere la imagen",
+            "Se registra lo que se hizo",
+            "El material y la imagen se guardan bajo llave"
+          ],
+          "feedbackCorrect": "Correcto: desde el sello hasta la guarda bajo llave, cada paso deja constancia del recorrido del material.",
+          "feedbackIncorrect": "Revisa la secuencia de la lección: llega el objeto, se firma la entrega, se adquiere la imagen, se registran las acciones y se guarda todo bajo llave.",
+          "help": "¿Qué debe ocurrir antes de adquirir la imagen y qué viene justo después?",
+          "sourceIds": [
+            "swgde-integridade",
+            "wiki-cadeia-custodia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la cadena de custodia.",
+          "statements": [
+            {
+              "text": "La cadena de custodia registra quién tuvo el material, cuándo y con qué finalidad.",
+              "correct": true,
+              "feedback": "Verdadero: es el registro continuo de quién tuvo el material, cuándo y para qué."
+            },
+            {
+              "text": "Un sello roto sin anotación puede arreglarse para continuar el examen.",
+              "correct": false,
+              "feedback": "Falso: un sello roto sin registro compromete la trazabilidad; detente y avisa al equipo."
+            },
+            {
+              "text": "La imagen original debe conservarse sin alteraciones.",
+              "correct": true,
+              "feedback": "Verdadero: el original permanece intacto y cualquier trabajo se hace sobre una copia."
+            },
+            {
+              "text": "Basta con guardar la imagen, sin importar quién tenga acceso a abrirla.",
+              "correct": false,
+              "feedback": "Falso: el acceso tanto a la imagen como al material debe restringirse al personal autorizado."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste lo que preserva la trazabilidad de lo que la rompe.",
+          "feedbackIncorrect": "Revisa la lección: registro continuo, imagen original sin alteraciones y acceso restringido.",
+          "help": "En cada afirmación, pregúntate: ¿esto preserva o borra el rastro del material?",
+          "sourceIds": [
+            "swgde-integridade",
+            "wiki-cadeia-custodia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Caio recibió un objeto con la etiqueta suelta. Ayúdalo a decidir qué hacer.",
+          "turns": [
+            {
+              "line": "La etiqueta de este objeto se despegó, aunque el sello parece intacto. ¿La vuelvo a pegar y sigo?",
+              "options": [
+                {
+                  "label": "Vuelve a pegar la etiqueta y continúa, ya que el sello sigue intacto.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces la pego de nuevo y empiezo el examen."
+                },
+                {
+                  "label": "No la toques: registra lo que ves y llama al equipo forense.",
+                  "correct": true,
+                  "reply": "Entendido, lo registro y llamo al equipo."
+                },
+                {
+                  "label": "Tira la etiqueta suelta y escribe una nueva con lo que recuerdes.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces escribo una nueva de memoria."
+                }
+              ]
+            },
+            {
+              "line": "El equipo forense vino a retirar la imagen. ¿Qué debo hacer antes de entregarla?",
+              "options": [
+                {
+                  "label": "Registra la entrega: quién la recibe, cuándo y qué se lleva.",
+                  "correct": true,
+                  "reply": "Lo anoto ahora antes de entregarla."
+                },
+                {
+                  "label": "Entrégala ahora y anótalo después, si te queda algo de tiempo libre.",
+                  "correct": false,
+                  "reply": "Entonces la entrego y la registro más tarde."
+                },
+                {
+                  "label": "Entrégala sin registrarla, porque el equipo ya sabe perfectamente quién es.",
+                  "correct": false,
+                  "reply": "De acuerdo, la entrego sin anotar nada."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: una etiqueta suelta se documenta y se informa, y toda entrega queda registrada.",
+          "feedbackIncorrect": "Revisa la lección: los estudiantes no reparan sellos ni etiquetas, y cada entrega se anota en el libro de registro.",
+          "help": "¿Qué mantiene visible el recorrido del material de principio a fin?",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes seguir el rastro del material",
+        "body": "Ahora puedes rotular y ordenar los eslabones que mantienen la trazabilidad de un material, y sabes detenerte y avisar al equipo si algún eslabón falla.",
+        "line": {
+          "speaker": "lia",
+          "text": "Sello, firma, imagen, registro y guarda bajo llave: ningún eslabón desaparece sin constancia."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Llega un objeto con el sello roto y sin ninguna nota que lo explique. ¿Qué debes hacer?",
+          "options": [
+            {
+              "label": "Volver a sellar el envase y seguir con el examen normal",
+              "correct": false,
+              "feedback": "Volver a sellarlo por tu cuenta borra la constancia de cómo llegó."
+            },
+            {
+              "label": "Detenerte, documentar lo que ves y avisar al equipo",
+              "correct": true,
+              "feedback": "Correcto: detente, documenta el hallazgo y avisa al equipo."
+            },
+            {
+              "label": "Seguir y anotar el problema solo al terminar todo el examen",
+              "correct": false,
+              "feedback": "Continuar con un sello roto ya compromete la trazabilidad."
+            },
+            {
+              "label": "Cambiar el envase por uno nuevo antes de empezar",
+              "correct": false,
+              "feedback": "Reemplazar el envase destruye la evidencia de su estado al llegar."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "prompt": "¿Qué eslabón viene justo después de adquirir la imagen, en el orden de esta lección?",
+          "options": [
+            {
+              "label": "La entrega firmada",
+              "correct": false,
+              "feedback": "La entrega firmada ocurre antes de adquirir la imagen."
+            },
+            {
+              "label": "El sello y la etiqueta",
+              "correct": false,
+              "feedback": "El sello y la etiqueta van al principio, cuando llega el objeto."
+            },
+            {
+              "label": "Registrar lo que se hizo",
+              "correct": true,
+              "feedback": "Correcto: justo después de adquirir la imagen, se registra lo realizado."
+            },
+            {
+              "label": "La conclusión del equipo forense",
+              "correct": false,
+              "feedback": "Sacar conclusiones no es un eslabón de quien adquiere la imagen."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la cadena de custodia es el registro continuo de quién tuvo el material, cuándo y...",
+          "item": {
+            "prompt": "¿Para qué registramos quién tuvo el material y cuándo?",
+            "options": [
+              {
+                "label": "Para acelerar el examen de imagen",
+                "correct": false,
+                "feedback": "Registrar no acelera el examen; demuestra el recorrido del material."
+              },
+              {
+                "label": "Para demostrar por dónde pasó el material",
+                "correct": true,
+                "feedback": "Correcto: el registro permite demostrar el recorrido continuo del material."
+              },
+              {
+                "label": "Para prescindir del sello y la etiqueta",
+                "correct": false,
+                "feedback": "El registro no reemplaza el sello ni la etiqueta; cada eslabón complementa a los demás."
+              },
+              {
+                "label": "Para elegir los factores de exposición",
+                "correct": false,
+                "feedback": "Los factores de exposición no dependen de la cadena de custodia."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "wiki-cadeia-custodia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un laboratorio recibe un frasco sellado para radiografiar y pierde el registro de entrega. ¿Qué afecta eso?",
+            "options": [
+              {
+                "label": "La nitidez del frasco en el monitor de la consola",
+                "correct": false,
+                "feedback": "Faltar el registro no cambia la nitidez; rompe la prueba de custodia."
+              },
+              {
+                "label": "El tiempo de exposición que recibirá el frasco",
+                "correct": false,
+                "feedback": "El tiempo de exposición no tiene relación con el registro de entrega."
+              },
+              {
+                "label": "La trazabilidad: no se puede probar quién tuvo el frasco",
+                "correct": true,
+                "feedback": "Correcto: sin el registro de entrega, el recorrido de custodia del frasco queda en duda."
+              },
+              {
+                "label": "El aspecto del frasco en la imagen final",
+                "correct": false,
+                "feedback": "El aspecto de la imagen no depende del registro de entrega."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "wiki-cadeia-custodia"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-04",
+      "code": "M31.04",
+      "title": "Imagen forense: registrar sin interpretar",
+      "objective": "Hoy aprenderás a separar lo que registra quien adquiere la imagen de lo que concluye el equipo forense.",
+      "competency": "Distinguir lo que registra y preserva quien adquiere la imagen forense de lo que concluye el equipo forense.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Servicio de imagen, caso forense simulado",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Apareció la imagen del objeto y se ve una grieta. ¿Puedo decirle al agente que parece un golpe?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Detente ahí. Viste una imagen; decir qué causó esa marca es tarea de otra persona."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hoy: ¿qué registras y preservas tú, y qué queda a cargo del equipo forense?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Registrar y preservar, sin concluir",
+        "body": "Quien adquiere la imagen registra y preserva: anota la fecha, la hora, quién entregó el material y qué se hizo, y guarda el original sin alteraciones. No interpreta ni concluye sobre la causa, quién fue responsable o la antigüedad de lo que ve. Las conclusiones corresponden al equipo forense a cargo de la investigación, que combina esta imagen con otros hallazgos. Si alguien pregunta qué muestra la imagen, el estudiante responde que el registro pasa al equipo y no comenta hallazgos. Preservar la imagen permite que el equipo la revise después.",
+        "keyPoints": [
+          "Quien adquiere registra y preserva; nunca interpreta.",
+          "La causa, la autoría y la antigüedad de un hallazgo son conclusiones del equipo forense.",
+          "Si preguntan qué muestra la imagen: el registro pasa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué eslabón viene justo antes de adquirir la imagen?",
+          "options": [
+            {
+              "label": "Registrar lo que se hizo",
+              "correct": false,
+              "feedback": "Registrar lo realizado viene después de la adquisición."
+            },
+            {
+              "label": "Guardar en el armario cerrado con llave",
+              "correct": false,
+              "feedback": "La guarda bajo llave es el último eslabón de la cadena."
+            },
+            {
+              "label": "Devolver el objeto al equipo",
+              "correct": false,
+              "feedback": "Devolver el objeto no es un eslabón previo a la adquisición."
+            },
+            {
+              "label": "La entrega firmada por quien recibe",
+              "correct": true,
+              "feedback": "Exacto: la entrega firmada ocurre justo antes de adquirir la imagen."
+            }
+          ],
+          "help": "Sigue los eslabones desde el sello hasta la imagen.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca los dos pasos posteriores a la adquisición: donde registras lo que se hizo y donde guardas el resultado.",
+          "diagramId": "cadeia-de-custodia",
+          "regions": [
+            {
+              "label": "Envase sellado",
+              "x": 0.0563,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Invólucro lacrado"
+            },
+            {
+              "label": "Libro de registro",
+              "x": 0.7063,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Livro de registro"
+            },
+            {
+              "label": "Adquisición de la imagen",
+              "x": 0.7063,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "Armario cerrado con llave",
+              "x": 0.3812,
+              "y": 0.5667,
+              "width": 0.2375,
+              "height": 0.2833,
+              "correct": true,
+              "alvo": "Armário trancado"
+            },
+            {
+              "label": "Entrega firmada",
+              "x": 0.3812,
+              "y": 0.15,
+              "width": 0.2375,
+              "height": 0.2833,
+              "alvo": "Entrega assinada"
+            }
+          ],
+          "feedbackCorrect": "Correcto: el libro de registro y el armario cerrado con llave son donde se anota lo realizado y se resguarda el resultado.",
+          "feedbackIncorrect": "Ese paso ocurre antes o durante la adquisición: busca lo que deja registro escrito y resguardo seguro después.",
+          "help": "¿Qué pasos suceden después de que la imagen ya existe?",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la adquisición de una imagen forense.",
+          "statements": [
+            {
+              "text": "Quien adquiere la imagen anota la fecha, la hora y quién entregó el material.",
+              "correct": true,
+              "feedback": "Verdadero: esos datos forman parte del registro de adquisición."
+            },
+            {
+              "text": "Si la imagen muestra una grieta, el estudiante le dice al agente qué la causó.",
+              "correct": false,
+              "feedback": "Falso: determinar la causa es una conclusión del equipo forense, no de quien adquiere."
+            },
+            {
+              "text": "El estudiante puede retocar la imagen original para que el hallazgo se vea mejor.",
+              "correct": false,
+              "feedback": "Falso: el original permanece intacto; cualquier ajuste se realiza solo en una copia."
+            },
+            {
+              "text": "Concluir qué significa la imagen para el caso corresponde al equipo forense.",
+              "correct": true,
+              "feedback": "Verdadero: quien adquiere registra y preserva, mientras el equipo forense concluye."
+            }
+          ],
+          "feedbackCorrect": "Separaste registrar de concluir.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: quien adquiere registra y preserva, y las conclusiones corresponden al equipo forense.",
+          "help": "En cada afirmación, pregúntate: ¿esto es registrar o concluir?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada tarea en el grupo correcto.",
+          "categories": [
+            "Quien adquiere",
+            "Equipo forense"
+          ],
+          "items": [
+            {
+              "label": "Anotar la hora exacta en que se tomó la imagen",
+              "category": "Quien adquiere"
+            },
+            {
+              "label": "Guardar la imagen original sin alterarla",
+              "category": "Quien adquiere"
+            },
+            {
+              "label": "Indicar qué causó la marca en el objeto",
+              "category": "Equipo forense"
+            },
+            {
+              "label": "Determinar a quién pertenece el objeto",
+              "category": "Equipo forense"
+            },
+            {
+              "label": "Entregar el registro a los investigadores a cargo",
+              "category": "Quien adquiere"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que se registra y preserva de lo que se concluye.",
+          "feedbackIncorrect": "Pregúntate en cada tarea: ¿anota y guarda, o saca una conclusión de lo que muestra la imagen?",
+          "help": "¿Quién anota y preserva, y quién saca conclusiones?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Alguien del equipo de investigación pregunta a Duda qué muestra la imagen. Ayúdala a responder.",
+          "turns": [
+            {
+              "line": "Quiere saber si la marca de la pieza es antigua o reciente. ¿Le digo lo que me parece?",
+              "options": [
+                {
+                  "label": "Dile tu primera impresión, solo quiere hacerse una idea general del caso.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces le diré lo que me parece."
+                },
+                {
+                  "label": "Dile que tú registras y que las conclusiones son del equipo forense.",
+                  "correct": true,
+                  "reply": "Entendido, le avisaré que las conclusiones las da el equipo."
+                },
+                {
+                  "label": "Dile que depende del contraste de la imagen y solicita otra exposición hoy.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces le solicitaré otro examen."
+                }
+              ]
+            },
+            {
+              "line": "Ahora pidió una copia de la imagen para llevársela.",
+              "options": [
+                {
+                  "label": "Dásela sin más, al fin y al cabo es solo un archivo de imagen.",
+                  "correct": false,
+                  "reply": "Entonces la copio y se la entrego ahora."
+                },
+                {
+                  "label": "Edita la copia para que se vea más nítida antes de entregársela.",
+                  "correct": false,
+                  "reply": "Entonces ajusto la copia antes de dársela."
+                },
+                {
+                  "label": "Pide primero que el equipo autorice y registre la entrega.",
+                  "correct": true,
+                  "reply": "De acuerdo, consultaré con el equipo y registraré la entrega."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: registraste sin concluir y la entrega de una copia pasó por autorización y registro del equipo.",
+          "feedbackIncorrect": "Revisa la lección: los estudiantes no comentan hallazgos y toda entrega debe autorizarse y registrarse.",
+          "help": "¿Qué puede decir quien adquiere la imagen y cómo se documenta una entrega?",
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Registras y dejas las conclusiones al equipo",
+        "body": "Ahora puedes separar lo que registra y preserva quien adquiere la imagen de lo que concluye el equipo forense, y responder sin comentar hallazgos.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tu parte es registrar con precisión y preservar el original. Las conclusiones corresponden al equipo forense."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Quién saca conclusiones sobre la causa de una marca vista en una imagen forense?",
+          "options": [
+            {
+              "label": "El estudiante que adquirió la imagen",
+              "correct": false,
+              "feedback": "Quien adquiere registra y preserva; no saca conclusiones."
+            },
+            {
+              "label": "El profesional de imagen que operó el equipo",
+              "correct": false,
+              "feedback": "Operar el equipo no otorga autoridad para concluir sobre el caso."
+            },
+            {
+              "label": "El agente que entregó el material",
+              "correct": false,
+              "feedback": "Entregar el material no es analizarlo; las conclusiones corresponden al equipo forense."
+            },
+            {
+              "label": "El equipo forense a cargo del caso",
+              "correct": true,
+              "feedback": "Correcto: las conclusiones del caso corresponden al equipo forense."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade",
+            "review-forense-2025"
+          ]
+        },
+        {
+          "prompt": "¿Qué ocurre con la imagen original después de registrarla?",
+          "options": [
+            {
+              "label": "Se guarda sin alteraciones y con acceso restringido",
+              "correct": true,
+              "feedback": "Correcto: el original permanece intacto con acceso restringido."
+            },
+            {
+              "label": "Se retoca para destacar el hallazgo principal",
+              "correct": false,
+              "feedback": "Retocar altera el original; cualquier ajuste se hace en una copia."
+            },
+            {
+              "label": "Se entrega a cualquier persona que la pida",
+              "correct": false,
+              "feedback": "El acceso está restringido únicamente al personal autorizado."
+            },
+            {
+              "label": "Se borra una vez que se anotan las observaciones",
+              "correct": false,
+              "feedback": "Borrar el original destruye evidencia que el equipo puede necesitar revisar."
+            }
+          ],
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: quien adquiere una imagen forense registra y...",
+          "item": {
+            "prompt": "¿Cuál de estas tareas corresponde a quien adquiere una imagen forense?",
+            "options": [
+              {
+                "label": "Indicar qué causó la marca en el objeto",
+                "correct": false,
+                "feedback": "Indicar la causa es una conclusión del equipo forense."
+              },
+              {
+                "label": "Confirmar a quién pertenece el objeto",
+                "correct": false,
+                "feedback": "Determinar la pertenencia es una conclusión del equipo forense."
+              },
+              {
+                "label": "Registrar quién entregó el material y cuándo",
+                "correct": true,
+                "feedback": "Correcto: anotar la entrega y la hora forma parte del registro de adquisición."
+              },
+              {
+                "label": "Evaluar si la marca es antigua o reciente",
+                "correct": false,
+                "feedback": "Estimar la antigüedad de una marca es interpretar el hallazgo."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante un caso, un estudiante nota algo inusual en la imagen. ¿Cuál es su papel?",
+            "options": [
+              {
+                "label": "Concluir qué significa la marca e informar al agente",
+                "correct": false,
+                "feedback": "Sacar conclusiones está fuera del papel de adquisición."
+              },
+              {
+                "label": "Registrar, preservar y avisar al equipo sin concluir",
+                "correct": true,
+                "feedback": "Correcto: registra, preserva y avisa al equipo sin interpretar."
+              },
+              {
+                "label": "Borrar la imagen para empezar de nuevo desde cero",
+                "correct": false,
+                "feedback": "Borrar el original destruye el registro; repetir depende del equipo."
+              },
+              {
+                "label": "Retocar la imagen hasta que desaparezca la marca inusual",
+                "correct": false,
+                "feedback": "Retocar altera el original y borra el hallazgo."
+              }
+            ],
+            "sourceIds": [
+              "swgde-integridade",
+              "review-forense-2025"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-05",
+      "code": "M31.05",
+      "title": "Imagen en investigación",
+      "objective": "Hoy aprenderás a seguir el recorrido de un estudio, desde el protocolo aprobado hasta los datos anonimizados.",
+      "competency": "Seguir el recorrido de un estudio: protocolo aprobado, consentimiento informado, adquisición y datos anonimizados.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Centro de investigación en imagen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Hoy viene un voluntario de un estudio. El equipo es el mismo que usamos en la rutina, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El equipo es el mismo. Lo que cambia es todo lo que ocurre antes y después de la imagen."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigue el recorrido: ¿qué debe estar listo antes de que el primer participante entre en la sala?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El recorrido de un estudio",
+        "body": "En investigación, la imagen responde a una pregunta de estudio y el flujo protege al participante. Primero, un comité de ética en investigación aprueba el protocolo, y cualquier cambio vuelve a ese comité. La participación es voluntaria, con consentimiento informado del participante. Solo entonces se adquiere la imagen, siguiendo el protocolo aprobado. En este diagrama, el ojo tachado señala la ficha con datos anonimizados y nombre oculto para proteger la privacidad, y el archivo se guarda bajo llave con acceso restringido. Los estudiantes nunca reclutan ni cambian el protocolo: ante dudas, avisa al equipo investigador.",
+        "keyPoints": [
+          "Un comité de ética en investigación aprueba el protocolo antes de empezar.",
+          "Los participantes otorgan su consentimiento informado de forma voluntaria.",
+          "Los estudiantes no reclutan participantes ni modifican el protocolo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué hace el equipo forense que no hace quien adquiere la imagen?",
+          "options": [
+            {
+              "label": "Saca conclusiones sobre el caso",
+              "correct": true,
+              "feedback": "Exacto: sacar conclusiones corresponde al equipo forense."
+            },
+            {
+              "label": "Anota la hora exacta de la adquisición",
+              "correct": false,
+              "feedback": "Anotar la hora forma parte del papel de adquisición."
+            },
+            {
+              "label": "Guarda la imagen original sin alteraciones",
+              "correct": false,
+              "feedback": "Preservar el original forma parte del papel de adquisición."
+            },
+            {
+              "label": "Registra quién entregó el material",
+              "correct": false,
+              "feedback": "Registrar la entrega forma parte del papel de adquisición."
+            }
+          ],
+          "help": "Recuerda quién saca conclusiones y quién registra y preserva.",
+          "sourceIds": [
+            "swgde-integridade"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Rotula los cinco pasos del recorrido de un estudio tocando una tarjeta y su punto correspondiente.",
+          "diagramId": "fluxo-de-pesquisa",
+          "points": [
+            {
+              "label": "Aprobación del comité",
+              "x": 0.0813,
+              "y": 0.1667,
+              "where": "arriba a la izquierda, la hoja con una marca",
+              "alvo": "Aprovação do comitê"
+            },
+            {
+              "label": "Consentimiento firmado",
+              "x": 0.4063,
+              "y": 0.1667,
+              "where": "arriba al centro, la hoja con un bolígrafo",
+              "alvo": "Consentimento assinado"
+            },
+            {
+              "label": "Adquisición de la imagen",
+              "x": 0.7313,
+              "y": 0.1667,
+              "where": "arriba a la derecha, el marco ámbar con una línea",
+              "alvo": "Aquisição da imagem"
+            },
+            {
+              "label": "Ficha con el nombre oculto",
+              "x": 0.7313,
+              "y": 0.5833,
+              "where": "abajo a la derecha, el ojo tachado",
+              "alvo": "Ficha com o nome coberto"
+            },
+            {
+              "label": "Archivo cerrado con llave",
+              "x": 0.4063,
+              "y": 0.5833,
+              "where": "abajo al centro, la carpeta con un candado",
+              "alvo": "Arquivo trancado"
+            }
+          ],
+          "distractors": [
+            "Invitación al participante"
+          ],
+          "feedbackCorrect": "Correcto: desde la aprobación del comité hasta el archivo cerrado con llave, cada paso protege al participante.",
+          "feedbackIncorrect": "Al menos un paso está en el lugar equivocado: revisa el recorrido desde la aprobación hasta el archivo.",
+          "help": "Empieza por lo que debe existir antes de comenzar cualquier imagen.",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase con palabras del banco.",
+          "text": "Antes de adquirir cualquier imagen, un {{1}} de ética aprueba el protocolo y el participante da su {{2}} voluntario.",
+          "answers": [
+            "comité",
+            "consentimiento"
+          ],
+          "distractors": [
+            "diagnóstico",
+            "procedimiento",
+            "sorteo"
+          ],
+          "feedbackCorrect": "Correcto: el comité de ética aprueba el protocolo y el participante otorga su consentimiento.",
+          "feedbackIncorrect": "Piensa en quién aprueba el protocolo y qué otorga voluntariamente el participante antes de la imagen.",
+          "help": "¿Quién aprueba el protocolo y qué otorga el participante?",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada tarea del estudio en el grupo correcto.",
+          "categories": [
+            "Equipo de investigación",
+            "Estudiante"
+          ],
+          "items": [
+            {
+              "label": "Invitar a personas a participar en el estudio",
+              "category": "Equipo de investigación"
+            },
+            {
+              "label": "Enviar un cambio de protocolo al comité de ética",
+              "category": "Equipo de investigación"
+            },
+            {
+              "label": "Seguir el protocolo aprobado durante la adquisición",
+              "category": "Estudiante"
+            },
+            {
+              "label": "Avisar cuando surge una duda sobre el estudio",
+              "category": "Estudiante"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que decide el equipo de investigación de lo que ejecuta el estudiante.",
+          "feedbackIncorrect": "Pregúntate en cada tarea: ¿decide el diseño del estudio o ejecuta lo que ya fue aprobado?",
+          "help": "¿Quién toma decisiones sobre el estudio y quién sigue los pasos aprobados?",
+          "sourceIds": [
+            "helsinki-wma"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "prompt": "El Sr. Otavio es voluntario de un estudio y pregunta por sus datos. Conduce la conversación sin salir de tu papel.",
+          "turns": [
+            {
+              "line": "¿Aparecerá mi nombre en los resultados del estudio?",
+              "options": [
+                {
+                  "label": "No se preocupe en absoluto, su nombre nunca aparece en ningún registro.",
+                  "correct": false,
+                  "reply": "Ah, entonces no necesito preocuparme por eso."
+                },
+                {
+                  "label": "Sí, aparece en absolutamente todas las fichas del estudio sin excepción.",
+                  "correct": false,
+                  "reply": "Vaya, no tenía idea de que aparecería así."
+                },
+                {
+                  "label": "El estudio protege su privacidad; el equipo de investigación explica.",
+                  "correct": true,
+                  "reply": "Entiendo. ¿Puedo preguntarles entonces?"
+                }
+              ]
+            },
+            {
+              "line": "¿Puedo participar en otro estudio que vi en el cartel?",
+              "options": [
+                {
+                  "label": "Por supuesto, yo mismo puedo inscribirlo en un momento, es muy rápido.",
+                  "correct": false,
+                  "reply": "Estupendo, entonces inscríbame de una vez."
+                },
+                {
+                  "label": "El equipo de investigación gestiona la inscripción; les avisaré.",
+                  "correct": true,
+                  "reply": "Muy bien, esperaré a que me contacten."
+                },
+                {
+                  "label": "Mejor no, ese otro estudio la verdad es que no vale la pena en absoluto.",
+                  "correct": false,
+                  "reply": "Hmm, en realidad no sé mucho sobre ese otro estudio."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: lo tranquilizaste sin prometer detalles que corresponden al equipo y no reclutaste a nadie.",
+          "feedbackIncorrect": "Revisa la lección: los estudiantes no reclutan, no cambian reglas del estudio y derivan las preguntas al equipo de investigación.",
+          "help": "¿Qué puede explicar un estudiante y qué pasa al equipo de investigación?",
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ],
+          "name": "Sr. Otavio"
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes seguir el recorrido de un estudio",
+        "body": "Ahora puedes seguir un estudio desde el protocolo aprobado hasta el archivo bajo llave, y sabes que reclutar y cambiar protocolos están fuera del papel del estudiante.",
+        "line": {
+          "speaker": "lia",
+          "text": "Aprobación del comité y consentimiento primero, imagen después. Y la privacidad llega hasta el final."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cuál de estos pasos ocurre antes de la adquisición de la imagen en un estudio?",
+          "options": [
+            {
+              "label": "Aprobación del protocolo por un comité de ética",
+              "correct": true,
+              "feedback": "Correcto: el comité de ética en investigación aprueba el protocolo antes de iniciar el estudio."
+            },
+            {
+              "label": "Publicación de los resultados finales del estudio",
+              "correct": false,
+              "feedback": "La publicación ocurre mucho después de la adquisición de la imagen."
+            },
+            {
+              "label": "Archivo seguro de los datos anonimizados",
+              "correct": false,
+              "feedback": "El archivo ocurre después de la adquisición de la imagen."
+            },
+            {
+              "label": "Cambio del protocolo realizado por el estudiante",
+              "correct": false,
+              "feedback": "Los estudiantes nunca modifican un protocolo de investigación."
+            }
+          ],
+          "sourceIds": [
+            "helsinki-wma",
+            "who-erc"
+          ]
+        },
+        {
+          "prompt": "Una participante pregunta si puede cambiar un paso del examen. ¿Cuál es el papel del estudiante?",
+          "options": [
+            {
+              "label": "Cambiar el paso si lo pide con mucha amabilidad",
+              "correct": false,
+              "feedback": "Los estudiantes nunca alteran un protocolo aprobado, ni siquiera a petición."
+            },
+            {
+              "label": "Rechazar su solicitud sin dar ninguna explicación",
+              "correct": false,
+              "feedback": "Rechazar sin explicar deja a la participante sin acompañamiento."
+            },
+            {
+              "label": "Preguntar a un compañero más antiguo y cambiarlo",
+              "correct": false,
+              "feedback": "Un compañero tampoco puede cambiar el protocolo; los cambios van al equipo de investigación y al comité."
+            },
+            {
+              "label": "Avisar al equipo de investigación sin alterarlo",
+              "correct": true,
+              "feedback": "Correcto: lleva la pregunta al equipo de investigación y sigue el protocolo aprobado."
+            }
+          ],
+          "sourceIds": [
+            "helsinki-wma"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un participante ingresa a un estudio mediante su...",
+          "item": {
+            "prompt": "¿Qué otorga voluntariamente un participante antes de la adquisición de la imagen?",
+            "options": [
+              {
+                "label": "Un diagnóstico para los registros del estudio",
+                "correct": false,
+                "feedback": "Un diagnóstico no es lo que aporta el participante al ingresar a un estudio."
+              },
+              {
+                "label": "Un informe de un examen anterior",
+                "correct": false,
+                "feedback": "Un informe previo no reemplaza el consentimiento."
+              },
+              {
+                "label": "Consentimiento para participar en el estudio",
+                "correct": true,
+                "feedback": "Correcto: la participación es voluntaria y requiere consentimiento informado."
+              },
+              {
+                "label": "Nombres de otras personas para reclutar",
+                "correct": false,
+                "feedback": "Indicar a otras personas no es el consentimiento."
+              }
+            ],
+            "sourceIds": [
+              "helsinki-wma",
+              "who-erc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un estudio en otro centro, el nombre completo de un participante aparece en una lista abierta. ¿Qué debe hacer el estudiante?",
+            "options": [
+              {
+                "label": "Copiar la lista para revisar los nombres",
+                "correct": false,
+                "feedback": "Copiar la lista difunde datos identificatorios que deben permanecer protegidos."
+              },
+              {
+                "label": "Editar la lista por su cuenta para corregirla",
+                "correct": false,
+                "feedback": "Los estudiantes no modifican registros del estudio por su cuenta."
+              },
+              {
+                "label": "Comentárselo al participante en recepción",
+                "correct": false,
+                "feedback": "Comentarlo abiertamente agrava el problema de privacidad."
+              },
+              {
+                "label": "Mantenerlo en reserva y avisar al equipo",
+                "correct": true,
+                "feedback": "Correcto: no difundas la lista e informa el problema al equipo de investigación."
+              }
+            ],
+            "sourceIds": [
+              "helsinki-wma"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m31-06",
+      "code": "M31.06",
+      "title": "Objetos, obras de arte y piezas",
+      "objective": "Hoy aprenderás a reconocer la radiografía de objetos y la zona restringida a su alrededor.",
+      "competency": "Reconocer la radiografía de objetos y la zona restringida alrededor de la exposición.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Taller de conservación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Radiografiar un cuadro? Pensaba que los rayos X eran solo para hospitales."
+          },
+          {
+            "speaker": "caio",
+            "text": "El principio es el mismo, solo que el paciente es un lienzo. Lo que más cambia es la zona alrededor."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Mira la zona de radiografía: ¿quién puede estar dentro cuando se activa el haz?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Otro objeto, el mismo principio",
+        "body": "La radiografía de objetos usa el mismo principio que la del cuerpo: el material más denso absorbe más rayos X y se ve distinto del menos denso. En una pintura, la imagen puede revelar bocetos y capas ocultas bajo la pintura. Como nadie debe recibir radiación innecesaria, la zona alrededor se delimita con cordón de aislamiento y señal de advertencia, y se desaloja antes de exponer. Solo personal entrenado opera el equipo, desde fuera en el panel de control, porque la intensidad cae con la distancia. El estudiante no fija límites ni opera: observa bajo supervisión y avisa si alguien entra.",
+        "keyPoints": [
+          "Misma técnica, nuevo objeto: el material más denso absorbe más rayos X.",
+          "Un cordón de aislamiento y una señal de advertencia marcan la zona, desalojada antes de exponer.",
+          "Quien opera queda afuera; el estudiante avisa si alguien entra."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M13 aprendiste que una sala de radiología intervencionista es zona controlada. ¿Quién puede entrar?",
+          "options": [
+            {
+              "label": "Todo el personal del servicio en ese momento",
+              "correct": false,
+              "feedback": "Estar en el servicio no es la regla; el criterio es la necesidad."
+            },
+            {
+              "label": "Solo quienes son necesarios para el procedimiento",
+              "correct": true,
+              "feedback": "Exacto: en una zona controlada solo entra quien es necesario para el procedimiento."
+            },
+            {
+              "label": "Solo el personal con los delantales más nuevos",
+              "correct": false,
+              "feedback": "La antigüedad del delantal no decide quién puede entrar."
+            },
+            {
+              "label": "Quien llegue primero a la puerta",
+              "correct": false,
+              "feedback": "Llegar primero no hace que alguien sea necesario."
+            }
+          ],
+          "help": "Piensa en la regla sobre quién puede estar presente durante la exposición.",
+          "sourceIds": [
+            "hps-segurar",
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca los dos elementos de la escena que advierten a las personas y marcan el límite de la zona restringida.",
+          "diagramId": "radiografia-de-objeto",
+          "regions": [
+            {
+              "label": "Tubo de rayos X",
+              "x": 0.4125,
+              "y": 0.2958,
+              "width": 0.1313,
+              "height": 0.1104,
+              "alvo": "Tubo de raios X"
+            },
+            {
+              "label": "Triángulo de advertencia",
+              "x": 0.4217,
+              "y": 0.5208,
+              "width": 0.08,
+              "height": 0.1292,
+              "correct": true,
+              "alvo": "Triângulo de aviso"
+            },
+            {
+              "label": "Cuadro en el caballete",
+              "x": 0.2625,
+              "y": 0.1604,
+              "width": 0.0875,
+              "height": 0.3063,
+              "alvo": "Quadro no cavalete"
+            },
+            {
+              "label": "Cordón de aislamiento entre postes",
+              "x": 0.6031,
+              "y": 0.5146,
+              "width": 0.1,
+              "height": 0.3417,
+              "correct": true,
+              "alvo": "Cordão entre os postes"
+            },
+            {
+              "label": "Detector detrás del cuadro",
+              "x": 0.0969,
+              "y": 0.0583,
+              "width": 0.0969,
+              "height": 0.4083,
+              "alvo": "Detector atrás do quadro"
+            },
+            {
+              "label": "Persona junto al panel de control",
+              "x": 0.8156,
+              "y": 0.3479,
+              "width": 0.1047,
+              "height": 0.5229,
+              "alvo": "Pessoa ao lado do painel"
+            }
+          ],
+          "feedbackCorrect": "Correcto: el cordón de aislamiento y el triángulo de advertencia marcan la zona que permanece restringida durante la exposición.",
+          "feedbackIncorrect": "Eso forma parte del montaje o del equipo, no del límite: busca lo que advierte a las personas y delimita el perímetro.",
+          "help": "Busca lo que alerta a quien se acerca y lo que traza la línea de límite.",
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso para cada afirmación sobre la radiografía de objetos.",
+          "statements": [
+            {
+              "text": "Una radiografía de un cuadro puede revelar capas ocultas bajo la pintura.",
+              "correct": true,
+              "feedback": "Verdadero: los rayos X pueden mostrar alteraciones y capas debajo de la superficie pintada."
+            },
+            {
+              "text": "Con el objeto en el haz, quien opera permanece dentro de la zona restringida.",
+              "correct": false,
+              "feedback": "Falso: quien opera permanece fuera de la zona restringida, junto al panel de control."
+            },
+            {
+              "text": "El cordón de aislamiento y la señal de advertencia marcan la zona durante la exposición.",
+              "correct": true,
+              "feedback": "Verdadero: el cordón de aislamiento y la señal de advertencia delimitan la zona restringida."
+            },
+            {
+              "text": "Cuanto más lejos estás de la fuente, menor es la intensidad de la radiación.",
+              "correct": true,
+              "feedback": "Verdadero: la intensidad disminuye con la distancia, por eso el operador se mantiene alejado."
+            },
+            {
+              "text": "El estudiante decide por su cuenta cuándo retirar el cordón de aislamiento.",
+              "correct": false,
+              "feedback": "Falso: los estudiantes no fijan límites; el equipo responsable los controla."
+            },
+            {
+              "text": "Los materiales con distintas densidades absorben rayos X en distintas proporciones.",
+              "correct": true,
+              "feedback": "Verdadero: por eso los materiales más densos se distinguen de los menos densos."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste bien separado lo que revela la técnica de la seguridad de la zona a buen ritmo.",
+          "feedbackIncorrect": "Revisa el concepto: la imagen revela capas ocultas, la zona se restringe y quien opera permanece afuera.",
+          "help": "Lee cada afirmación con atención antes de elegir.",
+          "sourceIds": [
+            "art-test-raiosx",
+            "wiki-patrimonio",
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "El cuadro está en el haz y la exposición va a comenzar. Selecciona todo lo que usa el montaje para evitar que alguien se exponga.",
+          "options": [
+            {
+              "label": "Una persona dentro de la zona sosteniendo el cuadro",
+              "correct": false,
+              "feedback": "Nadie permanece dentro de la zona durante la exposición; el caballete sostiene el cuadro."
+            },
+            {
+              "label": "Cordón de aislamiento marcando el perímetro restringido",
+              "correct": true,
+              "feedback": "El cordón delimita la zona restringida, que se desaloja antes de la exposición."
+            },
+            {
+              "label": "Señal de advertencia visible para quien se acerque",
+              "correct": true,
+              "feedback": "La señal de advertencia alerta a cualquier persona que se aproxime a la zona restringida."
+            },
+            {
+              "label": "Panel de control dentro de la zona junto al cuadro",
+              "correct": false,
+              "feedback": "El panel de control queda fuera de la zona porque la intensidad cae con la distancia."
+            },
+            {
+              "label": "Operador fuera de la zona en el panel de control",
+              "correct": true,
+              "feedback": "Quien opera permanece fuera de la zona restringida y acciona la exposición a distancia."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste lo que aísla la zona y dejaste fuera lo que expone a las personas.",
+          "feedbackIncorrect": "Revisa de nuevo: la zona se marca con cordón y señal de advertencia, se desaloja y se opera desde fuera.",
+          "help": "¿Quién y qué quedan dentro de la zona, y quién queda afuera?",
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Un visitante del taller quiere entrar en la zona acordonada para ver la pieza de cerca. Ayuda a Caio a manejarlo.",
+          "turns": [
+            {
+              "line": "Un visitante quiere entrar en la zona para ver la pieza de cerca. ¿Lo dejo pasar solo un minuto?",
+              "options": [
+                {
+                  "label": "Déjalo pasar, un solo minuto así no marca ninguna diferencia aquí dentro.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces lo dejo pasar un minuto."
+                },
+                {
+                  "label": "No: es una zona restringida; llama a supervisión y pídele que espere.",
+                  "correct": true,
+                  "reply": "Entendido, llamaré a supervisión y le pediré que espere."
+                },
+                {
+                  "label": "Abre el cordón y pídele que se quede a un lado detrás del detector.",
+                  "correct": false,
+                  "reply": "De acuerdo, abriré el cordón y lo ubicaré allí."
+                }
+              ]
+            },
+            {
+              "line": "También quiere saber cuánta radiación recibe el cuadro. ¿Le doy una cifra?",
+              "options": [
+                {
+                  "label": "Dale cualquier cifra aproximada para que quede tranquilo y siga su camino.",
+                  "correct": false,
+                  "reply": "Entonces inventaré una cifra para que deje de preguntar."
+                },
+                {
+                  "label": "Dile que el cuadro no recibe ninguna radiación porque es solo un objeto.",
+                  "correct": false,
+                  "reply": "Entonces le diré que no recibe nada."
+                },
+                {
+                  "label": "No inventes: dile que el equipo le explicará y anota su pregunta.",
+                  "correct": true,
+                  "reply": "Así lo haré, no inventaré nada y anotaré su pregunta."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: la zona sigue restringida, las preguntas van al equipo y no se inventan cifras.",
+          "feedbackIncorrect": "Revisa la lección: nadie entra en la zona restringida y los estudiantes remiten las preguntas al equipo responsable.",
+          "help": "¿Quién controla el acceso a la zona y qué debe decir un estudiante a un visitante?",
+          "sourceIds": [
+            "weeklysafety-ind",
+            "wiki-patrimonio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Reconoces la zona restringida",
+        "body": "Ahora puedes explicar qué muestra la radiografía de objetos, identificar el cordón de aislamiento y la señal de advertencia, y saber dónde se ubica quien opera.",
+        "line": {
+          "speaker": "lia",
+          "text": "Nuevo objeto, misma regla: la zona queda restringida y quien opera se mantiene alejado."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Durante la exposición del cuadro, ¿dónde permanece quien opera el equipo?",
+          "options": [
+            {
+              "label": "Junto al caballete para vigilar la pieza",
+              "correct": false,
+              "feedback": "Junto al caballete coloca al operador dentro de la zona restringida."
+            },
+            {
+              "label": "Fuera de la zona restringida en el panel de control",
+              "correct": true,
+              "feedback": "Correcto: el operador controla la exposición desde fuera de la zona."
+            },
+            {
+              "label": "Detrás del detector dentro de la zona acordonada",
+              "correct": false,
+              "feedback": "Detrás del detector sigue estando dentro de la zona restringida."
+            },
+            {
+              "label": "Junto al tubo para ajustar parámetros al exponer",
+              "correct": false,
+              "feedback": "Junto al tubo es el punto más cercano a la fuente de radiación."
+            }
+          ],
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        },
+        {
+          "prompt": "¿Cuál es la función del cordón de aislamiento y la señal de advertencia?",
+          "options": [
+            {
+              "label": "Sostener el cuadro firme en el caballete al exponer",
+              "correct": false,
+              "feedback": "El cordón no sostiene el cuadro; delimita el perímetro."
+            },
+            {
+              "label": "Ampliar el campo de luz sobre la superficie del lienzo",
+              "correct": false,
+              "feedback": "El cordón de aislamiento no tiene relación con el campo de luz."
+            },
+            {
+              "label": "Marcar la zona restringida y advertir a quien se acerque",
+              "correct": true,
+              "feedback": "Correcto: el cordón y la señal de advertencia definen la zona y alertan a quienes se acercan."
+            },
+            {
+              "label": "Registrar a todos los que pasaron por el taller ese día",
+              "correct": false,
+              "feedback": "El cordón no registra tránsito; delimita la zona y advierte a las personas."
+            }
+          ],
+          "sourceIds": [
+            "weeklysafety-ind"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la intensidad de la radiación disminuye con...",
+          "item": {
+            "prompt": "¿Qué ocurre con la intensidad de la radiación cuando alguien se aleja de la fuente?",
+            "options": [
+              {
+                "label": "Disminuye, por eso el operador se mantiene lejos del haz",
+                "correct": true,
+                "feedback": "Correcto: la intensidad disminuye con la distancia."
+              },
+              {
+                "label": "Aumenta, por eso el cordón queda cerca del haz",
+                "correct": false,
+                "feedback": "La intensidad no aumenta con la distancia; disminuye."
+              },
+              {
+                "label": "Se mantiene igual y solo importa el tiempo de exposición",
+                "correct": false,
+                "feedback": "La distancia cambia la intensidad; el tiempo es otro factor."
+              },
+              {
+                "label": "Desaparece de golpe más allá de una línea fija",
+                "correct": false,
+                "feedback": "La intensidad disminuye de forma gradual con la distancia, no de golpe."
+              }
+            ],
+            "sourceIds": [
+              "weeklysafety-ind"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Se radiografiará una estatua de piedra en un taller. ¿Qué regla de esta lección sigue aplicando?",
+            "options": [
+              {
+                "label": "Una estatua no necesita zona restringida a su alrededor",
+                "correct": false,
+                "feedback": "Cambiar el objeto no cambia la regla: la zona permanece restringida."
+              },
+              {
+                "label": "El operador permanece junto a la estatua al exponer",
+                "correct": false,
+                "feedback": "Junto a la estatua está dentro de la zona restringida."
+              },
+              {
+                "label": "El estudiante decide solo dónde poner el cordón",
+                "correct": false,
+                "feedback": "Los estudiantes no fijan límites; el equipo responsable los define."
+              },
+              {
+                "label": "La zona alrededor se restringe y quien opera queda afuera",
+                "correct": true,
+                "feedback": "Correcto: aplica exactamente la misma regla de seguridad para otro objeto."
+              }
+            ],
+            "sourceIds": [
+              "weeklysafety-ind",
+              "art-test-raiosx"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
