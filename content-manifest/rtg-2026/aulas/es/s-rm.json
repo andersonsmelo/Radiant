@@ -1,0 +1,2741 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-rm",
+    "code": "S-RM",
+    "title": "Profundización en resonancia magnética",
+    "summary": "Profundiza en física, equipo, seguridad, secuencias, parámetros, posicionamiento y artefactos de RM en simulación supervisada. No acredita operación real ni autoriza implantes."
+  },
+  "sources": [
+    {
+      "id": "shah-aran-2023-seguranca-rm",
+      "title": "A Review of Magnetic Resonance (MR) Safety: The Essentials to Patient Safety",
+      "publisher": "Cureus (Shah A, Aran S; 2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10657250/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para zonas, proyectiles, evaluación previa, ruido, quench, emergencia y embarazo, con redacción propia."
+    },
+    {
+      "id": "acr-manual-mr-safety-2024",
+      "title": "ACR Manual on MR Safety (2024)",
+      "publisher": "American College of Radiology (ACR)",
+      "url": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Radiology-Safety/Manual-on-MR-Safety.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Zonas de seguridad en RM, puerta de la sala del imán, acompañantes, protección auditiva y pacientes embarazadas; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "fda-rm-beneficios-riscos",
+      "title": "MRI (Magnetic Resonance Imaging): Benefits and Risks",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la FDA; consultada para riesgos de los campos, etiquetas de seguridad y dispositivo de estado desconocido, sin reproducción de texto."
+    },
+    {
+      "id": "fda-recall-quench-2018",
+      "title": "Recolhimento de sistemas Intera 1.5T da Philips: risco de hélio na sala durante quench",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=162718",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Registro público de retirada de un producto, leído como aviso sobre ese modelo y no como regla general; consultado para qué es el quench y el riesgo de helio en la sala, sin reproducción de texto."
+    },
+    {
+      "id": "harvard-cbs-emergencias-rm",
+      "title": "MRI Safety Policies: Emergency Procedures",
+      "publisher": "Harvard University, Center for Brain Science",
+      "url": "https://cbs.fas.harvard.edu/facilities/neuroimaging/investigators/mri-safety-policies/emergency-procedures",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Procedimiento institucional de un servicio, leído como ejemplo y no como regla general; consultado para la caída de oxígeno en el quench y la retirada de la persona de la sala en emergencia, sin reproducción de texto."
+    },
+    {
+      "id": "baker-2024-queimaduras-rf",
+      "title": "Systematic review of MRI safety literature in relation to radiofrequency thermal injury prevention",
+      "publisher": "Journal of Medical Radiation Sciences (Baker C y colaboradores; 2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11569411/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para prevención de quemaduras, conductores no ferrosos, cables, almohadillas, timbre de llamada y marcas inesperadas, con redacción propia."
+    },
+    {
+      "id": "ridgway-2010-fisica-rm",
+      "title": "Cardiovascular magnetic resonance physics for clinicians: part I",
+      "publisher": "Journal of Cardiovascular Magnetic Resonance (Ridgway JP; 2010;12:71)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016368/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto, leído en texto completo en Europe PMC; consultado para física, equipo, codificación, secuencias y tiempo, con redacción propia y sin figuras."
+    },
+    {
+      "id": "radiopaedia-snr",
+      "title": "Signal-to-noise ratio (MRI)",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/signal-to-noise-ratio-mri",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Referencia colaborativa, usada solo para relaciones de señal y ruido, sin ningún dato de seguridad; sin reproducción de texto."
+    },
+    {
+      "id": "cwru-rm-basico",
+      "title": "MRI Basics",
+      "publisher": "Case Western Reserve University School of Medicine",
+      "url": "https://case.edu/med/neurology/NR/MRI%20Basics.htm",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de enseñanza; consultada para TR, TE, ponderaciones y apariencia del LCR en la secuencia FLAIR, sin reproducción de texto."
+    },
+    {
+      "id": "krupa-2015-artefatos-rm",
+      "title": "Artifacts in Magnetic Resonance Imaging",
+      "publisher": "Polish Journal of Radiology (Krupa K, Bekiesińska-Figatowska M; 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340093/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto, leído en texto completo en Europe PMC; consultado para las marcas y causas de los artefactos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "mriquestions-bobinas-recepcao",
+      "title": "Receive-only MR coils",
+      "publisher": "Questions and Answers in MRI (A. D. Elster)",
+      "url": "https://mriquestions.com/receive-only-coils.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Sitio educativo usado solo como consulta para bobinas receptoras y alcance en profundidad, sin reproducción de texto ni de preguntas."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-rm-01",
+      "code": "S-RM.01",
+      "title": "Física de RM: frecuencia y desfase",
+      "objective": "Hoy aprenderás a explicar por qué un pulso de RF necesita la frecuencia correcta y por qué T2* es menor que T2.",
+      "competency": "Relacionar campo, frecuencia de Larmor, ángulo de inclinación y pérdida de señal.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula de física, sin contacto con el equipo",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Sé que el pulso de RF inclina la magnetización. Pero ¿por qué no funciona con cualquier frecuencia?"
+          },
+          {
+            "speaker": "caio",
+            "text": "En el turno, el equipo de 1,5 T y el de 3 T no usan la misma RF. Eso no es un capricho de fabricante."
+          },
+          {
+            "speaker": "lia",
+            "text": "Partamos de lo que ya viste sobre T1 y T2. La nueva pregunta es: ¿qué hace que la señal caiga más rápido de lo que T2 predice?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Y aquí va mi pregunta: si el campo magnético cambia un poco de un punto a otro, ¿qué cambia junto con él?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Resonancia es acertar la frecuencia",
+        "body": "Los protones precesan alrededor del campo magnético a una frecuencia proporcional a su intensidad, la frecuencia de Larmor: 42,6 MHz por tesla, unos 64 MHz a 1,5 T. Solo a esa frecuencia absorben energía del pulso de RF. El ángulo de inclinación depende de la amplitud y la duración del pulso; 90° lleva toda la magnetización al plano transversal. T1 mide la recuperación longitudinal, hasta 63 % del equilibrio. T2 mide el decaimiento transversal irreversible, hasta 37 %, por interacciones entre núcleos. T2* suma el desfase por campo no uniforme, así que es menor que T2. Ese desfase extra puede revertirse.",
+        "keyPoints": [
+          "Frecuencia de Larmor: proporcional a la intensidad del campo magnético.",
+          "Ángulo de inclinación: definido por la amplitud y la duración del pulso de RF.",
+          "T2* es menor que T2 porque suma la falta de uniformidad del campo magnético."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos de RM viste de dónde viene la señal que capta la bobina receptora. ¿Qué la produce?",
+          "options": [
+            {
+              "label": "Magnetización longitudinal quieta a lo largo del campo",
+              "correct": false,
+              "feedback": "La parte longitudinal permanece alineada con el campo y no es lo que la bobina capta como señal. Repasa qué ocurre tras inclinarla."
+            },
+            {
+              "label": "Magnetización transversal girando cerca de la bobina",
+              "correct": true,
+              "feedback": "La parte inclinada gira en el plano transversal y genera el campo oscilante que la bobina receptora detecta como señal."
+            },
+            {
+              "label": "Ruido de las bobinas de gradiente al encender y apagar",
+              "correct": false,
+              "feedback": "Ese ruido es sonido acústico generado por las bobinas de gradiente, no la señal de la imagen. Revisa qué detecta la bobina."
+            },
+            {
+              "label": "Calor que la energía de RF deposita en los tejidos",
+              "correct": false,
+              "feedback": "El calor es un efecto de la RF que debe controlarse por seguridad, no el origen de la señal. Repasa el papel de la inclinación."
+            }
+          ],
+          "help": "Piensa en qué necesita girar para inducir voltaje en una bobina.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Al comparar un equipo de 3 T con uno de 1,5 T, ¿qué predices para la frecuencia de Larmor de los protones?",
+          "options": [
+            {
+              "label": "Se mantiene igual, en unos 64 MHz",
+              "correct": false,
+              "feedback": "Ese valor corresponde a 1,5 T. La frecuencia sigue la intensidad del campo, así que no puede quedar igual en otro campo."
+            },
+            {
+              "label": "Cae a la mitad, a unos 32 MHz",
+              "correct": false,
+              "feedback": "Aquí se invirtió la relación. Un campo más intenso da una frecuencia mayor; revisa el sentido de la proporción."
+            },
+            {
+              "label": "Sube un poco, a unos 66 MHz",
+              "correct": false,
+              "feedback": "La proporción es directa, así que duplicar el campo produce más que un pequeño aumento. Rehace el cálculo con 42,6 MHz por tesla."
+            },
+            {
+              "label": "Se duplica, a unos 128 MHz",
+              "correct": true,
+              "feedback": "La frecuencia es proporcional al campo: 42,6 MHz por tesla multiplicado por 3 T da unos 128 MHz, el doble que a 1,5 T."
+            }
+          ],
+          "help": "Usa la constante de la lección: ¿cuántos MHz añade cada tesla?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada magnitud con lo que la caracteriza, según lo enseñado en esta lección.",
+          "pairs": [
+            {
+              "left": "Frecuencia de Larmor",
+              "right": "Proporcional al campo: 42,6 MHz por tesla"
+            },
+            {
+              "left": "Ángulo de inclinación",
+              "right": "Depende de la amplitud y la duración del pulso de RF"
+            },
+            {
+              "left": "T1",
+              "right": "Recuperación de la magnetización longitudinal"
+            },
+            {
+              "left": "T2*",
+              "right": "Decaimiento transversal que incluye campo no uniforme"
+            }
+          ],
+          "feedbackCorrect": "Cada magnitud responde a una pregunta distinta: qué frecuencia, cuánto se inclina, cómo se recupera y cómo cae realmente la señal.",
+          "feedbackIncorrect": "Al menos una magnitud quedó fuera de lugar. Separa lo que ocurre durante el pulso de RF de lo que sucede después.",
+          "help": "Separa lo que ocurre durante el pulso de lo que ocurre después de él.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la mesa de física, Duda usa un simulador didáctico. Aplica un pulso de RF a una frecuencia muy lejana a la frecuencia de Larmor del modelo, y la magnetización apenas se mueve. Ella cree que el programa se trabó.",
+          "prompt": "¿Qué explicación coincide con lo enseñado en esta lección?",
+          "options": [
+            {
+              "label": "Fuera de la frecuencia de Larmor, los protones no absorben energía",
+              "correct": true,
+              "feedback": "La resonancia exige la frecuencia correcta. Sin ella, la energía del pulso no se absorbe y la magnetización no se inclina."
+            },
+            {
+              "label": "El simulador cambió T2 por T2* y borró el ángulo de inclinación",
+              "correct": false,
+              "feedback": "T2 y T2* describen el decaimiento después de inclinar, y aquí ni hubo inclinación. Repasa qué necesita el pulso para actuar."
+            },
+            {
+              "label": "El T1 del modelo era muy corto y anuló todo el pulso de RF",
+              "correct": false,
+              "feedback": "T1 mide la recuperación tras el pulso y no anula el pulso mismo. Revisa qué gobierna la absorción de energía."
+            },
+            {
+              "label": "El campo principal se apaga cuando la frecuencia es incorrecta",
+              "correct": false,
+              "feedback": "El campo principal es constante y no depende de la frecuencia del pulso. Lo que falló aquí fue sintonizar el pulso."
+            }
+          ],
+          "help": "Compara la frecuencia del pulso con la de los protones en ese campo.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un esquema, un gradiente hace el campo magnético algo más intenso en el lado derecho del paciente que en el izquierdo. ¿Qué pasa con los protones?",
+          "options": [
+            {
+              "label": "Los del lado derecho del paciente precesan más despacio",
+              "correct": false,
+              "feedback": "Esta opción invierte la relación. Un campo más intenso da una frecuencia mayor; repasa el sentido de la proporción."
+            },
+            {
+              "label": "Los del lado derecho del paciente precesan más rápido",
+              "correct": true,
+              "feedback": "La frecuencia sigue la intensidad del campo. Eso convierte la posición en diferencia de frecuencia, y así el gradiente localiza la señal."
+            },
+            {
+              "label": "Todos siguen a la misma frecuencia, pues el gradiente es débil",
+              "correct": false,
+              "feedback": "Incluso una pequeña diferencia de campo cambia la frecuencia con la posición. Así ayuda un gradiente a localizar la señal."
+            },
+            {
+              "label": "El T1 del lado izquierdo del paciente deja de existir",
+              "correct": false,
+              "feedback": "Un gradiente no borra T1, que es una propiedad de recuperación del tejido. Revisa qué modifica el gradiente."
+            }
+          ],
+          "help": "La proporción de esta lección se cumple en cada punto del campo.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Relacionas intensidad de campo y frecuencia, indicas de qué depende el ángulo de inclinación y distingues T1, T2 y T2*. Eso prepara la siguiente lección sobre los campos del equipo y la precaución de cada uno.",
+        "line": {
+          "speaker": "pixel",
+          "text": "La frecuencia sigue al campo. Guarda esa frase: volverá durante toda la unidad."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un esquema, la señal cae más rápido de lo que T2 solo predeciría. ¿Qué parte de la pérdida de señal explica esa diferencia?",
+          "options": [
+            {
+              "label": "La recuperación longitudinal del tejido",
+              "correct": false,
+              "feedback": "La recuperación longitudinal es T1 y no explica una caída transversal más rápida. Repasa qué añade T2*."
+            },
+            {
+              "label": "El ángulo de inclinación de 90° del pulso de RF",
+              "correct": false,
+              "feedback": "Un pulso de 90° crea la máxima señal transversal; no acelera su caída. Revisa la causa adicional."
+            },
+            {
+              "label": "El desfase por un campo magnético no uniforme",
+              "correct": true,
+              "feedback": "T2* suma a T2 el desfase causado por la falta de uniformidad del campo magnético, por eso la señal cae más rápido."
+            },
+            {
+              "label": "Las interacciones aleatorias entre núcleos cercanos",
+              "correct": false,
+              "feedback": "Esas interacciones aleatorias son T2 mismo. La pregunta busca qué va más allá de T2; repasa T2 frente a T2*."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "En un simulador quieres ver qué define cuánto inclina el pulso de RF la magnetización. ¿Qué lo define?",
+          "options": [
+            {
+              "label": "La amplitud y la duración del pulso de RF",
+              "correct": true,
+              "feedback": "El pulso se apaga al alcanzar el ángulo deseado: amplitud y duración determinan cuánto se inclina la magnetización."
+            },
+            {
+              "label": "El valor de T1 del tejido en el simulador",
+              "correct": false,
+              "feedback": "T1 describe la recuperación tras el pulso, no la inclinación que este produce. Repasa qué pasa durante el pulso."
+            },
+            {
+              "label": "El espesor de corte mostrado en la pantalla",
+              "correct": false,
+              "feedback": "El espesor de corte se relaciona con la región excitada, no con el ángulo de inclinación. Revisa los dos parámetros del pulso."
+            },
+            {
+              "label": "El volumen del ruido de las bobinas de gradiente",
+              "correct": false,
+              "feedback": "El ruido de gradiente es un efecto acústico y no cambia el ángulo de inclinación. Repasa qué controla el pulso de RF."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el pulso de RF transfiere energía a los protones solo cuando llega a la frecuencia...",
+          "item": {
+            "prompt": "A 1,5 T, ¿cerca de qué frecuencia debe estar el pulso de RF para que los protones absorban su energía?",
+            "options": [
+              {
+                "label": "Unos 42 MHz",
+                "correct": false,
+                "feedback": "42,6 MHz es el valor por tesla, no el valor a 1,5 T. Todavía falta multiplicar por la intensidad del campo del equipo."
+              },
+              {
+                "label": "Unos 128 MHz",
+                "correct": false,
+                "feedback": "Ese valor corresponde a 3 T, el doble del campo consultado aquí. Rehace el cálculo para 1,5 T."
+              },
+              {
+                "label": "Unos 64 MHz",
+                "correct": true,
+                "feedback": "42,6 MHz por tesla multiplicado por 1,5 T da unos 64 MHz: esa es la frecuencia a la que los protones absorben la energía."
+              },
+              {
+                "label": "Unos 6 MHz",
+                "correct": false,
+                "feedback": "Ese valor está muy por debajo del cálculo de la lección. Recuerda: 42,6 MHz por cada tesla del campo."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero afirma que toda pérdida de señal tras el pulso de RF puede revertirse. ¿Qué corrige esa frase?",
+            "options": [
+              {
+                "label": "Solo el desfase por campo no uniforme puede revertirse",
+                "correct": true,
+                "feedback": "El desfase por campo magnético no uniforme puede revertirse. La parte de T2 proviene de interacciones aleatorias y es irreversible."
+              },
+              {
+                "label": "Solo la parte de T2 puede revertirse, y el resto se pierde",
+                "correct": false,
+                "feedback": "Esta opción invierte ambas partes. T2 es la parte irreversible; repasa qué tipo de desfase puede deshacerse."
+              },
+              {
+                "label": "Ninguna parte de la pérdida puede revertirse por ninguna causa",
+                "correct": false,
+                "feedback": "Una parte de la pérdida de señal sí puede revertirse. Revisa de nuevo la diferencia entre T2 y T2*."
+              },
+              {
+                "label": "Toda pérdida se revierte si el campo principal es mayor",
+                "correct": false,
+                "feedback": "Un campo más intenso no deshace las interacciones entre núcleos. Repasa qué vuelve irreversible a T2."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Recta de frecuencia según intensidad de campo, con puntos en 1,5 T y 3 T y pendiente de 42,6 MHz por tesla.",
+        "Dos curvas de decaimiento de señal transversal, T2 y T2*, con la diferencia marcada como desfase por campo no uniforme."
+      ]
+    },
+    {
+      "id": "s-rm-02",
+      "code": "S-RM.02",
+      "title": "Equipo, campos y helio",
+      "objective": "Hoy aprenderás a relacionar cada campo del equipo con su riesgo y a describir qué es un quench.",
+      "competency": "Relacionar partes del equipo, campos, riesgos y el plan de emergencia del servicio.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Laboratorio didáctico con maqueta a escala del equipo",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "Esta maqueta se abre en capas. Cada capa crea un campo distinto. ¿Qué precaución exige cada uno?"
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y ese tubo que sale del equipo hacia el exterior del edificio? Parece una tubería común."
+          },
+          {
+            "speaker": "caio",
+            "text": "Nada de tubería común: es el conducto de evacuación del helio. Ojalá nunca haga falta, pero sé el plan de emergencia de memoria."
+          },
+          {
+            "speaker": "lia",
+            "text": "Hoy nos quedamos en la maqueta, sin sala de imagen. Antes de cualquier entrada simulada, debes saber qué hay detrás de la pared."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres campos, tres precauciones",
+        "body": "De afuera hacia adentro: imán principal, gradientes y transmisión de RF. El campo principal atrae objetos magnéticos. Los gradientes generan ruido intenso y pueden causar estimulación nerviosa periférica. La RF puede calentar tejidos. En un imán superconductor, un quench hace caer el campo y evacua el helio por un conducto de evacuación al exterior. Si el gas escapa a la sala, sube la presión y desplaza el oxígeno; las salas tienen alivio de presión y extracción de emergencia. Todos salen y vuelven solo con autorización del equipo. Activar el botón de quench no es tarea estudiantil. Si la puerta queda abierta, una barrera de advertencia bloquea la entrada.",
+        "keyPoints": [
+          "Campo principal: atracción. Gradientes: ruido y estimulación nerviosa periférica. RF: calentamiento.",
+          "Helio en la sala: salir, seguir el plan del servicio y volver solo cuando el equipo lo autorice.",
+          "La puerta de la sala del imán permanece cerrada y, sin vigilancia, preferiblemente con llave, pero debe abrir desde adentro."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos de RM, ¿qué componente localiza la señal y produce los golpes fuertes durante la serie?",
+          "options": [
+            {
+              "label": "El imán principal, con su intenso campo estático",
+              "correct": false,
+              "feedback": "El campo del imán principal es constante: no produce los golpes ni localiza la señal. Repasa qué conmuta rápido."
+            },
+            {
+              "label": "La bobina receptora, colocada junto a la región",
+              "correct": false,
+              "feedback": "Esa bobina capta la señal, pero no la localiza ni produce los golpes. Revisa las demás bobinas."
+            },
+            {
+              "label": "Las bobinas de gradiente, al encender y apagar rápido",
+              "correct": true,
+              "feedback": "Las bobinas de gradiente varían el campo según la posición para localizar la señal, y su conmutación rápida genera los golpes."
+            },
+            {
+              "label": "El helio líquido que circula dentro del imán",
+              "correct": false,
+              "feedback": "El helio líquido enfría el imán superconductor; no es la fuente de los golpes durante una serie. Repasa el papel de cada parte."
+            }
+          ],
+          "help": "Busca el componente que cambia rápido durante la serie.",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "ridgway-2010-fisica-rm",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada parte del sistema con el efecto que puede causar, según esta lección.",
+          "pairs": [
+            {
+              "left": "Campo magnético principal constante",
+              "right": "Atrae objetos magnéticos con efecto proyectil"
+            },
+            {
+              "left": "Gradientes en cambio rápido",
+              "right": "Ruido intenso y estimulación nerviosa periférica"
+            },
+            {
+              "left": "Pulso de RF",
+              "right": "Calentamiento corporal y quemaduras térmicas"
+            },
+            {
+              "left": "Helio fugado a la sala fuera del conducto",
+              "right": "Desplaza el oxígeno del aire de la sala"
+            }
+          ],
+          "feedbackCorrect": "Cada parte aporta su propio riesgo. Conocer su origen explica por qué las barreras de RM difieren entre sí.",
+          "feedbackIncorrect": "Al menos un efecto quedó en la parte incorrecta. Recuerda: lo constante atrae, lo que cambia rápido hace ruido y la RF calienta.",
+          "help": "Pregúntate de cada parte: ¿es constante, cambia rápido o entrega energía de RF?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "fda-recall-quench-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el imán y las bobinas desde la capa más externa hasta la más cercana al paciente, según esta lección.",
+          "items": [
+            "Imán principal",
+            "Bobinas de gradiente",
+            "Bobina transmisora de RF",
+            "Bobina receptora junto a la anatomía"
+          ],
+          "feedbackCorrect": "Las bobinas de gradiente están dentro del imán, y la bobina transmisora dentro de los gradientes. La bobina receptora va lo más cerca posible.",
+          "feedbackIncorrect": "Al menos una capa quedó fuera de orden. Imagina la maqueta: la carcasa mayor envuelve al resto y la que capta señal va junto al paciente.",
+          "help": "Imagina abrir la maqueta capa por capa, empezando desde la carcasa exterior.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "mriquestions-bobinas-recepcao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En un simulacro de emergencia, el guion describe helio fugado a la sala del imán y el monitor de oxígeno en alarma. La profesional de imagen a cargo indica salir para seguir el plan del servicio. Estás justo afuera de la puerta y no queda nadie adentro.",
+          "prompt": "¿Cuál es tu acción en el simulacro?",
+          "options": [
+            {
+              "label": "Entrar un instante para apagar la ventilación de la sala",
+              "correct": false,
+              "feedback": "Entrar te expone a aire con poco oxígeno, y tocar la ventilación no es tu decisión. Repasa lo que indica el plan."
+            },
+            {
+              "label": "Pulsar el botón de quench de la sala por tu cuenta",
+              "correct": false,
+              "feedback": "Activar el quench no es una decisión estudiantil: sigue el plan del servicio y pide guía al equipo. Revisa quién dirige."
+            },
+            {
+              "label": "Volver adentro en cuanto calle la alarma, solo para mirar",
+              "correct": false,
+              "feedback": "Una alarma en silencio no autoriza a reingresar. Solo el equipo autoriza el regreso según el plan; repasa ese punto."
+            },
+            {
+              "label": "Seguir al equipo y quedarte fuera hasta que autoricen volver",
+              "correct": true,
+              "feedback": "Quedarte fuera te protege del aire sin oxígeno. El equipo dirige la respuesta y autoriza el reingreso según el plan."
+            }
+          ],
+          "help": "Piensa en quién dirige el plan de emergencia.",
+          "sourceIds": [
+            "fda-recall-quench-2018",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una visita técnica a un servicio, ves que la puerta de la sala del imán está abierta, sin nadie vigilando la entrada y sin barrera de advertencia, mientras pasan personas por el pasillo. Tu supervisor de visita conversa cerca con el personal.",
+          "prompt": "¿Qué haces con esta observación?",
+          "options": [
+            {
+              "label": "Lo consideras normal, pues la puerta está abierta un instante",
+              "correct": false,
+              "feedback": "Una puerta abierta sin vigilancia deja entrar objetos magnéticos. Repasa cómo se controla el acceso a la sala del imán."
+            },
+            {
+              "label": "Describes lo que viste a quien supervisa la visita",
+              "correct": true,
+              "feedback": "Una puerta abierta sin vigilancia ni barrera es un fallo de control de acceso. Describir lo que viste al supervisor es tu papel."
+            },
+            {
+              "label": "Lo ignoras, porque las puertas no son asunto de seguridad",
+              "correct": false,
+              "feedback": "La entrada de la sala del imán es el punto más crítico del control de acceso. Revisa qué se exige en esa puerta."
+            },
+            {
+              "label": "Asumes tú solo la vigilancia de la entrada",
+              "correct": false,
+              "feedback": "Controlar el acceso corresponde al personal del servicio, no a un estudiante de visita. Tu papel es describirlo al supervisor."
+            }
+          ],
+          "help": "Recuerda cómo debe controlarse el acceso a la puerta de la sala del imán.",
+          "sourceIds": [
+            "acr-manual-mr-safety-2024",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Ordenas las capas del equipo, vinculas cada campo con su riesgo y describes un quench y el peligro del helio en la sala. Si se activa el plan de emergencia, sigues al equipo. Ellos toman las decisiones.",
+        "line": {
+          "speaker": "caio",
+          "text": "El plan de emergencia se lee antes, con calma. Cuando llega el momento, solo se sigue."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una simulación, un paciente refiere contracciones leves en las piernas durante la serie. En el modelo de esta lección, ¿qué parte se vincula a esa sensación?",
+          "options": [
+            {
+              "label": "El campo magnético principal constante",
+              "correct": false,
+              "feedback": "El campo principal constante atrae objetos magnéticos. Esa sensación proviene de un campo que varía; repasa qué parte hace eso."
+            },
+            {
+              "label": "Las bobinas de gradiente en cambio rápido",
+              "correct": true,
+              "feedback": "Los campos magnéticos que cambian rápido pueden causar estimulación nerviosa periférica y muscular. Informas el relato al equipo."
+            },
+            {
+              "label": "La bobina receptora sobre la región corporal",
+              "correct": false,
+              "feedback": "La bobina receptora solo capta señal y no estimula nervios. Revisa qué partes varían el campo."
+            },
+            {
+              "label": "El helio líquido dentro del imán",
+              "correct": false,
+              "feedback": "El helio líquido enfría el imán y no actúa sobre los nervios del paciente. Repasa qué hace cada parte del sistema."
+            }
+          ],
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "prompt": "Durante un quench, cuando el conducto de evacuación funciona según lo previsto, ¿qué ocurre con el helio?",
+          "options": [
+            {
+              "label": "Queda sellado dentro del imán sin salir",
+              "correct": false,
+              "feedback": "Durante un quench, el helio se libera rápido. Repasa el recorrido que sigue cuando la evacuación funciona bien."
+            },
+            {
+              "label": "Entra en la sala para enfriar el aire del paciente",
+              "correct": false,
+              "feedback": "Helio en la sala es un fallo, no el diseño: desplaza el oxígeno. Revisa el recorrido previsto."
+            },
+            {
+              "label": "Se dispersa en el aire de la sala sin riesgo",
+              "correct": false,
+              "feedback": "El helio en la sala crea riesgo de asfixia al desplazar el oxígeno. El diseño lo mantiene fuera de la sala."
+            },
+            {
+              "label": "Sale rápido por un conducto fuera del edificio",
+              "correct": true,
+              "feedback": "El conducto de evacuación lleva el gas fuera del edificio. Si falla, el helio puede entrar en la sala y desplazar el oxígeno."
+            }
+          ],
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-recall-quench-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: los golpes fuertes durante una serie provienen de las bobinas de...",
+          "item": {
+            "prompt": "¿Qué parte del equipo explica los golpes fuertes que oye un paciente durante una serie?",
+            "options": [
+              {
+                "label": "El helio circulando dentro del imán",
+                "correct": false,
+                "feedback": "El helio enfría el imán, mientras que los golpes surgen durante la serie por otro componente. Repasa qué conmuta rápido."
+              },
+              {
+                "label": "La bobina receptora al calentarse",
+                "correct": false,
+                "feedback": "Esa bobina capta señal y no produce los golpes. Revisa qué bobinas varían rápido el campo magnético."
+              },
+              {
+                "label": "Las bobinas de gradiente en cambio rápido",
+                "correct": true,
+                "feedback": "Al encenderse y apagarse rápido, las bobinas de gradiente producen los golpes, por eso se usa protección auditiva."
+              },
+              {
+                "label": "El campo principal al encender cada corte",
+                "correct": false,
+                "feedback": "El campo principal es constante y no se enciende por corte. Repasa la parte que cambia durante la adquisición."
+              }
+            ],
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "shah-aran-2023-seguranca-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Junto a la maqueta, un compañero pregunta: cuando termina una serie y cesan los golpes, ¿el imán principal deja de atraer objetos?",
+            "options": [
+              {
+                "label": "No: el campo principal es constante y el ruido es de gradientes",
+                "correct": true,
+                "feedback": "Los golpes vienen de los gradientes, mientras que el campo principal está siempre activo. El silencio no elimina la atracción."
+              },
+              {
+                "label": "Sí: al cesar los golpes, la atracción cae hasta la siguiente serie",
+                "correct": false,
+                "feedback": "Esta opción mezcla dos partes. Los golpes vienen de los gradientes; repasa qué parte del sistema permanece siempre activa."
+              },
+              {
+                "label": "Sí: la atracción solo existe mientras el pulso de RF está activo",
+                "correct": false,
+                "feedback": "La RF se vincula con el calentamiento, no con atraer objetos magnéticos. Revisa qué hace cada campo."
+              },
+              {
+                "label": "No: pero la atracción afecta solo al paciente en la mesa",
+                "correct": false,
+                "feedback": "La atracción actúa sobre objetos magnéticos en toda la sala, no solo cerca del paciente. Repasa quién requiere evaluación."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm",
+              "fda-rm-beneficios-riscos",
+              "fda-recall-quench-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte en capas del equipo: imán, gradientes, transmisión de RF y recepción, con el riesgo de cada campo al lado.",
+        "Esquema del conducto de evacuación con dos caminos del helio: hacia fuera del edificio, como previsto, y hacia la sala en caso de fallo."
+      ]
+    },
+    {
+      "id": "s-rm-03",
+      "code": "S-RM.03",
+      "title": "Riesgos, evaluación previa y barreras",
+      "objective": "Hoy aprenderás a identificar los límites de cada barrera de seguridad en RM y a escalar toda duda al equipo.",
+      "competency": "Reconocer riesgos y límites de las barreras, manteniendo a la persona fuera ante cualquier duda.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Zona II del servicio de RM (simulación)",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Celia",
+            "text": "Pasé por el detector y no sonó. Entonces está todo bien, ¿verdad?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo iba a decir que sí. Si el detector quedó en silencio, ¿qué más falta?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El detector ayuda mucho, pero no puede conversar con el paciente ni leer la historia clínica de nadie."
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de pensar en entrar: ¿qué atrapa cada barrera y qué puede pasar sin que lo note?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Toda barrera tiene límites",
+        "body": "Efecto proyectil, quemaduras, ruido y fallo de dispositivos comparten entorno, y ninguna barrera basta sola. La Zona II cubre la historia clínica y preguntas de seguridad. La señalización en la puerta advierte riesgos. La sala del imán sin vigilancia queda con llave. La detección vigila el acceso a Zona III y Zona IV, pero un detector ferromagnético puede no detectar plata, cobre ni fibra de carbono. Todo dispositivo de estado desconocido cuenta como \"MR Unsafe\"; el equipo lo evalúa. Ante duda: detente, mantén fuera a la persona, describe, llama al equipo y espera. El personal embarazado queda fuera de Zona IV durante la serie.",
+        "keyPoints": [
+          "Un detector en silencio no demuestra seguridad.",
+          "El ruido es intenso y la protección debe bajarlo por debajo de 99 dB(A): ofrece protección auditiva al paciente y a quien permanezca en la sala.",
+          "Esta unidad es simulación: no acredita operación real ni autoriza implantes."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos aprendiste cómo tratar un dispositivo sin etiqueta de seguridad. ¿Cómo se trata?",
+          "options": [
+            {
+              "label": "Como seguro, si es pequeño y liviano",
+              "correct": false,
+              "feedback": "El tamaño no define la seguridad en un campo magnético. Sin etiqueta rige una regla estricta; repasa la categoría presunta."
+            },
+            {
+              "label": "Como condicional, dentro de cualquier equipo de RM",
+              "correct": false,
+              "feedback": "Condicional exige condiciones específicas y conocidas. Sin etiqueta no hay condiciones que comprobar."
+            },
+            {
+              "label": "Como seguro, si el detector no suena",
+              "correct": false,
+              "feedback": "El detector tiene límites y no identifica un dispositivo. Revisa qué debe presumirse cuando falta la etiqueta."
+            },
+            {
+              "label": "Como inseguro, hasta que el equipo lo evalúe",
+              "correct": true,
+              "feedback": "El estado desconocido se trata como \"MR Unsafe\". La evaluación corresponde al equipo responsable."
+            }
+          ],
+          "help": "Piensa en lo que todavía no se sabe sobre ese dispositivo.",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada barrera con lo que hace o con su límite, según esta lección.",
+          "pairs": [
+            {
+              "left": "Detector ferromagnético",
+              "right": "Ayuda, pero puede no detectar plata, cobre ni fibra de carbono"
+            },
+            {
+              "left": "Evaluación previa en Zona II",
+              "right": "Recoge la historia clínica y plantea preguntas de seguridad"
+            },
+            {
+              "left": "Señalización en la puerta",
+              "right": "Advierte riesgos y prohíbe entrar con implantes"
+            },
+            {
+              "left": "Puerta de la sala del imán",
+              "right": "Permanece con llave siempre que no esté vigilada"
+            }
+          ],
+          "feedbackCorrect": "Cada barrera cubre parte del riesgo. Juntas reducen brechas, pero ninguna reemplaza la evaluación del equipo.",
+          "feedbackIncorrect": "Al menos una barrera recibió el papel de otra. Separa qué pregunta, qué advierte, qué cierra y qué detecta metal.",
+          "help": "Pregúntate de cada barrera: ¿entrevista, advierte, cierra o detecta?",
+          "sourceIds": [
+            "acr-manual-mr-safety-2024",
+            "shah-aran-2023-seguranca-rm",
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Surge una duda de seguridad durante la evaluación previa. Ordena tu respuesta según esta lección.",
+          "items": [
+            "Detener lo que estás haciendo",
+            "Mantener a la persona fuera de Zona III y Zona IV",
+            "Describir lo que oíste o viste, sin interpretar",
+            "Llamar al equipo responsable",
+            "Esperar la respuesta del equipo"
+          ],
+          "feedbackCorrect": "Detenerte y mantener fuera a la persona van antes que cualquier explicación. Luego la información completa llega a quien puede evaluar.",
+          "feedbackIncorrect": "Al menos un paso se adelantó. Primero la persona queda fuera de peligro; solo después vienen describir y llamar al equipo.",
+          "help": "¿Qué debe quedar garantizado antes siquiera de explicar la situación?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En Zona II, el Sr. Nelson entrega una tarjeta de implante con etiqueta \"MR Conditional\" y dice: \"Me hice una RM con esto el año pasado y no pasó nada\". Duda lee la tarjeta a tu lado y cree que las condiciones coinciden con el equipo. El equipo responsable está en la sala contigua.",
+          "prompt": "¿Cuál es tu acción en este momento?",
+          "options": [
+            {
+              "label": "Revisar la tarjeta con Duda y pasar al Sr. Nelson a Zona III",
+              "correct": false,
+              "feedback": "Comprobar condiciones y autorizar un implante no corresponde a estudiantes, ni en pareja. Repasa quién hace esa evaluación."
+            },
+            {
+              "label": "Mantenerlo fuera y llevar la tarjeta y su frase al equipo",
+              "correct": true,
+              "feedback": "El paciente permanece fuera, y el equipo recibe la tarjeta y sus palabras exactas. Evaluar el implante es tarea suya, no tuya."
+            },
+            {
+              "label": "Aceptar el examen del año pasado como prueba y seguir",
+              "correct": false,
+              "feedback": "Un examen previo no prueba seguridad hoy: el equipo y las condiciones pueden ser otros. Revisa la regla."
+            },
+            {
+              "label": "Pedirle que firme el formulario, anotar la tarjeta y seguir",
+              "correct": false,
+              "feedback": "Firmar y anotar no evalúan el implante, y el paciente seguiría hacia la sala. Repasa tu primer paso."
+            }
+          ],
+          "help": "\"MR Conditional\" enumera condiciones específicas. ¿Quién las verifica?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Un niño de 8 años respondió \"no\" a cada pregunta de la evaluación previa en Zona II. Al llegar su madre y repetirse las preguntas, cuenta que su hijo \"tiene una plaquita en el brazo por una cirugía\". El niño no lo recuerda y dice tener prisa por terminar.",
+          "prompt": "¿Qué exige de ti esta discrepancia?",
+          "options": [
+            {
+              "label": "Seguir la respuesta del niño, pues él se hace el examen",
+              "correct": false,
+              "feedback": "El dato de la madre puede ser justo la información de seguridad que faltaba. Una discrepancia no se resuelve eligiendo una versión."
+            },
+            {
+              "label": "Seguir lo que dice la madre y continuar con el brazo cubierto",
+              "correct": false,
+              "feedback": "Cubrir el brazo no cambia cómo afecta el campo magnético al metal. Revisa qué hacer ante un posible implante."
+            },
+            {
+              "label": "Dejar que el detector decida y hablar luego con el equipo",
+              "correct": false,
+              "feedback": "Un detector no reemplaza la evaluación del equipo y tiene límites. Repasa el orden: el equipo va antes de cruzar puertas."
+            },
+            {
+              "label": "Mantener fuera al niño e informar ambas respuestas al equipo",
+              "correct": true,
+              "feedback": "Un posible implante y respuestas contradictorias detienen el flujo. El equipo recibe ambos relatos sin que tú elijas uno."
+            }
+          ],
+          "help": "¿Qué ocurre con el flujo cuando dos respuestas no coinciden?",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Indicas qué cubre cada barrera y qué puede dejar pasar. Ante cualquier duda, te detienes, mantienes fuera a la persona, describes y llamas al equipo. Esta unidad es simulación: no acredita operación real ni autoriza implantes.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tu tarea ante la duda es hacernos llegar los datos completos. Evaluarlos corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El detector ferromagnético quedó en silencio ante una paciente que dice llevar un apósito con plata. ¿Qué demuestra ese silencio?",
+          "options": [
+            {
+              "label": "Nada sobre la plata: ese detector puede no detectarla",
+              "correct": true,
+              "feedback": "La plata no es ferrosa, así que un detector ferromagnético puede no detectarla. Informa el apósito al equipo y mantenla fuera."
+            },
+            {
+              "label": "Que el apósito es seguro para entrar en la sala del imán",
+              "correct": false,
+              "feedback": "El silencio no dice nada sobre conductores no ferrosos, que aún pueden calentarse. Repasa el límite de esa barrera."
+            },
+            {
+              "label": "Que ya se retiró la plata del apósito que lleva",
+              "correct": false,
+              "feedback": "El detector no sabe qué se retiró y puede no detectar plata en absoluto. Revisa qué mide."
+            },
+            {
+              "label": "Que el equipo ya autorizó ese apósito anteriormente",
+              "correct": false,
+              "feedback": "Pasar por un detector no equivale a una evaluación del equipo. Esa información aún debe llegarles."
+            }
+          ],
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "prompt": "Una compañera en formación te cuenta que está embarazada y nota que la programaron para quedar dentro de Zona IV durante una serie. ¿Qué corresponde?",
+          "options": [
+            {
+              "label": "Entra, porque Zona IV es solo otra sala del servicio",
+              "correct": false,
+              "feedback": "Zona IV tiene orientación específica para este caso. Repasa lo que esta lección indicó sobre personal embarazado."
+            },
+            {
+              "label": "Entra solo en las series con menos ruido de ese examen",
+              "correct": false,
+              "feedback": "La orientación no depende del ruido de cada serie. Revisa dónde permanece durante la adquisición."
+            },
+            {
+              "label": "Permanece fuera de Zona IV y lleva el horario a supervisión",
+              "correct": true,
+              "feedback": "El personal embarazado permanece fuera de Zona IV durante la serie. Llevar el horario a supervisión lo resuelve con quien corresponde."
+            },
+            {
+              "label": "Cambia el turno por su cuenta con otra compañera",
+              "correct": false,
+              "feedback": "Cambiar sin avisar deja a supervisión sin saberlo. Los cambios de horario pasan por supervisión."
+            }
+          ],
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: todo dispositivo con estado de seguridad desconocido se trata como...",
+          "item": {
+            "prompt": "Una paciente lleva un monitor adherido al brazo y no sabe su modelo. ¿Cómo se resuelve?",
+            "options": [
+              {
+                "label": "Ella se quita el monitor sola y sigue a la preparación",
+                "correct": false,
+                "feedback": "Quitarlo sin avisar oculta datos del dispositivo al equipo. Repasa quién evalúa dispositivos."
+              },
+              {
+                "label": "Permanece fuera y el equipo evalúa el dispositivo",
+                "correct": true,
+                "feedback": "Un dispositivo desconocido se trata como inseguro. La paciente queda fuera mientras el equipo lo evalúa."
+              },
+              {
+                "label": "Buscas el modelo en internet y tomas la decisión",
+                "correct": false,
+                "feedback": "Evaluar un dispositivo no es tarea estudiantil, ni siquiera buscando en internet. Revisa a quién avisar."
+              },
+              {
+                "label": "Continúa, pues el monitor es pequeño y está en el brazo",
+                "correct": false,
+                "feedback": "El tamaño y la ubicación no vuelven seguro un dispositivo. Repasa cómo se maneja el estado desconocido."
+              }
+            ],
+            "sourceIds": [
+              "fda-rm-beneficios-riscos",
+              "baker-2024-queimaduras-rf"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El equipo evaluó el caso y autorizó a un acompañante a quedarse en la sala del imán durante la serie. ¿Qué protección corresponde ofrecerle?",
+            "options": [
+              {
+                "label": "Un delantal plomado, igual que en radiografía",
+                "correct": false,
+                "feedback": "El delantal plomado no protege contra el riesgo de esta lección. Repasa qué se ofrece a quien queda en la sala."
+              },
+              {
+                "label": "Ninguna, porque el ruido afecta solo al paciente",
+                "correct": false,
+                "feedback": "El ruido intenso alcanza a todos en la sala, así que también se indica protección para acompañantes. Revisa quién la recibe."
+              },
+              {
+                "label": "Protección auditiva, igual que la que recibe el paciente",
+                "correct": true,
+                "feedback": "El ruido es intenso y la protección debe reducirlo por debajo de 99 dB(A); se ofrece protección auditiva a todos en la sala."
+              },
+              {
+                "label": "Guantes aislantes, por la RF dentro de la sala",
+                "correct": false,
+                "feedback": "Los guantes no son la protección indicada para acompañantes. Aquí el riesgo es acústico; repasa la protección correspondiente."
+              }
+            ],
+            "sourceIds": [
+              "acr-manual-mr-safety-2024",
+              "shah-aran-2023-seguranca-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Línea de barreras de Zona I a Zona IV, con lo que cubre cada una y lo que puede dejar pasar.",
+        "Tarjeta de acción con los cinco pasos ante duda: detenerse, mantener fuera, describir, llamar, esperar."
+      ]
+    },
+    {
+      "id": "s-rm-04",
+      "code": "S-RM.04",
+      "title": "Formación de imagen y secuencias",
+      "objective": "Hoy aprenderás a ordenar los pasos de formación de imagen y a distinguir familias de secuencias por lo que ocurre en ellas.",
+      "competency": "Describir codificación, espacio k y la lógica de espín-eco, espín-eco rápido y eco de gradiente.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Estación de estudio con series descritas en texto",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Sé que los gradientes localizan la señal. Pero ¿cómo se convierte un montón de ecos en una imagen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "En la consola, los nombres de las secuencias parecen no tener relación. Aun así, casi todas pertenecen a las mismas familias."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos paso a paso: ¿cómo recibe dirección cada eco y qué cambia de una familia de secuencias a otra?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Y mi pregunta es: ¿qué cambia cuando no hay pulso de 180°?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del eco a la imagen",
+        "body": "Un gradiente de selección de corte activo durante la RF elige el corte. Luego, la codificación de fase cambia en cada repetición y sus pasos fijan los píxeles en esa dirección. La codificación de frecuencia actúa durante la lectura del eco. Los datos llenan el espacio k: el centro gobierna el contraste y los bordes, el detalle fino. La transformada de Fourier forma la imagen. En espín-eco, pulsos de 90° y 180° revierten el desfase por campo no uniforme. En espín-eco rápido, varios pulsos de 180° generan un tren de ecos que llena varias líneas. En eco de gradiente, sin 180°, la señal es sensible a T2* y al metal.",
+        "keyPoints": [
+          "Corte, fase, frecuencia, espacio k, transformada: ese es el orden de adquisición.",
+          "La secuencia FLAIR se parece a T2, con tiempos muy largos y líquido cefalorraquídeo (LCR) oscuro.",
+          "Elegir la secuencia corresponde al protocolo del servicio, no al estudiante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la primera lección de esta unidad viste qué parte del decaimiento de señal puede revertirse. ¿Cuál es?",
+          "options": [
+            {
+              "label": "El decaimiento por interacciones entre núcleos cercanos",
+              "correct": false,
+              "feedback": "Esa es la parte de T2, que es aleatoria e irreversible. Repasa qué suma T2* sobre T2."
+            },
+            {
+              "label": "La recuperación longitudinal propia del tejido",
+              "correct": false,
+              "feedback": "La recuperación es T1, no una pérdida transversal que se revierta. Revisa la diferencia."
+            },
+            {
+              "label": "El desfase causado por un campo magnético no uniforme",
+              "correct": true,
+              "feedback": "Ese desfase puede revertirse, y es justo aquello sobre lo que actúa el pulso de 180° que verás hoy."
+            },
+            {
+              "label": "La creación de señal producida por el pulso de 90°",
+              "correct": false,
+              "feedback": "El pulso de 90° crea máxima señal transversal, no una pérdida. Repasa qué separa a T2 de T2*."
+            }
+          ],
+          "help": "Vuelve a la diferencia entre T2 y T2*.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para adquirir un corte según lo enseñado en esta lección.",
+          "items": [
+            "Gradiente de selección de corte durante el pulso de RF",
+            "Codificación de fase, cambiando en cada repetición",
+            "Codificación de frecuencia durante la lectura del eco",
+            "Llenado del espacio k",
+            "Transformada de Fourier, que forma la imagen"
+          ],
+          "feedbackCorrect": "Primero se selecciona el corte y luego la señal recibe direcciones espaciales. Los datos llenan el espacio k y la transformada forma la imagen.",
+          "feedbackIncorrect": "Al menos un paso se adelantó. No se guardan datos antes de leerlos, ni se forma la imagen antes de llenar el espacio k.",
+          "help": "Pregúntate de cada paso: ¿qué tuvo que ocurrir ya antes de él?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada familia de secuencias con su rasgo distintivo, según esta lección.",
+          "pairs": [
+            {
+              "left": "Espín-eco",
+              "right": "Pulso de 90° seguido de un pulso de 180°"
+            },
+            {
+              "left": "Espín-eco rápido",
+              "right": "Tren de ecos en que cada eco llena una línea del espacio k"
+            },
+            {
+              "left": "Eco de gradiente",
+              "right": "Sin pulso de 180°, con sensibilidad a T2*"
+            },
+            {
+              "left": "Secuencia FLAIR",
+              "right": "Tiempos muy largos, con LCR oscuro"
+            }
+          ],
+          "feedbackCorrect": "Lo que distingue cada familia es lo que ocurre entre el pulso y la lectura, y eso cambia lo que muestra la imagen.",
+          "feedbackIncorrect": "Al menos una familia recibió el rasgo de otra. Pregunta: ¿hay pulso de 180°? ¿Hay uno o varios?",
+          "help": "Empieza cada familia con una pregunta: ¿qué pasa con el pulso de 180°?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "cwru-rm-basico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la estación de estudio, un ejercicio muestra el espacio k de una serie didáctica. El programa conserva solo la región central y borra los bordes externos. Duda apuesta a que la imagen saldrá igual porque \"el centro guarda toda la señal\".",
+          "prompt": "¿Qué predices para la imagen del ejercicio?",
+          "options": [
+            {
+              "label": "Detalle fino más nítido, con pérdida del contraste",
+              "correct": false,
+              "feedback": "Aquí ambos papeles están invertidos. Los bordes guardan el detalle fino; repasa qué gobierna el centro."
+            },
+            {
+              "label": "Una imagen idéntica, pues los bordes no tienen datos",
+              "correct": false,
+              "feedback": "Los bordes sí tienen datos: gobiernan el detalle fino. Revisa qué aporta cada región."
+            },
+            {
+              "label": "Ninguna imagen, pues el centro no contiene señal",
+              "correct": false,
+              "feedback": "El centro contiene precisamente la información de contraste. Repasa qué queda al conservar solo el centro."
+            },
+            {
+              "label": "Contraste conservado, con pérdida de detalle fino",
+              "correct": true,
+              "feedback": "El centro gobierna el contraste y los bordes el detalle fino. Sin los bordes, el contraste sigue mientras cae la definición."
+            }
+          ],
+          "help": "Recuerda qué gobierna cada región del espacio k.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una pantalla de estudio simulada, la hoja de protocolo del caso pide espín-eco rápido T2, pero la serie cargada muestra eco de gradiente. Caio se alejó un momento. Duda sugiere cambiar la secuencia antes de que vuelva para ganar tiempo.",
+          "prompt": "¿Cuál es tu acción en este momento?",
+          "options": [
+            {
+              "label": "No cambiarla y mostrar la discrepancia al equipo",
+              "correct": true,
+              "feedback": "La hoja y la pantalla no coinciden. Resolverlo corresponde al equipo con base en tu descripción, no al estudiante."
+            },
+            {
+              "label": "Cambiar la secuencia, ya que la hoja es clara",
+              "correct": false,
+              "feedback": "Aunque la hoja sea clara, cambiar una serie no es tarea estudiantil, y puede haber un motivo que desconoces."
+            },
+            {
+              "label": "Ejecutar la serie cargada y comentarlo después",
+              "correct": false,
+              "feedback": "Ejecutar una serie que no coincide pospone el problema. Repasa: las discrepancias se informan antes de seguir."
+            },
+            {
+              "label": "Ajustar solo el TE para acercar la imagen a T2",
+              "correct": false,
+              "feedback": "Cambiar un parámetro para compensar también altera el protocolo. Revisa quién realiza los ajustes."
+            }
+          ],
+          "help": "¿Coinciden la hoja y la pantalla? ¿Quién responde cuando no?",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Ordenas la adquisición de un corte, explicas qué gobiernan el centro y los bordes del espacio k y distingues las familias por el pulso de 180°. Cuando la pantalla no coincide con el protocolo, lo describes al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Memorizar nombres de secuencias no te lleva lejos. Lo que se queda es la lógica de fondo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un ejercicio descrito se adquieren una serie de eco de gradiente y una de espín-eco cerca de un clip metálico. ¿Cuál tiende a mostrar mayor efecto del metal y por qué?",
+          "options": [
+            {
+              "label": "Espín-eco, porque emplea un pulso de 180°",
+              "correct": false,
+              "feedback": "El pulso de 180° revierte parte del desfase y ayuda a espín-eco. Repasa qué familia carece de ese pulso."
+            },
+            {
+              "label": "Espín-eco, porque el eco llega más tarde",
+              "correct": false,
+              "feedback": "El efecto del metal se vincula al desfase no revertido, no simplemente a un eco tardío. Revisa qué falta en una familia."
+            },
+            {
+              "label": "Eco de gradiente, porque su campo es más fuerte",
+              "correct": false,
+              "feedback": "Una secuencia no cambia la intensidad del campo magnético principal. Repasa qué distingue ambas familias."
+            },
+            {
+              "label": "Eco de gradiente, porque no tiene pulso de 180°",
+              "correct": true,
+              "feedback": "Sin pulso de 180° no se revierte el desfase por campo no uniforme, así que eco de gradiente es más sensible al metal."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "En una serie didáctica, ¿qué fija la cantidad de píxeles de la imagen en la dirección de fase?",
+          "options": [
+            {
+              "label": "La duración del pulso de 180°",
+              "correct": false,
+              "feedback": "El pulso de 180° revierte el desfase y no fija la cantidad de píxeles. Repasa qué cambia en cada repetición."
+            },
+            {
+              "label": "Los pasos de codificación de fase",
+              "correct": true,
+              "feedback": "Cada repetición usa un paso distinto de codificación de fase, y la cantidad de pasos fija los píxeles en esa dirección."
+            },
+            {
+              "label": "La frecuencia de Larmor del imán",
+              "correct": false,
+              "feedback": "La frecuencia de Larmor depende del campo y no fija el número de píxeles. Revisa el paso ligado a la dirección de fase."
+            },
+            {
+              "label": "El valor de relajación T2 del tejido",
+              "correct": false,
+              "feedback": "T2 es una propiedad del tejido y no fija el tamaño de matriz. Repasa qué controla la adquisición."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en espín-eco, el pulso de 180° revierte el desfase causado por...",
+          "item": {
+            "prompt": "¿Por qué espín-eco recupera parte de la señal que eco de gradiente pierde?",
+            "options": [
+              {
+                "label": "El pulso de 180° elimina toda la pérdida de señal por T2",
+                "correct": false,
+                "feedback": "El decaimiento T2 es aleatorio y no puede revertirse. Repasa qué parte del desfase deshace el pulso."
+              },
+              {
+                "label": "El pulso de 90° impide que los núcleos se desfasen",
+                "correct": false,
+                "feedback": "El pulso de 90° inclina la magnetización, pero no impide el desfase. Revisa el papel del otro pulso."
+              },
+              {
+                "label": "El pulso de 180° revierte efectos de un campo no uniforme",
+                "correct": true,
+                "feedback": "El pulso de 180° revierte el desfase por campo no uniforme y devuelve los núcleos en fase en el tiempo de eco."
+              },
+              {
+                "label": "El tren de ecos aumenta el campo magnético principal",
+                "correct": false,
+                "feedback": "El tren de ecos ahorra tiempo y no aumenta el campo principal. Repasa qué ocurre en el tiempo de eco."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero pregunta por qué espín-eco rápido suele durar menos que espín-eco convencional en el mismo ajuste. ¿Qué lo explica?",
+            "options": [
+              {
+                "label": "Cada repetición llena más de una línea del espacio k",
+                "correct": true,
+                "feedback": "En un tren de ecos, cada eco llena una línea distinta. Llenar varias líneas por repetición acorta el tiempo total."
+              },
+              {
+                "label": "Omite el pulso de 180° durante cada repetición",
+                "correct": false,
+                "feedback": "Es lo contrario: usa varios pulsos de 180°. Repasa qué forma un tren de ecos."
+              },
+              {
+                "label": "Aumenta la frecuencia de Larmor durante la serie",
+                "correct": false,
+                "feedback": "La frecuencia depende de la intensidad del campo y una secuencia no la cambia. Revisa de dónde sale el ahorro de tiempo."
+              },
+              {
+                "label": "Usa solo el centro del espacio k y descarta los bordes",
+                "correct": false,
+                "feedback": "Los bordes guardan el detalle fino y también se llenan. Repasa cómo se recogen las líneas."
+              }
+            ],
+            "sourceIds": [
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Diagrama de pulsos en tres líneas (RF, gradientes, eco) comparando espín-eco y eco de gradiente.",
+        "Cuadro del espacio k con el centro marcado como contraste y los bordes como detalle fino."
+      ]
+    },
+    {
+      "id": "s-rm-05",
+      "code": "S-RM.05",
+      "title": "Parámetros, contraste y tiempo",
+      "objective": "Hoy aprenderás a predecir, en un modelo, cómo afecta cada parámetro al contraste, la señal, el detalle y el tiempo.",
+      "competency": "Relacionar TR, TE, vóxel, matriz y promedios con contraste, señal, detalle y tiempo, dentro del protocolo aprobado.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Estación de estudio con tabla de relación de parámetros",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "La pregunta de hoy no es qué número elegir. Es: cuando sube un ajuste, ¿qué sube con él y qué baja?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Quiero una imagen con gran detalle, señal fuerte y exploración rápida. ¿Por qué no podemos tener las tres a la vez?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Si pudiéramos, nadie pasaría media hora dentro del equipo. El protocolo del servicio ya es un equilibrio entre esos compromisos."
+          },
+          {
+            "speaker": "lia",
+            "text": "Así que compara solo las relaciones. Los valores reales vienen del protocolo aprobado, y cambiarlos no es tarea del estudiante."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada ganancia tiene un costo",
+        "body": "Con todo igual: TR controla la ponderación en T1 y TE, la ponderación en T2. Un TR largo da más señal y tiempo; un TE corto da más señal. Un vóxel mayor, por corte grueso, campo de visión amplio o matriz menor, da más señal y menos detalle. Más promedios de señal dan más señal y tiempo. Un ancho de banda estrecho reduce el ruido. Más pasos de codificación de fase, con campo fijo, dan más detalle, más tiempo y menos señal. En el modelo simple, con un promedio, el tiempo es TR por pasos de fase. Son relaciones: los valores reales vienen del protocolo.",
+        "keyPoints": [
+          "Más señal suele costar tiempo de adquisición o detalle.",
+          "TR largo y TE largo ponderan en T2; TR corto y TE corto ponderan en T1.",
+          "La fórmula de tiempo vale solo para este modelo. Quien estudia no cambia parámetros."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de fundamentos viste el par de tiempos que produce ponderación en T1. ¿Cuál es?",
+          "options": [
+            {
+              "label": "TR corto y TE corto",
+              "correct": true,
+              "feedback": "Los tiempos cortos resaltan T1. Hoy verás cómo esos mismos tiempos influyen en la intensidad de señal y en la duración."
+            },
+            {
+              "label": "TR largo y TE largo",
+              "correct": false,
+              "feedback": "Esa combinación resalta T2. Repasa qué ocurre con la recuperación longitudinal durante un TR corto."
+            },
+            {
+              "label": "TR largo y TE corto",
+              "correct": false,
+              "feedback": "Esa no es la combinación de T1 enseñada, donde ambos tiempos son cortos. Revisa TR de nuevo."
+            },
+            {
+              "label": "TR corto y TE largo",
+              "correct": false,
+              "feedback": "Un TE largo añade ponderación en T2, así que esa mezcla no es la ponderación en T1 enseñada. Repasa ambos intervalos."
+            }
+          ],
+          "help": "Recuerda cómo se ve el líquido y los ejemplos de tiempos en espín-eco.",
+          "sourceIds": [
+            "cwru-rm-basico",
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Con campo de visión fijo y todo lo demás igual, en el modelo simple de tiempo, ¿qué predices si se duplican los pasos de fase?",
+          "options": [
+            {
+              "label": "El tiempo cae a la mitad y baja el detalle en fase",
+              "correct": false,
+              "feedback": "Esta opción invierte la relación. Más pasos implican más repeticiones; rehace TR por pasos de codificación de fase."
+            },
+            {
+              "label": "El tiempo no cambia y sube el detalle en fase",
+              "correct": false,
+              "feedback": "El detalle aumenta, pero no gratis: más pasos exigen más repeticiones. Repasa la fórmula del modelo."
+            },
+            {
+              "label": "El tiempo se duplica y sube el detalle en fase",
+              "correct": true,
+              "feedback": "El tiempo es TR por pasos en este modelo: duplicar pasos duplica el tiempo. A cambio, la dirección de fase gana detalle."
+            },
+            {
+              "label": "El tiempo se duplica y baja el detalle en fase",
+              "correct": false,
+              "feedback": "El cálculo de tiempo es correcto, pero el detalle no baja: con campo de visión fijo, más pasos dan detalle más fino."
+            }
+          ],
+          "help": "Escribe la fórmula del modelo y duplica uno de sus términos.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Con todo lo demás igual, asocia cada cambio con el efecto enseñado en esta lección.",
+          "pairs": [
+            {
+              "left": "Corte más grueso",
+              "right": "Más señal, con un vóxel más grande"
+            },
+            {
+              "left": "TE más largo",
+              "right": "Menos señal y más ponderación en T2"
+            },
+            {
+              "left": "Más promedios de señal",
+              "right": "Más señal, con una serie más larga"
+            },
+            {
+              "left": "Ancho de banda más estrecho",
+              "right": "Menos ruido durante la lectura"
+            }
+          ],
+          "feedbackCorrect": "Lees cada cambio por su ganancia y por su costo. Esa mirada ayuda a entender por qué los protocolos usan ciertos ajustes.",
+          "feedbackIncorrect": "Al menos un cambio recibió el efecto de otro. Repasa la lista de la lección un parámetro a la vez, con el resto igual.",
+          "help": "Mira un parámetro por vez: ¿cambia señal, tiempo o ruido?",
+          "sourceIds": [
+            "radiopaedia-snr",
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la pantalla simulada, la serie de la Sra. Iara se está alargando y ella pregunta por el intercomunicador cuánto falta. Duda ve en pantalla los promedios de señal y sugiere bajarlos para acabar antes. La profesional de imagen supervisora revisa otro monitor a tu lado.",
+          "prompt": "¿Cuál es tu acción en este momento?",
+          "options": [
+            {
+              "label": "Bajar los promedios, pues solo ahorra tiempo",
+              "correct": false,
+              "feedback": "Menos promedios también bajan la señal, y cambiar parámetros no es tarea estudiantil. Repasa el costo de ese ajuste."
+            },
+            {
+              "label": "Subir los promedios para compensar la espera",
+              "correct": false,
+              "feedback": "Más promedios alargan aún más la serie. Además, cambiar ajustes no te corresponde; revisa el sentido del cambio."
+            },
+            {
+              "label": "Detener la serie y pedirle a la Sra. Iara que baje",
+              "correct": false,
+              "feedback": "Detener una serie y bajar al paciente de la mesa no es decisión estudiantil. El equipo dirige; repasa a quién avisar."
+            },
+            {
+              "label": "Avisar a la profesional de imagen y no tocar la serie",
+              "correct": true,
+              "feedback": "La profesional de imagen sabe qué permite el protocolo. Tu papel es transmitir la consulta de la Sra. Iara sin tocar parámetros."
+            }
+          ],
+          "help": "¿Quién es responsable de los parámetros de la serie?",
+          "sourceIds": [
+            "radiopaedia-snr"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una tabla de estudio, las series A y B tienen igual matriz y espesor de corte, pero B tiene mayor campo de visión. Con todo lo demás igual, ¿qué esperas de B?",
+          "options": [
+            {
+              "label": "Menos señal y más detalle, en menos tiempo",
+              "correct": false,
+              "feedback": "Un campo de visión mayor agranda el vóxel, no al revés. Además, no entra en la fórmula de tiempo; repasa ambas reglas."
+            },
+            {
+              "label": "Más señal y menos detalle, en el mismo tiempo",
+              "correct": true,
+              "feedback": "Con igual matriz, un campo mayor agranda el vóxel: más señal y menos detalle. TR y pasos de fase no cambiaron, así que el tiempo sigue igual."
+            },
+            {
+              "label": "Más señal y más detalle, en el mismo tiempo",
+              "correct": false,
+              "feedback": "La señal sube, pero un vóxel mayor no aumenta el detalle. Toda ganancia tiene un costo; revisa esa relación."
+            },
+            {
+              "label": "Más señal y menos detalle, en más tiempo",
+              "correct": false,
+              "feedback": "Señal y detalle están bien, pero el tiempo es TR por pasos de fase y ninguno cambió. Revisa ese cálculo."
+            }
+          ],
+          "help": "Recorre tres comprobaciones: detalle, señal y tiempo.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm",
+            "radiopaedia-snr"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Predices, en un modelo, cómo afectan TR, TE, tamaño de vóxel, pasos de codificación de fase y promedios de señal al contraste, la señal, el detalle y el tiempo. Los valores reales siguen viniendo del protocolo aprobado y no los cambias.",
+        "line": {
+          "speaker": "lia",
+          "text": "Entender el compromiso te ayuda a describir un problema con claridad. Cambiar un parámetro sigue siendo del equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una tabla de estudio, TR aumenta y nada más cambia. ¿Qué ocurre con la señal y con el tiempo de la serie?",
+          "options": [
+            {
+              "label": "La señal baja y el tiempo también baja",
+              "correct": false,
+              "feedback": "Aquí ambas relaciones están invertidas. Repasa qué hace un TR más largo en la recuperación y en la fórmula de tiempo."
+            },
+            {
+              "label": "La señal sube y el tiempo baja",
+              "correct": false,
+              "feedback": "La señal es correcta, pero TR multiplica directamente en el tiempo de exploración. Rehace ese cálculo."
+            },
+            {
+              "label": "La señal sube y el tiempo también sube",
+              "correct": true,
+              "feedback": "Un TR más largo da más señal, y el tiempo crece con TR. Aquí la ganancia de señal se paga con duración de la serie."
+            },
+            {
+              "label": "La señal baja y el tiempo sube",
+              "correct": false,
+              "feedback": "El tiempo es correcto, pero un TR más largo no reduce la señal. Revisa esa relación."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-snr",
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "prompt": "Un protocolo de estudio compara dos series y la segunda usa un corte más fino, con todo lo demás igual. Según esta lección, ¿cuál es el compromiso?",
+          "options": [
+            {
+              "label": "Menos señal, con detalle más fino",
+              "correct": true,
+              "feedback": "Un corte más fino crea un vóxel más pequeño: el detalle mejora, mientras el vóxel menor recoge menos señal."
+            },
+            {
+              "label": "Más señal, con detalle más fino",
+              "correct": false,
+              "feedback": "El detalle mejora, pero no gratis: un vóxel más pequeño produce menos señal. Revisa ese costo."
+            },
+            {
+              "label": "Más señal, con menos detalle",
+              "correct": false,
+              "feedback": "Esta opción describe un corte más grueso, el sentido opuesto. Repasa qué hace un corte más fino al vóxel."
+            },
+            {
+              "label": "Menos señal, con menos detalle",
+              "correct": false,
+              "feedback": "La señal sí baja, pero un vóxel más pequeño no empeora el detalle. Revisa la segunda parte del compromiso."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-snr"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un corte más grueso implica un vóxel más grande y, con todo lo demás igual, más...",
+          "item": {
+            "prompt": "Una tabla de estudio compara dos espesores de corte, con todo lo demás igual. ¿Qué cambia en la serie de corte más grueso?",
+            "options": [
+              {
+                "label": "Menos señal, con un vóxel más pequeño",
+                "correct": false,
+                "feedback": "Ambas direcciones están invertidas: un corte más grueso agranda el vóxel. Repasa qué hace eso con la señal."
+              },
+              {
+                "label": "Más ruido, con un vóxel más grande",
+                "correct": false,
+                "feedback": "El vóxel sí se agranda, pero la ganancia está en la señal. Revisa el efecto sobre la relación señal-ruido."
+              },
+              {
+                "label": "La misma señal, con un vóxel igual",
+                "correct": false,
+                "feedback": "El espesor de corte es una dimensión del vóxel, así que el vóxel cambia. Repasa el efecto de un vóxel mayor."
+              },
+              {
+                "label": "Más señal, con un vóxel más grande",
+                "correct": true,
+                "feedback": "Un corte más grueso agranda el vóxel, y un vóxel más grande da más señal. Los valores reales siguen viniendo del protocolo."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-snr"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Al comparar dos series didácticas, solo el TE se acorta. ¿Qué debes esperar para la señal y la ponderación en T2?",
+            "options": [
+              {
+                "label": "Menos señal y más ponderación en T2",
+                "correct": false,
+                "feedback": "Esta opción describe un TE más largo. La pregunta consulta por un TE más corto; repasa ambas direcciones."
+              },
+              {
+                "label": "Más señal y menos ponderación en T2",
+                "correct": true,
+                "feedback": "Un TE más corto da más señal, y como el TE controla la ponderación en T2, esta disminuye."
+              },
+              {
+                "label": "Más señal y más ponderación en T2",
+                "correct": false,
+                "feedback": "La señal sube, pero una mayor ponderación en T2 exige un TE largo. Revisa ese segundo efecto."
+              },
+              {
+                "label": "Menos señal y menos ponderación en T2",
+                "correct": false,
+                "feedback": "La ponderación en T2 baja, pero un TE corto no reduce la señal. Revisa el primer efecto."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-snr",
+              "ridgway-2010-fisica-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Panel de flechas: cada parámetro con flechas hacia señal, detalle y tiempo, sin valores numéricos de protocolo.",
+        "Triángulo de señal, detalle y tiempo que muestra cómo ganar en un vértice cuesta en otro."
+      ]
+    },
+    {
+      "id": "s-rm-06",
+      "code": "S-RM.06",
+      "title": "Posicionamiento, bobinas y anatomía",
+      "objective": "Hoy aprenderás a revisar bobina, cables, almohadillas y comunicación en un maniquí y a señalar cualquier discrepancia.",
+      "competency": "Comprobar en simulación bobina, cables, aislamiento y comunicación, llevando discrepancias al equipo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Laboratorio de posicionamiento con maniquí y sin imán",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Aquí no hay imán, solo un maniquí y bobinas de práctica. En un servicio real, nada empieza hasta que el equipo revisa la evaluación previa."
+          },
+          {
+            "speaker": "duda",
+            "text": "Bobina de rodilla, de cabeza, de columna. ¿Por qué no usar una sola bobina grande para todo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "He visto imágenes pobres por una bobina demasiado lejos y pacientes sentir calor por un cable. Ambas cosas empiezan en el posicionamiento."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Probémoslo: ¿qué pasa con la señal a medida que la bobina se aleja?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cerca, aislado y comunicado",
+        "body": "La bobina receptora se coloca cerca del paciente porque la sensibilidad cae con la profundidad: para una bobina de bucle simple, el alcance típico es de 50 % a 75 % de su diámetro. Los cables van por el centro del túnel, sin bucles y sin tocar la piel. Las almohadillas secas no conductoras separan piernas, manos y muslos, y apartan la piel de la pared del túnel. Toda bobina dañada sale de servicio. El paciente tiene protección auditiva y el timbre de llamada en la mano. Todo cable de monitorización no verificado por el equipo cuenta como inseguro.",
+        "keyPoints": [
+          "Orden de esta lección: evaluación previa revisada por el equipo, integridad de la bobina, bobina cerca de la anatomía, cables, almohadillas con protección auditiva y timbre.",
+          "El contacto piel con piel, el sudor y las toallas húmedas pueden cerrar una trayectoria conductora.",
+          "Todo lo que no coincida pasa al equipo, sin improvisar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección de barreras de esta unidad, surge una duda sobre un implante durante la preparación. ¿Cuál es tu primera acción?",
+          "options": [
+            {
+              "label": "Terminar la preparación y avisar al equipo después",
+              "correct": false,
+              "feedback": "Avisar después deja a la persona avanzando hacia la sala con una duda abierta. Repasa el primer paso de la lista."
+            },
+            {
+              "label": "Detenerte y mantener a la persona fuera de la sala",
+              "correct": true,
+              "feedback": "Detenerte y mantener fuera a la persona va primero. Esa regla rige en cada etapa del posicionamiento."
+            },
+            {
+              "label": "Buscar el modelo del implante en la tarjeta del implante",
+              "correct": false,
+              "feedback": "Leer y juzgar la tarjeta no es tu tarea. Revisa cuál es tu primera acción cuando surge una duda."
+            },
+            {
+              "label": "Hacer pasar primero a la persona por el detector de metales",
+              "correct": false,
+              "feedback": "Un detector tiene límites y no puede evaluar un implante. Repasa qué va antes de cualquier equipo de detección."
+            }
+          ],
+          "help": "¿Dónde permanece la persona mientras exista cualquier duda?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada elemento de verificación con la precaución enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Cable de bobina",
+              "right": "Va por el centro del túnel, sin bucles y sin tocar la piel"
+            },
+            {
+              "left": "Almohadillas",
+              "right": "Permanecen secas y no conductoras entre superficies de piel"
+            },
+            {
+              "left": "Timbre de llamada",
+              "right": "Permanece en la mano para avisar molestias al instante"
+            },
+            {
+              "left": "Bobina dañada",
+              "right": "Sale de servicio hasta ser reparada"
+            }
+          ],
+          "feedbackCorrect": "Cada paso corta una vía de quemadura o asegura que llegue una alerta. Eso es lo que verificas en el maniquí.",
+          "feedbackIncorrect": "Al menos una precaución cayó en el elemento incorrecto. Recuerda: qué va por el centro, qué separa piel, qué avisa y qué sale de servicio.",
+          "help": "Pregúntate de cada elemento: ¿conduce, aísla, alerta o presenta daño?",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena la verificación de posicionamiento en el maniquí según esta lección.",
+          "items": [
+            "Confirmar que el equipo revisó la evaluación previa",
+            "Verificar la integridad de la bobina y los cables",
+            "Colocar la bobina cerca de la región anatómica",
+            "Pasar los cables por el centro, sin bucles ni contacto",
+            "Colocar almohadillas, protección auditiva y timbre"
+          ],
+          "feedbackCorrect": "La seguridad abre la verificación, y la integridad va antes de usar una bobina. Almohadillas y comunicación completan la preparación.",
+          "feedbackIncorrect": "Al menos un paso se adelantó. Nada comienza sin la evaluación previa revisada, ni se usa una bobina dañada.",
+          "help": "¿Qué debe quedar confirmado antes siquiera de tocar la bobina?",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "acr-manual-mr-safety-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la mesa de posicionamiento notas que la cubierta de un cable de bobina de práctica está agrietada y deja ver alambre pelado. El guion indica que el siguiente paciente simulado espera. Duda sugiere envolverlo con cinta aislante para no atrasar la práctica.",
+          "prompt": "¿Qué haces con esta bobina?",
+          "options": [
+            {
+              "label": "Envolverla con cinta y seguir, pues la grieta es pequeña",
+              "correct": false,
+              "feedback": "Una bobina o aislamiento dañado sale de servicio hasta repararse, y la cinta no lo arregla. Repasa la regla de la lección."
+            },
+            {
+              "label": "Usar la bobina manteniendo el cable lejos del paciente",
+              "correct": false,
+              "feedback": "Alejar el cable no repara el daño. El equipo dañado queda fuera de servicio; revisa la regla."
+            },
+            {
+              "label": "Cambiarla por otra bobina sin avisar a nadie",
+              "correct": false,
+              "feedback": "Cambiarla en silencio deja la bobina dañada esperando a la siguiente persona, y elegir bobinas no es tu papel."
+            },
+            {
+              "label": "Retirarla de servicio y describir el daño ahora",
+              "correct": true,
+              "feedback": "El equipo dañado sale de servicio hasta repararse. Informar el daño al equipo evita que otra persona la tome."
+            }
+          ],
+          "help": "¿Este riesgo afecta solo a tu práctica o a quien tome la bobina después?",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una práctica con una compañera haciendo de paciente, ella dice estar más cómoda con las piernas juntas y las manos apoyadas en los muslos. El laboratorio está caluroso y comenta que suda. Aún no se colocaron almohadillas.",
+          "prompt": "¿Cómo manejas este paso en la práctica?",
+          "options": [
+            {
+              "label": "Lo permites, mientras permanezca quieta durante la serie",
+              "correct": false,
+              "feedback": "Quedarse quieta no rompe el contacto piel con piel, que puede cerrar un bucle conductor y calentarse. Repasa qué separa piernas y manos."
+            },
+            {
+              "label": "Colocas una toalla húmeda entre piernas y bajo las manos",
+              "correct": false,
+              "feedback": "Una toalla húmeda puede formar una trayectoria conductora. La lección enseña otra barrera; revisa en qué estado debe estar."
+            },
+            {
+              "label": "Explicas el riesgo y pides almohadillas secas al equipo",
+              "correct": true,
+              "feedback": "El contacto de piel y el sudor favorecen el calentamiento. Las almohadillas secas no conductoras separan superficies con el equipo."
+            },
+            {
+              "label": "Lo permites, porque el contacto de piel no conduce RF",
+              "correct": false,
+              "feedback": "El contacto piel con piel puede formar un bucle conductor: es una causa documentada de quemaduras. Repasa el mecanismo."
+            }
+          ],
+          "help": "Busca cada punto donde la piel toca otra superficie de piel.",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Explicas por qué la bobina va cerca de la región, revisas cables, almohadillas y comunicación en orden y sabes qué hacer con equipo dañado. Todo lo que no coincida lo describes al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Dos minutos de revisión cuidadosa del posicionamiento pueden salvar una serie entera y a veces evitar una quemadura."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un diagrama, una bobina receptora de bucle simple tiene 20 cm de diámetro. Según el rango de esta lección, ¿qué profundidad alcanza típicamente? Vale solo en este modelo.",
+          "options": [
+            {
+              "label": "Unos 2 a 4 cm",
+              "correct": false,
+              "feedback": "Eso queda muy por debajo del rango. Calcula 50 % y 75 % de 20 cm y compara."
+            },
+            {
+              "label": "Unos 10 a 15 cm",
+              "correct": true,
+              "feedback": "El 50 % al 75 % de 20 cm son 10 a 15 cm. Más allá de esa profundidad, la sensibilidad ya cayó de forma marcada."
+            },
+            {
+              "label": "Unos 20 a 40 cm",
+              "correct": false,
+              "feedback": "Eso supera el propio diámetro de la bobina, mientras el rango de la lección queda por debajo. Rehace el cálculo."
+            },
+            {
+              "label": "Unos 5 a 7 cm",
+              "correct": false,
+              "feedback": "Eso es alrededor de 25 % a 35 % del diámetro, por debajo del rango de la lección. Recalcula con 50 % y 75 %."
+            }
+          ],
+          "sourceIds": [
+            "mriquestions-bobinas-recepcao"
+          ]
+        },
+        {
+          "prompt": "Durante la práctica, el timbre de llamada quedó a un lado de la compañera que hace de paciente y no alcanza a tomarlo con la mano. ¿Qué coincide con esta lección?",
+          "options": [
+            {
+              "label": "Decir que el intercomunicador solo ya es suficiente",
+              "correct": false,
+              "feedback": "La comunicación requiere el timbre al alcance: quien sienta molestia debe poder avisar al equipo. Repasa este punto."
+            },
+            {
+              "label": "Dejarlo ahí para que no mueva el brazo",
+              "correct": false,
+              "feedback": "Quedarse quieta importa, pero nunca a costa de perder el medio para avisar calor o molestia. Revisa de nuevo."
+            },
+            {
+              "label": "Sujetar el timbre de llamada en la bata del paciente",
+              "correct": false,
+              "feedback": "Sujeto a la bata, el timbre sigue fuera de su mano. Debe poder presionarlo; repasa la lección."
+            },
+            {
+              "label": "Devolver el timbre a su mano y avisar al equipo",
+              "correct": true,
+              "feedback": "Mantener el timbre de llamada en la mano asegura que pueda alertar por calor o molestia, y el equipo conoce el ajuste."
+            }
+          ],
+          "sourceIds": [
+            "baker-2024-queimaduras-rf"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuanto más profunda queda la anatomía respecto de la bobina, más la sensibilidad...",
+          "item": {
+            "prompt": "¿Por qué en un ejercicio de rodilla la bobina se coloca pegada a la rodilla y no más lejos?",
+            "options": [
+              {
+                "label": "La sensibilidad cae al aumentar la distancia a la bobina",
+                "correct": true,
+                "feedback": "La sensibilidad disminuye al crecer la distancia. Colocar la bobina cerca de la anatomía capta más señal."
+              },
+              {
+                "label": "El campo magnético principal existe solo junto a la bobina",
+                "correct": false,
+                "feedback": "El campo principal proviene del imán, no de la bobina receptora. Repasa qué hace una bobina receptora."
+              },
+              {
+                "label": "La bobina necesita calentarse para detectar señal",
+                "correct": false,
+                "feedback": "El calor no participa en detectar señal, y el calentamiento es un riesgo que se evita. Revisa el motivo."
+              },
+              {
+                "label": "El ruido de gradientes sube al aumentar la distancia",
+                "correct": false,
+                "feedback": "El ruido de gradientes es acústico y no explica por qué las bobinas van cerca. Repasa el vínculo con la señal."
+              }
+            ],
+            "sourceIds": [
+              "mriquestions-bobinas-recepcao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante la práctica aparece un cable de monitorización sin etiqueta de compatibilidad en RM. ¿Cómo debe tratarse?",
+            "options": [
+              {
+                "label": "Como seguro, siempre que no forme ningún bucle",
+                "correct": false,
+                "feedback": "Evitar bucles es una precaución aparte y no identifica el cable. Repasa cómo se trata el material sin verificar."
+              },
+              {
+                "label": "Como seguro, si pasa por el centro del túnel",
+                "correct": false,
+                "feedback": "El tendido reduce riesgo, pero no hace compatible un cable no verificado. Revisa la regla de partida."
+              },
+              {
+                "label": "Como inseguro, hasta que el equipo lo verifique",
+                "correct": true,
+                "feedback": "El material de monitorización se trata como inseguro hasta ser verificado. Verificarlo corresponde al equipo."
+              },
+              {
+                "label": "Como condicional, dentro de cualquier equipo de RM",
+                "correct": false,
+                "feedback": "Condicional exige condiciones conocidas y escritas, que aquí faltan. Repasa la regla para material desconocido."
+              }
+            ],
+            "sourceIds": [
+              "baker-2024-queimaduras-rf",
+              "fda-rm-beneficios-riscos"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Maniquí visto desde arriba con los puntos de contacto piel con piel y las almohadillas marcados.",
+        "Curva de sensibilidad de una bobina de bucle simple según la profundidad, con la franja de 50 % a 75 % del diámetro."
+      ]
+    },
+    {
+      "id": "s-rm-07",
+      "code": "S-RM.07",
+      "title": "Artefactos: leer la marca y avisar",
+      "objective": "Hoy aprenderás a describir la marca de un artefacto, relacionarla con una causa probable y avisar al equipo.",
+      "competency": "Reconocer por descripción artefactos comunes y tratar una marca inesperada como posible alerta de seguridad.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Estación de estudio con imágenes descritas en texto",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Apareció un hueco negro en una serie de hombro. Antes de cualquier teoría, mi primera pregunta es: ¿qué había justo ahí?"
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Un artefacto no es solo un fallo de imagen? Se repite la serie y listo, ¿no?"
+          },
+          {
+            "speaker": "lia",
+            "text": "La imagen te dice algo sobre la adquisición. Y a veces sobre la seguridad de la persona en la mesa."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Empecemos por lo más claro: ¿qué marca ves y dónde está?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "La marca apunta a la causa",
+        "body": "El movimiento causa artefacto fantasma y borrosidad. El solapamiento (aliasing) pliega anatomía fuera del campo de visión sobre el borde opuesto. El metal produce vacío de señal y distorsión, peor en eco de gradiente que en espín-eco con TE corto. El desplazamiento químico crea bandas claras u oscuras en la interfaz grasa-agua. El artefacto de truncamiento genera líneas alternadas en bordes de alto contraste. El pico de ruido crea un patrón cuadriculado ligado a la estática de ropa y mantas. Una marca inesperada puede indicar cuerpo extraño, material conductor o fallo de bobina. Orden: describe la marca, ubícala, compárala con lo esperado y avisa al equipo.",
+        "keyPoints": [
+          "Una marca inesperada es asunto de seguridad hasta que el equipo diga lo contrario.",
+          "Un artefacto puede imitar una lesión. Interpretar imágenes corresponde al equipo médico.",
+          "Decidir repetir una serie no es decisión del estudiante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección de secuencias de esta unidad, ¿qué familia de secuencias es más sensible al metal?",
+          "options": [
+            {
+              "label": "Espín-eco rápido, con su tren de ecos",
+              "correct": false,
+              "feedback": "Espín-eco rápido usa varios pulsos de 180°. Repasa qué familia no usa ninguno."
+            },
+            {
+              "label": "Espín-eco convencional, con pulsos de 90° y 180°",
+              "correct": false,
+              "feedback": "Espín-eco incluye un pulso de 180° que revierte parte del desfase. Revisa qué familia carece de él."
+            },
+            {
+              "label": "La secuencia FLAIR, con tiempos muy largos",
+              "correct": false,
+              "feedback": "Lo enseñado sobre FLAIR en esta unidad fue el LCR oscuro, no esa sensibilidad al metal. Repasa la falta de 180°."
+            },
+            {
+              "label": "Eco de gradiente, sin pulso de 180°",
+              "correct": true,
+              "feedback": "Sin pulso de 180° no se revierte el desfase por campo no uniforme. Hoy verás la marca que deja."
+            }
+          ],
+          "help": "Piensa en qué familia no revierte el desfase por campo no uniforme.",
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada artefacto con la marca que deja, según esta lección.",
+          "pairs": [
+            {
+              "left": "Solapamiento (aliasing)",
+              "right": "Anatomía fuera del campo de visión aparece en el borde opuesto"
+            },
+            {
+              "left": "Desplazamiento químico",
+              "right": "Bandas en la interfaz entre grasa y agua"
+            },
+            {
+              "left": "Artefacto de truncamiento",
+              "right": "Líneas alternadas junto a un borde de alto contraste"
+            },
+            {
+              "left": "Pico de ruido",
+              "right": "Patrón cuadriculado sobre toda la imagen"
+            }
+          ],
+          "feedbackCorrect": "Asociaste nombre y marca. Esa descripción, no solo la etiqueta, ayuda al equipo a entender qué ocurrió.",
+          "feedbackIncorrect": "Al menos una marca quedó en el artefacto incorrecto. Revisa una marca por vez y pregunta dónde aparece en la imagen.",
+          "help": "Mira dónde aparece la marca: borde, interfaz, límite o toda la imagen.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Detectas una marca en una serie descrita. Ordena tu respuesta según esta lección.",
+          "items": [
+            "Describir la marca",
+            "Ubicar dónde aparece en la imagen",
+            "Compararla con lo esperado para la serie",
+            "Avisar al equipo responsable"
+          ],
+          "feedbackCorrect": "Describir y ubicar antes de explicar evita saltar a conclusiones, y el equipo recibe lo que realmente viste.",
+          "feedbackIncorrect": "Al menos un paso se adelantó. Primero qué ves y dónde; luego la comparación; avisar al equipo cierra la secuencia.",
+          "help": "¿Qué datos necesitas tener a mano para dar un aviso claro?",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En simulación, el guion describe una serie de rodilla del Sr. Otavio con vacío de señal y distorsión en el muslo, lejos de la articulación. Su formulario dice \"sin metal\". Sigue en la mesa y la siguiente serie ya está lista en pantalla.",
+          "prompt": "¿Qué haces en este momento?",
+          "options": [
+            {
+              "label": "Iniciar la serie siguiente y anotar \"artefacto\" en el formulario",
+              "correct": false,
+              "feedback": "Seguir deja un posible metal sin evaluar mientras el paciente permanece en el campo. Repasa marcas inesperadas."
+            },
+            {
+              "label": "Avisar al equipo ahora y detener la serie siguiente",
+              "correct": true,
+              "feedback": "Una marca metálica donde el formulario dice \"sin metal\" es una alerta de seguridad. El equipo debe saberlo ya, con el paciente aún en la mesa."
+            },
+            {
+              "label": "Repetir la serie, pues seguro se movió durante ella",
+              "correct": false,
+              "feedback": "El movimiento causa artefacto fantasma y borrosidad, no vacío de señal con distorsión. Repetir tampoco es decisión estudiantil."
+            },
+            {
+              "label": "Preguntarle por metal y corregir el formulario tú mismo",
+              "correct": false,
+              "feedback": "Editar el registro por tu cuenta no es tarea estudiantil, y el equipo queda sin enterarse. Revisa la acción correcta."
+            }
+          ],
+          "help": "¿Cuentan la misma historia la marca en la imagen y el formulario?",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm",
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una serie pélvica didáctica, una banda oscura perfila parte de la vejiga urinaria en el límite entre grasa y líquido. ¿Qué artefacto vincula esta lección a esa marca?",
+          "options": [
+            {
+              "label": "Solapamiento, por anatomía fuera del campo de visión",
+              "correct": false,
+              "feedback": "El solapamiento pliega anatomía externa en el borde opuesto. Aquí la marca sigue una interfaz; repasa ese detalle."
+            },
+            {
+              "label": "Truncamiento, por un borde brusco de alto contraste",
+              "correct": false,
+              "feedback": "El truncamiento crea varias líneas alternadas, no una sola banda en la interfaz con grasa. Revisa la descripción."
+            },
+            {
+              "label": "Desplazamiento químico, por grasa junto al agua",
+              "correct": true,
+              "feedback": "Las bandas claras u oscuras en la interfaz grasa-agua son la marca del desplazamiento químico, y la vejiga es un ejemplo clásico."
+            },
+            {
+              "label": "Pico de ruido, por electricidad estática en la ropa",
+              "correct": false,
+              "feedback": "El pico de ruido crea un patrón cuadriculado en toda la imagen. Aquí la marca es distinta; repasa las interfaces."
+            }
+          ],
+          "help": "Fíjate qué dos tejidos quedan pegados uno al otro en esa zona.",
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Describes la marca de cada artefacto, la vinculas con una causa probable y sabes que una marca inesperada puede ser un riesgo de seguridad. Interpretar imágenes y decidir repeticiones siguen siendo del equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Un buen aviso dice qué, dónde y desde cuándo. El equipo maneja el resto contigo ahí mismo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una serie descrita de hombro, una parte del cuerpo que no debía aparecer surge en el borde opuesto. ¿Qué causa vincula esta lección a esa marca?",
+          "options": [
+            {
+              "label": "Anatomía fuera del campo de visión",
+              "correct": true,
+              "feedback": "Solapamiento (aliasing): la anatomía que queda fuera del campo de visión se pliega sobre el borde opuesto de la imagen."
+            },
+            {
+              "label": "Metal cerca de la región explorada",
+              "correct": false,
+              "feedback": "El metal produce vacío de señal y distorsión, no anatomía repetida en el borde opuesto. Repasa la marca de cada causa."
+            },
+            {
+              "label": "Estática proveniente de ropa o mantas",
+              "correct": false,
+              "feedback": "La estática se vincula a un patrón cuadriculado. Revisa qué artefacto trae anatomía externa al borde opuesto."
+            },
+            {
+              "label": "Una interfaz entre grasa y agua",
+              "correct": false,
+              "feedback": "Esa interfaz produce bandas claras u oscuras, no una parte del cuerpo repetida. Repasa la descripción."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        },
+        {
+          "prompt": "Un compañero ve líneas alternadas junto a la médula espinal en una serie descrita y dice: \"Parece una lesión; lo anotaré en la historia clínica\". ¿Cuál es la acción correcta?",
+          "options": [
+            {
+              "label": "Anotar en la historia clínica que existe una lesión medular",
+              "correct": false,
+              "feedback": "Llamarlo lesión es interpretar la imagen, y la marca puede ser solo un artefacto. Eso no es papel estudiantil."
+            },
+            {
+              "label": "Decirle al paciente que el estudio halló algo anormal",
+              "correct": false,
+              "feedback": "Comunicar eso al paciente sale del papel estudiantil y puede generar temor innecesario."
+            },
+            {
+              "label": "Describir la marca al equipo sin interpretarla",
+              "correct": true,
+              "feedback": "Las líneas alternadas en bordes pueden ser truncamiento e imitar una lesión. Tú describes y el equipo médico interpreta."
+            },
+            {
+              "label": "Borrar la serie para evitar confusiones más adelante",
+              "correct": false,
+              "feedback": "Borrar datos no resuelve nada y quita lo que el equipo necesita revisar. Repasa los pasos de esta lección."
+            }
+          ],
+          "sourceIds": [
+            "krupa-2015-artefatos-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el metal suele dejar un vacío de señal y...",
+          "item": {
+            "prompt": "¿Qué descripción coincide con la marca de metal en una serie didáctica?",
+            "options": [
+              {
+                "label": "Un patrón cuadriculado en toda la imagen",
+                "correct": false,
+                "feedback": "Ese patrón se vincula con pico de ruido y estática. Repasa la marca del metal, que incluye vacío de señal."
+              },
+              {
+                "label": "Un vacío de señal con distorsión alrededor",
+                "correct": true,
+                "feedback": "El metal anula la señal y distorsiona el área vecina, y la marca suele ser mayor en eco de gradiente."
+              },
+              {
+                "label": "Bandas que aparecen solo en interfaces grasas",
+                "correct": false,
+                "feedback": "Las bandas en interfaces grasa-agua son desplazamiento químico. Revisa de nuevo la marca del metal."
+              },
+              {
+                "label": "Anatomía repetida a lo largo del borde opuesto",
+                "correct": false,
+                "feedback": "Eso es solapamiento, ligado al campo de visión. Repasa qué le hace el metal a la señal."
+              }
+            ],
+            "sourceIds": [
+              "krupa-2015-artefatos-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un turno de mañana, dos series descritas muestran un patrón cuadriculado en toda la imagen. ¿Qué causa vincula esta lección a esa marca?",
+            "options": [
+              {
+                "label": "Anatomía fuera del campo de visión",
+                "correct": false,
+                "feedback": "La anatomía fuera del campo causa solapamiento en el borde opuesto, no un patrón cuadriculado. Repasa la marca."
+              },
+              {
+                "label": "Metal dentro del bolsillo del paciente",
+                "correct": false,
+                "feedback": "El metal causa vacío de señal y distorsión, no un patrón cuadriculado. Revisa la causa."
+              },
+              {
+                "label": "Movimiento del paciente en la mesa",
+                "correct": false,
+                "feedback": "El movimiento causa artefacto fantasma y borrosidad. Aquí la marca es distinta; repasa pico de ruido."
+              },
+              {
+                "label": "Estática proveniente de ropa o mantas",
+                "correct": true,
+                "feedback": "El patrón cuadriculado se vincula con pico de ruido por estática en ropa o mantas. Informa lo visto al equipo."
+              }
+            ],
+            "sourceIds": [
+              "krupa-2015-artefatos-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuadro con la marca esquemática de cada artefacto en dibujo didáctico, sin imagen real.",
+        "Tarjeta de aviso: qué vi, dónde, comparado con qué, a quién avisé."
+      ]
+    },
+    {
+      "id": "s-rm-08",
+      "code": "S-RM.08",
+      "title": "Caso integrador seguro",
+      "objective": "Hoy aprenderás a recorrer un caso simulado poniendo la seguridad primero y deteniéndote ante cada duda.",
+      "competency": "Integrar seguridad, física, parámetros, posicionamiento y artefactos en un caso simulado, siempre con el equipo.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Servicio de RM simulado con guía de caso de estudio",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Anselmo",
+            "text": "Vengo por mi RM de rodilla. Me dijeron que es rápida, y ya respondí todas estas preguntas la vez pasada."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Hoy juntamos todo? ¿Física, bobina, parámetros, artefactos?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Sí, y el caso empieza antes de cualquier puerta. Aquí, la seguridad va antes de toda entrada simulada."
+          },
+          {
+            "speaker": "caio",
+            "text": "Y aquí puedes hacer pausa todas las veces que haga falta. De hecho, debes hacerlo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Seguridad primero, todo lo demás después",
+        "body": "En este caso, el orden es: evaluación previa de hoy revisada por el equipo; mantener fuera a la persona ante cualquier duda; bobina, cables, almohadillas, protección auditiva y timbre de llamada; series según protocolo; marca inesperada o queja informada al equipo. Toma en serio toda queja de calor durante una serie: infórmala al instante y nunca la minimices. En una emergencia en Zona IV, si la condición lo permite, el equipo traslada al paciente a un lugar magnéticamente seguro; tu papel es llamar al equipo y seguir el plan. Quien estudia no autoriza implantes, no elige exámenes ni secuencias, no decide sobre contraste ni dirige emergencias.",
+        "keyPoints": [
+          "Toda duda tiene la misma respuesta: detenerte, mantener fuera a la persona, describir y llamar al equipo.",
+          "Un examen anterior no autoriza el examen de hoy.",
+          "Esta unidad no acredita operación real."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección de barreras de esta unidad, un paciente muestra una tarjeta de implante con etiqueta \"MR Conditional\". ¿Quién evalúa el caso?",
+          "options": [
+            {
+              "label": "El equipo responsable, con el paciente afuera",
+              "correct": true,
+              "feedback": "\"MR Conditional\" enumera condiciones específicas y verificarlas corresponde al equipo. Hasta entonces, el paciente queda fuera."
+            },
+            {
+              "label": "El estudiante, si las condiciones parecen simples",
+              "correct": false,
+              "feedback": "Evaluar un implante nunca es papel estudiantil, sin importar cuán simple parezca la tarjeta. Repasa esa regla."
+            },
+            {
+              "label": "El paciente, que conoce su propio implante",
+              "correct": false,
+              "feedback": "El relato del paciente es información valiosa, no una evaluación. Revisa quién es responsable de evaluarlo."
+            },
+            {
+              "label": "El detector de metales, al cruzar la puerta",
+              "correct": false,
+              "feedback": "Un detector no puede leer condiciones ni evaluar un implante. Repasa el límite de esa barrera."
+            }
+          ],
+          "help": "¿Quién puede cotejar las condiciones de la tarjeta con el equipo?",
+          "sourceIds": [
+            "fda-rm-beneficios-riscos",
+            "shah-aran-2023-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el flujo del caso según lo enseñado en esta lección.",
+          "items": [
+            "Evaluación previa de hoy revisada por el equipo",
+            "Mantener fuera a la persona mientras haya alguna duda",
+            "Bobina, cables, almohadillas, protección auditiva y timbre",
+            "Series adquiridas según el protocolo del servicio",
+            "Marca inesperada o queja informada al equipo"
+          ],
+          "feedbackCorrect": "La seguridad abre el flujo y regresa al cierre. Todo lo que notes durante la serie también va directo al equipo.",
+          "feedbackIncorrect": "Al menos un paso se adelantó a la seguridad. Ninguna bobina ni serie comienza sin la evaluación previa de hoy revisada.",
+          "help": "Empieza por lo que debe quedar resuelto antes de cruzar cualquier puerta.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "baker-2024-queimaduras-rf"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En el formulario de hoy, el Sr. Anselmo marca \"no\" en implantes. Mientras se quita el reloj, comenta que el mes pasado \"me pusieron un estimulador en la espalda para el dolor\". Duda recuerda que tiene un estudio previo en el sistema y dice que eso despeja la duda.",
+          "prompt": "¿Cuál es tu acción en este momento?",
+          "options": [
+            {
+              "label": "Usar el examen previo como prueba de que es seguro",
+              "correct": false,
+              "feedback": "Un examen previo no evalúa el dispositivo que acaba de mencionar hoy. Repasa qué hacer ante una duda."
+            },
+            {
+              "label": "Preguntar la marca del equipo y comprobar condiciones",
+              "correct": false,
+              "feedback": "Pedir la marca para juzgar por tu cuenta es evaluar un implante, lo cual no es tu papel. Revisa a quién avisar."
+            },
+            {
+              "label": "Mantenerlo fuera e informar sus palabras al equipo",
+              "correct": true,
+              "feedback": "Su comentario contradice el formulario y apunta a un posible implante. Queda fuera y el equipo recibe el relato completo."
+            },
+            {
+              "label": "Pasar al detector y avisar al equipo solo si suena",
+              "correct": false,
+              "feedback": "El detector no evalúa implantes y va después de la entrevista. Repasa: su comentario solo basta para detenerse."
+            }
+          ],
+          "help": "Compara lo que marcó en el formulario con lo que acaba de decir.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En otra parte del guion, el equipo realiza una serie a la Sra. Rosa tras autorizarla. Por el intercomunicador, la Sra. Rosa dice: \"Me está empezando a dar calor en la pierna, aunque seguro es normal, ¿no?\". Tú escuchas y la profesional de imagen está a dos pasos.",
+          "prompt": "¿Qué haces en este momento?",
+          "options": [
+            {
+              "label": "Avisar ya a la profesional con las palabras de la Sra. Rosa",
+              "correct": true,
+              "feedback": "Una queja de calor puede señalar una quemadura en curso. Pasar sus palabras exactas permite actuar de inmediato."
+            },
+            {
+              "label": "Decirle que es normal y pedirle que se quede quieta",
+              "correct": false,
+              "feedback": "Minimizar la queja es justo el error señalado en la literatura: advertencias ignoradas. Repasa qué corresponde."
+            },
+            {
+              "label": "Esperar a que acabe la serie para guardar la imagen",
+              "correct": false,
+              "feedback": "Esperar mantiene la exposición mientras su pierna se calienta. Una imagen puede repetirse; una quemadura, no."
+            },
+            {
+              "label": "Entrar solo en la sala del imán a revisar su pierna",
+              "correct": false,
+              "feedback": "Entrar por tu cuenta pasa por alto al equipo y arriesga tu seguridad. Revisa quién conduce la serie."
+            }
+          ],
+          "help": "Piensa en qué le ocurre a la paciente mientras la serie sigue corriendo.",
+          "sourceIds": [
+            "baker-2024-queimaduras-rf",
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En un simulacro del plan de emergencia, el guion dice que el paciente en la mesa dejó de responder. El equipo ya fue llamado y viene en camino. Un compañero de otra unidad corre a la puerta de la sala del imán con una camilla común y un cilindro de oxígeno común, y te pide abrir.",
+          "prompt": "¿Qué haces en el simulacro?",
+          "options": [
+            {
+              "label": "Abrir la puerta, pues el campo ya no importa ahora",
+              "correct": false,
+              "feedback": "El campo magnético sigue activo en una emergencia, y camillas o cilindros comunes pueden volverse proyectiles. Repasa qué queda fuera."
+            },
+            {
+              "label": "Entrar solo y empezar a mover tú mismo al paciente",
+              "correct": false,
+              "feedback": "La evacuación corresponde a personal capacitado según el plan del servicio. Dirigirla solo no es tu papel."
+            },
+            {
+              "label": "Pulsar el botón de quench para que entre el material",
+              "correct": false,
+              "feedback": "Activar el quench no es decisión estudiantil: sigue el plan del servicio y pide apoyo al equipo. Revisa tu papel."
+            },
+            {
+              "label": "Dejar el material afuera y seguir el plan del equipo",
+              "correct": true,
+              "feedback": "El material común queda fuera de Zona IV. El equipo traslada al paciente a un lugar magnéticamente seguro según el plan."
+            }
+          ],
+          "help": "Piensa en qué trae el compañero y en dónde está el paciente.",
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos",
+            "harvard-cbs-emergencias-rm"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Recorres un caso simulado con la seguridad primero y sabes cuándo hacer pausa. Esta unidad no acredita operación real ni autoriza implantes: en la práctica clínica supervisada y en el servicio, el equipo dirige.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber cuándo detenerte también es una destreza técnica. Lleva eso a tu práctica clínica supervisada."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El Sr. Anselmo pregunta si su examen necesitará contraste y comenta que tiene un \"problema de riñón\". ¿Qué haces?",
+          "options": [
+            {
+              "label": "Decir que el contraste de RM es siempre seguro",
+              "correct": false,
+              "feedback": "El contraste también conlleva riesgos, y afirmar eso no es tu papel. Repasa cómo manejar su dato de enfermedad renal."
+            },
+            {
+              "label": "Decir que no puede recibir contraste con problema renal",
+              "correct": false,
+              "feedback": "Decir que no puede recibirlo es decidir sobre el contraste, lo cual no es papel estudiantil. Revisa tu papel."
+            },
+            {
+              "label": "Revisar la solicitud y decidir si hace falta contraste",
+              "correct": false,
+              "feedback": "Decidir sobre el contraste corresponde a los responsables del examen, no al estudiante. Repasa a quién avisar."
+            },
+            {
+              "label": "Llevar su pregunta y su antecedente renal al equipo",
+              "correct": true,
+              "feedback": "La enfermedad renal forma parte de lo que recoge la evaluación previa. Llevar su pregunta y su antecedente al equipo es tu papel."
+            }
+          ],
+          "sourceIds": [
+            "shah-aran-2023-seguranca-rm",
+            "fda-rm-beneficios-riscos"
+          ]
+        },
+        {
+          "prompt": "En la pantalla simulada, la serie del caso muestra valores de TR y TE que no coinciden con la hoja de protocolo. ¿Cuál es tu acción?",
+          "options": [
+            {
+              "label": "Ajustar TR y TE para igualar los valores de la hoja",
+              "correct": false,
+              "feedback": "Cambiar parámetros no es tarea estudiantil, ni con la hoja en mano. Puede haber una razón que desconoces."
+            },
+            {
+              "label": "No editarlos y mostrar la discrepancia al equipo",
+              "correct": true,
+              "feedback": "Describes lo que muestran la pantalla y la hoja, y el equipo decide. Es la misma respuesta ante toda discrepancia."
+            },
+            {
+              "label": "Ejecutar la serie y pedir repetir si sale mal",
+              "correct": false,
+              "feedback": "Ejecutar una serie que no coincide hace perder tiempo al paciente y retrasa la corrección. Repasa: se describe antes."
+            },
+            {
+              "label": "Ajustar solo el TE, que es lo que cambia el contraste",
+              "correct": false,
+              "feedback": "TR también cambia el contraste, y editar cualquiera de los dos altera el protocolo. Revisa tu papel."
+            }
+          ],
+          "sourceIds": [
+            "ridgway-2010-fisica-rm"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: ante cualquier duda sobre implante, dispositivo, metal o embarazo, la persona permanece...",
+          "item": {
+            "prompt": "Una paciente recuerda, ya con la bata del paciente puesta, que podría estar embarazada. ¿Qué corresponde hacer?",
+            "options": [
+              {
+                "label": "Entra, porque el formulario ya estaba completado",
+                "correct": false,
+                "feedback": "El formulario se llenó antes de recordarlo, y todo dato nuevo de seguridad debe llegar al equipo. Repasa la regla."
+              },
+              {
+                "label": "Decides con ella si el examen es seguro hoy",
+                "correct": false,
+                "feedback": "Esa decisión corresponde a los responsables del examen, no al estudiante. Revisa a quién informar."
+              },
+              {
+                "label": "Permanece fuera de la sala y se avisa al equipo",
+                "correct": true,
+                "feedback": "El posible embarazo debe informarse al equipo, que evalúa el examen. La paciente queda fuera hasta su respuesta."
+              },
+              {
+                "label": "Anotas las semanas y sigues con la preparación",
+                "correct": false,
+                "feedback": "Anotarlo y seguir deja el dato en el papel. Repasa: la preparación se detiene hasta que el equipo lo sepa."
+              }
+            ],
+            "sourceIds": [
+              "shah-aran-2023-seguranca-rm"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un simulacro del plan de emergencia, suena el monitor de oxígeno y hay helio en la sala. Todos salieron. Duda quiere apagar la ventilación para que el gas no se extienda. ¿Qué coincide con la lección de quench?",
+            "options": [
+              {
+                "label": "No tocar la ventilación y seguir al equipo",
+                "correct": true,
+                "feedback": "Tocar la ventilación y decidir el reingreso no son tareas estudiantiles. Quédate fuera y sigue el plan con el equipo."
+              },
+              {
+                "label": "Apagar la ventilación, tal como sugirió Duda",
+                "correct": false,
+                "feedback": "Apagar la ventilación no es decisión estudiantil: el plan del servicio indica cómo actuar. Repasa la lección del helio."
+              },
+              {
+                "label": "Abrir la puerta y entrar a medir el oxígeno",
+                "correct": false,
+                "feedback": "Entrar te expone a aire sin oxígeno, y medir no es tarea estudiantil. Revisa el plan de nuevo."
+              },
+              {
+                "label": "Volver a la sala en cuanto deje de sonar la alarma",
+                "correct": false,
+                "feedback": "Una alarma en silencio no autoriza a nadie a reingresar. Solo el equipo autoriza el regreso según el plan."
+              }
+            ],
+            "sourceIds": [
+              "fda-recall-quench-2018",
+              "harvard-cbs-emergencias-rm"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Línea de tiempo del caso con las paradas marcadas: evaluación previa, preparación, serie y aviso al equipo.",
+        "Tarjeta final con la misma respuesta ante toda duda: detenerse, mantener fuera, describir, llamar al equipo."
+      ]
+    }
+  ]
+}
