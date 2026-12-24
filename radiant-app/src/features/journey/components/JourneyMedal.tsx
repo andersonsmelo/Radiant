@@ -5,6 +5,8 @@ import Svg, { ClipPath, Circle, Defs, Ellipse, G, Path } from 'react-native-svg'
 import type { JourneyNode } from '../../../types/journey';
 import type { LessonStars } from '../../quiz/services/resolveLessonStars';
 import { ThemeIllustration, type IllustrationTheme } from '../../../ui/illustrations/ThemeIllustration';
+import { useCopy, useLocale } from '../../../localization/localization';
+import { formatCount, isSingularCount } from '../../../localization/formats';
 import { MotionView, useMedalPulse } from '../../../ui/motion';
 import { typography } from '../../../ui/styles';
 import {
@@ -91,10 +93,6 @@ function glyphTonesFor(state: MedalState): GlyphTones {
   return medalGlyphTones;
 }
 
-function starsValue(stars: LessonStars): string {
-  return `${stars} ${stars === 1 ? 'estrela' : 'estrelas'}`;
-}
-
 function Star({ x, y, on }: { x: number; y: number; on: boolean }) {
   const tone = on ? medalStarTones.on : medalStarTones.off;
   return (
@@ -164,6 +162,8 @@ export function JourneyMedal({
   disabled,
   accessibilityLabel,
 }: JourneyMedalProps) {
+  const t = useCopy();
+  const locale = useLocale();
   const radius = size ?? (node.type === 'review' ? REVIEW_RADIUS : DEFAULT_RADIUS);
   const scale = radius / BOARD_RADIUS;
   const diameter = radius * 2;
@@ -174,7 +174,9 @@ export function JourneyMedal({
   const clipId = useId().replace(/[^A-Za-z0-9_-]/g, '');
   const isDisabled = disabled ?? state === 'locked';
   const interactive = onPress !== undefined;
-  const accessibilityValue = stars === undefined ? undefined : { text: starsValue(stars) };
+  const accessibilityValue = stars === undefined ? undefined : {
+    text: t(isSingularCount(stars, locale) ? 'journeyMedalStar' : 'journeyMedalStars', { count: formatCount(stars, locale) }),
+  };
 
   const hiddenFromReader = {
     accessibilityElementsHidden: true,

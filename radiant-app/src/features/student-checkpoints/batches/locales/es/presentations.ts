@@ -291,6 +291,60 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Control de calidad de equipos y NRD."
     }
   },
+  "batch:rtg-2026:m33": {
+    "title": "Estadística de la imagen",
+    "description": "Del recuento de píxeles a la comparación de distribuciones en regiones de prueba.",
+    "unitTitle": "Estadística de la imagen",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Estadística de la imagen."
+    }
+  },
+  "batch:rtg-2026:m34": {
+    "title": "Muestreo y pérdida de detalle",
+    "description": "Sigue patrones de líneas desde el muestreo hasta la ampliación e identifica el detalle perdido.",
+    "unitTitle": "Muestreo y pérdida de detalle",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Muestreo y pérdida de detalle."
+    }
+  },
+  "batch:rtg-2026:m35": {
+    "title": "Equipo ante interrupciones",
+    "description": "Practica la reanudación de tareas, el diálogo y el reparto de responsabilidades en la sala.",
+    "unitTitle": "Equipo ante interrupciones",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Equipo ante interrupciones."
+    }
+  },
+  "batch:rtg-2026:m36": {
+    "title": "Del informe a la mejora",
+    "description": "Sigue un intercambio detectado a tiempo hasta evaluar un cambio en el servicio.",
+    "unitTitle": "Del informe a la mejora",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Del informe a la mejora."
+    }
+  },
+  "batch:rtg-2026:m37": {
+    "title": "Una copia para docencia",
+    "description": "Inspecciona una exportación simulada antes de enviarla a revisión.",
+    "unitTitle": "Una copia para docencia",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Una copia para docencia."
+    }
+  },
+  "batch:rtg-2026:m38": {
+    "title": "Historial de un equipo",
+    "description": "Sigue un equipo desde el inventario hasta su liberación documentada y calcula el tiempo de inactividad.",
+    "unitTitle": "Historial de un equipo",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Historial de un equipo."
+    }
+  },
   "batch:rtg-2026:s-tc": {
     "title": "Profundización en tomografía computarizada",
     "description": "Profundiza en la TC en simulación supervisada: instrumentación, parámetros, reconstrucción, preparación, artefactos y comparación de series descritas. No acredita operación real.",

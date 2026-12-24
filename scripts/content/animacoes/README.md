@@ -16,12 +16,12 @@ $B -b -P scripts/content/animacoes/cena_inverso.py -- tudo                     #
 scripts/content/animacoes/finalizar_inverso.sh                                 # MP4 leve e folha de contato
 ```
 
-As outras são iguais: `cena_mediana.py`, `cena_aliasing.py` e `cena_circuito.py`, cada uma com o seu
-`finalizar_<nome>.sh`.
+As outras são iguais: `cena_mediana.py`, `cena_aliasing.py`, `cena_circuito.py`, `cena_barreira.py`, `cena_marca.py` e
+`cena_tempo.py`, cada uma com o seu `finalizar_<nome>.sh`.
 
 **Uma cena por vez:** o render ocupa a máquina e derruba o prazo dos validadores do Loop.
 Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
-2026-12-24: 6 min o circuito, 5 min o aliasing.
+2026-12-24: 6 min o circuito, 5 min o aliasing, a barreira e o tempo em comum, 4 min a marca na matriz.
 
 ## Regras de uma cena
 
