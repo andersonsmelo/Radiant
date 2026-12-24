@@ -101,21 +101,32 @@ private struct WidgetCopy {
     let previewDetailedLesson: String
 
     private var english: Bool { locale.language.languageCode?.identifier == "en" }
+    private var spanish: Bool { locale.language.languageCode?.identifier == "es" }
 
     static var current: WidgetCopy {
-        let english = widgetLanguage(Locale.preferredLanguages) == "en"
-        let tag = english ? "en-US" : "pt-BR"
         // WidgetKit runs inside an extension. The app's localized name is in
         // the enclosing app bundle generated from app.json's locales.
         let appURL = Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
         let appBundle = Bundle(url: appURL)
-        let nameTag = english ? tag : widgetPortugueseNameTag(Locale.preferredLanguages)
+        let language = widgetLanguage(Locale.preferredLanguages,
+            spanishEnabled: appBundle?.path(forResource: "es", ofType: "lproj") != nil)
+        let english = language == "en"
+        let tag = english ? "en-US" : language == "es" ? "es" : "pt-BR"
+        let nameTag = language == "pt" ? widgetPortugueseNameTag(Locale.preferredLanguages) : tag
         let resources = appBundle?.path(forResource: nameTag, ofType: "lproj").flatMap(Bundle.init(path:))
         let appName = resources?.localizedString(forKey: "CFBundleDisplayName", value: nil, table: "InfoPlist")
         let name = (appName == "CFBundleDisplayName" ? nil : appName)
             ?? appBundle?.infoDictionary?["CFBundleDisplayName"] as? String
             ?? Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String
             ?? ""
+        if language == "es" {
+            return WidgetCopy(locale: Locale(identifier: tag), appName: name, streakDay: "día seguido",
+                streakDays: "días seguidos", countedToday: "Hoy ya cuenta", keepStreak: "Estudia hoy para mantener la racha",
+                startToday: "Empieza hoy", goal: "Meta diaria", nextLesson: "Próxima lección", openPath: "Abre la ruta",
+                streakTitle: "Racha", streakDescription: "Tus días seguidos y si hoy ya cuenta.",
+                studyTitle: "Estudio del día", studyDescription: "Racha, meta diaria y la próxima lección.",
+                previewLesson: "Proyecciones de tórax", previewDetailedLesson: "Proyecciones de tórax PA y lateral")
+        }
         return english
             ? WidgetCopy(locale: Locale(identifier: tag), appName: name, streakDay: "day in a row",
                 streakDays: "days in a row", countedToday: "Today counts", keepStreak: "Study to keep your streak",
@@ -139,14 +150,16 @@ private struct WidgetCopy {
         english ? "\(number(completed)) of \(number(target))" : "\(number(completed)) de \(number(target))"
     }
 
-    var openApp: String { english ? "Open \(appName)" : "Abra o \(appName)" }
+    var openApp: String { english ? "Open \(appName)" : spanish ? "Abre \(appName)" : "Abra o \(appName)" }
 
     var neutralAccessibility: String {
-        english ? "\(appName). Open the app to see your streak." : "\(appName). Abra o app para ver sua sequência."
+        if spanish { return "\(appName). Abre la app para ver tu racha." }
+        return english ? "\(appName). Open the app to see your streak." : "\(appName). Abra o app para ver sua sequência."
     }
 
     func streakAccessibility(_ days: Int) -> String {
         let count = "\(number(days)) \(days == 1 ? streakDay : streakDays)"
+        if spanish { return "Racha de \(count)" }
         return english ? "Study streak: \(count)" : "Sequência de \(count)"
     }
 }

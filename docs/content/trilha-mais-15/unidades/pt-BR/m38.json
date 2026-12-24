@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m38",
+    "code": "M38",
+    "title": "Histórico de um equipamento",
+    "summary": "Siga um equipamento do inventário até a liberação documentada e calcule o tempo parado."
+  },
+  "sources": [
+    {
+      "id": "equipment",
+      "title": "Medical equipment maintenance programme overview",
+      "publisher": "WHO",
+      "url": "https://www.who.int/publications/i/item/9789241501538",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "inventory",
+      "title": "Introduction to medical equipment inventory management",
+      "publisher": "WHO",
+      "url": "https://iris.who.int/bitstream/handle/10665/44561/9789241501392-eng.pdf",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "quality",
+      "title": "Handbook of Basic Quality Control Tests for Diagnostic Radiology",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/PUB2021_web.pdf",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m38-01",
+      "code": "M38.01",
+      "title": "Um ativo, um registro",
+      "objective": "Hoje você vai conseguir distinguir a chave do equipamento de modelo e localização.",
+      "competency": "Distinguir a chave do equipamento de modelo e localização.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Inventário",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Há dois aparelhos iguais na sala."
+          },
+          {
+            "speaker": "lia",
+            "text": "Compare as etiquetas de patrimônio."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Um ativo, um registro",
+        "body": "O modelo pode se repetir e a sala pode mudar. Uma chave estável liga cada aparelho às suas próprias intervenções. Confira a etiqueta física com o inventário antes de acrescentar um evento ao histórico.",
+        "keyPoints": [
+          "A etiqueta única distingue aparelhos iguais.",
+          "Dois exemplares da mesma linha podem ter modelo idêntico."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Procure o código exclusivo do inventário.",
+          "prompt": "Que campo diferencia dois aparelhos iguais na mesma sala?",
+          "options": [
+            {
+              "label": "A chave do ativo",
+              "correct": true,
+              "feedback": "A etiqueta única distingue aparelhos iguais."
+            },
+            {
+              "label": "O modelo",
+              "correct": false,
+              "feedback": "A designação pode se repetir no lote."
+            },
+            {
+              "label": "A localização",
+              "correct": false,
+              "feedback": "A sala informa a posição atual."
+            },
+            {
+              "label": "O histórico técnico",
+              "correct": false,
+              "feedback": "A lista de serviços acompanha o aparelho."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Uma sala pode abrigar vários aparelhos.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como Duda identifica o aparelho com etiqueta gasta?",
+          "feedbackCorrect": "A identidade precisa de confirmação no inventário.",
+          "feedbackIncorrect": "Escolher pela proximidade mistura históricos.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Uso o mais perto?",
+              "options": [
+                {
+                  "label": "Escolha pela distância.",
+                  "correct": false,
+                  "reply": "Ambos estão ao lado."
+                },
+                {
+                  "label": "Confirme a chave.",
+                  "correct": true,
+                  "reply": "Um dígito sumiu."
+                }
+              ]
+            },
+            {
+              "line": "Adivinho o dígito?",
+              "options": [
+                {
+                  "label": "Peça apoio.",
+                  "correct": true,
+                  "reply": "Vou chamar o responsável."
+                },
+                {
+                  "label": "Complete pela sequência.",
+                  "correct": false,
+                  "reply": "Existem duas opções."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separe identidade de posição.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Que informação traz cada coluna do inventário da sala?",
+          "feedbackCorrect": "O código permanece mesmo quando a sala muda.",
+          "feedbackIncorrect": "O modelo pode aparecer em várias linhas.",
+          "pairs": [
+            {
+              "left": "A localização",
+              "right": "indica onde procurar"
+            },
+            {
+              "left": "O modelo",
+              "right": "agrupa aparelhos semelhantes"
+            },
+            {
+              "left": "A chave do ativo",
+              "right": "individualiza o aparelho"
+            },
+            {
+              "left": "O histórico técnico",
+              "right": "reúne intervenções"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "help": "A dupla compartilha modelo e sala.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "O que completa a etiqueta de busca do aparelho específico?",
+          "feedbackCorrect": "O código diferencia os dois itens.",
+          "feedbackIncorrect": "A posição atual pode mudar amanhã.",
+          "text": "Para achar um único registro, use {{1}}.",
+          "answers": [
+            "a chave única"
+          ],
+          "distractors": [
+            "o modelo comum",
+            "a sala compartilhada"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "A consulta depende da leitura do código.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como lançar uma visita técnica começando pela etiqueta?",
+          "feedbackCorrect": "O lançamento segue a confirmação do ativo.",
+          "feedbackIncorrect": "Registrar antes de conferir pode atingir o vizinho.",
+          "items": [
+            "Ler a etiqueta",
+            "Buscar o código lido",
+            "Confirmar a ficha encontrada",
+            "Adicionar o evento à ficha"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Inventário",
+        "body": "Antes de lançar uma visita, compare a chave com a etiqueta mesmo que reconheça o modelo à distância."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Qual campo pode coincidir nos dois equipamentos de uma mesma linha?",
+          "options": [
+            {
+              "label": "A localização",
+              "correct": false,
+              "feedback": "Mesmo modelo pode estar em salas diferentes."
+            },
+            {
+              "label": "O histórico técnico",
+              "correct": false,
+              "feedback": "Cada aparelho acumula sua própria sequência de serviços."
+            },
+            {
+              "label": "A chave do ativo",
+              "correct": false,
+              "feedback": "Uma chave repetida impediria distinguir os dois ativos."
+            },
+            {
+              "label": "O modelo",
+              "correct": true,
+              "feedback": "Dois exemplares da mesma linha podem ter modelo idêntico."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Que pista orienta a busca física pelo aparelho?",
+          "options": [
+            {
+              "label": "Cada aparelho tem um código próprio.",
+              "correct": false,
+              "feedback": "A chave do ativo individualiza o aparelho."
+            },
+            {
+              "label": "As duas placas trazem o mesmo modelo.",
+              "correct": false,
+              "feedback": "O modelo agrupa aparelhos semelhantes."
+            },
+            {
+              "label": "A ficha aponta a sala lateral.",
+              "correct": true,
+              "feedback": "A localização indica onde procurar."
+            },
+            {
+              "label": "Constam duas inspeções anteriores.",
+              "correct": false,
+              "feedback": "O histórico técnico reúne intervenções."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "O modelo pode se repetir e a sala pode mudar. Uma chave estável liga cada aparelho às suas próprias intervenções.",
+          "item": {
+            "prompt": "Qual anotação recupera serviços já executados?",
+            "options": [
+              {
+                "label": "Cada aparelho tem um código próprio.",
+                "correct": false,
+                "feedback": "A chave do ativo individualiza o aparelho."
+              },
+              {
+                "label": "As duas placas trazem o mesmo modelo.",
+                "correct": false,
+                "feedback": "O modelo agrupa aparelhos semelhantes."
+              },
+              {
+                "label": "A ficha aponta a sala lateral.",
+                "correct": false,
+                "feedback": "A localização indica onde procurar."
+              },
+              {
+                "label": "Constam duas inspeções anteriores.",
+                "correct": true,
+                "feedback": "O histórico técnico reúne intervenções."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Após uma transferência, que função a chave do ativo mantém?",
+            "options": [
+              {
+                "label": "agrupa aparelhos semelhantes",
+                "correct": false,
+                "feedback": "As duas placas trazem o mesmo modelo."
+              },
+              {
+                "label": "indica onde procurar",
+                "correct": false,
+                "feedback": "A ficha aponta a sala lateral."
+              },
+              {
+                "label": "reúne intervenções",
+                "correct": false,
+                "feedback": "Constam duas inspeções anteriores."
+              },
+              {
+                "label": "individualiza o aparelho",
+                "correct": true,
+                "feedback": "Cada aparelho tem um código próprio."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-02",
+      "code": "M38.02",
+      "title": "Mudança de sala",
+      "objective": "Hoje você vai conseguir atualizar a localização sem perder registros anteriores.",
+      "competency": "Atualizar a localização sem perder registros anteriores.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Transferência interna",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "O aparelho mudou de ala."
+          },
+          {
+            "speaker": "lia",
+            "text": "A ficha foi junto?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Mudança de sala",
+        "body": "Ao mover o mesmo aparelho, registre origem, destino e data no histórico vinculado à chave que ele já possui. Confira a chegada antes de atualizar a localização atual e preserve os serviços da sala anterior.",
+        "keyPoints": [
+          "O local anterior explica a saída.",
+          "O recebimento confirma onde procurar o aparelho agora."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Volte ao começo do trajeto.",
+          "prompt": "Que campo recupera a sala de onde saiu o aparelho?",
+          "options": [
+            {
+              "label": "A chave permanente",
+              "correct": false,
+              "feedback": "O mesmo código reúne visitas antigas e novas."
+            },
+            {
+              "label": "A origem",
+              "correct": true,
+              "feedback": "O local anterior explica a saída."
+            },
+            {
+              "label": "O destino confirmado",
+              "correct": false,
+              "feedback": "A chegada define onde buscar agora."
+            },
+            {
+              "label": "A data da mudança",
+              "correct": false,
+              "feedback": "O dia separa os períodos em cada sala."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "O aparelho continua sendo o mesmo.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Que campo muda quando a chegada é confirmada?",
+          "feedbackCorrect": "A nova sala passa a orientar buscas.",
+          "feedbackIncorrect": "Trocar a chave separaria as visitas antigas.",
+          "text": "Após a chegada, atualize {{1}}.",
+          "answers": [
+            "a localização"
+          ],
+          "distractors": [
+            "a chave permanente",
+            "o modelo original"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Espere a confirmação do setor de destino.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como registrar uma mudança desde a saída até a conferência da ficha atualizada?",
+          "feedbackCorrect": "A atualização reflete a chegada observada.",
+          "feedbackIncorrect": "Um destino planejado pode mudar no caminho.",
+          "items": [
+            "Registrar saída",
+            "Confirmar recebimento",
+            "Atualizar sala na ficha",
+            "Conferir ficha atualizada"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Confira se houve troca de aparelho.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda abriu outra ficha na ala nova. Como preservar a continuidade?",
+          "feedbackCorrect": "Uma transferência mantém a identidade do bem.",
+          "feedbackIncorrect": "Duplicar a ficha fragmenta as inspeções.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Crio outro código?",
+              "options": [
+                {
+                  "label": "Use o atual.",
+                  "correct": true,
+                  "reply": "Achei o histórico."
+                },
+                {
+                  "label": "Numere pela ala nova.",
+                  "correct": false,
+                  "reply": "Perdi as datas."
+                }
+              ]
+            },
+            {
+              "line": "Apago a sala antiga?",
+              "options": [
+                {
+                  "label": "Exclua toda referência.",
+                  "correct": false,
+                  "reply": "A rota sumiu."
+                },
+                {
+                  "label": "Guarde a origem.",
+                  "correct": true,
+                  "reply": "Incluí na transferência."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separe tempo, local e identidade.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "O que explica cada campo da ficha de transferência?",
+          "feedbackCorrect": "O percurso pode ser refeito pelo histórico.",
+          "feedbackIncorrect": "A data situa a mudança, mas a chave liga as visitas.",
+          "pairs": [
+            {
+              "left": "A data da mudança",
+              "right": "situa a transferência"
+            },
+            {
+              "left": "A origem",
+              "right": "indica o ponto de partida"
+            },
+            {
+              "left": "A chave permanente",
+              "right": "mantém o vínculo histórico"
+            },
+            {
+              "left": "O destino confirmado",
+              "right": "orienta a próxima visita"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Transferência interna",
+        "body": "Confira se a equipe da próxima visita encontra a sala nova e se a anterior continua no registro do traslado."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que dado de localização usar para planejar a visita após a chegada?",
+          "options": [
+            {
+              "label": "O destino confirmado",
+              "correct": true,
+              "feedback": "O recebimento confirma onde procurar o aparelho agora."
+            },
+            {
+              "label": "A data da mudança",
+              "correct": false,
+              "feedback": "O dia do traslado indica quando ocorreu a mudança."
+            },
+            {
+              "label": "A chave permanente",
+              "correct": false,
+              "feedback": "A chave permite consultar a ficha, que traz a nova sala."
+            },
+            {
+              "label": "A origem",
+              "correct": false,
+              "feedback": "A origem orienta quem investiga a saída anterior."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Qual frase permite ordenar a mudança em relação à inspeção de quarta?",
+          "options": [
+            {
+              "label": "As duas salas citam a mesma etiqueta.",
+              "correct": false,
+              "feedback": "A chave permanente mantém o vínculo histórico."
+            },
+            {
+              "label": "O aparelho saiu da sala central.",
+              "correct": false,
+              "feedback": "A origem indica o ponto de partida."
+            },
+            {
+              "label": "O setor lateral confirmou o recebimento.",
+              "correct": false,
+              "feedback": "O destino confirmado orienta a próxima visita."
+            },
+            {
+              "label": "A transferência ocorreu na terça.",
+              "correct": true,
+              "feedback": "A data da mudança situa a transferência."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Ao mover o mesmo aparelho, registre origem, destino e data no histórico vinculado à chave que ele já possui.",
+          "item": {
+            "prompt": "Que pista liga os registros dos dois setores?",
+            "options": [
+              {
+                "label": "As duas salas citam a mesma etiqueta.",
+                "correct": true,
+                "feedback": "A chave permanente mantém o vínculo histórico."
+              },
+              {
+                "label": "O aparelho saiu da sala central.",
+                "correct": false,
+                "feedback": "A origem indica o ponto de partida."
+              },
+              {
+                "label": "O setor lateral confirmou o recebimento.",
+                "correct": false,
+                "feedback": "O destino confirmado orienta a próxima visita."
+              },
+              {
+                "label": "A transferência ocorreu na terça.",
+                "correct": false,
+                "feedback": "A data da mudança situa a transferência."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ao rever a rota entre alas, que informação traz a origem?",
+            "options": [
+              {
+                "label": "indica o ponto de partida",
+                "correct": true,
+                "feedback": "O aparelho saiu da sala central."
+              },
+              {
+                "label": "orienta a próxima visita",
+                "correct": false,
+                "feedback": "O setor lateral confirmou o recebimento."
+              },
+              {
+                "label": "situa a transferência",
+                "correct": false,
+                "feedback": "A transferência ocorreu na terça."
+              },
+              {
+                "label": "mantém o vínculo histórico",
+                "correct": false,
+                "feedback": "As duas salas citam a mesma etiqueta."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-03",
+      "code": "M38.03",
+      "title": "Programado ou corretivo?",
+      "objective": "Hoje você vai conseguir classificar intervenções pelo motivo que as iniciou.",
+      "competency": "Classificar intervenções pelo motivo que as iniciou.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Agenda técnica",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "O reparo foi marcado para amanhã."
+          },
+          {
+            "speaker": "lia",
+            "text": "Por que ele foi solicitado?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Programado ou corretivo?",
+        "body": "Uma intervenção corretiva pode ter hora marcada. O motivo é uma falha já observada, mesmo com atendimento posterior. Procure o gatilho no chamado e diferencie a resposta à falha da rotina destinada a preveni-la.",
+        "keyPoints": [
+          "A perda de função motivou o serviço.",
+          "Prevenir significa agir antes da falha que se quer evitar."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Volte ao motivo da solicitação.",
+          "prompt": "O painel falhou ontem. Como classificar o reparo marcado para amanhã?",
+          "options": [
+            {
+              "label": "A reserva de horário",
+              "correct": false,
+              "feedback": "Agendar informa quando haverá visita."
+            },
+            {
+              "label": "O teste após o serviço",
+              "correct": false,
+              "feedback": "Testar avalia o desempenho após intervenção."
+            },
+            {
+              "label": "A manutenção corretiva",
+              "correct": true,
+              "feedback": "A perda de função motivou o serviço."
+            },
+            {
+              "label": "A manutenção preventiva",
+              "correct": false,
+              "feedback": "O plano antecipa problemas futuros."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Uma data cabe nos dois serviços.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda classificou tudo pela agenda. Que pergunta falta?",
+          "feedbackCorrect": "O motivo separa prevenção de correção.",
+          "feedbackIncorrect": "Agendar um reparo não muda sua finalidade.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Olho a hora?",
+              "options": [
+                {
+                  "label": "Use só o horário.",
+                  "correct": false,
+                  "reply": "Caiu na sexta."
+                },
+                {
+                  "label": "Veja a causa.",
+                  "correct": true,
+                  "reply": "Houve uma parada."
+                }
+              ]
+            },
+            {
+              "line": "E a rotina sem falha?",
+              "options": [
+                {
+                  "label": "É preventiva.",
+                  "correct": true,
+                  "reply": "Está no plano."
+                },
+                {
+                  "label": "É outro reparo de falha.",
+                  "correct": false,
+                  "reply": "Não achei defeito."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Leia o que motivou a abertura.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Quais ordens nasceram de falha já observada?",
+          "feedbackCorrect": "A correção começa com uma função comprometida.",
+          "feedbackIncorrect": "O intervalo previsto aponta para prevenção.",
+          "options": [
+            {
+              "label": "Prevenção prevista no plano",
+              "correct": false,
+              "feedback": "O plano antecipa uma falha possível."
+            },
+            {
+              "label": "Reparo após apagão da tela",
+              "correct": true,
+              "feedback": "A perda de imagem já ocorreu."
+            },
+            {
+              "label": "Rotina anual sem queixa",
+              "correct": false,
+              "feedback": "A visita decorre do calendário."
+            },
+            {
+              "label": "Reparo após travamento",
+              "correct": true,
+              "feedback": "O travamento já afetou a função."
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Distinga marcar de verificar.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Que papel cumpre cada etapa da agenda técnica?",
+          "feedbackCorrect": "O teste vem depois do serviço avaliado.",
+          "feedbackIncorrect": "A reserva distribui tempo entre visitas.",
+          "pairs": [
+            {
+              "left": "A manutenção preventiva",
+              "right": "busca evitar falhas"
+            },
+            {
+              "left": "O teste após o serviço",
+              "right": "verifica o resultado"
+            },
+            {
+              "left": "A manutenção corretiva",
+              "right": "responde à falha"
+            },
+            {
+              "left": "A reserva de horário",
+              "right": "organiza a agenda"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Procure a finalidade preventiva.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como completar a justificativa da visita periódica sem falha?",
+          "feedbackCorrect": "A rotina procura reduzir problemas futuros.",
+          "feedbackIncorrect": "Restaurar função exige perda anterior.",
+          "text": "A visita de rotina busca {{1}}.",
+          "answers": [
+            "evitar falhas"
+          ],
+          "distractors": [
+            "restaurar função perdida",
+            "corrigir pane observada"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Agenda técnica",
+        "body": "Se aparecer uma falha em uma visita preventiva, registre separadamente o que motivou o reparo."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Qual serviço busca reduzir falhas antes que apareçam?",
+          "options": [
+            {
+              "label": "A manutenção corretiva",
+              "correct": false,
+              "feedback": "A correção responde a uma perda que já ocorreu."
+            },
+            {
+              "label": "A manutenção preventiva",
+              "correct": true,
+              "feedback": "Prevenir significa agir antes da falha que se quer evitar."
+            },
+            {
+              "label": "A reserva de horário",
+              "correct": false,
+              "feedback": "Marcar a visita serve aos dois tipos de serviço."
+            },
+            {
+              "label": "O teste após o serviço",
+              "correct": false,
+              "feedback": "O teste posterior avalia o efeito de um serviço feito."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Qual nota apenas reserva tempo para a equipe?",
+          "options": [
+            {
+              "label": "A equipe reservou a manhã de sexta.",
+              "correct": true,
+              "feedback": "A reserva de horário organiza a agenda."
+            },
+            {
+              "label": "A equipe avaliou a função restaurada.",
+              "correct": false,
+              "feedback": "O teste após o serviço verifica o resultado."
+            },
+            {
+              "label": "O reparo decorre de uma falha no painel.",
+              "correct": false,
+              "feedback": "A manutenção corretiva responde à falha."
+            },
+            {
+              "label": "A rotina segue o intervalo previsto.",
+              "correct": false,
+              "feedback": "A manutenção preventiva busca evitar falhas."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Uma intervenção corretiva pode ter hora marcada. O motivo é uma falha já observada, mesmo com atendimento posterior.",
+          "item": {
+            "prompt": "Que registro mostra avaliação do funcionamento após o reparo?",
+            "options": [
+              {
+                "label": "A equipe reservou a manhã de sexta.",
+                "correct": false,
+                "feedback": "A reserva de horário organiza a agenda."
+              },
+              {
+                "label": "A equipe avaliou a função restaurada.",
+                "correct": true,
+                "feedback": "O teste após o serviço verifica o resultado."
+              },
+              {
+                "label": "O reparo decorre de uma falha no painel.",
+                "correct": false,
+                "feedback": "A manutenção corretiva responde à falha."
+              },
+              {
+                "label": "A rotina segue o intervalo previsto.",
+                "correct": false,
+                "feedback": "A manutenção preventiva busca evitar falhas."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "No chamado por parada inesperada, o que caracteriza a manutenção corretiva?",
+            "options": [
+              {
+                "label": "verifica o resultado",
+                "correct": false,
+                "feedback": "A equipe avaliou a função restaurada."
+              },
+              {
+                "label": "responde à falha",
+                "correct": true,
+                "feedback": "O reparo decorre de uma falha no painel."
+              },
+              {
+                "label": "busca evitar falhas",
+                "correct": false,
+                "feedback": "A rotina segue o intervalo previsto."
+              },
+              {
+                "label": "organiza a agenda",
+                "correct": false,
+                "feedback": "A equipe reservou a manhã de sexta."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-04",
+      "code": "M38.04",
+      "title": "Abrir um chamado",
+      "objective": "Hoje você vai conseguir registrar identificação, sintoma e circunstâncias da falha.",
+      "competency": "Registrar identificação, sintoma e circunstâncias da falha.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Mesa de suporte",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A tela apagou ao iniciar."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos escrever só o que vimos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Abrir um chamado",
+        "body": "Um chamado útil identifica o aparelho e descreve o sintoma, quando apareceu e em que etapa ocorreu. Deixe o diagnóstico técnico para a equipe responsável e evite reproduzir uma falha para enriquecer a nota.",
+        "keyPoints": [
+          "O suporte precisa localizar o item exato.",
+          "A tela escura é o que a equipe viu diretamente."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Localize a etiqueta patrimonial.",
+          "prompt": "Que dado ajuda o suporte a distinguir o monitor de outros iguais?",
+          "options": [
+            {
+              "label": "O sintoma observado",
+              "correct": false,
+              "feedback": "Uma tela escura é uma observação direta."
+            },
+            {
+              "label": "A etapa de uso",
+              "correct": false,
+              "feedback": "O momento operacional ajuda a investigação."
+            },
+            {
+              "label": "A hipótese técnica",
+              "correct": false,
+              "feedback": "Uma causa provável ainda requer avaliação."
+            },
+            {
+              "label": "O código do ativo",
+              "correct": true,
+              "feedback": "O suporte precisa localizar o item exato."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Use a observação disponível.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda quer confirmar a pane repetindo a partida. Como relatar?",
+          "feedbackCorrect": "O relato pode partir do primeiro episódio.",
+          "feedbackIncorrect": "Provocar nova falha acrescenta risco desnecessário.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Tento de novo?",
+              "options": [
+                {
+                  "label": "Relate já.",
+                  "correct": true,
+                  "reply": "Tenho o horário."
+                },
+                {
+                  "label": "Repita para filmar.",
+                  "correct": false,
+                  "reply": "Teria de reiniciar."
+                }
+              ]
+            },
+            {
+              "line": "Cito a peça queimada?",
+              "options": [
+                {
+                  "label": "Confirme a peça queimada.",
+                  "correct": false,
+                  "reply": "Nem vi a peça."
+                },
+                {
+                  "label": "Descreva a tela.",
+                  "correct": true,
+                  "reply": "Ficou escura."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "A fase de uso descreve a tarefa.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como distribuir as notas da falha pelos campos do chamado?",
+          "feedbackCorrect": "A ficha distingue sintoma e explicação possível.",
+          "feedbackIncorrect": "Uma hipótese exige evidência além da aparência.",
+          "pairs": [
+            {
+              "left": "A hipótese técnica",
+              "right": "propõe uma explicação"
+            },
+            {
+              "left": "A etapa de uso",
+              "right": "contextualiza a ocorrência"
+            },
+            {
+              "left": "O sintoma observado",
+              "right": "descreve a manifestação"
+            },
+            {
+              "left": "O código do ativo",
+              "right": "identifica a unidade"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Descreva o que os olhos captaram.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Que expressão completa a nota sem supor a causa?",
+          "feedbackCorrect": "A perda de imagem foi observada.",
+          "feedbackIncorrect": "Uma falha interna ainda precisa de exame técnico.",
+          "text": "Ao iniciar, observei {{1}}.",
+          "answers": [
+            "tela escura"
+          ],
+          "distractors": [
+            "placa interna queimada",
+            "circuito rompido"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Diferencie evidência e suposição técnica.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Quais decisões tornam o chamado da tela útil ao suporte?",
+          "feedbackCorrect": "O chamado permite localizar e contextualizar a falha.",
+          "feedbackIncorrect": "A equipe técnica precisa de fatos verificáveis.",
+          "statements": [
+            {
+              "text": "Basta dizer que quebrou.",
+              "correct": false,
+              "feedback": "Falta descrever o sintoma."
+            },
+            {
+              "text": "Vale citar a hora.",
+              "correct": true,
+              "feedback": "Horários ajudam a cruzar registros."
+            },
+            {
+              "text": "A etapa dá contexto.",
+              "correct": true,
+              "feedback": "A partida situa a ocorrência."
+            },
+            {
+              "text": "Convém inventar a causa.",
+              "correct": false,
+              "feedback": "Um palpite pode desviar a análise."
+            },
+            {
+              "text": "A etiqueta ajuda na busca.",
+              "correct": true,
+              "feedback": "Ela distingue unidades semelhantes."
+            },
+            {
+              "text": "É preciso abrir o painel.",
+              "correct": false,
+              "feedback": "A inspeção interna cabe aos responsáveis."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Mesa de suporte",
+        "body": "Uma boa nota permite localizar o aparelho e entender a ocorrência sem precisar provocar a falha de novo."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que campo recebe a descrição da tela escura?",
+          "options": [
+            {
+              "label": "A hipótese técnica",
+              "correct": false,
+              "feedback": "A causa interna extrapola o que se viu por fora."
+            },
+            {
+              "label": "O código do ativo",
+              "correct": false,
+              "feedback": "O código distingue o monitor de outros aparelhos."
+            },
+            {
+              "label": "O sintoma observado",
+              "correct": true,
+              "feedback": "A tela escura é o que a equipe viu diretamente."
+            },
+            {
+              "label": "A etapa de uso",
+              "correct": false,
+              "feedback": "A inicialização informa quando o sintoma apareceu."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Qual nota informa a fase de uso em que houve perda de imagem?",
+          "options": [
+            {
+              "label": "A tela perdeu toda a imagem.",
+              "correct": false,
+              "feedback": "O sintoma observado descreve a manifestação."
+            },
+            {
+              "label": "A perda ocorreu durante a inicialização.",
+              "correct": true,
+              "feedback": "A etapa de uso contextualiza a ocorrência."
+            },
+            {
+              "label": "Lia suspeita de defeito interno.",
+              "correct": false,
+              "feedback": "A hipótese técnica propõe uma explicação."
+            },
+            {
+              "label": "A nota inclui a etiqueta de inventário.",
+              "correct": false,
+              "feedback": "O código do ativo identifica a unidade."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Um chamado útil identifica o aparelho e descreve o sintoma, quando apareceu e em que etapa ocorreu.",
+          "item": {
+            "prompt": "Que trecho ainda depende de diagnóstico técnico?",
+            "options": [
+              {
+                "label": "A tela perdeu toda a imagem.",
+                "correct": false,
+                "feedback": "O sintoma observado descreve a manifestação."
+              },
+              {
+                "label": "A perda ocorreu durante a inicialização.",
+                "correct": false,
+                "feedback": "A etapa de uso contextualiza a ocorrência."
+              },
+              {
+                "label": "Lia suspeita de defeito interno.",
+                "correct": true,
+                "feedback": "A hipótese técnica propõe uma explicação."
+              },
+              {
+                "label": "A nota inclui a etiqueta de inventário.",
+                "correct": false,
+                "feedback": "O código do ativo identifica a unidade."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na triagem de chamados, para que serve o código do ativo?",
+            "options": [
+              {
+                "label": "contextualiza a ocorrência",
+                "correct": false,
+                "feedback": "A perda ocorreu durante a inicialização."
+              },
+              {
+                "label": "propõe uma explicação",
+                "correct": false,
+                "feedback": "Lia suspeita de defeito interno."
+              },
+              {
+                "label": "identifica a unidade",
+                "correct": true,
+                "feedback": "A nota inclui a etiqueta de inventário."
+              },
+              {
+                "label": "descreve a manifestação",
+                "correct": false,
+                "feedback": "A tela perdeu toda a imagem."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-05",
+      "code": "M38.05",
+      "title": "Intervenção registrada",
+      "objective": "Hoje você vai conseguir localizar evidências de verificação e liberação.",
+      "competency": "Localizar evidências de verificação e liberação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Pasta de serviço",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A ordem diz que o reparo terminou."
+          },
+          {
+            "speaker": "lia",
+            "text": "Onde está a decisão de retorno?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Intervenção registrada",
+        "body": "O registro da intervenção descreve o serviço realizado. Procure os testes aplicáveis, seus resultados e a decisão da equipe responsável. Se a documentação de retorno estiver incompleta, mantenha a restrição e solicite confirmação.",
+        "keyPoints": [
+          "A decisão registrada muda o estado de uso.",
+          "O resultado registra a medida obtida e sua avaliação."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Procure a autorização dos responsáveis.",
+          "prompt": "Qual registro formal confirma que o aparelho pode voltar ao uso?",
+          "options": [
+            {
+              "label": "A liberação",
+              "correct": true,
+              "feedback": "A decisão registrada muda o estado de uso."
+            },
+            {
+              "label": "O resultado do teste",
+              "correct": false,
+              "feedback": "Medidas permitem avaliar o comportamento."
+            },
+            {
+              "label": "A nota de serviço",
+              "correct": false,
+              "feedback": "A descrição informa o trabalho feito."
+            },
+            {
+              "label": "A pendência",
+              "correct": false,
+              "feedback": "Um campo em branco pede esclarecimento."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Procure uma medida avaliada e uma decisão.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Além do reparo, que evidências de verificação e retorno buscar na pasta?",
+          "feedbackCorrect": "O conjunto documenta desempenho e autorização.",
+          "feedbackIncorrect": "Uma agenda livre não substitui avaliação.",
+          "options": [
+            {
+              "label": "Resultado avaliado",
+              "correct": true,
+              "feedback": "Mostra o desempenho conferido."
+            },
+            {
+              "label": "Horário livre na agenda",
+              "correct": false,
+              "feedback": "Disponibilidade de horário é logística."
+            },
+            {
+              "label": "Liberação registrada",
+              "correct": true,
+              "feedback": "Identifica a decisão sobre uso."
+            },
+            {
+              "label": "Reserva para o próximo turno",
+              "correct": false,
+              "feedback": "Reservar expressa uma intenção."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "A decisão considera os testes posteriores.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como ordenar a documentação desde o reparo até o retorno autorizado?",
+          "feedbackCorrect": "A atualização segue a autorização formal.",
+          "feedbackIncorrect": "Avaliar o reparo exige concluir o serviço primeiro.",
+          "items": [
+            "Registrar reparo concluído",
+            "Documentar testes posteriores",
+            "Registrar decisão favorável após análise",
+            "Atualizar disponibilidade"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Localize quem autoriza o uso.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda tem um teste favorável e a decisão em branco. Como agir?",
+          "feedbackCorrect": "O resultado apoia a decisão de retorno.",
+          "feedbackIncorrect": "Um teste isolado deixa a autorização em aberto.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Libero a sala?",
+              "options": [
+                {
+                  "label": "Libere pelo resultado isolado.",
+                  "correct": false,
+                  "reply": "A decisão ficou vazia."
+                },
+                {
+                  "label": "Mantenha a restrição.",
+                  "correct": true,
+                  "reply": "Bloqueei a agenda."
+                }
+              ]
+            },
+            {
+              "line": "Quem consulto?",
+              "options": [
+                {
+                  "label": "O responsável.",
+                  "correct": true,
+                  "reply": "Pedi o registro."
+                },
+                {
+                  "label": "O próximo da fila.",
+                  "correct": false,
+                  "reply": "Ele só aguarda."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Identifique o que falta para mudar o estado.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Que papel cabe a cada documento na pasta do reparo?",
+          "feedbackCorrect": "Você ligou documentos às decisões correspondentes.",
+          "feedbackIncorrect": "Uma nota sobre peças descreve trabalho, sem liberar o uso.",
+          "pairs": [
+            {
+              "left": "A nota de serviço",
+              "right": "descreve a intervenção"
+            },
+            {
+              "left": "O resultado do teste",
+              "right": "documenta o desempenho"
+            },
+            {
+              "left": "A liberação",
+              "right": "autoriza o retorno"
+            },
+            {
+              "left": "A pendência",
+              "right": "sinaliza falta de evidência"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Pasta de serviço",
+        "body": "Confira quem decidiu o retorno e em quais resultados se apoiou antes de atualizar a disponibilidade."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que campo informa como o equipamento se comportou na verificação?",
+          "options": [
+            {
+              "label": "A nota de serviço",
+              "correct": false,
+              "feedback": "A descrição do reparo explica o que foi feito na unidade."
+            },
+            {
+              "label": "A pendência",
+              "correct": false,
+              "feedback": "Uma pendência mostra o que ainda exige esclarecimento."
+            },
+            {
+              "label": "A liberação",
+              "correct": false,
+              "feedback": "A liberação é uma decisão apoiada pelos testes."
+            },
+            {
+              "label": "O resultado do teste",
+              "correct": true,
+              "feedback": "O resultado registra a medida obtida e sua avaliação."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Qual entrada mostra apenas o trabalho executado?",
+          "options": [
+            {
+              "label": "A equipe autorizou o retorno por escrito.",
+              "correct": false,
+              "feedback": "A liberação autoriza o retorno."
+            },
+            {
+              "label": "A medida ficou dentro do limite.",
+              "correct": false,
+              "feedback": "O resultado do teste documenta o desempenho."
+            },
+            {
+              "label": "A ordem detalha a troca realizada.",
+              "correct": true,
+              "feedback": "A nota de serviço descreve a intervenção."
+            },
+            {
+              "label": "Falta a decisão da equipe responsável.",
+              "correct": false,
+              "feedback": "A pendência sinaliza falta de evidência."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "O registro da intervenção descreve o serviço realizado. Procure os testes aplicáveis, seus resultados e a decisão da equipe responsável.",
+          "item": {
+            "prompt": "Qual pista exige manter a restrição até esclarecer o retorno?",
+            "options": [
+              {
+                "label": "A equipe autorizou o retorno por escrito.",
+                "correct": false,
+                "feedback": "A liberação autoriza o retorno."
+              },
+              {
+                "label": "A medida ficou dentro do limite.",
+                "correct": false,
+                "feedback": "O resultado do teste documenta o desempenho."
+              },
+              {
+                "label": "A ordem detalha a troca realizada.",
+                "correct": false,
+                "feedback": "A nota de serviço descreve a intervenção."
+              },
+              {
+                "label": "Falta a decisão da equipe responsável.",
+                "correct": true,
+                "feedback": "A pendência sinaliza falta de evidência."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na ficha de estado, que efeito tem a liberação pelo responsável?",
+            "options": [
+              {
+                "label": "documenta o desempenho",
+                "correct": false,
+                "feedback": "A medida ficou dentro do limite."
+              },
+              {
+                "label": "descreve a intervenção",
+                "correct": false,
+                "feedback": "A ordem detalha a troca realizada."
+              },
+              {
+                "label": "sinaliza falta de evidência",
+                "correct": false,
+                "feedback": "Falta a decisão da equipe responsável."
+              },
+              {
+                "label": "autoriza o retorno",
+                "correct": true,
+                "feedback": "A equipe autorizou o retorno por escrito."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-06",
+      "code": "M38.06",
+      "title": "Tempo indisponível",
+      "objective": "Hoje você vai conseguir somar períodos de parada sem duplicar trechos comuns.",
+      "competency": "Somar períodos de parada sem duplicar trechos comuns.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Quadro de paradas",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Dois chamados para o mesmo aparelho!"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos alinhar os horários."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tempo indisponível",
+        "body": "Marque os intervalos de indisponibilidade do mesmo ativo em um eixo comum. Una as faixas sobrepostas e some as durações resultantes. Se o aparelho voltou ao uso entre duas paradas, deixe esse intervalo livre fora da soma.",
+        "keyPoints": [
+          "O tempo comum entra uma vez na soma.",
+          "O aparelho voltou a funcionar entre as duas paradas."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Busque minutos presentes nas duas barras.",
+          "prompt": "Que trecho dos chamados simultâneos pode ser contado em dobro?",
+          "options": [
+            {
+              "label": "A soma bruta",
+              "correct": false,
+              "feedback": "Somar durações inteiras repete o trecho comum."
+            },
+            {
+              "label": "A sobreposição",
+              "correct": true,
+              "feedback": "O tempo comum entra uma vez na soma."
+            },
+            {
+              "label": "O período em uso",
+              "correct": false,
+              "feedback": "Um retorno ao uso abre uma lacuna."
+            },
+            {
+              "label": "A união das faixas",
+              "correct": false,
+              "feedback": "Unir preserva cada trecho indisponível."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Observe a região compartilhada.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "O que acontece ao baixar as barras sobre a régua?",
+          "diagramId": "tempo-em-comum",
+          "steps": [
+            {
+              "caption": "Uma barra azul marca a primeira parada.",
+              "description": "Sobre uma régua de 0 a 6 min, a barra azul cresce de 0 a 4 min."
+            },
+            {
+              "caption": "A barra âmbar começa antes do fim da azul.",
+              "description": "Uma segunda barra vai de 3 a 6 min em faixa paralela. Um brilho une as marcas de 3 e 4 min."
+            },
+            {
+              "caption": "O trecho comum ocupa uma única posição na régua.",
+              "description": "As barras descem e formam uma faixa contínua de 0 a 6 min, com um segmento claro entre 3 e 4 min."
+            }
+          ],
+          "question": "Outra parada vai de 0 a 5 min e a segunda de 2 a 4 min no mesmo aparelho. Quanto tempo ficou parado?",
+          "options": [
+            {
+              "label": "2 min",
+              "correct": false,
+              "feedback": "Só mede a parada mais curta."
+            },
+            {
+              "label": "5 min",
+              "correct": true,
+              "feedback": "A segunda cabe inteira na primeira."
+            },
+            {
+              "label": "7 min",
+              "correct": false,
+              "feedback": "A soma repete os dois minutos internos."
+            },
+            {
+              "label": "3 min",
+              "correct": false,
+              "feedback": "Subtrair a segunda abre uma falsa lacuna."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Filtre antes de desenhar as barras.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Como calcular a parada de um aparelho em uma lista com vários ativos?",
+          "feedbackCorrect": "A soma usa faixas já reunidas por aparelho.",
+          "feedbackIncorrect": "Misturar aparelhos confunde simultaneidade com duplicação.",
+          "items": [
+            "Selecionar um ativo",
+            "Traçar seus intervalos",
+            "Unir sobreposições traçadas",
+            "Somar faixas resultantes"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Confira se algum extremo ultrapassa a barra maior.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda encontrou uma pausa de 2 min dentro de outra de 8 min. Como contar?",
+          "feedbackCorrect": "Os dois minutos já estão nos oito.",
+          "feedbackIncorrect": "Somar dez minutos repetiria a pausa interna.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Somamos as duas?",
+              "options": [
+                {
+                  "label": "Ficam 8 min.",
+                  "correct": true,
+                  "reply": "A menor está dentro."
+                },
+                {
+                  "label": "Vamos somar 10 min.",
+                  "correct": false,
+                  "reply": "A faixa ficou longa."
+                }
+              ]
+            },
+            {
+              "line": "Apago o chamado menor?",
+              "options": [
+                {
+                  "label": "Exclua o registro menor.",
+                  "correct": false,
+                  "reply": "Perdi o detalhe."
+                },
+                {
+                  "label": "Guarde os dois.",
+                  "correct": true,
+                  "reply": "A soma ficou separada."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separe o tempo livre do tempo comum.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "O que cada elemento explica no quadro de paradas?",
+          "feedbackCorrect": "A união conserva os minutos de parada.",
+          "feedbackIncorrect": "O intervalo disponível fica entre barras separadas.",
+          "pairs": [
+            {
+              "left": "A união das faixas",
+              "right": "reúne o tempo coberto"
+            },
+            {
+              "left": "A sobreposição",
+              "right": "pertence a duas faixas"
+            },
+            {
+              "left": "A soma bruta",
+              "right": "pode duplicar minutos"
+            },
+            {
+              "left": "O período em uso",
+              "right": "separa paradas distintas"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Quadro de paradas",
+        "body": "Guarde os chamados individuais e calcule o tempo parado em uma linha separada por equipamento."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que trecho entre duas paradas corresponde a uso normal?",
+          "options": [
+            {
+              "label": "O período em uso",
+              "correct": true,
+              "feedback": "O aparelho voltou a funcionar entre as duas paradas."
+            },
+            {
+              "label": "A união das faixas",
+              "correct": false,
+              "feedback": "A união reúne só trechos de indisponibilidade."
+            },
+            {
+              "label": "A soma bruta",
+              "correct": false,
+              "feedback": "A soma bruta acumula durações sem localizar os intervalos."
+            },
+            {
+              "label": "A sobreposição",
+              "correct": false,
+              "feedback": "Na sobreposição há dois registros de parada ativos."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Qual mudança no quadro elimina a duplicação sem perder cobertura?",
+          "options": [
+            {
+              "label": "O mesmo minuto entrou duas vezes.",
+              "correct": false,
+              "feedback": "A soma bruta pode duplicar minutos."
+            },
+            {
+              "label": "Dois chamados cobrem o mesmo minuto.",
+              "correct": false,
+              "feedback": "A sobreposição pertence a duas faixas."
+            },
+            {
+              "label": "O aparelho funcionou entre as paradas.",
+              "correct": false,
+              "feedback": "O período em uso separa paradas distintas."
+            },
+            {
+              "label": "Duas barras sobrepostas viraram uma.",
+              "correct": true,
+              "feedback": "A união das faixas reúne o tempo coberto."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Marque os intervalos de indisponibilidade do mesmo ativo em um eixo comum. Una as faixas sobrepostas e some as durações resultantes.",
+          "item": {
+            "prompt": "Que erro denuncia a soma de durações sem conferir horários?",
+            "options": [
+              {
+                "label": "O mesmo minuto entrou duas vezes.",
+                "correct": true,
+                "feedback": "A soma bruta pode duplicar minutos."
+              },
+              {
+                "label": "Dois chamados cobrem o mesmo minuto.",
+                "correct": false,
+                "feedback": "A sobreposição pertence a duas faixas."
+              },
+              {
+                "label": "O aparelho funcionou entre as paradas.",
+                "correct": false,
+                "feedback": "O período em uso separa paradas distintas."
+              },
+              {
+                "label": "Duas barras sobrepostas viraram uma.",
+                "correct": false,
+                "feedback": "A união das faixas reúne o tempo coberto."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na régua de um aparelho, como reconhecer a sobreposição?",
+            "options": [
+              {
+                "label": "pertence a duas faixas",
+                "correct": true,
+                "feedback": "Dois chamados cobrem o mesmo minuto."
+              },
+              {
+                "label": "separa paradas distintas",
+                "correct": false,
+                "feedback": "O aparelho funcionou entre as paradas."
+              },
+              {
+                "label": "reúne o tempo coberto",
+                "correct": false,
+                "feedback": "Duas barras sobrepostas viraram uma."
+              },
+              {
+                "label": "pode duplicar minutos",
+                "correct": false,
+                "feedback": "O mesmo minuto entrou duas vezes."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

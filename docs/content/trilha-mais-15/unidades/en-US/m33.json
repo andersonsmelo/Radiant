@@ -1,0 +1,2404 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m33",
+    "code": "M33",
+    "title": "Image statistics",
+    "summary": "From counting pixels to comparing distributions in test regions."
+  },
+  "sources": [
+    {
+      "id": "hist",
+      "title": "Introductory Statistics 2e, 2.2 Histograms, Frequency Polygons, and Time Series Graphs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference, original examples."
+    },
+    {
+      "id": "center",
+      "title": "Introductory Statistics 2e, 2.5 Measures of the Center of the Data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference, original examples."
+    },
+    {
+      "id": "location",
+      "title": "Introductory Statistics 2e, 2 3 measures of the location of the data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "spread",
+      "title": "Introductory Statistics 2e, 2 7 measures of the spread of the data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m33-01",
+      "code": "M33.01",
+      "title": "Where is the median?",
+      "objective": "Today you will learn to find the median even when the histogram peaks elsewhere.",
+      "competency": "Find the median even when the histogram peaks elsewhere.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does the peak always mark the middle?"
+          },
+          {
+            "speaker": "lia",
+            "text": "I’ll put the histogram next to the list of those same pixels."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Where is the median?",
+        "body": "Bars count pixels in each bin. With one bin per value, the tallest marks the mode. For the median, sort without dropping duplicates. In 2, 2, 5, 7, 9 the third value is 5. Average the middle pair for an even count. The range is the difference between extremes.",
+        "keyPoints": [
+          "With one bin per value, the tallest marks the mode.",
+          "The range is the difference between extremes."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Look for the reading that occurs twice.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "At the M22 workstation five pixels read 8, 4, 24, 4 and 11. With one bar per value, which value peaks on the histogram?",
+          "options": [
+            {
+              "label": "4",
+              "correct": true,
+              "feedback": "Four occurs twice and leads the count."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Subtracting 4 from 24 measures spread, not frequency."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "The 24 is farthest right but occurs just once."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight sits in the middle after sorting but never repeats."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Two pixels can record the same signal.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Duda is deleting duplicates from the sheet. What happens to the middle of the row?",
+          "feedbackCorrect": "You counted both occurrences before finding the middle.",
+          "feedbackIncorrect": "Crossing out a duplicate would shift every later pixel.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Can I drop duplicates?",
+              "options": [
+                {
+                  "label": "Count every pixel.",
+                  "reply": "Then I’ll keep all five cells in the sheet.",
+                  "correct": true
+                },
+                {
+                  "label": "Keep just one copy of each value.",
+                  "reply": "If I delete one 2, the row loses a pixel and changes length.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "I read 9, 5, 25, 5 and 12 on screen. Which value ends up in the middle after sorting?",
+              "options": [
+                {
+                  "label": "25",
+                  "reply": "The final position in sorted order belongs to 25.",
+                  "correct": false
+                },
+                {
+                  "label": "9",
+                  "reply": "In increasing order the third pixel is 9.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Distinguish the most frequent value from the last one.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "The report shows 11, 7, 27, 7 and 14. Which number goes in each summary field?",
+          "feedbackCorrect": "Each field answers a different question about the same row.",
+          "feedbackIncorrect": "Compare the most common value with the one flanked by two on each side.",
+          "pairs": [
+            {
+              "left": "Mode",
+              "right": "7"
+            },
+            {
+              "left": "Median",
+              "right": "11"
+            },
+            {
+              "left": "Maximum",
+              "right": "27"
+            },
+            {
+              "left": "Range",
+              "right": "20"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Check the range using the distance between endpoints.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Checking pixels 12, 8, 28, 8 and 15, which of Lia’s notes would you keep or correct?",
+          "feedbackCorrect": "The middle is 12 despite the peak at 8.",
+          "feedbackIncorrect": "In the row 8, 8, 12, 15, 28 the range is 28 minus 8.",
+          "categories": [
+            "Consistent",
+            "Inconsistent"
+          ],
+          "items": [
+            {
+              "label": "Mode = 12",
+              "category": "Inconsistent"
+            },
+            {
+              "label": "Median = 12",
+              "category": "Consistent"
+            },
+            {
+              "label": "Maximum = 28",
+              "category": "Consistent"
+            },
+            {
+              "label": "Range = 8",
+              "category": "Inconsistent"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "explainer",
+          "role": "transfer",
+          "help": "Track both dots from the first bar.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "How can you find the middle cube as you unstack the cubes without losing a reading?",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "For 30 to be central, two values would have to exceed it."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "The peak at 10 marks the mode but leaves third place open."
+            },
+            {
+              "label": "14",
+              "correct": true,
+              "feedback": "Fourteen lies between the two tens and the values 17 and 30."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "The span is 20 but no pixel in the crop has that value."
+            }
+          ],
+          "diagramId": "mediana-em-fila",
+          "steps": [
+            {
+              "caption": "The darkest shade occurs twice.",
+              "description": "Two dark cubes are stacked behind the 40 disc. To the right, three progressively lighter cubes have discs marked 90, 150 and 220."
+            },
+            {
+              "caption": "In the sorted row each cube has a place, including the second 40.",
+              "description": "Five blue-edged cubes stand side by side. The discs in front read 40, 40, 90, 150 and 220."
+            },
+            {
+              "caption": "The median is 90. Two cubes sit on either side.",
+              "description": "An amber frame highlights the middle cube and the 90 disc. Two blue brackets, each marked 2, group the pairs on either side."
+            }
+          ],
+          "question": "Another image region yielded 14, 10, 30, 10 and 17. What is its median?"
+        }
+      ],
+      "closing": {
+        "title": "Where is the median?",
+        "body": "The tallest bar answers “Which value occurs most often?” To find the middle, count every pixel in order, including repeats."
+      },
+      "checkpoint": [
+        {
+          "prompt": "The control sample reads 13, 9, 29, 9 and 16. What median belongs in the technical report?",
+          "options": [
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Both nines occupy positions before the middle."
+            },
+            {
+              "label": "13",
+              "correct": true,
+              "feedback": "Sorting leaves two values on either side of 13."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "The difference between 29 and 9 describes sample width."
+            },
+            {
+              "label": "29",
+              "correct": false,
+              "feedback": "At 29 every other reading lies below it."
+            }
+          ],
+          "sourceIds": [
+            "hist",
+            "center"
+          ]
+        },
+        {
+          "prompt": "The detector recorded 16, 12, 32, 12 and 19. Where should Lia end the scale to match the highest reading?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Use 12 at the bottom of the scale as the lowest reading."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Ending at 20 would leave 32 off the scale."
+            },
+            {
+              "label": "32",
+              "correct": true,
+              "feedback": "The highest signal reaches 32 even though it appears once."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "The first reading of 16 is exceeded by 19 and 32."
+            }
+          ],
+          "sourceIds": [
+            "hist",
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Scan from left to right, keeping the largest value seen so far.",
+          "item": {
+            "prompt": "At the bench, which of 17, 13, 33, 13 and 20 comes last in ascending order?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Repeating 13 raises its count without raising its value."
+              },
+              {
+                "label": "20",
+                "correct": false,
+                "feedback": "One larger reading, 33, still follows 20."
+              },
+              {
+                "label": "17",
+                "correct": false,
+                "feedback": "Both thirteens move ahead of 17, placing it in the middle."
+              },
+              {
+                "label": "33",
+                "correct": true,
+                "feedback": "None of the other four readings exceeds 33."
+              }
+            ],
+            "sourceIds": [
+              "hist",
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Caio needs the span from the lowest to the highest signal in a crop reading 10, 6, 26, 6 and 13. How wide is it?",
+            "options": [
+              {
+                "label": "20",
+                "correct": true,
+                "feedback": "The distance from 6 to 26 is 20."
+              },
+              {
+                "label": "10",
+                "correct": false,
+                "feedback": "The middle value 10 does not account for both ends."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Six is where the span starts, not how far it goes."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Using 26 alone assumes the smallest value is zero."
+              }
+            ],
+            "sourceIds": [
+              "hist",
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-02",
+      "code": "M33.02",
+      "title": "One distant value",
+      "objective": "Today you will learn to predict the change in the mean when the largest value shifts.",
+      "competency": "Predict the change in the mean when the largest value shifts.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "One pixel changed. Must I start over?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Keep the previous reading so we can see how much the group changed."
+          }
+        ]
+      },
+      "concept": {
+        "title": "One distant value",
+        "body": "Start with three equal pixels. One rises to the high end of the histogram. The sum gains the entire increase. The mean gains only a third because we divide the sum by three. The median stays at the value of the two unchanged pixels. Check the ordering before generalizing.",
+        "keyPoints": [
+          "A single change shifts the sum by the full difference.",
+          "Check the ordering before generalizing."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Read the right edge of today’s histogram.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Three pixels read 4 yesterday. Today one jumped to 28 while the others stayed put. What maximum does the workstation show now?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "The mean of 12 spreads the peak over three pixels."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "The reading of 28 exceeds the two still at 4."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Four is still the median but no longer the maximum."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "The mean increase of 8 is not the new peak signal."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Spread the increase across every pixel in the region.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Duda saw one peak shift during testing. How would you explain its effect on the mean?",
+          "feedbackCorrect": "The pixel gained 30 and the mean rose from 5 to 15.",
+          "feedbackIncorrect": "Add both readings of 5 to 35 before sharing the total.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does the mean gain the full increase?",
+              "options": [
+                {
+                  "label": "Add the whole increase to the starting mean.",
+                  "reply": "The full gain goes to the sum. Three pixels share that gain.",
+                  "correct": false
+                },
+                {
+                  "label": "Divide the gain by three.",
+                  "reply": "I’ll split the difference three ways.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "Each pixel was 5 and one became 35. What mean do I write down now?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "The final sum is 45. Dividing by three gives 15.",
+                  "correct": true
+                },
+                {
+                  "label": "10",
+                  "reply": "The mean rises from 5 to 15, a gain of 10.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Find the new mean before measuring its increase.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "On the second reading one of three pixels at 7 changed to 49. How do the bench indicators match up?",
+          "feedbackCorrect": "The peak jumped from 7 to 49 while the second 7 stayed central.",
+          "feedbackIncorrect": "Distinguish reaching 21 from rising by 14.",
+          "pairs": [
+            {
+              "left": "Final maximum",
+              "right": "49"
+            },
+            {
+              "left": "Final mean",
+              "right": "21"
+            },
+            {
+              "left": "Increase in mean",
+              "right": "14"
+            },
+            {
+              "left": "Final median",
+              "right": "7"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Two readings are still at the original level.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "Three sensors read 8. Only the last rose to 56. Which conclusions in the report stand up to scrutiny?",
+          "feedbackCorrect": "The extreme changed the sum but left second place intact.",
+          "feedbackIncorrect": "Rebuild the row with two eights and just one 56.",
+          "statements": [
+            {
+              "text": "Final maximum = 24.",
+              "correct": false,
+              "feedback": "The mean of 24 sits below the single reading of 56."
+            },
+            {
+              "text": "Final mean = 24.",
+              "correct": true,
+              "feedback": "Two eights and one 56 total 72 across three pixels."
+            },
+            {
+              "text": "Increase in mean = 16.",
+              "correct": true,
+              "feedback": "The mean ended 16 above the original 8."
+            },
+            {
+              "text": "Final median = 56.",
+              "correct": false,
+              "feedback": "Sorting leaves the second 8 in the middle before 56."
+            },
+            {
+              "text": "Final mean = 16.",
+              "correct": false,
+              "feedback": "Sixteen is only the gain, so add back the starting 8."
+            },
+            {
+              "text": "Final maximum = 56.",
+              "correct": true,
+              "feedback": "The changed signal now outranks all the others."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare the three-term sums to the right of each arrow.",
+          "sourceIds": [
+            "center"
+          ],
+          "prompt": "The arrow separates old and new readings in each bench test. How would you rank the tests from lowest to highest final mean?",
+          "feedbackCorrect": "Final mean · 6 < 8 < 9 < 12.",
+          "feedbackIncorrect": "Add all three final values and divide by three. The largest endpoint alone does not determine the mean.",
+          "items": [
+            "4, 4, 4 → 4, 4, 10",
+            "2, 2, 2 → 2, 2, 20",
+            "7, 7, 7 → 7, 7, 13",
+            "5, 5, 5 → 5, 5, 26"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "One distant value",
+        "body": "One distant reading shifted the mean while the median held steady. Next time, check which rank changed before interpreting the summary."
+      },
+      "checkpoint": [
+        {
+          "prompt": "The uniformity check went from three readings of 8 to 8, 8 and 56. What mean should the software display?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight stays in the middle but the high signal lifts the mean."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "The gain of 16 goes on top of the previous mean of 8."
+            },
+            {
+              "label": "24",
+              "correct": true,
+              "feedback": "Sharing 72 signal units among three pixels gives 24."
+            },
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "The 56 describes only the pixel that changed."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        },
+        {
+          "prompt": "On retesting, one of three signals at 10 rose to 70. By how much did the mean rise?",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "The mean reached 30 but started at 10."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Ten was the starting level and tells us nothing about the change."
+            },
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "Seventy is the final reading at just one point."
+            },
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "The jump of 60 is shared three ways, raising the mean by 20."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Find the pixel’s gain before sharing it among all three.",
+          "item": {
+            "prompt": "In Lia’s log one pixel went from 13 to 91 and two stayed at 13. How much of that jump appears as a rise in the mean?",
+            "options": [
+              {
+                "label": "26",
+                "correct": true,
+                "feedback": "The pixel gained 78 and the mean gained a third of that, 26."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "The median stayed at 13 because two signals did not change."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "For the increase subtract the initial 13 from the final mean of 39."
+              },
+              {
+                "label": "91",
+                "correct": false,
+                "feedback": "The reading of 91 still includes the baseline and has not been shared."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "An isolated fault took the last signal from 6 to 42. The other two remain at 6. What is the median after the fault?",
+            "options": [
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Twelve measures the rise in the mean, not the middle position."
+              },
+              {
+                "label": "6",
+                "correct": true,
+                "feedback": "In the sequence 6, 6, 42 the second reading remains 6."
+              },
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "However distant, 42 occupies only the last slot."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Adding and dividing by three gives 18, the arithmetic mean."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-03",
+      "code": "M33.03",
+      "title": "Same mean, different spread",
+      "objective": "Today you will learn to compare ranges in regions with equal means.",
+      "competency": "Compare ranges in regions with equal means.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The means match. What about the widths?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Let’s align the two histograms on one axis."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Same mean, different spread",
+        "body": "Two regions can share a center but span different histogram widths. Subtract each minimum from its maximum. Compare ranges by subtraction or by a ratio when the denominator is positive. A single extreme can widen the interval.",
+        "keyPoints": [
+          "Subtract each minimum from its maximum.",
+          "A single extreme can widen the interval."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Hide column B and subtract the endpoints of A.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "In a noise test A reads 46, 50 and 54 and B reads 38, 50 and 62. What is the range in A?",
+          "options": [
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Three compares B with A by division without measuring A."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Sixteen measures how much farther B spans than A."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "Eight signal units separate 46 and 54."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "The 24 comes from B, which runs from 38 to 62."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Check how far both tails extend.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Duda wants to stop testing because the means match. What difference might she have missed?",
+          "feedbackCorrect": "A shared center can hide very different endpoints.",
+          "feedbackIncorrect": "Measuring from 50 to 65 covers only half of B.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Can I just compare means?",
+              "options": [
+                {
+                  "label": "Compare the endpoints.",
+                  "reply": "I’ll mark both ends of each crop.",
+                  "correct": true
+                },
+                {
+                  "label": "Just use the two middle readings.",
+                  "reply": "I looked only at the middle and missed the distance between the ends.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "B shows 35, 50 and 65 on screen. What range should I log?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "Subtract the widths to get 30 − 10 = 20.",
+                  "correct": false
+                },
+                {
+                  "label": "30",
+                  "reply": "B runs from 35 to 65, spanning 30.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "A ratio answers “how many times?”.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "The sheet lists 43, 50 and 57 in A and 29, 50 and 71 in B. Which measure does each result describe?",
+          "feedbackCorrect": "On this sheet 14 fits into 42 three times.",
+          "feedbackIncorrect": "The difference keeps the unit and the ratio cancels it.",
+          "pairs": [
+            {
+              "left": "Range A",
+              "right": "14"
+            },
+            {
+              "left": "Range B",
+              "right": "42"
+            },
+            {
+              "left": "Excess range of B over A",
+              "right": "28"
+            },
+            {
+              "left": "Range ratio B/A",
+              "right": "3"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Work out both widths before comparing them.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "Caio read 42, 50 and 58 in A and 26, 50 and 74 in B. Which calculations check out?",
+          "feedbackCorrect": "Both trios center on 50 with widths of 16 and 48.",
+          "feedbackIncorrect": "Revisit the pairs 42 and 58, then 26 and 74.",
+          "statements": [
+            {
+              "text": "Region A has a range of 16.",
+              "correct": true,
+              "feedback": "The stretch from 42 to 58 spans 16 units."
+            },
+            {
+              "text": "The span of B measures 48.",
+              "correct": true,
+              "feedback": "The two halves of B each span 24."
+            },
+            {
+              "text": "The range in B exceeds A’s by 3 units.",
+              "correct": false,
+              "feedback": "Three is the width factor while the excess is 32."
+            },
+            {
+              "text": "B has 16 times the range of A.",
+              "correct": false,
+              "feedback": "For the requested ratio divide B’s 48 by A’s 16."
+            },
+            {
+              "text": "The ranges differ by 32 units.",
+              "correct": true,
+              "feedback": "B extends 16 beyond A on either side."
+            },
+            {
+              "text": "The range in A reaches 48.",
+              "correct": false,
+              "feedback": "The span of 48 belongs to the trio bounded by 26 and 74."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Equal maxima may hide different minima.",
+          "sourceIds": [
+            "spread",
+            "center"
+          ],
+          "prompt": "How would you file the tests starting with the smallest range in B?",
+          "feedbackCorrect": "Range B · 4 < 6 < 10 < 14.",
+          "feedbackIncorrect": "Subtract the B endpoints. The two cases ending at 13 start at 7 and 3.",
+          "items": [
+            "A [1, 2, 3] · B [0, 2, 4]",
+            "A [9, 10, 11] · B [7, 10, 13]",
+            "A [7, 8, 9] · B [3, 8, 13]",
+            "A [6, 7, 8] · B [0, 7, 14]"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Same mean, different spread",
+        "body": "When means match, check the extremes. At the bench, specify whether you are reporting a difference in units or a factor."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Phantom region B reads 29, 50 and 71 versus 43, 50 and 57 in A. How wide is B on the value axis?",
+          "options": [
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "The factor of three multiplies the smaller range of 14."
+            },
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Subtracting A’s width removes 14 from the requested span."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "Using 57 and 43 switches the region of interest."
+            },
+            {
+              "label": "42",
+              "correct": true,
+              "feedback": "B extends 21 below and 21 above 50."
+            }
+          ],
+          "sourceIds": [
+            "spread",
+            "center"
+          ]
+        },
+        {
+          "prompt": "On screen A spans 41 to 59 and B spans 23 to 77. How much wider is B than A?",
+          "options": [
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "B spans 54 and A spans 18, leaving an excess of 36."
+            },
+            {
+              "label": "54",
+              "correct": false,
+              "feedback": "You measured all of B and still need to subtract A."
+            },
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Division gives a scale factor rather than a difference."
+            },
+            {
+              "label": "18",
+              "correct": false,
+              "feedback": "A’s 18 is the amount to take away from 54."
+            }
+          ],
+          "sourceIds": [
+            "spread",
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Measure A and B separately. How much of the wider span lies outside the narrower one?",
+          "item": {
+            "prompt": "On the lab plot A covers 37 to 63 and B covers 11 to 89. What remains after subtracting A’s width from B’s?",
+            "options": [
+              {
+                "label": "78",
+                "correct": false,
+                "feedback": "From 11 to 89 the span is 78 before removing the overlap."
+              },
+              {
+                "label": "52",
+                "correct": true,
+                "feedback": "Removing 26 from 78 leaves two stretches of 26."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Counting only one extension misses the other side."
+              },
+              {
+                "label": "3",
+                "correct": false,
+                "feedback": "A ratio of three does not tell how many units remain."
+              }
+            ],
+            "sourceIds": [
+              "spread",
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The exported endpoints are 44 and 56 for A and 32 and 68 for B. How many times does A’s range fit into B’s?",
+            "options": [
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "Subtracting 12 from 36 tells how much B exceeds A."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "A’s width serves as the divisor in this comparison."
+              },
+              {
+                "label": "3",
+                "correct": true,
+                "feedback": "Three spans of 12 fill B’s 36 units."
+              },
+              {
+                "label": "36",
+                "correct": false,
+                "feedback": "B’s range still needs to be divided by A’s."
+              }
+            ],
+            "sourceIds": [
+              "spread",
+              "center"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-04",
+      "code": "M33.04",
+      "title": "Quartiles in a series",
+      "objective": "Today you will learn to bound the middle half using the given quartiles.",
+      "competency": "Bound the middle half using the given quartiles.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does the maximum set the central width?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Let’s measure the box and then the whole line."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Quartiles in a series",
+        "body": "On the histogram value axis, Q1 and Q3 bound the middle half by rank. The median Q2 divides it into two parts that can have different widths. The interquartile range is Q3 minus Q1. The full range uses the extremes.",
+        "keyPoints": [
+          "The median Q2 divides it into two parts that can have different widths.",
+          "The full range uses the extremes."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Include readings on both sides of the box.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "The quality panel shows endpoints 0 and 28 and quartiles 4, 8 and 16. What is the full span?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "The first quartile leaves part of the series below it."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "The median divides ranks rather than bounding the series."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "From 4 to 16 you measured only the central span."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "The full scale starts at zero and ends at 28."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Locate the 25% and 75% cutoffs.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "Duda is drawing the box for the report. Which marks bound its body?",
+          "feedbackCorrect": "The box edges coincide with the outer quartiles.",
+          "feedbackIncorrect": "The box starts away from the ruler’s zero.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does the box use the endpoints?",
+              "options": [
+                {
+                  "label": "Use the minimum and maximum of the series.",
+                  "reply": "That would include both tails outside the box.",
+                  "correct": false
+                },
+                {
+                  "label": "Use Q1 and Q3.",
+                  "reply": "I’ll leave the tails outside the rectangle.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "On the scale Q1 is at 5 and Q3 at 20. How wide should my box be?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "The outer quartiles span 20 − 5 = 15.",
+                  "correct": true
+                },
+                {
+                  "label": "10",
+                  "reply": "The upper part of the box spans 20 − 10 = 10.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Split the box at the median.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "The plot runs from 0 to 49 with quartiles 7, 14 and 28. Which reading belongs to each span?",
+          "feedbackCorrect": "The cut at 14 separates lengths of 7 and 14.",
+          "feedbackIncorrect": "Halves by rank can differ in length.",
+          "pairs": [
+            {
+              "left": "Full range",
+              "right": "49"
+            },
+            {
+              "left": "Interquartile range",
+              "right": "21"
+            },
+            {
+              "left": "Distance from Q1 to Q2",
+              "right": "7"
+            },
+            {
+              "left": "Distance from Q2 to Q3",
+              "right": "14"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Distinguish distance from position along the axis.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "The file spans 0 to 56 with Q1 at 8, Q2 at 16 and Q3 at 32. Which of Lia’s measurements fit?",
+          "feedbackCorrect": "The box covers 24 of the 56 total units.",
+          "feedbackIncorrect": "To check the inner span use 8 and 32 as edges.",
+          "categories": [
+            "Consistent",
+            "Inconsistent"
+          ],
+          "items": [
+            {
+              "label": "Full range = 24",
+              "category": "Inconsistent"
+            },
+            {
+              "label": "Interquartile range = 24",
+              "category": "Consistent"
+            },
+            {
+              "label": "Distance from Q1 to Q2 = 8",
+              "category": "Consistent"
+            },
+            {
+              "label": "Distance from Q2 to Q3 = 56",
+              "category": "Inconsistent"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "help": "Measure from one box edge to the other.",
+          "sourceIds": [
+            "location",
+            "spread"
+          ],
+          "prompt": "A new batch spans 0 to 70 with quartiles 10, 20 and 40. What is the interquartile range?",
+          "options": [
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "Seventy covers even the outer ends of the batch."
+            },
+            {
+              "label": "30",
+              "correct": true,
+              "feedback": "The box runs from 10 to 40 for a width of 30."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Stopping at the median skips the next stretch."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "That spans Q1 to Q2 alone and never reaches Q3."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Quartiles in a series",
+        "body": "Locate the quartiles before reading the box. The median can sit closer to one edge even when it divides the ranks in half."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Today’s five-number summary is 0, 11, 22, 44 and 77 from minimum to maximum. How wide is the middle half?",
+          "options": [
+            {
+              "label": "33",
+              "correct": true,
+              "feedback": "Taking 11 from 44 leaves a box 33 units wide."
+            },
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "The median 22 marks position rather than width."
+            },
+            {
+              "label": "77",
+              "correct": false,
+              "feedback": "Including both tails stretches the result to 77."
+            },
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "Eleven starts the box and the span continues to 44."
+            }
+          ],
+          "sourceIds": [
+            "location",
+            "spread"
+          ]
+        },
+        {
+          "prompt": "On the shift chart the box spans 8 to 32 with median 16. How wide is the part below the median?",
+          "options": [
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "The outermost readings do not bound this piece of the box."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "Eight units separate 8 from the median at 16."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Sixteen measures the upper span from 16 to 32."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "The width of 24 also includes the part above the median."
+            }
+          ],
+          "sourceIds": [
+            "location",
+            "spread"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Set the ruler’s zero at Q1 and read up to the median.",
+          "item": {
+            "prompt": "The test box starts at 13, crosses the median at 26 and ends at 52. How far is the start from the median?",
+            "options": [
+              {
+                "label": "91",
+                "correct": false,
+                "feedback": "The sample maximum can lie well beyond the box."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "From 13 to 52 you crossed the entire box."
+              },
+              {
+                "label": "13",
+                "correct": true,
+                "feedback": "Stop at 26 and subtract the starting edge at 13."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Taking 26 as a length assumes a start at zero."
+              }
+            ],
+            "sourceIds": [
+              "location",
+              "spread"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Caio marked quartiles 6, 12 and 24 on the sheet. How far is it from the median to the third quartile?",
+            "options": [
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "The overall range extends beyond both requested quartiles."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "A width of 18 starts at the first quartile instead of the median."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Six measures the lower part between 6 and 12."
+              },
+              {
+                "label": "12",
+                "correct": true,
+                "feedback": "The upper part runs from mark 12 to mark 24."
+              }
+            ],
+            "sourceIds": [
+              "location",
+              "spread"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-05",
+      "code": "M33.05",
+      "title": "Grouping bars",
+      "objective": "Today you will learn to recalculate heights after merging adjacent bins.",
+      "competency": "Recalculate heights after merging adjacent bins.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Where did the narrow peak go?"
+          },
+          {
+            "speaker": "lia",
+            "text": "The image is unchanged. Let’s compare both scales."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Grouping bars",
+        "body": "In a count histogram with equal bins, height counts pixels. Merge four bars into two adjacent pairs. Add the heights in each pair. The total is conserved, but the tallest individual bar can end up in the less populated pair. The new bin hides the precise peak location.",
+        "keyPoints": [
+          "Merge four bars into two adjacent pairs.",
+          "The new bin hides the precise peak location."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Read single bars before adding neighbors.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "The M22 histogram bars contain 20, 4, 16 and 16 pixels. What is the highest count before grouping?",
+          "options": [
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "The first bar exceeds either bar of 16."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Adding 20 and 4 groups the left pair too soon."
+            },
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "The 32 appears only after combining both bars of 16."
+            },
+            {
+              "label": "56",
+              "correct": false,
+              "feedback": "All 56 pixels are spread across four bars."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Rescaling preserves the region’s total count.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Duda reduced four bars to two on screen. Where did the pixels go?",
+          "feedbackCorrect": "The two bars of 20 became one bar of 40.",
+          "feedbackIncorrect": "Every pixel must appear in exactly one pair.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Should I average the heights?",
+              "options": [
+                {
+                  "label": "Add the pair’s counts.",
+                  "reply": "Then I can still check the total by adding.",
+                  "correct": true
+                },
+                {
+                  "label": "Divide the sum of both heights by two.",
+                  "reply": "If I divide by two the total count drops by half.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "I see 25, 5, 20 and 20 pixels. If I pair neighbors, how tall will the winning bar be?",
+              "options": [
+                {
+                  "label": "30",
+                  "reply": "On the left the tallest bar gains only 5 to reach 30.",
+                  "correct": false
+                },
+                {
+                  "label": "40",
+                  "reply": "The right pair totals 20 + 20 and exceeds the left.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Draw a divider between bars two and three.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "The detector counted 35, 7, 28 and 28 pixels in consecutive bins. Which field takes each sum or reading?",
+          "feedbackCorrect": "The peak shifted from 35 to the pair of 56.",
+          "feedbackIncorrect": "Check that the new groups of 42 and 56 still total 98.",
+          "pairs": [
+            {
+              "left": "Original peak height",
+              "right": "35"
+            },
+            {
+              "left": "Peak height after pairing",
+              "right": "56"
+            },
+            {
+              "left": "Left pair count",
+              "right": "42"
+            },
+            {
+              "left": "Total pixel count",
+              "right": "98"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "The peak can switch sides as bins widen.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Before rescaling there were 40, 8, 32 and 32 pixels per bar. Which notes about adjacent pairs hold up?",
+          "feedbackCorrect": "The right side wins despite lacking the tallest original bar.",
+          "feedbackIncorrect": "Compare the group of 48 with the sum of both bars of 32.",
+          "statements": [
+            {
+              "text": "Original peak height = 64.",
+              "correct": false,
+              "feedback": "Getting 64 requires combining the last two bars first."
+            },
+            {
+              "text": "Peak height after pairing = 64.",
+              "correct": true,
+              "feedback": "Two bars of 32 beat the pair of 40 and 8."
+            },
+            {
+              "text": "Left pair count = 48.",
+              "correct": true,
+              "feedback": "The second bar adds eight pixels to the initial 40."
+            },
+            {
+              "text": "Total pixel count = 40.",
+              "correct": false,
+              "feedback": "Forty counts only the first bin out of 112 pixels."
+            },
+            {
+              "text": "Peak height after pairing = 48.",
+              "correct": false,
+              "feedback": "The left reaches 48 while the right reaches 64."
+            },
+            {
+              "text": "Original peak height = 40.",
+              "correct": true,
+              "feedback": "Before regrouping no bar exceeds the first bar’s 40."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare only the more populated pair in each row.",
+          "sourceIds": [
+            "hist"
+          ],
+          "prompt": "Each bench row gives four adjacent counts. After pairing the bars, how do the tests rank by increasing peak height?",
+          "feedbackCorrect": "Peak height after pairing · 7 < 8 < 10 < 12.",
+          "feedbackIncorrect": "Add each pair separately and keep the larger sum in each row.",
+          "items": [
+            "4 · 3 · 2 · 4",
+            "2 · 3 · 5 · 3",
+            "6 · 4 · 3 · 3",
+            "5 · 4 · 6 · 6"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Grouping bars",
+        "body": "Changing bin width can shift a peak without changing a single pixel. Check the sum of the bars before and after regrouping."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Lia groups 45 with 9 and 36 with 36 at the workstation. How many pixels end up in the taller bar?",
+          "options": [
+            {
+              "label": "45",
+              "correct": false,
+              "feedback": "The original bar of 45 loses its lead after grouping."
+            },
+            {
+              "label": "72",
+              "correct": true,
+              "feedback": "The two groups of 36 together beat the 54 on the left."
+            },
+            {
+              "label": "126",
+              "correct": false,
+              "feedback": "Pooling all four erases the distinction between pairs."
+            },
+            {
+              "label": "54",
+              "correct": false,
+              "feedback": "The left pair totals 54, below the right pair’s 72."
+            }
+          ],
+          "sourceIds": [
+            "hist"
+          ]
+        },
+        {
+          "prompt": "The exported histogram reads 50, 10, 40 and 40. How tall will the left bar be after merging the first two bins?",
+          "options": [
+            {
+              "label": "140",
+              "correct": false,
+              "feedback": "The total of 140 also includes both groups of 40."
+            },
+            {
+              "label": "80",
+              "correct": false,
+              "feedback": "Eighty is the height on the opposite side of the screen."
+            },
+            {
+              "label": "60",
+              "correct": true,
+              "feedback": "The next 10 join the initial 50 occurrences."
+            },
+            {
+              "label": "50",
+              "correct": false,
+              "feedback": "Stopping at 50 leaves ten neighboring pixels uncounted."
+            }
+          ],
+          "sourceIds": [
+            "hist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Cover the right bars. Which counts are still visible?",
+          "item": {
+            "prompt": "Caio combines bins of 65 and 13 pixels, leaving two bins of 52 on the right. How many did he group on the left?",
+            "options": [
+              {
+                "label": "182",
+                "correct": false,
+                "feedback": "The 182 includes both bars left on the right side."
+              },
+              {
+                "label": "104",
+                "correct": false,
+                "feedback": "Adding 52 twice measures the pair Caio set aside."
+              },
+              {
+                "label": "65",
+                "correct": false,
+                "feedback": "The new bar must include the 13 next to the 65."
+              },
+              {
+                "label": "78",
+                "correct": true,
+                "feedback": "The selected pair combines 65 plus 13 pixels."
+              }
+            ],
+            "sourceIds": [
+              "hist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A control crop has four counts of 30, 6, 24 and 24. How many pixels should remain after grouping?",
+            "options": [
+              {
+                "label": "84",
+                "correct": true,
+                "feedback": "The new bars hold 36 and 48, preserving all 84 pixels."
+              },
+              {
+                "label": "30",
+                "correct": false,
+                "feedback": "Thirty was only the peak before rescaling."
+              },
+              {
+                "label": "36",
+                "correct": false,
+                "feedback": "Counting the left side leaves out 48 pixels."
+              },
+              {
+                "label": "48",
+                "correct": false,
+                "feedback": "The taller new bar does not contain the whole region."
+              }
+            ],
+            "sourceIds": [
+              "hist"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-06",
+      "code": "M33.06",
+      "title": "One region or two?",
+      "objective": "Today you will learn to weight means by the pixel count in each region.",
+      "competency": "Weight means by the pixel count in each region.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Can I weight both regions equally?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Look at how many pixels each selection covers."
+          }
+        ]
+      },
+      "concept": {
+        "title": "One region or two?",
+        "body": "A small region and a large one can form two groups in the histogram. Keep separate means to preserve the difference. For a pooled mean, multiply each mean by its count, add the products and divide by the total pixel count. Simply averaging the means weights both groups equally.",
+        "keyPoints": [
+          "Keep separate means to preserve the difference.",
+          "Simply averaging the means weights both groups equally."
+        ],
+        "visual": "histograma-e-lut"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "There are two means on the sheet despite four pixels.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Today A has one pixel at 4 and B has three averaging 20. If each region counts once, what is the mean of the two means?",
+          "options": [
+            {
+              "label": "60",
+              "correct": false,
+              "feedback": "Multiplying 20 by three recovers B’s sum alone."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "With equal regional weights, divide 24 by two."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Counting each pixel once gives 16, but each region gets one vote here."
+            },
+            {
+              "label": "64",
+              "correct": false,
+              "feedback": "You totaled all four signals without taking a mean."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Imagine doing the calculation pixel by pixel.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "How should Duda weight two crops of different sizes when combining them?",
+          "feedbackCorrect": "The three pixels supplied 75 of the 80 units.",
+          "feedbackIncorrect": "Giving the pixel at 5 half the weight pulls the mean too low.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does each region get one vote?",
+              "options": [
+                {
+                  "label": "Give each regional mean a single vote.",
+                  "reply": "Each pixel in the smaller group would get more weight that way.",
+                  "correct": false
+                },
+                {
+                  "label": "Each pixel gets one vote.",
+                  "reply": "I’ll open the counts column as well.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "One pixel is 5 and the other three average 25. What is the mean for the entire crop?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "Each pixel counts equally in (5 + 3 × 25) ÷ 4 = 20.",
+                  "correct": true
+                },
+                {
+                  "label": "75",
+                  "reply": "The three pixels in B contribute 3 × 25.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Recover the trio’s sum before adding the single pixel.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Lia separated a pixel at 7 from a trio averaging 35. Which result belongs to each calculation in the report?",
+          "feedbackCorrect": "B’s three pixels pull the pooled mean toward 35.",
+          "feedbackIncorrect": "Distinguish the sum of 112 from the per-pixel result of 28.",
+          "pairs": [
+            {
+              "left": "Unweighted mean of means",
+              "right": "21"
+            },
+            {
+              "left": "Mean of all four pixels",
+              "right": "28"
+            },
+            {
+              "left": "Sum in B alone",
+              "right": "105"
+            },
+            {
+              "left": "Combined sum",
+              "right": "112"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "B’s sum still has to be combined with A’s.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "On the sheet A has one pixel at 8 and B has three averaging 40. Which notes about the crops are accurate?",
+          "feedbackCorrect": "The larger group supplies 120 of the 128 units.",
+          "feedbackIncorrect": "A mean over two groups and one over four pixels use different divisors.",
+          "statements": [
+            {
+              "text": "Unweighted mean of means = 24.",
+              "correct": true,
+              "feedback": "Half the sum of 8 and 40 is 24."
+            },
+            {
+              "text": "Mean of all four pixels = 32.",
+              "correct": true,
+              "feedback": "Sharing 128 units across four pixels gives 32."
+            },
+            {
+              "text": "Sum in B alone = 128.",
+              "correct": false,
+              "feedback": "The 128 includes eight units belonging to A."
+            },
+            {
+              "text": "Combined sum = 24.",
+              "correct": false,
+              "feedback": "The 24 is an average below even B’s subtotal."
+            },
+            {
+              "text": "Sum in B alone = 120.",
+              "correct": true,
+              "feedback": "Multiplying 40 by the count of three restores B’s total."
+            },
+            {
+              "text": "Unweighted mean of means = 32.",
+              "correct": false,
+              "feedback": "Getting 32 requires weighting B three times as heavily."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "The larger region has more influence on the result.",
+          "sourceIds": [
+            "center",
+            "hist"
+          ],
+          "prompt": "Each card gives the mean for one pixel in A and three in B. How would you sort the cards by increasing pooled mean?",
+          "feedbackCorrect": "Mean of all four pixels · 4 < 5 < 7 < 10.",
+          "feedbackIncorrect": "Count B three times. Thus 10 and 2 give (10 + 6) ÷ 4, below (2 + 18) ÷ 4.",
+          "items": [
+            "A = 10 · B = 2",
+            "A = 2 · B = 6",
+            "A = 16 · B = 4",
+            "A = 4 · B = 12"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "One region or two?",
+        "body": "Keep each region’s count beside its mean. Together they let you recover sums and combine regions of different sizes."
+      },
+      "checkpoint": [
+        {
+          "prompt": "One test pixel is 12 and the other three average 60. What mean should appear when all four are selected?",
+          "options": [
+            {
+              "label": "192",
+              "correct": false,
+              "feedback": "The sum of 192 still needs to be shared four ways."
+            },
+            {
+              "label": "36",
+              "correct": false,
+              "feedback": "Halving 12 plus 60 gives the lone pixel half the weight."
+            },
+            {
+              "label": "48",
+              "correct": true,
+              "feedback": "The trio contributes 180 and the single pixel 12, giving 48 per pixel."
+            },
+            {
+              "label": "180",
+              "correct": false,
+              "feedback": "The 180 comes only from the trio and is still a sum."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "hist"
+          ]
+        },
+        {
+          "prompt": "The workstation shows 7 for A’s pixel and a mean of 35 for B’s three. What is the sum in B alone?",
+          "options": [
+            {
+              "label": "112",
+              "correct": false,
+              "feedback": "The extra seven units came from the pixel outside B."
+            },
+            {
+              "label": "21",
+              "correct": false,
+              "feedback": "Averaging the means mixes A and B without recovering the trio’s sum."
+            },
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Twenty-eight averages four pixels instead of totaling three."
+            },
+            {
+              "label": "105",
+              "correct": true,
+              "feedback": "Undo the division by three by multiplying 35 by three."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "hist"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "To undo an average, multiply by the number of pixels that contributed to it.",
+          "item": {
+            "prompt": "At the bench B has three points averaging 65 and A one at 13. Which sum produced B’s mean?",
+            "options": [
+              {
+                "label": "195",
+                "correct": true,
+                "feedback": "Three values averaging 65 must total 195."
+              },
+              {
+                "label": "208",
+                "correct": false,
+                "feedback": "The 208 already includes region A outside the selection."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Thirty-nine lies between the means, below even B’s mean."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "Fifty-two is the mean of the entire crop."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "hist"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "To export a crop sum Caio combines one pixel at 6 with three averaging 30. Which total should he save?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "The simple mean of 6 and 30 loses the pixel counts."
+              },
+              {
+                "label": "96",
+                "correct": true,
+                "feedback": "Add the single 6 to the trio’s 90 to export 96."
+              },
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "Dividing by four would export the mean of 24."
+              },
+              {
+                "label": "90",
+                "correct": false,
+                "feedback": "Ninety still omits the single pixel."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "hist"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m33-07",
+      "code": "M33.07",
+      "title": "Reporting to the team",
+      "objective": "Today you will learn to report count, center and spread with their units.",
+      "competency": "Report count, center and spread with their units.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Is five a sample size or a reading in mm?"
+          },
+          {
+            "speaker": "lia",
+            "text": "I’ll show the count column beside the length column."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reporting to the team",
+        "body": "When checking a line pattern, record how many readings were made and their unit. Sort the measured widths in mm. Report the median and range in mm. The reading count has no length unit. Include the maximum if the team needs the upper extreme.",
+        "keyPoints": [
+          "Sort the measured widths in mm.",
+          "Include the maximum if the team needs the upper extreme."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Count entries without adding lengths.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "The test ruler gave 9, 10, 11, 12 and 39 mm. What goes in the reading count field?",
+          "options": [
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "Eleven millimeters locates the middle width."
+            },
+            {
+              "label": "39",
+              "correct": false,
+              "feedback": "The 39 identifies the largest ruler reading."
+            },
+            {
+              "label": "5",
+              "correct": true,
+              "feedback": "Five recorded marks contribute one reading each."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "The 30 mm measures the separation between 9 and 39."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Only lengths belong on the ruler.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Duda is adding units to the line pattern report. Where does mm belong?",
+          "feedbackCorrect": "The median inherits millimeters from the measured widths.",
+          "feedbackIncorrect": "Adding mm to the count turns five readings into a length.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Do I put mm after the count?",
+              "options": [
+                {
+                  "label": "Leave the count unitless.",
+                  "reply": "I’ll separate the count from the widths.",
+                  "correct": true
+                },
+                {
+                  "label": "Use mm in every column of the report.",
+                  "reply": "Counting readings does not measure a distance.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "I measured 10, 11, 12, 13 and 40 mm. Which width in mm is the median?",
+              "options": [
+                {
+                  "label": "30",
+                  "reply": "The interval spans 40 − 10 = 30 mm.",
+                  "correct": false
+                },
+                {
+                  "label": "12",
+                  "reply": "The third width has two on each side and measures 12 mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "The central width has two neighbors on either side.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "Line widths are 12, 13, 14, 15 and 42 mm. How would you fill the four fields on the test sheet?",
+          "feedbackCorrect": "The report separates the five entries from physical lengths.",
+          "feedbackIncorrect": "The 42 mm extreme is 30 mm above the minimum.",
+          "pairs": [
+            {
+              "left": "Reading count",
+              "right": "5"
+            },
+            {
+              "left": "Median in mm",
+              "right": "14"
+            },
+            {
+              "left": "Range in mm",
+              "right": "30"
+            },
+            {
+              "left": "Maximum in mm",
+              "right": "42"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Compare the largest reading with the span between ends.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "The ruler check shows 13, 14, 15, 16 and 43 mm. Which entries fit these readings and which need adjustment?",
+          "feedbackCorrect": "The third reading of 15 mm splits the list evenly.",
+          "feedbackIncorrect": "Distinguish the final 43 mm mark from the 30 mm span.",
+          "categories": [
+            "Consistent",
+            "Inconsistent"
+          ],
+          "items": [
+            {
+              "label": "Reading count = 15",
+              "category": "Inconsistent"
+            },
+            {
+              "label": "Median in mm = 15",
+              "category": "Consistent"
+            },
+            {
+              "label": "Range in mm = 30",
+              "category": "Consistent"
+            },
+            {
+              "label": "Maximum in mm = 5",
+              "category": "Inconsistent"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "help": "The distant reading still takes just one position.",
+          "sourceIds": [
+            "center",
+            "spread"
+          ],
+          "prompt": "A second instrument reads 15, 16, 17, 18 and 45 mm. What median in mm would you report to the team?",
+          "options": [
+            {
+              "label": "17",
+              "correct": true,
+              "feedback": "The 17 mm width falls between 16 and 18 mm in the row."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "There are five widths but none measures 5 mm."
+            },
+            {
+              "label": "45",
+              "correct": false,
+              "feedback": "The 45 ends the row well beyond third place."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "The 30 mm describes the full variation in widths."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Reporting to the team",
+        "body": "A colleague should be able to tell how many readings you took, where the center lies and how much the widths varied. Reserve mm for the last two measures."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Lia measured 11, 12, 13, 14 and 41 mm on the morning shift. What was that shift’s median in mm?",
+          "options": [
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "Thirty comes from subtracting 11 from 41 to find the range."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Five counts the entries and is not a measured width."
+            },
+            {
+              "label": "41",
+              "correct": false,
+              "feedback": "The 41 mm extreme comes after the middle rank."
+            },
+            {
+              "label": "13",
+              "correct": true,
+              "feedback": "The row is already sorted with 13 mm in third place."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "spread"
+          ]
+        },
+        {
+          "prompt": "Widths in a repeatability test were 17, 18, 19, 20 and 47 mm. How many mm separate the extremes?",
+          "options": [
+            {
+              "label": "30",
+              "correct": true,
+              "feedback": "The stretch from 17 to 47 covers 30 mm."
+            },
+            {
+              "label": "19",
+              "correct": false,
+              "feedback": "The median of 19 mm lies between the endpoints you need to subtract."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "The number of measurements cannot express a distance in mm."
+            },
+            {
+              "label": "47",
+              "correct": false,
+              "feedback": "Starting from zero gives 47, yet the smallest width is already 17 mm."
+            }
+          ],
+          "sourceIds": [
+            "center",
+            "spread"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Mark the smallest and largest widths on the ruler. Measure the gap between them.",
+          "item": {
+            "prompt": "In a log of 18, 19, 20, 21 and 48 mm, what range in mm comes from subtracting the first mark from the last?",
+            "options": [
+              {
+                "label": "20",
+                "correct": false,
+                "feedback": "The center mark of 20 mm does not enter the range calculation."
+              },
+              {
+                "label": "30",
+                "correct": true,
+                "feedback": "Thirty millimeters remain after taking 18 from 48."
+              },
+              {
+                "label": "48",
+                "correct": false,
+                "feedback": "You read the upper endpoint without subtracting the start."
+              },
+              {
+                "label": "5",
+                "correct": false,
+                "feedback": "The row has five entries but the interval is measured in mm."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "spread"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Of the readings 11, 12, 13, 14 and 41 mm, what maximum in mm goes on the test label?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Both 14 and 41 mm exceed the third mark."
+              },
+              {
+                "label": "5",
+                "correct": false,
+                "feedback": "The label needs a length instead of a record count."
+              },
+              {
+                "label": "41",
+                "correct": true,
+                "feedback": "The 41 mm mark exceeds every other entry on the sheet."
+              },
+              {
+                "label": "30",
+                "correct": false,
+                "feedback": "Subtracting the first mark from the last does not give the maximum."
+              }
+            ],
+            "sourceIds": [
+              "center",
+              "spread"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

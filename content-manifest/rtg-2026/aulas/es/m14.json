@@ -1,0 +1,2077 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m14",
+    "code": "M14",
+    "title": "Calidad, gestión e integración",
+    "summary": "Cierra el núcleo con lo que sostiene un servicio fiable: pruebas y registros de calidad, datos protegidos, flujo justo, lectura crítica, gestión de residuos y casos nuevos."
+  },
+  "sources": [
+    {
+      "id": "iaea-hhc-handbook-ch19",
+      "title": "Diagnostic Radiology Physics: A Handbook for Teachers and Students, capítulo 19: Quality Management (conjunto de slides)",
+      "publisher": "OIEA Human Health Campus (capítulo de P. Hiles, D. McLean y S. Christofides; diapositivas de E. Berry)",
+      "url": "https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_19.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Material didáctico del OIEA; consultado para las definiciones de garantía y control de calidad, pruebas de aceptación y de rutina, registros, acción correctiva y análisis de imágenes rechazadas, sin reproducción de texto."
+    },
+    {
+      "id": "marti-bonmati-2021-evidencia",
+      "title": "Evidence levels in radiology: the insights into imaging approach (Martí-Bonmatí L., Insights into Imaging, 2021;12:45)",
+      "publisher": "Insights into Imaging (SpringerOpen), vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8026783/",
+      "accessedAt": "2026-11-06",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribución: Martí-Bonmatí L. (2021). Síntesis original y actividades adaptadas al español neutro; no es copia directa; sin respaldo del autor."
+    },
+    {
+      "id": "icmje-conflitos-interesse",
+      "title": "Recommendations: Disclosure of Financial and Non-Financial Relationships and Activities, and Conflicts of Interest",
+      "publisher": "Comité Internacional de Editores de Revistas Médicas (ICMJE)",
+      "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/author-responsibilities--conflicts-of-interest.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada sobre la declaración de vínculos económicos y patrocinio en la lectura de un estudio, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-seguranca-rm",
+      "title": "Magnetic Resonance Imaging (MRI) Safety",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-mr",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientación al paciente; consultada para datos sobre evaluación previa, metal cerca de los ojos, implantes y enfermedad renal antes del contraste, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-etat-2005",
+      "title": "Emergency Triage Assessment and Treatment (ETAT): manual for participants",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://www.afro.who.int/sites/default/files/2017-06/participant_manual.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Evaluación de prioridades: signos de emergencia, prioridad y orden de espera (contexto pediátrico); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "Centro Colaborador de la OMS sobre Soluciones para la Seguridad del Paciente",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dos identificadores del paciente sin usar el número de habitación; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-residuos-saude-2014",
+      "title": "Safe management of wastes from health-care activities, 2nd edition",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://iris.who.int/handle/10665/85349",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Principios de segregación en el origen y desechos radiactivos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-residuos-saude-ficha-2024",
+      "title": "Health-care waste (ficha informativa, 24 de outubro de 2024)",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Categorías de residuos de establecimientos de salud y proporción peligrosa; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-residuos-saude-modulo-18",
+      "title": "Training modules in health care waste management, Module 18: Management of chemical, cytotoxic, pharmaceutical and radioactive wastes",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://cdn.who.int/media/docs/default-source/wash-documents/wash-in-hcf/training-modules-in-health-care-waste-management/module-18---management-of-chemical-cytotoxic-pharmaceutical-and-radioactive-wastes.pdf?sfvrsn=c2ac154f_2",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Etiquetado y almacenamiento de desechos radiactivos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-residuos-saude-resumo-2017",
+      "title": "Safe management of wastes from health-care activities: a summary (WHO/FWC/WSH/17.05)",
+      "publisher": "Organización Mundial de la Salud (OMS)",
+      "url": "https://iris.who.int/server/api/core/bitstreams/abf64164-1d6c-4dbb-b269-5e92b7c2b887/content",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Esquema OMS de segregación y recolección (tabla 3.1) y almacenamiento de desechos radiactivos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "wma-declaracao-lisboa",
+      "title": "WMA Declaration of Lisbon on the Rights of the Patient",
+      "publisher": "Asociación Médica Mundial (AMM)",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-lisbon-on-the-rights-of-the-patient/",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Derechos a la información, al consentimiento, a la confidencialidad y a la dignidad; consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m14-01",
+      "code": "M14.01",
+      "title": "Garantía de calidad y control de calidad",
+      "objective": "Hoy aprenderás a distinguir procedimiento escrito, prueba, registro y acción correctiva en un programa de garantía de calidad.",
+      "competency": "Distinguir procedimiento escrito, prueba, registro y acción correctiva.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiografía antes del primer examen",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Antes del primer paciente hago la verificación diaria y anoto el resultado en la hoja de registro. Hoy quedó fuera de rango."
+          },
+          {
+            "speaker": "duda",
+            "text": "Pero la imagen de prueba se ve bien. ¿No podemos seguir y revisarlo después?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué función cumple cada parte aquí: el procedimiento, la prueba, el registro y la corrección?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro piezas de un programa de calidad",
+        "body": "Todo servicio que usa radiación en medicina requiere un programa de garantía de calidad con cuatro partes conectadas. El personal sigue un procedimiento escrito. Las pruebas miden el desempeño del equipo frente a un estándar: la prueba de aceptación sigue a la instalación y la prueba de constancia se repite durante el uso según la frecuencia definida por el servicio. Cada resultado queda en un registro archivado. Si sale fuera del estándar, avisas a tu supervisión; el equipo responsable investiga la causa, aplica la acción correctiva, la documenta y repite la prueba. El control de calidad mide; la garantía de calidad abarca todo el programa.",
+        "keyPoints": [
+          "El procedimiento guía, la prueba mide, el registro documenta y la acción correctiva trata la causa.",
+          "La prueba de aceptación sigue a la instalación; la prueba de constancia continúa durante el uso.",
+          "Registra todo resultado fuera del estándar y avisa a tu supervisión."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad de técnica y calidad de imagen. ¿Qué significa para el paciente repetir una imagen por un fallo técnico?",
+          "options": [
+            {
+              "label": "Nada cambia, porque la imagen digital original se borra",
+              "correct": false,
+              "feedback": "Borrar el archivo no deshace la exposición que recibió el paciente. Repasa qué entrega cada adquisición."
+            },
+            {
+              "label": "Recibe un examen más completo con dos imágenes",
+              "correct": false,
+              "feedback": "La segunda imagen reemplaza la primera. Piensa en qué recibe el paciente con esa repetición."
+            },
+            {
+              "label": "Recibe una exposición adicional que pudo evitarse",
+              "correct": true,
+              "feedback": "Cada repetición suma dosis sin beneficio para el paciente. Evitar repeticiones es uno de los fines del programa de calidad."
+            },
+            {
+              "label": "Su dosis total baja porque la segunda imagen es más rápida",
+              "correct": false,
+              "feedback": "Adquirir más rápido no anula la primera dosis. La segunda exposición se suma a la anterior."
+            }
+          ],
+          "help": "Piensa en lo que recibe el paciente cada vez que se acciona el equipo.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-hhc-handbook-ch19"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada parte del programa de calidad con la función que cumple.",
+          "pairs": [
+            {
+              "left": "Procedimiento escrito",
+              "right": "Indica al equipo cómo hacer la tarea cada día"
+            },
+            {
+              "left": "Prueba de constancia",
+              "right": "Mide el desempeño durante el uso frente al estándar"
+            },
+            {
+              "left": "Registro",
+              "right": "Documenta el resultado y se archiva en el servicio"
+            },
+            {
+              "left": "Acción correctiva",
+              "right": "Atiende la causa cuando el resultado sale de rango"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste las cuatro partes: el procedimiento guía, la prueba mide, el registro documenta y la acción correctiva trata la causa.",
+          "feedbackIncorrect": "Para cada parte pregúntate si da instrucciones, mide, documenta un resultado o resuelve un problema.",
+          "help": "Pregúntate si cada parte ocurre antes, durante o después de la medición.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-hhc-handbook-ch19"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "La verificación diaria salió fuera de rango. Ordena los pasos del programa de calidad según lo enseñado en esta lección.",
+          "items": [
+            "Realizar la prueba según el procedimiento escrito",
+            "Comparar el resultado con el estándar del servicio",
+            "Registrar el resultado y avisar a la supervisión",
+            "El equipo responsable investiga y corrige la causa",
+            "Repetir la prueba y registrar el nuevo resultado"
+          ],
+          "feedbackCorrect": "Seguiste el ciclo completo: probar, comparar, registrar y avisar, corregir la causa y volver a probar para confirmar.",
+          "feedbackIncorrect": "Revisa la secuencia: se prueba antes de comparar, se avisa antes de corregir y se repite la prueba para cerrar el ciclo.",
+          "help": "El ciclo empieza y termina con la misma actividad.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-hhc-handbook-ch19"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Comienza tu turno simulado. Ayudas a Caio con la verificación diaria de un equipo de radiografía. El resultado de hoy queda fuera del rango de la hoja de registro del servicio, aunque la imagen de prueba se ve normal. El primer paciente espera en la puerta y la supervisora está en la sala contigua.",
+          "prompt": "¿Qué haces antes de realizar cualquier examen en este equipo?",
+          "options": [
+            {
+              "label": "Seguir con el examen y registrar el dato al final del turno",
+              "correct": false,
+              "feedback": "Seguir adelante expone al paciente antes de confirmar el desempeño del equipo. Repasa qué hacer ante un resultado fuera de rango."
+            },
+            {
+              "label": "Repetir la prueba hasta que salga un valor dentro de rango",
+              "correct": false,
+              "feedback": "Repetir hasta obtener un valor aceptable oculta el primer resultado. Repasa cómo actuar ante un valor fuera del estándar."
+            },
+            {
+              "label": "Registrar el resultado y avisar a la supervisora ahora",
+              "correct": true,
+              "feedback": "Documentaste el resultado y llevaste la decisión a quien responde por el equipo antes de exponer a ningún paciente."
+            },
+            {
+              "label": "Ajustar los factores técnicos por mi cuenta para compensar",
+              "correct": false,
+              "feedback": "Ajustar la técnica solo modifica el examen sin tratar la causa, y esa decisión queda fuera de tu papel en la simulación."
+            }
+          ],
+          "help": "¿Qué te dice el resultado medido sobre el equipo, más allá de cómo se vea la imagen?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En otra sala simulada, el tomógrafo regresa de mantenimiento con una pieza reemplazada. La agenda está llena. ¿Qué exige el programa de calidad antes de atender pacientes?",
+          "options": [
+            {
+              "label": "Probar los parámetros afectados y registrar el resultado",
+              "correct": true,
+              "feedback": "Tras un ajuste o reemplazo, el equipo repite las pruebas ligadas a lo que cambió y archiva el registro en el servicio."
+            },
+            {
+              "label": "Nada, porque el servicio técnico ya lo reparó ayer",
+              "correct": false,
+              "feedback": "El servicio necesita mediciones que confirmen que el desempeño volvió a rango. Repasa qué cierra el ciclo."
+            },
+            {
+              "label": "Solo avisar verbalmente al siguiente turno sobre el cambio",
+              "correct": false,
+              "feedback": "Avisar ayuda, pero sigue haciendo falta una medición y un registro. Repasa qué viene tras un ajuste."
+            },
+            {
+              "label": "Atender pacientes primero y probar cuando baje la demanda",
+              "correct": false,
+              "feedback": "Atender antes de probar expone a los pacientes a un equipo cuyo desempeño aún no se ha verificado."
+            }
+          ],
+          "help": "¿Está hoy el equipo en las mismas condiciones que antes del mantenimiento?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-hhc-handbook-ch19"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Medir y documentar la calidad",
+        "body": "Ahora puedes identificar procedimiento escrito, prueba, registro y acción correctiva en un programa de garantía de calidad. Si un resultado sale del estándar, regístralo y avisa a tu supervisión antes del próximo examen.",
+        "line": {
+          "speaker": "caio",
+          "text": "Una imagen que se ve bien dice una cosa. La medición y la hoja de registro dicen si el equipo aprobó la prueba."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La fila del miércoles en la hoja de registro diaria de un equipo simulado está en blanco. Caio dice que hizo la prueba ese día. ¿Qué falta en el programa de calidad?",
+          "options": [
+            {
+              "label": "El registro que documenta la prueba",
+              "correct": true,
+              "feedback": "Sin un resultado registrado, el servicio no puede demostrar que la prueba se hizo ni qué valor midió."
+            },
+            {
+              "label": "El procedimiento escrito de la verificación diaria",
+              "correct": false,
+              "feedback": "El procedimiento ya existe y las demás filas están completas. Repasa qué hace cada pieza del programa."
+            },
+            {
+              "label": "La acción correctiva sobre el equipo",
+              "correct": false,
+              "feedback": "La acción correctiva responde a un resultado fuera de rango. Aquí falta el resultado mismo. Repasa qué documenta una prueba."
+            },
+            {
+              "label": "La prueba de aceptación de la sala",
+              "correct": false,
+              "feedback": "La prueba de aceptación sigue a la instalación. Esta es una verificación durante el uso rutinario."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-hhc-handbook-ch19"
+          ]
+        },
+        {
+          "prompt": "Acaban de instalar un mamógrafo en la sala de simulación y aún no se ha usado con pacientes. ¿Qué prueba verifica que cumple las especificaciones del fabricante antes de usarlo?",
+          "options": [
+            {
+              "label": "La prueba de constancia",
+              "correct": false,
+              "feedback": "La prueba de constancia sigue el desempeño del equipo durante el uso. Repasa qué prueba sigue a la instalación."
+            },
+            {
+              "label": "La prueba de aceptación",
+              "correct": true,
+              "feedback": "La prueba de aceptación sigue a la instalación y verifica el equipo frente a las especificaciones del fabricante y los requisitos aplicables."
+            },
+            {
+              "label": "La verificación diaria",
+              "correct": false,
+              "feedback": "Las verificaciones diarias corresponden al uso rutinario, que aún no ha comenzado. Repasa qué viene primero."
+            },
+            {
+              "label": "El mantenimiento correctivo",
+              "correct": false,
+              "feedback": "El mantenimiento correctivo repara un fallo ya detectado. La pregunta trata sobre probar el desempeño."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: cuando el resultado de una prueba sale del estándar, lo registro y...",
+          "item": {
+            "prompt": "Una verificación semanal de un equipo en simulación da un valor fuera del estándar del servicio. Ya anotaste el valor en la hoja de registro. ¿Qué sigue?",
+            "options": [
+              {
+                "label": "Archivar la hoja de registro y esperar a la próxima semana",
+                "correct": false,
+                "feedback": "Esperar deja el equipo en uso sin que el responsable conozca el resultado. Vuelve a la frase que completaste."
+              },
+              {
+                "label": "Avisar a mi supervisión antes del próximo uso",
+                "correct": true,
+                "feedback": "Cumpliste ambos pasos: el registro conserva el resultado y el aviso lleva la decisión a quien responde por el equipo."
+              },
+              {
+                "label": "Borrar la anotación para no generar alarma",
+                "correct": false,
+                "feedback": "Borrar la anotación oculta la información que el equipo necesita para tratar la causa."
+              },
+              {
+                "label": "Cambiar a otro equipo sin comentar lo ocurrido",
+                "correct": false,
+                "feedback": "Cambiar de sala protege al siguiente paciente, pero el problema del equipo queda sin responsable. Repasa quién debe saberlo."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el servicio simulado de densitometría ósea, el profesional de imagen de turno te muestra un cuaderno: \"Aquí anotamos los resultados de la verificación diaria\". ¿Qué parte del programa de calidad es ese cuaderno?",
+            "options": [
+              {
+                "label": "El procedimiento escrito",
+                "correct": false,
+                "feedback": "El procedimiento explica cómo hacer la verificación. El cuaderno guarda lo que se midió. Repasa la diferencia."
+              },
+              {
+                "label": "La prueba de constancia",
+                "correct": false,
+                "feedback": "La prueba es la medición misma. El cuaderno es donde se guarda el resultado. Repasa la diferencia."
+              },
+              {
+                "label": "La acción correctiva",
+                "correct": false,
+                "feedback": "La acción correctiva trata la causa de un resultado fuera de rango. Este cuaderno guarda resultados."
+              },
+              {
+                "label": "El registro de pruebas",
+                "correct": true,
+                "feedback": "El cuaderno documenta que la verificación se realizó y permite comparar resultados de un día con otro."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-hhc-handbook-ch19"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Ciclo de cuatro bloques unidos por flechas: procedimiento escrito, prueba, registro y acción correctiva, con la flecha final regresando a la prueba.",
+        "Línea de tiempo de un equipo: instalación con la prueba de aceptación y, después, marcas regulares de pruebas de constancia."
+      ]
+    },
+    {
+      "id": "m14-02",
+      "code": "M14.02",
+      "title": "Registros exactos y privacidad del paciente",
+      "objective": "Hoy aprenderás a verificar una historia clínica y a manejar una discrepancia protegiendo los datos del paciente.",
+      "competency": "Verificar registros y tratar discrepancias sin exponer datos.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de trabajo de TC",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La solicitud dice Marta Souza, nacida en 1961. La pantalla dice Marta Sousa, 1967. Seguro es un error de escritura, lo corrijo aquí."
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de cambiarlo, ¿cómo sabes cuál de los dos es el correcto?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Y quién necesita ver esa discrepancia para resolverla?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Verifica, detente y avisa a la persona adecuada",
+        "body": "Un registro fiable coincide con el paciente y contiene datos exactos y actualizados; los cambios se remiten al personal que actualiza la historia clínica. Antes de atender, verifica al menos dos identificadores, como nombre completo y fecha de nacimiento, entre el paciente, la solicitud y la pantalla. Si difieren, detente antes de adquirir imágenes, describe lo encontrado y pide apoyo al equipo. Solo el personal autorizado corrige registros. La información del paciente es confidencial: compártela solo con quienes participan en su atención y la necesitan, siempre por el canal autorizado del servicio, sin fotografiar pantallas ni usar grupos de mensajería.",
+        "keyPoints": [
+          "Verifica dos identificadores antes de la atención.",
+          "Si los datos no coinciden, detente, describe la discrepancia y pide apoyo.",
+          "Comparte solo lo necesario, a través del canal autorizado del servicio."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección de identificación del paciente. ¿Qué verificas para confirmar la identidad de alguien antes de un examen simulado?",
+          "options": [
+            {
+              "label": "Solo el primer nombre, llamado en voz alta en la espera",
+              "correct": false,
+              "feedback": "Varias personas pueden compartir el primer nombre. Repasa cuántos identificadores exige la verificación."
+            },
+            {
+              "label": "Dos identificadores: nombre completo y fecha de nacimiento",
+              "correct": true,
+              "feedback": "Verificar dos identificadores con el paciente antes de atender reduce el riesgo de confundir a dos personas."
+            },
+            {
+              "label": "El número de sala y la hora anotados en la agenda",
+              "correct": false,
+              "feedback": "La sala y la hora indican dónde y cuándo ocurre el examen. Repasa qué identifica al paciente."
+            },
+            {
+              "label": "El tipo de examen, preguntando si viene a una TC",
+              "correct": false,
+              "feedback": "Dos personas pueden tener programado el mismo examen. El tipo de estudio no identifica al paciente."
+            }
+          ],
+          "help": "¿Cuántos datos deben coincidir y qué tipo de datos son?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la simulación, la solicitud en papel dice Marta Souza, nacida el 12 de marzo de 1961. La lista de trabajo (Modality Worklist) de la estación muestra Marta Sousa, nacida el 12 de marzo de 1967. La paciente confirma que su apellido lleva z y que nació en 1961. Todavía no has iniciado la adquisición.",
+          "prompt": "¿Qué haces ante la discrepancia entre la solicitud y la pantalla?",
+          "options": [
+            {
+              "label": "Editar el nombre y el año en la estación y continuar",
+              "correct": false,
+              "feedback": "Modificarlo por tu cuenta introduce una corrección sin verificar en el sistema. Repasa quién está autorizado a editar el registro."
+            },
+            {
+              "label": "Continuar porque coinciden el primer nombre y el día",
+              "correct": false,
+              "feedback": "Una coincidencia parcial no basta: difieren el apellido y el año de nacimiento. Repasa qué hacer ante una discrepancia."
+            },
+            {
+              "label": "Hacer una pausa, describir la discrepancia y llamar al equipo",
+              "correct": true,
+              "feedback": "Te detuviste antes de adquirir imágenes y llevaste ambos registros a quien puede verificarlos y corregirlos."
+            },
+            {
+              "label": "Elegir otra Marta de la lista con datos parecidos",
+              "correct": false,
+              "feedback": "Un registro parecido puede pertenecer a otra persona. Elegir por parecido provoca justo el error que evita la verificación."
+            }
+          ],
+          "help": "La paciente confirmó sus propios datos. ¿Eso te autoriza a modificar el registro del servicio?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación simulada con la acción que protege la información.",
+          "pairs": [
+            {
+              "left": "La solicitud y la pantalla muestran fechas distintas",
+              "right": "Detenerte antes de adquirir imágenes y pedir apoyo al equipo"
+            },
+            {
+              "left": "Necesitas mostrar la discrepancia a la supervisora",
+              "right": "Usar la estación de trabajo sin fotografiar la pantalla"
+            },
+            {
+              "left": "Un compañero de otro servicio pide ver el examen",
+              "right": "Mantenerlo cerrado porque no participa en esa atención"
+            },
+            {
+              "left": "El paciente avisa que cambió su número de teléfono",
+              "right": "Remitir la actualización al área que gestiona el registro"
+            }
+          ],
+          "feedbackCorrect": "Emparejaste cada situación con su cuidado: pausar ante discrepancia, mostrar sin copiar, limitar acceso y mantener el registro actualizado.",
+          "feedbackIncorrect": "Para cada ejemplo pregúntate cuál es el riesgo: seguir con error, copiar datos, abrirlos a quien no corresponde o dejar datos desactualizados.",
+          "help": "¿Podría el dato estar mal, salir del sistema o llegar a alguien que no lo necesita?",
+          "sourceIds": [
+            "wma-declaracao-lisboa",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En una simulación de radiografía, terminas el examen y notas que las imágenes del Sr. Jorge se guardaron en la historia clínica de otro paciente por seleccionar a la persona equivocada en la lista de trabajo. Aún no se han enviado para informe. Duda sugiere borrar todo y repetir el examen para que nadie se entere.",
+          "prompt": "¿Cuál es la acción segura en este punto?",
+          "options": [
+            {
+              "label": "Borrar las imágenes y repetir el examen del Sr. Jorge",
+              "correct": false,
+              "feedback": "Repetir el examen expone al Sr. Jorge otra vez sin motivo y borrar elimina la pista para investigar el cruce."
+            },
+            {
+              "label": "Avisar ahora a la supervisión y retener las imágenes",
+              "correct": true,
+              "feedback": "Detuviste el envío de las imágenes y dejaste que quien puede corregir el registro investigue el cruce sin otra exposición."
+            },
+            {
+              "label": "Renombrar el registro por tu cuenta y enviarlo para informe",
+              "correct": false,
+              "feedback": "Renombrarlo por tu cuenta altera los registros de dos pacientes sin verificación. Repasa quién puede hacer esa corrección."
+            },
+            {
+              "label": "Enviar las imágenes así y avisar cuando llegue el informe",
+              "correct": false,
+              "feedback": "Enviarlas ahora pondría el examen de una persona en la historia clínica de otra. Repasa qué debe ocurrir primero."
+            }
+          ],
+          "help": "Este registro afecta a dos personas. ¿Qué impide que el error avance por el sistema?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un mostrador concurrido de mamografía en simulación, la recepcionista debe confirmar la fecha de nacimiento de la Sra. Marta. ¿Cómo puede verificarla cuidando la privacidad?",
+          "options": [
+            {
+              "label": "Leer la fecha en voz alta y pedirle que asienta si está bien",
+              "correct": false,
+              "feedback": "Leerla en voz alta la expone ante quienes están cerca y un paciente puede asentir por error. Repasa cómo verificar con privacidad."
+            },
+            {
+              "label": "Omitir la verificación porque demasiada gente puede oír",
+              "correct": false,
+              "feedback": "Omitir la verificación deja incompleta la identificación. Busca cómo verificar el dato protegiéndolo."
+            },
+            {
+              "label": "Pedir al acompañante que diga la fecha desde lejos",
+              "correct": false,
+              "feedback": "Preguntar a distancia difunde tanto la pregunta como la respuesta. Repasa quién necesita conocer ese dato."
+            },
+            {
+              "label": "Pedirle su documento o que diga la fecha en voz baja",
+              "correct": true,
+              "feedback": "La paciente aporta su dato y la recepcionista lo compara con el registro sin compartirlo con las personas de la fila."
+            }
+          ],
+          "help": "La verificación debe hacerse igual. Piensa en quién necesita escuchar ese dato.",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Datos exactos, compartidos solo si hace falta",
+        "body": "Ahora puedes verificar identificadores entre el paciente, la solicitud y la pantalla, detenerte ante una discrepancia e informarla a quien puede resolverla por el canal autorizado del servicio.",
+        "line": {
+          "speaker": "duda",
+          "text": "Entonces le mostraré la discrepancia a la Profa. Lia aquí en la estación. Ella verá quién puede corregirla."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la simulación de RM, la pulsera muestra el nombre completo y la fecha de nacimiento correctos, pero la etiqueta del cuestionario de seguridad lleva otro apellido. El examen no ha empezado. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Tachar el apellido y escribir encima el correcto",
+              "correct": false,
+              "feedback": "Corregirlo por tu cuenta altera un documento clínico sin verificación. Repasa quién puede corregir el registro."
+            },
+            {
+              "label": "Seguir porque la pulsera tiene prioridad sobre la etiqueta",
+              "correct": false,
+              "feedback": "Una etiqueta equivocada puede indicar que el formulario pertenece a otra persona. Repasa qué hacer ante una discrepancia."
+            },
+            {
+              "label": "Pedir al paciente que corrija la etiqueta a mano",
+              "correct": false,
+              "feedback": "El paciente confirma sus datos, pero el servicio gestiona las correcciones de sus documentos."
+            },
+            {
+              "label": "Hacer una pausa y mostrar la discrepancia al equipo",
+              "correct": true,
+              "feedback": "Te detuviste antes del examen y llevaste el problema a quien puede verificar si el cuestionario pertenece a este paciente."
+            }
+          ],
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "Un compañero de clase que no participa en la simulación te escribe pidiendo el nombre y el examen de una paciente simulada \"para revisar algo\". ¿Qué respuesta protege los datos?",
+          "options": [
+            {
+              "label": "Decirle que eso se trata con la supervisora en el servicio",
+              "correct": true,
+              "feedback": "Mantuviste la información dentro del canal autorizado y remitiste la consulta a quien puede valorar si el compañero la necesita."
+            },
+            {
+              "label": "Enviar solo las iniciales del nombre y el tipo de examen",
+              "correct": false,
+              "feedback": "Las iniciales junto con el examen aún pueden identificar a alguien para quien lo conoce. Repasa qué información necesita."
+            },
+            {
+              "label": "Enviar una foto de la pantalla pidiendo confidencialidad",
+              "correct": false,
+              "feedback": "Tomar la foto saca el dato del sistema, y pedir reserva no deshace eso. Repasa cuál es el canal autorizado."
+            },
+            {
+              "label": "Enviar los datos ya que están en la misma clase",
+              "correct": false,
+              "feedback": "Compartir clase no hace que el compañero participe en la atención de esa paciente."
+            }
+          ],
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: si el registro no coincide con el paciente, me detengo, describo la discrepancia y...",
+          "item": {
+            "prompt": "En la simulación, el paciente dice haber nacido en 1958, pero la solicitud indica 1985. Los demás datos coinciden. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Pido apoyo al equipo antes de continuar",
+                "correct": true,
+                "feedback": "Trataste los dígitos invertidos como discrepancia: te detuviste, describiste lo hallado y dejaste la corrección a quien está autorizado."
+              },
+              {
+                "label": "Invierto los dos dígitos en la solicitud",
+                "correct": false,
+                "feedback": "Aunque parezcan invertidos, modificar la solicitud queda fuera de tu papel. Vuelve a la frase que completaste."
+              },
+              {
+                "label": "Continúo porque solo están invertidos dos dígitos",
+                "correct": false,
+                "feedback": "Un año equivocado puede vincular el examen a la persona incorrecta. Repasa qué hacer cuando los datos no coinciden."
+              },
+              {
+                "label": "Anoto la fecha correcta en un papel aparte",
+                "correct": false,
+                "feedback": "Una nota suelta crea un tercer registro fuera del sistema y la solicitud sigue equivocada."
+              }
+            ],
+            "sourceIds": [
+              "who-identificacao-paciente-2007",
+              "wma-declaracao-lisboa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una simulación de medicina nuclear encuentras en la impresora una hoja olvidada con nombre, examen y teléfono de un paciente. ¿Qué haces con ella?",
+            "options": [
+              {
+                "label": "Dejarla allí porque probablemente volverán a buscarla",
+                "correct": false,
+                "feedback": "Mientras tanto cualquiera que pase por la impresora puede leerla. Repasa qué protege la información del paciente."
+              },
+              {
+                "label": "Tirarla a la basura común para sacarla de la vista",
+                "correct": false,
+                "feedback": "Quien encuentre la hoja en la basura aún puede leerla. Repasa a quién debes entregarla."
+              },
+              {
+                "label": "Entregarla a la supervisión sin leerla ni copiarla",
+                "correct": true,
+                "feedback": "Evitaste que los datos circularan y los llevaste al responsable sin acceder a detalles que no necesitabas."
+              },
+              {
+                "label": "Tomarle foto y preguntar en el grupo de quién es",
+                "correct": false,
+                "feedback": "Enviar una foto al grupo expone esa información a más personas."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Triángulo de verificación: paciente, solicitud y pantalla en los vértices, con dos identificadores uniendo los tres lados.",
+        "Dos caminos ante una discrepancia: el canal autorizado del servicio (estación, supervisión) y los atajos por evitar (foto, grupo de mensajería, pasillo)."
+      ]
+    },
+    {
+      "id": "m14-03",
+      "code": "M14.03",
+      "title": "Organización, acceso y atención centrada en la persona",
+      "objective": "Hoy aprenderás a organizar un flujo de atención con restricciones y a explicar el motivo de cada prioridad propuesta.",
+      "competency": "Resolver flujos con restricciones y prioridades justificadas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Servicio de imagen de un hospital público, mañana llena",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Cerraron una sala por mantenimiento y toda la agenda de la mañana pasó aquí. Hay pacientes esperando desde las 07:00."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Disculpe, yo llegué primero. ¿Por qué el señor de la camilla pasó antes que yo?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué criterios explican el orden? ¿Y cómo explicárselo sin hablar del caso de él?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un orden justo tiene criterios claros",
+        "body": "Cuando faltan salas o tiempo, el orden de llegada no basta. El equipo clínico evalúa primero urgencia y riesgo: las emergencias requieren atención inmediata, otros casos prioritarios avanzan y los demás esperan su turno. La fragilidad o la necesidad de apoyo, como edad avanzada, embarazo o movilidad limitada, también pesan según la política del servicio y las reglas locales; en muchos lugares ciertos grupos tienen prioridad garantizada. Se aplican criterios clínicos sin discriminación. En simulación, identifica restricciones, propón un orden con motivos a la supervisión y explica la espera sin revelar datos ajenos.",
+        "keyPoints": [
+          "El equipo clínico evalúa la gravedad y el riesgo.",
+          "La condición de la persona define la prioridad.",
+          "Explica el motivo de la espera protegiendo la información de otros pacientes."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. Al explicar por qué otro paciente fue atendido primero, ¿qué debes dejar fuera de la explicación?",
+          "options": [
+            {
+              "label": "Los criterios generales del servicio para organizar turnos",
+              "correct": false,
+              "feedback": "Los criterios generales pueden y deben explicarse. Repasa qué te enseñó a proteger la lección anterior."
+            },
+            {
+              "label": "Una estimación de cuánto más podría durar la espera",
+              "correct": false,
+              "feedback": "Dar una estimación ayuda al paciente sin revelar datos de nadie más. Repasa qué debe quedar fuera."
+            },
+            {
+              "label": "Una disculpa por el retraso en la agenda del servicio",
+              "correct": false,
+              "feedback": "Disculparse por la demora no revela información de ninguna otra persona."
+            },
+            {
+              "label": "Los datos de salud del paciente que pasó primero",
+              "correct": true,
+              "feedback": "El motivo de atención de otra persona es privado. Explica los criterios generales y reserva su caso."
+            }
+          ],
+          "help": "¿Cuál de estos datos pertenece a otra persona?",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada dato de la mañana simulada en un hospital público con el tipo de factor que representa.",
+          "pairs": [
+            {
+              "left": "Sala 2 cerrada por mantenimiento",
+              "right": "Restricción del servicio"
+            },
+            {
+              "left": "Paciente de 72 años que necesita apoyo al caminar",
+              "right": "Fragilidad y necesidad de apoyo"
+            },
+            {
+              "left": "El equipo clínico clasificó un caso como urgente",
+              "right": "Gravedad y riesgo evaluados por el equipo"
+            },
+            {
+              "left": "Paciente llegado a las 07:10 sin otros factores",
+              "right": "Orden de llegada"
+            }
+          ],
+          "feedbackCorrect": "Identificaste los cuatro factores: restricciones del servicio, fragilidad y necesidad de apoyo, evaluación del equipo y orden de llegada.",
+          "feedbackIncorrect": "Pregúntate de dónde surge cada dato: del servicio, de la necesidad de apoyo, de la evaluación clínica o del reloj.",
+          "help": "Fíjate en el origen de cada dato, sin importar a quién beneficie.",
+          "sourceIds": [
+            "who-etat-2005",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para reorganizar la agenda de la mañana simulada según lo enseñado en esta lección.",
+          "items": [
+            "Identificar restricciones: salas, horarios y preparaciones",
+            "Identificar urgencias y fragilidades evaluadas por el equipo",
+            "Proponer un orden a la supervisión explicando cada criterio",
+            "Explicar la espera protegiendo los datos de cada paciente"
+          ],
+          "feedbackCorrect": "Empieza por hechos y criterios, presenta tu propuesta a quien decide y finalmente explica la espera a quienes aguardan.",
+          "feedbackIncorrect": "Repasa el concepto: identifica restricciones antes de proponer y espera la decisión de supervisión antes de explicar la espera.",
+          "help": "¿Qué debes saber antes de proponer y quién debe aprobarlo antes de explicarlo?",
+          "sourceIds": [
+            "who-etat-2005",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la simulación, la Sra. Marta, de 58 años, lleva 40 minutos esperando una radiografía. Vio que enfermería llevó al Sr. Jorge en camilla como caso urgente. Cuando lo atendieron antes, acudió molesta al mostrador a preguntar por qué pasó primero.",
+          "prompt": "¿Qué respuesta muestra respeto tanto por la Sra. Marta como por el Sr. Jorge?",
+          "options": [
+            {
+              "label": "\"Está grave, creen que se fracturó la cadera. Usted entiende, ¿verdad?\"",
+              "correct": false,
+              "feedback": "Esa respuesta explica el orden revelando datos de salud del Sr. Jorge. Repasa qué debe mantenerse privado."
+            },
+            {
+              "label": "\"El equipo atiende primero los casos urgentes. Voy a consultar cuánto falta\".",
+              "correct": true,
+              "feedback": "Explicaste el criterio, reconociste su espera y ofreciste un dato concreto sin hablar del caso del otro paciente."
+            },
+            {
+              "label": "\"Así son las reglas. Si reclama, su espera solo se alargará más\".",
+              "correct": false,
+              "feedback": "Amenazar con más espera castiga la pregunta. Repasa cómo escuchar con respeto y explicar la espera."
+            },
+            {
+              "label": "\"No lo sé, solo llamo a quien aparece en pantalla. Espere allá\".",
+              "correct": false,
+              "feedback": "Pedirle que espere sin explicación deja a la Sra. Marta sin el motivo al que tiene derecho."
+            }
+          ],
+          "help": "La Sra. Marta necesita conocer el criterio. ¿Qué detalles no le corresponde saber?",
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Al final de la tarde en una simulación de RM en hospital público, un estudio se prolongó y solo queda cupo para dos de tres pacientes en espera. El médico marcó el primero como urgente; el segundo tiene 81 años; el tercero llegó primero para un examen de rutina. La supervisora pide tu propuesta.",
+          "prompt": "¿Qué le informas a la supervisora para que decida a quién reprogramar?",
+          "options": [
+            {
+              "label": "Quién llegó primero, porque es el criterio más fácil de explicar",
+              "correct": false,
+              "feedback": "El orden de llegada es un factor, pero usarlo solo ignora la urgencia clínica y la fragilidad. Repasa los otros criterios."
+            },
+            {
+              "label": "Qué caso es urgente, quién necesita apoyo y quién llegó antes",
+              "correct": true,
+              "feedback": "Reuniste los tres datos con sus motivos y dejaste la decisión a quien responde por la agenda."
+            },
+            {
+              "label": "Mi sugerencia de reprogramar a quien parezca menos molesto",
+              "correct": false,
+              "feedback": "La paciencia no es criterio: quienes menos reclaman quedarían siempre al final. Repasa qué justifica la prioridad."
+            },
+            {
+              "label": "Nada; fijo yo el orden y aviso a las tres personas que esperan",
+              "correct": false,
+              "feedback": "Decidir por tu cuenta reemplaza a la supervisora, que es quien responde en esta simulación."
+            }
+          ],
+          "help": "¿Cuántos factores aparecen en este caso y quién debe ponderarlos?",
+          "sourceIds": [
+            "who-etat-2005",
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explicar el motivo de la espera",
+        "body": "Ahora puedes identificar restricciones, reconocer urgencias evaluadas por el equipo y fragilidades que requieren apoyo, proponer un orden con motivos y explicar la espera sin hablar del caso de otra persona.",
+        "line": {
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "text": "Ahora entiendo. Esperar se siente distinto cuando una sabe el motivo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la simulación, la única sala de TC vuelve a operar con dos horas de retraso. ¿Qué razón es válida para proponer a la supervisora atender antes a un paciente?",
+          "options": [
+            {
+              "label": "Conoce a alguien que trabaja en el servicio",
+              "correct": false,
+              "feedback": "Un vínculo personal es un favor, no un criterio de prioridad. Repasa en qué se basan las prioridades."
+            },
+            {
+              "label": "Reclamó más fuerte que los demás en el mostrador",
+              "correct": false,
+              "feedback": "Atender a quien reclama más premia alzar la voz. Repasa los criterios vistos en la lección."
+            },
+            {
+              "label": "El equipo clínico evaluó su caso como urgente",
+              "correct": true,
+              "feedback": "La gravedad y el riesgo evaluados por el equipo clínico son motivos reconocidos para dar prioridad."
+            },
+            {
+              "label": "Parece tener más prisa que las otras personas",
+              "correct": false,
+              "feedback": "Una impresión sobre la prisa de alguien no es una evaluación del equipo ni un criterio del servicio."
+            }
+          ],
+          "sourceIds": [
+            "who-etat-2005",
+            "wma-declaracao-lisboa"
+          ]
+        },
+        {
+          "prompt": "En un servicio de imagen simulado, una persona de 84 años camina con dificultad y no presenta signos de urgencia. Pregunta en el mostrador si debe hacer la fila común. ¿Qué orienta tu respuesta?",
+          "options": [
+            {
+              "label": "Usar la fila común porque sin urgencia solo cuenta la llegada",
+              "correct": false,
+              "feedback": "Aun sin urgencia existen otros criterios. Repasa cómo influyen la fragilidad y la necesidad de apoyo."
+            },
+            {
+              "label": "El equipo evalúa la fragilidad y la considera en el orden",
+              "correct": true,
+              "feedback": "La fragilidad y la necesidad de apoyo cuentan. El equipo las evalúa, propone el orden y explica el motivo."
+            },
+            {
+              "label": "Dejarle elegir en qué lugar de la fila desea ubicarse",
+              "correct": false,
+              "feedback": "La persona expresa sus necesidades, pero el equipo propone el orden. Repasa quién toma la decisión."
+            },
+            {
+              "label": "Pasarla al frente por tu cuenta sin avisar al equipo",
+              "correct": false,
+              "feedback": "El equipo propone el orden a la supervisión. Eso queda fuera de una decisión individual tuya."
+            }
+          ],
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: quien espera merece saber el motivo, mientras los datos de salud de... siguen siendo privados.",
+          "item": {
+            "prompt": "En el mostrador simulado, el Sr. Jorge, de 52 años, pregunta por qué la joven que llegó después entró antes. El equipo la ingresó como urgencia. ¿Qué le dices?",
+            "options": [
+              {
+                "label": "Que los casos urgentes pasan antes, sin hablar de su caso",
+                "correct": true,
+                "feedback": "Explicaste el criterio de prioridad manteniendo privada la información de la otra persona."
+              },
+              {
+                "label": "Que ella tiene mucho dolor y podría ser algo grave",
+                "correct": false,
+                "feedback": "Esa respuesta revela al Sr. Jorge el estado de salud de otra persona. Vuelve a la frase que completaste."
+              },
+              {
+                "label": "Que él debió haber llegado más temprano al servicio",
+                "correct": false,
+                "feedback": "Culpar a quien espera no explica el orden. Repasa el criterio que aplicó el equipo."
+              },
+              {
+                "label": "Que el orden es asunto interno y no puede preguntarlo",
+                "correct": false,
+                "feedback": "Tiene derecho a preguntar por el orden. Los criterios generales pueden compartirse cuidando la privacidad ajena."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra simulación en hospital público, uno de los dos profesionales de imagen de densitometría se retira a media mañana con seis pacientes citados. ¿Qué verificas antes de proponer cambios a la supervisora?",
+            "options": [
+              {
+                "label": "Quién vive más cerca y podría regresar otro día",
+                "correct": false,
+                "feedback": "Vivir cerca no es criterio de prioridad y suponer que puede volver decide por el paciente. Repasa el primer paso."
+              },
+              {
+                "label": "Qué pacientes están más tranquilos y reclaman menos",
+                "correct": false,
+                "feedback": "La calma no es un criterio clínico; eso postergaría siempre a quienes menos reclaman. Repasa qué va en la propuesta."
+              },
+              {
+                "label": "Qué exámenes consideras personalmente menos importantes",
+                "correct": false,
+                "feedback": "Valorar la importancia clínica de un examen queda fuera de tu papel en la simulación."
+              },
+              {
+                "label": "Las restricciones y si hay casos urgentes o fragilidad",
+                "correct": true,
+                "feedback": "Partiste de los hechos y de los criterios reconocidos, que son la base para proponer un orden."
+              }
+            ],
+            "sourceIds": [
+              "who-etat-2005",
+              "wma-declaracao-lisboa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuadro de la mañana con tres columnas: restricciones del servicio, criterios (evaluación del equipo, fragilidad y apoyo, llegada) y orden propuesto.",
+        "Globo de diálogo en dos versiones: la que explica el criterio y la que expone el caso de otra persona, esta última tachada."
+      ]
+    },
+    {
+      "id": "m14-04",
+      "code": "M14.04",
+      "title": "Investigación y lectura crítica",
+      "objective": "Hoy aprenderás a distinguir fuente, evidencia, incertidumbre y afirmación comercial en un material técnico.",
+      "competency": "Distinguir fuente, evidencia, incertidumbre y afirmación comercial.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio del servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Mira este folleto: \"Nuestro detector reduce la dosis en un 40 % sin perder calidad de imagen\". ¿Puedo citarlo en mi trabajo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "¿Quién escribió eso, quién lo midió y quién se beneficia si lo crees?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Preguntemos cuatro cosas: de dónde viene, qué lo respalda, cuánta certeza hay y quién está vendiendo algo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro preguntas para cualquier fuente",
+        "body": "Haz cuatro preguntas en orden al leer un texto técnico. Fuente: ¿quién lo escribió y dónde se publicó? Evidencia: ¿qué tipo de estudio respalda la afirmación? Las revisiones sistemáticas y varios ensayos bien realizados pesan más que series pequeñas u opiniones. Incertidumbre: ¿hay limitaciones, sesgos o resultados contradictorios? Todo ello reduce la confianza. Interés económico: ¿obtiene el autor beneficio comercial? Declarar un vínculo económico permite al lector juzgar el hallazgo; no lo vuelve falso. Toma un folleto comercial como punto de partida para buscar estudios independientes. Los protocolos combinan instrucciones del fabricante y evidencia científica actualizada.",
+        "keyPoints": [
+          "Pregunta en orden por fuente, evidencia, incertidumbre e interés económico.",
+          "El diseño del estudio determina cuánto peso tiene una afirmación.",
+          "Un vínculo económico declarado invita a revisar la evidencia con mayor cuidado."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la primera lección de esta unidad. En un programa de calidad, ¿qué demuestra que alguien hizo una prueba y qué resultado obtuvo?",
+          "options": [
+            {
+              "label": "El registro archivado en el servicio",
+              "correct": true,
+              "feedback": "El registro aporta evidencia de que la prueba se realizó. Hoy buscarás el equivalente en un texto: qué respalda la afirmación."
+            },
+            {
+              "label": "La memoria de quien trabajó en ese turno",
+              "correct": false,
+              "feedback": "Un recuerdo no se puede verificar ni comparar con otro día. Repasa qué conserva el resultado disponible."
+            },
+            {
+              "label": "Lo bien que se vio la última imagen en la pantalla",
+              "correct": false,
+              "feedback": "La apariencia no entrega la medición de la prueba. Repasa qué se guarda tras medir."
+            },
+            {
+              "label": "La palabra del fabricante del equipo",
+              "correct": false,
+              "feedback": "El fabricante declara el desempeño esperado. El servicio documenta la prueba realizada ese día."
+            }
+          ],
+          "help": "¿Cuál de las cuatro partes del programa de calidad existe para poder consultarse después?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch19"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada fragmento de material técnico con la pregunta que ayuda a responder.",
+          "pairs": [
+            {
+              "left": "\"Artículo de revista científica con autores y fecha\"",
+              "right": "Fuente: de dónde proviene el texto"
+            },
+            {
+              "left": "\"Revisión sistemática de 12 estudios\"",
+              "right": "Evidencia: qué respalda la afirmación"
+            },
+            {
+              "left": "\"Los resultados variaron entre hospitales\"",
+              "right": "Incertidumbre: cuánta confianza merece"
+            },
+            {
+              "left": "\"Estudio financiado por el fabricante\"",
+              "right": "Interés económico: quién gana con la conclusión"
+            }
+          ],
+          "feedbackCorrect": "Ubicaste las cuatro pistas: origen del texto, diseño del estudio, variación de resultados y vínculo económico del autor.",
+          "feedbackIncorrect": "Revisa a qué apunta cada fragmento: quién publicó, qué estudio se hizo, qué limitó el hallazgo o quién financió.",
+          "help": "Cada fragmento responde a una pregunta diferente.",
+          "sourceIds": [
+            "marti-bonmati-2021-evidencia",
+            "icmje-conflitos-interesse"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las preguntas de lectura crítica según la secuencia enseñada en esta lección.",
+          "items": [
+            "¿Quién lo escribió y dónde se publicó?",
+            "¿Qué tipo de estudio respalda la afirmación?",
+            "¿Qué limitaciones o desacuerdos muestra el texto?",
+            "¿Quién gana si se acepta la conclusión?"
+          ],
+          "feedbackCorrect": "Fuente, evidencia, incertidumbre e interés económico: la secuencia lleva del origen del texto a los motivos de quien escribe.",
+          "feedbackIncorrect": "Repasa el concepto: empieza por el origen del texto y termina en los intereses detrás de la afirmación.",
+          "help": "La primera pregunta mira más allá de lo escrito, hacia su procedencia.",
+          "sourceIds": [
+            "marti-bonmati-2021-evidencia",
+            "icmje-conflitos-interesse"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la simulación, un representante comercial deja un folleto en el servicio: \"Nuestro sistema reduce la dosis en un 40 % sin perder calidad de imagen\". El folleto no cita ningún estudio, ni cómo se midió la dosis ni en qué exámenes. Duda quiere usarlo como hecho probado en un trabajo académico.",
+          "prompt": "¿Cómo debería usar Duda esa afirmación en su trabajo?",
+          "options": [
+            {
+              "label": "Citarla como hecho porque el fabricante conoce su producto",
+              "correct": false,
+              "feedback": "Conocer el producto no demuestra cómo se midió la dosis. Repasa qué respalda una afirmación."
+            },
+            {
+              "label": "Descartarla porque todo lo de un fabricante es falso",
+              "correct": false,
+              "feedback": "Un interés comercial no prueba que algo sea falso; señala la necesidad de verificación independiente."
+            },
+            {
+              "label": "Atribuirla al fabricante y buscar estudios independientes",
+              "correct": true,
+              "feedback": "Le diste el peso que merece: una afirmación comercial que todavía no muestra evidencia respaldada."
+            },
+            {
+              "label": "Cambiar \"40 %\" por \"casi la mitad\" para sonar cautelosa",
+              "correct": false,
+              "feedback": "Cambiar el número no crea evidencia y altera lo que dijo la fuente. Repasa cómo presentar la afirmación."
+            }
+          ],
+          "help": "¿Responde el folleto alguna de las cuatro preguntas además de la primera?",
+          "sourceIds": [
+            "icmje-conflitos-interesse",
+            "marti-bonmati-2021-evidencia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un artículo de acceso abierto compara dos protocolos en 18 pacientes de un centro único y dice que el nuevo \"debe reemplazar\" al anterior. Un autor declara ser consultor del fabricante. ¿Cuál es la lectura más cuidadosa?",
+          "options": [
+            {
+              "label": "Es un hallazgo inicial de estudio pequeño con vínculo declarado que pide confirmación",
+              "correct": true,
+              "feedback": "El tamaño del estudio, el centro único y el vínculo declarado cuentan. Los ponderaste antes de aceptar la conclusión."
+            },
+            {
+              "label": "Es definitivo porque salió en una revista científica de acceso abierto para cualquier lector",
+              "correct": false,
+              "feedback": "Estar publicado responde a la fuente. Repasa cuánto respaldo dan 18 pacientes de un solo hospital."
+            },
+            {
+              "label": "Es inválido porque uno de los autores mantiene un vínculo con el fabricante del equipo",
+              "correct": false,
+              "feedback": "El autor declaró el vínculo para que los lectores lo ponderen. Declararlo no invalida el estudio."
+            },
+            {
+              "label": "No tiene ningún valor porque un estudio hecho en un centro único no debe considerarse",
+              "correct": false,
+              "feedback": "Un estudio pequeño aún aporta indicios. Repasa la diferencia entre incertidumbre y descarte total."
+            }
+          ],
+          "help": "Pasa el artículo por las cuatro preguntas antes de aceptar su conclusión.",
+          "sourceIds": [
+            "marti-bonmati-2021-evidencia",
+            "icmje-conflitos-interesse"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Leer antes de repetir",
+        "body": "Ahora puedes identificar en un material técnico la fuente, la evidencia, sus incertidumbres y los intereses del autor. Usa las afirmaciones comerciales como punto de partida para buscar estudios independientes.",
+        "line": {
+          "speaker": "duda",
+          "text": "Llamaré al folleto por lo que es. Luego buscaré mediciones de alguien que no esté vendiendo el producto."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Cuatro fuentes tratan el mismo tema técnico. Según el diseño del estudio, ¿cuál respalda con mayor fuerza una afirmación?",
+          "options": [
+            {
+              "label": "Un relato de tres casos de un solo servicio",
+              "correct": false,
+              "feedback": "Una serie pequeña muestra que algo puede ocurrir, pero da respaldo limitado. Repasa qué diseño aporta más peso."
+            },
+            {
+              "label": "La opinión de un especialista en una entrevista",
+              "correct": false,
+              "feedback": "Una opinión sin método documentado aporta la evidencia más débil. Repasa qué respalda mejor una afirmación."
+            },
+            {
+              "label": "El folleto técnico del fabricante del sistema",
+              "correct": false,
+              "feedback": "El folleto es una afirmación comercial y no muestra un estudio que puedas evaluar."
+            },
+            {
+              "label": "Una revisión sistemática de varios estudios",
+              "correct": true,
+              "feedback": "Una revisión sistemática reúne y evalúa varios estudios con método, lo que le da la evidencia más sólida entre estas opciones."
+            }
+          ],
+          "sourceIds": [
+            "marti-bonmati-2021-evidencia"
+          ]
+        },
+        {
+          "prompt": "Un artículo declara al final que la empresa que vende el equipo financió el estudio. ¿Qué permite saber eso a los lectores?",
+          "options": [
+            {
+              "label": "Concluir que el hallazgo del estudio es falso",
+              "correct": false,
+              "feedback": "Un vínculo económico no demuestra que un estudio esté equivocado. Repasa por qué lo declaran los autores."
+            },
+            {
+              "label": "Concluir que el hallazgo del estudio es verdadero",
+              "correct": false,
+              "feedback": "Declarar el financiamiento aporta transparencia. Repasa qué ayuda a hacer esa transparencia."
+            },
+            {
+              "label": "Evaluar los resultados a la luz del interés económico",
+              "correct": true,
+              "feedback": "La declaración permite ponderar el resultado y buscar confirmación independiente."
+            },
+            {
+              "label": "Omitir los métodos y leer solo la conclusión",
+              "correct": false,
+              "feedback": "Un interés económico da aún más motivos para revisar los métodos con cuidado."
+            }
+          ],
+          "sourceIds": [
+            "icmje-conflitos-interesse"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: antes de aceptar una afirmación pregunto quién la escribió, qué la respalda, cuánta certeza hay y quién...",
+          "item": {
+            "prompt": "Una página de ventas asegura que un delantal \"bloquea toda la radiación\", sin citar estudios, guías ni mediciones. ¿Qué pregunta expone primero la debilidad de esa afirmación?",
+            "options": [
+              {
+                "label": "¿Se ve el sitio profesional y actualizado?",
+                "correct": false,
+                "feedback": "La apariencia no respalda una afirmación. Vuelve a las cuatro preguntas de la frase que completaste."
+              },
+              {
+                "label": "¿Qué evidencia respalda esta afirmación?",
+                "correct": true,
+                "feedback": "Sin estudio, guía ni medición, la frase es solo la palabra del vendedor; la pregunta sobre la evidencia lo deja claro."
+              },
+              {
+                "label": "¿En cuántos colores se vende el delantal?",
+                "correct": false,
+                "feedback": "El color no dice nada sobre protección radiológica. Repasa qué da peso a una afirmación."
+              },
+              {
+                "label": "¿A cuántas personas les gustó la página?",
+                "correct": false,
+                "feedback": "La popularidad mide alcance, no demuestra si una afirmación es verdadera."
+              }
+            ],
+            "sourceIds": [
+              "marti-bonmati-2021-evidencia",
+              "icmje-conflitos-interesse"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra simulación, la supervisora te pide reunir material para revisar un procedimiento. Encuentras un video en redes, un folleto de fabricante y una guía de una sociedad científica con sus referencias. ¿Por dónde empiezas?",
+            "options": [
+              {
+                "label": "Por el video, porque es el más reciente de los tres",
+                "correct": false,
+                "feedback": "Una fecha reciente no indica quién lo elaboró ni qué lo respalda. Repasa la primera pregunta."
+              },
+              {
+                "label": "Por el folleto, porque muestra las cifras más llamativas",
+                "correct": false,
+                "feedback": "Una cifra llamativa sin estudio citado es una afirmación comercial. Repasa qué fuente muestra de dónde salen sus datos."
+              },
+              {
+                "label": "Por la guía, verificando las referencias que cita",
+                "correct": true,
+                "feedback": "La guía identifica sus autores y cita su evidencia, lo que te permite verificar cada afirmación."
+              },
+              {
+                "label": "Por cualquiera, ya que los tres tratan el mismo tema",
+                "correct": false,
+                "feedback": "Compartir tema no da el mismo peso a estas fuentes; su autoría y evidencia son distintas."
+              }
+            ],
+            "sourceIds": [
+              "marti-bonmati-2021-evidencia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Embudo de cuatro etapas para un texto técnico: fuente, evidencia, incertidumbre e interés económico.",
+        "Escalera de tres peldaños del peso de la evidencia: opiniones y series pequeñas abajo, un estudio amplio en medio y revisiones sistemáticas arriba."
+      ]
+    },
+    {
+      "id": "m14-05",
+      "code": "M14.05",
+      "title": "Calidad y responsabilidad ambiental",
+      "objective": "Hoy aprenderás a usar el plan de gestión de residuos del servicio para identificar el destino y registro de cada material.",
+      "competency": "Identificar el destino y registro de materiales según el servicio.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen con contraste tras el procedimiento",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Terminó el procedimiento. Aguja, guante, envoltorio, frasco... todo va en la misma bolsa, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Cada material tiene una categoría y eso define qué contenedor usar. Sepáralo enseguida, aquí mismo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Dónde indica este servicio qué hacer con cada material?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Categorías de residuos y el plan del servicio",
+        "body": "Todo centro de salud necesita un plan de gestión de residuos con seis pasos: segregación, acondicionamiento, etiquetado, transporte, almacenamiento y disposición final. Quien genera el residuo lo separa en el momento y lugar de origen. Las categorías incluyen residuo común, infeccioso y patológico con riesgo biológico, material cortopunzante, químico como revelador y fijador, farmacéutico y desechos radiactivos. El material cortopunzante va en recipiente rígido retirado al llegar a tres cuartos de su capacidad. Los desechos radiactivos se etiquetan con el radionúclido y se almacenan tras blindaje para decaimiento. Los colores varían por país; consulta el plan del servicio y pregunta ante dudas.",
+        "keyPoints": [
+          "Separa los residuos por categoría en el momento y lugar donde se generan.",
+          "Reconoce las categorías: común, infeccioso, cortopunzante, químico, farmacéutico y desechos radiactivos.",
+          "El plan de gestión de residuos define contenedor, destino y documentación."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la primera lección de esta unidad. ¿Qué parte del programa de calidad describe cómo ejecuta el equipo una tarea diaria?",
+          "options": [
+            {
+              "label": "La prueba de constancia",
+              "correct": false,
+              "feedback": "La prueba mide el desempeño del equipo. Repasa cuál de las cuatro partes describe cómo realizar una actividad."
+            },
+            {
+              "label": "El procedimiento escrito",
+              "correct": true,
+              "feedback": "Un procedimiento escrito explica cómo hacer la tarea. El plan de gestión de residuos es el procedimiento escrito para descartar materiales."
+            },
+            {
+              "label": "La acción correctiva",
+              "correct": false,
+              "feedback": "La acción correctiva llega después de un problema. Repasa qué parte guía el trabajo cotidiano."
+            },
+            {
+              "label": "El registro de resultados de pruebas",
+              "correct": false,
+              "feedback": "El registro documenta lo realizado. Otra parte indica cómo hacerlo."
+            }
+          ],
+          "help": "¿Qué parte es un documento que consultas antes de actuar?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada material de la simulación con su categoría de residuos según la OMS.",
+          "pairs": [
+            {
+              "left": "Aguja usada en punción venosa",
+              "right": "Material cortopunzante en recipiente rígido"
+            },
+            {
+              "left": "Fijador usado de una procesadora de películas",
+              "right": "Residuo químico en contenedor específico"
+            },
+            {
+              "left": "Papel de una oficina administrativa",
+              "right": "Residuo común"
+            },
+            {
+              "left": "Frasco con resto de material radiactivo",
+              "right": "Desechos radiactivos etiquetados para decaimiento"
+            }
+          ],
+          "feedbackCorrect": "Clasificaste los materiales según su peligro: cortopunzante, químico, radiactivo y sin ninguno de esos riesgos.",
+          "feedbackIncorrect": "Para cada material pregúntate si puede pinchar o cortar, si es químico, si es radiactivo o si equivale a basura doméstica.",
+          "help": "La categoría depende del peligro del material, sin importar dónde se usó.",
+          "sourceIds": [
+            "who-residuos-saude-ficha-2024"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas del manejo de residuos según la secuencia enseñada en esta lección.",
+          "items": [
+            "Separar por categoría en el momento y lugar de generación",
+            "Colocar en el contenedor o bolsa de esa categoría",
+            "Identificar el contenedor con el símbolo de peligro",
+            "Transportar y almacenar dentro del establecimiento",
+            "Enviar al destino final adecuado para su disposición"
+          ],
+          "feedbackCorrect": "Segregar, acondicionar, etiquetar, transportar y almacenar, y enviar a disposición final. El plan del servicio fija estos pasos.",
+          "feedbackIncorrect": "Repasa el concepto: empieza separando donde se genera el residuo y termina llevándolo a su destino final.",
+          "help": "El primer paso ocurre en la sala donde surge el residuo; el último, fuera del servicio.",
+          "sourceIds": [
+            "who-residuos-saude-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En una sala simulada de TC con contraste, Caio acaba de canalizar una vía intravenosa y va a descartar la aguja. Ves que el recipiente rígido de material cortopunzante ya pasó la línea de tres cuartos. No hay otro recipiente en la sala. Duda sugiere empujar el contenido con mano enguantada para que quepa una aguja más.",
+          "prompt": "¿Qué haces ante el recipiente lleno de cortopunzantes?",
+          "options": [
+            {
+              "label": "Empujar el contenido con cuidado para que quepa la aguja",
+              "correct": false,
+              "feedback": "Empujar el contenido expone tu mano a las agujas descartadas. Repasa cuándo cambiar el recipiente."
+            },
+            {
+              "label": "Sugerir reencapuchar la aguja y dejarla en la mesa hasta el fin del turno",
+              "correct": false,
+              "feedback": "Reencapuchar es causa frecuente de pinchazos y dejar la aguja en la mesa mantiene el riesgo. Repasa el manejo de cortopunzantes."
+            },
+            {
+              "label": "Avisar a Caio y pedir un recipiente nuevo al equipo sin comprimir",
+              "correct": true,
+              "feedback": "Cambia el recipiente al llegar a tres cuartos de su capacidad. La aguja entra en el nuevo sin reencapuchar."
+            },
+            {
+              "label": "Sugerir poner la aguja al fondo de la bolsa de residuo común",
+              "correct": false,
+              "feedback": "Una aguja en residuo común puede herir a quien recolecta. El material cortopunzante solo va en recipiente rígido."
+            }
+          ],
+          "help": "¿Qué te indica la línea de tres cuartos en el recipiente?",
+          "sourceIds": [
+            "who-residuos-saude-resumo-2017",
+            "who-residuos-saude-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Durante una limpieza de fin de año en un servicio simulado, encuentras al fondo de un armario un delantal plomado agrietado e inservible. Nadie recuerda adónde va. Cerca hay una bolsa de residuo común casi vacía.",
+          "prompt": "¿Cómo averiguas el destino correcto del delantal?",
+          "options": [
+            {
+              "label": "Consultar el plan de gestión de residuos o a la supervisión",
+              "correct": true,
+              "feedback": "El plan del servicio indica el destino de cada material. Pregunta siempre antes de desechar algo sobre lo que tengas dudas."
+            },
+            {
+              "label": "Ponerlo en residuo común porque no tiene sangre ni agujas",
+              "correct": false,
+              "feedback": "Un delantal plomado contiene plomo, un metal pesado. Estar limpio no quita el peligro. Repasa dónde ver su destino."
+            },
+            {
+              "label": "Llevarlo a casa para reutilizar el material en otra cosa",
+              "correct": false,
+              "feedback": "Sacarlo del servicio lo deja sin destino documentado ni controlado. Repasa quién define adónde va."
+            },
+            {
+              "label": "Volver a guardarlo en el armario hasta que alguien tenga tiempo",
+              "correct": false,
+              "feedback": "Volver a guardarlo solo aplaza la decisión y deja un delantal inservible sin destino."
+            }
+          ],
+          "help": "La lección no puso este material como ejemplo. ¿Dónde guarda el servicio la respuesta?",
+          "sourceIds": [
+            "who-residuos-saude-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El examen termina en el contenedor correcto",
+        "body": "Ahora puedes separar cada material apenas se vuelve residuo, identificar su categoría y consultar el plan de gestión de residuos para el contenedor, destino y documentación. Pregunta antes de desechar materiales que no conozcas.",
+        "line": {
+          "speaker": "caio",
+          "text": "La calidad también incluye lo que sale de la sala después del examen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la simulación sobra un guante de procedimiento que no tocó sangre ni otros líquidos corporales. Según la segregación de la OMS, ¿a qué categoría pertenece?",
+          "options": [
+            {
+              "label": "Residuo infeccioso con peligro biológico",
+              "correct": false,
+              "feedback": "Los residuos infecciosos pueden portar agentes biológicos. Este guante no tocó sangre ni líquidos corporales. Repasa las categorías."
+            },
+            {
+              "label": "Residuo común",
+              "correct": true,
+              "feedback": "Un guante sin peligro biológico, químico ni radiológico entra en residuo común. El plan del servicio indica el contenedor."
+            },
+            {
+              "label": "Material cortopunzante",
+              "correct": false,
+              "feedback": "La categoría cortopunzante incluye objetos que pueden pinchar o cortar. Repasa si un guante limpio implica ese riesgo."
+            },
+            {
+              "label": "Residuo químico",
+              "correct": false,
+              "feedback": "La categoría química abarca sustancias como revelador y fijador. Un guante limpio no conlleva ese peligro."
+            }
+          ],
+          "sourceIds": [
+            "who-residuos-saude-ficha-2024"
+          ]
+        },
+        {
+          "prompt": "Un servicio simulado de medicina nuclear genera un frasco con resto de material radiactivo. Según la OMS y el OIEA, ¿qué documento rige cómo maneja el servicio esos desechos?",
+          "options": [
+            {
+              "label": "Solo la costumbre del personal más antiguo del servicio",
+              "correct": false,
+              "feedback": "El manejo de desechos radiactivos está documentado. Repasa qué dijo la lección sobre esta categoría."
+            },
+            {
+              "label": "El descarte inmediato en residuo común por ser poca cantidad",
+              "correct": false,
+              "feedback": "Incluso una pequeña cantidad requiere manejo específico. Repasa qué documentos rigen los desechos radiactivos."
+            },
+            {
+              "label": "El programa de protección radiológica del servicio",
+              "correct": true,
+              "feedback": "Los desechos radiactivos se etiquetan y almacenan tras blindaje para decaimiento siguiendo el programa de protección radiológica y el plan de gestión de residuos."
+            },
+            {
+              "label": "Las instrucciones del fabricante del recipiente de cortopunzantes",
+              "correct": false,
+              "feedback": "Esas instrucciones cubren agujas y hojas. Repasa qué documento rige el peligro radiológico."
+            }
+          ],
+          "sourceIds": [
+            "who-residuos-saude-modulo-18",
+            "who-residuos-saude-resumo-2017",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: separo el residuo en el momento y el lugar donde se...",
+          "item": {
+            "prompt": "Tras un procedimiento simulado quedan en la bandeja una aguja, un envoltorio de papel limpio y una gasa. ¿Cuándo debes separarlos por categoría?",
+            "options": [
+              {
+                "label": "Al final del turno cuando se llene la bolsa de residuos",
+                "correct": false,
+                "feedback": "La aguja quedaría mezclada con los demás artículos y podría herir a alguien. Vuelve a la frase que completaste."
+              },
+              {
+                "label": "En el depósito externo, a cargo del equipo de limpieza",
+                "correct": false,
+                "feedback": "Eso traslada el riesgo a personas que no vieron qué se usó. Repasa dónde ocurre la segregación."
+              },
+              {
+                "label": "Solo cuando el establecimiento vaya a recibir una auditoría",
+                "correct": false,
+                "feedback": "Segregar residuos forma parte del trabajo diario. Repasa cuándo sucede."
+              },
+              {
+                "label": "De inmediato en la sala, en los contenedores adecuados",
+                "correct": true,
+                "feedback": "Quien sabe qué es cada artículo lo separa en el lugar y el momento en que se convierte en residuo."
+              }
+            ],
+            "sourceIds": [
+              "who-residuos-saude-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra simulación, un centro antiguo aún revela películas y la procesadora contiene fijador usado. ¿Qué acción sigue el principio de segregación de la OMS?",
+            "options": [
+              {
+                "label": "Manejarlo como residuo químico según el plan del servicio",
+                "correct": true,
+                "feedback": "El fijador usado es residuo químico; el plan del servicio define su manejo y lo mantiene fuera del desagüe y del residuo común."
+              },
+              {
+                "label": "Verterlo en el fregadero con abundante agua corriente",
+                "correct": false,
+                "feedback": "Diluirlo no trata la sustancia química; la envía al desagüe con más agua. Repasa cómo se clasifica el fijador."
+              },
+              {
+                "label": "Mezclarlo con revelador y ponerlo en residuo común",
+                "correct": false,
+                "feedback": "Mezclar dos químicos no los convierte en residuo común. Repasa a qué categoría pertenecen."
+              },
+              {
+                "label": "Guardarlo en botellas sin etiqueta dentro del depósito",
+                "correct": false,
+                "feedback": "Sin etiqueta nadie puede saber qué contiene la botella ni qué peligro presenta."
+              }
+            ],
+            "sourceIds": [
+              "who-residuos-saude-modulo-18"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Un contenedor por categoría, uno al lado del otro, cada uno con su tipo de peligro y un ejemplo de material de radiología.",
+        "Recorrido del residuo en seis pasos: separar, acondicionar, etiquetar, transportar, almacenar y disposición final, con la sala de examen al inicio."
+      ]
+    },
+    {
+      "id": "m14-06",
+      "code": "M14.06",
+      "title": "Desafío de integración del núcleo",
+      "objective": "Hoy aplicarás lo aprendido en el núcleo a casos nuevos sin pistas de respuesta y explicarás cada decisión.",
+      "competency": "Aplicar criterios en casos nuevos sin pistas de respuesta.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de reuniones del servicio docente, fin del núcleo",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy no hay contenido nuevo. Harás un turno simulado completo y las decisiones serán tuyas."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si me trabo a mitad de un caso?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Pregúntate tres cosas en cada caso: ¿quién es el paciente?, ¿qué no coincide? y ¿de quién es la decisión?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres preguntas para cualquier caso",
+        "body": "Estos casos integran todo el núcleo. Usa tres preguntas en cada uno. ¿Quién es el paciente? Verifica dos identificadores antes de atender. ¿Qué cambió o no coincide? Haz una pausa si surge información nueva, hay una discrepancia en el registro, un resultado sale de rango o dudas dónde descartar un material. ¿De quién es la decisión? Personal habilitado solicita exámenes, autoriza implantes en RM, fija urgencias y corrige registros. Tu papel es detenerte, describir lo que viste y pedir apoyo, protegiendo los datos y evitando exposición innecesaria. Usa estas tres preguntas para resolver por tu cuenta.",
+        "keyPoints": [
+          "¿Quién es el paciente? ¿Qué no coincide? ¿De quién es la decisión?",
+          "Ante la duda: detente, describe lo que viste y pide apoyo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda el inicio del núcleo. En un servicio de diagnóstico por imagen, ¿quién decide qué examen debe hacerse un paciente?",
+          "options": [
+            {
+              "label": "Tú, si conoces suficientemente bien el equipo de la sala",
+              "correct": false,
+              "feedback": "Conocer el equipo forma parte de realizar el examen. Repasa a quién corresponde elegir el estudio."
+            },
+            {
+              "label": "El paciente, porque conoce sus propios síntomas",
+              "correct": false,
+              "feedback": "El relato del paciente informa la decisión. Repasa quién solicita realmente el examen."
+            },
+            {
+              "label": "El profesional de salud habilitado que lo solicita",
+              "correct": true,
+              "feedback": "Un profesional de salud habilitado solicita el examen según las reglas del servicio."
+            },
+            {
+              "label": "Quien tenga más tiempo disponible en el servicio",
+              "correct": false,
+              "feedback": "Un espacio libre en la agenda ayuda con el horario, pero no define qué examen corresponde."
+            }
+          ],
+          "help": "Vuelve a la tercera pregunta del desafío.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Durante un turno simulado de RM, el Sr. Jorge completó el cuestionario previo sin marcar nada. En la puerta de la sala comenta que hace años lo operaron de la cabeza y su médico habló de \"un pequeño clip en un vaso sanguíneo\", pero cree que eso no cuenta. La agenda lleva retraso.",
+          "prompt": "¿Qué decides en este momento?",
+          "options": [
+            {
+              "label": "Hacerlo pasar y ver si siente algo cerca del equipo",
+              "correct": false,
+              "feedback": "El campo magnético ya está activo en la sala. Hacerlo entrar para probar lo pondría en riesgo. Repasa dónde ocurre la verificación previa."
+            },
+            {
+              "label": "Mantenerlo fuera de la sala y avisar al equipo lo que dijo",
+              "correct": true,
+              "feedback": "Aportó información nueva ausente en el cuestionario. Permanece fuera de la sala mientras el equipo la evalúa."
+            },
+            {
+              "label": "Anotar su comentario en el formulario y seguir con el examen",
+              "correct": false,
+              "feedback": "Anotar el comentario lo documenta, pero repasa quién decide si se puede autorizar un implante en RM."
+            },
+            {
+              "label": "Decirle que el examen está cancelado y puede irse a casa",
+              "correct": false,
+              "feedback": "El equipo decide si corresponde cancelar. Hacer una pausa les da tiempo para evaluar si puede hacerse el examen."
+            }
+          ],
+          "help": "Usa las tres preguntas del desafío. ¿Cuál activa este comentario?",
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación del turno simulado con el principio que se aplica.",
+          "pairs": [
+            {
+              "left": "El nombre en pantalla difiere del de la solicitud",
+              "right": "Verificar identificadores y detenerte si no coinciden"
+            },
+            {
+              "left": "Una verificación diaria del equipo sale de rango",
+              "right": "Registrarla y avisar a la supervisión antes de usarlo"
+            },
+            {
+              "left": "El acompañante quiere quedarse en la sala de rayos X",
+              "right": "Solo si es esencial, con protección y decisión del equipo"
+            },
+            {
+              "left": "Hay una aguja usada y un envoltorio limpio en la mesa",
+              "right": "Separarlos de inmediato en los contenedores adecuados"
+            }
+          ],
+          "feedbackCorrect": "Identificaste cuatro principios del núcleo: identificación, calidad del equipo, protección de acompañantes y manejo seguro de residuos.",
+          "feedbackIncorrect": "Para cada situación piensa si trata sobre identidad, equipo, exposición de alguien distinto al paciente o material sobrante.",
+          "help": "Aplica las tres preguntas a cada situación antes de unir los pares.",
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018",
+            "who-residuos-saude-2014"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante un turno simulado de radiografía, la solicitud de la Sra. Marta indica \"rodilla derecha\". Ambos identificadores coinciden. Al posicionarla, dice: \"Pero la que me duele es la rodilla izquierda; el médico revisó la izquierda\". La sala de espera está llena y Caio está en el pasillo.",
+          "prompt": "¿Qué haces antes de exponer a la paciente a radiación?",
+          "options": [
+            {
+              "label": "Hacer la radiografía de rodilla derecha según la solicitud",
+              "correct": false,
+              "feedback": "La solicitud podría estar equivocada y la exposición no se deshace. Repasa qué hacer ante datos contradictorios."
+            },
+            {
+              "label": "Hacer la radiografía de rodilla izquierda como pide ella",
+              "correct": false,
+              "feedback": "Cambiar de lado por tu cuenta modifica lo solicitado. Repasa a quién corresponde esa decisión."
+            },
+            {
+              "label": "Hacer radiografías de ambas rodillas para cubrir las dos",
+              "correct": false,
+              "feedback": "Adquirir ambas rodillas ante una discrepancia entrega una dosis innecesaria a una de ellas."
+            },
+            {
+              "label": "Detener la exposición y pedir a Caio verificar la solicitud",
+              "correct": true,
+              "feedback": "Te detuviste antes de exponer a la paciente y llevaste la discrepancia entre la solicitud y su relato a quien puede verificarla."
+            }
+          ],
+          "help": "Usa las tres preguntas del desafío antes de elegir.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Durante un turno simulado de RM con contraste, el cuestionario firmado de la Sra. Marta no tiene marcas. Mientras enfermería prepara el acceso venoso, su hija te dice en voz baja: \"Está en control por los riñones, pero le dio vergüenza escribirlo\". Aún no se ha administrado contraste.",
+          "prompt": "¿Cómo respondes ante lo que te cuenta su hija?",
+          "options": [
+            {
+              "label": "Guardarlo porque el cuestionario firmado tiene prioridad",
+              "correct": false,
+              "feedback": "Una firma no borra información nueva. Repasa qué hacer cuando surge un dato tras el cuestionario previo."
+            },
+            {
+              "label": "Avisar a enfermería y al equipo ahora, antes del contraste",
+              "correct": true,
+              "feedback": "Los problemas renales forman parte de la evaluación previa al contraste. Llevaste el dato a tiempo a quienes deciden."
+            },
+            {
+              "label": "Preguntar a la paciente frente a todos si eso es cierto",
+              "correct": false,
+              "feedback": "Preguntar delante de todos expone un dato que ya le incomodó escribir. Repasa cómo proteger esa información."
+            },
+            {
+              "label": "Sugerir a la hija hacer el examen sin medio de contraste",
+              "correct": false,
+              "feedback": "Decidir si se usa contraste es una decisión clínica del equipo."
+            }
+          ],
+          "help": "Usa las tres preguntas del desafío antes de decidir.",
+          "sourceIds": [
+            "radiologyinfo-seguranca-rm",
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Núcleo completado",
+        "body": "Ahora puedes enfrentar un caso nuevo con tres preguntas: ¿quién es el paciente?, ¿qué no coincide? y ¿de quién es la decisión? Sabes cumplir tu papel deteniéndote, describiendo lo que viste y pidiendo apoyo.",
+        "line": {
+          "speaker": "lia",
+          "text": "El núcleo termina aquí. Lleva contigo el hábito de verificar antes de actuar a cada modalidad."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un turno simulado de TC, la lista de trabajo muestra dos registros con el mismo nombre y distinta fecha de nacimiento. El paciente ya está en la mesa. ¿Qué haces antes de empezar?",
+          "options": [
+            {
+              "label": "Verificar su fecha de nacimiento y avisar al equipo si difiere",
+              "correct": true,
+              "feedback": "El segundo identificador separa ambos registros. Pide apoyo al equipo si queda cualquier duda."
+            },
+            {
+              "label": "Elegir el primer registro porque suele ser el más reciente",
+              "correct": false,
+              "feedback": "La posición en la lista no identifica a nadie. Las imágenes guardadas en otro registro entran en la historia clínica equivocada."
+            },
+            {
+              "label": "Elegir cualquiera y pedir que lo corrijan tras el examen",
+              "correct": false,
+              "feedback": "Corregirlo después significa guardar primero el examen en el lugar equivocado."
+            },
+            {
+              "label": "Crear un registro nuevo con su nombre y empezar a adquirir",
+              "correct": false,
+              "feedback": "Un tercer registro aumenta la confusión sin aclarar cuál de los dos existentes le pertenece."
+            }
+          ],
+          "sourceIds": [
+            "who-identificacao-paciente-2007",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "Al final de un turno simulado, un compañero te pide fotografiar el examen con tu teléfono \"para enviarlo más rápido al médico\". El sistema del servicio funciona bien. ¿Cómo respondes?",
+          "options": [
+            {
+              "label": "Tomar la foto tapando el nombre con el dedo",
+              "correct": false,
+              "feedback": "Tapar el nombre sigue sacando la imagen del sistema del servicio hacia un teléfono personal."
+            },
+            {
+              "label": "Tomar la foto y borrarla enseguida tras enviarla",
+              "correct": false,
+              "feedback": "Borrar la foto de tu teléfono no borra la copia que ya enviaste."
+            },
+            {
+              "label": "Rechazar la foto y enviarlo por el sistema del servicio",
+              "correct": true,
+              "feedback": "El sistema del servicio protege la información manteniendo la imagen y los datos donde solo accede el equipo de atención."
+            },
+            {
+              "label": "Tomar la foto solo si el médico lo pide antes por mensaje",
+              "correct": false,
+              "feedback": "Un pedido por mensajería no convierte un teléfono personal en un canal autorizado del servicio."
+            }
+          ],
+          "sourceIds": [
+            "wma-declaracao-lisboa"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: cuando la decisión corresponde a otra persona, mi papel es detenerme, describir lo que vi y...",
+          "item": {
+            "prompt": "A media mañana en un turno simulado, el equipo de radiografía muestra un mensaje de error desconocido y la imagen siguiente sale con bandas. Esperan tres pacientes. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Apagar y encender el equipo y seguir atendiendo pacientes",
+                "correct": false,
+                "feedback": "Reiniciar puede borrar el mensaje sin explicar las bandas. Vuelve a la frase que completaste."
+              },
+              {
+                "label": "Repetir la imagen al mismo paciente hasta que no haya bandas",
+                "correct": false,
+                "feedback": "Cada repetición entrega otra exposición al paciente en un equipo que podría presentar un fallo."
+              },
+              {
+                "label": "Seguir atendiendo y comentarlo al final del turno",
+                "correct": false,
+                "feedback": "Más pacientes quedarían expuestos mientras persiste el problema. Repasa cuándo avisar a tu supervisión."
+              },
+              {
+                "label": "Dejar de usar el equipo, registrar lo visto y avisar a supervisión",
+                "correct": true,
+                "feedback": "Informaste el error y las bandas de la imagen a quien responde por decidir qué hacer con el equipo."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-hhc-handbook-ch19"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante un turno simulado de mamografía en un hospital público, una mujer de 67 años con movilidad limitada llega después de dos pacientes más jóvenes. Las tres vienen por rutina. Una de las jóvenes reclama por el orden propuesto. ¿Cómo lo explicas a tu supervisora?",
+            "options": [
+              {
+                "label": "Por su fragilidad, dada su edad y movilidad limitada",
+                "correct": true,
+                "feedback": "La edad avanzada y la movilidad limitada son factores que el equipo considera al proponer el orden."
+              },
+              {
+                "label": "Por lo amable que fue con el equipo durante la espera",
+                "correct": false,
+                "feedback": "La amabilidad no es un criterio; aplicarla premiaría a quien resulte más simpático."
+              },
+              {
+                "label": "Por suponer que su caso debe ser el más grave de los tres",
+                "correct": false,
+                "feedback": "Los tres exámenes son de rutina y evaluar gravedad queda fuera de tu papel."
+              },
+              {
+                "label": "Por evitar una discusión en la sala de espera",
+                "correct": false,
+                "feedback": "Evitar una discusión no es criterio de prioridad. Explica los factores relevantes del paciente."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tarjeta de bolsillo con las tres preguntas: quién es el paciente, qué no coincide y de quién es la decisión.",
+        "Mapa del núcleo con las unidades M01 a M14 y, junto a cada caso del desafío, la unidad de donde proviene el criterio."
+      ]
+    }
+  ]
+}

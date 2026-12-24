@@ -127,6 +127,30 @@
     "title": "Equipment Quality Control and DRLs",
     "summary": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for."
   },
+  "m33": {
+    "title": "Image statistics",
+    "summary": "From counting pixels to comparing distributions in test regions."
+  },
+  "m34": {
+    "title": "Sampling and loss of detail",
+    "summary": "Follow line patterns from sampling to zoom and identify lost detail."
+  },
+  "m35": {
+    "title": "Teamwork under interruption",
+    "summary": "Practice resuming tasks, speaking up and sharing responsibility in the room."
+  },
+  "m36": {
+    "title": "From reporting to improvement",
+    "summary": "Follow a near miss from detection to evaluation of a change in practice."
+  },
+  "m37": {
+    "title": "A teaching copy",
+    "summary": "Inspect a simulated export before submitting it for review."
+  },
+  "m38": {
+    "title": "Equipment history",
+    "summary": "Follow a device from inventory to documented release and calculate downtime."
+  },
   "s-ir": {
     "title": "Interventional Radiology Deep Dive",
     "summary": "Deepen interventional radiology in supervised simulation: vessels, imaging, room setup, protection, prep, records, and quality. Does not teach invasive procedures."

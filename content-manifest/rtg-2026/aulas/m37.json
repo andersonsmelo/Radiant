@@ -1,0 +1,2011 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m37",
+    "code": "M37",
+    "title": "Uma cópia para ensino",
+    "summary": "Inspecione uma exportação simulada antes de encaminhá-la para revisão."
+  },
+  "sources": [
+    {
+      "id": "profile",
+      "title": "DICOM PS3.15, Annex E, Attribute Confidentiality Profiles",
+      "publisher": "DICOM",
+      "url": "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part15/chapter_E.html",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "options",
+      "title": "DICOM PS3.15 E.3, Options",
+      "publisher": "DICOM",
+      "url": "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part15/sect_E.3.html",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m37-01",
+      "code": "M37.01",
+      "title": "Original e derivado",
+      "objective": "Hoje você vai conseguir escolher onde aplicar a desidentificação.",
+      "competency": "Escolher onde aplicar a desidentificação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de ensino",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abri dois arquivos idênticos."
+          },
+          {
+            "speaker": "lia",
+            "text": "Confira o caminho antes de editar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Original e derivado",
+        "body": "O arquivo clínico mantém a versão original. Em uma área controlada, prepare uma cópia autorizada para ensino. Mesmo depois de tratar a cópia, mantenha o material sob controle até a revisão.",
+        "keyPoints": [
+          "A derivada permite editar sem afetar a fonte.",
+          "O original conserva os dados usados no cuidado."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Localize a duplicata isolada.",
+          "prompt": "No ensaio autorizado, qual arquivo recebe as alterações para ensino?",
+          "options": [
+            {
+              "label": "A cópia de trabalho",
+              "correct": true,
+              "feedback": "A derivada permite editar sem afetar a fonte."
+            },
+            {
+              "label": "O original clínico",
+              "correct": false,
+              "feedback": "A fonte continua disponível para assistência."
+            },
+            {
+              "label": "A pasta restrita",
+              "correct": false,
+              "feedback": "A permissão controla quem entra."
+            },
+            {
+              "label": "A revisão final",
+              "correct": false,
+              "feedback": "A revisão procura riscos que restaram."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Proteja o histórico assistencial.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Que destino registrar na tarefa de limpeza?",
+          "feedbackCorrect": "A duplicata fica separada do acervo.",
+          "feedbackIncorrect": "Editar a fonte mudaria a consulta clínica.",
+          "text": "A limpeza será feita na {{1}}.",
+          "answers": [
+            "cópia isolada"
+          ],
+          "distractors": [
+            "fonte assistencial",
+            "pasta pública"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Confira a origem antes de duplicar.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como preparar um pacote autorizado a partir do arquivo clínico?",
+          "feedbackCorrect": "A conferência final usa a versão tratada.",
+          "feedbackIncorrect": "Sem duplicata, a edição ameaça o original.",
+          "items": [
+            "Identificar a fonte",
+            "Criar cópia restrita",
+            "Tratar a cópia",
+            "Revisar a saída tratada"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Use o diretório como pista.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda encontrou nomes iguais. Como evitar editar a fonte?",
+          "feedbackCorrect": "O caminho distingue arquivos com nomes iguais.",
+          "feedbackIncorrect": "O nome pode sobreviver à duplicação.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Escolho pelo nome?",
+              "options": [
+                {
+                  "label": "Use o primeiro da lista.",
+                  "correct": false,
+                  "reply": "O primeiro é clínico."
+                },
+                {
+                  "label": "Confira a rota.",
+                  "correct": true,
+                  "reply": "Vejo duas pastas."
+                }
+              ]
+            },
+            {
+              "line": "Já posso projetar?",
+              "options": [
+                {
+                  "label": "Aguarde revisão.",
+                  "correct": true,
+                  "reply": "Vou fechar o projetor."
+                },
+                {
+                  "label": "Mostre só a primeira tela.",
+                  "correct": false,
+                  "reply": "Há dados no canto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separe o arquivo do local de armazenamento.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Qual a função de cada recurso na estação de ensino?",
+          "feedbackCorrect": "A pasta restringe acesso ao material.",
+          "feedbackIncorrect": "A revisão examina conteúdo mesmo em área restrita.",
+          "pairs": [
+            {
+              "left": "A revisão final",
+              "right": "avalia a saída"
+            },
+            {
+              "left": "A pasta restrita",
+              "right": "limita o acesso"
+            },
+            {
+              "left": "O original clínico",
+              "right": "preserva o histórico"
+            },
+            {
+              "left": "A cópia de trabalho",
+              "right": "recebe o tratamento"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Estação de ensino",
+        "body": "Ao sair da estação, confira se o pacote de ensino continua separado da fonte clínica."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que versão fica disponível para consultas clínicas futuras?",
+          "options": [
+            {
+              "label": "A pasta restrita",
+              "correct": false,
+              "feedback": "Restringir a pasta controla acesso, sem definir a versão clínica."
+            },
+            {
+              "label": "A revisão final",
+              "correct": false,
+              "feedback": "A revisão decide o destino do material de ensino."
+            },
+            {
+              "label": "A cópia de trabalho",
+              "correct": false,
+              "feedback": "A cópia pode perder campos úteis à assistência."
+            },
+            {
+              "label": "O original clínico",
+              "correct": true,
+              "feedback": "O original conserva os dados usados no cuidado."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Qual detalhe mostra controle de acesso à pasta de saída?",
+          "options": [
+            {
+              "label": "A equipe trata a duplicata isolada.",
+              "correct": false,
+              "feedback": "A cópia de trabalho recebe o tratamento."
+            },
+            {
+              "label": "O estudo permanece no arquivo clínico.",
+              "correct": false,
+              "feedback": "O original clínico preserva o histórico."
+            },
+            {
+              "label": "Só revisores abrem o diretório.",
+              "correct": true,
+              "feedback": "A pasta restrita limita o acesso."
+            },
+            {
+              "label": "Lia inspeciona o pacote pronto.",
+              "correct": false,
+              "feedback": "A revisão final avalia a saída."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "O arquivo clínico mantém a versão original. Em uma área controlada, prepare uma cópia autorizada para ensino.",
+          "item": {
+            "prompt": "O que mostra que alguém conferiu a exportação pronta?",
+            "options": [
+              {
+                "label": "A equipe trata a duplicata isolada.",
+                "correct": false,
+                "feedback": "A cópia de trabalho recebe o tratamento."
+              },
+              {
+                "label": "O estudo permanece no arquivo clínico.",
+                "correct": false,
+                "feedback": "O original clínico preserva o histórico."
+              },
+              {
+                "label": "Só revisores abrem o diretório.",
+                "correct": false,
+                "feedback": "A pasta restrita limita o acesso."
+              },
+              {
+                "label": "Lia inspeciona o pacote pronto.",
+                "correct": true,
+                "feedback": "A revisão final avalia a saída."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na estação de ensino, o que acontece com a cópia de trabalho?",
+            "options": [
+              {
+                "label": "preserva o histórico",
+                "correct": false,
+                "feedback": "O estudo permanece no arquivo clínico."
+              },
+              {
+                "label": "limita o acesso",
+                "correct": false,
+                "feedback": "Só revisores abrem o diretório."
+              },
+              {
+                "label": "avalia a saída",
+                "correct": false,
+                "feedback": "Lia inspeciona o pacote pronto."
+              },
+              {
+                "label": "recebe o tratamento",
+                "correct": true,
+                "feedback": "A equipe trata a duplicata isolada."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-02",
+      "code": "M37.02",
+      "title": "Atributos visíveis e privados",
+      "objective": "Hoje você vai conseguir reconhecer campos que exigem tratamento ou revisão.",
+      "competency": "Reconhecer campos que exigem tratamento ou revisão.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Lista de atributos",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "O visor mostra só o nome."
+          },
+          {
+            "speaker": "lia",
+            "text": "Abra também a lista de atributos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Atributos visíveis e privados",
+        "body": "O visor apresenta uma seleção de campos. Um atributo privado pode carregar texto mesmo quando fica fora da tela. Só considere conservar um campo privado se a opção aplicada permitir e a segurança do conteúdo for conhecida.",
+        "keyPoints": [
+          "Um nome expõe a identidade na lista.",
+          "Um campo particular exige saber o que seu criador guarda ali."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Busque a identificação nominal.",
+          "prompt": "Na lista exportada, qual campo revela diretamente como a pessoa se chama?",
+          "options": [
+            {
+              "label": "O comentário livre",
+              "correct": false,
+              "feedback": "Prosa admite detalhes inesperados."
+            },
+            {
+              "label": "O nome",
+              "correct": true,
+              "feedback": "Um nome expõe a identidade na lista."
+            },
+            {
+              "label": "O campo privado",
+              "correct": false,
+              "feedback": "A origem privada não garante segurança."
+            },
+            {
+              "label": "O número de prontuário",
+              "correct": false,
+              "feedback": "Um código pode permitir localizar a pessoa."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "A origem do campo diz pouco sobre o valor.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como orientar Duda diante de um atributo sem descrição?",
+          "feedbackCorrect": "A retenção depende do perfil e do conteúdo.",
+          "feedbackIncorrect": "Desconhecer o valor impede afirmar segurança.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Privado significa seguro?",
+              "options": [
+                {
+                  "label": "Veja o conteúdo.",
+                  "correct": true,
+                  "reply": "Encontrei uma frase."
+                },
+                {
+                  "label": "Mantenha sem conferir.",
+                  "correct": false,
+                  "reply": "O valor ficou oculto."
+                }
+              ]
+            },
+            {
+              "line": "Falta documentação. Guardo?",
+              "options": [
+                {
+                  "label": "Conserve por precaução.",
+                  "correct": false,
+                  "reply": "Ficou texto sem revisão."
+                },
+                {
+                  "label": "Suspenda a retenção.",
+                  "correct": true,
+                  "reply": "Vou consultar o perfil."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "O código abre o prontuário.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Quais campos já identificam na ficha e quais dependem do texto encontrado?",
+          "feedbackCorrect": "Nome e número apontam para a pessoa.",
+          "feedbackIncorrect": "Um comentário pode trazer ou omitir detalhes pessoais.",
+          "categories": [
+            "Vínculo conhecido",
+            "Conteúdo a investigar"
+          ],
+          "items": [
+            {
+              "label": "O nome",
+              "category": "Vínculo conhecido"
+            },
+            {
+              "label": "O campo privado",
+              "category": "Conteúdo a investigar"
+            },
+            {
+              "label": "O número de prontuário",
+              "category": "Vínculo conhecido"
+            },
+            {
+              "label": "O comentário livre",
+              "category": "Conteúdo a investigar"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Distinga nome de chave de busca.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "O que chama atenção em cada linha da ficha aberta por Duda?",
+          "feedbackCorrect": "Cada campo oferece uma pista diferente.",
+          "feedbackIncorrect": "O atributo privado pode estar ausente do visor.",
+          "pairs": [
+            {
+              "left": "O número de prontuário",
+              "right": "liga à ficha clínica"
+            },
+            {
+              "left": "O campo privado",
+              "right": "exige avaliar o conteúdo"
+            },
+            {
+              "left": "O nome",
+              "right": "identifica diretamente"
+            },
+            {
+              "left": "O comentário livre",
+              "right": "pode conter pistas"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Pense nos campos que o visor omite.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Que afirmações sobre a lista exportada você manteria no relatório?",
+          "feedbackCorrect": "Você conferiu limites da visualização.",
+          "feedbackIncorrect": "Um filtro visual pode esconder valores salvos.",
+          "statements": [
+            {
+              "text": "Ocultar apaga o valor.",
+              "correct": false,
+              "feedback": "O arquivo pode preservar o conteúdo."
+            },
+            {
+              "text": "O perfil orienta a limpeza.",
+              "correct": true,
+              "feedback": "Campos diferentes têm ações próprias."
+            },
+            {
+              "text": "Privado significa anônimo.",
+              "correct": false,
+              "feedback": "Um campo privado pode conter nomes."
+            },
+            {
+              "text": "Todo código é inofensivo.",
+              "correct": false,
+              "feedback": "Há códigos que permitem busca direta."
+            },
+            {
+              "text": "O visor seleciona campos.",
+              "correct": true,
+              "feedback": "A tela pode exibir só parte da lista."
+            },
+            {
+              "text": "Notas merecem leitura.",
+              "correct": true,
+              "feedback": "A escrita livre admite identificadores."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lista de atributos",
+        "body": "Se faltar documentação de um campo privado, leve a dúvida à revisão antes de decidir mantê-lo."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Qual atributo de uso particular pede avaliação antes de ser conservado?",
+          "options": [
+            {
+              "label": "O campo privado",
+              "correct": true,
+              "feedback": "Um campo particular exige saber o que seu criador guarda ali."
+            },
+            {
+              "label": "O número de prontuário",
+              "correct": false,
+              "feedback": "O prontuário funciona como chave conhecida de consulta."
+            },
+            {
+              "label": "O comentário livre",
+              "correct": false,
+              "feedback": "Comentários livres também pedem leitura em campos padronizados."
+            },
+            {
+              "label": "O nome",
+              "correct": false,
+              "feedback": "O nome já revela diretamente a identidade."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Que teste mostra um vínculo por número de registro?",
+          "options": [
+            {
+              "label": "A nota menciona uma ocupação rara.",
+              "correct": false,
+              "feedback": "O comentário livre pode conter pistas."
+            },
+            {
+              "label": "A ficha exibe um nome completo.",
+              "correct": false,
+              "feedback": "O nome identifica diretamente."
+            },
+            {
+              "label": "Há texto em um atributo desconhecido.",
+              "correct": false,
+              "feedback": "O campo privado exige avaliar o conteúdo."
+            },
+            {
+              "label": "A busca pelo código abre a ficha.",
+              "correct": true,
+              "feedback": "O número de prontuário liga à ficha clínica."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "O visor apresenta uma seleção de campos. Um atributo privado pode carregar texto mesmo quando fica fora da tela.",
+          "item": {
+            "prompt": "Que exemplo revela uma pista indireta no texto livre?",
+            "options": [
+              {
+                "label": "A nota menciona uma ocupação rara.",
+                "correct": true,
+                "feedback": "O comentário livre pode conter pistas."
+              },
+              {
+                "label": "A ficha exibe um nome completo.",
+                "correct": false,
+                "feedback": "O nome identifica diretamente."
+              },
+              {
+                "label": "Há texto em um atributo desconhecido.",
+                "correct": false,
+                "feedback": "O campo privado exige avaliar o conteúdo."
+              },
+              {
+                "label": "A busca pelo código abre a ficha.",
+                "correct": false,
+                "feedback": "O número de prontuário liga à ficha clínica."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "No cartão de cadastro, qual o efeito de exibir o nome completo?",
+            "options": [
+              {
+                "label": "identifica diretamente",
+                "correct": true,
+                "feedback": "A ficha exibe um nome completo."
+              },
+              {
+                "label": "exige avaliar o conteúdo",
+                "correct": false,
+                "feedback": "Há texto em um atributo desconhecido."
+              },
+              {
+                "label": "liga à ficha clínica",
+                "correct": false,
+                "feedback": "A busca pelo código abre a ficha."
+              },
+              {
+                "label": "pode conter pistas",
+                "correct": false,
+                "feedback": "A nota menciona uma ocupação rara."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-03",
+      "code": "M37.03",
+      "title": "Texto gravado em pixels",
+      "objective": "Hoje você vai conseguir distinguir uma inscrição na matriz de um atributo.",
+      "competency": "Distinguir uma inscrição na matriz de um atributo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Bancada digital",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Removi o nome do cabeçalho."
+          },
+          {
+            "speaker": "lia",
+            "text": "Ainda vejo as letras na matriz."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Texto gravado em pixels",
+        "body": "Um texto pode fazer parte dos próprios valores dos pixels. Alterar atributos deixa esses valores intactos. Inspecione a cópia decodificada sem elementos gráficos e verifique o resultado em todos os quadros afetados.",
+        "keyPoints": [
+          "A marca incorporada pertence aos dados visuais.",
+          "O atributo nominal fica separado dos valores da matriz."
+        ],
+        "visual": "compressao-de-imagem"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Localize as células que formam os traços.",
+          "prompt": "Onde investigar letras presentes nos valores da grade decodificada?",
+          "options": [
+            {
+              "label": "A máscara visual",
+              "correct": false,
+              "feedback": "Cobrir a tela mantém os valores por baixo."
+            },
+            {
+              "label": "A inspeção final",
+              "correct": false,
+              "feedback": "Reabrir a saída ajuda a detectar resíduos."
+            },
+            {
+              "label": "A matriz",
+              "correct": true,
+              "feedback": "A marca incorporada pertence aos dados visuais."
+            },
+            {
+              "label": "O cabeçalho",
+              "correct": false,
+              "feedback": "O nome pode ocupar um campo separado."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Acompanhe o canto da grade.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "O que fica na placa quando a etiqueta sai?",
+          "videoId": "marca-na-matriz",
+          "steps": [
+            {
+              "caption": "A mesma marca ocupa dois lugares.",
+              "description": "Uma placa quadriculada inclinada tem um losango de células âmbar no alto, à esquerda. Presa à borda de cima, uma etiqueta azul traz outro losango âmbar."
+            },
+            {
+              "caption": "A etiqueta se solta.",
+              "description": "O prendedor da borda de cima está vazio, sem a etiqueta azul. O losango de células âmbar segue na placa."
+            },
+            {
+              "caption": "A segunda marca continua na grade.",
+              "description": "A placa aparece de frente e de perto, com o prendedor vazio. Treze células âmbar formam o losango, em linhas de 1, 3, 5, 3 e 1."
+            }
+          ],
+          "question": "Em outro arquivo com vários quadros, onde procurar inscrições incorporadas?",
+          "options": [
+            {
+              "label": "Na lista de pastas",
+              "correct": false,
+              "feedback": "O diretório informa localização."
+            },
+            {
+              "label": "Nos pixels de cada quadro",
+              "correct": true,
+              "feedback": "Uma marca pode variar entre quadros."
+            },
+            {
+              "label": "Só no título da primeira série",
+              "correct": false,
+              "feedback": "O título descreve a série inteira."
+            },
+            {
+              "label": "Na data de criação",
+              "correct": false,
+              "feedback": "A data situa o arquivo no tempo."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Pense no que sai com a etiqueta.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Que efeito tem cada componente na bancada digital?",
+          "feedbackCorrect": "Você separou armazenamento e exibição.",
+          "feedbackIncorrect": "A tarja fica por cima dos valores gravados.",
+          "pairs": [
+            {
+              "left": "A máscara visual",
+              "right": "encobre a inscrição"
+            },
+            {
+              "left": "A matriz",
+              "right": "guarda os pixels"
+            },
+            {
+              "left": "A inspeção final",
+              "right": "confere o resultado"
+            },
+            {
+              "left": "O cabeçalho",
+              "right": "reúne atributos"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Reabra sem a cobertura.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda cobriu as letras no visor. Como testar a cópia?",
+          "feedbackCorrect": "Rever os dados revela marcas sob o filtro.",
+          "feedbackIncorrect": "A captura do visor mostra só o efeito da tarja.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Basta a captura?",
+              "options": [
+                {
+                  "label": "Guarde apenas a captura.",
+                  "correct": false,
+                  "reply": "O arquivo ficou fechado."
+                },
+                {
+                  "label": "Veja a matriz.",
+                  "correct": true,
+                  "reply": "As letras voltaram."
+                }
+              ]
+            },
+            {
+              "line": "Envio o pacote?",
+              "options": [
+                {
+                  "label": "Retenha.",
+                  "correct": true,
+                  "reply": "Vou pedir revisão."
+                },
+                {
+                  "label": "Envie com a tarja.",
+                  "correct": false,
+                  "reply": "O filtro é local."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Observe de que é feito o losango.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Que detalhe falta na nota sobre o canto da placa?",
+          "feedbackCorrect": "A figura persiste nas células coloridas.",
+          "feedbackIncorrect": "O suporte azul já saiu da placa.",
+          "text": "A marca restante integra {{1}}.",
+          "answers": [
+            "a grade"
+          ],
+          "distractors": [
+            "a etiqueta solta",
+            "o nome da pasta"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Bancada digital",
+        "body": "Reabra a derivada e examine também os quadros seguintes antes de encerrar a inspeção de pixels."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Onde procurar o campo nominal separado dos pixels?",
+          "options": [
+            {
+              "label": "A matriz",
+              "correct": false,
+              "feedback": "A grade pode conter letras desenhadas nas células."
+            },
+            {
+              "label": "O cabeçalho",
+              "correct": true,
+              "feedback": "O atributo nominal fica separado dos valores da matriz."
+            },
+            {
+              "label": "A máscara visual",
+              "correct": false,
+              "feedback": "A cobertura atua sobre o que aparece na tela."
+            },
+            {
+              "label": "A inspeção final",
+              "correct": false,
+              "feedback": "A inspeção testa a saída e pode examinar várias camadas."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Que sinal mostra que uma tarja apenas ocultou o texto?",
+          "options": [
+            {
+              "label": "Ao levantar a tarja, voltam as letras.",
+              "correct": true,
+              "feedback": "A máscara visual encobre a inscrição."
+            },
+            {
+              "label": "Lia percorre a série exportada.",
+              "correct": false,
+              "feedback": "A inspeção final confere o resultado."
+            },
+            {
+              "label": "As letras ocupam células da grade.",
+              "correct": false,
+              "feedback": "A matriz guarda os pixels."
+            },
+            {
+              "label": "O nome aparece na lista de atributos.",
+              "correct": false,
+              "feedback": "O cabeçalho reúne atributos."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Um texto pode fazer parte dos próprios valores dos pixels. Alterar atributos deixa esses valores intactos.",
+          "item": {
+            "prompt": "Como reconhecer a revisão posterior à exportação?",
+            "options": [
+              {
+                "label": "Ao levantar a tarja, voltam as letras.",
+                "correct": false,
+                "feedback": "A máscara visual encobre a inscrição."
+              },
+              {
+                "label": "Lia percorre a série exportada.",
+                "correct": true,
+                "feedback": "A inspeção final confere o resultado."
+              },
+              {
+                "label": "As letras ocupam células da grade.",
+                "correct": false,
+                "feedback": "A matriz guarda os pixels."
+              },
+              {
+                "label": "O nome aparece na lista de atributos.",
+                "correct": false,
+                "feedback": "O cabeçalho reúne atributos."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "No arquivo decodificado, que função tem a matriz?",
+            "options": [
+              {
+                "label": "confere o resultado",
+                "correct": false,
+                "feedback": "Lia percorre a série exportada."
+              },
+              {
+                "label": "guarda os pixels",
+                "correct": true,
+                "feedback": "As letras ocupam células da grade."
+              },
+              {
+                "label": "reúne atributos",
+                "correct": false,
+                "feedback": "O nome aparece na lista de atributos."
+              },
+              {
+                "label": "encobre a inscrição",
+                "correct": false,
+                "feedback": "Ao levantar a tarja, voltam as letras."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-04",
+      "code": "M37.04",
+      "title": "Camadas e anotações",
+      "objective": "Hoje você vai conseguir localizar marcas após ocultar a legenda.",
+      "competency": "Localizar marcas após ocultar a legenda.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estação de revisão",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Desativei a legenda e sobrou uma seta."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos testar as camadas separadamente."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Camadas e anotações",
+        "body": "Uma seta pode vir de um gráfico independente. Mude uma camada por vez numa cópia de teste e observe a diferença. A aparência sozinha não determina onde a anotação está salva nem se identifica alguém.",
+        "keyPoints": [
+          "Uma seta pode ser um objeto separado.",
+          "O visor compõe a legenda a partir de campos do arquivo."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Lembre qual controle mudou.",
+          "prompt": "A seta some ao desligar gráficos. Que camada investigar?",
+          "options": [
+            {
+              "label": "A legenda do visor",
+              "correct": false,
+              "feedback": "A legenda pode reproduzir atributos."
+            },
+            {
+              "label": "A matriz decodificada",
+              "correct": false,
+              "feedback": "Traços nas células persistem sem gráficos."
+            },
+            {
+              "label": "O arquivo de apresentação",
+              "correct": false,
+              "feedback": "Um objeto associado pode restaurar anotações."
+            },
+            {
+              "label": "A camada gráfica",
+              "correct": true,
+              "feedback": "Uma seta pode ser um objeto separado."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "help": "Amplie mentalmente as margens acima dos ombros.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Em qual imagem de treino você vê letras nos cantos superiores?",
+          "options": [
+            {
+              "label": "Vista frontal",
+              "correct": true,
+              "feedback": "As letras nas margens pedem inspeção, sem revelar a camada de origem.",
+              "imageId": "image:rtg-2026:m08:torax-pa-adulto-01"
+            },
+            {
+              "label": "Vista lateral",
+              "correct": false,
+              "feedback": "O contorno lateral chama atenção, mas procure letras na borda superior.",
+              "imageId": "image:rtg-2026:m08:torax-perfil-adulto-01"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Preserve a vista inicial para comparar.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como testar o efeito de desligar só a legenda na cópia?",
+          "feedbackCorrect": "Mudar um controle isola seu efeito visual.",
+          "feedbackIncorrect": "Se desligar tudo junto, perde a origem da mudança.",
+          "items": [
+            "Registrar a vista inicial",
+            "Ocultar só a legenda",
+            "Comparar com a vista inicial",
+            "Anotar diferenças observadas"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Distinga ver de identificar.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda vê uma letra na margem. Até onde pode concluir?",
+          "feedbackCorrect": "A letra indica um ponto para inspecionar.",
+          "feedbackIncorrect": "A forma de uma letra não revela sua origem.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "É um nome?",
+              "options": [
+                {
+                  "label": "Ainda não sei.",
+                  "correct": true,
+                  "reply": "Só vejo uma letra."
+                },
+                {
+                  "label": "É uma assinatura.",
+                  "correct": false,
+                  "reply": "Não há outras letras."
+                }
+              ]
+            },
+            {
+              "line": "Está nos pixels?",
+              "options": [
+                {
+                  "label": "Decida pela aparência.",
+                  "correct": false,
+                  "reply": "Parece texto impresso."
+                },
+                {
+                  "label": "Teste a base.",
+                  "correct": true,
+                  "reply": "Vou isolar a imagem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Pense no que uma apresentação restaura.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como ligar os recursos de exibição às pistas do teste de camadas?",
+          "feedbackCorrect": "A apresentação pode recolocar anotações.",
+          "feedbackIncorrect": "Uma data no rodapé pode vir da legenda automática.",
+          "pairs": [
+            {
+              "left": "A legenda do visor",
+              "right": "exibe campos na tela"
+            },
+            {
+              "left": "O arquivo de apresentação",
+              "right": "guarda instruções de exibição"
+            },
+            {
+              "left": "A camada gráfica",
+              "right": "pode conter setas"
+            },
+            {
+              "left": "A matriz decodificada",
+              "right": "revela marcas incorporadas"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Estação de revisão",
+        "body": "Quando uma marca desaparecer, registre qual controle mudou e confira o que permanece no arquivo."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que recurso mostra uma data lida do cabeçalho no rodapé?",
+          "options": [
+            {
+              "label": "O arquivo de apresentação",
+              "correct": false,
+              "feedback": "Uma apresentação pode trazer outras marcas ao ser carregada."
+            },
+            {
+              "label": "A camada gráfica",
+              "correct": false,
+              "feedback": "Uma seta independente pode coexistir com a data."
+            },
+            {
+              "label": "A legenda do visor",
+              "correct": true,
+              "feedback": "O visor compõe a legenda a partir de campos do arquivo."
+            },
+            {
+              "label": "A matriz decodificada",
+              "correct": false,
+              "feedback": "A data lida de um atributo dispensa gravar traços na grade."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Que achado localiza um traço diretamente na matriz?",
+          "options": [
+            {
+              "label": "Uma data some ao ocultar a legenda.",
+              "correct": false,
+              "feedback": "A legenda do visor exibe campos na tela."
+            },
+            {
+              "label": "O traço ocupa pixels da imagem base.",
+              "correct": true,
+              "feedback": "A matriz decodificada revela marcas incorporadas."
+            },
+            {
+              "label": "Abrir a apresentação traz a seta de volta.",
+              "correct": false,
+              "feedback": "O arquivo de apresentação guarda instruções de exibição."
+            },
+            {
+              "label": "A seta desaparece ao desligar gráficos.",
+              "correct": false,
+              "feedback": "A camada gráfica pode conter setas."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Uma seta pode vir de um gráfico independente. Mude uma camada por vez numa cópia de teste e observe a diferença.",
+          "item": {
+            "prompt": "Qual pista sugere uma anotação ligada à apresentação salva?",
+            "options": [
+              {
+                "label": "Uma data some ao ocultar a legenda.",
+                "correct": false,
+                "feedback": "A legenda do visor exibe campos na tela."
+              },
+              {
+                "label": "O traço ocupa pixels da imagem base.",
+                "correct": false,
+                "feedback": "A matriz decodificada revela marcas incorporadas."
+              },
+              {
+                "label": "Abrir a apresentação traz a seta de volta.",
+                "correct": true,
+                "feedback": "O arquivo de apresentação guarda instruções de exibição."
+              },
+              {
+                "label": "A seta desaparece ao desligar gráficos.",
+                "correct": false,
+                "feedback": "A camada gráfica pode conter setas."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na estação, o que a camada gráfica pode acrescentar?",
+            "options": [
+              {
+                "label": "revela marcas incorporadas",
+                "correct": false,
+                "feedback": "O traço ocupa pixels da imagem base."
+              },
+              {
+                "label": "guarda instruções de exibição",
+                "correct": false,
+                "feedback": "Abrir a apresentação traz a seta de volta."
+              },
+              {
+                "label": "pode conter setas",
+                "correct": true,
+                "feedback": "A seta desaparece ao desligar gráficos."
+              },
+              {
+                "label": "exibe campos na tela",
+                "correct": false,
+                "feedback": "Uma data some ao ocultar a legenda."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-05",
+      "code": "M37.05",
+      "title": "Séries ainda ligadas",
+      "objective": "Hoje você vai conseguir seguir referências após substituir identificadores.",
+      "competency": "Seguir referências após substituir identificadores.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Mapa de séries",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A segunda série perdeu o destino."
+          },
+          {
+            "speaker": "lia",
+            "text": "Qual chave ela ainda procura?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Séries ainda ligadas",
+        "body": "Quando o perfil exige substituir um identificador único, mantenha a substituição coerente em todas as referências ao mesmo objeto. Na cópia, teste se cada ligação prevista chega ao destino esperado sem expor o mapa de correspondência.",
+        "keyPoints": [
+          "A correspondência permite repetir a substituição.",
+          "A referência contém a chave que leva ao outro objeto."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Busque a correspondência anterior.",
+          "prompt": "Que recurso reservado ajuda a repetir a troca da chave azul?",
+          "options": [
+            {
+              "label": "O mapa restrito",
+              "correct": true,
+              "feedback": "A correspondência permite repetir a substituição."
+            },
+            {
+              "label": "A referência",
+              "correct": false,
+              "feedback": "O vínculo usa a chave de destino."
+            },
+            {
+              "label": "A colisão",
+              "correct": false,
+              "feedback": "Reusar a chave entre objetos distintos gera ambiguidade."
+            },
+            {
+              "label": "A ligação quebrada",
+              "correct": false,
+              "feedback": "Uma chave antiga pode ficar sem par."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "help": "Uma seta precisa de destino.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como interpretar os símbolos no mapa das séries?",
+          "feedbackCorrect": "Você distinguiu vínculo e falha de vínculo.",
+          "feedbackIncorrect": "Na colisão sobram destinos para uma mesma chave.",
+          "pairs": [
+            {
+              "left": "A ligação quebrada",
+              "right": "perde o destino"
+            },
+            {
+              "left": "A colisão",
+              "right": "confunde destinos distintos"
+            },
+            {
+              "left": "A referência",
+              "right": "aponta para outro objeto"
+            },
+            {
+              "left": "O mapa restrito",
+              "right": "associa chaves antigas e novas"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Siga a substituição já aplicada.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "A chave azul virou verde. Como atualizar a seta para o mesmo alvo?",
+          "feedbackCorrect": "A seta acompanha a nova chave do alvo.",
+          "feedbackIncorrect": "Uma terceira cor criaria uma referência órfã.",
+          "text": "A seta deve procurar a chave {{1}}.",
+          "answers": [
+            "verde"
+          ],
+          "distractors": [
+            "azul original",
+            "laranja inédita"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Separe mapa privado de ligação na cópia.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda quer anexar a tabela à aula. Como preservar o vínculo interno?",
+          "feedbackCorrect": "Referências coerentes funcionam sem divulgar o mapa.",
+          "feedbackIncorrect": "A tabela pode reconectar a cópia à origem.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Envio o mapa?",
+              "options": [
+                {
+                  "label": "Inclua na pasta da aula.",
+                  "correct": false,
+                  "reply": "A turma verá os pares."
+                },
+                {
+                  "label": "Mantenha restrito.",
+                  "correct": true,
+                  "reply": "Ficou no cofre."
+                }
+              ]
+            },
+            {
+              "line": "Como confiro a seta?",
+              "options": [
+                {
+                  "label": "Siga o vínculo.",
+                  "correct": true,
+                  "reply": "Abriu o alvo previsto."
+                },
+                {
+                  "label": "Compare apenas cores.",
+                  "correct": false,
+                  "reply": "Não testei a abertura."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Identifique a chave procurada antes da consulta.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como reparar a referência no exercício usando o mapa já aprovado?",
+          "feedbackCorrect": "O teste de destino valida a troca na cópia.",
+          "feedbackIncorrect": "Uma busca pela nova chave depende da correspondência.",
+          "items": [
+            "Ler a referência antiga",
+            "Consultar o par no mapa",
+            "Aplicar a nova chave",
+            "Testar o vínculo atualizado"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Mapa de séries",
+        "body": "Teste o percurso entre séries na própria cópia com a tabela privada fora do pacote."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que elemento da segunda série aponta para a primeira?",
+          "options": [
+            {
+              "label": "A colisão",
+              "correct": false,
+              "feedback": "A colisão cria ambiguidade na busca pelo destino."
+            },
+            {
+              "label": "A ligação quebrada",
+              "correct": false,
+              "feedback": "A ligação rompida descreve uma falha de resolução."
+            },
+            {
+              "label": "O mapa restrito",
+              "correct": false,
+              "feedback": "A tabela orienta a troca durante o processamento."
+            },
+            {
+              "label": "A referência",
+              "correct": true,
+              "feedback": "A referência contém a chave que leva ao outro objeto."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Qual achado sugere colisão na troca de chaves?",
+          "options": [
+            {
+              "label": "A tabela associa a chave azul à verde.",
+              "correct": false,
+              "feedback": "O mapa restrito associa chaves antigas e novas."
+            },
+            {
+              "label": "Uma seta liga a segunda série à primeira.",
+              "correct": false,
+              "feedback": "A referência aponta para outro objeto."
+            },
+            {
+              "label": "Dois alvos diferentes receberam a mesma chave.",
+              "correct": true,
+              "feedback": "A colisão confunde destinos distintos."
+            },
+            {
+              "label": "A busca pela chave antiga falha.",
+              "correct": false,
+              "feedback": "A ligação quebrada perde o destino."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Quando o perfil exige substituir um identificador único, mantenha a substituição coerente em todas as referências ao mesmo objeto.",
+          "item": {
+            "prompt": "Que sintoma indica uma referência sem destino?",
+            "options": [
+              {
+                "label": "A tabela associa a chave azul à verde.",
+                "correct": false,
+                "feedback": "O mapa restrito associa chaves antigas e novas."
+              },
+              {
+                "label": "Uma seta liga a segunda série à primeira.",
+                "correct": false,
+                "feedback": "A referência aponta para outro objeto."
+              },
+              {
+                "label": "Dois alvos diferentes receberam a mesma chave.",
+                "correct": false,
+                "feedback": "A colisão confunde destinos distintos."
+              },
+              {
+                "label": "A busca pela chave antiga falha.",
+                "correct": true,
+                "feedback": "A ligação quebrada perde o destino."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Ao transformar outra série do lote, para que serve o mapa restrito?",
+            "options": [
+              {
+                "label": "aponta para outro objeto",
+                "correct": false,
+                "feedback": "Uma seta liga a segunda série à primeira."
+              },
+              {
+                "label": "confunde destinos distintos",
+                "correct": false,
+                "feedback": "Dois alvos diferentes receberam a mesma chave."
+              },
+              {
+                "label": "perde o destino",
+                "correct": false,
+                "feedback": "A busca pela chave antiga falha."
+              },
+              {
+                "label": "associa chaves antigas e novas",
+                "correct": true,
+                "feedback": "A tabela associa a chave azul à verde."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-06",
+      "code": "M37.06",
+      "title": "Risco residual",
+      "objective": "Hoje você vai conseguir reconhecer pistas indiretas antes de encaminhar uma cópia.",
+      "competency": "Reconhecer pistas indiretas antes de encaminhar uma cópia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Fila de revisão",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "O campo de nome está vazio."
+          },
+          {
+            "speaker": "lia",
+            "text": "Leia a descrição até o fim."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Risco residual",
+        "body": "Uma ocupação rara combinada com um evento conhecido pode tornar alguém reconhecível mesmo sem o nome. Retenha a cópia para revisão do contexto e limite o conteúdo ao necessário para a aula.",
+        "keyPoints": [
+          "Poucas pessoas exercem essa função.",
+          "Manter apenas o necessário reduz as pistas biográficas."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Pense em quantos exercem o ofício.",
+          "prompt": "Qual pista ocupacional pode reduzir o grupo a uma pessoa?",
+          "options": [
+            {
+              "label": "A retenção para análise",
+              "correct": false,
+              "feedback": "Uma dúvida justifica adiar o envio."
+            },
+            {
+              "label": "A profissão rara",
+              "correct": true,
+              "feedback": "Poucas pessoas exercem essa função."
+            },
+            {
+              "label": "A minimização",
+              "correct": false,
+              "feedback": "Retirar excessos limita pistas."
+            },
+            {
+              "label": "O evento conhecido",
+              "correct": false,
+              "feedback": "A comunidade pode lembrar a ocasião."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Considere a finalidade da aula.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda encontrou uma biografia no fim da série. O que fazer?",
+          "feedbackCorrect": "O texto excede a necessidade didática.",
+          "feedbackIncorrect": "O campo nominal vazio deixa outras pistas.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "A história ajuda a aula?",
+              "options": [
+                {
+                  "label": "Corte o excesso.",
+                  "correct": true,
+                  "reply": "Guardei só o tema."
+                },
+                {
+                  "label": "Mantenha a história toda.",
+                  "correct": false,
+                  "reply": "Sobrou a profissão."
+                }
+              ]
+            },
+            {
+              "line": "Ainda reconheço a pessoa.",
+              "options": [
+                {
+                  "label": "Envie sem o nome.",
+                  "correct": false,
+                  "reply": "Ainda há pistas."
+                },
+                {
+                  "label": "Peça revisão.",
+                  "correct": true,
+                  "reply": "Pausei o envio."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Procure ações que limitam a saída.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Quais cartões trazem pistas e quais descrevem medidas de proteção?",
+          "feedbackCorrect": "As medidas reduzem exposição de detalhes.",
+          "feedbackIncorrect": "Um evento memorável ajuda a reconhecer alguém.",
+          "categories": [
+            "Pista indireta",
+            "Medida de proteção"
+          ],
+          "items": [
+            {
+              "label": "A profissão rara",
+              "category": "Pista indireta"
+            },
+            {
+              "label": "A minimização",
+              "category": "Medida de proteção"
+            },
+            {
+              "label": "O evento conhecido",
+              "category": "Pista indireta"
+            },
+            {
+              "label": "A retenção para análise",
+              "category": "Medida de proteção"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Um deles suspende a entrega.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Como os quatro elementos influem na revisão da biografia?",
+          "feedbackCorrect": "Você relacionou cada pista ao seu alcance.",
+          "feedbackIncorrect": "Retirar detalhes e suspender o envio têm efeitos distintos.",
+          "pairs": [
+            {
+              "left": "O evento conhecido",
+              "right": "permite cruzar informações"
+            },
+            {
+              "left": "A minimização",
+              "right": "reduz detalhes dispensáveis"
+            },
+            {
+              "left": "A profissão rara",
+              "right": "restringe o grupo"
+            },
+            {
+              "left": "A retenção para análise",
+              "right": "interrompe a saída"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Considere combinações de detalhes.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Quais notas da auditoria final respeitam o risco residual?",
+          "feedbackCorrect": "O contexto muda o poder de identificação.",
+          "feedbackIncorrect": "Uma única limpeza não garante anonimato.",
+          "statements": [
+            {
+              "text": "Cabe pedir outra revisão.",
+              "correct": true,
+              "feedback": "Uma segunda leitura detecta detalhes."
+            },
+            {
+              "text": "Descrições exigem atenção.",
+              "correct": true,
+              "feedback": "O texto livre pode citar pessoas."
+            },
+            {
+              "text": "Toda história é necessária.",
+              "correct": false,
+              "feedback": "A aula tem finalidade delimitada."
+            },
+            {
+              "text": "Uma tarja resolve tudo.",
+              "correct": false,
+              "feedback": "O dado coberto pode persistir."
+            },
+            {
+              "text": "Sem nome não há risco.",
+              "correct": false,
+              "feedback": "A ocupação ainda pode identificar."
+            },
+            {
+              "text": "Datas podem dar pistas.",
+              "correct": true,
+              "feedback": "Uma data liga fatos conhecidos."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Fila de revisão",
+        "body": "Leia a descrição do ponto de vista de alguém que conhece o contexto e encaminhe dúvidas à revisão."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que princípio orienta cortar uma biografia sem interesse didático?",
+          "options": [
+            {
+              "label": "A minimização",
+              "correct": true,
+              "feedback": "Manter apenas o necessário reduz as pistas biográficas."
+            },
+            {
+              "label": "O evento conhecido",
+              "correct": false,
+              "feedback": "O evento conhecido serve de pista para quem lê."
+            },
+            {
+              "label": "A retenção para análise",
+              "correct": false,
+              "feedback": "Reter o pacote dá tempo para revisar o conteúdo."
+            },
+            {
+              "label": "A profissão rara",
+              "correct": false,
+              "feedback": "O ofício raro é um detalhe que pode exigir corte."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Qual detalhe pode ser cruzado com uma comemoração pública?",
+          "options": [
+            {
+              "label": "A cópia aguarda parecer em área restrita.",
+              "correct": false,
+              "feedback": "A retenção para análise interrompe a saída."
+            },
+            {
+              "label": "A nota cita a única pessoa nessa função.",
+              "correct": false,
+              "feedback": "A profissão rara restringe o grupo."
+            },
+            {
+              "label": "A equipe retira uma biografia irrelevante.",
+              "correct": false,
+              "feedback": "A minimização reduz detalhes dispensáveis."
+            },
+            {
+              "label": "A descrição cita uma festa única.",
+              "correct": true,
+              "feedback": "O evento conhecido permite cruzar informações."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Uma ocupação rara combinada com um evento conhecido pode tornar alguém reconhecível mesmo sem o nome.",
+          "item": {
+            "prompt": "Que ação mantém o pacote sob controle enquanto há dúvida?",
+            "options": [
+              {
+                "label": "A cópia aguarda parecer em área restrita.",
+                "correct": true,
+                "feedback": "A retenção para análise interrompe a saída."
+              },
+              {
+                "label": "A nota cita a única pessoa nessa função.",
+                "correct": false,
+                "feedback": "A profissão rara restringe o grupo."
+              },
+              {
+                "label": "A equipe retira uma biografia irrelevante.",
+                "correct": false,
+                "feedback": "A minimização reduz detalhes dispensáveis."
+              },
+              {
+                "label": "A descrição cita uma festa única.",
+                "correct": false,
+                "feedback": "O evento conhecido permite cruzar informações."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Em uma comunidade pequena, como uma profissão rara afeta a busca?",
+            "options": [
+              {
+                "label": "restringe o grupo",
+                "correct": true,
+                "feedback": "A nota cita a única pessoa nessa função."
+              },
+              {
+                "label": "reduz detalhes dispensáveis",
+                "correct": false,
+                "feedback": "A equipe retira uma biografia irrelevante."
+              },
+              {
+                "label": "permite cruzar informações",
+                "correct": false,
+                "feedback": "A descrição cita uma festa única."
+              },
+              {
+                "label": "interrompe a saída",
+                "correct": false,
+                "feedback": "A cópia aguarda parecer em área restrita."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

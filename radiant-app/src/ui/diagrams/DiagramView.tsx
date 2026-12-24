@@ -31,7 +31,9 @@ export function DiagramView({ id, progress, decorative = false }: DiagramViewPro
     const loop = useLoopProgress(spec?.periodMs, progress === undefined);
     const focused = useScreenFocused();
     // Fora de foco o laço pausa, e o quadro parado é o pôster, não onde ele parou.
-    const animated = !!spec?.periodMs && progress === undefined && preference.resolved && !preference.reducedMotionEnabled && focused;
+    const motionAllowed = preference.resolved && !preference.reducedMotionEnabled;
+    const animated = motionAllowed && !!spec?.periodMs && progress === undefined && focused;
+    const still = progress ?? spec?.posterAt ?? 0;
     const a11y = decorative ? hidden : { accessible: true, accessibilityRole: 'image' as const, accessibilityLabel: spec ? diagramAlt(spec, locale) : t('diagramUnavailable') };
 
     if (!spec) return <View testID="diagram-missing" style={[styles.frame, { aspectRatio: 4 / 3 }]} {...a11y} />;
@@ -51,7 +53,7 @@ export function DiagramView({ id, progress, decorative = false }: DiagramViewPro
                     ),
                 )
             ) : (
-                <SvgXml testID="diagram-still" xml={diagramSvgAt(spec, progress ?? spec.posterAt ?? 0)} width="100%" height="100%" />
+                <SvgXml testID="diagram-still" xml={diagramSvgAt(spec, still)} width="100%" height="100%" />
             )}
         </View>
     );

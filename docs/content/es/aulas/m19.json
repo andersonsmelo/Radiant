@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m19",
+    "code": "M19",
+    "title": "Electricidad, tubo de rayos X y generador",
+    "summary": "Mira dentro del equipo: de dónde proviene la alta tensión, qué hacen el filamento y el ánodo dentro del tubo de rayos X, qué muestra el espectro y cómo cuidar el tubo."
+  },
+  "sources": [
+    {
+      "id": "openstax-cp-raios-x",
+      "title": "College Physics 2e, 30.4 X Rays: Atomic Origins and Applications",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual sobre el tubo de rayos X, el espectro y los picos característicos; redacción propia, sin reproducción de texto."
+    },
+    {
+      "id": "openstax-up2-transformadores",
+      "title": "University Physics Volume 2, 15.6 Transformers",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual sobre la relación de transformación y la tensión del transformador; redacción propia, sin reproducción de texto."
+    },
+    {
+      "id": "wikipedia-x-ray-tube",
+      "title": "X-ray tube",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-ray_tube",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual sobre el filamento, el ánodo giratorio y el calor; usada junto con fuentes institucionales, sin reproducción de texto."
+    },
+    {
+      "id": "wikipedia-retificador",
+      "title": "Rectifier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rectifier",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual sobre el puente de diodos, el rizado y el alisado; redacción propia, sin reproducción de texto."
+    },
+    {
+      "id": "wikibooks-fonte-raios-x",
+      "title": "Basic Physics of Digital Radiography/The Source",
+      "publisher": "Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Source",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual sobre ánodo giratorio, calor, kV, mA, filtración, rectificación y rizado; usada junto con OpenStax y Wikipedia, sin reproducción de texto."
+    },
+    {
+      "id": "wikipedia-emissao-termionica",
+      "title": "Thermionic emission",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thermionic_emission",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Referencia factual: la emisión de electrones aumenta con la temperatura del filamento; redacción propia."
+    },
+    {
+      "id": "spellman-falhas-de-tubo",
+      "title": "AN-02: Common X-Ray Tube Failure Modes",
+      "publisher": "Spellman High Voltage Electronics",
+      "url": "https://www.spellmanhv.com/en/Technical-Resources/Application-Notes-X-Ray-Generators/AN-02",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Nota técnica de fabricante consultada sobre el calentamiento del tubo recomendado según el tiempo inactivo y sobre arco eléctrico; redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m19-01",
+      "code": "M19.01",
+      "title": "De la red eléctrica al tubo",
+      "objective": "Hoy aprenderás a nombrar los bloques del generador y explicar qué hace cada uno entre la red eléctrica y el tubo de rayos X.",
+      "competency": "Nombrar los bloques del generador y la función de cada uno.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico de equipos",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abrí el esquema del generador y parece un mapa de metro. ¿Por dónde entra la energía?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Por la red eléctrica, como en un enchufe. Todo lo demás prepara esa energía para el tubo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Seguimos el cable, bloque por bloque?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la red eléctrica al tubo de rayos X",
+        "body": "La red eléctrica entrega tensión alterna relativamente baja. El transformador de alta tensión la eleva porque su devanado secundario tiene más espiras que el devanado primario. Después, el rectificador, un puente de diodos, hace que la corriente circule en un solo sentido. Recién entonces la alta tensión llega al tubo de rayos X, entre cátodo y ánodo. Un segundo transformador, más pequeño, suministra al filamento la corriente que lo calienta. La secuencia enseñada aquí es: red eléctrica, transformador de alta tensión, rectificador y tubo. Este esquema está simplificado: un generador real incluye más etapas.",
+        "keyPoints": [
+          "El transformador de alta tensión eleva la tensión alterna.",
+          "El rectificador mantiene la corriente en un solo sentido.",
+          "Un transformador más pequeño alimenta el filamento."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la M03 viste que un transformador depende de un campo magnético variable. ¿Qué tipo de tensión debe recibir su devanado primario?",
+          "options": [
+            {
+              "label": "Tensión continua estable, como la de una pila",
+              "correct": false,
+              "feedback": "Con tensión estable el campo magnético no varía, así que no se induce tensión en el devanado secundario."
+            },
+            {
+              "label": "Tensión alterna, que hace variar el campo",
+              "correct": true,
+              "feedback": "Exacto: la tensión alterna cambia de forma continua, y el campo variable induce tensión en el secundario."
+            },
+            {
+              "label": "Cualquier tensión, siempre que sea bastante alta",
+              "correct": false,
+              "feedback": "El valor alto no basta: inducir tensión en el secundario requiere un campo variable, no solo alta tensión."
+            },
+            {
+              "label": "Tensión nula, pues el campo hace todo el trabajo",
+              "correct": false,
+              "feedback": "Sin tensión en el devanado primario no hay corriente ni campo magnético, por lo que nada se induce."
+            }
+          ],
+          "help": "Piensa en qué hace que el campo magnético varíe con el tiempo.",
+          "sourceIds": [
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el recorrido de la energía eléctrica por el generador según lo enseñado en esta lección.",
+          "items": [
+            "La red eléctrica entrega tensión alterna baja",
+            "El transformador de alta tensión eleva la tensión",
+            "El rectificador mantiene la corriente en un solo sentido",
+            "El tubo de rayos X recibe alta tensión entre cátodo y ánodo"
+          ],
+          "feedbackCorrect": "Así es: de la red eléctrica al tubo, cada bloque prepara la energía para el siguiente.",
+          "feedbackIncorrect": "Relee el concepto: la tensión se eleva antes de rectificarse y solo después llega al tubo.",
+          "help": "Empieza por lo que entra al generador y termina en el componente que usa la alta tensión.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta los cinco bloques del generador tocando una ficha y luego el punto correspondiente.",
+          "diagramId": "circuito-do-gerador",
+          "points": [
+            {
+              "label": "Red eléctrica",
+              "x": 0.094,
+              "y": 0.333,
+              "where": "a la izquierda, el círculo con una onda dentro"
+            },
+            {
+              "label": "Transformador de alta tensión",
+              "x": 0.3,
+              "y": 0.45,
+              "where": "arriba a la izquierda, dos bobinas, más espiras a la derecha"
+            },
+            {
+              "label": "Rectificador",
+              "x": 0.532,
+              "y": 0.334,
+              "where": "arriba en el centro, el rombo con cuatro flechas"
+            },
+            {
+              "label": "Tubo de rayos X",
+              "x": 0.838,
+              "y": 0.334,
+              "where": "a la derecha, la cápsula con una espiral y una placa"
+            },
+            {
+              "label": "Transformador del filamento",
+              "x": 0.422,
+              "y": 0.796,
+              "where": "abajo, el par pequeño de bobinas con pocas espiras"
+            }
+          ],
+          "distractors": [
+            "Colimador"
+          ],
+          "feedbackCorrect": "Buen trabajo: identificaste los cinco bloques del generador según su posición en el esquema.",
+          "feedbackIncorrect": "Al menos un bloque está mal ubicado: sigue el recorrido desde la red eléctrica al tubo y revisa el bloque pequeño de abajo.",
+          "help": "Sigue el cable desde la red eléctrica avanzando de izquierda a derecha.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada bloque del generador con su función.",
+          "pairs": [
+            {
+              "left": "Red eléctrica",
+              "right": "Suministra la tensión alterna de partida"
+            },
+            {
+              "left": "Transformador de alta tensión",
+              "right": "Eleva la tensión alterna"
+            },
+            {
+              "left": "Rectificador",
+              "right": "Mantiene la corriente en un solo sentido"
+            },
+            {
+              "left": "Transformador del filamento",
+              "right": "Entrega al filamento la corriente que lo calienta"
+            }
+          ],
+          "feedbackCorrect": "Bien relacionado: cada bloque cumple una función concreta y juntos alimentan el tubo.",
+          "feedbackIncorrect": "Hay al menos un par intercambiado: recuerda qué bloque eleva la tensión, cuál define el sentido y cuál alimenta el filamento.",
+          "help": "Revisa qué bloque aparece primero en el recorrido y qué hace con la tensión.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En un esquema didáctico, el generador no tiene rectificador. Evalúa cada afirmación.",
+          "statements": [
+            {
+              "text": "Sin el rectificador, la tensión en el tubo sigue invirtiendo su sentido.",
+              "correct": true,
+              "feedback": "Verdadero: el transformador solo eleva la tensión alterna; el puente de diodos es lo que fija un solo sentido."
+            },
+            {
+              "text": "El transformador del filamento pasa a elevar la tensión del tubo.",
+              "correct": false,
+              "feedback": "Falso: el transformador pequeño solo alimenta el filamento; la tensión del tubo la eleva el de alta tensión."
+            },
+            {
+              "text": "El filamento sigue alimentado por el transformador pequeño.",
+              "correct": true,
+              "feedback": "Verdadero: en este esquema el transformador pequeño se conecta a la red y calienta el filamento sin pasar por el rectificador."
+            },
+            {
+              "text": "La red eléctrica ya entrega la alta tensión que usa el tubo de rayos X.",
+              "correct": false,
+              "feedback": "Falso: la red entrega una tensión mucho menor; el transformador de alta tensión la eleva antes del tubo."
+            }
+          ],
+          "feedbackCorrect": "Buen trabajo: distinguiste la función de cada bloque incluso al faltar uno de ellos.",
+          "feedbackIncorrect": "Relee el concepto: el transformador de alta tensión eleva, el puente de diodos rectifica y el transformador pequeño calienta el filamento.",
+          "help": "Recuerda qué bloque controla el sentido de la corriente y cuál alimenta solo el filamento.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "openstax-up2-transformadores"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sabes leer el generador",
+        "body": "Ahora puedes nombrar los bloques del generador en orden (red eléctrica, transformador de alta tensión, rectificador y tubo de rayos X) y explicar la función de cada uno, incluido el transformador del filamento.",
+        "line": {
+          "speaker": "lia",
+          "text": "Este mapa volverá en cada próxima lección. Ten siempre presente el orden."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué bloque del generador hace que la tensión circule en un solo sentido?",
+          "options": [
+            {
+              "label": "El rectificador, un puente de diodos",
+              "correct": true,
+              "feedback": "Exacto: el puente de diodos mantiene la corriente en un solo sentido antes de llegar al tubo."
+            },
+            {
+              "label": "El transformador de alta tensión",
+              "correct": false,
+              "feedback": "Eleva la tensión alterna, pero no cambia su sentido."
+            },
+            {
+              "label": "El transformador del filamento",
+              "correct": false,
+              "feedback": "Solo entrega al filamento la corriente que lo calienta."
+            },
+            {
+              "label": "La red eléctrica de entrada",
+              "correct": false,
+              "feedback": "La red eléctrica es la fuente de tensión alterna; no la rectifica."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "¿Qué bloque entrega la corriente que calienta el filamento?",
+          "options": [
+            {
+              "label": "El puente de diodos rectificador",
+              "correct": false,
+              "feedback": "Opera en el circuito de alta tensión del tubo y no alimenta el filamento."
+            },
+            {
+              "label": "El transformador del filamento",
+              "correct": true,
+              "feedback": "Exacto: el bloque más pequeño en la parte inferior del esquema alimenta el filamento."
+            },
+            {
+              "label": "El transformador de alta tensión",
+              "correct": false,
+              "feedback": "Eleva la tensión del tubo; el filamento cuenta con su propia alimentación."
+            },
+            {
+              "label": "El propio tubo de rayos X",
+              "correct": false,
+              "feedback": "El filamento está dentro del tubo, pero la corriente que lo calienta llega desde fuera."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la red eléctrica entrega tensión alterna, y el transformador de alta tensión...",
+          "item": {
+            "prompt": "¿Cuál es la función del transformador de alta tensión en el generador?",
+            "options": [
+              {
+                "label": "Mantener la corriente en un solo sentido",
+                "correct": false,
+                "feedback": "Esa es la función del rectificador, que viene justo después."
+              },
+              {
+                "label": "Calentar el filamento de tungsteno",
+                "correct": false,
+                "feedback": "Quien alimenta el filamento es el transformador del filamento."
+              },
+              {
+                "label": "Almacenar tensión hasta la exposición",
+                "correct": false,
+                "feedback": "En esta etapa el generador no almacena tensión: la eleva y la transfiere."
+              },
+              {
+                "label": "Elevar la tensión alterna de la red",
+                "correct": true,
+                "feedback": "Exacto: eleva la tensión alterna antes de que actúe el rectificador."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-transformadores"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero señala el transformador pequeño en el esquema y dice que eleva la tensión del tubo. ¿Cómo lo corriges?",
+            "options": [
+              {
+                "label": "Rectifica la tensión del tubo, igual que el puente de diodos",
+                "correct": false,
+                "feedback": "Rectificar es tarea del puente de diodos, no de un transformador."
+              },
+              {
+                "label": "Conecta el tubo de rayos X directo a la red eléctrica",
+                "correct": false,
+                "feedback": "El tubo recibe alta tensión desde el rectificador, no directo desde la red eléctrica."
+              },
+              {
+                "label": "Alimenta el filamento; el de alta tensión eleva el voltaje",
+                "correct": true,
+                "feedback": "Exacto: el transformador pequeño alimenta el filamento, mientras que el otro eleva la tensión."
+              },
+              {
+                "label": "Tiene razón: ambos transformadores elevan la tensión del tubo",
+                "correct": false,
+                "feedback": "Solo el transformador de alta tensión eleva la tensión aplicada al tubo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-up2-transformadores"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-02",
+      "code": "M19.02",
+      "title": "Elevar y rectificar",
+      "objective": "Hoy aprenderás a explicar por qué se eleva y se rectifica la tensión y qué muestra el rizado de tensión.",
+      "competency": "Explicar por qué se eleva y se rectifica la tensión y qué significa el rizado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Mesa de laboratorio con osciloscopio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La pantalla muestra tres ondas apiladas. ¿Cuál de ellas es la tensión que realmente llega al tubo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Depende del generador. Cada trazo muestra una etapa del recorrido, y la diferencia entre ellos tiene nombre."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Listo para leer lo que nos dice cada onda?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Elevar, rectificar y alisar",
+        "body": "El transformador trabaja solo con tensión alterna, que invierte su sentido cada semiciclo, y la eleva según la relación de transformación. El puente de diodos rectifica: invierte el semiciclo negativo y fija un solo sentido, aunque cae a cero cada semiciclo. El rizado de tensión mide cuánto oscila la tensión entre picos y valles. Los generadores de alta frecuencia reducen el rizado y mantienen la tensión casi constante. El tiempo va en horizontal; la tensión, en vertical.",
+        "keyPoints": [
+          "Rectificar mantiene la tensión en un solo sentido.",
+          "El rizado mide cuánto oscila la tensión.",
+          "Generador de alta frecuencia: rizado muy bajo."
+        ],
+        "visual": "retificacao-de-onda"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué bloque del generador va justo antes del rectificador?",
+          "options": [
+            {
+              "label": "El transformador de alta tensión",
+              "correct": true,
+              "feedback": "Exacto: primero se eleva la tensión y enseguida se rectifica."
+            },
+            {
+              "label": "La red eléctrica de entrada",
+              "correct": false,
+              "feedback": "Entre la red eléctrica y el rectificador está el transformador de alta tensión."
+            },
+            {
+              "label": "El tubo de rayos X completo",
+              "correct": false,
+              "feedback": "El tubo es el último bloque: recibe la tensión ya rectificada."
+            },
+            {
+              "label": "El transformador del filamento",
+              "correct": false,
+              "feedback": "Ese bloque pequeño alimenta el filamento y no forma parte del circuito de alta tensión."
+            }
+          ],
+          "help": "Recuerda el orden: red eléctrica, transformador, rectificador y tubo.",
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre la tensión del generador usando las palabras del banco.",
+          "text": "El puente de diodos {{1}} la tensión alterna, y el {{2}} mide cuánto oscila la tensión.",
+          "answers": [
+            "rectifica",
+            "rizado"
+          ],
+          "distractors": [
+            "eleva",
+            "devanados",
+            "frecuencia"
+          ],
+          "feedbackCorrect": "Exacto: rectificar mantiene un solo sentido y el rizado mide la oscilación.",
+          "feedbackIncorrect": "Piensa en qué hace el puente de diodos con el sentido de la tensión y cómo se llama la oscilación de la tensión.",
+          "help": "Una palabra trata sobre el sentido de la tensión y la otra sobre cuánto oscila.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la tensión que llega al tubo de rayos X.",
+          "statements": [
+            {
+              "text": "Con un rizado alto, la tensión oscila más entre picos y valles.",
+              "correct": true,
+              "feedback": "Verdadero: el rizado de tensión es precisamente esa oscilación entre picos y valles."
+            },
+            {
+              "text": "La rectificación de onda completa elimina por completo todo el rizado.",
+              "correct": false,
+              "feedback": "Falso: invertir el semiciclo negativo deja un solo sentido, pero la tensión sigue cayendo a cero cada semiciclo."
+            },
+            {
+              "text": "El puente de diodos eleva la tensión alterna que viene de la red eléctrica.",
+              "correct": false,
+              "feedback": "Falso: el transformador eleva la tensión mediante su relación de espiras; el puente solo fija un sentido."
+            },
+            {
+              "text": "Algunos generadores entregan tensión casi constante con rizado bajo.",
+              "correct": true,
+              "feedback": "Verdadero: los generadores de alta frecuencia, por ejemplo, mantienen la tensión casi constante con bajo rizado."
+            }
+          ],
+          "feedbackCorrect": "Muy bien: separaste elevar, rectificar y reducir el rizado de tensión.",
+          "feedbackIncorrect": "Relee el concepto: el transformador eleva, el puente de diodos rectifica y el tipo de generador define cuánto rizado queda.",
+          "help": "En cada afirmación, pregúntate si habla del sentido de la tensión o de cuánto oscila.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada onda o término con lo que muestra.",
+          "pairs": [
+            {
+              "left": "Onda alterna",
+              "right": "Invierte su sentido en cada semiciclo"
+            },
+            {
+              "left": "Trazo rectificado de onda completa",
+              "right": "Un solo sentido, cayendo a cero en cada semiciclo"
+            },
+            {
+              "left": "Tensión casi constante",
+              "right": "Un solo sentido con rizado muy pequeño"
+            },
+            {
+              "left": "Rizado de tensión",
+              "right": "Cuánto oscila la tensión entre picos y valles"
+            }
+          ],
+          "feedbackCorrect": "Exacto: interpretaste correctamente qué representa cada trazo y cada término.",
+          "feedbackIncorrect": "Hay al menos un par intercambiado: comprueba qué trazo invierte su sentido y cuál cae a cero.",
+          "help": "Revisa primero el sentido de la tensión y luego si el trazo cae hasta cero.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Dos generadores didácticos tienen la misma tensión pico. El generador A tiene rizado alto y el B tiene rizado bajo. ¿Qué afirmación se cumple?",
+          "options": [
+            {
+              "label": "En A, la tensión se mantiene más estable durante la exposición.",
+              "correct": false,
+              "feedback": "Es al revés: un rizado alto implica oscilaciones mayores, por lo que la tensión es menos estable."
+            },
+            {
+              "label": "Ambos tienen la misma tensión en cada instante porque sus picos coinciden.",
+              "correct": false,
+              "feedback": "Tener el mismo pico no iguala el resto del trazo: la oscilación entre picos y valles es distinta."
+            },
+            {
+              "label": "En B, la tensión permanece más cerca del pico durante la exposición.",
+              "correct": true,
+              "feedback": "Exacto: un rizado bajo significa que la tensión se mantiene casi constante, cerca de su valor pico."
+            },
+            {
+              "label": "B tiene menos rizado porque su transformador tiene menos espiras.",
+              "correct": false,
+              "feedback": "Las espiras fijan el valor elevado de tensión, no el rizado, que depende de la rectificación y del generador."
+            }
+          ],
+          "help": "Recuerda cómo se ve un rizado bajo en la forma de onda.",
+          "sourceIds": [
+            "wikipedia-retificador",
+            "openstax-up2-transformadores",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explicas la rectificación",
+        "body": "Ahora puedes explicar por qué se eleva y rectifica la tensión, interpretar los tres trazos de onda y describir qué es el rizado de tensión y qué tipo de generador lo reduce.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala de imagen, eso diferencia a un generador que oscila mucho de uno más estable."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué la tensión elevada pasa por el rectificador antes de llegar al tubo?",
+          "options": [
+            {
+              "label": "Para elevar aún más la tensión",
+              "correct": false,
+              "feedback": "El transformador eleva la tensión; el rectificador solo controla su sentido."
+            },
+            {
+              "label": "Para llegar al tubo en un solo sentido",
+              "correct": true,
+              "feedback": "Exacto: el rectificador mantiene la tensión en un solo sentido antes del tubo."
+            },
+            {
+              "label": "Para calentar el filamento de tungsteno",
+              "correct": false,
+              "feedback": "El filamento usa el transformador pequeño, fuera de este circuito de alta tensión."
+            },
+            {
+              "label": "Para llevar a cero la corriente del tubo",
+              "correct": false,
+              "feedback": "El rectificador no anula la corriente: la mantiene circulando en un solo sentido."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        },
+        {
+          "prompt": "Una onda mantiene un solo sentido, pero cae a cero en cada semiciclo. ¿Qué es grande en este trazo?",
+          "options": [
+            {
+              "label": "El número de espiras del devanado secundario",
+              "correct": false,
+              "feedback": "El número de espiras define el nivel de tensión elevada, no la forma del trazo."
+            },
+            {
+              "label": "La corriente de calentamiento del filamento",
+              "correct": false,
+              "feedback": "La corriente del filamento no aparece en la forma de onda de la tensión del tubo."
+            },
+            {
+              "label": "La resistencia eléctrica del tubo de rayos X",
+              "correct": false,
+              "feedback": "El trazo muestra la tensión a lo largo del tiempo, no la resistencia eléctrica."
+            },
+            {
+              "label": "El rizado, ya que la tensión oscila mucho",
+              "correct": true,
+              "feedback": "Exacto: caer a cero en cada semiciclo implica un rizado de tensión elevado."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-retificador"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: rectificar mantiene la tensión circulando en un solo...",
+          "item": {
+            "prompt": "¿Qué hace el puente de diodos con la tensión alterna?",
+            "options": [
+              {
+                "label": "Eleva la tensión mediante sus espiras",
+                "correct": false,
+                "feedback": "Elevar la tensión es función del transformador, no del puente de diodos."
+              },
+              {
+                "label": "Calienta el filamento de tungsteno",
+                "correct": false,
+                "feedback": "El filamento se calienta con la corriente del transformador pequeño."
+              },
+              {
+                "label": "Mantiene la tensión en un solo sentido",
+                "correct": true,
+                "feedback": "Exacto: el puente invierte el semiciclo negativo para dejar un solo sentido."
+              },
+              {
+                "label": "Almacena la tensión hasta la exposición",
+                "correct": false,
+                "feedback": "Un puente de diodos no almacena tensión: solo controla su sentido."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-retificador"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un trazo muestra tensión en un solo sentido, casi constante y con rizado muy bajo. ¿Qué generador la produce?",
+            "options": [
+              {
+                "label": "Un generador de alta frecuencia",
+                "correct": true,
+                "feedback": "Exacto: un generador de alta frecuencia mantiene la tensión casi constante con bajo rizado."
+              },
+              {
+                "label": "Un generador con solo puente de diodos",
+                "correct": false,
+                "feedback": "Con solo un puente de diodos la tensión va en un sentido, pero cae a cero cada semiciclo."
+              },
+              {
+                "label": "Un generador sin ningún rectificador",
+                "correct": false,
+                "feedback": "Sin rectificador, la tensión sigue invirtiendo su sentido en cada semiciclo."
+              },
+              {
+                "label": "Un generador con más espiras primarias",
+                "correct": false,
+                "feedback": "Las espiras modifican el valor de la tensión, no el rizado."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-03",
+      "code": "M19.03",
+      "title": "El cátodo",
+      "objective": "Hoy aprenderás a relacionar el filamento calentado con la emisión de electrones y la corriente del tubo de rayos X.",
+      "competency": "Relacionar el calentamiento del filamento, la emisión de electrones y la corriente del tubo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si la alta tensión es lo que empuja los electrones, ¿para qué necesita un filamento el tubo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "La alta tensión solo empuja los electrones que ya salieron del cátodo. Algo debe liberarlos primero."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué los libera y cómo se conecta eso con la corriente del tubo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del filamento a la corriente del tubo",
+        "body": "El cátodo contiene un filamento de tungsteno. La corriente del transformador del filamento lo calienta, y el alambre caliente libera electrones por emisión termoiónica. La alta tensión entre cátodo y ánodo acelera esos electrones hacia el blanco. La corriente del tubo, medida en mA, es ese flujo de electrones. Un filamento más caliente libera más electrones y aumenta la corriente del tubo. Sin filamento caliente, la alta tensión no tiene electrones que acelerar.",
+        "keyPoints": [
+          "El filamento calentado libera los electrones.",
+          "La alta tensión acelera los electrones liberados.",
+          "Filamento más caliente implica mayor corriente del tubo."
+        ],
+        "visual": "tubo-emitindo"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la primera lección viste un transformador más pequeño conectado al filamento. ¿Qué le entrega al filamento?",
+          "options": [
+            {
+              "label": "Alta tensión que acelera los electrones",
+              "correct": false,
+              "feedback": "La alta tensión en el tubo proviene del transformador de alta tensión y del rectificador."
+            },
+            {
+              "label": "Rayos X que salen por la ventana",
+              "correct": false,
+              "feedback": "Los rayos X se producen en el ánodo, no provienen del transformador del filamento."
+            },
+            {
+              "label": "Corriente que calienta el filamento",
+              "correct": true,
+              "feedback": "Exacto: la corriente del transformador pequeño calienta el filamento."
+            },
+            {
+              "label": "Tensión alterna elevada al máximo",
+              "correct": false,
+              "feedback": "El transformador de alta tensión es el que eleva la tensión, no el transformador del filamento."
+            }
+          ],
+          "help": "Piensa en qué alimenta el transformador más pequeño.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las partes del tubo de rayos X tocando una ficha y luego el punto correspondiente.",
+          "diagramId": "tubo-raios-x",
+          "points": [
+            {
+              "label": "Cátodo con filamento",
+              "x": 0.339,
+              "y": 0.372,
+              "where": "a la izquierda, la espiral dentro de la copa",
+              "alvo": "Cátodo com filamento"
+            },
+            {
+              "label": "Ánodo",
+              "x": 0.58,
+              "y": 0.2,
+              "where": "a la derecha, el disco inclinado unido a un eje",
+              "alvo": "Ânodo"
+            },
+            {
+              "label": "Ventana de salida",
+              "x": 0.537,
+              "y": 0.508,
+              "where": "abajo, la abertura redonda por donde sale el haz",
+              "alvo": "Janela de saída"
+            },
+            {
+              "label": "Ampolla de vidrio",
+              "x": 0.35,
+              "y": 0.16,
+              "where": "la pared curva exterior que encierra el conjunto",
+              "alvo": "Ampola de vidro"
+            }
+          ],
+          "distractors": [
+            "Colimador"
+          ],
+          "feedbackCorrect": "Buen trabajo: ubicaste el cátodo, el ánodo, la ventana de salida y la ampolla de vidrio.",
+          "feedbackIncorrect": "Al menos una parte está mal ubicada: el cátodo es de donde salen los electrones y el haz sale por la ventana de salida.",
+          "help": "Empieza por la parte que libera los electrones.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada magnitud del cátodo con lo que es o hace en el tubo.",
+          "pairs": [
+            {
+              "left": "Corriente del filamento",
+              "right": "Viene del transformador pequeño y calienta el alambre"
+            },
+            {
+              "left": "Corriente del tubo, en mA",
+              "right": "Electrones que cruzan del cátodo al ánodo"
+            },
+            {
+              "left": "Tensión del tubo, en kVp",
+              "right": "Viene del transformador de alta tensión y acelera electrones"
+            },
+            {
+              "left": "Filamento más caliente",
+              "right": "Más electrones liberados desde el alambre"
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: separaste ambas corrientes, la tensión del tubo y el efecto de un filamento más caliente.",
+          "feedbackIncorrect": "Hay al menos un par intercambiado: la corriente del filamento solo calienta el alambre, mientras que la corriente del tubo es el flujo hacia el ánodo.",
+          "help": "Hay dos corrientes aquí: pregúntate de dónde viene cada una y por dónde circula.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre el cátodo.",
+          "statements": [
+            {
+              "text": "La alta tensión del tubo es lo que calienta el filamento del cátodo.",
+              "correct": false,
+              "feedback": "Falso: el filamento se calienta con la corriente del transformador pequeño; la alta tensión solo acelera los electrones liberados."
+            },
+            {
+              "text": "Un filamento más caliente libera más electrones y sube la corriente.",
+              "correct": true,
+              "feedback": "Verdadero: más electrones liberados significan un mayor flujo electrónico del cátodo al ánodo."
+            },
+            {
+              "text": "El filamento libera electrones antes de que la alta tensión los acelere.",
+              "correct": true,
+              "feedback": "Verdadero: primero el alambre caliente libera los electrones y luego la alta tensión los acelera."
+            }
+          ],
+          "feedbackCorrect": "Exacto: distinguiste qué calienta, qué libera y qué acelera.",
+          "feedbackIncorrect": "Relee el concepto: el filamento se calienta con su propia corriente, y la alta tensión solo empuja los electrones ya liberados.",
+          "help": "Pregúntate qué parte realiza cada tarea: calentar, liberar o acelerar.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un esquema en papel, se apaga el transformador del filamento mientras la alta tensión sigue aplicada. ¿Qué predice el esquema para la corriente del tubo?",
+          "options": [
+            {
+              "label": "Sube, pues solo la alta tensión controla los electrones",
+              "correct": false,
+              "feedback": "La alta tensión acelera los electrones, pero solo un filamento caliente los libera."
+            },
+            {
+              "label": "Sigue igual, pues la alta tensión aporta electrones",
+              "correct": false,
+              "feedback": "La alta tensión no crea electrones: acelera los que libera el filamento."
+            },
+            {
+              "label": "Invierte su sentido y el ánodo actúa como cátodo",
+              "correct": false,
+              "feedback": "El ánodo no emite electrones: sin un filamento caliente, la corriente del tubo simplemente cae."
+            },
+            {
+              "label": "Cae, pues un filamento frío no libera electrones",
+              "correct": true,
+              "feedback": "Exacto: sin electrones liberados, la alta tensión no tiene nada que acelerar."
+            }
+          ],
+          "help": "Piensa en qué libera los electrones antes de que puedan acelerarse.",
+          "sourceIds": [
+            "wikipedia-x-ray-tube",
+            "wikibooks-fonte-raios-x",
+            "openstax-cp-raios-x",
+            "wikipedia-emissao-termionica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Relacionaste filamento y corriente",
+        "body": "Ahora puedes explicar que el filamento calentado libera electrones, la alta tensión los acelera y la corriente del tubo en mA es ese flujo electrónico entre cátodo y ánodo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Un filamento caliente y la alta tensión trabajan en pareja. Sin alguno de los dos, el tubo no produce haz."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué parte del tubo de rayos X libera electrones al calentarse?",
+          "options": [
+            {
+              "label": "El blanco del ánodo",
+              "correct": false,
+              "feedback": "El blanco recibe los electrones y produce rayos X, pero no libera electrones."
+            },
+            {
+              "label": "El filamento calentado",
+              "correct": true,
+              "feedback": "Exacto: el alambre caliente de tungsteno en el cátodo es la fuente de electrones."
+            },
+            {
+              "label": "La ventana de salida",
+              "correct": false,
+              "feedback": "La ventana solo deja salir el haz de rayos X del tubo."
+            },
+            {
+              "label": "La ampolla de vidrio",
+              "correct": false,
+              "feedback": "La ampolla encierra el conjunto y mantiene el vacío; no emite electrones."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "¿Qué representa la corriente del tubo, medida en mA?",
+          "options": [
+            {
+              "label": "La energía de cada fotón emitido",
+              "correct": false,
+              "feedback": "La energía de los fotones sigue la tensión del tubo, no su corriente."
+            },
+            {
+              "label": "La corriente que calienta el filamento",
+              "correct": false,
+              "feedback": "La corriente del filamento es aparte y proviene del transformador pequeño."
+            },
+            {
+              "label": "El flujo de electrones del cátodo al ánodo",
+              "correct": true,
+              "feedback": "Exacto: la corriente del tubo es el flujo de electrones entre ambos electrodos."
+            },
+            {
+              "label": "La tensión entre cátodo y ánodo",
+              "correct": false,
+              "feedback": "La tensión y la corriente del tubo son magnitudes distintas, medidas en kVp y mA."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el alambre caliente dentro del cátodo libera...",
+          "item": {
+            "prompt": "¿Qué sucede con los electrones después de que el filamento los libera?",
+            "options": [
+              {
+                "label": "La alta tensión los acelera hacia el ánodo",
+                "correct": true,
+                "feedback": "Exacto: la alta tensión impulsa los electrones directo hacia el blanco del ánodo."
+              },
+              {
+                "label": "Salen por la ventana de salida como rayos X",
+                "correct": false,
+                "feedback": "Los rayos X se generan al frenarse los electrones en el ánodo; los electrones no salen como rayos X."
+              },
+              {
+                "label": "Regresan al transformador del filamento",
+                "correct": false,
+                "feedback": "Los electrones se aceleran hacia el ánodo en lugar de volver a la fuente del filamento."
+              },
+              {
+                "label": "Calientan la ampolla de vidrio exterior",
+                "correct": false,
+                "feedback": "La ampolla encierra el tubo; el flujo de electrones se dirige al blanco del ánodo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-raios-x"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un esquema muestra un filamento más caliente con la misma alta tensión aplicada. ¿Qué cambia?",
+            "options": [
+              {
+                "label": "La energía máxima de los fotones sube por el mismo motivo",
+                "correct": false,
+                "feedback": "La energía máxima depende de la tensión del tubo, que aquí no cambió."
+              },
+              {
+                "label": "La tensión del tubo cae de inmediato a cero",
+                "correct": false,
+                "feedback": "La tensión es otro ajuste y aquí permanece igual."
+              },
+              {
+                "label": "Los electrones empiezan a salir desde el ánodo",
+                "correct": false,
+                "feedback": "El ánodo no emite electrones; siguen saliendo desde el cátodo."
+              },
+              {
+                "label": "Salen más electrones y sube la corriente del tubo",
+                "correct": true,
+                "feedback": "Exacto: un filamento más caliente libera más electrones y aumenta la corriente del tubo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-cp-raios-x",
+              "wikibooks-fonte-raios-x",
+              "wikipedia-emissao-termionica"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-04",
+      "code": "M19.04",
+      "title": "El ánodo y el calor",
+      "objective": "Hoy aprenderás a explicar por qué gira el ánodo y cómo se relaciona el tamaño del punto focal con el calor.",
+      "competency": "Explicar el ánodo giratorio, el punto focal y adónde va la energía de los electrones.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control didáctica",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Vi en el dibujo que el disco gira, aunque el haz de electrones se queda quieto. ¿Para qué hacerlo girar?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Piensa en qué le pasa a un solo punto diminuto que recibe calor sin parar."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Comparamos un punto fijo con un anillo completo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El disco giratorio y el punto focal",
+        "body": "Los electrones chocan contra una pista focal anular en el borde de un disco de tungsteno. Casi toda su energía se convierte en calor y solo una fracción pasa a rayos X. Como el disco gira, tramos nuevos de la pista pasan bajo el haz y reparten el calor por el anillo, no en un solo punto. La zona de impacto es el punto focal. Un punto focal menor concentra la misma energía en menos área, elevando el calor local.",
+        "keyPoints": [
+          "Casi toda la energía de los electrones se convierte en calor.",
+          "El disco gira para repartir el calor por todo el anillo.",
+          "Un punto focal menor concentra más el calor."
+        ],
+        "visual": "anodo-giratorio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección del cátodo, ¿qué acelera a los electrones hacia el ánodo?",
+          "options": [
+            {
+              "label": "La corriente que calienta el filamento",
+              "correct": false,
+              "feedback": "Esa corriente solo calienta el alambre para que pueda liberar electrones."
+            },
+            {
+              "label": "El giro del disco del ánodo",
+              "correct": false,
+              "feedback": "El disco gira para repartir el calor, no para acelerar electrones."
+            },
+            {
+              "label": "El rizado de tensión del circuito",
+              "correct": false,
+              "feedback": "El rizado es la oscilación de la tensión, no lo que impulsa los electrones por el tubo."
+            },
+            {
+              "label": "La alta tensión entre cátodo y ánodo",
+              "correct": true,
+              "feedback": "Exacto: la alta tensión acelera los electrones liberados por el filamento."
+            }
+          ],
+          "help": "Recuerda qué empuja a los electrones después de liberarse.",
+          "sourceIds": [
+            "openstax-cp-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada condición según lo que hace con el calor en la pista del ánodo.",
+          "categories": [
+            "Reparte el calor",
+            "Concentra el calor"
+          ],
+          "items": [
+            {
+              "label": "Disco del ánodo girando bajo el haz",
+              "category": "Reparte el calor"
+            },
+            {
+              "label": "Punto focal más pequeño",
+              "category": "Concentra el calor"
+            },
+            {
+              "label": "Punto focal más grande",
+              "category": "Reparte el calor"
+            },
+            {
+              "label": "Electrones chocando en un mismo punto fijo de la pista",
+              "category": "Concentra el calor"
+            }
+          ],
+          "feedbackCorrect": "Bien clasificado: girar el disco y usar un área mayor reparten el calor; un área menor o un punto fijo lo concentran.",
+          "feedbackIncorrect": "En cada tarjeta, pregúntate si la energía cae sobre un área más grande o más pequeña de la pista.",
+          "help": "Piensa en el tamaño del área de la pista que recibe la misma energía.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre el ánodo.",
+          "statements": [
+            {
+              "text": "El disco gira para repartir el calor por un anillo en lugar de un punto.",
+              "correct": true,
+              "feedback": "Verdadero: tramos nuevos de la pista pasan bajo el haz, distribuyendo el calor por todo el anillo."
+            },
+            {
+              "text": "El haz de electrones gira al mismo tiempo que el disco del ánodo.",
+              "correct": false,
+              "feedback": "Falso: el haz de electrones queda fijo dentro del tubo mientras el disco gira debajo."
+            },
+            {
+              "text": "Casi toda la energía de los electrones que chocan en el blanco pasa a calor.",
+              "correct": true,
+              "feedback": "Verdadero: solo una fracción muy pequeña pasa a rayos X; el resto calienta el ánodo."
+            },
+            {
+              "text": "El punto focal es la zona de la pista donde impactan los electrones.",
+              "correct": true,
+              "feedback": "Verdadero: allí se frenan los electrones y nace el haz de rayos X."
+            },
+            {
+              "text": "La mayor parte de la energía electrónica sale por la ventana como rayos X.",
+              "correct": false,
+              "feedback": "Falso: casi toda la energía se convierte en calor en el ánodo; los rayos X llevan solo una pequeña fracción."
+            },
+            {
+              "text": "Un punto focal menor concentra el calor en un área más pequeña.",
+              "correct": true,
+              "feedback": "Verdadero: la misma energía cae en un sector menor de la pista, concentrando más el calor."
+            },
+            {
+              "text": "Si el disco gira, el calentamiento del tubo deja de importar por completo.",
+              "correct": false,
+              "feedback": "Falso: la rotación reparte el calor pero no lo elimina; el calentamiento y sus límites siguen al fabricante y al servicio."
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: mantuviste claros la conversión de energía, el giro del disco y el tamaño del punto focal.",
+          "feedbackIncorrect": "Revisa el concepto: casi toda la energía pasa a calor, el disco lo reparte y un punto focal menor lo concentra.",
+          "help": "Lee con cuidado cada afirmación: pregúntate si habla de la energía, del disco o del punto focal.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube",
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre el ánodo usando las palabras del banco.",
+          "text": "El disco del ánodo {{1}} para que el calor se reparta por una {{2}} en anillo.",
+          "answers": [
+            "gira",
+            "pista"
+          ],
+          "distractors": [
+            "sube",
+            "ventana",
+            "ampolla"
+          ],
+          "feedbackCorrect": "Exacto: el disco gira y el calor se reparte por la pista en forma de anillo.",
+          "feedbackIncorrect": "Piensa en cómo se mueve el disco y cómo se llama la franja en anillo donde impactan los electrones.",
+          "help": "Una palabra describe el movimiento del disco y la otra nombra la banda donde chocan los electrones.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una cocina, la llama queda fija. Para no quemar un solo punto de una sartén ancha, Duda gira la sartén despacio sobre el fuego. ¿Qué parte del tubo cumple el papel de ese giro?",
+          "options": [
+            {
+              "label": "El filamento caliente del cátodo",
+              "correct": false,
+              "feedback": "El filamento libera electrones; no cambia qué tramo de la pista absorbe el calor."
+            },
+            {
+              "label": "El disco del ánodo girando bajo el haz",
+              "correct": true,
+              "feedback": "Exacto: el haz queda fijo como la llama, y el disco gira para que el calor no se acumule en un punto."
+            },
+            {
+              "label": "La ventana de salida del haz de rayos X",
+              "correct": false,
+              "feedback": "La ventana de salida solo deja salir los rayos X; no reparte el calor por la pista."
+            },
+            {
+              "label": "El transformador elevador de alta tensión",
+              "correct": false,
+              "feedback": "El transformador eleva la tensión; el calor se reparte al girar el disco del ánodo."
+            }
+          ],
+          "help": "Dentro del tubo, ¿qué permanece fijo como la llama y qué se mueve como la sartén?",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explicas el disco y el calor",
+        "body": "Ahora puedes explicar que casi toda la energía de los electrones se convierte en calor en el ánodo, que el disco gira para repartir el calor por la pista focal y que un punto focal menor concentra el calor.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala de imagen, respetar el calor del ánodo forma parte del cuidado diario del tubo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué gira el disco del ánodo durante una exposición?",
+          "options": [
+            {
+              "label": "Para que el haz de electrones gire junto con él",
+              "correct": false,
+              "feedback": "El haz de electrones permanece fijo dentro del tubo; solo el disco gira."
+            },
+            {
+              "label": "Para liberar más electrones desde el filamento",
+              "correct": false,
+              "feedback": "El filamento calentado libera los electrones, no el disco giratorio."
+            },
+            {
+              "label": "Para elevar aún más la tensión del tubo",
+              "correct": false,
+              "feedback": "La tensión viene del generador, y el giro del disco no la modifica."
+            },
+            {
+              "label": "Para repartir el calor por toda la pista focal",
+              "correct": true,
+              "feedback": "Exacto: la rotación distribuye el calor por todo el anillo en lugar de un solo punto."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "prompt": "Dos tubos iguales reciben la misma energía en el blanco, pero uno tiene punto focal más pequeño. ¿Qué ocurre en ese tubo?",
+          "options": [
+            {
+              "label": "El calor se concentra más sobre la pista",
+              "correct": true,
+              "feedback": "Exacto: la misma energía sobre un área más pequeña concentra más el calor."
+            },
+            {
+              "label": "El calor se reparte más ancho en la pista",
+              "correct": false,
+              "feedback": "Un área más pequeña concentra el calor en lugar de repartirlo."
+            },
+            {
+              "label": "Más energía se convierte en rayos X que en calor",
+              "correct": false,
+              "feedback": "Casi toda la energía sigue convirtiéndose en calor sin importar el tamaño del punto focal."
+            },
+            {
+              "label": "El disco del ánodo ya no necesita girar",
+              "correct": false,
+              "feedback": "Con el calor aún más concentrado, la rotación sigue siendo indispensable para repartirlo."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la zona de la pista donde chocan los electrones es el punto...",
+          "item": {
+            "prompt": "¿Cómo se llama la zona de impacto sobre la pista del ánodo?",
+            "options": [
+              {
+                "label": "Foco del filamento",
+                "correct": false,
+                "feedback": "El filamento libera electrones; la zona de impacto está en el ánodo."
+              },
+              {
+                "label": "Punto focal",
+                "correct": true,
+                "feedback": "Exacto: el punto focal es la zona de la pista donde impactan los electrones."
+              },
+              {
+                "label": "Eje del disco",
+                "correct": false,
+                "feedback": "El eje es el centro alrededor del cual gira el disco."
+              },
+              {
+                "label": "Ventana de salida",
+                "correct": false,
+                "feedback": "La ventana está en la pared del tubo y deja salir el haz de rayos X."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-x-ray-tube"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Dos tubos iguales hacen la misma exposición: en uno el disco gira y en el otro queda quieto. ¿En cuál se reparte más el calor?",
+            "options": [
+              {
+                "label": "En el disco quieto, por todo el anillo",
+                "correct": false,
+                "feedback": "Si queda quieto, el calor se acumula en un solo punto y no se reparte por el anillo."
+              },
+              {
+                "label": "En ambos igual, pues el punto focal coincide",
+                "correct": false,
+                "feedback": "Aunque tengan el mismo punto focal, solo el disco giratorio reparte el calor."
+              },
+              {
+                "label": "En el disco giratorio, por todo el anillo",
+                "correct": true,
+                "feedback": "Exacto: la rotación distribuye el calor por toda la pista focal."
+              },
+              {
+                "label": "En ninguno, pues el calor sale por la ventana",
+                "correct": false,
+                "feedback": "El calor se acumula en el ánodo; por la ventana sale el haz de rayos X."
+              }
+            ],
+            "sourceIds": [
+              "wikipedia-x-ray-tube"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-05",
+      "code": "M19.05",
+      "title": "El espectro del haz de rayos X",
+      "objective": "Hoy aprenderás a reconocer las partes del espectro de rayos X y predecir, solo en sentido, cómo lo cambian kVp, mAs y filtración.",
+      "competency": "Distinguir radiación de frenado y radiación característica y predecir los efectos de kVp, mAs y filtración.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Este gráfico del haz no tiene números en ningún eje. ¿Se puede leer algo así?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Sí: la forma dice mucho. Dónde termina la curva, cuánto sube y dónde están los picos."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Leemos la forma antes de preocuparnos por los números?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Leer la forma del espectro",
+        "body": "Un haz de rayos X contiene una mezcla de energías. En el espectro, la energía va en horizontal y la cantidad de fotones, en vertical. La curva ancha es la radiación de frenado (bremsstrahlung), producida al frenarse los electrones en el blanco; termina en la energía máxima, fijada por el kVp. Los picos estrechos son la radiación característica, cuya posición depende del metal del blanco. La filtración elimina fotones de baja energía: reduce la cantidad y sube la energía media. Subir el mAs cambia la cantidad de fotones, no su energía. Subir el kVp eleva energía máxima y cantidad. Aquí importa solo el sentido: sube, baja o sigue igual.",
+        "keyPoints": [
+          "kVp: suben tanto la energía máxima como la cantidad de fotones.",
+          "mAs: solo cambia la cantidad de fotones.",
+          "Filtración: elimina bajas energías y sube la energía media."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección del cátodo, ¿la corriente del tubo en mA es el flujo de qué?",
+          "options": [
+            {
+              "label": "Electrones del cátodo al ánodo",
+              "correct": true,
+              "feedback": "Exacto: ese flujo de electrones entre los electrodos determina la cantidad del haz."
+            },
+            {
+              "label": "Fotones que salen por la ventana",
+              "correct": false,
+              "feedback": "Los fotones forman el haz de rayos X; la corriente del tubo es el flujo de electrones que lo genera."
+            },
+            {
+              "label": "Corriente alterna de la red eléctrica",
+              "correct": false,
+              "feedback": "La red eléctrica es la fuente; la corriente del tubo se mide entre cátodo y ánodo."
+            },
+            {
+              "label": "Calor entre el disco y la ampolla",
+              "correct": false,
+              "feedback": "El calor no es corriente eléctrica; la corriente del tubo es un flujo de electrones."
+            }
+          ],
+          "help": "Recuerda qué viaja desde el cátodo hasta el ánodo.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las cuatro partes del espectro de rayos X tocando una ficha y luego el punto correspondiente.",
+          "diagramId": "espectro-de-raios-x",
+          "points": [
+            {
+              "label": "Radiación de frenado",
+              "x": 0.3966,
+              "y": 0.5838,
+              "where": "la curva ancha que sube rápido y baja despacio"
+            },
+            {
+              "label": "Radiación característica",
+              "x": 0.563,
+              "y": 0.65,
+              "where": "los dos picos estrechos sobre la curva"
+            },
+            {
+              "label": "Energía máxima",
+              "x": 0.813,
+              "y": 0.834,
+              "where": "donde la curva ancha toca el eje horizontal"
+            },
+            {
+              "label": "Parte eliminada por filtración",
+              "x": 0.223,
+              "y": 0.459,
+              "where": "a la izquierda, la franja sombreada sobre la curva"
+            }
+          ],
+          "distractors": [
+            "Corriente del filamento"
+          ],
+          "feedbackCorrect": "Buen trabajo: identificaste las cuatro partes del espectro por su forma.",
+          "feedbackIncorrect": "Al menos una ficha está mal ubicada: la curva ancha es continua, los picos son estrechos y la energía máxima cierra el eje.",
+          "help": "Empieza por la curva ancha, que concentra la mayor parte de los fotones.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada predicción sobre el espectro del haz, fijándote solo en el sentido del cambio.",
+          "statements": [
+            {
+              "text": "Subir el kVp desplaza la energía máxima del haz hacia la derecha.",
+              "correct": true,
+              "feedback": "Verdadero: la energía máxima sigue al kVp, así que se desplaza a la derecha en el gráfico."
+            },
+            {
+              "text": "Subir el mAs desplaza la energía máxima del haz hacia la derecha.",
+              "correct": false,
+              "feedback": "Falso: el mAs cambia la cantidad de fotones, mientras que la energía máxima depende del kVp."
+            },
+            {
+              "text": "Subir el mAs suma fotones sin desplazar la energía máxima.",
+              "correct": true,
+              "feedback": "Verdadero: el mAs eleva toda la curva, pero la energía máxima sigue fijada por el kVp."
+            },
+            {
+              "text": "Añadir filtración hace que baje la energía media del haz.",
+              "correct": false,
+              "feedback": "Falso: la filtración elimina sobre todo fotones de baja energía, por lo que la energía media sube."
+            }
+          ],
+          "feedbackCorrect": "Muy bien: separaste qué hace cada uno entre kVp, mAs y filtración.",
+          "feedbackIncorrect": "Relee el concepto: el kVp desplaza la energía máxima, el mAs cambia solo la cantidad y la filtración elimina las bajas energías.",
+          "help": "En cada ajuste, pregúntate si cambia la energía, la cantidad o ambas.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada ajuste con su efecto en sentido sobre el haz.",
+          "pairs": [
+            {
+              "left": "Subir el kVp",
+              "right": "Sube la energía máxima y también la cantidad de fotones"
+            },
+            {
+              "left": "Subir el mAs",
+              "right": "Sube la cantidad de fotones y sus energías siguen igual"
+            },
+            {
+              "left": "Añadir filtración",
+              "right": "Elimina bajas energías y sube la energía media"
+            },
+            {
+              "left": "Cambiar el metal del blanco",
+              "right": "Los picos característicos cambian de posición"
+            }
+          ],
+          "feedbackCorrect": "Bien relacionado: cada ajuste deja su propia marca en el espectro.",
+          "feedbackIncorrect": "Hay al menos un par intercambiado: comprueba qué ajuste cambia solo la cantidad y cuál mueve los picos.",
+          "help": "Separa lo que cambia la energía de lo que cambia solo la cantidad de fotones.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "En un esquema, solo sube el kVp. Clasifica cada elemento según lo que le sucede.",
+          "categories": [
+            "Aumenta",
+            "Sigue igual"
+          ],
+          "items": [
+            {
+              "label": "Energía máxima de los fotones",
+              "category": "Aumenta"
+            },
+            {
+              "label": "Cantidad de fotones en el haz",
+              "category": "Aumenta"
+            },
+            {
+              "label": "Corriente del tubo, en mA",
+              "category": "Sigue igual"
+            },
+            {
+              "label": "Metal del blanco del ánodo",
+              "category": "Sigue igual"
+            }
+          ],
+          "feedbackCorrect": "Exacto: el kVp eleva la energía máxima y la cantidad de fotones sin cambiar el mA ni el metal del blanco.",
+          "feedbackIncorrect": "En cada tarjeta, pregúntate si depende del kVp o corresponde a otro ajuste o componente del tubo.",
+          "help": "Solo cambió el kVp: los demás controles y piezas físicas permanecen igual.",
+          "sourceIds": [
+            "openstax-cp-raios-x",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sabes leer el espectro",
+        "body": "Ahora puedes reconocer la radiación de frenado, la radiación característica y la energía máxima, y predecir en sentido cómo cambian el haz el kVp, el mAs y la filtración.",
+        "line": {
+          "speaker": "lia",
+          "text": "Sin números, solo por el sentido. Con eso ya basta para entender qué hace cada control."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué modifica el mAs en el haz de rayos X?",
+          "options": [
+            {
+              "label": "La energía máxima de los fotones",
+              "correct": false,
+              "feedback": "La energía máxima depende del kVp, no del mAs."
+            },
+            {
+              "label": "La posición de los picos característicos",
+              "correct": false,
+              "feedback": "La posición de los picos depende del metal del blanco, no del mAs."
+            },
+            {
+              "label": "La cantidad de fotones, no su energía",
+              "correct": true,
+              "feedback": "Exacto: el mAs cambia la cantidad, mientras la energía depende del kVp y la filtración."
+            },
+            {
+              "label": "La parte eliminada por la filtración",
+              "correct": false,
+              "feedback": "Lo que elimina el filtro depende de la filtración, no del mAs."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        },
+        {
+          "prompt": "¿Qué le hace la filtración al haz de rayos X?",
+          "options": [
+            {
+              "label": "Eleva la energía máxima y la cantidad del haz",
+              "correct": false,
+              "feedback": "La energía máxima depende del kVp, y la filtración reduce la cantidad de fotones."
+            },
+            {
+              "label": "Quita fotones de baja energía y sube la media",
+              "correct": true,
+              "feedback": "Exacto: el haz queda con menos fotones en total, pero con una energía media mayor."
+            },
+            {
+              "label": "Quita fotones de alta energía y baja la media",
+              "correct": false,
+              "feedback": "Es al revés: la filtración absorbe los fotones de baja energía."
+            },
+            {
+              "label": "Cambia el metal del blanco y mueve los picos",
+              "correct": false,
+              "feedback": "La filtración no cambia el metal del blanco; los picos característicos no se mueven."
+            }
+          ],
+          "sourceIds": [
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la filtración elimina fotones de...",
+          "item": {
+            "prompt": "¿Qué fotones elimina la filtración del haz?",
+            "options": [
+              {
+                "label": "Los de energía máxima",
+                "correct": false,
+                "feedback": "La energía máxima se mantiene; el filtro elimina las bajas energías."
+              },
+              {
+                "label": "Los de radiación característica",
+                "correct": false,
+                "feedback": "Los picos característicos no son lo que elimina la filtración."
+              },
+              {
+                "label": "Todos los que salen por la ventana",
+                "correct": false,
+                "feedback": "Todos los fotones útiles salen por la ventana; el filtro absorbe selectivamente las energías bajas."
+              },
+              {
+                "label": "Los de baja energía",
+                "correct": true,
+                "feedback": "Exacto: la filtración absorbe principalmente los fotones de baja energía."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un esquema muestra el mismo haz con filtración añadida. ¿Qué ocurre?",
+            "options": [
+              {
+                "label": "Sube la energía media y baja la cantidad",
+                "correct": true,
+                "feedback": "Exacto: al quitar fotones de baja energía quedan menos fotones y una energía media más alta."
+              },
+              {
+                "label": "Baja la energía media y sube la cantidad",
+                "correct": false,
+                "feedback": "Ambos sentidos están invertidos: la filtración elimina fotones."
+              },
+              {
+                "label": "Sube la energía media y sube la cantidad",
+                "correct": false,
+                "feedback": "La filtración absorbe fotones, por lo que la cantidad total disminuye."
+              },
+              {
+                "label": "Nada cambia, pues solo el kVp cambia el haz",
+                "correct": false,
+                "feedback": "La filtración también modifica el haz, como mostró esta lección."
+              }
+            ],
+            "sourceIds": [
+              "wikibooks-fonte-raios-x"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m19-06",
+      "code": "M19.06",
+      "title": "Cuidar el tubo de rayos X",
+      "objective": "Hoy aprenderás a reconocer señales de sobrecarga o fallo del tubo, detenerte y avisar al equipo.",
+      "competency": "Reconocer señales de sobrecarga o fallo del tubo, detenerse y avisar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen didáctica",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El panel de control mostró un mensaje sobre el tubo y casi ni lo miré. Seguro no es nada grave, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Espera. Antes de decidir, ¿qué señales de advertencia del tubo ya conoces?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Y cuál es tu primer paso siempre que algo parece fuera de lo habitual?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Señales de alerta y qué hacer",
+        "body": "Un tubo de rayos X con problemas puede dar señales inusuales: un ruido nuevo o una alerta de arco eléctrico o de calor en el panel de control. El calentamiento del tubo antes de usarlo sigue las pautas del fabricante y del servicio según el tiempo inactivo. Ante cualquier señal inusual, detente, anota lo observado y avisa al equipo. Como estudiante, nunca abras la carcasa, borres una alerta ni reinicies el equipo por tu cuenta.",
+        "keyPoints": [
+          "Señales inusuales: ruido nuevo, alerta de arco eléctrico o alerta de calor.",
+          "Detente, anota lo observado y avisa al equipo.",
+          "Calentar, borrar alertas o reiniciar no son decisiones de estudiante."
+        ],
+        "visual": "anodo-giratorio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección del ánodo, ¿adónde va la mayor parte de la energía de los electrones que chocan contra el blanco?",
+          "options": [
+            {
+              "label": "Sale por la ventana como rayos X",
+              "correct": false,
+              "feedback": "Los rayos X se llevan solo una fracción diminuta; el resto queda en el ánodo."
+            },
+            {
+              "label": "Se convierte en calor en el ánodo",
+              "correct": true,
+              "feedback": "Exacto: casi toda la energía pasa a calor en el ánodo, por eso el calor del tubo requiere cuidado."
+            },
+            {
+              "label": "Regresa al filamento del cátodo",
+              "correct": false,
+              "feedback": "Los electrones van del cátodo al ánodo, y su energía se deposita donde impactan."
+            },
+            {
+              "label": "Desaparece cuando gira el disco",
+              "correct": false,
+              "feedback": "La rotación reparte el calor por la pista, pero no hace desaparecer la energía."
+            }
+          ],
+          "help": "Recuerda lo que indicó la lección del ánodo sobre la fracción que se vuelve rayos X.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la parte del tubo de rayos X que absorbe el calor del impacto de los electrones.",
+          "diagramId": "tubo-raios-x",
+          "regions": [
+            {
+              "label": "Cátodo con filamento",
+              "x": 0.2188,
+              "y": 0.3083,
+              "width": 0.1437,
+              "height": 0.2417,
+              "alvo": "Cátodo com filamento"
+            },
+            {
+              "label": "Ánodo",
+              "x": 0.5094,
+              "y": 0.0854,
+              "width": 0.4578,
+              "height": 0.2646,
+              "correct": true,
+              "alvo": "Ânodo"
+            },
+            {
+              "label": "Ventana de salida",
+              "x": 0.475,
+              "y": 0.4,
+              "width": 0.1453,
+              "height": 0.1167,
+              "alvo": "Janela de saída"
+            },
+            {
+              "label": "Ampolla de vidrio",
+              "x": 0.2578,
+              "y": 0.0625,
+              "width": 0.1875,
+              "height": 0.1979,
+              "alvo": "Ampola de vidro"
+            }
+          ],
+          "feedbackCorrect": "Exacto: los electrones chocan contra el ánodo, y allí es donde se acumula el calor.",
+          "feedbackIncorrect": "Esa parte no recibe el impacto: busca dónde llegan los electrones que salen del cátodo.",
+          "help": "Busca adónde se dirigen los electrones después de salir del filamento.",
+          "sourceIds": [
+            "wikibooks-fonte-raios-x",
+            "wikipedia-x-ray-tube"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda notó señales de alerta en el tubo durante un turno simulado. Ayúdala a manejar la situación.",
+          "turns": [
+            {
+              "line": "Escucho un zumbido en el tubo que nunca había hecho antes. ¿Qué hago ahora?",
+              "options": [
+                {
+                  "label": "Detente, anota lo que oíste y avisa a Caio.",
+                  "correct": true,
+                  "reply": "Entendido, me detengo y anoto la hora para avisarle a Caio."
+                },
+                {
+                  "label": "Sigue adelante y avisa solo si el zumbido sube para no atrasarnos.",
+                  "correct": false,
+                  "reply": "Mmm, entonces sigo trabajando y me quedo atenta al ruido."
+                },
+                {
+                  "label": "Abre la carcasa del tubo y mira por dentro para buscar la causa sola.",
+                  "correct": false,
+                  "reply": "¿Abrir la carcasa? Ni siquiera sabría bien qué buscar ahí dentro."
+                }
+              ]
+            },
+            {
+              "line": "El panel de control mostró una alerta de arco eléctrico. ¿Puedo borrarla y seguir?",
+              "options": [
+                {
+                  "label": "Sí, bórrala, y si la alerta vuelve a aparecer, llamas a alguien.",
+                  "correct": false,
+                  "reply": "Está bien, la borro y veo si vuelve a aparecer."
+                },
+                {
+                  "label": "Bórrala y reinicia el equipo, porque eso suele arreglar el fallo.",
+                  "correct": false,
+                  "reply": "Reiniciar todo parece un paso grande, pero si suele ayudar..."
+                },
+                {
+                  "label": "No la borres: anota la alerta y llama al equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo, dejo la alerta tal como está y llamo al equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Muy bien: ante un ruido inusual o una alerta, te detienes, anotas lo sucedido y pides apoyo al equipo.",
+          "feedbackIncorrect": "Revisa el turno: un estudiante no abre la carcasa, no borra alertas ni reinicia solo; se detiene, anota y avisa.",
+          "help": "Piensa en qué puede decidir un estudiante solo y qué corresponde al equipo.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante un turno simulado, el equipo estuvo apagado desde temprano y está programada la primera exposición. Duda sugiere pasar directo a la exposición sin la rutina de calentamiento del tubo del servicio para ahorrar tiempo. Caio está en otra sala.",
+          "prompt": "¿Cómo respondes a la sugerencia de Duda?",
+          "options": [
+            {
+              "label": "Detenerse, recordar pautas del fabricante y llamar a Caio",
+              "correct": true,
+              "feedback": "Exacto: el calentamiento sigue las pautas del fabricante y el protocolo del servicio, y cualquier duda va al equipo."
+            },
+            {
+              "label": "Hacer la exposición y anotar después que se omitió el calentamiento",
+              "correct": false,
+              "feedback": "Omitir la rutina de calentamiento ignora la guía del fabricante, y anotarlo después no deshace la exposición."
+            },
+            {
+              "label": "Hacer una exposición corta de prueba por tu cuenta para calentar el tubo",
+              "correct": false,
+              "feedback": "El calentamiento sigue las pautas del fabricante y del servicio; improvisar una exposición de prueba no es decisión del estudiante."
+            },
+            {
+              "label": "Omitir el calentamiento solo esta vez porque es una simulación",
+              "correct": false,
+              "feedback": "La simulación entrena el hábito seguro; saltarse el calentamiento practica una rutina inadecuada."
+            }
+          ],
+          "help": "El calentamiento del tubo lo definen el fabricante y el servicio técnico, no el estudiante.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "El tubo de un equipo simulado muestra una alerta de calor en el panel de control. Evalúa cada acción del estudiante.",
+          "statements": [
+            {
+              "text": "Anotar el texto exacto de la alerta y la hora, y avisar al equipo.",
+              "correct": true,
+              "feedback": "Verdadero: el mensaje exacto y la hora ayudan a quien evaluará el tubo, y el equipo debe saberlo."
+            },
+            {
+              "text": "Reiniciar el equipo para borrar la alerta y continuar el turno.",
+              "correct": false,
+              "feedback": "Falso: reiniciar borra la alerta sin verificar la causa, y esa decisión no corresponde al estudiante."
+            },
+            {
+              "text": "Calcular por tu cuenta cuánto calor resiste aún el tubo y seguir.",
+              "correct": false,
+              "feedback": "Falso: los límites del tubo los fijan el fabricante y el servicio, nunca una suposición del estudiante."
+            },
+            {
+              "text": "Detener las exposiciones y esperar indicaciones del equipo.",
+              "correct": true,
+              "feedback": "Verdadero: detenerse evita sobrecargar el tubo mientras el equipo decide los pasos a seguir."
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: te detuviste, registraste y avisaste sin tomar decisiones sobre el equipo por tu cuenta.",
+          "feedbackIncorrect": "Relee el concepto: el estudiante se detiene, anota y avisa; abrir, borrar alertas y reiniciar están fuera de su rol.",
+          "help": "En cada acción, pregúntate si deja la decisión en manos del equipo.",
+          "sourceIds": [
+            "spellman-falhas-de-tubo",
+            "wikibooks-fonte-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sabes cuándo detenerte y avisar",
+        "body": "Ahora puedes reconocer señales de sobrecarga o fallo del tubo, detenerte, anotar lo observado y avisar al equipo sin abrir la carcasa, borrar alertas ni reiniciar por tu cuenta.",
+        "line": {
+          "speaker": "lia",
+          "text": "Avisar a tiempo evita daños mayores. Es el hábito más valioso que puedes construir."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué señal del tubo debes anotar y comunicar al equipo?",
+          "options": [
+            {
+              "label": "Una alerta de arco eléctrico en el panel al exponer",
+              "correct": true,
+              "feedback": "Exacto: una alerta de arco eléctrico es anormal y el equipo debe saberlo de inmediato."
+            },
+            {
+              "label": "El sonido habitual del ánodo al girar antes de exponer",
+              "correct": false,
+              "feedback": "El sonido habitual del ánodo giratorio al acelerarse forma parte del funcionamiento normal."
+            },
+            {
+              "label": "El calentamiento previo normal del filamento del cátodo",
+              "correct": false,
+              "feedback": "El calentamiento del filamento forma parte del funcionamiento normal del tubo de rayos X."
+            },
+            {
+              "label": "La salida del haz de rayos X por la ventana del tubo",
+              "correct": false,
+              "feedback": "Que el haz salga por la ventana es el funcionamiento esperado del equipo."
+            }
+          ],
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        },
+        {
+          "prompt": "¿Quién define la rutina de calentamiento del tubo antes de su uso?",
+          "options": [
+            {
+              "label": "El estudiante, según el tiempo disponible",
+              "correct": false,
+              "feedback": "El estudiante nunca define la rutina de calentamiento, sin importar la agenda."
+            },
+            {
+              "label": "El paciente citado para el examen",
+              "correct": false,
+              "feedback": "El paciente no toma decisiones sobre el mantenimiento del equipo."
+            },
+            {
+              "label": "La última imagen tomada en el equipo",
+              "correct": false,
+              "feedback": "Una imagen previa no determina cómo debe calentarse el tubo."
+            },
+            {
+              "label": "El fabricante y el protocolo del servicio",
+              "correct": true,
+              "feedback": "Exacto: el calentamiento sigue las pautas del fabricante y el protocolo del servicio, no el criterio del estudiante."
+            }
+          ],
+          "sourceIds": [
+            "spellman-falhas-de-tubo"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando noto una señal de alerta en el tubo, me detengo, anoto y...",
+          "item": {
+            "prompt": "¿Cuál es el paso siguiente después de detenerte y anotar lo que viste?",
+            "options": [
+              {
+                "label": "Reiniciar el equipo de rayos X",
+                "correct": false,
+                "feedback": "Reiniciar borra la alerta sin evaluar la causa del problema."
+              },
+              {
+                "label": "Avisar al equipo",
+                "correct": true,
+                "feedback": "Exacto: después de detenerte y anotar, el equipo decide cómo continuar."
+              },
+              {
+                "label": "Abrir la carcasa del tubo",
+                "correct": false,
+                "feedback": "Abrir el equipo nunca es tarea del estudiante."
+              },
+              {
+                "label": "Borrar la alerta del panel",
+                "correct": false,
+                "feedback": "Borrar la alerta oculta la advertencia al equipo."
+              }
+            ],
+            "sourceIds": [
+              "spellman-falhas-de-tubo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una simulación, tras varias exposiciones seguidas, el panel bloquea la siguiente exposición y muestra una cuenta de enfriamiento. ¿Qué debe hacer el estudiante?",
+            "options": [
+              {
+                "label": "Reiniciar el equipo para desbloquear la exposición",
+                "correct": false,
+                "feedback": "Reiniciar borra la señal de seguridad sin revisar la causa y no es decisión del estudiante."
+              },
+              {
+                "label": "Descartar la alerta y terminar la serie de imágenes",
+                "correct": false,
+                "feedback": "Descartar la alerta oculta una señal de seguridad que el equipo necesita ver."
+              },
+              {
+                "label": "Esperar sin forzar, anotar y avisar al equipo",
+                "correct": true,
+                "feedback": "Exacto: respeta el bloqueo, registra lo observado y deja la siguiente decisión al equipo."
+              },
+              {
+                "label": "Cambiar el tubo de rayos X por su cuenta",
+                "correct": false,
+                "feedback": "Cambiar el tubo nunca es una tarea del estudiante."
+              }
+            ],
+            "sourceIds": [
+              "spellman-falhas-de-tubo"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 /** Um exemplo completo, com resposta certa e errada, de cada tipo de interação. Só de teste. */
 import type { InteractionType, LearningInteractionV2 } from '../../types/learningActivity';
+import { EXPLAINER_SAMPLE } from './explainerSample';
 import { encodeBenchValue, encodeInteractionIdSequence } from '../../features/lesson-flow/renderers/InteractionAnswerValue';
 
 export type InteractionFamilyFixture = { interaction: LearningInteractionV2; correctValue: string; wrongValue: string };
@@ -169,5 +170,9 @@ export const INTERACTION_FAMILY_FIXTURES: Record<InteractionType, InteractionFam
             },
         },
         correctValue: '2', wrongValue: '1.5',
+    },
+    explainer: {
+        interaction: { ...common, id: 'fx:ex', type: 'explainer', accessibility: label('animação explicativa'), payload: EXPLAINER_SAMPLE['pt-BR'] },
+        correctValue: 'c', wrongValue: 'a',
     },
 };

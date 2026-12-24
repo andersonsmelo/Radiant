@@ -21,3 +21,15 @@ export const firstRunEnUS = {
     welcomeMessage: 'Practice the everyday work of a diagnostic imaging professional with short lessons, scenarios from the imaging room, and reviews when you need them.',
     welcomeNotice: '{appName} is an educational app. It does not replace professional medical evaluation, diagnosis, or treatment.',
 } satisfies Record<keyof typeof firstRunPtBR, string>;
+
+export const firstRunEs = {
+    welcomeSkip: 'Omitir',
+    welcomeSkipLabel: 'Omitir la presentación',
+    welcomeContinue: 'Continuar',
+    welcomePrivacyIOS: 'Sin cuenta. Tu progreso se queda en este iPhone.',
+    welcomePrivacyOther: 'Sin cuenta. Tu progreso se queda en este dispositivo.',
+    welcomePixelLabel: 'Pixel saludando',
+    welcomeGreeting: 'Hola, soy Pixel. Vamos a conocer {appName}.',
+    welcomeMessage: 'Aquí practicas el día a día de los profesionales de imagen diagnóstica: lecciones cortas, situaciones de sala y repasos en el momento adecuado.',
+    welcomeNotice: '{appName} es una app educativa. No sustituye la evaluación, el diagnóstico ni el tratamiento médico profesional.',
+} satisfies Record<keyof typeof firstRunPtBR, string>;

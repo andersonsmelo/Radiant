@@ -59,7 +59,7 @@ export function TrueFalseStepRenderer({ payload, value, onChange, submitted = fa
                             explanation: statement.explanation,
                         })}>
                         <Text style={f2Styles.body}>{statement.text}</Text>
-                        <TapChip label={`${judged[index] ? rightLabel : wrongLabel}: ${right ? t('lessonHitShort') : t('lessonMissShort')}`}
+                        <TapChip label={t('lessonTrueFalseYouMarked', { choice: judged[index] ? rightLabel : wrongLabel, result: right ? t('lessonHitShort') : t('lessonMissShort') })}
                             accessibilityLabel={t('lessonTrueFalseYouMarkedA11y', { choice: judged[index] ? rightLower : wrongLower })} disabled selected
                             verdict={right ? 'correct' : 'incorrect'} />
                         <Text style={f2Styles.secondary}>{statement.explanation}</Text>

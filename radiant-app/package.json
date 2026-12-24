@@ -56,7 +56,7 @@
     "@react-navigation/elements": "^2.6.3",
     "@react-navigation/native": "^7.1.8",
     "@sentry/react-native": "~7.2.0",
-    "@shopify/react-native-skia": "2.2.12",
+    "@shopify/react-native-skia": "2.2.20",
     "expo": "~54.0.32",
     "expo-audio": "~1.1.1",
     "expo-constants": "~18.0.13",

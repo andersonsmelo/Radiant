@@ -158,7 +158,7 @@ describe('ActivityRendererRegistry', () => {
         expect(getByText(/jogo-que-nao-existe/)).toBeTruthy();
     });
 
-    it('declara os dezesseis tipos com renderer, incluindo Q6, as quatro famílias da 1.6, o rotular, a caça ao erro, a conversa, a rodada rápida e o laboratório de parâmetros', () => {
+    it('declara os dezessete tipos com renderer, incluindo Q6, as quatro famílias da 1.6, o rotular, a caça ao erro, a conversa, a rodada rápida, o laboratório de parâmetros e a animação explicativa', () => {
         expect(isInteractionTypeRegistered('case-decision')).toBe(true);
         expect(isInteractionTypeRegistered('multiple-choice')).toBe(true);
         expect(isInteractionTypeRegistered('hotspot')).toBe(true);
@@ -173,7 +173,8 @@ describe('ActivityRendererRegistry', () => {
         expect(isInteractionTypeRegistered('risk-hunt')).toBe(true);
         expect(isInteractionTypeRegistered('conversation')).toBe(true);
         expect(isInteractionTypeRegistered('blitz')).toBe(true);
-        expect(REGISTERED_INTERACTION_TYPES).toHaveLength(16);
+        expect(isInteractionTypeRegistered('explainer')).toBe(true);
+        expect(REGISTERED_INTERACTION_TYPES).toHaveLength(17);
     });
 
     it('renderiza a bancada pelo registro: enunciado, fantoma e o JSON inicial no onChange', () => {

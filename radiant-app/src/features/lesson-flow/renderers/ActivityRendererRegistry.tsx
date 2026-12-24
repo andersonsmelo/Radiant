@@ -14,6 +14,7 @@ import { CategorizeStepRenderer } from './CategorizeStepRenderer';
 import { ClozeStepRenderer } from './ClozeStepRenderer';
 import { BlitzStepRenderer } from './BlitzStepRenderer';
 import { ConversationStepRenderer } from './ConversationStepRenderer';
+import { ExplainerStepRenderer } from './ExplainerStepRenderer';
 import { LabelStepRenderer } from './LabelStepRenderer';
 import { RiskHuntStepRenderer } from './RiskHuntStepRenderer';
 import { LAB_MODELS } from '../../parameter-lab/labModels';
@@ -172,6 +173,7 @@ function NewFamilyInteraction({ interaction, value, onChange, submitted, confirm
         case 'label': return <LabelStepRenderer key={interaction.id} payload={interaction.payload} accessibilityLabel={interaction.accessibility.label} resolveImageSource={resolveImageSource} {...shared} />;
         case 'conversation': return <ConversationStepRenderer key={interaction.id} payload={interaction.payload} {...shared} />;
         case 'blitz': return <BlitzStepRenderer key={interaction.id} payload={interaction.payload} {...shared} />;
+        case 'explainer': return <ExplainerStepRenderer key={interaction.id} payload={interaction.payload} {...shared} />;
         case 'parameter-lab': return !Object.hasOwn(LAB_MODELS, interaction.payload.model) ? <UnsupportedInteraction interaction={interaction} /> : <ParameterLabStepRenderer key={interaction.id} payload={interaction.payload} value={value} onChange={onChange} submitted={submitted} />;
         default: return <UnsupportedInteraction interaction={interaction} />;
     }
@@ -194,6 +196,7 @@ const RENDERERS: Partial<Record<InteractionType, InteractionRenderer>> = {
     conversation: NewFamilyInteraction,
     blitz: NewFamilyInteraction,
     'parameter-lab': NewFamilyInteraction,
+    explainer: NewFamilyInteraction,
 };
 
 export const REGISTERED_INTERACTION_TYPES = Object.keys(RENDERERS) as InteractionType[];

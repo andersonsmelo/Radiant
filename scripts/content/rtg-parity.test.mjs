@@ -5,6 +5,7 @@ import appContract from './load-app-contract.cjs';
 import { structuralSignature, validateBatchParity, validateSourceParity } from './rtg-parity.mjs';
 
 const fixtureText = await readFile(new URL('./fixtures/rtg-unit-fixture.json', import.meta.url), 'utf8');
+const formatsText = await readFile(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8');
 const cloneFixture = () => JSON.parse(fixtureText);
 const factory = appContract.loadAppContract('features/student-checkpoints/batches/rtgBatchFactory.ts');
 
@@ -52,10 +53,43 @@ test('paridade reprova troca de índice de categoria em categorize', () => {
   assert.ok(errors.some(e => e.includes('índice de categoria diverge')));
 });
 
+test('paridade do explainer: traduz textos, reprova passo a menos e vídeo trocado', () => {
+  const doc = () => JSON.parse(formatsText);
+  const explainerOf = unit => unit.lessons.flatMap(lesson => lesson.interactions).find(item => item.type === 'explainer');
+  const en = doc();
+  const item = explainerOf(en);
+  item.question = 'The measuring point moves from 1 m to 4 m. What happens to the intensity?';
+  item.steps.forEach((step, i) => { step.caption = `Caption ${i}`; step.description = `Description ${i}`; });
+  assert.deepEqual(validateSourceParity(doc(), en), []);
+  const build = source => factory.buildRtgBatch(source, []).batch;
+  assert.deepEqual(validateBatchParity(build(doc()), build(en)), []);
+
+  item.steps[0].caption = 'Changed again';
+  const otherVideo = doc();
+  explainerOf(otherVideo).videoId = 'mediana-em-fila';
+  assert.ok(validateSourceParity(doc(), otherVideo).some(error => /referência de mídia/.test(error)));
+  explainerOf(en).steps.pop();
+  assert.ok(validateSourceParity(doc(), en).some(error => /contagem de steps em explainer diverge/.test(error)));
+  // A assinatura do lote também vê o passo: sem ela, a tradução com um passo a menos passaria no segundo portão.
+  const signature = unit => structuralSignature({ batchId: 'b', trackId: 't', unitId: 'u', contentVersion: 'v', competencyIds: [], checkpoint: { items: [] },
+    activities: [{ id: 'a', competencyIds: [], provenance: { contentVersion: 'v', sourceIds: [] }, steps: [{ kind: 'interaction', interaction: { type: 'explainer', payload: { ...explainerOf(unit), steps: explainerOf(unit).steps.map((_, i) => ({ id: i })) } } }] }] });
+  assert.notDeepEqual(signature(doc()), signature(en));
+  assert.notDeepEqual(signature(doc()), signature(otherVideo));
+});
+
 test('assinatura estrutural captura contentVersion e IDs de checkpoint', () => {
   const pt = cloneFixture();
   const built = factory.buildRtgBatch(pt, [], { locale: 'pt-BR' });
   const sig = structuralSignature(built.batch);
   assert.equal(sig.contentVersion, 'rtg-2026-m01-v1');
   assert.equal(sig.checkpoint.items.length, 12);
+});
+
+test('es: a m01 traduzida tem a estrutura do português, e um id trocado reprova', async () => {
+  const read = async name => JSON.parse(await readFile(new URL(`../../content-manifest/rtg-2026/aulas/${name}`, import.meta.url), 'utf8'));
+  const [pt, es] = [await read('m01.json'), await read('es/m01.json')];
+  assert.deepEqual(validateSourceParity(pt, es), []);
+  assert.deepEqual(validateBatchParity(factory.buildRtgBatch(pt).batch, factory.buildRtgBatch(es, [], { locale: 'es' }).batch), []);
+  es.lessons[0].interactions[0].id = 'traducido';
+  assert.match(validateSourceParity(pt, es).join('\n'), /id diverge \(i1 vs traducido\)/);
 });

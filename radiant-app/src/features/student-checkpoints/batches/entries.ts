@@ -356,6 +356,72 @@ export const RTG_2026_PRESENTATIONS: Readonly<Record<string, ProductionCatalogEn
       "description": "Você concluiu a unidade Controle de qualidade de equipamentos e níveis de referência."
     }
   },
+  "batch:rtg-2026:m33": {
+    "slug": "rtg-2026-m33",
+    "title": "Estatística da imagem",
+    "description": "Da contagem de pixels à comparação de distribuições em regiões de teste.",
+    "unitTitle": "Estatística da imagem",
+    "reward": {
+      "id": "node:reward:rtg-2026:m33",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Estatística da imagem."
+    }
+  },
+  "batch:rtg-2026:m34": {
+    "slug": "rtg-2026-m34",
+    "title": "Amostragem e perda de detalhe",
+    "description": "Acompanhe padrões de linhas da coleta à ampliação e identifique o detalhe perdido.",
+    "unitTitle": "Amostragem e perda de detalhe",
+    "reward": {
+      "id": "node:reward:rtg-2026:m34",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Amostragem e perda de detalhe."
+    }
+  },
+  "batch:rtg-2026:m35": {
+    "slug": "rtg-2026-m35",
+    "title": "Equipe sob interrupção",
+    "description": "Pratique a retomada de tarefas, o diálogo e a divisão de responsabilidades na sala.",
+    "unitTitle": "Equipe sob interrupção",
+    "reward": {
+      "id": "node:reward:rtg-2026:m35",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Equipe sob interrupção."
+    }
+  },
+  "batch:rtg-2026:m36": {
+    "slug": "rtg-2026-m36",
+    "title": "Do relato à melhoria",
+    "description": "Acompanhe uma troca interceptada até a avaliação de uma mudança no serviço.",
+    "unitTitle": "Do relato à melhoria",
+    "reward": {
+      "id": "node:reward:rtg-2026:m36",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Do relato à melhoria."
+    }
+  },
+  "batch:rtg-2026:m37": {
+    "slug": "rtg-2026-m37",
+    "title": "Uma cópia para ensino",
+    "description": "Inspecione uma exportação simulada antes de encaminhá-la para revisão.",
+    "unitTitle": "Uma cópia para ensino",
+    "reward": {
+      "id": "node:reward:rtg-2026:m37",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Uma cópia para ensino."
+    }
+  },
+  "batch:rtg-2026:m38": {
+    "slug": "rtg-2026-m38",
+    "title": "Histórico de um equipamento",
+    "description": "Siga um equipamento do inventário até a liberação documentada e calcule o tempo parado.",
+    "unitTitle": "Histórico de um equipamento",
+    "reward": {
+      "id": "node:reward:rtg-2026:m38",
+      "title": "Unidade concluída",
+      "description": "Você concluiu a unidade Histórico de um equipamento."
+    }
+  },
   "batch:rtg-2026:s-tc": {
     "slug": "rtg-2026-s-tc",
     "title": "Aprofundamento em tomografia computadorizada",

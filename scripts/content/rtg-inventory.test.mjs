@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { inventory } from './rtg-inventory.mjs';
 
-const VISUAIS = ['hotspot', 'label', 'risk-hunt', 'comparison', 'bench', 'parameter-lab'];
+const VISUAIS = ['hotspot', 'label', 'risk-hunt', 'comparison', 'bench', 'parameter-lab', 'explainer'];
 const ints = (types) => types.map((type) => ({ type }));
 const lesson = (visual, types) => ({
   scene: {}, concept: visual ? { title: 't', body: 'b', visual } : { title: 't', body: 'b' },

@@ -1,11 +1,12 @@
 // Descrição (texto alternativo) dos diagramas em código, por idioma.
-// O português é o `alt` de cada figura em ui/diagrams/specs/ e não muda; aqui fica o inglês.
+// O português é o `alt` de cada figura em ui/diagrams/specs/ e não muda; aqui ficam o inglês e o espanhol.
 // diagramCopy.test.ts exige uma entrada por diagrama do registro, sem sobra.
 import type { AppLocale } from './catalog';
 
 // O aviso de figura ausente segue o catálogo comum (useCopy).
 export const diagramPtBR = { diagramUnavailable: 'Figura indisponível' } as const;
 export const diagramEnUS = { diagramUnavailable: 'Figure unavailable' } as const;
+export const diagramEs = { diagramUnavailable: 'Figura no disponible' } as const;
 
 export const diagramAltEnUS: Readonly<Record<string, string>> = {
     'anodo-giratorio': 'Anode disk seen from the front, with the ring-shaped track: the electrons strike a fixed spot and the beam leaves from there; the arrow shows the rotation and the heated stretch.',
@@ -99,7 +100,100 @@ export const diagramAltEnUS: Readonly<Record<string, string>> = {
     'vertebra-tipica': 'Lumbar vertebra seen from above: wide body at the top, arch with a hole in the middle, thin processes to the sides, and a thicker process pointing down.',
 };
 
-/** A descrição de um diagrama no idioma. Em pt-BR, e na falta do inglês, é o `alt` da própria figura. */
+export const diagramAltEs: Readonly<Record<string, string>> = {
+    'anodo-giratorio': 'Disco del ánodo visto de frente, con la pista en forma de anillo: los electrones chocan en un punto fijo y de ahí sale el haz; la flecha muestra el giro y el tramo caliente.',
+    'artefatos-de-objeto': 'Esquema de una radiografía de tórax PA con cuatro objetos densos superpuestos al cuerpo, además de pulmones, corazón, costillas y clavículas.',
+    'artefatos-de-rm': 'Tres cortes ovalados: uno con copias tenues de la estructura central, uno con un vacío oscuro de borde brillante y distorsionado, y uno con una parte externa repetida en el interior.',
+    'artefatos-do-detector': 'Esquema de una radiografía de tórax PA con tres marcas ajenas a la anatomía sobre la imagen, además de pulmones, corazón, costillas y diafragma.',
+    'articulacao-sinovial': 'Articulación en corte: dos huesos con extremos lisos, un espacio azul oscuro entre ellos y una capa que lo rodea por fuera.',
+    'bexiga-e-uretra': 'Vejiga abierta, con sus pliegues internos, y una uretra corta que sale de su base; los extremos de los dos uréteres llegan a la vejiga desde arriba.',
+    'blindagem-camadas': 'Un haz que sale de la fuente, a la izquierda, atraviesa placas de blindaje. Después de cada placa, el haz tiene la mitad de la intensidad, hasta casi desaparecer.',
+    'cadeia-de-custodia': 'Flujo de la cadena de custodia: cinco tarjetas con iconos y flechas, tres arriba, de izquierda a derecha, y dos abajo, de derecha a izquierda.',
+    'ciclo-de-testes': 'Línea de tiempo de un equipo: un hito grande al inicio, hitos pequeños y regulares, una llave de ajuste y, justo después, un hito mediano.',
+    'circuito-do-gerador': 'Circuito del generador: fuente alterna, transformador con un secundario de más espiras, puente de diodos y tubo; abajo, un transformador menor alimenta el filamento.',
+    'circulacao-dupla': 'Pulmones arriba, un corazón de cuatro cavidades en el centro y un cuerpo abajo, conectados por dos circuitos de vasos azules y ámbar con flechas blancas.',
+    'coincidencia-de-campo': 'Vista superior de un receptor de imagen: un rectángulo de luz con marcas en las esquinas y en el centro, y un rectángulo igual de radiación, desplazado hacia un lado.',
+    'colimacao-pediatrica': 'El mismo paciente pediátrico dos veces, en dos mesas, una detrás de la otra; en cada una, un rectángulo de luz del colimador de tamaño diferente.',
+    'colimador-abrindo': 'Colimador: dos láminas justo debajo del tubo se separan y el campo luminoso sobre el receptor de imagen se ensancha.',
+    'coluna-regioes': 'Columna en vista lateral, con la parte anterior del cuerpo a la izquierda: cinco tramos de colores diferentes, del cuello al cóccix, y las curvas en forma de S.',
+    'coluna-sagital-e-axial': 'Corte sagital de la columna lumbar, parte anterior a la izquierda: bloques texturizados apilados, bandas azules entre ellos, un canal con filamentos y piezas arriñonadas detrás.',
+    'compressao-de-imagem': 'Una imagen de 8 por 8 píxeles, un disco, tres veces: original, idéntica sin pérdida y en bloques gruesos con pérdida; arriba, barras larga, mediana y corta.',
+    'compressao-mama': 'Mamografía en vista lateral: la paleta baja y aplana la mama contra el soporte; queda más baja y ancha, y las estructuras internas se separan.',
+    'conferencia-de-identidade': 'Paciente en una camilla, con pulsera; una persona del equipo, de pie, sostiene la hoja de la solicitud, y a la derecha hay una pantalla sobre un soporte.',
+    'contencao-pediatrica': 'Paciente pediátrico acostado en la mesa bajo el tubo, con una banda sobre las piernas y espuma en los pies; un acompañante le sostiene los brazos y otra persona está al pie de la mesa.',
+    'contraste-no-corpo': 'Dos paneles: a la izquierda, esófago, estómago e intestinos en ámbar; a la derecha, dos riñones, dos uréteres y la vejiga en azul.',
+    'corpo-inteiro-composicao': 'Cuerpo entero acostado visto desde arriba, con el esqueleto dentro y líneas que lo dividen en regiones; al lado, tres franjas apiladas de colores diferentes.',
+    'corte-abdome-superior': 'Corte axial del abdomen superior visto desde abajo, parte anterior del cuerpo arriba y lado derecho del paciente a la izquierda de quien mira: vísceras, vasos y vértebra.',
+    'corte-pelve': 'Corte axial de la pelvis a la altura de las caderas, visto desde abajo, parte anterior del cuerpo arriba y lado derecho del paciente a la izquierda de quien mira: huesos y órganos.',
+    'corte-pescoco': 'Corte axial del cuello a la altura de la tiroides, visto desde abajo, parte anterior del cuerpo arriba y lado derecho del paciente a la izquierda de quien mira: vías respiratorias, vasos y vértebra.',
+    'corte-tomografico-girando': 'Tomógrafo visto de frente: el paciente permanece quieto en el centro del anillo, y el tubo y el arco de detectores, en lados opuestos, giran juntos a su alrededor.',
+    'cranio-de-perfil-ossos': 'Cráneo en vista lateral con la cara hacia la izquierda: huesos de la bóveda, de la base lateral y de la cara en colores diferentes, con las suturas entre ellos.',
+    'dano-ao-dna': 'Tramo de ADN en forma de escalera: un fotón alcanza la cadena; otro alcanza una molécula de agua, que lanza un radical hacia la cadena. La cadena tiene una rotura simple y una rotura doble.',
+    'decaimento-radioativo': 'Sesenta y cuatro átomos agrupados según cuándo decaen. En cada periodo de semidesintegración se apaga la mitad de los que quedan: 32, 16, 8, 4, 2, 1.',
+    'detector-convertendo': 'Detector digital indirecto en corte: los rayos X bajan hasta el centelleador, que los convierte en luz; el fotodiodo convierte la luz en carga, que lee la matriz de abajo.',
+    'dosimetro-no-corpo': 'Profesional con delantal plomado, de frente: dosímetro en el pecho, anillo en la mano extendida y dosímetro en la patilla de las gafas; a la derecha, un tablero con el dosímetro de control.',
+    'dxa-dois-feixes': 'Densitómetro en vista isométrica: paciente en decúbito supino, fuente bajo la mesa, detector en lo alto del brazo y dos haces finos, amarillo y cian, entre ellos.',
+    'dxa-interferencias': 'Imagen de la columna lumbar de frente, inclinada, con una mancha metálica muy brillante, una cremallera al lado y recuadros de vértebras, uno de ellos fuera de lugar.',
+    'dxa-posicionamento': 'Dos mesas de densitometría vistas desde los pies: a la izquierda, piernas dobladas sobre un bloque; a la derecha, piernas extendidas, un posicionador más allá de los pies y una banda en uno de ellos.',
+    'dxa-regioes-de-interesse': 'Columna lumbar de frente con cuatro recuadros, uno por vértebra, y fémur proximal con un recuadro en el cuello, una región en el trocánter y el contorno de la cadera total.',
+    'eco-ultrassom': 'Ecografía: el transductor sobre la piel emite un pulso que baja y, en el límite entre dos tejidos, una parte vuelve al transductor como eco y otra continúa, más débil.',
+    'espectro-de-raios-x': 'Gráfico sin números: una curva ancha que sube y baja hasta cero en la energía máxima, dos picos estrechos sobre ella y, a la izquierda, la parte baja recortada.',
+    'esqueleto-axial-apendicular': 'Esqueleto humano de frente, del cráneo a las rodillas: cráneo, costillas, esternón y columna en tonos de azul; hombros, brazos, caderas y muslos en ámbar.',
+    'feixe-atenuando': 'Un haz atraviesa tejido blando con un hueso en el centro: detrás del hueso llegan pocos fotones, y el receptor de imagen queda más claro, menos expuesto.',
+    'femur-proximal-e-quadril': 'Cadera derecha de frente: hueso coxal en azul, cabeza femoral cian junto a él, cuello inclinado, trocánteres y diáfisis en ámbar; lado externo a la izquierda.',
+    'fluoroscopia-cadeia': 'Fluoroscopia en perspectiva: paciente acostado, tubo bajo la mesa, cono hasta el receptor de imagen de arriba, monitor sobre un soporte, profesional con delantal plomado al lado y pedal en el piso.',
+    'fluoroscopia-pulsada': 'Dos líneas de tiempo: haz continuo como barra llena y haz pulsado como bloques cortos con pausas; un cursor recorre ambas y el monitor mantiene la imagen.',
+    'fluxo-de-pesquisa': 'Flujo de un estudio de investigación: cinco tarjetas con iconos y flechas, tres arriba, de izquierda a derecha, y dos abajo, de derecha a izquierda.',
+    'fluxo-ris-pacs': 'Flujo de una solicitud de examen: cinco tarjetas con iconos y flechas, tres arriba, de izquierda a derecha, y dos abajo, de derecha a izquierda.',
+    'foco-e-penumbra': 'El punto focal alterna entre pequeño y grande; los rayos del borde del objeto se abren, y la franja borrosa en el borde de la sombra, sobre el receptor de imagen, se ensancha y se estrecha.',
+    'gestante-campo-e-feixe': 'Paciente embarazada en vista lateral frente al receptor de imagen vertical; el tubo, lejos, emite un campo continuo solo sobre el tórax y otro, discontinuo y mayor, que alcanzaría el abdomen.',
+    'grade-antidifusora': 'Rejilla entre el paciente y el receptor de imagen: los fotones primarios, rectos, pasan entre las láminas; los dispersos, oblicuos, chocan con las láminas y se detienen.',
+    'grandezas-de-dose': 'Tres paneles: un bloque de tejido bajo un haz; el bloque con un fotón fino y una partícula gruesa que causa más daño; un cuerpo con órganos de intensidades diferentes.',
+    'histograma-e-lut': 'Histograma con un pico estrecho en cada extremo y un grupo ancho en el centro, cubierto por una franja azul; al lado, una curva de conversión en forma de S.',
+    'idoso-apoios-e-riscos': 'Persona mayor de pie junto al receptor de imagen, con una mano en una barra de apoyo; un banco cerca, un escalón y una alfombra doblada en el piso, y el andador lejos, al otro lado.',
+    'inverso-do-quadrado': 'Una fuente a la izquierda emite un haz que se abre en cono. El detector se aleja; el área iluminada por el haz crece y la misma radiación se reparte.',
+    'itens-de-emergencia-da-sala': 'Pared de una sala de imagen: puerta de salida, carro de emergencias, toma de oxígeno, botón de llamada, teléfono y mesa de examen en el piso.',
+    'joelho-frente-e-perfil': 'Rodilla derecha, huesos en color: vista frontal a la izquierda, con el lado externo a la izquierda; vista lateral a la derecha, con la parte anterior hacia la derecha.',
+    'linha-do-tempo-tr-te': 'Línea de tiempo con un pulso, un eco poco después y el pulso siguiente mucho más adelante; un corchete corto y uno largo marcan los intervalos, y un cursor la recorre.',
+    'linhas-do-cranio': 'Cráneo en vista lateral con dos líneas del conducto auditivo a la órbita; cráneo de frente con una línea horizontal por las órbitas y una línea vertical discontinua.',
+    'marcos-de-superficie': 'Esqueleto de frente, del cuello al muslo: esternón ámbar, costillas azules, columna cian, pelvis blanca y fémures ámbar claro, dentro del contorno del cuerpo.',
+    'monitor-e-padrao-de-teste': 'Monitor con un patrón de prueba: escalones de gris, dos cuadrados con cuadrados menores dentro y pares de líneas; una ventana al lado y su reflejo en la esquina de la pantalla.',
+    'nivel-de-referencia': 'Gráfico de doce barras crecientes y una línea horizontal discontinua: las tres barras más altas superan la línea y tienen un color destacado.',
+    'osso-longo': 'Fémur entero acostado: extremo con la cabeza redondeada a la izquierda, diáfisis larga en el centro y extremo ancho a la derecha; capas cian en ambos extremos.',
+    'ossos-do-pe': 'Pie derecho visto desde arriba y girado de lado: talón a la izquierda, dedos a la derecha, dedo gordo arriba. Huesos del tarso en tonos de blanco, metatarsianos azules y falanges ámbar.',
+    'pelve-de-frente': 'Pelvis de frente, lado derecho del paciente a la izquierda: dos alas azules anchas a los lados de una pieza central triangular con orificios, y una pieza clara abajo.',
+    'pelve-de-frente-recorte': 'Parte inferior de la pelvis de frente, ampliada: las dos aberturas de los agujeros obturadores, la pieza clara de la sínfisis púbica entre los huesos del pubis y la punta del cóccix arriba.',
+    'ponderacoes-no-encefalo': 'El mismo corte axial de la cabeza tres veces, con ventrículos en forma de mariposa; en cada uno cambia el brillo del líquido, de la grasa y de las sustancias blanca y gris.',
+    'pontos-de-contato-da-sala': 'Sala de imagen: puerta con manija, receptor de imagen vertical con barra de apoyo, mesa de examen, tubo suspendido del techo con asa y consola de control con teclado.',
+    'precessao-rm': 'Protón con el eje siempre inclinado respecto al campo B0, sobre un cono discontinuo con una flecha de giro; en la vista superior, la punta del eje describe un círculo.',
+    'produto-dose-area': 'Tubo suspendido del techo con colimador y una cámara de medición fina y ancha; dos campos del mismo punto focal, estrecho y ancho, atraviesan la cámara hasta el paciente acostado.',
+    'radiacao-espalhada': 'El haz primario atraviesa al paciente hasta el receptor de imagen; dentro del cuerpo, algunos fotones cambian de dirección y salen hacia los lados, más débiles.',
+    'radiografia-de-objeto': 'Pintura en un caballete en el haz horizontal del equipo portátil, con el detector detrás; postes con cordón y un triángulo de advertencia, y una persona junto al panel de control.',
+    'radiografia-roteiro': 'Esquema de una radiografía de tórax PA: pulmones oscuros, columna, corazón, costillas y diafragma, con una etiqueta, un marcador de lado y márgenes claros en la imagen.',
+    'radiografia-veterinaria': 'Perro acostado de lado en la mesa, en una cuña de espuma y con sacos de arena sobre las patas; tubo encima; una persona con delantal y guantes plomados y dos sin delantal, de pie.',
+    'raio-x-movel-no-leito': 'Radiografía portátil en la cama: paciente reclinado, equipo portátil orientado al tórax, profesional con delantal plomado lejos, una persona sin delantal junto a la cabecera y otra cama al fondo.',
+    'realce-e-suavizacao': 'Tres perfiles apilados del mismo borde: un escalón con rampa corta, un escalón con exceso antes y después del borde, y un escalón con rampa ancha y suave.',
+    'relaxacao-t1-t2': 'Dos gráficos a lo largo del tiempo: la magnetización longitudinal sube (izquierda) y la señal transversal baja (derecha), cada uno con una curva rápida y una lenta.',
+    'respiracao-diafragma': 'Dos dibujos del tórax de frente, uno junto al otro, con costillas, esternón, pulmones azules y una línea ámbar en forma de cúpula: espiración a la izquierda, inspiración a la derecha.',
+    'retificacao-de-onda': 'Tres trazados de tensión apilados: una onda alterna, una onda rectificada que baja a cero en cada semiciclo y una tensión casi constante con un pequeño rizado.',
+    'sala-com-riscos': 'Sala de rayos X vista de frente: puerta abierta bajo la luz de aviso encendida, tubo con campo luminoso sobre el paciente, un acompañante, profesional detrás de la mampara y un delantal plomado.',
+    'sala-de-fluoroscopia-espalhada': 'Sala de fluoroscopia: los rayos dispersos salen en abanico del paciente, algunos gruesos, otros finos y discontinuos; cortina plomada de la mesa, profesional, mampara y otra persona.',
+    'seios-da-face': 'Corte lateral de la nariz con la cara hacia la izquierda: el seno frontal en azul arriba y el seno esfenoidal en ámbar detrás de la cavidad nasal oscura.',
+    'seios-da-face-frente': 'Cara de frente, de lo alto de la frente a la boca, con los senos en azul y cian: áreas grandes arriba y abajo y cavidades pequeñas junto a la nariz.',
+    'sistema-nervoso': 'Cuerpo humano de frente, con la cabeza de lado: encéfalo y médula espinal en un color, y una red de nervios en otro color que baja por los brazos, el tórax y las piernas.',
+    'sistema-urinario': 'Sistema urinario de frente: un riñón entero y otro en corte arriba, dos uréteres largos que bajan hasta la vejiga, que se abre en una uretra corta.',
+    'supressao-de-gordura': 'El mismo corte del muslo dos veces: en uno, la grasa bajo la piel y la médula ósea brillan; en el otro, están oscuras, salvo un tramo junto a un pequeño objeto metálico.',
+    'teste-de-feixe': 'Esquema: tubo arriba, colimador, haz a través de tres láminas finas de filtro hasta un medidor en la mesa, conectado por cable a una pantalla de tres barras.',
+    'transferencia-maca-mesa': 'Camilla paralela a la mesa, con un espacio entre ellas, paciente acostado, vía intravenosa en el brazo y tabla de transferencia en la base; frenos en las ruedas delanteras, a alturas diferentes.',
+    'trato-digestivo': 'Tronco de frente, del esófago al recto: órganos del abdomen superior en colores diferentes y, abajo, asas intestinales rodeadas por un tubo ancho como un marco.',
+    'trauma-raio-horizontal': 'Paciente en decúbito supino sobre una tabla espinal, con collarín cervical; el haz del tubo, paralelo al piso, atraviesa el cuello y llega a un detector vertical al otro lado.',
+    'tubo-emitindo': 'Tubo de rayos X en funcionamiento: el filamento incandescente del cátodo libera electrones hacia el blanco del ánodo; el haz sale del punto de impacto por la ventana.',
+    'tubo-raios-x': 'Tubo de rayos X con vidrio transparente: el cátodo, a la izquierda, emite electrones hacia el disco del ánodo, a la derecha; el haz sale hacia abajo por la ventana.',
+    'vertebra-tipica': 'Vértebra lumbar vista desde arriba: cuerpo ancho arriba, arco con un orificio en el centro, apófisis finas a los lados y una apófisis más gruesa hacia abajo.',
+};
+
+/** A descrição de um diagrama no idioma. Em pt-BR, e na falta da tradução, é o `alt` da própria figura. */
 export function diagramAlt(spec: Readonly<{ id: string; alt: string }>, locale: AppLocale): string {
-    return locale === 'en-US' ? diagramAltEnUS[spec.id] ?? spec.alt : spec.alt;
+    const translated = { 'pt-BR': undefined, 'en-US': diagramAltEnUS, es: diagramAltEs }[locale];
+    return translated?.[spec.id] ?? spec.alt;
 }

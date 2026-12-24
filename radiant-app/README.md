@@ -461,6 +461,9 @@ Variáveis esperadas:
   `EXPO_PUBLIC_ENABLE_LEAGUE`, `EXPO_PUBLIC_ENABLE_WIDGETS`,
   `EXPO_PUBLIC_ENABLE_PERSONALIZED_NOTIFICATIONS`, `EXPO_PUBLIC_ENABLE_DECORATIONS` e
   `EXPO_PUBLIC_ENABLE_CONVERSION_PROMPTS`
+- `EXPO_PUBLIC_ENABLE_SPANISH`: padrão `false`. Ligada, aparelho em espanhol usa o app em `es`, e a unidade sem aula
+  em `content-manifest/rtg-2026/aulas/es/` aparece em inglês. O nome sob o ícone, o pedido de notificação e o widget
+  mudam na build (`plugins/with-spanish.js`), nunca por OTA
 
 Com `EXPO_PUBLIC_ENABLE_REMOTE_SYNC=false`, o app continua operando apenas no modo local-first.
 Com `EXPO_PUBLIC_ENABLE_REMOTE_CONTENT_CATALOG=false`, o runtime usa apenas o catálogo local.
