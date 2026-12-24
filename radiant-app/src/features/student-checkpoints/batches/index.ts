@@ -33,6 +33,12 @@ import { RTG_2026_M13 } from './rtg-2026-m13';
 import { RTG_2026_M31 } from './rtg-2026-m31';
 import { RTG_2026_M14 } from './rtg-2026-m14';
 import { RTG_2026_M32 } from './rtg-2026-m32';
+import { RTG_2026_M33 } from './rtg-2026-m33';
+import { RTG_2026_M34 } from './rtg-2026-m34';
+import { RTG_2026_M35 } from './rtg-2026-m35';
+import { RTG_2026_M36 } from './rtg-2026-m36';
+import { RTG_2026_M37 } from './rtg-2026-m37';
+import { RTG_2026_M38 } from './rtg-2026-m38';
 import { RTG_2026_S_TC } from './rtg-2026-s-tc';
 import { RTG_2026_S_RM } from './rtg-2026-s-rm';
 import { RTG_2026_S_MD } from './rtg-2026-s-md';
@@ -76,6 +82,12 @@ export const RTG_2026_BATCHES: readonly ProductionBatchV1[] = [
   RTG_2026_M31,
   RTG_2026_M14,
   RTG_2026_M32,
+  RTG_2026_M33,
+  RTG_2026_M34,
+  RTG_2026_M35,
+  RTG_2026_M36,
+  RTG_2026_M37,
+  RTG_2026_M38,
   RTG_2026_S_TC,
   RTG_2026_S_RM,
   RTG_2026_S_MD,

@@ -291,6 +291,60 @@ export const RTG_2026_EN_US_PRESENTATIONS: Readonly<Record<string, RtgPresentati
       "description": "You completed the unit Equipment Quality Control and DRLs."
     }
   },
+  "batch:rtg-2026:m33": {
+    "title": "Image statistics",
+    "description": "From counting pixels to comparing distributions in test regions.",
+    "unitTitle": "Image statistics",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit Image statistics."
+    }
+  },
+  "batch:rtg-2026:m34": {
+    "title": "Sampling and loss of detail",
+    "description": "Follow line patterns from sampling to zoom and identify lost detail.",
+    "unitTitle": "Sampling and loss of detail",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit Sampling and loss of detail."
+    }
+  },
+  "batch:rtg-2026:m35": {
+    "title": "Teamwork under interruption",
+    "description": "Practice resuming tasks, speaking up and sharing responsibility in the room.",
+    "unitTitle": "Teamwork under interruption",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit Teamwork under interruption."
+    }
+  },
+  "batch:rtg-2026:m36": {
+    "title": "From reporting to improvement",
+    "description": "Follow a near miss from detection to evaluation of a change in practice.",
+    "unitTitle": "From reporting to improvement",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit From reporting to improvement."
+    }
+  },
+  "batch:rtg-2026:m37": {
+    "title": "A teaching copy",
+    "description": "Inspect a simulated export before submitting it for review.",
+    "unitTitle": "A teaching copy",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit A teaching copy."
+    }
+  },
+  "batch:rtg-2026:m38": {
+    "title": "Equipment history",
+    "description": "Follow a device from inventory to documented release and calculate downtime.",
+    "unitTitle": "Equipment history",
+    "reward": {
+      "title": "Unit complete",
+      "description": "You completed the unit Equipment history."
+    }
+  },
   "batch:rtg-2026:s-tc": {
     "title": "Computed Tomography Deep Dive",
     "description": "Deepen CT in supervised simulation: instrumentation, parameters, reconstruction, prep, artifacts, and comparing described series. Does not prove live operation.",

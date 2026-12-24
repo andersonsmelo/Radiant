@@ -34,6 +34,12 @@ import { RTG_2026_M13_EN_US } from './rtg-2026-m13';
 import { RTG_2026_M31_EN_US } from './rtg-2026-m31';
 import { RTG_2026_M14_EN_US } from './rtg-2026-m14';
 import { RTG_2026_M32_EN_US } from './rtg-2026-m32';
+import { RTG_2026_M33_EN_US } from './rtg-2026-m33';
+import { RTG_2026_M34_EN_US } from './rtg-2026-m34';
+import { RTG_2026_M35_EN_US } from './rtg-2026-m35';
+import { RTG_2026_M36_EN_US } from './rtg-2026-m36';
+import { RTG_2026_M37_EN_US } from './rtg-2026-m37';
+import { RTG_2026_M38_EN_US } from './rtg-2026-m38';
 import { RTG_2026_S_TC_EN_US } from './rtg-2026-s-tc';
 import { RTG_2026_S_RM_EN_US } from './rtg-2026-s-rm';
 import { RTG_2026_S_MD_EN_US } from './rtg-2026-s-md';
@@ -78,6 +84,12 @@ export const RTG_2026_EN_US_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverl
   "batch:rtg-2026:m31": RTG_2026_M31_EN_US,
   "batch:rtg-2026:m14": RTG_2026_M14_EN_US,
   "batch:rtg-2026:m32": RTG_2026_M32_EN_US,
+  "batch:rtg-2026:m33": RTG_2026_M33_EN_US,
+  "batch:rtg-2026:m34": RTG_2026_M34_EN_US,
+  "batch:rtg-2026:m35": RTG_2026_M35_EN_US,
+  "batch:rtg-2026:m36": RTG_2026_M36_EN_US,
+  "batch:rtg-2026:m37": RTG_2026_M37_EN_US,
+  "batch:rtg-2026:m38": RTG_2026_M38_EN_US,
   "batch:rtg-2026:s-tc": RTG_2026_S_TC_EN_US,
   "batch:rtg-2026:s-rm": RTG_2026_S_RM_EN_US,
   "batch:rtg-2026:s-md": RTG_2026_S_MD_EN_US,
