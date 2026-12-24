@@ -32,7 +32,7 @@ import {
     CAST_ACCESSORIES, CAST_BROWS, CAST_EXPRESSION_LABEL, CAST_EXPRESSIONS, CAST_EYES, CAST_FACES, CAST_MOUTHS,
     labelExpressionFor, pixelExpressionFor, type CastExpression,
 } from './castExpressions';
-import { CAST_INK, CAST_LOOKS, CAST_STROKE, CAST_VIEWBOX, LESSON_LOOK_IDS, type CastLook } from './castLooks';
+import { CAST_INK, CAST_LOOKS, CAST_STROKE, CAST_VIEWBOX, LESSON_LOOK_IDS, castLookFor, type CastLook } from './castLooks';
 import { CAST } from './castRegistry';
 
 type ReactTestInstance = ReturnType<typeof screen.getByTestId>;
@@ -226,6 +226,20 @@ describe('padrão do elenco: os personagens reais', () => {
             expect(CAST_LOOKS[candidate.look]).toBeDefined();
             expect(LESSON_LOOK_IDS).not.toContain(candidate.look);
         }
+    });
+});
+
+describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', () => {
+    it.each(['Dona Marta', 'Ms. Marta', 'Ms Marta', 'Sra. Marta', 'Sra Marta'])('%s usa o retrato da paciente', (name) => {
+        expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+    });
+
+    it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+        expect(castLookFor('paciente', name).id).toBe('paciente');
+    });
+
+    it('o tratamento só vale para o paciente', () => {
+        expect(castLookFor('lia', 'Ms. Marta').id).toBe('lia');
     });
 });
 
