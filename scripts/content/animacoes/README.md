@@ -16,16 +16,20 @@ $B -b -P scripts/content/animacoes/cena_inverso.py -- tudo                     #
 scripts/content/animacoes/finalizar_inverso.sh                                 # MP4 leve e folha de contato
 ```
 
-A mediana é igual, com `cena_mediana.py` e `finalizar_mediana.sh`.
+As outras são iguais: `cena_mediana.py`, `cena_aliasing.py` e `cena_circuito.py`, cada uma com o seu
+`finalizar_<nome>.sh`.
 
 **Uma cena por vez:** o render ocupa a máquina e derruba o prazo dos validadores do Loop.
-Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana.
+Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
+2026-12-24: 6 min o circuito, 5 min o aliasing.
 
 ## Regras de uma cena
 
 - 1080×810, 30 fps, 7 a 11 s, sem áudio e sem palavras; algarismos e unidades podem.
 - Uma pausa parada de cerca de 0,6 s no fim de cada passo. O script confere que nada se
   move nela (linhas `PAUSA`), e o `finalizar` põe um quadro-chave no início de cada uma.
+- `palco(..., some_na_borda=True)` leva o piso à cor de fundo do app antes da borda do quadro. O inverso
+  do quadrado e a mediana foram feitos sem isso e têm emenda embaixo.
 - MP4 leve de até 800 KiB e quadro parado de até 150 KiB.
 
 ## Pôr no app

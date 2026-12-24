@@ -139,8 +139,8 @@ def cabecote(h):
     cilindro('base aro', .6, .1, (-.1, 0, -h + .17), azul, 'Z', .03, r)
     return r, vidro
 
-def palco(s, centro=(4, 0)):
-    """Piso acetinado que se dissolve na cor de fundo do app, sem horizonte."""
+def palco(s, centro=(4, 0), some_na_borda=False):
+    """Piso acetinado que se dissolve na cor de fundo do app, sem horizonte. `some_na_borda`: também nas bordas do quadro, para não haver emenda com a tela."""
     w = bpy.data.worlds.new('mundo'); s.world = w; w.use_nodes = True
     w.node_tree.nodes['Background'].inputs[0].default_value = FUNDO
     m = material('piso', cor('#1b2030'), .5)
@@ -151,7 +151,16 @@ def palco(s, centro=(4, 0)):
     fx.inputs['From Min'].default_value, fx.inputs['From Max'].default_value = 4, 13
     em, mix = n.new('ShaderNodeEmission'), n.new('ShaderNodeMixShader'); em.inputs[0].default_value = FUNDO
     l.new(geo.outputs['Position'], mp.inputs[0]); l.new(mp.outputs[0], ln.inputs[0]); l.new(ln.outputs['Value'], fx.inputs['Value'])
-    l.new(fx.outputs[0], mix.inputs[0]); l.new(n['Principled BSDF'].outputs[0], mix.inputs[1]); l.new(em.outputs[0], mix.inputs[2])
+    fim = fx.outputs[0]
+    if some_na_borda:
+        fica = n.new('ShaderNodeMath'); fica.operation = 'SUBTRACT'; fica.inputs[0].default_value = 1; l.new(fim, fica.inputs[1]); fim = fica.outputs[0]
+        jan = n.new('ShaderNodeSeparateXYZ'); l.new(n.new('ShaderNodeTexCoord').outputs['Window'], jan.inputs[0])
+        for eixo, a, b in (('X', 0, .3), ('X', 1, .7), ('Y', 0, .3)):   # esquerda, direita, base: fração do quadro em que o piso já sumiu e em que está inteiro; o produto arredonda os cantos
+            mr, mx = n.new('ShaderNodeMapRange'), n.new('ShaderNodeMath'); mr.interpolation_type, mx.operation = 'SMOOTHERSTEP', 'MULTIPLY'
+            for k, v in {'From Min': a, 'From Max': b, 'To Min': 0, 'To Max': 1}.items(): mr.inputs[k].default_value = v
+            l.new(jan.outputs[eixo], mr.inputs['Value']); l.new(fim, mx.inputs[0]); l.new(mr.outputs[0], mx.inputs[1]); fim = mx.outputs[0]
+        some = n.new('ShaderNodeMath'); some.operation = 'SUBTRACT'; some.inputs[0].default_value = 1; l.new(fim, some.inputs[1]); fim = some.outputs[0]
+    l.new(fim, mix.inputs[0]); l.new(n['Principled BSDF'].outputs[0], mix.inputs[1]); l.new(em.outputs[0], mix.inputs[2])
     l.new(mix.outputs[0], n['Material Output'].inputs[0])
     bpy.ops.mesh.primitive_plane_add(size=120, location=(*centro, 0)); bpy.context.object.name = 'piso'; bpy.context.object.data.materials.append(m)
 
@@ -232,3 +241,103 @@ def retangulo_redondo(larg, alt, r, n=12):
     for cx, cz, a0 in ((larg / 2 - r, r - alt / 2, -90), (larg / 2 - r, alt / 2 - r, 0), (r - larg / 2, alt / 2 - r, 90), (r - larg / 2, r - alt / 2, 180)):
         p += [(cx + r * math.cos(math.radians(a0 + 90 * i / n)), 0, cz + r * math.sin(math.radians(a0 + 90 * i / n))) for i in range(n + 1)]
     return p
+
+# --- acrescentado para as cenas do aliasing e do circuito fechado ---
+def mistura(a, b, t): return tuple(p + (q - p) * t for p, q in zip(a, b))
+def chave(o, *props):
+    for p in props: o.keyframe_insert(p)
+def anima(sock, v): sock.default_value = v; sock.keyframe_insert('default_value')
+def soquete(m, nome): return m.node_tree.nodes['Principled BSDF'].inputs[nome]
+def impacto(q, dur=16): return math.exp(-q / 4.5) * math.cos(q * .8) * (1 - prog(q, 0, dur)) if 0 <= q < dur else 0
+def quique(q, h=.13, dur=9): return 4 * h * (q / dur) * (1 - q / dur) if 0 < q < dur else 0
+
+def anima_camera(cam, poses, f):
+    """poses: (quadro, alvo, azimute, elevação, distância)."""
+    for (a, pa, *ra), (b, pb, *rb) in zip(poses, poses[1:]):
+        if a <= f <= b: t = suave(prog(f, a, b)); pose_camera(cam, mistura(pa, pb, t), *mistura(ra, rb, t))
+    chave(cam, 'location', 'rotation_euler'); cam.data.dof.keyframe_insert('focus_distance')
+
+def fita(nome, xz, larg, esp, mat, y=0):
+    """Fita contínua: segue os pontos (x, z), com largura em Y e centro em `y`. Anime bevel_factor_* ou shape keys."""
+    o = tubo(nome, [(x, z, 0) for x, z in xz], esp / 2, mat)
+    o.data.extrude = max(0, (larg - esp) / 2); o.data.twist_mode = 'Z_UP'
+    o.rotation_euler = (math.pi / 2, 0, 0); o.location.y = y
+    return o
+
+def confere_pausas(s, pausas):
+    """Aborta se objeto, soquete de material, curva ou shape key mudar dentro de uma pausa."""
+    def retrato():
+        r = {o.name: [round(k, 4) for l in o.matrix_world for k in l] + [o.hide_render] for o in s.objects}
+        r |= {'mat ' + m.name: [round(k, 4) for i in ('Emission Strength', 'Alpha') for k in [soquete(m, i).default_value]] + [round(k, 4) for i in ('Base Color', 'Emission Color') for k in soquete(m, i).default_value]
+              for m in bpy.data.materials if m.node_tree and 'Principled BSDF' in m.node_tree.nodes}
+        r |= {'curva ' + c.name: [round(c.bevel_factor_start, 4), round(c.bevel_factor_end, 4)] for c in bpy.data.curves}
+        r |= {'luz ' + l.name: [round(l.energy, 3)] for l in bpy.data.lights}
+        r |= {'forma ' + k.name: [round(b.value, 4) for b in k.key_blocks] for k in bpy.data.shape_keys}
+        return r
+    for a, b in pausas:
+        s.frame_set(a); ref = retrato()
+        for q in range(a + 1, b + 1):
+            s.frame_set(q); agora = retrato(); mexe = [k for k in ref if ref[k] != agora[k]]
+            assert not mexe, f'pausa {a}-{b} se move no quadro {q}: {mexe[:8]}'
+        print('PAUSA', a, b, 'imóvel')
+
+def renderizar(s, quais, pasta):
+    """quais: '' (nada), 'tudo', '1-80' ou '20,60'."""
+    alvo = os.path.join(PASTA, pasta, 'q'); os.makedirs(os.path.dirname(alvo), exist_ok=True)
+    if quais == 'tudo' or '-' in quais:
+        if '-' in quais: s.frame_start, s.frame_end = map(int, quais.split('-'))
+        s.render.filepath = alvo; bpy.ops.render.render(animation=True)
+    elif quais:
+        for f in map(int, quais.split(',')):
+            s.frame_set(f); s.render.filepath = f'{alvo}{f:04d}.png'; bpy.ops.render.render(write_still=True)
+
+def cartao(nome, larg, alt, esp, loc, mat, raio=.12, pai=None, chanfro=.03):
+    """Retângulo de cantos redondos no plano XZ (de frente para -Y), espessura em Y."""
+    p = [(x, z) for x, _, z in retangulo_redondo(larg, alt, raio)[1:]]; k = len(p)
+    v = [(x, -esp / 2, z) for x, z in p] + [(x, esp / 2, z) for x, z in p]
+    f = [tuple(range(k)), tuple(range(k, 2 * k))[::-1]] + [(i, k + i, k + (i + 1) % k, (i + 1) % k) for i in range(k)]
+    me = bpy.data.meshes.new(nome); me.from_pydata(v, [], f); me.update()
+    o = bpy.data.objects.new(nome, me); bpy.context.collection.objects.link(o); o.location = loc
+    return _pronto(o, mat, chanfro, 4, pai)
+
+def recado(nome, papel, tinta, pai=None):
+    """A mensagem: cartão claro com um ícone de lista. Raiz no centro; o ícone é igual em qualquer cópia."""
+    r = vazio(nome)
+    if pai: r.parent = pai
+    cartao(nome + ' cartao', 1.2, 1, .16, (0, 0, 0), papel, .24, r, .05)
+    for i, w in enumerate((.56, .4, .5)):
+        z = .25 - .25 * i
+        cilindro(nome + ' marca', .075, .07, (-.36, -.1, z), tinta, 'Y', .02, r)
+        cartao(nome + ' linha', w, .11, .07, (-.18 + w / 2, -.1, z), tinta, .05, r, .02)
+    return r
+
+def robo(nome, tom):
+    """Robozinho no espírito do mascote, de frente para -Y. Devolve raiz (chão), corpo (salto e achatamento), cabeça, braços,
+    olhos abertos, olhos sorrindo, vaga do recado no peito e material da antena."""
+    raiz, corpo = vazio(nome), vazio(nome + ' corpo', (0, 0, .3)); corpo.parent = raiz
+    casca = material(nome + ' casca', cor('#E9EDF7'), .28, 0, .6); cor_ = material(nome + ' cor', tom, .3, 0, .6)
+    vidro = material(nome + ' visor', cor('#0c1226'), .15, 0, .5); esc = material(nome + ' base', cor('#2a3042'), .35, 0, .5)
+    luz = material(nome + ' olhos', cor('#6FE0F2'), .3, 0, 0, cor('#6FE0F2'), 1.6); ant = material(nome + ' antena', tom, .3, 0, .3, tom, .4)
+    cilindro('base', .92, .14, (0, 0, .07), esc, 'Z', .05, raiz); cilindro('base aro', .78, .1, (0, 0, .16), cor_, 'Z', .03, raiz)
+    caixa('tronco', (1.3, .95, 1.1), (0, 0, .58), casca, .32, corpo, 10); cilindro('cinto', .3, .16, (0, 0, .02), cor_, 'Z', .04, corpo)
+    cartao('peito', .84, .72, .1, (0, -.46, .6), vidro, .18, corpo)
+    vaga = vazio(nome + ' vaga', (0, -.55, .6)); vaga.parent = corpo
+    cilindro('pescoco', .27, .3, (0, 0, 1.2), cor_, 'Z', .04, corpo)
+    cab = vazio(nome + ' cabeca', (0, 0, 1.3)); cab.parent = corpo
+    caixa('cranio', (1.7, 1.15, 1.2), (0, 0, .62), casca, .4, cab, 12)
+    cartao('visor', 1.3, .8, .14, (0, -.55, .6), vidro, .3, cab, .05)
+    for lado in (-1, 1):
+        cilindro('orelha', .27, .2, (lado * .9, 0, .62), cor_, 'X', .07, cab)
+    cilindro('mastro', .045, .34, (0, 0, 1.36), casca, 'Z', 0, cab)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=.13, location=(0, 0, 1.58)); b = bpy.context.object; b.parent = cab; b.data.materials.append(ant); bpy.ops.object.shade_smooth()
+    abertos, sorriso = vazio(nome + ' abertos', (0, -.64, .64)), vazio(nome + ' sorriso', (0, -.64, .64)); abertos.parent = sorriso.parent = cab
+    for lado in (-1, 1):
+        cartao('olho', .17, .32, .04, (lado * .28, 0, 0), luz, .08, abertos, .01)
+        tubo('olho feliz', [(lado * .28 + .15 * math.cos(a), 0, .17 * math.sin(a) - .06) for a in [math.pi * i / 16 for i in range(17)]], .042, luz, pai=sorriso)
+    tubo('boca', [(.15 * math.cos(a), -.64, .44 + .1 * math.sin(a)) for a in [math.pi + math.pi * i / 16 for i in range(17)]], .028, luz, pai=cab)
+    bracos = []
+    for lado in (-1, 1):
+        o = vazio(nome + ' ombro', (lado * .72, 0, .9)); o.parent = corpo; bracos.append(o)
+        cilindro('braco', .13, .56, (0, 0, -.28), casca, 'Z', .06, o)
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=.19, location=(0, 0, -.6)); m = bpy.context.object; m.parent = o; m.data.materials.append(cor_); bpy.ops.object.shade_smooth()
+    return dict(raiz=raiz, corpo=corpo, cabeca=cab, bracos=bracos, abertos=abertos, sorriso=sorriso, vaga=vaga, antena=ant)

@@ -320,11 +320,12 @@ test('cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id
 });
 
 test('gera o cadastro de vídeos do app com require local, tempos e quadro parado de cada pausa', async () => {
-  const { files } = renderRtgBatches([], [], [], null, await readRtgAnimations());
+  const animations = await readRtgAnimations();
+  const { files } = renderRtgBatches([], [], [], null, animations);
   const text = files.get('rtgAnimations.ts');
   assert.match(text, /video: require\('\.\.\/\.\.\/\.\.\/\.\.\/assets\/content\/rtg-2026\/animacoes\/mediana-em-fila\.mp4'\)/);
   assert.match(text, /\{ startMs: 2100, endMs: 2733, still: require\('[^']+\/mediana-em-fila-1\.jpg'\) \}/);
-  assert.equal(text.match(/startMs: \d/g).length, 7);
+  assert.equal(text.match(/startMs: \d/g).length, animations.flatMap(({ pauses }) => pauses).length);
   assert.doesNotMatch(text, /uri/, 'o vídeo nunca vem de uma URL remota');
 });
 

@@ -53,5 +53,55 @@
         "still": "radiant-app/assets/content/rtg-2026/animacoes/mediana-em-fila-3.jpg"
       }
     ]
+  },
+  {
+    "id": "aliasing-em-fase",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/aliasing-em-fase.mp4",
+    "sha256Asset": "29cdeb892ddd6bf79d20d33b82b5b967cfe584f883b275aa4f3358e36e69947e",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 9733,
+    "pauses": [
+      {
+        "startMs": 2033,
+        "endMs": 2667,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/aliasing-em-fase-1.jpg"
+      },
+      {
+        "startMs": 5500,
+        "endMs": 6133,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/aliasing-em-fase-2.jpg"
+      },
+      {
+        "startMs": 9100,
+        "endMs": 9733,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/aliasing-em-fase-3.jpg"
+      }
+    ]
+  },
+  {
+    "id": "confirmacao-em-circuito",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/confirmacao-em-circuito.mp4",
+    "sha256Asset": "e1190c2eb2f61e6a7919f18a805bf2f4a7e0416a92af7ffde782cc36d58df7a1",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 9467,
+    "pauses": [
+      {
+        "startMs": 2567,
+        "endMs": 3200,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/confirmacao-em-circuito-1.jpg"
+      },
+      {
+        "startMs": 5367,
+        "endMs": 6000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/confirmacao-em-circuito-2.jpg"
+      },
+      {
+        "startMs": 8833,
+        "endMs": 9467,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/confirmacao-em-circuito-3.jpg"
+      }
+    ]
   }
 ]

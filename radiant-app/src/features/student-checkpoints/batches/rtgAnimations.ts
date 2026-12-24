@@ -24,4 +24,22 @@ export const RTG_ANIMATIONS: Readonly<Record<string, RtgAnimation>> = {
       { startMs: 8967, endMs: 9600, still: require('../../../../assets/content/rtg-2026/animacoes/mediana-em-fila-3.jpg') },
     ],
   },
+  "aliasing-em-fase": {
+    width: 1080, height: 810, durationMs: 9733,
+    video: require('../../../../assets/content/rtg-2026/animacoes/aliasing-em-fase.mp4'),
+    pauses: [
+      { startMs: 2033, endMs: 2667, still: require('../../../../assets/content/rtg-2026/animacoes/aliasing-em-fase-1.jpg') },
+      { startMs: 5500, endMs: 6133, still: require('../../../../assets/content/rtg-2026/animacoes/aliasing-em-fase-2.jpg') },
+      { startMs: 9100, endMs: 9733, still: require('../../../../assets/content/rtg-2026/animacoes/aliasing-em-fase-3.jpg') },
+    ],
+  },
+  "confirmacao-em-circuito": {
+    width: 1080, height: 810, durationMs: 9467,
+    video: require('../../../../assets/content/rtg-2026/animacoes/confirmacao-em-circuito.mp4'),
+    pauses: [
+      { startMs: 2567, endMs: 3200, still: require('../../../../assets/content/rtg-2026/animacoes/confirmacao-em-circuito-1.jpg') },
+      { startMs: 5367, endMs: 6000, still: require('../../../../assets/content/rtg-2026/animacoes/confirmacao-em-circuito-2.jpg') },
+      { startMs: 8833, endMs: 9467, still: require('../../../../assets/content/rtg-2026/animacoes/confirmacao-em-circuito-3.jpg') },
+    ],
+  },
 };
