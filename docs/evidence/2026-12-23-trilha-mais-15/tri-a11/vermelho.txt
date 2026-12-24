@@ -1,0 +1,60 @@
+TRI-A11 — testes novos sobre o código sem correção (Node 20.20.2, jest --runInBand, oito arquivos)
+
+  ● CheckpointScreen flow › estados Medalhão › em espanhol, o que falta concorda com a contagem: ["aula-a"]
+    Expected: "Se abre después de las 2 lecciones. Falta 1."
+    Received: "Se abre después de las 2 lecciones. Faltan 1."
+  ● CheckpointScreen flow › estados Medalhão › bloqueada explica só as aulas necessárias e não abre histórico nem runtime
+    Unable to find an element with text: Abre depois das 2 aulas. Falta 1.
+  ● SubscriptionScreen — T11 seleção e preço real › o equivalente mensal sai no formato do preço da loja: $49.99
+    Expected: "$4.17 al mes"
+    Received: "4,17 US$ al mes"
+  ● SubscriptionScreen — T11 seleção e preço real › o equivalente mensal sai no formato do preço da loja: $1,199.00
+    Expected: "$99.92 al mes"
+    Received: "99,92 MXN al mes"
+  ● SubscriptionScreen — T11 seleção e preço real › o equivalente mensal sai no formato do preço da loja: $ 199.900
+    Expected: "$ 16.658 al mes"
+    Received: "16.658 COP al mes"
+  ● SubscriptionScreen — T11 seleção e preço real › o equivalente mensal sai no formato do preço da loja: ¥5,000
+    Expected: "¥417 al mes"
+    Received: "417 JPY al mes"
+  ● SubscriptionScreen — T11 atualização e espera › atualiza também o equivalente anual quando a moeda da loja muda
+    Unable to find an element with text: €3.00 por mês
+  ● SubscriptionScreen — T11 fix1 rótulo acessível do equivalente mensal › anuncia preço anual e equivalente mensal exatamente uma vez, preservando o mensal
+    Unable to find an element with role: radio, name: Anual, $22.99, por ano, $1.92 por mês
+  ● SubscriptionScreen — Tarefa 10 cartões de plano › com o plano anual, o detalhe mostra o valor por mês calculado do preço do StoreKit
+  ● DecorationsScreen › em espanhol o gênero segue marco, insignia e tarjeta, e não moldura, selo e cartão
+    + Received  + 7
+  ● AnswerFeedbackSheet › respostas que já têm ponto final não emendam em ".;"
+    Unable to find an element with text: Resposta certa: Esperemos a equipe; Já terminamos?; Vou chamar a equipe.
+  ● T07 — fila real › lê título, contagem, itens e Começar nessa ordem, sem antecipar o gabarito
+    Unable to find an element with text: 1 item de Símbolos. Leva cerca de 1 minuto.
+  ● T07 — fila real › estima 1 itens sem alterar a fila
+  ● T07 — fila real › estima 2 itens sem alterar a fila
+    Unable to find an element with text: 2 itens de Símbolos. Leva cerca de 1 minuto.
+  ● T07 — fila real › estima 3 itens sem alterar a fila
+    Unable to find an element with text: 3 itens de Símbolos. Leva cerca de 2 minutos.
+  ● T07 — fila real › em espanhol, a estimativa de 1 item(ns) concorda: Cerca de 1 minuto.
+    Received string:  "1 elemento de Símbolos. Unos 1 minuto."
+  ● T07 — fila real › em espanhol, a estimativa de 3 item(ns) concorda: Cerca de 2 minutos.
+    Received string:  "3 elementos de Símbolos. Unos 2 minutos."
+  ● T07 — fila real › mostra unidades mistas reais sem atribuir origem desconhecida à primeira unidade
+    Unable to find an element with text: 3 itens de diferentes origens. Leva cerca de 2 minutos.
+  ● T07 — fila real › origem desconhecida não inventa medalha nem título de aula
+    Unable to find an element with text: 1 item de origem desconhecida. Leva cerca de 1 minuto.
+  ● T07 — fila real › fonte 1 → 3.1 renova só textos da fila sem reiniciar sessão ou controles
+  ● T07 — fila real › fonte 3.1 → 2.5 renova só textos da fila sem reiniciar sessão ou controles
+  ● famílias da 1.6 no tocador › true-false em pt-BR: o retorno separa o que foi marcado do resultado
+    Unable to find an element with text: Você marcou “Errado”: não é isso
+  ● famílias da 1.6 no tocador › true-false em en-US: o retorno separa o que foi marcado do resultado
+    Unable to find an element with text: You selected “Wrong”: not quite
+  ● famílias da 1.6 no tocador › true-false em es: o retorno separa o que foi marcado do resultado
+    Unable to find an element with text: Marcaste «Incorrecto»: no es así
+  ● ConversationStepRenderer › depois de conferir, cada fala do aluno diz certo ou errado com ícone e texto, e as opções não aceitam toque
+    Unable to find an element with accessibility label: Você: A dose é baixa, certo
+  ● JourneyMedal — acessibilidade › em es, com 1 estrelas, o valor lido é "1 estrella"
+    + Received  + 4
+  ● JourneyMedal — acessibilidade › em es, com 3 estrelas, o valor lido é "3 estrellas"
+  ● JourneyMedal — acessibilidade › em en-US, com 1 estrelas, o valor lido é "1 star"
+  ● JourneyMedal — acessibilidade › em en-US, com 3 estrelas, o valor lido é "3 stars"
+Test Suites: 8 failed, 8 total
+Tests:       29 failed, 226 passed, 255 total

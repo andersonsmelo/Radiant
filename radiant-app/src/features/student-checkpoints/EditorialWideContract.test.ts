@@ -7,7 +7,6 @@ import { buildRtgBatch, categorizeDisplayOrder, clozeBankOrder, labelBankOrder, 
 import { isGroupOrderBiased } from './EditorialWideContract';
 import type { ExplainerPayload, LearningStepV2 } from '../../types/learningActivity';
 import { EXPLAINER_SAMPLE } from '../../test/fixtures/explainerSample';
-import { DIAGRAMS } from '../../ui/diagrams/diagramRegistry';
 import { applyRtgLocaleOverlay, extractRtgUnitOverlay } from './batches/rtgLocaleOverlay';
 
 const source = JSON.parse(readFileSync(resolve(__dirname, '../../../../scripts/content/fixtures/rtg-unit-fixture.json'), 'utf8')) as RtgUnitSource;
@@ -726,7 +725,7 @@ describe('contrato amplo (wide)', () => {
             const old = doc.lessons[0].interactions[1];
             doc.lessons[0].interactions[1] = {
                 id: old.id, type: 'explainer', role: 'practice', help: old.help, sourceIds: old.sourceIds,
-                prompt: sample.prompt, diagramId: sample.diagramId, question: sample.question,
+                prompt: sample.prompt, videoId: sample.videoId, question: sample.question,
                 steps: sample.steps.map(({ caption, description }) => ({ caption, description })),
                 options: sample.options.map(option => ({ label: option.label, correct: option.id === sample.correctOptionId, feedback: option.explanation })),
             };
@@ -757,25 +756,14 @@ describe('contrato amplo (wide)', () => {
             expect(claims['option:rtg-2026:m01:aula-01:i2:a']).toBe('distractor');
         });
 
-        it('recusa chave a mais, diagrama fora do registro e legenda vazia', () => {
+        it('recusa chave a mais, vídeo ausente e legenda vazia', () => {
             expect(issuesWith(payload => { (payload as Record<string, unknown>).video = 'x.mp4'; })).toContain(`unsupported-wide-payload:${ID}`);
-            expect(issuesWith(payload => { payload.diagramId = 'nao-existe'; })).toContain(`unregistered-diagram:${ID}`);
+            expect(issuesWith(payload => { payload.videoId = ''; })).not.toEqual([]);
             expect(issuesWith(payload => { payload.steps[1].caption = ' '; })).toContain(`unsupported-wide-payload:${ID}`);
         });
 
-        it('aplica a régua dos passos: legenda longa e passo sem movimento próprio', () => {
+        it('aplica a régua do texto dos passos', () => {
             expect(issuesWith(payload => { payload.steps[0].caption = 'p '.repeat(21); })).toContain(`wide-explainer-caption-words:${ID}`);
-            // Três passos sobre um diagrama desenhado para quatro: o último move a luz e o quadrado azul juntos.
-            expect(issuesWith(payload => { payload.steps.pop(); })).toContain(`wide-explainer-step-motion:${ID}`);
-            expect(issuesWith(payload => { payload.diagramId = 'colimador-abrindo'; })).toContain(`wide-explainer-diagram-loop:${ID}`);
-        });
-
-        it('recusa texto dentro do diagrama', () => {
-            const layer = DIAGRAMS[sample.diagramId].layers[1];
-            const { svg } = layer;
-            layer.svg = `${svg}<text x="110" y="230">d</text>`;
-            // A própria fábrica, que o gerador chama, recusa o lote.
-            try { expect(explainerCandidate).toThrow(`wide-explainer-diagram-text:${ID}`); } finally { layer.svg = svg; }
         });
 
         it('a sobreposição de idioma troca prompt, pergunta, legendas, descrições e alternativas, e nenhum id', () => {

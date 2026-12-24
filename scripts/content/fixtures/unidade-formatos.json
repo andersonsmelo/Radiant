@@ -1819,23 +1819,23 @@
           "type": "explainer",
           "role": "practice",
           "prompt": "Acompanhe o feixe e veja o que a distância faz com a intensidade.",
-          "diagramId": "inverso-do-quadrado-passos",
+          "videoId": "inverso-do-quadrado",
           "steps": [
             {
-              "caption": "A radiação sai da fonte e se abre. No primeiro plano, ela cobre 1 quadrado.",
-              "description": "O feixe sai da fonte, à esquerda, e chega ao primeiro plano, que é um quadrado só, todo iluminado."
+              "caption": "A radiação sai da fonte em linha reta e se abre pelo caminho.",
+              "description": "O aparelho, à esquerda, solta um feixe laranja que se alarga. Um grupo de pontos claros vai na frente dele."
             },
             {
-              "caption": "No dobro da distância, a mesma radiação cobre 4 quadrados.",
-              "description": "O feixe avança até o segundo plano, duas vezes mais longe, e ilumina 2 fileiras de 2 quadrados."
+              "caption": "A 1 metro, ela cobre 1 quadrado.",
+              "description": "O feixe chega a um painel de um quadrado só, marcado com 1 m e com o número 1. Todos os pontos caem nele."
             },
             {
-              "caption": "No triplo da distância, ela cobre 9 quadrados.",
-              "description": "O feixe avança até o terceiro plano, três vezes mais longe, e ilumina 3 fileiras de 3 quadrados."
+              "caption": "No dobro da distância, a mesma radiação se divide por 4 quadrados.",
+              "description": "A 2 m há um painel com 2 fileiras de 2 quadrados, mais escuros que o primeiro. Acima dele aparece a fração 1/4."
             },
             {
-              "caption": "Um quadrado do mesmo tamanho recebe agora só um nono da radiação.",
-              "description": "O contorno azul marca o quadrado do primeiro plano. No terceiro plano, um quadrado azul igual ocupa 1 dos 9 iluminados."
+              "caption": "No triplo, são 9 quadrados, e cada um recebe um nono.",
+              "description": "A 3 m há um painel com 3 fileiras de 3 quadrados, os mais escuros dos três. Acima dele aparece a fração 1/9."
             }
           ],
           "question": "O ponto de medida passa de 1 m para 4 m da fonte. O que acontece com a intensidade nele?",
@@ -1861,7 +1861,7 @@
               "feedback": "A radiação total é a mesma, mas se espalha por uma área maior, e cada ponto recebe menos."
             }
           ],
-          "help": "Conte os quadrados iluminados em cada plano antes de responder.",
+          "help": "Conte os quadrados iluminados em cada painel antes de responder.",
           "sourceIds": [
             "iaea-ssg46-2018"
           ]

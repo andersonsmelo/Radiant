@@ -1,0 +1,2100 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m15",
+    "code": "M15",
+    "title": "Células, tejidos y funciones del cuerpo",
+    "summary": "Explora las partes de la célula, la división celular, los cuatro tejidos básicos, los niveles de organización y por qué varía la radiosensibilidad entre tejidos, con conceptos generales y sin pronósticos individuales."
+  },
+  "sources": [
+    {
+      "id": "seer-celulas",
+      "title": "Cells (SEER Training Modules, Anatomy and Physiology)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material del gobierno de Estados Unidos; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "seer-estrutura",
+      "title": "Cell structure (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material del gobierno de Estados Unidos; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "seer-funcao",
+      "title": "Cell function (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material del gobierno de Estados Unidos; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "seer-corpo",
+      "title": "Body organization (SEER Training Modules)",
+      "publisher": "National Cancer Institute, SEER",
+      "url": "https://training.seer.cancer.gov/anatomy/body/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material del gobierno de Estados Unidos; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "openstax-organelas",
+      "title": "Anatomy and Physiology 2e, 3.2 The cytoplasm and cellular organelles",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material declarado CC BY-NC-SA 4.0; solo consulta de hechos, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "openstax-ciclo",
+      "title": "Anatomy and Physiology 2e, 3.5 Cell growth and division",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material declarado CC BY-NC-SA 4.0; solo consulta de hechos, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "openstax-tecidos",
+      "title": "Anatomy and Physiology 2e, 4.1 Types of tissues",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material declarado CC BY-NC-SA 4.0; solo consulta de hechos, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "openstax-organizacao",
+      "title": "Anatomy and Physiology 2e, 1.2 Structural organization of the human body",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material declarado CC BY-NC-SA 4.0; solo consulta de hechos, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "bergonie-tribondeau-resumo",
+      "title": "The law of Bergonié and Tribondeau: a nice formula for a first approximation (resumo)",
+      "publisher": "Vogin y Foray, International Journal of Radiation Biology, 2013 (portal de investigación del LIH)",
+      "url": "https://researchportal.lih.lu/en/publications/the-law-of-bergoni%C3%A9-and-tribondeau-a-nice-formula-for-a-first-app/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Resumen de artículo consultado para hechos; redacción propia."
+    },
+    {
+      "id": "cdc-sindrome-aguda",
+      "title": "Acute Radiation Syndrome: Information for Clinicians",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del gobierno de Estados Unidos; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "openstax-pele",
+      "title": "Anatomy and Physiology 2e, 5.1 Layers of the skin",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Material declarado CC BY-NC-SA 4.0; solo consulta de hechos, sin reproducir frases ni figuras."
+    },
+    {
+      "id": "mcbride-schaue-2020",
+      "title": "Radiation-induced tissue damage and response (J Pathol, 2020)",
+      "publisher": "McBride y Schaue, The Journal of Pathology (PMC7216989)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7216989/",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Artículo CC BY 4.0; consultado para hechos, con redacción propia y sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m15-01",
+      "code": "M15.01",
+      "title": "La célula y sus partes",
+      "objective": "Relacionar el núcleo, la membrana plasmática y los orgánulos con sus funciones.",
+      "competency": "Relacionar el núcleo, la membrana y los orgánulos con la función de cada uno.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de microscopía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Mira este portaobjetos. Está lleno de pequeños círculos, cada uno con un punto oscuro adentro."
+          },
+          {
+            "speaker": "caio",
+            "text": "Cada círculo es una célula y el punto es el núcleo. Hay muchas otras piezas trabajando en su interior."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Quién hace qué dentro de una célula? Nombremos sus partes y veamos la función de cada una."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Núcleo, membrana y orgánulos",
+        "body": "La célula es la unidad viva más pequeña capaz de reproducirse. El núcleo almacena el ADN y dirige las actividades celulares. La membrana plasmática separa el interior del exterior y controla lo que atraviesa ese límite. En el citoplasma se encuentran los orgánulos, cada uno con una función específica. Las mitocondrias usan la energía de los nutrientes para producir ATP, los ribosomas fabrican proteínas y los lisosomas digieren material dañado o extraño.",
+        "keyPoints": [
+          "El núcleo almacena el ADN y dirige las actividades de la célula.",
+          "La membrana plasmática controla lo que entra y sale de la célula.",
+          "Cada orgánulo cumple una función específica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad de estructuras y sistemas viste cómo se organiza el cuerpo. ¿Qué descripción corresponde a un sistema de órganos?",
+          "options": [
+            {
+              "label": "Un grupo de células idénticas sin otros componentes",
+              "correct": false,
+              "feedback": "Las células semejantes que trabajan juntas forman un tejido, un nivel menor de organización. Recuerda el orden de los niveles."
+            },
+            {
+              "label": "Un grupo de órganos que cooperan en una función compleja",
+              "correct": true,
+              "feedback": "Exacto. Un sistema reúne órganos que trabajan juntos, como el sistema respiratorio o el digestivo."
+            },
+            {
+              "label": "Una sola célula especializada en contraerse",
+              "correct": false,
+              "feedback": "Una célula es el nivel básico. Un sistema agrupa varias estructuras mayores."
+            },
+            {
+              "label": "Un órgano aislado que actúa de forma independiente",
+              "correct": false,
+              "feedback": "Un sistema se compone de varios órganos que trabajan juntos. Un solo órgano es apenas una parte de ese conjunto."
+            }
+          ],
+          "help": "¿Cuál nivel tiene más componentes: una célula, un órgano o un sistema?",
+          "sourceIds": [
+            "seer-corpo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada estructura celular con su función.",
+          "pairs": [
+            {
+              "left": "Núcleo",
+              "right": "Almacena el ADN y dirige las actividades celulares"
+            },
+            {
+              "left": "Membrana plasmática",
+              "right": "Separa el interior del exterior y controla el paso de sustancias"
+            },
+            {
+              "left": "Mitocondria",
+              "right": "Usa la energía de los nutrientes para producir ATP"
+            },
+            {
+              "left": "Lisosoma",
+              "right": "Digiere material dañado o extraño"
+            }
+          ],
+          "feedbackCorrect": "Cada parte tiene su tarea: control, frontera, energía o digestión.",
+          "feedbackIncorrect": "Piensa en lo que hace cada parte: ¿dirige la célula, controla lo que cruza la frontera, produce ATP o digiere material?",
+          "help": "Empieza por la estructura relacionada con la energía.",
+          "sourceIds": [
+            "seer-estrutura",
+            "openstax-organelas"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Usa el banco de palabras para completar el nombre de cada estructura.",
+          "text": "Usa la energía de los nutrientes para producir ATP: {{1}}. Almacena el ADN: {{2}}.",
+          "answers": [
+            "mitocondria",
+            "núcleo"
+          ],
+          "distractors": [
+            "membrana plasmática",
+            "ribosoma",
+            "lisosoma"
+          ],
+          "feedbackCorrect": "Sí. La mitocondria produce ATP y el núcleo almacena el ADN.",
+          "feedbackIncorrect": "Separa las dos funciones. Una estructura produce ATP y el centro de control celular almacena el ADN.",
+          "help": "Un espacio trata sobre energía; el otro, sobre información genética.",
+          "sourceIds": [
+            "seer-estrutura",
+            "openstax-organelas"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Una célula perdió la capacidad de controlar lo que entra y sale de ella. ¿Qué parte falló?",
+          "options": [
+            {
+              "label": "El núcleo, que almacena el ADN",
+              "correct": false,
+              "feedback": "El núcleo guarda el ADN y dirige la célula. Busca el límite que regula lo que pasa."
+            },
+            {
+              "label": "La mitocondria, que produce ATP",
+              "correct": false,
+              "feedback": "La mitocondria aporta ATP. Piensa en la estructura que forma la frontera celular."
+            },
+            {
+              "label": "El lisosoma, que digiere material",
+              "correct": false,
+              "feedback": "El lisosoma digiere material dañado dentro de la célula. Otra estructura regula entradas y salidas."
+            },
+            {
+              "label": "La membrana plasmática",
+              "correct": true,
+              "feedback": "Sí. Separa el interior del exterior y controla qué sustancias pasan."
+            }
+          ],
+          "help": "Busca la estructura que forma la frontera de la célula.",
+          "sourceIds": [
+            "seer-estrutura"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda compara la célula con una fábrica para un paciente ficticio. Decide si cada afirmación es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "Los ribosomas fabrican proteínas.",
+              "correct": true,
+              "feedback": "Sí. En los ribosomas la célula ensambla las proteínas."
+            },
+            {
+              "text": "El núcleo usa los nutrientes para producir ATP.",
+              "correct": false,
+              "feedback": "Las mitocondrias producen ATP con la energía de los nutrientes. El núcleo almacena el ADN."
+            },
+            {
+              "text": "Los lisosomas digieren material dañado.",
+              "correct": true,
+              "feedback": "Sí. Contienen enzimas que descomponen material dañado o extraño."
+            },
+            {
+              "text": "La membrana plasmática guarda el ADN celular.",
+              "correct": false,
+              "feedback": "El núcleo almacena el ADN. La membrana plasmática forma la frontera de la célula."
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada parte con su función.",
+          "feedbackIncorrect": "Revisa el concepto. Para cada afirmación, pregúntate qué estructura realiza esa tarea.",
+          "help": "Pregúntate qué estructura cumple realmente cada función.",
+          "sourceIds": [
+            "openstax-organelas",
+            "seer-estrutura"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cada parte tiene una función",
+        "body": "Ya puedes nombrar las estructuras que dirigen la célula, controlan su frontera, producen ATP y proteínas, y digieren material.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber qué hace cada parte te da la base para entender los tejidos y la radiación."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué estructura celular usa enzimas para digerir material dañado o extraño?",
+          "options": [
+            {
+              "label": "El núcleo",
+              "correct": false,
+              "feedback": "El núcleo almacena el ADN. Piensa en el orgánulo que digiere material."
+            },
+            {
+              "label": "La mitocondria",
+              "correct": false,
+              "feedback": "La mitocondria produce ATP. Busca el orgánulo que descompone material."
+            },
+            {
+              "label": "El lisosoma",
+              "correct": true,
+              "feedback": "Sí. Contiene enzimas digestivas."
+            },
+            {
+              "label": "El ribosoma",
+              "correct": false,
+              "feedback": "El ribosoma fabrica proteínas."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organelas"
+          ]
+        },
+        {
+          "prompt": "¿Qué estructura celular fabrica proteínas?",
+          "options": [
+            {
+              "label": "El ribosoma",
+              "correct": true,
+              "feedback": "Sí. Allí es donde la célula ensambla las proteínas."
+            },
+            {
+              "label": "La membrana plasmática",
+              "correct": false,
+              "feedback": "Separa el interior del exterior. Busca la estructura que construye proteínas."
+            },
+            {
+              "label": "El lisosoma",
+              "correct": false,
+              "feedback": "Descompone material. Busca la estructura que fabrica proteínas."
+            },
+            {
+              "label": "La mitocondria",
+              "correct": false,
+              "feedback": "Transforma la energía de los nutrientes en ATP."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organelas"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el ADN se almacena en el...",
+          "item": {
+            "prompt": "¿Qué parte de la célula almacena el ADN?",
+            "options": [
+              {
+                "label": "La mitocondria",
+                "correct": false,
+                "feedback": "Produce ATP. Piensa en dónde guarda la célula su información genética."
+              },
+              {
+                "label": "El núcleo",
+                "correct": true,
+                "feedback": "Sí. El ADN se almacena en el núcleo."
+              },
+              {
+                "label": "El lisosoma",
+                "correct": false,
+                "feedback": "Digiere material. Repasa las estructuras vistas en la lección."
+              },
+              {
+                "label": "La membrana plasmática",
+                "correct": false,
+                "feedback": "Forma la frontera externa de la célula."
+              }
+            ],
+            "sourceIds": [
+              "seer-estrutura"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una célula necesita mucha energía para funcionar. ¿Qué orgánulo suministra el ATP?",
+            "options": [
+              {
+                "label": "El ribosoma",
+                "correct": false,
+                "feedback": "Fabrica proteínas. Piensa en el orgánulo que aprovecha la energía de los nutrientes."
+              },
+              {
+                "label": "El núcleo celular",
+                "correct": false,
+                "feedback": "Dirige las actividades celulares. Busca el orgánulo encargado de la energía."
+              },
+              {
+                "label": "El lisosoma",
+                "correct": false,
+                "feedback": "Digiere material. Repasa las estructuras vistas en la lección."
+              },
+              {
+                "label": "La mitocondria",
+                "correct": true,
+                "feedback": "Sí. Usa la energía de los nutrientes para producir ATP."
+              }
+            ],
+            "sourceIds": [
+              "openstax-organelas"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-02",
+      "code": "M15.02",
+      "title": "El ciclo celular y la división",
+      "objective": "Ordenar las fases del ciclo celular e identificar en cuál se copia el ADN.",
+      "competency": "Ordenar las fases del ciclo celular e indicar dónde se copia el ADN.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Aula de clase",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El docente dijo que la célula copia su ADN antes de dividirse. ¿Dónde y cuándo ocurre eso?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Sin esa copia, cada célula hija recibiría solo la mitad de lo que necesita."
+          },
+          {
+            "speaker": "lia",
+            "text": "Cada fase tiene una función. ¿Cuál viene primero y qué logra cada una?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Interfase y mitosis",
+        "body": "El ciclo celular tiene dos partes. Durante la interfase, la célula crece y cumple su trabajo habitual. Sus fases son G1, S y G2, en ese orden. La célula copia su ADN en la fase S. En la mitosis, el núcleo se divide en cuatro etapas: profase, metafase, anafase y telofase. La citocinesis divide el citoplasma y completa la separación en dos células. Las células resultantes son genéticamente idénticas a la célula original. Este proceso sostiene el crecimiento, la reparación y la reposición. Algunas células, como la mayoría de las neuronas, rara vez se dividen.",
+        "keyPoints": [
+          "La interfase incluye G1, S y G2. La célula copia su ADN en la fase S.",
+          "La mitosis pasa por profase, metafase, anafase y telofase.",
+          "La mitosis produce dos células genéticamente idénticas."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda el núcleo de la lección anterior. ¿Qué contiene?",
+          "options": [
+            {
+              "label": "El ADN de la célula",
+              "correct": true,
+              "feedback": "Sí. El núcleo almacena el ADN y dirige las actividades celulares."
+            },
+            {
+              "label": "Energía en forma de ATP",
+              "correct": false,
+              "feedback": "Las mitocondrias aportan el ATP. Piensa en qué función cumple el núcleo."
+            },
+            {
+              "label": "Enzimas que digieren material",
+              "correct": false,
+              "feedback": "Las enzimas digestivas se encuentran en los lisosomas."
+            },
+            {
+              "label": "El límite entre el interior y el exterior",
+              "correct": false,
+              "feedback": "Ese límite lo forma la membrana plasmática."
+            }
+          ],
+          "help": "Recuerda cuál es el centro de control celular.",
+          "sourceIds": [
+            "seer-estrutura"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas del ciclo celular en la secuencia enseñada en esta lección.",
+          "items": [
+            "G1: la célula crece y realiza su trabajo habitual",
+            "S: la célula copia su ADN",
+            "G2: la célula se prepara para dividirse",
+            "Mitosis: el núcleo se divide"
+          ],
+          "feedbackCorrect": "Sí. La célula copia su ADN antes de que el núcleo se divida.",
+          "feedbackIncorrect": "Primero la célula crece, luego copia su ADN y se prepara para dividirse. El núcleo se divide al final.",
+          "help": "La célula copia su ADN antes de dividirse.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide si cada afirmación sobre el ciclo celular y la mitosis es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "La mitosis produce dos células genéticamente idénticas a la original.",
+              "correct": true,
+              "feedback": "Sí. Las células del cuerpo se dividen por mitosis para originar dos células genéticamente idénticas."
+            },
+            {
+              "text": "La célula copia su ADN en la profase, la primera etapa de la mitosis.",
+              "correct": false,
+              "feedback": "La célula copia su ADN antes, durante la fase S de la interfase."
+            },
+            {
+              "text": "La fase S forma parte de la interfase.",
+              "correct": true,
+              "feedback": "Sí. La interfase comprende G1, S y G2, y precede a la mitosis."
+            },
+            {
+              "text": "La mayoría de las neuronas rara vez se dividen.",
+              "correct": true,
+              "feedback": "Sí. Cada tipo celular se divide con una frecuencia distinta."
+            }
+          ],
+          "feedbackCorrect": "Separaste correctamente los eventos de la interfase y de la mitosis.",
+          "feedbackIncorrect": "La célula copia su ADN en la fase S. El núcleo se divide después, en la mitosis.",
+          "help": "¿En qué fase copia la célula su ADN?",
+          "sourceIds": [
+            "openstax-ciclo",
+            "seer-funcao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Una célula acaba de terminar la fase G2. ¿Qué ocurre a continuación?",
+          "options": [
+            {
+              "label": "La fase S",
+              "correct": false,
+              "feedback": "La fase S ocurre antes de G2. Revisa el orden del ciclo."
+            },
+            {
+              "label": "La fase G1",
+              "correct": false,
+              "feedback": "G1 es la primera fase después de que termina la división."
+            },
+            {
+              "label": "La mitosis",
+              "correct": true,
+              "feedback": "Sí. Después de G2, el núcleo se divide en la mitosis."
+            },
+            {
+              "label": "La replicación del ADN",
+              "correct": false,
+              "feedback": "La célula ya copió su ADN durante la fase S."
+            }
+          ],
+          "help": "G2 prepara a la célula para dividirse.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En una herida hay que reponer células de la superficie. ¿Qué debe ocurrir antes de que una de ellas se divida?",
+          "options": [
+            {
+              "label": "Las cromátidas se separan en la anafase",
+              "correct": false,
+              "feedback": "Eso sucede durante la mitosis, después de la replicación del ADN."
+            },
+            {
+              "label": "La célula copia su ADN en la fase S",
+              "correct": true,
+              "feedback": "Sí. La célula debe copiar su ADN para que cada célula hija reciba un juego completo."
+            },
+            {
+              "label": "La interfase termina antes de copiar el ADN",
+              "correct": false,
+              "feedback": "La interfase incluye la fase S, cuando la célula copia su ADN."
+            },
+            {
+              "label": "Se forman dos células en la citocinesis",
+              "correct": false,
+              "feedback": "La citocinesis ocurre al final de la división celular."
+            }
+          ],
+          "help": "Cada célula hija necesita un juego completo de ADN.",
+          "sourceIds": [
+            "openstax-ciclo",
+            "seer-funcao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Copiar y luego dividir",
+        "body": "Ya puedes ordenar las fases del ciclo e identificar la fase S como el momento en que la célula copia su ADN, antes de la mitosis.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Primero copiar, después dividir. Ese orden se mantiene en todo el ciclo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cuál es el resultado cuando una célula del cuerpo se divide por mitosis?",
+          "options": [
+            {
+              "label": "Cuatro células diferentes entre sí",
+              "correct": false,
+              "feedback": "La mitosis produce dos células genéticamente idénticas a la célula original."
+            },
+            {
+              "label": "Dos células genéticamente idénticas a la original",
+              "correct": true,
+              "feedback": "Sí. La mitosis origina dos células idénticas para el crecimiento, la reparación y la reposición."
+            },
+            {
+              "label": "Una célula con el doble de ADN",
+              "correct": false,
+              "feedback": "El ADN se duplica en la fase S y luego la mitosis reparte las copias."
+            },
+            {
+              "label": "Dos células con la mitad de los orgánulos habituales",
+              "correct": false,
+              "feedback": "Las células hijas son genéticamente idénticas a la célula original."
+            }
+          ],
+          "sourceIds": [
+            "seer-funcao"
+          ]
+        },
+        {
+          "prompt": "¿Cuál de estas células rara vez se divide?",
+          "options": [
+            {
+              "label": "Las células del revestimiento intestinal",
+              "correct": false,
+              "feedback": "El cuerpo las repone con mucha frecuencia."
+            },
+            {
+              "label": "Las células de la capa basal de la piel",
+              "correct": false,
+              "feedback": "Se dividen continuamente para reponer las células de la superficie cutánea."
+            },
+            {
+              "label": "Las células de un tejido en reparación",
+              "correct": false,
+              "feedback": "La reparación de un tejido requiere división celular."
+            },
+            {
+              "label": "La mayoría de las neuronas",
+              "correct": true,
+              "feedback": "Sí. La mayoría de las neuronas rara vez se dividen o nunca lo hacen."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ciclo",
+            "openstax-pele"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la célula copia su ADN en la...",
+          "item": {
+            "prompt": "¿En qué fase copia la célula su ADN?",
+            "options": [
+              {
+                "label": "En la profase",
+                "correct": false,
+                "feedback": "La profase es una etapa de la mitosis, cuando el ADN ya fue copiado."
+              },
+              {
+                "label": "En la anafase",
+                "correct": false,
+                "feedback": "En la anafase se separan las cromátidas; las copias ya existían."
+              },
+              {
+                "label": "En la fase S",
+                "correct": true,
+                "feedback": "Sí. La S viene de síntesis, la fase en que la célula copia su ADN."
+              },
+              {
+                "label": "En la citocinesis",
+                "correct": false,
+                "feedback": "La citocinesis divide el citoplasma."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ciclo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Qué hace una célula durante la fase G1?",
+            "options": [
+              {
+                "label": "Crece y realiza su trabajo habitual",
+                "correct": true,
+                "feedback": "Sí. G1 es una fase de crecimiento y actividad normal."
+              },
+              {
+                "label": "Divide su núcleo en dos partes",
+                "correct": false,
+                "feedback": "Eso sucede más adelante, durante la mitosis."
+              },
+              {
+                "label": "Copia todo su ADN",
+                "correct": false,
+                "feedback": "La replicación del ADN ocurre después, en la fase S."
+              },
+              {
+                "label": "Separa las cromátidas hermanas",
+                "correct": false,
+                "feedback": "Eso ocurre durante la anafase de la mitosis."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ciclo"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-03",
+      "code": "M15.03",
+      "title": "Los cuatro tipos de tejido",
+      "objective": "Clasificar ejemplos como tejido epitelial, conjuntivo, muscular o nervioso.",
+      "competency": "Clasificar ejemplos en los tejidos epitelial, conjuntivo, muscular y nervioso.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de histología",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Este portaobjetos parece una mezcla de todo. ¿Cómo distingo la piel, el hueso y el músculo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Fíjate en la función que cumplen las células juntas. Un tejido es un grupo de células que colaboran en una tarea."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Hay cuatro tipos básicos de tejido. Veamos qué hace cada uno y dónde lo encontramos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Los cuatro tipos básicos de tejido",
+        "body": "El tejido epitelial cubre superficies, reviste cavidades y forma glándulas. Son ejemplos la epidermis y el revestimiento intestinal. El tejido conjuntivo une, sostiene y protege estructuras, como el hueso, el tendón y la grasa. El tejido muscular se contrae para producir movimiento y presenta tres tipos: esquelético, liso y cardíaco. El tejido nervioso transmite impulsos electroquímicos y forma gran parte del encéfalo, la médula espinal y los nervios. Fíjate en la función celular: cubrir, unir, contraerse o transmitir señales.",
+        "keyPoints": [
+          "El tejido epitelial cubre superficies y reviste cavidades.",
+          "El tejido conjuntivo une y sostiene estructuras.",
+          "El tejido muscular se contrae; el nervioso transmite impulsos."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Aprendiste que la célula copia su ADN en una fase concreta. ¿Cuál es?",
+          "options": [
+            {
+              "label": "La fase S de la interfase",
+              "correct": true,
+              "feedback": "Sí. La S viene de síntesis, el momento en que la célula copia su ADN."
+            },
+            {
+              "label": "La anafase de la mitosis",
+              "correct": false,
+              "feedback": "En la anafase se separan las cromátidas; las copias ya están hechas."
+            },
+            {
+              "label": "G1, la fase de crecimiento",
+              "correct": false,
+              "feedback": "En G1 la célula crece y cumple su trabajo normal."
+            },
+            {
+              "label": "La citocinesis, al final de la división",
+              "correct": false,
+              "feedback": "La citocinesis divide el citoplasma."
+            }
+          ],
+          "help": "Piensa en la fase cuyo nombre proviene de síntesis.",
+          "sourceIds": [
+            "openstax-ciclo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada estructura según su tipo de tejido.",
+          "categories": [
+            "Epitelial",
+            "Conjuntivo",
+            "Muscular"
+          ],
+          "items": [
+            {
+              "label": "Epidermis de la piel",
+              "category": "Epitelial"
+            },
+            {
+              "label": "Revestimiento del intestino delgado",
+              "category": "Epitelial"
+            },
+            {
+              "label": "Hueso",
+              "category": "Conjuntivo"
+            },
+            {
+              "label": "Tendón",
+              "category": "Conjuntivo"
+            },
+            {
+              "label": "Capa contráctil del corazón",
+              "category": "Muscular"
+            },
+            {
+              "label": "Bíceps del brazo",
+              "category": "Muscular"
+            }
+          ],
+          "feedbackCorrect": "Clasificaste las estructuras por su función: cubrir y revestir, unir y sostener, o contraerse.",
+          "feedbackIncorrect": "Pregúntate qué hace cada estructura: ¿cubre o reviste, une y sostiene, o se contrae?",
+          "help": "Piensa en la función de cada estructura: cubrir, sostener o contraerse.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada tipo de tejido con su función principal.",
+          "pairs": [
+            {
+              "left": "Epitelial",
+              "right": "Cubre superficies, reviste cavidades y forma glándulas"
+            },
+            {
+              "left": "Conjuntivo",
+              "right": "Une, sostiene y protege otras partes"
+            },
+            {
+              "left": "Muscular",
+              "right": "Se contrae para producir movimiento"
+            },
+            {
+              "left": "Nervioso",
+              "right": "Transmite impulsos entre regiones del cuerpo"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada tipo de tejido con su función.",
+          "feedbackIncorrect": "Recuerda las cuatro funciones: cubrir, unir, contraerse y transmitir señales.",
+          "help": "Empieza por el tejido que transmite impulsos.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "¿Qué tipo de tejido se encuentra en el encéfalo, la médula espinal y los nervios?",
+          "options": [
+            {
+              "label": "Tejido epitelial",
+              "correct": false,
+              "feedback": "El tejido epitelial cubre y reviste. Piensa en el tejido que conduce impulsos."
+            },
+            {
+              "label": "Tejido conjuntivo",
+              "correct": false,
+              "feedback": "El tejido conjuntivo une y sostiene estructuras."
+            },
+            {
+              "label": "Tejido muscular",
+              "correct": false,
+              "feedback": "El tejido muscular se contrae. Piensa en la función que comparten el encéfalo, la médula espinal y los nervios."
+            },
+            {
+              "label": "Tejido nervioso",
+              "correct": true,
+              "feedback": "Sí. El tejido nervioso conduce impulsos entre distintas regiones del cuerpo."
+            }
+          ],
+          "help": "¿Qué tejido transmite impulsos electroquímicos?",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda etiquetó varios tejidos en un atlas de imagen. Decide si cada etiqueta es correcta.",
+          "statements": [
+            {
+              "text": "Un tendón que une el músculo al hueso es tejido muscular.",
+              "correct": false,
+              "feedback": "El tendón une el músculo al hueso, pero es tejido conjuntivo porque une y sostiene estructuras."
+            },
+            {
+              "text": "El revestimiento intestinal es tejido epitelial.",
+              "correct": true,
+              "feedback": "Sí. El tejido epitelial reviste cavidades, incluido el interior del intestino."
+            },
+            {
+              "text": "El encéfalo está formado por tejido epitelial.",
+              "correct": false,
+              "feedback": "El encéfalo contiene tejido nervioso. El tejido epitelial cubre superficies y reviste cavidades."
+            },
+            {
+              "text": "La médula espinal contiene tejido nervioso.",
+              "correct": true,
+              "feedback": "Sí. El tejido nervioso del encéfalo, la médula espinal y los nervios transmite impulsos."
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada estructura con la función de su tejido. Estructuras vecinas pueden pertenecer a tejidos distintos.",
+          "feedbackIncorrect": "Pregúntate qué hace cada estructura: ¿cubre, une, se contrae o transmite señales? Estar junto a un músculo no convierte a un tendón en tejido muscular.",
+          "help": "Fíjate en qué función cumple cada ejemplo.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cuatro tejidos, cuatro funciones",
+        "body": "Ya puedes identificar el tipo de tejido de una estructura a partir de la función que cumple.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando miras una imagen, te sirve saber qué tejidos forman los órganos que ves. Todo empieza aquí."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un tejido reviste el interior de un órgano hueco y forma glándulas. ¿De qué tejido se trata?",
+          "options": [
+            {
+              "label": "Tejido epitelial",
+              "correct": true,
+              "feedback": "Sí. El tejido epitelial cubre, reviste y forma glándulas."
+            },
+            {
+              "label": "Tejido conjuntivo",
+              "correct": false,
+              "feedback": "El tejido conjuntivo une y sostiene estructuras."
+            },
+            {
+              "label": "Tejido muscular",
+              "correct": false,
+              "feedback": "El tejido muscular se contrae. Repasa las cuatro funciones."
+            },
+            {
+              "label": "Tejido nervioso",
+              "correct": false,
+              "feedback": "El tejido nervioso conduce impulsos."
+            }
+          ],
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "prompt": "¿A qué tipo de tejido pertenece la grasa que acolcha partes del cuerpo?",
+          "options": [
+            {
+              "label": "Tejido epitelial",
+              "correct": false,
+              "feedback": "Este tejido cubre y reviste superficies."
+            },
+            {
+              "label": "Tejido nervioso",
+              "correct": false,
+              "feedback": "Este tejido conduce impulsos. Repasa las cuatro funciones."
+            },
+            {
+              "label": "Tejido conjuntivo",
+              "correct": true,
+              "feedback": "Sí. La grasa es tejido conjuntivo, igual que el hueso y el tendón."
+            },
+            {
+              "label": "Tejido muscular",
+              "correct": false,
+              "feedback": "Este tejido se contrae para producir movimiento, y la grasa no se contrae."
+            }
+          ],
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el tejido que se contrae para producir movimiento es el...",
+          "item": {
+            "prompt": "¿Qué tejido se contrae para producir movimiento?",
+            "options": [
+              {
+                "label": "Tejido epitelial",
+                "correct": false,
+                "feedback": "Cubre y reviste estructuras. Repasa las cuatro funciones."
+              },
+              {
+                "label": "Tejido conjuntivo",
+                "correct": false,
+                "feedback": "Une y sostiene estructuras. Repasa las cuatro funciones."
+              },
+              {
+                "label": "Tejido nervioso",
+                "correct": false,
+                "feedback": "Transmite impulsos. Piensa en el tejido que se contrae."
+              },
+              {
+                "label": "Tejido muscular",
+                "correct": true,
+                "feedback": "Sí. El tejido muscular responde a señales y se contrae."
+              }
+            ],
+            "sourceIds": [
+              "openstax-tecidos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un tendón une el músculo al hueso y brinda soporte. ¿A qué tipo de tejido pertenece?",
+            "options": [
+              {
+                "label": "Tejido muscular",
+                "correct": false,
+                "feedback": "Aunque se une al músculo, un tendón conecta y sostiene estructuras."
+              },
+              {
+                "label": "Tejido conjuntivo",
+                "correct": true,
+                "feedback": "Sí. El tendón es un ejemplo de tejido conjuntivo."
+              },
+              {
+                "label": "Tejido epitelial",
+                "correct": false,
+                "feedback": "El tejido epitelial cubre y reviste superficies."
+              },
+              {
+                "label": "Tejido nervioso",
+                "correct": false,
+                "feedback": "El tejido nervioso conduce impulsos."
+              }
+            ],
+            "sourceIds": [
+              "openstax-tecidos"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-04",
+      "code": "M15.04",
+      "title": "De la célula al sistema de órganos",
+      "objective": "Situar órganos y sistemas en el nivel correcto de organización corporal y asociar cada sistema a su función.",
+      "competency": "Situar órganos y sistemas en la organización del cuerpo y asociar cada sistema a su función.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Aula de anatomía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿El estómago es un órgano o un sistema? ¿Y el sistema digestivo completo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Están en niveles distintos. El estómago es una pieza; el sistema reúne las demás piezas que trabajan con él."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Empecemos por una célula, subamos hasta el organismo entero y veamos qué hace cada sistema."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Niveles de organización y sistemas",
+        "body": "Las células forman tejidos, los tejidos forman órganos y los órganos trabajan juntos en sistemas de órganos. Todos los sistemas juntos constituyen el organismo. Cada sistema cumple una función. El sistema cardiovascular lleva oxígeno y nutrientes a los tejidos. El sistema respiratorio incorpora oxígeno a la sangre y elimina dióxido de carbono. El sistema digestivo procesa los alimentos. El sistema urinario regula el agua y elimina desechos de la sangre. El sistema esquelético sostiene el cuerpo. El sistema nervioso detecta y procesa información.",
+        "keyPoints": [
+          "Los niveles son célula, tejido, órgano, sistema de órganos y organismo.",
+          "Los tejidos forman un órgano; los órganos cooperan en un sistema.",
+          "Cada sistema de órganos cumple una función específica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "¿Qué tejido de la lección anterior une, sostiene y protege otras estructuras?",
+          "options": [
+            {
+              "label": "Tejido conjuntivo",
+              "correct": true,
+              "feedback": "Sí. El hueso, el tendón y la grasa son ejemplos de tejido conjuntivo."
+            },
+            {
+              "label": "Tejido epitelial",
+              "correct": false,
+              "feedback": "El tejido epitelial cubre y reviste superficies."
+            },
+            {
+              "label": "Tejido muscular",
+              "correct": false,
+              "feedback": "El tejido muscular se contrae. Recuerda la función de unir y sostener."
+            },
+            {
+              "label": "Tejido nervioso",
+              "correct": false,
+              "feedback": "El tejido nervioso transmite impulsos."
+            }
+          ],
+          "help": "Piensa en el hueso, el tendón y la grasa.",
+          "sourceIds": [
+            "openstax-tecidos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los niveles de organización del cuerpo de menor a mayor.",
+          "items": [
+            "Célula",
+            "Tejido",
+            "Órgano",
+            "Sistema de órganos",
+            "Organismo"
+          ],
+          "feedbackCorrect": "Sí. Cada nivel agrupa elementos del nivel anterior.",
+          "feedbackIncorrect": "Las células forman tejidos, los tejidos forman órganos, los órganos cooperan en sistemas y todos los sistemas forman el organismo.",
+          "help": "Cada nivel reúne varios componentes del nivel justo inferior.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada sistema de órganos con su función.",
+          "pairs": [
+            {
+              "left": "Cardiovascular",
+              "right": "Lleva oxígeno y nutrientes a los tejidos"
+            },
+            {
+              "left": "Respiratorio",
+              "right": "Incorpora oxígeno a la sangre y elimina dióxido de carbono"
+            },
+            {
+              "left": "Digestivo",
+              "right": "Procesa los alimentos para que el cuerpo los aproveche"
+            },
+            {
+              "left": "Urinario",
+              "right": "Regula el agua y elimina desechos de la sangre"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada sistema con su función.",
+          "feedbackIncorrect": "Piensa en la tarea de cada sistema: transporte, intercambio de gases, digestión o filtración de la sangre.",
+          "help": "Empieza por el sistema que procesa los alimentos.",
+          "sourceIds": [
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las afirmaciones verdaderas sobre la organización del cuerpo.",
+          "options": [
+            {
+              "label": "Un órgano está formado por un solo tipo de tejido",
+              "correct": false,
+              "feedback": "Un órgano contiene varios tipos de tejido."
+            },
+            {
+              "label": "Un órgano reúne tejidos con una función compartida",
+              "correct": true,
+              "feedback": "Sí. Los distintos tejidos que forman un órgano trabajan juntos para cumplir una tarea."
+            },
+            {
+              "label": "Un sistema reúne órganos que trabajan en conjunto",
+              "correct": true,
+              "feedback": "Sí. Los órganos de un sistema cooperan para realizar una función compleja."
+            },
+            {
+              "label": "Un sistema es un nivel menor que una célula",
+              "correct": false,
+              "feedback": "Un sistema es un nivel mayor, formado por varios órganos."
+            },
+            {
+              "label": "Un tejido es un conjunto de células semejantes",
+              "correct": true,
+              "feedback": "Sí. Muchas células semejantes se organizan juntas para formar un tejido."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste las tres afirmaciones verdaderas y dejaste fuera las dos falsas.",
+          "feedbackIncorrect": "Repasa la escala: célula, tejido, órgano, sistema de órganos. Cada nivel combina partes del nivel anterior y un órgano reúne más de un tejido.",
+          "help": "Fíjate en qué se agrupa para formar cada nivel.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Los pulmones y las vías respiratorias trabajan juntos para llevar oxígeno a la sangre. ¿Qué nivel de organización forman?",
+          "options": [
+            {
+              "label": "Un sistema de órganos",
+              "correct": true,
+              "feedback": "Sí. Varios órganos que cooperan forman un sistema de órganos, en este caso el sistema respiratorio."
+            },
+            {
+              "label": "Un tejido",
+              "correct": false,
+              "feedback": "Un tejido es un grupo de células semejantes; es un nivel mucho menor."
+            },
+            {
+              "label": "Una célula",
+              "correct": false,
+              "feedback": "La célula es el nivel más básico."
+            },
+            {
+              "label": "Un único órgano aislado",
+              "correct": false,
+              "feedback": "Este conjunto incluye varios órganos que cooperan entre sí."
+            }
+          ],
+          "help": "Observa que hay varios órganos trabajando hacia una misma función.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cómo se organiza el cuerpo",
+        "body": "Ya puedes ubicar una estructura en el nivel correcto y asociar cada sistema de órganos con su función.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando ves un órgano en una imagen, puedes identificar a qué sistema pertenece."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué nivel de organización sigue inmediatamente después del tejido?",
+          "options": [
+            {
+              "label": "La célula",
+              "correct": false,
+              "feedback": "La célula está antes del tejido."
+            },
+            {
+              "label": "El sistema de órganos",
+              "correct": false,
+              "feedback": "El sistema de órganos viene después del órgano."
+            },
+            {
+              "label": "El organismo",
+              "correct": false,
+              "feedback": "El organismo es el último nivel."
+            },
+            {
+              "label": "El órgano",
+              "correct": true,
+              "feedback": "Sí. Un órgano está compuesto por varios tejidos."
+            }
+          ],
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "prompt": "¿Qué sistema detecta y procesa información sensorial y activa respuestas en el cuerpo?",
+          "options": [
+            {
+              "label": "El sistema digestivo",
+              "correct": false,
+              "feedback": "El sistema digestivo procesa los alimentos. Repasa las funciones de los demás sistemas."
+            },
+            {
+              "label": "El sistema nervioso",
+              "correct": true,
+              "feedback": "Sí. Esa es una función del sistema nervioso."
+            },
+            {
+              "label": "El sistema urinario",
+              "correct": false,
+              "feedback": "El sistema urinario regula el agua y elimina desechos de la sangre."
+            },
+            {
+              "label": "El sistema esquelético",
+              "correct": false,
+              "feedback": "El sistema esquelético sostiene el cuerpo. Recuerda qué sistema procesa información."
+            }
+          ],
+          "sourceIds": [
+            "openstax-organizacao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un conjunto de órganos que trabajan juntos forma un...",
+          "item": {
+            "prompt": "¿Cómo se llama un conjunto de órganos que cooperan para cumplir una función?",
+            "options": [
+              {
+                "label": "Tejido",
+                "correct": false,
+                "feedback": "Un tejido es un grupo de células semejantes."
+              },
+              {
+                "label": "Célula",
+                "correct": false,
+                "feedback": "La célula es el nivel más básico."
+              },
+              {
+                "label": "Sistema de órganos",
+                "correct": true,
+                "feedback": "Sí. Un sistema de órganos reúne órganos que cooperan entre sí."
+              },
+              {
+                "label": "Orgánulo celular",
+                "correct": false,
+                "feedback": "Un orgánulo es una parte dentro de una célula."
+              }
+            ],
+            "sourceIds": [
+              "seer-corpo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Qué sistema lleva oxígeno y nutrientes a los tejidos?",
+            "options": [
+              {
+                "label": "El sistema cardiovascular",
+                "correct": true,
+                "feedback": "Sí. Esa es una función del sistema cardiovascular."
+              },
+              {
+                "label": "El sistema urinario",
+                "correct": false,
+                "feedback": "El sistema urinario regula el agua y elimina desechos."
+              },
+              {
+                "label": "El sistema digestivo",
+                "correct": false,
+                "feedback": "El sistema digestivo procesa los alimentos. Repasa las funciones de los demás sistemas."
+              },
+              {
+                "label": "El sistema esquelético",
+                "correct": false,
+                "feedback": "El sistema esquelético sostiene el cuerpo. Repasa qué sistema transporta oxígeno y nutrientes."
+              }
+            ],
+            "sourceIds": [
+              "openstax-organizacao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-05",
+      "code": "M15.05",
+      "title": "Por qué los tejidos responden de forma distinta",
+      "objective": "Hoy aprenderás a explicar por qué las células que se dividen con frecuencia tienden a ser más sensibles a la radiación.",
+      "competency": "Explicar, a nivel conceptual, por qué las células que se dividen con frecuencia son más sensibles a la radiación.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si todos los tejidos están hechos de células, ¿por qué la radiación no los afecta a todos por igual?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. ¿Qué acabas de aprender sobre lo que cambia de un tejido a otro?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Recuerda la lección del ciclo celular. Unas células se dividen mucho más seguido que otras."
+          }
+        ]
+      },
+      "concept": {
+        "title": "División celular y radiosensibilidad",
+        "body": "En 1906, Bergonié y Tribondeau relacionaron la radiosensibilidad de un tejido con la frecuencia de división de sus células: cuanto más se dividen, más sensible tiende a ser el tejido. Esta regla se considera desde hace tiempo una primera aproximación con muchas excepciones. Las dosis altas pueden afectar la médula ósea y el revestimiento intestinal, que renuevan células sin pausa. La causa principal es la pérdida de las células madre inmaduras encargadas de esa reposición. La sensibilidad también varía mucho entre personas. La regla describe tendencias generales y no predice la respuesta individual.",
+        "keyPoints": [
+          "Las células que se dividen con mayor frecuencia tienden a ser más sensibles.",
+          "La regla es una primera aproximación con excepciones.",
+          "Describe tendencias de los tejidos y no predice el caso de una persona."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior viste que un sistema reúne varios órganos. ¿Qué compone un órgano?",
+          "options": [
+            {
+              "label": "Varios tejidos que trabajan juntos",
+              "correct": true,
+              "feedback": "Exacto. Un órgano está formado por varios tejidos."
+            },
+            {
+              "label": "Varias células de un solo tipo",
+              "correct": false,
+              "feedback": "Las células semejantes forman un tejido, un nivel por debajo del órgano."
+            },
+            {
+              "label": "Varios sistemas del cuerpo",
+              "correct": false,
+              "feedback": "Los sistemas están formados por órganos."
+            },
+            {
+              "label": "Solo varios orgánulos",
+              "correct": false,
+              "feedback": "Los orgánulos están dentro de una célula."
+            }
+          ],
+          "help": "Un órgano está en el nivel entre tejido y sistema.",
+          "sourceIds": [
+            "seer-corpo",
+            "openstax-organizacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "prediction",
+          "context": "Duda dibuja dos tejidos hipotéticos en la pizarra. El tejido A repone células de forma constante, como el revestimiento intestinal. El tejido B tiene células que rara vez se dividen, como la mayoría de las neuronas.",
+          "prompt": "Según la regla de Bergonié y Tribondeau, ¿qué tejido tiende a ser más sensible a la radiación?",
+          "options": [
+            {
+              "label": "El que tiene células que rara vez se dividen",
+              "correct": false,
+              "feedback": "La regla indica lo contrario: las células que rara vez se dividen tienden a ser menos sensibles."
+            },
+            {
+              "label": "El que repone células de forma constante",
+              "correct": true,
+              "feedback": "Exacto. Según la regla, mayor división celular tiende a implicar mayor sensibilidad."
+            },
+            {
+              "label": "Ambos tienen la misma sensibilidad",
+              "correct": false,
+              "feedback": "La regla vincula la sensibilidad con la división celular, por lo que ambos tejidos tienden a diferir."
+            },
+            {
+              "label": "Ninguno es sensible a la radiación",
+              "correct": false,
+              "feedback": "La regla compara tendencias de sensibilidad entre tejidos; ambos pueden ser sensibles."
+            }
+          ],
+          "help": "La regla vincula la sensibilidad con la frecuencia de división celular.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "openstax-ciclo",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las características que indican mayor sensibilidad según la regla.",
+          "options": [
+            {
+              "label": "Rara vez se divide, como la mayoría de las neuronas",
+              "correct": false,
+              "feedback": "Una división menos frecuente tiende a asociarse con menor sensibilidad."
+            },
+            {
+              "label": "Tiene muchas células en división",
+              "correct": true,
+              "feedback": "Exacto. La regla vincula la sensibilidad con la división celular."
+            },
+            {
+              "label": "Se renueva rápido, como el revestimiento intestinal",
+              "correct": true,
+              "feedback": "Exacto. Las dosis altas pueden afectar tejidos que renuevan sus células con rapidez."
+            },
+            {
+              "label": "Tiene pocas células en división y baja reposición",
+              "correct": false,
+              "feedback": "Poca división y baja reposición apuntan a una menor sensibilidad."
+            },
+            {
+              "label": "Depende de células madre inmaduras para renovarse",
+              "correct": true,
+              "feedback": "Exacto. La pérdida de células madre inmaduras es la causa principal de esos efectos con dosis altas."
+            }
+          ],
+          "feedbackCorrect": "Identificaste las tres características: división celular, renovación rápida y dependencia de células madre.",
+          "feedbackIncorrect": "Repasa el concepto. Busca la división frecuente y la renovación celular rápida.",
+          "help": "Busca señales de división y reposición frecuentes.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide si cada afirmación sobre la sensibilidad de los tejidos es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "La regla de Bergonié y Tribondeau vincula sensibilidad y división celular.",
+              "correct": true,
+              "feedback": "Verdadero. La regla de 1906 relaciona la sensibilidad con la proliferación celular."
+            },
+            {
+              "text": "La regla mide la sensibilidad exacta de cada tejido en toda situación.",
+              "correct": false,
+              "feedback": "Falso. La regla se considera una primera aproximación con numerosas excepciones."
+            },
+            {
+              "text": "Las dosis altas pueden afectar células madre en la médula ósea.",
+              "correct": true,
+              "feedback": "Verdadero. Las células madre de la médula ósea están entre las que mueren ante dosis altas."
+            },
+            {
+              "text": "La sensibilidad es idéntica en todas las personas ante una misma dosis.",
+              "correct": false,
+              "feedback": "Falso. La sensibilidad varía mucho entre personas, y los niños son especialmente sensibles."
+            }
+          ],
+          "feedbackCorrect": "Reconociste que la regla describe una tendencia general.",
+          "feedbackIncorrect": "Repasa el concepto. La regla es una primera aproximación y la sensibilidad varía entre personas.",
+          "help": "La regla expresa una tendencia sin dar una cifra exacta.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda",
+            "mcbride-schaue-2020"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En la capa basal de la piel las células se dividen para reponer la superficie. Según la regla, ¿esta capa tiende a ser más o menos sensible que un tejido que rara vez se divide?",
+          "options": [
+            {
+              "label": "Más sensible porque sus células se dividen",
+              "correct": true,
+              "feedback": "Exacto. Las células se dividen en la capa basal y la regla relaciona la división con la sensibilidad."
+            },
+            {
+              "label": "Menos sensible porque la piel es una superficie",
+              "correct": false,
+              "feedback": "El factor relevante aquí es la división celular; estar en la superficie no define la sensibilidad."
+            },
+            {
+              "label": "Igual de sensible porque todos los tejidos responden igual",
+              "correct": false,
+              "feedback": "Los tejidos responden de manera distinta y la regla describe esa diferencia."
+            },
+            {
+              "label": "Sin relación con la frecuencia con que se dividen",
+              "correct": false,
+              "feedback": "La regla vincula directamente la sensibilidad con la frecuencia de división celular."
+            }
+          ],
+          "help": "Piensa en cuántas células se dividen en la capa basal.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "openstax-pele"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Una tendencia con excepciones",
+        "body": "Ya puedes explicar por qué los tejidos con división celular frecuente tienden a ser más sensibles, sin predecir cómo responderá una persona en particular.",
+        "line": {
+          "speaker": "lia",
+          "text": "Esto te prepara para estudiar efectos biológicos: conceptos generales, no pronósticos individuales."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Según la regla, ¿qué tejido tiende a ser más sensible?",
+          "options": [
+            {
+              "label": "El que tiene células que casi nunca se dividen",
+              "correct": false,
+              "feedback": "La división celular poco frecuente apunta a menor sensibilidad."
+            },
+            {
+              "label": "El que tiene muchas células en división",
+              "correct": true,
+              "feedback": "Exacto. Una división celular más frecuente tiende a significar mayor sensibilidad."
+            },
+            {
+              "label": "El que está compuesto solo por células muy grandes",
+              "correct": false,
+              "feedback": "La regla no toma en cuenta el tamaño de las células."
+            },
+            {
+              "label": "El que se ubica a mayor profundidad en el cuerpo",
+              "correct": false,
+              "feedback": "La regla no toma en cuenta la profundidad."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "prompt": "¿Cómo debe interpretarse la regla de Bergonié y Tribondeau?",
+          "options": [
+            {
+              "label": "Como medida exacta de la radiosensibilidad de cada tejido",
+              "correct": false,
+              "feedback": "Describe una tendencia sin ofrecer un valor exacto."
+            },
+            {
+              "label": "Como prueba de que todas las personas responden igual",
+              "correct": false,
+              "feedback": "La regla describe diferencias entre tejidos."
+            },
+            {
+              "label": "Como pronóstico de lo que ocurrirá en una persona",
+              "correct": false,
+              "feedback": "La regla describe tejidos en general sin predecir la respuesta individual."
+            },
+            {
+              "label": "Como una primera aproximación con excepciones",
+              "correct": true,
+              "feedback": "Exacto. La literatura la trata como una primera aproximación con numerosas excepciones."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "mcbride-schaue-2020"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: según la regla de Bergonié y Tribondeau, la sensibilidad se vincula con la...",
+          "item": {
+            "prompt": "Según la regla de Bergonié y Tribondeau, ¿con qué se relaciona la sensibilidad de un tejido?",
+            "options": [
+              {
+                "label": "El color de sus células",
+                "correct": false,
+                "feedback": "La regla no considera el color. Repasa el concepto."
+              },
+              {
+                "label": "El nombre del órgano al que pertenece",
+                "correct": false,
+                "feedback": "El nombre del órgano no determina la sensibilidad."
+              },
+              {
+                "label": "Cuántas horas duerme la persona",
+                "correct": false,
+                "feedback": "El sueño queda fuera del alcance de esta regla."
+              },
+              {
+                "label": "La frecuencia con que se dividen sus células",
+                "correct": true,
+                "feedback": "Exacto. La regla relaciona la sensibilidad con la división celular."
+              }
+            ],
+            "sourceIds": [
+              "bergonie-tribondeau-resumo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El revestimiento intestinal renueva sus células de manera constante. ¿Qué sugiere la regla?",
+            "options": [
+              {
+                "label": "Tiende a ser menos sensible que las neuronas.",
+                "correct": false,
+                "feedback": "La regla apunta en la dirección contraria."
+              },
+              {
+                "label": "Su renovación celular no se relaciona con la radiosensibilidad.",
+                "correct": false,
+                "feedback": "La regla vincula justamente la división celular con la sensibilidad."
+              },
+              {
+                "label": "Tiende a ser más sensible.",
+                "correct": true,
+                "feedback": "Exacto. La renovación celular rápida señala mayor sensibilidad."
+              },
+              {
+                "label": "Su sensibilidad es exactamente igual a la del hueso.",
+                "correct": false,
+                "feedback": "La regla describe una tendencia de diferencia entre distintos tejidos."
+              }
+            ],
+            "sourceIds": [
+              "bergonie-tribondeau-resumo",
+              "cdc-sindrome-aguda"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m15-06",
+      "code": "M15.06",
+      "title": "De la biología a la protección radiológica",
+      "objective": "Hoy conectarás la sensibilidad de los tejidos con tu papel como estudiante: explicar el concepto general y pedir apoyo al equipo.",
+      "competency": "Conectar la sensibilidad de los tejidos con las medidas de protección que aplica el profesional de imagen.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de espera simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Traje a mi nieto de 6 años para su examen. He oído que los niños son más sensibles. ¿Es verdad?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Entiendo la idea general, pero no sé qué puedo decirle sobre el caso de él."
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. ¿Qué puedes explicar y qué debes derivar al equipo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De los conceptos a la práctica",
+        "body": "La radiosensibilidad varía entre tejidos y entre personas, y los niños y lactantes son especialmente sensibles. Puedes explicar ese concepto general. El equipo responsable del examen evalúa el riesgo individual, decide si continuar o posponer el estudio y responde dudas sobre posibles efectos. Sigue el protocolo de protección radiológica del servicio. Si surge información nueva, como un posible embarazo, o tienes dudas sobre un caso, detente, describe lo que observaste y pide apoyo al equipo.",
+        "keyPoints": [
+          "Explica el concepto general sin hacer pronósticos individuales.",
+          "Sigue el protocolo de protección radiológica del servicio.",
+          "Si surge información nueva o tienes dudas, detente y consulta al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿con qué vinculó la regla la sensibilidad de un tejido?",
+          "options": [
+            {
+              "label": "Con la frecuencia de división celular",
+              "correct": true,
+              "feedback": "Exacto. Una división celular más frecuente tiende a implicar mayor sensibilidad."
+            },
+            {
+              "label": "Con el tamaño de sus células",
+              "correct": false,
+              "feedback": "La regla no toma en cuenta el tamaño celular."
+            },
+            {
+              "label": "Con su color visto al microscopio",
+              "correct": false,
+              "feedback": "La regla no considera el color. Repasa el concepto."
+            },
+            {
+              "label": "Con su profundidad dentro del cuerpo",
+              "correct": false,
+              "feedback": "La regla no considera la profundidad."
+            }
+          ],
+          "help": "Recuerda la relación con el ciclo celular.",
+          "sourceIds": [
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada punto según lo que un estudiante puede explicar y lo que corresponde al equipo.",
+          "categories": [
+            "Puedo explicarlo",
+            "Consultar al equipo"
+          ],
+          "items": [
+            {
+              "label": "Los tejidos difieren en su sensibilidad.",
+              "category": "Puedo explicarlo"
+            },
+            {
+              "label": "Los niños y lactantes son especialmente sensibles.",
+              "category": "Puedo explicarlo"
+            },
+            {
+              "label": "El riesgo individual de este paciente",
+              "category": "Consultar al equipo"
+            },
+            {
+              "label": "Si conviene realizar o posponer el examen",
+              "category": "Consultar al equipo"
+            },
+            {
+              "label": "Si este paciente presentará algún efecto",
+              "category": "Consultar al equipo"
+            }
+          ],
+          "feedbackCorrect": "Puedes explicar el concepto general. El equipo atiende los casos individuales.",
+          "feedbackIncorrect": "Pregúntate de qué trata cada punto: ¿es un concepto general, un pronóstico o una decisión sobre un paciente concreto?",
+          "help": "¿Se trata de un concepto general o de un paciente específico?",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la Sra. Marta trae a su nieto Pedrito, de 6 años, para un examen y pregunta: \"¿La radiación le hará daño?\".",
+          "prompt": "¿Cómo le respondes a la Sra. Marta?",
+          "options": [
+            {
+              "label": "Garantizar que el examen no implica ningún riesgo para su nieto.",
+              "correct": false,
+              "feedback": "Un estudiante no puede garantizar la ausencia total de riesgo."
+            },
+            {
+              "label": "Decirle que tendrá algún efecto dentro de unos años.",
+              "correct": false,
+              "feedback": "Predecir un efecto para una persona concreta está fuera de tu papel."
+            },
+            {
+              "label": "Explicar el concepto general y derivar la consulta al equipo.",
+              "correct": true,
+              "feedback": "Exacto. Explicas el concepto general y dejas el caso individual en manos del equipo."
+            },
+            {
+              "label": "Cambiar el examen del niño por tu cuenta para protegerlo.",
+              "correct": false,
+              "feedback": "Cambiar el examen es una decisión del equipo."
+            }
+          ],
+          "help": "Puedes explicar el concepto general; el equipo responde sobre un paciente concreto.",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Decide si cada afirmación sobre el papel del estudiante es verdadera o falsa.",
+          "statements": [
+            {
+              "text": "El estudiante debe predecir los efectos de la radiación en un paciente concreto.",
+              "correct": false,
+              "feedback": "Falso. Los pronósticos individuales corresponden al equipo."
+            },
+            {
+              "text": "Explicar que la sensibilidad varía entre personas forma parte de tu papel.",
+              "correct": true,
+              "feedback": "Verdadero. La variación entre personas es un concepto general que puedes explicar."
+            },
+            {
+              "text": "Si tienes dudas sobre un caso, pide apoyo al equipo.",
+              "correct": true,
+              "feedback": "Verdadero. En la simulación, describe lo que observaste y solicita ayuda al equipo."
+            },
+            {
+              "text": "La mejor manera de tranquilizar a alguien es asegurar que no pasará nada.",
+              "correct": false,
+              "feedback": "Falso. Nadie puede prometer que no habrá ningún efecto."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste explicar un concepto de predecir una respuesta individual.",
+          "feedbackIncorrect": "Repasa el concepto. Puedes explicar principios generales; el equipo maneja decisiones y pronósticos sobre casos concretos.",
+          "help": "¿Explica un principio general o hace una promesa sobre una persona?",
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una simulación supervisada, justo antes de la exposición, una paciente ficticia, la Sra. Rita, dice: \"Creo que podría estar embarazada\".",
+          "prompt": "¿Cómo debes actuar ahora?",
+          "options": [
+            {
+              "label": "Detenerte, informar lo que dijo y pedir apoyo al equipo.",
+              "correct": true,
+              "feedback": "Exacto. Comunica la información nueva al equipo para que siga el protocolo del servicio."
+            },
+            {
+              "label": "Continuar el examen y registrar el dato después.",
+              "correct": false,
+              "feedback": "Continuar impide que el equipo reciba esa información a tiempo."
+            },
+            {
+              "label": "Decidir por tu cuenta si el examen debe realizarse.",
+              "correct": false,
+              "feedback": "Decidir si se realiza el examen queda fuera del papel del estudiante."
+            },
+            {
+              "label": "Tranquilizarla diciendo que no pasa nada y continuar.",
+              "correct": false,
+              "feedback": "Tranquilizar a la paciente sin consultar al equipo deja sin resolver la duda."
+            }
+          ],
+          "help": "Una información nueva sobre la paciente cambia la situación.",
+          "sourceIds": [
+            "cdc-sindrome-aguda"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explicar el concepto e involucrar al equipo",
+        "body": "Ya puedes explicar la sensibilidad a la radiación en términos generales y llevar al equipo las dudas sobre pacientes individuales.",
+        "line": {
+          "speaker": "lia",
+          "text": "Así aplicas lo que aprendiste de biología en una práctica segura."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué debes hacer cuando no puedes responder una pregunta sobre el caso concreto de un paciente?",
+          "options": [
+            {
+              "label": "Estimar el riesgo individual según los tejidos expuestos.",
+              "correct": false,
+              "feedback": "Estimar el riesgo de una persona específica es hacer un pronóstico individual."
+            },
+            {
+              "label": "Explicar el concepto general y consultar al equipo.",
+              "correct": true,
+              "feedback": "Exacto. El equipo atiende los casos individuales."
+            },
+            {
+              "label": "Decir que no existe ningún riesgo para el paciente.",
+              "correct": false,
+              "feedback": "Nadie puede hacer esa promesa."
+            },
+            {
+              "label": "Cambiar el examen por tu cuenta.",
+              "correct": false,
+              "feedback": "Cambiar el examen está fuera del papel del estudiante."
+            }
+          ],
+          "sourceIds": [
+            "cdc-sindrome-aguda",
+            "bergonie-tribondeau-resumo"
+          ]
+        },
+        {
+          "prompt": "¿Cuál afirmación es un concepto general que un estudiante puede explicar?",
+          "options": [
+            {
+              "label": "La sensibilidad varía entre los distintos tejidos.",
+              "correct": true,
+              "feedback": "Exacto. Es un concepto general sobre tejidos que no predice qué le ocurrirá a nadie."
+            },
+            {
+              "label": "Este paciente tendrá efectos en el intestino.",
+              "correct": false,
+              "feedback": "Eso predice lo que ocurrirá en un paciente concreto."
+            },
+            {
+              "label": "El riesgo para este niño es bajo.",
+              "correct": false,
+              "feedback": "Eso es un pronóstico sobre una persona específica."
+            },
+            {
+              "label": "Este examen debe cancelarse.",
+              "correct": false,
+              "feedback": "Cancelar un examen es una decisión del equipo."
+            }
+          ],
+          "sourceIds": [
+            "bergonie-tribondeau-resumo",
+            "cdc-sindrome-aguda"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si alguien pregunta por su caso concreto, explico el concepto general y...",
+          "item": {
+            "prompt": "Alguien pregunta si su examen le causará algún efecto. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Predecir qué efecto tendrá el examen en esta persona.",
+                "correct": false,
+                "feedback": "Eso es un pronóstico individual."
+              },
+              {
+                "label": "Prometer que no habrá ningún efecto en su caso.",
+                "correct": false,
+                "feedback": "Nadie puede dar esa garantía."
+              },
+              {
+                "label": "Explicar el concepto general y consultar al equipo.",
+                "correct": true,
+                "feedback": "Exacto. Derivas el caso individual al equipo."
+              },
+              {
+                "label": "Cambiar el examen por tu cuenta para protegerla.",
+                "correct": false,
+                "feedback": "Eso queda fuera del papel del estudiante."
+              }
+            ],
+            "sourceIds": [
+              "cdc-sindrome-aguda",
+              "bergonie-tribondeau-resumo"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la simulación, un paciente cuenta que se hizo una radiografía ayer y pregunta si puede hacerse el examen hoy. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Decirle que sí porque fue un solo examen.",
+                "correct": false,
+                "feedback": "El equipo decide si corresponde realizar el examen."
+              },
+              {
+                "label": "Decirle que debe esperar algunos días.",
+                "correct": false,
+                "feedback": "El equipo también decide si posponer el examen. Repasa el concepto."
+              },
+              {
+                "label": "Anotarlo y avisar al equipo al final del turno.",
+                "correct": false,
+                "feedback": "El equipo necesita esa información antes de continuar con el examen."
+              },
+              {
+                "label": "Detenerte, informar lo que dijo y pedir apoyo.",
+                "correct": true,
+                "feedback": "Exacto. Informa al equipo sobre cualquier dato nuevo antes de seguir."
+              }
+            ],
+            "sourceIds": [
+              "cdc-sindrome-aguda"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

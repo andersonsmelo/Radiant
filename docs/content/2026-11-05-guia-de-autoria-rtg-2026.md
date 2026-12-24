@@ -783,19 +783,27 @@ uma pergunta que aparece no último passo.
 muda depois. **Não use** para figura parada nem para relação que o aluno pode explorar
 sozinho (aí é `parameter-lab`).
 
-Verificador: `diagramId` do registro; de 3 a 6 `steps`, cada um com `caption` (até 20
-palavras, aparece na tela) e `description` (até 40 palavras, é o que o leitor de tela
-ouve; não pode repetir a legenda); `question` e `options` na régua da múltipla escolha
-(4 alternativas, uma certa, retorno próprio em cada uma). Não tem `feedbackCorrect` nem
-`feedbackIncorrect`: o retorno é o da alternativa. Do diagrama ele exige: nenhum texto
-nem imagem dentro, nenhum laço, e **exatamente uma camada em movimento por passo**. Os
-passos dividem o relógio do diagrama em partes iguais, então o número de passos é o
-número de movimentos para o qual o diagrama foi desenhado.
+Verificador: `videoId` do cadastro `content-manifest/rtg-2026/animacoes.json`; de 3 a 6
+`steps`, **um por pausa do vídeo**, cada um com `caption` (até 20 palavras, aparece na
+tela) e `description` (até 40 palavras, é o que o leitor de tela ouve; não pode repetir a
+legenda); `question` e `options` na régua da múltipla escolha (4 alternativas, uma certa,
+retorno próprio em cada uma). Não tem `feedbackCorrect` nem `feedbackIncorrect`: o retorno
+é o da alternativa.
 
-**Cuidado do autor.** Com "reduzir movimento" cada passo é o quadro final dele, parado:
-a legenda precisa fazer sentido assim. A pergunta pede que o aluno use a ideia num caso
-que a animação não mostrou; perguntar o que o último passo acabou de dizer não avalia.
-Diagrama novo é pedido à faixa do app; escreva o que se move em cada passo.
+O vídeo é mudo e não tem palavras em nenhum idioma; algarismos e unidades podem. Ele é
+renderizado no Blender, com uma pausa parada no fim de cada passo. O gerador confere os
+arquivos: vídeo de até 800 KiB e um quadro parado, de até 150 KiB, por pausa. **No
+iPhone** cada passo toca do fim da pausa anterior até a pausa dele e para, com "Repetir";
+voltar não toca. **No Android**, em 2026-12-24, cada passo é só o quadro parado, porque o
+vídeo não foi testado lá
+([retorno da TRI-A6](../handoff/trilha-mais-15/TRI-A6-retorno.md)).
+
+**Cuidado do autor.** Com "reduzir movimento" cada passo é só o quadro parado da pausa,
+no iPhone também: a legenda precisa fazer sentido assim. Escreva a descrição olhando
+esse quadro, e não o roteiro. A pergunta pede que o aluno use a ideia num caso que a
+animação não mostrou; perguntar o que o último passo acabou de dizer não avalia. Vídeo novo
+é pedido à faixa das cenas (`scripts/content/animacoes/README.md`); escreva o que se move
+em cada passo.
 
 ```json
 {
@@ -803,18 +811,18 @@ Diagrama novo é pedido à faixa do app; escreva o que se move em cada passo.
   "type": "explainer",
   "role": "practice",
   "prompt": "Acompanhe o feixe e veja o que a distância faz com a intensidade.",
-  "diagramId": "inverso-do-quadrado-passos",
+  "videoId": "inverso-do-quadrado",
   "steps": [
     {
-      "caption": "A radiação sai da fonte e se abre. No primeiro plano, ela cobre 1 quadrado.",
-      "description": "O feixe sai da fonte, à esquerda, e chega ao primeiro plano, que é um quadrado só, todo iluminado."
+      "caption": "A radiação sai da fonte em linha reta e se abre pelo caminho.",
+      "description": "O aparelho, à esquerda, solta um feixe laranja que se alarga. Um grupo de pontos claros vai na frente dele."
     }
   ],
   "question": "O ponto de medida passa de 1 m para 4 m da fonte. O que acontece com a intensidade nele?",
   "options": [
     { "label": "Cai a 1/16", "correct": true, "feedback": "Quatro vezes mais longe, a mesma radiação cobre 4 × 4 = 16 quadrados." }
   ],
-  "help": "Conte os quadrados iluminados em cada plano antes de responder.",
+  "help": "Conte os quadrados iluminados em cada painel antes de responder.",
   "sourceIds": ["iaea-ssg46-2018"]
 }
 ```
