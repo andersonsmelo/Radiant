@@ -1,0 +1,2386 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m34",
+    "code": "M34",
+    "title": "Sampling and loss of detail",
+    "summary": "Follow line patterns from sampling to zoom and identify lost detail."
+  },
+  "sources": [
+    {
+      "id": "physics",
+      "title": "Diagnostic Radiology Physics, chapters 4 and 7",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "qc",
+      "title": "Handbook of Basic Quality Control Tests for Diagnostic Radiology",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/PUB2021_web.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m34-01",
+      "code": "M34.01",
+      "title": "Between two points",
+      "objective": "Today you will learn to convert grid spacing to samples per mm.",
+      "competency": "Convert grid spacing to samples per mm.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Do twice as many points need twice the spacing?"
+          },
+          {
+            "speaker": "lia",
+            "text": "I’ll draw a dot at each detector center."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Between two points",
+        "body": "Imagine a ruler across the monitor lines. Pitch is the distance between consecutive centers. Sampling frequency is one divided by pitch in mm. For example, 0.25 mm gives four samples per mm. A segment including both end centers has one more point than intervals.",
+        "keyPoints": [
+          "Pitch is the distance between consecutive centers.",
+          "A segment including both end centers has one more point than intervals."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "How many quarter millimeters make one millimeter?",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The test pattern has a pitch of 0.25 mm. How many gaps fit along 3 mm of the ruler?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Four intervals cover just the first millimeter."
+            },
+            {
+              "label": "13",
+              "correct": false,
+              "feedback": "Thirteen includes the starting center, which is not a step."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight steps reach 2 mm with one millimeter still to go."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Each millimeter takes four steps and there are three millimeters."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "There is a mark before the first jump.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda logged more centers than gaps. How can you check the ruler with her?",
+          "feedbackCorrect": "Counting the origin explains the extra mark.",
+          "feedbackIncorrect": "A gap needs both a start and an end point.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Do I count the first center?",
+              "options": [
+                {
+                  "label": "Count only the far end of each gap.",
+                  "reply": "If I mark only the endpoints, I lose the starting point.",
+                  "correct": false
+                },
+                {
+                  "label": "Include both ends.",
+                  "reply": "I’ll put a dot at zero too.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "If my grid advances 1/5 mm at a time, how many samples are there per mm?",
+              "options": [
+                {
+                  "label": "5",
+                  "reply": "Five steps of 1/5 mm fill the first ruler division.",
+                  "correct": true
+                },
+                {
+                  "label": "16",
+                  "reply": "Add the starting center to the 15 interval ends.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate the rate per mm from the full segment count.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Lia included both ends of a 3 mm span at 1/7 mm pitch. Which counts match the measurements?",
+          "feedbackCorrect": "The grid has 21 divisions bounded by 22 centers.",
+          "feedbackIncorrect": "Multiply density by length before including the origin.",
+          "pairs": [
+            {
+              "left": "Intervals in 3 mm",
+              "right": "21"
+            },
+            {
+              "left": "Samples per mm",
+              "right": "7"
+            },
+            {
+              "left": "Centers including both ends",
+              "right": "22"
+            },
+            {
+              "left": "Intervals in 2 mm",
+              "right": "14"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Eight steps reach the first full millimeter.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Caio marked 0 through 3 mm inclusive every 1/8 mm. Which entries describe his grid?",
+          "feedbackCorrect": "The last mark lies three sets of eight steps beyond zero.",
+          "feedbackIncorrect": "For a rate per mm use spacing rather than the total marks.",
+          "statements": [
+            {
+              "text": "Intervals in 3 mm = 8.",
+              "correct": false,
+              "feedback": "Eight steps cover just the first third of the path."
+            },
+            {
+              "text": "Samples per mm = 8.",
+              "correct": true,
+              "feedback": "The reciprocal of one eighth gives eight samples per mm."
+            },
+            {
+              "text": "Centers including both ends = 25.",
+              "correct": true,
+              "feedback": "Positions run from index zero through index 24 inclusive."
+            },
+            {
+              "text": "Intervals in 2 mm = 24.",
+              "correct": false,
+              "feedback": "The third millimeter adds eight gaps to the 16 in two."
+            },
+            {
+              "text": "Samples per mm = 25.",
+              "correct": false,
+              "feedback": "Twenty-five counts the entire scale including endpoints."
+            },
+            {
+              "text": "Intervals in 3 mm = 24.",
+              "correct": true,
+              "feedback": "Dividing 3 mm by 1/8 mm yields 24 jumps."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "The widest spacing collects fewer points per mm.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The bench offers four pitches in mm. How would you rank the grids by increasing sampling density?",
+          "feedbackCorrect": "Samples per mm in ascending order · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "Sorting the fractions from low to high reverses the answer. The smallest pitch allows the most samples per mm.",
+          "items": [
+            "1/4",
+            "1/6",
+            "1/9",
+            "1/12"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Between two points",
+        "body": "On the next detector sheet, read pitch in mm and take its reciprocal. When counting centers across a closed segment, include both ends."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Center spacing on the spare detector is 1/7 mm. How many samples per mm does that represent?",
+          "options": [
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "The 22 centers include both ends of a 3 mm span."
+            },
+            {
+              "label": "7",
+              "correct": true,
+              "feedback": "Seven steps of one seventh cover exactly 1 mm."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "In 14 steps you cover 2 mm, twice the reference length."
+            },
+            {
+              "label": "21",
+              "correct": false,
+              "feedback": "Reaching 21 extends the count across 3 mm."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "A 3 mm scan starts and ends on centers at a pitch of 1/9 mm. How many centers were read?",
+          "options": [
+            {
+              "label": "18",
+              "correct": false,
+              "feedback": "Eighteen steps leave 1 mm unscanned."
+            },
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Nine gives the linear density before accounting for length."
+            },
+            {
+              "label": "28",
+              "correct": true,
+              "feedback": "Add the starting center to the 27 landing points."
+            },
+            {
+              "label": "27",
+              "correct": false,
+              "feedback": "The 27 steps between centers omit the zero mark."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Draw the starting mark before counting the gaps in each millimeter.",
+          "item": {
+            "prompt": "Draw 13 gaps per mm on the 3 mm scale. Including zero, how many marks will there be?",
+            "options": [
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "Marking only arrivals skips the first of 40 marks."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Thirteen describes the divisions in a single millimeter."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Two millimeters contain 26 gaps but the scale continues."
+              },
+              {
+                "label": "40",
+                "correct": true,
+                "feedback": "Three sets of 13 steps plus the origin give 40 marks."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The lab switched to a pitch of 1/6 mm. How many steps take the sensor from 0 to 2 mm?",
+            "options": [
+              {
+                "label": "12",
+                "correct": true,
+                "feedback": "Six steps per millimeter complete the path in 12."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Eighteen steps overshoot the target by 1 mm."
+              },
+              {
+                "label": "19",
+                "correct": false,
+                "feedback": "Nineteen counts marks from 0 to 3 mm rather than steps to 2 mm."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Six takes the sensor only halfway along the path."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-02",
+      "code": "M34.02",
+      "title": "One complete cycle",
+      "objective": "Today you will learn to count line pairs per mm in a periodic pattern.",
+      "competency": "Count line pairs per mm in a periodic pattern.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does one light stripe alone make a cycle?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Trace from one light band to the next with your pencil."
+          }
+        ]
+      },
+      "concept": {
+        "title": "One complete cycle",
+        "body": "Cross the monitor stripes at right angles. One light stripe and one dark stripe form a cycle. Divide complete cycles by length in mm for spatial frequency. Each pair of neighboring stripes shares a transition. Ignore the outer edges of the pattern.",
+        "keyPoints": [
+          "One light stripe and one dark stripe form a cycle.",
+          "Ignore the outer edges of the pattern."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Two neighboring stripes share one boundary.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The monitor shows 16 alternating stripes in 2 mm. How many tone changes do you cross inside the pattern?",
+          "options": [
+            {
+              "label": "15",
+              "correct": true,
+              "feedback": "Entering the first stripe is not a switch between neighbors. That leaves 15 transitions."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Sixteen includes crossing an outside edge."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight counts complete pairs instead of changes in tone."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Four is the rate per mm after dividing eight pairs by two."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Follow one light band to the start of the next light band.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda marked each target transition as a cycle. What did she miss?",
+          "feedbackCorrect": "You followed the path from light to dark and back to light.",
+          "feedbackIncorrect": "A single transition still leaves the tone reversed.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Is each edge a pair?",
+              "options": [
+                {
+                  "label": "Pair light with dark.",
+                  "reply": "I’ll mark each pair with my pencil.",
+                  "correct": true
+                },
+                {
+                  "label": "Count each tone change as one cycle.",
+                  "reply": "Two tone changes bring me back to the starting phase.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "I counted 20 alternating stripes in 2 mm. How many pairs per mm should I enter?",
+              "options": [
+                {
+                  "label": "10",
+                  "reply": "Pairing the stripes gives 10 complete cycles.",
+                  "correct": false
+                },
+                {
+                  "label": "5",
+                  "reply": "Twenty bands give ten pairs in 2 mm, or five per mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "A full pair spans two stripe widths.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The target has 28 equal alternating stripes over 2 mm. Which count matches each description?",
+          "feedbackCorrect": "The same scale holds 14 cycles and 27 interior boundaries.",
+          "feedbackIncorrect": "After pairing, check whether the sheet asks for a total or a rate.",
+          "pairs": [
+            {
+              "left": "Internal transitions",
+              "right": "27"
+            },
+            {
+              "left": "Line pairs per mm",
+              "right": "7"
+            },
+            {
+              "left": "Cycles over the entire segment",
+              "right": "14"
+            },
+            {
+              "left": "Individual stripes",
+              "right": "28"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Zoom leaves the physical target length unchanged.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "At magnification Caio sees 32 alternating stripes in the original 2 mm. Which conclusions hold?",
+          "feedbackCorrect": "Magnification preserves the physical target count.",
+          "feedbackIncorrect": "Trace across the stripes at right angles, excluding the frame.",
+          "statements": [
+            {
+              "text": "Internal transitions = 31.",
+              "correct": true,
+              "feedback": "The first stripe needs 31 more to complete the pattern."
+            },
+            {
+              "text": "Line pairs per mm = 8.",
+              "correct": true,
+              "feedback": "Half of the 16 cycles fits in each millimeter."
+            },
+            {
+              "text": "Cycles over the entire segment = 32.",
+              "correct": false,
+              "feedback": "Counting each color as a cycle doubles the true total."
+            },
+            {
+              "text": "Individual stripes = 31.",
+              "correct": false,
+              "feedback": "There is one more stripe than internal boundaries."
+            },
+            {
+              "text": "Cycles over the entire segment = 16.",
+              "correct": true,
+              "feedback": "Sixteen pairs account for all 32 stripes."
+            },
+            {
+              "text": "Internal transitions = 8.",
+              "correct": false,
+              "feedback": "The rate of eight pairs per mm does not count individual edges."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "All targets occupy the same ruler length.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Labels give the number of alternating bands in 2 mm. In what order would you test targets from lowest to highest spatial frequency?",
+          "feedbackCorrect": "Line pairs per mm in ascending order · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "If you counted individual bands, halve the count to form pairs and halve it again to go from 2 mm to 1 mm.",
+          "items": [
+            "16",
+            "24",
+            "36",
+            "48"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "One complete cycle",
+        "body": "On a line pattern, count light and dark pairs first. Divide by length only when you need frequency per mm."
+      },
+      "checkpoint": [
+        {
+          "prompt": "A fine target packs 48 alternating light and dark stripes into 2 mm. How many line pairs per mm does it provide?",
+          "options": [
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "You still need to pair light with dark and divide by length."
+            },
+            {
+              "label": "47",
+              "correct": false,
+              "feedback": "Subtracting one counts internal edges rather than cycles per mm."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "The 24 complete pairs span 2 mm with twelve in each."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Twenty-four pairs cover the entire two-millimeter span."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "A pattern photo shows 32 alternating stripes. How many complete cycles appear in the whole crop?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight pairs per mm still need to be counted across both millimeters."
+            },
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "Each stripe represents just half a cycle."
+            },
+            {
+              "label": "31",
+              "correct": false,
+              "feedback": "The 31 transitions include changes in both directions."
+            },
+            {
+              "label": "16",
+              "correct": true,
+              "feedback": "Sixteen light stripes pair with sixteen dark ones to complete the cycles."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Make one tick for each complete pair of stripes.",
+          "item": {
+            "prompt": "At the bench you paired 52 stripes, one light and one dark per pair. How many cycles did you form?",
+            "options": [
+              {
+                "label": "26",
+                "correct": true,
+                "feedback": "Each pair uses two of the 52 available stripes."
+              },
+              {
+                "label": "51",
+                "correct": false,
+                "feedback": "Fifty-one counts boundaries between consecutive stripes."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Dividing again by two converts the total into a rate per mm."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "The 52 elements are still counted as individual stripes."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A new target is rated at 6 pairs per mm. How many individual bands span 2 mm?",
+            "options": [
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Twelve pairs still need to be split into stripes."
+              },
+              {
+                "label": "24",
+                "correct": true,
+                "feedback": "Each of the twelve cycles supplies two stripes."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Six is the pair density over just one millimeter."
+              },
+              {
+                "label": "23",
+                "correct": false,
+                "feedback": "The last stripe counts even without a further transition."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-03",
+      "code": "M34.03",
+      "title": "Near the limit",
+      "objective": "Today you will learn to calculate the Nyquist limit and recognize phase effects.",
+      "competency": "Calculate the Nyquist limit and recognize phase effects.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Do two points per cycle guarantee visible stripes?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Try sliding the ruler slightly to the right."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Near the limit",
+        "body": "The Nyquist limit is half the sampling frequency. A sinusoid exactly at this limit can vanish if every sample lands on a mean crossing. Moving the grid changes the observed phase. Keep signal frequency below the limit and consider system response when representing the pattern.",
+        "keyPoints": [
+          "A sinusoid exactly at this limit can vanish if every sample lands on a mean crossing.",
+          "Keep signal frequency below the limit and consider system response when representing the pattern."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Halve the two-millimeter span.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Lab grid A has 16 equal gaps in 2 mm. What is its sampling rate per mm?",
+          "options": [
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Twelve would be the limit on a grid three times denser, not A’s rate."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "Spreading the 16 gaps over 2 mm gives eight per mm."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Tripling before answering changes the reference grid."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Halving the rate takes you straight to Nyquist."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Picture all samples landing on the midline.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda’s sine wave vanished at the Nyquist limit. How could grid placement explain it?",
+          "feedbackCorrect": "The shift changes observed height without changing pitch.",
+          "feedbackIncorrect": "At midline crossings the wave looks flat.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "At the limit, does phase matter?",
+              "options": [
+                {
+                  "label": "No, two samples always reveal the oscillation.",
+                  "reply": "I could end up sampling only mean crossings.",
+                  "correct": false
+                },
+                {
+                  "label": "Yes, it can hide the signal.",
+                  "reply": "I’ll shift the grid without changing frequency.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "My grid A collects 10 samples per mm. Where is the limit in cycles per mm?",
+              "options": [
+                {
+                  "label": "5",
+                  "reply": "With ten samples, five cycles per mm is right at the limit.",
+                  "correct": true
+                },
+                {
+                  "label": "15",
+                  "reply": "On B, half of 30 gives the limit of 15 cycles per mm.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Write each grid’s rate followed by half that rate.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "A takes 14 samples per mm and B takes three times as many. Which rates and limits go with each grid?",
+          "feedbackCorrect": "Tripling the points also tripled the limit.",
+          "feedbackIncorrect": "Separate samples and cycles into two columns.",
+          "pairs": [
+            {
+              "left": "Samples per mm on A",
+              "right": "14"
+            },
+            {
+              "left": "Nyquist of A in cycles per mm",
+              "right": "7"
+            },
+            {
+              "left": "Nyquist of B in cycles per mm",
+              "right": "21"
+            },
+            {
+              "left": "Samples per mm on B",
+              "right": "42"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Changing phase leaves the calculated limit unchanged.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "In quality control A records 16 points per mm and B triples that density. Which entries would you approve?",
+          "feedbackCorrect": "Both grids retain two samples per cycle at the limit.",
+          "feedbackIncorrect": "Each grid’s limit comes from its own rate.",
+          "statements": [
+            {
+              "text": "Samples per mm on A = 16.",
+              "correct": true,
+              "feedback": "The starting grid supplies 16 readings per millimeter."
+            },
+            {
+              "text": "Nyquist of A in cycles per mm = 24.",
+              "correct": false,
+              "feedback": "The limit of 24 belongs to B after the switch."
+            },
+            {
+              "text": "Nyquist of B in cycles per mm = 48.",
+              "correct": false,
+              "feedback": "Sampling 48 points gives a limit of just 24 cycles per mm."
+            },
+            {
+              "text": "Samples per mm on B = 48.",
+              "correct": true,
+              "feedback": "A’s 16 samples become 48 on grid B."
+            },
+            {
+              "text": "Nyquist of A in cycles per mm = 8.",
+              "correct": true,
+              "feedback": "A reaches its limit at eight cycles per millimeter."
+            },
+            {
+              "text": "Samples per mm on A = 8.",
+              "correct": false,
+              "feedback": "Eight counts limiting cycles rather than samples on A."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "The same fraction of the rate applies to every card.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The cards for A list samples per mm. How would you rank them by Nyquist limit, lowest first?",
+          "feedbackCorrect": "Nyquist of A in cycles per mm in ascending order · 4 < 6 < 9 < 12.",
+          "feedbackIncorrect": "The first point changes phase but not the order of the limits. The highest sampling rate gives the highest limit.",
+          "items": [
+            "A = 8",
+            "A = 12",
+            "A = 18",
+            "A = 24"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Near the limit",
+        "body": "Nyquist gives a numerical reference. Right at the limit, shifting the grid can change what appears even with the same target."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Detector A reads 16 samples per mm. At how many cycles per mm does it reach Nyquist?",
+          "options": [
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "Twenty-four would be the limit after tripling density."
+            },
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "Forty-eight describes points on a denser grid."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "The detector takes 16 samples but a cycle at the limit spans two steps."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "Half of 16 gives eight cycles per mm at the limit."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "New grid B triples A’s 14 samples per mm. What is B’s limit in cycles per mm?",
+          "options": [
+            {
+              "label": "21",
+              "correct": true,
+              "feedback": "B takes 42 samples per mm with a limit of 21 cycles per mm."
+            },
+            {
+              "label": "14",
+              "correct": false,
+              "feedback": "The 14 points belong to the grid being replaced."
+            },
+            {
+              "label": "7",
+              "correct": false,
+              "feedback": "Seven is the limit before the grid change."
+            },
+            {
+              "label": "42",
+              "correct": false,
+              "feedback": "You updated the rate but still need to halve it."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Find the new density before applying the factor of one half.",
+          "item": {
+            "prompt": "Caio tripled a rate of 26 samples per mm. After halving the new rate, what limit did he find in cycles per mm?",
+            "options": [
+              {
+                "label": "78",
+                "correct": false,
+                "feedback": "Multiplication ends at 78 samples, one step before the limit."
+              },
+              {
+                "label": "39",
+                "correct": true,
+                "feedback": "The new limit uses half of the 78 samples per mm."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Thirteen is half of the old rate."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "The original rate of 26 does not reflect the new grid."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A replacement detector triples the initial 12 samples per mm. How many samples per mm does it record?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Eighteen counts cycles at the limit while the sheet asks for points."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Halving the old rate goes in the opposite direction from the increase."
+              },
+              {
+                "label": "36",
+                "correct": true,
+                "feedback": "Three sets of twelve points now occupy each mm."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Keeping 12 would leave linear density unchanged."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-04",
+      "code": "M34.04",
+      "title": "A false pattern",
+      "objective": "Today you will learn to predict the apparent frequency of an undersampled sine wave.",
+      "competency": "Predict the apparent frequency of an undersampled sine wave.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Why does a fine target show wide bands?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Look at the wraparound in the third panel before we test a wave."
+          }
+        ]
+      },
+      "concept": {
+        "title": "A false pattern",
+        "body": "In the third MRI panel, part of the arm wraps to the opposite side because the sampled field is narrow. This wraparound illustrates aliasing. At the bench we explore ambiguity with a sine wave. When its frequency lies between Nyquist and the sampling rate, subtract the true frequency from the sampling rate to find the apparent frequency. Two different waves fit the same points.",
+        "keyPoints": [
+          "Above Nyquist, different frequencies can yield the same samples.",
+          "The samples alone cannot tell which of the two waves reached the detector."
+        ],
+        "visual": "artefatos-de-rm"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Use the grid rate before subtracting the wave frequency.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The bench grid takes 16 samples per mm of a wave at 12 cycles per mm. What Nyquist limit in cycles per mm did the wave exceed?",
+          "options": [
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Four is the apparent wave frequency from subtracting 12 from 16."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Using the entire rate doubles the Nyquist limit."
+            },
+            {
+              "label": "8",
+              "correct": true,
+              "feedback": "The grid of 16 points per mm has a limit of eight cycles per mm."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "Twelve describes the target that crossed the limit."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Check whether another curve fits the same samples.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda’s screen shows fewer cycles than the target. How can you distinguish the apparent pattern from the original?",
+          "feedbackCorrect": "The curves agree at the samples and differ between them.",
+          "feedbackIncorrect": "The grid misses peaks that fell inside the gaps.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does the slow wave prove the input?",
+              "options": [
+                {
+                  "label": "Two waves can agree.",
+                  "reply": "I’ll lay both traces over the sampled points.",
+                  "correct": true
+                },
+                {
+                  "label": "Only the slower wave can cross the samples.",
+                  "reply": "I can draw another faster wave through the same points.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "I sampled 20 points per mm from a wave at 15 cycles per mm. How many cycles per mm will I see?",
+              "options": [
+                {
+                  "label": "15",
+                  "reply": "The input of 15 cycles per mm exceeds the limit of 10.",
+                  "correct": false
+                },
+                {
+                  "label": "5",
+                  "reply": "The observed pattern has 20 − 15 = 5 cycles per mm.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate the screen reading from the target specification.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The test takes 28 samples per mm of a 21-cycle-per-mm wave. Where does each number belong on the report?",
+          "feedbackCorrect": "The signal at 21 appears as seven cycles per mm.",
+          "feedbackIncorrect": "Use 14 to separate the true and apparent sides in this test.",
+          "pairs": [
+            {
+              "left": "Nyquist in cycles per mm",
+              "right": "14"
+            },
+            {
+              "left": "Apparent cycles per mm",
+              "right": "7"
+            },
+            {
+              "left": "Original cycles per mm",
+              "right": "21"
+            },
+            {
+              "left": "Sample points per mm",
+              "right": "28"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "The apparent wave lies below Nyquist frequency.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The grid reads 32 points per mm and the pattern has 24 cycles per mm. Which simulation entries are consistent?",
+          "feedbackCorrect": "The pattern at 24 appears eight cycles below the limit of 16.",
+          "feedbackIncorrect": "Only the rate of 32 represents samples instead of cycles.",
+          "categories": [
+            "Consistent",
+            "Inconsistent"
+          ],
+          "items": [
+            {
+              "label": "Nyquist in cycles per mm = 16",
+              "category": "Consistent"
+            },
+            {
+              "label": "Apparent cycles per mm = 24",
+              "category": "Inconsistent"
+            },
+            {
+              "label": "Original cycles per mm = 32",
+              "category": "Inconsistent"
+            },
+            {
+              "label": "Sample points per mm = 32",
+              "category": "Consistent"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "explainer",
+          "role": "transfer",
+          "help": "Watch the crossings and then count the crests.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "How can two waves in the simulator pass through the same four samples?",
+          "options": [
+            {
+              "label": "10",
+              "correct": true,
+              "feedback": "Subtracting 30 from the sampling rate of 40 leaves ten apparent cycles per mm."
+            },
+            {
+              "label": "40",
+              "correct": false,
+              "feedback": "Using 40 confuses point density with curve frequency."
+            },
+            {
+              "label": "30",
+              "correct": false,
+              "feedback": "The original wave at 30 exceeds the Nyquist value of 20."
+            },
+            {
+              "label": "20",
+              "correct": false,
+              "feedback": "Twenty sits between the two frequencies fitting the samples."
+            }
+          ],
+          "diagramId": "aliasing-em-fase",
+          "steps": [
+            {
+              "caption": "The blue ribbon completes three cycles before sampling.",
+              "description": "A bright blue ribbon undulates beneath four probes mounted on a frame. Four coins numbered 1 to 4 remain unlit on the floor."
+            },
+            {
+              "caption": "Each lit coin counts one sample. The four probes are evenly spaced.",
+              "description": "The probes descend one at a time. Each touch lights a white point on the wave. A wire connects it to a coin that turns blue."
+            },
+            {
+              "caption": "Three cycles became one apparent cycle. The four coins count samples, not cycles.",
+              "description": "The probes rise and the blue ribbon dims. An amber wave with a single cycle passes through the same four white points."
+            }
+          ],
+          "question": "On another target the grid reads 40 points per mm and the wave has 30 cycles per mm. How many cycles per mm appear?"
+        }
+      ],
+      "closing": {
+        "title": "A false pattern",
+        "body": "You can now predict the apparent frequency of an undersampled sine wave. The samples alone cannot tell which of the two waves reached the detector."
+      },
+      "checkpoint": [
+        {
+          "prompt": "The bench samples 33 cycles per mm at 44 points per mm. What apparent frequency do you predict in cycles per mm?",
+          "options": [
+            {
+              "label": "11",
+              "correct": true,
+              "feedback": "Folding maps 33 to 11, equally far from 22."
+            },
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "Twenty-two marks the fold rather than the reflected result."
+            },
+            {
+              "label": "33",
+              "correct": false,
+              "feedback": "The target produces 33 cycles but the grid cannot resolve them faithfully."
+            },
+            {
+              "label": "44",
+              "correct": false,
+              "feedback": "Forty-four measures sampling per mm, not the displayed wave."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "At 48 samples per mm the display shows 12 cycles per mm. If the target lay between Nyquist and the sampling rate, how many cycles per mm did it have?",
+          "options": [
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "The requested frequency must exceed the limit of 24."
+            },
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "An input of 36 leaves a gap of 12 to the rate of 48."
+            },
+            {
+              "label": "48",
+              "correct": false,
+              "feedback": "Matching the sampling rate of 48 would not yield the observed 12."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "The displayed 12 lies below Nyquist while the target lay above it."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Half of 52 places the fold at 26 cycles per mm. In that band subtract the true frequency from the sampling frequency.",
+          "item": {
+            "prompt": "In the first fold the grid reads 52 points per mm and we see 13 cycles per mm. Subtracting apparent frequency from the rate, how many cycles per mm do we recover?",
+            "options": [
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "The rate of 52 is the starting point for subtraction."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Half the rate locates the fold without recovering the input."
+              },
+              {
+                "label": "39",
+                "correct": true,
+                "feedback": "Taking 13 from 52 recovers the target’s 39 cycles per mm."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "The slow reading of 13 is the amount to subtract."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "A sine wave at 18 cycles per mm looks like 6 after the first fold. How many samples per mm did the grid take?",
+            "options": [
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Eighteen counts physical cycles and the apparent frequency must be added."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "Twelve would be the folding frequency, half the requested rate."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "The six apparent cycles cannot determine the grid alone."
+              },
+              {
+                "label": "24",
+                "correct": true,
+                "feedback": "The grid must satisfy 24 minus 18 equals 6."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-05",
+      "code": "M34.05",
+      "title": "Sensitive area",
+      "objective": "Today you will learn to distinguish sensitive aperture from center spacing.",
+      "competency": "Distinguish sensitive aperture from center spacing.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "If the window widens, do centers move apart?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Notice how an edge softens when we integrate over a wider strip."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Sensitive area",
+        "body": "Imagine identical windows across a line profile. Each element integrates signal across its sensitive width. Widening this aperture can smooth fine variations without moving the centers. In one dimension pitch equals active width plus the gap to the next window. Two consecutive windows have one gap between them.",
+        "keyPoints": [
+          "Each element integrates signal across its sensitive width.",
+          "Two consecutive windows have one gap between them."
+        ],
+        "visual": "realce-e-suavizacao"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Remove the part of the pitch that collects no signal.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Detector pitch is 16 µm and the gap measures 4 µm. How many µm are active in each element?",
+          "options": [
+            {
+              "label": "28",
+              "correct": false,
+              "feedback": "Twenty-eight includes two windows and the gap between them."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "The pitch of 16 includes the inactive part of the element."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Those 4 µm lie outside the sensitive area."
+            },
+            {
+              "label": "12",
+              "correct": true,
+              "feedback": "Removing the gap leaves 12 µm for signal integration."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Locate the middle of two neighboring apertures.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda widened the sensitive window in the sketch. What must she measure to tell whether pitch changed?",
+          "feedbackCorrect": "The aperture grew into the gap with the centers fixed.",
+          "feedbackIncorrect": "To measure pitch use the same landmark on consecutive elements.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does widening the window change pitch?",
+              "options": [
+                {
+                  "label": "Pitch always increases with aperture.",
+                  "reply": "The window could fill part of the gap with fixed centers.",
+                  "correct": false
+                },
+                {
+                  "label": "It depends on the centers.",
+                  "reply": "I’ll mark the centers before moving the edges.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "The active part spans 15 µm and the gap 5 µm. What pitch in µm goes on my ruler?",
+              "options": [
+                {
+                  "label": "20",
+                  "reply": "Center to center spans 15 + 5 = 20 µm.",
+                  "correct": true
+                },
+                {
+                  "label": "35",
+                  "reply": "Two apertures plus one gap span 30 + 5 µm.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Only one gap lies between the outer edges.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "In the bench sketch each window spans 21 µm and the gap 7 µm. Which length in µm matches each segment?",
+          "feedbackCorrect": "The 28 µm pitch combines one active and one inactive width.",
+          "feedbackIncorrect": "Compare the outer span of both windows with center spacing.",
+          "pairs": [
+            {
+              "left": "Aperture in µm",
+              "right": "21"
+            },
+            {
+              "left": "Pitch in µm",
+              "right": "28"
+            },
+            {
+              "left": "Two windows including the gap in µm",
+              "right": "49"
+            },
+            {
+              "left": "Gap in µm",
+              "right": "7"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Half an element on either side adds to one active width.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "For 24 µm windows spaced 8 µm apart, which of Caio’s measurements fit the scale?",
+          "feedbackCorrect": "The two outer edges enclose 56 µm in the drawing.",
+          "feedbackIncorrect": "Draw a window, a gap and a second window in sequence.",
+          "statements": [
+            {
+              "text": "Aperture in µm = 24.",
+              "correct": true,
+              "feedback": "The 24 µm corresponds to the signal-collecting part."
+            },
+            {
+              "text": "Pitch in µm = 32.",
+              "correct": true,
+              "feedback": "The pattern repeats every 24 plus 8 µm."
+            },
+            {
+              "text": "Two windows including the gap in µm = 8.",
+              "correct": false,
+              "feedback": "The 8 µm gap includes neither element."
+            },
+            {
+              "text": "Gap in µm = 24.",
+              "correct": false,
+              "feedback": "Active width is three times the 8 µm gap."
+            },
+            {
+              "text": "Two windows including the gap in µm = 56.",
+              "correct": true,
+              "feedback": "The full distance adds 24, then 8, then 24 µm."
+            },
+            {
+              "text": "Aperture in µm = 32.",
+              "correct": false,
+              "feedback": "Using pitch as aperture includes inactive detector space."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "A large gap can change the order suggested by aperture alone.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Each pair lists aperture and gap in µm. How would you arrange the detectors by increasing pitch?",
+          "feedbackCorrect": "Pitch in µm · 8 < 10 < 12 < 15.",
+          "feedbackIncorrect": "Add the gap to the aperture. A 9 µm aperture may have a larger pitch than an 11 µm one.",
+          "items": [
+            "7 · 1",
+            "6 · 4",
+            "11 · 1",
+            "9 · 6"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sensitive area",
+        "body": "Use edges to measure aperture and centers to measure pitch. A wider window can smooth the profile without moving the grid."
+      },
+      "checkpoint": [
+        {
+          "prompt": "The specification lists an active width of 27 µm and a gap of 9 µm. How many µm separate the centers?",
+          "options": [
+            {
+              "label": "27",
+              "correct": false,
+              "feedback": "The 27 µm aperture alone falls short of the next center."
+            },
+            {
+              "label": "36",
+              "correct": true,
+              "feedback": "Two half windows plus the gap add up to 27 plus 9 µm."
+            },
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "Nine measures the inactive gap from edge to edge."
+            },
+            {
+              "label": "63",
+              "correct": false,
+              "feedback": "Including two whole windows goes past the centers."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "Two apertures of 24 µm have 8 µm between them. How many µm do they span including the gap?",
+          "options": [
+            {
+              "label": "32",
+              "correct": false,
+              "feedback": "The 32 µm span stops one aperture short of the far edge."
+            },
+            {
+              "label": "24",
+              "correct": false,
+              "feedback": "One window omits both the other window and the gap."
+            },
+            {
+              "label": "56",
+              "correct": true,
+              "feedback": "The windows use 48 µm and the gap brings the total to 56 µm."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "The inactive interval is just one of three terms."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Cross both apertures from edge to edge, counting the gap only once.",
+          "item": {
+            "prompt": "Caio added two 39 µm windows. Including the 13 µm between them, what total length in µm does he get?",
+            "options": [
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "The 13 µm enters once between the two active areas."
+              },
+              {
+                "label": "39",
+                "correct": false,
+                "feedback": "The 39 µm covers only the first aperture."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "After 52 µm you have crossed one window and the gap but still need the second."
+              },
+              {
+                "label": "91",
+                "correct": true,
+                "feedback": "Adding 13 to the 78 of both apertures gives 91 µm."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the new detector the pitch is 24 µm and the active region takes 18 µm. How many µm remain for the gap?",
+            "options": [
+              {
+                "label": "6",
+                "correct": true,
+                "feedback": "The difference of 6 µm separates two sensitive regions."
+              },
+              {
+                "label": "42",
+                "correct": false,
+                "feedback": "Adding pitch to aperture spans two windows with their gap."
+              },
+              {
+                "label": "24",
+                "correct": false,
+                "feedback": "The gap cannot fill the entire pitch when active area exists."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Eighteen is the part to remove to isolate the gap."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-06",
+      "code": "M34.06",
+      "title": "Falling contrast",
+      "objective": "Today you will learn to compare retained modulation at two frequencies.",
+      "competency": "Compare retained modulation at two frequencies.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does half the contrast mean half the pixels are gone?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Keep the matrix fixed and compare contrast in two frequency bands."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Falling contrast",
+        "body": "For a normalized linear system the modulation transfer function compares output to input modulation at each frequency. A 60% response retains 60% of modulation and loses 40%. Compare responses in percentage points. A fine pattern may lose contrast even with the same matrix.",
+        "keyPoints": [
+          "A 60% response retains 60% of modulation and loses 40%.",
+          "A fine pattern may lose contrast even with the same matrix."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Loss and retention add up to 100%.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "At the bench the fine pattern retained 16% and the coarse pattern lost 14% of input modulation. What percentage did the coarse pattern retain?",
+          "options": [
+            {
+              "label": "86",
+              "correct": true,
+              "feedback": "Starting at 100%, losing 14% leaves 86%."
+            },
+            {
+              "label": "70",
+              "correct": false,
+              "feedback": "The drop across frequencies cannot measure retention at the first one."
+            },
+            {
+              "label": "16",
+              "correct": false,
+              "feedback": "Sixteen is the fine-line response in the second test."
+            },
+            {
+              "label": "84",
+              "correct": false,
+              "feedback": "Retaining 84% would require a loss of 16%."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Percentage points measure a direct difference.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Duda wants to report the contrast drop in percentage points. Which calculation belongs in the report?",
+          "feedbackCorrect": "The scale lets you read the drop by direct subtraction.",
+          "feedbackIncorrect": "Dividing responses measures a fraction of the initial response.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Do I divide readings for the point drop?",
+              "options": [
+                {
+                  "label": "Subtract the percentages.",
+                  "reply": "I’ll read both heights on the same scale.",
+                  "correct": true
+                },
+                {
+                  "label": "Divide high frequency response by low frequency response.",
+                  "reply": "That division would give me a ratio instead of a point difference.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "The plot dropped from 85% to 17%. How many percentage points did it lose?",
+              "options": [
+                {
+                  "label": "17",
+                  "reply": "The fine pattern still retains 17% of modulation.",
+                  "correct": false
+                },
+                {
+                  "label": "68",
+                  "reply": "Across frequencies the drop is 85 − 17 = 68 points.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Check whether the field asks for loss or retention.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The coarse pattern retains 83% and the fine one 19%. Which curve reading belongs in each field?",
+          "feedbackCorrect": "For fine lines, retention and loss account for the input together.",
+          "feedbackIncorrect": "The 81% loss at high frequency differs from the 64-point drop on the graph.",
+          "pairs": [
+            {
+              "left": "Percent retained at low frequency",
+              "right": "83"
+            },
+            {
+              "left": "Drop in percentage points",
+              "right": "64"
+            },
+            {
+              "left": "Percent retained at high frequency",
+              "right": "19"
+            },
+            {
+              "left": "Percent lost at high frequency",
+              "right": "81"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Distinguish high-frequency loss from the drop between frequencies.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "With responses of 82% at low and 20% at high frequency, which lab calculations make sense?",
+          "feedbackCorrect": "The same trace shows both final response and change.",
+          "feedbackIncorrect": "Check whether the reference is the input or the first reading.",
+          "statements": [
+            {
+              "text": "Percent retained at low frequency = 82.",
+              "correct": true,
+              "feedback": "The initial reading belongs to the low-frequency pattern."
+            },
+            {
+              "text": "Drop in percentage points = 20.",
+              "correct": false,
+              "feedback": "The 20% marks the endpoint, 62 points below the start."
+            },
+            {
+              "text": "Percent retained at high frequency = 80.",
+              "correct": false,
+              "feedback": "On fine bands 80% was lost and only 20% passed through."
+            },
+            {
+              "text": "Percent lost at high frequency = 80.",
+              "correct": true,
+              "feedback": "One fifth retained leaves four fifths lost."
+            },
+            {
+              "text": "Drop in percentage points = 62.",
+              "correct": true,
+              "feedback": "Subtract the final height of 20 from the initial 82."
+            },
+            {
+              "text": "Percent retained at low frequency = 62.",
+              "correct": false,
+              "feedback": "The 62-point difference depends on both readings."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Compare the differences within the pairs.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Each card lists low then high frequency response. How would you order tests by increasing drop in percentage points?",
+          "feedbackCorrect": "Drop in percentage points · 10 < 20 < 35 < 50.",
+          "feedbackIncorrect": "Subtract each second reading from the first. The pair starting at 90% loses 35 points.",
+          "items": [
+            "85% · 75%",
+            "60% · 40%",
+            "90% · 55%",
+            "70% · 20%"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Falling contrast",
+        "body": "When reporting a drop, name the baseline. Comparing with the input and comparing two frequencies are different calculations."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Lia’s trace goes from 85% on coarse lines to 17% on fine lines. What is the drop in percentage points?",
+          "options": [
+            {
+              "label": "83",
+              "correct": false,
+              "feedback": "The complement of 17 to 100 uses a different baseline from 85."
+            },
+            {
+              "label": "85",
+              "correct": false,
+              "feedback": "Calling 85 the drop assumes nothing remained at the end."
+            },
+            {
+              "label": "68",
+              "correct": true,
+              "feedback": "The vertical distance between 85 and 17 is 68 points."
+            },
+            {
+              "label": "17",
+              "correct": false,
+              "feedback": "The 17% is the response left after the drop."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "The bench response starts at 80% and falls 58 percentage points. What percentage remains at high frequency?",
+          "options": [
+            {
+              "label": "80",
+              "correct": false,
+              "feedback": "The 80% applies at the start of the trace."
+            },
+            {
+              "label": "58",
+              "correct": false,
+              "feedback": "Fifty-eight counts points lost rather than points left."
+            },
+            {
+              "label": "78",
+              "correct": false,
+              "feedback": "The complement of 22 to 100 measures high-frequency loss."
+            },
+            {
+              "label": "22",
+              "correct": true,
+              "feedback": "Taking 58 points from the starting 80 leaves 22%."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Picture the full input as a 100% bar and remove the lost portion.",
+          "item": {
+            "prompt": "The sheet reports a 75% loss on fine lines. What percentage completes 100% and represents the retained part?",
+            "options": [
+              {
+                "label": "25",
+                "correct": true,
+                "feedback": "Losing three quarters leaves one quarter of the modulation."
+              },
+              {
+                "label": "75",
+                "correct": false,
+                "feedback": "The sheet reports the part lost and the question asks what remains."
+              },
+              {
+                "label": "52",
+                "correct": false,
+                "feedback": "To retain 52% the loss would have been only 48%."
+              },
+              {
+                "label": "77",
+                "correct": false,
+                "feedback": "A 77% response implies a 23% loss, far below 75%."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The detector retains 84% on the coarse pattern and 18% on the fine one. What percentage of the input was lost on the fine pattern?",
+            "options": [
+              {
+                "label": "84",
+                "correct": false,
+                "feedback": "Low-frequency response is not the baseline for total high-frequency loss."
+              },
+              {
+                "label": "82",
+                "correct": true,
+                "feedback": "Input represents 100% and only 18% remains on fine lines."
+              },
+              {
+                "label": "18",
+                "correct": false,
+                "feedback": "Eighteen describes modulation preserved by the detector."
+              },
+              {
+                "label": "66",
+                "correct": false,
+                "feedback": "Subtracting 18 from 84 measures the drop between two curve points."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m34-07",
+      "code": "M34.07",
+      "title": "Zoom without new data",
+      "objective": "Today you will learn to separate interpolated pixels from acquired samples.",
+      "competency": "Separate interpolated pixels from acquired samples.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Analysis workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Does a larger row contain new measurements?"
+          },
+          {
+            "speaker": "lia",
+            "text": "I’ll mark both ends before zooming in."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Zoom without new data",
+        "body": "Enlarge a row keeping both ends and inserting two values between neighbors. There is one fewer gap than original points. Each gap gains two computed values. Add these to the original count for the displayed row length. Interpolation cannot restore detail lost during acquisition.",
+        "keyPoints": [
+          "There is one fewer gap than original points.",
+          "Interpolation cannot restore detail lost during acquisition."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Draw a segment joining each neighboring pair.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The workstation will enlarge five samples without extending the ends. How many gaps are there between neighbors?",
+          "options": [
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "Eight would count insertions with two in each gap."
+            },
+            {
+              "label": "4",
+              "correct": true,
+              "feedback": "Start at the first point and take four hops to reach the fifth."
+            },
+            {
+              "label": "13",
+              "correct": false,
+              "feedback": "Thirteen already includes the originals and eight computed values."
+            },
+            {
+              "label": "5",
+              "correct": false,
+              "feedback": "Five counts the samples that bound the gaps."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Separate acquisition time from display time.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The row grew after zooming. How can you show Duda what came from the detector?",
+          "feedbackCorrect": "More display positions require no new exposure.",
+          "feedbackIncorrect": "Six measurements bound five gaps for ten insertions.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Did zoom measure the new points?",
+              "options": [
+                {
+                  "label": "Each new point came from a new measurement.",
+                  "reply": "The display grew but the detector did not collect another row.",
+                  "correct": false
+                },
+                {
+                  "label": "They are computed values.",
+                  "reply": "I’ll retrieve the matrix saved before zooming.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "line": "I started with six samples and inserted two points per gap. How many new points did I compute?",
+              "options": [
+                {
+                  "label": "10",
+                  "reply": "Five gaps fit five pairs, ten new values.",
+                  "correct": true
+                },
+                {
+                  "label": "16",
+                  "reply": "The screen combines 6 originals and 10 computed values.",
+                  "correct": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "The final row includes both measured and computed points.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The lab enlarged eight points with two insertions per gap. Which counts go in which fields?",
+          "feedbackCorrect": "Eight measured and fourteen calculated points fill the enlarged row.",
+          "feedbackIncorrect": "First subtract one from the point count to find the gaps.",
+          "pairs": [
+            {
+              "left": "Original gaps",
+              "right": "7"
+            },
+            {
+              "left": "Interpolated values",
+              "right": "14"
+            },
+            {
+              "left": "Displayed points",
+              "right": "22"
+            },
+            {
+              "left": "Measurements after zoom",
+              "right": "8"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Locate the pair that existed before zooming.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "The detector measured A and D side by side. After zooming the screen shows A, B, C and D in that order. Which points were measured and which were interpolated?",
+          "categories": [
+            "Measured",
+            "Interpolated"
+          ],
+          "items": [
+            {
+              "label": "Point A",
+              "category": "Measured"
+            },
+            {
+              "label": "Point B",
+              "category": "Interpolated"
+            },
+            {
+              "label": "Point C",
+              "category": "Interpolated"
+            },
+            {
+              "label": "Point D",
+              "category": "Measured"
+            }
+          ],
+          "feedbackCorrect": "The detector supplied endpoints A and D. B and C fill the gap between them.",
+          "feedbackIncorrect": "Zoom kept both endpoints. Only the inner positions needed computed values."
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Count only insertions between samples.",
+          "sourceIds": [
+            "physics",
+            "qc"
+          ],
+          "prompt": "Each label gives the initial row length. If the workstation inserts two points per gap, how would you rank the files from fewest to most new points?",
+          "feedbackCorrect": "Interpolated values in ascending order · 8 < 12 < 18 < 24.",
+          "feedbackIncorrect": "Five measurements leave four gaps rather than five. Double the gap count to count only the new points.",
+          "items": [
+            "5",
+            "7",
+            "10",
+            "13"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Zoom without new data",
+        "body": "Zoom helps you inspect a row at a larger scale. To see how much detail was measured, return to the acquisition matrix."
+      },
+      "checkpoint": [
+        {
+          "prompt": "A row of 11 samples gains two values between neighbors. How many interpolated values does the monitor add?",
+          "options": [
+            {
+              "label": "31",
+              "correct": false,
+              "feedback": "The row of 31 also includes the eleven detector points."
+            },
+            {
+              "label": "10",
+              "correct": false,
+              "feedback": "Ten counts the gaps and each receives two points."
+            },
+            {
+              "label": "11",
+              "correct": false,
+              "feedback": "The eleven originals were there before interpolation."
+            },
+            {
+              "label": "20",
+              "correct": true,
+              "feedback": "Two new points in ten gaps add twenty values."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        },
+        {
+          "prompt": "The display keeps seven originals and inserts two points in each gap. How many points are visible in all?",
+          "options": [
+            {
+              "label": "19",
+              "correct": true,
+              "feedback": "Seven original points and twelve insertions make 19."
+            },
+            {
+              "label": "7",
+              "correct": false,
+              "feedback": "Stopping at the seven originals ignores the zoom effect."
+            },
+            {
+              "label": "6",
+              "correct": false,
+              "feedback": "Six counts the gaps before the new values go in."
+            },
+            {
+              "label": "12",
+              "correct": false,
+              "feedback": "The twelve new points appear alongside the original seven."
+            }
+          ],
+          "sourceIds": [
+            "physics",
+            "qc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Keep the points already in the row and then add the insertions.",
+          "item": {
+            "prompt": "Caio counted 14 samples and marked two insertions in each of 13 gaps. What is the final row length?",
+            "options": [
+              {
+                "label": "14",
+                "correct": false,
+                "feedback": "Fourteen is the row length before magnification."
+              },
+              {
+                "label": "40",
+                "correct": true,
+                "feedback": "Add the 26 computed points to the 14 already measured."
+              },
+              {
+                "label": "26",
+                "correct": false,
+                "feedback": "Multiplying 13 by two counts only the additions."
+              },
+              {
+                "label": "13",
+                "correct": false,
+                "feedback": "Thirteen tells how many gaps were filled."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "The workstation shows 19 points after inserting two per gap among seven samples. How many actual measurements support the image?",
+            "options": [
+              {
+                "label": "19",
+                "correct": false,
+                "feedback": "The display has 19 points because twelve were computed."
+              },
+              {
+                "label": "6",
+                "correct": false,
+                "feedback": "Six is the number of gaps between original readings."
+              },
+              {
+                "label": "7",
+                "correct": true,
+                "feedback": "All seven measurements came from acquisition and remain unchanged."
+              },
+              {
+                "label": "12",
+                "correct": false,
+                "feedback": "The twelve computed values never passed through the detector."
+              }
+            ],
+            "sourceIds": [
+              "physics",
+              "qc"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
