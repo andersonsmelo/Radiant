@@ -5047,3 +5047,38 @@ publicado:** são PRs em rascunho, empilhadas, e o merge é do dono.
   errado, sem decisão.
 - **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
   padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
+## Arquivado em 2026-12-24 — trilha 15% maior, foto do meio da tarde de 2026-12-24
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
+publicado:** são PRs em rascunho, empilhadas (da #165 à #187), e o merge é do dono.
+
+- **Unidades novas:** M33 a M38 estão no app nos três idiomas, na ponta da pilha
+  (PR #187): 46 unidades e 291 aulas por idioma. Vistos no simulador: a trilha, o vídeo
+  da M33 dentro da aula, um `explainer` em espanhol, um em inglês e a primeira tela de
+  cada unidade. As demais aulas têm só o verificador e os testes.
+- **Espanhol:** as 40 unidades antigas e as 6 novas, atrás da flag `ENABLE_SPANISH`,
+  desligada por padrão. Sem leitura de falante nativo; 87 termos do glossário "não
+  verificado".
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e sete cenas no
+  registro (PRs #175, #185 e #186). O dono aprovou o nível do Blender e a cena
+  `barreira-na-triagem`; **`marca-na-matriz` e `tempo-em-comum` esperam o aceite dele**,
+  e a segunda é a mais fraca na leitura do controlador. **Não visto:** aparelho, build
+  de produção e Android (fica no quadro parado). Levar isso às lojas pede build nova.
+- **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
+  iniciada parou na M17; com M14, na M02). Medido só no cliente de desenvolvimento; a
+  causa foi lida, não testada. O defeito já existe sem as unidades novas.
+- **Falta:** o aceite das duas cenas; percorrer o app em espanhol no simulador; build
+  com os textos nativos em espanhol; nome do app em espanhol e páginas legais, sem
+  decisão; o merge da pilha.
+- **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
+  "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
+  o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
+  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
+  errado, sem decisão.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.

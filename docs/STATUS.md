@@ -37,33 +37,37 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
-## Trilha 15% maior, formatos novos e espanhol — 46 unidades em rascunho, falta o aceite de duas cenas, medido em 2026-12-24
+## Trilha 15% maior, formatos novos e espanhol — 46 unidades em rascunho, falta corrigir o espanhol e fechar, medido em 2026-12-24
 
 O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
 46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
 (M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
 [Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
 [ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Nada disto está na `main` nem no app
-publicado:** são PRs em rascunho, empilhadas (da #165 à #187), e o merge é do dono.
+publicado:** são PRs em rascunho, empilhadas (da #165 à #188), e o merge é do dono.
 
-- **Unidades novas:** M33 a M38 estão no app nos três idiomas, na ponta da pilha
-  (PR #187): 46 unidades e 291 aulas por idioma. Vistos no simulador: a trilha, o vídeo
-  da M33 dentro da aula, um `explainer` em espanhol, um em inglês e a primeira tela de
-  cada unidade. As demais aulas têm só o verificador e os testes.
-- **Espanhol:** as 40 unidades antigas e as 6 novas, atrás da flag `ENABLE_SPANISH`,
-  desligada por padrão. Sem leitura de falante nativo; 87 termos do glossário "não
-  verificado".
+- **Unidades novas:** M33 a M38 estão no app nos três idiomas (PR #187): 46 unidades e
+  291 aulas por idioma. Poucas aulas foram vistas na tela; as demais têm só o
+  verificador e os testes.
 - **Vídeo no `explainer`:** tocador com o Skia 2.2.20 (PR #179) e sete cenas no
-  registro (PRs #175, #185 e #186). O dono aprovou o nível do Blender e a cena
-  `barreira-na-triagem`; **`marca-na-matriz` e `tempo-em-comum` esperam o aceite dele**,
-  e a segunda é a mais fraca na leitura do controlador. **Não visto:** aparelho, build
-  de produção e Android (fica no quadro parado). Levar isso às lojas pede build nova.
+  registro (PRs #175, #185 e #186), **todas aceitas pelo dono** em 2026-12-24. **Não
+  visto:** aparelho, build de produção e Android (fica no quadro parado). Levar isso às
+  lojas pede build nova.
+- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`, desligada por padrão. O
+  app foi percorrido em espanhol no simulador (PR #188, 73 capturas, 17 achados):
+  tratamento, vírgula decimal e layout sem achado. **Não ligar a flag antes de entrarem
+  as PRs #170 e #181** (abaixo): sem elas o retorno do erro sai com "certo" e "errado" em
+  português e a "Sra. Marta" aparece com o retrato do senhor. Seguem sem correção: gênero
+  trocado nas decorações, dois formatos de preço na assinatura, "Unos 1 minuto.",
+  "Faltan 1.", "3 estrelas" e as abas em inglês no leitor de tela, e a página de
+  privacidade em inglês. Sem leitura de falante nativo; 87 termos do glossário "não
+  verificado".
 - **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
-  iniciada parou na M17; com M14, na M02). Medido só no cliente de desenvolvimento; a
-  causa foi lida, não testada. O defeito já existe sem as unidades novas.
-- **Falta:** o aceite das duas cenas; percorrer o app em espanhol no simulador; build
-  com os textos nativos em espanhol; nome do app em espanhol e páginas legais, sem
-  decisão; o merge da pilha.
+  iniciada parou na M17; com M14, na M02), visto de novo no percurso em espanhol. Medido
+  só no cliente de desenvolvimento; a causa foi lida, não testada. O defeito já existe
+  sem as unidades novas.
+- **Falta:** corrigir os achados do espanhol; build com os textos nativos em espanhol;
+  nome do app em espanhol e páginas legais, sem decisão; o merge da pilha.
 - **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
   "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
   o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
