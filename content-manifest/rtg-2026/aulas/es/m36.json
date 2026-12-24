@@ -163,7 +163,7 @@
           "speaker": "duda",
           "turns": [
             {
-              "line": "Nadie recibió la solicitud. ¿La omito?",
+              "line": "Nadie recibió la solicitud. ¿Omito el episodio?",
               "options": [
                 {
                   "label": "Borra el episodio.",
