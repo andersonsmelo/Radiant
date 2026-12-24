@@ -1,0 +1,2049 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m36",
+    "code": "M36",
+    "title": "From reporting to improvement",
+    "summary": "Follow a near miss from detection to evaluation of a change in practice."
+  },
+  "sources": [
+    {
+      "id": "report",
+      "title": "Patient safety incident reporting and learning systems",
+      "publisher": "WHO",
+      "url": "https://tdr.who.int/home/our-work/global-engagement/9789240010338",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "learn",
+      "title": "Patient safety curriculum guide, topics 3, 5–7",
+      "publisher": "WHO",
+      "url": "https://www.who.int/publications/i/item/9789241501958",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "protection",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m36-01",
+      "code": "M36.01",
+      "title": "An intercepted mix-up",
+      "objective": "Today you will learn to locate the barrier that stopped a mix-up.",
+      "competency": "Locate the barrier that stopped a mix-up.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Intake desk",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened the next record and stopped at the date check."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's mark where the path changed."
+          }
+        ]
+      },
+      "concept": {
+        "title": "An intercepted mix-up",
+        "body": "At intake a record can move through the queue even if it belongs to someone else. A check that stops a mix-up before it reaches the patient gives us a near miss to study.",
+        "keyPoints": [
+          "Comparing dates caught the mix-up in time.",
+          "Choosing the next row opens another person's file."
+        ],
+        "visual": "conferencia-de-identidade"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Look for the moment the difference surfaced.",
+          "prompt": "At intake an order was held when dates were compared. Which barrier worked?",
+          "options": [
+            {
+              "label": "The check",
+              "correct": true,
+              "feedback": "Comparing dates caught the mix-up in time."
+            },
+            {
+              "label": "Record selection",
+              "correct": false,
+              "feedback": "The initial click opened the adjacent record."
+            },
+            {
+              "label": "The queue layout",
+              "correct": false,
+              "feedback": "The list makes confusion more likely."
+            },
+            {
+              "label": "The report",
+              "correct": false,
+              "feedback": "The later account enables a review."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Watch the shape of the opening.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Where does the piece stop in the model?",
+          "diagramId": "barreira-na-triagem",
+          "steps": [
+            {
+              "caption": "Two pieces head for one bin.",
+              "description": "A blue sphere and an amber cube travel on a belt toward a circular opening."
+            },
+            {
+              "caption": "The sphere passes through.",
+              "description": "The sphere just clears the rim and falls into the bin on the right."
+            },
+            {
+              "caption": "The corners catch on the rim.",
+              "description": "The cube stops at the opening while the sphere stays in the bin."
+            }
+          ],
+          "question": "On another belt, what would keep a mismatched part out of the bin?",
+          "options": [
+            {
+              "label": "Count parts",
+              "correct": false,
+              "feedback": "Counting measures volume without checking fit."
+            },
+            {
+              "label": "Test the fit",
+              "correct": true,
+              "feedback": "The test separates shapes before delivery."
+            },
+            {
+              "label": "Photograph arrival",
+              "correct": false,
+              "feedback": "A photo records a completed delivery."
+            },
+            {
+              "label": "Increase spacing",
+              "correct": false,
+              "feedback": "Spacing delays every part equally."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Trace how far the order went.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How can Duda describe the mix-up at handover?",
+          "feedbackCorrect": "The pause came before patient contact.",
+          "feedbackIncorrect": "An event can reach someone without causing harm.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Nobody got the order. Skip it?",
+              "options": [
+                {
+                  "label": "Drop the whole story.",
+                  "correct": false,
+                  "reply": "We lose the example."
+                },
+                {
+                  "label": "Mention the stop.",
+                  "correct": true,
+                  "reply": "I'll cite the dates."
+                }
+              ]
+            },
+            {
+              "line": "Where do I end the story?",
+              "options": [
+                {
+                  "label": "At the hold.",
+                  "correct": true,
+                  "reply": "That's where we stopped."
+                },
+                {
+                  "label": "At presumed delivery.",
+                  "correct": false,
+                  "reply": "There was no delivery."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate layout from cursor action.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "What role did each part of the record mix-up play?",
+          "feedbackCorrect": "You separated context, action, defense and memory.",
+          "feedbackIncorrect": "The list groups names before anyone selects one.",
+          "pairs": [
+            {
+              "left": "Record selection",
+              "right": "introduces the mix-up"
+            },
+            {
+              "left": "The report",
+              "right": "preserves the sequence"
+            },
+            {
+              "left": "The check",
+              "right": "detects the mismatch"
+            },
+            {
+              "left": "The queue layout",
+              "right": "puts similar names together"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Start with name placement.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How did the mix-up unfold from queue setup to review?",
+          "feedbackCorrect": "Documentation followed detection.",
+          "feedbackIncorrect": "The second name was there before the cursor moved.",
+          "items": [
+            "List similar names together",
+            "Open the adjacent record",
+            "Spot differing dates",
+            "Document the interruption"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Intake desk",
+        "body": "If the list changes tomorrow, look again for the action that stops a mix-up before delivery."
+      },
+      "checkpoint": [
+        {
+          "prompt": "With two similar names in line, which action opened someone else's chart?",
+          "options": [
+            {
+              "label": "The queue layout",
+              "correct": false,
+              "feedback": "Adjacent names set the stage before the click."
+            },
+            {
+              "label": "The report",
+              "correct": false,
+              "feedback": "Reporting follows the pause."
+            },
+            {
+              "label": "The check",
+              "correct": false,
+              "feedback": "Comparison stops a mix-up already underway."
+            },
+            {
+              "label": "Record selection",
+              "correct": true,
+              "feedback": "Choosing the next row opens another person's file."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "What screen detail encouraged a click on the adjacent row?",
+          "options": [
+            {
+              "label": "Two dates of birth differ.",
+              "correct": false,
+              "feedback": "The check detects the mismatch."
+            },
+            {
+              "label": "The cursor opens the row below.",
+              "correct": false,
+              "feedback": "Record selection introduces the mix-up."
+            },
+            {
+              "label": "Two similar names sit side by side.",
+              "correct": true,
+              "feedback": "The queue layout puts similar names together."
+            },
+            {
+              "label": "Lia records the pause and its cause.",
+              "correct": false,
+              "feedback": "The report preserves the sequence."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "At intake a record can move through the queue even if it belongs to someone else.",
+          "item": {
+            "prompt": "After the pause, what leaves a trail for review?",
+            "options": [
+              {
+                "label": "Two dates of birth differ.",
+                "correct": false,
+                "feedback": "The check detects the mismatch."
+              },
+              {
+                "label": "The cursor opens the row below.",
+                "correct": false,
+                "feedback": "Record selection introduces the mix-up."
+              },
+              {
+                "label": "Two similar names sit side by side.",
+                "correct": false,
+                "feedback": "The queue layout puts similar names together."
+              },
+              {
+                "label": "Lia records the pause and its cause.",
+                "correct": true,
+                "feedback": "The report preserves the sequence."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At collection, what does the label-to-order check do?",
+            "options": [
+              {
+                "label": "introduces the mix-up",
+                "correct": false,
+                "feedback": "The cursor opens the row below."
+              },
+              {
+                "label": "puts similar names together",
+                "correct": false,
+                "feedback": "Two similar names sit side by side."
+              },
+              {
+                "label": "preserves the sequence",
+                "correct": false,
+                "feedback": "Lia records the pause and its cause."
+              },
+              {
+                "label": "detects the mismatch",
+                "correct": true,
+                "feedback": "Two dates of birth differ."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-02",
+      "code": "M36.02",
+      "title": "What do we know?",
+      "objective": "Today you will learn to separate observations from hypotheses in a report.",
+      "competency": "Separate observations from hypotheses in a report.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Screen review",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I read the alert twice. Fatigue?"
+          },
+          {
+            "speaker": "lia",
+            "text": "What can someone else check?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "What do we know?",
+        "body": "The recording shows two alerts, but the reason for the delay remains open. Mark the hypothesis as tentative and look for evidence that could test it.",
+        "keyPoints": [
+          "An image preserves the visible message.",
+          "Fatigue is an explanation still awaiting evidence."
+        ],
+        "visual": "fluxo-de-pesquisa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Look for color on screen.",
+          "prompt": "What visual evidence of the alert can Lia attach?",
+          "options": [
+            {
+              "label": "The gap",
+              "correct": false,
+              "feedback": "Without audio the conversation is uncertain."
+            },
+            {
+              "label": "The screenshot",
+              "correct": true,
+              "feedback": "An image preserves the visible message."
+            },
+            {
+              "label": "The suspicion",
+              "correct": false,
+              "feedback": "Fatigue still needs investigation."
+            },
+            {
+              "label": "The access log",
+              "correct": false,
+              "feedback": "The digital trail dates the login."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Consider microphone range.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How should Duda describe the noisy room?",
+          "feedbackCorrect": "Audio supports the presence of noise.",
+          "feedbackIncorrect": "Hearing voices cannot prove inattention.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "I hear laughter. What do I write?",
+              "options": [
+                {
+                  "label": "Laughter.",
+                  "correct": true,
+                  "reply": "I found the clip."
+                },
+                {
+                  "label": "Staff lost focus.",
+                  "correct": false,
+                  "reply": "I can't see their eyes."
+                }
+              ]
+            },
+            {
+              "line": "What about distraction?",
+              "options": [
+                {
+                  "label": "Proven cause.",
+                  "correct": false,
+                  "reply": "We need their account."
+                },
+                {
+                  "label": "Explore it.",
+                  "correct": true,
+                  "reply": "I'll ask."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Can you replay anything?",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Which meeting cards provide direct evidence and which leave doubts?",
+          "feedbackCorrect": "The image and login can be checked.",
+          "feedbackIncorrect": "A gap points to missing material.",
+          "categories": [
+            "Direct evidence",
+            "Open issue"
+          ],
+          "items": [
+            {
+              "label": "The screenshot",
+              "category": "Direct evidence"
+            },
+            {
+              "label": "The suspicion",
+              "category": "Open issue"
+            },
+            {
+              "label": "The access log",
+              "category": "Direct evidence"
+            },
+            {
+              "label": "The gap",
+              "category": "Open issue"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Link access to session start.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "What does each attachment or comment add to the minutes?",
+          "feedbackCorrect": "The minutes separate sight from inference.",
+          "feedbackIncorrect": "Suspicion tries to explain the screenshot.",
+          "pairs": [
+            {
+              "left": "The gap",
+              "right": "limits the team's analysis"
+            },
+            {
+              "left": "The access log",
+              "right": "documents entry"
+            },
+            {
+              "left": "The suspicion",
+              "right": "suggests a cause"
+            },
+            {
+              "left": "The screenshot",
+              "right": "shows the alert"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Find a word of doubt.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How can you finish the sleep note without overstating it?",
+          "feedbackCorrect": "The qualifier keeps sleepiness uncertain.",
+          "feedbackIncorrect": "Several factors could explain a delay.",
+          "text": "Drowsiness is {{1}} for the delay.",
+          "answers": [
+            "a possible reason"
+          ],
+          "distractors": [
+            "the only explanation",
+            "a confirmed cause"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Screen review",
+        "body": "When taking minutes, separate what you saw from the question the team will investigate."
+      },
+      "checkpoint": [
+        {
+          "prompt": "How would you classify the idea that fatigue played a role?",
+          "options": [
+            {
+              "label": "The suspicion",
+              "correct": true,
+              "feedback": "Fatigue is an explanation still awaiting evidence."
+            },
+            {
+              "label": "The access log",
+              "correct": false,
+              "feedback": "Login time cannot measure staff attention."
+            },
+            {
+              "label": "The gap",
+              "correct": false,
+              "feedback": "A gap is missing data while fatigue is an interpretation."
+            },
+            {
+              "label": "The screenshot",
+              "correct": false,
+              "feedback": "A screenshot records alerts without measuring fatigue."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Which diary entry dates the login?",
+          "options": [
+            {
+              "label": "Speech before the alert is missing.",
+              "correct": false,
+              "feedback": "The gap limits the team's analysis."
+            },
+            {
+              "label": "The screen shows a yellow warning.",
+              "correct": false,
+              "feedback": "The screenshot shows the alert."
+            },
+            {
+              "label": "Noise may have distracted the team.",
+              "correct": false,
+              "feedback": "The suspicion suggests a cause."
+            },
+            {
+              "label": "The session began at eight.",
+              "correct": true,
+              "feedback": "The access log documents entry."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "The recording shows two alerts, but the reason for the delay remains open.",
+          "item": {
+            "prompt": "With the microphone off, what went unrecorded?",
+            "options": [
+              {
+                "label": "Speech before the alert is missing.",
+                "correct": true,
+                "feedback": "The gap limits the team's analysis."
+              },
+              {
+                "label": "The screen shows a yellow warning.",
+                "correct": false,
+                "feedback": "The screenshot shows the alert."
+              },
+              {
+                "label": "Noise may have distracted the team.",
+                "correct": false,
+                "feedback": "The suspicion suggests a cause."
+              },
+              {
+                "label": "The session began at eight.",
+                "correct": false,
+                "feedback": "The access log documents entry."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "What does a screenshot preserve on the frozen panel?",
+            "options": [
+              {
+                "label": "shows the alert",
+                "correct": true,
+                "feedback": "The screen shows a yellow warning."
+              },
+              {
+                "label": "suggests a cause",
+                "correct": false,
+                "feedback": "Noise may have distracted the team."
+              },
+              {
+                "label": "documents entry",
+                "correct": false,
+                "feedback": "The session began at eight."
+              },
+              {
+                "label": "limits the team's analysis",
+                "correct": false,
+                "feedback": "Speech before the alert is missing."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-03",
+      "code": "M36.03",
+      "title": "Before and after the alert",
+      "objective": "Today you will learn to reconstruct a sequence with a gap in the record.",
+      "competency": "Reconstruct a sequence with a gap in the record.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Room clock",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The camera stopped at nine."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's use the panel times."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Before and after the alert",
+        "body": "Before combining two sources, check whether they share a time reference. If recording paused, mark the gap without assigning actions to people in the room.",
+        "keyPoints": [
+          "Comparable times establish order.",
+          "The last valid image marks the start of lost coverage."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Check both clock references.",
+          "prompt": "What lets you compare camera and panel times?",
+          "options": [
+            {
+              "label": "Video resumption",
+              "correct": false,
+              "feedback": "Returning images restore visual coverage."
+            },
+            {
+              "label": "The audible alert",
+              "correct": false,
+              "feedback": "Sound dates the alert even without video."
+            },
+            {
+              "label": "A shared clock",
+              "correct": true,
+              "feedback": "Comparable times establish order."
+            },
+            {
+              "label": "The last frame",
+              "correct": false,
+              "feedback": "The last image marks the start of lost coverage."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Audio cannot show hands.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How should you log the lost footage during the beep?",
+          "feedbackCorrect": "The interval remains flagged for review.",
+          "feedbackIncorrect": "A beep cannot identify who touched the panel.",
+          "text": "During the beep the gesture was {{1}}.",
+          "answers": [
+            "off camera"
+          ],
+          "distractors": [
+            "confirmed on video",
+            "recorded in detail"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "The beep came in the blind spot.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How do you order notes from a camera outage spanning the alarm?",
+          "feedbackCorrect": "Sound fell between image loss and return.",
+          "feedbackIncorrect": "Review begins only once footage is back.",
+          "items": [
+            "Freeze",
+            "Beep without picture",
+            "Picture returns",
+            "Review recovered video"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Measure drift before sorting.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Duda spotted a fast clock. How can you reconcile the logs?",
+          "feedbackCorrect": "Keeping original times makes adjustments traceable.",
+          "feedbackIncorrect": "Erasing the old reading prevents recalculation.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Erase the old time?",
+              "options": [
+                {
+                  "label": "Overwrite with adjusted time.",
+                  "correct": false,
+                  "reply": "The first value is gone."
+                },
+                {
+                  "label": "Keep both.",
+                  "correct": true,
+                  "reply": "I added a column."
+                }
+              ]
+            },
+            {
+              "line": "Missing minute. Fill it?",
+              "options": [
+                {
+                  "label": "Flag it.",
+                  "correct": true,
+                  "reply": "I left a blank band."
+                },
+                {
+                  "label": "Replay the prior scene.",
+                  "correct": false,
+                  "reply": "It looks repeated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Find the edges of lost coverage.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "What does each marker do on the alarm timeline?",
+          "feedbackCorrect": "The gap boundaries play opposite roles.",
+          "feedbackIncorrect": "Sound inside a gap cannot restore video.",
+          "pairs": [
+            {
+              "left": "Video resumption",
+              "right": "ends the gap"
+            },
+            {
+              "left": "The last frame",
+              "right": "opens the gap"
+            },
+            {
+              "left": "A shared clock",
+              "right": "aligns sources"
+            },
+            {
+              "left": "The audible alert",
+              "right": "marks an event"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Room clock",
+        "body": "Use both outage boundaries to show where the visual record stops supporting the account."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which marker starts the missing stretch when the screen freezes?",
+          "options": [
+            {
+              "label": "A shared clock",
+              "correct": false,
+              "feedback": "The clock dates frames but keeps running during failure."
+            },
+            {
+              "label": "The last frame",
+              "correct": true,
+              "feedback": "The last valid image marks the start of lost coverage."
+            },
+            {
+              "label": "Video resumption",
+              "correct": false,
+              "feedback": "The recovered image marks the far end of the gap."
+            },
+            {
+              "label": "The audible alert",
+              "correct": false,
+              "feedback": "The warning sounded after the image froze."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Which entry closes the visual gap?",
+          "options": [
+            {
+              "label": "The camera shows the table again.",
+              "correct": true,
+              "feedback": "Video resumption ends the gap."
+            },
+            {
+              "label": "Audio captures a beep during the gap.",
+              "correct": false,
+              "feedback": "The audible alert marks an event."
+            },
+            {
+              "label": "Cameras use the panel clock.",
+              "correct": false,
+              "feedback": "A shared clock aligns sources."
+            },
+            {
+              "label": "Video freezes at nine o'clock.",
+              "correct": false,
+              "feedback": "The last frame opens the gap."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Before combining two sources, check whether they share a time reference.",
+          "item": {
+            "prompt": "What places the warning during camera failure?",
+            "options": [
+              {
+                "label": "The camera shows the table again.",
+                "correct": false,
+                "feedback": "Video resumption ends the gap."
+              },
+              {
+                "label": "Audio captures a beep during the gap.",
+                "correct": true,
+                "feedback": "The audible alert marks an event."
+              },
+              {
+                "label": "Cameras use the panel clock.",
+                "correct": false,
+                "feedback": "A shared clock aligns sources."
+              },
+              {
+                "label": "Video freezes at nine o'clock.",
+                "correct": false,
+                "feedback": "The last frame opens the gap."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "When reviewing two videos, what does a shared clock do?",
+            "options": [
+              {
+                "label": "marks an event",
+                "correct": false,
+                "feedback": "Audio captures a beep during the gap."
+              },
+              {
+                "label": "aligns sources",
+                "correct": true,
+                "feedback": "Cameras use the panel clock."
+              },
+              {
+                "label": "opens the gap",
+                "correct": false,
+                "feedback": "Video freezes at nine o'clock."
+              },
+              {
+                "label": "ends the gap",
+                "correct": false,
+                "feedback": "The camera shows the table again."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-04",
+      "code": "M36.04",
+      "title": "Beyond the last action",
+      "objective": "Today you will learn to connect room layout, tasks and equipment in a review.",
+      "competency": "Connect room layout, tasks and equipment in a review.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Training room",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The door stayed open again."
+          },
+          {
+            "speaker": "lia",
+            "text": "Can we see the hall from here?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Beyond the last action",
+        "body": "A doorway out of sight can make a check difficult even for experienced staff. Watch the task on site and test how layout and controls affect each step.",
+        "keyPoints": [
+          "Desk placement creates a blind spot.",
+          "Answering and monitoring compete for attention."
+        ],
+        "visual": "sala-com-riscos"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Trace the sight line to the exit.",
+          "prompt": "Which factor matters when a pillar hides the door?",
+          "options": [
+            {
+              "label": "The task",
+              "correct": false,
+              "feedback": "Two simultaneous demands compete for attention."
+            },
+            {
+              "label": "The interface",
+              "correct": false,
+              "feedback": "Adjacent buttons invite slips."
+            },
+            {
+              "label": "The team agreement",
+              "correct": false,
+              "feedback": "Agreed roles clarify who checks."
+            },
+            {
+              "label": "Room layout",
+              "correct": true,
+              "feedback": "Desk placement creates a blind spot."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Try the view from the desk.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Duda blames haste for the open door. How do you investigate?",
+          "feedbackCorrect": "Recreating the position tests visibility.",
+          "feedbackIncorrect": "Guessing at haste leaves the blind spot unexplored.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Where do I stand?",
+              "options": [
+                {
+                  "label": "At the desk.",
+                  "correct": true,
+                  "reply": "The pillar hides the handle."
+                },
+                {
+                  "label": "In the middle of the hall.",
+                  "correct": false,
+                  "reply": "I can see everything here."
+                }
+              ]
+            },
+            {
+              "line": "Move the chair?",
+              "options": [
+                {
+                  "label": "Close the investigation.",
+                  "correct": false,
+                  "reply": "We still need a task trial."
+                },
+                {
+                  "label": "Test the view.",
+                  "correct": true,
+                  "reply": "I see the door now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Count concurrent demands.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "What completes the telephone note?",
+          "feedbackCorrect": "The call overlapped with monitoring.",
+          "feedbackIncorrect": "Overlap suggests competition between tasks.",
+          "text": "A call during rounds created {{1}}.",
+          "answers": [
+            "divided attention"
+          ],
+          "distractors": [
+            "a mechanical failure",
+            "a physical barrier"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "practice",
+          "help": "Follow the light and look for openings and unprotected people.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "The target is small and the companion can leave. What room hazards require review before exposure?",
+          "feedbackCorrect": "Setup covers access, field and people's positions.",
+          "feedbackIncorrect": "The screen shields the operator but someone remains by the table.",
+          "diagramId": "sala-com-riscos",
+          "regions": [
+            {
+              "label": "Open door",
+              "x": 0.02,
+              "y": 0.08,
+              "width": 0.15,
+              "height": 0.82,
+              "risk": true,
+              "feedback": "The opening breaks the corridor barrier."
+            },
+            {
+              "label": "Person behind the screen",
+              "x": 0.7,
+              "y": 0.43,
+              "width": 0.17,
+              "height": 0.47,
+              "risk": false,
+              "feedback": "The operator is already behind shielding."
+            },
+            {
+              "label": "Light field",
+              "x": 0.18,
+              "y": 0.26,
+              "width": 0.33,
+              "height": 0.4,
+              "risk": true,
+              "feedback": "The field exceeds the small target."
+            },
+            {
+              "label": "Companion",
+              "x": 0.56,
+              "y": 0.45,
+              "width": 0.1,
+              "height": 0.45,
+              "risk": true,
+              "feedback": "The person beside the table can wait outside."
+            },
+            {
+              "label": "Stored apron",
+              "x": 0.85,
+              "y": 0.17,
+              "width": 0.11,
+              "height": 0.24,
+              "risk": false,
+              "feedback": "A stored apron does not indicate exposure."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separate physical position from work allocation.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "How do the factors explain effects in the door drill?",
+          "feedbackCorrect": "You found four points for intervention.",
+          "feedbackIncorrect": "Role allocation depends on a group decision.",
+          "pairs": [
+            {
+              "left": "The interface",
+              "right": "groups controls"
+            },
+            {
+              "left": "Room layout",
+              "right": "limits visibility"
+            },
+            {
+              "left": "The team agreement",
+              "right": "assigns roles"
+            },
+            {
+              "left": "The task",
+              "right": "divides attention"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Training room",
+        "body": "Try one change at a time to see whether it improves the door view or reduces competing demands."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which factor adds load when staff take calls while watching the entrance?",
+          "options": [
+            {
+              "label": "The team agreement",
+              "correct": false,
+              "feedback": "Assigning roles may ease an existing burden."
+            },
+            {
+              "label": "Room layout",
+              "correct": false,
+              "feedback": "The desk obstructs vision even without a call."
+            },
+            {
+              "label": "The task",
+              "correct": true,
+              "feedback": "Answering and monitoring compete for attention."
+            },
+            {
+              "label": "The interface",
+              "correct": false,
+              "feedback": "Button layout influences control selection."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "What finding points to panel control design?",
+          "options": [
+            {
+              "label": "Staff answer calls and watch the door.",
+              "correct": false,
+              "feedback": "The task divides attention."
+            },
+            {
+              "label": "Two identical keys sit side by side.",
+              "correct": true,
+              "feedback": "The interface groups controls."
+            },
+            {
+              "label": "Caio watches the door while Lia answers.",
+              "correct": false,
+              "feedback": "The team agreement assigns roles."
+            },
+            {
+              "label": "Shelving blocks the entrance.",
+              "correct": false,
+              "feedback": "Room layout limits visibility."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A doorway out of sight can make a check difficult even for experienced staff.",
+          "item": {
+            "prompt": "What change identifies who monitors entry?",
+            "options": [
+              {
+                "label": "Staff answer calls and watch the door.",
+                "correct": false,
+                "feedback": "The task divides attention."
+              },
+              {
+                "label": "Two identical keys sit side by side.",
+                "correct": false,
+                "feedback": "The interface groups controls."
+              },
+              {
+                "label": "Caio watches the door while Lia answers.",
+                "correct": true,
+                "feedback": "The team agreement assigns roles."
+              },
+              {
+                "label": "Shelving blocks the entrance.",
+                "correct": false,
+                "feedback": "Room layout limits visibility."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "When a divider covers the window, how does the layout affect work?",
+            "options": [
+              {
+                "label": "groups controls",
+                "correct": false,
+                "feedback": "Two identical keys sit side by side."
+              },
+              {
+                "label": "assigns roles",
+                "correct": false,
+                "feedback": "Caio watches the door while Lia answers."
+              },
+              {
+                "label": "limits visibility",
+                "correct": true,
+                "feedback": "Shelving blocks the entrance."
+              },
+              {
+                "label": "divides attention",
+                "correct": false,
+                "feedback": "Staff answer calls and watch the door."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-05",
+      "code": "M36.05",
+      "title": "A testable change",
+      "objective": "Today you will learn to choose a barrier and measure its use.",
+      "competency": "Choose a barrier and measure its use.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Improvement meeting",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "We added an arrow. Did it work?"
+          },
+          {
+            "speaker": "lia",
+            "text": "What changed during checks?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A testable change",
+        "body": "A team tests a pause before sending orders and counts how often it happens among eligible orders. Compare periods using consistent criteria and track waiting time too.",
+        "keyPoints": [
+          "Stopping makes time to compare data.",
+          "The base includes every order due for a pause."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Think just before the click.",
+          "prompt": "Which barrier gives staff time to review dates before sending?",
+          "options": [
+            {
+              "label": "The pause",
+              "correct": true,
+              "feedback": "Stopping makes time to compare data."
+            },
+            {
+              "label": "The denominator",
+              "correct": false,
+              "feedback": "All eligible orders belong in the base."
+            },
+            {
+              "label": "The numerator",
+              "correct": false,
+              "feedback": "Only completed checks count here."
+            },
+            {
+              "label": "Waiting time",
+              "correct": false,
+              "feedback": "The queue may grow during testing."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "help": "Find the base of the fraction.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "What role does each part of the pause trial play?",
+          "feedbackCorrect": "Waiting measures a side effect.",
+          "feedbackIncorrect": "Pause counts require separating chances from actions.",
+          "pairs": [
+            {
+              "left": "The denominator",
+              "right": "includes eligible orders"
+            },
+            {
+              "left": "Waiting time",
+              "right": "reveals possible delays"
+            },
+            {
+              "left": "The pause",
+              "right": "allows a check"
+            },
+            {
+              "left": "The numerator",
+              "right": "counts actual pauses"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Build a fraction of orders.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Which spreadsheet counts measure adherence to the pause?",
+          "feedbackCorrect": "The fraction compares actual and possible pauses.",
+          "feedbackIncorrect": "Minutes and posters cannot count opportunities.",
+          "options": [
+            {
+              "label": "Eligible orders",
+              "correct": true,
+              "feedback": "Each eligible order offers a chance."
+            },
+            {
+              "label": "Minutes in line",
+              "correct": false,
+              "feedback": "Time signals possible delay."
+            },
+            {
+              "label": "Orders with pauses",
+              "correct": true,
+              "feedback": "These orders completed the step."
+            },
+            {
+              "label": "Posters at reception",
+              "correct": false,
+              "feedback": "One poster can guide many orders."
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Volume grew too.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Duda counted more pauses on a busy shift. How can you compare?",
+          "feedbackCorrect": "Proportions account for workload.",
+          "feedbackIncorrect": "Higher totals may reflect more orders.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Counts doubled. Better?",
+              "options": [
+                {
+                  "label": "Celebrate the gain.",
+                  "correct": false,
+                  "reply": "I'll announce the total."
+                },
+                {
+                  "label": "Check volume.",
+                  "correct": true,
+                  "reply": "Orders tripled."
+                }
+              ]
+            },
+            {
+              "line": "And the queue?",
+              "options": [
+                {
+                  "label": "Time it.",
+                  "correct": true,
+                  "reply": "I have time stamps."
+                },
+                {
+                  "label": "Ignore it during testing.",
+                  "correct": false,
+                  "reply": "People are waiting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Define the group before baseline.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "How do you plan a pilot starting with order selection?",
+          "feedbackCorrect": "Baseline precedes intervention.",
+          "feedbackIncorrect": "Introducing the pause changes the initial picture.",
+          "items": [
+            "Define eligibility",
+            "Measure current practice",
+            "Introduce the pause",
+            "Compare with baseline"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Improvement meeting",
+        "body": "Record how many orders required a pause before calculating how often it happened."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which part of the fraction includes even orders without a pause?",
+          "options": [
+            {
+              "label": "The numerator",
+              "correct": false,
+              "feedback": "The numerator excludes missed opportunities."
+            },
+            {
+              "label": "Waiting time",
+              "correct": false,
+              "feedback": "Minutes of waiting use a different unit."
+            },
+            {
+              "label": "The pause",
+              "correct": false,
+              "feedback": "The pause is the action being measured."
+            },
+            {
+              "label": "The denominator",
+              "correct": true,
+              "feedback": "The base includes every order due for a pause."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "prompt": "Which note counts completed checks?",
+          "options": [
+            {
+              "label": "Lia checks the date before sending.",
+              "correct": false,
+              "feedback": "The pause allows a check."
+            },
+            {
+              "label": "There were a hundred chances to pause.",
+              "correct": false,
+              "feedback": "The denominator includes eligible orders."
+            },
+            {
+              "label": "Eighty orders included a pause.",
+              "correct": true,
+              "feedback": "The numerator counts actual pauses."
+            },
+            {
+              "label": "The wait rose from two to three minutes.",
+              "correct": false,
+              "feedback": "Waiting time reveals possible delays."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A team tests a pause before sending orders and counts how often it happens among eligible orders.",
+          "item": {
+            "prompt": "Which observation suggests a cost to the queue?",
+            "options": [
+              {
+                "label": "Lia checks the date before sending.",
+                "correct": false,
+                "feedback": "The pause allows a check."
+              },
+              {
+                "label": "There were a hundred chances to pause.",
+                "correct": false,
+                "feedback": "The denominator includes eligible orders."
+              },
+              {
+                "label": "Eighty orders included a pause.",
+                "correct": false,
+                "feedback": "The numerator counts actual pauses."
+              },
+              {
+                "label": "The wait rose from two to three minutes.",
+                "correct": true,
+                "feedback": "Waiting time reveals possible delays."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the intake desk, what does pausing enable?",
+            "options": [
+              {
+                "label": "includes eligible orders",
+                "correct": false,
+                "feedback": "There were a hundred chances to pause."
+              },
+              {
+                "label": "counts actual pauses",
+                "correct": false,
+                "feedback": "Eighty orders included a pause."
+              },
+              {
+                "label": "reveals possible delays",
+                "correct": false,
+                "feedback": "The wait rose from two to three minutes."
+              },
+              {
+                "label": "allows a check",
+                "correct": true,
+                "feedback": "Lia checks the date before sending."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-06",
+      "code": "M36.06",
+      "title": "More reports, more risk?",
+      "objective": "Today you will learn to interpret changes in reporting volume.",
+      "competency": "Interpret changes in reporting volume.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Monthly dashboard",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Reports doubled."
+          },
+          {
+            "speaker": "lia",
+            "text": "When did reporting get easier?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "More reports, more risk?",
+        "body": "Records depend on events as well as people's willingness and ability to report. Before comparing months, investigate workload and any changes to the reporting channel.",
+        "keyPoints": [
+          "Fewer fields reduce effort.",
+          "Visit volume changes opportunities for events."
+        ],
+        "visual": "fluxo-de-pesquisa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Look for reduced effort.",
+          "prompt": "What channel change might explain more reports without more events?",
+          "options": [
+            {
+              "label": "Independent review",
+              "correct": false,
+              "feedback": "An audit looks beyond submissions."
+            },
+            {
+              "label": "The short form",
+              "correct": true,
+              "feedback": "Fewer fields reduce effort."
+            },
+            {
+              "label": "Room workload",
+              "correct": false,
+              "feedback": "More visits create more opportunities."
+            },
+            {
+              "label": "The report count",
+              "correct": false,
+              "feedback": "Totals include only reported cases."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Limit the title to measured data.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "What headline can Duda use after the form change?",
+          "feedbackCorrect": "The headline respects dashboard limits.",
+          "feedbackIncorrect": "The dashboard misses unreported events.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Say risk rose?",
+              "options": [
+                {
+                  "label": "Reports rose.",
+                  "correct": true,
+                  "reply": "That's the chart axis."
+                },
+                {
+                  "label": "Room risk increased.",
+                  "correct": false,
+                  "reply": "I didn't measure risk."
+                }
+              ]
+            },
+            {
+              "line": "Mention the switch?",
+              "options": [
+                {
+                  "label": "Hide the change.",
+                  "correct": false,
+                  "reply": "Months look alike."
+                },
+                {
+                  "label": "Mark the date.",
+                  "correct": true,
+                  "reply": "I'll draw a line."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate effort from workload.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "What does each dashboard element help explain?",
+          "feedbackCorrect": "Outside review broadens interpretation.",
+          "feedbackIncorrect": "Workload counts visits even without reports.",
+          "pairs": [
+            {
+              "left": "Independent review",
+              "right": "offers other evidence"
+            },
+            {
+              "left": "The report count",
+              "right": "measures submissions"
+            },
+            {
+              "left": "Room workload",
+              "right": "changes exposure"
+            },
+            {
+              "left": "The short form",
+              "right": "eases submission"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Question what the channel misses.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Which bulletin conclusions survive review?",
+          "feedbackCorrect": "You separated reporting from occurrence.",
+          "feedbackIncorrect": "Silence can also hide access problems.",
+          "statements": [
+            {
+              "text": "Dating changes helps.",
+              "correct": true,
+              "feedback": "Dates separate collection conditions."
+            },
+            {
+              "text": "Totals measure actual risk.",
+              "correct": false,
+              "feedback": "Missing events and exposure matter."
+            },
+            {
+              "text": "Staff may report more.",
+              "correct": true,
+              "feedback": "Training may encourage reporting."
+            },
+            {
+              "text": "Access affects reports.",
+              "correct": true,
+              "feedback": "A lost password can block submission."
+            },
+            {
+              "text": "Every event yields a form.",
+              "correct": false,
+              "feedback": "An episode can go unnoticed."
+            },
+            {
+              "text": "Zero forms guarantee safety.",
+              "correct": false,
+              "feedback": "Events can remain unreported."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Locate the switch before grouping data.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "How do you prepare a meeting comparing months around a channel change?",
+          "feedbackCorrect": "Grouping reflects the channel change.",
+          "feedbackIncorrect": "Early conclusions ignore volume differences.",
+          "items": [
+            "Date the switch",
+            "Group months by date",
+            "Check each group's volume",
+            "Write a qualified conclusion"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Monthly dashboard",
+        "body": "When presenting the chart, mark the form change and explain what the count misses."
+      },
+      "checkpoint": [
+        {
+          "prompt": "What varies when visit numbers grow?",
+          "options": [
+            {
+              "label": "Room workload",
+              "correct": true,
+              "feedback": "Visit volume changes opportunities for events."
+            },
+            {
+              "label": "The report count",
+              "correct": false,
+              "feedback": "Reports might stay flat if reporting falls."
+            },
+            {
+              "label": "Independent review",
+              "correct": false,
+              "feedback": "Auditing is another way to find events."
+            },
+            {
+              "label": "The short form",
+              "correct": false,
+              "feedback": "A shorter form changes reporting effort."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "prompt": "Which entry describes submissions alone?",
+          "options": [
+            {
+              "label": "Lia reviewed a sample of charts.",
+              "correct": false,
+              "feedback": "Independent review offers other evidence."
+            },
+            {
+              "label": "Entries now fit on one screen.",
+              "correct": false,
+              "feedback": "The short form eases submission."
+            },
+            {
+              "label": "Twice as many people came in.",
+              "correct": false,
+              "feedback": "Room workload changes exposure."
+            },
+            {
+              "label": "The unit received twelve forms.",
+              "correct": true,
+              "feedback": "The report count measures submissions."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Records depend on events as well as people's willingness and ability to report.",
+          "item": {
+            "prompt": "What lets you check reports against another source?",
+            "options": [
+              {
+                "label": "Lia reviewed a sample of charts.",
+                "correct": true,
+                "feedback": "Independent review offers other evidence."
+              },
+              {
+                "label": "Entries now fit on one screen.",
+                "correct": false,
+                "feedback": "The short form eases submission."
+              },
+              {
+                "label": "Twice as many people came in.",
+                "correct": false,
+                "feedback": "Room workload changes exposure."
+              },
+              {
+                "label": "The unit received twelve forms.",
+                "correct": false,
+                "feedback": "The report count measures submissions."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "After dashboard simplification, what does the short form do?",
+            "options": [
+              {
+                "label": "eases submission",
+                "correct": true,
+                "feedback": "Entries now fit on one screen."
+              },
+              {
+                "label": "changes exposure",
+                "correct": false,
+                "feedback": "Twice as many people came in."
+              },
+              {
+                "label": "measures submissions",
+                "correct": false,
+                "feedback": "The unit received twelve forms."
+              },
+              {
+                "label": "offers other evidence",
+                "correct": false,
+                "feedback": "Lia reviewed a sample of charts."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

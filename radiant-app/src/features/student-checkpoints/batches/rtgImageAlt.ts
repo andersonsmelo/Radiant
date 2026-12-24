@@ -1,6 +1,7 @@
 // Texto alternativo das imagens do cadastro (content-manifest/rtg-2026/imagens.json) por idioma.
 // O português continua no cadastro e nos lotes gerados; aqui fica só o que o outro idioma troca.
 // Sem imports de valor: o gerador (scripts/content/build-rtg-batches.mjs) carrega este módulo.
+import type { AppLocale } from '../../../localization/catalog';
 import type { InteractionImageResolver } from '../../lesson-flow/renderers/InteractionImageSource';
 
 export const RTG_IMAGE_ALT_EN_US: Readonly<Record<string, string>> = {
@@ -28,12 +29,38 @@ export const RTG_IMAGE_ALT_EN_US: Readonly<Record<string, string>> = {
     'image:rtg-2026:m29:rm-movimento-sagital-artefato-01': 'Grayscale sagittal MRI slice of the brain at the same midline level, showing cortical folds and internal structures.',
 };
 
+export const RTG_IMAGE_ALT_ES: Readonly<Record<string, string>> = {
+    'image:rtg-2026:m08:torax-pa-adulto-01': 'Radiografía de tórax en escala de grises, en formato vertical. En las esquinas superiores están las marcas de texto Dx, a la izquierda de quien mira, y Sin, a la derecha.',
+    'image:rtg-2026:m08:torax-perfil-adulto-01': 'Radiografía de tórax en escala de grises, en formato vertical. No hay marcas de texto visibles.',
+    'image:rtg-2026:m25:cranio-perfil-01': 'Radiografía de cráneo en escala de grises, en formato casi cuadrado, sobre fondo oscuro. Hay una letra L en la esquina inferior derecha y un rectángulo vacío, solo con el contorno, en la esquina inferior izquierda.',
+    'image:rtg-2026:m28:tc-axial-abdome-figado-01': 'Imagen de TC en escala de grises sobre fondo negro, en formato horizontal. Un contorno ovalado del cuerpo llena la imagen, y hay una letra P en la esquina inferior izquierda. No hay otras marcas de texto.',
+    'image:rtg-2026:m28:tc-axial-torax-01': 'Imagen de TC en escala de grises sobre fondo negro, en formato horizontal. Dos áreas oscuras grandes rodean una región central clara, y hay una letra P en la esquina inferior izquierda. No hay otras marcas de texto.',
+    'image:rtg-2026:m28:tc-coronal-abdome-01': 'Imagen de TC en escala de grises sobre fondo negro, en formato vertical. Una columna vertical clara baja por el centro del tronco entre estructuras grises más suaves. No hay marcas de texto.',
+    'image:rtg-2026:m28:tc-sagital-abdome-01': 'Imagen de TC en escala de grises, en formato vertical estrecho. Una columna de estructuras claras y redondeadas va de arriba abajo y se curva en el extremo inferior. No hay marcas de texto visibles.',
+    'image:rtg-2026:m23:torax-pa-roteiro-01': 'Radiografía de tórax en escala de grises, en formato horizontal, con las clavículas arriba. En la esquina superior derecha hay una franja con la letra L, las letras ETB y un círculo.',
+    'image:rtg-2026:m23:torax-artefato-colar-01': 'Radiografía frontal de tórax en escala de grises, con las clavículas arriba, el contorno del corazón en la mitad inferior y una línea clara en forma de V sobre el centro de la imagen.',
+    'image:rtg-2026:m30:dxa-quadril-coluna-01': 'Dos imágenes de un examen de densitometría ósea, una junto a la otra, con las letras A y B. A, a la izquierda, muestra la parte superior del fémur, con contornos, rectángulos y líneas amarillas dibujados encima. B, a la derecha, muestra una columna de vértebras, con cuatro franjas amarillas apiladas que llevan las marcas L1, L2, L3 y L4.',
+    'image:rtg-2026:m30:dxa-coluna-cimento-01': 'Imagen de densitometría ósea de la columna lumbar, en escala de grises y formato vertical, con cuatro franjas blancas apiladas, marcadas L1, L2, L3 y L4, sobre una fila de vértebras.',
+    'image:rtg-2026:m30:dxa-corpo-inteiro-01': 'Dos imágenes de un examen de cuerpo entero, una junto a la otra, en formato vertical. A la izquierda, el esqueleto en escala de grises sobre fondo negro. A la derecha, el cuerpo en un mapa de colores verde, amarillo y rojo. Líneas finas de división cruzan ambas imágenes.',
+    'image:rtg-2026:m28:tc-axial-abdome-superior-01': 'Imagen de TC de un corte axial del abdomen superior, en escala de grises sobre fondo negro, en formato horizontal. La parte anterior del cuerpo está arriba, y la columna aparece abajo, en el centro, entre costillas muy claras.',
+    'image:rtg-2026:m28:tc-axial-pelve-01': 'Imagen de TC de un corte axial de la pelvis, en escala de grises sobre fondo negro, en formato horizontal. Los huesos aparecen muy claros y los tejidos blandos, en tonos de gris.',
+    'image:rtg-2026:m28:tc-axial-pescoco-01': 'Imagen de TC de un corte axial del cuello, en escala de grises sobre fondo negro, en formato horizontal. Hay una forma negra redondeada en el centro, cerca de la parte superior, y huesos muy claros abajo.',
+    'image:rtg-2026:m29:rm-ponderacoes-encefalo-01': 'Tres imágenes de RM del mismo corte axial de la cabeza, una junto a la otra, en escala de grises sobre fondo negro, con niveles de brillo diferentes en los tres paneles.',
+    'image:rtg-2026:m29:rm-supressao-gordura-01': 'Dos cortes axiales de RM del abdomen superior, apilados en escala de grises, con brillo diferente en algunos tejidos.',
+    'image:rtg-2026:m29:rm-artefato-movimento-axial-01': 'Corte axial del encéfalo en escala de grises, con contornos internos poco definidos y bandas difusas.',
+    'image:rtg-2026:m29:rm-artefato-metal-ombro-01': 'Corte sagital de RM de un hombro en escala de grises, con hueso, tejidos blandos y regiones localizadas de alto contraste cerca de la articulación.',
+    'image:rtg-2026:m29:rm-artefato-dobramento-esfera-01': 'Dos imágenes en escala de grises de una esfera de prueba. En la primera hay un único contorno redondeado. En la segunda, partes claras de la esfera aparecen en bordes opuestos.',
+    'image:rtg-2026:m29:rm-movimento-sagital-referencia-01': 'Corte sagital de RM del encéfalo en escala de grises, con los pliegues de la corteza y estructuras internas a lo largo del hemisferio cerebral.',
+    'image:rtg-2026:m29:rm-movimento-sagital-artefato-01': 'Corte sagital de RM del encéfalo en escala de grises, al mismo nivel de la línea media, con los pliegues de la corteza y estructuras internas.',
+};
+
 /** O mesmo resolvedor, com o texto alternativo do idioma. Em pt-BR devolve o resolvedor intacto. */
-export function localizeImageResolver(resolve: InteractionImageResolver, locale: 'pt-BR' | 'en-US'): InteractionImageResolver {
-    if (locale !== 'en-US') return resolve;
+export function localizeImageResolver(resolve: InteractionImageResolver, locale: AppLocale): InteractionImageResolver {
+    if (locale === 'pt-BR') return resolve;
+    const alts = locale === 'es' ? RTG_IMAGE_ALT_ES : RTG_IMAGE_ALT_EN_US;
     return ref => {
         const image = resolve(ref);
-        const alt = RTG_IMAGE_ALT_EN_US[ref];
+        const alt = alts[ref];
         return image && alt ? { ...image, alt } : image;
     };
 }

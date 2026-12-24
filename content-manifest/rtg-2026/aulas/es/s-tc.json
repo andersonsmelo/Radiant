@@ -1,0 +1,2758 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-tc",
+    "code": "S-TC",
+    "title": "Profundización en tomografía computarizada",
+    "summary": "Profundiza en la TC en simulación supervisada: instrumentación, parámetros, reconstrucción, preparación, artefactos y comparación de series descritas. No acredita operación real."
+  },
+  "sources": [
+    {
+      "id": "statpearls-tc-fisica",
+      "title": "Computed Tomography Instrumentation and Physics (StatPearls)",
+      "publisher": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK597347/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "statpearls-contraste-iv",
+      "title": "Intravenous Contrast Media in Medical Imaging (StatPearls)",
+      "publisher": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557794/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-contraste",
+      "title": "Contrast Materials",
+      "publisher": "RadiologyInfo (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-tc-torax",
+      "title": "Chest CT",
+      "publisher": "RadiologyInfo (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/chestct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "esur-extravasamento-2022",
+      "title": "Intravenous contrast medium extravasation: systematic review and updated ESUR Contrast Media Safety Committee Guidelines",
+      "publisher": "European Radiology, vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038843/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-ctdi",
+      "title": "CT dose index",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/ct-dose-index-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-artefatos-tc",
+      "title": "CT artifacts",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/ct-artifacts",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "burbridge-mah-tc",
+      "title": "Computed Tomography (CT), em Undergraduate Diagnostic Imaging Fundamentals",
+      "publisher": "Burbridge y Mah, vía LibreTexts",
+      "url": "https://med.libretexts.org/Bookshelves/Allied_Health/Undergraduate_Diagnostic_Imaging_Fundamentals_(Burbridge_and_Mah)/03%3A_Principles_of_Imaging_Techniques/3.06%3A_Computed_Tomography_(CT)",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia CC BY-NC-SA 4.0 declarada en la página; solo consulta factual, con redacción propia."
+    },
+    {
+      "id": "mccollough-2011-ctdi",
+      "title": "CT Dose Index and Patient Dose: They Are Not the Same Thing",
+      "publisher": "Radiology, vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3079120",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-angio-tc",
+      "title": "CT Angiography (CTA)",
+      "publisher": "RadiologyInfo (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/angioct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-hu",
+      "title": "Hounsfield unit",
+      "publisher": "Radiopaedia",
+      "url": "https://radiopaedia.org/articles/hounsfield-unit",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual con redacción propia; sin reproducción de texto."
+    },
+    {
+      "id": "tanabe-2022-kernel",
+      "title": "Kernel Conversion for Robust Quantitative Measurements of Archived Chest Computed Tomography Using Deep Learning-Based Image-to-Image Translation",
+      "publisher": "Frontiers in Artificial Intelligence, vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8801695/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia CC BY declarada en la página; solo consulta factual, con redacción propia."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, mujeres embarazadas, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-tc-01",
+      "code": "S-TC.01",
+      "title": "Revisión seccional y seguridad",
+      "objective": "Hoy verificarás lado, plano y valores HU en una serie y sabrás qué comunicar al equipo antes de continuar.",
+      "competency": "Retomar la lectura seccional y reconocer las normas de sala que exigen detenerse y avisar al equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de TC simulado, inicio del turno",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio, hace tiempo que no reviso TC. Abro una serie y enseguida olvido qué lado estoy mirando."
+          },
+          {
+            "speaker": "caio",
+            "text": "Es normal. Antes de mirar cualquier detalle, vuelvo a lo básico: lado, plano y número. Y la sala tiene sus propias normas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si una de esas comprobaciones no cuadra, ¿qué va primero: corregirla o avisar a alguien?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lado, plano, número y normas de sala",
+        "body": "Lado: el observador está a los pies de la mesa; el lado derecho del paciente aparece a la izquierda de la pantalla. Plano: coronal y sagital salen de datos axiales, sin nueva exposición. Número: pulmón de -950 a -650 HU, grasa cerca de -100, tejido blando de 25 a 50 según el órgano y hueso en cientos de HU o más. Normas de sala: un paciente por vez; acompañante solo si es imprescindible, adulto voluntario, orientado, protegido y no embarazado; evitar niños si hay otro adulto; informar posible embarazo antes. Si algo no cuadra: detente, describe sin interpretar, avisa al equipo y sigue su orientación.",
+        "keyPoints": [
+          "El lado derecho del paciente aparece a la izquierda de la pantalla.",
+          "Los planos coronal y sagital salen de los datos axiales, sin nueva exposición.",
+          "Si algo no cuadra: detente, describe, avisa al equipo y sigue su orientación."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M10 aprendiste la convención de la serie axial. Con el observador a los pies de la mesa, ¿dónde aparece el lado derecho del paciente?",
+          "options": [
+            {
+              "label": "A la derecha de la pantalla",
+              "correct": false,
+              "feedback": "Esa posición contradice la convención. Recuerda: quien observa mira desde los pies de la mesa, de frente al paciente."
+            },
+            {
+              "label": "A la izquierda de la pantalla",
+              "correct": true,
+              "feedback": "Exacto. Quien observa mira desde los pies hacia la cabeza, por lo que el lado derecho del paciente queda a su izquierda."
+            },
+            {
+              "label": "En la parte superior de la pantalla",
+              "correct": false,
+              "feedback": "La lateralidad del paciente no se lee en el borde superior de la pantalla. Revisa los bordes laterales."
+            },
+            {
+              "label": "En la parte inferior de la pantalla",
+              "correct": false,
+              "feedback": "La pregunta trata de derecha e izquierda del paciente, que se leen en los bordes laterales, no abajo."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ],
+          "help": "Imagínate de pie a los pies de la mesa, frente a alguien acostado en decúbito supino."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Estás verificando valores de referencia en una serie sin contraste de práctica. Relaciona cada material con el valor enseñado en esta lección.",
+          "pairs": [
+            {
+              "left": "Pulmón",
+              "right": "Entre -950 y -650 HU"
+            },
+            {
+              "left": "Grasa",
+              "right": "Cerca de -100 HU"
+            },
+            {
+              "left": "Tejido blando",
+              "right": "Entre 25 y 50 HU"
+            },
+            {
+              "left": "Hueso",
+              "right": "Cientos de HU o más"
+            }
+          ],
+          "feedbackCorrect": "Escala repasada: el pulmón muy por debajo de cero, la grasa algo por debajo, el tejido blando un poco por encima y el hueso muy por encima.",
+          "feedbackIncorrect": "Revisa el orden en la escala: los materiales con más aire quedan más abajo de cero y los más densos quedan más arriba.",
+          "help": "Empieza por los dos extremos de la escala: el material con más aire y el más denso.",
+          "sourceIds": [
+            "radiopaedia-hu"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Una comprobación no cuadra en la estación de práctica. Ordena las acciones según lo enseñado en esta lección.",
+          "items": [
+            "Detener lo que estabas haciendo",
+            "Describir lo que viste, sin interpretar",
+            "Llevar la descripción al equipo",
+            "Continuar solo con la orientación recibida"
+          ],
+          "feedbackCorrect": "Esa es la secuencia: detenerse primero, describir sin interpretar, llevarlo al equipo y continuar solo con orientación.",
+          "feedbackIncorrect": "Vuelve a revisar: nada avanza antes de detenerse, y continuar es siempre el último paso, después de recibir orientación.",
+          "help": "Piensa en qué impide que el error se propague y qué necesita el equipo antes de poder ayudarte.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En simulación, la paciente ficticia Sra. Marta ya está en la mesa y dice: \"Tengo retraso menstrual. ¿Puede haber algún problema?\". La historia clínica ficticia no incluye este dato y el examen está listo en la consola.",
+          "prompt": "¿Qué debes hacer ahora?",
+          "options": [
+            {
+              "label": "Seguir adelante, pues la solicitud ya autorizó la exploración",
+              "correct": false,
+              "feedback": "La solicitud se emitió sin este dato. Sigue la norma de sala: un posible embarazo debe llegar al equipo antes de la exploración."
+            },
+            {
+              "label": "Decirle que la dosis de TC es baja y seguir con la preparación",
+              "correct": false,
+              "feedback": "Tranquilizarla con un juicio de riesgo no es tu función. Haz una pausa y lleva lo que dijo al equipo que puede evaluarlo."
+            },
+            {
+              "label": "Cancelar el examen y pedirle que regrese otro día",
+              "correct": false,
+              "feedback": "Cancelar también es decidir por tu cuenta. Revisa tu función: detener la preparación y avisar al equipo."
+            },
+            {
+              "label": "Pausar la preparación y avisar al equipo antes de exponer",
+              "correct": true,
+              "feedback": "Exacto. El posible embarazo debe informarse antes del examen. El equipo lo evalúa y tú aseguras que el dato les llegue."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "radiologyinfo-tc-torax"
+          ],
+          "help": "¿Qué exige la norma de sala ante un posible embarazo y quién debe saberlo?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la estación de práctica, una serie axial de hombro muestra la letra L a la izquierda de la pantalla y la R a la derecha. R marca el lado derecho del paciente; L, el izquierdo. La solicitud ficticia pide el hombro izquierdo y la serie está lista para archivar.",
+          "prompt": "¿Qué haces con esta serie?",
+          "options": [
+            {
+              "label": "Describir las letras invertidas al equipo y esperar antes de archivar",
+              "correct": true,
+              "feedback": "Exacto. Los marcadores contradicen la convención y la lateralidad del paciente está en juego. Tú describes; el equipo verifica."
+            },
+            {
+              "label": "Voltear la imagen en la estación y archivar la serie ya corregida",
+              "correct": false,
+              "feedback": "Voltearla por tu cuenta puede crear un error de lado en vez de corregirlo. Detente y lleva la discrepancia al equipo."
+            },
+            {
+              "label": "Archivarla, ya que la región anatómica coincide con la solicitud",
+              "correct": false,
+              "feedback": "La región coincide, pero la lateralidad no está confirmada. Revisa la convención: las letras están invertidas."
+            },
+            {
+              "label": "Cambiar el lado en la solicitud para que coincida con lo que parece",
+              "correct": false,
+              "feedback": "Nunca se modifica una solicitud por suposición. Sigue la secuencia: detenerse, describir e informar al equipo."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "iaea-ssg46-2018"
+          ],
+          "help": "Compara las letras con la convención axial y piensa quién puede verificar la discrepancia."
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes revisar lado, plano y valores HU en una serie descrita y reconocer cuándo una norma de sala exige detenerse, describir y avisar al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Repasar lo básico antes de avanzar le ahorra al equipo muchas sorpresas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El paciente simulado Sr. Alceu pide que su nieto de 8 años se quede en la sala para calmarlo durante el examen. Su hija adulta también está allí. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Dejarlo quedarse, siempre que use una prenda de protección",
+              "correct": false,
+              "feedback": "El blindaje ayuda, pero no cambia a quién se debe evitar en esta función. Revisa quién puede ser acompañante."
+            },
+            {
+              "label": "Aceptar, ya que es la primera TC del Sr. Alceu",
+              "correct": false,
+              "feedback": "Ser la primera vez no cambia la norma: se evita a un niño en esa función siempre que haya otro adulto disponible."
+            },
+            {
+              "label": "Evitar incluir al nieto y llevar la petición al equipo",
+              "correct": true,
+              "feedback": "Exacto. Se evita a un niño en esa función cuando hay otra persona disponible. El equipo decide si un adulto voluntario puede quedarse o qué alternativa usar."
+            },
+            {
+              "label": "Aprobarlo, porque el niño es familiar del paciente",
+              "correct": false,
+              "feedback": "El parentesco no cambia la protección. El acompañante debe ser un adulto voluntario, orientado y protegido."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "Un compañero sugiere repetir una exploración de práctica solo para obtener el plano sagital. ¿Qué planteas al equipo?",
+          "options": [
+            {
+              "label": "El plano sagital sale de los datos axiales, sin nueva exposición",
+              "correct": true,
+              "feedback": "Exacto. Los planos coronal y sagital se calculan a partir de los datos axiales, por lo que pedir otro plano no exige repetir la exploración."
+            },
+            {
+              "label": "El plano sagital exige una nueva exploración con otra posición",
+              "correct": false,
+              "feedback": "Eso expondría de nuevo al paciente sin necesidad. Recuerda de dónde provienen los planos coronal y sagital."
+            },
+            {
+              "label": "El plano sagital solo está disponible con ventana de pulmón",
+              "correct": false,
+              "feedback": "La ventana es un ajuste de visualización válido para cualquier plano. No limita la existencia del plano sagital."
+            },
+            {
+              "label": "El plano sagital requiere un medio de contraste IV diferente",
+              "correct": false,
+              "feedback": "Generar otro plano es un cálculo sobre datos ya adquiridos. El contraste no forma parte de ese paso."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la convención axial, quien observa está a los ... de la mesa.",
+          "item": {
+            "prompt": "¿Desde dónde mira el observador según la convención de la serie axial?",
+            "options": [
+              {
+                "label": "Desde la cabecera de la mesa",
+                "correct": false,
+                "feedback": "Desde la cabecera, los lados del paciente aparecerían invertidos respecto a la convención habitual."
+              },
+              {
+                "label": "Desde el lado derecho del paciente",
+                "correct": false,
+                "feedback": "Esa sería una vista lateral, mientras que un corte axial se observa a lo largo del eje del cuerpo."
+              },
+              {
+                "label": "Desde los pies de la mesa",
+                "correct": true,
+                "feedback": "Exacto. Mirar desde los pies hacia la cabeza sitúa el lado derecho del paciente a la izquierda de la pantalla."
+              },
+              {
+                "label": "Directamente encima del paciente",
+                "correct": false,
+                "feedback": "Desde arriba no es el punto de vista convencional. La convención mira a lo largo del cuerpo desde un extremo de la mesa."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante un escenario de práctica, otro paciente simulado entra en la sala de imagen para esperar sentado mientras el primero está en la mesa. ¿Qué exige la norma de sala?",
+            "options": [
+              {
+                "label": "Puede quedarse si usa delantal plomado",
+                "correct": false,
+                "feedback": "El delantal no cambia la norma. Solo permanece un paciente por vez dentro de la sala de imagen."
+              },
+              {
+                "label": "Puede quedarse si se sienta lejos del gantry",
+                "correct": false,
+                "feedback": "La distancia no anula la norma. La cuestión es quién puede estar en la sala durante la exploración."
+              },
+              {
+                "label": "No puede quedarse: avisar al equipo",
+                "correct": true,
+                "feedback": "Exacto. Otro paciente se trata como miembro del público y espera fuera, donde indique el servicio. Avisa al equipo para organizar la espera."
+              },
+              {
+                "label": "Puede quedarse si la exposición es breve",
+                "correct": false,
+                "feedback": "La duración de la exposición no altera la norma. Revisa la norma de sala para pacientes en espera."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte axial esquemático con un observador a los pies de la mesa y una flecha desde el lado derecho del paciente hasta el borde izquierdo de la pantalla.",
+        "Puerta de sala con las normas: un paciente por vez, acompañante solo si es imprescindible, posible embarazo informado antes."
+      ]
+    },
+    {
+      "id": "s-tc-02",
+      "code": "S-TC.02",
+      "title": "Instrumentación y adquisición",
+      "objective": "Hoy seguirás la trayectoria del haz de rayos X desde el tubo hasta los detectores y explicarás qué compara el factor de paso (pitch).",
+      "competency": "Relacionar los componentes del tomógrafo con su función e interpretar el pitch como relación entre mesa y haz.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Maqueta del tomógrafo en el laboratorio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La maqueta tiene filtro, colimador, detector... Memoricé los nombres, pero sigo confundiendo qué hace cada pieza."
+          },
+          {
+            "speaker": "caio",
+            "text": "Memorizar nombres no sirve de mucho. Yo sigo la trayectoria del haz, pieza por pieza. Así es mucho más difícil perderse."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces, antes de que el haz llegue al paciente, ¿qué cambió ya en él?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "La trayectoria del haz y el pitch",
+        "body": "Sigue la trayectoria del haz. El tubo produce los rayos X; tensión y corriente fijan su intensidad. El filtro retira fotones de baja energía, reduciendo dosis y endurecimiento del haz. El colimador reduce la radiación dispersa y define haz y espesor de corte. Los detectores convierten los rayos X en señal y el equipo reconstruye los cortes. Tubo y detectores giran dentro del gantry. En modo helicoidal, la mesa avanza mientras el conjunto gira. El factor de paso (pitch) divide el desplazamiento de la mesa por rotación entre la anchura del haz: 1 sin solapamiento; menor que 1 solapa; mayor que 1 deja intervalos.",
+        "keyPoints": [
+          "Tubo, filtro, colimador, detectores y sistema de reconstrucción.",
+          "Colimador: forma del haz y espesor de corte.",
+          "Pitch: desplazamiento de la mesa por rotación dividido entre anchura del haz."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M10 viste la geometría de la TC. ¿Qué ocurre con el tubo de rayos X y los detectores durante la adquisición?",
+          "options": [
+            {
+              "label": "Giran alrededor del paciente dentro del gantry",
+              "correct": true,
+              "feedback": "Exacto. El gantry aloja ambos componentes y giran juntos alrededor del paciente."
+            },
+            {
+              "label": "Quedan quietos mientras solo avanza la mesa",
+              "correct": false,
+              "feedback": "La mesa puede desplazarse, pero las mediciones desde muchos ángulos provienen de la rotación. Repasa M10."
+            },
+            {
+              "label": "Solo gira el tubo y los detectores van en la mesa",
+              "correct": false,
+              "feedback": "Los detectores no van en la mesa: están dentro del gantry junto con el tubo de rayos X."
+            },
+            {
+              "label": "Giran en sentidos opuestos fuera del gantry",
+              "correct": false,
+              "feedback": "Ambos están dentro del gantry y giran juntos como un único conjunto. Vuelve a comprobarlo."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Piensa en cómo el tomógrafo obtiene mediciones desde muchos ángulos alrededor del cuerpo."
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Predice con este esquema: en una rotación, la mesa recorre el doble de la anchura del haz. ¿Cuál es el pitch?",
+          "options": [
+            {
+              "label": "0,5, media anchura de haz por rotación",
+              "correct": false,
+              "feedback": "Esa relación está invertida. La mesa recorre más de una anchura de haz, así que el resultado es mayor que 1."
+            },
+            {
+              "label": "1, una anchura de haz por rotación",
+              "correct": false,
+              "feedback": "Un pitch de 1 significa que la mesa recorre exactamente una anchura de haz. Aquí recorre el doble."
+            },
+            {
+              "label": "4, el doble de la anchura al cuadrado",
+              "correct": false,
+              "feedback": "El pitch es una división simple, sin elevar al cuadrado. Recuerda: desplazamiento por rotación dividido entre anchura del haz."
+            },
+            {
+              "label": "2, dos anchuras de haz por rotación",
+              "correct": true,
+              "feedback": "Exacto. El pitch divide el desplazamiento de la mesa entre la anchura del haz. Es un cálculo del esquema, no un ajuste para aplicar."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Plantea la fracción: ¿qué distancia va arriba y cuál va abajo?"
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada componente del tomógrafo con la función enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Filtro",
+              "right": "Retira fotones de baja energía"
+            },
+            {
+              "left": "Colimador",
+              "right": "Define el haz y el espesor de corte"
+            },
+            {
+              "left": "Detectores",
+              "right": "Convierten los rayos X en señal"
+            },
+            {
+              "left": "Gantry",
+              "right": "Aloja el tubo y los detectores"
+            }
+          ],
+          "feedbackCorrect": "Mapa completo: el filtro ajusta la energía del haz, el colimador define su geometría, los detectores miden y el gantry aloja el conjunto.",
+          "feedbackIncorrect": "Repasa la trayectoria del haz. El filtro y el colimador actúan antes de medir, los detectores miden y el gantry es la estructura.",
+          "help": "Pregúntate por cada pieza: ¿moldea el haz, lo mide o aloja el conjunto?",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Sigue el haz en el orden enseñado en esta lección, desde la producción de rayos X hasta el corte reconstruido.",
+          "items": [
+            "El tubo produce los rayos X",
+            "El filtro retira fotones de baja energía",
+            "El colimador define el haz",
+            "Los detectores convierten los rayos en señal",
+            "El equipo reconstruye los cortes"
+          ],
+          "feedbackCorrect": "Trayectoria correcta: el haz nace en el tubo, se filtra y se colima, llega a los detectores y se convierte en corte en el equipo.",
+          "feedbackIncorrect": "Revisa de nuevo: el corte es el último paso y depende de la señal, que depende del haz. Empieza en el tubo y avanza.",
+          "help": "Empieza donde se producen los rayos X y termina con lo que aparece en pantalla.",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En simulación, el registro del tomógrafo ficticio indica que la prueba de constancia, verificación rutinaria de los parámetros del equipo, está vencida. Caio aún no llega y el grupo quiere empezar enseguida.",
+          "prompt": "¿Qué haces con el registro del equipo?",
+          "options": [
+            {
+              "label": "Ignorar el registro y empezar, pues la práctica es sencilla",
+              "correct": false,
+              "feedback": "El registro señala algo que puede afectar la calidad, sea sencilla o no la práctica. Infórmalo antes de empezar."
+            },
+            {
+              "label": "No iniciar e informar la anotación del registro a supervisión",
+              "correct": true,
+              "feedback": "Exacto. Cualquier circunstancia que pueda afectar la calidad o la seguridad se informa de inmediato. Qué hacer con el tomógrafo lo decide el servicio."
+            },
+            {
+              "label": "Realizar una prueba por mi cuenta y anotar el resultado",
+              "correct": false,
+              "feedback": "Probar y registrar por tu cuenta crea un dato sin respaldo. Lleva el registro a supervisión."
+            },
+            {
+              "label": "Empezar igual y revisar después si la imagen se ve bien",
+              "correct": false,
+              "feedback": "Una imagen de buen aspecto no sustituye una prueba de constancia. Recuerda lo esperado: informar el hallazgo de inmediato."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ],
+          "help": "¿Quién en el servicio debe saberlo y en qué momento?"
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes seguir el haz pieza por pieza, indicar qué hace cada componente y leer el pitch como la relación entre el desplazamiento de la mesa y la anchura del haz.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala, conocer la trayectoria del haz hace mucho más fácil entender cada alerta del sistema."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda anotó en sus apuntes que el filtro del haz reconstruye los cortes. ¿Qué corrección le propones?",
+          "options": [
+            {
+              "label": "Define la forma del haz y el espesor de corte",
+              "correct": false,
+              "feedback": "Definir el haz y el espesor de corte es función del colimador. Revisa qué cambia cuando el haz pasa por el filtro."
+            },
+            {
+              "label": "Convierte los rayos X recibidos en señal eléctrica",
+              "correct": false,
+              "feedback": "Convertir los rayos X en señal es función de los detectores. El filtro actúa mucho antes, cerca del tubo."
+            },
+            {
+              "label": "Aloja el tubo y los detectores del tomógrafo",
+              "correct": false,
+              "feedback": "Alojar el tubo y los detectores es el papel del gantry. Repasa la trayectoria del haz."
+            },
+            {
+              "label": "Retira fotones de baja energía del haz",
+              "correct": true,
+              "feedback": "Exacto. El filtro actúa sobre el haz antes de que exista ningún corte, retirando fotones de baja energía."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "El registro de una adquisición simulada muestra un pitch menor que 1. ¿Qué indica eso sobre la mesa?",
+          "options": [
+            {
+              "label": "Avanza más de una anchura de haz por rotación",
+              "correct": false,
+              "feedback": "Eso daría un pitch mayor que 1. Revisa la división: desplazamiento por rotación dividido entre anchura del haz."
+            },
+            {
+              "label": "Avanza menos de una anchura de haz por rotación",
+              "correct": true,
+              "feedback": "Exacto. Un pitch menor que 1 significa que el desplazamiento es menor que la anchura del haz, produciendo solapamiento."
+            },
+            {
+              "label": "Permanece detenida durante toda la adquisición",
+              "correct": false,
+              "feedback": "Una mesa detenida no tiene desplazamiento por rotación. Aquí el valor indica cuánto avanza la mesa."
+            },
+            {
+              "label": "Avanza exactamente una anchura de haz por rotación",
+              "correct": false,
+              "feedback": "Eso define un pitch igual a 1, no un valor menor que 1."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el pitch es el desplazamiento de la mesa por rotación dividido entre la ... del haz.",
+          "item": {
+            "prompt": "¿Qué va en el denominador del pitch?",
+            "options": [
+              {
+                "label": "El espesor de la mesa",
+                "correct": false,
+                "feedback": "La mesa entra en la fórmula por su desplazamiento, no por su espesor. Revisa la definición."
+              },
+              {
+                "label": "El tiempo de rotación",
+                "correct": false,
+                "feedback": "El tiempo no aparece en esta relación. El pitch compara dos distancias."
+              },
+              {
+                "label": "La corriente del tubo",
+                "correct": false,
+                "feedback": "La corriente del tubo afecta la intensidad del haz, no el pitch. Revisa la comparación entre mesa y haz."
+              },
+              {
+                "label": "La anchura del haz",
+                "correct": true,
+                "feedback": "Exacto. El pitch equivale al desplazamiento de la mesa por rotación dividido entre la anchura del haz."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Pintas una pared con un rodillo y avanzas menos que el ancho del rodillo en cada pasada. ¿A qué situación de TC equivale?",
+            "options": [
+              {
+                "label": "Pitch mayor que 1, sin solapamiento",
+                "correct": false,
+                "feedback": "Avanzar más que el ancho del rodillo equivaldría a un pitch mayor que 1. En esta pared cada pasada avanza menos."
+              },
+              {
+                "label": "Pitch menor que 1, con solapamiento",
+                "correct": true,
+                "feedback": "Exacto. Como cada pasada avanza menos que el ancho del rodillo, las franjas se solapan, igual que con un pitch menor que 1."
+              },
+              {
+                "label": "Pitch igual a 1, sin solapamiento",
+                "correct": false,
+                "feedback": "Con pitch 1, el avance es igual a la anchura. En esta pared el avance es menor que el ancho del rodillo."
+              },
+              {
+                "label": "Pitch cero, con la mesa detenida",
+                "correct": false,
+                "feedback": "El rodillo sí avanza en cada pasada, aunque sea poco. Una mesa detenida no describe esta escena."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte lateral del gantry con el haz saliendo del tubo, pasando por filtro y colimador, atravesando el cuerpo y llegando a los detectores.",
+        "Tres hélices alrededor de un cilindro: pitch menor que 1, igual a 1 y mayor que 1."
+      ]
+    },
+    {
+      "id": "s-tc-03",
+      "code": "S-TC.03",
+      "title": "Parámetros, calidad de imagen e indicadores de dosis",
+      "objective": "Hoy predecirás cómo mAs, kV, pitch y espesor de corte cambian el ruido, la visibilidad del yodo y los indicadores de dosis sin modificar ajustes.",
+      "competency": "Prever el sentido de las relaciones entre parámetros, calidad e indicadores dentro del protocolo aprobado.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Aula, informes de dosis ficticios sobre la mesa",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si más corriente del tubo da menos ruido, ¿por qué no ponerla siempre al máximo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. ¿Qué más sube junto con la corriente del tubo? ¿Y quién define ese equilibrio en el servicio?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Miremos cada ajuste así: qué gana y qué cuesta."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada ajuste tiene un costo",
+        "body": "Cada ajuste implica un compromiso, y el protocolo aprobado del servicio define los valores. Más mA o mAs dan menos ruido y más dosis. Solo en este esquema, a igualdad de lo demás, cuadruplicar la corriente duplica la relación señal-ruido y cuadruplica la dosis. Más kV tiende a dar menos ruido con más dosis; menos kV hace más visible el yodo. CTDIvol es CTDIw dividido entre el pitch: con igual CTDIw, mayor pitch da menor CTDIvol; menor pitch produce menos artefacto de interpolación. Cortes más finos dan más detalle y más ruido. CTDIvol y DLP indican el rendimiento del equipo, no la dosis del paciente.",
+        "keyPoints": [
+          "Más mAs: menos ruido, más dosis.",
+          "Menos kV: el yodo se vuelve más visible.",
+          "CTDIvol y DLP indican la salida del tomógrafo, no la dosis del paciente."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M10 viste el DLP en el informe de dosis. ¿Cómo se relaciona con el CTDIvol?",
+          "options": [
+            {
+              "label": "Es el CTDIvol dividido entre el pitch",
+              "correct": false,
+              "feedback": "Esa división ocurre un paso antes: CTDIw dividido entre el pitch da el CTDIvol. Revisa qué entra en el DLP."
+            },
+            {
+              "label": "Es el CTDIvol más el ruido de la serie",
+              "correct": false,
+              "feedback": "El ruido describe la calidad de imagen y no forma parte del DLP. Mira la unidad mGy·cm como pista."
+            },
+            {
+              "label": "Es el CTDIvol por la longitud de exploración",
+              "correct": true,
+              "feedback": "Exacto. Por eso un rango de exploración más largo aumenta el DLP aunque el CTDIvol no cambie."
+            },
+            {
+              "label": "Es el CTDIvol ajustado al peso del paciente",
+              "correct": false,
+              "feedback": "Estos indicadores no consideran el tamaño del paciente. Recuerda: describen la salida del tomógrafo."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi"
+          ],
+          "help": "La unidad del DLP es mGy·cm. ¿De dónde sale ese cm?"
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Haz una predicción. En un maniquí, solo sube la corriente del tubo mientras todo lo demás permanece igual. ¿Qué cambia?",
+          "options": [
+            {
+              "label": "Menos ruido y más dosis",
+              "correct": true,
+              "feedback": "Exacto. Más fotones mejoran la relación señal-ruido y la dosis sube junto con la corriente del tubo."
+            },
+            {
+              "label": "Más ruido y menos dosis",
+              "correct": false,
+              "feedback": "Ese es el sentido opuesto: ocurriría si bajara la corriente del tubo. Revisa ambas flechas."
+            },
+            {
+              "label": "Menos ruido y menos dosis",
+              "correct": false,
+              "feedback": "Reducir el ruido tiene un costo. La dosis no baja cuando aumenta la corriente del tubo."
+            },
+            {
+              "label": "Más ruido y más dosis",
+              "correct": false,
+              "feedback": "La dosis sí sube, pero el ruido baja porque llegan más fotones al detector."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Piensa en cuántos fotones llegan al detector cuando aumenta la corriente del tubo."
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada cambio con el efecto enseñado en esta lección, manteniendo todo lo demás igual.",
+          "pairs": [
+            {
+              "left": "Más mAs",
+              "right": "Menos ruido y más dosis"
+            },
+            {
+              "left": "Menos kV",
+              "right": "Yodo más visible"
+            },
+            {
+              "left": "Mayor pitch, igual CTDIw",
+              "right": "Menor CTDIvol"
+            },
+            {
+              "left": "Corte más fino",
+              "right": "Más detalle y más ruido"
+            }
+          ],
+          "feedbackCorrect": "Las cuatro relaciones están claras. Explican lo que observas, mientras el protocolo aprobado define los valores.",
+          "feedbackIncorrect": "Toma una flecha a la vez. Empieza por mAs y cortes finos, y luego ubica kV y pitch.",
+          "help": "Para cada cambio, pregúntate: ¿qué mejora y qué cuesta?",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En simulación, Duda lee el informe de dosis de una serie y ve el CTDIvol. El paciente simulado Sr. Jorge pregunta: \"¿Cuánta radiación recibí?\". Duda está a punto de leerle ese número.",
+          "prompt": "¿Qué orientación le das a Duda?",
+          "options": [
+            {
+              "label": "El índice indica salida del equipo: llevar su duda al equipo",
+              "correct": true,
+              "feedback": "Exacto. El CTDIvol es un índice de salida para comparar, no su dosis absorbida, que también depende del tamaño corporal. Su pregunta corresponde al equipo."
+            },
+            {
+              "label": "Darle el valor de CTDIvol, pues es la dosis que recibió",
+              "correct": false,
+              "feedback": "El CTDIvol no es la dosis de la persona en la mesa. Repasa qué describe el índice y remite su duda al equipo."
+            },
+            {
+              "label": "Sumar CTDIvol y DLP y decirle el resultado total",
+              "correct": false,
+              "feedback": "Sumar ambos valores no tiene sentido físico, y estimar la dosis del paciente no es función de estudiante."
+            },
+            {
+              "label": "Decirle que la dosis fue cero para que no se preocupe",
+              "correct": false,
+              "feedback": "Eso no sería cierto. Acompañarlo implica escuchar y trasladar su pregunta al equipo sin inventar cifras."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "mccollough-2011-ctdi",
+            "iaea-ssg46-2018"
+          ],
+          "help": "¿El índice describe al paciente o al tomógrafo? ¿Y quién responde al Sr. Jorge?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Dos series simuladas de la misma región tienen el mismo CTDIvol. La serie B tiene un DLP mucho mayor que la serie A. Los valores de mAs, kV y pitch son idénticos en ambos informes.",
+          "prompt": "¿Qué diferencia técnica explica esto?",
+          "options": [
+            {
+              "label": "La serie B se mostró con una ventana más ancha",
+              "correct": false,
+              "feedback": "La ventana es un ajuste de visualización y no entra en ningún indicador de dosis. Revisa qué compone el DLP."
+            },
+            {
+              "label": "La serie B utilizó un pitch mucho mayor",
+              "correct": false,
+              "feedback": "El caso indica que el pitch es el mismo. Además, el pitch afecta al CTDIvol, que es idéntico en ambas series."
+            },
+            {
+              "label": "La serie B cubrió un rango de exploración mayor",
+              "correct": true,
+              "feedback": "Exacto. Con el mismo CTDIvol, la longitud de exploración es el factor restante que explica un DLP más alto."
+            },
+            {
+              "label": "La serie B presenta menos ruido en la imagen",
+              "correct": false,
+              "feedback": "El ruido es una característica de calidad de imagen y no entra en la fórmula del DLP. Revisa sus dos factores."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi"
+          ],
+          "help": "Escribe el DLP como un producto. Si un factor es igual, ¿cuál queda?"
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes predecir cómo se relacionan mAs, kV, pitch, espesor de corte e indicadores de dosis, y separar lo que el informe dice del equipo de lo que no dice del paciente.",
+        "line": {
+          "speaker": "lia",
+          "text": "Entender la relación te corresponde a ti. Cambiar el valor corresponde al protocolo aprobado y al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El ruido de una serie de práctica llama tu atención. Un compañero sugiere subir los mAs del protocolo para la siguiente exploración sin avisar. ¿Cómo respondes?",
+          "options": [
+            {
+              "label": "Subir los mAs, pues más corriente siempre mejora el estudio",
+              "correct": false,
+              "feedback": "Menos ruido conlleva más dosis, y modificar ajustes no es tu función. Recuerda quién define el protocolo."
+            },
+            {
+              "label": "El servicio define el protocolo: describir el ruido al equipo",
+              "correct": true,
+              "feedback": "Exacto. El equipo sigue los protocolos del servicio. Tú describes lo observado y decide quien está habilitado para evaluar."
+            },
+            {
+              "label": "Bajar los kV, ya que eso elimina el ruido de la imagen",
+              "correct": false,
+              "feedback": "El sentido está invertido: en esta lección, más kV reduce el ruido. Además, no te corresponde ajustar parámetros."
+            },
+            {
+              "label": "Cambiar la ventana y anotar que el ruido quedó resuelto",
+              "correct": false,
+              "feedback": "La ventana cambia la visualización, no la adquisición, y esa anotación sería falsa. Descríbelo al equipo."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "En este esquema, con todo lo demás igual, la corriente del tubo se cuadruplica. ¿Qué ocurre con la relación señal-ruido?",
+          "options": [
+            {
+              "label": "Se cuadruplica",
+              "correct": false,
+              "feedback": "La dosis es lo que se cuadruplica en este esquema. La relación señal-ruido aumenta en un factor menor."
+            },
+            {
+              "label": "Baja a la mitad",
+              "correct": false,
+              "feedback": "Más fotones mejoran la relación en vez de empeorarla. Revisa el sentido nuevamente."
+            },
+            {
+              "label": "No cambia nada",
+              "correct": false,
+              "feedback": "La relación cambia porque llegan más fotones al detector. Revisa cuánto sube en el esquema."
+            },
+            {
+              "label": "Se duplica",
+              "correct": true,
+              "feedback": "Exacto. La relación mejora mucho menos de lo que sube la corriente: cuatro veces más corriente da el doble de relación señal-ruido."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con más mAs y todo lo demás igual, el ruido de la imagen ...",
+          "item": {
+            "prompt": "Con más mAs y todo lo demás sin cambios, ¿qué hace el ruido de la imagen?",
+            "options": [
+              {
+                "label": "Aumenta",
+                "correct": false,
+                "feedback": "Ese sería el efecto de usar menos mAs. Piensa en qué pasa con la cantidad de fotones."
+              },
+              {
+                "label": "Disminuye",
+                "correct": true,
+                "feedback": "Exacto. Llegan más fotones al detector, así que baja el ruido, mientras sube la dosis."
+              },
+              {
+                "label": "No varía",
+                "correct": false,
+                "feedback": "Los mAs influyen directamente en el ruido. Repasa la relación señal-ruido."
+              },
+              {
+                "label": "Desaparece",
+                "correct": false,
+                "feedback": "El ruido baja, pero nunca desaparece del todo. Siempre queda algo, y reducirlo cuesta dosis."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un teléfono, una foto con poca luz sale granulada; con más luz, el grano baja. ¿Qué relación de TC funciona igual?",
+            "options": [
+              {
+                "label": "Cortes más finos dan menos ruido, como mucha luz",
+                "correct": false,
+                "feedback": "Los cortes más finos producen más ruido, no menos. Revisa el sentido de esa relación."
+              },
+              {
+                "label": "Ventana más ancha envía menos fotones al detector",
+                "correct": false,
+                "feedback": "La ventana solo afecta la visualización y no cambia cuántos fotones llegaron. Busca qué cambia la señal."
+              },
+              {
+                "label": "Más kV hace el yodo más visible en la imagen",
+                "correct": false,
+                "feedback": "El sentido está invertido: menos kV hace más visible el yodo. Aquí céntrate en la cantidad de señal."
+              },
+              {
+                "label": "Más fotones dan menos ruido, como con más mAs",
+                "correct": true,
+                "feedback": "Exacto. En ambos casos, más señal llegando al sensor hace que la imagen se vea menos granulada."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Panel con cuatro palancas (mAs, kV, pitch y espesor) y, para cada una, flechas de ruido y de indicador; la etiqueta \"protocolo aprobado\" bloquea todas.",
+        "Dos barras de rango de exploración con el mismo CTDIvol y áreas diferentes que representan el DLP."
+      ]
+    },
+    {
+      "id": "s-tc-04",
+      "code": "S-TC.04",
+      "title": "Reconstrucción y visualización en profundidad",
+      "objective": "Hoy compararás kernel, método de reconstrucción y campo de visión mostrado en series descritas y explicarás qué cambia.",
+      "competency": "Prever el efecto del kernel, el método de reconstrucción y el campo de visión en series descritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Estación de visualización del laboratorio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Dos series de la misma exploración de práctica: una se ve suave y la otra granulada con bordes muy definidos. Misma ventana. ¿Qué cambió?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Revisa la etiqueta del filtro de reconstrucción. Yo siempre miro eso antes de pensar en radiación."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si solo hubo una adquisición, ¿qué tipo de diferencia existe entre ambas?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Kernel, método y campo de visión",
+        "body": "El equipo convierte las mediciones en cortes. La retroproyección filtrada sigue usándose; la reconstrucción iterativa compara proyecciones calculadas con datos medidos y reduce el ruido; la reconstrucción por aprendizaje profundo también reduce ruido y artefactos. El filtro de reconstrucción, o kernel, equilibra detalle y ruido: un kernel suave da menos ruido y menos detalle, común para tejidos blandos; un kernel nítido da más detalle y, en comparación, más ruido, común para hueso. Aumentar el campo de visión mostrado agranda los píxeles y baja la resolución espacial. Si falta una reconstrucción requerida, describe la falta al equipo y pregunta cómo proceder.",
+        "keyPoints": [
+          "Kernel suave: menos ruido, menos detalle.",
+          "Kernel nítido: más detalle, más ruido, común para hueso.",
+          "Mayor campo de visión mostrado: píxel más grande, menor resolución."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando la lección anterior: una adquisición se reconstruye con cortes más finos. ¿Qué tiende a ocurrir?",
+          "options": [
+            {
+              "label": "Menos detalle y menos ruido",
+              "correct": false,
+              "feedback": "Ese es el efecto de cortes más gruesos. Revisa qué cambia dentro de un vóxel más fino."
+            },
+            {
+              "label": "Más detalle y más ruido",
+              "correct": true,
+              "feedback": "Exacto. Un vóxel más fino mezcla menos tejidos y recoge menos señal."
+            },
+            {
+              "label": "Más detalle y menos ruido",
+              "correct": false,
+              "feedback": "El detalle mejora, pero baja la señal por vóxel y sube el ruido. No se obtienen ambas mejoras juntas."
+            },
+            {
+              "label": "Menos detalle y más ruido",
+              "correct": false,
+              "feedback": "Los cortes finos no pierden detalle; mezclan menos tejidos. Revisa ambas flechas."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Piensa en cuánto tejido y cuánta señal caben en un vóxel fino."
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Haz una predicción. Dos series de práctica comparten adquisición y ventana: una usa kernel suave y la otra kernel nítido. ¿Qué tenderá a mostrar la serie con kernel nítido?",
+          "options": [
+            {
+              "label": "Menos detalle y menos ruido",
+              "correct": false,
+              "feedback": "Eso describe al kernel suave. Revisa ambos lados del compromiso."
+            },
+            {
+              "label": "Más detalle y menor dosis",
+              "correct": false,
+              "feedback": "El kernel actúa en la reconstrucción y aquí solo hay una adquisición. Revisa qué intercambia realmente."
+            },
+            {
+              "label": "Más ruido y mayor dosis",
+              "correct": false,
+              "feedback": "La adquisición es idéntica, así que la dosis no cambia. Busca qué intercambia el kernel."
+            },
+            {
+              "label": "Más detalle y más ruido",
+              "correct": true,
+              "feedback": "Exacto. Un kernel nítido aumenta la resolución espacial y, en comparación, hace que el fondo se vea más granulado."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "El kernel actúa después de la adquisición. ¿Qué cambia a cambio de qué?"
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada recurso de reconstrucción con el efecto enseñado en esta lección.",
+          "pairs": [
+            {
+              "left": "Kernel suave",
+              "right": "Menos ruido, menos detalle"
+            },
+            {
+              "left": "Kernel nítido",
+              "right": "Más detalle, común para hueso"
+            },
+            {
+              "left": "Mayor campo de visión mostrado",
+              "right": "Píxel más grande, menor resolución espacial"
+            },
+            {
+              "left": "Reconstrucción iterativa",
+              "right": "Compara proyecciones y reduce el ruido"
+            }
+          ],
+          "feedbackCorrect": "Cuatro recursos, un efecto cada uno. Todos trabajan sobre datos ya medidos.",
+          "feedbackIncorrect": "Tómalos de uno en uno: los dos kernels equilibran detalle y ruido, mientras el campo de visión cambia el tamaño del píxel.",
+          "help": "Empieza por los dos kernels y luego pregunta qué recurso restante cambia el tamaño del píxel.",
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Un protocolo ficticio de práctica pide una reconstrucción con kernel nítido para hueso. En la estación solo aparece la serie con kernel suave y los bordes óseos se ven poco definidos.",
+          "prompt": "¿Qué haces ante esta serie faltante?",
+          "options": [
+            {
+              "label": "Describir la serie faltante al equipo y preguntar cómo seguir",
+              "correct": true,
+              "feedback": "Exacto. La falta queda descrita con claridad y decidir cómo resolverla corresponde al equipo."
+            },
+            {
+              "label": "Pedir una nueva exploración porque los bordes óseos se ven mal",
+              "correct": false,
+              "feedback": "Pedir una nueva exploración es decidir por tu cuenta e implica nueva exposición. Describe la falta y pregunta."
+            },
+            {
+              "label": "Estrechar la ventana hasta ver bordes definidos y archivarla",
+              "correct": false,
+              "feedback": "La ventana cambia la visualización y el kernel requerido seguiría faltando. Revisa el protocolo."
+            },
+            {
+              "label": "Archivarla de todos modos, pues menos ruido siempre es mejor",
+              "correct": false,
+              "feedback": "El kernel suave reduce ruido a costa de detalle, y el protocolo pide otro kernel para hueso. Informa la falta."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "iaea-ssg46-2018"
+          ],
+          "help": "¿Qué sabes con certeza que falta y quién decide cómo resolverlo?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En otra serie de práctica, los cortes se generaron con un campo de visión mostrado mucho mayor que la región solicitada. Una estructura pequeña se ve pixelada, mientras la misma adquisición con un campo de visión menor no muestra eso.",
+          "prompt": "¿Cuál es la lectura técnica y el paso siguiente?",
+          "options": [
+            {
+              "label": "Faltó radiación en el estudio: pedir al equipo subir los mAs",
+              "correct": false,
+              "feedback": "La misma adquisición con un campo de visión menor no se ve pixelada. La causa está después de adquirir, en el tamaño del píxel."
+            },
+            {
+              "label": "La estructura tiene ese aspecto real: registrarlo como hallazgo",
+              "correct": false,
+              "feedback": "Registrar un hallazgo clínico es interpretar. Como el aspecto cambia con el campo de visión, es una observación técnica."
+            },
+            {
+              "label": "Píxeles mayores bajaron la resolución: mostrarlo al equipo",
+              "correct": true,
+              "feedback": "Exacto. Un campo de visión mayor implica píxeles más grandes, y describir la comparación ayuda al equipo a evaluarlo."
+            },
+            {
+              "label": "El paciente se movió al explorar: repetir todo el examen",
+              "correct": false,
+              "feedback": "El movimiento también aparecería en la otra serie. Además, repetir implica nueva exposición y no es tu decisión."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Compara ambas series: ¿qué cambia cuando solo cambia el campo de visión?"
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes predecir cómo el kernel, el método de reconstrucción y el campo de visión mostrado afectan detalle y ruido, e informar diferencias entre series al equipo sin pedir nueva exposición por tu cuenta.",
+        "line": {
+          "speaker": "caio",
+          "text": "Muchas imágenes de aspecto extraño se aclaran en cuanto lees la etiqueta de la serie antes de pedir nada."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda compara dos reconstrucciones de la misma adquisición con igual espesor de corte: una iterativa y otra por retroproyección filtrada. ¿Cuál tiende a mostrar menos ruido?",
+          "options": [
+            {
+              "label": "Reconstrucción iterativa",
+              "correct": true,
+              "feedback": "Exacto. La reconstrucción iterativa compara proyecciones calculadas con datos medidos y reduce el ruido."
+            },
+            {
+              "label": "Retroproyección filtrada",
+              "correct": false,
+              "feedback": "Ese método sigue en uso, pero reducir el ruido es la ventaja del otro. Revisa lo comparado en la lección."
+            },
+            {
+              "label": "Ambas tendrán igual ruido",
+              "correct": false,
+              "feedback": "El método de reconstrucción cambia el ruido incluso con los mismos datos brutos. Compruébalo de nuevo."
+            },
+            {
+              "label": "Depende solo de la ventana",
+              "correct": false,
+              "feedback": "La ventana cambia la visualización, mientras el método cambia la imagen calculada. Son pasos distintos."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "En una serie de práctica, el campo de visión mostrado disminuye mientras la matriz sigue igual. ¿Qué ocurre con el tamaño del píxel y la resolución espacial?",
+          "options": [
+            {
+              "label": "Píxel más grande y menor resolución espacial",
+              "correct": false,
+              "feedback": "Ese es el efecto de aumentar el campo de visión. Aquí el campo de visión se reduce."
+            },
+            {
+              "label": "Píxel más grande y mayor resolución espacial",
+              "correct": false,
+              "feedback": "Un píxel más grande no aumenta la resolución espacial. Revisa el sentido de la relación."
+            },
+            {
+              "label": "Píxel más pequeño y mayor resolución espacial",
+              "correct": true,
+              "feedback": "Exacto. Con la misma matriz, un campo de visión menor produce píxeles más pequeños y mayor resolución espacial."
+            },
+            {
+              "label": "Píxel más pequeño y menor resolución espacial",
+              "correct": false,
+              "feedback": "El píxel sí se hace más pequeño, pero la resolución espacial mejora en vez de bajar. Revisa de nuevo."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un kernel suave da menos ruido y menos ...",
+          "item": {
+            "prompt": "¿Qué cede un kernel suave a cambio de menos ruido?",
+            "options": [
+              {
+                "label": "Dosis de radiación",
+                "correct": false,
+                "feedback": "El kernel actúa tras la adquisición y no cambia la radiación. Busca qué intercambia en la imagen."
+              },
+              {
+                "label": "Contraste de yodo",
+                "correct": false,
+                "feedback": "El kernel no altera el yodo presente. Piensa en qué se vuelve menos definido en los bordes."
+              },
+              {
+                "label": "Detalle",
+                "correct": true,
+                "feedback": "Exacto. Ese es el compromiso del kernel: menos ruido implica menor resolución espacial."
+              },
+              {
+                "label": "Cantidad de cortes",
+                "correct": false,
+                "feedback": "El número de cortes no depende del kernel. Revisa qué cambia dentro de cada corte."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una aplicación de fotos tiene un filtro suavizador y otro de nitidez. En la misma foto, el de nitidez realza bordes y también resalta el grano. ¿A qué recurso de TC se parece más?",
+            "options": [
+              {
+                "label": "Un kernel nítido",
+                "correct": true,
+                "feedback": "Exacto. Igual que ese filtro, un kernel nítido realza el detalle fino y hace que el fondo se vea más granulado."
+              },
+              {
+                "label": "Un kernel suave",
+                "correct": false,
+                "feedback": "Un kernel suave se parece al filtro suavizador: reduce el grano y suaviza los bordes."
+              },
+              {
+                "label": "Un pitch mayor",
+                "correct": false,
+                "feedback": "El pitch pertenece a la adquisición, mientras que el filtro fotográfico trabaja sobre una imagen ya capturada."
+              },
+              {
+                "label": "Más mAs en el estudio",
+                "correct": false,
+                "feedback": "Los mAs cambian la señal capturada. El filtro fotográfico solo recalcula lo que ya se capturó."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica",
+              "tanabe-2022-kernel"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mismo fragmento de borde óseo en dos versiones, kernel suave y kernel nítido, con flechas de detalle y ruido.",
+        "Campo de visión pequeño y grande sobre la misma región, con cuadrículas que muestran el tamaño del píxel."
+      ]
+    },
+    {
+      "id": "s-tc-05",
+      "code": "S-TC.05",
+      "title": "Preparación del paciente y medios de contraste",
+      "objective": "Hoy reconocerás qué informar al equipo durante la preparación y el contraste sin decidir, prescribir ni administrar.",
+      "competency": "Reconocer datos y signos ligados a la preparación y al contraste y comunicarlos al equipo de inmediato.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de preparación simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "text": "Disculpe, la última vez que me pusieron este contraste me salieron manchas en la piel. ¿Debo avisarle a alguien?",
+            "name": "Sr. Jorge"
+          },
+          {
+            "speaker": "duda",
+            "text": "Caio, ¿le digo que no se preocupe? ¿O eso cambia el examen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El equipo decide. Pero si lo que dijo nunca nos llega, nadie puede decidir nada."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces, ¿cuál es el papel exacto del estudiante en esta conversación?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué corresponde al equipo y qué te corresponde a ti",
+        "body": "Preparación y contraste corresponden al equipo y al protocolo; en práctica, observas e informas. El servicio puede indicar ayuno de unas horas, retirar joyas y cambiar de ropa. Para contraste yodado IV, se verifican reacciones previas, alergias, enfermedad renal, diabetes, afecciones tiroideas y embarazo. Una reacción previa es el principal factor de riesgo. Signos leves: náuseas, prurito y urticaria. Signos graves: dificultad para respirar, hinchazón en la garganta y caída brusca de presión arterial. Dolor o hinchazón en el sitio de punción sugieren extravasación. Una erupción cutánea puede surgir horas o días después. Ante cualquier signo, avisa al equipo al instante.",
+        "keyPoints": [
+          "Decidir, prescribir y administrar: función del equipo.",
+          "Reacción previa al contraste: el principal factor de riesgo.",
+          "Cualquier signo nuevo o comentario del paciente: avisar al equipo al instante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección S-TC.03 aprendiste una relación entre los kV y el yodo. ¿Cuál es?",
+          "options": [
+            {
+              "label": "Más kV hace que el yodo sea más visible",
+              "correct": false,
+              "feedback": "Ese es el sentido contrario. Repasa la relación enseñada en la lección de parámetros."
+            },
+            {
+              "label": "Los kV no afectan la visibilidad del yodo",
+              "correct": false,
+              "feedback": "La visibilidad del yodo sí cambia con los kV. Vuelve a la lección de parámetros y revisa el sentido."
+            },
+            {
+              "label": "Menos kV borra el yodo de la imagen",
+              "correct": false,
+              "feedback": "El yodo no desaparece con menos kV: destaca con mayor claridad. Compruébalo de nuevo."
+            },
+            {
+              "label": "Menos kV hace que el yodo sea más visible",
+              "correct": true,
+              "feedback": "Exacto. Es una relación física; elegir el valor de kV sigue correspondiendo al protocolo aprobado."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Recuerda la lección de parámetros y la frase sobre el yodo."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación de práctica con lo que representa y lo que haces.",
+          "pairs": [
+            {
+              "left": "Náuseas y prurito",
+              "right": "Signo leve: avisar al equipo de inmediato"
+            },
+            {
+              "left": "Dificultad para respirar",
+              "right": "Signo grave: llamar al equipo de inmediato"
+            },
+            {
+              "left": "Dolor e hinchazón en el sitio de punción",
+              "right": "Posible extravasación: avisar al equipo de inmediato"
+            },
+            {
+              "left": "Reacción previa en la historia clínica",
+              "right": "Dato para informar antes del examen"
+            }
+          ],
+          "feedbackCorrect": "En todos los casos tu función es la misma: informar de inmediato. Lo que cambia es qué evaluará el equipo.",
+          "feedbackIncorrect": "Revisa los grupos de la lección: signos leves, signos graves, signos en el sitio de punción y antecedentes previos al examen.",
+          "help": "Separa primero lo que aparece antes del examen de lo que ocurre durante la inyección.",
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "radiologyinfo-contraste",
+            "esur-extravasamento-2022"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "La historia clínica ficticia del Sr. Jorge indica: \"presentó urticaria tras contraste yodado hace dos años\". El protocolo en consola incluye contraste. Caio está en otra sala y el grupo de práctica espera.",
+          "prompt": "¿Cuál es tu función en este momento?",
+          "options": [
+            {
+              "label": "Quitar el contraste de la solicitud y seguir sin él",
+              "correct": false,
+              "feedback": "Decidir si usar contraste no es tarea de estudiante. Lleva el antecedente a quienes deciden."
+            },
+            {
+              "label": "Llevar este dato al equipo antes de cualquier preparación",
+              "correct": true,
+              "feedback": "Exacto. Una reacción previa es el principal factor de riesgo. El equipo lo evalúa y debe saberlo antes de avanzar."
+            },
+            {
+              "label": "Continuar, pues la reacción fue leve y ocurrió hace años",
+              "correct": false,
+              "feedback": "Valorar gravedad y tiempo transcurrido corresponde al equipo. Tu función es asegurar que tengan el dato."
+            },
+            {
+              "label": "Indicarle al Sr. Jorge que tome un antialérgico antes",
+              "correct": false,
+              "feedback": "Eso sería prescribir, lo cual está fuera de tu función. Recuerda: observar e informar."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "radiologyinfo-contraste"
+          ],
+          "help": "¿Quién decide qué hacer con este antecedente y qué debe ocurrir primero?"
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante una inyección simulada, la Sra. Marta dice: \"Me duele y siento hinchado aquí en el brazo donde está la aguja\". La inyección simulada sigue en curso y el profesional de imagen Caio está en la consola.",
+          "prompt": "¿Qué haces cuando ella dice esto?",
+          "options": [
+            {
+              "label": "Pedirle que aguante hasta que termine la inyección",
+              "correct": false,
+              "feedback": "Las guías europeas indican detener la inyección, y pedirle que espere va en sentido contrario. Ese dolor debe informarse al instante."
+            },
+            {
+              "label": "Masajear su brazo para ayudar a dispersar el líquido",
+              "correct": false,
+              "feedback": "Tocar la zona y tratarla no es tu función. Avisa al equipo que puede evaluar a la paciente."
+            },
+            {
+              "label": "Colocar una compresa y avisar a Caio al terminar",
+              "correct": false,
+              "feedback": "El manejo local corresponde al equipo y el aviso no puede esperar al final. Recuerda: informar de inmediato."
+            },
+            {
+              "label": "Avisar a Caio de inmediato sobre lo que ella refirió",
+              "correct": true,
+              "feedback": "Exacto. Dolor e hinchazón pueden indicar extravasación. Las guías europeas indican detener la inyección y consultar al médico; esa acción es del equipo y avisar al instante es tuya."
+            }
+          ],
+          "sourceIds": [
+            "esur-extravasamento-2022",
+            "statpearls-contraste-iv"
+          ],
+          "help": "¿A qué podría apuntar lo que ella dijo? Revisa lo que enseña la lección sobre este signo."
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la historia clínica ficticia, el Sr. Alceu marcó sin alergias. Antes de acostarse en la mesa te comenta: \"Solo tengo alergia al camarón, no lo anoté porque seguro no importa\".",
+          "prompt": "¿Qué haces con lo que te comentó?",
+          "options": [
+            {
+              "label": "Decirle que la alergia al camarón impide usar contraste",
+              "correct": false,
+              "feedback": "Según la referencia, la alergia a mariscos no se asocia al contraste yodado, y tomar esa decisión no es tu función."
+            },
+            {
+              "label": "Anotar lo que dijo e informarlo al equipo para evaluarlo",
+              "correct": true,
+              "feedback": "Exacto. El servicio indaga alergias y el equipo evalúa qué importa en su caso."
+            },
+            {
+              "label": "Decirle que no importa y continuar sin avisar a nadie",
+              "correct": false,
+              "feedback": "Acaba de compartir un dato ausente en la historia clínica. Juzgarlo y omitirlo no es tu función: transmítelo."
+            },
+            {
+              "label": "Pedirle que lo comente con el médico después del estudio",
+              "correct": false,
+              "feedback": "Después podría ser tarde y el dato ya te llegó. Llévalo al equipo ahora."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste",
+            "statpearls-contraste-iv"
+          ],
+          "help": "La historia clínica difiere de lo que él dijo. ¿Quién necesita saberlo?"
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes reconocer datos o signos que deben llegar al equipo e informarlos de inmediato, sin decidir sobre el contraste, prescribir, administrar ni manejar una reacción.",
+        "line": {
+          "speaker": "lia",
+          "text": "El aviso correcto en el momento oportuno es una parte real de la seguridad del paciente."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la recepción de práctica, la Sra. Marta comenta que acaba de tomar café, aunque sus indicaciones de preparación pedían ayuno. ¿Cuál es tu función?",
+          "options": [
+            {
+              "label": "Cancelar el examen y reprogramarlo para otro día",
+              "correct": false,
+              "feedback": "Cancelar es una decisión del equipo. Repasa tu función: observar e informar."
+            },
+            {
+              "label": "Continuar, porque el café no cuenta como comida real",
+              "correct": false,
+              "feedback": "Decidir qué cuenta como ayuno no es tu función. Transmite lo que ella te dijo."
+            },
+            {
+              "label": "Pedirle que espere una hora y luego iniciar el examen",
+              "correct": false,
+              "feedback": "Fijar un nuevo tiempo de espera sería decidir por el equipo. Informa su comentario."
+            },
+            {
+              "label": "Informar al equipo lo que dijo antes de continuar",
+              "correct": true,
+              "feedback": "Exacto. Las indicaciones de ayuno provienen del servicio y el equipo evalúa qué hacer con lo que ella informó."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-tc-torax"
+          ]
+        },
+        {
+          "prompt": "Justo después de una inyección simulada, el Sr. Alceu dice que se le hincha la garganta y le cuesta respirar. ¿Cómo lo clasificas y qué haces?",
+          "options": [
+            {
+              "label": "Signo leve: avisar al equipo al terminar la sesión",
+              "correct": false,
+              "feedback": "La hinchazón en la garganta y la dificultad para respirar no son signos leves, y ningún signo espera al final. Revisa los grupos."
+            },
+            {
+              "label": "Signo grave: llamar al equipo de inmediato",
+              "correct": true,
+              "feedback": "Exacto. Ambos son signos graves. Manejar la reacción corresponde al equipo; llamar al instante te corresponde a ti."
+            },
+            {
+              "label": "Signo grave: pedirle respirar despacio y esperar",
+              "correct": false,
+              "feedback": "Reconociste la gravedad, pero esperar retrasa la ayuda y manejar una reacción corresponde al equipo. Llama de inmediato."
+            },
+            {
+              "label": "Reacción tardía: aconsejarle ver a un médico luego",
+              "correct": false,
+              "feedback": "Una reacción tardía aparece horas o días después. Aquí el signo ocurre ahora y el equipo debe saberlo al instante."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-contraste"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: una reacción previa al contraste es el principal factor de ...",
+          "item": {
+            "prompt": "La historia clínica registra una reacción previa al contraste. ¿Qué representa ese dato?",
+            "options": [
+              {
+                "label": "Un detalle sin relación con el contraste yodado",
+                "correct": false,
+                "feedback": "Tiene relación directa. Es el principal antecedente que el equipo busca en la entrevista previa."
+              },
+              {
+                "label": "Una reacción que nunca vuelve a repetirse",
+                "correct": false,
+                "feedback": "Puede repetirse, por eso el equipo necesita saberlo. Revisa el factor de riesgo."
+              },
+              {
+                "label": "El principal factor de riesgo de nueva reacción",
+                "correct": true,
+                "feedback": "Exacto. Por eso debe llegar al equipo antes de que avance el examen."
+              },
+              {
+                "label": "Un motivo para aumentar la velocidad de inyección",
+                "correct": false,
+                "feedback": "Modificar la inyección no es tu función y esa idea va en sentido contrario. Informa el antecedente."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-contraste-iv"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un día después de un examen simulado con contraste, el paciente llama al servicio y dice que le apareció una erupción cutánea. Tú atiendes la llamada de práctica. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Anotar lo informado y pasarlo al equipo de inmediato",
+                "correct": true,
+                "feedback": "Exacto. Una erupción cutánea puede aparecer horas o días después. El equipo orienta al paciente a partir de tu aviso."
+              },
+              {
+                "label": "Decirle que es imposible porque ya pasó un día entero",
+                "correct": false,
+                "feedback": "Las reacciones tardías sí ocurren. Revisa de nuevo: una erupción puede aparecer horas o días después."
+              },
+              {
+                "label": "Recomendarle una pomada y finalizar la llamada",
+                "correct": false,
+                "feedback": "Recomendar tratamiento no es tu función. Pasa el aviso a quienes pueden orientar al paciente."
+              },
+              {
+                "label": "Pedirle que espere hasta su próxima consulta médica",
+                "correct": false,
+                "feedback": "Esa orientación corresponde al equipo tras escuchar el aviso. Transmítelo de inmediato."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos columnas, \"del equipo\" (decidir, prescribir, administrar, manejar) y \"tuya, en práctica\" (observar, registrar, avisar de inmediato).",
+        "Línea de tiempo del examen: antes (preguntas), durante (signos y sitio de punción) y después (erupción tardía)."
+      ]
+    },
+    {
+      "id": "s-tc-06",
+      "code": "S-TC.06",
+      "title": "Organización técnica por región y finalidad",
+      "objective": "Hoy verificarás si la región, el rango de exploración, las fases y las reconstrucciones coinciden con el protocolo, sin elegirlos por tu cuenta.",
+      "competency": "Verificar si lo que figura en consola coincide con la solicitud y el protocolo aprobado del servicio.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Tablero de protocolos ficticios en el laboratorio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Tórax, abdomen, hueso, vasos... Hay tantos protocolos aquí. ¿Tengo que memorizarlos todos?"
+          },
+          {
+            "speaker": "caio",
+            "text": "No de memoria. Justamente por eso están escritos. Yo sigo consultándolos después de todos estos años."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si el equipo define el protocolo, ¿qué te queda por verificar a ti?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El protocolo organiza; tú verificas",
+        "body": "El servicio necesita protocolos escritos, actualizados y accesibles, que el equipo sigue. Región solicitada y pregunta clínica organizan el protocolo: rango de exploración, fases y reconstrucciones. Elegir protocolos corresponde al equipo. En simulación, verifica en orden: lee región y pregunta; abre el protocolo indicado; compara rango, fases y reconstrucciones; informa discrepancias al equipo. Ejemplos: en tórax, respiración y movimiento generan borrosidad; hueso suele usar kernel nítido y tejido blando kernel suave; la angiografía por TC adquiere imágenes al pasar el contraste por los vasos; el momento de las fases depende de la pregunta. Limitar el rango a la región solicitada reduce el DLP.",
+        "keyPoints": [
+          "Protocolos escritos, actualizados y accesibles.",
+          "Elegir corresponde al equipo; verificar es tu función aquí.",
+          "Explorar más allá de lo necesario aumenta el DLP."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando S-TC.04: en una reconstrucción destinada a hueso, ¿qué kernel suele utilizarse?",
+          "options": [
+            {
+              "label": "Kernel nítido",
+              "correct": true,
+              "feedback": "Exacto. Aumenta la resolución espacial, lo que ayuda a definir bordes óseos, a costa de más ruido."
+            },
+            {
+              "label": "Kernel suave",
+              "correct": false,
+              "feedback": "Un kernel suave es más común para tejidos blandos. Revisa el compromiso entre detalle y ruido."
+            },
+            {
+              "label": "Retroproyección sin filtro",
+              "correct": false,
+              "feedback": "El método enseñado es la retroproyección filtrada, y el kernel es ese filtro. Repasa los dos tipos de kernel."
+            },
+            {
+              "label": "Ventana ósea sin kernel",
+              "correct": false,
+              "feedback": "La ventana es un ajuste de visualización y no sustituye el filtro de reconstrucción. Repasa S-TC.04."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "El hueso requiere bordes definidos. ¿Cuál de los dos kernels da más detalle?"
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Recibes una solicitud ficticia en la estación de práctica. Ordena los pasos de verificación según lo enseñado en esta lección.",
+          "items": [
+            "Leer la región solicitada y la pregunta clínica",
+            "Abrir el protocolo indicado por el equipo",
+            "Comparar rango de exploración, fases y reconstrucciones",
+            "Informar cualquier discrepancia al equipo"
+          ],
+          "feedbackCorrect": "Secuencia correcta: leer primero la solicitud, abrir el protocolo indicado, comparar e informar al equipo si hace falta.",
+          "feedbackIncorrect": "Revisa de nuevo: sin leer la solicitud no puedes comparar nada, y el equipo recibe las discrepancias tras la comparación.",
+          "help": "¿Qué necesitas tener claro antes de poder comparar?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada región o finalidad con el punto clave enseñado en esta lección.",
+          "pairs": [
+            {
+              "left": "Tórax",
+              "right": "La respiración y el movimiento generan borrosidad"
+            },
+            {
+              "left": "Reconstrucción ósea",
+              "right": "Suele utilizar kernel nítido"
+            },
+            {
+              "left": "Reconstrucción de tejido blando",
+              "right": "Suele utilizar kernel suave"
+            },
+            {
+              "left": "Angiografía por TC",
+              "right": "Adquiere imágenes al pasar el contraste por los vasos"
+            }
+          ],
+          "feedbackCorrect": "Cuatro puntos clave en su lugar. Te ayudan a entender el protocolo, no a elegirlo por tu cuenta.",
+          "feedbackIncorrect": "Revisa los ejemplos del concepto. Los dos kernels van con las reconstrucciones; los otros dos tratan de movimiento y contraste.",
+          "help": "Empieza por las dos reconstrucciones, que piden kernels distintos.",
+          "sourceIds": [
+            "radiologyinfo-tc-torax",
+            "statpearls-tc-fisica",
+            "radiologyinfo-angio-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La solicitud ficticia es para una TC de abdomen y el protocolo indicado por el equipo cubre esa región. Antes de iniciar la exploración simulada, ves en consola que el rango de exploración empieza tan arriba que abarca todo el tórax.",
+          "prompt": "¿Qué haces ante este rango de exploración?",
+          "options": [
+            {
+              "label": "Acortar el rango yo mismo para ahorrar tiempo de práctica",
+              "correct": false,
+              "feedback": "Detectaste bien el problema, pero ajustarlo por tu cuenta no es tu función. Llévalo al equipo."
+            },
+            {
+              "label": "Continuar, porque abarcar más anatomía siempre ayuda",
+              "correct": false,
+              "feedback": "Abarcar anatomía adicional también sube el DLP, y el protocolo es de abdomen. Revisa la optimización."
+            },
+            {
+              "label": "Avisar al equipo antes de explorar que el rango excede la región",
+              "correct": true,
+              "feedback": "Exacto. Explorar más allá de lo necesario aumenta el DLP. Tú señalas la discrepancia y el equipo verifica y ajusta."
+            },
+            {
+              "label": "Continuar y anotar la diferencia en el registro al terminar",
+              "correct": false,
+              "feedback": "Una vez realizada la exploración, la exposición ya ocurrió. El aviso sirve antes de adquirir."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiopaedia-ctdi",
+            "burbridge-mah-tc"
+          ],
+          "help": "Compara el rango de exploración con el protocolo y piensa cuándo importa dar el aviso."
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una verificación de práctica, el protocolo ficticio indica dos fases de contraste para el examen. El archivo solo tiene una serie y el registro no explica por qué falta la otra. El paciente simulado ya salió de la sala.",
+          "prompt": "¿Qué haces ante la fase faltante?",
+          "options": [
+            {
+              "label": "Llamar de nuevo al paciente para adquirir la segunda fase",
+              "correct": false,
+              "feedback": "Volver a llamarlo implica otra exposición e inyección, lo cual decide el equipo. Empieza describiendo."
+            },
+            {
+              "label": "Describir la fase faltante y llevar la consulta al equipo",
+              "correct": true,
+              "feedback": "Exacto. Puede existir un motivo que desconoces, y el equipo que realizó el examen debe verificar la omisión."
+            },
+            {
+              "label": "Dar el examen por completo porque ya hay una serie archivada",
+              "correct": false,
+              "feedback": "Tener una serie no concluye la verificación. Compara el archivo con lo que indica el protocolo."
+            },
+            {
+              "label": "Renombrar la serie para que figure como ambas fases",
+              "correct": false,
+              "feedback": "Eso falsifica el registro. Describe lo que falta y pide apoyo al equipo."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-contraste-iv",
+            "iaea-ssg46-2018"
+          ],
+          "help": "Compara el archivo con el protocolo y piensa quién puede explicar la diferencia."
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes leer una solicitud, compararla con el protocolo indicado y señalar al equipo discrepancias de rango de exploración, fases o reconstrucciones sin elegir examen, protocolo ni fase.",
+        "line": {
+          "speaker": "caio",
+          "text": "Los protocolos no son una muleta para quien olvida. Son la forma en que trabaja un equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un compañero dice que se sabe los protocolos de memoria y que escribirlos hace perder tiempo. ¿Qué debe mantener un servicio?",
+          "options": [
+            {
+              "label": "Protocolos guardados solo en la memoria de veteranos",
+              "correct": false,
+              "feedback": "Ocurre lo contrario: los protocolos deben estar escritos y al alcance de todo el equipo."
+            },
+            {
+              "label": "Protocolos guardados únicamente por la jefatura",
+              "correct": false,
+              "feedback": "La jefatura los supervisa, pero todo el equipo necesita acceso fácil. Revisa ese punto."
+            },
+            {
+              "label": "Protocolos escritos, actualizados y accesibles",
+              "correct": true,
+              "feedback": "Exacto. Los procedimientos se mantienen escritos, actualizados y accesibles para todo el equipo."
+            },
+            {
+              "label": "Protocolos escritos solo para exámenes con contraste",
+              "correct": false,
+              "feedback": "Esto aplica a todos los exámenes del servicio, no solo a los estudios con contraste."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "¿Por qué limitar el rango de exploración a la región solicitada cuenta como optimización?",
+          "options": [
+            {
+              "label": "Porque la longitud de exploración entra en el DLP",
+              "correct": true,
+              "feedback": "Exacto. Con igual CTDIvol, una longitud de exploración más corta produce un DLP menor."
+            },
+            {
+              "label": "Porque un rango más corto reduce el ruido del corte",
+              "correct": false,
+              "feedback": "El ruido depende de otros factores como mAs y espesor de corte. Revisa el cálculo del DLP."
+            },
+            {
+              "label": "Porque un rango más corto cambia el kernel usado",
+              "correct": false,
+              "feedback": "El kernel forma parte de la reconstrucción y no depende de la longitud del rango de exploración."
+            },
+            {
+              "label": "Porque un rango más corto evita usar protocolo",
+              "correct": false,
+              "feedback": "El protocolo sigue vigente. El rango de exploración es uno de los elementos que organiza."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: elegir el protocolo corresponde al equipo; en esta simulación, tu función es ...",
+          "item": {
+            "prompt": "En simulación, ¿cuál es tu función respecto al protocolo?",
+            "options": [
+              {
+                "label": "Elegir el protocolo adecuado según la solicitud",
+                "correct": false,
+                "feedback": "Elegir no es tu función. El equipo indica qué protocolo corresponde."
+              },
+              {
+                "label": "Ajustar los tiempos de las fases de contraste",
+                "correct": false,
+                "feedback": "Eso lo establece el equipo. Tu función es verificar lo planificado."
+              },
+              {
+                "label": "Adaptar el protocolo a cada paciente nuevo",
+                "correct": false,
+                "feedback": "Adaptarlo requiere evaluación del equipo. Tu paso va antes: señalar lo que no coincide."
+              },
+              {
+                "label": "Verificar e informar discrepancias al equipo",
+                "correct": true,
+                "feedback": "Exacto. Comparas lo que está en la consola con el protocolo y señalas cualquier desacuerdo."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una sala de radiografía durante la práctica clínica, la tabla de técnica publicada difiere de lo que un colega aplica de memoria. La imagen no muestra fallos visibles. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Copiar el hábito del colega, pues tiene más experiencia",
+                "correct": false,
+                "feedback": "La experiencia ayuda, pero el trabajo sigue el protocolo escrito del servicio. Plantea la diferencia."
+              },
+              {
+                "label": "Llevar la diferencia a supervisión sin culpar a nadie",
+                "correct": true,
+                "feedback": "Exacto. El trabajo sigue protocolos escritos del servicio y todo lo que pueda afectar la calidad se informa para que supervisión lo aclare."
+              },
+              {
+                "label": "Editar la tabla publicada para igualarla al colega",
+                "correct": false,
+                "feedback": "Modificar un protocolo no es tu función. Muestra la diferencia a quienes son responsables."
+              },
+              {
+                "label": "Dejarlo pasar mientras la imagen parezca aceptable",
+                "correct": false,
+                "feedback": "Una imagen aceptable no resuelve una discrepancia. Podría afectar otros exámenes, así que infórmala."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Solicitud al lado del protocolo, con líneas que unen región, rango, fases y reconstrucciones, y una señal de discrepancia en una de ellas.",
+        "Silueta corporal con un rango correcto sobre el abdomen y otro excedente subiendo por el tórax, con el DLP de cada uno."
+      ]
+    },
+    {
+      "id": "s-tc-07",
+      "code": "S-TC.07",
+      "title": "Artefactos y fallos del equipo",
+      "objective": "Hoy describirás un artefacto en una serie descrita, identificarás su origen probable y lo informarás al equipo sin llamarlo enfermedad.",
+      "competency": "Reconocer artefactos en descripciones, ubicar su origen e informar el hallazgo técnico al equipo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Revisión de series de práctica",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Lia, mira esta serie: bandas oscuras entre los huesos. ¿Podría ser algo dentro del paciente?"
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué ves exactamente y en qué cortes? Antes de decir qué es, di cómo se ve."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si un patrón en la imagen no está realmente en el cuerpo, ¿de dónde puede venir?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres orígenes y un aviso claro",
+        "body": "Un artefacto aparece en la imagen sin existir en el cuerpo. Hay tres orígenes. Paciente: el movimiento produce borrosidad, imágenes dobles y estrías; joyas y metal, retirados cuando es posible, generan estrías intensas. Física: el endurecimiento del haz crea bandas oscuras entre estructuras densas y artefacto de copa; el efecto de volumen parcial mezcla tejidos en un vóxel y difumina bordes, algo que reducen cortes más finos. Equipo: los artefactos en anillo surgen de un elemento detector defectuoso o desalineado; un arco eléctrico en el tubo exige evaluación técnica. Algunos artefactos simulan enfermedad: no interpretes. Describe serie, cortes y aspecto al equipo; repetir es decisión suya.",
+        "keyPoints": [
+          "Orígenes: paciente, física y equipo.",
+          "Los artefactos pueden simular enfermedad: describe, no interpretes.",
+          "Repetir suma exposición, por eso decide el equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando M10: ¿qué hace un corte más fino con la mezcla de tejidos dentro de un vóxel?",
+          "options": [
+            {
+              "label": "Mezcla más tejidos entre sí",
+              "correct": false,
+              "feedback": "Eso ocurre con cortes más gruesos, que agrupan más tejido en el mismo vóxel."
+            },
+            {
+              "label": "Elimina todo el ruido de la imagen",
+              "correct": false,
+              "feedback": "Los cortes más finos aumentan el ruido en vez de eliminarlo. Revisa el compromiso."
+            },
+            {
+              "label": "No cambia la mezcla de tejidos",
+              "correct": false,
+              "feedback": "El espesor de corte cambia directamente cuánto tejido cabe en un vóxel. Compruébalo de nuevo."
+            },
+            {
+              "label": "Mezcla menos tejidos entre sí",
+              "correct": true,
+              "feedback": "Exacto. Por eso los cortes más finos reducen el efecto de volumen parcial, a costa de más ruido."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ],
+          "help": "Piensa en el tamaño del vóxel cuando disminuye el espesor de corte."
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona lo que muestra la serie con la causa técnica enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Borrosidad e imagen doble tras moverse el paciente",
+              "right": "Movimiento"
+            },
+            {
+              "left": "Estrías intensas que irradian desde una joya",
+              "right": "Metal"
+            },
+            {
+              "left": "Bandas oscuras entre dos estructuras densas",
+              "right": "Endurecimiento del haz"
+            },
+            {
+              "left": "Anillos a través de la imagen",
+              "right": "Elemento detector defectuoso"
+            }
+          ],
+          "feedbackCorrect": "Cuatro aspectos, cuatro causas. Esta relación afina tu descripción al equipo, que igualmente la verificará.",
+          "feedbackIncorrect": "Revisa los tres orígenes en el concepto. Empieza por los factores del paciente, luego la física del haz y el equipo.",
+          "help": "Dos corresponden al paciente, uno a la física del haz y uno al equipo.",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "En una serie de práctica aparecen bandas oscuras entre dos estructuras densas en cortes consecutivos. ¿Qué origen enseñado en esta lección corresponde a este patrón?",
+          "options": [
+            {
+              "label": "Física del haz",
+              "correct": true,
+              "feedback": "Exacto. Los fotones de baja energía se absorben primero y el haz se endurece, creando esas bandas oscuras."
+            },
+            {
+              "label": "Movimiento del paciente",
+              "correct": false,
+              "feedback": "El movimiento produce borrosidad e imágenes dobles, no bandas oscuras fijas entre estructuras densas."
+            },
+            {
+              "label": "Fallo del detector",
+              "correct": false,
+              "feedback": "Un fallo del detector suele aparecer como artefactos en anillo. Revisa el patrón descrito en este caso."
+            },
+            {
+              "label": "Ajuste de ventana",
+              "correct": false,
+              "feedback": "La ventana cambia la visualización, no un patrón ligado a estructuras densas en el haz."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc"
+          ],
+          "help": "Fíjate en qué hay a ambos lados de las bandas oscuras: estructuras densas."
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Al revisar estudios de práctica, notas artefactos en anillo en varias series adquiridas en el mismo tomógrafo ficticio con distintos pacientes simulados. Nadie lo ha comentado en el turno y ya está abierta la siguiente lista de exámenes simulados.",
+          "prompt": "¿Qué haces ante este patrón?",
+          "options": [
+            {
+              "label": "Continuar, porque los anillos no afectan la seguridad del estudio",
+              "correct": false,
+              "feedback": "Los anillos pueden degradar la calidad de imagen y eso debe informarse. Haz una pausa y lleva las series a supervisión."
+            },
+            {
+              "label": "Recalibrar los detectores desde el menú de la consola",
+              "correct": false,
+              "feedback": "Intervenir en el tomógrafo no es tu función. La evaluación corresponde al servicio técnico. Avisa a supervisión."
+            },
+            {
+              "label": "Avisar a supervisión y citar las series afectadas",
+              "correct": true,
+              "feedback": "Exacto. El patrón apunta al equipo. Informar de inmediato es deber de todo integrante, y el servicio decide los pasos siguientes."
+            },
+            {
+              "label": "Borrar las series y repetir las prácticas de todo el turno",
+              "correct": false,
+              "feedback": "Borrar destruye la evidencia que el equipo necesita. Conserva las series e infórmalas."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "iaea-ssg46-2018"
+          ],
+          "help": "El patrón se repite en distintos pacientes. ¿A qué apunta eso y quién necesita saberlo?"
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una serie simulada de cuello, estrías intensas irradian desde un punto muy denso. La historia clínica anota que la Sra. Marta se acostó con un collar. La imagen está en consola y ella sigue en la sala.",
+          "prompt": "¿Qué haces ante estas estrías?",
+          "options": [
+            {
+              "label": "Repetir la exploración sin el collar para ahorrar tiempo",
+              "correct": false,
+              "feedback": "La causa probable tiene sentido, pero repetir suma exposición y lo decide el equipo. Empieza describiendo."
+            },
+            {
+              "label": "Ajustar la ventana hasta atenuar las estrías y archivar",
+              "correct": false,
+              "feedback": "Ocultar estrías en pantalla no corrige la adquisición. Descríbelas y llévalas al equipo."
+            },
+            {
+              "label": "Describir las estrías y el collar al equipo y esperar",
+              "correct": true,
+              "feedback": "Exacto. Tu descripción vincula el aspecto con su origen probable y el equipo decide si algo cambia, incluso repetir."
+            },
+            {
+              "label": "Anotar en la historia clínica que hay un hallazgo cervical",
+              "correct": false,
+              "feedback": "Registrar un hallazgo clínico es interpretar y el patrón apunta a metal. Describe lo que viste sin nombrar enfermedad."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-artefatos-tc",
+            "radiologyinfo-tc-torax"
+          ],
+          "help": "¿Qué dato de la historia clínica explica el aspecto y qué implicaría repetir?"
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes describir un artefacto por su aspecto, identificar su origen probable y entregar al equipo un aviso con serie y cortes, sin interpretarlo como enfermedad ni repetir por tu cuenta.",
+        "line": {
+          "speaker": "lia",
+          "text": "Un aviso claro puede evitar una exposición innecesaria. Eso también es cuidar al paciente."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una serie de práctica con cortes gruesos muestra sombreado en el borde de una estructura densa, probable volumen parcial. Según la lección, ¿qué serie tiende a mostrar menos este efecto?",
+          "options": [
+            {
+              "label": "Una serie con cortes más finos",
+              "correct": true,
+              "feedback": "Exacto. Menos tejidos por vóxel significan menos volumen parcial, a costa de más ruido. Cambiar la técnica corresponde al equipo."
+            },
+            {
+              "label": "Una serie con cortes más gruesos",
+              "correct": false,
+              "feedback": "Los cortes más gruesos aumentan la mezcla de tejidos dentro de cada vóxel. Revisa el sentido de esa relación."
+            },
+            {
+              "label": "Una serie con ventana más estrecha",
+              "correct": false,
+              "feedback": "La ventana solo altera la visualización; la mezcla de tejidos dentro del vóxel sigue igual."
+            },
+            {
+              "label": "Una serie con campo de visión mayor",
+              "correct": false,
+              "feedback": "Eso agranda el píxel y no reduce la mezcla de tejidos en el espesor de corte."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "Cuando detectas un artefacto, ¿por qué evitas escribir que el paciente tiene una anomalía?",
+          "options": [
+            {
+              "label": "Porque los artefactos nunca ocurren en estudios reales",
+              "correct": false,
+              "feedback": "Los artefactos son frecuentes en imágenes reales. Revisa la definición en el concepto."
+            },
+            {
+              "label": "Porque los artefactos solo existen en cortes axiales",
+              "correct": false,
+              "feedback": "Los artefactos no se limitan a un plano de visualización. Revisa la razón dada en el concepto."
+            },
+            {
+              "label": "Porque algunos artefactos pueden simular enfermedad",
+              "correct": true,
+              "feedback": "Exacto. Por eso describes el aspecto y lo llevas al equipo sin nombrar enfermedad."
+            },
+            {
+              "label": "Porque los artefactos desaparecen al cambiar la ventana",
+              "correct": false,
+              "feedback": "Cambiar la ventana no elimina un artefacto. La razón es el riesgo de confundirlo con patología."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-artefatos-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: los artefactos en anillo suelen apuntar a un elemento ... defectuoso.",
+          "item": {
+            "prompt": "¿Dónde está la causa probable de los artefactos en anillo en una imagen?",
+            "options": [
+              {
+                "label": "En el detector",
+                "correct": true,
+                "feedback": "Exacto. Un elemento detector defectuoso o desalineado es la causa enseñada aquí. La evaluación es tarea técnica."
+              },
+              {
+                "label": "En la mesa de examen",
+                "correct": false,
+                "feedback": "La mesa no crea ese patrón en anillo. Revisa el origen ligado al hardware de medición."
+              },
+              {
+                "label": "En la ventana de visualización",
+                "correct": false,
+                "feedback": "La ventana es un ajuste de pantalla y no genera anillos."
+              },
+              {
+                "label": "En el delantal del paciente",
+                "correct": false,
+                "feedback": "La pista es el patrón mismo: los anillos apuntan al hardware del tomógrafo, no al paciente."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Cada foto de un teléfono muestra exactamente la misma mancha en el mismo punto, sin importar la escena. Por analogía con los artefactos en anillo, ¿qué sugiere ese patrón?",
+            "options": [
+              {
+                "label": "El fallo está en cada escena fotografiada",
+                "correct": false,
+                "feedback": "Si viniera de la escena, cambiaría de una foto a otra. Aquí se repite cada vez."
+              },
+              {
+                "label": "La mancha depende de la luz de cada foto",
+                "correct": false,
+                "feedback": "La mancha no cambia con la escena. Céntrate en la pista de la repetición."
+              },
+              {
+                "label": "La mancha se va al ajustar el brillo de pantalla",
+                "correct": false,
+                "feedback": "Cambiar el brillo de pantalla es como cambiar la ventana: no elimina la causa de fondo."
+              },
+              {
+                "label": "El fallo está en el dispositivo, no en la escena",
+                "correct": true,
+                "feedback": "Exacto. Un patrón que se repite en distintas escenas apunta al dispositivo, igual que los anillos en distintos pacientes."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-tc-fisica"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuadro con tres columnas (paciente, física y equipo) y un esquema de cada aspecto: borrosidad, estrías, bandas oscuras y anillos.",
+        "Modelo de aviso en una línea: serie, cortes, aspecto, origen probable y solicitud al equipo."
+      ]
+    },
+    {
+      "id": "s-tc-08",
+      "code": "S-TC.08",
+      "title": "Caso integrador: comparar series",
+      "objective": "Hoy compararás dos series descritas y fundamentarás una solicitud de verificación ante el equipo.",
+      "competency": "Comparar series inéditas descritas en texto y justificar la verificación, sin corregir ni diagnosticar.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Estación de práctica, cierre del turno simulado",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Dos series de la misma exploración de práctica. Quiero una justificación que otra persona pueda verificar, no una opinión."
+          },
+          {
+            "speaker": "duda",
+            "text": "Pero estas dos difieren en varias cosas. ¿Por dónde empiezo siquiera?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Ayuda hacer cuatro preguntas, siempre en el mismo orden. ¿Cuál harías primero?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro preguntas para comparar series",
+        "body": "Comparar dos series implica responder cuatro preguntas en orden. ¿Qué es igual? ¿Qué difiere? ¿La diferencia viene de visualización, reconstrucción, adquisición o equipo? ¿Qué debes llevar al equipo? Visualización y reconstrucción usan datos ya medidos; adquisición, no. Tu entrega es una justificación verificable que otra persona puede comprobar: serie, cortes, aspecto, origen probable y solicitud. No corriges por tu cuenta, no diagnosticas ni decides repetir. Esta lección entrena razonamiento sobre descripciones en texto: no acredita operación real del tomógrafo, que exige formación formal y supervisión.",
+        "keyPoints": [
+          "Igual, diferente, origen y solicitud: en ese orden.",
+          "Justificación: serie, cortes, aspecto, origen y solicitud.",
+          "Practicar con descripciones en texto no acredita operación real."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando S-TC.07: una serie muestra un artefacto y alguien sugiere repetir la exploración. ¿Quién decide y por qué?",
+          "options": [
+            {
+              "label": "El estudiante, si la imagen se ve mal",
+              "correct": false,
+              "feedback": "Describir la imagen forma parte de tu aviso, pero la decisión no es tuya. Repasa S-TC.07."
+            },
+            {
+              "label": "El equipo, porque repetir suma exposición",
+              "correct": true,
+              "feedback": "Exacto. Tu función es entregar la descripción que ayuda al equipo a tomar esa decisión."
+            },
+            {
+              "label": "El paciente, si acepta repetir el estudio",
+              "correct": false,
+              "feedback": "Que el paciente acepte no basta: la decisión técnica corresponde al equipo. Compruébalo de nuevo."
+            },
+            {
+              "label": "El estudiante, si el valor de DLP es bajo",
+              "correct": false,
+              "feedback": "Un indicador bajo no autoriza una repetición. Decidir repetir sigue correspondiendo al equipo."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ],
+          "help": "Piensa en qué implica repetir y quién tiene esa responsabilidad."
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Recibes dos series de práctica para comparar. Ordena los pasos según lo enseñado en esta lección.",
+          "items": [
+            "Listar qué es igual en ambas series",
+            "Listar qué difiere entre ellas",
+            "Identificar el origen probable de la diferencia",
+            "Llevar la justificación al equipo"
+          ],
+          "feedbackCorrect": "Secuencia correcta: lo igual acota las posibilidades, lo diferente orienta el origen y la justificación llega al equipo.",
+          "feedbackIncorrect": "Revisa de nuevo: solo puedes ubicar el origen tras saber qué difiere, y el equipo recibe la justificación completa.",
+          "help": "¿Qué debe quedar claro antes de poder identificar un origen probable?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Dos series de la misma exploración de práctica comparten CTDIvol, DLP, espesor de corte y ventana. En la serie B los bordes óseos se ven más definidos y el fondo más granulado.",
+          "prompt": "¿De dónde proviene con mayor probabilidad la diferencia?",
+          "options": [
+            {
+              "label": "Visualización: la serie B usa otra ventana",
+              "correct": false,
+              "feedback": "El caso indica que la ventana es la misma. Mira qué queda tras descartar lo que coincide."
+            },
+            {
+              "label": "Adquisición: la serie B recibió más mAs",
+              "correct": false,
+              "feedback": "Más mAs bajarían el ruido y cambiarían el CTDIvol, pero los indicadores de dosis son idénticos."
+            },
+            {
+              "label": "Paciente: hubo movimiento en la serie B",
+              "correct": false,
+              "feedback": "El movimiento produce borrosidad e imágenes dobles. Aquí los bordes óseos se ven más nítidos."
+            },
+            {
+              "label": "Reconstrucción: la serie B usa kernel nítido",
+              "correct": true,
+              "feedback": "Exacto. Sin cambios en la adquisición, mayor detalle y fondo más granulado apuntan al kernel."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "tanabe-2022-kernel"
+          ],
+          "help": "Descarta todo lo que el caso dice que es igual. ¿Qué queda para explicar mayor detalle y grano?"
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada diferencia entre dos series con su origen más probable, según esta lección.",
+          "pairs": [
+            {
+              "left": "Solo difiere la ventana",
+              "right": "Visualización"
+            },
+            {
+              "left": "Solo difiere el kernel",
+              "right": "Reconstrucción"
+            },
+            {
+              "left": "Difiere el CTDIvol",
+              "right": "Adquisición"
+            },
+            {
+              "left": "Anillos en distintos pacientes",
+              "right": "Equipo"
+            }
+          ],
+          "feedbackCorrect": "Cuatro orígenes en su lugar. Saber de dónde viene una diferencia ordena lo que llevas al equipo.",
+          "feedbackIncorrect": "Repasa: la ventana es visualización, el kernel es cálculo, el índice de dosis viene de la adquisición y un patrón repetido en varios pacientes apunta al hardware.",
+          "help": "Pregunta por cada diferencia: ¿es pantalla, cálculo, exploración o hardware?",
+          "sourceIds": [
+            "statpearls-tc-fisica",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Las series A y B provienen de la misma exploración de práctica, con solicitud de abdomen. El CTDIvol es igual. La serie B tiene mayor DLP y su rango de exploración empieza muy por encima del abdomen. Los primeros cortes de la serie B muestran borrosidad e imágenes dobles, y la historia clínica anota que el paciente simulado tosió en ese instante.",
+          "prompt": "¿Qué justificación llevas al equipo?",
+          "options": [
+            {
+              "label": "B es más completa y trae más datos: proponer archivar solo B",
+              "correct": false,
+              "feedback": "Un rango adicional no es ventaja cuando excede la solicitud y explica el mayor DLP. Compara con la solicitud."
+            },
+            {
+              "label": "B excede el rango solicitado y muestra borrosidad: pedir revisión",
+              "correct": true,
+              "feedback": "Exacto. Indicas qué difiere, el origen probable de cada aspecto y una solicitud clara. El equipo decide."
+            },
+            {
+              "label": "A está incompleta porque tiene menor DLP: proponer repetir A",
+              "correct": false,
+              "feedback": "Un DLP menor concuerda con el rango más corto de A. Repetirla sumaría exposición sin motivo descrito."
+            },
+            {
+              "label": "La borrosidad de B se va con otra ventana: ajustar y archivar",
+              "correct": false,
+              "feedback": "La ventana no deshace el movimiento, y archivar por tu cuenta omite al equipo. Repasa las cuatro preguntas."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "statpearls-tc-fisica"
+          ],
+          "help": "Responde las cuatro preguntas en orden antes de leer las opciones."
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes comparar series descritas en texto, separar visualización, reconstrucción, adquisición y equipo, y redactar una justificación verificable. Es razonamiento en simulación, no acreditación de operación real.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una buena justificación es aquella que otra persona puede comprobar sin estar dentro de tu cabeza."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué nota funciona mejor como justificación al comparar dos series de práctica?",
+          "options": [
+            {
+              "label": "La serie B se vio mal en varios cortes; mejor repetir todo antes de cerrar",
+              "correct": false,
+              "feedback": "Sin número de cortes ni aspecto, nadie puede verificarlo, y repetir la exploración no es tu decisión."
+            },
+            {
+              "label": "Serie B, cortes 40 a 52: bandas oscuras entre huesos; probable endurecimiento; pido revisión",
+              "correct": true,
+              "feedback": "Exacto. Serie, cortes, aspecto, origen probable y solicitud: otra persona puede verificar esa nota."
+            },
+            {
+              "label": "La serie B muestra anomalía ósea en cortes 40 a 52; anotado como hallazgo en ficha",
+              "correct": false,
+              "feedback": "Eso lo interpreta como enfermedad y lo registra sin apoyo. Describe el aspecto y llévalo al equipo."
+            },
+            {
+              "label": "La serie B se ve aceptable; cambié la ventana y la archivé sin avisar al equipo",
+              "correct": false,
+              "feedback": "Cambiar la ventana y archivar en silencio salta la verificación. Revisa los elementos de una justificación."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "statpearls-tc-fisica"
+          ]
+        },
+        {
+          "prompt": "Dos series tienen CTDIvol, DLP, espesor de corte y kernel idénticos. La serie B tiene menos ruido y el registro lista métodos de reconstrucción distintos. ¿Qué explica la diferencia?",
+          "options": [
+            {
+              "label": "Retroproyección filtrada en la serie B",
+              "correct": false,
+              "feedback": "Entre ambos métodos, el otro es el que reduce el ruido. Repasa S-TC.04."
+            },
+            {
+              "label": "Más mAs durante la exploración de la serie B",
+              "correct": false,
+              "feedback": "Más mAs cambiarían el CTDIvol, y los indicadores de dosis son idénticos en ambas series."
+            },
+            {
+              "label": "Ventana de visualización más ancha en la serie B",
+              "correct": false,
+              "feedback": "La ventana cambia la visualización, y el registro apunta a otro tipo de cambio."
+            },
+            {
+              "label": "Reconstrucción iterativa en la serie B",
+              "correct": true,
+              "feedback": "Exacto. Sin cambios en la adquisición, queda el método de reconstrucción, y la iterativa reduce el ruido."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-tc-fisica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la visualización y la reconstrucción usan datos ya ...",
+          "item": {
+            "prompt": "¿Qué diferencia entre series no requiere una nueva exposición?",
+            "options": [
+              {
+                "label": "Más mAs durante la exploración",
+                "correct": false,
+                "feedback": "Los mAs forman parte de la adquisición, así que cambiarlos requiere volver a explorar."
+              },
+              {
+                "label": "Un rango de exploración más largo",
+                "correct": false,
+                "feedback": "Un rango más largo tiene que adquirirse: eso es adquisición."
+              },
+              {
+                "label": "Otra ventana u otro plano",
+                "correct": true,
+                "feedback": "Exacto. Ambos salen de datos ya medidos, sin nueva exploración."
+              },
+              {
+                "label": "Otra fase de contraste",
+                "correct": false,
+                "feedback": "La fase de contraste depende del momento de adquisición, por lo que no sale de datos ya medidos."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc",
+              "statpearls-tc-fisica"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En práctica clínica, un compañero dice: \"Terminé esta unidad en la aplicación, así que ya puedo operar el tomógrafo solo\". ¿Qué respuesta coincide con lo entrenado aquí?",
+            "options": [
+              {
+                "label": "No: operar exige formación y supervisión",
+                "correct": true,
+                "feedback": "Exacto. Esta unidad entrena razonamiento sobre descripciones en texto. Operar en vivo exige formación formal y supervisión del servicio."
+              },
+              {
+                "label": "Sí, mientras sigas protocolos de memoria",
+                "correct": false,
+                "feedback": "Los protocolos son escritos y esta unidad no acredita operación real. Revisa el límite de esta lección."
+              },
+              {
+                "label": "Sí, si la primera imagen sale nítida",
+                "correct": false,
+                "feedback": "Una imagen nítida no habilita a nadie para operar un tomógrafo. Revisa el límite de la unidad."
+              },
+              {
+                "label": "Sí, porque ya conoces los artefactos",
+                "correct": false,
+                "feedback": "Reconocer artefactos en texto es práctica de razonamiento, no operación clínica supervisada."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tabla comparativa de dos series con filas de igual o diferente y, a la derecha, el origen probable de cada diferencia.",
+        "Embudo con las cuatro preguntas terminando en una ficha de justificación: serie, cortes, aspecto, origen y solicitud."
+      ]
+    }
+  ]
+}

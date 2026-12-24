@@ -112,8 +112,8 @@ describe('kill switches do AppConfig (ADR 2026-09-23)', () => {
         expect(padrao?.kind).toBe(ts.SyntaxKind.TrueKeyword);
     });
 
-    // F6 da 1.6 (2026-11-15): as duas frentes nascem desligadas e só o dono as liga.
-    it.each(['ENABLE_PERSONALIZED_NOTIFICATIONS', 'ENABLE_DECORATIONS'])('%s lê a variável EXPO_PUBLIC_ de mesmo nome, com padrão desligado', (nome) => {
+    // F6 da 1.6 (2026-11-15): as duas frentes nascem desligadas e só o dono as liga. O espanhol (2026-12-23), também.
+    it.each(['ENABLE_PERSONALIZED_NOTIFICATIONS', 'ENABLE_DECORATIONS', 'ENABLE_SPANISH'])('%s lê a variável EXPO_PUBLIC_ de mesmo nome, com padrão desligado', (nome) => {
         const valor = flagsDoAppConfig().get(nome);
         expect(valor !== undefined && ts.isCallExpression(valor)).toBe(true);
         if (valor === undefined || !ts.isCallExpression(valor)) return;

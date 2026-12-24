@@ -31,6 +31,7 @@ import { checkpointChargeLedger } from '../checkpointChargeLedger';
 import type { ItemOutcomeV1 } from '../../student-checkpoints/contracts';
 import { heartsRepository } from '../../hearts/HeartsRepository';
 import { useCopy, useLocale } from '../../../localization/localization';
+import { isSingularCount } from '../../../localization/formats';
 import { heartLossAnnouncement } from '../../hearts/heartLossAnnouncement';
 import type { HeartsSnapshot } from '../../hearts/hearts.types';
 import { HeartsSheet } from '../../hearts/components/HeartsSheet';
@@ -627,7 +628,7 @@ export default function CheckpointScreen({ nodeId, resumeCheckpointId, resumeCur
             <Text style={styles.title} accessibilityRole="header">{t('checkpointUnitTitle', { unit: unitNumber })}</Text>
             <Text style={styles.context}>{checkpointNode.title}</Text>
             <Text style={styles.body}>{checkpointLocked
-              ? t('checkpointLockedHint', { required: requiredLessons.length, missing: missingLessonCount })
+              ? t(isSingularCount(missingLessonCount, heartLocale) ? 'checkpointLockedHintOne' : 'checkpointLockedHint', { required: requiredLessons.length, missing: missingLessonCount })
               : checkpointIntroCopy(productionItems.length, productionRequiredCorrect, heartLocale)}</Text>
           </View>}
           {checkpointLocked ? <AppButton onPress={() => router.dismissTo('/(tabs)')}>{t('checkpointBackToTrail')}</AppButton> : <>

@@ -1,0 +1,80 @@
+TRI-A3: execuções vermelhas, 2026-12-23, Node 20.20.2.
+Cada item troca um trecho do código pelo defeito nomeado, roda os testes e restaura o arquivo.
+VERMELHO = o teste reprovou com o defeito; as linhas "x" são os testes que caíram.
+
+01. mediana: o ponto móvel para antes do lugar vazio
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+02. mediana: o ponto móvel não chega à altura da fila
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+03. mediana: tons fora de ordem (o quarto mais escuro que o terceiro)
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+04. mediana: os dois repetidos com tons diferentes
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+05. mediana: o anel no quarto ponto
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+06. mediana: o anel e a descida no mesmo passo
+    arquivo: radiant-app/src/ui/diagrams/specs/mediana-em-fila.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana-em-fila: um movimento por passo, com os passos da aula
+07. aliasing: a curva lenta sem a fase invertida
+    arquivo: radiant-app/src/ui/diagrams/specs/aliasing-em-fase.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › aliasing: as quatro amostras são equidistantes e caem sobre a curva fina e sobre a lenta
+08. aliasing: a curva fina com dois ciclos
+    arquivo: radiant-app/src/ui/diagrams/specs/aliasing-em-fase.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › aliasing: as quatro amostras são equidistantes e caem sobre a curva fina e sobre a lenta
+09. aliasing: amostras fora do passo igual
+    arquivo: radiant-app/src/ui/diagrams/specs/aliasing-em-fase.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › aliasing: as quatro amostras são equidistantes e caem sobre a curva fina e sobre a lenta
+10. aliasing: as duas curvas reveladas juntas
+    arquivo: radiant-app/src/ui/diagrams/specs/aliasing-em-fase.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › aliasing-em-fase: um movimento por passo, com os passos da aula
+11. confirmação: o anel aparece antes do passo 3 (nasce dentro do quadro)
+    arquivo: radiant-app/src/ui/diagrams/specs/confirmacao-em-circuito.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › confirmação: antes do passo 3 o anel está inteiro fora do quadro; no fim, envolve as setas
+12. confirmação: o anel não termina no tamanho desenhado
+    arquivo: radiant-app/src/ui/diagrams/specs/confirmacao-em-circuito.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › confirmação: antes do passo 3 o anel está inteiro fora do quadro; no fim, envolve as setas
+13. confirmação: o anel menor que as setas
+    arquivo: radiant-app/src/ui/diagrams/specs/confirmacao-em-circuito.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › confirmação: antes do passo 3 o anel está inteiro fora do quadro; no fim, envolve as setas
+14. confirmação: as duas setas no mesmo passo
+    arquivo: radiant-app/src/ui/diagrams/specs/confirmacao-em-circuito.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › confirmacao-em-circuito: um movimento por passo, com os passos da aula
+15. confirmação: texto dentro do desenho
+    arquivo: radiant-app/src/ui/diagrams/specs/confirmacao-em-circuito.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › confirmacao-em-circuito: um movimento por passo, com os passos da aula
+      x registro de diagramas › confirmacao-em-circuito: sem texto, imagem, script nem link e só com cores da paleta
+16. registro sem a mediana-em-fila
+    arquivo: radiant-app/src/ui/diagrams/diagramRegistry.ts
+    VERMELHO
+      x diagramas de três passos da TRI-A3 › mediana-em-fila: um movimento por passo, com os passos da aula
+      x diagramas de três passos da TRI-A3 › mediana: no fim, cinco pontos equidistantes na mesma altura, do escuro ao claro, e o anel sobre o terceiro
+      x figuras, imagens e créditos têm texto em espanhol, sem falta nem sobra
+      x todo diagrama do registro tem descrição própria em inglês, e nenhuma sobra
+17. descrição em espanhol da aliasing-em-fase ausente
+    arquivo: radiant-app/src/localization/diagramCopy.ts
+    VERMELHO
+      x figuras, imagens e créditos têm texto em espanhol, sem falta nem sobra
+18. unidade não traduzida deixa de cair no inglês
+    arquivo: radiant-app/src/features/student-checkpoints/ProductionCurriculumCatalog.ts
+    VERMELHO
+      x LocalizedCurriculumCatalog (EUA-A4) › em es, a unidade traduzida vem em espanhol e a que ainda não foi traduzida cai inteira no inglês

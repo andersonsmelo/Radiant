@@ -62,6 +62,11 @@ export const AppConfig = {
     // mesma variável liga o alvo no prebuild (`plugins/with-widgets.js`).
     ENABLE_WIDGETS: readBooleanFlag(process.env.EXPO_PUBLIC_ENABLE_WIDGETS, false),
 
+    // Espanhol no app inteiro (ADR 2026-12-23). Desligada por padrão: aparelho em
+    // espanhol continua em inglês até a trilha estar traduzida. Lida em build: o
+    // plugin `with-spanish` usa a mesma variável para os recursos nativos.
+    ENABLE_SPANISH: readBooleanFlag(process.env.EXPO_PUBLIC_ENABLE_SPANISH, false),
+
     // beta access control
     ENABLE_BETA_GATE: readBooleanFlag(process.env.EXPO_PUBLIC_ENABLE_BETA_GATE, environment !== 'production'),
     BETA_INVITE_CODE: process.env.EXPO_PUBLIC_BETA_INVITE_CODE ?? 'RADIANT2025',

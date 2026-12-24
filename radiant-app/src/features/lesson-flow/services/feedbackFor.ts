@@ -56,6 +56,7 @@ export function feedbackFor(
         }
         case 'multiple-choice':
         case 'comparison':
+        case 'explainer':
         case 'case-decision': {
             const explanation = interaction.payload.options.find((option) => option.id === value)?.explanation;
             return filled(explanation) ? explanation : interaction.feedback.incorrect;

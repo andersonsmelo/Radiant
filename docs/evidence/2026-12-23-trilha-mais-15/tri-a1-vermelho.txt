@@ -1,0 +1,249 @@
+TRI-A1: execuções vermelhas, 2026-12-23, Node 20.20.2.
+Cada item troca uma linha do código pelo defeito nomeado, roda os testes e restaura o arquivo.
+VERMELHO = o teste reprovou com o defeito; as linhas "x" são os testes que caíram.
+Os itens 47 e 48 são defeitos que só o simulador mostrou; as guardas vieram depois.
+
+01. texto dentro do diagrama deixa de ser procurado
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <g><tspan>1</tspan></g>
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <image href="x"/>
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <text x="1" y="1">2d</text>
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: recusa texto dentro do diagrama
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › recusa texto dentro do diagrama
+02. legenda sem limite de palavras
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › legenda de até 20 palavras e descrição de até 40
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: legenda de até 20 palavras, descrição de até 40, e uma não repete a outra
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › aplica a régua dos passos: legenda longa e passo sem movimento próprio
+03. descrição sem limite de palavras
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › legenda de até 20 palavras e descrição de até 40
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: legenda de até 20 palavras, descrição de até 40, e uma não repete a outra
+04. mínimo de passos cai para 1
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › de 3 a 6 passos
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: de 3 a 6 passos
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+05. máximo de passos sobe para 99
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › de 3 a 6 passos
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: de 3 a 6 passos
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+06. descrição igual à legenda passa
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › a descrição não repete a legenda
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: legenda de até 20 palavras, descrição de até 40, e uma não repete a outra
+07. diagrama em laço passa (periodMs e modo)
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › diagrama em laço reprova
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: diagrama do registro, sem laço, com um movimento por passo
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › aplica a régua dos passos: legenda longa e passo sem movimento próprio
+08. modo loop sem periodMs passa
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › diagrama em laço reprova
+09. passo com dois movimentos passa
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › cada passo move exatamente uma camada e termina diferente de como começou
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: diagrama do registro, sem laço, com um movimento por passo
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › aplica a régua dos passos: legenda longa e passo sem movimento próprio
+10. passo sem movimento passa
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › cada passo move exatamente uma camada e termina diferente de como começou
+11. passo que volta ao começo passa
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › cada passo move exatamente uma camada e termina diferente de como começou
+12. trecho do passo começa sempre em 0
+    arquivo: radiant-app/src/ui/diagrams/explainerSteps.ts
+    VERMELHO ui/diagrams/explainerSteps
+      x régua da animação explicativa › a amostra passa em en-US
+      x régua da animação explicativa › a amostra passa em pt-BR
+      x régua da animação explicativa › a descrição não repete a legenda
+      x régua da animação explicativa › cada passo move exatamente uma camada e termina diferente de como começou
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <g><tspan>1</tspan></g>
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <image href="x"/>
+      x régua da animação explicativa › diagrama com texto ou imagem dentro reprova: <text x="1" y="1">2d</text>
+      x régua da animação explicativa › legenda de até 20 palavras e descrição de até 40
+      x régua da animação explicativa › os trechos cobrem o relógio de 0 a 1, sem buraco
+13. contrato do lote ignora a régua do explainer
+    arquivo: radiant-app/src/features/student-checkpoints/EditorialWideContract.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › aplica a régua dos passos: legenda longa e passo sem movimento próprio
+      x contrato amplo (wide) › explainer (trilha 15% maior) › recusa texto dentro do diagrama
+14. contrato do lote aceita diagrama fora do registro
+    arquivo: radiant-app/src/features/student-checkpoints/EditorialWideContract.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › recusa chave a mais, diagrama fora do registro e legenda vazia
+15. contrato do lote não confere legenda vazia
+    arquivo: radiant-app/src/features/student-checkpoints/EditorialWideContract.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › recusa chave a mais, diagrama fora do registro e legenda vazia
+16. proveniência perde os passos
+    arquivo: radiant-app/src/features/student-checkpoints/EditorialWideContract.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › é família do contrato amplo, e o lote com a amostra é válido, com proveniência por passo e por alternativa
+17. verificador aceita diagrama fora do registro
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: diagrama do registro, sem laço, com um movimento por passo
+18. verificador não confere a pergunta
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: a pergunta segue a régua da múltipla escolha e não repete outro enunciado da aula
+19. pergunta repetida passa
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: a pergunta segue a régua da múltipla escolha e não repete outro enunciado da aula
+20. chave desconhecida no passo passa
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: recusa chave fora da lista, no passo e no item
+21. chave desconhecida no item passa
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: recusa chave fora da lista, no passo e no item
+22. app aceita passo sem descrição
+    arquivo: radiant-app/src/types/learningActivity.ts
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+23. app aceita id de passo repetido
+    arquivo: radiant-app/src/types/learningActivity.ts
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+24. app aceita pergunta vazia
+    arquivo: radiant-app/src/types/learningActivity.ts
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+25. pergunta aparece desde o primeiro passo
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › a pergunta só aparece no último passo, e continua na tela quando o aluno volta para rever
+26. pergunta some quando o aluno volta
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › a pergunta só aparece no último passo, e continua na tela quando o aluno volta para rever
+27. avançar responde sozinho
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › a pergunta só aparece no último passo, e continua na tela quando o aluno volta para rever
+      x ExplainerStepRenderer › avançar, voltar e repetir nunca respondem
+28. figura lida pela legenda, não pela descrição
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › cada passo tem a própria descrição na figura, e o passo novo é anunciado com ela
+29. anúncio do passo sem a descrição
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › cada passo tem a própria descrição na figura, e o passo novo é anunciado com ela
+30. repetir aparece com movimento reduzido
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › com "reduzir movimento" cada passo é o quadro final dele, parado e diferente do anterior, e não há o que repetir
+31. repetir avança o passo
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › com movimento liberado as camadas que se movem são animadas, e repetir continua no mesmo passo
+32. Avançar fica ativo no último passo
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › avança e volta pelos passos, com a legenda, a contagem e os extremos desativados
+33. quem volta com resposta recomeça do passo 1
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerStepRenderer.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › quem volta com a resposta conferida vê a pergunta, o veredito e não troca a resposta
+34. quadro parado mostra o começo do passo
+    arquivo: radiant-app/src/ui/diagrams/DiagramView.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › com "reduzir movimento" cada passo é o quadro final dele, parado e diferente do anterior, e não há o que repetir
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › com segment, a camada móvel é animada mesmo sem periodMs; parado, o quadro é o fim do passo
+35. sem saber a preferência, mostra o fim antes do movimento
+    arquivo: radiant-app/src/ui/diagrams/DiagramView.tsx
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › com segment, a camada móvel é animada mesmo sem periodMs; parado, o quadro é o fim do passo
+36. passo sem periodMs não anima
+    arquivo: radiant-app/src/ui/diagrams/DiagramView.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › com movimento liberado as camadas que se movem são animadas, e repetir continua no mesmo passo
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › com progress, quem chama dirige o quadro
+      x DiagramView › com segment, a camada móvel é animada mesmo sem periodMs; parado, o quadro é o fim do passo
+37. relógio do passo anima com movimento reduzido
+    arquivo: radiant-app/src/ui/motion.ts
+    VERMELHO useLoopProgress
+      x useStepProgress › com movimento reduzido vai direto ao fim do passo, sem animar
+38. relógio do passo não espera a preferência
+    arquivo: radiant-app/src/ui/motion.ts
+    VERMELHO useLoopProgress
+      x useStepProgress › sem passo, ou com a preferência por resolver, não inicia o relógio
+39. repetir não reinicia o relógio
+    arquivo: radiant-app/src/ui/motion.ts
+    VERMELHO useLoopProgress
+      x useStepProgress › percorre o passo uma vez, sem laço, e de novo quando `play` muda
+40. fábrica marca a alternativa errada
+    arquivo: radiant-app/src/features/student-checkpoints/batches/rtgBatchFactory.ts
+    VERMELHO scripts/content/rtg-formatos.test.mjs
+      x a animação explicativa chega ao lote com passos e alternativas por id, a correta por id e sem chave a mais
+      x o roteiro Maestro avança cada passo da animação, responde a pergunta e confere
+41. sobreposição não traduz os passos
+    arquivo: radiant-app/src/features/student-checkpoints/batches/rtgLocaleOverlay.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › a sobreposição de idioma troca prompt, pergunta, legendas, descrições e alternativas, e nenhum id
+42. sobreposição não traduz a pergunta
+    arquivo: radiant-app/src/features/student-checkpoints/batches/rtgLocaleOverlay.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › a sobreposição de idioma troca prompt, pergunta, legendas, descrições e alternativas, e nenhum id
+43. paridade aceita passo a menos na tradução
+    arquivo: scripts/content/rtg-parity.mjs
+    VERMELHO scripts/content/rtg-parity.test.mjs
+      x paridade do explainer: traduz textos, reprova passo a menos e diagrama trocado
+44. assinatura do lote não vê os passos
+    arquivo: scripts/content/rtg-parity.mjs
+    VERMELHO scripts/content/rtg-parity.test.mjs
+      x paridade do explainer: traduz textos, reprova passo a menos e diagrama trocado
+45. roteiro Maestro dá um toque a menos
+    arquivo: scripts/qa/generate-rtg-maestro.mjs
+    VERMELHO scripts/content/rtg-formatos.test.mjs
+      x o roteiro Maestro avança cada passo da animação, responde a pergunta e confere
+46. botão da aula não confere a animação
+    arquivo: radiant-app/src/features/lesson-flow/screens/LessonFlowScreen.tsx
+    VERMELHO LessonFlowScreen.flow
+      x LessonFlowScreen — animação explicativa › o botão só libera com a resposta, e o erro mostra a explicação da alternativa e cobra uma vida
+47. origem do giro e da escala volta a texto com porcentagem fracionada (visto no simulador)
+    arquivo: radiant-app/src/ui/motion.ts
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › colimador-abrindo: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › foco-e-penumbra: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › inverso-do-quadrado-passos: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › inverso-do-quadrado: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › precessao-rm: giro e escala partem do ponto que o diagrama declara
+48. camada invisível volta ao quadro parado com opacity="0" (visto no simulador)
+    arquivo: radiant-app/src/ui/diagrams/diagramMotion.ts
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › camada invisível não entra no quadro parado, e entra quando aparece
+
+48 injeções; nenhuma passou sem reprovação em algum dos testes listados.

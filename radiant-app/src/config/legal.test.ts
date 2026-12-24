@@ -23,6 +23,13 @@ test('en-US abre as páginas em inglês e o mesmo contrato padrão da Apple', ()
   expect(links.support.label).toBe('Support Center');
 });
 
+test('es abre as páginas em inglês enquanto não há página em espanhol, com rótulo em espanhol', () => {
+  const links = legalLinksFor('es');
+  expect(links.privacy.href).toBe(legalLinksFor('en-US').privacy.href);
+  expect(links.support.href).toBe(legalLinksFor('en-US').support.href);
+  expect(links.support.label).toBe('Centro de ayuda');
+});
+
 describe('LEGAL_LINKS.terms', () => {
   it('aponta para o contrato de licença padrão da Apple até o dono publicar termos próprios', () => {
     // A tela de assinatura precisa de um link de termos (Guideline 3.1.2). O

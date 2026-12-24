@@ -16,6 +16,7 @@
 
 import { ILLUSTRATION_THEMES, type IllustrationTheme } from '../ui/illustrations/illustrationPlayback';
 import type { ExposureInput } from '../features/bench/exposureModel';
+import { EXPLAINER_LIMITS } from '../ui/diagrams/explainerSteps';
 import { LAB_MODEL_IDS, isOnLabGrid, type LabModelId } from '../features/parameter-lab/labModels';
 
 export type ValidationIssue = {
@@ -83,7 +84,9 @@ export type InteractionType =
     | 'label'
     // Fase B: conduzir uma conversa com um personagem e rodada rápida de verdadeiro ou falso.
     | 'conversation'
-    | 'blitz';
+    | 'blitz'
+    // Trilha 15% maior (ADR-2026-12-23): animação explicativa por passos, com uma pergunta no fim.
+    | 'explainer';
 
 /**
  * Todos os tipos de interação. O `Record` faz o compilador recusar tipo novo
@@ -94,7 +97,7 @@ const INTERACTION_TYPE_FLAGS: Record<InteractionType, true> = {
     'multiple-choice': true, hotspot: true, comparison: true, matching: true, ordering: true,
     'parameter-lab': true, bench: true, 'risk-hunt': true, 'case-decision': true,
     cloze: true, 'true-false': true, categorize: true, 'multi-select': true, label: true,
-    conversation: true, blitz: true,
+    conversation: true, blitz: true, explainer: true,
 };
 export const INTERACTION_TYPES = Object.keys(INTERACTION_TYPE_FLAGS) as readonly InteractionType[];
 
@@ -327,6 +330,21 @@ export type BlitzPayload = {
     passCount: number;
 };
 
+/**
+ * Animação explicativa: um vídeo mudo com uma pausa por passo (`RTG_ANIMATIONS`),
+ * a legenda visível e a descrição que o leitor de tela ouve. A `question` aparece no
+ * último passo, e a resposta é o id da alternativa, como na múltipla escolha.
+ */
+export type ExplainerPayload = {
+    prompt: string;
+    /** Identificador de um vídeo do cadastro (content-manifest/rtg-2026/animacoes.json). */
+    videoId: string;
+    steps: { id: string; caption: string; description: string }[];
+    question: string;
+    options: ChoiceOption[];
+    correctOptionId: string;
+};
+
 type InteractionBase = {
     id: string;
     /** Ao menos uma. É o que liga a evidência produzida ao domínio medido. */
@@ -357,7 +375,8 @@ export type LearningInteractionV2 =
     | (InteractionBase & { type: 'multi-select'; payload: MultiSelectPayload })
     | (InteractionBase & { type: 'label'; payload: LabelPayload })
     | (InteractionBase & { type: 'conversation'; payload: ConversationPayload })
-    | (InteractionBase & { type: 'blitz'; payload: BlitzPayload });
+    | (InteractionBase & { type: 'blitz'; payload: BlitzPayload })
+    | (InteractionBase & { type: 'explainer'; payload: ExplainerPayload });
 
 /** Elenco das cenas de diálogo da trilha rtg-2026. */
 export type LessonCastId = 'pixel' | 'lia' | 'caio' | 'duda' | 'paciente';
@@ -716,6 +735,17 @@ function validateInteraction(issues: ValidationIssue[], interaction: LearningInt
             }
             break;
         }
+        case 'explainer': {
+            const { videoId, steps, question, options, correctOptionId } = interaction.payload;
+            if (!isFilled(videoId) || !isFilled(question) || !Array.isArray(steps)
+                || steps.length < EXPLAINER_LIMITS.minSteps || steps.length > EXPLAINER_LIMITS.maxSteps
+                || steps.some(step => !isFilled(step?.id) || !isFilled(step?.caption) || !isFilled(step?.description))
+                || new Set(steps.map(step => step.id)).size !== steps.length) {
+                push(issues, path, 'invalid-explainer');
+            }
+            validateChoice(issues, interaction, options, correctOptionId);
+            break;
+        }
         case 'parameter-lab': {
             const { model, start, goal, hints } = interaction.payload;
             const known = (LAB_MODEL_IDS as readonly unknown[]).includes(model);
@@ -847,7 +877,7 @@ export function validateLearningActivity(activity: LearningActivityV2): Validati
     return issues;
 }
 
-const CHOICE_TYPES = new Set<string>(['multiple-choice', 'comparison', 'case-decision']);
+const CHOICE_TYPES = new Set<string>(['multiple-choice', 'comparison', 'case-decision', 'explainer']);
 
 /**
  * Avisos editoriais: o que o conteudista deveria corrigir, mas que **não**

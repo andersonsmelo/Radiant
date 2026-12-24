@@ -60,6 +60,9 @@ function pixelLabel(correct: boolean, celebrate: boolean, rich: boolean, t: Retu
     return !rich || celebrate ? t('lessonFeedbackPixelCelebrateA11y') : t('lessonFeedbackPixelHappyA11y');
 }
 
+/** Várias respostas chegam unidas por "; ", e as que são frases trazem o próprio ponto. */
+const withoutInnerStops = (label: string) => label.replace(/\.(?=; )/g, '');
+
 /**
  * Folha de retorno fixa no rodapé da aula (spec 2026-11-16, 7.1). O resultado é
  * dito por três canais: o título em texto, a expressão do Pixel e a superfície
@@ -111,7 +114,7 @@ export function AnswerFeedbackSheet({
                         </View>
                     ) : null}
                 </View>
-                {!correct && correctLabel !== undefined ? <Text style={styles.text}>{t('lessonFeedbackCorrectAnswer', { label: correctLabel })}</Text> : null}
+                {!correct && correctLabel !== undefined ? <Text style={styles.text}>{t('lessonFeedbackCorrectAnswer', { label: withoutInnerStops(correctLabel) })}</Text> : null}
                 <Text style={styles.text}>{message}</Text>
                 {rich && encouragement ? <Text style={styles.encouragement}>{encouragement}</Text> : null}
             </ScrollView>

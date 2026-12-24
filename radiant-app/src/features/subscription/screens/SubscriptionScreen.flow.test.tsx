@@ -379,6 +379,18 @@ describe('SubscriptionScreen — T11 seleção e preço real', () => {
     });
 
     it.each([
+        ['$49.99', 49.99, 'USD', '$4.17 al mes'],
+        ['49,99\u00a0€', 49.99, 'EUR', '4,17\u00a0€ al mes'],
+        ['$1,199.00', 1199, 'MXN', '$99.92 al mes'],
+        ['$\u00a0199.900', 199900, 'COP', '$\u00a016.658 al mes'],
+        ['¥5,000', 5000, 'JPY', '¥417 al mes'],
+    ])('o equivalente mensal sai no formato do preço da loja: %s', async (displayPrice, price, currencyCode, expected) => {
+        abrir(loja({ loadProducts: jest.fn(async () => [produtos[0], { ...produtos[1], displayPrice, price, currencyCode }]) }), 'es');
+        const detail = await screen.findByText(/ al mes$/u);
+        expect(detail.props.children).toBe(expected);
+    });
+
+    it.each([
         {}, { price: 22.99 }, { currencyCode: 'USD' },
         { price: NaN, currencyCode: 'USD' }, { price: Infinity, currencyCode: 'USD' },
         { price: -1, currencyCode: 'USD' }, { price: 22.99, currencyCode: '' },
@@ -428,7 +440,7 @@ describe('SubscriptionScreen — T11 atualização e espera', () => {
         abrir(loja({ loadProducts, onStorefrontChanged: jest.fn(listener => { avisar = listener; return () => undefined; }) }));
         expect(await screen.findByText('US$ 1,92 por mês')).toBeTruthy();
         await act(async () => avisar());
-        expect(await screen.findByText('€ 3,00 por mês')).toBeTruthy();
+        expect(await screen.findByText('€3.00 por mês')).toBeTruthy();
         expect(screen.queryByText('US$ 1,92 por mês')).toBeNull();
     });
 
@@ -502,9 +514,9 @@ describe('SubscriptionScreen — T11 fix1 rótulo acessível do equivalente mens
             { ...produtos[0], price: 2.99, currencyCode: 'USD', displayPrice: '$2.99' },
             { ...produtos[1], price: 22.99, currencyCode: 'USD', displayPrice: '$22.99' },
         ]) }));
-        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, US$ 1,92 por mês' })).toBeTruthy();
+        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, $1.92 por mês' })).toBeTruthy();
         expect(screen.getByRole('radio', { name: 'Mensal, $2.99, por mês' })).toBeTruthy();
-        expect(screen.getByText('US$ 1,92 por mês')).toBeTruthy();
+        expect(screen.getByText('$1.92 por mês')).toBeTruthy();
     });
 
     it.each([
@@ -589,8 +601,8 @@ describe('SubscriptionScreen — Tarefa 10 cartões de plano', () => {
             { ...produtos[0], displayPrice: '$2.99', price: 2.99, currencyCode: 'USD' },
             { ...produtos[1], displayPrice: '$22.99', price: 22.99, currencyCode: 'USD' },
         ]) }));
-        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, US$ 1,92 por mês' })).toBeTruthy();
-        expect(screen.getByText('US$ 1,92 por mês')).toBeTruthy();
+        expect(await screen.findByRole('radio', { name: 'Anual, $22.99, por ano, $1.92 por mês' })).toBeTruthy();
+        expect(screen.getByText('$1.92 por mês')).toBeTruthy();
         expect(screen.getByRole('radio', { name: 'Mensal, $2.99, por mês' })).toBeTruthy();
     });
 });
