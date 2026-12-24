@@ -83,6 +83,11 @@ describe('AnswerFeedbackSheet', () => {
         expect(aviso().props.accessibilityLabel).not.toContain('Restam');
     });
 
+    it('respostas que já têm ponto final não emendam em ".;"', () => {
+        render(<AnswerFeedbackSheet correct={false} correctLabel="Esperemos a equipe.; Já terminamos?; Vou chamar a equipe." message="a" actionLabel="Continuar" onAction={jest.fn()} />);
+        expect(screen.getByText('Resposta certa: Esperemos a equipe; Já terminamos?; Vou chamar a equipe.')).toBeTruthy();
+    });
+
     it('correctLabel aparece como "Resposta certa: …" só no erro', () => {
         const view = render(<AnswerFeedbackSheet correct={false} correctLabel="Segundo; Primeiro" message="a" actionLabel="Continuar" onAction={jest.fn()} />);
         expect(screen.getByText('Resposta certa: Segundo; Primeiro')).toBeTruthy();

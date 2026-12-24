@@ -1,0 +1,56 @@
+TRI-A6: quedas do controle com Skia 2.2.12, 2026-12-24 (topo da linha que caiu). Com a 2.2.20 não houve relatório de queda do app.
+
+Radiant-2026-12-24-082013.ips EXC_BREAKPOINT SIGTRAP pid 22666 linha com.apple.main-thread
+    GrResourceCache::notifyARefCntReachedZero(GrGpuResource*, GrIORef<GrGpuResource>::LastRemovedRef)
+    GrSurfaceProxy::~GrSurfaceProxy()
+    virtual thunk to GrRenderTargetProxy::~GrRenderTargetProxy()
+    skgpu::ganesh::SurfaceDrawContext::~SurfaceDrawContext()
+    skgpu::ganesh::Device::~Device()
+    SkCanvas::~SkCanvas()
+    SkCanvas::~SkCanvas()
+    SkSurface_Base::~SkSurface_Base()
+    SkSurface_Ganesh::~SkSurface_Ganesh()
+    SkRefCntBase::unref() const
+    void SkSafeUnref<SkSurface>(SkSurface*)
+    sk_sp<SkSurface>::~sk_sp()
+    sk_sp<SkSurface>::~sk_sp()
+    RNSkMetalCanvasProvider::renderToCanvas(std::__1::function<void (SkCanvas*)> const&)
+    RNSkia::RNSkPictureRenderer::performDraw(std::__1::shared_ptr<RNSkia::RNSkCanvasProvider>)
+    RNSkia::RNSkPictureRenderer::renderImmediate(std::__1::shared_ptr<RNSkia::RNSkCanvasProvider>)
+    RNSkia::RNSkView::requestRedraw()::'lambda'()::operator()() const
+    std::__1::__invoke_result_impl<void, RNSkia::RNSkView::requestRedraw()::'lambda'()&>::type std::__1::__invoke[abi:dee220106]<RNSkia::RNSkView::request
+    void std::__1::__invoke_void_return_wrapper<void, true>::__call[abi:dee220106]<RNSkia::RNSkView::requestRedraw()::'lambda'()&>(RNSkia::RNSkView::reque
+    void std::__1::__invoke_r[abi:dee220106]<void, RNSkia::RNSkView::requestRedraw()::'lambda'()&>(RNSkia::RNSkView::requestRedraw()::'lambda'()&)
+    std::__1::__function::__func<RNSkia::RNSkView::requestRedraw()::'lambda'(), void ()>::operator()()
+    std::__1::__function::__value_func<void ()>::operator()[abi:dee220106]() const
+    std::__1::function<void ()>::operator()() const
+    invocation function for block in RNSkia::RNSkApplePlatformContext::runOnMainThread(std::__1::function<void ()>)
+
+Radiant-2026-12-24-082250.ips EXC_BREAKPOINT SIGTRAP pid 25164 linha com.apple.main-thread
+    GrResourceCache::notifyARefCntReachedZero(GrGpuResource*, GrIORef<GrGpuResource>::LastRemovedRef)
+    GrMtlFramebuffer::~GrMtlFramebuffer()
+    GrMtlRenderTarget::~GrMtlRenderTarget()
+    virtual thunk to GrMtlRenderTarget::~GrMtlRenderTarget()
+    GrSurfaceProxy::~GrSurfaceProxy()
+    virtual thunk to GrRenderTargetProxy::~GrRenderTargetProxy()
+    skgpu::ganesh::SurfaceDrawContext::~SurfaceDrawContext()
+    skgpu::ganesh::Device::~Device()
+    SkCanvas::~SkCanvas()
+    SkCanvas::~SkCanvas()
+    SkSurface_Base::~SkSurface_Base()
+    SkSurface_Ganesh::~SkSurface_Ganesh()
+    SkRefCntBase::unref() const
+    void SkSafeUnref<SkSurface>(SkSurface*)
+    sk_sp<SkSurface>::~sk_sp()
+    sk_sp<SkSurface>::~sk_sp()
+    RNSkMetalCanvasProvider::renderToCanvas(std::__1::function<void (SkCanvas*)> const&)
+    RNSkia::RNSkPictureRenderer::performDraw(std::__1::shared_ptr<RNSkia::RNSkCanvasProvider>)
+    RNSkia::RNSkPictureRenderer::renderImmediate(std::__1::shared_ptr<RNSkia::RNSkCanvasProvider>)
+    RNSkia::RNSkView::requestRedraw()::'lambda'()::operator()() const
+    std::__1::__invoke_result_impl<void, RNSkia::RNSkView::requestRedraw()::'lambda'()&>::type std::__1::__invoke[abi:dee220106]<RNSkia::RNSkView::request
+    void std::__1::__invoke_void_return_wrapper<void, true>::__call[abi:dee220106]<RNSkia::RNSkView::requestRedraw()::'lambda'()&>(RNSkia::RNSkView::reque
+    void std::__1::__invoke_r[abi:dee220106]<void, RNSkia::RNSkView::requestRedraw()::'lambda'()&>(RNSkia::RNSkView::requestRedraw()::'lambda'()&)
+    std::__1::__function::__func<RNSkia::RNSkView::requestRedraw()::'lambda'(), void ()>::operator()()
+
+Radiant-2026-12-24-081417.ips NÃO é do Skia: abort em -[ReanimatedModule installTurboModule], quando o app foi recarregado
+no meio da abertura (link do dev client 3 s depois do lançamento). Skia 2.2.12, antes de o tocador voltar.

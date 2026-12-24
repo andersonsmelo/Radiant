@@ -792,13 +792,14 @@ retorno próprio em cada uma). Não tem `feedbackCorrect` nem `feedbackIncorrect
 
 O vídeo é mudo e não tem palavras em nenhum idioma; algarismos e unidades podem. Ele é
 renderizado no Blender, com uma pausa parada no fim de cada passo. O gerador confere os
-arquivos: vídeo de até 800 KiB e um quadro parado, de até 150 KiB, por pausa. **Em
-2026-12-23 o app ainda não toca o vídeo:** cada passo mostra o quadro parado da pausa, à
-espera da decisão sobre o tocador
-([retorno da TRI-A5](../handoff/trilha-mais-15/TRI-A5-retorno.md)).
+arquivos: vídeo de até 800 KiB e um quadro parado, de até 150 KiB, por pausa. **No
+iPhone** cada passo toca do fim da pausa anterior até a pausa dele e para, com "Repetir";
+voltar não toca. **No Android**, em 2026-12-24, cada passo é só o quadro parado, porque o
+vídeo não foi testado lá
+([retorno da TRI-A6](../handoff/trilha-mais-15/TRI-A6-retorno.md)).
 
 **Cuidado do autor.** Com "reduzir movimento" cada passo é só o quadro parado da pausa,
-mesmo quando houver tocador: a legenda precisa fazer sentido assim. Escreva a descrição olhando
+no iPhone também: a legenda precisa fazer sentido assim. Escreva a descrição olhando
 esse quadro, e não o roteiro. A pergunta pede que o aluno use a ideia num caso que a
 animação não mostrou; perguntar o que o último passo acabou de dizer não avalia. Vídeo novo
 é pedido à faixa das cenas (`scripts/content/animacoes/README.md`); escreva o que se move

@@ -1,0 +1,109 @@
+TRI-A6: teste de queda do tocador do explainer, 2026-12-24.
+Simulador Radiant EUA-A3 local (iOS 26.5). Cada lançamento é frio. Cada abertura troca de história por link e deixa a
+etapa 1 tocar (2,6 s). "vivo" = o processo do app é o mesmo do começo ao fim. O contador ips_novos lê a pasta na hora e
+o macOS grava o relatório segundos depois: valem os relatórios citados em tri-a6-queda.txt.
+
+1. Controle: dev client 1.7.0 com Skia 2.2.12, mesmo JavaScript do tocador
+skia-2.2.12 lancamento=1 pid=21686 aberturas=24 vivo=sim ips_novos=0 08:19:08
+skia-2.2.12 lancamento=2 pid=22666 aberturas=17 vivo=NAO ips_novos=0 08:20:12
+skia-2.2.12 lancamento=3 pid=23520 aberturas=24 vivo=sim ips_novos=1 08:21:36
+skia-2.2.12 lancamento=4 pid=25164 aberturas=20 vivo=NAO ips_novos=0 08:22:49
+
+2. Dev client novo com Skia 2.2.20, mesmo JavaScript e mesmo roteiro
+skia-2.2.20 lancamento=1 pid=44280 aberturas=24 vivo=sim ips_novos=0 08:30:06
+skia-2.2.20 lancamento=2 pid=49658 aberturas=24 vivo=sim ips_novos=0 08:31:32
+skia-2.2.20 lancamento=3 pid=53391 aberturas=24 vivo=sim ips_novos=0 08:32:57
+skia-2.2.20 lancamento=4 pid=55811 aberturas=24 vivo=sim ips_novos=0 08:34:22
+skia-2.2.20 lancamento=5 pid=57916 aberturas=24 vivo=sim ips_novos=0 08:35:47
+skia-2.2.20 lancamento=6 pid=61200 aberturas=24 vivo=sim ips_novos=0 08:37:13
+
+3. Skia 2.2.20, navegação dentro das histórias (avançar, voltar, repetir), 4 lançamentos frios, com registro do relógio
+lancamento 1 pid=40372 vivo=sim
+lancamento 2 pid=59600 vivo=sim
+lancamento 3 pid=82090 vivo=sim
+lancamento 4 pid=95471 vivo=sim
+
+4. Skia 2.2.20, código final sem registro: 12 alternâncias e a navegação nas duas histórias, por lançamento
+   (toques a 100-300 ms um do outro, para interromper o trecho no meio). "maestro=1" = o roteiro não achou os botões.
+   O lançamento 3 NÃO conta: o app ficou na tela de escolha do servidor do dev client e não abriu as histórias
+   (o log do Metro não registra nenhuma abertura nele). Aberturas registradas no log: 13, 14, 0 e 10.
+  inverso-do-quadrado maestro=0
+  mediana-em-fila maestro=0
+final lancamento=1 pid=58260 aberturas=14 vivo=sim 09:18:32
+  inverso-do-quadrado maestro=0
+  mediana-em-fila maestro=0
+final lancamento=2 pid=71384 aberturas=14 vivo=sim 09:21:53
+  inverso-do-quadrado maestro=1
+  mediana-em-fila maestro=1
+final lancamento=3 pid=83688 aberturas=14 vivo=sim 09:25:11
+  inverso-do-quadrado maestro=0
+  mediana-em-fila maestro=0
+final lancamento=4 pid=90889 aberturas=14 vivo=sim 09:28:35
+
+5. Relógio do tocador: cada trecho pedido contra capturas avulsas da tela (simctl io screenshot) feitas enquanto ele tocava
+   "tocou" vem do registro do app. "fora do intervalo" = distância entre o quadro do MP4 visto e o esperado para a hora da
+   captura; 0 é dentro. No fim do trecho a cena quase não se move, e o quadro reconhecido pode sair alguns números antes.
+   "sem amostra" = nenhuma captura caiu no miolo do trecho (máquina carregada). i3 é da mediana: o link não trocou a história.
+trecho  2367-> 4600 ms, tocou 2244 ms | quadros vistos [83, 96, 108, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0, 0, -73] ok
+trecho  4900-> 7200 ms, tocou 2308 ms | quadros vistos [160, 173, 187, 201] | depois: [207] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+trecho  2367-> 4600 ms, tocou 2235 ms | quadros vistos [91, 107, 115] | depois: [129] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  4900-> 7200 ms, tocou 2315 ms | quadros vistos [161, 174, 187, 200] | depois: [207] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+trecho  7500->10050 ms, tocou 2581 ms | quadros vistos [245, 260, 275, 283] | depois: [291] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+trecho  4900-> 7200 ms, tocou 2288 ms | quadros vistos [185] | depois: [207] | fora do intervalo da captura, ms [0] ok
+trecho  2367-> 4600 ms, tocou 2249 ms | quadros vistos [86, 99, 112, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0, 0, -142] ok
+i1: 7 trechos, 0 com salto acima de 200 ms, 0 sem amostra
+trecho     0-> 2067 ms, tocou 2111 ms | quadros vistos [] | depois: [62] | fora do intervalo da captura, ms [] sem amostra
+trecho  2367-> 4600 ms, tocou 2249 ms | quadros vistos [90, 106, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0, -14] ok
+trecho     0-> 2067 ms, tocou 2114 ms | quadros vistos [29, 46] | depois: [62] | fora do intervalo da captura, ms [0, 0] ok
+trecho  2367-> 4600 ms, tocou 2250 ms | quadros vistos [90, 109, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0, -109] ok
+trecho  4900-> 7200 ms, tocou 2313 ms | quadros vistos [160, 176, 192, 202] | depois: [207] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+trecho  2367-> 4600 ms, tocou 2237 ms | quadros vistos [88, 102, 116] | depois: [129] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  2367-> 4600 ms, tocou 2251 ms | quadros vistos [] | depois: [129] | fora do intervalo da captura, ms [] sem amostra
+i2: 7 trechos, 0 com salto acima de 200 ms, 2 sem amostra
+trecho     0-> 2416 ms, tocou 2423 ms | quadros vistos [] | depois: [64] | fora do intervalo da captura, ms [] sem amostra
+trecho  2733-> 6083 ms, tocou 3399 ms | quadros vistos [109, 126, 139, 156, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0, 0, -36] ok
+trecho  6400-> 9283 ms, tocou 2922 ms | quadros vistos [208, 220, 233, 247, 256, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -329] ok
+trecho  2733-> 6083 ms, tocou 3368 ms | quadros vistos [117, 143] | depois: [173] | fora do intervalo da captura, ms [0, 0] ok
+trecho  6400-> 9283 ms, tocou 2886 ms | quadros vistos [225, 245] | depois: [269] | fora do intervalo da captura, ms [0, 0] ok
+trecho  2733-> 6083 ms, tocou 3373 ms | quadros vistos [109, 135, 158] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  2733-> 6083 ms, tocou 3380 ms | quadros vistos [] | depois: [173] | fora do intervalo da captura, ms [] sem amostra
+i3: 7 trechos, 0 com salto acima de 200 ms, 2 sem amostra
+trecho     0-> 2067 ms, tocou 2084 ms | quadros vistos [23] | depois: [62] | fora do intervalo da captura, ms [0] ok
+trecho  2367-> 4600 ms, tocou 2258 ms | quadros vistos [104, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0] ok
+trecho  4900-> 7200 ms, tocou 2311 ms | quadros vistos [180, 199] | depois: [207] | fora do intervalo da captura, ms [0, 0] ok
+trecho  2367-> 4600 ms, tocou 2244 ms | quadros vistos [] | depois: [129] | fora do intervalo da captura, ms [] sem amostra
+trecho  4900-> 7200 ms, tocou 2323 ms | quadros vistos [169, 190] | depois: [207] | fora do intervalo da captura, ms [0, 0] ok
+trecho  7500->10050 ms, tocou 2561 ms | quadros vistos [251, 267, 283] | depois: [291] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  4900-> 7200 ms, tocou 2311 ms | quadros vistos [171, 191, 202] | depois: [207] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  2367-> 4600 ms, tocou 2249 ms | quadros vistos [83, 95, 107, 116, 114] | depois: [129] | fora do intervalo da captura, ms [0, 0, 0, 0, -380] ok
+i4: 8 trechos, 0 com salto acima de 200 ms, 1 sem amostra
+trecho     0-> 2416 ms, tocou 2443 ms | quadros vistos [] | depois: [64] | fora do intervalo da captura, ms [] sem amostra
+trecho  2733-> 6083 ms, tocou 3377 ms | quadros vistos [95, 109, 122, 135, 148, 161, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, 0, -152] ok
+trecho     0-> 2416 ms, tocou 2437 ms | quadros vistos [14, 28, 41, 55] | depois: [64] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+trecho  2733-> 6083 ms, tocou 3350 ms | quadros vistos [95, 108, 121, 133, 146, 158, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, 0, -146] ok
+trecho  6400-> 9283 ms, tocou 2927 ms | quadros vistos [202, 214, 227, 239, 252, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -75] ok
+trecho  6400-> 9283 ms, tocou 2917 ms | quadros vistos [203, 216, 228, 240, 252, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -53] ok
+trecho  6400-> 9283 ms, tocou 2904 ms | quadros vistos [204, 216, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0] ok
+m1: 7 trechos, 0 com salto acima de 200 ms, 1 sem amostra
+trecho     0-> 2416 ms, tocou 2440 ms | quadros vistos [] | depois: [64] | fora do intervalo da captura, ms [] sem amostra
+trecho  2733-> 6083 ms, tocou 3382 ms | quadros vistos [114, 138, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho     0-> 2416 ms, tocou 2438 ms | quadros vistos [59] | depois: [64] | fora do intervalo da captura, ms [0] sem amostra
+trecho  2733-> 6083 ms, tocou 3357 ms | quadros vistos [146] | depois: [173] | fora do intervalo da captura, ms [0] ok
+trecho  6400-> 9283 ms, tocou 2930 ms | quadros vistos [210, 223, 238, 252, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, -101] ok
+trecho  6400-> 9283 ms, tocou 2911 ms | quadros vistos [213, 241, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0] ok
+trecho  6400-> 9283 ms, tocou 2917 ms | quadros vistos [208, 226, 249, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0] ok
+m2: 7 trechos, 0 com salto acima de 200 ms, 2 sem amostra
+trecho     0-> 2416 ms, tocou 2437 ms | quadros vistos [54] | depois: [64] | fora do intervalo da captura, ms [0] ok
+trecho  2733-> 6083 ms, tocou 3381 ms | quadros vistos [105, 119, 132, 145, 158, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -107] ok
+trecho  6400-> 9283 ms, tocou 2913 ms | quadros vistos [205, 217, 230, 243, 255, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -190] ok
+trecho  6400-> 9283 ms, tocou 2915 ms | quadros vistos [204, 218, 230, 244, 256, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, 0, -214] ok
+trecho  6400-> 9283 ms, tocou 2914 ms | quadros vistos [210, 225, 239, 252, 256] | depois: [269] | fora do intervalo da captura, ms [0, 0, 0, 0, -116] ok
+m3: 5 trechos, 0 com salto acima de 200 ms, 0 sem amostra
+trecho     0-> 2416 ms, tocou 2446 ms | quadros vistos [] | depois: [64] | fora do intervalo da captura, ms [] sem amostra
+trecho  2733-> 6083 ms, tocou 3388 ms | quadros vistos [102, 120, 139, 158, 162] | depois: [173] | fora do intervalo da captura, ms [0, 0, 0, 0, -135] ok
+trecho     0-> 2416 ms, tocou 2433 ms | quadros vistos [59] | depois: [64] | fora do intervalo da captura, ms [0] sem amostra
+trecho  2733-> 6083 ms, tocou 3381 ms | quadros vistos [] | depois: [173] | fora do intervalo da captura, ms [] sem amostra
+trecho  6400-> 9283 ms, tocou 2948 ms | quadros vistos [] | depois: [173] | fora do intervalo da captura, ms [] sem amostra
+trecho  6400-> 9283 ms, tocou 2909 ms | quadros vistos [256] | depois: [269] | fora do intervalo da captura, ms [0] ok
+trecho  6400-> 9283 ms, tocou 2899 ms | quadros vistos [] | depois: [269] | fora do intervalo da captura, ms [] sem amostra
+m4: 7 trechos, 0 com salto acima de 200 ms, 5 sem amostra

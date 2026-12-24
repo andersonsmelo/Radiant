@@ -10,6 +10,7 @@ import { galaxyColors } from '../../../ui/theme';
 import { decodeInteractionIdSequence, encodeInteractionIdSequence } from './InteractionAnswerValue';
 import { EnterView, TapChip, f2Styles } from './TapChip';
 import type { CastExpression } from '../../../ui/characters/cast/castExpressions';
+import { statementStem } from './TrueFalseStepRenderer';
 import { useCopy } from '../../../localization/localization';
 
 type Props = { payload: ConversationPayload; value?: string; onChange: (value: string) => void; submitted?: boolean; confirmationLabel?: string };
@@ -70,7 +71,7 @@ export function ConversationStepRenderer({ payload, value, onChange, submitted =
                             {picked ? (
                                 <>
                                     <View testID="conversation-answer" style={[styles.bubble, styles.mine]} accessible accessibilityRole="text"
-                                        accessibilityLabel={!submitted ? t('lessonConversationAnswerA11y', { label: picked.label }) : right ? t('lessonConversationAnswerCorrectA11y', { label: picked.label }) : t('lessonConversationAnswerWrongA11y', { label: picked.label, correct: correctLabel })}>
+                                        accessibilityLabel={!submitted ? t('lessonConversationAnswerA11y', { label: picked.label }) : right ? t('lessonConversationAnswerCorrectA11y', { label: statementStem(picked.label) }) : t('lessonConversationAnswerWrongA11y', { label: statementStem(picked.label), correct: correctLabel })}>
                                         <Text style={styles.name}>{t('lessonConversationYou')}</Text>
                                         <Text style={styles.text}>{picked.label}</Text>
                                         {submitted ? (
