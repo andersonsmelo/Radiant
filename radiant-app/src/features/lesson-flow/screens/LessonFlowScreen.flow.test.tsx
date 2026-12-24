@@ -27,6 +27,8 @@ import { ChoiceOption } from '../../../components/ui/ChoiceOption';
 import { EXPOSICAO } from '../../../test/fixtures/syntheticLessons';
 import { AppConfig } from '../../../config';
 import { LessonSummary } from '../../quiz/components/LessonSummary';
+import { LocalizationProvider } from '../../../localization/localization';
+import { resetActiveLocale } from '../../../localization/activeLocale';
 import { INTERACTION_FAMILY_FIXTURES } from '../../../test/fixtures/interactionFamilyFixtures';
 
 jest.mock('../../bench/lessons/BenchLessonCatalog', () => ({ isBenchLessonId: (id: string) => id.startsWith('bancada:'), BenchLessonCatalog: { getActivityById: () => null } }));
@@ -3207,6 +3209,29 @@ describe('LessonFlowScreen — rodada rápida (fase B)', () => {
     }
     fireEvent.press(screen.getByText('Conferir resposta'));
     await waitFor(() => expect(hearts.spend).toHaveBeenCalledTimes(1));
+  });
+
+  it.each([
+    ['certo ou errado', trueFalse, 'true-false-certo', 'true-false-errado', 'right', 'wrong'],
+    ['rodada rápida', blitz, 'blitz-verdadeiro', 'blitz-falso', 'true', 'false'],
+  ])('em en-US, a resposta certa de %s sai em inglês', async (_name, interaction, trueId, falseId, yes, no) => {
+    // A folha de retorno, que mostra a resposta certa, só existe na lição híbrida.
+    mockedLessonFlowService.getBlockById.mockReturnValue({ ...blockFixture, sessionMode: 'hybrid-lesson', steps: [] } as unknown as LessonBlock);
+    mockedLessonFlowService.getActivityById.mockReturnValue(activityOf(interaction));
+    try {
+      renderWithProviders(<LocalizationProvider locales={[{ languageTag: 'en-US' }]}>
+        <LessonFlowScreen blockId="activity:fb:rodada" nodeId="" resumeCursorId="step-3" />
+      </LocalizationProvider>);
+      for (const id of [falseId, trueId, falseId, trueId]) {
+        fireEvent.press(await screen.findByTestId(id));
+        act(() => { jest.advanceTimersByTime(900); });
+      }
+      fireEvent.press(screen.getByText('Check Answer'));
+      expect((await screen.findByText(/^Correct answer: /)).props.children)
+        .toBe(`Correct answer: A distância reduz a dose: ${yes}; O dosímetro reduz a dose: ${no}; O avental cobre o tronco: ${yes}; Mais tempo reduz a dose: ${no}`);
+    } finally {
+      resetActiveLocale();
+    }
   });
 
   it('a rodada acertada confere, não cobra vida e fecha a aula', async () => {
