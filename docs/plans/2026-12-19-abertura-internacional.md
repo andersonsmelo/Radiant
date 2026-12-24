@@ -251,7 +251,7 @@ em inglês, então, pela I2, o idioma principal da loja não muda.
 
 ### Rodada 4 — ondas 2 e 3
 
-- **INT-K3:** Irlanda e Portugal, se I5 permitir; depois a onda 3.
+- **INT-K3:** feita em 2026-12-24: Irlanda, Portugal e a onda 3 abertos de uma vez, depois da 1.9.1.
 - **INT-C4:** acompanhamento de duas semanas, no modelo de
   [`acompanhamento-duas-semanas.md`](../store/eua/acompanhamento-duas-semanas.md).
 
@@ -275,11 +275,11 @@ registra as lições no `AGENTS.md`.
 | INT-K2 | Controlador e dono | **CONCLUÍDA** em 2026-12-23 | — | Canadá, Reino Unido, Austrália e Filipinas no ar, com a ficha em inglês, a 1.9.0 e os preços aprovados nas quatro páginas públicas. Não visto num iPhone com conta de lá |
 | INT-B3 | B — Antigravity | **ACEITA** em 2026-12-22, com ressalvas | `int/b3-suporte-e-reversao-por-pais` / PR 156 (mesclada) | Conferida por amostra (um modelo de 31 lido inteiro); cita leis de consumo sem revisão de advogado |
 | INT-C3 | C — Codex | **ACEITA** em 2026-12-23, com ressalvas | `int/c3-conferencia-das-lojas` / PR 159 | Cinco lojas conferem com a ficha; as seis diferenças são todas da consulta `lookup`, que fica atrás da página. Leituras do controlador batem por amostra |
-| INT-K3 | Controlador e dono | A FAZER a partir de 2026-12-24 | — | Abrir África do Sul, Índia, Nigéria, Angola, Moçambique e Irlanda. Preços agendados para 2026-12-24 e lidos de volta. Portugal fica fechado |
-| INT-B4 | B — Antigravity | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Seção do RGPD na política de privacidade em português, para Portugal |
-| INT-C5 | C — Codex | A FAZER (prompt entregue ao dono em 2026-12-23) | — | Textos da ficha em `pt-PT`, com o nome `RadTech Daily` |
-| INT-A4 | A — Opus 5.5 | ENTREGUE em 2026-12-23, à espera da conferência | `claude/int-a4-nome-pt-pt-1-9-1-3af05c` / PR (link no retorno) | `RadTech Daily` sob o ícone, nas telas e no widget em todo português fora do Brasil (o dono escolheu em 2026-12-23, mudando a I6 para Angola e Moçambique); versão 1.9.1. Escolha da pasta de idioma medida no macOS, não num iPhone; build não feito |
-| INT-C4 | C — Codex | ESPERA AS LOJAS ABERTAS | — | Acompanhamento de duas semanas |
+| INT-K3 | Controlador e dono | CONCLUÍDA em 2026-12-24 | — | 1.9.1 liberada e os sete países abertos no console de uma vez, com ordem do dono: África do Sul, Índia, Nigéria, Irlanda, Portugal, Angola e Moçambique. Preços da tabela lidos na confirmação; assinaturas em 14 países; app em processamento nos sete novos. Páginas públicas ainda por ler ([evidência](../evidence/2026-12-19-abertura-internacional/k-envio-1-9-1-e-ondas-2-3.md)) |
+| INT-B4 | B — Antigravity | ACEITA em 2026-12-23 | `int/b4-privacidade-pt-rgpd` / PR 162, mesclada em `dad8a153` | Política em português com RGPD, Lei 58/2019 e CNPD. Publicada pelo controlador em 2026-12-23, hash conferido no servidor e pela URL |
+| INT-C5 | C — Codex | ACEITA em 2026-12-23 | `int/c5-ficha-pt-pt` / PR 163, mesclada em `f6248560` | Textos da ficha em `pt-PT`, com o nome `RadTech Daily`. Colados no console na versão 1.9.1; as novidades da 1.9.1 foram redigidas pelo controlador e aprovadas pelo dono |
+| INT-A4 | A — Opus 5.5 | ACEITA em 2026-12-23 | `claude/int-a4-nome-pt-pt-1-9-1-3af05c` / PR 164, mesclada em `2376f559` | `RadTech Daily` sob o ícone, nas telas e no widget em todo português fora do Brasil (o dono escolheu em 2026-12-23, mudando a I6 para Angola e Moçambique); versão 1.9.1, build 26, aprovada e liberada em 2026-12-24. Escolha da pasta de idioma medida no macOS, não num iPhone |
+| INT-C4 | C — Codex | A FAZER (lojas abertas em 2026-12-24) | — | Acompanhamento de duas semanas dos 12 países novos |
 
 ### Rodada 1 — o que o controlador conferiu e o que vai à porta P1
 
