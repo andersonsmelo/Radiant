@@ -210,6 +210,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Anatomía seccional y fundamentos de TC."
     }
   },
+  "batch:rtg-2026:m28": {
+    "title": "Anatomía seccional II: abdomen, pelvis, cuello y columna",
+    "description": "Completa el mapa axial con abdomen superior, pelvis y cuello en TC reales y un esquema de columna, enseñando a reconocer planos y nivel del corte sin interpretar.",
+    "unitTitle": "Anatomía seccional II: abdomen, pelvis, cuello y columna",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Anatomía seccional II: abdomen, pelvis, cuello y columna."
+    }
+  },
   "batch:rtg-2026:m11": {
     "title": "Fundamentos de RM",
     "description": "Aprende la seguridad en RM antes de entrar en la sala y las bases de campo magnético, RF, señal, relajación, ponderación, bobinas y artefactos, siempre listo para detenerte y llamar al equipo.",
@@ -217,6 +226,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Fundamentos de RM."
+    }
+  },
+  "batch:rtg-2026:m29": {
+    "title": "Secuencias de RM, contraste y artefactos básicos",
+    "description": "Profundiza en qué cambia en una imagen de RM: curvas T1 y T2, intervalos TR y TE, brillo de cada ponderación, supresión grasa y tres artefactos comunes con el equipo.",
+    "unitTitle": "Secuencias de RM, contraste y artefactos básicos",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Secuencias de RM, contraste y artefactos básicos."
     }
   },
   "batch:rtg-2026:m12": {
@@ -228,6 +246,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Mamografía y densitometría ósea."
     }
   },
+  "batch:rtg-2026:m30": {
+    "title": "Densitometría ósea y composición corporal",
+    "description": "Explora la DXA: dos niveles de energía, regiones medidas, posicionamiento repetible, qué altera las mediciones, cuerpo completo y comparación seriada sin interpretar.",
+    "unitTitle": "Densitometría ósea y composición corporal",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Densitometría ósea y composición corporal."
+    }
+  },
   "batch:rtg-2026:m13": {
     "title": "Medicina nuclear, radioterapia e intervencionista",
     "description": "Panorama de medicina nuclear, radioterapia y radiología intervencionista: origen de la radiación, flujo de trabajo, funciones del equipo, protección y cuándo pedir apoyo.",
@@ -237,6 +264,15 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
       "description": "Completaste la unidad Medicina nuclear, radioterapia e intervencionista."
     }
   },
+  "batch:rtg-2026:m31": {
+    "title": "Otros campos: veterinaria, forense e investigación",
+    "description": "La misma técnica para otros fines: radiografía de animales, imágenes como evidencia, investigación con participantes y radiografía de objetos, y cómo cambia tu papel.",
+    "unitTitle": "Otros campos: veterinaria, forense e investigación",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Otros campos: veterinaria, forense e investigación."
+    }
+  },
   "batch:rtg-2026:m14": {
     "title": "Calidad, gestión e integración",
     "description": "Cierra el núcleo con lo que sostiene un servicio fiable: pruebas y registros de calidad, datos protegidos, flujo justo, lectura crítica, gestión de residuos y casos nuevos.",
@@ -244,6 +280,87 @@ export const RTG_2026_ES_PRESENTATIONS: Readonly<Record<string, RtgPresentationO
     "reward": {
       "title": "Unidad completada",
       "description": "Completaste la unidad Calidad, gestión e integración."
+    }
+  },
+  "batch:rtg-2026:m32": {
+    "title": "Control de calidad de equipos y NRD",
+    "description": "Conoce qué se evalúa en un equipo de rayos X (haz, alineación, detector y monitor), qué hacer si una prueba falla y para qué sirven y para qué no sirven los niveles de referencia para diagnóstico.",
+    "unitTitle": "Control de calidad de equipos y NRD",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Control de calidad de equipos y NRD."
+    }
+  },
+  "batch:rtg-2026:s-tc": {
+    "title": "Profundización en tomografía computarizada",
+    "description": "Profundiza en la TC en simulación supervisada: instrumentación, parámetros, reconstrucción, preparación, artefactos y comparación de series descritas. No acredita operación real.",
+    "unitTitle": "Profundización en tomografía computarizada",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en tomografía computarizada."
+    }
+  },
+  "batch:rtg-2026:s-rm": {
+    "title": "Profundización en resonancia magnética",
+    "description": "Profundiza en física, equipo, seguridad, secuencias, parámetros, posicionamiento y artefactos de RM en simulación supervisada. No acredita operación real ni autoriza implantes.",
+    "unitTitle": "Profundización en resonancia magnética",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en resonancia magnética."
+    }
+  },
+  "batch:rtg-2026:s-md": {
+    "title": "Profundización en mamografía y densitometría",
+    "description": "Profundiza anatomía mamaria, física, posicionamiento, criterios, tecnologías y DXA en simulación supervisada. Entrena cobertura y registro sin interpretar, y no acredita operación real.",
+    "unitTitle": "Profundización en mamografía y densitometría",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en mamografía y densitometría."
+    }
+  },
+  "batch:rtg-2026:s-mn": {
+    "title": "Profundización en medicina nuclear",
+    "description": "Física, recorrido del radiofármaco, detección, protección, preparación, calidad, equipos híbridos y trazabilidad en simulación supervisada. No habilita para manipular ni administrar radiofármacos.",
+    "unitTitle": "Profundización en medicina nuclear",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en medicina nuclear."
+    }
+  },
+  "batch:rtg-2026:s-rt": {
+    "title": "Profundización en radioterapia",
+    "description": "Paciente, equipo, física, equipamiento, posicionamiento, simulación por TC, vocabulario de planificación y controles para detectar discrepancias e informarlas al equipo en simulación supervisada.",
+    "unitTitle": "Profundización en radioterapia",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en radioterapia."
+    }
+  },
+  "batch:rtg-2026:s-ir": {
+    "title": "Profundización en radiología intervencionista",
+    "description": "Profundiza la radiología intervencionista en simulación supervisada: vasos, imagen, sala, protección, preparación, registros y calidad. No enseña procedimientos invasivos.",
+    "unitTitle": "Profundización en radiología intervencionista",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Profundización en radiología intervencionista."
+    }
+  },
+  "batch:rtg-2026:s-od": {
+    "title": "Radiografía dental",
+    "description": "Dientes y arcadas, equipos, radiografía dental intraoral, imagen panorámica, tomografía computarizada de haz cónico y protección radiológica dentro del alcance de quien está en formación.",
+    "unitTitle": "Radiografía dental",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Radiografía dental."
+    }
+  },
+  "batch:rtg-2026:s-us": {
+    "title": "Ecografía para el profesional de imagen",
+    "description": "Sonido, eco, transductor, frecuencia, modos y artefactos, seguridad en ecografía (ultrasonido) y el límite entre las tareas del estudiante y las del equipo.",
+    "unitTitle": "Ecografía para el profesional de imagen",
+    "reward": {
+      "title": "Unidad completada",
+      "description": "Completaste la unidad Ecografía para el profesional de imagen."
     }
   }
 };
