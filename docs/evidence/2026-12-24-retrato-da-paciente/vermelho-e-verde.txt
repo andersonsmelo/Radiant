@@ -1,0 +1,255 @@
+VERMELHO: teste novo com a regra antiga (/^dona\s/iu). Node v20.20.2
+$ npx jest --runInBand src/ui/characters/cast/castStandard.test.tsx -t retrato do paciente --verbose --colors=false
+FAIL src/ui/characters/cast/castStandard.test.tsx
+  padrão do elenco: os personagens reais
+    ○ skipped lia: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped caio: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped duda: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped paciente: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped paciente-dona: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped dentista: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped ultrassom: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped lia: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped caio: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped duda: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped paciente: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped paciente-dona: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped dentista: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped ultrassom: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped lia: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped caio: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped duda: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped paciente: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped paciente-dona: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped dentista: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped ultrassom: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped pixel neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped decorativo, nenhum avatar fica na árvore de acessibilidade
+    ○ skipped o Pixel responde às cinco expressões comuns com rostos dele, sem redesenho
+    ○ skipped os candidatos têm nome, papel e uma ficha de desenho que passa pela mesma guarda
+  retrato do paciente: o tratamento escolhe, em cada idioma das aulas
+    ✓ Dona Marta usa o retrato da paciente (1 ms)
+    ✕ Ms. Marta usa o retrato da paciente (1 ms)
+    ✕ Ms Marta usa o retrato da paciente
+    ✕ Sra. Marta usa o retrato da paciente
+    ✕ Sra Marta usa o retrato da paciente
+    ✓ Seu Jorge fica com o retrato do senhor
+    ✓ Mr. Jorge fica com o retrato do senhor
+    ✓ Mr Jorge fica com o retrato do senhor
+    ✓ Sr. Jorge fica com o retrato do senhor
+    ✓ Sr Jorge fica com o retrato do senhor
+    ✓ undefined fica com o retrato do senhor
+    ✓  fica com o retrato do senhor
+    ✓ o tratamento só vale para o paciente
+  padrão do elenco: cada auditor reprova o defeito que nomeia
+    ○ skipped pega cor fora dos tokens
+    ○ skipped pega traço fora das duas espessuras
+    ○ skipped pega personagem que ignora a expressão pedida (o retrato fixo de antes)
+    ○ skipped pega duas expressões iguais
+    ○ skipped pega expressão diferente, mas fora da caixa (diferença sem validade)
+    ○ skipped pega personagem sem rótulo acessível, e rótulo sem o nome ou sem a expressão
+    ○ skipped pega cabelo escuro com a faixa de luz reduzida a um ponto
+    ○ skipped pega rosto que troca de lugar com outro da tabela
+    ○ skipped pega cabelo escuro sem a faixa de luz, roupa que some e feição sem contraste
+  padrão do elenco: o retrato continua leve
+    ○ skipped lia: cabe no teto de nós em qualquer expressão
+    ○ skipped caio: cabe no teto de nós em qualquer expressão
+    ○ skipped duda: cabe no teto de nós em qualquer expressão
+    ○ skipped paciente: cabe no teto de nós em qualquer expressão
+    ○ skipped paciente-dona: cabe no teto de nós em qualquer expressão
+    ○ skipped dentista: cabe no teto de nós em qualquer expressão
+    ○ skipped ultrassom: cabe no teto de nós em qualquer expressão
+    ○ skipped uma cena de seis falas com o elenco inteiro fica no teto medido
+
+  ● retrato do paciente: o tratamento escolhe, em cada idioma das aulas › Ms. Marta usa o retrato da paciente
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "paciente-dona"
+    Received: "paciente"
+
+      232 | describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', () => {
+      233 |     it.each(['Dona Marta', 'Ms. Marta', 'Ms Marta', 'Sra. Marta', 'Sra Marta'])('%s usa o retrato da paciente', (name) => {
+    > 234 |         expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+          |                                                  ^
+      235 |     });
+      236 |
+      237 |     it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+
+      at toBe (src/ui/characters/cast/castStandard.test.tsx:234:50)
+
+  ● retrato do paciente: o tratamento escolhe, em cada idioma das aulas › Ms Marta usa o retrato da paciente
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "paciente-dona"
+    Received: "paciente"
+
+      232 | describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', () => {
+      233 |     it.each(['Dona Marta', 'Ms. Marta', 'Ms Marta', 'Sra. Marta', 'Sra Marta'])('%s usa o retrato da paciente', (name) => {
+    > 234 |         expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+          |                                                  ^
+      235 |     });
+      236 |
+      237 |     it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+
+      at toBe (src/ui/characters/cast/castStandard.test.tsx:234:50)
+
+  ● retrato do paciente: o tratamento escolhe, em cada idioma das aulas › Sra. Marta usa o retrato da paciente
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "paciente-dona"
+    Received: "paciente"
+
+      232 | describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', () => {
+      233 |     it.each(['Dona Marta', 'Ms. Marta', 'Ms Marta', 'Sra. Marta', 'Sra Marta'])('%s usa o retrato da paciente', (name) => {
+    > 234 |         expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+          |                                                  ^
+      235 |     });
+      236 |
+      237 |     it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+
+      at toBe (src/ui/characters/cast/castStandard.test.tsx:234:50)
+
+  ● retrato do paciente: o tratamento escolhe, em cada idioma das aulas › Sra Marta usa o retrato da paciente
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "paciente-dona"
+    Received: "paciente"
+
+      232 | describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', () => {
+      233 |     it.each(['Dona Marta', 'Ms. Marta', 'Ms Marta', 'Sra. Marta', 'Sra Marta'])('%s usa o retrato da paciente', (name) => {
+    > 234 |         expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+          |                                                  ^
+      235 |     });
+      236 |
+      237 |     it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+
+      at toBe (src/ui/characters/cast/castStandard.test.tsx:234:50)
+
+Test Suites: 1 failed, 1 total
+Tests:       4 failed, 66 skipped, 9 passed, 79 total
+Snapshots:   0 total
+Time:        1.45 s
+Ran all test suites matching /src\/ui\/characters\/cast\/castStandard.test.tsx/i with tests matching "retrato do paciente".
+saída: 1
+
+VERDE: a mesma chamada com a regra nova
+$ npx jest --runInBand src/ui/characters/cast/castStandard.test.tsx -t retrato do paciente --verbose --colors=false
+PASS src/ui/characters/cast/castStandard.test.tsx
+  padrão do elenco: os personagens reais
+    ○ skipped lia: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped caio: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped duda: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped paciente: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped paciente-dona: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped dentista: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped ultrassom: as cinco expressões existem, são distintas, só usam tokens e as duas espessuras, e cabem na caixa
+    ○ skipped lia: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped caio: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped duda: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped paciente: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped paciente-dona: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped dentista: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped ultrassom: silhueta, roupa e feições têm 3:1 contra a placa grafite
+    ○ skipped lia: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped caio: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped duda: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped paciente: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped paciente-dona: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped dentista: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped ultrassom: tem ao menos um traço de identidade que não depende de cor
+    ○ skipped pixel neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped pixel comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped lia comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped caio comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped duda comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente neutro: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente feliz: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente pensativo: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente preocupado: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped paciente comemorando: o avatar é lido com o nome e, quando muda o sentido, a expressão
+    ○ skipped decorativo, nenhum avatar fica na árvore de acessibilidade
+    ○ skipped o Pixel responde às cinco expressões comuns com rostos dele, sem redesenho
+    ○ skipped os candidatos têm nome, papel e uma ficha de desenho que passa pela mesma guarda
+  retrato do paciente: o tratamento escolhe, em cada idioma das aulas
+    ✓ Dona Marta usa o retrato da paciente (1 ms)
+    ✓ Ms. Marta usa o retrato da paciente
+    ✓ Ms Marta usa o retrato da paciente
+    ✓ Sra. Marta usa o retrato da paciente
+    ✓ Sra Marta usa o retrato da paciente
+    ✓ Seu Jorge fica com o retrato do senhor (1 ms)
+    ✓ Mr. Jorge fica com o retrato do senhor
+    ✓ Mr Jorge fica com o retrato do senhor
+    ✓ Sr. Jorge fica com o retrato do senhor
+    ✓ Sr Jorge fica com o retrato do senhor
+    ✓ undefined fica com o retrato do senhor
+    ✓  fica com o retrato do senhor (1 ms)
+    ✓ o tratamento só vale para o paciente
+  padrão do elenco: cada auditor reprova o defeito que nomeia
+    ○ skipped pega cor fora dos tokens
+    ○ skipped pega traço fora das duas espessuras
+    ○ skipped pega personagem que ignora a expressão pedida (o retrato fixo de antes)
+    ○ skipped pega duas expressões iguais
+    ○ skipped pega expressão diferente, mas fora da caixa (diferença sem validade)
+    ○ skipped pega personagem sem rótulo acessível, e rótulo sem o nome ou sem a expressão
+    ○ skipped pega cabelo escuro com a faixa de luz reduzida a um ponto
+    ○ skipped pega rosto que troca de lugar com outro da tabela
+    ○ skipped pega cabelo escuro sem a faixa de luz, roupa que some e feição sem contraste
+  padrão do elenco: o retrato continua leve
+    ○ skipped lia: cabe no teto de nós em qualquer expressão
+    ○ skipped caio: cabe no teto de nós em qualquer expressão
+    ○ skipped duda: cabe no teto de nós em qualquer expressão
+    ○ skipped paciente: cabe no teto de nós em qualquer expressão
+    ○ skipped paciente-dona: cabe no teto de nós em qualquer expressão
+    ○ skipped dentista: cabe no teto de nós em qualquer expressão
+    ○ skipped ultrassom: cabe no teto de nós em qualquer expressão
+    ○ skipped uma cena de seis falas com o elenco inteiro fica no teto medido
+
+Test Suites: 1 passed, 1 total
+Tests:       66 skipped, 13 passed, 79 total
+Snapshots:   0 total
+Time:        0.691 s, estimated 2 s
+Ran all test suites matching /src\/ui\/characters\/cast\/castStandard.test.tsx/i with tests matching "retrato do paciente".
+saída: 0
